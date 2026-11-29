@@ -344,3 +344,13 @@
 }
 .ia-isaret-bag.is-kli { border-color: var(--color-ok); color: var(--color-ink); background: var(--color-ok-soft); }
 .ia .ekm-h2 > span { font-weight: 500; color: var(--color-ink-2); font-size: .86rem; line-height: 1.5; letter-spacing: 0; }
+
+/* telefon düzeltmeleri (2026-11-30, canlı 390 px taraması): favori başlıkta sağ üstte, ders kutusu tam satır, sınav listesinde numara */
+.ia-ilac-bas { position: relative; }
+.ia-bas-satir { padding-right: 52px; }
+.ia-bas-satir .ia-fav { position: absolute; top: 14px; right: 14px; margin: 0; }
+.ia-ozetcip li.is-genis { grid-column: 1 / -1; }
+.ia-puf { list-style: decimal; padding-left: 26px; }
+.ia-puf li { display: list-item; }
+.ia-liste { list-style: disc; }
+.ia-liste li { display: list-item; }

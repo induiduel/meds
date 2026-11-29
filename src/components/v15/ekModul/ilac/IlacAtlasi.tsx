@@ -286,7 +286,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
           {i.hedef && <li><small>Hedef</small>{temiz(i.hedef)}</li>}
           {i.etki_tipi && <li><small>Etki tipi</small><Madde s={i.etki_tipi} c={c} /></li>}
           {hizli.filter(([, v]) => v).map(([k, v]) => <li key={k}><small>{k}</small><Madde s={v as string} c={c} haric={i.id} /></li>)}
-          <li><small>Ders</small>{i.dersler.map((k) => c.v.dersler.find((x) => x.key === k)?.ad || k).join(' · ')}</li>
+          <li className="is-genis"><small>{i.dersler.length > 1 ? `${i.dersler.length} derste geçiyor` : 'Ders'}</small>{i.dersler.map((k) => c.v.dersler.find((x) => x.key === k)?.ad || k).join(' · ')}</li>
         </ul>
         <div className="ia-isaret">
           <button type="button" className={d.bildim[i.id] ? 'is-acik' : ''} onClick={() => isaretle('bildim')} aria-pressed={!!d.bildim[i.id]}><Check aria-hidden /> Biliyorum</button>

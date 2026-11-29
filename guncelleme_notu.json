@@ -1,32 +1,14 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 975,
-  "baslik": "Yeni ek modül: Tıbbi Genetik — Olası Sorular",
+  "onem": 976,
+  "baslik": "Ek modül sesleri düzeltildi",
   "maddeler": [
-    "Kurul 2'nin beş tıbbi genetik dersi tek modülde: hocanın 'bunu bilin' dediği yerler, sesli derste önemli ve çıkmış diye işaretlenen bilgiler.",
-    "Her konu için EMA sesli anlatım, spot bilgiler, etkinlikler ve çıkmış sorulardan kurulan 80 örnek soru (sesli çözümlü).",
-    "Yer: Ders çalış › Ek modüller › Tıbbi Genetik — Olası Sorular."
+    "Ek modüllerde (İlaç Atlası, Yürüyüş ve Kampçılık) EMA sesleri canlı sitede çalmıyordu; düzeltildi.",
+    "İlaç kartı telefonda: favori düğmesi başlıkta, ders bilgisi tam satır, sınav noktaları numaralı."
   ],
   "eklenen": [],
   "degisen": [],
   "duzeltilen": [],
   "silinen": [],
-  "yenilikler": [
-    {
-      "ad": "Farmakoloji İlaç Atlası",
-      "nerede": {
-        "ad": "Sesli dersler › Farmakoloji",
-        "yol": "/dersler/ek-moduller/kurul2/farmakoloji-ilaclari"
-      },
-      "amac": "Kurul 2 farmakoloji ilaçlarını en hızlı yoldan sınava hazırlamak.",
-      "islevler": [
-        "İlaç, hastalık, belirti ya da reseptörle arama",
-        "İlaç kartı ve karşılaştırma",
-        "Klinik vakalar ve sesli anlatım",
-        "Çıkmış analisti",
-        "Özelleştirilebilir PDF"
-      ],
-      "ipucu": "Kart sayfasındaki \"Klinik vakalar\" düğmesiyle o ilacın vakalarını çöz."
-    }
-  ]
+  "yenilikler": []
 }

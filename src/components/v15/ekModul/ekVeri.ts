@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import dizinHam from '../../../data/ek_moduller/index.json';
+import { getCustomApiUrl } from '../../../services/api';
 
 /**
  * Ek modüller (Ders çalış › Ek modüller): kurul müfredatı dışındaki seçmeli/geçici derslerin verisi.
@@ -118,7 +119,9 @@ export const konulariAl = (m: EkModul) => m.basliklar.flatMap((b) => b.konular.m
 /** Klip adresi; klip üretilmemişse null (düğme "ses hazırlanıyor" gösterir) */
 export function klipUrl(m: EkModul, klip: string): string | null {
   const k = m.klip[klip];
-  return k ? `/api/ek-modul/ses/${m.ozet.id}/${klip}.mp3?v=${k.v}` : null;
+  // API alanı öneki ŞART (H758): <audio> Authorization taşıyamaz; medya çerezi yalnız API alanına yazılır (auth.ts › jetonCereziYaz).
+  // Göreli adres site alanına gider, çerez gitmez → erişim kapısı 500, oynatıcı "desteklenmeyen kaynak" (MEDIA_ERR 4).
+  return k ? `${(getCustomApiUrl() || '').replace(/\/$/, '')}/api/ek-modul/ses/${m.ozet.id}/${klip}.mp3?v=${k.v}` : null;
 }
 export const gorselUrl = (modul: string, dosya: string) => `/ek_moduller/${modul}/${dosya}`;
 /** Klibin PDF eşlemesi; ses eşlemeden sonra yeniden üretildiyse (özet tutmuyor) cümle zamanları geçersizdir → null */

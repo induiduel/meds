@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 36 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 37 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -140,4 +140,8 @@
 
 ### H757 — İlaç atlası klinik vakaları: tek cümlelik şık açıklaması, kalıp dolgu, iki doğrulu vaka ve ders notu hataları (2026-11-29, farmakoloji ek modülü)
 - **Kural:** LLM ile üretilen her soru seti yazarından ayrı bir denetçiden (tek doğru şık, notla tutarlılık, işaretsiz dış bilgi) ve `ilac_klinik_kapi.py` 0 HATA'dan geçmeden yayına girmez. Ders notunun söylediği her şey doğru kabul edilmez: genel kaynakla çelişen not ifadesi silinmez, yanına `[DIŞ]` düzeltme yazılır.
+
+
+### H758 — Ek modül sesleri canlıda hiç çalmıyordu: göreli klip adresi medya çerezini taşımıyor (2026-11-30)
+- **Kural:** `<audio>/<img>/PDF` için kurulan her `/api/...` adresi `getCustomApiUrl()` önekiyle kurulur. Canlı ses sınaması `fetch` ile değil, `new Audio(url)` + `loadedmetadata` ya da yamasız XHR ile yapılır.
 
