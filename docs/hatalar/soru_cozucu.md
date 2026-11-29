@@ -218,3 +218,9 @@
 - **Kök neden:** `ekVeri.ts › klipUrl` göreli `/api/ek-modul/ses/...` döndürüyordu → istek site alanına (nofrostlife.com.tr) gidiyor. `<audio>` Authorization başlığı taşıyamaz; erişim kapısı GET'te yalnız HttpOnly medya çerezini kabul eder ve o çerez yalnız API alanına (`getCustomApiUrl`) yazılır (auth.ts › jetonCereziYaz). Çerezsiz istek → kapı 500 JSON → oynatıcı "desteklenmeyen kaynak". Yamalı `window.fetch` Bearer eklediği için fetch ile sınama sorunu gizledi.
 - **Çözüm:** `klipUrl` adresin başına `getCustomApiUrl()` ekler (diğer ses yolları gibi: altVeri.ts, LottieVideo.tsx, TerimSesDugme.tsx).
 - **Kural:** `<audio>/<img>/PDF` için kurulan her `/api/...` adresi `getCustomApiUrl()` önekiyle kurulur. Canlı ses sınaması `fetch` ile değil, `new Audio(url)` + `loadedmetadata` ya da yamasız XHR ile yapılır.
+
+### H760 — İlaç atlası: birden çok derste geçen ilaçlarda birleşen maddeler tekrar ve çelişki üretiyordu (2026-11-30)
+- **Belirti:** Neostigmin kartında 26 sınav maddesi; hem "nikotinik reseptörü direkt aktive eder" hem "doğrudan reseptöre bağlanmaz". Fenobarbital–valproat etkileşimi ters yönde, metarbital "fenobarbitale dönüşür", Dopamin agonistlerinde adrenalin/noradrenalin.
+- **Kök neden:** `ilac_atlasi.py` aynı ilacın ders kayıtlarını katlanmış metinle (birebir aynı değilse) birleştiriyor; anlamca aynı ya da çelişen maddeler ayıklanmıyordu. Ders notlarının kendi hataları da kayıtlara geçti.
+- **Çözüm:** Ayıklama katmanı `meds_temp/ek_modul/farmakoloji-ilaclari/ayikla/parca*.duzelt.json` (AYIKLA.md; kaynak dosyalar değişmez), `ilac_atlasi.py` birleştirmeden sonra uygular (119 ilaç, 613 alan; elle düzeltmeler parca9). Not hatası notun ifadesi + `[DIŞ]` düzeltme olarak.
+- **Kural:** Yeni ders/ilaç eklenince çok derste geçen ilaçlar için ayıklama turu yeniden yapılır; sınav maddesi ≤8, ayırt edici ≤5. Birleşik kartta iki madde birbirini yalanlayamaz.

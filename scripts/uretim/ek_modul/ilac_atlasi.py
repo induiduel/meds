@@ -254,6 +254,23 @@ def main() -> int:
         for n, a in enumerate(d.get("anlatimlar") or [], 1):
             anlatimlar.append({"id": f"a-{key}-{n}", "baslik": a["baslik"], "ders": key, "ilaclar": [slug(x) for x in a.get("ilaclar", [])],
                                "ekran": a["ekran"], "ses": a["ses"]})
+    # Ayıklama katmanı (AYIKLA.md): çok derste geçen ilaçlarda birleşmeden doğan tekrar/çelişki elle çözülmüş alanlar
+    duz = 0
+    for f in sorted((KAYNAK.parent / "ayikla").glob("parca*.duzelt.json")):
+        for iid, alanlar in json.loads(f.read_text()).items():
+            if iid not in ilaclar:
+                uyarilar.append(f"ayıklama: '{iid}' atlasta yok")
+                continue
+            for k, v in alanlar.items():
+                if k.startswith("_") or k not in ilaclar[iid]:
+                    continue
+                if type(v) is not type(ilaclar[iid][k]):
+                    hatalar.append(f"ayıklama {iid}.{k}: tür uyuşmuyor")
+                    continue
+                ilaclar[iid][k] = v
+                duz += 1
+    if duz:
+        print(f"ayıklama: {duz} alan düzeltildi")
     # çıkmış id'si var ama önem 3 değilse yükselt (çıkmış = sınav önemi kanıtı)
     for i in ilaclar.values():
         if i["cikmis"]:
