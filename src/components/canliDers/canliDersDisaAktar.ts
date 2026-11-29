@@ -177,6 +177,7 @@ export function cdAktarBelgesi(detay: CdDetay, etiket: string, secenek: boolean 
 
 
 /* ---------------- zengin transkript (v1) ---------------- */
+const SAYI_DUYURU = /(?<![\p{L}\d])(?:\d+|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on)\s+(?:\p{L}+\s+){0,2}?(?:tane|tip|alt tip|tür|çeşit|grup|sınıf|aşama|evre|basamak|adım|özellik|neden|bulgu|ölçüt|kriter|madde|ana|temel|bileşen|yol|mekanizma|etki|fayda|kural|bölüm|parça|alt birim)/iu;
 export type ZBlok = { t: string; p: number; x?: string; sv?: number; anahtar?: string; bas?: string; ogeler?: string[]; basliklar?: string[]; satirlar?: string[][]; ad?: string; tanim?: string };
 export interface ZModel { surum: number; key: string; bolumler: { baslik: string; bloklar: ZBlok[] }[] }
 const ZENGIN = import.meta.glob('../../data/zengin_transkript/*.json', { import: 'default' }) as Record<string, () => Promise<ZModel>>;
@@ -213,7 +214,8 @@ export async function cdZenginBelge(detay: CdDetay, etiket: string, secenek: CdA
     for (const k of b.bloklar) {
       if (k.p !== sonP) { if (sonP >= 0 && pi[sonP] != null) L.push(...al(pi[sonP])); sonP = k.p; }
       // Her blok motorun zengin türüyle (::z) yazılır: PDF/Word'de türüne özgü tasarım (metinDisaAktar.zYerles / zDocx)
-      const d: ZenginBlok = { t: k.t };
+      // Sayı duyuran sayım ("Opioid reseptörlerinin üç alt tipi vardır", "5 temel özellik") numaralı listeye döner (kullanıcı, 2026-11-29)
+      const d: ZenginBlok = { t: k.t === 'liste' && SAYI_DUYURU.test(k.bas || '') ? 'sirali' : k.t };
       if (k.x) d.x = yaz(k.x);
       if (k.sv) d.sv = k.sv;
       if (k.anahtar) d.anahtar = yaz(k.anahtar);

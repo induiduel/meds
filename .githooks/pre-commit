@@ -5,6 +5,11 @@
 # 2026-11-17 (H610): önce kayıt kapısı (token kabartması: hata maddesi, değişiklik kaydı, talimat tekrarı, veri kopyası).
 cd "$(git rev-parse --show-toplevel)" || exit 1
 python3 scripts/kapilar/kayit_kapisi.py --sahne || exit 1
+# 2026-11-29 (H753–H754): yazım motoru, sözlük ya da zengin transkript değişince ekran yazım kapısı (α1/M1/deri altı/17p13…)
+if git diff --cached --name-only | grep -qE 'src/services/(ekranYazim|sayiYazim)\.ts|src/data/(zengin_transkript/|sesli_anlatim/yazim_sozlugu)|scripts/kapilar/ekran_yazim_kapisi'; then
+  cikti=$(npx --no-install tsx scripts/kapilar/ekran_yazim_kapisi.ts 2>&1); rc=$?
+  echo "$cikti" | tail -15; [ "$rc" -eq 0 ] || exit 1
+fi
 exec python3 - <<'PY'
 import os, subprocess, sys
 yol = "scripts/kapilar/yapi_koruma.py"

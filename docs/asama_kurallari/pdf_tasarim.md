@@ -1,6 +1,6 @@
 # Aşama kuralları — pdf_tasarim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 22 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 24 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### Sesli ders PDF/DOCX dışa aktarımı (2026-10-20)
 - **Yazıyla sayı:** konuşma metni okunuş için "iki virgül bir", "yüzde kırkına" yazar; öğrenciye verilen dosyada bunlar
@@ -100,3 +100,8 @@
 - **Önleme:** Her `getDocument({ url })` çağrısı `disableAutoFetch: true, disableStream: true` ile açılır (Range 206 sunucu desteği var).
 
 
+### H753 — Dışa aktarımda "α bir", "β 2", "deri 6"; sayım listesi numarasız (kullanıcı bildirdi)
+- **Kural:** Yeni alt tip/kod yazımı eklenirken önce bu geçişe bakılır; okunuş metni (ses) değiştirilmez.
+
+
+- H754 — Aynı aileden yazım hataları: "3.'sü", "10 birincisi", "17 pe 13 nokta 3", "5 HT3", "Te bir ağırlıklı" (2026-11-29) — betik denetler: `scripts/kapilar/ekran_yazim_kapisi.ts`

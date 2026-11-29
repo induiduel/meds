@@ -74,6 +74,7 @@ function deger(sozler: string[]): number {
 const say = (s: string) => deger(tr(s).trim().split(/\s+/));
 const ekli = (n: string, ek: string) => (ek ? `${n}'${ek}` : n);
 // "bir" tek başına çoğunlukla belirsizlik sözcüğü ("bir kadın"); yalnız bu sözcüklerden sonra sayıdır
+const YER_ALTI = /(?:^|[^\p{L}])(?:deri|cilt|kas|mukoza|dil|göz|koltuk|diz|tırnak|kaburga|diyafram|kafa|kulak|burun|çene|meme|yer|su|eşik|sınır|bel|kemer|kubbe|kafatası|tentoryum|tabaka|zar|kapsül|fasya|epidermis|dermis|periost|araknoid|dura)\s*$/iu;
 const BIR_ONU = /(?:trizomi|tip|evre|faktör|derece|grade|sınıf|kromozom|madde|hafta|gün|ay|yıl|kategori)\s*$/i;
 
 const R_SIRA_ARALIK = new RegExp(`${ON}(${SDIZI})\\s+ile\\s+(${SDIZI})(${EK})${SON}`, 'gu');
@@ -81,7 +82,7 @@ const R_HAFTA_GUN = new RegExp(`${ON}(${DIZI})\\s+hafta\\s+artı\\s+(${DIZI})\\s
 const R_ARTI = new RegExp(`${ON}(${DIZI})\\s+artı\\s+(${DIZI})(${EK})${SON}`, 'gu');
 const R_ARALIK = new RegExp(`${ON}(${DIZI})\\s+ile\\s+(${DIZI})(${EK})${SON}`, 'gu');
 const R_SIRA = new RegExp(`${ON}(${SDIZI})(${EK})${SON}`, 'gu');
-const R_SAYI = new RegExp(`${ON}(${DIZI})(${EK})${SON}`, 'gu');
+const R_SAYI = new RegExp(`${ON}(${DIZI})(${EK})${SON}(?!\\s+(?:${SKOK}))`, 'gu');
 const R_YUZDE_ILE = new RegExp(`%(\\d+(?:,\\d+)?)\\s+ile\\s+(${DIZI})(${EK})${SON}`, 'gu');
 const BIRIM: Record<string, string> = {
   'mili ünite': 'mIU', 'ünite': 'U', 'miligram': 'mg', 'mikrogram': 'µg', 'nanogram': 'ng', 'gram': 'g', 'kilogram': 'kg',
@@ -110,6 +111,8 @@ function sayiGec(dizi: string, ek: string, onu: string): string | null {
     if (w === 'yüz' || w === 'bin') return null; // "yüz" = yüz (surat), "bin" fiil olabilir
     if (ek) return null; // "onu", "altında", "ikisi" — zamir/yer bildirebilir
     if (w === 'altı' && /(?:[ıiuü]n|n[ıiuü]n)\s*$/i.test(onu)) return null; // "miligramın altı"
+    // yer bildiren "altı" (TDK: "deri altı", "koltuk altı" ayrı yazılır; "deri 6" YANLIŞ)
+    if (w === 'altı' && YER_ALTI.test(onu)) return null;
   }
   return ekli(String(say(dizi)), ek);
 }
@@ -153,6 +156,10 @@ function bitistir(harf: string, n: string, duyarsiz = true): string | null {
   return null;
 }
 const R_YUNAN = new RegExp(`${ON}(${Object.keys(YUNAN).join('|')})${SON}`, 'giu');
+// Yunan harfi + alt tip numarası bitişik yazılır (tıbbi yazım: α1, β2, M1, γ2, ε4): "α bir" / "β 2" → "α1" / "β2".
+// "bir" yalnız sonraki sözcük bir sözcük başı değilse (belgisiz "bir" sonrası ad gelir: "β bir reseptörü" yine α1 tipi).
+const R_YUNAN_SAYI = new RegExp(`([αβγδεκμσ]) (\\d{1,2}|bir|iki|üç|dört|beş)(?![\\p{L}\\d])`, 'gu');
+const YS: Record<string, string> = { bir: '1', iki: '2', üç: '3', dört: '4', beş: '5' };
 
 function zincir(metin: string, adimlar: [RegExp | null, Fn][]): { metin: string; konum: Konum } {
   let t = metin;
@@ -185,7 +192,8 @@ function adimlar(): [RegExp | null, Fn][] {
     [R_ARTI, (_m: string, a: string, b: string, ek: string) => ekli(`${say(a)}+${say(b)}`, ek)],
     [R_ARALIK, (m: string, a: string, b: string, ek: string, i: number, s: string) =>
       sayiGec(a, '', onu(s, i)) === null ? m : ekli(`${say(a)}-${say(b)}`, ek)],
-    [R_SIRA, (_m: string, a: string, ek: string) => ekli(`${say(a)}.`, ek)],
+    // çekim/iyelik ekli sıra sayısı yazıyla kalır ("üçüncüsü", "on birincisi"; "3.'sü" YANLIŞ — H754)
+    [R_SIRA, (m: string, a: string, ek: string) => (ek ? m : `${say(a)}.`)],
     [R_YUZDE_ILE, (_m: string, n: string, b: string, ek: string) => ekli(`%${n}-${say(b)}`, ek)],
     [R_SAYI, (m: string, a: string, ek: string, i: number, s: string) => sayiGec(a, ek, onu(s, i)) ?? m],
     // rakamlar yerleştikten sonra işaretler ve birimler (okunuş değil yazım: "2-5", "47,XY,+18", "-3", "mIU/mL", "25 mm")
@@ -205,6 +213,22 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
   // "%15 ile 20" → "%15-20"
   const c = gecis(b.metin, /(%\d+(?:,\d+)?) ile (\d+(?:,\d+)?)(?![\d,])/gu, (_m: string, x: string, y: string) => `${x}-${y}`);
   const d = zincir(c.yeni, [
+    // kod/kanal/gen adları + numara bitişik: "Nav bir" → "Nav1", "DRD 4" → "DRD4", "park 8" → "PARK8", "Te bir ağırlıklı" → "T1 ağırlıklı"
+    [/(?<![\p{L}\d])(Nav|Kv|Cav|Kir|TRPV|TRPA|TRPM|SCN|DRD|HTR|PARK|park|ApoE|APOE) ?(bir|iki|üç|dört|beş|\d{1,2})(?![\p{L}\d])/gu,
+      (_m: string, h: string, n: string) => `${h === 'park' ? 'PARK' : h}${YS[n] ?? n}`],
+    [/(?<![\p{L}\d])Te (bir|iki|1|2)(?= ağırlık)/gu, (_m: string, n: string) => `T${YS[n] ?? n}`],
+    // açıkça "nokta" diye okunan ayırıcı (kromozom bandı, tablo/şekil no, Nav1.8): "13 nokta 3" → "13.3"
+    [/(\d) nokta (\d)/gu, (_m: string, a: string, b: string) => `${a}.${b}`],
+    // sitogenetik konum: "17 pe 13.3" → "17p13.3", "22 ku 11" → "22q11", "1 p 36" → "1p36"
+    [/(?<![\p{L}\d])(\d{1,2}|X|Y|bir) (pe|p|ku|q) (\d{1,2}(?:\.\d{1,2})?)(?![\p{L}\d])/gu,
+      (_m: string, k: string, kol: string, b: string) => `${k === 'bir' ? '1' : k}${/^p/.test(kol) ? 'p' : 'q'}${b}`],
+    // serotonin reseptörü: "5 HT 2 B" → "5-HT2B", "5 HT3" → "5-HT3", "5 HT" → "5-HT"
+    [/(?<![\p{L}\d])5 HT ?(\d)?(?: ([A-F])(?![\p{L}]))?/gu, (_m: string, n?: string, alt?: string) => `5-HT${n ?? ''}${n && alt ? alt : ''}${!n && alt ? ' ' + alt : ''}`],
+    [R_YUNAN_SAYI, (_m: string, h: string, n: string) => `${h}${YS[n] ?? n}`],
+    // ardışık alt birim: "α2 δ1" → "α2δ-1"; kannabinoid "δ9 tetrahidro…" → "Δ9-tetrahidro…"; "ApoE 4" → "ApoE4"
+    [/([αβγ]\d) δ(\d)(?![\p{L}\d])/gu, (_m: string, a: string, n: string) => `${a}δ-${n}`],
+    [/δ ?9[- ]tetrahidro/giu, () => 'Δ9-tetrahidro'],
+    [/ApoE (\d)(?!\d)/gu, (_m: string, n: string) => `ApoE${n}`],
     [R_BITISIK, (m: string, h: string, n: string) => (h.length >= 2 ? bitistir(h, n, false) : null) ?? m],
     // "BRCA bir": "bir" sayı geçişinde tek başına rakama dönmez (belgisiz sıfat); kısaltmadan sonra bitişik biçim varsa 1
     [R_BIR, (m: string, h: string) => bitistir(h, '1', false) ?? m],

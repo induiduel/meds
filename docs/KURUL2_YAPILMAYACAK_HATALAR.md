@@ -551,3 +551,5 @@
 - **H711** · Yeni sesli ders sırası: EMA → sesli_cek → cumle_zaman → kelime_zaman → isaret → terim; cumle_zaman+isaret scp → hatalar/betik_altyapi.md
 - **H712** · ses_metin bileşik birim (mg/gün, mmol/L) okunmuyor → hatalar/ses.md
 - **H713** · Çizim kapısı çapa sekil boşsa 0/0 der; görüntü sayfasında elle say → hatalar/cizim.md
+- **H753** · Dışa aktarım: Yunan harfi+alt tip ayrık (α 1), "deri altı"→"deri 6", sayım numarasız → hatalar/on_yuz_disa_aktarim.md
+- **H754** · Ekran yazımı bağlamsız sayı: "3.'sü", "10 birincisi", 17p13.3, 5-HT3, T1; kapı ekran_yazim_kapisi.ts → hatalar/on_yuz_disa_aktarim.md
