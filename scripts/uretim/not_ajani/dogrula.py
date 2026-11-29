@@ -21,8 +21,9 @@ import kok as _kok  # noqa: E402
 KOK = _kok.MEDS
 PROJE = KOK.parent
 TURLER = {"giris", "altbaslik", "madde", "aciklama", "liste", "sirali", "numarali", "tablo", "sinav", "ornek", "alinti", "terim"}
-SAYI = {"iki": 2, "üç": 3, "dört": 4, "beş": 5, "altı": 6, "yedi": 7, "sekiz": 8, "dokuz": 9, "on": 10, "on bir": 11, "on iki": 12}
-SAYI_RE = re.compile(r"(?<![\wçğıöşü])(on iki|on bir|\d{1,2}|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on)\s+(?:[\wçğıöşü]+\s+){0,3}?"
+BIRLER = {"bir": 1, "iki": 2, "üç": 3, "dört": 4, "beş": 5, "altı": 6, "yedi": 7, "sekiz": 8, "dokuz": 9}
+SAYI = {**{k: v for k, v in BIRLER.items() if k != "bir"}, "on": 10, **{f"on {k}": 10 + v for k, v in BIRLER.items()}, "yirmi": 20}
+SAYI_RE = re.compile(r"(?<![\wçğıöşü-])(on (?:bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz)|yirmi|\d{1,2}|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on)\s+(?:[\wçğıöşü]+\s+){0,3}?"
                      r"(?:tane|tip|alt tip|tür|çeşit|grup|sınıf|aşama|evre|basamak|adım|özellik|neden|bulgu|ölçüt|kriter|madde|"
                      r"başlık|bileşen|yol|mekanizma|fayda|kural|bölüm|soru|belirti|etken|alt grup)", re.I)
 DOLGU = re.compile(r"\b(bu derste|derste göreceğiz|şimdi (?:de )?geç|hocanın anlattığına göre|hoca (?:vurguladı|söyledi|anlattı)|"
