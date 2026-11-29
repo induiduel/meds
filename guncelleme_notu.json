@@ -1,20 +1,15 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 970,
-  "baslik": "Ders notu dışa aktarımında tıbbi yazım düzeltmeleri",
+  "onem": 971,
+  "baslik": "Baş ağrısı dersinde yeni okunaklı ders notu",
   "maddeler": [
-    "Reseptör ve alt tipler: α1, β2, M1, α2δ-1, Δ9-THC, ApoE4 artık bitişik ve doğru yazılıyor.",
-    "Deri altı: \"deri altı\", \"koltuk altı\" gibi ifadeler artık sayıya (6) dönmüyor.",
-    "Kod ve konumlar: 17p13.3, 22q11, Nav1.8, 5-HT3, DRD4, T1 ağırlıklı doğru yazılıyor; \"üçüncüsü\" yazıyla kalıyor.",
-    "Numaralı maddeler: \"üç alt tipi vardır\" gibi sayım cümlelerinden sonra öğeler 1, 2, 3 diye numaralanıyor."
+    "Baş ağrısına yaklaşım: dışa aktarılan not artık bölüm, ara başlık, numaralı madde, tablo ve sınav kutularıyla okunaklı bir ders notu.",
+    "Numaralı maddeler: sayısı verilen öğeler \"1 - …\" biçiminde numaralanıyor.",
+    "Kaynak: not; sesli anlatım, ders PDF'i, doğrulanmış çıkmış sorular ve önceki yıl öğrenci notlarından hazırlandı."
   ],
   "eklenen": [],
   "degisen": [],
-  "duzeltilen": [
-    "Reseptör ve alt tipler: α1, β2, M1, α2δ-1, Δ9-THC, ApoE4 artık bitişik ve doğru yazılıyor.",
-    "Deri altı: \"deri altı\", \"koltuk altı\" gibi ifadeler artık sayıya (6) dönmüyor.",
-    "Kod ve konumlar: 17p13.3, 22q11, Nav1.8, 5-HT3, DRD4, T1 ağırlıklı doğru yazılıyor; \"üçüncüsü\" yazıyla kalıyor."
-  ],
+  "duzeltilen": [],
   "silinen": [],
   "yenilikler": []
 }

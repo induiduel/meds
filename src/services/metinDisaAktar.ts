@@ -40,7 +40,7 @@ type Blok =
 
 /** Zengin blok verisi (scripts/uretim/sesli_anlatim/zengin_transkript.py şeması) */
 export interface ZenginBlok {
-  t: 'giris' | 'madde' | 'aciklama' | 'liste' | 'sirali' | 'tablo' | 'sinav' | 'ornek' | 'alinti' | 'terim' | string;
+  t: 'giris' | 'madde' | 'aciklama' | 'liste' | 'sirali' | 'numarali' | 'altbaslik' | 'tablo' | 'sinav' | 'ornek' | 'alinti' | 'terim' | string;
   x?: string; sv?: number; anahtar?: string; bas?: string; ogeler?: string[]; basliklar?: string[]; satirlar?: string[][]; ad?: string; tanim?: string;
 }
 /** Zengin blok satırı (üretici tarafı) */
@@ -56,6 +56,8 @@ function zDuzSatirlar(d: ZenginBlok, mdKip: boolean): string[] {
     case 'aciklama': return [`    - ${mdKip ? `_${x}_` : x}`];
     case 'liste': return [`- ${k(d.bas)}`, ...(d.ogeler || []).map((o) => `  - ${o}`)];
     case 'sirali': return [...(d.bas ? [k(d.bas)] : []), ...(d.ogeler || []).map((o, i) => `${i + 1}. ${o}`), ''];
+    // sayısı duyurulmuş öğeler ("beş faydası vardır"): "1 - …" (kullanıcı kararı 2026-11-29)
+    case 'numarali': return [...(d.bas ? [k(d.bas)] : []), ...(d.ogeler || []).map((o, i) => `${i + 1} - ${o}`), ''];
     case 'tablo': {
       const h = d.basliklar || [], r = d.satirlar || [];
       return mdKip ? ['', ...(d.bas ? [`**${d.bas}**`, ''] : []), `| ${h.join(' | ')} |`, `|${h.map(() => '---').join('|')}|`, ...r.map((z) => `| ${z.join(' | ')} |`), '']
@@ -340,6 +342,7 @@ function zDocx(d: ZenginBlok): string[] {
     }
     case 'aciklama': return [par('ZAcik', r('↳ ') + r(d.x || '', { i: true }))];
     case 'liste': return [par('ZListeBas', r(d.bas || '', { b: true }), tut), ...(d.ogeler || []).map((o, i, a) => par('ZListe', r('✓  ') + r(o), i < a.length - 1 ? tut : ''))];
+    case 'numarali': return [...(d.bas ? [par('ZListeBas', r(d.bas, { b: true }), tut)] : []), ...(d.ogeler || []).map((o, i, a) => par('ZSira', r(`${i + 1} - `, { b: true }) + r(o), i < a.length - 1 ? tut : ''))];
     case 'sirali': return [...(d.bas ? [par('ZListeBas', r(d.bas, { b: true }), tut)] : []), ...(d.ogeler || []).map((o, i, a) => par('ZSira', r(`${i + 1}\t`, { b: true }) + r(o), i < a.length - 1 ? tut : ''))];
     case 'tablo': {
       const h = d.basliklar || [], rows = d.satirlar || [], sut = Math.max(h.length, ...rows.map((z) => z.length), 1), gen = Math.floor(9638 / sut);
@@ -738,6 +741,22 @@ async function pdf(b: AktarBelge, gorunum?: PdfStil, resimler: Resimler = new Ma
             y += adH[i];
           });
           y += 1.5;
+        } };
+      }
+      case 'numarali': {
+        const og = d.ogeler || [], bas = d.bas ? satirla([{ t: d.bas, b: true }], CW, pt) : [];
+        const gx = M + 8.5, ogS = og.map((o) => satirla([{ t: o }], CW - (gx - M), pt));
+        const basH = bas.length ? bas.length * lh(pt) + 1.4 : 0, adH = ogS.map((x) => x.length * lh(pt) + 1.1);
+        const h = basH + adH.reduce((a, c) => a + c, 0);
+        return { h: h + 2.5, ciz: () => {
+          y += 1.2;
+          if (bas.length) { satirlariCiz(bas, M, y, pt, INK); y += basH; }
+          og.forEach((_, i) => {
+            doc.setFont(F, 'bold'); doc.setFontSize(pt); doc.setTextColor(...VURGU);
+            doc.text(`${i + 1} -`, M + 1.5, y + pt * 0.3528 * 1.05);
+            satirlariCiz(ogS[i], gx, y, pt, INK); y += adH[i];
+          });
+          y += 1.3;
         } };
       }
       case 'tablo': {

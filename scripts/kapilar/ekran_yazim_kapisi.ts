@@ -47,8 +47,11 @@ for (const [g, b] of ORNEK) {
   if (y !== b) { hata++; console.log(`HATA örnek: "${g}" → "${y}" (beklenen "${b}")`); }
 }
 
-const dizin = path.join(KOK, 'src/data/zengin_transkript');
-const iste = process.argv.slice(2);
+// --dizin <yol>: başka bir dizindeki modeli tara (not ajanı kapısı taslağı buradan geçirir)
+const argv = process.argv.slice(2);
+const di = argv.indexOf('--dizin');
+const dizin = di >= 0 ? path.resolve(argv[di + 1]) : path.join(KOK, 'src/data/zengin_transkript');
+const iste = argv.filter((_, i) => di < 0 || (i !== di && i !== di + 1));
 let tarandi = 0;
 for (const f of fs.readdirSync(dizin).filter((x) => /^k\d+-/.test(x) && x.endsWith('.json'))) {
   if (iste.length && !iste.some((k) => f.startsWith(k))) continue;
