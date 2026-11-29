@@ -1,10 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 976,
-  "baslik": "Ek modül sesleri düzeltildi",
+  "onem": 977,
+  "baslik": "5 derste daha yeni okunaklı ders notu",
   "maddeler": [
-    "Ek modüllerde (İlaç Atlası, Yürüyüş ve Kampçılık) EMA sesleri canlı sitede çalmıyordu; düzeltildi.",
-    "İlaç kartı telefonda: favori düğmesi başlıkta, ders bilgisi tam satır, sınav noktaları numaralı."
+    "Yeni ders notu: Kafa travmaları, Omurga tümörleri, İntrakraniyal kitleler, Şizofrenik bozukluklar, Nörolojik rehabilitasyon.",
+    "Not biçimi: bölüm ve ara başlıklar, numaralı maddeler, tablolar ve sınav kutuları; her not bağımsız denetimden geçti.",
+    "Düzeltilen bilgiler: MGMT DNA hasarını onarır; glioblastom erişkinde en sık primer malign beyin tümörüdür; kısa psikotik bozukluk 1 aydan kısa sürer ve tam düzelir."
   ],
   "eklenen": [],
   "degisen": [],
