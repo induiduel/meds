@@ -1,10 +1,10 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 980,
-  "baslik": "İlaç Atlası kartları ayıklandı",
+  "onem": 981,
+  "baslik": "5 derste daha yeni okunaklı ders notu",
   "maddeler": [
-    "Birden çok derste geçen 119 ilacın kartında tekrar eden maddeler birleştirildi, çelişen ifadeler düzeltildi (ör. neostigmin, fenobarbital–valproat, metarbital, dopamin).",
-    "Sınav noktaları en çok 8, ayırt edici noktalar en çok 5 maddeye indi."
+    "Yeni ders notu: Psikosomatik bozukluklar, Cinsel kimlik ve işlev bozuklukları, Epilepsi, Antiepileptik ilaçlar, Nörolojik hastalıklar ve genetiği.",
+    "Düzeltilen bilgiler: topiramatın yarılanma ömrü enzim indükleyicilerle kısalır; Friedreich geni 9q21.11; etosüksimid talamik T tipi kalsiyum kanalını bloke eder."
   ],
   "eklenen": [],
   "degisen": [],
