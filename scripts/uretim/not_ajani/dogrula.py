@@ -103,6 +103,8 @@ def main() -> int:
                     H.append(f"{ky}: konuşma dolgusu «{o.group(0)}»")
                 if re.search(r"\*\*|__|==|(?<!\w)_\w", m):
                     H.append(f"{ky}: Markdown işareti metinde (** / __ / ==) — kalın kavram için anahtar alanı kullan")
+                if (o := re.search(r"\bPDF\b|slayta göre|slaytta (?:yazan|geçen)|ders notunda|anlatımda geçen", m, re.I)):
+                    H.append(f"{ky}: iç kaynak ifadesi «{o.group(0)}» — not öğretir, kaynağı anmaz")
                 if re.search(r"\bH\d{3}\b|\[p\d+\]|\bp\d+\b", m):
                     H.append(f"{ky}: iç etiket metinde")
             if t == "madde" and len((b.get("x") or "").split()) > 45:
