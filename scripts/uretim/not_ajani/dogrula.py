@@ -108,6 +108,10 @@ def main() -> int:
                     H.append(f"{ky}: iç kaynak ifadesi «{o.group(0)}» — not öğretir, kaynağı anmaz")
                 if re.search(r"\bH\d{3}\b|\[p\d+\]|\bp\d+\b", m):
                     H.append(f"{ky}: iç etiket metinde")
+            if t == "terim" and not (b.get("ad") and b.get("tanim")):
+                H.append(f"{ky}: terim bloğu ad + tanim ister (x ile yazılan terim PDF'te boş basılır)")
+            if t in ("madde", "giris", "aciklama", "sinav", "ornek", "altbaslik") and not (b.get("x") or "").strip():
+                H.append(f"{ky}: metin (x) boş")
             if t == "madde" and len((b.get("x") or "").split()) > 45:
                 H.append(f"{ky}: madde 45 sözcükten uzun")
             if t == "altbaslik" and (len((b.get("x") or "").split()) > 8 or (b.get("x") or "").rstrip().endswith(".")):
