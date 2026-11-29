@@ -15,6 +15,8 @@ import { FoyKonu, FoyListe } from './EkFoy';
 import { EkPdfDers } from './EkPdfDers';
 import '../../../styles/v15/ekmodul.css';
 
+const IlacAtlasi = React.lazy(() => import('./ilac/IlacAtlasi'));
+
 /**
  * v15 · Ek modüller (/dersler/ek-moduller/kurul<N>/<modül>/<bölüm>/<konu>; iç /ek-moduller/<modül>?kurul=&b=&konu=).
  * Kurul müfredatı dışındaki seçmeli/geçici dersler. Her modülde üç anlatıcı (sesli ders, spot bilgiler, sınav öncesi) +
@@ -34,6 +36,13 @@ const oku = (): Adres => {
 };
 const adres = (kurul: number, modul?: string, b?: Bolum, konu?: string | null) =>
   `/dersler/ek-moduller/kurul${kurul}${modul ? `/${modul}` : ''}${modul && b ? `/${b}` : ''}${modul && b && konu ? `/${konu}` : ''}`;
+const atlasYolBellek = new Map<string, (b?: string, k?: string | null) => string>();
+/** İlaç atlası adresleri: bölüm/öğe aynı şemayla (b = bölüm, konu = öğe kimliği); kimlik değişmesin diye bellekte */
+const atlasYol = (kurul: number, id: string) => {
+  const k = `${kurul}/${id}`;
+  if (!atlasYolBellek.has(k)) atlasYolBellek.set(k, (b, konu) => adres(kurul, id, (b || '') as Bolum, konu));
+  return atlasYolBellek.get(k)!;
+};
 const Bag: React.FC<{ to: string; className?: string; children: React.ReactNode; 'aria-label'?: string }> = ({ to, children, ...p }) => (
   <a href={to} onClick={linkClick(() => navigateTo(to))} {...p}>{children}</a>
 );
@@ -95,6 +104,13 @@ const Modul: React.FC<{ id: string; a: Adres }> = ({ id, a }) => {
   if (!m) return <div className="ekm"><p className="ekm-bos v15-card">Modül yüklenemedi.</p></div>;
   const kurul = m.ozet.kurul;
   const ana = adres(kurul, id);
+  if (m.ozet.tip === 'ilac-atlasi') {
+    return (
+      <React.Suspense fallback={<div className="ekm"><span className="v15-skel ekm-skel" aria-hidden /></div>}>
+        <IlacAtlasi m={m} b={a.b} konu={a.konu} yol={atlasYol(kurul, id)} />
+      </React.Suspense>
+    );
+  }
   const konular = konulariAl(m);
   const konu = a.konu ? konular.find((k) => k.id === a.konu) : null;
   if (a.b === 'ders' && konu) return <Ders key={konu.id} m={m} konuId={konu.id} />;

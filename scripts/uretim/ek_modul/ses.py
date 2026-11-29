@@ -4,6 +4,7 @@
 Klipler:  d-<konu>-<n>  sesli ders bölümü (başlık + `ses` cümleleri)        s-<konu>-<n>  spot (`ses`)
           o-<n>         sınav öncesi bölümü                                 q-<set>-<n>   soru: kök + seçenekler (ekran metninden okunuşa çevrilir)
           c-<set>-<n>   çözüm: "Doğru cevap …" + `ses_cozum`               (<set> = konu id'si ya da genel sorularda "g")
+          a-<ders>-<n>  ilaç atlası sesli anlatımı (ilaclar.json)
           h-<set>-<n>   hocanın çalışma sorusu (okunur)                    hc-<set>-<n>  cevabı + `cozum` (hoca_sorulari.json)
 Ekran metni ile okuma metni ayrıdır: `ses` alanları yazarın konuşma metnidir; soru kökü/seçenekleri için okunuş `oku()` ile
 üretilir (sayı, birim, kısaltma → yazıyla). Metni değişmeyen klip atlanır (özet klip.json'da `v`).
@@ -127,6 +128,24 @@ def klipler(modul: str) -> dict[str, list[str]]:
                 K[f"s-{k['id']}-{i}"] = [s["ses"]]
             for q in k["sorular"]:
                 soru(k["id"], q)
+    if (kok / "ilaclar.json").exists():  # ilaç atlası: a-<ders>-<n> sesli anlatımlar (ilac_atlasi.py yazar)
+        for a in json.loads((kok / "ilaclar.json").read_text())["anlatimlar"]:
+            K[a["id"]] = [nokta(oku(a["baslik"]))] + parcala(a["ses"])
+    if (kok / "klinik.json").exists():  # ilaç atlası klinik: kg-<ders> giriş, ki-<ilaç> klinik giriş, kc-<ilaç>-<n> vaka çözümü
+        kl = json.loads((kok / "klinik.json").read_text())
+        for g in kl["giris"].values():
+            K[g["klip"]] = [nokta(oku(g["baslik"]))] + parcala(g["ses"])
+        for x in kl["ilac"].values():
+            if x["giris_ses"]:
+                K[x["klip"]] = parcala(x["giris_ses"])
+            for q in x["sorular"]:
+                if q.get("ses_cozum"):
+                    K[q["klip"]] = [nokta(f"Doğru cevap {SIK.get(q['dogru'], q['dogru'])} şıkkı: {oku(q['secenekler'][q['dogru']])}")] + parcala(re.split(r"(?<=[.!?])\s+", q["ses_cozum"].strip()))
+    if (kok / "reseptorler.json").exists():  # r-<reseptör>, m-<mekanizma>
+        rv = json.loads((kok / "reseptorler.json").read_text())
+        for r in rv["reseptorler"] + rv["mekanizmalar"]:
+            if r.get("ses"):
+                K[r["klip"]] = [nokta(oku(r.get("ad") or r.get("baslik")))] + parcala(r["ses"])
     if (kok / "sinav_oncesi.json").exists():
         for i, p in enumerate(json.loads((kok / "sinav_oncesi.json").read_text())["partlar"], 1):
             K[f"o-{i}"] = [nokta(oku(p["baslik"]))] + parcala(p["ses"])

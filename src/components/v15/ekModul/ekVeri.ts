@@ -15,6 +15,8 @@ export interface EkModulOzet {
   aciklama: string;
   kapak: string;
   sinavSoru: number;
+  /** özel ekranlı modül: 'ilac-atlasi' → ilac/IlacAtlasi.tsx (b<N>.json konu yapısı yok) */
+  tip?: 'ilac-atlasi';
   pdf: { id: string; ad: string; aciklama: string; dosya: string }[];
 }
 export interface EkSoru {

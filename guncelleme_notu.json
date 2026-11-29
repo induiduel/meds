@@ -1,15 +1,35 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 972,
-  "baslik": "5 nöroloji dersinde yeni okunaklı ders notu",
+  "onem": 973,
+  "baslik": "Yeni ek modül: Farmakoloji İlaç Atlası",
   "maddeler": [
-    "Yeni ders notu: Nörolojik hastaya yaklaşım, Bilinç bozukluğu, SSS hücresel reaksiyonları ve ödem, Serebrovasküler hastalıklar ve inme, Nörolojik muayene.",
-    "Not biçimi: bölüm ve ara başlıklar, numaralı maddeler, tablolar ve sınav kutularıyla; sesli anlatım, ders PDF'i ve doğrulanmış çıkmışlardan hazırlandı.",
-    "Baş ağrısı notu: kalın kavramlardaki yıldız işaretleri giderildi."
+    "İlaç atlası: Kurul 2 farmakoloji derslerindeki 497 ilaç; aile, mekanizma, agonist–antagonist, endikasyon, kontrendikasyon, yan etki, sınavda ayırt edici nokta ve çıkmış bağlantısı.",
+    "Klinik vakalar: ilaç başına 1–3 çözümlü vaka (toplam 996), önce EMA ile klinik giriş, sonra sesli çözüm.",
+    "Çıkmış analisti: farmakoloji çıkmışlarının soru tipi, sorulan açı ve ilaç bazında dökümü.",
+    "Reseptör ve mekanizma: 68 hedef ve 11 adım adım mekanizma, sesli anlatımla.",
+    "PDF oluştur: kapsam, alanlar, düzen, sütun, yazı boyu ve sayfa yönü seçilebilir dışa aktarım.",
+    "Erişim: Sesli dersler › Farmakoloji başlığındaki \"İlaç atlası\" düğmesi."
   ],
   "eklenen": [],
   "degisen": [],
   "duzeltilen": [],
   "silinen": [],
-  "yenilikler": []
+  "yenilikler": [
+    {
+      "ad": "Farmakoloji İlaç Atlası",
+      "nerede": {
+        "ad": "Sesli dersler › Farmakoloji",
+        "yol": "/dersler/ek-moduller/kurul2/farmakoloji-ilaclari"
+      },
+      "amac": "Kurul 2 farmakoloji ilaçlarını en hızlı yoldan sınava hazırlamak.",
+      "islevler": [
+        "İlaç, hastalık, belirti ya da reseptörle arama",
+        "İlaç kartı ve karşılaştırma",
+        "Klinik vakalar ve sesli anlatım",
+        "Çıkmış analisti",
+        "Özelleştirilebilir PDF"
+      ],
+      "ipucu": "Kart sayfasındaki \"Klinik vakalar\" düğmesiyle o ilacın vakalarını çöz."
+    }
+  ]
 }

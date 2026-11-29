@@ -14,7 +14,9 @@ export const TASARRUF_SAYFALAR: { tab: AppRoute; ad: string }[] = [
   { tab: 'past_exams', ad: 'Çıkmışlar' },
   { tab: 'settings', ad: 'Ayarlar' },
 ];
-export const TASARRUF_ROTALAR = new Set<string>(TASARRUF_SAYFALAR.map((s) => s.tab));
+/** Menüde görünmeyen ama tasarruf kipinde açık rotalar: sesli derslerin ek modülleri (Farmakoloji ilaç atlası, 2026-11-29) */
+export const TASARRUF_EK_ROTALAR: AppRoute[] = ['ek_moduller'];
+export const TASARRUF_ROTALAR = new Set<string>([...TASARRUF_SAYFALAR.map((s) => s.tab), ...TASARRUF_EK_ROTALAR]);
 
 const onizleme = () => { try { return localStorage.getItem('medsor_tasarruf_onizleme') === '1'; } catch { return false; } };
 

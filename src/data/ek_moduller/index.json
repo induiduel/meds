@@ -46,6 +46,17 @@
           "dosya": "pdf/yuruyus-kampcilik-sorular.pdf"
         }
       ]
+    },
+    {
+      "id": "farmakoloji-ilaclari",
+      "kurul": 2,
+      "ad": "Farmakoloji İlaç Atlası",
+      "tur": "Sesli derslere ek modül",
+      "tip": "ilac-atlasi",
+      "aciklama": "Kurul 2 farmakoloji ders notlarındaki ilaçlar tek yerde: ilaç ailesi, mekanizma, agonist–antagonist, endikasyon, kontrendikasyon, sınavda ayırt edici nokta ve çıkmış bağlantısı. Hastalık ve belirtiden ilaca geçiş, hazır ve kendi oluşturduğun tablolar, hızlı tekrar testi ve EMA sesli anlatımlar.",
+      "kapak": "kapak.svg",
+      "sinavSoru": 0,
+      "pdf": []
     }
   ]
 }

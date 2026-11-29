@@ -9,7 +9,7 @@ import { guvenliLazy } from '../../utils/guvenliLazy';
 import { lockScroll, unlockScroll } from '../../utils/scrollLock';
 import IcerikKapaliV15 from '../v15/IcerikKapaliV15';
 import React, { useEffect, useMemo, useState } from 'react';
-import { AlertTriangle, Archive, AudioLines, BookOpen, Check, ChevronDown, Clock, Download, Eraser, FileText, Headphones, History, Layers, LayoutList, ListMusic, MoreHorizontal, Package, Pause, Play, Search, Star, Video, X } from 'lucide-react';
+import { AlertTriangle, Archive, AudioLines, BookOpen, Check, ChevronDown, Clock, Download, Eraser, FileText, Headphones, History, Layers, LayoutList, ListMusic, MoreHorizontal, Package, Pause, Pill, Play, Search, Star, Video, X } from 'lucide-react';
 import { navigateTo, pathFor } from '../../router';
 import {
   CD_KONUM_OLAY, cdDosyaAdi, cdGunlukGetir, cdKonumListesi, cdMedspakUrl, cdSesKimlik, cdTercihVaryant, cdVarsayilanSesAyarla, useCdVarsayilanSes, cdListeGetir, cdOynat, cdSesKisa, cdSesUrl, cdToggle, fmtMb, fmtSure, useCd,
@@ -651,6 +651,14 @@ function KategoriBolumu({ kat, ds, bitenN, sonraki, acik, onDegistir, children }
           <small>{bitenN}/{ds.length} bitti</small>
         </span>
         <TopluEkleDugme keys={ds.map((d) => d.key)} ad={kat.ad} />
+        {/farmakoloji/i.test(kat.ad) && ds.some((d) => d.key.startsWith('k2-')) && (
+          // Ek modül: Kurul 2 farmakoloji ilaç atlası (tasarruf kipinde de açık; bayrak.ts TASARRUF_EK_ROTALAR)
+          <a className="cd-btn is-ince cdl-kat-sira" href="/dersler/ek-moduller/kurul2/farmakoloji-ilaclari"
+            onClick={(e) => { if (e.metaKey || e.ctrlKey || e.button) return; e.preventDefault(); navigateTo('/dersler/ek-moduller/kurul2/farmakoloji-ilaclari'); }}
+            title="Farmakoloji derslerindeki tüm ilaçlar: mekanizma, ayırt edici nokta, çıkmış bağlantısı">
+            <Pill aria-hidden /> <span>İlaç atlası</span>
+          </a>
+        )}
         {sonraki && (
           <button type="button" className="cd-btn is-ince cdl-kat-sira" onClick={() => dersAc(sonraki.key)} title={`Sıradaki: ${sonraki.baslik}`}>
             <Play aria-hidden /> <span>{bitenN ? 'Sıradakini aç' : 'Başla'}</span>
