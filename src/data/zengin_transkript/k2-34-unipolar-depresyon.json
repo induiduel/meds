@@ -1,1 +1,1391 @@
-{"surum":2,"key":"k2-34-unipolar-depresyon","baslik":"Unipolar Depresyon","uretildi":"2026-11-17","kaynak_mtime":1794769324,"bolumler":[{"baslik":"Dersin çerçevesi ve depresyon kavramı","bloklar":[{"t":"giris","x":"Bu dersin konusu unipolar depresif bozukluklardır; yani taşkınlık dönemi görülmeyen, yalnızca çökkünlük yönünde giden duygudurum bozuklukları.","p":0},{"t":"madde","sv":1,"x":"Dersin sonunda depresyonun tanımını, epidemiyolojisini, nedenlerini, klinik görünümünü, alt tiplerini, ayırıcı tanısını ve seyrini bütün olarak anlatabileceksiniz.","p":0},{"t":"madde","sv":1,"x":"Depresyon sözcüğü Latince depressus kökünden gelir ve aşağı doğru bastırmak, çekmek anlamını taşır; tıbbi terminolojide Türkçe karşılığı çökkünlüktür.","p":1},{"t":"madde","sv":2,"x":"Gündelik dildeki depresyon kısa süreli, çoğunlukla bir olaya bağlı bir üzüntüdür ve kişi işini ve ilişkilerini sürdürebilir.","p":1},{"t":"madde","sv":1,"x":"Psikiyatrideki depresyon ise duygudurumda keder ve elem yönünde artışla birlikte ilgi kaybının eklendiği, sıradan üzüntüden daha uzun süreli ve şiddetli bir sendromdur.","p":1,"anahtar":"Psikiyatrideki depresyon"},{"t":"aciklama","x":"Bu sendromda genel işlevsellikte ve kişilerarası ilişkilerde belirgin bozulma görülmesi, onu gündelik üzüntüden ayıran temel noktadır.","p":1}]},{"baslik":"DSM-5-TR depresif bozukluklar sınıflaması","bloklar":[{"t":"giris","x":"dee see mee beş tee ree depresif bozuklukları sekiz başlık altında toplar ve bu dersin odağı bunlardan majör depresif bozukluktur.","p":2},{"t":"madde","sv":1,"x":"İlk grup yıkıcı duygudurumu düzenleyememe bozukluğudur; altı ile on sekiz yaş arasında sık öfke patlamaları ve süregen irritabilite ile görülür.","p":2},{"t":"madde","sv":1,"x":"Süregen depresif bozukluk, eski adıyla distimi, en az iki yıl süren daha hafif bir çökkünlüktür; premenstrüel disforik bozukluk ise luteal fazda başlayıp menstrüasyonla geçen belirtilerle tanımlanır.","p":2,"anahtar":"Süregen depresif bozukluk"},{"t":"madde","sv":2,"x":"Diğer gruplar madde ya da ilaç kaynaklı depresif bozukluk ile başka bir sağlık durumuna bağlı depresif bozukluktur; ikincisine hipotiroidi, inme ve Parkinson örnek verilir.","p":2},{"t":"terim","ad":"Hipotiroidi","tanim":"Tiroid hormonu üretimindeki yetersizlik. Primer hipotiroidizmde bozukluk tiroid bezinin kendisinde, sekonder (santral) hipotiroidizmde hipofiz veya hipotalamustadır.","p":2}]},{"baslik":"Depresyonun halk sağlığı önemi","bloklar":[{"t":"giris","x":"Depresyon hem ülkemizde hem dünyada halk sağlığını en çok tehdit eden sorunların başında gelir.","p":3},{"t":"madde","sv":1,"x":"İki bin yirmi üç verilerine göre dünyada üç yüz yirmi iki milyon kişi depresyonla yaşamaktadır ve bunların kırk üç milyonu çocuk ve ergendir.","p":3},{"t":"madde","sv":2,"x":"Depresyonu olan her üç kişiden yalnızca biri resmi ruh sağlığı hizmeti alabilmekte, her yıl yaklaşık yedi yüz yirmi yedi bin kişi intihar nedeniyle yaşamını yitirmektedir.","p":3},{"t":"madde","sv":2,"x":"Önemini artıran etkenler tanı güçlükleri, kronikleşme riski, intihar davranışı, yeti yitimi ve ekonomik sonuçlardır.","p":3},{"t":"madde","sv":1,"x":"Küresel hastalık yükü verilerinde depresif bozukluklar yeti yitimiyle geçen yılların en önde gelen nedenleri arasındadır ve pandeminin ilk yılında majör depresif bozukluk vakaları yaklaşık yüzde yirmi sekiz artmıştır.","p":4},{"t":"madde","sv":2,"x":"Depresyon; kalp hastalığı, diyabet ve inmenin hem sonucu hem de risk etkenidir ve bu hastalıklara eşlik ettiğinde mortaliteyi artırır.","p":4},{"t":"terim","ad":"Diyabet","tanim":"İnsülin salınımı, insülin etkisi veya her ikisinin bozuk olduğu, kronik progresif hiperglisemi ile karakterize, böbrek, göz, sinir ve damarları etkileyen akut ve kronik komplikasyonlara yol açan metabolik hastalık.","p":4}]},{"baslik":"Epidemiyoloji","bloklar":[{"t":"giris","x":"Majör depresyon kadınlarda erkeklere göre yaklaşık iki kat daha sık görülür ve bu cinsiyet farkı ergenlikte ortaya çıkar.","p":5},{"t":"madde","sv":1,"x":"Yaşam boyu yaygınlık yüzde on beş ile yüzde yirmi arasındadır ve bazı çalışmalarda yüzde yirmi beşe kadar çıkabilmektedir.","p":5},{"t":"madde","sv":2,"x":"Ortalama başlangıç yaşı yaklaşık yirmi dokuzdur, ancak depresyon her yaşta, her cinsiyette ve toplumun her kesiminde başlayabilir.","p":5},{"t":"madde","sv":2,"x":"Herhangi bir yakınmayla sağlık kurumuna başvuran her beş kişiden birinde tedavi gerektiren depresyon bulunur.","p":5}]},{"baslik":"Etiyoloji: biyopsikososyal model","bloklar":[{"t":"giris","x":"Depresyonun tek bir nedeni yoktur; biyolojik ve psikososyal etkenler bir arada rol oynar.","p":6},{"t":"madde","sv":1,"x":"Biyolojik etkenler genetik yatkınlık, monoamin ve glutamat sistemleri, haa pee aa aksı, inflamasyon ve frontolimbik ağlardır.","p":7},{"t":"terim","ad":"İnflamasyon","tanim":"Celsus'un tanımladığı dört belirti kızarıklık (rubor), sıcaklık (calor), ağrı (dolor) ve şişlik (tumor) ile Galen'in eklediği fonksiyon kaybı (functio laesa); bu beş bulgu günümüzde de inflamasyonun klasik tanımıdır.","p":7},{"t":"madde","sv":2,"x":"Psikolojik etkenler olumsuz bilişsel şemalar, öğrenilmiş çaresizlik ve nevrotizm gibi kişilik özellikleriyken, sosyal etkenler olumsuz yaşam olayları, çocukluk çağı travması ve düşük sosyal destektir.","p":7},{"t":"terim","ad":"Düşük","tanim":"Gebeliğin fetüsün yaşayabilirlik sınırına (20–24. hafta ya da 500 g) ulaşmadan spontan olarak sonlanması; düşük.","p":7},{"t":"madde","sv":2,"x":"Diatez–stres modeline göre yatkınlık tek başına yetmez; kişi bir stresörle karşılaşınca depresyon ortaya çıkar.","p":7},{"t":"madde","sv":2,"x":"İlk epizotlar çoğunlukla belirgin bir stresle başlar, sonraki epizotlar ise daha az stresle tetiklenebilir; bu tutuşma olgusuna kindling denir.","p":7}]},{"baslik":"Biyokimyasal etkenler: monoamin hipotezi","bloklar":[{"t":"giris","x":"Monoamin hipotezi depresyonda noradrenalin, serotonin, dopamin, asetilkolin ve gaba sistemlerine odaklanır.","p":8},{"t":"madde","sv":1,"x":"Noradrenerjik nöronlar başlıca ponstaki locus coeruleus çekirdeğinde bulunur ve depresyonda noradrenalin eksikliği ya da inaktivasyonu öne sürülür.","p":8},{"t":"terim","ad":"Locus coeruleus","tanim":"İnen ağrı kontrolünde noradrenerjik inen yolun çıktığı çekirdektir.","p":8},{"t":"madde","sv":2,"x":"Serotonerjik nöronlar beyin sapındaki rafe çekirdeklerinden çıkar ve serotonerjik hipofonksiyon uyku, iştah, dürtü denetimi ve intiharla ilişkilendirilir.","p":8},{"t":"madde","sv":2,"x":"Mezolimbik ödül sistemindeki dopamin eksikliği anhedoni ve motivasyon kaybına yol açar; kolinerjik etkinliğin göreli artışı da depresyonla ilişkilendirilmiştir.","p":8},{"t":"madde","sv":2,"x":"Reseptör hipotezlerine göre depresyonda postsinaptik reseptörler aşırı duyarlı olabilir; antidepresanlar monoamin düzeyini saatler içinde artırsa da reseptör uyumu zaman aldığından klinik etki iki ila dört hafta sonra ortaya çıkar.","p":8}]},{"baslik":"Nöroendokrin etkenler: HPA aksı","bloklar":[{"t":"giris","x":"Normal işleyişte stres hipotalamustan cee ree haa, hipofizden aa cee tee haa ve adrenal korteksten kortizol salgılatır; kortizol enerji sağlar ve inflamasyonu baskılar.","p":9},{"t":"madde","sv":1,"x":"Kortizol daha sonra hipotalamus, hipofiz ve hipokampustaki glukokortikoid reseptörleri aracılığıyla kendi salınımını negatif geri bildirimle durdurur.","p":9},{"t":"madde","sv":2,"x":"Depresyonda glukokortikoid reseptör duyarlılığı azalır, yani glukokortikoid direnci gelişir; dur sinyali alınmaz, cee ree haa ve aa cee tee haa salınımı sürer ve kortizol yüksek kalır.","p":9},{"t":"madde","sv":2,"x":"Deksametazon supresyon testinde özellikle ağır ve melankolik depresyonda kortizol baskılanmaz; bu, aksın aşırı etkinliğini gösteren bir bulgudur.","p":9},{"t":"terim","ad":"Deksametazon supresyon testi","tanim":"Çok potent bir glukokortikoid olan deksametazonla ACTH üretiminin baskılanmasına dayanan, Cushing sendromu tanısında kullanılan test; depresyon, anksiyete, stres veya deksametazon katabolizmasını artıran ilaç kullanımında sonuçlar güvenilir değildir.","p":9}]},{"baslik":"Monoaminlerin ötesinde: güncel modeller","bloklar":[{"t":"giris","x":"Nöroplastisite modeline göre stres ve depresyonda bee dee nee fee azalır ve sinaps kaybı olur; antidepresanlar nöroplastisiteyi artırarak etkilerini haftalar içinde gösterir.","p":10},{"t":"madde","sv":1,"x":"Glutamat sistemine dikkat çeken nee mee dee aa reseptör antagonisti ketamin ve esketamin saatler içinde antidepresan etki gösterebilir.","p":10},{"t":"terim","ad":"Glutamat","tanim":"Asidik amino asit olan, MSS'de eksitatör sinaptik iletiye aracılık eden başlıca nörotransmitterdir; Ca2+ bağımlı ekzositozla salınır.","p":10},{"t":"madde","sv":2,"x":"Bir alt grup hastada inflamasyon belirteçleri interlökin altı, tee nee fee alfa ve cee ree pee yüksek bulunur ve interferon-alfa tedavisi depresyona yol açabilir.","p":10},{"t":"madde","sv":2,"x":"Sirkadiyen ritimdeki bozulmalar sabah erken uyanma ve mevsimsel depresyonla, bağırsak–beyin ekseni ise mikrobiyota ile duygudurum ilişkisiyle bu modellere eklenir.","p":10},{"t":"terim","ad":"Duygudurum","tanim":"Kişinin yaygın ve sürekli olarak, belli bir zaman dilimi içinde kendisini hissedişidir.","p":10}]},{"baslik":"Genetik ve nöroanatomik bulgular","bloklar":[{"t":"giris","x":"Birinci ve ikinci derece akrabalarda depresyona yakalanma olasılığı iki ile üç kat artar ve ikiz çalışmalarında kalıtılabilirlik yaklaşık yüzde otuz yedidir.","p":11},{"t":"madde","sv":1,"x":"Geçiş heterojen ve poligeniktir; her biri küçük etkili yüzlerce gen bölgesi katkıda bulunur.","p":11},{"t":"madde","sv":2,"x":"Nöroanatomik olarak prefrontal kortekste bilişsel denetim azalır, amigdala olumsuz uyaranlara aşırı yanıt verir ve anterior singulat korteksteki duygu düzenlemesi bozulur.","p":11}]},{"baslik":"Psikolojik kuramlar","bloklar":[{"t":"giris","x":"Psikoanalitik yaklaşımda yas, gerçek bir sevgi nesnesinin yitirilmesidir ve benlik saygısı korunur.","p":12},{"t":"madde","sv":1,"x":"Melankoli olarak adlandırılan depresyonda ise bilinçdışı imgesel bir yitim duygusu vardır, benlik saygısı azalır ve kaybedilen nesneye yönelik öfke benliğe dönerek kendini suçlamaya yol açar.","p":12},{"t":"madde","sv":1,"x":"Beck'in bilişsel kuramında çocukluk yaşantıları değersizlik ve yetersizlik içerikli şemalar oluşturur.","p":13},{"t":"madde","sv":2,"x":"Bilişsel üçlü kişinin kendisine, dünyaya ve geleceğe olumsuz bakmasıdır; stres bu şemaları etkinleştirince otomatik olumsuz düşünceler ve aşırı genelleme, felaketleştirme gibi bilişsel çarpıtmalar ortaya çıkar.","p":13},{"t":"madde","sv":1,"x":"Davranışçı kuramın temeli Seligman ve Maier'in köpek deneyleriyle gösterdiği öğrenilmiş çaresizliktir; kaçınılmaz elektrik şokuna maruz kalan hayvanlar daha sonra kaçış mümkünken bile pasif kalır.","p":14},{"t":"madde","sv":2,"x":"Kurama göre depresyon bir yanlış öğrenmedir; sorunların çözümsüz olduğuna inanmak çıkış yollarını görmeyi engeller.","p":14},{"t":"madde","sv":1,"x":"Yaşam olayları açısından ayrılık, kayıp ve iş güçlükleri depresyonu başlatabilir; depresif bireylerin çocukluğunda daha fazla kayıp ve travmatik yaşantı, hükmeden ya da aşırı koruyan ebeveyn tutumu bulunur.","p":15}]},{"baslik":"Risk etkenleri","bloklar":[{"t":"giris","x":"Cinsiyet en bilinen risk etkenidir; kadın erkek oranı iki ile üç arasındadır ve kadınlar daha fazla belirti bildirip daha çok tedavi arar.","p":16},{"t":"madde","sv":1,"x":"Yaş açısından depresyon yirmi ile kırk beş yaş arasında daha sıktır; birinci derece akrabada duygudurum bozukluğu olması da riski artırır.","p":16},{"t":"madde","sv":2,"x":"Eşinden ayrılmış ya da boşanmış olmak, düşük gelir ve işsizlik, çocukluk travması ve peripartum ile perimenopoz gibi üreme dönemleri de depresyon riskini artırır.","p":16}]},{"baslik":"Klinik görünüm ve tanı ölçütleri","bloklar":[{"t":"giris","x":"Şimdi klinik görünüme geçiyoruz; burada tanı ölçütlerini, belirtileri, alt tipleri ve özel dönemleri göreceğiz.","p":17},{"t":"sinav","x":"dee see mee beş tee ree majör depresif bozukluk tanısı için aynı iki haftalık dönemde, neredeyse her gün ve günün çoğunda en az beş belirti bulunmalı ve bunlardan biri mutlaka depresif duygudurum ya da anhedoni olmalıdır; bu iki haftalık süre ölçütü çıkmış sınavlarda sorulmuştur.","p":18},{"t":"sinav","x":"Dokuz çekirdek belirti depresif duygudurum, anhedoni, iştah ya da kilo değişikliği, uyku bozukluğu, psikomotor değişiklik, yorgunluk, değersizlik, düşünce güçlüğü ve ölüm düşüncesidir; kas gerginliği bu ölçütler arasında yer almaz ve bu ayrım çıkmış sınavlarda sorulmuştur.","p":18},{"t":"madde","sv":1,"x":"Tanı için ayrıca belirtiler klinik olarak belirgin sıkıntı ya da işlev kaybına yol açmalı, madde ya da başka bir sağlık durumuna bağlı olmamalı ve hiç manik ya da hipomanik epizot görülmemiş olmalıdır.","p":18},{"t":"madde","sv":1,"x":"Depresyon dört alanda bozulma yapar; affektif alanda üzüntü, umutsuzluk, suçluluk, değersizlik ve anhedoni görülür, ağır hastalarda acı verecek olaylara bile tepkisizlik anlamına gelen affektif anestezi gelişir.","p":19},{"t":"madde","sv":2,"x":"Kognitif alanda bellek, dikkat ve yürütücü işlevlerde bozulma, umutsuzluk, ruminasyonlar ve intihar düşünceleri; sosyal alanda çekilme ve işlev kaybı görülür.","p":19},{"t":"terim","ad":"Bellek","tanim":"Yakın ve uzak geçmişe ait olayları kaydetme, depolayabilme ve anımsayabilme yeteneğidir.","p":19},{"t":"madde","sv":2,"x":"Nörovejetatif alanda enerji kaybı, iştah ve libido değişikliği, uykusuzluk ya da aşırı uyku, psikomotor ajitasyon ya da retardasyon ve sabahları daha kötü hissetme anlamına gelen diürnal değişim bulunur.","p":19},{"t":"terim","ad":"Ajitasyon","tanim":"Motor huzursuzluğun eşlik ettiği anksiyete halidir; bacaklarını sallamak, saçlarıyla oynamak gibi.","p":19},{"t":"madde","sv":1,"x":"Şiddet ölçmek için birinci basamakta pee haa kuu dokuz kullanılır; toplam puanı sıfırdan yirmi yediye kadardır ve beş basamakta minimalden ağıra sınıflandırır.","p":20},{"t":"madde","sv":2,"x":"Klinisyen tarafından uygulanan Hamilton Depresyon Ölçeği şiddet ve tedavi yanıtını izlemede, yirmi bir maddelik öz bildirim ölçeği olan Beck Depresyon Envanteri ise öz değerlendirmede kullanılır.","p":20},{"t":"madde","sv":2,"x":"Unutmayın, ölçekler tarama ve izlem içindir; tanı klinik görüşmeyle konur.","p":20},{"t":"terim","ad":"Tarama","tanim":"Belirti vermeyen kişilerde hastalığı erken yakalamak için yapılan sistematik inceleme; en çok risk gruplarında gereklidir.","p":20}]},{"baslik":"Belirleyiciler ve alt tipler","bloklar":[{"t":"giris","x":"Belirleyiciler majör depresyonun özel biçimlerini tanımlar; anksiyöz sıkıntı ile giden tipte gerginlik ve kontrolü kaybetme korkusu olur, intihar riski ve tedavi direnci artar.","p":21},{"t":"madde","sv":1,"x":"Karma özellikler, depresif epizot sırasında en az üç manik ya da hipomanik belirtinin eşlik etmesidir ve bipolar bozukluğa geçiş açısından uyarıcıdır.","p":21},{"t":"madde","sv":2,"x":"Melankolik tipte zorunlu ölçüt anhedoni ya da hoşa giden uyaranlara tepkisizliktir; buna sabahları kötüleşme, sabah erken uyanma ve belirgin kilo kaybı gibi belirtiler eklenir.","p":21},{"t":"madde","sv":2,"x":"Atipik tipte zorunlu ölçüt duygudurum tepkiselliğidir, yani olumlu olaylarla düzelme; buna kilo ya da iştah artışı, aşırı uyku ve reddedilmeye aşırı duyarlılık eklenir.","p":21},{"t":"terim","ad":"Aşırı duyarlılık","tanim":"Normalde koruyucu olan immün yanıtların aşırı veya uygunsuz hale gelerek immünolojik aracılı doku hasarı oluşturması. Hedef antijenler öz antijenler, kalıcı mikrobiyal antijenler veya zararsız çevresel antijenler (alerjenler) olabilir.","p":21},{"t":"madde","sv":1,"x":"Psikotik özellikler ağır bilişsel ve algı bozukluğuyla sanrı ve varsanıların eşlik etmesidir, prognozu daha kötüdür ve intihar riski yüksektir.","p":22},{"t":"terim","ad":"Sanrı","tanim":"Gerçek olmayan şeylere ve gerçek dışı düşüncelere inanmaktır.","p":22},{"t":"madde","sv":2,"x":"Katatoni ile giden tipte hareketsizlik, balmumu esnekliği, negativizm, mutizm ve söyleneni yineleme anlamına gelen ekolali görülebilir.","p":22},{"t":"terim","ad":"Ekolali","tanim":"Başkalarının söylediği şeyin tekrar edilmesidir; şizofrenlerde görülebilir.","p":22},{"t":"madde","sv":2,"x":"Peripartum başlangıçlı tipte epizot gebelik sırasında ya da doğumdan sonraki dört hafta içinde başlar ve postpartum depresyonların önemli bir kısmı aslında gebelikte başlar.","p":22},{"t":"sinav","x":"Mevsimsel örüntüde epizotlar yılın belirli bir mevsiminde başlayıp düzelir; en sık görüleni kış depresyonudur ve enerji azlığı, aşırı uyku, iştah artışı, karbonhidrat isteği ile kilo almayla gider, bu alt tip ayrımı çıkmış sınavlarda sorulmuştur.","p":22}]},{"baslik":"Yaşam dönemlerine göre depresyon","bloklar":[{"t":"giris","x":"Depresyonun görünümü yaşa göre değişir; çocuklarda karın ve baş ağrısı gibi bedensel yakınmalar, sinirlilik ve işitsel varsanılar öne çıkar.","p":23},{"t":"madde","sv":1,"x":"Ergenlerde huzursuzluk, öfke patlamaları, madde kötüye kullanımı ve okul başarısızlığı; yaşlılarda ise iştahsızlık, kilo kaybı, bedensel yakınmalar ve hipokondriyak uğraşlar ön plandadır.","p":23},{"t":"madde","sv":1,"x":"Yaşlılarda depresyona bağlı bilişsel bozukluk, yani psödodemans, demanstan ayrılmalıdır; psödodemansta başlangıç görece akut ve belirli bir zamandadır.","p":24},{"t":"madde","sv":2,"x":"Demansta ise başlangıç sinsi ve yavaş ilerleyicidir, hasta yakınmasını gizler ya da fark etmez; psödodemans depresyon tedavisiyle düzelirken demans ilerleyicidir.","p":24},{"t":"madde","sv":1,"x":"Doğum sonrası dönem kadınlarda psikiyatrik hastalık riskinin en yüksek olduğu dönemdir; annelik hüznü ilk üç ile yedi günde başlar, iki hafta içinde geçer ve hastalık sayılmaz.","p":25},{"t":"madde","sv":2,"x":"Postpartum depresyon çoğunlukla ilk altı ayda başlar ve anne-bebek bağlanmasını bozarken, postpartum psikoz genellikle ilk iki ile dört haftada ani başlar, bipolar bozuklukla güçlü ilişkilidir ve psikiyatrik acildir.","p":25},{"t":"terim","ad":"Postpartum depresyon","tanim":"Doğum sonrası dönemde gelişen depresyon; emziren annelerde daha az görülür.","p":25}]},{"baslik":"Depresyonun eşlik ettiği tıbbi durumlar ve ilaçlar","bloklar":[{"t":"giris","x":"Depresyon birçok tıbbi hastalığa eşlik eder; malignansiler arasında özellikle pankreas karsinomu ve beyin tümörleri, endokrin hastalıklar arasında tiroid bozuklukları, Cushing ve Addison öne çıkar.","p":26},{"t":"madde","sv":1,"x":"Nörolojik nedenler arasında temporal lob epilepsisi, Parkinson, Huntington koresi, inme ve multipl skleroz; diğer nedenler arasında bee on iki ve folat eksikliği ile obstrüktif uyku apnesi bulunur.","p":26},{"t":"terim","ad":"Obstrüktif uyku apnesi","tanim":"Uykuda üst hava yolunun tekrarlayan tıkanması.","p":26},{"t":"madde","sv":2,"x":"İlişki çift yönlüdür; tıbbi hastalık depresyon riskini artırır, depresyon da tedavi uyumunu bozarak hastalığın seyrini ve mortaliteyi kötüleştirir.","p":26},{"t":"madde","sv":1,"x":"Kronik hastalıklarda depresyon sıklığı yüksektir; inme sonrası yaklaşık yüzde otuz bir, multipl sklerozda yüzde yirmi dört, miyokard enfarktüsünde yüzde yirmi oranında görülür ve genel topluma göre iki ile altı kat daha sıktır.","p":27},{"t":"terim","ad":"Multipl skleroz","tanim":"Genelde genç erişkinlerde santral sinir sistemini etkileyen kronik, otoimmün ve demiyelinizan hastalık; kronik dönemde akson kaybı ortaya çıkar. Tutulan bölgeye göre motor, duyu, otonom ve kognitif bulgularla heterojen seyreder.","p":27},{"t":"liste","bas":"Bazı ilaçlar da depresyona yol açabilir; bunlar arasında","ogeler":["rezerpin","klonidin ve metildopa gibi bazı kardiyovasküler ilaçlar","kortikosteroidler","interferon-alfa ve izotretinoin"],"p":28},{"t":"terim","ad":"Kortikosteroidler","tanim":"Lenfolitik özelliği olan ilk hormonal ajanlar olarak tanımlanan kortikosteroidler; uygulanmaları lenf düğümü ve dalakta lenfoid içeriği azaltır. Homodimer olarak genlerin promoterlerindeki glukokortikoid yanıt elemanlarına (GRE) bağlanarak etki gösterir.","p":28}]},{"baslik":"Ayırıcı tanı ve yas ayrımı","bloklar":[{"t":"giris","x":"Ayırıcı tanıda anksiyete bozuklukları sık birliktelik gösterir, ancak depresyonda anhedoni ve çökkünlük ön plandadır.","p":29},{"t":"madde","sv":1,"x":"En kritik ayrım bipolar bozukluktur; mani ya da hipomani öyküsü tedaviyi değiştirir, bu yüzden her hastada mutlaka sorgulanmalıdır.","p":29},{"t":"madde","sv":2,"x":"Temel tetkikler tam kan sayımı, tee see haa, açlık kan şekeri, elektrolitler, karaciğer ve böbrek işlevleri ile bee on iki ve folattır; bunlar ikincil nedenleri dışlamak için istenir.","p":29},{"t":"madde","sv":1,"x":"Yas ile majör depresyonu ayırmak önemlidir; yasta temel duygu boşluk ve özlemdir, olumlu duygular ve mizah korunabilir.","p":30},{"t":"sinav","x":"Yasta benlik saygısı korunurken, majör depresyonda değersizlik ve kendinden nefret görülür; bu ayrım çıkmış sınavlarda sorulmuştur. dee see mee beş ile yas dışlama ölçütü kaldırılmıştır; yas sırasında majör depresif bozukluk ölçütleri karşılanıyorsa depresyon tanısı konabilir ve uzamış yas bozukluğu ayrı bir tanı olarak eklenmiştir.","p":30}]},{"baslik":"Seyir, prognoz ve intihar","bloklar":[{"t":"giris","x":"Depresyon tedavi edilebilir bir hastalıktır ve amaç tam iyileşmedir, ancak relaps ve rekürrens sıktır.","p":31},{"t":"madde","sv":1,"x":"Beş ree kavramında yanıt belirtilerde en az yüzde elli azalma, remisyon belirtilerin neredeyse kaybolması, relaps remisyondan sonra aynı epizodun geri dönmesi, iyileşme en az dört ile altı ay süren remisyon ve rekürrens yeni bir epizottur.","p":32},{"t":"terim","ad":"Remisyon","tanim":"Tümör dokusu ile kanser belirti ve bulgularının kısmen veya tamamen azalması ya da kaybolması.","p":32},{"t":"tablo","bas":"","basliklar":["Durum","Oran"],"satirlar":[["Rekürrens riski bir epizottan sonra yaklaşık","yüzde elli"],["iki epizottan sonra","yüzde yetmiş"],["üç epizottan sonra","yüzde doksandır"],["hastaların","yüzde on beş ile yirmisinde tablo kronikleşir"]],"x":"Rekürrens riski bir epizottan sonra yaklaşık yüzde elli, iki epizottan sonra yüzde yetmiş, üç epizottan sonra yüzde doksandır; hastaların yüzde on beş ile yirmisinde tablo kronikleşir.","p":32},{"t":"madde","sv":1,"x":"İyi prognoz işaretleri hafif epizot, psikotik belirti olmaması, güçlü aile ve sosyal destek ile tam remisyona ulaşmaktır; kötü prognoz işaretleri kişilik bozukluğu, madde kullanımı, ileri yaş ve sık ataklardır.","p":33},{"t":"madde","sv":1,"x":"Depresyonda intihar en önemli ölümcül sonuçtur; en güçlü belirleyici önceki intihar girişimidir, umutsuzluk, somut plan ve araca erişim ile psikotik belirtiler riski artırır.","p":34}]},{"baslik":"Süregen depresif bozukluk (distimi)","bloklar":[{"t":"giris","x":"Süregen depresif bozukluk, yani distimi, daha hafif ama yıllarca süren bir depresyondur.","p":35},{"t":"madde","sv":1,"x":"Tanı için en az iki yıl boyunca, çoğu gün ve günün büyük bölümünde çökkün duygudurum bulunmalıdır; çocuk ve ergenlerde irritabl duygudurum olabilir ve süre en az bir yıldır.","p":36},{"t":"terim","ad":"İrritabl duygudurum","tanim":"Çabuk sinirlenme ve engellenmeye karşı öfkelenmeye hazır olmanın söz konusu olduğu duygudurumdur.","p":36},{"t":"madde","sv":2,"x":"Çökkünken iştah değişikliği, uyku bozukluğu, yorgunluk, umutsuzluk, benlik saygısında azalma ve karar vermede güçlükten en az ikisi bulunmalı ve iki yıl içinde iki aydan uzun belirtisiz dönem olmamalıdır.","p":36},{"t":"sinav","x":"Distimi tanısı için hiç manik ya da hipomanik epizot olmamalıdır; distimi zemininde majör depresif epizot gelişmesine çift depresyon denir ve prognozu daha kötüdür, bu ölçüt çıkmış sınavlarda sorulmuştur.","p":36},{"t":"madde","sv":1,"x":"Majör depresif epizot distimiden daha şiddetlidir, sanrı ve varsanı olabilir, başlangıcı daha belirgin ve epizodiktir; distimi ise daha hafif, karakterin parçası gibi ve en az iki yıl süren kronik bir tablodur.","p":37},{"t":"terim","ad":"Varsanı","tanim":"Dış bir uyaran olmaksızın ortaya çıkan algılamadır; görme, işitme, tat, koku ve dokunma duyularının her biriyle ilgili olabilir.","p":37},{"t":"madde","sv":2,"x":"Klinik ipucu olarak hep böyleydim diyen, yıllardır süren hafif çökkünlüğü olan hastada distimi düşünülmelidir.","p":37}]},{"baslik":"Ders özeti","bloklar":[{"t":"giris","x":"Özetle depresyon sık görülen, yeti yitimine yol açan ve çoğu zaman tanınmayan bir hastalıktır.","p":38},{"t":"madde","sv":1,"x":"Tanı için en az iki hafta ve en az beş belirti gerekir; çökkünlük ya da anhedoni mutlaka bulunmalı, her hastada mani öyküsü ve intihar riski sorgulanmalı, tıbbi ve ilaç nedenleri dışlanıp tee see haa istenmelidir.","p":38},{"t":"madde","sv":2,"x":"Tedavinin amacı remisyondur; yeterli doz ve yeterli süre ile hastaların çoğu iyileşir, bu da depresyonun gerçekten tedavi edilebilir bir hastalık olduğunu gösterir.","p":38}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-34-unipolar-depresyon",
+ "baslik": "Unipolar Depresyon",
+ "bolumler": [
+  {
+   "baslik": "Dersin çerçevesi ve depresyon kavramı",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Unipolar depresif bozukluklar, taşkınlık (mani) dönemi görülmeyen, yalnız çökkünlük yönünde seyreden duygudurum bozukluklarıdır.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Depresyon sözcüğü ve tanımı",
+     "p": 1
+    },
+    {
+     "t": "madde",
+     "x": "Depresyon: Latince depressus kökünden gelir; aşağı doğru bastırmak, çekmek, bitkin ve kederli olmak anlamını taşır. Tıbbi Türkçe karşılığı çökkünlüktür.",
+     "sv": 1,
+     "p": 1,
+     "anahtar": "Depresyon",
+     "kaynak": "pdf:s.3"
+    },
+    {
+     "t": "madde",
+     "x": "Gündelik dildeki depresyon kısa süreli, çoğunlukla bir olaya bağlı üzüntüdür; kişi işini ve ilişkilerini sürdürebilir.",
+     "sv": 1,
+     "p": 1
+    },
+    {
+     "t": "madde",
+     "x": "Psikiyatrik depresyon: duygudurumda keder ve elem yönünde artışa ilgi kaybının eklendiği, sıradan üzüntüden daha uzun süreli ve şiddetli bir sendromdur.",
+     "sv": 1,
+     "p": 1,
+     "anahtar": "Psikiyatrik depresyon",
+     "kaynak": "pdf:s.4"
+    },
+    {
+     "t": "madde",
+     "x": "Genel işlevsellikte ve kişilerarası ilişkilerde belirgin bozulma, hastalığı gündelik üzüntüden ayıran temel noktadır.",
+     "sv": 1,
+     "p": 1
+    }
+   ]
+  },
+  {
+   "baslik": "DSM-5-TR depresif bozukluklar sınıflaması",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Sekiz alt grup",
+     "p": 2
+    },
+    {
+     "t": "numarali",
+     "bas": "DSM-5'e göre depresif bozukluklar sekiz alt grupta toplanır:",
+     "ogeler": [
+      "Majör depresif bozukluk (MDB)",
+      "Süregen depresif bozukluk (distimi)",
+      "Yıkıcı duygudurumu düzenleyememe bozukluğu",
+      "Premenstrüel disforik bozukluk",
+      "Madde ya da ilaç kaynaklı depresif bozukluk",
+      "Başka bir sağlık durumuna bağlı depresif bozukluk",
+      "Diğer belirtilen depresif bozukluk",
+      "Tanımlanmamış depresif bozukluk"
+     ],
+     "p": 2,
+     "kaynak": "pdf:s.5"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Alt grupların ayırt edici özellikleri",
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Yıkıcı duygudurumu düzenleyememe bozukluğu: 6-18 yaş arasında sık öfke patlamaları ve süregen irritabiliteyle görülür.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Yıkıcı duygudurumu düzenleyememe bozukluğu"
+    },
+    {
+     "t": "madde",
+     "x": "Distimi: en az 2 yıl süren, daha hafif bir çökkünlüktür.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Distimi"
+    },
+    {
+     "t": "madde",
+     "x": "Premenstrüel disforik bozukluk: belirtiler luteal fazda başlar, menstrüasyonla geçer.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Premenstrüel disforik bozukluk"
+    },
+    {
+     "t": "madde",
+     "x": "Başka bir sağlık durumuna bağlı depresif bozukluğa hipotiroidi, inme ve Parkinson hastalığı örnektir.",
+     "sv": 1,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Depresyonun halk sağlığı önemi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Depresyon, ülkemizde ve dünyada halk sağlığını en çok tehdit eden sorunların başında gelir.",
+     "p": 3
+    },
+    {
+     "t": "altbaslik",
+     "x": "Küresel tablo",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "2023 verilerine göre dünyada 322 milyon kişi depresyonla yaşar; bunların 43 milyonu çocuk ve ergendir.",
+     "sv": 1,
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "Depresyonu olan her üç kişiden yalnız biri resmi ruh sağlığı hizmeti alabilir; her yıl yaklaşık 727 bin kişi intihar nedeniyle yaşamını yitirir.",
+     "sv": 1,
+     "p": 3
+    },
+    {
+     "t": "liste",
+     "bas": "Önemini artıran etkenler:",
+     "ogeler": [
+      "Yüksek yaygınlık",
+      "Tanı güçlükleri",
+      "Kronikleşme riski",
+      "İntihar davranışı",
+      "Yeti yitimi",
+      "Ekonomik sonuçlar"
+     ],
+     "p": 3,
+     "kaynak": "pdf:s.6"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Hastalık yükü ve eşlik eden hastalıklar",
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Dünya Sağlık Örgütü küresel hastalık yükü sıralamasında 2020 için majör depresyon, iskemik kalp hastalıklarından sonra ikinci sıradadır.",
+     "sv": 1,
+     "p": 4,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "madde",
+     "x": "Pandeminin ilk yılında majör depresif bozukluk vakaları yaklaşık %28 artmıştır.",
+     "sv": 1,
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Depresyon kalp hastalığı, diyabet ve inmenin hem sonucu hem risk etkenidir; bu hastalıklara eşlik ettiğinde mortaliteyi artırır.",
+     "sv": 1,
+     "p": 4
+    }
+   ]
+  },
+  {
+   "baslik": "Epidemiyoloji",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Yaygınlık ve cinsiyet",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Majör depresyon kadınlarda erkeklere göre yaklaşık 2 kat sıktır; bu fark ergenlikte ortaya çıkar.",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "madde",
+     "x": "Yaşam boyu görülme sıklığı %17-25'tir; yaşam boyu risk erkeklerde %5-12, kadınlarda %10-25'tir.",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "madde",
+     "x": "Ortalama başlangıç yaşı 29'dur; ancak hastalık her yaşta, her cinsiyette ve toplumun her kesiminde başlayabilir.",
+     "sv": 1,
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Herhangi bir yakınmayla sağlık kurumuna başvuranların beşte birinde tedavi gerektiren depresif bozukluk vardır.",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.8"
+    }
+   ]
+  },
+  {
+   "baslik": "Etiyoloji: biyopsikososyal model",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Depresyonun tek bir nedeni yoktur; biyolojik ve psikososyal etkenler bir arada rol oynar.",
+     "p": 6
+    },
+    {
+     "t": "altbaslik",
+     "x": "Etken grupları",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Biyolojik etkenler: genetik yatkınlık, monoamin ve glutamat sistemleri, HPA aksı, inflamasyon ve frontolimbik ağlar.",
+     "sv": 1,
+     "p": 7,
+     "anahtar": "Biyolojik etkenler"
+    },
+    {
+     "t": "madde",
+     "x": "Psikolojik etkenler: olumsuz bilişsel şemalar, öğrenilmiş çaresizlik ve nevrotizm gibi kişilik özellikleri.",
+     "sv": 1,
+     "p": 7,
+     "anahtar": "Psikolojik etkenler"
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal etkenler: olumsuz yaşam olayları, çocukluk çağı travması ve düşük sosyal destek.",
+     "sv": 1,
+     "p": 7,
+     "anahtar": "Sosyal etkenler"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Diatez-stres modeli ve kindling",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Diatez-stres modeli: yatkınlık tek başına yetmez; kişi bir stresörle karşılaşınca depresyon ortaya çıkar.",
+     "sv": 1,
+     "p": 7,
+     "anahtar": "Diatez-stres modeli"
+    },
+    {
+     "t": "madde",
+     "x": "Kindling (tutuşma): ilk epizotlar çoğunlukla belirgin bir stresle başlar, sonrakiler daha az stresle tetiklenebilir.",
+     "sv": 1,
+     "p": 7,
+     "anahtar": "Kindling"
+    }
+   ]
+  },
+  {
+   "baslik": "Biyokimyasal etkenler: monoamin hipotezi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Monoamin hipotezi noradrenalin, serotonin, dopamin, asetilkolin ve GABA sistemlerine odaklanır.",
+     "p": 8
+    },
+    {
+     "t": "altbaslik",
+     "x": "Nörotransmitter sistemleri",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Noradrenalin: noradrenerjik nöronlar locus coeruleus, medulla oblongata ve ponsta bulunur; depresyonda noradrenalin eksikliği ya da inaktivasyonu öne sürülür.",
+     "sv": 1,
+     "p": 8,
+     "anahtar": "Noradrenalin",
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "madde",
+     "x": "Serotonin: nöronlar beyin sapındaki rafe çekirdeklerinden çıkar; serotonerjik hipofonksiyon uyku, iştah, dürtü denetimi ve intiharla ilişkilidir.",
+     "sv": 1,
+     "p": 8,
+     "anahtar": "Serotonin"
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin: mezolimbik ödül sistemindeki dopamin eksikliği anhedoni ve motivasyon kaybına yol açar.",
+     "sv": 1,
+     "p": 8,
+     "anahtar": "Dopamin"
+    },
+    {
+     "t": "madde",
+     "x": "Kolinerjik-adrenerjik denge hipotezi: kolinerjik etkinliğin göreli artışı depresyonla ilişkilendirilir.",
+     "sv": 1,
+     "p": 8,
+     "anahtar": "Kolinerjik-adrenerjik denge hipotezi"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Reseptör hipotezleri",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Depresyonda postsinaptik reseptörler aşırı duyarlı olabilir.",
+     "sv": 1,
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Antidepresanlar monoamin düzeyini saatler içinde artırır; reseptör uyumu zaman aldığından klinik etki haftalar sonra (3-4 hafta) ortaya çıkar.",
+     "sv": 1,
+     "p": 8,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "madde",
+     "x": "En az 6 hafta beklemeden ilaç değişikliği yapılmaz; tam iyileşme 8-12 hafta alabilir.",
+     "sv": 2,
+     "p": 8,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta SSRI başlanan hastada klinik antidepresan etkinin ortaya çıkması için beklenmesi gereken en kısa süre soruldu.",
+     "p": 8,
+     "kaynak": "cikmis:d3-k2-psi-018"
+    }
+   ]
+  },
+  {
+   "baslik": "Nöroendokrin etkenler: HPA aksı",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Normal stres yanıtı",
+     "p": 9
+    },
+    {
+     "t": "sirali",
+     "bas": "Stres yanıtı basamakları:",
+     "ogeler": [
+      "Hipotalamustan CRH salınımı",
+      "Hipofizden ACTH salınımı",
+      "Adrenal korteksten kortizol salınımı",
+      "Kortizolün hipotalamus, hipofiz ve hipokampustaki glukokortikoid reseptörleri aracılığıyla negatif geri bildirim yapması"
+     ],
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Kortizol enerji sağlar ve inflamasyonu baskılar.",
+     "sv": 1,
+     "p": 9
+    },
+    {
+     "t": "altbaslik",
+     "x": "Depresyonda aks bozukluğu",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Glukokortikoid direnci: reseptör duyarlılığı azalır, dur sinyali alınmaz; CRH ve ACTH salınımı sürer, kortizol yüksek kalır.",
+     "sv": 1,
+     "p": 9,
+     "anahtar": "Glukokortikoid direnci"
+    },
+    {
+     "t": "madde",
+     "x": "Deksametazon supresyon testinde, özellikle ağır ve melankolik depresyonda kortizol baskılanmaz; bu, aksın aşırı etkinliğini gösterir.",
+     "sv": 1,
+     "p": 9,
+     "anahtar": "Deksametazon supresyon testi"
+    },
+    {
+     "t": "madde",
+     "x": "HPA aksı etkinliğinin immün sistem işlevlerindeki değişikliklere bağlı olarak bozulabileceği ileri sürülür.",
+     "sv": 1,
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    }
+   ]
+  },
+  {
+   "baslik": "Monoaminlerin ötesinde: güncel modeller",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Nöroplastisite ve glutamat",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Nöroplastisite modeli: stres ve depresyonda BDNF azalır, sinaps kaybı olur; antidepresanlar nöroplastisiteyi artırarak etkilerini haftalar içinde gösterir.",
+     "sv": 1,
+     "p": 10,
+     "anahtar": "Nöroplastisite modeli"
+    },
+    {
+     "t": "madde",
+     "x": "NMDA reseptör antagonistleri ketamin ve esketamin saatler içinde antidepresan etki gösterebilir.",
+     "sv": 1,
+     "p": 10,
+     "anahtar": "Ketamin"
+    },
+    {
+     "t": "altbaslik",
+     "x": "İnflamasyon, ritim ve bağırsak",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Bir alt grup hastada IL-6, TNF-α ve CRP yüksektir; interferon-α tedavisi depresyona yol açabilir.",
+     "sv": 1,
+     "p": 10,
+     "anahtar": "İnflamasyon"
+    },
+    {
+     "t": "madde",
+     "x": "Sirkadiyen ritim bozulması sabah erken uyanma ve mevsimsel depresyonla ilişkilidir.",
+     "sv": 1,
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Bağırsak-beyin ekseni, mikrobiyota ile duygudurum arasındaki ilişkiyi modellere ekler.",
+     "sv": 1,
+     "p": 10
+    }
+   ]
+  },
+  {
+   "baslik": "Genetik ve nöroanatomik bulgular",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Genetik etkenler",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Birinci ve ikinci derece akrabalarda depresyona yakalanma olasılığı 2-3 kat artar.",
+     "sv": 1,
+     "p": 11,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmalarında kalıtılabilirlik yaklaşık %37'dir.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Geçiş heterojen ve poligeniktir; her biri küçük etkili yüzlerce gen bölgesi katkıda bulunur.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "altbaslik",
+     "x": "Frontolimbik bölgeler",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Prefrontal kortekste bilişsel denetim azalır.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Amigdala olumsuz uyaranlara aşırı yanıt verir; anterior singulat kortekste duygu düzenlemesi bozulur.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Orbitofrontal korteks ve hipokampusu da kapsayan frontolimbik bölgelerde nöronal ve glial hücre yoğunluğu ile boyutunda değişiklikler bildirilmiştir.",
+     "sv": 1,
+     "p": 11,
+     "kaynak": "pdf:s.11"
+    }
+   ]
+  },
+  {
+   "baslik": "Psikolojik kuramlar",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Psikoanalitik yaklaşım",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Yas: gerçek bir sevgi nesnesinin yitirilmesidir; benlik saygısı korunur.",
+     "sv": 1,
+     "p": 12,
+     "anahtar": "Yas"
+    },
+    {
+     "t": "madde",
+     "x": "Melankoli (depresyon): bilinçdışı imgesel bir yitim duygusu vardır, benlik saygısı azalır.",
+     "sv": 1,
+     "p": 12,
+     "anahtar": "Melankoli"
+    },
+    {
+     "t": "madde",
+     "x": "Kaybedilen nesneye yönelik öfke benliğe döner ve kendini suçlamaya yol açar.",
+     "sv": 2,
+     "p": 12
+    },
+    {
+     "t": "altbaslik",
+     "x": "Beck'in bilişsel kuramı",
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Çocukluk yaşantıları değersizlik ve yetersizlik içerikli şemalar oluşturur.",
+     "sv": 1,
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Bilişsel üçlü: kişinin kendisine, dünyaya ve geleceğe olumsuz bakmasıdır.",
+     "sv": 1,
+     "p": 13,
+     "anahtar": "Bilişsel üçlü"
+    },
+    {
+     "t": "madde",
+     "x": "Stres şemaları etkinleştirince otomatik olumsuz düşünceler ve aşırı genelleme, felaketleştirme gibi bilişsel çarpıtmalar ortaya çıkar.",
+     "sv": 1,
+     "p": 13
+    },
+    {
+     "t": "altbaslik",
+     "x": "Davranışçı kuram",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Öğrenilmiş çaresizlik: Seligman ve Maier'in köpek deneylerinde kaçınılmaz elektrik şokuna maruz kalan hayvanlar, kaçış mümkünken bile pasif kalmıştır.",
+     "sv": 1,
+     "p": 14,
+     "anahtar": "Öğrenilmiş çaresizlik"
+    },
+    {
+     "t": "madde",
+     "x": "Kurama göre depresyon bir yanlış öğrenmedir; sorunların çözümsüz olduğuna inanmak çıkış yollarını görmeyi engeller.",
+     "sv": 1,
+     "p": 14
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yaşam olayları ve çocukluk",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "Ayrılık, kayıp ve iş güçlükleri depresyonu başlatabilir.",
+     "sv": 1,
+     "p": 15,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "madde",
+     "x": "Depresif bireylerin çocukluğunda daha fazla kayıp ve travmatik yaşantı ile hükmeden ya da aşırı koruyan ebeveyn tutumu bulunur.",
+     "sv": 1,
+     "p": 15,
+     "kaynak": "pdf:s.14"
+    }
+   ]
+  },
+  {
+   "baslik": "Risk etkenleri",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Başlıca risk etkenleri",
+     "p": 16
+    },
+    {
+     "t": "madde",
+     "x": "Cinsiyet: en bilinen risk etkenidir; kadınlarda yaklaşık 2 kat sıktır. Kadınlar daha fazla belirti bildirir ve daha çok tedavi arar.",
+     "sv": 1,
+     "p": 16,
+     "anahtar": "Cinsiyet",
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "madde",
+     "x": "Yaş: depresyon 20-45 yaş arasında daha sıktır.",
+     "sv": 1,
+     "p": 16,
+     "anahtar": "Yaş"
+    },
+    {
+     "t": "madde",
+     "x": "Aile öyküsü: birinci derece akrabada duygudurum bozukluğu riski artırır.",
+     "sv": 1,
+     "p": 16,
+     "anahtar": "Aile öyküsü"
+    },
+    {
+     "t": "madde",
+     "x": "Medeni ve sosyoekonomik durum: eşinden ayrılmış ya da boşanmış olmak, düşük gelir ve işsizlik riski artırır.",
+     "sv": 1,
+     "p": 16,
+     "anahtar": "Medeni ve sosyoekonomik durum"
+    },
+    {
+     "t": "madde",
+     "x": "Çocukluk travması ile peripartum dönem ve perimenopoz gibi üreme dönemleri de risk etkenidir.",
+     "sv": 1,
+     "p": 16,
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "madde",
+     "x": "Histrionik, borderline ve obsesif kişilik özellikli bireylerde daha sıktır; sosyal sınıf ve ırk açısından fark yoktur.",
+     "sv": 1,
+     "p": 16,
+     "kaynak": "pdf:s.16"
+    }
+   ]
+  },
+  {
+   "baslik": "Klinik görünüm ve tanı ölçütleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Klinik görünüm tanı ölçütleri, belirti alanları ve şiddet ölçümüyle değerlendirilir.",
+     "p": 17
+    },
+    {
+     "t": "altbaslik",
+     "x": "DSM-5-TR tanı ölçütleri",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Aynı 2 haftalık dönemde, neredeyse her gün ve günün çoğunda en az beş belirti bulunmalıdır; bunlardan biri mutlaka depresif duygudurum ya da anhedonidir.",
+     "sv": 1,
+     "p": 18,
+     "kaynak": "not:psk-s10-b05"
+    },
+    {
+     "t": "numarali",
+     "bas": "Dokuz çekirdek belirti:",
+     "ogeler": [
+      "Depresif duygudurum",
+      "Anhedoni (ilgi-istek azalması)",
+      "İştah ya da kilo değişikliği",
+      "Uyku bozukluğu",
+      "Psikomotor yavaşlama ya da ajitasyon",
+      "Yorgunluk, enerji azalması",
+      "Değersizlik, suçluluk",
+      "Düşünme ve konsantrasyon güçlüğü",
+      "Ölüm ya da intihar düşüncesi"
+     ],
+     "p": 18,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "madde",
+     "x": "Kas gerginliği bu ölçütler arasında yer almaz.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Belirtiler klinik olarak belirgin sıkıntı ya da işlev kaybına yol açmalı, madde ya da başka bir sağlık durumuna bağlı olmamalı ve hiç manik ya da hipomanik epizot görülmemiş olmalıdır.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta DSM-5 majör depresif bozukluk tanı ölçütleri içinde yer almayan belirti soruldu.",
+     "p": 18,
+     "kaynak": "cikmis:past-q-22_final_230619_145249-82"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dört bozulma alanı",
+     "p": 19
+    },
+    {
+     "t": "numarali",
+     "bas": "Depresyon dört alanda bozulma yapar:",
+     "ogeler": [
+      "Affektif: üzüntü, umutsuzluk, suçluluk, değersizlik, anhedoni; ağır hastada affektif anestezi",
+      "Kognitif: bellek, dikkat ve yürütücü işlevlerde bozulma, umutsuzluk, ruminasyon, intihar düşünceleri",
+      "Sosyal: sosyal çekilme, sosyal ve mesleki işlev kaybı",
+      "Nörovejetatif: enerji kaybı, iştah ve libido değişikliği, insomni ya da hipersomni, psikomotor ajitasyon ya da retardasyon, diürnal değişim"
+     ],
+     "p": 19,
+     "kaynak": "not:psk-s10-b01"
+    },
+    {
+     "t": "madde",
+     "x": "Affektif anestezi: acı verecek olaylara bile tepkisizliktir.",
+     "sv": 2,
+     "p": 19,
+     "anahtar": "Affektif anestezi"
+    },
+    {
+     "t": "madde",
+     "x": "Diürnal değişim: sabahları daha kötü hissetmektir.",
+     "sv": 2,
+     "p": 19,
+     "anahtar": "Diürnal değişim"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta depresyon nöbetiyle ilgili yanlış ifade soruldu.",
+     "p": 19,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q64"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Şiddet ölçekleri",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "PHQ-9: birinci basamakta kullanılır; toplam puan 0-27 arasıdır ve şiddeti minimalden ağıra beş düzeyde sınıflar.",
+     "sv": 1,
+     "p": 20,
+     "anahtar": "PHQ-9"
+    },
+    {
+     "t": "madde",
+     "x": "Hamilton Depresyon Ölçeği: klinisyen uygular; şiddeti ve tedavi yanıtını izlemede kullanılır.",
+     "sv": 1,
+     "p": 20,
+     "anahtar": "Hamilton Depresyon Ölçeği"
+    },
+    {
+     "t": "madde",
+     "x": "Beck Depresyon Envanteri: 21 maddelik öz bildirim ölçeğidir.",
+     "sv": 1,
+     "p": 20,
+     "anahtar": "Beck Depresyon Envanteri"
+    },
+    {
+     "t": "madde",
+     "x": "Ölçekler tarama ve izlem içindir; tanı klinik görüşmeyle konur.",
+     "sv": 1,
+     "p": 20
+    }
+   ]
+  },
+  {
+   "baslik": "Belirleyiciler ve alt tipler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Anksiyöz, karma, melankolik, atipik",
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Anksiyöz sıkıntı ile giden tip: gerginlik ve kontrolü kaybetme korkusu olur; intihar riski ve tedavi direnci artar.",
+     "sv": 1,
+     "p": 21,
+     "anahtar": "Anksiyöz sıkıntı"
+    },
+    {
+     "t": "madde",
+     "x": "Karma özellikler: depresif epizotta en az üç manik ya da hipomanik belirti eşlik eder; bipolar bozukluğa geçiş açısından uyarıcıdır.",
+     "sv": 1,
+     "p": 21,
+     "anahtar": "Karma özellikler"
+    },
+    {
+     "t": "madde",
+     "x": "Melankolik tip: zorunlu ölçüt anhedoni ya da hoşa giden uyaranlara tepkisizliktir; sabahları kötüleşme, sabah erken uyanma ve belirgin kilo kaybı eklenir. Yaşlılarda daha sıktır.",
+     "sv": 1,
+     "p": 21,
+     "anahtar": "Melankolik tip",
+     "kaynak": "pdf:s.21"
+    },
+    {
+     "t": "madde",
+     "x": "Atipik tip: zorunlu ölçüt duygudurum tepkiselliğidir (olumlu olaylarla düzelme); iştah ya da kilo artışı, aşırı uyku ve reddedilmeye aşırı duyarlılık eklenir.",
+     "sv": 1,
+     "p": 21,
+     "anahtar": "Atipik tip"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Psikotik, katatonik, peripartum, mevsimsel",
+     "p": 22
+    },
+    {
+     "t": "madde",
+     "x": "Psikotik özellikli tip: ağır bilişsel ve algı bozukluğuyla sanrı ve varsanılar eşlik eder; prognoz daha kötü, intihar riski yüksektir.",
+     "sv": 1,
+     "p": 22,
+     "anahtar": "Psikotik özellikli tip"
+    },
+    {
+     "t": "madde",
+     "x": "Katatoni ile giden tip: hareketsizlik, balmumu esnekliği, negativizm, mutizm ve ekolali görülebilir.",
+     "sv": 1,
+     "p": 22,
+     "anahtar": "Katatoni"
+    },
+    {
+     "t": "madde",
+     "x": "Peripartum başlangıçlı tip: epizot gebelikte ya da doğumdan sonraki 4 hafta içinde başlar; postpartum depresyonların önemli kısmı aslında gebelikte başlar.",
+     "sv": 1,
+     "p": 22,
+     "anahtar": "Peripartum başlangıç"
+    },
+    {
+     "t": "madde",
+     "x": "Mevsimsel örüntü: epizotlar belirli bir mevsimde başlayıp düzelir; en sık kış depresyonudur ve enerji azlığı, aşırı uyku, iştah artışı, karbonhidrat isteği ve kilo alımıyla gider.",
+     "sv": 1,
+     "p": 22,
+     "anahtar": "Mevsimsel örüntü",
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta depresyon alt tiplerinin özellikleriyle ilgili yanlış ifade soruldu.",
+     "p": 22,
+     "kaynak": "cikmis:d3k2-2025-2026-h9"
+    },
+    {
+     "t": "tablo",
+     "bas": "Unipolar ve bipolar depresyon:",
+     "basliklar": [
+      "Özellik",
+      "Unipolar",
+      "Bipolar"
+     ],
+     "satirlar": [
+      [
+       "Başlangıç yaşı",
+       "Geç",
+       "Erken"
+      ],
+      [
+       "Başlangıç biçimi",
+       "Daha yavaş",
+       "Akut"
+      ],
+      [
+       "Epizot sayısı",
+       "Daha az",
+       "Daha çok"
+      ],
+      [
+       "Cinsiyet",
+       "Kadın > erkek",
+       "Kadın = erkek"
+      ],
+      [
+       "Psikomotor",
+       "Ajitasyon",
+       "Retardasyon ve letarji"
+      ],
+      [
+       "Belirtiler",
+       "Tipik, insomni",
+       "Atipik, hipersomni"
+      ],
+      [
+       "İntihar riski",
+       "Düşük",
+       "Yüksek"
+      ],
+      [
+       "Gençlerde psikotik belirti",
+       "Nadir",
+       "Sık"
+      ],
+      [
+       "Antidepresan yanıtı",
+       "Daha etkili",
+       "Daha az etkili"
+      ],
+      [
+       "Lityum yanıtı",
+       "Daha az etkili",
+       "Çok etkili"
+      ],
+      [
+       "Soygeçmiş",
+       "Depresyon",
+       "Mani-depresyon"
+      ]
+     ],
+     "p": 22,
+     "kaynak": "not:psk-s10-b11"
+    }
+   ]
+  },
+  {
+   "baslik": "Yaşam dönemlerine göre depresyon",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Çocuk, ergen ve yaşlı",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Çocuklarda karın ve baş ağrısı gibi bedensel yakınmalar, sinirlilik ve işitsel varsanılar öne çıkar.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "madde",
+     "x": "Ergenlerde huzursuzluk, öfke patlamaları, madde kötüye kullanımı ve okul başarısızlığı görülür.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "madde",
+     "x": "Yaşlılarda iştahsızlık, kilo kaybı, bedensel yakınmalar ve hipokondriyak uğraşlar ön plandadır; yersiz suçluluk ve değersizlik önde gelen belirti değildir.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "not:psk-s10-b12"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Psödodemans ve demans ayrımı",
+     "p": 24
+    },
+    {
+     "t": "madde",
+     "x": "Psödodemans: depresyona bağlı bilişsel bozukluktur; başlangıç görece akut ve belirli bir zamandadır, depresyon tedavisiyle düzelir.",
+     "sv": 1,
+     "p": 24,
+     "anahtar": "Psödodemans"
+    },
+    {
+     "t": "madde",
+     "x": "Demans: başlangıç sinsi ve yavaş ilerleyicidir; hasta yakınmasını gizler ya da fark etmez.",
+     "sv": 1,
+     "p": 24,
+     "anahtar": "Demans"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta psödodemansta görülmeyen özellik soruldu.",
+     "p": 24,
+     "kaynak": "cikmis:past-1790877042004-879090"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doğum sonrası dönem",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Doğum sonrası dönem, kadınlarda psikiyatrik hastalık riskinin en yüksek olduğu dönemdir.",
+     "sv": 1,
+     "p": 25,
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Annelik hüznü: ilk 3-7 günde kadınların %50'sinde başlar, 2 hafta içinde geçer ve hastalık sayılmaz.",
+     "sv": 1,
+     "p": 25,
+     "anahtar": "Annelik hüznü",
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Postpartum depresyon: ilk yılda kadınların %10-15'inde görülür, çoğunlukla ilk 6 ayda başlar ve anne-bebek bağlanmasını bozar.",
+     "sv": 1,
+     "p": 25,
+     "anahtar": "Postpartum depresyon",
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Postpartum psikoz: genellikle ilk 2-4 haftada ani başlar, bipolar bozuklukla güçlü ilişkilidir ve psikiyatrik acildir.",
+     "sv": 1,
+     "p": 25,
+     "anahtar": "Postpartum psikoz"
+    }
+   ]
+  },
+  {
+   "baslik": "Depresyonun eşlik ettiği tıbbi durumlar ve ilaçlar",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Eşlik eden hastalıklar",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Malignansiler: özellikle pankreas karsinomu, beyin tümörleri ve endokrin salgı yapan tümörler.",
+     "sv": 1,
+     "p": 26,
+     "anahtar": "Malignansiler",
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "Endokrin: hipotiroidi ya da hipertiroidi, Cushing sendromu, Addison hastalığı ve paratiroid bozuklukları.",
+     "sv": 1,
+     "p": 26,
+     "anahtar": "Endokrin"
+    },
+    {
+     "t": "madde",
+     "x": "Nörolojik: temporal lob epilepsisi, Parkinson, Huntington koresi, inme ve multipl skleroz.",
+     "sv": 1,
+     "p": 26,
+     "anahtar": "Nörolojik"
+    },
+    {
+     "t": "madde",
+     "x": "Diğer: B12 ve folat eksikliği, obstrüktif uyku apnesi.",
+     "sv": 1,
+     "p": 26,
+     "anahtar": "Diğer"
+    },
+    {
+     "t": "madde",
+     "x": "Enfeksiyöz ve immünolojik: influenza, enfeksiyöz mononükleoz, viral hepatit, HIV enfeksiyonu, romatoid artrit ve SLE.",
+     "sv": 1,
+     "p": 26,
+     "anahtar": "Enfeksiyöz ve immünolojik",
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "İlişki çift yönlüdür; tıbbi hastalık depresyon riskini artırır, depresyon da tedavi uyumunu bozarak seyri ve mortaliteyi kötüleştirir.",
+     "sv": 1,
+     "p": 26
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kronik hastalıklarda sıklık",
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Depresyon sıklığı genel nüfusta %5,8 iken inmede %47, miyokard enfarktüsünde %45, Parkinson hastalığında %39'dur.",
+     "sv": 1,
+     "p": 27,
+     "kaynak": "pdf:s.29"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Depresyona yol açan ilaçlar",
+     "p": 28
+    },
+    {
+     "t": "liste",
+     "bas": "Depresyona yol açabilen ilaçlar:",
+     "ogeler": [
+      "Kardiyovasküler: beta blokerler, digoksin, rezerpin, klonidin, guanetidin, metildopa",
+      "Kortikosteroidler ve oral kontraseptifler",
+      "NSAİİ: indometazin, ibuprofen",
+      "Nörolojik: L-dopa, amantadin, baklofen, flunarizin",
+      "Antipsikotikler: tiyoridazin, pimozid, klorpromazin",
+      "İnterferon-α",
+      "İzotretinoin"
+     ],
+     "p": 28,
+     "kaynak": "pdf:s.30"
+    }
+   ]
+  },
+  {
+   "baslik": "Ayırıcı tanı ve yas ayrımı",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Ayırıcı tanı",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Anksiyete bozuklukları sık birliktelik gösterir; depresyonda anhedoni ve çökkünlük ön plandadır.",
+     "sv": 1,
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Bipolar bozukluk en kritik ayrımdır; mani ya da hipomani öyküsü tedaviyi değiştirir, her hastada sorgulanmalıdır.",
+     "sv": 1,
+     "p": 29,
+     "anahtar": "Bipolar bozukluk"
+    },
+    {
+     "t": "liste",
+     "bas": "İkincil nedenleri dışlamak için temel tetkikler:",
+     "ogeler": [
+      "Tam kan sayımı",
+      "TSH",
+      "Açlık kan şekeri",
+      "Elektrolitler",
+      "Karaciğer ve böbrek işlevleri",
+      "B12 ve folat"
+     ],
+     "p": 29
+    },
+    {
+     "t": "liste",
+     "bas": "Ayırıcı tanıda düşünülecek diğer durumlar:",
+     "ogeler": [
+      "Depresif duygudurumla giden uyum bozukluğu",
+      "Organik mizaç bozukluklarına ikincil depresyon",
+      "Şizofreni ve şizoaffektif bozukluk",
+      "Kronik alkol ve madde kötüye kullanımı",
+      "Demans sürecindeki depresif bulgular",
+      "Yas sırasında gelişen ikincil depresyon"
+     ],
+     "p": 29,
+     "kaynak": "pdf:s.31"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yas ile majör depresyon",
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Yasta temel duygu boşluk ve özlemdir; olumlu duygular ve mizah korunabilir.",
+     "sv": 1,
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Yasta benlik saygısı korunur; majör depresyonda değersizlik ve kendinden nefret görülür.",
+     "sv": 1,
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "DSM-5 ile yas dışlama ölçütü kaldırılmıştır; yas sırasında ölçütler karşılanıyorsa depresyon tanısı konabilir. Uzamış yas bozukluğu ayrı bir tanı olarak eklenmiştir.",
+     "sv": 1,
+     "p": 30
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta depresif bozukluklar hakkında söylenemeyecek ifade soruldu.",
+     "p": 30,
+     "kaynak": "cikmis:d3-b-073"
+    }
+   ]
+  },
+  {
+   "baslik": "Seyir, prognoz ve intihar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Depresyon tedavi edilebilir bir hastalıktır ve amaç tam iyileşmedir; ancak relaps ve rekürrens sıktır.",
+     "p": 31
+    },
+    {
+     "t": "altbaslik",
+     "x": "Beş R kavramı",
+     "p": 32
+    },
+    {
+     "t": "numarali",
+     "bas": "Beş R kavramı:",
+     "ogeler": [
+      "Yanıt: belirtilerde en az %50 azalma",
+      "Remisyon: belirtilerin neredeyse kaybolması",
+      "Relaps: remisyondan sonra aynı epizodun geri dönmesi",
+      "İyileşme: en az 4-6 ay süren remisyon",
+      "Rekürrens: yeni bir epizot"
+     ],
+     "p": 32
+    },
+    {
+     "t": "madde",
+     "x": "Rekürrens riski bir epizottan sonra yaklaşık %50, iki epizottan sonra %70, üç epizottan sonra %90'dır.",
+     "sv": 1,
+     "p": 32
+    },
+    {
+     "t": "madde",
+     "x": "Hastaların %15-20'sinde tablo kronikleşir.",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "madde",
+     "x": "Hastaların %25-50'si tedaviye dirençlidir; uygun tedaviyle %70-75 iyileşme sağlanır.",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Prognoz işaretleri",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "İyi prognoz: hafif epizot, psikotik belirti olmaması, güçlü aile ve sosyal destek, tam remisyona ulaşma.",
+     "sv": 1,
+     "p": 33,
+     "anahtar": "İyi prognoz"
+    },
+    {
+     "t": "madde",
+     "x": "Kötü prognoz: kronik psikososyal sorun, kişilik bozukluğu, alkol ve madde kullanımı, ileri yaş, şiddetli epizot ve sık ataklar, hipokondriyak ve histrionik belirtiler.",
+     "sv": 1,
+     "p": 33,
+     "anahtar": "Kötü prognoz",
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "altbaslik",
+     "x": "İntihar riski",
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "İntihar depresyonun en önemli ölümcül sonucudur; en güçlü belirleyici önceki intihar girişimidir.",
+     "sv": 1,
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "Umutsuzluk, somut plan ve araca erişim ile psikotik belirtiler riski artırır.",
+     "sv": 1,
+     "p": 34
+    }
+   ]
+  },
+  {
+   "baslik": "Süregen depresif bozukluk (distimi)",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Distimi, daha hafif ama yıllarca süren bir depresyondur.",
+     "p": 35
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tanı ölçütleri",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "En az 2 yıl boyunca, çoğu gün ve günün büyük bölümünde çökkün duygudurum bulunur; çocuk ve ergende irritabl duygudurum olabilir ve süre en az 1 yıldır.",
+     "sv": 1,
+     "p": 36,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "liste",
+     "bas": "Çökkünken şunlardan en az ikisi bulunur:",
+     "ogeler": [
+      "İştah azalması ya da aşırı yeme",
+      "Uykusuzluk ya da aşırı uyku",
+      "Yorgunluk, enerji azlığı",
+      "Umutsuzluk",
+      "Benlik saygısında azalma",
+      "Konsantrasyon ya da karar vermede güçlük"
+     ],
+     "p": 36,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "madde",
+     "x": "İki yıl içinde 2 aydan uzun belirtisiz dönem olmamalı ve hiç manik ya da hipomanik epizot görülmemiş olmalıdır.",
+     "sv": 1,
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Çift depresyon: distimi zemininde majör depresif epizot gelişmesidir; prognozu daha kötüdür.",
+     "sv": 1,
+     "p": 36,
+     "anahtar": "Çift depresyon"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta distimik bozuklukla ilgili yanlış ifade soruldu.",
+     "p": 36,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q66"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Majör depresyondan farkı",
+     "p": 37
+    },
+    {
+     "t": "tablo",
+     "bas": "Majör depresif epizot ve distimi:",
+     "basliklar": [
+      "Özellik",
+      "Majör depresif epizot",
+      "Distimi"
+     ],
+     "satirlar": [
+      [
+       "Şiddet",
+       "Daha şiddetli, çaresizlik belirgin",
+       "Daha hafif"
+      ],
+      [
+       "Psikotik belirti",
+       "Olabilir",
+       "Yoktur"
+      ],
+      [
+       "Seyir",
+       "Epizodik; tedavisiz de en çok 9 ayda sonlanır",
+       "En az 2 yıl süren kronik tablo"
+      ],
+      [
+       "İntihar düşüncesi",
+       "Daha sık",
+       "Daha az"
+      ]
+     ],
+     "p": 37,
+     "kaynak": "not:psk-s10-b19"
+    },
+    {
+     "t": "madde",
+     "x": "Hep böyle olduğunu söyleyen, yıllardır hafif çökkünlüğü süren hastada distimi düşünülmelidir.",
+     "sv": 1,
+     "p": 37
+    }
+   ]
+  },
+  {
+   "baslik": "Ders özeti",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Akılda tutulacaklar",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Depresyon sık görülen, yeti yitimine yol açan ve çoğu zaman tanınmayan bir hastalıktır.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Tanı için en az 2 hafta ve en az beş belirti gerekir; çökkünlük ya da anhedoni mutlaka bulunur.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Her hastada mani öyküsü ve intihar riski sorgulanır; tıbbi ve ilaç nedenleri dışlanır, TSH istenir.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Tedavinin amacı remisyondur; yeterli doz ve yeterli süreyle hastaların çoğu iyileşir.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Tedavide farmakoterapinin yanında psikoterapi, egzersiz gibi destekleyici tedaviler, kombine tedavi ve elektrokonvülsif tedavi (EKT) kullanılır.",
+     "sv": 1,
+     "p": 38,
+     "kaynak": "pdf:s.37"
+    }
+   ]
+  }
+ ]
+}
