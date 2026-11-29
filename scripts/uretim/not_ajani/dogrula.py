@@ -106,7 +106,7 @@ def main() -> int:
                     H.append(f"{ky}: Markdown işareti metinde (** / __ / ==) — kalın kavram için anahtar alanı kullan")
                 if (o := re.search(r"\bPDF\b|slayta göre|slaytta (?:yazan|geçen)|ders notunda|anlatımda geçen", m, re.I)):
                     H.append(f"{ky}: iç kaynak ifadesi «{o.group(0)}» — not öğretir, kaynağı anmaz")
-                if re.search(r"\bH\d{3}\b|\[p\d+\]|\bp\d+\b", m):
+                if re.search(r"\bH\d{3}\b|\[p\d+\]|\bp\d+ ?(?=[,.)]|$)(?<!p53)(?<!p16)", m) and not re.search(r"\bp(?:16|21|27|53|63|73)\b", m):
                     H.append(f"{ky}: iç etiket metinde")
             if t == "terim" and not (b.get("ad") and b.get("tanim")):
                 H.append(f"{ky}: terim bloğu ad + tanim ister (x ile yazılan terim PDF'te boş basılır)")
@@ -120,7 +120,8 @@ def main() -> int:
                 H.append(f"{ky}: öğe kendi numarasıyla başlıyor (çift numara: «1 - 5. …»); kodu sona al: «… (grup 5)»")
             if t in ("liste", "sirali", "numarali") and len(b.get("ogeler") or []) < 2:
                 H.append(f"{ky}: liste en az 2 öğe")
-            if t in ("liste", "numarali") and (m := SAYI_RE.search(b.get("bas") or "")):
+            _bas = re.sub(r"(?i)\b(?:derece|tip|evre|grade|sınıf|faz|tablo|şekil|DSM|ICD|kurul|dönem)\s*[-–]?\s*(?:\d+|[IVX]+)\b", "", b.get("bas") or "")
+            if t in ("liste", "numarali") and (m := SAYI_RE.search(_bas)):
                 s = m.group(1).lower()
                 beklenen = int(s) if s.isdigit() else SAYI.get(s)
                 if t == "liste":
