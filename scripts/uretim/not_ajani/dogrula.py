@@ -28,7 +28,7 @@ SAYI_RE = re.compile(r"(?<![\wçğıöşü])(on iki|on bir|\d{1,2}|iki|üç|dör
 DOLGU = re.compile(r"\b(bu derste|derste göreceğiz|şimdi (?:de )?geç|hocanın anlattığına göre|hoca (?:vurguladı|söyledi|anlattı)|"
                    r"slaytta görüyoruz|ele alacağız|göreceğiz|bakalım|dinleyelim)\b", re.I)
 OKUNUS = re.compile(r"(?<![\wçğıöşü])(?:alfa|beta|gama|delta) (?:bir|iki|üç)\b|(?<![\wçğıöşü])[A-Z] (?:bir|iki|üç|dört|beş)\b|"
-                    r"\byüzde \w+|\bvirgül\b|\bbeş HT\b|\bnokta (?:bir|iki|üç|dört|beş)\b|\bbaşağrı", re.I)
+                    r"\byüzde (?:bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|altmış|yetmiş|seksen|doksan|yüz|sıfır)\b|\bvirgül\b|\bbeş HT\b|\bnokta (?:bir|iki|üç|dört|beş)\b|\bbaşağrı", re.I)
 
 
 def metinler(b: dict) -> list[str]:
@@ -101,6 +101,8 @@ def main() -> int:
                     H.append(f"{ky}: okunuş artığı «{o.group(0)}»")
                 if (o := DOLGU.search(m)):
                     H.append(f"{ky}: konuşma dolgusu «{o.group(0)}»")
+                if re.search(r"\*\*|__|==|(?<!\w)_\w", m):
+                    H.append(f"{ky}: Markdown işareti metinde (** / __ / ==) — kalın kavram için anahtar alanı kullan")
                 if re.search(r"\bH\d{3}\b|\[p\d+\]|\bp\d+\b", m):
                     H.append(f"{ky}: iç etiket metinde")
             if t == "madde" and len((b.get("x") or "").split()) > 45:

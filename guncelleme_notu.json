@@ -1,11 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 971,
-  "baslik": "Baş ağrısı dersinde yeni okunaklı ders notu",
+  "onem": 972,
+  "baslik": "5 nöroloji dersinde yeni okunaklı ders notu",
   "maddeler": [
-    "Baş ağrısına yaklaşım: dışa aktarılan not artık bölüm, ara başlık, numaralı madde, tablo ve sınav kutularıyla okunaklı bir ders notu.",
-    "Numaralı maddeler: sayısı verilen öğeler \"1 - …\" biçiminde numaralanıyor.",
-    "Kaynak: not; sesli anlatım, ders PDF'i, doğrulanmış çıkmış sorular ve önceki yıl öğrenci notlarından hazırlandı."
+    "Yeni ders notu: Nörolojik hastaya yaklaşım, Bilinç bozukluğu, SSS hücresel reaksiyonları ve ödem, Serebrovasküler hastalıklar ve inme, Nörolojik muayene.",
+    "Not biçimi: bölüm ve ara başlıklar, numaralı maddeler, tablolar ve sınav kutularıyla; sesli anlatım, ders PDF'i ve doğrulanmış çıkmışlardan hazırlandı.",
+    "Baş ağrısı notu: kalın kavramlardaki yıldız işaretleri giderildi."
   ],
   "eklenen": [],
   "degisen": [],

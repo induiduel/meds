@@ -22,6 +22,7 @@
 ## 2. Biçim ve Türkçe yazım (TDK + tıbbi literatür)
 - **Başlık düzeni:** her bölüm (anlatımdaki `@@` bölümü, sırası değişmez) → bölüm içinde konu değiştikçe `altbaslik` (2–6 sözcük, ad öbeği, noktasız: "Migrenin tanı ölçütleri"). Her bölümde ≥1 ara başlık; 6 maddeden uzun ara başlıksız akış YASAK.
 - **Sayım = numaralı liste:** metin bir sayı duyuruyorsa ("beş faydası vardır", "üç alt tipi", "dört aşama") öğeler `numarali` bloğunda, öğe sayısı duyurulan sayıya EŞİT. Sıra/zaman akışı (basamak, aşama sırası) `sirali`; sırasız sayım `liste`.
+- **Markdown YASAK:** metin alanlarında `**`, `__`, `==` kullanılmaz (PDF'te yıldız olarak basılır); kalın kavram yalnız `anahtar` alanıyla verilir, `x` anahtarla başlar.
 - **Madde:** `madde` tek bilgi; tam cümle ya da "**Kavram:** açıklama" biçimi (`anahtar` = kavram). Bir madde ≤ 2 cümle, ≤ 45 sözcük.
 - **Rakam:** ölçü, oran, doz, yaş, süre rakamla: %40, 2,5 mg, 4-72 saat, 3. kraniyal sinir. Ondalık virgülle (2,5). Ek kesmeyle: %40'ında, 1983'te.
   Ekli sıra sayısı yazıyla: "üçüncüsü", "ikincisi" ("3.'sü" YASAK). Cümle başında rakam yerine sözcük kullan ya da cümleyi değiştir.

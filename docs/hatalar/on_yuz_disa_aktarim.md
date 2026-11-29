@@ -102,3 +102,9 @@
 - **Kök neden:** `zengin_transkript.py` yalnız ses metnini kural tabanlı bölüyordu; PDF, öğrenci notu ve çıkmış girdisi yoktu, okuyucu için yeniden yazım ve ara başlık üretimi hiç yapılmıyordu. `sirali` "ADIM ADIM" etiketiyle sayımlara da uygulanıyordu; öğe kendi kodunu taşıyınca "1 - 5." çift numara çıkıyordu.
 - **Çözüm:** `scripts/uretim/not_ajani/` (hazirla.py read-once paket → TALIMAT.md ile alt ajan → dogrula.py kapısı → bağımsız denetçi → `--yayinla`); yeni blok türleri `altbaslik` (### başlık) ve `numarali` ("1 - …") `metinDisaAktar.ts` + `canliDersDisaAktar.ts`. k2-10 bu yoldan yayınlandı (0 HATA + denetçi 3 düzeltme).
 - **Kural:** Kurul 2+ okuyucu notu yalnız not ajanı + `dogrula.py` 0 HATA + bağımsız denetçiyle yayına girer; yeni hata türü önce kapıya eklenir. Yalnız kullanıcı komutuyla (kural 20).
+
+## H756 — Not ajanı notlarında "**Kavram:**" PDF'te yıldızlarla basıldı; kapı "yüzde hipoestezi"yi okunuş sandı (2026-11-29)
+- **Belirti:** k2-02/03/04/05/10 notunda 213 blokta kalın kavram `**Hiponatremi:**` diye yıldızlı basıldı; yazar "Yüzde hipoestezi"yi kapı yüzünden "Yüz derisinde hipoestezi" diye zorladı.
+- **Kök neden:** Zengin blok metni Markdown olarak işlenmez (kalınlık yalnız `anahtar` alanından); talimat bunu yazmıyor, kapı Markdown işaretini denetlemiyordu. Kapının okunuş kalıbı `yüzde \w+` her "yüz+de" sözcüğünü yakalıyordu.
+- **Çözüm:** 6 notta `**X:**` → `anahtar` alanına taşındı; kapıya Markdown işareti HATA'sı; okunuş kalıbı yalnız "yüzde + sayı sözcüğü"; TALIMAT §2'ye "Markdown YASAK" maddesi.
+- **Kural:** Kapı yazarı doğal Türkçeden uzaklaştırıyorsa kapı daraltılır (yanlış alarm), yazar zorlanmaz; her toplu yayından önce PDF gözle denetlenir.

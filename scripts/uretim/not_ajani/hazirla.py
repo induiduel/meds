@@ -27,6 +27,9 @@ PROJE = KOK.parent
 
 def ders_anahtari(kisa: str) -> str:
     adaylar = sorted((KOK / "data/sesli_anlatim/metin").glob(f"{kisa}-*.md"))
+    # dışa aktarıcının okuduğu model (zengin transkript) hangi anahtardaysa o; "-v2" gibi sürüm kopyası değil
+    zt = {p.stem for p in (KOK / "src/data/zengin_transkript").glob(f"{kisa}-*.json")}
+    adaylar = [a for a in adaylar if a.stem in zt] or adaylar
     if not adaylar:
         sys.exit(f"HATA: {kisa} için sesli anlatım metni yok")
     return adaylar[0].stem
@@ -54,10 +57,15 @@ def bolumler(md: str) -> list[dict]:
 
 
 def pdf_yolu(key: str) -> Path | None:
+    """Önce tam ad, sonra ders kodu öneki (dosya adı başlıkla değişmiş olabilir: k2-03 "hasar-bicimleri")."""
+    kisa = "-".join(key.split("-")[:2])
     for y in [PROJE / "meds_database_v2/pdf/kurul2", PROJE / "meds_database_25_26/pdf/kurul2"]:
         for ad in (f"{key}.pdf", f"y25-{key}.pdf"):
             if (y / ad).exists():
                 return y / ad
+        for desen in (f"{kisa}-*.pdf", f"y25-{kisa}-*.pdf"):
+            if (bul := sorted(y.glob(desen))):
+                return bul[0]
     return None
 
 
