@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowRight, BookOpen, BookOpenCheck, Brain, Check, ChevronLeft, ChevronRight, Columns2, Filter, Headphones, Heart, History, Layers, Link2, ListChecks,
-  BarChart3, FileDown, Network, Pause, Play, Printer, Stethoscope, RotateCcw, Search, Shuffle, Sparkles, Star, Table2, Target, TriangleAlert, X,
+  BarChart3, FileDown, Network, Pause, Play, Printer, Timer, ArrowDown, Stethoscope, RotateCcw, Search, Shuffle, Sparkles, Star, Table2, Target, TriangleAlert, X,
 } from 'lucide-react';
 import { linkClick, navigateTo } from '../../../../router';
 import { useV15Baslik } from '../../baslik';
@@ -50,9 +50,16 @@ function ilacBagla(t: string, c: Ctx, haric?: string): React.ReactNode[] {
   out.push(t.slice(son));
   return out;
 }
-export const Liste: React.FC<{ d: string[]; c: Ctx; haric?: string }> = ({ d, c, haric }) => (
-  <ul className="ia-liste">{d.map((s, i) => <li key={i} className={disMi(s) ? 'is-dis' : undefined}><Madde s={s} c={c} haric={haric} /></li>)}</ul>
-);
+export const Liste: React.FC<{ d: string[]; c: Ctx; haric?: string; kisa?: number }> = ({ d, c, haric, kisa }) => {
+  const [hepsi, setHepsi] = useState(false);
+  const l = kisa && !hepsi && d.length > kisa + 1 ? d.slice(0, kisa) : d;
+  return (
+    <>
+      <ul className="ia-liste">{l.map((s, i) => <li key={i} className={disMi(s) ? 'is-dis' : undefined}><Madde s={s} c={c} haric={haric} /></li>)}</ul>
+      {l.length < d.length && <button type="button" className="ia-dahafazla" onClick={() => setHepsi(true)}>+{d.length - l.length} madde daha</button>}
+    </>
+  );
+};
 export const Onem: React.FC<{ n: number }> = ({ n }) => (
   <span className={`ia-onem is-${n}`} title={n === 3 ? 'Çıkmışta soruldu / notta vurgulu' : n === 2 ? 'Ayrıntılı anlatıldı' : 'Kısa geçti'}>
     {Array.from({ length: 3 }, (_, i) => <Star key={i} aria-hidden className={i < n ? 'is-dolu' : ''} />)}
@@ -100,6 +107,7 @@ const Atlas: React.FC<{ c: Ctx }> = ({ c }) => {
   const [onem, setOnem] = useState(0);
   const [yalnizCikmis, setYalnizCikmis] = useState(false);
   const [sira, setSira] = useState<keyof typeof SIRA>('aile');
+  const [listeAcik, setListeAcik] = useState(false);
   const metin = useMemo(() => new Map(v.ilaclar.map((i) => [i.id, aramaMetni(i, c.aile.get(i.aile))])), [v, c]);
   const sonuc = useMemo(() => {
     const t = katla(q.trim()).split(/\s+/).filter(Boolean);
@@ -186,11 +194,13 @@ const Atlas: React.FC<{ c: Ctx }> = ({ c }) => {
         <p className="ia-sonucn" aria-live="polite">{sonuc.length} ilaç</p>
       </section>
 
-      {gruplar ? gruplar.map(([ust, aileler]) => (
+      {!q.trim() && !ders && !onem && !yalnizCikmis && sira === 'aile' && !listeAcik ? (
+        <AileHaritasi c={c} listeAc={() => setListeAcik(true)} />
+      ) : gruplar ? gruplar.map(([ust, aileler]) => (
         <section key={ust} className="ia-ust">
           <h2 className="ekm-h2">{ust}</h2>
           {aileler.map(([a, l]) => (
-            <div key={a.id} className="ia-aile v15-card">
+            <div key={a.id} className="ia-aile v15-card" style={{ '--r': ustRenk(a.ust || a.ad) } as React.CSSProperties}>
               <Bag to={c.yol('aile', a.id)} className="ia-aile-bas"><b>{a.ad}</b><span>{l.length} ilaç · aile tablosu</span><ChevronRight aria-hidden /></Bag>
               <IlacSatirlar c={c} l={l} />
             </div>
@@ -202,6 +212,44 @@ const Atlas: React.FC<{ c: Ctx }> = ({ c }) => {
     </div>
   );
 };
+/** Üst başlık (ilaç sınıfı) → renk: aynı sınıfın aileleri her ekranda aynı renkte */
+const RENKLER = ['var(--color-accent)', 'var(--color-ai, var(--color-accent))', 'var(--color-ok)', 'var(--color-warn)', 'var(--color-bad)', 'var(--color-clinic, var(--color-accent))'];
+export const ustRenk = (ust: string) => RENKLER[[...ust].reduce((t, ch) => (t * 31 + ch.charCodeAt(0)) >>> 0, 7) % RENKLER.length];
+
+/** Aile haritası: ders → ilaç sınıfı → aile kutuları (ilaç sayısı, çıkmış yoğunluğu). Arama/süzgeç yokken listenin yerine. */
+const AileHaritasi: React.FC<{ c: Ctx; listeAc: () => void }> = ({ c, listeAc }) => {
+  const dersler = useMemo(() => c.v.dersler.map((d) => {
+    const aileler = c.v.aileler.filter((a) => a.dersler[0] === d.key).map((a) => {
+      const l = c.v.ilaclar.filter((i) => i.aile === a.id);
+      return { a, n: l.length, cik: l.reduce((t, i) => t + i.cikmis.length, 0), ust: l.filter((i) => i.onem === 3).slice(0, 3) };
+    }).filter((x) => x.n);
+    return { d, aileler };
+  }).filter((x) => x.aileler.length), [c]);
+  const enCok = Math.max(1, ...dersler.flatMap((x) => x.aileler.map((y) => y.cik)));
+  return (
+    <section className="ia-harita2" aria-label="İlaç aileleri haritası">
+      <div className="ia-harita2-bas"><h2>İlaç aileleri</h2>
+        <button type="button" className="ia-mini" onClick={listeAc}>Tüm ilaçları liste olarak gör</button></div>
+      <p className="ia-harita2-not"><span className="ia-isi" aria-hidden><i /><i /><i /></span> Kutunun alt çubuğu çıkmış soru yoğunluğudur; yıldızlı adlar sınavda en çok sorulanlar.</p>
+      {dersler.map(({ d, aileler }) => (
+        <div key={d.key} className="ia-harita2-ders">
+          <h3>{d.ad}<small>{aileler.reduce((t, x) => t + x.n, 0)} ilaç</small></h3>
+          <ul className="ia-aile-izgara" role="list">{aileler.map(({ a, n, cik, ust }) => (
+            <li key={a.id} style={{ '--r': ustRenk(a.ust || a.ad) } as React.CSSProperties}>
+              <Bag to={c.yol('aile', a.id)} className="ia-aile-kutu">
+                {a.ust && <small className="ia-aile-ust">{a.ust}</small>}
+                <b>{a.ad}</b>
+                {ust.length > 0 && <span className="ia-aile-ilac">{ust.map((i) => `★ ${i.ad}`).join(' · ')}</span>}
+                <span className="ia-aile-alt"><span>{n} ilaç{cik ? ` · ${cik} çıkmış` : ''}</span>
+                  <span className="ia-isi-cubuk" aria-hidden><i style={{ width: `${Math.max(cik ? 8 : 0, (cik / enCok) * 100)}%` }} /></span></span>
+              </Bag>
+            </li>))}</ul>
+        </div>
+      ))}
+    </section>
+  );
+};
+
 /** Son baktıkların + favoriler: hızlı dönüş (cihazda) */
 const SonFav: React.FC<{ c: Ctx }> = ({ c }) => {
   const [d] = useState(durumOku);
@@ -260,14 +308,15 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
     return [...g.entries()];
   }, [ili]);
   const L = (k: Alan) => alanDeger(i, k);
-  const kutu = (k: Alan, ad: string, sinif = '') => (L(k).length ? <section className={`ia-bolum v15-card ${sinif}`}><h3>{ad}</h3><Liste d={L(k)} c={c} haric={i.id} /></section> : null);
+  const kutu = (k: Alan, ad: string, sinif = '') => (L(k).length ? <section className={`ia-bolum v15-card ${sinif}`}><h3>{ad}<small className="ia-say">{L(k).length}</small></h3><Liste d={L(k)} c={c} haric={i.id} kisa={5} /></section> : null);
+  const say = (...k: Alan[]) => k.reduce((t, x) => t + L(x).length, 0);
   const sure = i.sure || {};
   const hizli: [string, string | undefined][] = [
     ['Kullanım', i.kullanim?.[0]], ['Başlangıç', sure.baslangic], ['Etki süresi', sure.etki_suresi], ['Yarı ömür', sure.yari_omur],
-    ['Antagonist / antidot', i.antagonistler[0]],
   ];
   const puf = [...(i.sinav_puf || []), ...i.ayirt_edici.filter((x) => !(i.sinav_puf || []).some((y) => katla(y) === katla(x)))];
   const zeh = i.zehirlenme || {};
+  const [pufAcik, setPufAcik] = useState(false);
   return (
     <div className="ekm ia ia-kartsayfa">
       <header className="ia-ilac-bas v15-card">
@@ -281,13 +330,15 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
         </div>
         {i.tek_cumle && <p className="ia-tekcumle"><Madde s={i.tek_cumle} c={c} haric={i.id} /></p>}
         {i.diger_adlar.length > 0 && <p className="ia-diger">Diğer adlar: {i.diger_adlar.join(', ')}</p>}
-        <ul className="ia-ozetcip" role="list">
-          {i.alt_grup && <li><small>Alt grup</small>{i.alt_grup}</li>}
-          {i.hedef && <li><small>Hedef</small>{temiz(i.hedef)}</li>}
-          {i.etki_tipi && <li><small>Etki tipi</small><Madde s={i.etki_tipi} c={c} /></li>}
-          {hizli.filter(([, v]) => v).map(([k, v]) => <li key={k}><small>{k}</small><Madde s={v as string} c={c} haric={i.id} /></li>)}
-          <li className="is-genis"><small>{i.dersler.length > 1 ? `${i.dersler.length} derste geçiyor` : 'Ders'}</small>{i.dersler.map((k) => c.v.dersler.find((x) => x.key === k)?.ad || k).join(' · ')}</li>
-        </ul>
+        <p className="ia-meta">{i.alt_grup && <span className="ia-etiket is-tip">{i.alt_grup}</span>}
+          {i.dersler.length > 1 ? (
+            <details className="ia-meta-ders"><summary>{i.dersler.length} derste geçiyor</summary>{i.dersler.map((k) => c.v.dersler.find((x) => x.key === k)?.ad || k).join(' · ')}</details>
+          ) : <span>{c.v.dersler.find((x) => x.key === i.dersler[0])?.ad}</span>}</p>
+        <TekBakis c={c} i={i} />
+        {hizli.some(([, v]) => v) && (
+          <ul className="ia-hizli" role="list">{hizli.filter(([, v]) => v).map(([k, v]) => (
+            <li key={k} className={k.startsWith('Antagonist') ? 'is-antidot' : undefined}><small>{k}</small><span><Madde s={v as string} c={c} haric={i.id} /></span></li>))}</ul>
+        )}
         <div className="ia-isaret">
           <button type="button" className={d.bildim[i.id] ? 'is-acik' : ''} onClick={() => isaretle('bildim')} aria-pressed={!!d.bildim[i.id]}><Check aria-hidden /> Biliyorum</button>
           <button type="button" className={d.tekrar[i.id] ? 'is-acik is-tekrar' : ''} onClick={() => isaretle('tekrar')} aria-pressed={!!d.tekrar[i.id]}><RotateCcw aria-hidden /> Tekrar edeceğim</button>
@@ -303,13 +354,14 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </nav>
 
       <section id="ia-sinav" className="ia-bolum ia-ayirt v15-card is-t-sinav">
-        <h2><Target aria-hidden /> Sınavda en güçlü noktalar</h2>
-        {puf.length ? <ol className="ia-puf">{puf.map((s, n) => <li key={n} className={disMi(s) ? 'is-dis' : undefined}><Madde s={s} c={c} haric={i.id} /></li>)}</ol> : <p>Bu ilaç notta kısa geçiyor.</p>}
+        <h2 className="ia-bant"><Target aria-hidden /> Sınavda en güçlü noktalar<small className="ia-say">{puf.length} madde</small></h2>
+        {puf.length ? <ol className="ia-puf">{puf.slice(0, pufAcik ? undefined : 6).map((s, n) => <li key={n} className={disMi(s) ? 'is-dis' : undefined}><Madde s={s} c={c} haric={i.id} /></li>)}</ol> : <p>Bu ilaç notta kısa geçiyor.</p>}
+        {!pufAcik && puf.length > 7 && <button type="button" className="ia-dahafazla" onClick={() => setPufAcik(true)}>+{puf.length - 6} nokta daha</button>}
         {i.ezber && <p className="ia-ezber"><Sparkles aria-hidden /> {i.ezber}</p>}
         {(i.cikmis_kalip?.length || 0) > 0 && <><h3>Çıkmış soru kalıbı ve tuzak</h3><Liste d={i.cikmis_kalip!} c={c} haric={i.id} /></>}
       </section>
       {(i.karistirilan?.length || 0) > 0 && (
-        <section className="ia-bolum v15-card"><h2><Shuffle aria-hidden /> Karıştırılan ilaçlar</h2>
+        <section className="ia-bolum v15-card is-t-sinav ia-karis-kutu"><h2 className="ia-bant"><Shuffle aria-hidden /> Karıştırılan ilaçlar<small className="ia-say">{i.karistirilan!.length}</small></h2>
           <ul className="ia-karis" role="list">{i.karistirilan!.map((x, n) => (
             <li key={n}><span className="ia-karis-ad">{x.id ? <Bag to={c.yol('ilac', x.id)}>{x.ad}</Bag> : x.ad}</span>
               <span><Madde s={x.fark} c={c} haric={i.id} /></span>
@@ -318,13 +370,13 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       )}
 
       <section id="ia-mekanizma" className="ia-grup is-t-mek">
-        <h2 className="ekm-h2">Mekanizma ve etkiler</h2>
+        <h2 className="ia-bant"><Network aria-hidden /> Mekanizma ve etkiler<small className="ia-say">{say('etkiler', 'agonistler')} madde</small></h2>
         {i.mekanizma && <section className="ia-bolum v15-card"><h3>Etki mekanizması</h3><p><Madde s={i.mekanizma} c={c} haric={i.id} /></p></section>}
         <div className="ia-izgara">{kutu('etkiler', 'Farmakolojik etkiler')}{kutu('agonistler', 'Agonist / aynı yönde etkili')}</div>
       </section>
 
       <section id="ia-klinik" className="ia-grup is-t-kli">
-        <h2 className="ekm-h2">Klinik kullanım</h2>
+        <h2 className="ia-bant"><Stethoscope aria-hidden /> Klinik kullanım<small className="ia-say">{say('endikasyonlar', 'kontrendikasyonlar', 'kullanim', 'klinik_senaryo')} madde</small></h2>
         <div className="ia-izgara">
           {kutu('endikasyonlar', 'Endikasyon', 'is-yesil')}
           {kutu('kontrendikasyonlar', 'Kontrendikasyon', 'is-kirmizi')}
@@ -334,7 +386,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-guvenlik" className="ia-grup is-t-guv">
-        <h2 className="ekm-h2">Güvenlik</h2>
+        <h2 className="ia-bant"><TriangleAlert aria-hidden /> Güvenlik<small className="ia-say">{say('yan_etkiler', 'dikkat', 'ozel_gruplar', 'antagonistler', 'etkilesimler', 'tehlikeler')} madde</small></h2>
         {(L('tehlikeler').length > 0 || zeh.bulgular?.length || zeh.tedavi?.length) ? (
           <section className="ia-bolum ia-tehlike v15-card">
             <h3><TriangleAlert aria-hidden /> Tehlikeler ve zehirlenme</h3>
@@ -355,7 +407,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-kinetik" className="ia-grup is-t-kin">
-        <h2 className="ekm-h2">Farmakokinetik</h2>
+        <h2 className="ia-bant"><Timer aria-hidden /> Farmakokinetik<small className="ia-say">{say('farmakokinetik')} madde</small></h2>
         {(sure.baslangic || sure.etki_suresi || sure.yari_omur || sure.not) && (
           <ul className="ia-sure v15-card" role="list">
             {([['Başlangıç', sure.baslangic], ['Etki süresi', sure.etki_suresi], ['Yarı ömür', sure.yari_omur]] as const).map(([k, v]) => <li key={k}><small>{k}</small><b>{v ? temiz(v) : '—'}</b></li>)}
@@ -366,7 +418,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-bag" className="ia-grup is-t-bag">
-        <h2 className="ekm-h2">Bağlantılar<span>Hastalık, belirti, ders ve sesli anlatım</span></h2>
+        <h2 className="ia-bant"><Link2 aria-hidden /> Bağlantılar<small className="ia-say">hastalık · ders · ses</small></h2>
         {kavramlar.length > 0 && (
           <section className="ia-bolum v15-card"><h3><Link2 aria-hidden /> Hastalık ve belirtiler</h3>
             <p className="ia-cipler">{kavramlar.map((k) => <Bag key={k.id} to={c.yol('kavram', k.id)} className={`ia-cip is-${k.tur}`}>{k.ad}<small>{k.ilaclar.length}</small></Bag>)}</p></section>
@@ -386,7 +438,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-cikmis" className="ia-grup is-t-cik">
-        <h2 className="ekm-h2">Çıkmış sorular<span>Ders eşlemesi + adının geçtiği tüm Kurul 2 çıkmışları</span></h2>
+        <h2 className="ia-bant"><BookOpenCheck aria-hidden /> Çıkmış sorular<small className="ia-say">{i.cikmis.length + sorular.length} soru</small></h2>
         {i.cikmis.length > 0 && (
           <section className="ia-bolum ia-cikmis v15-card"><h3><BookOpenCheck aria-hidden /> Bu ilacı soran sorular ({i.cikmis.length})</h3>
             <ul className="ia-liste">{i.cikmis.map((q) => <li key={q.id + q.ders}><b>{q.yil}</b> · {q.ozet} <span className="ia-cevap">Cevap: {q.cevap}</span></li>)}</ul></section>
@@ -406,6 +458,25 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       )}
       {i.bolumler.length > 0 && <p className="ekm-not">Ders notundaki yeri: {i.bolumler.join(' · ')}</p>}
     </div>
+  );
+};
+
+/** Tek bakış: ilaç → (etki tipi) → hedef → ilk etki; antidot ayrı dal. Görsel özet, ayrıntı aşağıdaki bantlarda. */
+const TekBakis: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
+  if (!i.hedef && !i.etki_tipi && !i.etkiler.length) return null;
+  const etki = i.etkiler[0] || i.endikasyonlar[0];
+  return (
+    <figure className="ia-akis" aria-label={`${i.ad} etki şeması`}>
+      <div className="ia-akis-satir">
+        <span className="ia-dugum is-ilac">{i.ad}</span>
+        {i.etki_tipi && <span className="ia-ok"><small>{temiz(i.etki_tipi)}</small><ArrowRight aria-hidden /></span>}
+        {i.hedef && <span className="ia-dugum is-hedef"><small>Hedef</small>{temiz(i.hedef)}</span>}
+        {etki && <><span className="ia-ok"><ArrowRight aria-hidden /></span><span className="ia-dugum is-etki"><small>Sonuç</small><Madde s={etki} c={c} haric={i.id} /></span></>}
+      </div>
+      {i.antagonistler[0] && (
+        <div className="ia-akis-dal"><ArrowDown aria-hidden /><span className="ia-dugum is-antidot"><small>Antagonist / antidot</small><Madde s={i.antagonistler[0]} c={c} haric={i.id} /></span></div>
+      )}
+    </figure>
   );
 };
 
