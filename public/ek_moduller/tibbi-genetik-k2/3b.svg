@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Üç kutu: şizofreni risk oranları, alkolün asetaldehit ve asetata dönüşüm basamakları ile alelleri, Tourette sendromunda motor ve vokal tikler">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <rect x="30" y="40" width="230" height="400" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+    <text x="145" y="80" font-size="22" font-weight="700" text-anchor="middle" fill="#2F5D50">ŞİZOFRENİ</text>
+    <g font-size="17"><text x="50" y="125">Başlangıç 15–35 yaş</text><text x="50" y="155">Prevalans %1</text><text x="50" y="185">MZ ikiz %47</text><text x="50" y="215">1 ebeveyn %12</text><text x="50" y="245">2 ebeveyn %39</text><text x="50" y="295" font-weight="700">11q21–22</text><text x="50" y="325" font-weight="700">HLA A9</text><text x="50" y="375">Sanrı = yanlış inanç</text><text x="50" y="405">Varsanı = yanlış algı</text></g>
+    <rect x="285" y="40" width="230" height="400" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+    <text x="400" y="80" font-size="22" font-weight="700" text-anchor="middle" fill="#2F5D50">ALKOL</text>
+    <g font-size="18" text-anchor="middle" font-weight="700"><text x="400" y="130">Alkol</text><text x="400" y="250">Asetaldehit</text><text x="400" y="370">Asetat</text></g>
+    <path d="M400,145 L400,225 M390,212 L400,227 L410,212 M400,265 L400,345 M390,332 L400,347 L410,332" stroke="#C8553D" stroke-width="5" fill="none"/>
+    <g font-size="15" text-anchor="middle"><text x="400" y="180">ADH 2-2 · 2-3</text><text x="400" y="200">ADH 3-1</text><text x="400" y="310">ALDH 2-2</text></g>
+    <rect x="540" y="40" width="230" height="400" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+    <text x="655" y="80" font-size="22" font-weight="700" text-anchor="middle" fill="#2F5D50">TOURETTE</text>
+    <g font-size="17"><text x="560" y="125" font-weight="700">Motor + vokal tik</text><text x="560" y="160">Motor: baş çevirme,</text><text x="560" y="182">omuz silkme</text><text x="560" y="215">Vokal: homurdanma,</text><text x="560" y="237">boğaz temizleme</text><text x="560" y="280">Başlangıç 5–10 yaş</text><text x="560" y="310">E/K 4/1</text><text x="560" y="340">İkiz konkordans %89–94</text><text x="560" y="370">Monogenik &lt; %2</text><text x="560" y="400">Genetik test yok</text></g>
+  </g>
+</svg>

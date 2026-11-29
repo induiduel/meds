@@ -1,0 +1,744 @@
+{
+ "no": 5,
+ "baslik": "Psikiyatrik Hastalıklar ve Genetik Analiz",
+ "ozet": "Yöntemler, bağlantı ile asosiyasyon farkı, ortak aday genler ve hastalık isimleri; çıkmış sorularla tekrar.",
+ "konular": [
+  {
+   "id": "5a",
+   "baslik": "Genetik Araştırma Yöntemleri ve Analizler",
+   "ozet": "Yöntem grupları, popülasyon çalışmaları, varyasyon türleri, haritalama ve bağlantı ile asosiyasyon farkı.",
+   "gorsel": "5a.svg",
+   "gorsel_alt": "Bağlantı analizi ile asosiyasyon çalışmasının yan yana karşılaştırması.",
+   "bolumler": [
+    {
+     "baslik": "Üç ana yöntem grubu",
+     "ekran": "Psikiyatrik genetikte araştırma yöntemleri üç ana grupta toplanır.\n\n- **Genetik epidemiyolojik:** popülasyon genetiği ve aile çalışmaları\n- **Sitogenetik:** gen yerini kromozom bandında bulur; Down, Turner, Klinefelter\n- **Moleküler genetik:** bağlantı (linkage), asosiyasyon ve GWAS analizleri\n- **Davranış genetiği:** ikiz, asosiyasyon ve bağlantı çalışmaları kullanılır\n\n> [!IMPORTANT] Mutasyon analizi davranış genetiği yöntemleri arasında sayılmaz; bu ayrım daha önce soruldu.",
+     "ses": [
+      "Psikiyatrik genetikte yöntemler üç ana gruba ayrılır: genetik epidemiyolojik, sitogenetik ve moleküler genetik çalışmalar.",
+      "Genetik epidemiyolojik çalışmalar popülasyon genetiğini ve aile çalışmalarını kapsar.",
+      "Sitogenetik çalışmalar genin hangi kromozom bandında olduğunu bulur; Down, Turner ve Klinefelter sendromları tipik örnektir.",
+      "Moleküler genetik çalışmaların içinde bağlantı yani linkaj, asosiyasyon ve ci vas analizleri yer alır.",
+      "Davranış genetiğinde kullanılan yöntemler ikiz çalışmaları, asosiyasyon çalışmaları ve bağlantı analizidir; bu üçlü daha önce sorulmuş.",
+      "Aynı listeye mutasyon analizi eklenirse, onu ayıklaman beklenir.",
+      "Psikiyatrik hastalıklar poligenik ve multifaktöriyeldir, bu yüzden kesin tanı koyduran bir genetik test yoktur."
+     ]
+    },
+    {
+     "baslik": "Popülasyon çalışmaları",
+     "ekran": "Popülasyon çalışmaları genetik payı çevresel paydan ayırmak için üç türde yapılır.\n\n- **Aile çalışmaları:** akrabalardaki risk genel popülasyonla karşılaştırılır; başlatan hasta proband\n- **İkiz çalışmaları:** MZ ve DZ çiftlerde konkordans karşılaştırılır\n- **Evlat edinme çalışmaları:** biyolojik aile ile evlat edinen aile ayrılır\n- **Kalıtsallık:** şizofreni ve bipolar bozuklukta yaklaşık %80\n\n> [!NOTE] Genetik köken varsa konkordans MZ ikizlerde yüksek, DZ ikizlerde düşüktür.",
+     "ses": [
+      "Popülasyon çalışmaları üç türdür: aile çalışmaları, ikiz çalışmaları ve evlat edinilenler üzerine yapılan çalışmalar.",
+      "Aile çalışmasında hasta akrabalarındaki risk genel popülasyonla karşılaştırılır; çalışmayı başlatan hastaya proband denir.",
+      "İkiz çalışmaları tek yumurta ve çift yumurta ikizlerindeki hastalık uyumunu, yani konkordansı karşılaştırır.",
+      "Genetik köken varsa konkordans tek yumurta ikizlerinde yüksek, çift yumurta ikizlerinde düşüktür.",
+      "Evlat edinme çalışmasında biyolojik ailesinde hastalık olan ve olmayan evlatlıklar karşılaştırılır.",
+      "Hastalık genetikse risk, biyolojik ailesinde hastalık olan evlatlıklarda daha fazladır.",
+      "Kalıtsallık şizofreni ve bipolar bozuklukta yaklaşık yüzde seksen, majör depresyonda yüzde kırk ile elli civarındadır."
+     ]
+    },
+    {
+     "baslik": "Varyasyon türleri",
+     "ekran": "Genetik belirteçler DNA'daki bireysel farklılıklardır; her birinin tanımını ayrı bil.\n\n- **RFLP:** restriksiyon enzimiyle kesilen parçaların uzunluk farkı\n- **VNTR (minisatelit):** 15–100 bp, genlerin içinde ya da arasında\n- **STR (mikrosatelit):** kodlamayan bölgede 2–10 bp motiflerin ardışık tekrarı\n- **SNP:** tek nükleotid farkı, yaklaşık her 300 bp'de bir\n- **CNV:** kopya sayısı varyasyonu; beklenen iki kopyadan farklı sayı\n\n> [!NOTE] Sıklık %1'in altındaysa mutasyon, üstündeyse polimorfizm denir.",
+     "ses": [
+      "Er ef el pe, restriksiyon enzimleriyle kesilen DNA parçalarının uzunluklarındaki farklılıktır.",
+      "Ve en te er yani minisatelit on beş ile yüz baz çifti uzunluğundadır, genlerin içinde ya da arasında bulunabilir.",
+      "Es te er yani mikrosatelit, kodlamayan bölgede iki ile on baz çiftlik motiflerin ardışık tekrarlarından oluşur.",
+      "Snip, DNA dizisinde tek bir nükleotidin farklı olmasıdır ve yaklaşık her üç yüz baz çiftinde bir görülür.",
+      "Si en ve ise kopya sayısı varyasyonudur; her genden iki kopya beklenirken farklı sayıda kopya bulunur.",
+      "Popülasyonda sıklığı yüzde birin altındaysa mutasyon, üstündeyse polimorfizm dersin.",
+      "Ekzonlardan protein ürünü oluşur, intronlardan oluşmaz; bu ayrım gen yapısının temelidir."
+     ]
+    },
+    {
+     "baslik": "Parametrik ve parametrik olmayan analiz",
+     "ekran": "Varyasyonlar iki tür analizde kullanılır: model bağımlı ve modelden bağımsız.\n\n- **Parametrik (model bağımlı):** yeri bilinen göstergenin hastalıkla kuşaklar boyu birlikte kalıtımı\n- **Bağlantılı kalıtım (linkage):** yakın genler crossing over ile zor ayrılır, birlikte aktarılır\n- **Parametrik olmayan (asosiyasyon):** kuşak sınanmaz, aday gen belirlenir\n- **Asosiyasyon sorusu:** aday gen aleli ile hastalık aleli ilişkili mi?\n\n> [!IMPORTANT] Parametrik analiz bağlantı analizidir; parametrik olmayan analiz asosiyasyon analizidir.",
+     "ses": [
+      "Varyasyonlar iki tür analizde kullanılır: model bağımlı yani parametrik ve modelden bağımsız yani parametrik olmayan analizler.",
+      "Parametrik analiz, yeri kesin bilinen bir göstergenin hastalıkla kuşaklar boyunca birlikte kalıtılıp kalıtılmadığını gösterir.",
+      "Aynı kromozomda birbirine çok yakın genler mayozda krosing over ile zor ayrılır.",
+      "Yakın genlerin yavru kuşağa daima birlikte aktarılmasına bağlantılı kalıtım, yani linkaj denir.",
+      "Parametrik olmayan asosiyasyon analizinde kuşaklar arası birlikte kalıtım sınanmaz, hastalıkta rolü olabilecek aday genler belirlenir.",
+      "Burada aday gendeki polimorfik alel ile hastalık aleli arasında ilişki olup olmadığına bakılır.",
+      "Kısacası parametrik analiz bağlantı tarafına, parametrik olmayan analiz asosiyasyon tarafına düşer."
+     ]
+    },
+    {
+     "baslik": "Genetik haritalama",
+     "ekran": "Genetik harita genlerin kromozomdaki sırasını ve aralarındaki yaklaşık uzaklığı gösterir.\n\n- **Ölçüt:** uzaklık rekombinasyon sıklığına göre hesaplanır\n- **Birim:** %1 rekombinasyon = 1 harita birimi = 1 sentimorgan (cM)\n- **Sınır:** uzak iki gen arasındaki çift değiş tokuş saptanamaz\n- **Sonuç:** uzak genlerin genetik uzaklığı güvenilir hesaplanamaz\n\n> [!IMPORTANT] 1 sentimorgan, %1 rekombinasyona karşılık gelir.",
+     "ses": [
+      "Genetik harita, genlerin kromozom üzerindeki sırasını ve aralarındaki yaklaşık uzaklığı verir.",
+      "Bu uzaklık rekombinasyon sıklığına göre hesaplanır.",
+      "Yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir.",
+      "Birbirinden uzak iki gen arasındaki çift değiş tokuş saptanamaz.",
+      "Bu yüzden uzak genler arasındaki genetik uzaklık güvenilir biçimde hesaplanamaz.",
+      "Moleküler genetik çalışmalar aday gen ararken bu gen haritalama yöntemini kullanır.",
+      "Kalıtım kalıbı ise en az üç kuşağı içeren bir soy ağacı çizilerek belirlenir."
+     ]
+    },
+    {
+     "baslik": "Bağlantı analizi ile ilişki çalışması farkı",
+     "ekran": "Bağlantı analizi ile asosiyasyon çalışması aynı soruya farklı yoldan gider.\n\n- **Bağlantı:** bilinen markere bağlılık aranır; LOD ≥3 destekler, ≤−2 dışlar\n- **Bağlantı koşulu:** belli kalıtım şekli, tek ya da majör gen, güvenilir tanı\n- **Asosiyasyon:** aday gen gerekir, kalıtım kalıbı zorunlu değil\n- **Asosiyasyon yöntemi:** alel sıklığı hasta ve kontrol grubunda karşılaştırılır\n- **Örnekler:** Huntington → bağlantı; Alzheimer ApoE → asosiyasyon\n\n> [!IMPORTANT] Hasta–kontrol alel sıklığı karşılaştırması asosiyasyondur; bu tanım daha önce soruldu.",
+     "ses": [
+      "Bağlantı analizinde hastalığın bilinen bir genetik markere bağlı olup olmadığı araştırılır ve lod skoru kullanılır.",
+      "Lod skoru üç ve üzerindeyse bağlantı desteklenir, eksi iki ve daha negatifse bağlantı kesin olarak yoktur.",
+      "Bağlantı için kuşaklar boyu izlenebilen ailelere ya da hasta ve sağlıklı kardeş çiftlerine ihtiyaç vardır.",
+      "Belirli kalıtım şekli, tek ya da majör gen etkisi ve güvenilir tanı varsa bağlantı en iyi sonucu verir.",
+      "Asosiyasyon çalışmasında ise bir aday gen yeterlidir, kalıtım kalıbının belirlenmesi zorunlu değildir.",
+      "Aday genin alel sıklığı hasta ve kontrol gruplarında karşılaştırılır; bu tanım daha önce sorulmuş.",
+      "Huntington geni bağlantı analiziyle, Alzheimer hastalığındaki apo e geni asosiyasyonla bulunmuştur."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "Bağlantı = Aile, Asosiyasyon = Aday",
+    "acilim": "Bağlantı: aile ağacı ve belli kalıtım şekli · Asosiyasyon: aday gen ve hasta–kontrol karşılaştırması",
+    "not": "İki yöntemi soru kökündeki ipucundan tek bakışta ayırmana yarar."
+   },
+   "yap": [
+    "Davranış genetiği yöntemleri: ikiz, asosiyasyon, bağlantı",
+    "1 sentimorgan = %1 rekombinasyon",
+    "LOD ≥3 bağlantıyı destekler, ≤−2 dışlar",
+    "Parametrik analiz bağlantı, parametrik olmayan asosiyasyondur"
+   ],
+   "yapma": [
+    "Mutasyon analizini davranış genetiği yöntemlerine katma",
+    "Asosiyasyonda kalıtım kalıbını zorunlu sanma",
+    "VNTR ile STR uzunluklarını karıştırma",
+    "Polimorfizmi %1 altı sıklıkla tanımlama"
+   ],
+   "spotlar": [
+    {
+     "metin": "**Davranış genetiği** yöntemleri: ikiz çalışmaları, asosiyasyon ve bağlantı analizi.",
+     "ses": "Davranış genetiğinin üç yöntemi ikiz çalışmaları, asosiyasyon ve bağlantı analizidir; bu üçlü daha önce sorulmuş."
+    },
+    {
+     "metin": "**Popülasyon çalışmaları:** aile, ikiz ve evlat edinme çalışmaları.",
+     "ses": "Popülasyon çalışmaları aile, ikiz ve evlat edinme çalışmaları olmak üzere üç türdür."
+    },
+    {
+     "metin": "**STR (mikrosatelit)** kodlamayan bölgede 2–10 bp motiflerin ardışık tekrarıdır.",
+     "ses": "Mikrosatelit, kodlamayan bölgede iki ile on baz çiftlik motiflerin ardışık tekrarıdır."
+    },
+    {
+     "metin": "**SNP** tek nükleotid farkıdır; genomda yaklaşık her 300 bp'de bir görülür.",
+     "ses": "Snip tek nükleotid farkıdır ve genomda yaklaşık her üç yüz baz çiftinde bir görülür."
+    },
+    {
+     "metin": "**%1 rekombinasyon** bir sentimorgana, yani bir harita birimine eşittir.",
+     "ses": "Yüzde birlik rekombinasyon bir sentimorgana, yani bir harita birimine eşittir."
+    },
+    {
+     "metin": "**LOD ≥3** bağlantıyı destekler, **≤−2** bağlantıyı dışlar.",
+     "ses": "Lod skoru üç ve üzerinde bağlantıyı destekler, eksi iki ve altında bağlantıyı dışlar."
+    },
+    {
+     "metin": "**Asosiyasyon:** aday genin alel sıklığı hasta ve kontrol grubunda karşılaştırılır.",
+     "ses": "Asosiyasyonda aday genin alel sıklığı hasta ve kontrol grubunda karşılaştırılır, kalıtım kalıbı gerekmez."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "esle",
+     "baslik": "Belirteci tanımıyla eşle",
+     "ciftler": [
+      {
+       "sol": "RFLP",
+       "sag": "Kesilen parça uzunluk farkı"
+      },
+      {
+       "sol": "VNTR",
+       "sag": "15–100 bp minisatelit"
+      },
+      {
+       "sol": "STR",
+       "sag": "2–10 bp mikrosatelit"
+      },
+      {
+       "sol": "SNP",
+       "sag": "Tek nükleotid farkı"
+      },
+      {
+       "sol": "CNV",
+       "sag": "Kopya sayısı farkı"
+      }
+     ]
+    },
+    {
+     "tur": "dogru_yanlis",
+     "baslik": "Bağlantı mı, asosiyasyon mu?",
+     "ifadeler": [
+      {
+       "metin": "Asosiyasyon çalışmasında kalıtım kalıbının bilinmesi zorunludur.",
+       "dogru": false,
+       "aciklama": "Asosiyasyonda aday gen yeterlidir; belli kalıtım şekli bağlantı analizinde gerekir."
+      },
+      {
+       "metin": "LOD skoru 3 ve üzerindeyse bağlantı desteklenir.",
+       "dogru": true,
+       "aciklama": "Üç ve üzeri bağlantıyı destekler, eksi iki ve altı dışlar."
+      },
+      {
+       "metin": "Mutasyon analizi davranış genetiği yöntemlerindendir.",
+       "dogru": false,
+       "aciklama": "Davranış genetiği yöntemleri ikiz, asosiyasyon ve bağlantı çalışmalarıdır."
+      },
+      {
+       "metin": "Popülasyonda sıklığı %1'in altında olan değişiklik polimorfizmdir.",
+       "dogru": false,
+       "aciklama": "%1'in altı mutasyon, üstü polimorfizm olarak adlandırılır."
+      },
+      {
+       "metin": "Huntington hastalığının geni bağlantı analiziyle bulunmuştur.",
+       "dogru": true,
+       "aciklama": "Huntington bağlantıyla, Alzheimer'daki ApoE asosiyasyonla bulunmuştur."
+      }
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "Davranış genetiği çalışmaları için verilen yöntemler: I. Bağlantı analizi II. Mutasyon analizi III. İkiz çalışmaları IV. Asosiyasyon çalışmaları. Hangileri davranış genetiğinde kullanılan yöntemlerdendir?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "II ve IV",
+      "C": "I, III ve IV",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "C",
+     "cozum": "Davranış genetiğinde ikiz çalışmaları, asosiyasyon çalışmaları ve bağlantı analizi kullanılır. Mutasyon analizi bu listede yer almaz.",
+     "siklar": {
+      "A": "Bağlantı analizi doğru bir yöntemdir, ancak mutasyon analizi davranış genetiği yöntemleri arasında sayılmaz; ayrıca ikiz ve asosiyasyon çalışmaları dışarıda kalmıştır.",
+      "B": "Asosiyasyon çalışması doğru bir yöntemdir, fakat yanına mutasyon analizi eklenmiş, bağlantı analizi ile ikiz çalışmaları ise unutulmuştur.",
+      "C": "Bağlantı analizi, ikiz çalışmaları ve asosiyasyon çalışmaları davranış genetiğinde kullanılan üç yöntemdir; mutasyon analizi bu üçlünün dışında kalır.",
+      "D": "İkiz ve asosiyasyon çalışmaları doğrudur, ancak mutasyon analizi listeye yanlış eklenmiş ve bağlantı analizi atlanmıştır.",
+      "E": "Dört yöntemin hepsini kapsar; oysa mutasyon analizi davranış genetiği yöntemleri arasında yer almadığı için bu birleşim fazladan bir öge içerir."
+     },
+     "ses_cozum": "Davranış genetiğinin üç yöntemi ikiz çalışmaları, asosiyasyon çalışmaları ve bağlantı analizidir; bu üçlü daha önce sorulmuş bir bilgidir. Mutasyon analizi listede yer almadığı için onu içeren her birleşim elenir."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "Aday bir genin alelik varyantlarının sıklığını hasta ve kontrol gruplarında karşılaştıran, kalıtım kalıbının bilinmesini gerektirmeyen yöntem hangisidir?",
+     "secenekler": {
+      "A": "Asosiyasyon (ilişki) çalışması",
+      "B": "Bağlantı (linkage) analizi",
+      "C": "İkiz çalışması",
+      "D": "Sitogenetik çalışma",
+      "E": "Evlat edinme çalışması"
+     },
+     "dogru": "A",
+     "cozum": "Asosiyasyon çalışmasında aday gen yeterlidir, kalıtım kalıbı zorunlu değildir ve alel sıklığı hasta ile kontrol gruplarında karşılaştırılır.",
+     "siklar": {
+      "A": "Asosiyasyon çalışması aday genin alel sıklığını hasta ve kontrol gruplarında karşılaştırır ve kalıtım kalıbının belirlenmesini zorunlu tutmaz; kökteki üç özellik buna uyar.",
+      "B": "Bağlantı analizi bilinen bir markerin hastalıkla kuşaklar boyu birlikte kalıtımını arar; belli bir kalıtım şekli olduğunda en iyi sonucu verdiği için kökle çelişir.",
+      "C": "İkiz çalışması tek ve çift yumurta ikizlerindeki konkordansı karşılaştırır; aday genin alel sıklığına bakmaz, hasta ve kontrol grubu kurmaz.",
+      "D": "Sitogenetik çalışma genin yerleştiği kromozom bandını ve yapısal kromozom anomalilerini bulur; alel sıklığı karşılaştırması yapmaz.",
+      "E": "Evlat edinme çalışması biyolojik ve evlat edinen aileyi karşılaştırarak genetik ile çevresel payı ayırır; aday gen alel sıklığıyla ilgilenmez."
+     },
+     "ses_cozum": "Hasta ve kontrol gruplarında aday genin alel sıklığını karşılaştıran yöntem asosiyasyon çalışmasıdır ve bu tanım daha önce sorulmuştur. Bağlantı analizi ise belli bir kalıtım şekline ihtiyaç duyar."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Genetik haritada 1 sentimorgan (cM) aşağıdakilerden hangisine eşittir?",
+     "secenekler": {
+      "A": "%10 rekombinasyon sıklığı",
+      "B": "Bir genin ekzon sayısı",
+      "C": "%50 rekombinasyon sıklığı",
+      "D": "Tek nükleotid farkı",
+      "E": "%1 rekombinasyon sıklığı"
+     },
+     "dogru": "E",
+     "cozum": "Genetik haritada uzaklık rekombinasyon sıklığıyla ölçülür; %1'lik rekombinasyon bir harita birimine, yani 1 sentimorgana eşittir.",
+     "siklar": {
+      "A": "Yüzde on rekombinasyon on sentimorgana karşılık gelir; bir harita birimi bunun onda biri olan yüzde birlik rekombinasyondur.",
+      "B": "Ekzon sayısı genin protein ürünü oluşturan bölümlerini anlatır; genetik haritadaki uzaklık birimiyle bir ilgisi yoktur.",
+      "C": "Yüzde elli rekombinasyon çok büyük bir değerdir; bir sentimorgan ise yalnız yüzde birlik rekombinasyona karşılık gelir.",
+      "D": "Tek nükleotid farkı snip tanımıdır; bir varyasyon türüdür, genetik haritada uzaklık ölçen bir birim değildir.",
+      "E": "Yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir; genetik harita uzaklığı rekombinasyon sıklığına göre hesaplanır."
+     },
+     "ses_cozum": "Genetik haritada genler arasındaki uzaklık rekombinasyon sıklığına göre ölçülür. Bu ölçekte yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir; yüzde on ya da yüzde elli değerleri bu birimin katlarıdır."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "Bir araştırmacı, kromozom yeri kesin bilinen bir göstergenin hastalıkla birlikte kuşaklar boyunca kalıtılıp kalıtılmadığını üç kuşaklık soy ağaçlarında inceliyor. Bu yaklaşım hangisidir?",
+     "secenekler": {
+      "A": "Modelden bağımsız asosiyasyon analizi",
+      "B": "Model bağımlı (parametrik) bağlantı analizi",
+      "C": "Sitogenetik kırık noktası analizi",
+      "D": "Evlat edinme çalışması",
+      "E": "Hasta–kontrol alel sıklığı taraması"
+     },
+     "dogru": "B",
+     "cozum": "Yeri bilinen göstergenin hastalıkla kuşaklar boyu birlikte kalıtımını sınamak model bağımlı, yani parametrik bağlantı analizidir.",
+     "siklar": {
+      "A": "Modelden bağımsız asosiyasyon analizi kuşaklar arası birlikte kalıtımı sınamaz; aday gen aleli ile hastalık aleli arasındaki ilişkiye bakar.",
+      "B": "Parametrik bağlantı analizi yeri kesin bilinen bir göstergenin hastalıkla kuşaklar boyunca birlikte kalıtılıp kalıtılmadığını gösterir; soy ağacı kullanımı da bunu destekler.",
+      "C": "Sitogenetik çalışma kromozom kırık noktaları üzerinden gen haritalar ve yapısal anomali bulur; göstergenin kuşaklar boyu kalıtımını izlemez.",
+      "D": "Evlat edinme çalışması biyolojik aile ile evlat edinen aileyi karşılaştırır; belirli bir göstergenin kuşaklar boyu birlikte kalıtımını incelemez.",
+      "E": "Hasta ve kontrol gruplarında alel sıklığı karşılaştırmak asosiyasyon yaklaşımıdır; soy ağacında kuşak izlemeye dayanmaz."
+     },
+     "ses_cozum": "Yeri bilinen bir göstergenin hastalıkla kuşaklar boyu birlikte kalıtımına bakmak parametrik, yani bağlantı analizidir. Asosiyasyonda ise kuşaklar arası birlikte kalıtım sınanmaz, yalnız aday gen aranır."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Bir ailede belirli bir kromozom bölgesi için LOD skoru −2,4 bulunuyor. Bu sonuç için en doğru yorum hangisidir?",
+     "secenekler": {
+      "A": "Bağlantı güçlü biçimde desteklenir",
+      "B": "Sonuç asosiyasyonu kanıtlar",
+      "C": "Hastalık tek gen kalıtımı gösterir",
+      "D": "O bölgede bağlantı kesin olarak yoktur",
+      "E": "Bölge hastalık genini kesin taşır"
+     },
+     "dogru": "D",
+     "cozum": "LOD skoru −2 ve daha negatifse bağlantının kesin olarak olmadığı kabul edilir; −2,4 bu eşiğin altındadır.",
+     "siklar": {
+      "A": "Bağlantıyı destekleyen değer üç ve üzeridir; eksi iki virgül dört negatif olduğu için bağlantıyı desteklemez, tersine dışlar.",
+      "B": "Lod skoru bağlantı analizine ait bir ölçüttür; asosiyasyon hasta ve kontrol gruplarında alel sıklığı karşılaştırmasıyla değerlendirilir.",
+      "C": "Lod skoru kalıtım şeklini söylemez, yalnız bir bölgede bağlantı olup olmadığını gösterir; negatif değer tek gen kalıtımını kanıtlamaz.",
+      "D": "Lod skoru eksi iki ve daha negatif olduğunda bağlantının kesin olarak olmadığı kabul edilir; eksi iki virgül dört bu sınırın altındadır.",
+      "E": "Negatif lod skoru bölgede bağlantı olmadığını gösterir; dolayısıyla bölgenin hastalık genini taşıdığı sonucu çıkarılamaz."
+     },
+     "ses_cozum": "Lod skoru üç ve üzerinde bağlantıyı destekler, eksi iki ve daha negatifse bağlantıyı kesin olarak dışlar. Eksi iki virgül dört bu sınırın altında olduğu için o bölgede bağlantı yoktur."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Psikiyatrik hastalıkların genetik yapısı için aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Genetik ve çevresel faktörler birlikte etkilidir",
+      "B": "Çoğu tek gen Mendel kalıtımı gösterir",
+      "C": "Kesin tanı koyduran tek bir genetik test vardır",
+      "D": "Kalıtım riski tüm bozukluklarda aynıdır",
+      "E": "Çevresel etkenlerin rolü yoktur"
+     },
+     "dogru": "A",
+     "cozum": "Psikiyatrik hastalıklar poligenik ve multifaktöriyeldir; genetik ve çevresel faktörler birlikte etkilidir ve kesin tanı koyduran genetik test yoktur.",
+     "siklar": {
+      "A": "Psikiyatrik hastalıklar poligenik ve multifaktöriyeldir; genetik ve çevresel faktörler etkileşim içinde çalıştığı için ikisi birlikte etkilidir.",
+      "B": "Psikiyatrik hastalıklar genellikle Mendel kalıtımına uymaz; birçok genin katkısıyla ortaya çıktıkları için tek gen kalıtımı istisnadır.",
+      "C": "Hastalıklar kompleks ve multifaktöriyel olduğu için kesin tanı koyduran bir genetik test yoktur; risk tahmini bile zordur.",
+      "D": "Kalıtsallık bozukluktan bozukluğa değişir; şizofreni ve bipolar bozuklukta yaklaşık yüzde seksen, majör depresyonda daha düşüktür.",
+      "E": "Kalıtsallık çevreden etkilenir ve genetik ile çevresel faktörler etkileşir; çevrenin rolünü yok sayan önerme bu yapıyla çelişir."
+     },
+     "ses_cozum": "Psikiyatrik hastalıklar poligenik ve multifaktöriyeldir, yani genetik ve çevresel faktörler birlikte etkilidir. Hastalığın moleküler temelini soran bu bilgi daha önce sorulmuş ve kesin tanı koyduran genetik test olmadığı da eklenmiştir."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Bir aday genin varyantları incelenecek; hastalığın kalıtım şekli bilinmiyor, majör gen etkisi yok ve geniş aile ağacı bulunamıyor. En uygun yöntem ve gerekçesi hangisidir?",
+     "secenekler": {
+      "A": "Bağlantı; LOD skoru kalıtım şekli olmadan da güçlüdür",
+      "B": "Bağlantı; kardeş çiftleri kalıtım şeklini gereksiz kılar",
+      "C": "Asosiyasyon; aday gen yeterli, kalıtım kalıbı zorunlu değil",
+      "D": "Sitogenetik; kırık noktaları alel sıklığını verir",
+      "E": "Evlat edinme; biyolojik aile alel sıklığını gösterir"
+     },
+     "dogru": "C",
+     "cozum": "Kalıtım şekli belirsiz ve majör gen etkisi yoksa bağlantı güçtür; aday genle hasta–kontrol karşılaştırması yapan asosiyasyon uygundur.",
+     "siklar": {
+      "A": "Bağlantı analizi belli kalıtım şekli, majör gen etkisi ve güvenilir tanı olduğunda en iyi sonucu verir; bu üç koşul eksik olduğunda sonuç almak güçtür.",
+      "B": "Kardeş çiftleri bağlantı analizine örnek kaynak olabilir, ancak bağlantı yine de belli bir kalıtım şekliyle en iyi çalışır; koşullar burada eksiktir.",
+      "C": "Asosiyasyon çalışmasında aday gen yeterlidir ve kalıtım kalıbının belirlenmesi zorunlu değildir; alel sıklığı hasta ve kontrol gruplarında karşılaştırılır.",
+      "D": "Sitogenetik çalışmalar kromozom bandını ve yapısal anomalileri gösterir; aday genin alel sıklığını hasta ve kontrolde karşılaştırmaz.",
+      "E": "Evlat edinme çalışması genetik ile çevresel payı ayırmaya yarar; belirli bir aday genin alel sıklığını ölçen bir yöntem değildir."
+     },
+     "ses_cozum": "Kalıtım şekli belirsiz, majör gen etkisi yoksa bağlantı analiziyle sonuç almak güçtür. Aday genin alel sıklığını hasta ve kontrol grubunda karşılaştıran asosiyasyon, kalıtım kalıbı gerektirmediği için en uygun yoldur."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Bir belirteç için şu bilgiler veriliyor: tek nükleotid farkı değildir, kodlamayan bölgededir ve 2–10 bp'lik motiflerin ardışık tekrarından oluşur. Bu belirteç hangisidir?",
+     "secenekler": {
+      "A": "VNTR (minisatelit)",
+      "B": "SNP",
+      "C": "RFLP",
+      "D": "CNV",
+      "E": "STR (mikrosatelit)"
+     },
+     "dogru": "E",
+     "cozum": "Kodlamayan bölgede 2–10 bp'lik motiflerin ardışık tekrarı STR, yani mikrosatelittir; VNTR 15–100 bp'dir.",
+     "siklar": {
+      "A": "Minisatelit de bir tekrar dizisidir, ancak on beş ile yüz baz çifti uzunluğundadır ve genlerin içinde ya da arasında bulunabilir.",
+      "B": "Snip tek bir nükleotidin farklı olmasıdır; kökte tek nükleotid farkı açıkça dışlandığı için bu belirteç uygun değildir.",
+      "C": "Er ef el pe restriksiyon enzimleriyle kesilen parçaların uzunluk farkıdır; motif tekrarından oluşan bir dizi tanımı değildir.",
+      "D": "Si en ve kopya sayısı varyasyonudur; genlerin beklenen iki kopyadan farklı sayıda bulunmasını anlatır, kısa motif tekrarını değil.",
+      "E": "Mikrosatelit kodlamayan bölgede iki ile on baz çiftlik motiflerin ardışık tekrarlarından oluşur; kökteki üç bilgi bununla örtüşür."
+     },
+     "ses_cozum": "Kodlamayan bölgede iki ile on baz çiftlik motiflerin ardışık tekrarı mikrosatelittir. Minisatelit de tekrar dizisidir ama on beş ile yüz baz çifti uzunluğuyla ondan açıkça ayrılır."
+    }
+   ]
+  },
+  {
+   "id": "5b",
+   "baslik": "Hastalıklar, Ortak Genler ve Yolaklar",
+   "ozet": "Kişilik, duygudurum, şizofreni, bağımlılık, anksiyete ve yeme bozukluklarında öne çıkan isimler ve genler.",
+   "gorsel": "5b.svg",
+   "gorsel_alt": "COMT, MAOA ve serotonin taşıyıcı geninin ilişkili olduğu bozuklukları gösteren şema.",
+   "bolumler": [
+    {
+     "baslik": "Kişilik bozuklukları",
+     "ekran": "Kişilik bozukluklarında genetik çalışmalar serotonerjik ve dopaminerjik sistem genlerini hedefler.\n\n- **A ve B kümesi:** daha çok serotonin gen sistemi\n- **C kümesi:** daha çok dopaminerjik sistem\n- **Antisosyal:** 5-HTTLPR ve MAO-A S alelleri; MAO-A X'te, erkekte sık\n- **Çekingen ve obsesif kompulsif kişilik:** 5-HTTLPR, DRD3 ve DRD4\n- **Borderline:** TPH1 ve TPH2 suisidal davranış; MAO-A tekrarları, DRD2\n\n> [!NOTE] Düşük aktiviteli MAO-A varyantı antisosyal davranışla ilişkilidir.",
+     "ses": [
+      "Kişilik bozukluklarının genetik çalışmaları serotonerjik ve dopaminerjik sistemin enzim ve nörotransmitter genlerini hedefler.",
+      "Eksantrik A ve dramatik B kümeleri daha çok serotoninle, endişeli C kümesi daha çok dopaminle ilişkilidir.",
+      "Antisosyal kişilik bozukluğunda serotonin taşıyıcı geninin beş ha te te el pe er bölgesi ve mao a tekrarlarındaki es alelleri öne çıkar.",
+      "Mao a geni iks kromozomunda olduğu için antisosyal kişilik bozukluğu erkeklerde daha sık görülür.",
+      "Çekingen kişilik bozukluğunda beş ha te te el pe er ve de er de üç değişiklikleri saptanmıştır.",
+      "Obsesif kompulsif kişilik bozukluğunda ise de er de dört ve de er de üç değişir.",
+      "Borderline kişilik bozukluğunda te pe ha bir ve te pe ha iki izotipleri intihar davranışıyla ilişkilidir."
+     ]
+    },
+    {
+     "baslik": "Duygudurum ve bipolar bozukluk",
+     "ekran": "Duygudurum bozuklukları poligeniktir ve klasik Mendel kurallarına uymaz.\n\n- **Aday genler:** BDNF, MAO-A, COMT, hTPH2, 5-HTT\n- **Bipolar aday genler:** 5-HTT, COMT, BDNF; GWAS ile ANK3 ve CACNA1C\n- **Bipolar bölgeler:** 4., 12. ve 18. kromozom\n- **Antisipasyon:** sonraki kuşakta daha erken ve daha şiddetli başlangıç\n\n> [!NOTE] Bipolar ve unipolar depresyon benzer genlerle yatkınlık gösterir; ayrı antiteden çok şiddet farkıdır.",
+     "ses": [
+      "Duygudurum bozuklukları poligeniktir ve klasik Mendel kurallarına uymaz.",
+      "Aday genler be de en ef, mao a, komt, ha te pe ha iki ve serotonin taşıyıcı geni beş ha te tedir.",
+      "Bipolar bozuklukta aday genler beş ha te te, komt ve be de en eftir.",
+      "Ci vas çalışmaları bipolar bozuklukta ank üç ve kalsiyum kanalı alt birimini kodlayan kakna bir si genini bulmuştur.",
+      "Bipolar bozuklukla ilişkili genler dördüncü, on ikinci ve on sekizinci kromozomlarda yerleşiktir.",
+      "Bazı ailelerde antisipasyon görülür, yani hastalık sonraki kuşakta daha erken ve daha şiddetli başlar.",
+      "Komt katekolaminleri yıktığı için bipolar bozuklukta aday gen olmuştur."
+     ]
+    },
+    {
+     "baslik": "Şizofreni",
+     "ekran": "Şizofreni poligeniktir; kalıtım biçimi bilinmez ve penetrans tam değildir.\n\n- **Risk:** genel %0,5–1; birinci derece akraba %5–10; MZ ikiz %50\n- **Ebeveyn:** iki şizofren ebeveynin çocuğunda risk %50\n- **Genler:** 5-HT2A, DRD3, disbindin, nöregülin-1, G72/G30, COMT\n- **HLA bölgesi:** 6p'de MHC ve C4; immün sistemin rolü\n- **Mikrodelesyon:** 22q11.2 delesyonu riski %25'e çıkarır\n\n> [!IMPORTANT] Aile öyküsü riski katlarca artırır, ama MZ ikizde bile risk %50'dir.",
+     "ses": [
+      "Şizofrenide kalıtım biçimi bilinmez, penetrans tam değildir ve gen çevre etkileşimi görülür.",
+      "Yaşam boyu risk genel popülasyonda yüzde sıfır virgül beş ile bir, birinci derece akrabalarda yüzde beş ile ondur.",
+      "Tek yumurta ikizinde risk yüzde elli, çift yumurta ikizinde yüzde ondur; iki şizofren ebeveynin çocuğunda da yüzde ellidir.",
+      "Yani aile öyküsü riski katlarca artırır; şizofrenide kalıtımın rolü daha önce sorulmuş.",
+      "Aday genler beş ha te iki a, de er de üç, disbindin, nöregülin bir, ge yetmiş iki ve komttur.",
+      "Altıncı kromozomdaki ha el a bölgesiyle ilişki, şizofrenide bağışıklık sisteminin rolünü düşündürür.",
+      "Yirmi iki ku on bir nokta iki delesyonu şizofreni riskini yüzde yirmi beşe kadar çıkarır."
+     ]
+    },
+    {
+     "baslik": "Alkol bağımlılığı ve flushing",
+     "ekran": "Alkolizmden sorumlu tek bir gen yoktur; ardışık çalışan iki enzimin genleri öne çıkar.\n\n- **ADH1B:** alkol dehidrogenaz; Arg47 aleli hiperaktif, kodominant\n- **ALDH2:** aldehit dehidrogenaz; Lys487 aleli enzimi inaktive eder, dominant\n- **Flushing:** yüz ve boyunda kızarma, çarpıntı, bulantı; histamin deşarjı\n- **Koruyucu etki:** flushing varyantları alkol bağımlılığına karşı korur\n\n> [!NOTE] Asetaldehit birikiminde üst gastrointestinal sistem kanseri riski yüksektir.",
+     "ses": [
+      "Alkolik ailelerde alkolizm riski dört kat fazladır, ama alkolizmden sorumlu tek bir gen yoktur.",
+      "Aday genler ardışık çalışan iki enzimi kodlar: alkol dehidrogenaz bir be ve aldehit dehidrogenaz iki.",
+      "Alkol dehidrogenazdaki arjinin kırk yedi aleli hiperaktiftir ve kodominant etki gösterir.",
+      "Aldehit dehidrogenaz ikideki lizin dört yüz seksen yedi aleli enzimi inaktive eder ve dominant etkilidir.",
+      "Sonuç flushing reaksiyonudur: alkolden hemen sonra yüzde kızarma, sıcaklık, çarpıntı ve bulantı olur.",
+      "Bu varyantlar alkol bağımlılığına karşı koruyucudur.",
+      "Serotonerjik yolak genleri ve dopamin reseptörleri de alkol bağımlılığında aday gen olmuştur."
+     ]
+    },
+    {
+     "baslik": "Ortak yolak genleri: COMT, MAOA, SLC6A4",
+     "ekran": "Üç gen birçok bozuklukta tekrar tekrar aday olarak karşına çıkar.\n\n- **COMT:** katekolaminleri yıkar, prefrontal dopamini düzenler; S-COMT aktivitenin %95'i\n- **Val158Met:** Met158 aleli 3–4 kat daha az aktif, kodominant\n- **MAOA:** X kromozomunda; MAOA-LPR 30 bp tekrarı; Brunner sendromu\n- **SLC6A4:** 5-HTTLPR, L ve S aleli; S stresle depresyona yatkınlık\n\n> [!IMPORTANT] COMT Val158Met şizofreni, bipolar bozukluk ve OKB'de ortak aday gendir; daha önce soruldu.",
+     "ses": [
+      "Komt, dopamin ve noradrenalin gibi katekolaminleri yıkar ve prefrontal kortekste dopamin düzeyini düzenler.",
+      "İnsanda iki formu vardır: es komt toplam aktivitenin yüzde doksan beşini oluşturur, em be komt beyinde yüksek aktivite gösterir.",
+      "Valin yüz elli sekiz metiyonin polimorfizminde metiyonin aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir.",
+      "Bu polimorfizm şizofreni, bipolar bozukluk ve obsesif kompulsif bozuklukta ortak aday gendir; iki kez sorulmuş bir bilgidir.",
+      "Nikotin bağımlılığı valin aleliyle, geç başlangıçlı alkolizm metiyonin aleliyle ilişkilidir.",
+      "Mao a geni iks kromozomundadır; düşük aktiviteli varyantı antisosyal davranışla, sekizinci ekzondaki stop kodonu Brunner sendromuyla ilişkilidir.",
+      "Es el si altı a dörtteki beş ha te te el pe er es aleli stresle depresyon ve intihara yatkınlık yaratır."
+     ]
+    },
+    {
+     "baslik": "Anksiyete ve yeme bozuklukları",
+     "ekran": "Anksiyete bozuklukları sık görülür ve kadınlarda daha yaygındır; burada hastalık isimleri esastır.\n\n- **Anksiyete bozuklukları:** OKB, panik bozukluk, özgül fobiler, sosyal fobi, GAB\n- **Özgül fobi:** en yaygın fobi; yükseklik, uçak, kapalı yer korkusu\n- **Anoreksiya nervoza:** TNF-α salınımı artar; HPA aksını aktive edip gıda alımını azaltır\n- **Bulimiya nervoza:** 5HT2C reseptörü varyantları çalışılıyor\n\n> [!IMPORTANT] Anoreksiyada TNF-α, bulimiyada 5HT2C reseptörü.",
+     "ses": [
+      "Anksiyete bozuklukları sık görülür, kadınlarda daha yaygındır ve duygudurum bozukluklarıyla sıklıkla birlikte bulunur.",
+      "Beş başlıkta incelenir: obsesif kompulsif bozukluk, panik bozukluk, özgül fobiler, sosyal fobi ve genelleşmiş anksiyete bozukluğu.",
+      "Özgül fobiler en yaygın fobi türüdür; yükseklik, fırtına, uçak ve kapalı yer korkusu örnekleridir.",
+      "Yeme bozukluklarında iki isim bilinir: anoreksiya nervoza ve bulimiya nervoza.",
+      "Anoreksiya nervozada te en ef alfa salınımı artar.",
+      "Te en ef alfa hipotalamik pitüiter adrenal aksı aktive ederek gıda alımını azaltır.",
+      "Bulimiya nervozada ise beş ha te iki si reseptörü varyantları üzerinde çalışılmaktadır."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "C-M-S üçlüsü",
+    "acilim": "COMT · MAOA · SLC6A4 (serotonin taşıyıcı geni, 5-HTTLPR)",
+    "not": "Dersteki birçok bozuklukta tekrar eden üç ortak aday geni tek kodla hatırlatır."
+   },
+   "yap": [
+    "COMT Val158Met: Met158 3–4 kat az aktif, kodominant",
+    "Anoreksiyada TNF-α, bulimiyada 5HT2C reseptörünü bil",
+    "MAO-A X'te; antisosyal kişilik erkekte sık",
+    "Anksiyete bozukluklarının beş adını say"
+   ],
+   "yapma": [
+    "Ortak aday gen sorusunda COMT ile MAOA'yı karıştırma",
+    "ALDH2 Lys487'yi kodominant sanma; dominanttır",
+    "Flushing varyantlarını bağımlılık riski artırıcı sanma",
+    "Şizofreniyi tek gen Mendel kalıtımı sanma"
+   ],
+   "spotlar": [
+    {
+     "metin": "**COMT Val158Met:** şizofreni, bipolar bozukluk ve OKB'de ortak aday gen.",
+     "ses": "Komt valin yüz elli sekiz metiyonin, şizofreni, bipolar bozukluk ve obsesif kompulsif bozuklukta ortak aday gendir."
+    },
+    {
+     "metin": "**Met158 aleli** 3–4 kat daha az aktiftir ve kodominant etkilidir.",
+     "ses": "Metiyonin yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir."
+    },
+    {
+     "metin": "**MAO-A** X kromozomunda; antisosyal kişilik bozukluğu erkeklerde daha sık.",
+     "ses": "Mao a iks kromozomunda olduğu için antisosyal kişilik bozukluğu erkeklerde daha sık görülür."
+    },
+    {
+     "metin": "**22q11.2 delesyonu** şizofreni riskini %25'e kadar çıkarır.",
+     "ses": "Yirmi iki ku on bir nokta iki delesyonu şizofreni riskini yüzde yirmi beşe kadar çıkarır."
+    },
+    {
+     "metin": "**Flushing varyantları** (ADH1B Arg47, ALDH2 Lys487) alkol bağımlılığına karşı koruyucudur.",
+     "ses": "Alkol dehidrogenaz ve aldehit dehidrogenazın flushing yapan varyantları alkol bağımlılığına karşı koruyucudur."
+    },
+    {
+     "metin": "**Anoreksiya nervoza:** TNF-α artar, gıda alımı azalır.",
+     "ses": "Anoreksiya nervozada te en ef alfa artar ve hipotalamik pitüiter adrenal aksı uyararak gıda alımını azaltır."
+    },
+    {
+     "metin": "**Anksiyete bozuklukları:** OKB, panik, özgül fobi, sosyal fobi, genelleşmiş anksiyete.",
+     "ses": "Anksiyete bozuklukları obsesif kompulsif, panik, özgül fobi, sosyal fobi ve genelleşmiş anksiyete bozukluğudur."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "esle",
+     "baslik": "Bozukluğu bulgusuyla eşle",
+     "ciftler": [
+      {
+       "sol": "Anoreksiya nervoza",
+       "sag": "TNF-α artışı"
+      },
+      {
+       "sol": "Bulimiya nervoza",
+       "sag": "5HT2C reseptör varyantları"
+      },
+      {
+       "sol": "Antisosyal kişilik",
+       "sag": "Düşük aktiviteli MAO-A"
+      },
+      {
+       "sol": "Flushing reaksiyonu",
+       "sag": "ALDH2 Lys487 aleli"
+      },
+      {
+       "sol": "Şizofreni",
+       "sag": "22q11.2 delesyonu"
+      }
+     ]
+    },
+    {
+     "tur": "dogru_yanlis",
+     "baslik": "Doğru mu, yanlış mı?",
+     "ifadeler": [
+      {
+       "metin": "COMT Met158 aleli, Val158'e göre 3–4 kat daha aktiftir.",
+       "dogru": false,
+       "aciklama": "Met158 aleli 3–4 kat daha az aktiftir ve kodominant etki gösterir."
+      },
+      {
+       "metin": "Brunner sendromunda MAOA'nın 8. ekzonunda stop kodon varyantı vardır.",
+       "dogru": true,
+       "aciklama": "Brunner sendromu MAOA'daki bu stop kodon varyantıyla tanımlanmıştır."
+      },
+      {
+       "metin": "Flushing yapan varyantlar alkol bağımlılığı riskini artırır.",
+       "dogru": false,
+       "aciklama": "Bu varyantlar alkol bağımlılığına karşı koruyucudur."
+      },
+      {
+       "metin": "Şizofreni klasik Mendel kalıtımına uyar.",
+       "dogru": false,
+       "aciklama": "Şizofreni poligeniktir, kalıtım biçimi bilinmez ve Mendel kalıtımına uymaz."
+      }
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "Katekolamin yıkımında görev alan ve şizofreni, bipolar bozukluk ile OKB'de ortak aday gen olarak öne çıkan polimorfizm hangisidir?",
+     "secenekler": {
+      "A": "MAOA-LPR tekrar polimorfizmi",
+      "B": "ALDH2 Glu487Lys",
+      "C": "5-HTTLPR S aleli",
+      "D": "COMT Val158Met",
+      "E": "ADH1B His47Arg"
+     },
+     "dogru": "D",
+     "cozum": "COMT katekolaminleri yıkar ve prefrontal dopamini düzenler; Val158Met polimorfizmi şizofreni, bipolar bozukluk ve OKB'de ortak aday gendir.",
+     "siklar": {
+      "A": "MAOA da monoaminleri yıkar, ancak düşük aktiviteli varyantı antisosyal davranışla ilişkilendirilir; üç bozukluğun ortak aday geni olarak verilmez.",
+      "B": "Aldehit dehidrogenaz ikideki bu varyant enzimi inaktive edip flushing reaksiyonu yapar; alkol metabolizmasıyla ilgilidir, katekolamin yıkımıyla değil.",
+      "C": "Serotonin taşıyıcı genindeki kısa alel stresle depresyon ve intihar yatkınlığıyla ilişkilidir; katekolamin yıkan bir enzimin polimorfizmi değildir.",
+      "D": "Komt katekolaminleri yıkan ve prefrontal dopamini düzenleyen enzimdir; valin yüz elli sekiz metiyonin polimorfizmi üç bozuklukta ortak aday gendir.",
+      "E": "Alkol dehidrogenaz varyantı alkolü hızlı yıkarak flushing yatkınlığı yaratır; katekolamin yıkımı ve bu üç bozuklukla ilişkilendirilmez."
+     },
+     "ses_cozum": "Katekolaminleri yıkan ve prefrontal dopamini düzenleyen enzim komttur. Valin yüz elli sekiz metiyonin polimorfizminin üç bozuklukta ortak aday gen olduğu bilgisi daha önce sorulmuştur; mao a ise antisosyal davranışla anılır."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "COMT Val158Met polimorfizminde Met158 aleli için aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "3–4 kat daha aktiftir, dominant etkilidir",
+      "B": "3–4 kat daha az aktiftir, kodominant etkilidir",
+      "C": "Enzimi tamamen inaktive eder, resesiftir",
+      "D": "Yalnız X kromozomunda taşınır",
+      "E": "Nikotin bağımlılığıyla ilişkili aleldir"
+     },
+     "dogru": "B",
+     "cozum": "Met158 aleli 3–4 kat daha az aktiftir ve kodominant etki gösterir; nikotin bağımlılığı ise Val158 aleliyle ilişkilidir.",
+     "siklar": {
+      "A": "Aktivite yönü terstir: metiyonin aleli daha aktif değil, üç ile dört kat daha az aktiftir ve etkisi dominant değil kodominanttır.",
+      "B": "Metiyonin yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir; bu bilgi daha önce sorulmuş bir tanımdır.",
+      "C": "Enzimi inaktive eden alel aldehit dehidrogenaz ikideki lizin alelidir; komt metiyonin aleli yalnız aktiviteyi azaltır.",
+      "D": "İks kromozomunda bulunan gen mao adır; komt geni iks kromozomuna bağlı bir gen olarak anlatılmaz.",
+      "E": "Nikotin bağımlılığı valin yüz elli sekiz aleliyle ilişkilidir; metiyonin aleli ise geç başlangıçlı alkolizmle ilişkilendirilir."
+     },
+     "ses_cozum": "Metiyonin yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir; bu tanım daha önce sorulmuştur. Nikotin bağımlılığının valin aleliyle ilişkili olduğunu da karıştırma."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Anoreksiya nervozada salınımı artan ve hipotalamik-pitüiter-adrenal aksı aktive ederek gıda alımını azaltan molekül hangisidir?",
+     "secenekler": {
+      "A": "TNF-α",
+      "B": "5HT2C reseptörü",
+      "C": "COMT",
+      "D": "BDNF",
+      "E": "Histamin"
+     },
+     "dogru": "A",
+     "cozum": "Anoreksiya nervozada TNF-α salınımı artar; TNF-α HPA aksını aktive ederek gıda alımını azaltır.",
+     "siklar": {
+      "A": "Tümör nekrozis faktör alfa anoreksiya nervozada artar ve hipotalamik pitüiter adrenal aksı aktive ederek gıda alımını azaltır.",
+      "B": "Beş ha te iki si reseptörü varyantları bulimiya nervozada çalışılan bulgudur; anoreksiyadaki gıda alımını azaltan molekül değildir.",
+      "C": "Komt katekolaminleri yıkan bir enzimdir ve şizofreni, bipolar bozukluk ile obsesif kompulsif bozuklukta aday gendir; yeme bozukluğu bulgusu olarak verilmez.",
+      "D": "Be de en ef duygudurum ve bipolar bozuklukta aday gendir; anoreksiyada aksı aktive ederek iştahı baskılayan molekül o değildir.",
+      "E": "Histamin deşarjı alkolden sonra görülen flushing reaksiyonunun bulgusudur; anoreksiya nervozadaki gıda alımı azalmasıyla ilgili değildir."
+     },
+     "ses_cozum": "Anoreksiya nervozada te en ef alfa salınımı artar ve hipotalamik pitüiter adrenal aksı aktive ederek gıda alımını azaltır. Bulimiya nervozada ise beş ha te iki si reseptörü varyantları çalışılır."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "Şizofreni tanılı bir hastanın kardeşi kendi riskini soruyor. Şizofrenide kalıtımın rolü için aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Risk genel popülasyonla aynıdır",
+      "B": "Tek gen Mendel kalıtımıyla geçer",
+      "C": "MZ ikizde risk %100'dür",
+      "D": "Penetrans tamdır, taşıyan herkes hastalanır",
+      "E": "Aile öyküsü riski katlarca artırır"
+     },
+     "dogru": "E",
+     "cozum": "Şizofrenide risk genel popülasyonda %0,5–1, birinci derece akrabada %5–10'dur; aile öyküsü riski katlarca artırır ama penetrans tam değildir.",
+     "siklar": {
+      "A": "Birinci derece akrabada risk yüzde beş ile on, genel popülasyonda yüzde sıfır virgül beş ile birdir; risk aynı değil, belirgin yüksektir.",
+      "B": "Şizofreni poligeniktir, kalıtım biçimi bilinmez ve klasik Mendel kalıtımına uymaz; tek gen modeli bu yapıyla çelişir.",
+      "C": "Tek yumurta ikizinde bile risk yaklaşık yüzde ellidir; bu da çevresel etkenlerin ve eksik penetransın rolünü gösterir.",
+      "D": "Şizofrenide penetrans tam değildir ve fenokopi ile gen çevre etkileşimi görülür; yatkınlık taşıyan herkes hastalanmaz.",
+      "E": "Birinci derece akrabada risk genel popülasyona göre katlarca yüksektir; yine de tek yumurta ikizinde yüzde elli olduğu için hastalık kesin geçmez."
+     },
+     "ses_cozum": "Şizofrenide birinci derece akrabada risk yüzde beş ile on, genel popülasyonda ise yüzde birin altındadır, yani aile öyküsü riski katlarca artırır. Kalıtımın rolünü soran bu bilgi daha önce sorulmuştur."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Alkolden hemen sonra yüzünde kızarma, çarpıntı ve bulantı olan bir kişide ALDH2 Lys487 aleli saptanıyor. Bu durumla ilgili hangisi doğrudur?",
+     "secenekler": {
+      "A": "Alel enzimi hiperaktif yapar",
+      "B": "Etki kodominant modelle görülür",
+      "C": "Varyant alkol bağımlılığına karşı koruyucudur",
+      "D": "Belirtiler serotonin deşarjıyla olur",
+      "E": "Varyant bağımlılık riskini artırır"
+     },
+     "dogru": "C",
+     "cozum": "ALDH2 Lys487 aleli enzimi inaktive eder, dominant etkilidir ve flushing yapar; flushing varyantları alkol bağımlılığına karşı koruyucudur.",
+     "siklar": {
+      "A": "Hiperaktif alel alkol dehidrogenazdaki arjinin kırk yedi alelidir; aldehit dehidrogenaz ikideki lizin aleli enzimi tersine inaktive eder.",
+      "B": "Kodominant etki alkol dehidrogenaz varyantı için verilir; aldehit dehidrogenaz ikideki lizin aleli dominant modelde etkilidir.",
+      "C": "Flushing reaksiyonuna yol açan alkol dehidrogenaz ve aldehit dehidrogenaz varyantları alkol bağımlılığına karşı koruyucu olarak tanımlanır.",
+      "D": "Flushing reaksiyonunda serotonin değil histamin deşarjı olur; kızarma, çarpıntı ve bulantı bu deşarjla açıklanır.",
+      "E": "Bu varyant alkolü rahatsız edici hâle getirdiği için bağımlılık riskini artırmaz; tersine bağımlılığa karşı koruyucu etki gösterir."
+     },
+     "ses_cozum": "Aldehit dehidrogenaz ikideki lizin aleli enzimi inaktive eder ve dominant etkiyle flushing reaksiyonuna yol açar. Flushing yapan varyantlar alkol bağımlılığına karşı koruyucudur; belirtiler histamin deşarjıyla olur."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Antisosyal kişilik bozukluğunun erkeklerde daha sık görülmesi aşağıdaki bulgulardan hangisiyle açıklanır?",
+     "secenekler": {
+      "A": "TNF-α salınımının artması",
+      "B": "ALDH2 aleli ile enzim inaktivasyonu",
+      "C": "MAO-A geninin X kromozomunda bulunması",
+      "D": "22q11.2 delesyonu",
+      "E": "HLA bölgesi ile ilişki"
+     },
+     "dogru": "C",
+     "cozum": "MAO-A geninin X kromozomunda bulunması, antisosyal kişilik bozukluğunun erkeklerde daha sık görülmesinin nedeni olarak düşünülür.",
+     "siklar": {
+      "A": "Tümör nekrozis faktör alfa artışı anoreksiya nervozada gıda alımını azaltan bulgudur; kişilik bozukluğunun cinsiyet farkını açıklamaz.",
+      "B": "Aldehit dehidrogenaz iki aleli enzimi inaktive edip flushing yapar; alkol metabolizmasıyla ilgilidir, antisosyal davranışla değil.",
+      "C": "Mao a geni iks kromozomundadır; erkeklerde tek iks kromozomu bulunduğu için bu genin varyantları antisosyal kişilik bozukluğunun erkekte sık görülmesini açıklar.",
+      "D": "Yirmi iki ku on bir nokta iki delesyonu şizofreni riskini yüzde yirmi beşe kadar artıran mikrodelesyondur; antisosyal kişilikle ilişkilendirilmez.",
+      "E": "Altıncı kromozomdaki ha el a bölgesiyle ilişki şizofrenide bağışıklık sisteminin rolünü düşündürür; kişilik bozukluğunun cinsiyet farkını açıklamaz."
+     },
+     "ses_cozum": "Mao a geni iks kromozomunda bulunduğu için antisosyal kişilik bozukluğunun erkeklerde daha sık görülmesi bu genle açıklanır. Düşük aktiviteli mao a varyantı antisosyal davranışla ilişkilidir."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Stresli bir yaşam olayından sonra depresyon ve intihar eğilimi gelişen bir kişide, serotonin taşıyıcı geni promoter bölgesindeki hangi değişiklik bu yatkınlıkla ilişkilidir?",
+     "secenekler": {
+      "A": "SLC6A4'te 5-HTTLPR L aleli",
+      "B": "MAOA 8. ekzon stop kodonu",
+      "C": "ADH1B Arg47 aleli",
+      "D": "COMT Val158 aleli",
+      "E": "SLC6A4'te 5-HTTLPR S aleli"
+     },
+     "dogru": "E",
+     "cozum": "SLC6A4 promoter bölgesindeki 5-HTTLPR'nin S aleli stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.",
+     "siklar": {
+      "A": "Beş ha te te el pe er bölgesinin iki aleli vardır; yatkınlık uzun alelle değil kısa olan es aleliyle ilişkilendirilmiştir.",
+      "B": "Mao anın sekizinci ekzonundaki stop kodon varyantı Brunner sendromunu tanımlar; serotonin taşıyıcı geni promoter değişikliği değildir.",
+      "C": "Alkol dehidrogenazdaki arjinin kırk yedi aleli hiperaktiftir ve flushing yatkınlığı yaratır; stresle depresyon yatkınlığıyla ilişkilendirilmez.",
+      "D": "Komt valin aleli nikotin bağımlılığıyla ilişkilidir; ayrıca serotonin taşıyıcı geninde değil katekolamin yıkan enzim geninde yer alır.",
+      "E": "Es el si altı a dört geninin promoter bölgesindeki beş ha te te el pe er es aleli stresli yaşam olaylarında depresyon ve intihara yatkınlık yaratır."
+     },
+     "ses_cozum": "Serotonin taşıyıcı geni es el si altı a dörttür ve promoter bölgesindeki beş ha te te el pe er varyantının iki aleli vardır. Stresle depresyon ve intihara yatkınlık yaratan kısa olan es alelidir."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Aşağıdaki bozukluk–bulgu eşleştirmelerinden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Bulimiya nervoza – 5HT2C reseptörü varyantları",
+      "B": "Anoreksiya nervoza – ALDH2 Lys487 aleli",
+      "C": "Antisosyal kişilik – TNF-α artışı",
+      "D": "Şizofreni – Brunner sendromu",
+      "E": "Flushing reaksiyonu – COMT Met158 aleli"
+     },
+     "dogru": "A",
+     "cozum": "Bulimiya nervozada 5HT2C reseptörü varyantları çalışılmaktadır; anoreksiyada TNF-α, flushing'de ALDH2 ve ADH1B varyantları öne çıkar.",
+     "siklar": {
+      "A": "Bulimiya nervozada beş ha te iki si reseptörü varyantları üzerinde çalışılmaktadır; eşleştirme anlatımdaki bulguyla birebir örtüşür.",
+      "B": "Aldehit dehidrogenaz ikideki lizin aleli flushing reaksiyonunun genetik nedenidir; anoreksiya nervozada öne çıkan bulgu tümör nekrozis faktör alfa artışıdır.",
+      "C": "Tümör nekrozis faktör alfa artışı anoreksiya nervozanın bulgusudur; antisosyal kişilik bozukluğu ise mao a ve serotonin taşıyıcı geniyle ilişkilidir.",
+      "D": "Brunner sendromu mao a geninin sekizinci ekzonundaki stop kodon varyantıyla tanımlanır; şizofreniyle değil antisosyal davranışla bağlantılıdır.",
+      "E": "Komt metiyonin aleli düşük aktiviteli komt varyantıdır; flushing reaksiyonu alkol dehidrogenaz ve aldehit dehidrogenaz varyantlarıyla oluşur."
+     },
+     "ses_cozum": "Bulimiya nervozada beş ha te iki si reseptörü varyantları çalışılır, anoreksiya nervozada ise te en ef alfa artar. Flushing alkol yıkan enzimlerin, Brunner sendromu da mao anın varyantıdır."
+    }
+   ]
+  }
+ ]
+}

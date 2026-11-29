@@ -1,0 +1,741 @@
+{
+  "no": 1,
+  "baslik": "Beyin ve İskelet Sistemi Gelişimi Genetiği",
+  "ozet": "Gelişim genleri, beyin ve kafa-yüz anomalileri, iskelet displazileri ve Duchenne–Becker farkının sınav öncesi tekrarı.",
+  "konular": [
+    {
+      "id": "1a",
+      "baslik": "Gelişim genleri, sinir sistemi ve kafa-yüz anomalileri",
+      "ozet": "HOX, OTX, MSX ve PAX6 genleri; beyinde nerede ne bozulduğu ve adı bilinecek sendromlar.",
+      "gorsel": "1a.svg",
+      "gorsel_alt": "Beyin şemasında holoprozensefali bölünme kusuru, lizensefali düz yüzey ve nöral tüp kapanma kusuru yan yana gösteriliyor.",
+      "bolumler": [
+        {
+          "baslik": "HOX genleri ve homeobox",
+          "ekran": "Gelişimi yöneten genlerin başında **HOX** genleri gelir.\n\n- **Homeotik gen:** bir vücut bölümünün yapısını belirler\n- **Homeobox:** HOX genlerinin tümündeki 180 baz çiftlik ortak dizi\n- **Konumsal kimlik:** hücreye nerede olduğunu ve ne yapacağını bildirir\n- **Mutasyon:** homeotik transformasyon; sinekte anten yerine bacak\n- **İnsan:** HOX A, B, C, D; HOXD13 → sinpolidaktili\n\n> [!IMPORTANT] İnsanda HOX mutasyonları ekstremite ve genital organ malformasyonlarına yol açar.",
+          "ses": [
+            "Gelişim genlerinin başında hoks genleri gelir.",
+            "Homeotik genler bir vücut bölümünün yapısını belirler ve başka genleri açıp kapatır.",
+            "Bütün hoks genlerinde yüz seksen baz çiftlik ortak bir dizi bulunur; adı homeoboksdur.",
+            "Hoks genleri hücrenin konumsal kimliğini belirler, yani ona nerede olduğunu ve nasıl davranacağını söyler.",
+            "Bu genler bozulunca homeotik transformasyon olur: sinekte antenin yerine bacak çıkar.",
+            "İnsanda hoks a, be, ce ve de genleri vardır.",
+            "Hoks de on üç mutasyonu sinpolidaktili yapar; genel olarak hoks mutasyonları ekstremite ve genital organ malformasyonu verir."
+          ]
+        },
+        {
+          "baslik": "OTX, MSX ve PAX6",
+          "ekran": "HOX dışında kafa, diş ve göz gelişiminde üç gen ailesi öne çıkar.\n\n- **OTX2:** ön kafanın oluşumunda önemli\n- **OTX1 mutantı:** serebral korteks, orta beyin, serebellum ve duyu organı anomalileri\n- **MSX:** kafatası-yüz ve diş gelişimi; MSX1 → ailesel diş agenezisi\n- **PAX6:** göz gelişiminin korunmuş geni\n- **PAX6 tek kopya:** aniridi; iki kopya: göz yapılarının tamamen yokluğu\n\n> [!NOTE] HOX, OTX, MSX ve göz geni PAX6 gelişim genleri arasında birlikte bilinmeli.",
+          "ses": [
+            "Kafa gelişiminde o te iks genleri öne çıkar.",
+            "O te iks iki ön kafanın oluşumunda önemlidir.",
+            "O te iks bir bozulursa serebral korteks, orta beyin, serebellum ve duyu organlarında anomaliler görülür.",
+            "Em es iks ailesi kafatası, yüz ve diş gelişiminde çalışır; em es iks bir bozukluğu ailesel diş agenezisi yapar.",
+            "Göz için tek isim yeter: paks altı.",
+            "Paks altının tek kopyası bozuksa aniridi, yani iris yokluğu olur.",
+            "İki kopya birden bozuksa göz yapıları tamamen oluşmaz."
+          ]
+        },
+        {
+          "baslik": "Gen–sendrom eşleri ve işitme kaybı",
+          "ekran": "Gelişim genlerinin bozukluğu adı bilinecek sendromlar verir; birçoğunda işitme kaybı vardır.\n\n- **Göz:** PAX6 → aniridi, PITX3 → konjenital katarakt, PITX2 → Rieger\n- **Ekstremite:** TBX5 → Holt-Oram, HOXA13 → el-ayak-genital, LMX1B → nail-patella\n- **İşitme kaybıyla gidenler:** Waardenburg, branchio-oto-renal, Treacher Collins, osteogenezis imperfekta\n- **POU3F4:** sağırlık ve distoni\n- **Sendromik olmayan:** konneksin 26 (GJB2) işitme kaybı tek başına görülür\n\n> [!IMPORTANT] Konneksin 26 işitme kaybı sendromik işitme kaybı değildir; daha önce bu kalıpla sorulmuştur.",
+          "ses": [
+            "Gelişim genleri bozulunca adı bilinmesi gereken sendromlar ortaya çıkar.",
+            "Göz tarafında paks altı aniridi, pitiks üç konjenital katarakt, pitiks iki ise Rieger sendromu verir.",
+            "Ekstremitede Holt Oram, el ayak genital sendromu ve neyl patella sendromunu hatırla.",
+            "İşitme kaybıyla giden sendromların adlarını bilmen yeterli.",
+            "Bunlar Waardenburg, branko oto renal, Triçır Kolins ve osteogenezis imperfektadır; pou üç ef dört de sağırlık ve distoni yapar.",
+            "Konneksin yirmi altı işitme kaybı ise sendromik değildir, başka bulgu olmadan tek başına görülür.",
+            "Bu ayrım daha önce sorulmuş bir bilgidir."
+          ]
+        },
+        {
+          "baslik": "Nöral tüp defektleri ve nöral krista",
+          "ekran": "Nöral tüp üçüncü haftanın sonunda kapanır; kapanma önce baş, sonra kuyruk ucunda tamamlanır.\n\n- **Spina bifida:** omurganın kapanma kusuru\n- **Anensefali:** beyin ve kafatası kubbesinin büyük bölümü gelişmez\n- **Kraniyoraşizis:** nöral tüp baştan kuyruğa kapanmaz\n- **Folik asit:** nöral tüp defektlerinin %75'ini önler\n- **Nöral krista göçü:** kafa kemikleri, diş, bağırsak sinirleri, kalp; en önemli sendrom Waardenburg\n\n> [!NOTE] Waardenburg: telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı.",
+          "ses": [
+            "Nöral tüp üçüncü haftanın sonunda kapanır; önce baş, sonra kuyruk ucu kapanır.",
+            "Spina bifida omurganın kapanma kusurudur ve bir çocukta görüldüyse sonraki çocuklar için risk artar.",
+            "Anensefalide beynin ve kafatası kubbesinin büyük bölümü gelişmez.",
+            "Kraniyoraşiziste ise nöral tüp baştan kuyruğa hiç kapanmaz.",
+            "Gebelikte folik asit bu defektlerin yüzde yetmiş beşini önler.",
+            "Nöral krista hücreleri kafa kemiklerine, dişlere, bağırsak sinirlerine ve kalbe göç eder.",
+            "Bu göç bozulunca en önemli sonuç Waardenburg sendromudur: telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı."
+          ]
+        },
+        {
+          "baslik": "Holoprozensefali ve lizensefali",
+          "ekran": "Bu iki beyin malformasyonunda gen değil, neyin bozulduğu bilinir.\n\n- **Holoprozensefali:** ön beyni yarım kürelere ayıran orta hat çizgisi yetersiz kalır\n- **Siklops:** en ileri biçimde orta hatta tek göz\n- **Üç tip:** lobar < semilobar < alobar; alobarda tek ventrikül\n- **Neden:** en sık trizomi 13, ardından trizomi 18\n- **Lizensefali:** kıvrımlar azalır ya da yoktur; düz yüzey, kalın korteks, katman düzeni kaybı\n\n> [!IMPORTANT] Hemisferlere bölünememe + siklopi = holoprozensefali; daha önce sorulmuştur.",
+          "ses": [
+            "Holoprozensefalide ön beyni iki yarım küreye ayıran orta hat çizgisi yetersiz kalır.",
+            "En ileri biçimde yüzün ortasında tek göz bulunur; buna siklops denir.",
+            "Şiddete göre üç tipi vardır: lobar en hafif, semilobar ortada, alobar en ağırdır.",
+            "Alobar tipte beyin hiç ayrılmaz ve tek ventrikül vardır.",
+            "En sık neden trizomi on üçtür, trizomi on sekiz de bilinmelidir.",
+            "Lizensefali ise düz beyindir: kıvrımlar azalır ya da hiç yoktur.",
+            "Yüzey düzleşir, korteks kalınlaşır ve katmanların düzeni kaybolur."
+          ]
+        },
+        {
+          "baslik": "Kafa-yüz, somit ve kraniyosinostoz adları",
+          "ekran": "Somit ve kafa-yüz gelişiminde hastalıkların yalnız adı bilinir; kraniyosinostozda üç tip yeterlidir.\n\n- **Somit:** spondilokostal dizostozis, omur füzyonu ve hemivertebra\n- **Kafa-yüz:** branchio-oto-renal, Goldenhar, frontonazal displazi, Treacher Collins\n- **Kraniyosinostoz:** kafatası sütürünün erken kapanması\n- **Üç tip:** sagital en sık, dar-uzun kafa; koronal kısa-geniş kafa; trigonosefali üçgen kafa\n\n> [!NOTE] Trigonosefalide kapanan sütür metopik sütürdür.",
+          "ses": [
+            "Bu bölümde hastalıkların adlarını bilmen yeterli.",
+            "Somit kusurundan spondilokostal dizostozis gelişir; omurlarda füzyon ya da hemivertebra görülür.",
+            "Kafa ve yüz gelişiminde branko oto renal sendrom, Goldenhar sendromu, frontonazal displazi ve Triçır Kolins sendromunu hatırla.",
+            "Kraniyosinostoz, kafatası sütürlerinden birinin ya da birkaçının erken kapanmasıdır.",
+            "Sagital tip en sıktır ve dar, uzun, tekne biçimli bir kafa verir.",
+            "Koronal tip iki yanlıysa kısa ve geniş bir kafa yapar.",
+            "Trigonosefalide metopik sütür erken kapanır ve kafa üçgen biçim alır."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "BÖL – KIV",
+        "acilim": "Holoprozensefali BÖLünemez · Lizensefali KIVrımsız",
+        "not": "İki beyin malformasyonunu karıştırmamak için neyin eksik kaldığını ayırır."
+      },
+      "yap": [
+        "HOX, OTX, MSX ve PAX6 genlerini birlikte bil",
+        "İşitme kaybıyla giden sendromların adlarını say",
+        "Holoprozensefalinin üç tipini şiddet sırasıyla bil",
+        "Kraniyosinostozun üç tipini kafa biçimiyle eşle"
+      ],
+      "yapma": [
+        "Lizensefaliyi bölünme kusuru sanma",
+        "Konneksin 26 işitme kaybını sendromik sayma",
+        "Kraniyoraşizisi spina bifidayla karıştırma",
+        "Beyin malformasyonlarında gen ayrıntısına boğulma"
+      ],
+      "spotlar": [
+        {
+          "metin": "**Homeobox**, HOX genlerinin tümünde bulunan 180 baz çiftlik ortak dizidir.",
+          "ses": "Homeoboks, bütün hoks genlerinde bulunan yüz seksen baz çiftlik ortak dizidir."
+        },
+        {
+          "metin": "**HOXD13** mutasyonu sinpolidaktili yapar.",
+          "ses": "Hoks de on üç mutasyonu sinpolidaktili yapar."
+        },
+        {
+          "metin": "**PAX6** tek kopyada aniridi, iki kopyada göz yapılarının tamamen yokluğu demektir.",
+          "ses": "Paks altı tek kopyada bozuksa aniridi, iki kopyada bozuksa göz hiç oluşmaz."
+        },
+        {
+          "metin": "**Waardenburg**: telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı.",
+          "ses": "Waardenburg sendromunda telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı birlikte görülür."
+        },
+        {
+          "metin": "**Folik asit** gebelikte nöral tüp defektlerinin %75'ini önler.",
+          "ses": "Gebelikte folik asit nöral tüp defektlerinin yüzde yetmiş beşini önler."
+        },
+        {
+          "metin": "**Siklops**, holoprozensefalinin en ileri biçimidir: orta hatta tek göz.",
+          "ses": "Siklops, holoprozensefalinin en ileri biçimidir ve yüzün ortasında tek göz bulunur."
+        },
+        {
+          "metin": "**Sagital kraniyosinostoz** en sık tiptir ve dar, uzun kafa verir.",
+          "ses": "Sagital kraniyosinostoz en sık tiptir ve dar, uzun bir kafa verir."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Beyinde ne bozuluyor?",
+          "ciftler": [
+            {
+              "sol": "Holoprozensefali",
+              "sag": "Yarım kürelere bölünememe"
+            },
+            {
+              "sol": "Lizensefali",
+              "sag": "Kıvrımların azalması ya da yokluğu"
+            },
+            {
+              "sol": "Anensefali",
+              "sag": "Kafatası kubbesi gelişmez"
+            },
+            {
+              "sol": "Kraniyoraşizis",
+              "sag": "Tüp baştan kuyruğa kapanmaz"
+            },
+            {
+              "sol": "Trigonosefali",
+              "sag": "Metopik sütür erken kapanır"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "Holoprozensefalinin en hafif tipi alobardır.",
+              "dogru": false,
+              "aciklama": "En hafif tip lobardır; alobar en ağır tiptir."
+            },
+            {
+              "metin": "Trizomi 13, holoprozensefalinin en sık nedenidir.",
+              "dogru": true,
+              "aciklama": "Trizomi 13 en sık nedendir, trizomi 18 de bilinmelidir."
+            },
+            {
+              "metin": "Konneksin 26 işitme kaybı sendromik işitme kaybıdır.",
+              "dogru": false,
+              "aciklama": "Konneksin 26 işitme kaybı başka bulgu olmadan tek başına görülür."
+            },
+            {
+              "metin": "Waardenburg sendromu nöral krista göçünün bozulmasıyla ilişkilidir.",
+              "dogru": true,
+              "aciklama": "Nöral krista kusurlarından doğan en önemli sendrom Waardenburg'dur."
+            },
+            {
+              "metin": "Lizensefalide beyin yüzeyi çok sayıda kıvrımla kaplıdır.",
+              "dogru": false,
+              "aciklama": "Lizensefali düz beyindir; kıvrımlar azalmış ya da yoktur."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Beynin hemisferlere ya da loblara bölünemediği, siklopi gibi yüz orta hat kusurlarıyla birlikte olabilen anomali hangisidir?",
+          "secenekler": {
+            "A": "Lizensefali",
+            "B": "Holoprozensefali",
+            "C": "Anensefali",
+            "D": "Primer mikrosefali",
+            "E": "Kraniyoraşizis"
+          },
+          "dogru": "B",
+          "cozum": "Ön beyni ayıran orta hat çizgisinin yetersiz kalması ve en ileri biçimde tek göz holoprozensefaliyi tanımlar.",
+          "siklar": {
+            "A": "Lizensefalide beyin yarım kürelere ayrılmıştır ama kıvrımlar azalmış ya da yoktur; sorun bölünme değil yüzeyin düzleşmesidir.",
+            "B": "Holoprozensefalide ön beyni yarım kürelere ayıran orta hat çizgisi yetersiz kalır ve en ileri biçimde orta hatta tek göz, yani siklops görülür.",
+            "C": "Anensefali beynin ve kafatası kubbesinin büyük bölümünün gelişmediği nöral tüp defektidir; yarım kürelere bölünememe ve siklopiyle tanımlanmaz.",
+            "D": "Primer mikrosefalide başka malformasyon olmadan beyin küçüktür; bölünme kusuru ya da yüz orta hat kusuru bu tabloya ait değildir.",
+            "E": "Kraniyoraşizis nöral tüpün baştan kuyruğa hiç kapanmamasıdır; kapanma kusuru olduğu için ön beynin bölünme sorunuyla karıştırılmamalıdır."
+          },
+          "ses_cozum": "Ön beyni iki yarım küreye ayıran çizgi yetersiz kalırsa holoprozensefali olur ve en ileri biçimde yüzün ortasında tek göz görülür. Lizensefalide ise beyin bölünmüştür ama yüzeyi düzdür. Bu bilgi daha önce sorulmuştur."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Aşağıdakilerden hangisi sendromik işitme kayıplarından değildir?",
+          "secenekler": {
+            "A": "Waardenburg sendromu",
+            "B": "Treacher Collins sendromu",
+            "C": "Branchio-oto-renal sendrom",
+            "D": "Konneksin 26 (GJB2) işitme kaybı",
+            "E": "Osteogenezis imperfekta"
+          },
+          "dogru": "D",
+          "cozum": "Konneksin 26 işitme kaybı başka bulgu olmadan tek başına görülür; diğerleri işitme kaybına başka bulguların eşlik ettiği sendromlardır.",
+          "siklar": {
+            "A": "Waardenburg sendromunda işitme kaybına telekantus, heterokromi ve saçta pigmentsiz alan eşlik eder; bu yüzden sendromik bir işitme kaybıdır.",
+            "B": "Treacher Collins sendromunda işitme kaybıyla birlikte yarık damak, çene ve elmacık kemiği az gelişimi görülür; tablo sendromiktir.",
+            "C": "Branchio-oto-renal sendromda işitme kaybına kulak önü çukurları, brankiyal fistül ve renal displazi eşlik eder; sendromik bir tablodur.",
+            "D": "Konneksin 26 işitme kaybı başka organ bulgusu olmadan tek başına görülür; sendromik olmadığı için sorudaki tanıma uyan tek seçenektir.",
+            "E": "Osteogenezis imperfektada işitme kaybı kemik kırılganlığı, mavi sklera ve diş kusuruyla birlikte görülür; bu yüzden sendromik sayılır."
+          },
+          "ses_cozum": "Konneksin yirmi altı işitme kaybı tek başına görülür, yanında başka bulgu yoktur. Waardenburg ve branko oto renal sendromda ise işitme kaybına başka bulgular eşlik eder. Bu kalıp daha önce sorulmuştur."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Spina bifida ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "İlk çocukta varsa sonraki çocuklarda risk artar",
+            "B": "Yalnız çevresel etkenlerle oluşur",
+            "C": "Folik asit bu riski değiştirmez",
+            "D": "Nöral tüpün baştan kuyruğa kapanmamasıdır",
+            "E": "Kafatası kubbesinin gelişmemesidir"
+          },
+          "dogru": "A",
+          "cozum": "Spina bifida omurganın kapanma kusurudur; bir çocukta görüldüyse sonraki çocuklar için risk artar.",
+          "siklar": {
+            "A": "Spina bifida görülen bir çocuktan sonra kardeşlerde risk artar; genetik etkenlerin de rol oynaması bu tekrarlama eğilimini açıklar.",
+            "B": "Nöral tüp defektlerinde çevresel etkenlerle birlikte genetik etkenler de rol oynar; yalnız çevresel neden demek eksik ve yanlıştır.",
+            "C": "Gebelikte folik asit nöral tüp defektlerinin yüzde yetmiş beşini önler; bu yüzden riski değiştirmediği ifadesi yanlıştır.",
+            "D": "Nöral tüpün baştan kuyruğa hiç kapanmaması kraniyoraşizistir; spina bifida ise omurganın sınırlı bir kapanma kusurudur.",
+            "E": "Beynin ve kafatası kubbesinin büyük bölümünün gelişmemesi anensefalidir; spina bifida ise omurgadaki sınırlı bir kapanma kusurudur."
+          },
+          "ses_cozum": "Spina bifida omurganın kapanma kusurudur ve bir çocukta görüldüyse kardeşlerde risk artar. Baştan kuyruğa kapanmama kraniyoraşizistir. Bu ifade daha önce sorulmuştur. Anensefalide ise kafatası kubbesi gelişmez."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Yenidoğanda telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı saptanıyor. Bu tablo en çok hangi gelişim sürecinin bozulmasıyla ilişkilidir?",
+          "secenekler": {
+            "A": "Nöral tüpün kapanması",
+            "B": "Ön beynin yarım kürelere ayrılması",
+            "C": "Somitlerin kutuplaşması",
+            "D": "Kafatası sütürlerinin açık kalması",
+            "E": "Nöral krista hücrelerinin göçü"
+          },
+          "dogru": "E",
+          "cozum": "Bu bulgular Waardenburg sendromunu düşündürür; Waardenburg, nöral krista göç ve farklılaşma kusurlarından doğan en önemli sendromdur.",
+          "siklar": {
+            "A": "Nöral tüpün kapanma kusuru spina bifida, anensefali ve kraniyoraşizis gibi defektler verir; pigment ve işitme bulgusu beklenmez.",
+            "B": "Ön beynin yarım kürelere ayrılamaması holoprozensefali yapar; tabloda yüz orta hat kusurları ve siklopi beklenir, heterokromi değil.",
+            "C": "Somit kutuplaşması bozulunca omurlar anormal yerleşir ve spondilokostal dizostozis gibi aksiyel iskelet anomalileri gelişir.",
+            "D": "Sütürlerin erken kapanması kraniyosinostoz yapar ve kafa biçimini bozar; pigment kaybı ve işitme kaybıyla tanımlanmaz.",
+            "E": "Nöral krista hücreleri pigment hücrelerine ve kafa dokularına göç eder; bu göç bozulunca Waardenburg sendromunun bulguları ortaya çıkar."
+          },
+          "ses_cozum": "Telekantus, heterokromi, saçta pigmentsiz alan ve işitme kaybı Waardenburg sendromunu gösterir. Waardenburg, nöral krista göçü bozulduğunda ortaya çıkan en önemli sendromdur. Nöral tüp kapanması bozulsaydı spina bifida gibi defektler beklenirdi."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Holoprozensefalili bir fetüste beyin sağ ve sol hemisfere hiç ayrılmamış, tek ventrikül ve siklopi görülüyor. Bu en ağır tip hangisidir?",
+          "secenekler": {
+            "A": "Lobar tip",
+            "B": "Semilobar tip",
+            "C": "Alobar tip",
+            "D": "Lizensefali tipi",
+            "E": "Mikrosefalik tip"
+          },
+          "dogru": "C",
+          "cozum": "Holoprozensefalide şiddet lobar, semilobar, alobar sırasıyla artar; tamamen ayrılmamış beyin ve tek ventrikül alobar tiptir.",
+          "siklar": {
+            "A": "Lobar tipte iki hemisfer ayrılmıştır ve genellikle mikrosefali vardır; holoprozensefalinin en hafif biçimidir, tek ventrikül beklenmez.",
+            "B": "Semilobar tipte hemisferler arası yarık kısmen vardır; ara şiddetteki biçimdir ve beyin tamamen ayrılmamış değildir.",
+            "C": "Alobar tipte ön beyin sağ ve sol hemisfere hiç ayrılamaz; tek ventrikül, siklopi ve tek burun deliği bu en ağır biçimde görülür.",
+            "D": "Lizensefali holoprozensefalinin bir tipi değil, kıvrımların azaldığı ya da kaybolduğu ayrı bir beyin malformasyonudur.",
+            "E": "Holoprozensefalinin üç tipi lobar, semilobar ve alobardır; mikrosefalik diye ayrı bir tip yoktur, mikrosefali lobar tipte eşlik edebilir."
+          },
+          "ses_cozum": "Beyin hiç ayrılmamışsa, tek ventrikül ve siklopi varsa bu alobar tiptir ve en ağır biçimdir. Lobar tipte ise iki yarım küre ayrılmıştır. Semilobar tip ise ikisinin arasındadır."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Aşağıdaki gen–hastalık eşleşmelerinden hangisi doğrudur?",
+          "secenekler": {
+            "A": "PAX6 → Rieger sendromu",
+            "B": "PAX6 → aniridi",
+            "C": "MSX1 → konjenital katarakt",
+            "D": "HOXD13 → Waardenburg tip 1",
+            "E": "OTX2 → ailesel diş agenezisi"
+          },
+          "dogru": "B",
+          "cozum": "PAX6 göz gelişiminin genidir; tek kopyadaki bozukluk aniridi, iki kopyadaki bozukluk göz yapılarının tamamen yokluğunu verir.",
+          "siklar": {
+            "A": "Rieger sendromu PITX2 geniyle ilişkilidir; PAX6 ise iris yokluğu olan aniridiyle eşleşir, bu yüzden eşleşme yanlıştır.",
+            "B": "PAX6 göz gelişimini düzenleyen korunmuş bir gendir; tek kopyada fonksiyon kaybı aniridi, yani iris yokluğu yapar ve eşleşme doğrudur.",
+            "C": "MSX1 mutasyonu ailesel diş agenezisine yol açar; konjenital katarakt ise göz gelişiminde PITX3 geniyle eşleşen hastalıktır.",
+            "D": "HOXD13 mutasyonu sinpolidaktili ya da polisindaktili yapar; Waardenburg tip 1 ise PAX3 geniyle ilişkilidir.",
+            "E": "OTX2 ön kafanın oluşumunda önemli bir gendir; ailesel diş agenezisi ise MSX1 mutasyonlarının sonucudur."
+          },
+          "ses_cozum": "Paks altı göz geni olarak aniridiyle eşleşir. Rieger sendromu pitiks iki, diş agenezisi em es iks bir, sinpolidaktili ise hoks de on üç ile ilişkilidir."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Bir yenidoğanda kafatası dar, uzun ve tekne biçimlidir; başka anomali yoktur. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Sagital kraniyosinostoz",
+            "B": "Koronal kraniyosinostoz",
+            "C": "Trigonosefali",
+            "D": "Alobar holoprozensefali",
+            "E": "Lizensefali"
+          },
+          "dogru": "A",
+          "cozum": "Dar, uzun, tekne biçimli kafa sagital kraniyosinostozu gösterir; en sık ve çoğunlukla izole görülen tiptir.",
+          "siklar": {
+            "A": "Sagital sütürün erken kapanması dar, uzun ve tekne biçimli kafa verir; en sık görülen ve çoğu izole olan kraniyosinostoz tipidir.",
+            "B": "Koronal kraniyosinostoz iki yanlıysa kısa ve geniş kafa, tek yanlıysa çapraz kafa deformasyonu yapar; dar ve uzun kafa beklenmez.",
+            "C": "Trigonosefalide metopik sütür erken kapanır ve kafa üçgen biçim alır; tekne biçimli uzun kafa bu tipe uymaz.",
+            "D": "Alobar holoprozensefali ön beynin hiç ayrılamadığı ağır bir malformasyondur; tek ventrikül ve siklopi verir, kafatası biçimiyle tanınmaz.",
+            "E": "Lizensefali kıvrımları azalmış ya da hiç olmayan düz bir beyindir; kafatası sütürlerinin erken kapanmasına bağlı bir biçim bozukluğu değildir."
+          },
+          "ses_cozum": "Dar, uzun ve tekne biçimli kafa sagital kraniyosinostozdur. Koronal tip kısa ve geniş, trigonosefali ise üçgen kafa verir. Sagital tip en sık görülen ve çoğunlukla izole olan kraniyosinostozdur."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Aşağıdakilerden hangisi kafa-yüz ya da somit gelişiminde adı bilinmesi gereken hastalıklardan biri değildir?",
+          "secenekler": {
+            "A": "Goldenhar sendromu",
+            "B": "Spondilokostal dizostozis",
+            "C": "Frontonazal displazi",
+            "D": "Branchio-oto-renal sendrom",
+            "E": "Konneksin 26 işitme kaybı"
+          },
+          "dogru": "E",
+          "cozum": "Goldenhar, spondilokostal dizostozis, frontonazal displazi ve branchio-oto-renal sendrom kafa-yüz ve somit gelişim hastalıklarıdır; konneksin 26 işitme kaybı tek başına görülür.",
+          "siklar": {
+            "A": "Goldenhar sendromu birinci ve ikinci faringeal arkın anormal gelişimiyle oluşur; kulak, çene ve yüz asimetrisiyle giden kafa-yüz hastalığıdır.",
+            "B": "Spondilokostal dizostozis somit kusurlarından doğan aksiyel iskelet anomalisidir; omurlarda füzyon ve hemivertebra gibi malformasyonlar görülür.",
+            "C": "Frontonazal displazi hafif olguda hipertelorizm, ağır olguda yüz orta hat yarıkları veren önemli bir yüz gelişim anomalisidir.",
+            "D": "Branchio-oto-renal sendrom faringeal ark anomalisidir; işitme kaybı, kulak önü çukurları, brankiyal fistül ve renal displazi verir.",
+            "E": "Konneksin 26 işitme kaybı başka bulgu olmadan görülen sendromik olmayan işitme kaybıdır; kafa-yüz ya da somit gelişim hastalığı değildir."
+          },
+          "ses_cozum": "Goldenhar, spondilokostal dizostozis, frontonazal displazi ve branko oto renal sendrom kafa yüz ya da somit gelişiminin hastalıklarıdır. Konneksin yirmi altı işitme kaybı ise tek başına görülen işitme kaybıdır."
+        }
+      ]
+    },
+    {
+      "id": "1b",
+      "baslik": "İskelet displazileri ve Duchenne–Becker farkı",
+      "ozet": "En sık iskelet displazileri, FGFR3 grubunda ekstremite bulguları ve DMD ile BMD arasındaki farklar.",
+      "gorsel": "1b.svg",
+      "gorsel_alt": "Solda FGFR3 grubu üç hastalık şiddet sırasıyla, sağda DMD ve BMD karşılaştırması okuma çerçevesiyle gösteriliyor.",
+      "bolumler": [
+        {
+          "baslik": "En sık karşılaşılan iskelet displazileri",
+          "ekran": "İskelet displazileri yapı ve şekil anomalileridir; sıklıkla kötü prognozludur ve 1/5000 görülür.\n\n- **En sık tipler:** akondroplazi, osteogenezis imperfekta, tanatoforik displazi, fibrokondrogenezis, akondrogenezis\n- **Köken:** büyük çoğunluğu genetik, çoğu de novo mutasyon\n- **Aile öyküsü:** yol gösterici değildir\n- **İlk bulgu:** orantısız boy kısalığı, ekstremite kısalığıyla birlikte\n\n> [!IMPORTANT] Aile öyküsünün olmaması displaziyi dışlamaz; çoğu yeni mutasyondur.",
+          "ses": [
+            "İskelet displazileri kemiklerin yapı ve şekil anomalileridir ve beş bin doğumda bir görülür.",
+            "En sık karşılaşılanları ezberle: akondroplazi, osteogenezis imperfekta, tanatoforik displazi, fibrokondrogenezis ve akondrogenezis.",
+            "Büyük çoğunluğu genetiktir ama çoğu yeni, yani de novo mutasyondur.",
+            "Bu yüzden aile öyküsü tanıda yol gösterici değildir.",
+            "İlk dikkat çeken bulgu orantısız boy kısalığıdır ve ekstremite kısalığıyla birlikte olabilir.",
+            "Yarık damak, kosta anomalileri ve buna bağlı solunum sorunları da eşlik edebilir."
+          ]
+        },
+        {
+          "baslik": "FGFR3 grubu: ekstremitede ne oluyor?",
+          "ekran": "FGFR3 grubunda üç hastalık vardır; mutasyon ayrıntısı değil, adları ve ekstremite bulgusu bilinir.\n\n- **Akondroplazi:** en sık kalıtsal displazi; ekstremitelerin gövdeye yakın kesimleri kısa\n- **Hipokondroplazi:** akondroplazinin hafif biçimi; ekstremitelerde orantısız kısalık, bulgular 2–4 yaşta\n- **Tanatoforik displazi:** çok kısa ekstremite, çok dar toraks, femurlarda kavis; letal\n- **Şiddet sırası:** hipokondroplazi < akondroplazi < tanatoforik\n\n> [!NOTE] Akondroplazide ileri baba yaşı risktir.",
+          "ses": [
+            "Ef ge ef er üç grubunda üç hastalık var: akondroplazi, hipokondroplazi ve tanatoforik displazi.",
+            "Akondroplazi kalıtsal iskelet displazileri içinde en sık görülendir.",
+            "Ekstremitelerin gövdeye yakın kesimleri kısadır ve ileri baba yaşı risktir.",
+            "Hipokondroplazi akondroplazinin hafif biçimidir; ekstremitelerde orantısız kısalık iki ile dört yaş arasında belirginleşir.",
+            "Tanatoforik displazide ekstremiteler çok kısa, toraks çok dardır ve femurlar kavislenir.",
+            "Dar toraks solunumu bozar, bebekler erken dönemde kaybedilir.",
+            "Şiddet sırası hipokondroplazi, akondroplazi, tanatoforik displazidir."
+          ]
+        },
+        {
+          "baslik": "Akondroplazi kliniği ve komplikasyonları",
+          "ekran": "Akondroplazide zekâ ve yaşam süresi normaldir; bulgular genel hatlarıyla bilinir.\n\n- **Doğumda:** kısa ekstremite, dar toraks, orta yüzü az gelişmiş büyük baş\n- **El:** kısa geniş parmaklar, yelpaze el\n- **Gelişim:** yürüme 18–24 ayda; dorsolomber kifoz\n- **Komplikasyon:** dar spinal kanal ve omurilik basısı, hidrosefali, apne, otit ve işitme kaybı\n\n> [!NOTE] Komplikasyonu olmayan olguda yaşam süresi normaldir; prognoz iyidir.",
+          "ses": [
+            "Akondroplazide zekâ normaldir ve normal bir yaşam süresi beklenir.",
+            "Bebek kısa ekstremiteler, dar bir toraks ve orta yüzü az gelişmiş büyük bir başla doğar.",
+            "Parmaklar kısa ve geniştir; el yelpazeye benzer.",
+            "Yürüme gecikir, on sekiz ile yirmi dört aylıkken başlar ve dorsolomber kifoz gelişir.",
+            "En ağır sorun dar spinal kanala bağlı omurilik basısıdır.",
+            "Hidrosefali, obstrüktif apne, sık otit ve buna bağlı işitme kaybı da görülebilir.",
+            "Komplikasyon yoksa prognoz iyidir."
+          ]
+        },
+        {
+          "baslik": "Kollajen displazileri ve Marfan",
+          "ekran": "Kollajen ve bağ dokusu kusurları da iskeleti etkiler.\n\n- **Osteogenezis imperfekta:** tip 1 kollajen kusuru; kemik kırılganlığı, mavi sklera, işitme kaybı\n- **OI tipleri:** tip 1 en sık ve hafif, tip 2 letal\n- **Akondrogenezis tip 2:** tip 2 kollajen; omurga, kosta ve ekstremite ileri hipoplazik, letal\n- **Fibrokondrogenezis:** otozomal resesif; diğer displazilerin çoğu dominant\n- **Marfan:** fibrillin 1 kusuru; uzun boy, araknodaktili, lens ektopisi, aort dilatasyonu\n\n> [!NOTE] Akondrogenezisi akondroplaziyle karıştırma.",
+          "ses": [
+            "Osteogenezis imperfekta birinci tür kollajen kusurudur ve cam kemik hastalığı diye bilinir.",
+            "Kemik kırılganlığı, mavi sklera, diş kusuru ve işitme kaybı verir; tip bir en sık ve hafif, tip iki letaldir.",
+            "Akondrogenezis tip iki letaldir; omurga, kostalar ve ekstremiteler ileri derecede az gelişir.",
+            "Onu akondroplaziyle karıştırma, isimler benzer ama tablolar çok farklıdır.",
+            "Fibrokondrogenezis otozomal resesif geçer, oysa displazilerin çoğu dominanttır.",
+            "Marfan sendromunda fibrilin bir bozuktur; uzun boy, uzun ince parmaklar, lens ektopisi ve aort dilatasyonu görülür."
+          ]
+        },
+        {
+          "baslik": "DMD ve BMD: genetik fark",
+          "ekran": "İki hastalık aynı genin farklı mutasyonlarıdır; fark distrofinin miktarından gelir.\n\n- **Kalıtım:** ikisi de X'e bağlı resesif; Xp21, distrofin geni, 79 ekzon\n- **DMD:** tam ya da tama yakın distrofin eksikliği\n- **BMD:** molekül ağırlığı anormal ama var olan distrofin\n- **Okuma çerçevesi:** bozulursa DMD, korunursa BMD; silinen ekzon sayısı belirleyici değil\n- **Taşıyıcı kadın:** sağlam X inaktive olursa belirti verebilir\n\n> [!IMPORTANT] DMD otozomal dominant değildir; X'e bağlı resesiftir. Olguların üçte biri de novo.",
+          "ses": [
+            "Düşen ve Beker distrofisi aynı genin, iks kromozomundaki distrofin geninin farklı mutasyonlarıdır.",
+            "İkisi de iks'e bağlı resesif geçer ve çoğunlukla erkek çocukta görülür.",
+            "Düşende distrofin tamamen ya da tama yakın yoktur.",
+            "Bekerde distrofin vardır ama molekül ağırlığı anormaldir.",
+            "Belirleyici olan okuma çerçevesidir: çerçeve bozulursa Düşen, korunursa Beker tablosu olur.",
+            "Olguların üçte biri yeni mutasyondur ve aynı gende farklı mutasyonlar görülür, yani allelik heterojenite vardır.",
+            "Kadın taşıyıcıda sağlam iks tesadüfen inaktive olursa hastalık belirtisi çıkabilir."
+          ]
+        },
+        {
+          "baslik": "DMD ve BMD: klinik fark",
+          "ekran": "Klinik fark başlangıç yaşı, hız ve sıklıkta belirginleşir.\n\n- **DMD:** en sık ve en ağır müsküler distrofi; 1/3500 erkek\n- **DMD bulgu:** 5 yaştan önce başlar, hantal yürüme, Gowers belirtisi, parmak ucunda yürüme\n- **BMD:** 1/30.000 erkek; başlangıç geç, ilerleme yavaş\n- **BMD bulgu:** 16 yaşına kadar yürüme korunur; kardiyomiyopati daha ciddi\n- **Ortak:** psödohipertrofi; kas kalın görünür ama güçsüzdür\n\n> [!IMPORTANT] Duchenne en sık görülen müsküler distrofidir; daha önce sorulmuştur.",
+          "ses": [
+            "Düşen çocuklukta en sık ve en ağır müsküler distrofidir; üç bin beş yüz erkek doğumda bir görülür.",
+            "Bulgular çoğunlukla beş yaşından önce başlar: hantal yürüme, düşme ve merdivende zorlanma.",
+            "Çocuk yerden kalkarken ellerini uyluklarına dayar; buna Gowers belirtisi denir.",
+            "Beker otuz bin erkek doğumda bir görülür, daha geç başlar ve daha yavaş ilerler.",
+            "Bekerde on altı yaşına kadar yürüme korunur ama kalp tutulumu daha ciddidir.",
+            "İkisinde de kas kalın görünür ama güçsüzdür; buna psödohipertrofi denir, gerçek hipertrofi değildir."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "BOZ – KOR",
+        "acilim": "Düşen: çerçeve BOZulur · Beker: çerçeve KORunur",
+        "not": "Distrofin yokluğu mu, kusurlu varlığı mı sorusunu tek adımda çözer."
+      },
+      "yap": [
+        "En sık beş displaziyi sırayla say",
+        "FGFR3 grubunu şiddet sırasıyla bil",
+        "DMD ile BMD'yi okuma çerçevesiyle ayır",
+        "Taşıyıcı kadında belirti olabileceğini hatırla"
+      ],
+      "yapma": [
+        "Akondrogenezisi akondroplaziyle karıştırma",
+        "DMD'yi otozomal dominant sanma",
+        "Psödohipertrofiyi gerçek hipertrofi sanma",
+        "Akondroplazide mutasyon ayrıntısına takılma"
+      ],
+      "spotlar": [
+        {
+          "metin": "**Akondroplazi**, kalıtsal iskelet displazileri içinde en sık görülendir.",
+          "ses": "Akondroplazi, kalıtsal iskelet displazileri içinde en sık görülendir."
+        },
+        {
+          "metin": "**FGFR3 grubu**: akondroplazi, hipokondroplazi, tanatoforik displazi.",
+          "ses": "Ef ge ef er üç grubunda akondroplazi, hipokondroplazi ve tanatoforik displazi vardır."
+        },
+        {
+          "metin": "**Tanatoforik displazi** çok dar toraks nedeniyle letaldir.",
+          "ses": "Tanatoforik displazide çok dar toraks solunumu bozar ve hastalık letaldir."
+        },
+        {
+          "metin": "**Fibrokondrogenezis** otozomal resesiftir; displazilerin çoğu dominanttır.",
+          "ses": "Fibrokondrogenezis otozomal resesif geçer, oysa displazilerin çoğu dominanttır."
+        },
+        {
+          "metin": "**Duchenne**, en sık görülen ve en ağır müsküler distrofidir.",
+          "ses": "Düşen, en sık görülen ve en ağır müsküler distrofidir."
+        },
+        {
+          "metin": "**Okuma çerçevesi** bozulursa DMD, korunursa BMD olur.",
+          "ses": "Okuma çerçevesi bozulursa Düşen, korunursa Beker tablosu ortaya çıkar."
+        },
+        {
+          "metin": "**Taşıyıcı kadın** sağlam X inaktive olursa DMD belirtisi gösterebilir.",
+          "ses": "Taşıyıcı kadında sağlam iks tesadüfen inaktive olursa Düşen belirtileri görülebilir."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Hangi displazi, hangi bulgu?",
+          "ciftler": [
+            {
+              "sol": "Akondroplazi",
+              "sag": "Gövdeye yakın ekstremite kısa"
+            },
+            {
+              "sol": "Hipokondroplazi",
+              "sag": "Akondroplazinin hafif biçimi"
+            },
+            {
+              "sol": "Tanatoforik displazi",
+              "sag": "Çok dar toraks, letal"
+            },
+            {
+              "sol": "Osteogenezis imperfekta",
+              "sag": "Kırılgan kemik, mavi sklera"
+            },
+            {
+              "sol": "Marfan sendromu",
+              "sag": "Uzun ince parmaklar, lens ektopisi"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Duchenne mi, Becker mi?",
+          "ifadeler": [
+            {
+              "metin": "BMD'de distrofin tamamen yoktur.",
+              "dogru": false,
+              "aciklama": "Tam eksiklik DMD'de görülür; BMD'de anormal molekül ağırlıklı distrofin vardır."
+            },
+            {
+              "metin": "Silinen ekzon sayısı arttıkça tablo her zaman ağırlaşır.",
+              "dogru": false,
+              "aciklama": "Belirleyici olan okuma çerçevesinin korunup korunmamasıdır."
+            },
+            {
+              "metin": "BMD'de kalp tutulumu DMD'ye göre daha ciddidir.",
+              "dogru": true,
+              "aciklama": "BMD'de klinik olarak belirgin kardiyomiyopati yaşla belirgin artar."
+            },
+            {
+              "metin": "DMD taşıyıcısı kadınlar hiçbir zaman belirti vermez.",
+              "dogru": false,
+              "aciklama": "Sağlam X tesadüfen inaktive olursa taşıyıcıda belirti çıkabilir."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Müsküler distrofiler ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Kaslarda gerçek hipertrofi vardır",
+            "B": "Distrofinin fazla yapılması sorumludur",
+            "C": "Duchenne en sık rastlanan formdur",
+            "D": "Becker en ağır seyirli formdur",
+            "E": "Kalıtım otozomal dominanttır"
+          },
+          "dogru": "C",
+          "cozum": "Duchenne çocukluk çağında en sık ve en ağır müsküler distrofidir; nedeni distrofin eksikliğidir, fazlalığı değil.",
+          "siklar": {
+            "A": "Kaslarda görülen kalınlaşma psödohipertrofidir; kas kalın görünür ama güçsüzdür, bu yüzden gerçek hipertrofi ifadesi yanlıştır.",
+            "B": "Hastalık distrofin fazlalığından değil eksikliğinden doğar; Duchenne'de distrofin tamamen ya da tama yakın yoktur.",
+            "C": "Duchenne müsküler distrofi çocukluk çağında en sık görülen formdur ve üç bin beş yüz erkek doğumda bir görülür; doğru ifade budur.",
+            "D": "Becker daha geç başlar, yavaş ilerler ve daha hafiftir; en ağır seyirli form Duchenne müsküler distrofidir.",
+            "E": "Duchenne ve Becker X'e bağlı resesif kalıtılır ve hastalık çoğunlukla erkek çocuklarda görülür; otozomal dominant değildir."
+          },
+          "ses_cozum": "Düşen, çocukluk çağında en sık görülen ve en ağır müsküler distrofidir. Kaslardaki kalınlaşma ise gerçek değil psödohipertrofidir. Bu bilgi daha önce sorulmuştur. Hastalığın nedeni distrofin eksikliğidir."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Aşağıdakilerden hangisi otozomal dominant hastalıklara örnek olarak verilemez?",
+          "secenekler": {
+            "A": "Duchenne müsküler distrofi",
+            "B": "Akondroplazi",
+            "C": "Marfan sendromu",
+            "D": "Treacher Collins sendromu",
+            "E": "Goldenhar sendromu"
+          },
+          "dogru": "A",
+          "cozum": "Duchenne X'e bağlı resesif geçer; akondroplazi, Marfan, Treacher Collins ve Goldenhar otozomal dominant kalıtılır.",
+          "siklar": {
+            "A": "Duchenne müsküler distrofi kadın taşıyıcılar aracılığıyla X'e bağlı resesif aktarılır; bu yüzden otozomal dominant örnek olamaz.",
+            "B": "Akondroplazi otozomal dominant geçer, ancak olguların çoğu babanın üreme hücrelerinde oluşan yeni mutasyonlara bağlıdır.",
+            "C": "Marfan sendromu fibrilin bir sentez bozukluğuyla gelişen otozomal dominant bir hastalıktır; olguların yaklaşık yüzde otuzu sporadiktir.",
+            "D": "Treacher Collins sendromu otozomal dominant kalıtılır; yarık damak, işitme kaybı ve çene ile elmacık kemiği az gelişimi verir.",
+            "E": "Goldenhar sendromu otozomal dominant kalıtılır; birinci ve ikinci faringeal arkın anormal gelişimine bağlı yüz asimetrisi görülür."
+          },
+          "ses_cozum": "Düşen müsküler distrofi iks kromozomuna bağlı resesif geçer, bu yüzden otozomal dominant örnek olamaz. Akondroplazi ve Marfan ise otozomal dominanttır. Bu kalıp daha önce sorulmuştur."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "FGFR3 grubu iskelet displazileri içinde letal seyreden ve çok dar toraksla giden hastalık hangisidir?",
+          "secenekler": {
+            "A": "Akondroplazi",
+            "B": "Hipokondroplazi",
+            "C": "Marfan sendromu",
+            "D": "Spondiloepifizyal displazi",
+            "E": "Tanatoforik displazi"
+          },
+          "dogru": "E",
+          "cozum": "Tanatoforik displazide çok kısa ekstremite ve çok dar toraks vardır; dar toraks solunumu bozar ve hastalık letaldir.",
+          "siklar": {
+            "A": "Akondroplazi FGFR3 grubundadır ama zekâ ve yaşam süresi normaldir; komplikasyonsuz olguda prognoz iyidir, letal değildir.",
+            "B": "Hipokondroplazi FGFR3 grubunun en hafif biçimidir; bulgular iki ile dört yaş arasında belirginleşir ve letal seyretmez.",
+            "C": "Marfan sendromu fibrilin bir kusuruyla gelişen bağ dokusu hastalığıdır; FGFR3 grubunda yer almaz ve uzun boyla gider.",
+            "D": "Spondiloepifizyal displazi konjenita tip iki kollajenopatidir; letal olmayan grupta yer alır ve FGFR3 grubuna ait değildir.",
+            "E": "Tanatoforik displazi FGFR3 grubunun letal üyesidir; çok dar toraks solunumu bozar ve bebekler erken dönemde kaybedilir."
+          },
+          "ses_cozum": "Tanatoforik displazide çok dar toraks solunumu bozar ve bebek erken dönemde kaybedilir. Akondroplazide ise yaşam süresi normaldir, hipokondroplazi en hafif biçimdir. Bu üçü ef ge ef er üç grubunu oluşturur."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Sık yeni mutasyonla ortaya çıkan, allelik heterojenite gösteren ve taşıyıcılarda da bulgu verebilen kas distrofisi hangisidir?",
+          "secenekler": {
+            "A": "Miyotonik distrofi",
+            "B": "Duchenne müsküler distrofi",
+            "C": "Osteogenezis imperfekta",
+            "D": "Fibrokondrogenezis",
+            "E": "Akondrogenezis tip 2"
+          },
+          "dogru": "B",
+          "cozum": "Duchenne'de olguların üçte biri de novo, aynı gende farklı mutasyonlar vardır ve sağlam X inaktive olursa taşıyıcıda belirti çıkar.",
+          "siklar": {
+            "A": "Miyotonik distrofi erişkinlerde daha sık görülen müsküler distrofidir; taşıyıcıda X inaktivasyonuyla belirti çıkması bu hastalığa ait değildir.",
+            "B": "Duchenne'de olguların üçte biri yeni mutasyondur, aynı distrofin geninde farklı mutasyonlar görülür ve taşıyıcı kadın da belirti verebilir.",
+            "C": "Osteogenezis imperfekta birinci tür kollajen kusuruna bağlı kemik kırılganlığıdır; bir kas distrofisi değildir ve distrofinle ilgisi yoktur.",
+            "D": "Fibrokondrogenezis otozomal resesif geçen letal bir iskelet displazisidir; kas distrofisi değildir ve taşıyıcıda belirti vermez.",
+            "E": "Akondrogenezis tip iki tip iki kollajen kusuruna bağlı letal bir iskelet displazisidir; kas distrofisi değildir."
+          },
+          "ses_cozum": "Yeni mutasyonun sık olması, aynı gende farklı mutasyonlar ve taşıyıcıda belirti birlikte Düşen müsküler distrofiyi gösterir. Miyotonik distrofi ise erişkinde daha sık görülen ayrı bir hastalıktır."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Bir erkek hastada ekzon 45–54 delesyonu okuma çerçevesini bozuyor. Ekzon 44–54 delesyonunda çerçeve korunuyor. İkinci hastada beklenen tablo hangisidir?",
+          "secenekler": {
+            "A": "Daha ağır DMD tablosu",
+            "B": "Hiç distrofin yapılmayan tablo",
+            "C": "Taşıyıcı kadın tablosu",
+            "D": "Daha hafif BMD benzeri tablo",
+            "E": "Akondroplazi benzeri tablo"
+          },
+          "dogru": "D",
+          "cozum": "Belirleyici olan silinen ekzon sayısı değil okuma çerçevesinin korunmasıdır; çerçeve korunursa BMD tipi distrofin yapılır ve tablo hafifler.",
+          "siklar": {
+            "A": "Daha çok ekzon silinse de okuma çerçevesi korunduğu için tablo ağırlaşmaz; ekzon sayısı tek başına şiddeti belirlemez.",
+            "B": "Çerçeve korunduğunda kısalmış ama işlevli BMD tipi distrofin yapılır; hiç distrofin yapılmayan tablo çerçevenin bozulduğu duruma uyar.",
+            "C": "Taşıyıcı kadın tablosu X inaktivasyonuyla ilgilidir; okuma çerçevesinin korunmasıyla açıklanan bir durum değildir ve bu hasta erkektir.",
+            "D": "Okuma çerçevesi korunduğunda BMD tipi distrofin oluşur ve Becker benzeri daha hafif bir tablo görülür; doğru yorum budur.",
+            "E": "Akondroplazi FGFR3 geniyle ilgili bir iskelet displazisidir; distrofin genindeki ekzon delesyonuyla hiçbir ilişkisi bulunmaz."
+          },
+          "ses_cozum": "Daha çok ekzon silinse bile okuma çerçevesi korunuyorsa Beker tipi distrofin yapılır ve tablo hafifler. Belirleyici olan ekzon sayısı değil, çerçevenin korunmasıdır. Çerçeve bozulursa ise Düşen tablosu ortaya çıkar."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Duchenne müsküler distrofi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Taşıyıcılar klinik fenotip sergilemez",
+            "B": "Allelik heterojenite görülür",
+            "C": "De novo mutasyonlar sık gözlenir",
+            "D": "X'e bağlı resesif kalıtılır",
+            "E": "Gowers belirtisi pozitiftir"
+          },
+          "dogru": "A",
+          "cozum": "Sağlam X tesadüfen inaktive olur ve mutasyonlu X aktif kalırsa taşıyıcı kadında da belirti görülür; bu yüzden ifade yanlıştır.",
+          "siklar": {
+            "A": "Kadında iki X'ten biri rastgele inaktive olur; sağlam X kapanırsa taşıyıcı da hastalık belirtisi gösterir, bu yüzden ifade yanlıştır.",
+            "B": "Distrofin geninde aynı lokus içinde farklı mutasyonlar görülür; bu allelik heterojenitedir ve Duchenne için doğru bir ifadedir.",
+            "C": "Duchenne olgularının üçte biri de novo mutasyona bağlıdır; büyük distrofin geninde yeni delesyonlar sık görülür, ifade doğrudur.",
+            "D": "Duchenne kadın taşıyıcılar aracılığıyla X'e bağlı resesif aktarılır ve erkek çocuklarda görülür; bu ifade doğrudur.",
+            "E": "Duchenne'li çocuk kalça ekstansör güçsüzlüğü nedeniyle yerden kalkarken ellerini uyluklarına dayar; Gowers belirtisi pozitiftir."
+          },
+          "ses_cozum": "Kadında sağlam iks tesadüfen inaktive olursa taşıyıcı da belirti gösterir; bu yüzden taşıyıcının hiç belirti vermediği ifadesi yanlıştır. Bu kalıp daha önce sorulmuştur. Hastalık iks kromozomuna bağlı resesif geçer."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Distrofin–glikoprotein kompleksinde sinyalizasyonu bozan ve zamanla onarım kapasitesini aşan miyofibril dejenerasyonuyla giden iskelet kası hastalığı hangisidir?",
+          "secenekler": {
+            "A": "Marfan sendromu (fibrilin 1)",
+            "B": "Osteogenezis imperfekta",
+            "C": "Miyotonik distrofi",
+            "D": "Duchenne–Becker distrofisi",
+            "E": "Tanatoforik displazi (FGFR3)"
+          },
+          "dogru": "D",
+          "cozum": "Distrofin kas lifinde hücre iskeletini zara bağlar; DMD ve BMD'de eksikliği ya da kusuru kas liflerinin zamanla bozulmasına yol açar.",
+          "siklar": {
+            "A": "Marfan sendromu fibrilin bir kusuruyla bağ dokusunu etkiler; iskelet, aort ve göz bulguları verir, distrofin kompleksiyle ilgili değildir.",
+            "B": "Osteogenezis imperfekta birinci tür kollajenin kusurudur ve kemik kırılganlığı yapar; kas lifinde distrofin kompleksini etkilemez.",
+            "C": "Miyotonik distrofi erişkinde daha sık görülen ayrı bir müsküler distrofidir; distrofin eksikliğine bağlı kas lifi bozulması onu tanımlamaz.",
+            "D": "Duchenne ve Becker'de distrofinin yokluğu ya da kusuru hücre iskeleti ile zar bağlantısını bozar ve kas lifleri zamanla dejenere olur.",
+            "E": "Tanatoforik displazi FGFR3 grubundan letal bir iskelet displazisidir; kas lifi değil kemik büyümesi etkilenir."
+          },
+          "ses_cozum": "Distrofin kas lifinde hücre iskeletini hücre zarına bağlar. Düşen ve Bekerde bu protein yoktur ya da kusurludur, kas lifleri zamanla bozulur. Bu tablo daha önce sorulmuştur."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Ailede öykü olmayan bir yenidoğanda orantısız boy kısalığı ve ekstremitelerin gövdeye yakın kesimlerinde kısalık var; zekâ gelişimi normal seyrediyor. En olası tanı ve en doğru yorum hangisidir?",
+          "secenekler": {
+            "A": "Tanatoforik displazi; erken dönemde letal",
+            "B": "Akondroplazi; çoğu de novo mutasyon",
+            "C": "Marfan sendromu; fibrilin kusuru",
+            "D": "Becker distrofisi; X'e bağlı resesif",
+            "E": "Fibrokondrogenezis; otozomal resesif"
+          },
+          "dogru": "B",
+          "cozum": "Gövdeye yakın ekstremite kısalığı ve normal zekâ akondroplaziyi düşündürür; çoğu de novo olduğundan aile öyküsünün olmaması tanıyı dışlamaz.",
+          "siklar": {
+            "A": "Tanatoforik displazide çok kısa ekstremite ve çok dar toraks vardır, bebek erken dönemde kaybedilir; normal seyreden gelişime uymaz.",
+            "B": "Akondroplazide ekstremitelerin gövdeye yakın kesimleri kısadır, zekâ normaldir ve olguların çoğu de novo mutasyon olduğu için aile öyküsü olmayabilir.",
+            "C": "Marfan sendromunda boy uzundur ve parmaklar ince uzundur; orantısız boy kısalığı bu sendromun bulgusu değildir.",
+            "D": "Becker müsküler distrofi kas hastalığıdır ve bulgular ortalama on bir yaşında başlar; yenidoğanda iskelet kısalığı yapmaz.",
+            "E": "Fibrokondrogenezis letal bir iskelet displazisidir; ileri derecede kısa uzun kemikler görülür ve normal seyreden gelişimle bağdaşmaz."
+          },
+          "ses_cozum": "Gövdeye yakın ekstremite kısalığı ve normal zekâ akondroplaziyi düşündürür. Olguların çoğu yeni mutasyon olduğu için aile öyküsünün olmaması tanıyı dışlamaz. Zekâ ve yaşam süresi de normaldir."
+        }
+      ]
+    }
+  ]
+}

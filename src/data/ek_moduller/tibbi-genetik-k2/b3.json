@@ -1,0 +1,738 @@
+{
+ "no": 3,
+ "baslik": "Davranış Genetiği",
+ "ozet": "Otizm, mental retardasyon sendromları, şizofreni, alkol alelleri ve Tourette sendromunda sorulmuş ve sorulabilecek bilgiler.",
+ "konular": [
+  {
+   "id": "3a",
+   "baslik": "Otizm ve mental retardasyon",
+   "ozet": "Otizmin tanımı, yöntemler, yedi q bölgesi; mental retardasyonun tanımı ve en iyi bilinen dört sendrom.",
+   "gorsel": "3a.svg",
+   "gorsel_alt": "Solda yedinci kromozomda işaretli 7q bölgesi, sağda en iyi bilinen dört mental retardasyon sendromu ve dışarıda Turner.",
+   "bolumler": [
+    {
+     "baslik": "Otizm nasıl bir hastalık?",
+     "ekran": "Otizm, merkezi sinir sisteminin gelişimsel bir bozukluğudur ve üç öğeyle tanımlanır.\n\n- **Sosyal etkileşim:** karşılıklı ilişki kurmada bozukluk\n- **İletişim:** dil, konuşma ve sözel olmayan iletişimde gerilik\n- **Stereotipik hareketler:** sallanma, kapı çarpma gibi tekrarlayıcı davranışlar\n- **Eşlik eden sendromlar:** Frajil X, tüberoz skleroz, fenilketonüri, Williams\n- **Asperger sendromu:** sosyal güçlük ve tekrar var, zekâ normal ya da üstünde\n\n> [!IMPORTANT] Otizmin üç ayağı: sosyal etkileşim + iletişim + tekrarlayıcı hareket.",
+     "ses": [
+      "Otizm, merkezi sinir sisteminin gelişimsel bir bozukluğudur ve tanımı üç ayak üzerinde durur.",
+      "Birincisi sosyal etkileşimde bozukluk, ikincisi dil, konuşma ve sözel olmayan iletişimde geriliktir.",
+      "Üçüncüsü tekrarlayıcı, yani stereotipik hareketlerdir; şiddetli sallanma ve kapı çarpma buna örnektir.",
+      "Nedenleri tek değildir; genetik, doğumla ilgili, nöroanatomik, nörokimyasal, immün ve çevre etkenleri sayılır.",
+      "Otizm Frajil iks sendromu, tüberoz skleroz, fenilketonüri ve Williams sendromuyla birlikte görülebilir.",
+      "Asperger sendromunda da sosyal güçlük ve tekrarlayıcı davranış vardır, ama zekâ normal ya da ortalamanın üzerindedir."
+     ]
+    },
+    {
+     "baslik": "Yöntemler ve duyarlı gen aramanın üç yolu",
+     "ekran": "Davranışın kalıtımı birkaç yöntemle incelenir.\n\n- **Yöntemler:** pedigri ve bağlantı analizi, rekombinant DNA, ikiz metodu\n- **Tek yumurta ikizi:** kalıtım aynı, aradaki fark çevreden gelir\n- **Otizmde üç yol:** kromozom anomalisi, ilişki çalışması, bağlantı analizi\n- **İlişki çalışması:** alel hastalarda şansla beklenenden sık mı?\n- **Klonlama:** protein biliniyorsa fonksiyonel, bilinmiyorsa pozisyonel\n\n> [!IMPORTANT] Daha önce sorulmuş: ikiz, ilişki, bağlantı yöntemdir; mutasyon analizi değildir.",
+     "ses": [
+      "Davranış genetiğinde pedigri ve bağlantı analizi, rekombinant de en a analizleri ve ikiz metodu kullanılır.",
+      "Tek yumurta ikizlerinin kalıtımı aynı olduğundan aralarındaki fark çevreden kaynaklanır.",
+      "Otizmde duyarlı gen aramanın üç yolu kromozom anomalilerinin saptanması, ilişki çalışmaları ve genetik bağlantı analizidir.",
+      "İlişki çalışmasında bir alelin hastalarda şansla beklenenden sık olup olmadığına bakılır.",
+      "Aranan genin proteini biliniyorsa fonksiyonel, bilinmiyorsa pozisyonel klonlama yapılır.",
+      "Bu bilgi daha önce sorulmuştu: ikiz, ilişki ve bağlantı çalışmaları yöntemdir, mutasyon analizi listede yoktur."
+     ]
+    },
+    {
+     "baslik": "Yedi q bölgesi ve bağlantı analizi",
+     "ekran": "Otistik çocuklarda haritalama çalışmaları tek bölgede toplanır.\n\n- **En duyarlı alan:** yedinci kromozomun uzun kolu, 7q bölgesi\n- **Aday genler:** bölgedeki genler sorumlu olabilir, kesin neden değildir\n- **Parasentrik inversiyon:** üç kardeşte anneden kalıtılan 7q inversiyonu\n- **Bağlantı analizi:** yakın genler birlikte kalıtılır; ailede birden fazla hasta gerekir\n- **İkizler:** monozigotlarda konkordans dizigotlardan yüksek\n\n> [!IMPORTANT] Otizmde en duyarlı lokus 7q bölgesidir.",
+     "ses": [
+      "Otistik çocuklarda yapılan haritalama çalışmalarında en duyarlı alan yedinci kromozomun uzun kolu, yani yedi q bölgesidir.",
+      "Bu bölgedeki genlerin otizmden sorumlu olabileceği bildirilmiştir; bunlar kesin neden değil, aday genlerdir.",
+      "Üç kardeşin annelerinden kalıtılan yedi q bölgesinde parasentrik inversiyon taşıdığı da bildirilmiştir.",
+      "Bağlantı analizinde aynı kromozomda birbirine yakın iki gen gametlere birlikte gitme eğilimi gösterir.",
+      "Bu çalışma için ailede birden fazla etkilenmiş kişi gerekir.",
+      "Otizmde ikiz çalışmalarında monozigotik ikizlerin konkordansı dizigotik ikizlerden yüksektir."
+     ]
+    },
+    {
+     "baslik": "Mental retardasyon ne demek?",
+     "ekran": "Mental retardasyon, yani entelektüel yetersizlik, iki koşulla tanımlanır.\n\n- **Düşük IQ:** ortalamanın anlamlı derecede altında, IQ < 70–75\n- **Uyum becerileri:** iletişim, kendine bakım gibi on alandan en az ikisinde sınırlılık\n- **Sıklık:** toplumun yaklaşık %3'ü; ağır formlar her eğitim düzeyinde\n- **Dereceler:** hafif 50–70, orta 35–50, ağır 20–35, çok ağır < 20\n- **Neden:** olguların %50'sinde bilinmez\n\n> [!IMPORTANT] Tanı için düşük IQ tek başına yetmez.",
+     "ses": [
+      "Mental retardasyon, entelektüel yetersizlik olarak da adlandırılır.",
+      "Zekâ bölümü ortalamanın anlamlı derecede altında, yetmiş ile yetmiş beşin altındadır.",
+      "Ama tanı için iletişim, kendine bakım gibi on beceri alanından en az ikisinde de sınırlılık gerekir.",
+      "Toplumun yaklaşık yüzde üçünde görülür; hafif formlar düşük sosyoekonomik gruplarla, ağır formlar her eğitim düzeyiyle ilişkilidir.",
+      "Hafif derece elli ile yetmiş, orta otuz beş ile elli, ağır yirmi ile otuz beş, çok ağır yirminin altıdır.",
+      "Olguların yüzde ellisinde neden bilinmez; tek gen hastalıkları yüzde on beş, kromozomal anormallikler yüzde ondur."
+     ]
+    },
+    {
+     "baslik": "En iyi bilinen dört sendrom",
+     "ekran": "Bugün yaklaşık 750 genetik hastalık mental retardasyonla ilişkilendirilmiştir.\n\n- **Down sendromu:** genetik mental retardasyonun en sık nedeni\n- **Williams sendromu:** düşük IQ'ya karşın akıcı konuşma\n- **Frajil X sendromu:** X kromozomu ucunda kırılgan bölge\n- **Prader-Willi sendromu:** hiperfaji, yani aşırı yeme\n\n> [!IMPORTANT] Daha önce sorulmuş: Turner sendromu bu dört sendrom arasında yoktur.",
+     "ses": [
+      "Bugün yaklaşık yedi yüz elli farklı genetik hastalık mental retardasyonla ilişkilendirilmiştir.",
+      "Bunların en iyi bilinenleri dört tanedir.",
+      "Down sendromu, Williams sendromu, Frajil iks sendromu ve Prader Villi sendromu.",
+      "Bu dört adı ezbere söyleyebilmen yeterli; gen ayrıntısına girmene gerek yok.",
+      "Bu bilgi daha önce olumsuz kökle sorulmuştu.",
+      "Mental retardasyon gösteren sendromlardan hangisinin olmadığı sorulmuş, cevap Turner sendromu olmuştu.",
+      "Listede olmayan ad, olumsuz kökün cevabıdır."
+     ]
+    },
+    {
+     "baslik": "Dört sendromu birbirinden ayırmak",
+     "ekran": "Her sendromun akılda kalan bir davranış ipucu vardır.\n\n- **Down:** 21. kromozom trizomisi; IQ 20–85, dil geri, görsel hafıza daha iyi\n- **Williams:** IQ 50–60; zengin kelime hazinesi, sese aşırı duyarlılık, kaygı\n- **Prader-Willi:** hiperfaji, obsesyon, kompülsiyon, ağlama-gülme nöbetleri\n- **Frajil X:** X ucunda kırılgan bölge, büyük kulaklar\n\n> [!NOTE] Down'da dil geri, Williams'ta konuşma akıcıdır.",
+     "ses": [
+      "Down sendromunda yirmi birinci kromozomun trizomisi vardır ve zekâ bölümü yirmi ile seksen beş arasında değişir.",
+      "Down sendromunda dil geridir, ama görsel hafıza işitsel hafızadan biraz daha iyidir.",
+      "Williams sendromunda zekâ bölümü genellikle elli ile altmış arasındadır.",
+      "Buna karşın kelime hazinesi zengin, konuşma akıcıdır; sese aşırı duyarlılık ve kaygı da görülür.",
+      "Prader Villi sendromunda aşırı yeme yani hiperfaji, obsesyonlar, kompülsiyonlar ve ağlama gülme nöbetleri öne çıkar.",
+      "Frajil iks sendromunda X kromozomunun ucunda kırılgan bir bölge ve büyük kulaklar dikkati çeker."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "SİT + DO-WİL-FRA-PRA",
+    "acilim": "Otizm: Sosyal · İletişim · Tekrar — MR sendromları: Down · Williams · Frajil X · Prader-Willi",
+    "not": "Otizmin üç ayağını ve en iyi bilinen dört sendromu birlikte hatırlatır."
+   },
+   "yap": [
+    "Otizmi üç öğeyle tanımla",
+    "Otizmde en duyarlı bölgeyi 7q diye bil",
+    "Dört MR sendromunu adıyla say",
+    "MR tanısında iki beceri alanı koşulunu hatırla"
+   ],
+   "yapma": [
+    "Mutasyon analizini yöntem listesine ekleme",
+    "Turner'ı dört sendroma katma",
+    "Williams'ta konuşmayı geri sanma",
+    "Aday genleri kesin neden diye anma"
+   ],
+   "spotlar": [
+    {
+     "metin": "Tanım: **sosyal etkileşim bozukluğu**, iletişim geriliği ve **stereotipik** hareketler.",
+     "ses": "Otizmin tanımı sosyal etkileşim bozukluğu, iletişim geriliği ve tekrarlayıcı hareketlerden oluşur."
+    },
+    {
+     "metin": "Otizmde en duyarlı alan **7q bölgesidir**.",
+     "ses": "Otistik çocuklarda en duyarlı alan yedinci kromozomun uzun kolu, yani yedi q bölgesidir."
+    },
+    {
+     "metin": "Davranış genetiği yöntemleri: **ikiz**, **ilişki** ve **bağlantı** çalışmaları; mutasyon analizi değil.",
+     "ses": "İkiz, ilişki ve bağlantı çalışmaları yöntemdir; mutasyon analizi bu listede yer almaz."
+    },
+    {
+     "metin": "Mental retardasyon: **IQ < 70–75** ve en az **iki beceri alanında** sınırlılık.",
+     "ses": "Mental retardasyonda zekâ bölümü yetmiş ile yetmiş beşin altındadır ve en az iki beceri alanında sınırlılık vardır."
+    },
+    {
+     "metin": "En iyi bilinenler: **Down, Williams, Frajil X, Prader-Willi**.",
+     "ses": "En iyi bilinen dört sendrom Down, Williams, Frajil iks ve Prader Villi sendromlarıdır."
+    },
+    {
+     "metin": "**Turner sendromu** bu dört sendrom arasında değildir.",
+     "ses": "Turner sendromu en iyi bilinen dört mental retardasyon sendromu arasında yer almaz."
+    },
+    {
+     "metin": "**Down sendromu** genetik mental retardasyonun en sık nedenidir.",
+     "ses": "Down sendromu genetik mental retardasyonun en sık nedenidir."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "esle",
+     "baslik": "Sendromu ipucuyla eşle",
+     "ciftler": [
+      {
+       "sol": "Down sendromu",
+       "sag": "21. kromozom trizomisi"
+      },
+      {
+       "sol": "Williams sendromu",
+       "sag": "Akıcı konuşma, zengin kelime"
+      },
+      {
+       "sol": "Prader-Willi sendromu",
+       "sag": "Hiperfaji"
+      },
+      {
+       "sol": "Frajil X sendromu",
+       "sag": "X ucunda kırılgan bölge"
+      }
+     ]
+    },
+    {
+     "tur": "dogru_yanlis",
+     "baslik": "Doğru mu, yanlış mı?",
+     "ifadeler": [
+      {
+       "metin": "Otizmde en duyarlı bölge 7q bölgesidir.",
+       "dogru": true,
+       "aciklama": "Genetik haritalama çalışmaları yedinci kromozomun uzun koluna yakınsar."
+      },
+      {
+       "metin": "Mutasyon analizi davranış genetiğinin yöntemlerindendir.",
+       "dogru": false,
+       "aciklama": "Yöntemler ikiz, ilişki ve bağlantı çalışmalarıdır; mutasyon analizi sayılmaz."
+      },
+      {
+       "metin": "Bağlantı analizi için ailede tek etkilenmiş kişi yeterlidir.",
+       "dogru": false,
+       "aciklama": "Ailede birden fazla etkilenmiş kişi gerekir."
+      },
+      {
+       "metin": "Turner sendromu en iyi bilinen dört MR sendromundandır.",
+       "dogru": false,
+       "aciklama": "Dört sendrom Down, Williams, Frajil X ve Prader-Willi'dir."
+      },
+      {
+       "metin": "Down sendromu genetik mental retardasyonun en sık nedenidir.",
+       "dogru": true,
+       "aciklama": "Down sendromu yirmi birinci kromozom trizomisidir ve en sık genetik nedendir."
+      }
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "Davranış genetiği çalışmalarında aşağıdakilerden hangisi kullanılan yöntemlerden biri değildir?",
+     "secenekler": {
+      "A": "İkiz çalışmaları",
+      "B": "Mutasyon analizi",
+      "C": "İlişki çalışmaları",
+      "D": "Bağlantı analizi",
+      "E": "Pedigri incelemesi"
+     },
+     "dogru": "B",
+     "cozum": "Davranış genetiğinde ikiz, ilişki ve bağlantı çalışmaları ile pedigri kullanılır; mutasyon analizi yöntem listesinde yer almaz.",
+     "siklar": {
+      "A": "İkiz çalışmaları tek ve çift yumurta ikizlerini karşılaştırır, moleküler yöntemlerle birlikte kullanılır ve davranış genetiğinin temel yöntemidir.",
+      "B": "Mutasyon analizi genetikle ilgili bir kavram olsa da davranış genetiğinin yöntem listesinde sayılmaz, bu yüzden olumsuz kökün aradığı cevaptır.",
+      "C": "İlişki çalışmaları bir alelin hastalarda şansla beklenenden daha sık bulunup bulunmadığına bakar ve otizm araştırmalarında kullanılan bir yöntemdir.",
+      "D": "Bağlantı analizi etkilenmiş aile üyelerinde belirteç ile hastalığın birlikte geçişini izler ve pedigriyle birlikte yöntemler arasında yer alır.",
+      "E": "Pedigri ailedeki bireylerin soy ağacıdır; bağlantı analiziyle birlikte davranışın kalıtımını incelemede kullanılan ilk yöntem grubudur."
+     },
+     "ses_cozum": "Bu bilgi daha önce sorulmuştu. İkiz, ilişki ve bağlantı çalışmaları ile pedigri yöntemdir. Mutasyon analizi genetik bir kavram gibi görünse de yöntem listesinde yoktur. Bunu ezber bir liste olarak aklında tut."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "Otistik çocuklarda yapılan genetik haritalama çalışmalarında en duyarlı alan hangisidir?",
+     "secenekler": {
+      "A": "13q bölgesi",
+      "B": "11q bölgesi",
+      "C": "7q bölgesi",
+      "D": "X kromozomu ucu",
+      "E": "21. kromozom"
+     },
+     "dogru": "C",
+     "cozum": "Otistik çocuklarda genetik haritalama çalışmalarında en duyarlı alan yedinci kromozomun uzun kolu, yani 7q bölgesidir.",
+     "siklar": {
+      "A": "On üçüncü kromozomun uzun kolu bağlantı tablosunda en yüksek değeri taşır ama haritalamada en duyarlı alan olarak bildirilen bölge değildir.",
+      "B": "On birinci kromozomun uzun kolu şizofreni ve psikotik bozukluklarla ilişkili mutasyonlarla anılır, otizmin en duyarlı bölgesi değildir.",
+      "C": "Yedinci kromozomun uzun kolu genom taramalarının çoğunda anılır ve otizmde en duyarlı alan olarak bildirilen bölgedir.",
+      "D": "X kromozomunun ucundaki kırılgan bölge Frajil X sendromuna aittir; otizmle birlikte görülebilir ama haritalamanın en duyarlı alanı değildir.",
+      "E": "Yirmi birinci kromozomun trizomisi Down sendromunu oluşturur ve zihinsel yetersizlikle ilişkilidir, otizm haritalamasında öne çıkan bölge değildir."
+     },
+     "ses_cozum": "Otizmde haritalama çalışmaları yedinci kromozomun uzun koluna, yani yedi q bölgesine yakınsar. On üç q bağlantı tablosunda yüksek görünse de en duyarlı alan yedi q bölgesidir."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Aşağıdakilerden hangisi mental retardasyon gösteren en iyi bilinen sendromlardan değildir?",
+     "secenekler": {
+      "A": "Down sendromu",
+      "B": "Williams sendromu",
+      "C": "Prader-Willi sendromu",
+      "D": "Frajil X sendromu",
+      "E": "Turner sendromu"
+     },
+     "dogru": "E",
+     "cozum": "En iyi bilinen mental retardasyon sendromları Down, Williams, Frajil X ve Prader-Willi'dir; Turner sendromu bu listede yer almaz.",
+     "siklar": {
+      "A": "Down sendromu yirmi birinci kromozom trizomisidir ve genetik mental retardasyonun en sık nedeni olarak listenin başındadır.",
+      "B": "Williams sendromu düşük zekâya karşın akıcı konuşmayla bilinir ve en iyi bilinen dört mental retardasyon sendromundan biridir.",
+      "C": "Prader-Willi sendromu aşırı yeme ve takıntılı davranışlarla seyreder, mental retardasyonla ilişkili dört sendrom arasında yer alır.",
+      "D": "Frajil X sendromu X kromozomu ucundaki kırılgan bölgeyle tanınır ve en iyi bilinen mental retardasyon sendromlarındandır.",
+      "E": "Turner sendromu en iyi bilinen dört mental retardasyon sendromu listesinde yer almaz; olumsuz kökün aradığı cevap budur."
+     },
+     "ses_cozum": "Bu bilgi daha önce sorulmuştu ve cevap Turner sendromuydu. Down, Williams, Frajil iks ve Prader Villi en iyi bilinen dört sendromdur; Turner bu listede yoktur."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "Aşağıdakilerden hangisi mental retardasyon gösteren en iyi bilinen sendromlardan biridir?",
+     "secenekler": {
+      "A": "Prader-Willi sendromu",
+      "B": "Turner sendromu",
+      "C": "Huntington koresi",
+      "D": "Tourette sendromu",
+      "E": "Asperger sendromu"
+     },
+     "dogru": "A",
+     "cozum": "En iyi bilinen dört sendrom Down, Williams, Frajil X ve Prader-Willi'dir; diğer seçenekler bu listede yer almaz.",
+     "siklar": {
+      "A": "Prader-Willi sendromu aşırı yeme ve takıntılarla seyreder ve en iyi bilinen dört mental retardasyon sendromundan biridir.",
+      "B": "Turner sendromu en iyi bilinen dört mental retardasyon sendromu arasında yer almaz; daha önce olumsuz kökle tam bu yüzden sorulmuştu.",
+      "C": "Huntington koresi otozomal dominant geçişli, kore ile seyreden bir hastalıktır; en iyi bilinen mental retardasyon sendromları arasında sayılmaz.",
+      "D": "Tourette sendromunun ana belirtisi tiklerdir; mental retardasyonla anılan en iyi bilinen dört sendrom listesinde yer almaz.",
+      "E": "Asperger sendromunda zekâ normal ya da ortalamanın üzerinde olabilir; bu yüzden mental retardasyon sendromu olarak sayılmaz."
+     },
+     "ses_cozum": "Bu bilgi daha önce ters yönden sorulmuştu. En iyi bilinen dört sendrom Down, Williams, Frajil iks ve Prader Villi sendromudur; listedeki tek ad Prader Villi sendromudur."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Zekâ bölümü 65 olan bir çocukta mental retardasyon tanısı için ayrıca hangisi gerekir?",
+     "secenekler": {
+      "A": "Kromozom anomalisinin gösterilmesi",
+      "B": "Konvülsiyon öyküsü",
+      "C": "Ailede benzer bir olgu",
+      "D": "En az iki beceri alanında sınırlılık",
+      "E": "Kendine zarar verme davranışı"
+     },
+     "dogru": "D",
+     "cozum": "Mental retardasyon tanısı için IQ'nun 70–75 altında olması yetmez; on beceri alanından en az ikisinde sınırlılık da gerekir.",
+     "siklar": {
+      "A": "Kromozom anomalisi nedenlerden yalnız yüzde onluk bir grubu açıklar; tanı için bir nedenin gösterilmesi gerekmez.",
+      "B": "Konvülsiyonlar mental retardasyona eşlik edebilen bir bulgudur, ancak tanı koymak için aranan zorunlu bir koşul değildir.",
+      "C": "Aile öyküsü tanı ölçütü değildir; ağır formlar her ailede görülebilir ve olguların yarısında neden bilinmez.",
+      "D": "Düşük zekâ bölümüne ek olarak iletişim, kendine bakım gibi on alandan en az ikisinde sınırlılık bulunması tanının ikinci koşuludur.",
+      "E": "Kendine zarar verme hastaların yalnız yüzde beş ile on yedisinde görülür; tanı için zorunlu bir bulgu değildir."
+     },
+     "ses_cozum": "Zekâ bölümünün düşük olması tek başına yetmez. On beceri alanından en az ikisinde sınırlılık da olmalıdır; diğer bulgular eşlik edebilir ama tanı koşulu değildir. Bu iki koşulu birlikte hatırla."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Zekâ bölümü düşük olmasına karşın kelime hazinesi zengin ve konuşması akıcı olan bir çocukta en olası sendrom hangisidir?",
+     "secenekler": {
+      "A": "Williams sendromu",
+      "B": "Prader-Willi sendromu",
+      "C": "Down sendromu",
+      "D": "Frajil X sendromu",
+      "E": "Turner sendromu"
+     },
+     "dogru": "A",
+     "cozum": "Williams sendromunda IQ 50–60 olmasına karşın kelime hazinesi zengindir ve konuşma akıcıdır; Down sendromunda ise dil geridir.",
+     "siklar": {
+      "A": "Williams sendromunda zekâ düşük olsa da kelime hazinesi zengin, konuşma akıcıdır; anlatılan çocuğa en iyi uyan sendrom budur.",
+      "B": "Prader-Willi sendromu aşırı yeme, obsesyon ve kompülsiyonlarla öne çıkar; zengin kelime hazinesi bu sendromun ipucu değildir.",
+      "C": "Down sendromunda dil kabiliyetinde gerilik ve sözel dil bilgisinde aşırı zorluk vardır; akıcı konuşma bu sendroma uymaz.",
+      "D": "Frajil X sendromu X kromozomu ucundaki kırılgan bölge ve büyük kulaklarla tanınır; akıcı konuşma onun ayırıcı ipucu değildir.",
+      "E": "Turner sendromu en iyi bilinen mental retardasyon sendromları arasında yer almaz ve bu tabloyu açıklayan sendrom değildir."
+     },
+     "ses_cozum": "Düşük zekâya karşın akıcı konuşma ve zengin kelime hazinesi Williams sendromunu düşündürür. Down sendromunda ise tam tersine dil geridir. Bu karşıtlık iki sendromu ayırmanın en kolay yoludur."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Otizmde yedi q bölgesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yedinci kromozomun kısa koludur",
+      "B": "Bölgedeki genler kesin neden olarak kanıtlanmıştır",
+      "C": "Üç kardeşte anneden geçen inversiyon bildirilmiştir",
+      "D": "Yalnız Asperger sendromunda saptanmıştır",
+      "E": "Genom taramalarında anılmayan bir bölgedir"
+     },
+     "dogru": "C",
+     "cozum": "Ashley Koch ve arkadaşları üç kardeşin annelerinden kalıtılan 7q bölgesinde parasentrik inversiyon taşıdığını bildirmiştir.",
+     "siklar": {
+      "A": "Yedi q, yedinci kromozomun uzun koludur; kısa kol p harfiyle gösterilir ve otizmin en duyarlı alanı olarak anılmaz.",
+      "B": "Bu bölgedeki genlerin otizmden sorumlu olabileceği bildirilmiştir; bunlar kesinleşmiş neden değil, yalnızca aday genlerdir.",
+      "C": "Üç kardeşin annelerinden kalıtılan yedi q bölgesinde parasentrik inversiyon taşıdığı bildirilmiştir; bu bilgi bölgeyle ilgili doğru ifadedir.",
+      "D": "Yedi q bölgesi otistik çocuklarda yapılan haritalama çalışmalarında saptanmıştır; yalnız Asperger sendromuyla sınırlı bir bulgu değildir.",
+      "E": "Genom tarama çalışmalarının dokuzundan beşinde yedi q anılır; bu yüzden anılmayan bölge demek bilgiyle çelişir."
+     },
+     "ses_cozum": "Üç kardeşte anneden kalıtılan yedi q parasentrik inversiyonu bildirilmiştir. Bölgedeki genler ise yalnız aday gendir; kesin neden diyen seçenek bu yüzden yanlıştır. Bölge yedinci kromozomun uzun koludur."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Down – dil kabiliyetinde gerilik",
+      "B": "Williams – sese aşırı duyarlılık",
+      "C": "Prader-Willi – hiperfaji",
+      "D": "Frajil X – büyük kulaklar",
+      "E": "Down – görsel hafıza işitselden kötü"
+     },
+     "dogru": "E",
+     "cozum": "Down sendromunda kısa süreli hafıza sorunlarına karşın görsel hafıza işitsel hafızadan biraz daha iyidir.",
+     "siklar": {
+      "A": "Down sendromunda dil kabiliyetinde gerilik ve sözel dil bilgisinde aşırı zorluk görülür; bu eşleştirme doğrudur.",
+      "B": "Williams sendromunda sese karşı aşırı duyarlılık dikkat çeken bir bulgudur; bu eşleştirme bilgiyle uyumludur.",
+      "C": "Prader-Willi sendromunda çoğu hastada aşırı yeme isteği yani hiperfaji görülür; bu eşleştirme bilgiyle uyumlu ve doğrudur.",
+      "D": "Frajil X sendromlu çocuklarda büyük kulaklar ve entelektüel yetersizlik anılır; bu eşleştirme bilgiyle uyumlu ve doğrudur.",
+      "E": "Down sendromunda görsel hafıza işitsel hafızadan biraz daha iyidir; ifade bunu tersine çevirdiği için yanlış eşleştirmedir."
+     },
+     "ses_cozum": "Down sendromunda görsel hafıza işitsel hafızadan biraz daha iyidir. Bu ilişkiyi tersine çeviren ifade yanlış eşleştirmedir; diğerleri sendromların bilinen ipuçlarıdır. Ayırıcı ipuçlarını sendrom adıyla birlikte ezberle."
+    }
+   ]
+  },
+  {
+   "id": "3b",
+   "baslik": "Şizofreni, alkol bağımlılığı ve Tourette sendromu",
+   "ozet": "Şizofreninin tablosu ve genetiği, asetaldehit alelleri, Tourette sendromunun tanımı ve genetiği.",
+   "gorsel": "3b.svg",
+   "gorsel_alt": "Şizofreni, alkol metabolizması basamakları ve Tourette sendromundaki motor ve vokal tikler üç kutuda.",
+   "bolumler": [
+    {
+     "baslik": "Şizofreni nasıl bir hastalık?",
+     "ekran": "Şizofreni genç erişkinlikte başlayan, aile riski belirgin bir hastalıktır.\n\n- **Başlangıç:** genelde 15–35 yaş; erkeklerde daha erken\n- **Yaşam boyu prevalans:** %1\n- **Monozigotik ikiz:** birinde varsa diğerinde risk %47\n- **Ebeveyn:** biri hastaysa %12, ikisi hastaysa %39\n\n> [!IMPORTANT] Monozigotik ikizde risk %47; tek ebeveynde %12, iki ebeveynde %39.",
+     "ses": [
+      "Şizofreni genelde on beş ile otuz beş yaşları arasında başlar.",
+      "Erkeklerde daha erken başlangıçlıdır.",
+      "Yaşam boyu prevalansı yüzde birdir, yani toplumun yaklaşık yüzde biri yaşamı boyunca hastalanır.",
+      "Monozigotik ikizlerin birinde şizofreni varsa diğerinde görülme riski yüzde kırk yedidir.",
+      "Bir ebeveynde şizofreni varsa sonraki nesle geçme olasılığı yüzde on ikidir.",
+      "Her iki ebeveynde varsa bu olasılık yüzde otuz dokuza çıkar.",
+      "Bu sayılar şizofrenide genetik katkının güçlü olduğunu gösterir."
+     ]
+    },
+    {
+     "baslik": "Şizofreninin belirtileri",
+     "ekran": "Şizofreninin karakteristik belirtileri beş başlıkta toplanır.\n\n- **Sanrı:** aksi kanıtlansa da ısrar edilen yanlış inanç\n- **Varsanı:** uyaran olmadan algılama; işitsel, görsel, koku, tat, temas\n- **Dezorganizasyon:** düzensiz konuşma ve davranış; taşkınlık, donakalım\n- **Negatif belirtiler:** duygu ve istek gibi işlevlerin azalması\n\n> [!NOTE] Sanrı yanlış inanç, varsanı yanlış algıdır.",
+     "ses": [
+      "Şizofreninin karakteristik belirtileri sanrı, varsanı, dezorganize konuşma, dezorganize davranış ve negatif belirtilerdir.",
+      "Sanrı, yani hezeyan, aksi kanıtlansa da kişinin ısrar ettiği yanlış inançtır.",
+      "Varsanı, yani halüsinasyon, bir uyaran olmadan gerçekleşen algılamadır.",
+      "Varsanılar işitsel, görsel, koku, tat ya da temas alanında olabilir.",
+      "Dezorganize davranışlar taşkınlık, hareket tekrarları ve donakalımdır.",
+      "Negatif belirtiler ise duygu ve istek gibi normalde bulunan işlevlerin azalmasıdır.",
+      "Sanrıyı inançla, varsanıyı algıyla eşleştirirsen karıştırmazsın."
+     ]
+    },
+    {
+     "baslik": "Şizofrenide genetik altyapı",
+     "ekran": "Şizofreni tek bir kromozoma bağlı değildir; birçok gen rol oynar.\n\n- **Kromozomlar:** 2, 5, 9, 13, 16, 17, 19 ve X kromozomunda değişiklikler\n- **11q21–22:** bu bölgedeki mutasyonlar şizofreni ve psikotik bozukluklarla ilişkili\n- **HLA A9:** bu alele sahip olanlarda şizofreniyle ilişki bildirilmiş\n\n> [!IMPORTANT] Şizofreni poligenik bir hastalıktır; 11q21–22 ve HLA A9 akılda kalsın.",
+     "ses": [
+      "Şizofreninin iki, beş, dokuz, on üç, on altı, on yedi, on dokuz numaralı kromozomlarda ve iks kromozomunda değişikliklerle ortaya çıktığı bildirilmiştir.",
+      "Bu çokluk, şizofreninin birçok genin rol oynadığı bir hastalık olduğunu gösterir.",
+      "On birinci kromozomun uzun kolundaki yirmi bir ile yirmi iki bölgesindeki mutasyonlar da önemlidir.",
+      "Bu mutasyonlar şizofreni ve diğer psikotik bozukluklarla ilişkili bulunmuştur.",
+      "Ayrıca doku uyumu antijenlerinden ha le a dokuz aleline sahip olanlarda şizofreniyle ilişki bildirilmiştir.",
+      "Kısacası şizofreni tek gene değil, birçok bölgeye dayanan bir yatkınlıkla gelişir."
+     ]
+    },
+    {
+     "baslik": "Alkol: asetaldehit artışıyla ilişkili aleller",
+     "ekran": "Alkol bağımlılığında alkol metabolizması enzimlerinin polimorfizmleri incelenir.\n\n- **Birinci basamak:** alkol → asetaldehit; ADH enzimi, kromozom 4\n- **Bu basamağın alelleri:** ADH 2-2, ADH 2-3, ADH 3-1\n- **İkinci basamak:** asetaldehit → asetat; ALDH 2 enzimi\n- **Bu basamağın aleli:** ALDH 2-2\n\n> [!IMPORTANT] ADH alelleri birinci, ALDH 2-2 aleli ikinci basamakta yer alır.",
+     "ses": [
+      "Alkol bağımlılığında alkol metabolizmasındaki enzimleri kodlayan genlerin polimorfizmlerine bakılır.",
+      "Birinci basamakta alkol dehidrogenaz enzimi alkolü asetaldehite çevirir; bu enzim dördüncü kromozomda kodlanır.",
+      "Bu basamakta asetaldehit artışıyla ilişkili aleller a de ha iki iki, a de ha iki üç ve a de ha üç birdir.",
+      "İkinci basamakta mitokondriyal aldehit dehidrogenaz iki enzimi asetaldehiti asetata çevirir.",
+      "Bu basamakta asetaldehit artışıyla ilişkili alel al de ha iki ikidir.",
+      "Basamakları karıştırma: a de ha alelleri ilk basamakta, al de ha iki iki aleli ikinci basamaktadır."
+     ]
+    },
+    {
+     "baslik": "Tourette sendromu: tanım ve tikler",
+     "ekran": "Tourette sendromu, tiklerle seyreden nöropsikiyatrik ve nörogelişimsel bir davranış bozukluğudur.\n\n- **Tanım:** tekrarlayan basit motor ve vokal tikler birlikte\n- **Motor tik:** başı ani çevirme, omuz silkme, kolların sıçrayıcı hareketi\n- **Vokal tik:** homurdanma, boğaz temizleme, yüksek sesli soluk alma\n- **Ana belirti:** tikler; başlangıç çoğunlukla 5–10 yaş, önce baş-boyun\n\n> [!IMPORTANT] Daha önce sorulmuş: motor ve vokal tik birlikteyse Tourette; tikler ana belirtidir.",
+     "ses": [
+      "Tourette sendromu, tekrarlayan basit motor ve vokal tiklerle karakterize nöropsikiyatrik ve nörogelişimsel bir davranış bozukluğudur.",
+      "Tik, ani, istemsiz, kısa süreli ve tekrarlayan hareket ya da seslenmedir.",
+      "Motor tikler başı ani çevirme, omuz silkme ve kolların sıçrayıcı hareketidir.",
+      "Vokal tikler homurdanma, boğaz temizleme ve yüksek sesli soluk almadır.",
+      "Belirtiler genellikle beş ile on yaşları arasında, önce baş ve boyun bölgesinde motor tiklerle başlar.",
+      "Bu bilgi iki kez sorulmuştu: tikler Tourette sendromunun ana belirtisidir.",
+      "Motor ve vokal tik birlikte bulunan çocukta da en olası tanı Tourette bozukluğudur."
+     ]
+    },
+    {
+     "baslik": "Tourette sendromunun seyri ve genetiği",
+     "ekran": "Tourette sendromunda kalıtım güçlü ama karmaşıktır.\n\n- **Seyir:** stres kötüleştirir, gevşeme ve konsantrasyon hafifletir; karmaşık tiklerde ekolali, koprolali\n- **Risk:** çocuğa geçme olasılığı %50; erkek/kadın 4/1\n- **Eşlik eden:** obsesif-kompulsif davranış ve dikkat eksikliği\n- **Genetik:** ikizlerde konkordans %89–94; monogenik olgu < %2\n\n> [!NOTE] Genetik analiz testi yoktur; genetik ve çevresel etkenler birlikte rol oynar.",
+     "ses": [
+      "Tourette sendromunda belirtiler stresle kötüleşir, gevşeme ve konsantrasyonla hafifler.",
+      "Karmaşık tiklerde kelime tekrarı yani ekolali ve küfür yani koprolali görülebilir.",
+      "Tourette sendromlu bir kişinin çocuğunun durumu geliştirme olasılığı yüzde ellidir; erkekler kadınlardan dört kat sık etkilenir.",
+      "Sıklıkla obsesif kompulsif davranış ve dikkat eksikliği bozukluğu eşlik eder.",
+      "İkiz çalışmalarında konkordans yüzde seksen dokuz ile doksan dört arasındadır.",
+      "Ancak tek gene bağlı olgular yüzde ikiden azdır ve genetik analiz testi yoktur.",
+      "Yani hastalık genetik ve çevresel etkenlerin birlikte etkisiyle oluşur."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "MO-VO",
+    "acilim": "Motor + Vokal tik birlikte = Tourette",
+    "not": "Daha önce sorulan Tourette tanımını iki heceyle hatırlatır."
+   },
+   "yap": [
+    "Tourette'i motor ve vokal tik birlikteliğiyle tanı",
+    "Şizofrenide ikiz riskini yüzde kırk yedi bil",
+    "ADH alellerini birinci basamağa yerleştir",
+    "Sanrıyı inanç, varsanıyı algı diye ayır"
+   ],
+   "yapma": [
+    "Tikleri Lesch-Nyhan'ın ana belirtisi sanma",
+    "Şizofreniyi tek kromozoma bağlama",
+    "ALDH 2-2'yi ilk basamağa koyma",
+    "Tourette için genetik test var sanma"
+   ],
+   "spotlar": [
+    {
+     "metin": "**Şizofreni** genelde 15–35 yaşta başlar; yaşam boyu prevalansı **%1**.",
+     "ses": "Şizofreni genelde on beş ile otuz beş yaşları arasında başlar ve yaşam boyu prevalansı yüzde birdir."
+    },
+    {
+     "metin": "Şizofrenide **monozigotik ikizde** risk %47; iki ebeveyn hastaysa %39.",
+     "ses": "Şizofrenide monozigotik ikizde risk yüzde kırk yedi, iki ebeveyn hastaysa yüzde otuz dokuzdur."
+    },
+    {
+     "metin": "Şizofreni **11q21–22** mutasyonları ve **HLA A9** aleliyle ilişkilidir.",
+     "ses": "Şizofreni on bir q yirmi bir yirmi iki bölgesindeki mutasyonlar ve ha le a dokuz aleliyle ilişkilidir."
+    },
+    {
+     "metin": "**ADH 2-2, 2-3, 3-1** alkol→asetaldehit; **ALDH 2-2** asetaldehit→asetat basamağındadır.",
+     "ses": "A de ha alelleri alkolü asetaldehite, al de ha iki iki aleli asetaldehiti asetata çeviren basamaktadır."
+    },
+    {
+     "metin": "**Tourette:** tekrarlayan basit **motor ve vokal** tikler birlikte.",
+     "ses": "Tourette sendromu tekrarlayan basit motor ve vokal tiklerin birlikteliğiyle tanımlanır."
+    },
+    {
+     "metin": "**Tikler**, Tourette sendromunun ana belirtisidir.",
+     "ses": "Tikler Tourette sendromunun ana belirtisidir; bu bilgi daha önce sorulmuştu."
+    },
+    {
+     "metin": "Tourette'te **erkek/kadın 4/1**, ikizlerde konkordans **%89–94**.",
+     "ses": "Tourette sendromunda erkekler dört kat sık etkilenir, ikizlerde konkordans yüzde seksen dokuz ile doksan dört arasındadır."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "dogru_yanlis",
+     "baslik": "Doğru mu, yanlış mı?",
+     "ifadeler": [
+      {
+       "metin": "Tikler Tourette sendromunun ana belirtisidir.",
+       "dogru": true,
+       "aciklama": "Tourette sendromunun ana belirtileri tiklerdir."
+      },
+      {
+       "metin": "Şizofreni erkeklerde daha geç başlar.",
+       "dogru": false,
+       "aciklama": "Şizofreni erkeklerde daha erken başlangıçlıdır."
+      },
+      {
+       "metin": "Tourette sendromu için genetik analiz testi vardır.",
+       "dogru": false,
+       "aciklama": "Moleküler patoloji tam bilinmez ve genetik analiz testi yoktur."
+      },
+      {
+       "metin": "Varsanı, uyaran olmadan gerçekleşen algılamadır.",
+       "dogru": true,
+       "aciklama": "Varsanı yanlış algı, sanrı yanlış inançtır."
+      },
+      {
+       "metin": "ALDH 2-2 aleli alkolü asetaldehite çevirir.",
+       "dogru": false,
+       "aciklama": "ALDH 2-2 asetaldehiti asetata çeviren ikinci basamaktadır."
+      }
+     ]
+    },
+    {
+     "tur": "esle",
+     "baslik": "Bilgiyi eşle",
+     "ciftler": [
+      {
+       "sol": "Sanrı",
+       "sag": "Yanlış inanç"
+      },
+      {
+       "sol": "Varsanı",
+       "sag": "Uyaransız algı"
+      },
+      {
+       "sol": "Ekolali",
+       "sag": "Kelime tekrarı"
+      },
+      {
+       "sol": "Koprolali",
+       "sag": "Küfür"
+      },
+      {
+       "sol": "Donakalım",
+       "sag": "Bir duruşta donup kalma"
+      }
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "Tikler aşağıdaki hastalıklardan hangisinin ana belirtisidir?",
+     "secenekler": {
+      "A": "Williams sendromu",
+      "B": "Prader-Willi sendromu",
+      "C": "Lesch-Nyhan sendromu",
+      "D": "Tourette sendromu",
+      "E": "Huntington koresi"
+     },
+     "dogru": "D",
+     "cozum": "Tourette sendromunun ana belirtileri tiklerdir; belirtiler genellikle 5–10 yaşta baş ve boyun bölgesinde motor tiklerle başlar.",
+     "siklar": {
+      "A": "Williams sendromu düşük zekâya karşın akıcı konuşma ve sese aşırı duyarlılıkla öne çıkar; ana belirtisi tik değildir.",
+      "B": "Prader-Willi sendromunda aşırı yeme, obsesyon ve kompülsiyonlar öne çıkar; tikler bu sendromun ana belirtisi olarak anılmaz.",
+      "C": "Lesch-Nyhan sendromunda kendine zarar verme en önemli klinik bulgudur; tekrarlayıcı davranış olsa da ana belirtisi tik değildir.",
+      "D": "Tourette sendromunun ana belirtileri tiklerdir; basit geçici tiklerden uzun süreli karmaşık tiklere kadar değişen bir tablo görülür.",
+      "E": "Huntington koresinde ana hareket bozukluğu koredir; tik bu hastalığın ana belirtisi olarak tanımlanmaz ve doğru cevap olamaz."
+     },
+     "ses_cozum": "Bu bilgi daha önce sorulmuştu ve cevap Tourette sendromuydu. Lesch Nayhın sendromunda da tekrarlayıcı davranış var, ama onun ana bulgusu kendine zarar vermedir. Tiki görünce önce Tourette sendromunu düşün."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "Tourette sendromunu tanımlayan özellik hangisidir?",
+     "secenekler": {
+      "A": "Tekrarlayan basit motor ve vokal tikler",
+      "B": "Yalnız baş ve boyunda motor tikler",
+      "C": "Aşırı yeme isteği ve obsesyonlar",
+      "D": "Kendine ciddi zarar veren hareketler",
+      "E": "Sanrı, varsanı ve donakalım"
+     },
+     "dogru": "A",
+     "cozum": "Tourette sendromu tekrarlayan basit motor ve vokal tiklerle karakterize nöropsikiyatrik ve nörogelişimsel bir davranış bozukluğudur.",
+     "siklar": {
+      "A": "Tekrarlayan basit motor ve vokal tiklerin birlikteliği Tourette sendromunun tanımıdır; bu bilgi daha önce vaka biçiminde sorulmuştu.",
+      "B": "Yalnız motor tik görülen tabloda Tourette tanımı tam karşılanmaz; tanımın ayırıcı noktası motor ve vokal tiklerin birlikte bulunmasıdır.",
+      "C": "Aşırı yeme ve obsesyonlar Prader-Willi sendromunun ipuçlarıdır; Tourette sendromunu tanımlayan özellik değildir, bu yüzden doğru cevap olamaz.",
+      "D": "Kendine zarar verme Lesch-Nyhan sendromunun en önemli klinik bulgusudur, Tourette sendromunun tanımında yer almaz.",
+      "E": "Sanrı ve varsanı şizofreninin karakteristik belirtileridir; Tourette sendromunu tanımlayan tablo tiklere dayanır, bu yüzden doğru cevap olamaz."
+     },
+     "ses_cozum": "Tourette sendromunu tanımlayan özellik tekrarlayan basit motor ve vokal tiklerin birlikteliğidir. Yalnız motor tik bu tanımı karşılamaz; bu ayrım daha önce sorulmuştu. Tiki görünce bu ikiliyi ara."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Alkolün asetaldehite çevrildiği basamakta yer alan asetaldehit artışıyla ilişkili alel hangisidir?",
+     "secenekler": {
+      "A": "ALDH 2-2",
+      "B": "HLA A9",
+      "C": "ADH 2-2",
+      "D": "DRD2",
+      "E": "SLITRK1"
+     },
+     "dogru": "C",
+     "cozum": "Alkolün asetaldehite çevrildiği birinci basamakta ADH 2-2, ADH 2-3 ve ADH 3-1 alelleri yer alır.",
+     "siklar": {
+      "A": "ALDH iki iki aleli asetaldehiti asetata çeviren ikinci basamakta yer alır, alkolü asetaldehite çeviren basamakta değildir.",
+      "B": "HLA A dokuz aleli şizofreniyle ilişkilendirilmiş bir doku uyumu antijenidir, alkol metabolizmasında yer almaz.",
+      "C": "ADH iki iki aleli alkolün asetaldehite çevrildiği birinci basamakta yer alır ve asetaldehit artışıyla ilişkilidir.",
+      "D": "Dopamin D iki reseptör geni alkol bağımlılığı çalışmalarında incelenir, ama alkolü asetaldehite çeviren enzimin aleli değildir.",
+      "E": "SLITRK1 Tourette sendromunda tanımlanan tek ekzonlu aday gendir; alkol metabolizması basamaklarıyla bir ilgisi yoktur."
+     },
+     "ses_cozum": "Birinci basamakta a de ha alelleri yer alır, örneğin a de ha iki iki. Al de ha iki iki aleli ise ikinci basamakta asetaldehiti asetata çevirir."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "Bir yıldan uzun süredir başını ani çeviren, omuz silken ve sık sık boğaz temizleyen çocukta en olası tanı hangisidir?",
+     "secenekler": {
+      "A": "Otizm",
+      "B": "Tourette bozukluğu",
+      "C": "Şizofreni",
+      "D": "Prader-Willi sendromu",
+      "E": "Asperger sendromu"
+     },
+     "dogru": "B",
+     "cozum": "Başı ani çevirme ve omuz silkme motor, boğaz temizleme vokal tiktir; motor ve vokal tik birlikteliği Tourette bozukluğunu düşündürür.",
+     "siklar": {
+      "A": "Otizmde tekrarlayıcı hareketler vardır, ancak tanım sosyal etkileşim bozukluğu ve iletişim geriliğine dayanır; motor ve vokal tik birlikteliği değildir.",
+      "B": "Başı ani çevirme ve omuz silkme motor tik, boğaz temizleme vokal tiktir; ikisinin birlikteliği Tourette bozukluğunu tanımlar.",
+      "C": "Şizofreni sanrı, varsanı ve dezorganize davranışla seyreder, genelde on beş yaştan sonra başlar; tik tablosuyla tanımlanmaz.",
+      "D": "Prader-Willi sendromunda aşırı yeme, obsesyon ve ağlama gülme nöbetleri görülür; motor ve vokal tik birlikteliği bu sendromu göstermez.",
+      "E": "Asperger sendromunda sosyal etkileşim güçlüğü ve tekrarlayıcı davranış vardır, zekâ korunur; tanım tiklere dayanmaz."
+     },
+     "ses_cozum": "Bu tablo daha önce sorulmuştu. Başı ani çevirme ve omuz silkme motor tik, boğaz temizleme vokal tiktir; ikisi birlikte olduğu için en olası tanı Tourette bozukluğudur."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Monozigotik ikizlerden birinde şizofreni varsa diğerinde görülme riski yaklaşık ne kadardır?",
+     "secenekler": {
+      "A": "%1",
+      "B": "%12",
+      "C": "%39",
+      "D": "%89",
+      "E": "%47"
+     },
+     "dogru": "E",
+     "cozum": "Monozigotik ikizlerden birinde şizofreni varsa diğerinde görülme riski %47'dir; ebeveyn riskleri %12 ve %39'dur.",
+     "siklar": {
+      "A": "Yüzde bir şizofreninin toplumdaki yaşam boyu prevalansıdır; monozigotik ikiz riskini göstermez, çok daha düşük bir orandır.",
+      "B": "Yüzde on iki, ebeveynlerden yalnız birinde şizofreni varsa hastalığın sonraki nesle geçme olasılığıdır, ikiz riski değildir.",
+      "C": "Yüzde otuz dokuz, her iki ebeveyn de hastaysa çocuğa geçme olasılığıdır; ikiz riskinden biraz düşüktür.",
+      "D": "Yüzde seksen dokuz, Tourette sendromunda ikiz çalışmalarında saptanan konkordans aralığının alt sınırıdır; şizofreniye ait değildir.",
+      "E": "Yüzde kırk yedi, monozigotik ikizlerden birinde şizofreni varsa diğerinde hastalığın görülme riskidir; bu yüzden doğru cevap olamaz."
+     },
+     "ses_cozum": "Şizofrenide monozigotik ikiz riski yüzde kırk yedidir. Yüzde seksen dokuz ise Tourette sendromundaki ikiz konkordansına aittir, iki hastalığı karıştırma. Sayıları sahipleriyle birlikte ezberle. Bu ayrımı mutlaka bil."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Kişinin aksi kanıtlanmasına karşın doğruluğunda ısrar ettiği yanlış inanca ne ad verilir?",
+     "secenekler": {
+      "A": "Varsanı",
+      "B": "Sanrı",
+      "C": "Donakalım",
+      "D": "Ekolali",
+      "E": "Kompülsiyon"
+     },
+     "dogru": "B",
+     "cozum": "Sanrı, yani hezeyan, aksi kanıtlansa da kişinin ısrar ettiği yanlış inançtır; varsanı ise uyaran olmadan algılamadır.",
+     "siklar": {
+      "A": "Varsanı yani halüsinasyon bir uyaran olmadan gerçekleşen algılamadır; bir yanlış inanç değil, yanlış bir algıdır.",
+      "B": "Sanrı yani hezeyan, aksi kanıtlanmasına karşın kişinin doğruluğunda ısrar ettiği yanlış inançtır ve şizofreninin belirtisidir.",
+      "C": "Donakalım hastanın bir duruşta donup kalmasıdır; şizofrenide dezorganize davranış belirtisidir, inançla ilgili değildir; bu yüzden doğru cevap olamaz.",
+      "D": "Ekolali kelime ya da sesleri tekrarlamadır; Tourette sendromunun karmaşık tiklerinde görülür, yanlış inanç değildir; bu yüzden doğru cevap olamaz.",
+      "E": "Kompülsiyon takıntı kaynaklı tekrarlayıcı davranışsal ya da zihinsel eylemdir; ısrar edilen yanlış inancın adı değildir."
+     },
+     "ses_cozum": "Aksi kanıtlansa da ısrar edilen yanlış inanç sanrıdır. Varsanı ise uyaran olmadan algılamadır; biri inanç, öteki algı bozukluğudur. Sanrıyı inançla, varsanıyı algıyla eşleştir. Bu ayrımı mutlaka bil."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Tourette sendromuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Erkek kadın oranı dörde birdir",
+      "B": "Stres belirtileri kötüleştirir",
+      "C": "Olguların çoğu tek gene bağlıdır",
+      "D": "İkizlerde konkordans yüksektir",
+      "E": "Dikkat eksikliği sık eşlik eder"
+     },
+     "dogru": "C",
+     "cozum": "Tourette sendromunun nedeni bireylerin %2'sinden azında monogeniktir; hastalık genetik ve çevresel etkenlerle oluşur.",
+     "siklar": {
+      "A": "Tourette sendromunda erkekler kadınlardan dört kat daha sık etkilenir; bu ifade bilgiyle uyumlu ve doğrudur.",
+      "B": "Stres ve gerginlik belirtileri kötüleştirir, gevşeme ve konsantrasyon ise hafifletir; bu ifade bilgiyle uyumlu ve doğrudur.",
+      "C": "Tek gene bağlı Tourette olguları yüzde ikiden azdır; çoğunun tek gene bağlı olduğunu söylemek yanlıştır.",
+      "D": "İkiz çalışmalarında konkordans yüzde seksen dokuz ile doksan dört arasında bulunmuştur; bu ifade doğrudur.",
+      "E": "Tourette sendromuna sıklıkla dikkat eksikliği ve obsesif kompulsif davranış bozuklukları eşlik eder; ifade doğrudur."
+     },
+     "ses_cozum": "Tourette sendromunda tek gene bağlı olgular yüzde ikiden azdır. İkiz konkordansı yüksek olsa da hastalık genetik ve çevresel etkenlerin birlikte etkisiyle oluşur. Bu yüzden genetik analiz testi de yoktur."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Şizofreninin genetik altyapısıyla ilgili hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız 21. kromozoma bağlıdır",
+      "B": "7q en duyarlı bölgedir",
+      "C": "Kesin tanı koyan tek gen vardır",
+      "D": "Ebeveyn öyküsü riski etkilemez",
+      "E": "11q21–22 mutasyonlarıyla ilişkilidir"
+     },
+     "dogru": "E",
+     "cozum": "On birinci kromozomun 11q21–22 bölgesindeki mutasyonlar şizofreni ve psikotik bozukluklarla ilişkili bulunmuştur.",
+     "siklar": {
+      "A": "Şizofreni iki, beş, dokuz, on üç, on altı, on yedi, on dokuz ve X kromozomlarındaki değişikliklerle ilişkilidir; tek kromozoma bağlı değildir.",
+      "B": "Yedi q bölgesi otizmde en duyarlı alan olarak bildirilmiştir; şizofreninin en duyarlı bölgesi olarak anılmaz.",
+      "C": "Şizofreni birçok genin rol oynadığı bir hastalıktır; tek bir genle kesin tanı koymak bilgiyle uyuşmaz.",
+      "D": "Bir ebeveyn hastaysa risk yüzde on iki, ikisi hastaysa yüzde otuz dokuzdur; ebeveyn öyküsü riski belirgin biçimde artırır.",
+      "E": "On birinci kromozomun yirmi bir ile yirmi iki bölgesindeki mutasyonlar şizofreni ve psikotik bozukluklarla ilişkili bulunmuştur."
+     },
+     "ses_cozum": "Şizofreni on bir q yirmi bir yirmi iki mutasyonlarıyla ve birçok kromozomla ilişkilidir. Yedi q ise otizmin en duyarlı bölgesidir; iki hastalığı karıştırma. Şizofreni birçok genin rol oynadığı bir hastalıktır."
+    }
+   ]
+  }
+ ]
+}

@@ -74,6 +74,7 @@ def oku(s: str) -> str:
     s = re.sub(r"\*\*|[“”\"_#]", "", s)
     for pat, y in SOZLUK:
         s = re.sub(pat, y, s, flags=0 if any(c.isupper() for c in pat) else re.I)  # büyük harfli kalıp (ad, kısaltma) harfe duyarlı
+    s = re.sub(r"(?<![\w,])[−-](\d)", r"eksi \1", s)                                # LOD −2,4 → eksi
     s = re.sub(r"(\d)\.(\d{3})\b", r"\1\2", s)                                   # 25.000 → 25000
     s = re.sub(r"\b1:(\d+)\b", lambda m: f"bir bölü {sayi(int(m.group(1)))}", s)  # ölçek
     s = re.sub(r"%\s*(\d+)", lambda m: f"yüzde {m.group(1)}", s)
