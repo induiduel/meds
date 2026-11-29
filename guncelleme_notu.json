@@ -1,12 +1,10 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 978,
-  "baslik": "İlaç Atlası daha okunaklı",
+  "onem": 979,
+  "baslik": "4 derste daha yeni okunaklı ders notu",
   "maddeler": [
-    "İlaç kartı: başta ilaç → hedef → sonuç → antidot şeması ve hızlı bilgi kutuları (kullanım, başlangıç, süre, yarı ömür).",
-    "Her bilgi türü kendi renkli bandında: sınav, mekanizma, klinik (yeşil), güvenlik (kırmızı), kinetik; uzun listeler katlanır.",
-    "Atlas ana sayfası: ilaç aileleri renkli harita olarak, çıkmış yoğunluğu çubuğuyla; liste aramada açılır.",
-    "Telefonda arama paneli artık ekranı kaplamıyor."
+    "Yeni ders notu: Periferik nöropati, Bazal gangliyonlar ve ekstrapiramidal sistem, Bipolar bozukluk, Psikiyatrik bozukluklarda uygulanan tedaviler.",
+    "Her not sesli anlatım, ders PDF'i, doğrulanmış çıkmışlar ve öğrenci notlarından yazıldı ve bağımsız denetimden geçti."
   ],
   "eklenen": [],
   "degisen": [],
