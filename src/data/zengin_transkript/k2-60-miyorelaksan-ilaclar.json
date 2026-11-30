@@ -1,1 +1,2059 @@
-{"surum":2,"key":"k2-60-miyorelaksan-ilaclar","baslik":"Miyorelaksan İlaçlar (İskelet Kası Gevşeticileri)","uretildi":"2026-11-26","kaynak_mtime":1795707957,"bolumler":[{"baslik":"Ders girişi","bloklar":[{"t":"giris","x":"İskelet kası gevşeticileri iki amaçla kullanılır: kas felci oluşturan nöromusküler blokörler ve spastisiteyi azaltan spazmolitikler.","p":0},{"t":"madde","sv":1,"x":"Derste önce non-depolarizan ve depolarizan blokörleri, ardından diazepam, baklofen, tizanidin ve dantrolen gibi spazmolitikleri göreceğiz.","p":0}]},{"baslik":"Giriş ve ilaç grupları","bloklar":[{"t":"giris","x":"İskelet kası fonksiyonunu etkileyen ilaçlar iki terapötik gruba ayrılır.","p":1},{"t":"madde","sv":1,"x":"Cerrahi işlemlerde ve yoğun bakımda kas felci oluşturmak için kullanılan ilaçlara nöromusküler blokörler denir.","p":1},{"t":"madde","sv":2,"x":"Ağrılı durumlarda spastisiteyi azaltmak için kullanılanlar ise merkezi etkili kas gevşeticiler, yani spazmolitikler ve antispazmodiklerdir.","p":1},{"t":"madde","sv":2,"x":"Nöromusküler blokörler son plakta, yani kas-sinir kavşağında iletiyi önler ve santral sinir sistemi üzerinde etkileri yoktur.","p":1},{"t":"madde","sv":2,"x":"Nöromusküler blokörler genel anestezide yeterli ventilasyonu korurken endotrakeal entübasyon ve cerrahi koşullar için yardımcı ilaç olarak kullanılır.","p":1},{"t":"madde","sv":1,"x":"Spazmolitikler geleneksel olarak santral etkili kas gevşeticiler adıyla anılır ve öncelikle fibromiyaljik ağrı durumlarında ve kronik sırt ağrısında kullanılır.","p":2},{"t":"madde","sv":2,"x":"Nöromusküler blokörlerin öyküsü, Avrupalı kaşiflerin on altıncı yüzyılda Amazon yerlilerinin hayvanları öldürmek için iskelet kaslarını felce uğratan kürar adlı ok zehrini kullandığını görmesiyle başlar.","p":2},{"t":"madde","sv":2,"x":"Kürarın aktif bileşiği olan d-tubokürarin ve sentetik türevleri anestezide ve cerrahide yaygın biçimde kullanılır.","p":2}]},{"baslik":"Nöromusküler İletim ve Blokaj Mekanizmaları","bloklar":[{"t":"giris","x":"Normal nöromusküler iletimde aksiyon potansiyeli motor sinir terminaline ulaşınca içeri doğru kalsiyum akımı olur.","p":3},{"t":"madde","sv":1,"x":"Kalsiyum akımının ardından nörotransmiter olan asetilkolin salıverilir.","p":3},{"t":"madde","sv":2,"x":"Asetilkolin sinaptik aralık boyunca yayılır ve motor son plakta yerleşmiş nikotinik reseptörleri uyarır.","p":3},{"t":"madde","sv":2,"x":"Nikotinik reseptör, iki alfa, bir beta, bir gama ve bir delta olmak üzere beş polipeptit alt biriminden oluşur.","p":3},{"t":"madde","sv":1,"x":"Erişkin nikotinik asetilkolin reseptörü, iki alfa, bir beta, bir delta ve bir gama alt üniteden oluşan, membranın içine yerleşmiş bir proteindir.","p":4},{"t":"madde","sv":2,"x":"Her alt ünite, M1 ile M4 olarak adlandırılan dört sarmal alan içerir.","p":4},{"t":"aciklama","x":"Bu sarmal alanlardan M2 parçası, reseptör kanalının duvarını oluşturur.","p":4},{"t":"madde","sv":2,"x":"İki alt ünitenin N terminal uçları, asetilkolin için iki ayrı bağlanma cebi oluşturur.","p":4},{"t":"aciklama","x":"Bu bağlanma cepleri alfa-beta ve delta-alfa alt ünitelerinin arayüzlerinde yer alır.","p":4},{"t":"madde","sv":1,"x":"İki asetilkolin molekülü reseptörün alfa-beta ve delta-alfa alt birim arayüzlerine bağlanınca iyon kanalı açılır.","p":5},{"t":"madde","sv":2,"x":"Sodyum ve potasyumun kanaldan geçmesi, son plak membranında kademeli bir depolarizasyon oluşturur.","p":5},{"t":"aciklama","x":"Bu voltaj değişimine motor son plak potansiyeli denir.","p":5},{"t":"madde","sv":1,"x":"Son plak potansiyelinin büyüklüğü doğrudan salıverilen asetilkolin miktarına bağlıdır.","p":6},{"t":"madde","sv":2,"x":"Potansiyel çok küçükse uyarı kas membranının geri kalanına yayılamaz; son plak potansiyeli ve geçirgenlik artışı normale döner.","p":6},{"t":"madde","sv":2,"x":"Potansiyel büyükse bitişik kas membranı depolarize olur ve aksiyon potansiyeli kas lifi boyunca yayılır.","p":6},{"t":"madde","sv":2,"x":"Daha sonra kas kasılmasını eksitasyon-kontraksiyon keneti başlatır.","p":6},{"t":"madde","sv":2,"x":"Salıverilen asetilkolin, difüzyonla ve lokal asetilkolinesteraz enzimiyle parçalanarak son plak bölgesinden hızla uzaklaştırılır.","p":6},{"t":"madde","sv":1,"x":"İskelet kası gevşemesi ve felci, santral sinir sisteminden kasın kasılma birimlerine uzanan zincirin her halkasındaki fonksiyon kaybından kaynaklanabilir.","p":7},{"t":"aciklama","x":"Bu zincir santral sinir sistemi, somatik sinirler, motor sinir terminalleri, nikotinik reseptörler, son plak, kas membranı ve kontraktil ünitelerden oluşur.","p":7},{"t":"madde","sv":2,"x":"Son plak fonksiyonunun blokajı iki temel mekanizmayla gerçekleşir.","p":7},{"t":"madde","sv":2,"x":"Birincisi, fizyolojik agonist asetilkolinin farmakolojik olarak engellenmesidir; bu, antagonist ilaçların, yani non-depolarizan nöromusküler ilaçların özelliğidir.","p":7},{"t":"madde","sv":2,"x":"Non-depolarizan ilaçlar, asetilkolinin reseptöre ulaşmasını ve böylece depolarizasyonu önler.","p":7},{"t":"madde","sv":2,"x":"Non-depolarizan alt grubun prototip ilacı olarak d-tubokürarin bilinir.","p":7},{"t":"madde","sv":1,"x":"İkinci blokaj tipi, asetilkolin gibi bir depolarizan agonistin fazlalığıyla ortaya çıkar.","p":8},{"t":"madde","sv":2,"x":"Asetilkolinin bu paradoksal etkisi, benzer biçimde gangliyonik nikotinik reseptörlerde de ortaya çıkabilir.","p":8},{"t":"madde","sv":2,"x":"Depolarizan blokör ilaçların prototipi olarak süksinilkolin bilinir.","p":8},{"t":"madde","sv":2,"x":"Nöromusküler blokör ilaçların yapısı asetilkoline benzer; süksinilkolin, uç uca bağlanmış iki asetilkolin molekülüdür.","p":8},{"t":"madde","sv":2,"x":"Tüm nöromusküler blokör ilaçlar ağızdan alındığında inaktiftir; bu yüzden damar yoluyla, yani parenteral olarak uygulanmalıdır.","p":8}]},{"baslik":"Non-depolarizan gevşeticilerin farmakokinetiği","bloklar":[{"t":"giris","x":"Nöromusküler blokör ilaçlar yüksek oranda iyonize olduklarından hücre membranlarını kolayca geçemez ve periferik dokulara güçlü bağlanmaz.","p":9},{"t":"madde","sv":1,"x":"Non-depolarizan gevşeticilerin oluşturduğu blokajın süresi, eliminasyon yarılanma ömrü ile yakından ilişkilidir.","p":9},{"t":"madde","sv":2,"x":"Böbrek yoluyla atılan ilaçların yarı ömrü genellikle uzundur ve etki süreleri de uzar.","p":9},{"t":"madde","sv":2,"x":"Karaciğer yoluyla atılan ilaçlar ise daha kısa etki süresine ve daha kısa yarılanma ömrüne sahip olma eğilimindedir.","p":9},{"t":"madde","sv":1,"x":"Orta etki süreli steroid kas gevşeticiler olan vekuronyum ve rokuronyum, eliminasyon için ağırlıklı olarak hepatik metabolizmaya ve safra yoluyla atılmaya bağlıdır.","p":10},{"t":"madde","sv":2,"x":"Rokuronyumun etkisi çok hızlı başlar.","p":10},{"t":"madde","sv":2,"x":"Vekuronyum ve rokuronyum, uzun etkili steroid gevşeticilere göre klinikte daha sık kullanılır.","p":10},{"t":"madde","sv":2,"x":"Pankuronyum, steroid grubun en uzun etkili üyesidir; kalpte muskarinik M2 reseptörünü bloke ederek taşikardi yapar.","p":10},{"t":"madde","sv":2,"x":"Atrakuryum, artık yaygın klinik kullanımı olmayan, orta etkili ve depolarizan olmayan bir kas gevşeticidir.","p":10},{"t":"madde","sv":2,"x":"Atrakuryum hepatik metabolizmaya ek olarak, Hofmann eliminasyonu denen spontan bir yıkımla da inaktive edilir.","p":10},{"t":"madde","sv":2,"x":"Hofmann eliminasyonu, biyolojik bozukluklardan bile etkilenmeyen kimyasal bir yıkılmadır.","p":10},{"t":"madde","sv":1,"x":"Sisatrakuryum, atrakuryumun birkaç stereoizomerinden en güçlü olanıdır ve klinik pratikte en sık kullanılan kas gevşeticilerden biridir.","p":11},{"t":"madde","sv":2,"x":"Sisatrakuryum, atrakuryumun tüm avantajlarına ek olarak histamin salınımı gibi yan etkilere daha az sahiptir.","p":11},{"t":"aciklama","x":"Bu nedenle sisatrakuryum, klinik pratikte atrakuryumun yerini büyük ölçüde almıştır.","p":11},{"t":"madde","sv":2,"x":"Mivakuryum izokinolin yapılı bir bileşiktir ve tüm non-depolarizan gevşeticiler içinde en kısa etki süresine sahiptir.","p":11},{"t":"madde","sv":2,"x":"Mivakuryumun etkisinin başlangıcı süksinilkolinden daha yavaştır.","p":11},{"t":"madde","sv":2,"x":"Etkiyi hızlandırmak için yüksek doz verilirse histamin salınımı artar ve hipotansiyon, yüzde kızarma ve bronkospazm gelişebilir.","p":11},{"t":"madde","sv":1,"x":"Gantakuryum yeni bir grubu temsil eder ve kısa etkili bir üyedir.","p":12},{"t":"madde","sv":2,"x":"Preklinik ve klinik veriler gantakuryumun etkisinin hızlı başladığını, öngörülebilir olduğunu ve sistein ya da edrofonyumla geri çevrilebildiğini gösterir.","p":12},{"t":"madde","sv":2,"x":"Gantakuryumda histamin salınımına bağlı kardiyovasküler yan etkiler görülmüştür.","p":12},{"t":"madde","sv":2,"x":"Gantakuryumun yüksek dozlarında pulmoner vazokonstriksiyon ya da bronkospazm bildirilmemiştir.","p":12},{"t":"madde","sv":2,"x":"Konu değişiyor: şimdi depolarizan gevşeticiler başlıyor ve süksinilkolinin etki süresi beş ile on dakikayla son derece kısadır.","p":12},{"t":"madde","sv":2,"x":"Süksinilkolinin kısa etkisi, karaciğerde ve plazmada sırasıyla butirilkolinesteraz ve psödokolinesteraz enzimleriyle hızla parçalanmasına bağlıdır.","p":12}]},{"baslik":"Süksinilkolinin farmakokinetiği","bloklar":[{"t":"giris","x":"Süksinilkolinin eliminasyonunun ana yolu, plazma kolinesterazıyla metabolize edilmesidir.","p":13},{"t":"madde","sv":1,"x":"Süksinilkolin mivakuryumdan daha hızlı metabolize edildiği için etki süresi daha kısadır.","p":13},{"t":"madde","sv":2,"x":"Süksinilkolinin ilk metaboliti olan süksinilmonokolin de hızla süksinik asit ve koline parçalanır.","p":13},{"t":"madde","sv":2,"x":"Plazma kolinesterazının süksinilkolini hidrolize etme kapasitesi çok yüksek olduğundan, damar içi dozun yalnız çok küçük bir yüzdesi nöromusküler kavşağa ulaşır.","p":13},{"t":"madde","sv":2,"x":"Motor son plakta plazma kolinesterazı çok az ya da hiç bulunmaz; bu yüzden süksinilkolinin blokajı, ilacın son plaktan hücre dışı sıvıya difüzyonuyla sona erer.","p":13},{"t":"madde","sv":1,"x":"Dolaşımdaki plazma kolinesteraz düzeyi, süksinilkolinin motor son plağa ulaşan miktarını belirleyerek etki süresini etkiler.","p":14},{"t":"madde","sv":2,"x":"Plazma kolinesterazının anormal genetik varyantını taşıyan hastalarda süksinilkolinin yaptığı blokaj uzayabilir.","p":14},{"t":"madde","sv":2,"x":"Hastaların süksinilkolini metabolize etme yeteneğini belirlemek için dibukain sayısı ölçülür ve böylece risk belirlenir.","p":14},{"t":"madde","sv":2,"x":"Standart test koşullarında dibukain normal enzimi yüzde seksen, anormal enzimi yalnız yüzde yirmi oranında inhibe eder.","p":14}]},{"baslik":"Nöromusküler blokörlerin etki mekanizması","bloklar":[{"t":"giris","x":"Nöromusküler ilaçların asetilkolin reseptörü ve son plak kanalıyla etkileşimi moleküler düzeyde tanımlanmıştır.","p":15},{"t":"madde","sv":1,"x":"Süksinilkolin dışında kullanılan tüm nöromusküler ilaçlar non-depolarizan ajan olarak sınıflandırılır. d-tubokürarin artık yaygın kullanılmasa da nöromusküler blokörlerin prototipi kabul edilir.","p":15},{"t":"madde","sv":2,"x":"Düşük dozlarda non-depolarizan gevşeticiler, asetilkolinle yarışarak öncelikle nikotinik reseptör üzerinde etki eder.","p":15},{"t":"liste","bas":"Etki","ogeler":["gücü en az olan non-depolarizan gevşeticiler","en hızlı başlayan","kısa süreli etkiye sahiptir"],"p":16},{"t":"madde","sv":1,"x":"Yüksek dozlarda non-depolarizan ilaçlar iyon kanalının poruna girebilir ve daha güçlü bir motor blokaj oluşturur.","p":16},{"t":"madde","sv":2,"x":"Blokaj bu yolla derinleştiğinde neostigmin, edrofonyum ve piridostigmin gibi asetilkolinesteraz inhibitörlerinin blokajı tersine çevirme gücü azalır.","p":16},{"t":"madde","sv":2,"x":"Non-depolarizan gevşeticiler kavşak öncesi sodyum kanallarını da bloke edebilir.","p":16},{"t":"madde","sv":2,"x":"Bunun sonucunda sinir ucunda asetilkolin mobilizasyonu etkilenir ve güçsüzlük oluşur.","p":16},{"t":"madde","sv":1,"x":"Faz bir blok olarak adlandırılan depolarizan blokajı, klinik kullanımdaki tek depolarizan ilaç olan süksinilkolin oluşturur.","p":17},{"t":"madde","sv":2,"x":"Süksinilkolinin nöromusküler etkileri asetilkolininkine benzer; fark, kas-sinir kavşağında daha uzun sürmesidir.","p":17},{"t":"madde","sv":2,"x":"Süksinilkolin nikotinik reseptörlere bağlanarak iyon kanalını açar ve motor son plakta depolarizasyon oluşturur.","p":17},{"t":"madde","sv":2,"x":"Depolarizasyonun komşu membranlara yayılması kas liflerinde kontraksiyonu başlatır.","p":17},{"t":"madde","sv":2,"x":"Süksinilkolin sinaptik aralıkta etkili biçimde metabolize edilmediği için motor son plak depolarize durumda kalır ve sonraki uyarılara yanıt veremez.","p":17},{"t":"madde","sv":1,"x":"Faz iki blok, yani desensitizan blok, süksinilkoline uzun süre maruz kalınca gelişir.","p":18},{"t":"madde","sv":2,"x":"Başlangıçtaki depolarizasyon azalır ve membran repolarize olur.","p":18},{"t":"madde","sv":2,"x":"Membran repolarize olmasına rağmen kolayca depolarize olamaz, çünkü desensitize olmuştur.","p":18},{"t":"madde","sv":2,"x":"Desensitizasyon fazının mekanizması tam açık değildir; güncel kanıtlar süksinilkolinin iyon kanallarını bloke etmesinin reseptör üzerindeki agonist etkisinden daha önemli olabileceğini gösterir.","p":18},{"t":"madde","sv":2,"x":"Mekanizma ne olursa olsun kanallar uzun süre kapalı durumdaymış gibi davranır.","p":18},{"t":"madde","sv":1,"x":"Kanal düzeyinde normal agonist asetilkolin reseptöre bağlanır ve kanalı açar.","p":19},{"t":"madde","sv":2,"x":"Rokuronyum gibi bir non-depolarizan blokör reseptöre bağlanır ve kanalın açılmasını önler; kanal kapalı ve bloke kalır.","p":19},{"t":"madde","sv":2,"x":"Süksinilkolin gibi bir depolarizan blokör hem reseptörü işgal eder hem kanalı bloke eder; kanal açık ve bloke kalır.","p":19},{"t":"madde","sv":2,"x":"Depolarizan blokörler reseptörü işgal ederek ve kalıcı depolarizasyona yol açarak son plağı desensitize edebilir.","p":19},{"t":"madde","sv":2,"x":"Genel anestezikler ve alkoller, kanalı çevreleyen lipid ortamını değiştirerek nöromusküler iletiyi bozabilir.","p":19}]},{"baslik":"Klinik farmakoloji ve nöromusküler iletinin değerlendirilmesi","bloklar":[{"t":"giris","x":"Nöromusküler blokörler keşfedilmeden önce intrakaviter cerrahide yeterli gevşeme için, kardiyovasküler ve solunum sistemini de baskılayan yüksek konsantrasyonlu uçucu anestezikler gerekiyordu.","p":20},{"t":"madde","sv":1,"x":"Nöromusküler blokörler, derin anestezinin kardiyo-pulmoner baskılayıcı etkileri olmadan tüm cerrahi işlemler için yeterli kas gevşemesi sağlar.","p":20},{"t":"madde","sv":1,"x":"Anestezi sırasında kilogram başına sıfır virgül bir ile sıfır virgül dört miligram damar içi tubokürarin, önce motor güçsüzlüğe, sonra iskelet kasında tam gevşemeye yol açar.","p":21},{"t":"madde","sv":2,"x":"Büyük kaslar, yani karın, göğüs ve diyafram, küçük kaslara göre nöromusküler ilaçlara daha dirençlidir ve etkinin geri dönmesi bu kaslarda daha hızlıdır.","p":21},{"t":"madde","sv":2,"x":"Yüz, ayak ve el gibi küçük kaslar önce etkilenir; ilk olarak göz kasları etkilenir.","p":21},{"t":"madde","sv":2,"x":"Diyafram genellikle en son felç olan kastır.","p":21},{"t":"madde","sv":2,"x":"Ventilasyon yeterliyse nöromusküler blokaj advers etki oluşturmaz.","p":21},{"t":"madde","sv":2,"x":"Gevşetici verilmesi kesilince kaslar ters sırayla toparlanır ve diyafram fonksiyonunu ilk olarak yeniden kazanır.","p":21},{"t":"madde","sv":2,"x":"Kilogram başına sıfır virgül üç miligram damar içi tubokürarinin farmakolojik etkileri genellikle kırk beş ile altmış dakika sürer.","p":21},{"t":"madde","sv":1,"x":"Süksinilkolin kilogram başına sıfır virgül yetmiş beş ile bir virgül beş miligram damar içi verilir.","p":22},{"t":"madde","sv":2,"x":"Otuz saniye içinde göğüs ve karın kaslarında geçici kas fasikülasyonları, yani seyirmeler ortaya çıkar.","p":22},{"t":"madde","sv":2,"x":"Genel anestezi ve önceden verilen düşük doz non-depolarizan gevşetici, fasikülasyonları zayıflatma eğilimindedir.","p":22},{"t":"madde","sv":2,"x":"Felç hızla gelişir; doksan saniyeden kısa sürede önce kol, boyun ve bacak kasları, ardından solunum kasları gevşer.","p":22},{"t":"madde","sv":2,"x":"Süksinilkolinin etkisi plazmada ve karaciğerde kolinesterazla hızla hidrolize edildiğinden nöromusküler blokaj tipik olarak on dakikadan kısa sürede sona erer.","p":22}]},{"baslik":"Kardiyovasküler etkiler","bloklar":[{"t":"giris","x":"Vekuronyum, sisatrakuryum ve rokuronyum kardiyovasküler etkileri minimum olan gevşeticilerdir.","p":23},{"t":"madde","sv":1,"x":"Pankuronyum, atrakuryum ve mivakuryum gibi diğer non-depolarizan gevşeticiler, otonomik ya da histamin reseptörlerini etkileyerek kardiyovasküler etki oluşturabilir.","p":23},{"t":"madde","sv":2,"x":"Tubokürarin ve daha az ölçüde metokurin, mivakuryum ve atrakuryum, sistemik histamin salınımı sonucunda hipotansiyon yapabilir.","p":23},{"t":"madde","sv":2,"x":"Tubokürarin ve metokurinin yüksek dozlarında gangliyonik blokaj da ortaya çıkabilir.","p":23},{"t":"madde","sv":1,"x":"Antihistaminiklerle premedikasyon, tubokürarin ve mivakuryumla oluşan hipotansiyonu zayıflatır.","p":24},{"t":"madde","sv":2,"x":"Pankuronyum kalp hızını orta derecede, kalp debisini hafif artırır; sistemik vasküler direnci ise çok az değiştirir ya da hiç değiştirmez.","p":24},{"t":"madde","sv":2,"x":"Pankuronyumun neden olduğu taşikardi esas olarak vagolitik etkisine bağlıdır.","p":24},{"t":"madde","sv":2,"x":"Pankuronyum taşikardisinde adrenerjik sinir uçlarından noradrenalin salıverilmesinin artması ve noradrenalinin geri alımının engellenmesi de rol oynayabilir.","p":24},{"t":"madde","sv":2,"x":"Bronkospazm, özellikle atrakuryum gibi blokörlerin histamin salıverilmesini tetiklemesiyle gelişebilir; ancak genel anestezi indüksiyonundan sonra en sık nedeni endotrakeal entübasyondur.","p":24},{"t":"madde","sv":1,"x":"Süksinilkolin, halotan anestezisiyle birlikte verildiğinde kardiyak aritmilere neden olabilir.","p":25},{"t":"madde","sv":2,"x":"Süksinilkolin, parasempatik ve sempatik gangliyonlardaki nikotinik reseptörleri ve sinüs düğümündeki muskarinik reseptörleri, yani otonomik kolinoseptörleri uyarır.","p":25},{"t":"madde","sv":2,"x":"Süksinilkolinin negatif inotropik ve kronotropik etkileri, glikopirolat ya da atropin gibi bir antikolinerjikle zayıflatılabilir.","p":25},{"t":"madde","sv":2,"x":"Süksinilkolinin yüksek dozlarında pozitif inotropik ve kronotropik etkiler görülebilir.","p":25},{"t":"madde","sv":2,"x":"Başlangıç dozundan beş dakika gibi kısa bir süre sonra ikinci doz verilirse aralıksız bradikardi gözlenir.","p":25}]},{"baslik":"Depolarizan blokajın advers etkileri","bloklar":[{"t":"giris","x":"Süksinilkolinin yol açtığı geçici bradikardi, tiyopental, atropin ve gangliyon blokörü ilaçlarla ya da önceden verilen düşük doz pankuronyumla önlenebilir.","p":26},{"t":"liste","bas":"Depolarizan blokajın dört önemli advers etkisi vardır","ogeler":["hiperkalemi","göz içi basıncında artış","mide içi basınçta artış","kas ağrısı"],"p":26},{"t":"madde","sv":1,"x":"Yanık, sinir hasarı, nöromusküler hastalık ya da kapalı kafa travması olan hastalarda süksinilkolin potasyumun kana salıverilmesine yol açar.","p":26},{"t":"madde","sv":2,"x":"Hiperkalemi nadir durumlarda kalp durmasıyla sonuçlanabilir.","p":26},{"t":"madde","sv":2,"x":"Süksinilkolin uygulaması, iki ile dört dakikada en yüksek düzeye ulaşan ve beş dakika sonra kaybolan hızlı bir göz içi basıncı artışına eşlik edebilir.","p":26},{"t":"madde","sv":1,"x":"Aşırı kaslı hastalarda süksinilkolinin yol açtığı fasikülasyonlar intragastrik basıncı artırır ve mide içeriğinin aspirasyon ve regürjitasyon riskini yükseltir.","p":27},{"t":"madde","sv":2,"x":"Aspirasyon riski, gecikmiş mide boşalmasının görüldüğü travmatik yaralanma, özofagus disfonksiyonu ve morbid obezite hastalarında daha olasıdır.","p":27},{"t":"madde","sv":2,"x":"Yüksek doz süksinilkolin, yani kilogram başına bir virgül beş miligramdan fazla verilen aşırı kaslı hastalarda miyalji yaygın bir ameliyat sonrası yakınmadır.","p":27},{"t":"madde","sv":2,"x":"Fasikülasyonlarla ilişkili miyaljinin gerçek sıklığını saptamak, anestezi tekniği, ameliyat şekli ve pozisyon gibi karıştırıcı etkenler nedeniyle güçtür.","p":27}]},{"baslik":"Diğer ilaçlarla etkileşimler","bloklar":[{"t":"giris","x":"Uçucu anestezikler, yani inhalasyon anestezikleri, non-depolarizan gevşeticilerin oluşturduğu nöromusküler blokajı doza bağlı olarak güçlendirir.","p":28},{"t":"liste","bas":"Güçlendirme sırası şöyledir","ogeler":["izofluran en fazla","ardından sevofluran","desfluran","enfluran","halotan","en az nitröz oksit"],"p":28},{"t":"madde","sv":1,"x":"Uçucu anesteziklerle gevşeticilerin bu etkileşiminin üç nedeni vardır.","p":28},{"t":"sirali","bas":"","ogeler":["Birincisi, nöromusküler kavşağın proksimalindeki yerlerde sinir sisteminin baskılanmasıdır.","İkincisi, enjekte edilen gevşeticinin kavşağa ulaşmasını sağlayan kas kan akımındaki artıştır.","Üçüncüsü, kavşak sonrası membranın depolarizasyona duyarlılığının azalmasıdır."],"p":28},{"t":"madde","sv":1,"x":"Süksinilkolin ile uçucu anesteziklerin nadir görülen bir etkileşimi, iskelet kası depolarından anormal kalsiyum salıverilmesine bağlı malign hipertermi oluşmasıdır.","p":29},{"t":"madde","sv":2,"x":"Aminoglikozid antibiyotiklerle nöromusküler blokaj gelişimi hakkında sayısız bildirim vardır.","p":29},{"t":"madde","sv":2,"x":"Birçok antibiyotik, magnezyum uygulamasındaki gibi asetilkolinin uyarılmış salınımını azaltır.","p":29},{"t":"madde","sv":2,"x":"Düşük doz lokal anestezikler kavşak öncesi nöronal etkileriyle posttetanik potansiyalizasyonu azaltabilir.","p":29},{"t":"madde","sv":2,"x":"Yüksek doz lokal anestezikler ise nikotinik reseptör iyon kanallarını bloke ederek asetilkolinin yol açtığı kas kasılmalarını engeller ve nöromusküler iletiyi bloke edebilir.","p":29},{"t":"madde","sv":1,"x":"Süksinilkolinin son plağı depolarize eden etkisi, düşük doz non-depolarizan blokörlerle antagonize edilebilir.","p":30},{"t":"madde","sv":2,"x":"Fasikülasyonları önlemek için, felç oluşturmayacak kadar düşük doz non-depolarizan ilaçlar süksinilkolinden önce verilebilir: d-tubokürarin iki miligram ya da pankuronyum sıfır virgül beş miligram damar içi.","p":30},{"t":"aciklama","x":"Bu dozlar fasikülasyonları ve ameliyat sonrası kas ağrısını azaltır.","p":30},{"t":"madde","sv":2,"x":"Ancak gevşeme için gereken süksinilkolin miktarını yüzde elli ile doksan artırır ve uyanık hastalarda halsizlik hissi oluşturabilir.","p":30},{"t":"aciklama","x":"Bu yüzden süksinilkolinden önce yapılan pre-kürarizasyon artık yaygın olarak uygulanmaz.","p":30}]},{"baslik":"Hastalık ve yaşlanmanın etkisi","bloklar":[{"t":"giris","x":"Çeşitli hastalıklar, non-depolarizan gevşeticilerin oluşturduğu nöromusküler blokajı azaltabilir ya da artırabilir.","p":31},{"t":"madde","sv":1,"x":"Myastenia gravis, non-depolarizan gevşeticilerin oluşturduğu blokajı artırır.","p":31},{"t":"madde","sv":2,"x":"İleri yaşta karaciğer ve böbrek klirensi azaldığı için non-depolarizan gevşeticilerin etki süresi uzar.","p":31},{"t":"aciklama","x":"Bu nedenle yetmiş yaşından büyük hastalarda nöromusküler blokör dozu azaltılmalıdır.","p":31}]},{"baslik":"Non-depolarizan blokajın geri döndürülmesi","bloklar":[{"t":"giris","x":"Kolinesteraz inhibitörleri, non-depolarizan ilaçların oluşturduğu nöromusküler blokajı etkili biçimde antagonize eder.","p":32},{"t":"madde","sv":1,"x":"Pankuronyum, vekuronyum, atrakuryum ve rokuronyum gibi non-depolarizan ilaçların blokajını geri döndüren başlıca ilaçlardan biri neostigmin adlı kolinesteraz inhibitörüdür.","p":32},{"t":"madde","sv":2,"x":"Neostigmin ve piridostigmin, asetilkolinesterazı inhibe ederek kas son plağındaki asetilkolin miktarını artırır ve blokajı bu yolla antagonize eder.","p":32},{"t":"madde","sv":2,"x":"Edrofonyum de nöromusküler blokajı yalnızca asetilkolinesterazı inhibe ederek antagonize eder.","p":32},{"t":"madde","sv":2,"x":"Edrofonyumun etkisi daha hızlı başlar, ancak non-depolarizan ilaçların oluşturduğu derin blokajı geri döndürmede neostigminden daha az etkilidir.","p":32},{"t":"madde","sv":1,"x":"Mivakuryum plazma kolinesterazıyla metabolize edildiği için kolinesteraz inhibitörleriyle etkileşiminin daha az olması beklenir.","p":33},{"t":"madde","sv":2,"x":"Sugammadeks, pankuronyum, rokuronyum ve vekuronyum gibi steroid nöromusküler blokörlerin hızla geri döndürülmesi için yakın zamanda onaylanmış yeni bir ajandır.","p":33},{"t":"madde","sv":2,"x":"Sugammadeks için üç doz aralığı önerilir.","p":33},{"t":"madde","sv":2,"x":"Yüzeysel blokajı geri çevirmek için kilogram başına iki miligram, daha derin blokaj için kilogram başına dört miligram kullanılır.","p":33},{"t":"madde","sv":2,"x":"Rokuronyumun kilogram başına bir virgül iki miligramlık tek dozundan hemen sonra geri döndürme için ise kilogram başına on altı miligram gerekir.","p":33},{"t":"madde","sv":1,"x":"Böbrek fonksiyonu normal olan hastalarda sugammadeks-rokuronyum kompleksi tipik olarak yirmi dört saat içinde idrarla değişmeden atılır.","p":34},{"t":"madde","sv":2,"x":"Böbrek yetmezliğinde idrarla tam eliminasyon çok daha uzun sürebilir ve sugammadeksin plazma yarı ömrü belirgin biçimde artar.","p":34},{"t":"madde","sv":2,"x":"Hafif ya da orta dereceli böbrek yetmezliğinde yarılanma ömrü dört ile altı saat, ciddi böbrek yetmezliğinde ise on dokuz saate kadar uzar.","p":34},{"t":"madde","sv":2,"x":"Sugammadeksin diyalizle uzaklaştırılabilmesi değişkendir; bu yüzden ciddi böbrek yetmezliğinde sugammadeks kullanılması önerilmez.","p":34},{"t":"madde","sv":1,"x":"Sugammadeks birkaç önemli advers reaksiyonla ilişkilidir.","p":35},{"t":"madde","sv":2,"x":"Sugammadeksin en önemli advers etkisi olan anafilaksi, kilogram başına on altı miligram doz alan hastaların yüzde sıfır virgül üçünde görülmüştür.","p":35},{"t":"madde","sv":2,"x":"Mide bulantısı, kaşıntı ve ürtiker gibi aşırı duyarlılık reaksiyonları anafilaksiden daha yaygındır ve yüksek dozlarda daha sık görülür.","p":35},{"t":"madde","sv":2,"x":"Uygulamadan birkaç dakika sonra, kalp durmasına kadar ilerleyebilen belirgin bradikardi gelişebilir.","p":35},{"t":"madde","sv":2,"x":"Sugammadeksle ayrıca koagülopati görülür: aktifleştirilmiş kısmi tromboplastin zamanı ve protrombin zamanı oranı bir saate kadar artabilir.","p":35},{"t":"madde","sv":1,"x":"Sugammadeks steroidal blokörler olan rokuronyum ve vekuronyumu bağladığı için diğer steroidal ilaçları da bağlaması şaşırtıcı değildir.","p":36},{"t":"madde","sv":2,"x":"Sugammadeksin bağlayabildiği steroidal ilaçlar arasında en önemli ikisi progesteron bazlı kontraseptifler ve toremifen adlı seçici östrojen reseptör modülatörüdür.","p":36},{"t":"madde","sv":2,"x":"Progesteron içeren hormonal kontraseptif alan bir kadına sugammadeks verilirse progesteron bağlanır ve kontraseptifin etkinliği, bir ya da iki doz kaçırılmış gibi azalabilir.","p":36},{"t":"madde","sv":2,"x":"Üretici, sugammadeksten sonra yedi gün boyunca hormonal olmayan alternatif bir doğum kontrol yönteminin kullanılmasını önerir.","p":36},{"t":"madde","sv":2,"x":"Sugammadeks ayrıca metastatik meme kanseri tedavisinde kullanılabilen toremifene de çok sıkı bağlanır.","p":36}]},{"baslik":"Nöromusküler blokörlerin kullanımı","bloklar":[{"t":"giris","x":"Nöromusküler blokörlerin en önemli kullanım alanlarından biri, özellikle intraabdominal ve intratorasik girişimlerde intrakaviter cerrahiyi kolaylaştırmaktır.","p":37},{"t":"madde","sv":1,"x":"Endotrakeal entübasyon sırasında nöromusküler blokörler farinks ve larinks kaslarını gevşeterek laringoskopiyi ve tüpün yerleştirilmesini kolaylaştırır.","p":37},{"t":"madde","sv":2,"x":"Ventilasyon yetersizliği olan hastalarda yeterli gaz alışverişini sağlamak ve atelektaziden korumak için ventilasyonun kontrolü gerekebilir.","p":37},{"t":"madde","sv":2,"x":"Yoğun bakım ünitelerinde blokörler sıklıkla göğüs duvarı direncini ve etkisiz spontan solunumu azaltmak için uygulanır.","p":37},{"t":"madde","sv":1,"x":"Konvülsiyonların tedavisinde süksinilkolin gibi nöromusküler blokörler, lokal anestezik toksisitesine ya da status epileptikusa bağlı konvülsiyonların periferik motor bulgularını azaltmak için nadiren kullanılır.","p":38},{"t":"madde","sv":2,"x":"Konu değişiyor: nöromusküler blokörlerden spazmolitik ilaçlara geçiyoruz, çünkü spazmolitikler kas felci yapmak için değil spastisiteyi azaltmak için kullanılır.","p":38},{"t":"madde","sv":2,"x":"Spastisite, kasların normalden fazla gergin, sert ya da istemsiz kasılmasıdır; beynin ve omuriliğin hasarı sonucu ortaya çıkar.","p":38},{"t":"madde","sv":2,"x":"Spastisitede tonik germe refleksleri artar, fleksör kas spazmları görülür ve kas güçsüzlüğü eşlik eder.","p":38},{"t":"madde","sv":2,"x":"Spastisite sıklıkla omurilik yaralanması, serebral palsi, multipl skleroz ve inmeyle ilişkilidir.","p":38},{"t":"madde","sv":2,"x":"Spastisiteyle seyreden bu durumlarda iskelet kasının yanında bağırsak ve mesane de anormal çalışır.","p":38}]},{"baslik":"Spazmolitik ilaçlar: spastisite ve diazepam","bloklar":[{"t":"giris","x":"Benzodiazepinler, santral sinir sisteminde gama-aminobütirik asidin, yani GABA'nın etkisini kolaylaştırır.","p":39},{"t":"madde","sv":1,"x":"Diazepam GABA-A sinapslarına etki eder ve spastisiteyi azaltıcı etkisine kısmen omurilik aracılık eder.","p":39},{"t":"madde","sv":2,"x":"Diazepam, lokal kas travmaları dahil hemen her türlü kas kasılması olan hastada kullanılabilir.","p":39},{"t":"madde","sv":2,"x":"Kas tonusunu azaltmak için gereken dozlarda diazepam sedasyon oluşturur.","p":39},{"t":"madde","sv":2,"x":"Diazepam dozuna genellikle günde dört miligramla başlanır ve kademeli olarak günde en çok altmış miligrama çıkılır.","p":39},{"t":"madde","sv":2,"x":"Midazolam gibi diğer benzodiazepinler de spazmolitik olarak kullanılabilir.","p":39}]},{"baslik":"Baklofen","bloklar":[{"t":"giris","x":"Baklofen, oral yoldan kullanılmak üzere tasarlanmış, GABA türevi, santral etkili bir kas gevşeticidir ve GABA-B reseptör agonistidir.","p":40},{"t":"madde","sv":1,"x":"Baklofen, GABA-B reseptörlerini aktive ederek büyük olasılıkla potasyum iletimini artırır ve hiperpolarizasyon oluşturur.","p":40},{"t":"madde","sv":2,"x":"Hiperpolarizasyonun kalsiyum girişini azaltarak presinaptik inhibisyon oluşturduğu ve beyin ile omurilikte eksitatör nörotransmiterlerin salıverilmesini azalttığı ileri sürülür.","p":40},{"t":"madde","sv":2,"x":"Baklofen, spastisitesi olan hastalarda omurilikte P maddesi olarak bilinen nörokinin bir salıverilmesini inhibe ederek ağrıyı da azaltabilir.","p":40},{"t":"madde","sv":1,"x":"Baklofen spastisiteyi en az diazepam kadar azaltır ve daha az sedasyon oluşturur.","p":41},{"t":"madde","sv":2,"x":"Baklofen, dantrolen gibi genel kas güçsüzlüğü yapmaz.","p":41},{"t":"madde","sv":2,"x":"Baklofen oral uygulamadan sonra hızla ve tamamına yakın emilir; plazma yarı ömrü üç ile dört saattir.","p":41},{"t":"madde","sv":2,"x":"Baklofen dozuna günde iki kez on beş miligramla başlanır ve tolere edilirse günlük yüz miligrama kadar çıkılır.","p":41},{"t":"madde","sv":2,"x":"Baklofenin advers etkilerinden biri uykulu olmaktır; ancak kronik kullanımda bu sedatif etkiye tolerans gelişir.","p":41},{"t":"madde","sv":2,"x":"Epileptik hastalarda baklofenle nöbet artışı bildirilmiştir ve bu nedenle ilaç çok yavaş kesilmelidir.","p":41},{"t":"madde","sv":1,"x":"Baklofenin intratekal uygulanması, diğer yollarla yanıt alınamayan şiddetli spazm ve kas ağrısını tedavi edebilir.","p":42},{"t":"madde","sv":2,"x":"Baklofenin omurilikten çıkışı az olduğu için periferik semptomlar da azdır.","p":42},{"t":"madde","sv":2,"x":"Birkaç ay kullanımdan sonra etkiye kısmi tolerans gelişebilir, ancak doz artırılarak olumlu etki korunur.","p":42},{"t":"madde","sv":2,"x":"İntratekal tedavinin önemli dezavantajı, ilacın subaraknoid aralığa yerleştirilen kateterle sürekli uygulanmasının gerekmesidir.","p":42},{"t":"madde","sv":2,"x":"Uzun süreli intratekal baklofen tedavisi, şiddetli spastisitesi olan hastaların yaşam kalitesini artırabilir.","p":42}]},{"baslik":"Tizanidin","bloklar":[{"t":"giris","x":"Tizanidin, belirgin alfa iki adrenoseptör agonisti etki gösteren santral etkili bir kas gevşeticidir.","p":43},{"t":"madde","sv":1,"x":"Tizanidin omurilikte hem presinaptik hem de postsinaptik inhibisyonu güçlendirir.","p":43},{"t":"madde","sv":2,"x":"Klonidin ve deksmedetomidine kıyasla tizanidin, daha az kardiyovasküler yan etkiye yol açan dozlarda spastisiteyi azaltır.","p":43},{"t":"madde","sv":2,"x":"Tizanidinde kas güçsüzlüğü belirgin olarak daha azdır.","p":43},{"t":"madde","sv":2,"x":"Tizanidinin advers etki spektrumu farklıdır: sedasyon, hipotansiyon, baş dönmesi, ağız kuruluğu, halsizlik ve hepatotoksisite görülür.","p":43},{"t":"madde","sv":2,"x":"Tizanidinin sedatif etkisi, ilacın geceleri verilmesiyle kontrol altına alınabilir.","p":43},{"t":"madde","sv":1,"x":"Tizanidin spastisite durumlarında etkili olduğu gibi kronik migren tedavisinde de etkilidir.","p":44},{"t":"madde","sv":2,"x":"Oral tizanidinle yapılan klinik çalışmalar, kas spazmını hafifletmede diazepam, baklofen ve dantrolenle karşılaştırılabilir etkinlik göstermiştir.","p":44},{"t":"madde","sv":2,"x":"Tizanidin tedavisine her altı ila sekiz saatte bir iki miligramla başlanır ve günde en çok otuz altı miligrama kadar artırılabilir.","p":44},{"t":"madde","sv":2,"x":"Karaciğer ya da böbrek yetmezliği olan hastalarda tizanidin dozu ayarlanmalıdır.","p":44}]},{"baslik":"Diğer santral etkili spazmolitikler","bloklar":[{"t":"giris","x":"Gabapentin antiepileptik bir ilaçtır ve multipl sklerozlu hastalardaki çalışmalarda spazmolitik ajan olarak umut vericidir.","p":45},{"t":"madde","sv":1,"x":"Gabapentin nörona kalsiyum girişini engeller; böylece eksitatör glutamat salgılanmaz ve uyarı oluşmaz.","p":45},{"t":"madde","sv":2,"x":"Gabapentin diyabetik nöropati tedavisinde de kullanılır.","p":45},{"t":"madde","sv":2,"x":"Pregabalin, kas spazmı bileşenleri içeren ağrılı durumların giderilmesinde kullanılabilen, gabapentinin yeni bir analoğudur.","p":45},{"t":"madde","sv":2,"x":"Pregabalin de gabapentin gibi kalsiyum girişini engelleyerek glutamat salgılanmasını önler.","p":45},{"t":"madde","sv":2,"x":"Progabid ve glisinin de spastisiteyi azalttığı ön çalışmalarda bulunmuştur.","p":45},{"t":"madde","sv":2,"x":"Progabid GABA-A ve GABA-B agonistidir.","p":45},{"t":"madde","sv":2,"x":"Glisin, kan-beyin bariyerini hızla geçen ve oral verildiğinde farmakolojik etki gösteren bir inhibitör amino asittir.","p":45},{"t":"madde","sv":1,"x":"İdrosilamid ve riluzol, büyük olasılıkla santral sinir sisteminde glutamaterjik iletimi inhibe ederek spazm giderici etki gösterir.","p":46},{"t":"madde","sv":2,"x":"Dantrolen, santral etkili kas gevşeticilerin aksine kas liflerinde eksitasyon-kontraksiyon kenetini engelleyerek kas gücünde azalma oluşturur.","p":46},{"t":"madde","sv":2,"x":"Normal kontraktil yanıt, kalsiyumun sarkoplazmik retikulum depolarından salıverilmesini kapsar.","p":46},{"t":"madde","sv":2,"x":"Kalsiyum, sarkoplazmik retikulumdan ryanodin reseptörü kanalları denen kalsiyum kanallarıyla salıverilir.","p":46},{"t":"madde","sv":2,"x":"Kanalın bu adı, bitkisel alkaloid ryanodinin kanal proteinindeki bir reseptörle birleşmesinden gelir.","p":46}]},{"baslik":"Dantrolen","bloklar":[{"t":"giris","x":"Dantrolen, ryanodin reseptörü tip bir kanalına bağlanır, kalsiyum kanallarının açılmasını bloke eder ve sarkoplazmik retikulumdan aktivatör kalsiyum salıverilmesini engeller.","p":47},{"t":"madde","sv":1,"x":"Kalp kası ve düz kaslar çok az etkilenir, çünkü sarkoplazmik retikulumları farklı tip ryanodin reseptörü kanalı, yani tip iki içerir.","p":47},{"t":"madde","sv":2,"x":"Dantrolen tedavisine genellikle günde yirmi beş miligram tek dozla başlanır ve tolere edilirse günde dört kez yüz miligrama kadar çıkılır.","p":47},{"t":"madde","sv":2,"x":"Dantrolen için özel bir uygulama yeri malign hipertermi tedavisidir.","p":47},{"t":"madde","sv":2,"x":"Malign hipertermi, kas hipermetabolizması ve şiddetli ateş yükselmesiyle karakterize bir durumdur.","p":47},{"t":"madde","sv":2,"x":"Malign hipertermide iskelet kası depolarından anormal kalsiyum salıverilir; dantrolen ise tam bu kalsiyum çıkışını engeller.","p":47}]},{"baslik":"Botulinum toksini","bloklar":[{"t":"giris","x":"Botulinum toksini presinaptik asetilkolin salınımını inhibe eder.","p":48},{"t":"madde","sv":1,"x":"Botulinum toksininin yüze lokal enjeksiyonları, göz ve ağız çevresindeki yaşlanmaya bağlı kırışıkların kısa süreli tedavisinde yaygın kullanılır; her tedavi bir ile üç ay sürer.","p":48},{"t":"madde","sv":2,"x":"Botulinum toksininin lokal enjeksiyonu, yaygın spastisite bozuklukları için de yararlı bir tedavi yöntemi olmuştur.","p":48},{"t":"madde","sv":2,"x":"Bir ya da iki ekstremiteye uygulanan en güncel çalışmalarda botulinum toksininin etkilerinin birkaç ay kalıcı olduğu gösterilmiştir.","p":48}]},{"baslik":"Akut lokal kas spazmı ilaçları","bloklar":[{"t":"giris","x":"Lokal doku travması ya da kas incinmesine bağlı akut kas spazmını hafifletmek için, üzerinde az çalışma yapılmış santral etkili birçok ilaç önerilir.","p":49},{"t":"aciklama","x":"Bu ilaçlar siklobenzaprin, karisoprodol, klorzoksazon, metaksalon, metokarbamol ve orfenadrindir.","p":49},{"t":"madde","sv":1,"x":"Bu ilaçların özellikle beyin sapı düzeyinde etki gösterdiği ileri sürülmüştür.","p":49},{"t":"madde","sv":2,"x":"Siklobenzaprin bu grubun prototipi sayılabilir; trisiklik antidepresan benzeri yapıdadır ve antikolinerjik yan etkisi vardır.","p":49},{"t":"madde","sv":2,"x":"Akut zedelenmeye bağlı kas spazmında siklobenzaprin dozu günde yirmi ile kırk miligramdır ve bölünmüş dozlarla oral yoldan verilir.","p":49},{"t":"madde","sv":1,"x":"Özetle iskelet kası gevşeticileri iki gruba ayrılır: son plakta iletiyi bloke eden nöromusküler blokörler ve spastisiteyi azaltan spazmolitikler.","p":50},{"t":"madde","sv":2,"x":"Nöromusküler blokörlerde non-depolarizan ilaçlar asetilkolinle yarışır, süksinilkolin ise tek depolarizan ilaç olarak son plağı depolarize tutar; non-depolarizan blokaj neostigminle geri döndürülür.","p":50},{"t":"madde","sv":2,"x":"Spazmolitiklerde baklofen GABA-B agonistidir, tizanidin alfa iki agonistidir, dantrolen ise ryanodin reseptörü kanalıyla kalsiyum salınımını engeller ve malign hipertermide kullanılır.","p":50}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-60-miyorelaksan-ilaclar",
+ "baslik": "Miyorelaksan İlaçlar (İskelet Kası Gevşeticileri)",
+ "bolumler": [
+  {
+   "baslik": "Ders girişi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "İskelet kası gevşeticileri, kas felci oluşturanlar ve spastisiteyi azaltanlar olmak üzere farklı amaçlarla kullanılır.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dersin kapsamı",
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Önce non-depolarizan ve depolarizan blokörler, ardından diazepam, baklofen, tizanidin ve dantrolen gibi spazmolitikler incelenir.",
+     "sv": 1,
+     "p": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Giriş ve ilaç grupları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Terapötik gruplar",
+     "p": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "İskelet kası fonksiyonunu etkileyen ilaçlar iki terapötik gruba ayrılır:",
+     "ogeler": [
+      "Nöromusküler blokörler: cerrahi işlemlerde ve yoğun bakımda kas felci oluşturur",
+      "Merkezi etkili kas gevşeticiler (spazmolitikler ve antispazmodikler): ağrılı durumlarda spastisiteyi azaltır"
+     ],
+     "p": 1,
+     "kaynak": "pdf:s.2"
+    },
+    {
+     "t": "madde",
+     "x": "Nöromusküler blokörler son plakta, yani kas-sinir kavşağında iletiyi önler; santral sinir sistemi üzerinde etkileri yoktur.",
+     "anahtar": "Nöromusküler blokörler",
+     "sv": 1,
+     "p": 1,
+     "kaynak": "pdf:s.2"
+    },
+    {
+     "t": "madde",
+     "x": "Genel anestezide yeterli ventilasyonu korurken endotrakeal entübasyonu ve cerrahi koşulları kolaylaştıran yardımcı ilaçlardır.",
+     "sv": 2,
+     "p": 1,
+     "kaynak": "pdf:s.2"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Spazmolitikler ve kürarın öyküsü",
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Spazmolitikler geleneksel olarak santral etkili kas gevşeticiler adıyla anılır; öncelikle fibromiyaljik ağrı durumlarında ve kronik sırt ağrısında kullanılır.",
+     "anahtar": "Spazmolitikler",
+     "sv": 1,
+     "p": 2,
+     "kaynak": "pdf:s.3"
+    },
+    {
+     "t": "madde",
+     "x": "16. yüzyılda Avrupalı kaşifler, Amazon yerlilerinin hayvanları öldürmek için kullandığı ve iskelet kaslarını felce uğratan ok zehrini, yani kürarı keşfetti.",
+     "anahtar": "Kürar",
+     "sv": 1,
+     "p": 2,
+     "kaynak": "pdf:s.3"
+    },
+    {
+     "t": "madde",
+     "x": "Kürarın aktif bileşeni d-tubokürarindir; kendisi ve sentetik türevleri anestezide ve cerrahide yaygın biçimde kullanılır.",
+     "anahtar": "d-tubokürarin",
+     "sv": 2,
+     "p": 2,
+     "kaynak": "pdf:s.3"
+    }
+   ]
+  },
+  {
+   "baslik": "Nöromusküler İletim ve Blokaj Mekanizmaları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Normal nöromusküler iletim",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "Aksiyon potansiyeli motor sinir terminaline ulaşınca içeri doğru kalsiyum akımı olur ve nörotransmiter asetilkolin (ACh) salıverilir.",
+     "sv": 1,
+     "p": 3,
+     "kaynak": "pdf:s.4"
+    },
+    {
+     "t": "madde",
+     "x": "ACh sinaptik aralıktan yayılarak motor son plaktaki nikotinik ACh reseptörlerini uyarır.",
+     "sv": 1,
+     "p": 3,
+     "kaynak": "pdf:s.4"
+    },
+    {
+     "t": "madde",
+     "x": "Reseptör beş polipeptit alt biriminden oluşur: iki α, bir β, bir γ ve bir δ.",
+     "anahtar": "Nikotinik ACh reseptörü",
+     "sv": 1,
+     "p": 3,
+     "kaynak": "pdf:s.4"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Reseptörün yapısı",
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Erişkin reseptör membrana yerleşmiş bir proteindir; her alt birimi M1-M4 olarak adlandırılan dört sarmal alan içerir.",
+     "sv": 1,
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "M2 sarmal alanı reseptör kanalının duvarını oluşturur.",
+     "anahtar": "M2",
+     "sv": 2,
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "İki alt birimin N terminal uçları ACh için bağlanma cepleri oluşturur; bu cepler α-β ve δ-α alt birim arayüzlerinde yer alır.",
+     "sv": 2,
+     "p": 4
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kanalın açılması ve son plak potansiyeli",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "İki ACh molekülü α-β ve δ-α alt birim arayüzlerine bağlanınca iyon kanalı açılır.",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.6"
+    },
+    {
+     "t": "madde",
+     "x": "Sodyum ve potasyumun kanaldan geçmesi, son plak membranında kademeli depolarizasyon oluşturur.",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.6"
+    },
+    {
+     "t": "madde",
+     "x": "Bu voltaj değişimine motor son plak potansiyeli denir.",
+     "anahtar": "Motor son plak potansiyeli",
+     "sv": 1,
+     "p": 5,
+     "kaynak": "pdf:s.6"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Son plak potansiyelinin sonucu",
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "Son plak potansiyelinin büyüklüğü doğrudan salıverilen ACh miktarına bağlıdır.",
+     "sv": 1,
+     "p": 6,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "madde",
+     "x": "Potansiyel çok küçükse uyarı kas membranının geri kalanına yayılamaz; son plak potansiyeli ve geçirgenlik artışı normale döner.",
+     "sv": 2,
+     "p": 6,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "madde",
+     "x": "Potansiyel büyükse bitişik kas membranı depolarize olur ve aksiyon potansiyeli kas lifi boyunca yayılır.",
+     "sv": 2,
+     "p": 6,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "madde",
+     "x": "Kas kasılmasını daha sonra eksitasyon-kontraksiyon kenetlenmesi başlatır.",
+     "sv": 1,
+     "p": 6,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "madde",
+     "x": "Salıverilen ACh, difüzyonla ve lokal asetilkolinesteraz (AChE) enzimiyle parçalanarak son plak bölgesinden hızla uzaklaştırılır.",
+     "sv": 1,
+     "p": 6,
+     "kaynak": "pdf:s.7"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Son plak blokajının mekanizmaları",
+     "p": 7
+    },
+    {
+     "t": "liste",
+     "bas": "İskelet kası gevşemesi ve felci, zincirin her halkasındaki fonksiyon kaybından kaynaklanabilir:",
+     "ogeler": [
+      "Santral sinir sistemi",
+      "Somatik sinirler",
+      "Motor sinir terminalleri",
+      "Nikotinik reseptörler",
+      "Son plak",
+      "Kas membranı",
+      "Kontraktil üniteler"
+     ],
+     "p": 7,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "numarali",
+     "bas": "Son plak fonksiyonunun blokajı iki temel mekanizmayla gerçekleşir:",
+     "ogeler": [
+      "Fizyolojik agonist ACh'nin farmakolojik olarak engellenmesi (antagonist ilaçlar)",
+      "Depolarizan bir agonistin fazlalığı"
+     ],
+     "p": 7,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "madde",
+     "x": "Antagonist ilaçlar, yani non-depolarizan nöromusküler ilaçlar, ACh'nin reseptöre ulaşmasını ve böylece depolarizasyonu önler.",
+     "anahtar": "Non-depolarizan ilaçlar",
+     "sv": 1,
+     "p": 7,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "madde",
+     "x": "Non-depolarizan alt grubun prototipi d-tubokürarindir.",
+     "sv": 2,
+     "p": 7,
+     "kaynak": "pdf:s.8"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Depolarizan blokaj",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "İkinci blokaj tipi ACh gibi depolarizan bir agonistin fazlalığıyla ortaya çıkar; ACh'nin bu paradoksal etkisi gangliyonik nikotinik reseptörlerde de görülebilir.",
+     "anahtar": "Depolarizan blokaj",
+     "sv": 1,
+     "p": 8,
+     "kaynak": "pdf:s.9"
+    },
+    {
+     "t": "madde",
+     "x": "Depolarizan blokör ilaçların prototipi süksinilkolindir.",
+     "sv": 2,
+     "p": 8,
+     "kaynak": "pdf:s.9"
+    },
+    {
+     "t": "madde",
+     "x": "Nöromusküler blokörlerin yapısı ACh'ye benzer; süksinilkolin, uç uca bağlanmış iki ACh molekülüdür.",
+     "sv": 1,
+     "p": 8,
+     "kaynak": "pdf:s.9"
+    },
+    {
+     "t": "madde",
+     "x": "Tüm nöromusküler blokörler ağızdan alındığında inaktiftir; bu yüzden damar yoluyla, yani parenteral olarak uygulanmalıdır.",
+     "sv": 1,
+     "p": 8,
+     "kaynak": "pdf:s.9"
+    }
+   ]
+  },
+  {
+   "baslik": "Non-depolarizan gevşeticilerin farmakokinetiği",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Yapı ve etki süresi",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Nöromusküler blokörler yüksek oranda iyonizedir; hücre membranlarını kolayca geçemez ve periferik dokulara güçlü bağlanmaz.",
+     "sv": 1,
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "madde",
+     "x": "Non-depolarizan gevşeticilerin blokaj süresi, eliminasyon yarılanma ömrüyle yakından ilişkilidir.",
+     "sv": 1,
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "madde",
+     "x": "Böbrekten atılan ilaçların yarı ömrü genellikle uzundur ve etki süreleri de uzar.",
+     "sv": 2,
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "madde",
+     "x": "Karaciğerden atılan ilaçlar daha kısa etki süresine ve daha kısa yarı ömre sahip olma eğilimindedir.",
+     "sv": 2,
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Steroid yapılı gevşeticiler",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Vekuronyum ve rokuronyum orta etki süreli steroid gevşeticilerdir; eliminasyonları ağırlıklı olarak hepatik metabolizmaya ve safrayla atılmaya bağlıdır.",
+     "anahtar": "Vekuronyum ve rokuronyum",
+     "sv": 1,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "Rokuronyumun etkisi çok hızlı başlar.",
+     "sv": 2,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "Vekuronyum ve rokuronyum, uzun etkili steroid gevşeticilere göre klinikte daha sık kullanılır.",
+     "sv": 2,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "Pankuronyum steroid grubun en uzun etkili üyesidir; kalpte muskarinik M2 reseptörünü bloke ederek taşikardi yapar.",
+     "anahtar": "Pankuronyum",
+     "sv": 1,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Atrakuryum ve Hofmann eliminasyonu",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Atrakuryum orta etkili, depolarizan olmayan bir kas gevşeticidir; histamin salınımı nedeniyle yerini büyük ölçüde sisatrakuryuma bırakmıştır.",
+     "anahtar": "Atrakuryum",
+     "sv": 1,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "Hepatik metabolizmaya ek olarak spontan bir yıkımla, yani Hofmann eliminasyonuyla da inaktive edilir.",
+     "sv": 2,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "madde",
+     "x": "Hofmann eliminasyonu, biyolojik bozukluklardan bile etkilenmeyen kimyasal bir yıkılmadır; atrakuryum ve sisatrakuryum bu yolla yıkılır.",
+     "anahtar": "Hofmann eliminasyonu",
+     "sv": 2,
+     "p": 10,
+     "kaynak": "pdf:s.11"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sisatrakuryum ve mivakuryum",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Sisatrakuryum, atrakuryumun stereoizomerlerinin en güçlüsüdür ve klinik pratikte en sık kullanılan gevşeticilerden biridir.",
+     "anahtar": "Sisatrakuryum",
+     "sv": 1,
+     "p": 11,
+     "kaynak": "pdf:s.12"
+    },
+    {
+     "t": "madde",
+     "x": "Atrakuryumun tüm avantajlarına sahiptir ve histamin salınımı gibi yan etkileri daha azdır.",
+     "sv": 2,
+     "p": 11,
+     "kaynak": "pdf:s.12"
+    },
+    {
+     "t": "madde",
+     "x": "Mivakuryum izokinolin yapılı bir bileşiktir ve tüm non-depolarizan gevşeticiler içinde en kısa etki süresine sahiptir; etkisinin başlangıcı süksinilkolinden daha yavaştır.",
+     "anahtar": "Mivakuryum",
+     "sv": 1,
+     "p": 11,
+     "kaynak": "pdf:s.12"
+    },
+    {
+     "t": "madde",
+     "x": "Etkiyi hızlandırmak için yüksek doz verilirse histamin salınımı artar; hipotansiyon, yüzde kızarma ve bronkospazm gelişebilir.",
+     "sv": 2,
+     "p": 11,
+     "kaynak": "pdf:s.12"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gantakuryum ve süksinilkolinin etki süresi",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Gantakuryum yeni bir grubu temsil eden kısa etkili bir üyedir; etkisi hızlı başlar, öngörülebilirdir ve sistein ya da edrofonyumla geri çevrilebilir.",
+     "anahtar": "Gantakuryum",
+     "sv": 1,
+     "p": 12,
+     "kaynak": "pdf:s.13"
+    },
+    {
+     "t": "madde",
+     "x": "Histamin salınımına bağlı kardiyovasküler yan etkiler görülmüştür; yüksek dozlarda pulmoner vazokonstriksiyon ya da bronkospazm bildirilmemiştir.",
+     "sv": 2,
+     "p": 12,
+     "kaynak": "pdf:s.13"
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolinin etki süresi 5-10 dakikayla son derece kısadır; bunun nedeni butirilkolinesteraz ve psödokolinesteraz enzimleriyle hızla parçalanmasıdır.",
+     "anahtar": "Süksinilkolin",
+     "sv": 1,
+     "p": 12,
+     "kaynak": "pdf:s.13"
+    }
+   ]
+  },
+  {
+   "baslik": "Süksinilkolinin farmakokinetiği",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Plazma kolinesterazıyla yıkım",
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolinin eliminasyonunun ana yolu plazma kolinesterazıyla metabolize edilmesidir.",
+     "sv": 1,
+     "p": 13,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "madde",
+     "x": "Mivakuryumdan daha hızlı metabolize edildiği için etki süresi daha kısadır.",
+     "sv": 2,
+     "p": 13,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "madde",
+     "x": "İlk metaboliti süksinilmonokolin de hızla süksinik asit ve koline parçalanır.",
+     "sv": 2,
+     "p": 13,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "madde",
+     "x": "Plazma kolinesterazının hidroliz kapasitesi çok yüksek olduğundan damar içi dozun yalnız çok küçük bir yüzdesi nöromusküler kavşağa ulaşır.",
+     "sv": 1,
+     "p": 13,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "madde",
+     "x": "Motor son plakta plazma kolinesterazı çok az ya da hiç yoktur; blokaj, ilacın son plaktan hücre dışı sıvıya difüzyonuyla sona erer.",
+     "sv": 1,
+     "p": 13,
+     "kaynak": "pdf:s.14"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kolinesteraz düzeyi ve dibukain sayısı",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Dolaşımdaki plazma kolinesteraz düzeyi, son plağa ulaşan süksinilkolin miktarını belirleyerek etki süresini etkiler.",
+     "sv": 1,
+     "p": 14,
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "madde",
+     "x": "Plazma kolinesterazının anormal genetik varyantını taşıyan hastalarda blokaj uzayabilir.",
+     "sv": 1,
+     "p": 14,
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "madde",
+     "x": "Dibukain sayısı, hastanın süksinilkolini metabolize etme yeteneğini ölçer ve riski belirler.",
+     "anahtar": "Dibukain sayısı",
+     "sv": 1,
+     "p": 14,
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "madde",
+     "x": "Standart test koşullarında dibukain normal enzimi %80, anormal enzimi yalnız %20 oranında inhibe eder.",
+     "sv": 2,
+     "p": 14,
+     "kaynak": "pdf:s.15"
+    }
+   ]
+  },
+  {
+   "baslik": "Nöromusküler blokörlerin etki mekanizması",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Non-depolarizan gevşeticilerin etkisi",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin dışında kullanılan tüm nöromusküler ilaçlar non-depolarizan ajan olarak sınıflandırılır.",
+     "sv": 1,
+     "p": 15,
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "madde",
+     "x": "d-tubokürarin artık yaygın kullanılmasa da nöromusküler blokörlerin prototipi kabul edilir.",
+     "sv": 1,
+     "p": 15,
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "madde",
+     "x": "Düşük dozlarda non-depolarizan gevşeticiler ACh'yle yarışarak öncelikle nikotinik reseptör üzerinde etki eder.",
+     "sv": 1,
+     "p": 15,
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta nöromusküler blokörlerden hangisinin non-depolarizan olmadığı soruldu: süksinilkolin.",
+     "p": 15,
+     "kaynak": "cikmis:d3-k2-far-008"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yüksek doz ve kanal blokajı",
+     "p": 16
+    },
+    {
+     "t": "madde",
+     "x": "Etki gücü en az olan non-depolarizan gevşeticiler en hızlı başlayan ve kısa süreli etkiye sahiptir.",
+     "sv": 1,
+     "p": 16,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek dozlarda non-depolarizan ilaçlar iyon kanalının poruna girer ve daha güçlü bir motor blokaj oluşturur.",
+     "sv": 1,
+     "p": 16,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "madde",
+     "x": "Blokaj bu yolla derinleşince neostigmin, edrofonyum ve piridostigmin gibi asetilkolinesteraz inhibitörlerinin blokajı tersine çevirme gücü azalır.",
+     "sv": 2,
+     "p": 16,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "madde",
+     "x": "Non-depolarizan gevşeticiler kavşak öncesi sodyum kanallarını da bloke edebilir; sinir ucunda ACh mobilizasyonu etkilenir ve güçsüzlük oluşur.",
+     "sv": 1,
+     "p": 16,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Faz I blok",
+     "p": 17
+    },
+    {
+     "t": "madde",
+     "x": "Depolarizan blokaja faz I blok denir; klinik kullanımdaki tek depolarizan ilaç olan süksinilkolin oluşturur.",
+     "anahtar": "Faz I blok",
+     "sv": 1,
+     "p": 17,
+     "kaynak": "pdf:s.18"
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolinin nöromusküler etkileri ACh'ninkine benzer; fark, kas-sinir kavşağında daha uzun sürmesidir.",
+     "sv": 2,
+     "p": 17,
+     "kaynak": "pdf:s.18"
+    },
+    {
+     "t": "madde",
+     "x": "Nikotinik reseptörlere bağlanarak kanalı açar ve motor son plakta depolarizasyon oluşturur; depolarizasyon komşu membranlara yayılıp kas liflerinde kontraksiyonu başlatır.",
+     "sv": 2,
+     "p": 17,
+     "kaynak": "pdf:s.18"
+    },
+    {
+     "t": "madde",
+     "x": "Sinaptik aralıkta etkili biçimde metabolize edilmediği için son plak depolarize kalır ve sonraki uyarılara yanıt veremez.",
+     "sv": 2,
+     "p": 17,
+     "kaynak": "pdf:s.18"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Faz II blok",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Faz II blok, yani desensitizan blok, süksinilkoline uzun süre maruz kalınca gelişir; başlangıçtaki depolarizasyon azalır ve membran repolarize olur.",
+     "anahtar": "Faz II blok",
+     "sv": 1,
+     "p": 18,
+     "kaynak": "pdf:s.19"
+    },
+    {
+     "t": "madde",
+     "x": "Membran repolarize olmasına rağmen desensitize olduğu için kolayca depolarize olamaz.",
+     "sv": 2,
+     "p": 18,
+     "kaynak": "pdf:s.19"
+    },
+    {
+     "t": "madde",
+     "x": "Mekanizma tam açık değildir; güncel kanıtlar, süksinilkolinin iyon kanallarını bloke etmesinin reseptördeki agonist etkisinden daha önemli olabileceğini gösterir.",
+     "sv": 2,
+     "p": 18,
+     "kaynak": "pdf:s.19"
+    },
+    {
+     "t": "madde",
+     "x": "Mekanizma ne olursa olsun kanallar uzun süre kapalıymış gibi davranır.",
+     "sv": 2,
+     "p": 18,
+     "kaynak": "pdf:s.19"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kanal düzeyinde karşılaştırma",
+     "p": 19
+    },
+    {
+     "t": "tablo",
+     "bas": "Ajanın reseptör ve kanal üzerindeki etkisi",
+     "basliklar": [
+      "Ajan",
+      "Reseptör",
+      "Kanal"
+     ],
+     "satirlar": [
+      [
+       "ACh (normal agonist)",
+       "Bağlanır",
+       "Açılır"
+      ],
+      [
+       "Rokuronyum (non-depolarizan blokör)",
+       "Bağlanır",
+       "Kapalı ve bloke kalır"
+      ],
+      [
+       "Süksinilkolin (depolarizan blokör)",
+       "Reseptörü işgal eder",
+       "Açık ve bloke kalır"
+      ]
+     ],
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Depolarizan blokörler reseptörü işgal ederek ve kalıcı depolarizasyona yol açarak son plağı desensitize edebilir.",
+     "sv": 1,
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Genel anestezikler ve alkoller, kanalı çevreleyen lipid ortamını değiştirerek nöromusküler iletiyi bozabilir.",
+     "sv": 1,
+     "p": 19
+    }
+   ]
+  },
+  {
+   "baslik": "Klinik farmakoloji ve nöromusküler iletinin değerlendirilmesi",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kas gevşemesinin klinik değeri",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "Nöromusküler blokörlerden önce intrakaviter cerrahide yeterli gevşeme için, kardiyovasküler ve solunum sistemini de baskılayan yüksek konsantrasyonlu uçucu anestezikler gerekiyordu.",
+     "sv": 1,
+     "p": 20,
+     "kaynak": "pdf:s.21"
+    },
+    {
+     "t": "madde",
+     "x": "Nöromusküler blokörler, derin anestezinin kardiyo-pulmoner baskılayıcı etkileri olmadan tüm cerrahi işlemler için yeterli kas gevşemesi sağlar.",
+     "sv": 1,
+     "p": 20,
+     "kaynak": "pdf:s.21"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Non-depolarizan blokajın seyri",
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Tubokürarin 0,1-0,4 mg/kg damar içi (IV) verildiğinde önce motor güçsüzlük, sonra iskelet kasında tam gevşeme gelişir.",
+     "sv": 1,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Büyük kaslar (karın, göğüs, diyafram) nöromusküler ilaçlara küçük kaslardan daha dirençlidir ve etkinin geri dönmesi bu kaslarda daha hızlıdır.",
+     "sv": 1,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Yüz, ayak ve el gibi küçük kaslar önce etkilenir; ilk olarak göz kasları etkilenir.",
+     "sv": 2,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Diyafram genellikle en son felç olan kastır; ilaç kesilince kaslar ters sırayla toparlanır ve diyafram fonksiyonunu ilk olarak yeniden kazanır.",
+     "sv": 1,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Ventilasyon yeterliyse nöromusküler blokaj advers etki oluşturmaz.",
+     "sv": 2,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "0,3 mg/kg IV tubokürarinin farmakolojik etkileri genellikle 45-60 dakika sürer.",
+     "sv": 1,
+     "p": 21,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Depolarizan blokajın seyri",
+     "p": 22
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin 0,75-1,5 mg/kg IV verilir; 30 saniye içinde göğüs ve karın kaslarında geçici kas fasikülasyonları, yani seyirmeler ortaya çıkar.",
+     "sv": 1,
+     "p": 22,
+     "kaynak": "pdf:s.23"
+    },
+    {
+     "t": "madde",
+     "x": "Genel anestezi ve önceden verilen düşük doz non-depolarizan gevşetici fasikülasyonları zayıflatma eğilimindedir.",
+     "sv": 2,
+     "p": 22,
+     "kaynak": "pdf:s.23"
+    },
+    {
+     "t": "madde",
+     "x": "Felç 90 saniyeden kısa sürede gelişir; önce kol, boyun ve bacak kasları, ardından solunum kasları gevşer.",
+     "sv": 1,
+     "p": 22,
+     "kaynak": "pdf:s.23"
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin plazmada ve karaciğerde kolinesterazla hızla hidrolize edildiğinden blokaj tipik olarak 10 dakikadan kısa sürede sona erer.",
+     "sv": 1,
+     "p": 22,
+     "kaynak": "pdf:s.23"
+    }
+   ]
+  },
+  {
+   "baslik": "Kardiyovasküler etkiler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Non-depolarizan gevşeticilerin kardiyovasküler etkisi",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Vekuronyum, sisatrakuryum ve rokuronyumun kardiyovasküler etkileri minimum düzeydedir.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "madde",
+     "x": "Pankuronyum, atrakuryum ve mivakuryum otonomik ya da histamin reseptörlerini etkileyerek kardiyovasküler etki oluşturabilir.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "madde",
+     "x": "Tubokürarin ve daha az ölçüde metokurin, mivakuryum ve atrakuryum sistemik histamin salınımıyla hipotansiyon yapabilir.",
+     "sv": 1,
+     "p": 23,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "madde",
+     "x": "Tubokürarin ve metokurinin yüksek dozlarında gangliyonik blokaj da ortaya çıkabilir.",
+     "sv": 2,
+     "p": 23,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Pankuronyum ve bronkospazm",
+     "p": 24
+    },
+    {
+     "t": "madde",
+     "x": "Antihistaminiklerle premedikasyon, tubokürarin ve mivakuryumla oluşan hipotansiyonu zayıflatır.",
+     "sv": 1,
+     "p": 24,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "madde",
+     "x": "Pankuronyum kalp hızını orta derecede, kalp debisini hafif artırır; sistemik vasküler direnci çok az değiştirir ya da hiç değiştirmez.",
+     "sv": 1,
+     "p": 24,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "madde",
+     "x": "Pankuronyum taşikardisi esas olarak vagolitik etkiye bağlıdır; adrenerjik sinir uçlarından noradrenalin salıverilmesinin artması ve noradrenalin geri alımının engellenmesi de rol oynayabilir.",
+     "sv": 2,
+     "p": 24,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "madde",
+     "x": "Bronkospazm, özellikle atrakuryum gibi blokörlerin histamin salıverilmesini tetiklemesiyle gelişebilir; ancak genel anestezi indüksiyonundan sonra en sık nedeni endotrakeal entübasyondur.",
+     "sv": 1,
+     "p": 24,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Süksinilkolin ve kalp",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin halotan anestezisiyle birlikte verildiğinde kardiyak aritmilere neden olabilir.",
+     "sv": 1,
+     "p": 25,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "madde",
+     "x": "Parasempatik ve sempatik gangliyonlardaki nikotinik reseptörleri ve sinüs düğümündeki muskarinik reseptörleri, yani otonomik kolinoseptörleri uyarır.",
+     "sv": 2,
+     "p": 25,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "madde",
+     "x": "Negatif inotropik ve kronotropik etkileri glikopirolat ya da atropin gibi bir antikolinerjikle zayıflatılabilir.",
+     "sv": 1,
+     "p": 25,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek dozlarında pozitif inotropik ve kronotropik etkiler görülebilir.",
+     "sv": 2,
+     "p": 25,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "madde",
+     "x": "Başlangıç dozundan 5 dakika gibi kısa bir süre sonra ikinci doz verilirse aralıksız bradikardi gözlenir.",
+     "sv": 1,
+     "p": 25,
+     "kaynak": "pdf:s.26"
+    }
+   ]
+  },
+  {
+   "baslik": "Depolarizan blokajın advers etkileri",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Geçici bradikardinin önlenmesi",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolinin yol açtığı geçici bradikardi; tiyopental, atropin ve gangliyon blokörü ilaçlarla ya da önceden verilen düşük doz pankuronyumla önlenebilir.",
+     "sv": 1,
+     "p": 26,
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Hiperkalemi ve göz içi basıncı",
+     "p": 26
+    },
+    {
+     "t": "numarali",
+     "bas": "Depolarizan blokajın dört önemli advers etkisi vardır:",
+     "ogeler": [
+      "Hiperkalemi",
+      "Göz içi basıncında artış",
+      "Mide içi basınçta artış",
+      "Kas ağrısı"
+     ],
+     "p": 26,
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Yanık, sinir hasarı, nöromusküler hastalık ya da kapalı kafa travması olan hastalarda süksinilkolin potasyumun kana salıverilmesine yol açar; hiperkalemi nadir durumlarda kalp durmasıyla sonuçlanır.",
+     "anahtar": "Hiperkalemi",
+     "sv": 1,
+     "p": 26,
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Göz içi basıncında hızlı bir artış eşlik edebilir; artış 2-4 dakikada en yüksek düzeye ulaşır ve 5 dakika sonra kaybolur.",
+     "anahtar": "Göz içi basıncı",
+     "sv": 1,
+     "p": 26,
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Mide içi basınç ve kas ağrısı",
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Aşırı kaslı hastalarda fasikülasyonlar intragastrik basıncı artırır ve mide içeriğinin aspirasyon ve regürjitasyon riskini yükseltir.",
+     "anahtar": "Mide içi basınç",
+     "sv": 1,
+     "p": 27,
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "Aspirasyon riski; gecikmiş mide boşalmasının görüldüğü travmatik yaralanma, özofagus disfonksiyonu ve morbid obezite hastalarında daha olasıdır.",
+     "sv": 2,
+     "p": 27,
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek doz süksinilkolin (1,5 mg/kg'dan fazla) verilen aşırı kaslı hastalarda miyalji yaygın bir ameliyat sonrası yakınmadır.",
+     "anahtar": "Kas ağrısı",
+     "sv": 1,
+     "p": 27,
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "Fasikülasyonlarla ilişkili miyaljinin gerçek sıklığını saptamak; anestezi tekniği, ameliyat şekli ve pozisyon gibi karıştırıcı etkenler nedeniyle güçtür.",
+     "sv": 2,
+     "p": 27,
+     "kaynak": "pdf:s.28"
+    }
+   ]
+  },
+  {
+   "baslik": "Diğer ilaçlarla etkileşimler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Uçucu anestezikler",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Uçucu (inhalasyon) anestezikler, non-depolarizan gevşeticilerin oluşturduğu nöromusküler blokajı doza bağlı olarak güçlendirir.",
+     "sv": 1,
+     "p": 28,
+     "kaynak": "pdf:s.29"
+    },
+    {
+     "t": "sirali",
+     "bas": "Güçlendirme sırası en fazladan en aza doğrudur:",
+     "ogeler": [
+      "İzofluran",
+      "Sevofluran",
+      "Desfluran",
+      "Enfluran",
+      "Halotan",
+      "Nitröz oksit"
+     ],
+     "p": 28,
+     "kaynak": "pdf:s.29"
+    },
+    {
+     "t": "numarali",
+     "bas": "Bu etkileşimin üç nedeni vardır:",
+     "ogeler": [
+      "Nöromusküler kavşağın proksimalindeki yerlerde sinir sisteminin baskılanması",
+      "Enjekte edilen gevşeticinin kavşağa ulaşmasını sağlayan kas kan akımındaki artış",
+      "Kavşak sonrası membranın depolarizasyona duyarlılığının azalması"
+     ],
+     "p": 28,
+     "kaynak": "pdf:s.29"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Malign hipertermi, antibiyotikler ve lokal anestezikler",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin ile uçucu anesteziklerin nadir bir etkileşimi, iskelet kası depolarından anormal kalsiyum salıverilmesine bağlı malign hipertermidir.",
+     "sv": 1,
+     "p": 29,
+     "kaynak": "pdf:s.30"
+    },
+    {
+     "t": "madde",
+     "x": "Aminoglikozid antibiyotiklerle nöromusküler blokaj gelişimi hakkında sayısız bildirim vardır.",
+     "sv": 1,
+     "p": 29,
+     "kaynak": "pdf:s.30"
+    },
+    {
+     "t": "madde",
+     "x": "Birçok antibiyotik, magnezyum uygulamasındaki gibi ACh'nin uyarılmış salınımını azaltır.",
+     "sv": 2,
+     "p": 29,
+     "kaynak": "pdf:s.30"
+    },
+    {
+     "t": "madde",
+     "x": "Düşük doz lokal anestezikler kavşak öncesi nöronal etkileriyle posttetanik potansiyalizasyonu azaltabilir.",
+     "sv": 1,
+     "p": 29,
+     "kaynak": "pdf:s.30"
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek doz lokal anestezikler nikotinik reseptör iyon kanallarını bloke ederek ACh'nin yol açtığı kas kasılmalarını engeller ve nöromusküler iletiyi bloke edebilir.",
+     "sv": 1,
+     "p": 29,
+     "kaynak": "pdf:s.30"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Pre-kürarizasyon",
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolinin son plağı depolarize eden etkisi, düşük doz non-depolarizan blokörlerle antagonize edilebilir.",
+     "sv": 1,
+     "p": 30,
+     "kaynak": "pdf:s.31"
+    },
+    {
+     "t": "madde",
+     "x": "Fasikülasyonları önlemek için felç oluşturmayacak kadar düşük doz non-depolarizan ilaç süksinilkolinden önce verilebilir: d-tubokürarin 2 mg ya da pankuronyum 0,5 mg damar içi.",
+     "sv": 1,
+     "p": 30,
+     "kaynak": "pdf:s.31"
+    },
+    {
+     "t": "madde",
+     "x": "Bu dozlar fasikülasyonları ve ameliyat sonrası kas ağrısını azaltır; ancak gevşeme için gereken süksinilkolin miktarını %50-90 artırır ve uyanık hastalarda halsizlik hissi oluşturabilir.",
+     "sv": 2,
+     "p": 30,
+     "kaynak": "pdf:s.31"
+    },
+    {
+     "t": "madde",
+     "x": "Bu nedenle süksinilkolinden önce yapılan pre-kürarizasyon artık yaygın olarak uygulanmaz.",
+     "sv": 2,
+     "p": 30,
+     "kaynak": "pdf:s.31"
+    }
+   ]
+  },
+  {
+   "baslik": "Hastalık ve yaşlanmanın etkisi",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Hastalık ve yaşın etkisi",
+     "p": 31
+    },
+    {
+     "t": "madde",
+     "x": "Çeşitli hastalıklar, non-depolarizan gevşeticilerin oluşturduğu nöromusküler blokajı azaltabilir ya da artırabilir.",
+     "sv": 1,
+     "p": 31,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "madde",
+     "x": "Myastenia gravis bu blokajı artırır.",
+     "anahtar": "Myastenia gravis",
+     "sv": 2,
+     "p": 31,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "madde",
+     "x": "İleri yaşta karaciğer ve böbrek klirensi azaldığı için non-depolarizan gevşeticilerin etki süresi uzar.",
+     "sv": 1,
+     "p": 31,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "madde",
+     "x": "Bu nedenle 70 yaşından büyük hastalarda nöromusküler blokör dozu azaltılmalıdır.",
+     "sv": 2,
+     "p": 31,
+     "kaynak": "pdf:s.32"
+    }
+   ]
+  },
+  {
+   "baslik": "Non-depolarizan blokajın geri döndürülmesi",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kolinesteraz inhibitörleri",
+     "p": 32
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz inhibitörleri, non-depolarizan ilaçların oluşturduğu nöromusküler blokajı etkili biçimde antagonize eder.",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "madde",
+     "x": "Neostigmin, pankuronyum, vekuronyum, atrakuryum ve rokuronyum gibi non-depolarizan ilaçların blokajını geri döndüren başlıca ilaçlardan biridir.",
+     "anahtar": "Neostigmin",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta pankuronyum, vekuronyum, atrakuryum ve rokuronyumun oluşturduğu blokajı geri döndüren ilaç soruldu: neostigmin.",
+     "p": 32,
+     "kaynak": "cikmis:d3k2-2020-2021-q153"
+    },
+    {
+     "t": "madde",
+     "x": "Neostigmin ve piridostigmin, asetilkolinesterazı inhibe ederek kas son plağındaki ACh miktarını artırır ve blokajı bu yolla antagonize eder.",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "madde",
+     "x": "Edrofonyum blokajı yalnızca asetilkolinesterazı inhibe ederek antagonize eder; etkisi daha hızlı başlar, ancak derin blokajı geri döndürmede neostigminden daha az etkilidir.",
+     "anahtar": "Edrofonyum",
+     "sv": 1,
+     "p": 32,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Mivakuryum ve sugammadeks",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Mivakuryum plazma kolinesterazıyla metabolize edildiği için kolinesteraz inhibitörleriyle etkileşiminin daha az olması beklenir.",
+     "sv": 1,
+     "p": 33,
+     "kaynak": "pdf:s.34"
+    },
+    {
+     "t": "madde",
+     "x": "Sugammadeks, pankuronyum, rokuronyum ve vekuronyum gibi steroid blokörlerin hızla geri döndürülmesi için yakın zamanda onaylanmış yeni bir ajandır.",
+     "anahtar": "Sugammadeks",
+     "sv": 1,
+     "p": 33,
+     "kaynak": "pdf:s.34"
+    },
+    {
+     "t": "numarali",
+     "bas": "Sugammadeks için üç doz aralığı önerilir:",
+     "ogeler": [
+      "2 mg/kg: yüzeysel blokajı geri çevirmek için",
+      "4 mg/kg: daha derin blokaj için",
+      "16 mg/kg: rokuronyumun 1,2 mg/kg'lık tek dozundan hemen sonra geri döndürmek için"
+     ],
+     "p": 33,
+     "kaynak": "pdf:s.34"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sugammadeksin eliminasyonu",
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "Böbrek fonksiyonu normal hastalarda sugammadeks-rokuronyum kompleksi tipik olarak 24 saat içinde idrarla değişmeden atılır.",
+     "sv": 1,
+     "p": 34,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "madde",
+     "x": "Böbrek yetmezliğinde idrarla tam eliminasyon çok daha uzun sürebilir ve plazma yarı ömrü belirgin biçimde artar.",
+     "sv": 1,
+     "p": 34,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "madde",
+     "x": "Yarılanma ömrü hafif ya da orta dereceli böbrek yetmezliğinde 4-6 saat, ciddi böbrek yetmezliğinde 19 saate kadar uzar.",
+     "sv": 2,
+     "p": 34,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "madde",
+     "x": "Diyalizle uzaklaştırılabilmesi değişkendir; bu yüzden ciddi böbrek yetmezliğinde sugammadeks kullanılması önerilmez.",
+     "sv": 1,
+     "p": 34,
+     "kaynak": "pdf:s.35"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sugammadeksin advers etkileri",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Anafilaksi sugammadeksin en önemli advers etkisidir; 16 mg/kg doz alan hastaların %0,3'ünde görülmüştür.",
+     "anahtar": "Anafilaksi",
+     "sv": 1,
+     "p": 35,
+     "kaynak": "pdf:s.36"
+    },
+    {
+     "t": "madde",
+     "x": "Mide bulantısı, kaşıntı ve ürtiker gibi aşırı duyarlılık reaksiyonları anafilaksiden daha yaygındır ve yüksek dozlarda daha sık görülür.",
+     "sv": 1,
+     "p": 35,
+     "kaynak": "pdf:s.36"
+    },
+    {
+     "t": "madde",
+     "x": "Uygulamadan birkaç dakika sonra, kalp durmasına kadar ilerleyebilen belirgin bradikardi gelişebilir.",
+     "sv": 1,
+     "p": 35,
+     "kaynak": "pdf:s.36"
+    },
+    {
+     "t": "madde",
+     "x": "Koagülopati görülür: aktifleştirilmiş kısmi tromboplastin zamanı ve protrombin zamanı oranı 1 saate kadar artabilir.",
+     "anahtar": "Koagülopati",
+     "sv": 1,
+     "p": 35,
+     "kaynak": "pdf:s.36"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Steroidal ilaçlarla etkileşim",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Sugammadeks steroidal blokörler olan rokuronyum ve vekuronyumu bağladığı için diğer steroidal ilaçları da bağlar.",
+     "sv": 1,
+     "p": 36,
+     "kaynak": "pdf:s.37"
+    },
+    {
+     "t": "numarali",
+     "bas": "Bağlayabildiği steroidal ilaçlar arasında en önemli ikisi şunlardır:",
+     "ogeler": [
+      "Progesteron bazlı kontraseptifler",
+      "Toremifen (seçici östrojen reseptör modülatörü)"
+     ],
+     "p": 36,
+     "kaynak": "pdf:s.37"
+    },
+    {
+     "t": "madde",
+     "x": "Progesteron içeren hormonal kontraseptif alan kadına sugammadeks verilirse progesteron bağlanır ve kontraseptifin etkinliği, bir ya da iki doz kaçırılmış gibi azalabilir.",
+     "sv": 1,
+     "p": 36,
+     "kaynak": "pdf:s.37"
+    },
+    {
+     "t": "madde",
+     "x": "Üretici, sugammadeksten sonra 7 gün boyunca hormonal olmayan alternatif bir doğum kontrol yöntemi kullanılmasını önerir.",
+     "sv": 2,
+     "p": 36,
+     "kaynak": "pdf:s.37"
+    },
+    {
+     "t": "madde",
+     "x": "Sugammadeks, metastatik meme kanseri tedavisinde kullanılabilen toremifene de çok sıkı bağlanır.",
+     "sv": 1,
+     "p": 36,
+     "kaynak": "pdf:s.37"
+    }
+   ]
+  },
+  {
+   "baslik": "Nöromusküler blokörlerin kullanımı",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kullanım alanları",
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Cerrahi gevşeme: özellikle intraabdominal ve intratorasik girişimlerde intrakaviter cerrahiyi kolaylaştırmak en önemli kullanım alanlarından biridir.",
+     "anahtar": "Cerrahi gevşeme",
+     "sv": 1,
+     "p": 37,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "madde",
+     "x": "Endotrakeal entübasyon sırasında farinks ve larinks kaslarını gevşeterek laringoskopiyi ve tüpün yerleştirilmesini kolaylaştırır.",
+     "anahtar": "Endotrakeal entübasyon",
+     "sv": 1,
+     "p": 37,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "madde",
+     "x": "Ventilasyon yetersizliği olan hastalarda yeterli gaz alışverişini sağlamak ve atelektaziden korumak için ventilasyonun kontrolü gerekebilir.",
+     "anahtar": "Ventilasyonun kontrolü",
+     "sv": 1,
+     "p": 37,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "madde",
+     "x": "Yoğun bakım ünitelerinde blokörler sıklıkla göğüs duvarı direncini ve etkisiz spontan solunumu azaltmak için uygulanır.",
+     "sv": 2,
+     "p": 37,
+     "kaynak": "pdf:s.38"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Konvülsiyonların tedavisi",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Süksinilkolin gibi blokörler, lokal anestezik toksisitesine ya da status epileptikusa bağlı konvülsiyonların periferik motor bulgularını azaltmak için nadiren kullanılır.",
+     "sv": 1,
+     "p": 38,
+     "kaynak": "pdf:s.39"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Spastisite",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Spazmolitikler kas felci yapmak için değil, spastisiteyi azaltmak için kullanılır.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Spastisite kasların normalden fazla gergin, sert ya da istemsiz kasılmasıdır; beynin ve omuriliğin hasarı sonucu ortaya çıkar.",
+     "anahtar": "Spastisite",
+     "sv": 1,
+     "p": 38,
+     "kaynak": "pdf:s.39"
+    },
+    {
+     "t": "madde",
+     "x": "Tonik germe refleksleri artar, fleksör kas spazmları görülür ve kas güçsüzlüğü eşlik eder.",
+     "sv": 2,
+     "p": 38,
+     "kaynak": "pdf:s.39"
+    },
+    {
+     "t": "madde",
+     "x": "Spastisite sıklıkla omurilik yaralanması, serebral palsi, multipl skleroz ve inmeyle ilişkilidir.",
+     "sv": 2,
+     "p": 38,
+     "kaynak": "pdf:s.39"
+    },
+    {
+     "t": "madde",
+     "x": "Bu durumlarda iskelet kasının yanında bağırsak ve mesane de anormal çalışır.",
+     "sv": 2,
+     "p": 38,
+     "kaynak": "pdf:s.39"
+    }
+   ]
+  },
+  {
+   "baslik": "Spazmolitik ilaçlar: spastisite ve diazepam",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Diazepamın etkisi",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Benzodiazepinler santral sinir sisteminde gama-aminobütirik asidin (GABA) etkisini kolaylaştırır.",
+     "sv": 1,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "madde",
+     "x": "Diazepam GABA-A sinapslarına etki eder; spastisiteyi azaltıcı etkisine kısmen omurilik aracılık eder.",
+     "anahtar": "Diazepam",
+     "sv": 1,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "madde",
+     "x": "Diazepam, lokal kas travmaları dahil hemen her türlü kas kasılması olan hastada kullanılabilir.",
+     "sv": 2,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "madde",
+     "x": "Kas tonusunu azaltmak için gereken dozlarda sedasyon oluşturur.",
+     "sv": 2,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doz ve diğer benzodiazepinler",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Doza genellikle günde 4 mg ile başlanır ve kademeli olarak günde en çok 60 mg'a çıkılır.",
+     "sv": 1,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "madde",
+     "x": "Midazolam gibi diğer benzodiazepinler de spazmolitik olarak kullanılabilir.",
+     "sv": 1,
+     "p": 39,
+     "kaynak": "pdf:s.40"
+    }
+   ]
+  },
+  {
+   "baslik": "Baklofen",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Etki mekanizması",
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Baklofen oral kullanım için tasarlanmış, GABA türevi, santral etkili bir kas gevşeticidir ve GABA-B reseptör agonistidir.",
+     "anahtar": "Baklofen",
+     "sv": 1,
+     "p": 40,
+     "kaynak": "pdf:s.41"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta oral yoldan alınan, GABA türevi, santral etkili kas gevşetici ilaç soruldu: baklofen.",
+     "p": 40,
+     "kaynak": "cikmis:d3k2-2019-2020-q35"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta primer etki yeri santral sinir sistemi olan çizgili kas gevşetici (miyorelaksan) ilaç soruldu: baklofen.",
+     "p": 40,
+     "kaynak": "cikmis:b71287aec894"
+    },
+    {
+     "t": "madde",
+     "x": "GABA-B reseptörlerini aktive ederek büyük olasılıkla potasyum iletimini artırır ve hiperpolarizasyon oluşturur.",
+     "sv": 1,
+     "p": 40,
+     "kaynak": "pdf:s.41"
+    },
+    {
+     "t": "madde",
+     "x": "Hiperpolarizasyonun kalsiyum girişini azaltarak presinaptik inhibisyon oluşturduğu ve beyin ile omurilikte eksitatör nörotransmiterlerin salıverilmesini azalttığı ileri sürülür.",
+     "sv": 2,
+     "p": 40,
+     "kaynak": "pdf:s.41"
+    },
+    {
+     "t": "madde",
+     "x": "Spastisitesi olan hastalarda omurilikte P maddesinin (nörokinin-1) salıverilmesini inhibe ederek ağrıyı da azaltabilir.",
+     "sv": 1,
+     "p": 40,
+     "kaynak": "pdf:s.41"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Klinik özellikler",
+     "p": 41
+    },
+    {
+     "t": "madde",
+     "x": "Baklofen spastisiteyi en az diazepam kadar azaltır ve daha az sedasyon oluşturur; dantrolen gibi genel kas güçsüzlüğü yapmaz.",
+     "sv": 1,
+     "p": 41,
+     "kaynak": "pdf:s.42"
+    },
+    {
+     "t": "madde",
+     "x": "Oral uygulamadan sonra hızla ve tamamına yakın emilir; plazma yarı ömrü 3-4 saattir.",
+     "sv": 1,
+     "p": 41,
+     "kaynak": "pdf:s.42"
+    },
+    {
+     "t": "madde",
+     "x": "Doza günde iki kez 15 mg ile başlanır; tolere edilirse günlük 100 mg'a kadar çıkılır.",
+     "sv": 1,
+     "p": 41,
+     "kaynak": "pdf:s.42"
+    },
+    {
+     "t": "madde",
+     "x": "Uykulu olma advers etkilerinden biridir; kronik kullanımda bu sedatif etkiye tolerans gelişir.",
+     "sv": 1,
+     "p": 41,
+     "kaynak": "pdf:s.42"
+    },
+    {
+     "t": "madde",
+     "x": "Epileptik hastalarda nöbet artışı bildirildiği için ilaç çok yavaş kesilmelidir.",
+     "sv": 1,
+     "p": 41,
+     "kaynak": "pdf:s.42"
+    },
+    {
+     "t": "altbaslik",
+     "x": "İntratekal baklofen",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "İntratekal baklofen, diğer yollarla yanıt alınamayan şiddetli spazm ve kas ağrısını tedavi edebilir.",
+     "sv": 1,
+     "p": 42,
+     "kaynak": "pdf:s.43"
+    },
+    {
+     "t": "madde",
+     "x": "Omurilikten çıkışı az olduğu için periferik semptomlar da azdır.",
+     "sv": 2,
+     "p": 42,
+     "kaynak": "pdf:s.43"
+    },
+    {
+     "t": "madde",
+     "x": "Birkaç ay kullanımdan sonra kısmi tolerans gelişebilir; doz artırılarak olumlu etki korunur.",
+     "sv": 2,
+     "p": 42,
+     "kaynak": "pdf:s.43"
+    },
+    {
+     "t": "madde",
+     "x": "Önemli dezavantajı, ilacın subaraknoid aralığa yerleştirilen kateterle sürekli uygulanmasının gerekmesidir.",
+     "sv": 1,
+     "p": 42,
+     "kaynak": "pdf:s.43"
+    },
+    {
+     "t": "madde",
+     "x": "Uzun süreli intratekal tedavi, şiddetli spastisitesi olan hastaların yaşam kalitesini artırabilir.",
+     "sv": 2,
+     "p": 42,
+     "kaynak": "pdf:s.43"
+    }
+   ]
+  },
+  {
+   "baslik": "Tizanidin",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Etki ve yan etkiler",
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Tizanidin belirgin α2 adrenoseptör agonisti etki gösteren, santral etkili bir kas gevşeticidir.",
+     "anahtar": "Tizanidin",
+     "sv": 1,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta α2 adrenerjik reseptör agonisti olan santral etkili kas gevşetici ilaç soruldu: tizanidin.",
+     "p": 43,
+     "kaynak": "cikmis:5d76925ac6c0"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta omurilik düzeyinde presinaptik α2 reseptörleri uyararak eksitatör aminoasit salınımını azaltan; ağız kuruluğu, sedasyon ve hipotansiyon yapabilen kas gevşetici soruldu: tizanidin.",
+     "p": 43,
+     "kaynak": "cikmis:d3-k2-far-010"
+    },
+    {
+     "t": "madde",
+     "x": "Omurilikte hem presinaptik hem de postsinaptik inhibisyonu güçlendirir.",
+     "sv": 2,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "madde",
+     "x": "Klonidin ve deksmedetomidine kıyasla, daha az kardiyovasküler yan etkiye yol açan dozlarda spastisiteyi azaltır.",
+     "sv": 2,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "madde",
+     "x": "Kas güçsüzlüğü belirgin olarak daha azdır; ancak advers etki spektrumu farklıdır.",
+     "sv": 2,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "madde",
+     "x": "Advers etkiler sedasyon, hipotansiyon, baş dönmesi, ağız kuruluğu, halsizlik ve hepatotoksisitedir.",
+     "anahtar": "Advers etkiler",
+     "sv": 1,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "madde",
+     "x": "Sedatif etki, ilacın geceleri verilmesiyle kontrol altına alınabilir.",
+     "sv": 2,
+     "p": 43,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kullanım ve doz",
+     "p": 44
+    },
+    {
+     "t": "madde",
+     "x": "Tizanidin spastisitenin yanında kronik migren tedavisinde de etkilidir.",
+     "sv": 1,
+     "p": 44,
+     "kaynak": "pdf:s.45"
+    },
+    {
+     "t": "madde",
+     "x": "Oral tizanidin, kas spazmını hafifletmede diazepam, baklofen ve dantrolenle karşılaştırılabilir etkinlik gösterir.",
+     "sv": 1,
+     "p": 44,
+     "kaynak": "pdf:s.45"
+    },
+    {
+     "t": "madde",
+     "x": "Tedaviye her 6-8 saatte bir 2 mg ile başlanır ve günde en çok 36 mg'a artırılabilir.",
+     "sv": 1,
+     "p": 44,
+     "kaynak": "pdf:s.45"
+    },
+    {
+     "t": "madde",
+     "x": "Karaciğer ya da böbrek yetmezliği olan hastalarda doz ayarlanmalıdır.",
+     "sv": 1,
+     "p": 44,
+     "kaynak": "pdf:s.45"
+    }
+   ]
+  },
+  {
+   "baslik": "Diğer santral etkili spazmolitikler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Gabapentin ve pregabalin",
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Gabapentin antiepileptik bir ilaçtır; multipl sklerozlu hastalardaki çalışmalarda spazmolitik ajan olarak umut vericidir.",
+     "anahtar": "Gabapentin",
+     "sv": 1,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Nörona kalsiyum girişini engeller; böylece eksitatör glutamat salgılanmaz ve uyarı oluşmaz.",
+     "sv": 2,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Diyabetik nöropati tedavisinde de kullanılır.",
+     "sv": 2,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Pregabalin, kas spazmı bileşenleri içeren ağrılı durumlarda kullanılabilen, gabapentinin yeni bir analoğudur.",
+     "anahtar": "Pregabalin",
+     "sv": 1,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Gabapentin gibi kalsiyum girişini engelleyerek glutamat salgılanmasını önler.",
+     "sv": 2,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Progabid ve glisin",
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Progabid ve glisinin de spastisiteyi azalttığı ön çalışmalarda bulunmuştur.",
+     "sv": 1,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Progabid GABA-A ve GABA-B agonistidir.",
+     "sv": 2,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "madde",
+     "x": "Glisin, kan-beyin bariyerini hızla geçen ve oral verildiğinde farmakolojik etki gösteren inhibitör bir amino asittir.",
+     "sv": 2,
+     "p": 45,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Glutamaterjik iletimi inhibe edenler",
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "İdrosilamid ve riluzol, büyük olasılıkla santral sinir sisteminde glutamaterjik iletimi inhibe ederek spazm giderici etki gösterir.",
+     "sv": 1,
+     "p": 46,
+     "kaynak": "pdf:s.47"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dantrolenin hedefi: kalsiyum salınımı",
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "Dantrolen, santral etkili kas gevşeticilerin aksine kas liflerinde eksitasyon-kontraksiyon kenetlenmesini engelleyerek kas gücünde azalma oluşturur.",
+     "anahtar": "Dantrolen",
+     "sv": 1,
+     "p": 46,
+     "kaynak": "pdf:s.47"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta santral etkili gevşeticilerin aksine kas liflerinde eksitasyon-kontraksiyon kenetlenmesini engelleyerek kas gücünde azalma yapan ilaç soruldu: dantrolen.",
+     "p": 46,
+     "kaynak": "cikmis:past-1790877044812-375943"
+    },
+    {
+     "t": "madde",
+     "x": "Normal kontraktil yanıt, kalsiyumun sarkoplazmik retikulum depolarından salıverilmesini kapsar.",
+     "sv": 2,
+     "p": 46,
+     "kaynak": "pdf:s.47"
+    },
+    {
+     "t": "madde",
+     "x": "Kalsiyum, ryanodin reseptörü (RyR) kanalları denen kalsiyum kanallarıyla salıverilir; ad, bitkisel alkaloid ryanodinin kanal proteinindeki bir reseptörle birleşmesinden gelir.",
+     "anahtar": "Ryanodin reseptörü",
+     "sv": 2,
+     "p": 46,
+     "kaynak": "pdf:s.47"
+    }
+   ]
+  },
+  {
+   "baslik": "Dantrolen",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Etki mekanizması",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Dantrolen, ryanodin reseptörü tip 1 (RyR1) kanalına bağlanır; kalsiyum kanallarının açılmasını bloke eder ve sarkoplazmik retikulumdan aktivatör kalsiyum salıverilmesini engeller.",
+     "sv": 1,
+     "p": 47,
+     "kaynak": "pdf:s.48"
+    },
+    {
+     "t": "madde",
+     "x": "Dantrolen fenitoine benzer bir hidantoin türevidir.",
+     "sv": 2,
+     "p": 47,
+     "kaynak": "pdf:s.47"
+    },
+    {
+     "t": "madde",
+     "x": "Kalp kası ve düz kaslar çok az etkilenir, çünkü sarkoplazmik retikulumları farklı tip RyR kanalı (RyR2) içerir.",
+     "sv": 1,
+     "p": 47,
+     "kaynak": "pdf:s.48"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doz ve malign hipertermi",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Tedaviye genellikle günde 25 mg tek dozla başlanır; tolere edilirse günde dört kez 100 mg'a çıkılır.",
+     "sv": 1,
+     "p": 47,
+     "kaynak": "pdf:s.48"
+    },
+    {
+     "t": "madde",
+     "x": "Malign hipertermi, kas hipermetabolizması ve şiddetli ateş yükselmesiyle karakterizedir; iskelet kası depolarından anormal kalsiyum salıverilir.",
+     "anahtar": "Malign hipertermi",
+     "sv": 1,
+     "p": 47,
+     "kaynak": "pdf:s.48"
+    },
+    {
+     "t": "madde",
+     "x": "Dantrolenin özel uygulama yeri malign hipertermi tedavisidir; ilaç tam bu kalsiyum çıkışını engeller.",
+     "sv": 1,
+     "p": 47,
+     "kaynak": "pdf:s.48"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta özel uygulama yeri malign hipertermi tedavisi olan ilaç soruldu: dantrolen.",
+     "p": 47,
+     "kaynak": "cikmis:09e61290e8aa"
+    }
+   ]
+  },
+  {
+   "baslik": "Botulinum toksini",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Etki mekanizması",
+     "p": 48
+    },
+    {
+     "t": "madde",
+     "x": "Botulinum toksini presinaptik ACh salınımını inhibe eder.",
+     "anahtar": "Botulinum toksini",
+     "sv": 1,
+     "p": 48,
+     "kaynak": "pdf:s.49"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kullanım alanları",
+     "p": 48
+    },
+    {
+     "t": "madde",
+     "x": "Yüze lokal enjeksiyonları, göz ve ağız çevresindeki yaşlanmaya bağlı kırışıkların kısa süreli tedavisinde yaygın kullanılır; her tedavi 1-3 ay sürer.",
+     "sv": 1,
+     "p": 48,
+     "kaynak": "pdf:s.49"
+    },
+    {
+     "t": "madde",
+     "x": "Lokal enjeksiyonu yaygın spastisite bozuklukları için de yararlı bir tedavi yöntemi olmuştur.",
+     "sv": 1,
+     "p": 48,
+     "kaynak": "pdf:s.49"
+    },
+    {
+     "t": "madde",
+     "x": "Bir ya da iki ekstremiteye uygulanan güncel çalışmalarda etkilerin birkaç ay kalıcı olduğu gösterilmiştir.",
+     "sv": 2,
+     "p": 48,
+     "kaynak": "pdf:s.49"
+    }
+   ]
+  },
+  {
+   "baslik": "Akut lokal kas spazmı ilaçları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Akut kas spazmı ilaçları",
+     "p": 49
+    },
+    {
+     "t": "liste",
+     "bas": "Akut kas spazmını hafifletmek için önerilen santral etkili ilaçlar:",
+     "ogeler": [
+      "Siklobenzaprin",
+      "Karisoprodol",
+      "Klorzoksazon",
+      "Metaksalon",
+      "Metokarbamol",
+      "Orfenadrin"
+     ],
+     "p": 49,
+     "kaynak": "pdf:s.50"
+    },
+    {
+     "t": "madde",
+     "x": "Bu ilaçlar lokal doku travması ya da kas incinmesine bağlı akut kas spazmında önerilir; üzerlerinde az çalışma yapılmıştır.",
+     "sv": 1,
+     "p": 49,
+     "kaynak": "pdf:s.50"
+    },
+    {
+     "t": "madde",
+     "x": "Özellikle beyin sapı düzeyinde etki gösterdikleri ileri sürülmüştür.",
+     "sv": 2,
+     "p": 49,
+     "kaynak": "pdf:s.50"
+    },
+    {
+     "t": "madde",
+     "x": "Siklobenzaprin grubun prototipidir; trisiklik antidepresan benzeri yapıdadır ve antikolinerjik yan etkisi vardır.",
+     "anahtar": "Siklobenzaprin",
+     "sv": 1,
+     "p": 49,
+     "kaynak": "pdf:s.50"
+    },
+    {
+     "t": "madde",
+     "x": "Akut zedelenmeye bağlı kas spazmında dozu günde 20-40 mg'dır ve bölünmüş dozlarla oral yoldan verilir.",
+     "sv": 2,
+     "p": 49,
+     "kaynak": "pdf:s.50"
+    },
+    {
+     "t": "altbaslik",
+     "x": "İlaçların özeti",
+     "p": 50
+    },
+    {
+     "t": "tablo",
+     "bas": "Başlıca iskelet kası gevşeticilerinin özeti",
+     "basliklar": [
+      "İlaç grubu",
+      "Temel özellik"
+     ],
+     "satirlar": [
+      [
+       "Non-depolarizan blokörler",
+       "ACh ile yarışır; blokaj neostigminle geri döndürülür"
+      ],
+      [
+       "Süksinilkolin",
+       "Tek depolarizan ilaçtır; son plağı depolarize tutar"
+      ],
+      [
+       "Baklofen",
+       "GABA-B agonistidir"
+      ],
+      [
+       "Tizanidin",
+       "α2 agonistidir"
+      ],
+      [
+       "Dantrolen",
+       "RyR kanalı üzerinden kalsiyum salınımını engeller; malign hipertermide kullanılır"
+      ]
+     ],
+     "p": 50
+    }
+   ]
+  }
+ ]
+}
