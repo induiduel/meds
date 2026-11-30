@@ -224,3 +224,9 @@
 - **Kök neden:** `ilac_atlasi.py` aynı ilacın ders kayıtlarını katlanmış metinle (birebir aynı değilse) birleştiriyor; anlamca aynı ya da çelişen maddeler ayıklanmıyordu. Ders notlarının kendi hataları da kayıtlara geçti.
 - **Çözüm:** Ayıklama katmanı `meds_temp/ek_modul/farmakoloji-ilaclari/ayikla/parca*.duzelt.json` (AYIKLA.md; kaynak dosyalar değişmez), `ilac_atlasi.py` birleştirmeden sonra uygular (119 ilaç, 613 alan; elle düzeltmeler parca9). Not hatası notun ifadesi + `[DIŞ]` düzeltme olarak.
 - **Kural:** Yeni ders/ilaç eklenince çok derste geçen ilaçlar için ayıklama turu yeniden yapılır; sınav maddesi ≤8, ayırt edici ≤5. Birleşik kartta iki madde birbirini yalanlayamaz.
+
+### H761 — İlaç atlası PDF: yazdırma çerçevesinde renk belirteçleri yoktu, katlı içerik eksik basılıyordu (2026-11-30)
+- **Belirti:** PDF oluşturucu tüm site stillerini (~40 dosya) iframe'e kopyalıyordu (ağır); bölüm/sayfa yazdırmada renkler ve karanlık tema bozulurdu; katlı listeler ("+N madde daha") ve cevaplanmamış soruların açıklamaları PDF'e girmezdi; tam listede önizleme 497 ilacı birden çizip ekranı yavaşlatıyordu; ayar bileşenleri her tuşta yeniden kuruluyordu.
+- **Kök neden:** Renk belirteçleri CSS'te değil JS ile satır içi atanır (utils/appearance.ts) → iframe'de tanımsız. Katlama/cevap durumu React state'te; DOM kopyası yalnız ekranda görüneni alır.
+- **Çözüm:** `ilac/yazdir.ts` ortak motor: yalnız `.ia/.ekm` kuralları süzülüp önbelleğe alınır (~80 KB), sabit açık baskı paleti, `baskiModu` deposu (useBaskiModu) yazdırırken listeleri/çözümleri açar, ekran öğeleri temizlenir, rAF arka planda durduğu için zaman aşımlı bekleme. Her sayfaya yüzen PDF düğmesi, her bant başlığına bölüm PDF'i. PDF oluşturucu önizlemesi 40 ilaç, baskı tam liste.
+- **Kural:** Yazdırma/dışa aktarım kopyası ekran durumuna (katlı, seçilmemiş) bağlı kalmaz; baskı kipiyle tam içerik üretilir. JS ile atanan tema belirteçlerine baskıda güvenilmez, sabit palet verilir.

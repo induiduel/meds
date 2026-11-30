@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, ChevronDown, FileDown, Headphones, Network, Pause, Printer, Search, Stethoscope, Target } from 'lucide-react';
 import { useV15Baslik } from '../../baslik';
+import { yazdir } from './yazdir';
 import { EkMd, useSira } from '../ekOrtak';
 import { Bag, CikmisSoru, Liste, Madde, Onem, type Ctx } from './IlacAtlasi';
 import {
-  ALANLAR, alanDeger, analizYukle, disMi, durumOku, iliskiYukle, katla, klinikYukle, reseptorYukle, temiz,
+  ALANLAR, alanDeger, analizYukle, useBaskiModu, disMi, durumOku, iliskiYukle, katla, klinikYukle, reseptorYukle, temiz,
   type Alan, type AnalizSoru, type Ilac, type IlacIliski, type IlacRef, type KlinikSoru, type KlinikVeri,
 } from './ilacVeri';
 
@@ -203,7 +204,8 @@ const KlinikIlacSayfa: React.FC<{ c: Ctx; k: KlinikVeri; i: Ilac }> = ({ c, k, i
 };
 const KlinikSoruKart: React.FC<{ c: Ctx; q: KlinikSoru; n: number; haric: string }> = ({ c, q, n, haric }) => {
   const [sec, setSec] = useState<string | null>(null);
-  const acik = sec !== null;
+  const baski = useBaskiModu();
+  const acik = sec !== null || baski;
   return (
     <section className="ia-bolum ia-soru v15-card is-t-kli">
       <small className="ia-ders">Vaka {n}</small>
@@ -342,38 +344,18 @@ const Disa: React.FC<{ c: Ctx }> = ({ c }) => {
   }, [c, a.kapsam, a.ders, a.aile, a.sira, d.fav, d.tekrar]);
   const alanDegis = (x: Alan) => yaz({ alanlar: a.alanlar.includes(x) ? a.alanlar.filter((y) => y !== x) : ALANLAR.map((z) => z.k).filter((z) => z === x || a.alanlar.includes(z)) });
   const filtre = (l: string[]) => (a.dis ? l : l.filter((x) => !disMi(x)));
+  const baski = useBaskiModu();
+  const ONIZLEME = 40;
+  const goster = baski ? ilaclar : ilaclar.slice(0, ONIZLEME);
   const gruplar = useMemo(() => {
     const g = new Map<string, Ilac[]>();
-    ilaclar.forEach((i) => { const key = a.sira === 'aile' ? i.aile : '_'; g.set(key, [...(g.get(key) || []), i]); });
+    goster.forEach((i) => { const key = a.sira === 'aile' ? i.aile : '_'; g.set(key, [...(g.get(key) || []), i]); });
     return [...g.entries()];
-  }, [ilaclar, a.sira]);
-  const klinikSorular = a.klinik !== 'yok' && k ? ilaclar.flatMap((i) => (k.ilac[i.id]?.sorular || []).map((q) => ({ i, q }))) : [];
-  // Önizleme, sayfanın stilleriyle gizli bir iframe'e kopyalanıp oradan yazdırılır: site kabuğu PDF'e girmez, boş sayfa oluşmaz
-  const yazdir = () => {
-    const kaynak = document.querySelector('.ia-baski');
-    if (!kaynak) return;
-    document.getElementById('ia-disa-cerceve')?.remove();
-    const f = document.createElement('iframe');
-    f.id = 'ia-disa-cerceve';
-    f.setAttribute('aria-hidden', 'true');
-    f.style.cssText = 'position:fixed;width:0;height:0;border:0;right:0;bottom:0;';
-    document.body.appendChild(f);
-    const w = f.contentWindow, doc = f.contentDocument;
-    if (!w || !doc) return;
-    const stiller = [...document.querySelectorAll('link[rel="stylesheet"], style')].map((x) => x.outerHTML).join('');
-    doc.open();
-    doc.write(`<!doctype html><html lang="tr" data-theme="light"><head><meta charset="utf-8"><title>${a.baslik.replace(/[<>&]/g, '')}</title>${stiller}
-      <style>@page { size: A4 ${a.yon === 'yatay' ? 'landscape' : 'portrait'}; margin: 14mm 12mm; } html, body { background: #fff !important; margin: 0; }</style></head>
-      <body class="ia-baski-govde">${kaynak.outerHTML}</body></html>`);
-    doc.close();
-    const bas = () => { w.focus(); w.print(); };
-    // stiller yüklensin; en geç 1,5 sn
-    let oldu = false;
-    const tek = () => { if (!oldu) { oldu = true; bas(); } };
-    f.onload = tek;
-    window.setTimeout(tek, 1500);
-  };
-  const Kutu: React.FC<{ k: keyof DisaAyar; ad: string }> = ({ k: kk, ad }) => (
+  }, [goster, a.sira]);
+  const klinikSorular = a.klinik !== 'yok' && k ? goster.flatMap((i) => (k.ilac[i.id]?.sorular || []).map((q) => ({ i, q }))) : [];
+  // Ortak motor (yazdir.ts): yalnız atlas CSS'i + sabit açık palet; baskı kipinde önizleme sınırı kalkar, tam liste basılır
+  const yazdirTik = () => void yazdir('.ia-baski', a.baslik || 'İlaç Atlası', { yon: a.yon, ust: false });
+  const Kutu = ({ k: kk, ad }: { k: keyof DisaAyar; ad: string }) => (
     <label className="ia-kutu"><input type="checkbox" checked={!!a[kk]} onChange={(e) => yaz({ [kk]: e.target.checked } as Partial<DisaAyar>)} /> {ad}</label>
   );
   const Secim = <K extends keyof DisaAyar,>({ k: kk, ad, ops }: { k: K; ad: string; ops: [DisaAyar[K], string][] }) => (
@@ -387,27 +369,28 @@ const Disa: React.FC<{ c: Ctx }> = ({ c }) => {
         <h2><FileDown aria-hidden /> Dışa aktarım ayarları</h2>
         <p className="ia-cipler"><small className="ia-ders">Hazır şablon:</small>{HAZIR.map((h) => <button key={h.ad} type="button" className="ia-cip is-sablon" onClick={() => yaz(h.a)}>{h.ad}</button>)}</p>
         <details open><summary>1 · Kapsam: hangi ilaçlar <small>{ilaclar.length} ilaç</small></summary>
-          <Secim k="kapsam" ad="İlaçlar" ops={[['onemli', '★★★'], ['cikmis', 'Çıkmışta sorulan'], ['hepsi', 'Tümü'], ['ders', 'Bir ders'], ['aile', 'Bir aile'], ['fav', 'Favoriler'], ['tekrar', 'Tekrar listem']]} />
+          {Secim({ k: 'kapsam', ad: 'İlaçlar', ops: [['onemli', '★★★'], ['cikmis', 'Çıkmışta sorulan'], ['hepsi', 'Tümü'], ['ders', 'Bir ders'], ['aile', 'Bir aile'], ['fav', 'Favoriler'], ['tekrar', 'Tekrar listem']] })}
           {a.kapsam === 'ders' && <select value={a.ders} onChange={(e) => yaz({ ders: e.target.value })} aria-label="Ders"><option value="">Ders seç</option>{c.v.dersler.map((x) => <option key={x.key} value={x.key}>{x.ad}</option>)}</select>}
           {a.kapsam === 'aile' && <select value={a.aile} onChange={(e) => yaz({ aile: e.target.value })} aria-label="Aile"><option value="">Aile seç</option>{c.v.aileler.map((x) => <option key={x.id} value={x.id}>{x.ad}</option>)}</select>}
-          <Secim k="sira" ad="Sıralama" ops={[['aile', 'Aileye göre'], ['onem', 'Öneme göre'], ['ad', 'A–Z']]} />
+          {Secim({ k: 'sira', ad: 'Sıralama', ops: [['aile', 'Aileye göre'], ['onem', 'Öneme göre'], ['ad', 'A–Z']] })}
         </details>
         <details open><summary>2 · İçerik: hangi bilgiler <small>{a.alanlar.length} alan</small></summary>
           <p className="ia-cipler">{ALANLAR.map((x) => <button key={x.k} type="button" aria-pressed={a.alanlar.includes(x.k)} className={`ia-cip ${a.alanlar.includes(x.k) ? 'is-acik' : ''}`} onClick={() => alanDegis(x.k)}>{x.ad}</button>)}</p>
-          <div className="ia-kutular"><Kutu k="dis" ad="Dış kaynak maddeleri (⁽ᵈ⁾ işaretli)" /><Kutu k="cikmis" ad="Çıkmış özetleri" /><Kutu k="tablolar" ad="Notlardaki hazır tablolar" /><Kutu k="reseptor" ad="Reseptör özetleri" /></div>
-          <Secim k="klinik" ad="Klinik vaka soruları" ops={[['yok', 'Ekleme'], ['alti', 'İlacın altında'], ['sonda', 'Sonda, cevap anahtarıyla']]} />
+          <div className="ia-kutular">{Kutu({ k: 'dis', ad: 'Dış kaynak maddeleri (⁽ᵈ⁾ işaretli)' })}{Kutu({ k: 'cikmis', ad: 'Çıkmış özetleri' })}{Kutu({ k: 'tablolar', ad: 'Notlardaki hazır tablolar' })}{Kutu({ k: 'reseptor', ad: 'Reseptör özetleri' })}</div>
+          {Secim({ k: 'klinik', ad: 'Klinik vaka soruları', ops: [['yok', 'Ekleme'], ['alti', 'İlacın altında'], ['sonda', 'Sonda, cevap anahtarıyla']] })}
         </details>
         <details open><summary>3 · Düzen ve görünüm</summary>
-          <Secim k="duzen" ad="Düzen" ops={[['kart', 'İlaç kartı'], ['liste', 'Kompakt liste'], ['tablo', 'Tablo']]} />
-          <Secim k="sutun" ad="Sütun" ops={[[1, 'Tek'], [2, 'İki']]} />
-          <Secim k="boy" ad="Yazı boyu" ops={[['kucuk', 'Küçük'], ['orta', 'Orta'], ['buyuk', 'Büyük']]} />
-          <Secim k="yon" ad="Sayfa" ops={[['dikey', 'Dikey'], ['yatay', 'Yatay']]} />
-          <div className="ia-kutular"><Kutu k="kapak" ad="Kapak sayfası" /><Kutu k="icindekiler" ad="İçindekiler" /><Kutu k="sayfaBasi" ad="Her aile yeni sayfada" /><Kutu k="renk" ad="Renkli bölüm şeritleri" /></div>
+          {Secim({ k: 'duzen', ad: 'Düzen', ops: [['kart', 'İlaç kartı'], ['liste', 'Kompakt liste'], ['tablo', 'Tablo']] })}
+          {Secim({ k: 'sutun', ad: 'Sütun', ops: [[1, 'Tek'], [2, 'İki']] })}
+          {Secim({ k: 'boy', ad: 'Yazı boyu', ops: [['kucuk', 'Küçük'], ['orta', 'Orta'], ['buyuk', 'Büyük']] })}
+          {Secim({ k: 'yon', ad: 'Sayfa', ops: [['dikey', 'Dikey'], ['yatay', 'Yatay']] })}
+          <div className="ia-kutular">{Kutu({ k: 'kapak', ad: 'Kapak sayfası' })}{Kutu({ k: 'icindekiler', ad: 'İçindekiler' })}{Kutu({ k: 'sayfaBasi', ad: 'Her aile yeni sayfada' })}{Kutu({ k: 'renk', ad: 'Renkli bölüm şeritleri' })}</div>
           <label className="ia-alan">Başlık <input value={a.baslik} onChange={(e) => yaz({ baslik: e.target.value })} /></label>
         </details>
-        <div className="ia-satirdugme"><button type="button" className="is-ana" onClick={yazdir} disabled={!ilaclar.length}><Printer aria-hidden /> PDF olarak kaydet / yazdır</button>
+        <div className="ia-satirdugme"><button type="button" className="is-ana" onClick={yazdirTik} disabled={!ilaclar.length}><Printer aria-hidden /> PDF olarak kaydet / yazdır</button>
           <button type="button" onClick={() => { try { localStorage.removeItem(AYAR_KEY); } catch { /* yok */ } setA(VARSAYILAN); }}>Ayarları sıfırla</button></div>
-        <p className="ekm-not">Yazdırma penceresinde hedef olarak "PDF olarak kaydet"i seç. Aşağıdaki önizleme çıktının aynısıdır.</p>
+        <p className="ekm-not">Yazdırma penceresinde hedef olarak "PDF olarak kaydet"i seç. {ilaclar.length > ONIZLEME
+          ? `Önizleme hız için ilk ${ONIZLEME} ilacı gösterir; PDF'e ${ilaclar.length} ilacın tamamı basılır.` : 'Aşağıdaki önizleme çıktının aynısıdır.'}</p>
       </section>
 
       <article className={`ia-baski is-${a.boy} is-sutun-${a.sutun} is-${a.duzen}${a.renk ? ' is-renk' : ''}${a.sayfaBasi ? ' is-sayfabasi' : ''}`} aria-label="Baskı önizlemesi">

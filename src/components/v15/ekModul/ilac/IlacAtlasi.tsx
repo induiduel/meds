@@ -8,10 +8,11 @@ import { useV15Baslik } from '../../baslik';
 import { EkMd, useSira } from '../ekOrtak';
 import type { EkModul } from '../ekVeri';
 import {
-  ALANLAR, adGizle, alanDeger, aramaMetni, atlasYukle, disMi, durumOku, durumYaz, iliskiYukle, katla, sonaEkle, temiz,
+  ALANLAR, adGizle, alanDeger, useBaskiModu, aramaMetni, atlasYukle, disMi, durumOku, durumYaz, iliskiYukle, katla, sonaEkle, temiz,
   type Alan, type AtlasDurum, type Ilac, type IlacAile, type IlacAtlasVeri, type IlacIliski, type IliskiSoru,
 } from './ilacVeri';
 import '../../../../styles/v15/ilac-atlasi.css';
+import { yazdir } from './yazdir';
 
 const IlacEk = React.lazy(() => import('./IlacEk'));
 
@@ -51,7 +52,8 @@ function ilacBagla(t: string, c: Ctx, haric?: string): React.ReactNode[] {
   return out;
 }
 export const Liste: React.FC<{ d: string[]; c: Ctx; haric?: string; kisa?: number }> = ({ d, c, haric, kisa }) => {
-  const [hepsi, setHepsi] = useState(false);
+  const [hepsiAcik, setHepsi] = useState(false);
+  const hepsi = useBaskiModu() || hepsiAcik;
   const l = kisa && !hepsi && d.length > kisa + 1 ? d.slice(0, kisa) : d;
   return (
     <>
@@ -67,7 +69,30 @@ export const Onem: React.FC<{ n: number }> = ({ n }) => (
   </span>
 );
 
-export default function IlacAtlasi({ m, b, konu, yol }: { m: EkModul; b: string; konu: string | null; yol: (b?: string, k?: string | null) => string }) {
+type AtlasProps = { m: EkModul; b: string; konu: string | null; yol: (b?: string, k?: string | null) => string };
+/** Sayfa başlığı (PDF dosya adı): sayfanın h1'i, yoksa üst çubuk başlığı */
+const sayfaBasligi = () => (document.querySelector('.ekm.ia h1')?.textContent || document.title.split('·')[0] || 'İlaç Atlası').trim();
+/** Her sayfada: o sayfanın tamamını yazdırır (PDF oluşturucu sayfası kendi düğmesini kullanır) */
+const SayfaPdf: React.FC = () => (
+  <button type="button" className="ia-pdf" onClick={() => void yazdir('.ekm.ia', sayfaBasligi())} aria-label="Bu sayfayı PDF olarak yazdır" title="Bu sayfayı PDF olarak yazdır">
+    <Printer aria-hidden /> <span>PDF</span>
+  </button>
+);
+/** Bant başlığında: yalnız o bölümü yazdırır */
+const BantPdf: React.FC = () => (
+  <button type="button" className="ia-bant-pdf" aria-label="Bu bölümü PDF olarak yazdır" title="Bu bölümü PDF olarak yazdır"
+    onClick={(e) => {
+      const bolum = e.currentTarget.closest('.ia-grup, .ia-bolum, section');
+      const ad = e.currentTarget.parentElement?.firstChild?.parentElement?.textContent?.replace(/\d+ (madde|soru).*$/, '').trim() || 'Bölüm';
+      void yazdir(bolum, `${sayfaBasligi()} · ${ad}`);
+    }}><Printer aria-hidden /></button>
+);
+
+export default function IlacAtlasi(p: AtlasProps) {
+  return <><IlacAtlasiIc {...p} />{p.b !== 'disa' && <SayfaPdf />}</>;
+}
+
+function IlacAtlasiIc({ m, b, konu, yol }: AtlasProps) {
   const [v, setV] = useState<IlacAtlasVeri | null>(null);
   const [hata, setHata] = useState(false);
   useEffect(() => { atlasYukle().then(setV, () => setHata(true)); }, []);
@@ -316,7 +341,8 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
   ];
   const puf = [...(i.sinav_puf || []), ...i.ayirt_edici.filter((x) => !(i.sinav_puf || []).some((y) => katla(y) === katla(x)))];
   const zeh = i.zehirlenme || {};
-  const [pufAcik, setPufAcik] = useState(false);
+  const [pufAcikDurum, setPufAcik] = useState(false);
+  const pufAcik = useBaskiModu() || pufAcikDurum;
   return (
     <div className="ekm ia ia-kartsayfa">
       <header className="ia-ilac-bas v15-card">
@@ -354,14 +380,14 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </nav>
 
       <section id="ia-sinav" className="ia-bolum ia-ayirt v15-card is-t-sinav">
-        <h2 className="ia-bant"><Target aria-hidden /> Sınavda en güçlü noktalar<small className="ia-say">{puf.length} madde</small></h2>
+        <h2 className="ia-bant"><Target aria-hidden /> Sınavda en güçlü noktalar<small className="ia-say">{puf.length} madde</small><BantPdf /></h2>
         {puf.length ? <ol className="ia-puf">{puf.slice(0, pufAcik ? undefined : 6).map((s, n) => <li key={n} className={disMi(s) ? 'is-dis' : undefined}><Madde s={s} c={c} haric={i.id} /></li>)}</ol> : <p>Bu ilaç notta kısa geçiyor.</p>}
         {!pufAcik && puf.length > 7 && <button type="button" className="ia-dahafazla" onClick={() => setPufAcik(true)}>+{puf.length - 6} nokta daha</button>}
         {i.ezber && <p className="ia-ezber"><Sparkles aria-hidden /> {i.ezber}</p>}
         {(i.cikmis_kalip?.length || 0) > 0 && <><h3>Çıkmış soru kalıbı ve tuzak</h3><Liste d={i.cikmis_kalip!} c={c} haric={i.id} /></>}
       </section>
       {(i.karistirilan?.length || 0) > 0 && (
-        <section className="ia-bolum v15-card is-t-sinav ia-karis-kutu"><h2 className="ia-bant"><Shuffle aria-hidden /> Karıştırılan ilaçlar<small className="ia-say">{i.karistirilan!.length}</small></h2>
+        <section className="ia-bolum v15-card is-t-sinav ia-karis-kutu"><h2 className="ia-bant"><Shuffle aria-hidden /> Karıştırılan ilaçlar<small className="ia-say">{i.karistirilan!.length}</small><BantPdf /></h2>
           <ul className="ia-karis" role="list">{i.karistirilan!.map((x, n) => (
             <li key={n}><span className="ia-karis-ad">{x.id ? <Bag to={c.yol('ilac', x.id)}>{x.ad}</Bag> : x.ad}</span>
               <span><Madde s={x.fark} c={c} haric={i.id} /></span>
@@ -370,13 +396,13 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       )}
 
       <section id="ia-mekanizma" className="ia-grup is-t-mek">
-        <h2 className="ia-bant"><Network aria-hidden /> Mekanizma ve etkiler<small className="ia-say">{say('etkiler', 'agonistler')} madde</small></h2>
+        <h2 className="ia-bant"><Network aria-hidden /> Mekanizma ve etkiler<small className="ia-say">{say('etkiler', 'agonistler')} madde</small><BantPdf /></h2>
         {i.mekanizma && <section className="ia-bolum v15-card"><h3>Etki mekanizması</h3><p><Madde s={i.mekanizma} c={c} haric={i.id} /></p></section>}
         <div className="ia-izgara">{kutu('etkiler', 'Farmakolojik etkiler')}{kutu('agonistler', 'Agonist / aynı yönde etkili')}</div>
       </section>
 
       <section id="ia-klinik" className="ia-grup is-t-kli">
-        <h2 className="ia-bant"><Stethoscope aria-hidden /> Klinik kullanım<small className="ia-say">{say('endikasyonlar', 'kontrendikasyonlar', 'kullanim', 'klinik_senaryo')} madde</small></h2>
+        <h2 className="ia-bant"><Stethoscope aria-hidden /> Klinik kullanım<small className="ia-say">{say('endikasyonlar', 'kontrendikasyonlar', 'kullanim', 'klinik_senaryo')} madde</small><BantPdf /></h2>
         <div className="ia-izgara">
           {kutu('endikasyonlar', 'Endikasyon', 'is-yesil')}
           {kutu('kontrendikasyonlar', 'Kontrendikasyon', 'is-kirmizi')}
@@ -386,7 +412,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-guvenlik" className="ia-grup is-t-guv">
-        <h2 className="ia-bant"><TriangleAlert aria-hidden /> Güvenlik<small className="ia-say">{say('yan_etkiler', 'dikkat', 'ozel_gruplar', 'antagonistler', 'etkilesimler', 'tehlikeler')} madde</small></h2>
+        <h2 className="ia-bant"><TriangleAlert aria-hidden /> Güvenlik<small className="ia-say">{say('yan_etkiler', 'dikkat', 'ozel_gruplar', 'antagonistler', 'etkilesimler', 'tehlikeler')} madde</small><BantPdf /></h2>
         {(L('tehlikeler').length > 0 || zeh.bulgular?.length || zeh.tedavi?.length) ? (
           <section className="ia-bolum ia-tehlike v15-card">
             <h3><TriangleAlert aria-hidden /> Tehlikeler ve zehirlenme</h3>
@@ -407,7 +433,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-kinetik" className="ia-grup is-t-kin">
-        <h2 className="ia-bant"><Timer aria-hidden /> Farmakokinetik<small className="ia-say">{say('farmakokinetik')} madde</small></h2>
+        <h2 className="ia-bant"><Timer aria-hidden /> Farmakokinetik<small className="ia-say">{say('farmakokinetik')} madde</small><BantPdf /></h2>
         {(sure.baslangic || sure.etki_suresi || sure.yari_omur || sure.not) && (
           <ul className="ia-sure v15-card" role="list">
             {([['Başlangıç', sure.baslangic], ['Etki süresi', sure.etki_suresi], ['Yarı ömür', sure.yari_omur]] as const).map(([k, v]) => <li key={k}><small>{k}</small><b>{v ? temiz(v) : '—'}</b></li>)}
@@ -418,7 +444,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-bag" className="ia-grup is-t-bag">
-        <h2 className="ia-bant"><Link2 aria-hidden /> Bağlantılar<small className="ia-say">hastalık · ders · ses</small></h2>
+        <h2 className="ia-bant"><Link2 aria-hidden /> Bağlantılar<small className="ia-say">hastalık · ders · ses</small><BantPdf /></h2>
         {kavramlar.length > 0 && (
           <section className="ia-bolum v15-card"><h3><Link2 aria-hidden /> Hastalık ve belirtiler</h3>
             <p className="ia-cipler">{kavramlar.map((k) => <Bag key={k.id} to={c.yol('kavram', k.id)} className={`ia-cip is-${k.tur}`}>{k.ad}<small>{k.ilaclar.length}</small></Bag>)}</p></section>
@@ -438,7 +464,7 @@ const IlacSayfa: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
       </section>
 
       <section id="ia-cikmis" className="ia-grup is-t-cik">
-        <h2 className="ia-bant"><BookOpenCheck aria-hidden /> Çıkmış sorular<small className="ia-say">{i.cikmis.length + sorular.length} soru</small></h2>
+        <h2 className="ia-bant"><BookOpenCheck aria-hidden /> Çıkmış sorular<small className="ia-say">{i.cikmis.length + sorular.length} soru</small><BantPdf /></h2>
         {i.cikmis.length > 0 && (
           <section className="ia-bolum ia-cikmis v15-card"><h3><BookOpenCheck aria-hidden /> Bu ilacı soran sorular ({i.cikmis.length})</h3>
             <ul className="ia-liste">{i.cikmis.map((q) => <li key={q.id + q.ders}><b>{q.yil}</b> · {q.ozet} <span className="ia-cevap">Cevap: {q.cevap}</span></li>)}</ul></section>
@@ -483,7 +509,8 @@ const TekBakis: React.FC<{ c: Ctx; i: Ilac }> = ({ c, i }) => {
 /** Çıkmış soru: kök + şıklar; "Cevabı göster" ile doğru şık ve şık açıklamaları açılır (önce kendin çöz) */
 export const CikmisSoru: React.FC<{ c: Ctx; q: IliskiSoru; ders: string; haric?: string }> = ({ c, q, ders, haric }) => {
   const [sec, setSec] = useState<string | null>(null);
-  const acik = sec !== null;
+  const baski = useBaskiModu();
+  const acik = sec !== null || baski;
   return (
     <section className="ia-bolum ia-soru v15-card">
       <small className="ia-ders">{ders}{q.s ? ` · ${q.s}` : ''}</small>

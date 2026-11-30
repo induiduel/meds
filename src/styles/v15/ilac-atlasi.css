@@ -444,3 +444,15 @@
 .ia-arama { position: static; }
 .ia-suzgec select { flex: 1 1 140px; min-width: 0; }
 .ia-suzgec > svg { display: none; }
+
+/* PDF düğmeleri (yazdir.ts): sayfa → yüzen düğme; bölüm → bant başlığında simge */
+.ia-pdf { position: fixed; right: 16px; bottom: calc(env(safe-area-inset-bottom, 0px) + 140px); z-index: 30; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 44px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--color-ink); color: var(--color-surface); font: inherit; font-weight: 800; font-size: .86rem;
+  box-shadow: 0 4px 14px rgb(0 0 0 / .22); cursor: pointer; }
+.ia-pdf svg { width: 18px; height: 18px; }
+@media (min-width: 900px) { .ia-pdf { bottom: 28px; right: 28px; } }
+.ia-bant-pdf { flex: none; display: grid; place-items: center; width: 32px; height: 32px; margin-left: 6px; border-radius: 8px; border: 1px solid color-mix(in srgb, var(--t, var(--color-accent)) 40%, transparent);
+  background: var(--color-surface); color: var(--color-ink-2); cursor: pointer; }
+.ia-bant-pdf svg { width: 15px !important; height: 15px !important; color: var(--color-ink-2) !important; }
+.ia-bant .ia-say + .ia-bant-pdf { margin-left: 6px; }
+.ia-bant:not(:has(.ia-say)) .ia-bant-pdf { margin-left: auto; }

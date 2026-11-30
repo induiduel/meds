@@ -1,10 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 993,
-  "baslik": "3 farmakoloji dersinde daha yeni okunaklı ders notu",
+  "onem": 994,
+  "baslik": "İlaç Atlası: her sayfaya ve bölüme PDF",
   "maddeler": [
-    "Yeni ders notu: Kolinoseptör aktive edici ilaçlar ve kolinesteraz inhibitörleri, Alkoller, Miyorelaksan ilaçlar.",
-    "Düzeltilen bilgiler: baklofen GABA-B agonistidir; organofosfat zehirlenmesinde üç aşama (bağlanma, fosforilasyon, yaşlanma); atrakuryum ve sisatrakuryum Hofmann eliminasyonuyla yıkılır."
+    "Her atlas sayfasında sağ altta \"PDF\" düğmesi: basınca o sayfanın tamamı yazdırma penceresinde açılır.",
+    "İlaç kartında her renkli bölüm başlığındaki yazıcı simgesi yalnız o bölümü basar.",
+    "PDF'te katlı listeler ve soru çözümleri tam açık, renkler açık temada korunur; PDF oluşturucu daha hızlı (önizleme 40 ilaç, çıktı tam liste)."
   ],
   "eklenen": [],
   "degisen": [],

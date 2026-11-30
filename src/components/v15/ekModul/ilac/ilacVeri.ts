@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from 'react';
 /**
  * Farmakoloji ilaç atlası (ek modül `farmakoloji-ilaclari`): Kurul 2 farmakoloji ders notlarından derlenen ilaç kayıtları.
  * Kaynak: src/data/ek_moduller/farmakoloji-ilaclari/ilaclar.json (scripts/uretim/ek_modul/ilac_atlasi.py birleştirir ve doğrular).
@@ -126,3 +127,9 @@ const tembel = <T,>(f: () => Promise<{ default: unknown }>) => { let p: Promise<
 export const analizYukle = tembel<IlacAnaliz>(() => import('../../../../data/ek_moduller/farmakoloji-ilaclari/analiz.json'));
 export const klinikYukle = tembel<KlinikVeri>(() => import('../../../../data/ek_moduller/farmakoloji-ilaclari/klinik.json'));
 export const reseptorYukle = tembel<ReseptorVeri>(() => import('../../../../data/ek_moduller/farmakoloji-ilaclari/reseptorler.json'));
+
+/* ——— baskı kipi: yazdırırken katlı listeler ve çözümler tam açılır (yazdir.ts) ——— */
+let baski = false;
+const baskiAbone = new Set<() => void>();
+export const useBaskiModu = () => useSyncExternalStore((f) => { baskiAbone.add(f); return () => baskiAbone.delete(f); }, () => baski, () => false);
+export function baskiModu(v: boolean) { if (baski === v) return; baski = v; baskiAbone.forEach((f) => f()); }
