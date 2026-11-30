@@ -1,1 +1,2178 @@
-{"surum":2,"key":"k2-39-kolinoseptor-bloke-edici-ilaclar","baslik":"Kolinoseptör Bloke Edici İlaçlar","uretildi":"2026-11-18","kaynak_mtime":1794985518,"bolumler":[{"baslik":"Derse giriş ve dersin planı","bloklar":[{"t":"giris","x":"Bu derste kolinoseptörleri bloke eden ilaçları, yani kolinoseptör antagonistlerini işleyeceğiz.","p":0},{"t":"madde","sv":1,"x":"Önce asıl konu olan antimuskarinik ilaçları, yani atropin ve benzerlerini göreceğiz; kaynak ve yapı, emilim, etki mekanizması, organ etkileri ve klinik kullanım sırasıyla ilerleyecek.","p":0},{"t":"terim","ad":"Atropin","tanim":"Muskarinik M1 ve M2 reseptörlerinin antagonistidir (Tablo 21-2).","p":0},{"t":"madde","sv":2,"x":"Ardından kolinerjik zehirlenmeleri ve antidotlarını, en sonda da gangliyon bloke edici ilaçları öğreneceğiz.","p":0},{"t":"madde","sv":2,"x":"Amaç, hangi ilacın hangi reseptöre etki ettiğini ve hangi hastada neden seçildiğini ayırt edebilmektir.","p":0}]},{"baslik":"Kolinoseptör antagonistlerinin sınıflandırılması ve muskarinik reseptör alt tipleri","bloklar":[{"t":"giris","x":"Kolinoseptör antagonistleri, bağlandıkları reseptörün türüne göre muskarinik ve nikotinik olmak üzere iki gruba ayrılır.","p":1},{"t":"madde","sv":1,"x":"Nikotinik gruba gangliyon bloke edici ilaçlar ile nöromusküler kavşak bloke edici ilaçlar girer ve bunlara antinikotinik ilaçlar denir.","p":1},{"t":"madde","sv":2,"x":"Gangliyon bloke edici ilaçların klinik kullanımı kısıtlıdır.","p":1},{"t":"madde","sv":2,"x":"Muskarinik reseptörlerin beş alt tipi tanımlanmıştır ve bunlar M bir ile M beş arasında standart bir adlandırmayla anılır.","p":1},{"t":"terim","ad":"Muskarinik reseptör","tanim":"MSS'de asetilkolin yanıtlarının çoğuna aracılık eden G proteini ile kenetli reseptör ailesidir; M2 yavaş inhibisyon, M1 yavaş eksitasyon yapar.","p":1},{"t":"madde","sv":2,"x":"Seçici agonist ve antagonistlerle yapılan çalışmalar, bu alt tiplerin birkaçının işlevlerinin birbirinden farklı olduğunu göstermiştir.","p":1},{"t":"terim","ad":"Agonist","tanim":"Nörotransmitterin etkisini taklit ederek reseptörü aktive eden ilaçtır.","p":1},{"t":"madde","sv":1,"x":"M bir reseptörleri merkezi sinir sistemi nöronlarında ve otonomik postgangliyonik hücre gövdelerinde bulunur.","p":2},{"t":"madde","sv":2,"x":"M iki reseptörleri miyokardda, düz kaslı organlarda ve presinaptik nöronal bölgelerde yer alır.","p":2},{"t":"madde","sv":2,"x":"M üç reseptörleri en çok efektör hücre zarlarında, özellikle glandüler hücrelerde ve düz kas hücrelerinde bulunur.","p":2},{"t":"madde","sv":2,"x":"M dört ve M beş reseptörleri daha az önemlidir ve merkezi sinir sistemindeki rolleri periferdekinden çok daha fazladır.","p":2},{"t":"madde","sv":2,"x":"M beş reseptörünün uyuşturucu bağımlılığında rol oynama olasılığı vardır.","p":2}]},{"baslik":"Antimuskarinik ilaçların kaynağı, kimyasal yapısı ve farmakokinetiği","bloklar":[{"t":"giris","x":"Antimuskarinik ilaçlar parasempatik otonomik deşarjın etkilerini bloke ettikleri için bazen parasempatolitik olarak da adlandırılır.","p":3},{"t":"madde","sv":1,"x":"Yine de antimuskarinik terimi tercih edilir.","p":3},{"t":"aciklama","x":"Bu ilaçlar parasempatik uyarıyı kaldırdıkları için etkileri, parasempatik innervasyon alan organlarda ortaya çıkar.","p":3},{"t":"madde","sv":2,"x":"Antimuskarinik etkili doğal bileşikler bin yıldır ilaç, zehir ve kozmetik olarak kullanılmaktadır.","p":3},{"t":"madde","sv":2,"x":"Atropin bu ilaç grubunun prototipidir; yani gruptaki diğer ilaçlar onunla karşılaştırılır.","p":3},{"t":"madde","sv":2,"x":"Atropin dışında benzer birçok bitkisel alkaloid vardır ve yüzlerce sentetik antimuskarinik bileşik hazırlanmıştır.","p":3},{"t":"madde","sv":1,"x":"Atropin, yani hyosiyamin, Atropa belladona bitkisinde ve kutsal Datura ya da dikenli elma denen Datura stramonium bitkisinde bulunur.","p":4},{"t":"sinav","x":"Atropinin diğer adı olan hyosiyamin antikolinerjik etkili bir ilaçtır ve bu bilgi çıkmış sınavda sorulmuştur.","p":4},{"t":"madde","sv":2,"x":"Skopolamin, yani hyosin, banotu olarak bilinen Hyoscyamus niger bitkisinde levo stereoizomer şeklinde bulunur.","p":4},{"t":"madde","sv":2,"x":"Doğada bulunan atropin levo hyosyamindir, ancak hızla rasemize olduğu için ticari ürün rasemik dekstro levo hyosyamindir.","p":4},{"t":"madde","sv":2,"x":"Her iki alkaloidin levo izomerleri, dekstro izomerlerinden en az yüz kat daha güçlüdür.","p":4},{"t":"madde","sv":2,"x":"Yarı sentetik ve sentetik moleküllerin de antimuskarinik etkisi vardır; bunlardan tersiyer yapıda olanlar sıklıkla göz veya merkezi sinir sistemi üzerindeki etkileri için kullanılır.","p":4},{"t":"madde","sv":1,"x":"Şekil sekiz tire iki, bazı yarı sentetik ve sentetik antimuskarinik ilaçların yapılarını üç grupta gösterir.","p":5},{"t":"terim","ad":"Antimuskarinik ilaçlar","tanim":"Atropin ve benzerleri gibi muskarinik reseptörleri bloke eden ilaçlar; bir organ sistemine yönelik tedavi neredeyse daima diğer sistemlerde istenmeyen etkilere yol açar (ör. oftalmolojide midriyazis ve siklopleji).","p":5},{"t":"madde","sv":2,"x":"Üst bölümde mide-bağırsak kullanımı için kuvaterner aminler yer alır: propantelin ve glikopirolat.","p":5},{"t":"liste","bas":"Orta bölümde periferik kullanım için tersiyer aminler vardır","ogeler":["peptik hastalık için pirenzepin","peptik hastalık ve hipermotilite için disiklomin","midriyatik ve sikloplejik olarak tropikamid"],"p":5},{"t":"madde","sv":2,"x":"Alt bölümde astma için kuvaterner amin olan tiotropium ve Parkinson hastalığı için tersiyer amin olan benztropin gösterilir.","p":5},{"t":"terim","ad":"Parkinson hastalığı","tanim":"Titreme (tremor), kaslarda sertlik (rijidite), bradikinezi ve postural instabilite ile karakterize klinik sendrom; olguların çoğu α-sinüklein içeren nöronal inklüzyonlarla ilişkili Parkinson hastalığıdır.","p":5},{"t":"madde","sv":2,"x":"Kuvaterner yapılarda azot atomu pozitif yüklüdür; şekilde azotun yanındaki artı işareti bunu belirtir.","p":5},{"t":"madde","sv":1,"x":"Merkezi sinir sistemine az, periferde daha fazla etki elde etmek için kuvaterner amin yapılı antimuskarinik ajanlar geliştirilmiştir.","p":6},{"t":"madde","sv":2,"x":"Emilim açısından doğal alkaloidler ve tersiyer antimuskarinik ilaçların birçoğu bağırsaklardan ve konjonktiva zarlarından iyi emilir.","p":6},{"t":"madde","sv":2,"x":"Uygun bir taşıyıcıyla verildiğinde skopolamin gibi bazıları ciltten bile emilir ve bu yola transdermal yol denir.","p":6},{"t":"madde","sv":2,"x":"Kuvaterner antimuskarinik ilaçlar yağda az çözündüğü için oral alındıklarında emilim yalnızca yüzde on ile otuz düzeyindedir.","p":6},{"t":"madde","sv":2,"x":"Dağılım açısından atropin ve tersiyer ajanlar vücutta yaygın dağılır ve otuz dakika ile bir saat içinde merkezi sinir sisteminde önemli düzeylere ulaşır.","p":6},{"t":"aciklama","x":"Bu nedenle ilaç periferik etkileri için alındığında doz kısıtlaması gerekebilir.","p":6},{"t":"madde","sv":1,"x":"Skopolamin merkezi sinir sistemine hızlı ve tam olarak dağılır ve diğer birçok antimuskarinik ilaca göre orada daha fazla etki gösterir.","p":7},{"t":"madde","sv":2,"x":"Kuvaterner türevler ise beyne az geçer ve düşük dozlarda merkezi sinir sisteminde pek etki göstermez.","p":7},{"t":"terim","ad":"Düşük","tanim":"Gebeliğin fetüsün yaşayabilirlik sınırına (20–24. hafta ya da 500 g) ulaşmadan spontan olarak sonlanması; düşük.","p":7},{"t":"madde","sv":2,"x":"Atropinin kandan eliminasyonu iki fazlıdır: hızlı fazın yarı ömrü iki saat, yavaş fazın yarı ömrü yaklaşık on üç saattir.","p":7},{"t":"madde","sv":2,"x":"Verilen dozun yüzde elli kadarı değişmeden idrarla atılır; kalanın çoğu hidroliz ve konjugasyon ürünleri olarak idrara geçer.","p":7},{"t":"madde","sv":2,"x":"Atropinin parasempatik işlevler üzerindeki etkisi göz dışındaki tüm organlarda hızla azalır; iris ve siliyer kas üzerindeki etkisi ise yetmiş iki saat veya daha uzun sürer.","p":7},{"t":"sinav","x":"Atropinin iki fazlı eliminasyonu ve göz dışı etkilerinin hızla sonlanması, atropinle ilgili doğru ifadeler olarak çıkmış sınavda sorulmuştur.","p":7}]},{"baslik":"Antimuskarinik etki mekanizması ve reseptör seçiciliği","bloklar":[{"t":"giris","x":"Atropinin etki mekanizması, muskarinik reseptörlerdeki kolinomimetik etkileri geri dönüşümlü, yani reversibl olarak bloke etmektir.","p":8},{"t":"madde","sv":1,"x":"Geri dönüşümlü olması şu anlama gelir: asetilkolinin ya da eşdeğer bir muskarinik agonistin derişimi artırılırsa, düşük dozda atropinin yaptığı blok ortadan kalkar.","p":8},{"t":"madde","sv":2,"x":"Atropin muskarinik reseptöre bağlandığında, agonistlerin yaptığı inozitol trifosfat salıverilmesini ve adenilil siklaz inhibisyonunu önler.","p":8},{"t":"madde","sv":2,"x":"Muskarinik antagonistler eskiden, reseptörü işgal edip agonist bağlanmasını engelleyen nötral bileşikler olarak görülürdü.","p":8},{"t":"madde","sv":1,"x":"Yeni veriler muskarinik reseptörlerin yapısal olarak aktif olduğunu gösterir; asetilkolinin etkilerini bloke eden birçok ilaç, dengeyi reseptörün inaktif durumuna kaydıran ters agonisttir.","p":9},{"t":"liste","bas":"Antagonist ya da ters agonist olan bloke ediciler arasında","ogeler":["atropin","pirenzepin","triheksifenidil","tiotropium","ipratropium","glikopirolat","disiklomin","metskopolamin"],"p":9},{"t":"terim","ad":"Antagonist","tanim":"Reseptöre bağlanarak nörotransmitterin etkisini bloke eden ilaçtır.","p":9},{"t":"madde","sv":2,"x":"Bunların yanında a ef de iks yüz on altı, a ef de iks üç yüz seksen dört, dört de em pe, em el üç yüz seksen bir ve pe ce es bin elli beş gibi deneysel bileşikler de bulunur.","p":9},{"t":"madde","sv":2,"x":"Atropine en duyarlı dokular tükürük, bronşiyal ve ter bezleridir; mide paryetal hücrelerinden asit salgılanması ise en az duyarlı olandır.","p":9},{"t":"madde","sv":2,"x":"Atropin muskarinik reseptörlere yüksek seçicilik gösterir; nikotinik reseptörlerdeki etki gücü daha düşüktür.","p":9},{"t":"sinav","x":"Bu nedenle nikotinik reseptörler üzerinden oluşan çizgili kas fasikülasyonu atropinle engellenemez ve bu bilgi çıkmış sınavda sorulmuştur.","p":9},{"t":"madde","sv":2,"x":"Atropin muskarinik reseptörlerin M bir ile M beş arasındaki alt grupları arasında ayrım yapmaz.","p":9},{"t":"madde","sv":1,"x":"Atropinden farklı olarak bazı antimuskarinik ilaçlar, alt gruplardan biri ya da diğeri için orta derecede seçicidir.","p":10},{"t":"madde","sv":1,"x":"Çoğu sentetik antimuskarinik ilaç ise bu alt gruplar için atropinden önemli ölçüde daha az seçicidir.","p":10,"anahtar":"Çoğu sentetik antimuskarinik ilaç"},{"t":"madde","sv":2,"x":"Tablo sekiz tire bir, periferik dokularda önemli muskarinik reseptör alt gruplarını ve antagonistlerini M bir, M iki ve M üç için karşılaştırır.","p":10},{"t":"madde","sv":2,"x":"M bir sinirlerde, M iki kalp, sinir ve düz kasta, M üç ise salgı bezlerinde, düz kasta ve endotelde başlıca bulunur.","p":10},{"t":"madde","sv":2,"x":"M bir ve M üç inozitol trifosfat ile diaçilgliserolü artırır; M iki ise siklik a em peyi ve potasyum kanal akımını azaltır.","p":10},{"t":"madde","sv":2,"x":"Pirenzepin, telenzepin, disiklomin ve triheksifenidil M bir; galamin, metoktramin ve a ef de iks yüz on altı M iki; dört de em pe, darifenasin, solifenasin, oksibutinin ve tolterodin M üç reseptörünü bloke eden ilaçlar olarak sıralanır.","p":10},{"t":"terim","ad":"Oksibutinin","tanim":"Detrüsör aşırı aktivitesini baskılayan antikolinerjik ilaç.","p":10},{"t":"madde","sv":2,"x":"Atropin ise üç alt grupta da aynı afiniteyle bağlandığı için tabloda bütün alt gruplarda bir değerini alır.","p":10}]},{"baslik":"Antimuskariniklerin organ sistemlerindeki etkileri","bloklar":[{"t":"giris","x":"Antimuskarinik ilaçların organ sistemlerindeki etkilerine geçiyoruz; ilk sistem merkezi sinir sistemidir.","p":11},{"t":"madde","sv":1,"x":"Atropin olağan dozlarda merkezi sinir sisteminde minimal uyarıcı etki yapar ve beyinde daha yavaş, uzun süreli sedatif etki gösterir.","p":11},{"t":"madde","sv":2,"x":"Skopolaminin santral etkileri daha belirgindir: önerilen dozlarda uyuşukluk yapar ve duyarlı kişilerde amneziye neden olur.","p":11},{"t":"madde","sv":2,"x":"Toksik dozlarda skopolamin, daha az oranda atropin, eksitasyon, ajitasyon, halüsinasyon ve komaya yol açabilir.","p":11},{"t":"terim","ad":"Eksitasyon","tanim":"Motor aktivitenin çoğunlukla saldırganlığı da içeren bir biçimde aşırı artmasıdır.","p":11},{"t":"madde","sv":2,"x":"Parkinson hastalığındaki tremorlar santral etkili antimuskarinik ilaçlarla azalır ve belladonna ekstresi şeklinde atropin, bu hastalığın tedavisinde kullanılan ilk ilaçlardan biri olmuştur.","p":11},{"t":"madde","sv":2,"x":"İç kulaktan kaynaklandığı düşünülen vestibüler rahatsızlıklarda, özellikle taşıt tutmasında, M üç ve M dört muskarinik kolinerjik iletim rol oynar.","p":11},{"t":"madde","sv":2,"x":"Skopolamin bu bozuklukları önlemede veya düzeltmede sıklıkla etkilidir.","p":11},{"t":"madde","sv":1,"x":"Gözde pupilla kasıcı kas, M üç muskarinik asetilkolin reseptörünün aktivasyonuna bağlıdır.","p":12},{"t":"madde","sv":2,"x":"Topikal atropin ve diğer tersiyer antimuskarinik ilaçlar bu aktivasyonu bloke eder.","p":12},{"t":"madde","sv":2,"x":"Sonuçta sempatik dilatör aktivite belirginleşir ve midriyazis, yani gözbebeği genişlemesi ortaya çıkar.","p":12},{"t":"terim","ad":"Midriyazis","tanim":"Pupillanın geniş olduğu gözdür; okülomotor lezyonda ışık refleksi alınamaz ve gözler midriyatiktir.","p":12},{"t":"madde","sv":2,"x":"Şekil sekiz tire üç, skopolamin damlalarının normal insan gözünde pupilla çapına ve akomodasyona etkisini zaman ekseninde gösterir.","p":12},{"t":"sirali","bas":"","ogeler":["Birinci damla sıfırıncı dakikada","İkinci damla otuz. dakikada uygulanır; pupilla çapı kısa sürede yaklaşık dört milimetreden sekiz milimetre civarına çıkar"],"p":12},{"t":"madde","sv":1,"x":"Akomodasyon ise yaklaşık dokuz diyoptriden çok düşük düzeylere hızla iner.","p":12,"anahtar":"Akomodasyon"},{"t":"madde","sv":2,"x":"Düzelme son derece yavaştır ve yaklaşık on gün sürer; slayt bu yavaşlığa özellikle dikkat çeker.","p":12},{"t":"madde","sv":1,"x":"Rönesans döneminde geniş pupilla kozmetik açıdan çekici kabul edilirdi.","p":13},{"t":"madde","sv":2,"x":"Bitkinin göz damlası olarak kullanılması, bella donna yani güzel kadın adını açıklar.","p":13},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçların ikinci önemli oküler etkisi siliyer kas kasılmasının zayıflaması, yani sikloplejidir.","p":13},{"t":"madde","sv":2,"x":"Siklopleji akomodasyon yeteneğinin kaybıyla sonuçlanır; tam atropinize edilmiş bir göz yakın görme için odaklanamaz.","p":13},{"t":"madde","sv":2,"x":"Midriyazis ve siklopleji oftalmolojide işe yarar, ancak dar ön kamara açılı hastalarda akut glokom gelişebileceği için potansiyel olarak tehlikelidir.","p":13},{"t":"madde","sv":2,"x":"Üçüncü oküler etki gözyaşının azalmasıdır.","p":13},{"t":"madde","sv":2,"x":"Yüksek doz antimuskarinik alan hastalar bazen gözde kuruluk ya da kum kaçmış hissinden yakınır.","p":13},{"t":"madde","sv":1,"x":"Kardiyovasküler sistemde sinoatriyal düğüm muskarinik reseptör blokajına çok duyarlıdır.","p":14},{"t":"madde","sv":2,"x":"Atropin orta ve yüksek terapötik dozlarda, innerve ve spontan atan kalpte vagal yavaşlamayı bloke ederek taşikardiye yol açar.","p":14},{"t":"madde","sv":2,"x":"Düşük dozlarda ise periferik vagal blok etkileri belirginleşmeden önce, sıklıkla başlangıçta bradikardi görülür.","p":14},{"t":"liste","bas":"Dolayısıyla atropinin kalp hızı etkisi doza bağlıdır","ogeler":["düşük dozda bradikardi","terapötik","yüksek dozda taşikardi"],"p":14},{"t":"aciklama","x":"Bu başlangıçtaki yavaşlama, asetilkolin salıverilmesini normalde kısıtlayan kavşak öncesi M bir reseptörlerin bloke edilmesine bağlı olabilir.","p":14},{"t":"madde","sv":2,"x":"Aynı mekanizmalar atriyoventriküler düğümde de oluşur; vagal tonus varken atropin buradaki reseptörleri bloke ederek elektrokardiyogramda pe er aralığını kısaltır.","p":14},{"t":"madde","sv":1,"x":"Atriyal kas üzerindeki muskarinik etkiler benzer şekilde bloke olur, ancak bu etki atriyal flutter ve fibrilasyon dışında klinik olarak önemli değildir.","p":15},{"t":"madde","sv":2,"x":"Vagal kontrol daha düşük olduğu için ventriküller terapötik düzeydeki antimuskarinik ilaçlardan daha az etkilenir.","p":15},{"t":"madde","sv":2,"x":"Toksik konsantrasyonlarda ise bu ilaçlar, lokal anestezik etkileri yüzünden intraventriküler iletim bloğuna yol açabilir.","p":15},{"t":"madde","sv":2,"x":"Damarlara gelince, göğüs ve karın iç organlarındaki damarlar dışındaki çoğu kan damarı parasempatik sistemden doğrudan innervasyon almaz.","p":15},{"t":"aciklama","x":"Bununla birlikte parasempatik sinir stimülasyonu koroner arterleri genişletir.","p":15},{"t":"madde","sv":2,"x":"Sempatik kolinerjik sinirler de iskelet kaslarının damar yatağında vazodilatasyona yol açar.","p":15},{"t":"madde","sv":1,"x":"Atropin, iskelet kası damar yatağındaki bu vazodilatasyonu bloke edebilir.","p":16},{"t":"aciklama","x":"Ayrıca neredeyse tüm damarlar vazodilatasyona aracılık eden endoteliyal muskarinik reseptörler taşır ve antimuskarinik ilaçlar bu reseptörleri kolaylıkla bloke eder.","p":16},{"t":"madde","sv":2,"x":"Buna rağmen antimuskariniklerin kan basıncı üzerindeki etkisi çok azdır; ancak direkt etkili muskarinik agonistlerin kardiyovasküler etkileri kolaylıkla önlenir.","p":16},{"t":"madde","sv":2,"x":"Solunum sisteminde hem düz kaslar hem salgı bezleri vagal innervasyon alır ve muskarinik reseptör taşır.","p":16},{"t":"madde","sv":2,"x":"Normal kişilerde bile atropin bir miktar bronkodilatasyona ve salgılarda azalmaya neden olabilir.","p":16},{"t":"aciklama","x":"Bu etki solunum yolu hastalığı olanlarda daha belirgindir; yine de antimuskarinikler astım tedavisinde adrenoseptör stimülanları kadar yararlı değildir.","p":16},{"t":"madde","sv":1,"x":"Kronik obstrüktif akciğer hastalığında, yani koahta, seçici olmayan antimuskarinik ilaçların etkinliği kısıtlıdır.","p":17},{"t":"madde","sv":2,"x":"Postgangliyonik parasempatik sinirler üzerinde otoinhibitör M iki reseptörleri bulunur.","p":17},{"t":"aciklama","x":"Bu M iki reseptörlerin bloke edilmesi, solunum yolu düz kaslarındaki M üç reseptörlerin blokajıyla oluşan bronkodilatasyona ters etki yapabilir.","p":17},{"t":"madde","sv":2,"x":"Yine de antimuskarinik ajanlar bazı astım ya da koah hastaları için önemlidir.","p":17},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçlar trakeada salgı birikmesini ve laringospazm olasılığını azaltmak için inhalasyon anesteziklerinden önce sıklıkla kullanılır.","p":17},{"t":"madde","sv":1,"x":"Gastrointestinal sistemde muskarinik reseptörlerin bloke edilmesi, mide-bağırsak kanalının motilitesini ve bazı salgılama işlevlerini belirgin biçimde azaltır.","p":18},{"t":"aciklama","x":"Ancak tam muskarinik blok bile bu sistemdeki aktiviteyi tümüyle ortadan kaldıramaz, çünkü enterik sinir sistemindeki lokal hormonlar ve non-kolinerjik nöronlar da işlevi düzenler.","p":18},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçların tükürük salgısı üzerinde belirgin etkileri vardır.","p":18},{"t":"madde","sv":2,"x":"Parkinson hastalığı ya da üriner sıkıntılar için antimuskarinik kullanan hastalarda sıklıkla ağız kuruluğu ortaya çıkar.","p":18},{"t":"madde","sv":2,"x":"Ağız kuruluğu, tükürük bezlerindeki M üç reseptörlerin bloke edilmesinin doğrudan sonucudur.","p":18},{"t":"madde","sv":1,"x":"Şekil sekiz tire beş, normal erişkinlerde atropinin deri altı enjeksiyonunun tükürük salgısı, miksiyon hızı, kalp hızı ve akomodasyon üzerindeki etkisini doz arttıkça gösterir.","p":19},{"t":"madde","sv":2,"x":"Atropin dozları sıfır virgül beş, bir ve iki miligramdır ve yatay eksen logaritmik ölçektedir.","p":19},{"t":"aciklama","x":"Bu değişkenlerden en çok tükürük salgılanması, en az akomodasyon duyarlıdır; kalp hızı artışı ise bir ve iki miligramda görülür.","p":19},{"t":"madde","sv":2,"x":"Mide salgısı daha az bloke olur: asit hacmi ve miktarı, pepsin ve musin salgılarının hepsi azalır, ancak bunun için yüksek dozda atropin gerekebilir.","p":19},{"t":"terim","ad":"pepsin","tanim":"Midede salgılanan protein sindirim enzimi; bebekte ilk 3 ay düşüktür.","p":19},{"t":"madde","sv":2,"x":"Bazal salgılar, besin, nikotin ya da alkolle uyarılan salgılara göre daha etkin bloke edilir.","p":19},{"t":"madde","sv":1,"x":"Pirenzepin ve daha güçlü bir analoğu olan telenzepin, mide asit salgısını atropine ve seçiciliği daha düşük ajanlara göre daha az yan etkiyle azaltır.","p":20},{"t":"madde","sv":2,"x":"Pankreas ve bağırsak salgıları atropinden çok az etkilenir, çünkü bunlar vagal tonustan çok hormonal kontrol altındadır.","p":20},{"t":"madde","sv":2,"x":"Gastrointestinal düz kas motilitesi mideden kalın bağırsağa kadar etkilenir; iç organ duvarları genellikle gevşer, tonus ve itici hareketler azalır.","p":20},{"t":"aciklama","x":"Bu nedenle mide boşalma süresi uzar ve bağırsaktan geçiş süresi uzamış olur.","p":20},{"t":"sinav","x":"Uygun dozda atropin alan kişide bağırsak peristaltizminin artması görülmez ve bu bilgi çıkmış sınavda sorulmuştur.","p":20},{"t":"madde","sv":2,"x":"Parasempatomimetik ajanlarla doz aşımına bağlı diyare kolaylıkla durdurulur; otonomik olmayan ajanlara bağlı diyare bile çoğunlukla geçici olarak kontrol altına alınabilir.","p":20},{"t":"madde","sv":1,"x":"Antimuskarinik ilaçlarla oluşan intestinal paraliz geçicidir; enterik sinir sistemindeki lokal mekanizmalar bir ile üç gün sonra en azından bir miktar peristaltizmi yeniden sağlar.","p":21},{"t":"madde","sv":2,"x":"Genitoüriner sistemde atropin ve analogları, üreterlerdeki ve mesane duvarındaki düz kasları gevşeterek idrar yapmayı yavaşlatır.","p":21},{"t":"madde","sv":2,"x":"Uzun süreli antimuskarinik kullanımı, genital erektil dokudaki düz kasların gevşemesinde asetilkolinin muskarinik rolü bloke edildiği için iktidarsızlığa yol açabilir.","p":21},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçların uterus üzerinde belirgin bir etkisi yoktur.","p":21},{"t":"madde","sv":2,"x":"Ter bezlerinde atropin, termoregülatör terlemeyi baskılar.","p":21},{"t":"madde","sv":2,"x":"Ekrin ter bezlerini innerve eden lifler sempatik kolinerjik liflerdir; bazı istisnai postgangliyonik sempatik lifler de kolinerjiktir.","p":21},{"t":"madde","sv":2,"x":"Sağ alttaki çizim, derideki ter bezi yapılarını gösterir; ekrin ter bezi, antimuskarinik blokajın terlemeyi baskıladığı bezdir.","p":21}]},{"baslik":"Antimuskarinik ilaçların klinik kullanım alanları","bloklar":[{"t":"giris","x":"Atropinin ter bezleri üzerindeki etkisinin sonucu olan atropin ateşi, erişkinlerde yalnızca yüksek dozlarda vücut sıcaklığını etkiler.","p":22},{"t":"madde","sv":1,"x":"Bebek ve çocuklarda ise olağan dozlar bile atropin ateşine neden olabilir.","p":22},{"t":"sinav","x":"Yenidoğanlarda belladonna alkaloitlerinin en tehlikeli etkisi hipertermidir ve bu bilgi çıkmış sınavda sorulmuştur.","p":22},{"t":"madde","sv":2,"x":"Buradan sonra konu klinik farmakolojiye, yani antimuskarinik ilaçların tedavideki kullanımına geçer.","p":22},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçlar farklı majör organ sistemlerinde ve muskarinik agonistlerle zehirlenmelerin tedavisinde kullanılır.","p":22},{"t":"madde","sv":2,"x":"Santral sinir sistemi hastalıklarında ilk kullanım alanı Parkinson hastalığıdır.","p":22},{"t":"terim","ad":"Santral sinir sistemi","tanim":"Santral sinir sistemi; gerilim tipi başağrısında ağrı modülasyonu bozulur.","p":22},{"t":"madde","sv":2,"x":"Parkinson tedavisi çoğu kez polifarmasi şeklindedir, çünkü hastalığın seyri üzerinde tek başına tam etkili bir ajan yoktur.","p":22},{"t":"aciklama","x":"Bu amaçla desteklenen antimuskarinik ilaçların çoğu, levodopa kullanıma girmeden önce geliştirilmiştir.","p":22},{"t":"terim","ad":"Levodopa","tanim":"Dopaminin öncüsüdür; amino asit taşıyıcılarını kullanarak kan-beyin bariyerini geçer ve beyinde dopamine dönüşür. Parkinson hastalığında oral yoldan verilir.","p":22},{"t":"madde","sv":1,"x":"Hareket hastalığı, yani taşıt tutması, antimuskarinik ilaçlara ve antimuskarinik etkili antihistaminiklere yanıt veren vestibüler bozukluklardandır.","p":23},{"t":"sinav","x":"Skopolamin deniz ve taşıt tutmasına karşı en eski çözümlerden biridir ve bu amaçla en etkili ilaç olarak çıkmış sınavda sorulmuştur.","p":23},{"t":"madde","sv":2,"x":"Skopolamin enjeksiyonla, ağızdan ya da transdermal flaster şeklinde verilebilir.","p":23},{"t":"madde","sv":2,"x":"Transdermal flaster kırk sekiz ile yetmiş iki saat boyunca kayda değer kan düzeyleri sağlar.","p":23},{"t":"madde","sv":2,"x":"Verilen dozlar genellikle sedasyona ve ağız kuruluğuna neden olur.","p":23},{"t":"madde","sv":2,"x":"Oftalmolojik hastalıklarda ise iletişim kurulamayan küçük çocuklarda refraksiyon kusurlarını doğru ölçmek için siliyer paralizi gerekir.","p":23},{"t":"terim","ad":"Paralizi","tanim":"Kas gücünün tamamen kaybıdır.","p":23},{"t":"madde","sv":2,"x":"Retinanın oftalmoskopik muayenesi de midriyazisle çok kolay yapılır.","p":23},{"t":"madde","sv":1,"x":"Göz damlası ya da pomat olarak topikal uygulanan antimuskarinik ajanlar tam bir göz muayenesine çok yardımcı olur; erişkin ve büyük çocuklarda kısa etkili ilaçlar tercih edilir.","p":24},{"t":"madde","sv":2,"x":"Tablo sekiz tire iki, oftalmolojide kullanılan antimuskarinik ilaçları etki süresine ve mutad konsantrasyonlarına göre sıralar.","p":24},{"t":"madde","sv":2,"x":"Atropinin etkisi yedi ile on gün, skopolaminin etkisi üç ile yedi gün sürer.","p":24},{"t":"tablo","bas":"","basliklar":["Durum","Değer"],"satirlar":[["Homatropinin etkisi","bir ile üç gün"],["siklopentolatın","bir gün"],["tropikamidin","sıfır virgül yirmi beş gün yani birkaç saat sürer"]],"x":"Homatropinin etkisi bir ile üç gün, siklopentolatın bir gün, tropikamidin ise sıfır virgül yirmi beş gün yani birkaç saat sürer.","p":24},{"t":"madde","sv":2,"x":"Mutad konsantrasyonlar atropinde yüzde sıfır virgül beş ile bir, skopolaminde sıfır virgül yirmi beş, homatropinde iki ile beş, siklopentolatta sıfır virgül beş ile iki ve tropikamidde sıfır virgül beş ile bir'dir.","p":24},{"t":"sinav","x":"Etkisi en kısa olan tropikamid ile en uzun olan atropin ayrımı bilinmelidir; her ikisi de çıkmış sınavda sorulmuştur.","p":24},{"t":"madde","sv":2,"x":"Küçük çocuklarda bazen daha etkili olan atropine gerek duyulur, ancak buna paralel olarak antimuskarinik zehirlenme olasılığı artar.","p":24},{"t":"madde","sv":2,"x":"Konjonktival keseden nazolakrimal kanal yoluyla nazofarinkse olan ilaç kaybı, damla yerine pomat kullanılarak azaltılabilir.","p":24},{"t":"madde","sv":1,"x":"Antimuskarinik ilaçlar, sikloplejiye ya da uzun süreli etkiye gerek duyulmadıkça midriyazis için asla kullanılmamalıdır.","p":25},{"t":"madde","sv":2,"x":"Fenilefrin gibi alfa-adrenoseptör stimülanları, fundoskopik muayene için çoğunlukla yeterli olan kısa süreli bir midriyazis yapar.","p":25},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçların ikinci oftalmolojik kullanımı, uveit ve iritiste yapışıklık oluşmasını önlemektir; bunun için homatropin gibi daha uzun süreli preparatlar değerlidir.","p":25},{"t":"madde","sv":2,"x":"Solunum sistemi hastalıklarında, eter gibi anestezikler kullanıldığında atropin preoperatif medikasyonun rutin bir parçası olmuştur.","p":25},{"t":"madde","sv":2,"x":"Bunun nedeni, bu irritan anesteziklerin havayolu salgılarını belirgin biçimde artırmasıdır.","p":25},{"t":"madde","sv":1,"x":"Atropin ya da skopolaminin preanestezik olarak enjekte edilmesi, havayolu salgılarının bu tehlikeli etkilerini önleyebilir.","p":26},{"t":"madde","sv":2,"x":"Skopolamin ayrıca cerrahi ve obstetrik doğumla birlikte görülen olaylara karşı belirgin amnezi yapar ve bu etki istenen bir yan etki sayılır.","p":26},{"t":"sinav","x":"Cerrahide ve doğumda amnezi yapan bitkisel kökenli kolinoseptör bloke edici ilaç skopolamindir ve bu bilgi çıkmış sınavda iki kez sorulmuştur.","p":26},{"t":"madde","sv":2,"x":"Cerrahi sonrası idrar retansiyonu ve intestinal hipomotilite ise antimuskarinik ilaçlarla sıklıkla şiddetlenir.","p":26},{"t":"madde","sv":2,"x":"Koah, yaşlılarda ve kronik sigara içenlerde daha sık görülen bir durumdur; bu hastalar bronkodilatörlerden, özellikle antimuskarinik ajanlardan yarar görür.","p":26},{"t":"madde","sv":2,"x":"Atropinin sentetik analogları ipratropium, tiotropium, aklidinyum ve umeklidinyum koahta inhalasyon yoluyla kullanılır.","p":26},{"t":"madde","sv":2,"x":"Aerosol uygulamanın avantajı, sistemik etki azalırken bronşiyal hedef dokuda en yüksek derişimin elde edilmesidir.","p":26},{"t":"tablo","bas":"","basliklar":["Durum","Değer"],"satirlar":[["Tiotropium yarı ömrü","yirmi beş saat"],["umeklidinyum","on bir saattir"],["ikisi de yarı ömrü","iki saat olan ipratropiumdan daha uzun bronkodilatatör etki gösterir"]],"x":"Tiotropium yarı ömrü yirmi beş saat, umeklidinyum on bir saattir; ikisi de yarı ömrü iki saat olan ipratropiumdan daha uzun bronkodilatatör etki gösterir.","p":27},{"t":"madde","sv":1,"x":"Tiotropium ve umeklidinyum M üç reseptörlerinden yavaş ayrıştıkları için günde bir kez verilebilir.","p":27},{"t":"madde","sv":2,"x":"Aklidinyumun yarı ömrü altı saattir ve günde iki kez uygulanır.","p":27},{"t":"madde","sv":2,"x":"Glikopirolat artık koahın günde iki kez tedavisi için inhalasyon formunda bulunmaktadır.","p":27},{"t":"madde","sv":2,"x":"Astımlı bireylerin çoğunda hiperaktif bir nöral bronkokonstriktör refleks vardır ve bu refleks, bronşiyal düz kas hücrelerindeki muskarinik reseptörlere etki eden vagus aracılığıyla sağlanır.","p":27},{"t":"aciklama","x":"Bu nedenle ipratropium ve tiotropium astımda da inhalasyon ilacı olarak kullanılır.","p":27},{"t":"madde","sv":1,"x":"Kardiyovasküler hastalıklarda, miyokard infarktüsündeki ağrıya bazen belirgin bir refleks vagal deşarj eşlik eder.","p":28},{"t":"aciklama","x":"Bu deşarj sinoatriyal ya da atriyoventriküler düğümü, kardiyak debiyi bozacak kadar baskılayabilir.","p":28},{"t":"madde","sv":2,"x":"Böyle bir durumda uygun tedavi parenteral atropin ya da benzeri bir antimuskarinik ilaçtır.","p":28},{"t":"madde","sv":2,"x":"Başka kardiyak hastalığı olmayan bireylerde hiperaktif karotis sinus refleksi bulunabilir.","p":28},{"t":"madde","sv":2,"x":"Sıkı bir yakanın boyuna baskı yapması gibi durumlarda vagal refleks gelişir ve kendinden geçme, hatta senkop görülebilir.","p":28},{"t":"aciklama","x":"Bu bireyler atropin veya benzeri antimuskarinik ajanın uygun kullanımından yarar görebilir.","p":28},{"t":"madde","sv":1,"x":"Patofizyoloji muskarinik aktiviteyi başka şekillerde de etkileyebilir.","p":29},{"t":"madde","sv":2,"x":"Bazı idiyopatik dilate kardiyomiyopatili hastalarda, dolaşımda kardiyak M iki muskarinik reseptörün ikinci ekstraselüler kangalına karşı antikorlar saptanmıştır.","p":29},{"t":"madde","sv":2,"x":"Chagas hastalığı, Trypanosoma cruzi adlı protozoonun neden olduğu bir hastalıktır ve bu hastalarda da aynı antikorlar bulunur.","p":29},{"t":"madde","sv":2,"x":"Graves hastalarında, yani hipertiroidizmde, atriyal fibrilasyon gelişimini kolaylaştırabilen benzer antikorlar vardır.","p":29},{"t":"aciklama","x":"Bu antikorlar kalpte parasempatomimetik etkiler oluşturur ve bu etkiler atropin tarafından önlenir.","p":29},{"t":"madde","sv":1,"x":"Gastrointestinal hastalıklarda antimuskarinik ajanlar, sık görülen turist diyaresinde ve diğer hafif hipermotilite durumlarında rahatlama sağlayabilir.","p":30},{"t":"madde","sv":2,"x":"Antimuskarinikler çoğu kez, son derece etkin bir tedavi olarak, bir opioid antidiyareik ilaçla birlikte kullanılır.","p":30},{"t":"madde","sv":2,"x":"Analjezik olmayan ve meperidine yapıca benzeyen difenoksilat ile atropinin klasik kombinasyonu, birçok adla tablet ve sıvı formda bulunur.","p":30},{"t":"madde","sv":2,"x":"Üriner sistem hastalıklarında atropin ve diğer antimuskarinikler, minör inflamatuvar mesane bozukluklarına bağlı acil idrar yapma ihtiyacında semptomatik rahatlama için kullanılmıştır.","p":30},{"t":"madde","sv":2,"x":"İnsan mesanesinde M iki ve M üç reseptörleri baskın olarak bulunur ve kasılmanın doğrudan aktivasyonuna M üç alt tipi aracılık eder.","p":30},{"t":"madde","sv":1,"x":"Tablo sekiz tire üç, gastrointestinal ve genitoüriner durumlarda kullanılan antimuskarinik ilaçları kuvaterner ve tersiyer aminler olarak iki gruba ayırır.","p":31},{"t":"madde","sv":2,"x":"Kuvaterner aminler arasında anizotropin, klidinium, glikopirolat, izopropamid, mepenzolat, metantelin, metskopolamin, oksifenonium, propantelin, tridiheksetil ve trospium sıralanır.","p":31},{"t":"liste","bas":"Tersiyer aminler arasında","ogeler":["atropin","darifenasin","disiklomin","oksibutinin","oksifensiklimin","propiverin","skopolamin","solifenasin","tolterodin"],"p":31},{"t":"madde","sv":2,"x":"Tabloda olağan dozaj da verilir; örneğin atropin sıfır virgül dört miligram günde üç ila dört kez, oksibutinin beş miligram günde üç kez, solifenasin beş miligram günde bir kez kullanılır.","p":31},{"t":"madde","sv":1,"x":"Oksibutinin M üç reseptörlere kısmen seçicidir ve prostatektomi gibi ürolojik cerrahi sonrası oluşan mesane spazmını gidermek için kullanılır.","p":32},{"t":"madde","sv":2,"x":"Oksibutinin çocuklarda istem dışı idrar yapmayı azaltmada da yararlıdır.","p":32},{"t":"madde","sv":2,"x":"Transdermal oksibutinin ya da oral uzatılmış salınımlı formülasyonu, çoklu günlük doz ihtiyacını azaltır.","p":32},{"t":"madde","sv":2,"x":"Trospium seçici olmayan bir antagonisttir; etkinlik ve yan etki bakımından oksibutinine benzer.","p":32},{"t":"madde","sv":2,"x":"Darifenasin ve solifenasin, M üç reseptörler için oksibutinin ve trospiumdan daha seçici, yeni onaylanmış antagonistlerdir.","p":32},{"t":"madde","sv":2,"x":"Uzun yarı ömürleri sayesinde darifenasin ve solifenasin günde bir kez uygulanır.","p":32},{"t":"madde","sv":1,"x":"Tolterodin M iki ve M üç seçici bir antimuskarinik, fesoterodin ise M üç seçici bir ön ilaçtır; ikisi de idrar kaçırması olan yetişkinlerde kullanılabilir.","p":33},{"t":"sinav","x":"İdrar kaçıran erişkinlere uygun ilaç sorulduğunda tolterodin çıkmış sınavda doğru yanıt olmuştur.","p":33},{"t":"madde","sv":2,"x":"Propiverin Avrupa'da idrar kaçırma için onaylıdır, ancak Amerika Birleşik Devletleri'nde onaylanmamıştır.","p":33},{"t":"madde","sv":2,"x":"Antimuskariniklere yanıt vermeyen idrar inkontinansında alternatif tedavi, mesane içine botulinum toksin A enjeksiyonudur.","p":33},{"t":"madde","sv":2,"x":"Güçlü antimuskarinik etkili trisiklik antidepresan imipramin, huzurevlerindeki yaşlı hastalarda inkontinansı azaltmak için uzun süre kullanılmıştır.","p":33},{"t":"madde","sv":2,"x":"Antimuskarinikler ayrıca ürolitiyazisde, taş geçişine bağlı ağrılı üreter düz kas spazmını gidermek için kullanılmıştır.","p":33},{"t":"sinav","x":"İmipramin, ürolitiyazis, mesane içi botulinum toksini ve oksibutininle ilgili dört ifadenin tümü, çıkmış sınavda antikolinerjik ilaçlarla ilgili doğru ifadeler olarak yer almıştır.","p":33}]},{"baslik":"Kolinerjik zehirlenme ve antidot tedavisi","bloklar":[{"t":"giris","x":"Kolinerjik zehirlenme bölümüne geçiyoruz; önceki bölümlerde antimuskariniklerin tedavi kullanımlarını gördük, şimdi muskarinik aşırı etkinliğe karşı kullanımı ele alıyoruz.","p":34},{"t":"madde","sv":1,"x":"Ciddi kolinerjik aşırı etkinlik, kolinesteraz inhibitörü insektisidlerin yaygın kullanıldığı çiftçi topluluklarında ve yabani mantarların sık tüketildiği kültürlerde acil bir tıbbi durumdur.","p":34},{"t":"madde","sv":2,"x":"Kolinesteraz inhibitörlerinin kimyasal savaşta sinir gazı olarak kullanılma olasılığı da akut zehirlenmelerin tedavisini bilmeyi gerektirir.","p":34},{"t":"madde","sv":2,"x":"Kolinesteraz inhibitörlerinin hem nikotinik hem muskarinik etkileri yaşamı tehdit edebilir.","p":34},{"t":"madde","sv":2,"x":"Ne yazık ki kolinesteraz inhibisyonunun nikotinik etkilerini doğrudan bloke etmek için etkin bir yöntem yoktur.","p":34},{"t":"madde","sv":1,"x":"Organofosfat zehirlenmesinde periferik etkilerin yanında merkezi sinir sistemi etkilerini de tedavi etmek gerekir.","p":35},{"t":"madde","sv":2,"x":"Bunun için muskarinik etkileri tersine çevirmede tersiyer, yani kuvaterner olmayan bir amin kullanılmalıdır ve tercih edilen ilaç atropindir.","p":35},{"t":"sinav","x":"Organofosfatlı kolinesteraz inhibitörü zehirlenmesinde antidot olarak atropin, çıkmış sınavda doğru yanıt olmuştur.","p":35},{"t":"madde","sv":2,"x":"Paration ve sinir gazları gibi çok güçlü ajanların muskarinik etkilerini engellemek için atropinin yüksek dozları gerekebilir.","p":35},{"t":"madde","sv":2,"x":"Etki belirtileri görülene kadar, yani ağız kuruluğu ve miyozisin tersine dönmesine kadar, bir ile iki miligram atropin sülfat her beş ile on beş dakikada bir intravenöz verilebilir.","p":35},{"t":"madde","sv":2,"x":"Kolinesteraz inhibitörünün akut etkisi yirmi dört ile kırk sekiz saat ya da daha uzun sürebildiği için ilacı birçok kez vermek gerekebilir.","p":35},{"t":"madde","sv":2,"x":"Yaşamı tehdit eden durumlarda muskarinik aşırı etkinliği kontrol altına almak için bir ay boyunca günde en çok bir gram atropin gerekebilir.","p":35},{"t":"madde","sv":1,"x":"Kolinesteraz yenileyici, yani rejeneratör bileşikler, organofosfor zehirlenmesini tedavi etmek için uygun ikinci bir ilaç sınıfıdır.","p":36},{"t":"madde","sv":2,"x":"Bunlar, organofosfor-kolinesteraz kompleksinden aktif enzim oluşturabilen oksim türevleridir.","p":36},{"t":"madde","sv":2,"x":"Oksim ajanları pralidoksim, diasetilmonoksim, obidoksim ve diğerlerini içerir.","p":36},{"t":"terim","ad":"Pralidoksim","tanim":"Organofosfatlar kolinesterazın aktif bölgesindeki serin OH grubunu fosforile eder; oksim grubunun fosfor atomuna çok yüksek afinitesi olduğundan pralidoksim (PAM), diasetilmonoksim ve obidoksim gibi oksimler fosforile enzimi yeniden aktive eder.","p":36},{"t":"madde","sv":2,"x":"Organofosfatlar kolinesterazın aktif bölgesindeki serinin o ha grubunu fosforilasyona uğratır.","p":36},{"t":"madde","sv":2,"x":"Oksim grubunun fosfor atomuna afinitesi çok yüksektir ve serin o ha ile yarışır.","p":36},{"t":"madde","sv":2,"x":"Oksimler fosforile enzimi hidroliz edebilir; kompleksde eskime, yani aging olmamışsa aktif enzimi organofosfor kompleksinden koparıp rejenere eder.","p":36},{"t":"sinav","x":"Pralidoksimin organofosfatlı insektisit zehirlenmesinde antidot olarak kullanıldığı çıkmış sınavda sorulmuştur.","p":36},{"t":"madde","sv":1,"x":"Klinik kullanıma elverişli tek oksim pralidoksimdir ve iskelet kasının nöromüsküler kavşağındaki kolinesterazı yenilemede en etkili ajandır.","p":37},{"t":"madde","sv":2,"x":"Pralidoksim ve obidoksim, organofosfat zehirlenmesinin santral etkilerini düzeltmede etkisizdir.","p":37},{"t":"madde","sv":2,"x":"Nedeni, her birinde merkezi sinir sistemine girişi engelleyen pozitif yüklü kuvaterner amonyum grubunun bulunmasıdır.","p":37},{"t":"madde","sv":1,"x":"Diasetilmonoksim ise kan-beyin bariyerini geçer ve deney hayvanlarında merkezi sinir sistemi kolinesterazının bir kısmını rejenere edebilir.","p":37,"anahtar":"Diasetilmonoksim"},{"t":"sinav","x":"Pralidoksimin santral etkileri düzeltmediği, diasetilmonoksimin ise kan-beyin bariyerini geçtiği bilgisi, kolinerjik toksikasyon sorusunda çıkmış sınavda yer almıştır.","p":37},{"t":"madde","sv":2,"x":"Pralidoksim on beş ile otuz dakikada bir ile iki gram verilecek şekilde intravenöz infüzyonla uygulanır.","p":37},{"t":"madde","sv":2,"x":"Fosfat-enzim kompleksinin eskime olasılığına rağmen, son çalışmalar ciddi zehirlenmelerde pralidoksimin birkaç gün boyunca çoklu dozlarda verilmesinin yararlı olabileceğini öne sürmektedir.","p":37},{"t":"madde","sv":1,"x":"Şapkalı mantar zehirlenmesi klasik olarak hızlı başlayan ve geç başlayan tiplere ayrılır.","p":38},{"t":"madde","sv":2,"x":"Hızlı başlayan tip çoğunlukla mantar yendikten sonraki otuz dakika ile iki saat içinde ortaya çıkar ve çeşitli toksinlerle oluşabilir.","p":38},{"t":"aciklama","x":"Bu toksinlerden bazıları basit mide bozukluğu yapar, bazıları disulfiram benzeri etki gösterir, bazıları halüsinasyona neden olur.","p":38},{"t":"madde","sv":2,"x":"Az sayıda mantar, yani Inocybe türleri, muskarinik aşırı etkinlik belirtileri oluşturabilir.","p":38},{"t":"liste","bas":"Bu belirtiler","ogeler":["bulantı","kusma","diyare","idrar yapma","terleme","tükürük salgısında artış","bazen bronkokonstriksiyondur"],"p":38},{"t":"aciklama","x":"Bu tür zehirlenmelerde bir ile iki miligram parenteral atropin etkin bir tedavidir.","p":38},{"t":"sinav","x":"Yüksek dozda pilokarpin ve kolin esterlerinin yaptığı aşırı muskarinik bulguları atropin geri çevirir ve bu bilgi çıkmış sınavda sorulmuştur.","p":38},{"t":"madde","sv":1,"x":"Amanita muscaria yalnızca muskarin değil, antimuskarinik ajanlar dahil çok sayıda başka alkaloid de içerir.","p":39},{"t":"aciklama","x":"Bu nedenle Amanita muscaria yenmesi genellikle muskarin fazlalığının değil, atropin zehirlenmesinin bulgularına yol açar.","p":39},{"t":"madde","sv":2,"x":"Geç başlayan mantar zehirlenmesi genellikle Amanita phalloides, Amanita virosa, Galerina autumnalis veya Galerina marginata tarafından oluşturulur; ilk belirtiler yenildikten altı ile on iki saat sonra başlar.","p":39},{"t":"madde","sv":2,"x":"İlk belirtiler genellikle bulantı ve kusmadır, ancak temel toksisite er en a polimerazı inhibe eden amatoksinlere bağlı karaciğer ve böbrek hücre hasarıdır.","p":39},{"t":"madde","sv":2,"x":"Geç başlayan bu mantar zehirlenmesinde atropinin hiçbir değeri yoktur.","p":39},{"t":"madde","sv":2,"x":"Hiperhidroz, yani aşırı terleme, bazen propantelin bromür gibi antimuskarinik ajanlarla azaltılır.","p":39}]},{"baslik":"İstenmeyen etkiler, atropin zehirlenmesi ve kontrendikasyonlar","bloklar":[{"t":"giris","x":"Antimuskarinik ilaçların istenmeyen etkilerine geçiyoruz.","p":40},{"t":"madde","sv":1,"x":"Atropin ya da yapıca benzerleriyle bir organ sistemine yönelik tedavi neredeyse daima başka organ sistemlerinde istenmeyen etkilere yol açar.","p":40},{"t":"madde","sv":2,"x":"Oftalmolojide midriyazis ve siklopleji terapötik etkilerdir.","p":40},{"t":"madde","sv":2,"x":"Aynı ilaç mide-bağırsak salgılarını veya motilitesini azaltmak için kullanıldığında ise bu iki etki yan etki sayılır.","p":40},{"t":"madde","sv":2,"x":"Yüksek konsantrasyonlarda atropin tüm parasempatik işlevlerin bloke olmasına neden olur, buna rağmen erişkinlerde güvenli bir ilaç sayılır.","p":40},{"t":"madde","sv":2,"x":"Atropin zehirlenmesi çoğunlukla intihar girişimlerinin sonucunda ortaya çıkar.","p":40},{"t":"madde","sv":1,"x":"Atropinle zehirlenen kişilerde bir hafta kadar süren ağız kuruluğu, midriyazis, taşikardi, sıcak ve kırmızı cilt, ajitasyon ve deliryum görülür; vücut sıcaklığı sıklıkla artar.","p":41},{"t":"terim","ad":"Ajitasyon","tanim":"Motor huzursuzluğun eşlik ettiği anksiyete halidir; bacaklarını sallamak, saçlarıyla oynamak gibi.","p":41},{"t":"liste","bas":"Bu tablo İngilizce bir özdeyişle özetlenir","ogeler":["kemik gibi kuru","yarasa gibi kör","pancar gibi kırmızı","zırdeli gibi çılgın"],"p":41},{"t":"madde","sv":2,"x":"Kuru ifadesi ağız kuruluğunu, kör midriyazisi, kırmızı kızarık cildi, çılgın ise ajitasyon ve deliryumu anlatır.","p":41},{"t":"madde","sv":2,"x":"Çocuklar, özellikle bebekler, atropinin hipertermik etkilerine çok duyarlıdır.","p":41},{"t":"madde","sv":2,"x":"Kazayla dört yüz miligram üzerinde doz uygulanan bazı olgularda iyileşme görülse de, iki miligram kadar düşük dozlardan sonra ölümler de görülmüştür.","p":41},{"t":"aciklama","x":"Bu nedenle bebek ya da çocuklarda doz aşımı görüldüğünde atropin çok tehlikeli bir ilaç olarak düşünülmelidir.","p":41},{"t":"madde","sv":1,"x":"Atropin ya da türdeşlerinin aşırı dozları genellikle semptomatik olarak tedavi edilir.","p":42},{"t":"madde","sv":2,"x":"Semptomatik tedavi daha etkili ve daha az tehlikeli olduğu için, atropin doz aşımının etkilerini tersine çevirmede fizostigmin ya da başka bir kolinesteraz inhibitörü önerilmez.","p":42},{"t":"madde","sv":2,"x":"Fizostigmin gerekli görülürse düşük dozda ve yavaş intravenöz verilir: erişkinlerde bir ile dört miligram, çocuklarda sıfır virgül beş ile bir miligram.","p":42},{"t":"madde","sv":2,"x":"Semptomatik tedavi soğutucu battaniyelerle sıcaklık kontrolünü ve diazepamla nöbet kontrolünü gerektirebilir.","p":42},{"t":"madde","sv":2,"x":"Antimuskarinik etkilerin tedavisi gerektiğinde neostigmin gibi kuvaterner bir kolinesteraz inhibitörüyle yapılabilir.","p":42},{"t":"madde","sv":2,"x":"Hipotansiyonun kontrolü fenilefrin gibi sempatomimetik bir ilaç uygulanmasını gerektirebilir.","p":42},{"t":"madde","sv":1,"x":"Antimuskarinik ilaçlar glokomlu hastalarda, özellikle dar açılı glokomda kontrendikedir.","p":43},{"t":"madde","sv":2,"x":"Ön kamarası düzleşmiş hastalarda normal dozların sistemik kullanımı bile açı daralmasına ve akut glokoma zemin hazırlayabilir.","p":43},{"t":"madde","sv":2,"x":"Slayttaki şekil normal göz ile glokomlu gözü karşılaştırır; glokomda drenaj kanalı tıkanır, gözde sıvı birikir ve artan basınç optik siniri zedeler.","p":43},{"t":"madde","sv":2,"x":"Yaşlı erkeklerde antimuskarinik ilaçlar daima dikkatli kullanılmalıdır ve prostat hiperplazisi öyküsü olanlarda kullanmaktan kaçınılmalıdır.","p":43},{"t":"madde","sv":2,"x":"Antimuskarinik ilaçlar mide boşalmasını yavaşlattığı için gastrik ülserli hastalarda belirtileri artırabilir.","p":43}]},{"baslik":"Gangliyon bloke edici ilaçların temel ve klinik farmakolojisi","bloklar":[{"t":"giris","x":"Muskarinik bloke edicileri tamamladık; şimdi antinikotinik gruptan gangliyon bloke edici ilaçlara geçiyoruz.","p":44},{"t":"madde","sv":1,"x":"Gangliyon bloke edici ilaçlar, asetilkolinin ve benzeri agonistlerin nikotinik reseptörlerdeki etkisini hem parasempatik hem sempatik otonom gangliyonlarda kompetitif olarak bloke eder.","p":44},{"t":"madde","sv":2,"x":"Gangliyon bloke edici ilaçların bazı üyeleri ayrıca nikotinik kolinoseptör tarafından açılıp kapatılan iyon kanalını da bloke eder.","p":44},{"t":"madde","sv":2,"x":"Gangliyon blokerleri tüm otonomik işlevleri bloke edebildikleri için farmakolojik ve fizyolojik araştırmalarda kullanılır.","p":44},{"t":"aciklama","x":"Ancak seçiciliklerinin olmaması çok sayıda istenmeyen etkiye yol açar ve klinik kullanımlarını kısıtlar.","p":44},{"t":"madde","sv":1,"x":"Gangliyon bloke edici ilaçların hepsi sentetik aminlerdir.","p":45},{"t":"aciklama","x":"Bu etkisi ilk fark edilen bileşik tetraetilamonyumdur ve etki süresi çok kısadır.","p":45},{"t":"madde","sv":2,"x":"Heksametonyum hipertansiyon tedavisi için etkili ilk ilaç olarak geliştirilmiş ve klinik kullanıma sunulmuştur.","p":45},{"t":"terim","ad":"Hipertansiyon","tanim":"Sistemik arter kan basıncının sürekli yüksek seyretmesidir; uzun vadede kalpte hipertrofi, böbrekte nefroskleroz ve damar duvarında hasara yol açar.","p":45},{"t":"madde","sv":1,"x":"Heksametonyumun analoğu dekametonyum ise depolarizasyonlu blok yapan bir nöromusküler bloke edici ajandır.","p":45,"anahtar":"Heksametonyumun analoğu dekametonyum"},{"t":"madde","sv":2,"x":"Mekamilamin sekonder bir amindir ve kuvaterner amin yapılı gangliyon blokerlerinin gastrointestinal emilim derecesini ve miktarını iyileştirmek için geliştirilmiştir.","p":45},{"t":"madde","sv":2,"x":"Kuvaterner yapılı bileşiklerin oral emilimi yetersiz ve değişkendir.","p":45},{"t":"madde","sv":2,"x":"Kısa etkili bir gangliyon blokörü olan trimetafan oral yoldan etkisizdir ve intravenöz infüzyonla verilir.","p":45},{"t":"madde","sv":1,"x":"Gangliyonik nikotinik reseptörler, iskelet kası nöromüsküler kavşağındakiler gibi hem depolarizasyonlu hem depolarizasyonsuz blokaja uğrar.","p":46},{"t":"madde","sv":2,"x":"Nikotinin kendisi, karbamilkolin ve hatta asetilkolin depolarizasyonla gangliyon bloğu yapabilir.","p":46},{"t":"madde","sv":2,"x":"Şu anda gangliyon blokörü olarak kullanılan ilaçlar, depolarizasyonsuz blok yapan kompetitif antagonistler olarak sınıflandırılır.","p":46},{"t":"madde","sv":2,"x":"Santral sinir sisteminde mekamilamin, kuvaterner aminlerin ve trimetafanın aksine, kan-beyin bariyerini geçer ve kolayca merkezi sinir sistemine girer.","p":46},{"t":"madde","sv":2,"x":"Mekamilaminin merkezi etkileri olarak sedasyon, tremor ve mental bozukluklar bildirilmiştir.","p":46},{"t":"madde","sv":1,"x":"Gözde gangliyon bloke edici ilaçlar, siliyer kas esasen parasempatik innervasyon aldığı için akomodasyon kaybıyla birlikte öngörülebilir bir sikloplejiye neden olur.","p":47},{"t":"madde","sv":2,"x":"Pupil üzerindeki etki o kadar kolay öngörülemez, çünkü iris hem sempatik innervasyon (genişlemeye aracılık eder) hem parasempatik innervasyon (daralmaya aracılık eder) alır.","p":47},{"t":"madde","sv":2,"x":"Gangliyon blokajı sıklıkla pupilde orta derecede genişlemeye yol açar, çünkü bu dokuda genellikle parasempatik tonus baskındır.","p":47},{"t":"madde","sv":2,"x":"Kardiyovasküler sistemde kan damarları temel olarak sempatik sinir sisteminden vazokonstriktör lifler alır.","p":47},{"t":"aciklama","x":"Bu nedenle gangliyon blokajı arteriyoler ve venomotor tonusta belirgin azalmaya neden olur.","p":47},{"t":"madde","sv":2,"x":"Periferik damar direnci ve venöz dönüş azaldığı için kan basıncı hızlı düşebilir.","p":47},{"t":"madde","sv":1,"x":"Gangliyon blokajında hipotansiyon özellikle ayaktayken belirgindir ve buna ortostatik ya da postural hipotansiyon denir.","p":48},{"t":"madde","sv":2,"x":"Nedeni, venöz göllenmeyi normalde önleyen postural reflekslerin bloke olmasıdır.","p":48},{"t":"madde","sv":2,"x":"Gastrointestinal sistemde salgılar azalır ancak peptik hastalığı etkin biçimde tedavi etmeye yetmez; motilite önemli ölçüde inhibe olur ve konstipasyon belirginleşebilir.","p":48},{"t":"terim","ad":"konstipasyon","tanim":"Organik neden olmaksızın seyrek, ağrılı veya sert dışkılama ve dışkı tutma ile seyreden durumdur; çocukta Roma IV ölçütleriyle tanımlanır.","p":48},{"t":"madde","sv":2,"x":"Diğer sistemlerde gangliyonik blokaj idrar yapmada duraksamaya neden olur ve prostat hiperplazisi olan erkeklerde idrar retansiyonuna zemin hazırlayabilir.","p":48},{"t":"terim","ad":"Blokaj","tanim":"Hastanın bir şeyi anlatırken birden durması ve konuşmayı kesmesidir.","p":48},{"t":"madde","sv":2,"x":"Normal dozlarla hem ereksiyon hem ejakülasyon önlenebildiği için seksüel işlev bozulur.","p":48},{"t":"madde","sv":2,"x":"Termoregülatör terleme de gangliyon bloke edici ilaçlarla azalır.","p":48},{"t":"madde","sv":1,"x":"Gangliyon bloke edici ilaç kullanan hastalar, muskarinik ve adrenerjik reseptörlere etki eden otonomik ilaçlara tam yanıt verir.","p":49},{"t":"madde","sv":2,"x":"Nedeni, bu efektör hücre reseptörlerinin bloke olmamasıdır.","p":49},{"t":"madde","sv":2,"x":"Hedef dokudaki muskarinik ve adrenerjik reseptörler sağlam kaldığı için bu ilaçların etkisi gangliyon blokajıyla ortadan kalkmaz.","p":49},{"t":"madde","sv":2,"x":"Klinik kullanıma gelince, gangliyon blokerleri daha selektif otonom bloke edici ajanlar bulunduğu için nadiren kullanılır.","p":49},{"t":"madde","sv":2,"x":"Mekamilamin santral nikotinik reseptörleri bloke eder; sigarayı bırakmaya çalışan hastalarda transdermal nikotin bantlarıyla birlikte nikotin isteğini azaltmada yardımcı olabileceği savunulmaktadır.","p":49},{"t":"madde","sv":1,"x":"Ders kaynağı, Katzung'un Temel ve Klinik Farmakoloji kitabının on altıncı baskısıdır.","p":50},{"t":"aciklama","x":"Bu derste kolinoseptör bloke edici ilaçları muskarinik ve nikotinik gruba ayırarak işledik.","p":50},{"t":"madde","sv":2,"x":"Antimuskarinik grupta atropini prototip alarak kaynak, farmakokinetik, etki mekanizması, organ etkileri, klinik kullanım, zehirlenme ve kontrendikasyonları sırayla gördük.","p":50},{"t":"madde","sv":2,"x":"Kolinerjik zehirlenmede muskarinik etkileri atropinin, organofosfatla bağlanan enzimi ise oksimlerin tersine çevirdiğini ayırt etmek gerekir.","p":50},{"t":"madde","sv":1,"x":"Gangliyon blokerleri ise seçici olmadıkları için tüm otonomik işlevleri bozar ve bu nedenle nadiren kullanılır.","p":50,"anahtar":"Gangliyon blokerleri"}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-39-kolinoseptor-bloke-edici-ilaclar",
+ "baslik": "Kolinoseptör Bloke Edici İlaçlar",
+ "bolumler": [
+  {
+   "baslik": "Derse giriş ve dersin planı",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Kolinoseptör bloke edici ilaçlar, asetilkolinin reseptörlerindeki etkisini engelleyen ilaçlardır; ders, hangi ilacın hangi reseptöre etki ettiğini ve hangi hastada neden seçildiğini ayırt etmeyi amaçlar.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dersin planı",
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Asıl ağırlık, atropin ve benzerlerinden oluşan antimuskarinik ilaçlardadır.",
+     "p": 0,
+     "sv": 1
+    },
+    {
+     "t": "sirali",
+     "bas": "Konular şu sırayla işlenir:",
+     "ogeler": [
+      "Antimuskarinik ilaçlar: kaynak, yapı, emilim, etki mekanizması, organ etkileri ve klinik kullanım",
+      "Kolinerjik zehirlenmeler ve antidotları",
+      "Gangliyon bloke edici ilaçlar"
+     ],
+     "p": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Kolinoseptör antagonistlerinin sınıflandırılması ve muskarinik reseptör alt tipleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Kolinoseptör antagonistlerinin sınıflandırması, bloke edilen reseptörün türüne dayanır.",
+     "p": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Antagonistlerin sınıflandırılması",
+     "p": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Kolinoseptör antagonistleri reseptör türüne göre iki gruba ayrılır:",
+     "ogeler": [
+      "Antimuskarinik ilaçlar: organlardaki muskarinik reseptörleri bloke eder",
+      "Antinikotinik ilaçlar: gangliyonları ve iskelet kası kavşağını hedefler"
+     ],
+     "p": 1,
+     "kaynak": "pdf:s.2"
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon bloke edici ilaçlar ile nöromusküler kavşak bloke edici ilaçlar antinikotinik grubu oluşturur.",
+     "p": 1,
+     "sv": 1,
+     "anahtar": "Antinikotinik grup"
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon bloke edici ilaçların klinik kullanımı kısıtlıdır.",
+     "p": 1,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Muskarinik reseptör alt tipleri",
+     "p": 1
+    },
+    {
+     "t": "madde",
+     "x": "Muskarinik reseptör alt tipleri M1–M5 olarak standart biçimde adlandırılır; seçici agonist ve antagonistlerle yapılan çalışmalar, birkaçının işlevinin birbirinden farklı olduğunu göstermiştir.",
+     "p": 1,
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Muskarinik reseptörlerin beş alt tipi ve başlıca yerleşimleri:",
+     "ogeler": [
+      "M1: merkezi sinir sistemi (MSS) nöronları ve otonomik postgangliyonik hücre gövdeleri",
+      "M2: miyokard, düz kaslı organlar ve presinaptik nöronal bölgeler",
+      "M3: efektör hücre zarları, özellikle glandüler ve düz kas hücreleri",
+      "M4: diğerlerinden daha az önemlidir; MSS'de periferden çok daha fazla rol alır",
+      "M5: MSS'de rol alır; uyuşturucu bağımlılığında rol oynama olasılığı vardır"
+     ],
+     "p": 2,
+     "kaynak": "pdf:s.3"
+    },
+    {
+     "t": "aciklama",
+     "x": "Kısaca M1 sinirde, M2 kalpte, M3 ise bezlerde ve düz kasta yoğunlaşır; ilacın hangi organda ne yapacağını bu dağılım belirler.",
+     "p": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Antimuskarinik ilaçların kaynağı, kimyasal yapısı ve farmakokinetiği",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Antimuskarinik ilaçlar parasempatik otonomik deşarjın etkilerini bloke ettikleri için etkileri parasempatik innervasyon alan organlarda ortaya çıkar.",
+     "p": 3
+    },
+    {
+     "t": "altbaslik",
+     "x": "Adlandırma ve prototip",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "Parasempatolitik: bu ilaçlar bazen bu adla da anılır; yine de antimuskarinik terimi tercih edilir.",
+     "p": 3,
+     "sv": 1,
+     "anahtar": "Parasempatolitik"
+    },
+    {
+     "t": "aciklama",
+     "x": "İlaç, parasempatik sinirin gönderdiği asetilkolin mesajını reseptörde karşılıksız bırakır; göz, kalp, bez ve düz kas parasempatik komutu alamaz.",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik etkili doğal bileşikler bin yıldır ilaç, zehir ve kozmetik olarak kullanılmaktadır.",
+     "p": 3,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropin: grubun prototipidir; gruptaki diğer ilaçlar onunla karşılaştırılır.",
+     "p": 3,
+     "sv": 1,
+     "anahtar": "Atropin"
+    },
+    {
+     "t": "madde",
+     "x": "Atropin dışında benzer birçok bitkisel alkaloid vardır ve yüzlerce sentetik antimuskarinik bileşik hazırlanmıştır.",
+     "p": 3,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kaynak ve kimyasal yapı",
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Atropin (hiyosiyamin): Atropa belladona (öldürücü it üzümü) ve kutsal Datura ya da dikenli elma denen Datura stramonium bitkilerinde bulunur.",
+     "p": 4,
+     "sv": 1,
+     "anahtar": "Atropin (hiyosiyamin)"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta antikolinerjik etkiye sahip ilaç olarak hiyosiyamin cevaplandı: atropinin diğer adı hiyosiyamindir.",
+     "p": 4,
+     "kaynak": "cikmis:815dd68c64c4"
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin (hiyosin): banotu olarak bilinen Hyoscyamus niger bitkisinde levo stereoizomer şeklinde bulunur.",
+     "p": 4,
+     "sv": 1,
+     "anahtar": "Skopolamin (hiyosin)"
+    },
+    {
+     "t": "madde",
+     "x": "Doğada bulunan atropin levo hiyosiyamindir; hızla rasemize olduğu için ticari ürün rasemik d,l-hiyosiyamindir.",
+     "p": 4,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Her iki alkaloidin levo izomerleri, dekstro izomerlerinden en az 100 kat daha güçlüdür; etkiyi asıl levo izomer taşır.",
+     "p": 4,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yarı sentetik ve sentetik moleküllerin de antimuskarinik etkisi vardır; tersiyer yapıda olanlar sıklıkla göz veya MSS üzerindeki etkileri için kullanılır.",
+     "p": 4,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kuvaterner ve tersiyer aminler",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Kuvaterner yapılarda azot atomu pozitif yüklüdür; kuvaterner yapı beyne az geçer, tersiyer yapı geçer.",
+     "p": 5,
+     "sv": 1
+    },
+    {
+     "t": "tablo",
+     "bas": "Yarı sentetik ve sentetik antimuskarinik ilaçların yapıya göre kullanımı",
+     "basliklar": [
+      "Yapı",
+      "Kullanım alanı",
+      "Örnek ilaç"
+     ],
+     "satirlar": [
+      [
+       "Kuvaterner amin",
+       "Mide-bağırsak hipermotilitesi",
+       "Propantelin, glikopirolat"
+      ],
+      [
+       "Tersiyer amin",
+       "Peptik hastalık",
+       "Pirenzepin"
+      ],
+      [
+       "Tersiyer amin",
+       "Peptik hastalık ve hipermotilite",
+       "Disiklomin"
+      ],
+      [
+       "Tersiyer amin",
+       "Midriyatik ve sikloplejik",
+       "Tropikamid"
+      ],
+      [
+       "Kuvaterner amin",
+       "Astım",
+       "Tiotropium"
+      ],
+      [
+       "Tersiyer amin",
+       "Parkinson hastalığı",
+       "Benztropin"
+      ]
+     ],
+     "p": 5
+    },
+    {
+     "t": "altbaslik",
+     "x": "Emilim ve dağılım",
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "MSS'ye az, periferde daha fazla etki elde etmek için kuvaterner amin yapılı antimuskarinik ajanlar geliştirilmiştir.",
+     "p": 6,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Emilim: doğal alkaloidler ve tersiyer antimuskarinik ilaçların birçoğu bağırsaklardan ve konjonktiva zarlarından iyi emilir.",
+     "p": 6,
+     "sv": 1,
+     "anahtar": "Emilim"
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin gibi bazı ilaçlar uygun bir taşıyıcıyla ciltten de emilir; bu yola transdermal yol denir.",
+     "p": 6,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kuvaterner antimuskarinik ilaçlar yağda az çözündüğü için oral alındıklarında yalnızca %10-30'u emilir.",
+     "p": 6,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dağılım: atropin ve tersiyer ajanlar vücutta yaygın dağılır; 30 dakika ile 1 saat içinde MSS'de önemli düzeylere ulaşır.",
+     "p": 6,
+     "sv": 1,
+     "anahtar": "Dağılım"
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu nedenle ilaç periferik etkileri için alındığında doz kısıtlaması gerekebilir.",
+     "p": 6
+    },
+    {
+     "t": "altbaslik",
+     "x": "MSS dağılımı ve eliminasyon",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin MSS'ye hızlı ve tam olarak dağılır ve diğer birçok antimuskarinik ilaca göre orada daha fazla etki gösterir.",
+     "p": 7,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kuvaterner türevler beyne az geçer ve düşük dozlarda MSS'de pek etki göstermez.",
+     "p": 7,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Pozitif yük ilacın zarlardan geçmesini zorlaştırır; bu yüzden kuvaterner yapı hem bağırsaktan az emilir hem beyne az girer.",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Eliminasyon: atropinin kandan eliminasyonu iki fazlıdır; hızlı fazın yarı ömrü 2 saat, yavaş fazın yarı ömrü yaklaşık 13 saattir.",
+     "p": 7,
+     "sv": 1,
+     "anahtar": "Eliminasyon"
+    },
+    {
+     "t": "madde",
+     "x": "Verilen dozun %50'si değişmeden idrarla atılır; kalanın çoğu hidroliz ve konjugasyon ürünleri olarak idrara geçer.",
+     "p": 7,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropinin parasempatik işlevler üzerindeki etkisi göz dışındaki tüm organlarda hızla azalır; iris ve siliyer kas üzerindeki etkisi 72 saat veya daha uzun sürer.",
+     "p": 7,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta atropinle ilgili doğru ifadeler olarak geri dönüşümlü (reversibl) blok, iki fazlı eliminasyon ve göz dışı etkilerin hızla sonlanması işaretlendi.",
+     "p": 7,
+     "kaynak": "cikmis:final-2018-2019-q043"
+    },
+    {
+     "t": "aciklama",
+     "x": "72 saat ve üzeri süre yalnız iris ve siliyer kastaki etkinin süresidir; kandan temizlenme ayrı bir olaydır.",
+     "p": 7
+    }
+   ]
+  },
+  {
+   "baslik": "Antimuskarinik etki mekanizması ve reseptör seçiciliği",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Atropin muskarinik reseptörlerdeki kolinomimetik etkileri geri dönüşümlü olarak bloke eder; reseptör seçiciliği ilaçtan ilaca değişir.",
+     "p": 8
+    },
+    {
+     "t": "altbaslik",
+     "x": "Geri dönüşümlü blok",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Geri dönüşümlü (reversibl) blok: asetilkolinin ya da eşdeğer bir muskarinik agonistin derişimi artırılırsa, düşük dozda atropinin yaptığı blok ortadan kalkar.",
+     "p": 8,
+     "sv": 1,
+     "anahtar": "Geri dönüşümlü (reversibl) blok"
+    },
+    {
+     "t": "madde",
+     "x": "Atropin muskarinik reseptöre bağlandığında, agonistlerin yaptığı inozitol trifosfat (IP3) salıverilmesini ve adenilil siklaz inhibisyonunu önler.",
+     "p": 8,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "M1 ve M3 yolunda IP3 artışı, M2 yolunda siklik AMP düşüşü başlamaz; hücre agonistin mesajını alamaz.",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Muskarinik antagonistler eskiden reseptörü işgal edip agonist bağlanmasını engelleyen nötral bileşikler olarak görülürdü.",
+     "p": 8,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ters agonist kavramı",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Yeni veriler muskarinik reseptörlerin yapısal olarak aktif olduğunu gösterir; asetilkolinin etkilerini bloke eden birçok ilaç, dengeyi reseptörün inaktif durumuna kaydıran ters agonisttir.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antagonist ya da ters agonist olan bloke ediciler arasında atropin, pirenzepin, triheksifenidil, tiotropium, ipratropium, glikopirolat, disiklomin ve metskopolamin yer alır.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "AFDX 116, AFDX 384, 4DAMP, ML381 ve PCS1055 gibi deneysel bileşikler de bu gruptadır.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doku duyarlılığı ve seçicilik",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Doku duyarlılığı: atropine en duyarlı dokular tükürük, bronşiyal ve ter bezleridir; mide paryetal hücrelerinden asit salgılanması en az duyarlıdır.",
+     "p": 9,
+     "sv": 1,
+     "anahtar": "Doku duyarlılığı"
+    },
+    {
+     "t": "aciklama",
+     "x": "Küçük dozda önce ağız kurur ve terleme azalır; mide asidini baskılamak için çok daha yüksek doz gerekir.",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Atropin muskarinik reseptörlere yüksek seçicilik gösterir; nikotinik reseptörlerdeki etki gücü daha düşüktür.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta asetilkolinin etkilerinden atropinle engellenemeyen olarak çizgili kaslarda fasikülasyon cevaplandı.",
+     "p": 9,
+     "kaynak": "cikmis:d3-b-090"
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin esas olarak muskarinik kapıyı kapatır; iskelet kasını uyaran nikotinik reseptörler açık kaldığı için çizgili kastaki fasikülasyon sürer.",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Atropin muskarinik reseptörlerin M1–M5 alt grupları arasında ayrım yapmaz.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Alt tip seçici antagonistler",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Bazı antimuskarinik ilaçlar alt gruplardan biri ya da diğeri için orta derecede seçicidir; çoğu sentetik antimuskarinik ilaç ise atropinden önemli ölçüde daha az seçicidir.",
+     "p": 10,
+     "sv": 1
+    },
+    {
+     "t": "tablo",
+     "bas": "Periferik dokulardaki muskarinik reseptör alt grupları ve antagonistleri",
+     "basliklar": [
+      "Alt grup",
+      "Başlıca yerleşim",
+      "İkincil haberci",
+      "Bloke eden ilaçlar"
+     ],
+     "satirlar": [
+      [
+       "M1",
+       "Sinirler",
+       "IP3 ve diaçilgliserol artışı",
+       "Pirenzepin, telenzepin, disiklomin, triheksifenidil"
+      ],
+      [
+       "M2",
+       "Kalp, sinirler, düz kas",
+       "Siklik AMP ve potasyum kanal akımında azalma",
+       "Galamin, metoktramin, AFDX 116"
+      ],
+      [
+       "M3",
+       "Salgı bezleri, düz kas, endotel",
+       "IP3 ve diaçilgliserol artışı",
+       "4DAMP, darifenasin, solifenasin, oksibutinin, tolterodin"
+      ]
+     ],
+     "p": 10
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin üç alt gruba da aynı afiniteyle bağlandığı için etkisi geniştir; pirenzepin mide asidi için M1, oksibutinin ve solifenasin mesane için M3 ağırlıklı ilaçlardır.",
+     "p": 10
+    }
+   ]
+  },
+  {
+   "baslik": "Antimuskariniklerin organ sistemlerindeki etkileri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Antimuskarinik ilaçların organ sistemlerindeki etkileri, ilgili organdaki muskarinik reseptörlerin bloke edilmesinin sonucudur.",
+     "p": 11
+    },
+    {
+     "t": "altbaslik",
+     "x": "Merkezi sinir sistemi",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Atropin olağan dozlarda MSS'de minimal uyarıcı etki yapar; beyinde daha yavaş ve uzun süreli sedatif etki gösterir.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin: santral etkileri daha belirgindir; önerilen dozlarda uyuşukluk yapar ve duyarlı kişilerde amneziye neden olur.",
+     "p": 11,
+     "sv": 1,
+     "anahtar": "Skopolamin"
+    },
+    {
+     "t": "madde",
+     "x": "Toksik dozlarda skopolamin, daha az oranda atropin; eksitasyon, ajitasyon, halüsinasyon ve komaya yol açabilir.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Parkinson hastalığındaki tremorlar santral etkili antimuskarinik ilaçlarla azalır; belladonna ekstresi şeklinde atropin, bu hastalığın tedavisinde kullanılan ilk ilaçlardan biri olmuştur.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İç kulaktan kaynaklandığı düşünülen vestibüler rahatsızlıklarda, özellikle taşıt tutmasında, M3 ve M4 muskarinik kolinerjik iletim rol oynar; skopolamin bu bozuklukları önlemede veya düzeltmede sıklıkla etkilidir.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gözde midriyazis",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Pupilla kasıcı kas, M3 muskarinik asetilkolin reseptörünün aktivasyonuna bağlıdır; topikal atropin ve diğer tersiyer antimuskarinikler bu aktivasyonu bloke eder.",
+     "p": 12,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Midriyazis: sempatik dilatör aktivite belirginleşir ve gözbebeği genişler.",
+     "p": 12,
+     "sv": 1,
+     "anahtar": "Midriyazis"
+    },
+    {
+     "t": "ornek",
+     "x": "Skopolamin damlası normal insan gözüne uygulandığında pupilla çapı kısa sürede yaklaşık 4 mm'den 8 mm civarına çıkar; akomodasyon yaklaşık 9 diyoptriden çok düşük düzeylere iner.",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Düzelme son derece yavaştır ve yaklaşık 10 gün sürer.",
+     "p": 12,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Rönesans döneminde geniş pupilla kozmetik açıdan çekici kabul edilirdi; bitkinin göz damlası olarak kullanılması, bella donna (güzel kadın) adını açıklar.",
+     "p": 13,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Siklopleji ve gözyaşı",
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Siklopleji: siliyer kas kasılması zayıflar ve akomodasyon yeteneği kaybolur; tam atropinize edilmiş göz yakın görme için odaklanamaz.",
+     "p": 13,
+     "sv": 1,
+     "anahtar": "Siklopleji"
+    },
+    {
+     "t": "madde",
+     "x": "Midriyazis ve siklopleji oftalmolojide işe yarar; ancak dar ön kamara açılı hastalarda akut glokom gelişebileceği için potansiyel olarak tehlikelidir.",
+     "p": 13,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Dar açılı gözde pupilla genişleyince sıvı drenajı tıkanabilir, göz içinde sıvı birikir ve basınç yükselir; bu yüzden midriyazis yapan ilaç bu hastaya verilmez.",
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Gözyaşının azalması: antimuskarinik ilaçların üçüncü oküler etkisidir; yüksek doz alan hastalar bazen gözde kuruluk ya da kum kaçmış hissinden yakınır.",
+     "p": 13,
+     "sv": 1,
+     "anahtar": "Gözyaşının azalması"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kalp hızı ve ileti",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Sinoatriyal düğüm muskarinik reseptör blokajına çok duyarlıdır.",
+     "p": 14,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Doza bağlı kalp hızı etkisi: orta ve yüksek terapötik dozlarda atropin, vagal yavaşlamayı bloke ederek taşikardiye yol açar; düşük dozlarda ise başlangıçta sıklıkla bradikardi görülür.",
+     "p": 14,
+     "sv": 1,
+     "anahtar": "Doza bağlı kalp hızı etkisi"
+    },
+    {
+     "t": "aciklama",
+     "x": "Başlangıçtaki yavaşlama, asetilkolin salıverilmesini normalde kısıtlayan kavşak öncesi M1 reseptörlerin bloke edilmesine bağlı olabilir; doz arttıkça kalbin kendi muskarinik reseptörleri de bloke olur, vagal etki ortadan kalkar ve bradikardi yerine taşikardi görülür.",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Aynı mekanizmalar atriyoventriküler düğümde de oluşur; vagal tonus varken atropin buradaki muskarinik reseptörleri bloke ederek elektrokardiyogramda PR aralığını kısaltır.",
+     "p": 14,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Atriyum ve ventrikül",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "Atriyal kas üzerindeki muskarinik etkiler benzer şekilde bloke olur; ancak bu etki atriyal flutter ve fibrilasyon dışında klinik olarak önemli değildir.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Vagal kontrol daha düşük olduğu için ventriküller terapötik düzeydeki antimuskarinik ilaçlardan daha az etkilenir.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Toksik konsantrasyonlarda bu ilaçlar, lokal anestezik etkileri yüzünden intraventriküler iletim bloğuna yol açabilir.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Damarlar",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "Göğüs ve karın iç organlarındaki damarlar dışındaki çoğu kan damarı, parasempatik sistemden doğrudan innervasyon almaz.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Parasempatik sinir stimülasyonu koroner arterleri genişletir; sempatik kolinerjik sinirler de iskelet kaslarının damar yatağında vazodilatasyona yol açar.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropin, iskelet kası damar yatağındaki bu vazodilatasyonu bloke edebilir; neredeyse tüm damarlardaki endoteliyal muskarinik reseptörler de antimuskarinikler tarafından kolaylıkla bloke edilir.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin tek başına kan basıncını pek değiştirmez; ama direkt etkili muskarinik agonistin kalp ve damar etkilerini kolayca geri çevirir.",
+     "p": 16
+    },
+    {
+     "t": "altbaslik",
+     "x": "Solunum sistemi",
+     "p": 16
+    },
+    {
+     "t": "madde",
+     "x": "Solunum yollarındaki düz kaslar ve salgı bezleri vagal innervasyon alır ve muskarinik reseptör taşır.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Normal kişilerde bile atropin bir miktar bronkodilatasyona ve salgılarda azalmaya neden olabilir; bu etki solunum yolu hastalığı olanlarda daha belirgindir.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinikler astım tedavisinde adrenoseptör stimülanları kadar yararlı değildir.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kronik obstrüktif akciğer hastalığında (KOAH) seçici olmayan antimuskarinik ilaçların etkinliği kısıtlıdır.",
+     "p": 17,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Postgangliyonik parasempatik sinirler üzerinde otoinhibitör M2 reseptörler bulunur; bunların bloke edilmesi, düz kaslardaki M3 blokajıyla oluşan bronkodilatasyona ters etki yapabilir. Seçici olmayan ilaç bronşu açarken daraltıcı sinirin kendini baskılayan M2 reseptörünü de bozar; net kazanç bu yüzden sınırlı kalır.",
+     "p": 17
+    },
+    {
+     "t": "madde",
+     "x": "Yine de antimuskarinik ajanlar bazı astım ya da KOAH hastaları için önemlidir; trakeada salgı birikmesini ve laringospazm olasılığını azaltmak için inhalasyon anesteziklerinden önce sıklıkla kullanılır.",
+     "p": 17,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tükürük ve mide salgıları",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Muskarinik reseptörlerin bloke edilmesi, mide-bağırsak kanalının motilitesini ve bazı salgılama işlevlerini belirgin biçimde azaltır.",
+     "p": 18,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Tam muskarinik blok bile bu sistemdeki aktiviteyi tümüyle ortadan kaldıramaz; çünkü enterik sinir sistemindeki lokal hormonlar ve non-kolinerjik nöronlar da işlevi düzenler.",
+     "p": 18,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Ağız kuruluğu: antimuskarinik ilaçlar tükürük salgısını belirgin biçimde azaltır; Parkinson hastalığı ya da üriner sıkıntılar için bu ilaçları kullanan hastalarda sık görülür.",
+     "p": 18,
+     "sv": 1,
+     "anahtar": "Ağız kuruluğu"
+    },
+    {
+     "t": "aciklama",
+     "x": "Ağız kuruluğu, tükürük bezlerindeki M3 reseptörlerin bloke edilmesinin doğrudan sonucudur.",
+     "p": 18
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doz ilişkisi ve mide salgısı",
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Atropinin deri altı enjeksiyonunda doz arttıkça (0,5, 1 ve 2 mg) en çok tükürük salgısı, en az akomodasyon etkilenir; kalp hızı artışı 1 ve 2 mg dozlarında görülür.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Klinikte atropinle önce ağız kuruluğu görülür; akomodasyon bozukluğu için daha yüksek doz gerekir.",
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Mide salgısı daha az bloke olur: asit hacmi ve miktarı, pepsin ve musin salgılarının hepsi azalır; ancak bunun için yüksek dozda atropin gerekebilir.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bazal salgılar, besin, nikotin ya da alkolle uyarılan salgılara göre daha etkin bloke edilir.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Pirenzepin ve daha güçlü analoğu telenzepin, mide asit salgısını atropine ve seçiciliği daha düşük ajanlara göre daha az yan etkiyle azaltır.",
+     "p": 20,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin asidi baskılayacak dozda verilirse ağız kuruluğu, taşikardi ve görme bozukluğu ağırlaşır; bu yüzden mide asidi için M1 seçici pirenzepin ya da telenzepin tercih edilir.",
+     "p": 20
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bağırsak salgıları ve motilite",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "Pankreas ve bağırsak salgıları atropinden çok az etkilenir; bunlar vagal tonustan çok hormonal kontrol altındadır.",
+     "p": 20,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Gastrointestinal düz kas motilitesi mideden kalın bağırsağa kadar etkilenir; iç organ duvarları genellikle gevşer, tonus ve itici hareketler azalır.",
+     "p": 20,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Mide boşalma süresi uzar ve bağırsaktan geçiş süresi uzamış olur.",
+     "p": 20,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta uygun dozda atropin alan kişilerde görülmeyen etki olarak bağırsak peristaltizminde artma cevaplandı.",
+     "p": 20,
+     "kaynak": "cikmis:d3k2-2020-2021-q155"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Diyare ve peristaltizmin geri dönüşü",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "Parasempatomimetik ajanlarla doz aşımına bağlı diyare kolaylıkla durdurulur; otonomik olmayan ajanlara bağlı diyare bile çoğunlukla geçici olarak kontrol altına alınabilir.",
+     "p": 20,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik ilaçlarla oluşan intestinal paraliz geçicidir; enterik sinir sistemindeki lokal mekanizmalar 1-3 gün sonra en azından bir miktar peristaltizmi yeniden sağlar.",
+     "p": 21,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genitoüriner sistem ve ter bezleri",
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Atropin ve analogları, üreterlerdeki ve mesane duvarındaki düz kasları gevşeterek idrar yapmayı yavaşlatır.",
+     "p": 21,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uzun süreli antimuskarinik kullanımı, genital erektil dokudaki düz kasların gevşemesinde asetilkolinin muskarinik rolü bloke edildiği için iktidarsızlığa yol açabilir.",
+     "p": 21,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik ilaçların uterus üzerinde belirgin bir etkisi yoktur.",
+     "p": 21,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Ter bezleri: atropin termoregülatör terlemeyi baskılar; ekrin ter bezlerini sempatik kolinerjik lifler innerve eder.",
+     "p": 21,
+     "sv": 1,
+     "anahtar": "Ter bezleri"
+    },
+    {
+     "t": "aciklama",
+     "x": "Ter bezindeki muskarinik reseptör bloke olur, terleme azalır ve vücut ısısı dışarı atılamaz.",
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Bazı istisnai postgangliyonik sempatik lifler de kolinerjiktir.",
+     "p": 21,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Antimuskarinik ilaçların klinik kullanım alanları",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Antimuskarinik ilaçlar farklı majör organ sistemlerinde ve muskarinik agonistlerle zehirlenmelerin tedavisinde kullanılır.",
+     "p": 22
+    },
+    {
+     "t": "altbaslik",
+     "x": "Atropin ateşi",
+     "p": 22
+    },
+    {
+     "t": "madde",
+     "x": "Atropin ateşi: ter bezleri üzerindeki etkinin sonucudur; erişkinlerde yalnızca yüksek dozlarda vücut sıcaklığını etkiler, bebek ve çocuklarda olağan dozlar bile ateşe neden olabilir.",
+     "p": 22,
+     "sv": 1,
+     "anahtar": "Atropin ateşi"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta yenidoğanlarda belladonna alkaloitlerinin en tehlikeli etkisi olarak hipertermi cevaplandı.",
+     "p": 22,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q8"
+    },
+    {
+     "t": "aciklama",
+     "x": "Isı atamayan bebekte olağan atropin dozu bile ateş yapabilir; bu etki ağız kuruluğu ya da midriyazisten daha tehlikelidir.",
+     "p": 22
+    },
+    {
+     "t": "altbaslik",
+     "x": "Santral sinir sistemi hastalıkları",
+     "p": 22
+    },
+    {
+     "t": "madde",
+     "x": "Parkinson hastalığı: hastalığın seyri üzerinde tek başına tam etkili bir ajan olmadığı için tedavi çoğu kez polifarmasi şeklindedir.",
+     "p": 22,
+     "sv": 1,
+     "anahtar": "Parkinson hastalığı"
+    },
+    {
+     "t": "madde",
+     "x": "Bu amaçla desteklenen antimuskarinik ilaçların çoğu, levodopa kullanıma girmeden önce geliştirilmiştir.",
+     "p": 22,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Hareket hastalığı",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Hareket hastalığı (taşıt tutması), antimuskarinik ilaçlara ve antimuskarinik etkili antihistaminiklere yanıt veren vestibüler bozukluklardandır.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin deniz ve taşıt tutmasına karşı en eski çözümlerden biridir; enjeksiyonla, ağızdan ya da transdermal flaster şeklinde verilebilir.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta yolculuğa çıkacak kişi için deniz tutmasına (kinetoz) karşı en etkili ilaç olarak skopolamin cevaplandı.",
+     "p": 23,
+     "kaynak": "cikmis:42e17e750fa0"
+    },
+    {
+     "t": "aciklama",
+     "x": "Skopolamin atropinden daha kolay beyne geçer ve iç kulaktan kaynaklanan vestibüler iletimi bu yolla yatıştırır.",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Transdermal flaster 48-72 saat boyunca kayda değer kan düzeyleri sağlar; uzun yolculuğa çıkacak kişide tek flaster 2-3 gün koruma verebilir.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Verilen dozlar genellikle sedasyona ve ağız kuruluğuna neden olur.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Oftalmolojik kullanım",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "İletişim kurulamayan küçük çocuklarda refraksiyon kusurlarını doğru ölçmek için siliyer paralizi gerekir.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Retinanın oftalmoskopik muayenesi midriyazisle çok kolay yapılır.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Topikal ilaçların seçimi",
+     "p": 24
+    },
+    {
+     "t": "madde",
+     "x": "Göz damlası ya da pomat olarak topikal uygulanan antimuskarinik ajanlar tam bir göz muayenesine çok yardımcı olur; erişkin ve büyük çocuklarda kısa etkili ilaçlar tercih edilir.",
+     "p": 24,
+     "sv": 1
+    },
+    {
+     "t": "tablo",
+     "bas": "Oftalmolojide kullanılan antimuskarinik ilaçlar",
+     "basliklar": [
+      "İlaç",
+      "Etki süresi",
+      "Mutad konsantrasyon (%)"
+     ],
+     "satirlar": [
+      [
+       "Atropin",
+       "7-10 gün",
+       "0,5-1"
+      ],
+      [
+       "Skopolamin",
+       "3-7 gün",
+       "0,25"
+      ],
+      [
+       "Homatropin",
+       "1-3 gün",
+       "2-5"
+      ],
+      [
+       "Siklopentolat",
+       "1 gün",
+       "0,5-2"
+      ],
+      [
+       "Tropikamid",
+       "0,25 gün (birkaç saat)",
+       "0,5-1"
+      ]
+     ],
+     "p": 24
+    },
+    {
+     "t": "sirali",
+     "bas": "Etki süresine göre kısadan uzuna sıralama:",
+     "ogeler": [
+      "Tropikamid",
+      "Siklopentolat",
+      "Homatropin",
+      "Skopolamin",
+      "Atropin"
+     ],
+     "p": 24
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta göz damlası olarak kullanılan, etki süresi en kısa sikloplejik ve midriyatik antimuskarinik ilaç olarak tropikamid cevaplandı.",
+     "p": 24,
+     "kaynak": "cikmis:q-25-26_d_nem_3_kurul_2-28"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta gözde topikal kullanılan antimuskariniklerden etkisi en uzun süren olarak atropin cevaplandı.",
+     "p": 24,
+     "kaynak": "cikmis:d3k2-2024-2025-hg1"
+    },
+    {
+     "t": "madde",
+     "x": "Küçük çocuklarda bazen daha etkili olan atropine gerek duyulur; ancak buna paralel olarak antimuskarinik zehirlenme olasılığı artar.",
+     "p": 24,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Konjonktival keseden nazolakrimal kanal yoluyla nazofarinkse olan ilaç kaybı, damla yerine pomat kullanılarak azaltılabilir.",
+     "p": 24,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Midriyazis dışı kullanım",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik ilaçlar, sikloplejiye ya da uzun süreli etkiye gerek duyulmadıkça midriyazis için asla kullanılmamalıdır.",
+     "p": 25,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Yalnız göz dibine bakılacaksa α-adrenoseptör stimülanı fenilefrin yeter: gözbebeğini kısa süreli açar, ama antimuskarinikler gibi siklopleji yapmaz.",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik ilaçların ikinci oftalmolojik kullanımı, uveit ve iritiste yapışıklık oluşmasını önlemektir; bunun için homatropin gibi daha uzun süreli preparatlar değerlidir.",
+     "p": 25,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Anestezi öncesi kullanım",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Eter gibi anestezikler kullanıldığında atropin preoperatif medikasyonun rutin bir parçası olmuştur; bu irritan anestezikler havayolu salgılarını belirgin biçimde artırır.",
+     "p": 25,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropin ya da skopolaminin preanestezik olarak enjekte edilmesi, havayolu salgılarının bu tehlikeli etkilerini önleyebilir.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Skopolamin ayrıca cerrahi ve obstetrik doğumla birlikte görülen olaylara karşı belirgin amnezi yapar; bu istenen bir yan etki sayılır.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta cerrahi işlemler ve obstetrikte doğumla birlikte görülen olaylara karşı belirgin amnezi yapan bitkisel kökenli kolinoseptör bloke edici ilaç iki ayrı sınavda (2024-2025 ve 2023-2024) sorulmuş; cevap skopolamin oldu.",
+     "p": 26,
+     "kaynak": "cikmis:d3k2-2024-2025-h25"
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropinde merkezi etki hafif, skopolaminde belirgin olduğu için amnezi, yani olayı hatırlamama, skopolaminden beklenen bir etkidir.",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Cerrahi sonrası idrar retansiyonu ve intestinal hipomotilite antimuskarinik ilaçlarla sıklıkla şiddetlenir.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "KOAH ve astım",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "KOAH yaşlılarda ve kronik sigara içenlerde daha sık görülür; bu hastalar bronkodilatörlerden, özellikle antimuskarinik ajanlardan yarar görür.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropinin sentetik analogları ipratropium, tiotropium, aklidinyum ve umeklidinyum KOAH'ta inhalasyon yoluyla kullanılır.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Aerosol uygulamanın avantajı, sistemik etki azalırken bronşiyal hedef dokuda en yüksek derişimin elde edilmesidir; ağız kuruluğu ve taşikardi gibi sistemik atropin etkileri daha az görülür.",
+     "p": 26
+    },
+    {
+     "t": "tablo",
+     "bas": "İnhale antimuskariniklerin yarı ömrü ve uygulama sıklığı",
+     "basliklar": [
+      "İlaç",
+      "Yarı ömür",
+      "Uygulama sıklığı"
+     ],
+     "satirlar": [
+      [
+       "Tiotropium",
+       "25 saat",
+       "Günde bir kez"
+      ],
+      [
+       "Umeklidinyum",
+       "11 saat",
+       "Günde bir kez"
+      ],
+      [
+       "Aklidinyum",
+       "6 saat",
+       "Günde iki kez"
+      ]
+     ],
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Tiotropium ve umeklidinyum, yarı ömrü 2 saat olan ipratropiumdan daha uzun bronkodilatatör etki gösterir.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Tiotropium ve umeklidinyum M3 reseptörlerinden yavaş ayrıştığı için etkisi uzun sürer ve günde tek doz yeter.",
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Glikopirolat artık KOAH'ın günde iki kez tedavisi için inhalasyon formunda bulunmaktadır.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Astımlı bireylerin çoğunda, bronşiyal düz kas hücrelerindeki muskarinik reseptörlere vagus aracılığıyla etki eden hiperaktif bir nöral bronkokonstriktör refleks vardır; bu nedenle ipratropium ve tiotropium astımda da inhalasyon ilacı olarak kullanılır.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kardiyovasküler hastalıklar",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Miyokard infarktüsündeki ağrıya bazen belirgin bir refleks vagal deşarj eşlik eder; bu deşarj sinoatriyal ya da atriyoventriküler düğümü kardiyak debiyi bozacak kadar baskılayabilir.",
+     "p": 28,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uygun tedavi parenteral atropin ya da benzeri bir antimuskarinik ilaçtır.",
+     "p": 28,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Vagal deşarj kalbi aşırı yavaşlatmıştır; atropin vagal etkiyi kaldırarak nabzı ve debiyi toparlar.",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Başka kardiyak hastalığı olmayan bireylerde hiperaktif karotis sinüs refleksi bulunabilir; sıkı bir yakanın boyuna baskı yapması gibi durumlarda vagal refleks gelişir ve kendinden geçme, hatta senkop görülebilir.",
+     "p": 28,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu durumda kalp yavaşlar ve kişi bayılabilir; atropin bu vagal yolu bloke eder, bu nedenle bu bireyler atropin veya benzeri bir antimuskarinikten yarar görebilir.",
+     "p": 28
+    },
+    {
+     "t": "altbaslik",
+     "x": "Antikorlara bağlı muskarinik aktivite",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Bazı idiyopatik dilate kardiyomiyopatili hastalarda ve bir protozoon olan Trypanosoma cruzi'nin neden olduğu Chagas hastalığında, dolaşımda kardiyak M2 reseptörün ikinci ekstraselüler kangalına karşı antikorlar saptanmıştır.",
+     "p": 29,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Graves hastalarında (hipertiroidizm) atriyal fibrilasyon gelişimini kolaylaştırabilen benzer antikorlar vardır.",
+     "p": 29,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu antikorlar kalbe parasempatik uyarı veriyormuş gibi etki eder; oluşturdukları parasempatomimetik etkiler atropinle önlenir.",
+     "p": 29
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gastrointestinal hastalıklar",
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinikler turist diyaresinde ve diğer hafif hipermotilite durumlarında rahatlama sağlayabilir; çoğu kez son derece etkin bir tedavi olarak bir opioid antidiyareik ilaçla birlikte kullanılır.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Analjezik olmayan ve meperidine yapıca benzeyen difenoksilat ile atropinin klasik kombinasyonu, birçok adla tablet ve sıvı formda bulunur.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu kombinasyonda bir opioid ile bir antimuskarinik birlikte bağırsak hareketini azaltır.",
+     "p": 30
+    },
+    {
+     "t": "altbaslik",
+     "x": "Üriner sistem hastalıkları",
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Atropin ve diğer antimuskarinikler, minör inflamatuvar mesane bozukluklarına bağlı acil idrar yapma ihtiyacında semptomatik rahatlama için kullanılmıştır.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İnsan mesanesinde M2 ve M3 reseptörleri baskındır; kasılmanın doğrudan aktivasyonuna M3 alt tipi aracılık eder.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "M3 bloke edilince mesane duvarı kasılmaz ve acil idrar yapma ihtiyacı hafifler.",
+     "p": 30
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gastrointestinal ve genitoüriner antimuskarinikler",
+     "p": 31
+    },
+    {
+     "t": "tablo",
+     "bas": "Gastrointestinal ve genitoüriner kullanımdaki antimuskarinik ilaçlar",
+     "basliklar": [
+      "Yapı",
+      "İlaçlar"
+     ],
+     "satirlar": [
+      [
+       "Kuvaterner amin",
+       "Anizotropin, klidinium, glikopirolat, izopropamid, mepenzolat, metantelin, metskopolamin, oksifenonium, propantelin, tridiheksetil, trospium"
+      ],
+      [
+       "Tersiyer amin",
+       "Atropin, darifenasin, disiklomin, oksibutinin, oksifensiklimin, propiverin, skopolamin, solifenasin, tolterodin"
+      ]
+     ],
+     "p": 31
+    },
+    {
+     "t": "aciklama",
+     "x": "Kuvaterner aminler (ör. trospium, glikopirolat) beyne az geçer; atropin ve solifenasin gibi tersiyer aminler beyne geçebilir.",
+     "p": 31
+    },
+    {
+     "t": "madde",
+     "x": "Olağan dozajlar: atropin 0,4 mg günde 3-4 kez, oksibutinin 5 mg günde 3 kez, solifenasin 5 mg günde 1 kez kullanılır.",
+     "p": 31,
+     "sv": 1,
+     "anahtar": "Olağan dozajlar"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta antimuskarinik olarak kullanılmayan ilaç sorusunda betanekol cevaplandı.",
+     "p": 32,
+     "kaynak": "cikmis:d3-k2-far-006"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Mesane için seçici ilaçlar",
+     "p": 32
+    },
+    {
+     "t": "madde",
+     "x": "Oksibutinin: M3 reseptörlere kısmen seçicidir; prostatektomi gibi ürolojik cerrahi sonrası oluşan mesane spazmını gidermek için kullanılır.",
+     "p": 32,
+     "sv": 1,
+     "anahtar": "Oksibutinin"
+    },
+    {
+     "t": "madde",
+     "x": "Oksibutinin çocuklarda istem dışı idrar yapmayı azaltmada da yararlıdır; transdermal ya da oral uzatılmış salınımlı formülasyonu çoklu günlük doz ihtiyacını azaltır.",
+     "p": 32,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Trospium: seçici olmayan bir antagonisttir; etkinlik ve yan etki bakımından oksibutinine benzer.",
+     "p": 32,
+     "sv": 1,
+     "anahtar": "Trospium"
+    },
+    {
+     "t": "madde",
+     "x": "Darifenasin ve solifenasin: M3 reseptörler için oksibutinin ve trospiumdan daha seçici, yeni onaylanmış antagonistlerdir; uzun yarı ömürleri sayesinde günde bir kez uygulanır.",
+     "p": 32,
+     "sv": 1,
+     "anahtar": "Darifenasin ve solifenasin"
+    },
+    {
+     "t": "altbaslik",
+     "x": "İdrar kaçırma",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Tolterodin M2 ve M3 seçici bir antimuskarinik, fesoterodin ise M3 seçici bir ön ilaçtır; ikisi de idrar kaçırması olan yetişkinlerde kullanılabilir.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Tolterodin mesane kasının muskarinik reseptörlerini bloke ederek kasılmayı azaltır.",
+     "p": 33
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta idrar inkontinansı olan erişkinlerin kullanımına uygun ilaç olarak tolterodin cevaplandı.",
+     "p": 33,
+     "kaynak": "cikmis:d3k2-2020-2021-q135"
+    },
+    {
+     "t": "madde",
+     "x": "Propiverin idrar kaçırma için Avrupa'da onaylıdır; Amerika Birleşik Devletleri'nde onaylanmamıştır.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Alternatif ve ek kullanımlar",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskariniklere yanıt vermeyen idrar inkontinansında alternatif tedavi, mesane içine botulinum toksin A enjeksiyonudur.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Güçlü antimuskarinik etkili trisiklik antidepresan imipramin, huzurevlerindeki yaşlı hastalarda inkontinansı azaltmak için uzun süre kullanılmıştır.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinikler ürolitiyazisde, taş geçişine bağlı ağrılı üreter düz kas spazmını gidermek için de kullanılmıştır.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta antikolinerjik ilaçlara ilişkin imipramin, ürolitiyazis, mesane içi botulinum toksini ve oksibutininle ilgili dört ifadenin tümü doğru kabul edildi.",
+     "p": 33,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q1"
+    },
+    {
+     "t": "aciklama",
+     "x": "Ortak nokta antimuskarinik etkidir: imipramin bu etkisiyle inkontinansı azaltır, botulinum toksini ise antimuskariniklere yanıt vermeyen hastada alternatiftir.",
+     "p": 33
+    }
+   ]
+  },
+  {
+   "baslik": "Kolinerjik zehirlenme ve antidot tedavisi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Ciddi kolinerjik aşırı etkinlik acil bir tıbbi durumdur; antimuskarinikler bu kez muskarinik aşırı etkinliğe karşı kullanılır.",
+     "p": 34
+    },
+    {
+     "t": "altbaslik",
+     "x": "Zehirlenmenin kaynakları",
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz inhibitörü insektisidlerin yaygın kullanıldığı çiftçi topluluklarında ve yabani mantarların sık tüketildiği kültürlerde sık görülür.",
+     "p": 34,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz inhibitörlerinin kimyasal savaşta sinir gazı olarak kullanılma olasılığı da akut zehirlenmelerin tedavisini bilmeyi gerektirir.",
+     "p": 34,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz inhibitörlerinin hem nikotinik hem muskarinik etkileri yaşamı tehdit edebilir; nikotinik etkileri doğrudan bloke edecek etkin bir yöntem yoktur.",
+     "p": 34,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin zehirlenmenin yalnız muskarinik yarısını düzeltir.",
+     "p": 34
+    },
+    {
+     "t": "altbaslik",
+     "x": "Atropinle antimuskarinik tedavi",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Organofosfat inhibitörlerin periferik etkilerinin yanında MSS etkilerini de tedavi etmek için muskarinik etkileri tersine çevirmede tersiyer (kuvaterner olmayan) bir amin kullanılmalıdır; tercih edilen ilaç atropindir.",
+     "p": 35,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta organofosfatlı kolinesteraz inhibitörü zehirlenmesinde antidot olarak atropin cevaplandı.",
+     "p": 35,
+     "kaynak": "cikmis:1c10be20ec19"
+    },
+    {
+     "t": "aciklama",
+     "x": "Organofosfat kolinesterazı durdurur, asetilkolin birikir ve muskarinik reseptör aşırı uyarılır; atropin reseptörü kapatarak bu uyarıyı keser, ama enzimi onarmaz.",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Paration ve sinir gazları gibi çok güçlü ajanların muskarinik etkilerini engellemek için atropinin yüksek dozları gerekebilir.",
+     "p": 35,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropin dozu: etki belirtileri görülene kadar, yani ağız kuruluğu ve miyozisin tersine dönmesine kadar, 1-2 mg atropin sülfat her 5-15 dakikada bir intravenöz verilebilir.",
+     "p": 35,
+     "sv": 1,
+     "anahtar": "Atropin dozu"
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz inhibitörünün akut etkisi 24-48 saat veya daha uzun sürebildiği için ilacı birçok kez vermek gerekebilir; yaşamı tehdit eden durumlarda bir ay boyunca günde 1 g'a kadar atropin gerekebilir.",
+     "p": 35,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Oksimler",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Kolinesteraz yenileyici (rejeneratör) bileşikler, organofosfor zehirlenmesinde uygun ikinci ilaç sınıfıdır; organofosfor-kolinesteraz kompleksinden aktif enzim oluşturabilen oksim türevleridir.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Oksim ajanları pralidoksim (PAM), diasetilmonoksim (DAM), obidoksim ve diğerlerini içerir.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Oksimlerin etki biçimi",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Fosforilasyon: organofosfatlar kolinesterazın aktif bölgesindeki serinin OH grubunu fosforilasyona uğratır; enzim çalışamayınca asetilkolin yıkılmaz ve birikir.",
+     "p": 36,
+     "sv": 1,
+     "anahtar": "Fosforilasyon"
+    },
+    {
+     "t": "madde",
+     "x": "Oksim grubunun (=NOH) fosfor atomuna afinitesi çok yüksektir ve serin OH ile yarışır; oksimler fosforile enzimi hidroliz edebilir.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Komplekste eskime (aging) olmamışsa oksim, aktif enzimi organofosfor-kolinesteraz kompleksinden koparıp rejenere eder.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Eskime başlamadan verilen oksim fosfatı enzimden koparıp kilidi açar; eskimiş kompleksi oksim çözemez.",
+     "p": 36
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta pralidoksimin antidot olarak kullanıldığı zehirlenme sorusunda organofosfatlı insektisitler cevaplandı.",
+     "p": 36,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q35"
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin reseptörde, pralidoksim enzimde çalışır; bu yüzden organofosfat zehirlenmesinde ikisi birbirinin yerine geçmez.",
+     "p": 36
+    },
+    {
+     "t": "altbaslik",
+     "x": "Pralidoksim",
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Klinik kullanıma elverişli tek oksim pralidoksimdir; iskelet kasının nöromüsküler kavşağındaki kolinesterazı yenilemede en etkili ajandır.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Pralidoksim ve obidoksim, organofosfat zehirlenmesinin santral etkilerini düzeltmede etkisizdir; çünkü her birinde MSS'ye girişi engelleyen pozitif yüklü kuvaterner amonyum grubu bulunur.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Diasetilmonoksim kan-beyin bariyerini geçer ve deney hayvanlarında MSS kolinesterazının bir kısmını rejenere edebilir.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Santral belirtilerde tersiyer amin olan atropin kullanılır; pralidoksim kuvaterner olduğu için beyne geçemez.",
+     "p": 37
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta kolinerjik toksikasyonla ilgili söylenemeyecek ifade olarak yalnız IV cevaplandı: pralidoksim ve obidoksim santral etkilerin tamamını düzeltmez, diasetilmonoksim ise MSS kolinesterazını bütünüyle rejenere edemez.",
+     "p": 37,
+     "kaynak": "cikmis:d3k2-2018-2019-k4-q2"
+    },
+    {
+     "t": "madde",
+     "x": "Pralidoksim, 15-30 dakikada 1-2 g verilecek şekilde intravenöz infüzyonla uygulanır.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fosfat-enzim kompleksinin eskime olasılığına rağmen, son çalışmalar ciddi zehirlenmelerde pralidoksimin birkaç gün boyunca çoklu dozlarda verilmesinin yararlı olabileceğini öne sürmektedir.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Hızlı başlayan mantar zehirlenmesi",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Şapkalı mantar zehirlenmesi klasik olarak hızlı başlayan ve geç başlayan tiplere ayrılır.",
+     "p": 38,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Hızlı başlayan tip: mantar yendikten 30 dakika ile 2 saat içinde ortaya çıkar ve çeşitli toksinlerle oluşabilir.",
+     "p": 38,
+     "sv": 1,
+     "anahtar": "Hızlı başlayan tip"
+    },
+    {
+     "t": "madde",
+     "x": "Toksinlerden bazıları basit mide bozukluğu yapar, bazıları disulfiram benzeri etki gösterir, bazıları halüsinasyona neden olur; bunların hepsi atropin gerektirmez.",
+     "p": 38,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Atropin yalnız muskarinik aşırı etkinlik tablosunda işe yarar.",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Az sayıda mantar (Inocybe türleri) muskarinik aşırı etkinlik belirtileri oluşturabilir.",
+     "p": 38,
+     "sv": 1
+    },
+    {
+     "t": "liste",
+     "bas": "Muskarinik aşırı etkinlik belirtileri:",
+     "ogeler": [
+      "Bulantı",
+      "Kusma",
+      "Diyare",
+      "İdrar yapma",
+      "Terleme",
+      "Tükürük salgısında artış",
+      "Bazen bronkokonstriksiyon"
+     ],
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Bu tür zehirlenmelerde 1-2 mg parenteral atropin etkin bir tedavidir.",
+     "p": 38,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta yüksek dozda pilokarpin ve kolin esterlerinin yaptığı aşırı muskarinik bulguların kompetitif blokla ortadan kaldırılmasında atropin cevaplandı.",
+     "p": 38,
+     "kaynak": "cikmis:a4fdf364b253"
+    },
+    {
+     "t": "aciklama",
+     "x": "Burada sorun enzim kilidi değil reseptörün aşırı uyarılmasıdır; atropin reseptör düzeyinde çalıştığı için bulantı, kusma, diyare ve terlemeyi geri çevirir.",
+     "p": 38
+    },
+    {
+     "t": "altbaslik",
+     "x": "Amanita türleri ve geç başlayan zehirlenme",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Amanita muscaria yalnızca muskarin değil, antimuskarinik ajanlar dahil çok sayıda başka alkaloid de içerir; yenmesi genellikle muskarin fazlalığının değil, atropin zehirlenmesinin bulgularına yol açar.",
+     "p": 39,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu mantarı yiyen hastada kolinerjik tablo değil, kuru ağız, taşikardi ve deliryum gibi atropin zehirlenmesi bulguları beklenir.",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Geç başlayan tip: genellikle Amanita phalloides, Amanita virosa, Galerina autumnalis veya Galerina marginata tarafından oluşturulur; ilk belirtiler yenildikten 6-12 saat sonra başlar.",
+     "p": 39,
+     "sv": 1,
+     "anahtar": "Geç başlayan tip"
+    },
+    {
+     "t": "madde",
+     "x": "İlk belirtiler genellikle bulantı ve kusmadır; temel toksisite, RNA polimerazı inhibe eden amatoksinlere bağlı karaciğer ve böbrek hücre hasarıdır.",
+     "p": 39,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Hasar reseptörün aşırı uyarılmasından değil enzim inhibisyonundan geldiği için bu zehirlenmede atropinin hiçbir değeri yoktur.",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Hiperhidroz (aşırı terleme) bazen propantelin bromür gibi antimuskarinik ajanlarla azaltılır.",
+     "p": 39,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "İstenmeyen etkiler, atropin zehirlenmesi ve kontrendikasyonlar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Atropin ya da yapıca benzerleriyle bir organ sistemine yönelik tedavi neredeyse daima başka organ sistemlerinde istenmeyen etkilere yol açar.",
+     "p": 40
+    },
+    {
+     "t": "altbaslik",
+     "x": "İstenmeyen etkinin bağlama göre değişmesi",
+     "p": 40
+    },
+    {
+     "t": "ornek",
+     "x": "Göz muayenesi için damlatılan atropinde midriyazis ve siklopleji terapötik etkilerdir; aynı ilaç mide-bağırsak salgılarını veya motilitesini azaltmak için verildiğinde bu iki etki yan etki sayılır.",
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek konsantrasyonlarda atropin tüm parasempatik işlevlerin bloke olmasına neden olur; buna rağmen erişkinlerde güvenli bir ilaç sayılır.",
+     "p": 40,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atropin zehirlenmesi çoğunlukla intihar girişimlerinin sonucunda ortaya çıkar.",
+     "p": 40,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Atropin zehirlenmesi",
+     "p": 41
+    },
+    {
+     "t": "madde",
+     "x": "Zehirlenen kişilerde 1 hafta kadar süren ağız kuruluğu, midriyazis, taşikardi, sıcak ve kırmızı cilt, ajitasyon ve deliryum görülür; vücut sıcaklığı sıklıkla artar.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu tablo bir özdeyişle özetlenir: kemik gibi kuru, yarasa gibi kör, pancar gibi kırmızı, zırdeli gibi çılgın.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "liste",
+     "bas": "Özdeyişin karşılıkları:",
+     "ogeler": [
+      "Kemik gibi kuru: ağız kuruluğu",
+      "Yarasa gibi kör: midriyazis",
+      "Pancar gibi kırmızı: kızarık cilt",
+      "Zırdeli gibi çılgın: ajitasyon ve deliryum"
+     ],
+     "p": 41
+    },
+    {
+     "t": "ornek",
+     "x": "Ağzı kuru, gözbebekleri geniş, cildi sıcak ve kırmızı, ajite bir hasta antimuskarinik zehirlenmeyi düşündürür.",
+     "p": 41
+    },
+    {
+     "t": "madde",
+     "x": "Çocuklar, özellikle bebekler, atropinin hipertermik etkilerine çok duyarlıdır.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kazayla 400 mg üzerinde doz uygulanan bazı olgularda iyileşme görülse de, 2 mg kadar düşük dozlardan sonra ölümler de görülmüştür.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu nedenle bebek ya da çocuklarda doz aşımı görüldüğünde atropin çok tehlikeli bir ilaç olarak düşünülmelidir.",
+     "p": 41
+    },
+    {
+     "t": "altbaslik",
+     "x": "Doz aşımı tedavisi",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Atropin ya da türdeşlerinin aşırı dozları genellikle semptomatik olarak tedavi edilir.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Semptomatik tedavi daha etkili ve daha az tehlikeli olduğu için, doz aşımının etkilerini tersine çevirmede fizostigmin ya da başka bir kolinesteraz inhibitörü önerilmez.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fizostigmin gerekli görülürse düşük dozda ve yavaş intravenöz verilir: erişkinlerde 1-4 mg, çocuklarda 0,5-1 mg.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Destekleyici ve diğer ilaçlar",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Semptomatik tedavi soğutucu battaniyelerle sıcaklık kontrolünü ve diazepamla nöbet kontrolünü gerektirebilir.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik etkilerin tedavisi gerektiğinde neostigmin gibi kuvaterner bir kolinesteraz inhibitörüyle yapılabilir.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Hipotansiyonun kontrolü fenilefrin gibi sempatomimetik bir ilaç uygulanmasını gerektirebilir.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kontrendikasyonlar",
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Glokom: antimuskarinik ilaçlar glokomlu hastalarda, özellikle dar açılı glokomda kontrendikedir.",
+     "p": 43,
+     "sv": 1,
+     "anahtar": "Glokom"
+    },
+    {
+     "t": "madde",
+     "x": "Ön kamarası düzleşmiş hastalarda normal dozların sistemik kullanımı bile açı daralmasına ve akut glokoma zemin hazırlayabilir.",
+     "p": 43,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Glokomda drenaj kanalı tıkanır, gözde sıvı birikir ve artan basınç optik siniri zedeler.",
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Prostat hiperplazisi: yaşlı erkeklerde antimuskarinikler daima dikkatli kullanılmalıdır; prostat hiperplazisi öyküsü olanlarda kullanmaktan kaçınılmalıdır.",
+     "p": 43,
+     "sv": 1,
+     "anahtar": "Prostat hiperplazisi"
+    },
+    {
+     "t": "aciklama",
+     "x": "Mesane çıkışı zaten dardır; antimuskarinik mesane kasını gevşettiği için idrar retansiyonu kolayca ortaya çıkar.",
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Antimuskarinik ilaçlar mide boşalmasını yavaşlattığı için gastrik ülserli hastalarda belirtileri artırabilir.",
+     "p": 43,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Gangliyon bloke edici ilaçların temel ve klinik farmakolojisi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Gangliyon bloke edici ilaçlar antinikotinik gruptandır ve hem parasempatik hem sempatik otonom gangliyonlarda etki eder.",
+     "p": 44
+    },
+    {
+     "t": "altbaslik",
+     "x": "Etki özelliği ve sınırlı kullanım",
+     "p": 44
+    },
+    {
+     "t": "madde",
+     "x": "Bu ilaçlar asetilkolinin ve benzeri agonistlerin nikotinik reseptörlerdeki etkisini, parasempatik ve sempatik otonom gangliyonlarda kompetitif olarak bloke eder.",
+     "p": 44,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Gangliyon sempatik ve parasempatik yolların ortak aktarma noktası olduğundan, burada bloke eden ilaç iki yolu birden susturur.",
+     "p": 44
+    },
+    {
+     "t": "madde",
+     "x": "Grubun bazı üyeleri nikotinik kolinoseptör tarafından açılıp kapatılan iyon kanalını da bloke eder.",
+     "p": 44,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Tüm otonomik işlevleri bloke edebildikleri için farmakolojik ve fizyolojik araştırmalarda kullanılırlar.",
+     "p": 44,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Seçiciliklerinin olmaması çok sayıda istenmeyen etkiye yol açar ve klinik kullanımlarını kısıtlar.",
+     "p": 44,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bileşikler",
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon bloke edici ilaçların hepsi sentetik aminlerdir.",
+     "p": 45,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Tetraetilamonyum (TEA): bu etkisi ilk fark edilen bileşiktir; etki süresi çok kısadır.",
+     "p": 45,
+     "sv": 1,
+     "anahtar": "Tetraetilamonyum (TEA)"
+    },
+    {
+     "t": "madde",
+     "x": "Heksametonyum (C6): hipertansiyon tedavisi için etkili ilk ilaç olarak geliştirilmiş ve klinik kullanıma sunulmuştur.",
+     "p": 45,
+     "sv": 1,
+     "anahtar": "Heksametonyum (C6)"
+    },
+    {
+     "t": "madde",
+     "x": "Dekametonyum (C10): heksametonyumun analoğudur; depolarizasyonlu blok yapan bir nöromusküler bloke edici ajandır.",
+     "p": 45,
+     "sv": 1,
+     "anahtar": "Dekametonyum (C10)"
+    },
+    {
+     "t": "aciklama",
+     "x": "Heksametonyum bir gangliyon blokörü, dekametonyum ise nöromusküler bloke edici ajandır; karıştırılmamalıdır.",
+     "p": 45
+    },
+    {
+     "t": "altbaslik",
+     "x": "Mekamilamin ve trimetafan",
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Mekamilamin: sekonder bir amindir; kuvaterner amin yapılı gangliyon blokerlerinin gastrointestinal emilim derecesini ve miktarını iyileştirmek için geliştirilmiştir.",
+     "p": 45,
+     "sv": 1,
+     "anahtar": "Mekamilamin"
+    },
+    {
+     "t": "madde",
+     "x": "Kuvaterner yapılı bileşiklerin oral emilimi yetersiz ve değişkendir.",
+     "p": 45,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Trimetafan: kısa etkili bir gangliyon blokörüdür; oral yoldan etkisizdir ve intravenöz infüzyonla verilir.",
+     "p": 45,
+     "sv": 1,
+     "anahtar": "Trimetafan"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Etki mekanizması",
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyonik nikotinik reseptörler, iskelet kası nöromüsküler kavşağındakiler gibi hem depolarizasyonlu hem depolarizasyonsuz blokaja uğrar.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Nikotinin kendisi, karbamilkolin ve hatta asetilkolin depolarizasyonla gangliyon bloğu yapabilir.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Şu anda gangliyon blokörü olarak kullanılan ilaçlar, depolarizasyonsuz blok yapan kompetitif antagonistler olarak sınıflandırılır.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Merkezi sinir sistemi",
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "Mekamilamin, kuvaterner aminlerin ve trimetafanın aksine, kan-beyin bariyerini geçer ve kolayca MSS'ye girer.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Mekamilaminin merkezi etkileri olarak sedasyon, tremor ve mental bozukluklar bildirilmiştir.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Göz",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Siliyer kas esasen parasempatik innervasyon aldığı için gangliyon bloke edici ilaçlar, akomodasyon kaybıyla birlikte öngörülebilir bir sikloplejiye neden olur.",
+     "p": 47,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Pupilla üzerindeki etki o kadar kolay öngörülemez; iris hem sempatik innervasyon (genişlemeye aracılık eder) hem parasempatik innervasyon (daralmaya aracılık eder) alır.",
+     "p": 47,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon blokajı sıklıkla pupillada orta derecede genişlemeye yol açar; çünkü bu dokuda genellikle parasempatik tonus baskındır.",
+     "p": 47,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kardiyovasküler sistem",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Kan damarları temel olarak sempatik sinir sisteminden vazokonstriktör lifler alır; bu nedenle gangliyon blokajı arteriyoler ve venomotor tonusta belirgin azalmaya neden olur.",
+     "p": 47,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Periferik damar direnci ve venöz dönüş azaldığı için kan basıncı hızlı düşebilir.",
+     "p": 47,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Organda hangi sistemin tonusu baskınsa onun kaybı belirginleşir; pupillada parasempatik, damarda sempatik tonus baskın olduğu için pupilla genişler, damar gevşer.",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Ortostatik (postural) hipotansiyon: hipotansiyon özellikle ayaktayken belirgindir; çünkü venöz göllenmeyi normalde önleyen postural refleksler bloke olmuştur.",
+     "p": 48,
+     "sv": 1,
+     "anahtar": "Ortostatik (postural) hipotansiyon"
+    },
+    {
+     "t": "aciklama",
+     "x": "Normalde ayağa kalkınca damar daralır ve kan bacaklarda birikmez; gangliyon bloke olunca bu refleks çalışmaz, kan bacaklarda göllenir ve tansiyon düşer.",
+     "p": 48
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gastrointestinal ve diğer sistemler",
+     "p": 48
+    },
+    {
+     "t": "madde",
+     "x": "Gastrointestinal sistemde salgılar azalır; ancak bu azalma peptik hastalığı etkin biçimde tedavi etmeye yetmez.",
+     "p": 48,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Motilite önemli ölçüde inhibe olur ve konstipasyon belirginleşebilir.",
+     "p": 48,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyonik blokaj idrar yapmada duraksamaya neden olur ve prostat hiperplazisi olan erkeklerde idrar retansiyonuna zemin hazırlayabilir.",
+     "p": 48,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Normal dozlarla hem ereksiyon hem ejakülasyon önlenebildiği için seksüel işlev bozulur.",
+     "p": 48,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Termoregülatör terleme de gangliyon bloke edici ilaçlarla azalır.",
+     "p": 48,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Otonomik ilaçlara yanıt ve klinik kullanım",
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon bloke edici ilaç kullanan hastalar, muskarinik ve adrenerjik reseptörlere etki eden otonomik ilaçlara tam yanıt verir; çünkü bu efektör hücre reseptörleri bloke olmaz.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Engellenen yer gangliyondur, organdaki reseptör kapıları açıktır; bu yüzden doğrudan etkili muskarinik ya da adrenerjik ilaç verilirse organ yine yanıt verir.",
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "Gangliyon blokerleri, daha selektif otonom bloke edici ajanlar bulunduğu için nadiren kullanılır.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Mekamilamin santral nikotinik reseptörleri bloke eder; sigarayı bırakmaya çalışan hastalarda transdermal nikotin bantlarıyla birlikte nikotin isteğini azaltmada yardımcı olabileceği savunulmaktadır.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ders kaynağı ve ayrım",
+     "p": 50
+    },
+    {
+     "t": "madde",
+     "x": "Ders içeriği Katzung'un Temel ve Klinik Farmakoloji kitabının 16. baskısına dayanır.",
+     "p": 50,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kolinerjik zehirlenmede muskarinik etkileri atropin, organofosfatla bağlanan enzimi ise oksimler tersine çevirir.",
+     "p": 50,
+     "sv": 1
+    }
+   ]
+  }
+ ]
+}

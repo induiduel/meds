@@ -1,11 +1,10 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 994,
-  "baslik": "İlaç Atlası: her sayfaya ve bölüme PDF",
+  "onem": 995,
+  "baslik": "4 farmakoloji dersinde daha yeni okunaklı ders notu",
   "maddeler": [
-    "Her atlas sayfasında sağ altta \"PDF\" düğmesi: basınca o sayfanın tamamı yazdırma penceresinde açılır.",
-    "İlaç kartında her renkli bölüm başlığındaki yazıcı simgesi yalnız o bölümü basar.",
-    "PDF'te katlı listeler ve soru çözümleri tam açık, renkler açık temada korunur; PDF oluşturucu daha hızlı (önizleme 40 ilaç, çıktı tam liste)."
+    "Yeni ders notu: Sedatif ve hipnotik ilaçlar, Opioid analjezikler ve antagonistleri, Kolinoseptör bloke edici ilaçlar, Adrenoseptör antagonist ilaçlar.",
+    "Notlar bölüm, ara başlık, numaralı madde ve sınav kutularıyla; bağımsız denetimden geçti."
   ],
   "eklenen": [],
   "degisen": [],
