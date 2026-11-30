@@ -56,16 +56,31 @@ def bolumler(md: str) -> list[dict]:
     return out
 
 
+# Elle doğrulanmış ders → PDF eşlemesi (geçen yılın numaraları farklı; içerik okunarak eşlendi, H759)
+ELLE_PDF = {"k2-13": "y25-k2-64-omurga-tumorleri.pdf", "k2-14": "y25-k2-14-beyin-tumorleri.pdf",
+            "k2-56": "y25-k2-55-panik-bozukluk.pdf",
+            "k2-64": "y25-k2-13-spinal-travmalar.pdf"}  # k2-56 fobiler = panik PDF s.21-38
+
+
 def pdf_yolu(key: str) -> Path | None:
     """Önce tam ad, sonra ders kodu öneki (dosya adı başlıkla değişmiş olabilir: k2-03 "hasar-bicimleri")."""
     kisa = "-".join(key.split("-")[:2])
+    if kisa in ELLE_PDF:
+        for y in [PROJE / "meds_database_v2/pdf/kurul2", PROJE / "meds_database_25_26/pdf/kurul2"]:
+            if (y / ELLE_PDF[kisa]).exists():
+                return y / ELLE_PDF[kisa]
     for y in [PROJE / "meds_database_v2/pdf/kurul2", PROJE / "meds_database_25_26/pdf/kurul2"]:
         for ad in (f"{key}.pdf", f"y25-{key}.pdf"):
             if (y / ad).exists():
                 return y / ad
+        # Yedek: aynı kodlu dosya ancak konu sözcükleri örtüşürse (geçen yılın numaraları farklı: y25-k2-13 = spinal travma,
+        # 2026 k2-13 = omurga tümörü — H759). Örtüşme yoksa PDF yok sayılır; yanlış PDF hiç PDF olmamasından kötüdür.
+        konu = set(key.split("-")[2:]) - {"ve", "ile", "v2"}
         for desen in (f"{kisa}-*.pdf", f"y25-{kisa}-*.pdf"):
-            if (bul := sorted(y.glob(desen))):
-                return bul[0]
+            for aday in sorted(y.glob(desen)):
+                ad = set(aday.stem.split("-")[2:] if not aday.stem.startswith("y25-") else aday.stem.split("-")[3:])
+                if len(konu & ad) >= max(1, len(konu) // 3):
+                    return aday
     return None
 
 
@@ -119,7 +134,8 @@ def main() -> int:
                     gorulen.add(t["t"])
                     L.append(f"- {t['t']} ({t.get('k', '')}): {t.get('a', '')}")
     (hedef / "girdi.md").write_text("\n".join(L), encoding="utf-8")
-    (hedef / "girdi.json").write_text(json.dumps({"key": key, "paragraf_sayisi": sum(len(b["paragraflar"]) for b in B),
+    ders_adi = next((l[2:].strip() for l in md.splitlines() if l.startswith("# ")), key)
+    (hedef / "girdi.json").write_text(json.dumps({"key": key, "ders_adi": ders_adi, "pdf": pdf.name if pdf else None, "paragraf_sayisi": sum(len(b["paragraflar"]) for b in B),
         "bolum_sayisi": len(B), "bolum_basliklari": [b["baslik"] for b in B], "pdf_sayfa": len(sayfalar),
         "ogrenci_birim": [b["id"] for b in birimler], "cikmis": [q["id"] for q in cikmis]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{hedef / 'girdi.md'} — {len(B)} bölüm, {sum(len(b['paragraflar']) for b in B)} paragraf, {len(sayfalar)} PDF sayfası, {len(birimler)} öğrenci birimi, {len(cikmis)} çıkmış")
