@@ -1,1 +1,2644 @@
-{"surum":2,"key":"k2-46-sempatomimetikler","baslik":"Sempatomimetikler (Adrenoseptör Agonistler)","uretildi":"2026-11-18","kaynak_mtime":1795021439,"bolumler":[{"baslik":"Ders girişi: sempatomimetik ilaçlar","bloklar":[{"t":"giris","x":"Bu derste sempatomimetik ilaçları, yani adrenalin ve noradrenalinin etkilerini taklit eden ilaçları öğreneceğiz.","p":0},{"t":"sirali","bas":"","ogeler":["Reseptör moleküler farmakolojisini","Organ etkilerini","Tek tek ilaçları ve klinik kullanımlarını göreceğiz, çünkü ilacın etkisi hangi reseptörü uyardığına göre belirlenir"],"p":0}]},{"baslik":"Sempatomimetik tanımı ve direkt/indirekt sınıflama","bloklar":[{"t":"giris","x":"Sempatik sinir sistemi neredeyse tüm organ sistemlerinin önemli bir düzenleyicisidir ve özellikle kan basıncının düzenlenmesinde etkilidir.","p":1},{"t":"madde","sv":1,"x":"Sempatik uyarının esas etkileri, sinir uçlarından noradrenalin, norepinefrin, salınması ve noradrenalinin postsinaptik bölgelerdeki adrenoseptörleri aktive etmesiyle ortaya çıkar.","p":1},{"t":"madde","sv":2,"x":"Stres gibi uyaranlara yanıt olarak adrenal medulla da adrenalin salar.","p":1},{"t":"madde","sv":2,"x":"Adrenalin bir hormon gibi, noradrenalin ise bir nörotransmitter gibi davranır; yani adrenalin kan yoluyla, noradrenalin sinaps aralığında etki eder.","p":1},{"t":"terim","ad":"Nörotransmitter","tanim":"Akson terminalinden salınan ve karşı hücredeki özgül reseptörlere bağlanarak sinyal iletimini sağlayan kimyasal iletici maddedir.","p":1},{"t":"madde","sv":2,"x":"Adrenalin veya noradrenalinin etkilerini taklit eden ilaçlara geleneksel olarak sempatomimetik ilaçlar denir.","p":1},{"t":"madde","sv":1,"x":"Sempatomimetikler, aktive ettikleri reseptör spektrumuna göre gruplandırılır.","p":2},{"t":"madde","sv":2,"x":"Adrenalin ve noradrenalin direkt agonisttir, yani reseptöre doğrudan bağlanıp onu aktive eder.","p":2},{"t":"madde","sv":1,"x":"İndirekt agonistlerin etkisi ise endojen katekolaminlerin, yani adrenalin, noradrenalin ve dopaminin etkilerini artırma yeteneğine bağlıdır; kendileri reseptöre bağlanarak değil, salınan noradrenalini çoğaltarak etki ederler.","p":2,"anahtar":"İndirekt agonistlerin etkisi"},{"t":"liste","bas":"İndirekt ajanların üç mekanizması vardır","ogeler":["depolanmış katekolaminin boşaltılması","geri alımın engellenmesi","metabolizmanın engellenmesi"],"p":2},{"t":"terim","ad":"Geri alım","tanim":"Sinaptik aralığa salınmış nörotransmitterin presinaptik uca ya da çevre glia hücrelerine taşınarak uzaklaştırılmasıdır; etkinin sonlanma yollarından biridir.","p":2},{"t":"sirali","bas":"","ogeler":["Birincisinde ilaç depolanmış katekolaminleri adrenerjik sinir ucundan çıkarır; örnek olarak tiramin verilebilir.","İkincisinde ilaç salınmış katekolaminlerin geri alımını inhibe eder; kokain ve trisiklik antidepresanlar bu gruptadır.","Üçüncüsünde noradrenalinin enzimatik yıkımı önlenir; monoamin oksidaz yani em a o inhibitörleri ile katekol o metiltransferaz yani ka o em te inhibitörleri salınmış noradrenalinin temizlenmesini azaltır."],"p":2},{"t":"terim","ad":"Trisiklik antidepresanlar","tanim":"NET ve SERT üzerine farklı afinitelere sahip antidepresan grubu; ağız kuruluğu ve konstipasyon gibi güçlü antimuskarinik etkileri ile H1 reseptör antagonizmasına bağlı etkileri vardır. Doksepin güçlü antihistaminik etkisi nedeniyle hipnotik olarak reçete edilebilir.","p":2}]},{"baslik":"Adrenoseptörlerin G proteini yapısı ve sinyal yolakları","bloklar":[{"t":"giris","x":"Sempatomimetik ilaçların etkilerinin temelinde moleküler farmakoloji yatar; katekolaminlerin etkilerine hücre yüzeyindeki reseptörler aracılık eder.","p":3},{"t":"madde","sv":1,"x":"Adrenoseptörler tipik G proteinine kenetli reseptörlerdir.","p":3},{"t":"terim","ad":"G proteini","tanim":"Metabotropik reseptörün hücre içine ilettiği sinyali aktarıcı proteindir. βγ alt birimi voltaj bağımlı Ca2+ ve K+ kanallarıyla doğrudan etkileşir.","p":3},{"t":"madde","sv":2,"x":"Reseptör proteini membranı yedi kez karşıdan karşıya geçer; böylece üç hücre dışı ve üç hücre içi halka oluşur, slayttaki adıyla kangal.","p":3},{"t":"madde","sv":2,"x":"Proteinin ucu hücre dışında N-terminali, hücre içinde C-terminali olarak bulunur.","p":3},{"t":"madde","sv":1,"x":"G proteinine kenetli reseptörler, aktiviteleri kendileri tarafından düzenlenen çeşitli efektör proteinlere G proteinleri aracılığıyla bağlanır.","p":4},{"t":"madde","sv":2,"x":"Her G proteini alfa, beta ve gama alt birimlerinden oluşur ve G proteinleri kendine özgü alfa alt birimlerine göre sınıflandırılır.","p":4},{"t":"liste","bas":"Adrenoseptör işlevinde özel öneme sahip beş G proteini vardır","ogeler":["ge es","ge i","ge o","ge ku","ge on bir"],"p":4},{"t":"madde","sv":2,"x":"Ge es adenilil siklazın uyarıcı G proteinidir.","p":4},{"t":"madde","sv":2,"x":"Ge i ve ge o adenilil siklazı baskılayan inhibitör G proteinleridir.","p":4},{"t":"madde","sv":2,"x":"Ge ku ve ge on bir ise alfa bir reseptörlerini fosfolipaz C enzimine bağlar.","p":4},{"t":"madde","sv":2,"x":"Katekolaminler reseptörü aktive edince guanozin difosfat yani ge de pe, G proteininin alfa alt biriminden ayrılır.","p":4},{"t":"terim","ad":"Katekolaminler","tanim":"Dopamin ve noradrenalini kapsayan monoamin grubudur; kokain ve amfetamin primer olarak bu sinapsları etkiler.","p":4},{"t":"madde","sv":1,"x":"Ge de pe ayrıldıktan sonra guanozin trifosfat yani ge te pe G proteinine bağlanır ve alfa alt birimi beta-gama biriminden ayrılır.","p":5},{"t":"madde","sv":2,"x":"Aktif ge te pe bağlı alfa alt birimi efektörün aktivitesini düzenler.","p":5},{"t":"madde","sv":2,"x":"Adrenoseptörle aktive olan alfa alt biriminin efektörleri adenilil siklaz, cGMP fosfodiesteraz, fosfolipaz C ve iyon kanallarıdır.","p":5},{"t":"madde","sv":2,"x":"Bağlı ge te pe, ge de pe ve fosfata hidrolize olunca alfa alt birimi beta-gama ile yeniden birleşir ve inaktive olur.","p":5},{"t":"madde","sv":2,"x":"Adrenoseptörler ilk olarak farmakolojik yöntemle tanımlanmış, göreceli güçleri karşılaştırılmıştır.","p":5},{"t":"madde","sv":2,"x":"Alfa reseptörlerde adrenalin noradrenalinden daha güçlü ya da eşit güçtedir ve ikisi de izoproterenolden çok daha güçlüdür.","p":5},{"t":"madde","sv":2,"x":"Beta reseptörlerde izoproterenol adrenalinden daha güçlüdür, adrenalin ise noradrenalinden daha güçlü ya da eşit güçtedir.","p":5},{"t":"madde","sv":1,"x":"Dopamin endojen bir katekolamindir ve spesifik dopamin reseptörleriyle etkileşerek çeşitli biyolojik etkiler oluşturur.","p":6},{"t":"terim","ad":"Dopamin reseptörleri","tanim":"Beş tipi (D1–D5) olan ve hepsi metabotropik olan reseptörlerdir; D1-benzeri (D1, D5) ve D2-benzeri (D2, D3, D4) olarak ikiye ayrılır.","p":6},{"t":"madde","sv":2,"x":"Dopamin reseptörleri alfa ve beta reseptörlerden farklıdır ve özellikle beyinde, splanik ve renal damar sistemlerinde önemlidir.","p":6},{"t":"madde","sv":2,"x":"Moleküler klonlama ile beş dopamin reseptör alt tipi belirlenmiştir.","p":6},{"t":"madde","sv":2,"x":"İkisi D bir benzeri, yani D bir ve D beş; üçü D iki benzeri, yani D iki, D üç ve D dört reseptörüdür.","p":6},{"t":"madde","sv":1,"x":"Tablo dokuz bir adrenoseptör tiplerini, agonist ve antagonistlerini, bağlandıkları G proteinini ve etkilerini tek bir yerde toplar; tablodaki ilaç adları ileride tek tek anlatılacaktır.","p":7},{"t":"madde","sv":2,"x":"Alfa bir tipinin agonisti fenilefrin, antagonisti prazosindir; G proteini ge ku olup etkisi i pe üç ile de a ge artışıdır.","p":7},{"t":"madde","sv":2,"x":"Alfa iki tipinin agonistleri klonidin ve oksimetazolin, antagonisti yohimbindir; G proteini ge i olup ve cAMP azalır.","p":7},{"t":"madde","sv":2,"x":"Beta tipinin agonisti izoproterenol, antagonisti propranololdür; G proteini ge es olup cAMP artar.","p":7},{"t":"madde","sv":2,"x":"Beta bir için dobutamin agonist, betaksolol antagonisttir; beta iki için albuterol agonist, butoksamin antagonisttir.","p":7},{"t":"madde","sv":2,"x":"Dopamin tipinde D bir ve D beş ge es ile cAMP'yi artırır; D iki, D üç ve D dört ise ge i ile cAMP'yi azaltır.","p":7},{"t":"madde","sv":2,"x":"D bir için fenoldopam, D iki için bromokriptin agonisttir; D dört için antagonist olarak klozapin gösterilmiştir.","p":7}]},{"baslik":"Alfa, beta ve dopamin reseptör tipleri ve ikinci ulaklar","bloklar":[{"t":"giris","x":"Alfa reseptörler iki gruptur; önce alfa bir reseptörleri anlatılır.","p":8},{"t":"madde","sv":1,"x":"Alfa bir reseptörleri ge ku ailesi G proteinleri aracılığıyla fosfolipaz C enzimine bağlanır.","p":8},{"t":"madde","sv":2,"x":"Fosfolipaz C polifosfoinozitidleri hidrolize ederek inozitol bir dört beş trifosfat yani i pe üç ve diaçilgliserol yani de a ge oluşturur.","p":8},{"t":"madde","sv":2,"x":"I pe üç hücre içi depolardaki kalsiyumun serbestleşmesini sağlar; böylece sitoplazmada serbest kalsiyum artar ve kalsiyum bağımlı bazı protein kinazlar aktive olur.","p":8},{"t":"terim","ad":"Kalsiyum","tanim":"Fetüsün iskelet gelişimi ve annenin kemik kitlesinin korunması için gebelik, emzirme ve bebeklik döneminde yeterli alınması gereken temel mineraldir.","p":8},{"t":"madde","sv":2,"x":"Alfa bir aktivasyonu plazma membranından kalsiyumun içeri girişini de artırır.","p":8},{"t":"madde","sv":1,"x":"De a ge ise kalsiyumla birlikte protein kinaz C'yi aktive eder; protein kinaz C birçok sinyal yolunun aktivitesini düzenler.","p":8,"anahtar":"De a ge"},{"t":"madde","sv":1,"x":"Alfa bir reseptörleri ayrıca ilk olarak peptid büyüme faktörleri için tanımlanmış, tirozin kinazları aktive eden sinyal yolaklarını da aktive eder.","p":9},{"t":"terim","ad":"Büyüme","tanim":"Organ ve dokuların kitlesindeki artış; tartı, boy ve baş çevresi gibi ölçümlerle izlenir.","p":9},{"t":"madde","sv":2,"x":"Alfa iki reseptörleri adenilil siklaz aktivitesini inhibe eder ve hücre içi siklik adenozin monofosfat yani cAMP düzeyini azaltır.","p":9},{"t":"terim","ad":"Adenozin","tanim":"ATP'nin hücre dışında nükleotidazlarla dönüşümüyle oluşan ve MSS'de metabotropik A1 reseptörlerine etki eden purindir.","p":9},{"t":"madde","sv":2,"x":"Alfa iki aracılı bu inhibisyonu inhibitör regülatör protein ge i iletir.","p":9},{"t":"madde","sv":1,"x":"Beta reseptörlerin üç alt tipinin hepsi, adenilil siklazı aktive eden uyarıcı protein ge es proteinine bağlıdır ve hücre içi cAMP düzeyini artırır.","p":10},{"t":"madde","sv":2,"x":"Beta reseptör aktivasyonunun başlıca ikinci ulağı cAMP'dir; ikinci ulak, reseptör uyarısını hücre içine taşıyan küçük moleküldür.","p":10},{"t":"madde","sv":2,"x":"Karaciğerde beta reseptörlerle artan cAMP sentezi, glikojen fosforilaz aktivasyonuyla sonuçlanan bir olaylar zincirine yol açar.","p":10},{"t":"madde","sv":2,"x":"Kalpte beta reseptörlerle artan cAMP sentezi, kalsiyumun hücre membranından içeri akışını artırır.","p":10},{"t":"madde","sv":1,"x":"Beta reseptör aktivasyonu düz kas gevşemesini de sağlar.","p":11},{"t":"madde","sv":2,"x":"Beta adrenoseptörler kalpte, cAMP değişikliklerinden bağımsız olarak ge es aracılı biçimde voltaj duyarlı kalsiyum kanallarını da aktive edebilir.","p":11},{"t":"madde","sv":2,"x":"Belirli koşullarda beta iki reseptörleri ge ku proteinlerine de bağlanabilir.","p":11},{"t":"madde","sv":2,"x":"Beta üç adrenoseptörü beta bir ve beta iki'ye göre daha düşük afiniteli, ama duyarsızlaşmaya daha dirençli bir reseptördür.","p":11},{"t":"madde","sv":2,"x":"Beta üç birçok dokuda bulunur, fakat insanlarda fizyolojik ya da patolojik rolü açık değildir.","p":11},{"t":"madde","sv":2,"x":"Beta üç reseptörleri mesanenin detrusor kasında da bulunur ve gevşemesine neden olur.","p":11},{"t":"madde","sv":2,"x":"Seçici beta üç agonisti mirabegron, aşırı aktif mesane semptomlarının tedavisi için onaylanmıştır.","p":11},{"t":"madde","sv":1,"x":"Dopamin reseptörlerinde D bir reseptörü tipik olarak adenilil siklaz uyarımıyla ilişkilidir.","p":12},{"t":"madde","sv":2,"x":"Dopaminin damar yataklarındaki gevşetici etkisi, düz kaslarda cAMP birikimine bağlıdır.","p":12},{"t":"madde","sv":2,"x":"D iki reseptörleri adenilil siklaz aktivitesini inhibe eder, potasyum kanallarını açar ve hücre içine kalsiyum akışını azaltır.","p":12},{"t":"madde","sv":2,"x":"Reseptör seçiciliği açısından klinikte kullanılan adrenerjik agonistlerin çoğu temel adrenoseptör tipleri için seçicidir.","p":12},{"t":"aciklama","x":"Ancak bu ilaçların alt tipler için seçiciliği yoktur.","p":12},{"t":"madde","sv":1,"x":"Tablo dokuz iki göreceli reseptör afinitelerini verir: fenilefrin ve metoksamin alfa bir, alfa ikiden güçlü ve betadan çok daha güçlü bağlanır; klonidin ve metilnoradrenalin alfa iki, alfa birden güçlüdür; noradrenalinde alfa bir ile alfa iki eşit, beta bir beta ikiden çok güçlüdür; adrenalinde beta bir ile beta iki de eşittir; dobutamin beta bir, beta ikiden güçlüdür; izoproterenolde beta bir ile beta iki eşittir; albuterol, terbutalin, metaproterenol ve ritodrin ise beta iki, beta birden çok daha güçlüdür.","p":13}]},{"baslik":"Reseptör regülasyonu ve noradrenalin transportörü (NAT)","bloklar":[{"t":"giris","x":"Reseptör regülasyonu başlığında şu temel nokta vurgulanır: adrenoseptörler aracılığıyla oluşan yanıtlar sabit ve durağan değildir.","p":14},{"t":"madde","sv":1,"x":"Adrenoseptörlerin hücre yüzeyindeki sayısı ve işlevi katekolaminler, diğer hormonlar ve ilaçlar, yaş ve bazı hastalıklar tarafından düzenlenir.","p":14},{"t":"aciklama","x":"Bu değişiklikler dokunun katekolaminlere yanıtının boyutunu değiştirebilir ve tedavi sürecinde klinik açıdan önemli olabilir.","p":14},{"t":"madde","sv":2,"x":"Reseptör regülasyonunun en çok çalışılmış örneklerinden biri adrenoseptör duyarsızlaşmasıdır; katekolamin ya da sempatomimetik ilaç kullanımından sonra gelişebilir.","p":14},{"t":"madde","sv":2,"x":"Bir doku belli bir süre agoniste maruz kaldıktan sonra aynı ajanla sonraki uyarılarda genellikle daha az yanıt verir.","p":14},{"t":"madde","sv":1,"x":"Noradrenalin transportörü, en a te, başlığında önce sinaptik noradrenalinin akıbeti anlatılır.","p":15},{"t":"madde","sv":2,"x":"Sinaps aralığına salınan noradrenalin, beklenen etkiyi oluşturmak için postsinaptik adrenoseptörlere bağlanır.","p":15},{"t":"madde","sv":2,"x":"Nörotransmitter salınımı düzenli bir olay olduğu gibi, nörotransmitterin ortamdan uzaklaştırılması da etkin olmalıdır.","p":15},{"t":"madde","sv":2,"x":"Bunu sağlayan esas yol noradrenalin transportörüdür, yani en a te.","p":15},{"t":"madde","sv":2,"x":"En a te, kalpteki sinapslarda salınan noradrenalinin yüzde doksan'ını ortadan kaldırdığı için özellikle önemlidir.","p":15},{"t":"madde","sv":2,"x":"Kalan noradrenalin sinaps dışı boşluğa kaçıp kan dolaşımına girebilir ya da sinir dışı hücrelere alınıp ka o em te ile metabolize edilebilir.","p":15},{"t":"madde","sv":1,"x":"Sinaptik yapıların daha az gelişmiş olduğu damar sistemi gibi yerlerde de uzaklaştırmanın yüzde altmış veya daha fazlası en a te aracılığıyla olur.","p":16},{"t":"madde","sv":2,"x":"En a te genellikle presinaptik nöronal membran üzerinde bulunur ve sinaptik noradrenalini sinir hücresinin sitoplazmasına geri pompalar.","p":16},{"t":"madde","sv":2,"x":"Hücre içinde noradrenalin veziküllere geri girebilir ya da monoamin oksidaz ile dihidroksifenilglikole yani de ha pe ge'ye metabolize edilir.","p":16},{"t":"madde","sv":2,"x":"Vücudun başka yerlerindeki benzer transportörler dopamini, yani de a te ile, serotonini, yani es e er te ile ve diğer nörotransmitterleri uzaklaştırır.","p":16},{"t":"madde","sv":1,"x":"Şekil dokuz üç monoamin transportörlerinin ilaçlarla nasıl hedeflendiğini üç panelde gösterir.","p":17},{"t":"madde","sv":2,"x":"A panelinde noradrenalin, en a te aracılığıyla sinir ucuna geri alınır ve veziküler monoamin transportörü yani ve em a te aracılığıyla veziküllerde depolanır.","p":17},{"t":"madde","sv":2,"x":"B panelinde indirekt etkili amfetamin en a te ile hücreye girer; noradrenalin vezikülden sitoplazmaya çıkar ve en a te ters yönde çalışarak noradrenalini sinaps aralığına taşır.","p":17},{"t":"terim","ad":"Amfetamin","tanim":"Adrenerjik sinapslarda başta noradrenalin ve dopamin olmak üzere katekolaminlerin salıverilmesini artıran MSS stimülanıdır.","p":17},{"t":"madde","sv":2,"x":"C panelinde yine indirekt etkili kokain en a te'a bağlanarak taşımayı engeller; geri alınamayan noradrenalin sinaps aralığında birikir.","p":17},{"t":"terim","ad":"Kokain","tanim":"Noradrenalin ve dopamin gibi katekolaminlerin geri alımını bloke ederek sinaptik etkilerini uzatan MSS stimülanıdır.","p":17},{"t":"madde","sv":1,"x":"En a te'ın blokajı noradrenalinin bu temel uzaklaştırma yolunu bozar; sinaptik noradrenalin düzeyi artar ve alfa ile beta adrenoseptörler daha fazla uyarılır.","p":18},{"t":"madde","sv":2,"x":"En a te'ı bloke eden ajanlar, nonselektif psikostimülan kokain ile en a te selektif atomoksetin ve reboksetindir.","p":18},{"t":"madde","sv":2,"x":"Sempatomimetik ilaçların tıbbi kimyasında ana bileşik feniletilamindir; sempatomimetikler bu bileşikten türetilmiştir.","p":18},{"t":"madde","sv":2,"x":"Feniletilamindeki değişiklikler, ilacın reseptörlere afinitesine ve intrinsik aktivitesine bağlı olarak etki aralığını değiştirir.","p":18},{"t":"aciklama","x":"Bu aralık neredeyse saf alfa aktivitesinden, metoksamin örneğindeki gibi, saf beta aktivitesine, izoproterenol örneğindeki gibi uzanır.","p":18}]},{"baslik":"Sempatomimetiklerin tıbbi kimyası (yapı-etki)","bloklar":[{"t":"giris","x":"Feniletilamin yapısında benzen halkasına eklenmeler, ilacın etkisini belirler.","p":19},{"t":"madde","sv":1,"x":"Maksimum alfa ve beta aktivitesi, benzen halkasının üç ve dört pozisyonlarında hidroksil grubu taşıyan ilaçlarda, yani katekolaminlerde bulunur.","p":19},{"t":"terim","ad":"Benzen","tanim":"Hafif yağın başlıca bileşeni olan çözücü; akut miyeloid lösemiye yol açan mesleki karsinojen.","p":19},{"t":"madde","sv":2,"x":"Halkada başka değişiklik yoksa, özellikle C üç pozisyonundaki hidroksilin eksikliği ilacın gücünü önemli ölçüde azaltabilir.","p":19},{"t":"ornek","x":"Örneğin fenilefrin, adrenalinden çok daha az etkilidir.","p":19},{"t":"madde","sv":2,"x":"Katekolaminler katekol o metiltransferaz yani ka o em te ile inaktive olur ve bu enzim bağırsakta ve karaciğerde bulunduğundan katekolaminler oral yolla etkili değildir.","p":19},{"t":"madde","sv":1,"x":"Amino grubuna eklenmelerde alkil eklentisinin uzunluğu arttıkça beta reseptör aktivitesi artma eğilimindedir.","p":20},{"t":"ornek","x":"Örneğin noradrenaline metil eklenmesi adrenalini oluşturur ve beta iki reseptörlerdeki aktiviteyi artırır.","p":20},{"t":"madde","sv":2,"x":"Amino grubuna izopropil eklenmesiyle izoproterenol oluşur ve beta aktivitesi daha da artar; beta iki selektif agonistler genelde büyük bir amino grubu eklentisi gerektirir.","p":20},{"t":"madde","sv":2,"x":"Alfa karbon üzerine eklenmeler, özellikle katekolamin olmayan ilaçlarda em a o'nun oksidasyonunu engeller ve etki süresini uzatır.","p":20},{"t":"madde","sv":2,"x":"Beta karbonda ise direkt etkili agonistler genellikle bir beta-hidroksil grubu taşır, dopamin taşımaz.","p":20}]},{"baslik":"Alfa1 aktivasyonunun kardiyovasküler etkileri","bloklar":[{"t":"giris","x":"Sempatomimetik ilaçların organ sistemlerine etkileri kardiyovasküler sistemden başlar.","p":21},{"t":"madde","sv":1,"x":"Alfa ve beta adrenoseptörler çok yaygın bulunduğundan sempatomimetiklerin kardiyovasküler etkileri belirgindir.","p":21},{"t":"madde","sv":2,"x":"Tablo dokuz üç alt tiplerin dokulardaki dağılımını ve etkilerini verir: alfa bir damar düz kasında kasılma yapar, pupilayı genişletir ve kalpte kasılma kuvvetini artırır; alfa iki sinir uçlarında transmitter salıverilmesini inhibe eder ve trombosit agregasyonu yapar; beta bir kalpte kasılmanın gücünü ve hızını, renin salıverilmesini artırır; beta iki solunum sistemi, uterus ve damar düz kasında gevşeme sağlar; beta üç yağ hücresinde lipolizi aktive eder.","p":21},{"t":"madde","sv":1,"x":"Alfa bir reseptör aktivasyonunun etkileri anlatılırken önce damar yatağına bakılır: alfa bir reseptörleri damar yataklarında yaygındır ve aktivasyonları arteriyel ve venöz vazokonstriksiyona neden olur.","p":22},{"t":"madde","sv":2,"x":"Alfa bir aktivasyonunun kalp fonksiyonu üzerine doğrudan etkileri nispeten önemsizdir.","p":22},{"t":"madde","sv":2,"x":"Fenilefrin ve midodrin seçici alfa bir agonistleridir ve uygulandıklarında periferik arter direnci artar.","p":22},{"t":"madde","sv":2,"x":"Arteriyel direncin artması genellikle kan basıncında doza bağımlı bir artış oluşturur.","p":22},{"t":"aciklama","x":"Bu bilgi çıkmış sorularda soruldu.","p":22},{"t":"madde","sv":2,"x":"Normal kardiyovasküler refleksler varsa, kan basıncındaki artış baroreseptör aracılı vagal tonus artışına yol açar ve kalp hızı belirgin biçimde yavaşlar.","p":22},{"t":"madde","sv":1,"x":"Alfa bir agonistinde kalp hızı azalsa da kardiyak debi aynı oranda azalmayabilir, çünkü artan venöz dönüş atış hacmini artırır.","p":23},{"t":"aciklama","x":"Ayrıca kalbin alfa adrenoseptörle doğrudan uyarılması, kasılma gücünü artıran orta dereceli bir pozitif inotropik etki oluşturabilir.","p":23},{"t":"madde","sv":2,"x":"Damar yataklarında ağırlıklı reseptör tipi değişir; bu farklar Tablo dokuz dört'te gösterilmiştir.","p":23},{"t":"madde","sv":2,"x":"Cilt damarları ağırlıklı olarak alfa reseptörler içerir ve splanik damarlarda olduğu gibi adrenalin ile noradrenaline kasılarak yanıt verir.","p":23},{"t":"madde","sv":2,"x":"İskelet kasındaki damarlar, alfa mı beta mı aktive olduğuna bağlı olarak kasılabilir ya da gevşeyebilir.","p":23},{"t":"madde","sv":2,"x":"Nazal mukoza damarlarında alfa reseptörleri bulunur; sempatomimetiklerin lokal vazokonstriksiyonu bu yüzden dekonjestan etki sağlar.","p":23}]},{"baslik":"Alfa2 ve beta aktivasyonunun kardiyovasküler etkileri","bloklar":[{"t":"giris","x":"Alfa iki reseptör aktivasyonunda klonidin gibi seçici alfa iki agonistleri, sempatik aktiviteyi azaltmak için merkezi sinir sisteminde etki eder.","p":24},{"t":"madde","sv":1,"x":"Alfa iki adrenoseptörleri damar sisteminde de bulunur ve aktivasyonları vazokonstriksiyona yol açar.","p":24},{"t":"aciklama","x":"Bu etki alfa iki agonistleri lokal olarak, hızlı intravenöz enjeksiyonla ya da çok yüksek oral dozlarda verildiğinde görülür.","p":24},{"t":"madde","sv":2,"x":"Sistemik yolla verildiklerinde bu damar etkisi, sempatik tonusu ve kan basıncını baskılayan santral alfa iki etkisiyle gizlenir.","p":24},{"t":"aciklama","x":"Bu nedenle alfa iki agonistleri hipertansiyon tedavisinde, sempatik tonusu baskılayan ilaçlar, yani sempatolitikler olarak kullanılır.","p":24},{"t":"terim","ad":"Hipertansiyon","tanim":"Sistemik arter kan basıncının sürekli yüksek seyretmesidir; uzun vadede kalpte hipertrofi, böbrekte nefroskleroz ve damar duvarında hasara yol açar.","p":24},{"t":"madde","sv":2,"x":"Bu bilgi çıkmış sorularda soruldu.","p":24},{"t":"madde","sv":1,"x":"Beta reseptör aktivasyonunun kardiyovasküler etkileri hem beta bir hem de beta iki reseptörlerin aktivasyonuyla ortaya çıkar.","p":25},{"t":"madde","sv":2,"x":"İzoproterenol selektif olmayan bir beta agonisttir ve hem beta bir hem de beta iki reseptörlerini aktive eder.","p":25},{"t":"madde","sv":2,"x":"Kalpteki beta bir uyarımı kontraktiliteyi artırır ve kalp hızını artıran sinüs düğümünü doğrudan aktive ederek kardiyak debiyi yükseltir.","p":25},{"t":"madde","sv":2,"x":"Beta iki reseptörlerinin aktivasyonu periferik direnci düşürür ve bazı damar yataklarında vazodilatasyon yapar.","p":25},{"t":"madde","sv":2,"x":"Kalp üzerindeki doğrudan etkileri çoğunlukla beta bir belirler, ancak beta iki ve daha az oranda alfa reseptörler de özellikle kalp yetmezliğinde bu etkilerde rol alır.","p":25},{"t":"terim","ad":"Kalp yetmezliği","tanim":"Kalbin yeterli debiyi sağlayamaması sonucu venöz sistemde kan birikimi, ödem ve organlarda pasif konjesyonla seyreden tablodur; ders notlarında hipertrofinin son aşaması ve ödem nedeni olarak işlenir.","p":25},{"t":"madde","sv":1,"x":"Dobutamin prototipik beta bir seçici agonisttir.","p":26},{"t":"madde","sv":2,"x":"Kalpteki beta bir aktivasyonu kardiyak hücrelerde kalsiyum akışını artırır.","p":26},{"t":"madde","sv":2,"x":"Sinüs düğümündeki beta bir aktivasyonu pacemaker aktivitesini ve kalp hızını artırır; buna pozitif kronotropik etki denir.","p":26},{"t":"madde","sv":2,"x":"Atriyoventriküler düğümde beta bir uyarımı iletim hızını artırır, bu pozitif dromotropik etkidir, ve refrakter periyodu kısaltır.","p":26},{"t":"madde","sv":2,"x":"Beta bir aktivasyonu ayrıca kendiliğinden kasılma gücünü artırır, bu pozitif inotropik etkidir, ve gevşemeyi hızlandırır.","p":26},{"t":"madde","sv":2,"x":"Katekolaminlerle kalbin fizyolojik uyarılması koroner kan akımını artırır.","p":26},{"t":"madde","sv":2,"x":"İnsan kalbinde beta üç adrenoseptör ifadesi saptanmıştır ve hastalık durumlarında artar.","p":26}]},{"baslik":"Dopamin reseptör aktivasyonu ve dozlara bağlı etkileri","bloklar":[{"t":"giris","x":"Dopamin reseptör aktivasyonunda damar etkisi şöyledir: intravenöz dopamin, D bir reseptörleri aracılığıyla renal, splanik, koroner ve serebral damarlarda vazodilatasyon yapar.","p":27},{"t":"madde","sv":1,"x":"Renal damarlarda D bir aktivasyonu natriüreze de neden olabilir.","p":27},{"t":"madde","sv":2,"x":"Dopaminin böbrek etkisinden klinikte, oligüri yani anormal az idrar çıkışında böbrek perfüzyonunu düzeltmek için yararlanılır.","p":27},{"t":"terim","ad":"Oligüri","tanim":"Erişkin bir bireyde idrar çıkışının 24 saatte 400 mL'nin (<0.5 mL/kg/saat) altına inmesi; şokta renal hipoperfüzyonun en erken klinik işaretidir.","p":27},{"t":"madde","sv":2,"x":"Presinaptik D iki reseptörlerinin aktivasyonu noradrenalin salınmasını azaltır, ancak bunun dopaminin kardiyovasküler etkilerine katkısı belirsizdir.","p":27},{"t":"madde","sv":2,"x":"Dopamin kalpteki beta bir reseptörlerini de aktive eder ve düşük dozlarda periferik direnç azalabilir.","p":27},{"t":"terim","ad":"Düşük","tanim":"Gebeliğin fetüsün yaşayabilirlik sınırına (20–24. hafta ya da 500 g) ulaşmadan spontan olarak sonlanması; düşük.","p":27},{"t":"madde","sv":1,"x":"Dopaminin yüksek infüzyon hızlarında alfa reseptörleri aktive olur ve renal damar yatağı dahil vazokonstriksiyon gelişir.","p":28},{"t":"madde","sv":2,"x":"Sonuç olarak yüksek hızda dopamin infüzyonu adrenalinin etkilerini taklit edebilir.","p":28},{"t":"madde","sv":2,"x":"Kalp dışı etkilerde adrenoseptörler neredeyse tüm organ sistemlerinde bulunur.","p":28},{"t":"madde","sv":2,"x":"Bronş düz kasındaki beta iki reseptörlerinin aktivasyonu bronkodilatasyona yol açar; bu yüzden beta iki agonistleri astım tedavisinde önemlidir.","p":28},{"t":"madde","sv":2,"x":"Gözde irisin radyal pupiller dilatör kasında alfa reseptörler bulunur; fenilefrin gibi ilaçlar bunları aktive ederek midriyaz yapar.","p":28},{"t":"aciklama","x":"Bu bilgi çıkmış sorularda soruldu.","p":28}]},{"baslik":"Sempatomimetiklerin kalp dışı etkileri (göz, bronş, genitoüriner, bezler)","bloklar":[{"t":"giris","x":"Alfa iki agonistleri gözde aköz hümörün dışa akışını artırır ve klinikte göz içi basıncını düşürmek için kullanılabilir.","p":29},{"t":"madde","sv":1,"x":"Beta agonistlerin etkisi azdır, ancak beta antagonistleri aköz hümör üretimini azaltır ve glokom tedavisinde kullanılır.","p":29},{"t":"madde","sv":2,"x":"Genitoüriner organlarda mesane tabanında, üretra sfinkterinde ve prostatta kasılmayı sağlayan alfa reseptörleri bulunur; bu kasılma idrar tutmayı sağlar.","p":29},{"t":"madde","sv":2,"x":"Mesane tabanı ve prostat kasılmasında rol alan spesifik alfa bir alt tipi belirgin değildir, ancak alfa bir A önemli bir role sahip olabilir.","p":29},{"t":"aciklama","x":"Bu etki, alfa bir agonisti midodrin kullanımında istenmeyen etki olarak idrar retansiyonunun neden görülebildiğini açıklar.","p":29},{"t":"madde","sv":1,"x":"Duktus deferens, seminal veziküller ve prostatta alfa reseptör aktivasyonu normal ejakülasyonda rol alır.","p":30},{"t":"madde","sv":2,"x":"Ejakülasyondan sonra erektil dokuların gevşemesi de sempatik sinirlerden salınan noradrenalinle olur.","p":30},{"t":"madde","sv":2,"x":"Tükürük bezleri amilaz ve su salgısını düzenleyen adrenoseptörler taşır; klonidin gibi alfa iki agonistleri ise kuru ağız yapar.","p":30},{"t":"terim","ad":"Klonidin","tanim":"Noradrenalinin α2 reseptörünün agonistidir (Tablo 21-2); presinaptik Ca2+ kondüktansını azaltır, K+ kondüktansını artırır.","p":30},{"t":"madde","sv":2,"x":"Apokrin ter bezleri adrenoseptör uyarıcılarına terleme artışıyla yanıt verir.","p":30},{"t":"madde","sv":2,"x":"Bunlar genellikle psikolojik stresle ilişkili, termoregülatör olmayan apokrin bezlerdir.","p":30}]},{"baslik":"Metabolik, endokrin ve MSS etkileri","bloklar":[{"t":"giris","x":"Metabolik etkilerde yağ hücrelerindeki beta üç adrenoseptörlerin aktivasyonu lipolizi artırır ve kana serbest yağ asidi ile gliserol salınımı artar.","p":31},{"t":"madde","sv":1,"x":"Sempatomimetik ilaçlar karaciğerde glikojenolizi artırarak dolaşıma daha fazla glukoz salar.","p":31},{"t":"madde","sv":2,"x":"İnsan karaciğerinde katekolaminlerin etkilerine daha çok beta iki reseptörleri aracılık eder, ancak alfa bir reseptörleri de rol alıyor olabilir.","p":31},{"t":"madde","sv":2,"x":"Yüksek konsantrasyonlarda katekolaminler metabolik asidoza da yol açabilir.","p":31},{"t":"madde","sv":1,"x":"Endojen adrenalin ya da sempatomimetik ilaçlarla beta iki adrenoseptörlerin aktivasyonu hücre içine potasyum alımını artırır ve hücre dışı potasyum düşer.","p":32},{"t":"tablo","bas":"","basliklar":["Durum","Bulgu"],"satirlar":[["Bu nedenle stres sırasında","plazma potasyumu düşer"],["egzersiz sırasında","plazma potasyumunun yükselmesi önlenir"]],"x":"Bu nedenle stres sırasında plazma potasyumu düşer, egzersiz sırasında ise plazma potasyumunun yükselmesi önlenir.","p":32},{"t":"madde","sv":2,"x":"Bu reseptörlerin blokajı egzersizde oluşan plazma potasyum yüksekliğini daha da şiddetlendirebilir.","p":32},{"t":"madde","sv":2,"x":"Bazı durumlarda hiperkalemi tedavisinde adrenalin kullanılır.","p":32},{"t":"terim","ad":"Hiperkalemi","tanim":"Kanda potasyum düzeyinin yüksek olması.","p":32},{"t":"madde","sv":1,"x":"Pankreas adacıklarında beta reseptörler insülin salınımını artırma, alfa iki reseptörler azaltma eğilimindedir.","p":33},{"t":"madde","sv":2,"x":"Yine de insülin salınımının en önemli düzenleyicisi plazma glukoz konsantrasyonudur.","p":33},{"t":"madde","sv":2,"x":"Renin salınımı beta bir reseptörlerle uyarılır ve alfa iki reseptörlerle inhibe edilir.","p":33},{"t":"madde","sv":2,"x":"Adrenoseptörler ayrıca paratiroid hormonu, kalsitonin, tiroksin ve gastrin salınımını düzenler.","p":33},{"t":"madde","sv":2,"x":"Yüksek konsantrasyonlarda adrenalin, sekestre olmuş beyaz kan hücrelerinin dolaşıma katılmasını sağlar ve lökositoza yol açar.","p":33},{"t":"madde","sv":1,"x":"Merkezi sinir sistemi etkilerinde sempatomimetiklerin etkisi, kan-beyin bariyerini geçme yeteneklerine göre büyük ölçüde değişir.","p":34},{"t":"madde","sv":2,"x":"Katekolaminler bu bariyerden neredeyse tamamen dışarıda tutulur; öznel em es es etkileri ancak yüksek infüzyon hızlarında görülür.","p":34},{"t":"aciklama","x":"Bu etkiler sinirlilikten adrenalin hücumu hissine ya da yaklaşan bir felaket hissine kadar değişir.","p":34},{"t":"madde","sv":2,"x":"Beta adrenoseptörlerin taşikardi ve tremor gibi periferik etkileri anksiyetenin somatik belirtilerine benzer.","p":34}]},{"baslik":"Endojen katekolaminler: adrenalin, noradrenalin, dopamin","bloklar":[{"t":"giris","x":"Belirli sempatomimetik ilaçlara endojen katekolaminlerden başlanır; adrenalin hem alfa hem beta reseptörlere agonisttir.","p":35},{"t":"madde","sv":1,"x":"Adrenalin bu nedenle çok güçlü bir vazokonstriktör ve kardiyak uyarandır.","p":35},{"t":"madde","sv":2,"x":"Adrenalin sonrası sistolik kan basıncı artışı, kalpteki pozitif inotropik ve kronotropik etkilerine, ağırlıklı beta bir, ve birçok damar yatağındaki vazokonstriksiyona, alfa, bağlıdır.","p":35},{"t":"madde","sv":2,"x":"Adrenalin ayrıca iskelet kası damarlarındaki beta iki reseptörleri aktive ederek bu damarları genişletir.","p":35},{"t":"madde","sv":1,"x":"Adrenalin enjeksiyonunda bazen görülen diyastolik basınç düşüşü, aslında toplam periferik direncin düşmüş olmasıyla açıklanır.","p":36},{"t":"madde","sv":2,"x":"Egzersiz sırasında kan akışının artmasında iskelet kasındaki beta iki reseptörlerinin aktivasyonunun payı vardır.","p":36},{"t":"madde","sv":2,"x":"Noradrenalin, norepinefrin, hem alfa bir hem alfa iki reseptörlere agonisttir.","p":36},{"t":"madde","sv":2,"x":"Noradrenalin beta bir reseptörleri de adrenalin kadar güçle aktive eder, ama beta iki reseptörler üzerindeki etkisi düşüktür.","p":36},{"t":"aciklama","x":"Bu nedenle noradrenalin periferik direnci, diyastolik ve sistolik kan basıncını artırır.","p":36},{"t":"madde","sv":1,"x":"Dopamin noradrenalin sentezinde öncül maddedir ve endojen dopamin sodyum atılımının ve böbrek işlevinin düzenlenmesinde daha önemli etkilere sahip olabilir.","p":37},{"t":"madde","sv":2,"x":"Bazal gangliyonlarda dopamin eksikliği, öncülü levodopa ile tedavi edilen Parkinson hastalığına yol açar.","p":37},{"t":"terim","ad":"Levodopa","tanim":"Dopaminin öncüsüdür; amino asit taşıyıcılarını kullanarak kan-beyin bariyerini geçer ve beyinde dopamine dönüşür. Parkinson hastalığında oral yoldan verilir.","p":37},{"t":"madde","sv":2,"x":"Dopamin reseptörleri antipsikotik ilaçların da hedefidir.","p":37},{"t":"madde","sv":2,"x":"Direkt etkili sempatomimetiklerden fenilefrin saf bir alfa bir agonistidir.","p":37},{"t":"madde","sv":2,"x":"Fenilefrin katekol türevi olmadığı için ka o em te ile inaktive edilmez ve etki süresi katekolaminlere göre daha uzundur.","p":37},{"t":"madde","sv":2,"x":"Fenilefrin güçlü bir midriyatik ve dekonjestandır ve kan basıncını yükseltmek için de kullanılabilir.","p":37}]},{"baslik":"Direkt etkili alfa1 agonistleri: fenilefrin, midodrin, metoksamin","bloklar":[{"t":"giris","x":"Midodrin, enzimatik olarak seçici alfa bir agonisti olan desglimidodrine hidrolize edilen bir ön ilaçtır.","p":38},{"t":"madde","sv":1,"x":"Midodrin uygulandıktan yaklaşık bir saat sonra desglimidodrin doruk konsantrasyonlarına ulaşır.","p":38},{"t":"madde","sv":2,"x":"Midodrinin temel endikasyonu, otonom sinir sistemi işlevinin bozulmasına bağlı ortostatik hipotansiyon tedavisidir.","p":38},{"t":"madde","sv":2,"x":"Midodrin hasta ayağa kalktığında görülen kan basıncı düşüşünü azaltmada etkilidir, ancak hasta yatarken hipertansiyona yol açabilir.","p":38},{"t":"madde","sv":2,"x":"Metoksamin farmakolojik olarak fenilefrin gibi davranır, çünkü temel olarak direkt etkili bir alfa bir agonistidir.","p":38},{"t":"madde","sv":2,"x":"Metoksamin parenteral kullanıma uygundur, ancak klinik uygulamaları azdır ve hipotansif durumlarla sınırlıdır.","p":38}]},{"baslik":"Alfa2 agonistleri ve topikal dekonjestanlar","bloklar":[{"t":"giris","x":"Alfa iki selektif agonistler, santral sinir sistemindeki etkileriyle kan basıncını düşürür, ancak doğrudan damara verilirse vazokonstriksiyon yapabilir.","p":39},{"t":"madde","sv":1,"x":"Klonidin, metildopa, guanfasin ve guanabenz hipertansiyon tedavisinde kullanılır.","p":39},{"t":"terim","ad":"Metildopa","tanim":"L-dopanın analoğu antihipertansif; etkisi alfa-metil norepinefrin veya alfa-metil dopamin ile santral alfa adrenoreseptörlerin uyarılmasına bağlıdır. Periferik vasküler direnci düşürür ve gebelikte hipertansiyon için kullanılır.","p":39},{"t":"madde","sv":2,"x":"Sedasyon bu ilaçların bilinen bir yan etkisidir.","p":39},{"t":"madde","sv":2,"x":"Deksmedetomidinin başlıca endikasyonu, yoğun bakımda entübe edilen ve mekanik ventilasyon uygulanan hastalarda başlangıç sedasyonu sağlamaktır.","p":39},{"t":"madde","sv":2,"x":"Deksmedetomidin ayrıca ağrı kontrolünde opioid gereksinimini azaltır.","p":39},{"t":"terim","ad":"Deksmedetomidin","tanim":"Yüksek derecede selektif α2 adrenerjik agonist, hipnotik ve omurilik düzeyinde analjezik ilaçtır.","p":39},{"t":"madde","sv":2,"x":"Tizanidin santral etkili bir kas gevşetici olarak kullanılır.","p":39},{"t":"aciklama","x":"Bu bilgi çıkmış sorularda soruldu.","p":39},{"t":"madde","sv":1,"x":"Oksimetazolin ve ksilometazolin direkt etkili alfa agonistleridir.","p":40},{"t":"aciklama","x":"Bu ilaçlar burun mukozasında vazokonstriksiyon yaptıkları için topikal dekonjestan olarak kullanılır.","p":40},{"t":"madde","sv":2,"x":"İzoproterenol, izoprenalin, çok güçlü bir beta reseptör agonistidir ve alfa reseptörler üzerindeki etkisi azdır.","p":40},{"t":"madde","sv":2,"x":"İzoproterenol pozitif kronotropik ve inotropik etkilere sahiptir ve neredeyse yalnız beta reseptörleri aktive ettiği için güçlü bir vazodilatördür.","p":40},{"t":"madde","sv":2,"x":"Beta selektif agonistler önemlidir, çünkü beta bir ve beta iki etkileri tam olmasa da birbirinden ayrılabilir ve bu, bazı kullanımlarda yan etkileri azaltmaya yeter.","p":40}]},{"baslik":"Beta agonistleri: izoproterenol, dobutamin, beta2 selektifler","bloklar":[{"t":"giris","x":"Dobutamin başlangıçta kısmen beta bir selektif bir ajan sayılmıştır, ancak etkileri daha karmaşıktır.","p":41},{"t":"madde","sv":1,"x":"Dobutaminin kimyasal yapısı dopamine benzer ve etkilerine daha çok alfa ve beta reseptörlerin aktivasyonu aracılık eder.","p":41},{"t":"madde","sv":2,"x":"Dobutaminin pozitif inotropik etkisi, ağırlıklı olarak beta aktivitesine sahip izomerden kaynaklanır.","p":41},{"t":"madde","sv":2,"x":"Dobutaminin izoproterenole göre kronotropik etkisine kıyasla inotropik etkisi nispeten fazladır.","p":41},{"t":"madde","sv":2,"x":"Terbutalin, albuterol, yani salbutamol, metaproterenol, salmeterol, formoterol ve indakaterol gibi beta iki selektif ajanlar astım tedavisinde önemlidir.","p":41},{"t":"madde","sv":2,"x":"Başka bir kullanım alanı, ritodrinle erken doğumda uterusu gevşetmektir.","p":41}]},{"baslik":"Karma etkili sempatomimetikler: efedrin ve psödoefedrin","bloklar":[{"t":"giris","x":"Karma etkili sempatomimetikler hem direkt hem indirekt etki gösterir; bunların başında efedrin gelir.","p":42},{"t":"madde","sv":1,"x":"Efedrin çeşitli bitkilerde bulunur ve yaygın kullanılan bitkisel bir ilaç olan Ephedra içinde yer alır.","p":42},{"t":"madde","sv":2,"x":"Efedrinin biyoyararlanımı yüksektir ve saatler süren nispeten uzun bir etki süresi vardır.","p":42},{"t":"madde","sv":2,"x":"Efedrin beta reseptörleri aktive edebildiği için eskiden astımda kullanılmıştır ve santral sinir sistemine girdiği için hafif uyarıcıdır.","p":42},{"t":"terim","ad":"Santral sinir sistemi","tanim":"Santral sinir sistemi; gerilim tipi başağrısında ağrı modülasyonu bozulur.","p":42},{"t":"madde","sv":2,"x":"Efedrinin enantiyomerlerinden biri olan psödoefedrin, reçetesiz satılan birçok dekonjestan karışımda bulunur.","p":42},{"t":"madde","sv":1,"x":"Psödoefedrin metamfetaminin yasa dışı üretiminde öncül madde olarak kullanıldığı için satışı kısıtlanmıştır.","p":43},{"t":"madde","sv":2,"x":"İndirekt etkili sempatomimetikler iki farklı mekanizmadan birine sahip olabilir.","p":43},{"t":"sirali","bas":"","ogeler":["Birinci mekanizmada ilaç sempatik sinir uçlarına girer ve depolanmış katekolamin yapılı transmiteri yerinden boşaltır.","İkinci mekanizmada ilaç en a te'ın işlevini bozarak salınmış transmiterlerin geri alımını inhibe eder."],"p":43},{"t":"aciklama","x":"Bu ilaçlara amfetamin benzeri ya da yer değiştirici ilaçlar denir.","p":43}]},{"baslik":"İndirekt etkili sempatomimetikler: amfetamin ve benzerleri","bloklar":[{"t":"giris","x":"Amfetamin benzerlerinde amfetamin, genellikle merkezi sinir sistemi uyarıcısı olarak kullanımı ve suistimali nedeniyle önemlidir.","p":44},{"t":"madde","sv":1,"x":"Amfetaminin farmakokinetiği efedrine benzer, ancak amfetamin santral sinir sistemine daha kolay girer ve ruh hali, uyanıklık ve iştah üzerinde belirgin etki gösterir.","p":44},{"t":"madde","sv":2,"x":"Amfetaminin etkilerine noradrenalin ve belli bir dereceye kadar dopamin salınımı aracılık eder.","p":44},{"t":"madde","sv":2,"x":"Metamfetamin, en metilamfetamin, amfetamine çok benzer, ancak santral etkilerinin periferik etkilerine oranı daha da yüksektir.","p":44},{"t":"madde","sv":1,"x":"Metilfenidat, temel farmakolojik etkileri ve suistimal potansiyeli amfetaminlere benzeyen bir amfetamin türevidir.","p":45},{"t":"madde","sv":2,"x":"Metilfenidat bazı çocuklarda dikkat eksikliği hiperaktivite bozukluğunda etkili olabilir.","p":45},{"t":"madde","sv":2,"x":"Modafinil ve armodafinil kimyasal yapı, nörokimyasal profil ve davranışsal etkiler bakımından amfetaminden farklı psikostimülanlardır ve etki mekanizmaları tam bilinmez.","p":45},{"t":"madde","sv":2,"x":"Modafinil ve armodafinil hem noradrenalin hem dopamin transportörlerini inhibe eder; serotonin ve glutamatın sinaptik düzeyini artırır, gaba düzeyini düşürür.","p":45},{"t":"terim","ad":"Serotonin","tanim":"Trombositler ve bazı nöroendokrin hücrelerden kaynaklanan, vazokonstriksiyonun baskın olduğu vazoaktif amindir.","p":45}]},{"baslik":"Tiramin ve MAO inhibitörü etkileşimi","bloklar":[{"t":"giris","x":"Tiramin vücutta tirozin metabolizmasının yan ürünüdür.","p":46},{"t":"madde","sv":1,"x":"Tiramin proteinden zengin besinlerde fermantasyon sırasında tirozinin dekarboksilasyonuyla yüksek miktarlarda oluşur; Tablo dokuz beş'te bira, eski peynir (özellikle çedar, gravyer ve rokfor), tavuk karaciğeri, fermente sosis, tütsülenmiş veya salamura balık ve bira mayası sayılır, kırmızı şarapta ise miktar azdır (sıfır ile üç miligram), tablo notuna göre her zaman tehlikeli miktarda tiramin yalnız peynir, sosis, salamura balık ve bira mayasında bulunur.","p":46},{"t":"madde","sv":1,"x":"Tiramin karaciğerde em a o tarafından hemen metabolize edilir ve çok yüksek ilk geçiş etkisi nedeniyle ağızdan alınınca normalde inaktiftir.","p":47},{"t":"madde","sv":2,"x":"Parenteral verilirse tiramin, depolanmış katekolaminlerin salınmasıyla indirekt sempatomimetik etki gösterir.","p":47},{"t":"aciklama","x":"Bu yüzden tiraminin etki spektrumu noradrenaline benzer.","p":47},{"t":"madde","sv":2,"x":"Em a o inhibitörleriyle, özellikle em a o a izoformunun inhibitörleriyle tedavi edilen hastalarda tiraminin etkileri büyük ölçüde şiddetlenir ve kan basıncında belirgin artışa yol açabilir.","p":47}]},{"baslik":"Katekolamin geri alım inhibitörleri ve kokain","bloklar":[{"t":"giris","x":"Katekolamin geri alım inhibitörleri noradrenalin, dopamin ve serotonin amin transportörlerini inhibe eden, klinikte kullanılan birçok ilacı kapsar.","p":48},{"t":"madde","sv":1,"x":"Birçok antidepresan, özellikle eski trisiklik antidepresanlar, noradrenalin ve serotonin geri alımını farklı derecelerde inhibe edebilir.","p":48},{"t":"madde","sv":2,"x":"Atomoksetin noradrenalin geri alım transportörünün selektif inhibitörüdür; etkisi noradrenerjik sinapslarda noradrenalin düzeyinin artmasına bağlıdır ve dikkat eksikliği bozukluklarında kullanılır.","p":48},{"t":"madde","sv":2,"x":"Reboksetin atomoksetine benzer özelliktedir, ancak esas olarak majör depresyon bozukluğu için kullanılır.","p":48},{"t":"madde","sv":2,"x":"Sibutramin serotonin ve noradrenalin geri alım inhibitörüdür ve başlangıçta obezitenin uzun süreli tedavisi için iştah kesici olarak onaylanmıştır.","p":48},{"t":"madde","sv":1,"x":"Duloksetin dengeli serotonin ve noradrenalin geri alım inhibitörü etkisi olan, yaygın kullanılan bir antidepresandır.","p":49},{"t":"madde","sv":2,"x":"Duloksetin ve bir diğer serotonin-noradrenalin transportör blokörü olan milnasipran, fibromiyalji ağrısının tedavisi için onay almıştır.","p":49},{"t":"madde","sv":2,"x":"Kokain, noradrenerjik sinapslarda geri alımın inhibisyonuna bağlı periferik sempatomimetik etkisi olan bir lokal anesteziktir.","p":49},{"t":"madde","sv":2,"x":"Kokain merkezi sinir sistemine kolayca girer ve amfetamine göre daha kısa süren, daha şiddetli amfetamin benzeri psikolojik etki yapar.","p":49},{"t":"madde","sv":2,"x":"Kokainin merkezi sinir sistemindeki başlıca etkisi, beynin haz merkezlerindeki nöronlara dopamin geri alımını inhibe etmesidir.","p":49}]},{"baslik":"Dopamin agonistleri ve akut hipotansiyon/şok tedavisi","bloklar":[{"t":"giris","x":"Dopamin agonistleri başlığında, vücutta dopamine dönüşen levodopa ve santral etkili dopamin agonistleri Parkinson hastalığı ve prolaktinemi tedavisinde büyük öneme sahiptir.","p":50},{"t":"madde","sv":1,"x":"Fenoldopam bazı damar yataklarında seçici periferik vazodilatasyon yapan bir D bir reseptör agonistidir.","p":50},{"t":"madde","sv":2,"x":"Fenoldopamın başlıca endikasyonu ağır hipertansiyonun intravenöz tedavisidir.","p":50},{"t":"madde","sv":2,"x":"Sempatomimetiklerin tedavi amaçlı kullanımlarında sempatik sistemin kan basıncı kontrolündeki önemi nedeniyle başlıca alanlardan biri kardiyovasküler durumlardır.","p":50},{"t":"madde","sv":1,"x":"Akut hipotansiyon tedavisinde nedenler şiddetli hemoraji, kan hacminin azalması, nörolojik hastalık veya kazalar, antihipertansiflerin yüksek dozu ya da yan etkileri ve enfeksiyondur.","p":51},{"t":"terim","ad":"Hemoraji","tanim":"Kanın damarlardan dokuya, vücut boşluklarına veya dış ortama sızması; nedenleri travma, ateroskleroz, vaskülit, damarda tümör erozyonu ve hemostaz bozukluklarıdır.","p":51},{"t":"madde","sv":2,"x":"Serebral, renal ve kardiyak kanlanma korunuyorsa hipotansiyonun kendisi genellikle doğrudan tedavi gerektirmez.","p":51},{"t":"madde","sv":2,"x":"Asıl sorun saptanıp tedavi edilene dek hasta yatar pozisyona alınır ve yeterli sıvı hacmi sağlanır.","p":51},{"t":"madde","sv":2,"x":"Hastaya acil tehdit yoksa kan basıncını yükseltmek için sempatomimetik kullanmak morbiditeyi artırabilir.","p":51},{"t":"madde","sv":2,"x":"Hipotansif acil durumda ise sempatomimetikler serebral ve koroner kan akımını korumak için kullanılabilir.","p":51},{"t":"madde","sv":1,"x":"Uygun sıvı veya kan verildiğinde akut hipotansiyon tedavisi genellikle kısa sürer.","p":52},{"t":"madde","sv":2,"x":"Vazokonstriksiyon istenirse noradrenalin, fenilefrin ve metoksamin gibi direkt etkili alfa agonistleri kullanılır.","p":52},{"t":"madde","sv":2,"x":"Şok, hayati organların kanlanmasında önemli azalmaya ve çok sayıda sistemik etkiye yol açan karmaşık bir akut kardiyovasküler sendromdur.","p":52},{"t":"madde","sv":2,"x":"Şok genellikle hipotansiyon, mental durumda değişiklik, oligüri ve metabolik asidozla seyreder.","p":52},{"t":"madde","sv":2,"x":"Şoka yol açan başlıca üç mekanizma hipovolemi, kalp yetmezliği ve damar direncinin değişmesidir.","p":52},{"t":"madde","sv":2,"x":"Şok tedavisinin başlıca dayanağı volümün yerine konması ve altta yatan hastalığın tedavisidir.","p":52},{"t":"madde","sv":1,"x":"Şokta çoğu tipte refleks sempatik aktivasyonun aracılık ettiği şiddetli vazokonstriksiyon bulunur.","p":53},{"t":"madde","sv":2,"x":"Serebral, koroner ve renal kanlanmayı düzeltmek için periferik direnci artırmak yerine azaltmak daha yararlı olabilir.","p":53},{"t":"madde","sv":2,"x":"Kardiyojenik şok ve akut kalp yetmezliği genellikle şiddetli miyokard infarktüsüne bağlıdır ve prognozu kötüdür.","p":53},{"t":"terim","ad":"Kardiyojenik Şok","tanim":"Geniş miyokard enfarktüsü (>%40 sol ventrikül kaybı) veya aritmiler sonucu kalbin pompa fonksiyonunun çökmesiyle gelişen şok.","p":53},{"t":"madde","sv":2,"x":"Ileri ventrikül disfonksiyonunda dopamin veya dobutamin gibi pozitif inotropik ajanlar kalp yetmezliği semptomlarında kısa süreli rahatlama sağlayabilir.","p":53},{"t":"madde","sv":1,"x":"Dopamin ve dobutamin düşük ve orta dozlarda kardiyak debiyi artırabilir ve noradrenaline kıyasla daha az periferik vazokonstriksiyon yapar.","p":54},{"t":"madde","sv":2,"x":"İzoproterenol, dopamin ve dobutamine göre kalp hızını ve kalbin işini daha fazla artırır.","p":54},{"t":"madde","sv":2,"x":"Şok hastaları bu girişimlere yanıt vermeyebilir; o durumda kan basıncını korumak için vazokonstriktör kullanılır.","p":54},{"t":"madde","sv":2,"x":"Kronik ortostatik hipotansiyonda ayakta dururken yerçekimi venöz göllenmeye yol açar ve venöz dönüş azalır.","p":54},{"t":"madde","sv":2,"x":"Normalde refleks sempatik aktivasyonla kalp hızı artar, periferik arteriyel ve venöz vazokonstriksiyon olur ve kan basıncının düşmesi önlenir.","p":54}]},{"baslik":"Kronik ortostatik hipotansiyon, kardiyak ve lokal vazokonstriksiyon uygulamaları","bloklar":[{"t":"giris","x":"Kronik ortostatik hipotansiyon, kan basıncını düzenleyen otonomik reflekslerin bozulmasıyla gelişebilir.","p":55},{"t":"madde","sv":1,"x":"Nedenleri otonomik işlevi etkileyen ilaçlar, yani imipramin ve diğer trisiklik antidepresanlar, idrar retansiyonu için kullanılan alfa blokörler ve diüretiklerdir.","p":55},{"t":"terim","ad":"İmipramin","tanim":"Amitriptilin, desipramin, doksepin, amoksapin, imipramin, nortriptilin, protriptilin, trimipramin ve klomipramin.","p":55},{"t":"madde","sv":2,"x":"Periferik otonom disfonksiyona yol açan diyabet ve otonom sinir sisteminin primer dejeneratif bozuklukları da neden olur.","p":55},{"t":"terim","ad":"Diyabet","tanim":"İnsülin salınımı, insülin etkisi veya her ikisinin bozuk olduğu, kronik progresif hiperglisemi ile karakterize, böbrek, göz, sinir ve damarları etkileyen akut ve kronik komplikasyonlara yol açan metabolik hastalık.","p":55},{"t":"madde","sv":2,"x":"Tedavi yollarından biri periferik direnci artırmaktır ve bu amaçla alfa reseptörleri aktive eden ilaçlar kullanılabilir.","p":55},{"t":"madde","sv":2,"x":"Oral yolla etkili alfa bir agonisti midodrin bu endikasyonda sıklıkla kullanılır; oral efedrin ya da fenilefrin gibi diğer sempatomimetikler de denenebilir.","p":55},{"t":"madde","sv":1,"x":"Ortostatik hipotansiyon tedavisinde daha yeni bir yaklaşım, dopa dekarboksilaz tarafından norepinefrine dönüştürülen sentetik molekül droksidopadır.","p":56},{"t":"madde","sv":2,"x":"Parkinson tedavisinde levodopayı dopamine çeviren enzim de budur ve droksidopa ortostatik hipotansiyon tedavisi için onaylanmıştır.","p":56},{"t":"madde","sv":2,"x":"Kardiyak uygulamalarda adrenalin kalp durması sonrası resüsitasyon sırasında kullanılır.","p":56},{"t":"madde","sv":2,"x":"İzoproterenol ve adrenalin gibi katekolaminler tam kalp bloğu ve kardiyak arrestin geçici acil tedavisinde kullanılır.","p":56},{"t":"madde","sv":2,"x":"Adrenalin, kan akımını koroner damarlara ve beyne yeniden dağıtarak kardiyopulmoner resüsitasyon sırasında yararlı olabilir.","p":56},{"t":"madde","sv":1,"x":"Dobutamin enjeksiyonu farmakolojik bir kardiyak stres testi olarak kullanılır.","p":57},{"t":"madde","sv":2,"x":"Dobutamin miyokard kasılmasını güçlendirir ve koroner ile sistemik vazodilatasyon yapar.","p":57},{"t":"madde","sv":2,"x":"Lokal vazokonstriksiyon oluşturmak istendiğinde amaç, cerrahide hemostaz sağlamak, lokal anesteziklerin uygulandıkları yerin dışına yayılmasını azaltmak ve mukoz membran konjesyonunu azaltmaktır.","p":57},{"t":"terim","ad":"Hemostaz","tanim":"Damar zedelenmesi sonrasında kanamayı durdurmak amacıyla damar lümeninde fizyolojik, lokalize ve kontrollü pıhtı oluşumu ve ardından gelen doku onarımı süreci.","p":57},{"t":"madde","sv":2,"x":"Bu durumların hepsinde alfa reseptör aktivasyonu istenir; ajan, gereken maksimum etkiye, istenen süreye ve uygulama yoluna göre seçilir.","p":57},{"t":"madde","sv":1,"x":"Yüz, ağız ve nazofarinks cerrahilerinde etkin hemostaz için lokal olarak yüksek konsantrasyonda uygulanabilen etkili ilaçlar gerekir.","p":58},{"t":"madde","sv":2,"x":"Adrenalin genellikle burun kanaması için burun kompreslerinde ve gingivektomide dişeti iplerinde topikal uygulanır.","p":58},{"t":"madde","sv":2,"x":"Kokain bazen nazofarinks cerrahisinde kullanılır, çünkü hemostaz sağlayan bir etkiyle lokal anesteziyi birleştirir.","p":58},{"t":"madde","sv":2,"x":"Maksimum hemostaz ve lokal anestezi için kokain bazen adrenalinle karıştırılır.","p":58},{"t":"madde","sv":1,"x":"Lokal anestezik ilaca vazokonstriktör eklenmesinin amacı, infiltrasyonla yapılan sinir bloğunun süresini büyük ölçüde uzatmak ve lokal anesteziğin toplam dozunu azaltmaktır.","p":59},{"t":"aciklama","x":"Bu bilgi çıkmış sorularda soruldu.","p":59},{"t":"madde","sv":2,"x":"Bu amaçla yüz binde bir veya iki yüz binde bir oranında epinefrin, adrenalin, tercih edilen ajandır; noradrenalin, fenilefrin ve diğer alfa agonistleri de kullanılır.","p":59},{"t":"madde","sv":2,"x":"Kalp ve periferik damarlarda sistemik etkiler lokal uygulamayla bile ortaya çıkabilir, ancak genellikle çok azdır.","p":59},{"t":"madde","sv":2,"x":"İskemik nekroz korkusu nedeniyle parmak, burun ve kulak gibi uç organ damar yataklarında lokal anesteziyle birlikte adrenalin kullanılması önerilmez.","p":59}]},{"baslik":"Dekonjestanlar ve pulmoner uygulamalar","bloklar":[{"t":"giris","x":"Mukoz membran dekonjestanları, burun mukozasının hacmini küçülterek saman nezlesi ve daha az oranda soğuk algınlığındaki rahatsızlığı azaltan alfa agonistleridir.","p":60},{"t":"aciklama","x":"Bu etkilere alfa bir reseptörleri aracılık ediyor olabilir; ancak bu ilaçların kullanımından sonra rebound hiperemi gelişebilir.","p":60},{"t":"terim","ad":"Hiperemi","tanim":"Her ikisi de bir dokudaki kan hacminin artışıdır, ancak mekanizmaları farklıdır: hiperemi arteriyol ve kapillerlerin aktif genişlemesiyle arteriyel kan akımının arttığı aktif süreç (ör. egzersizde kas), konjesyon ise pasif süreçtir.","p":60},{"t":"madde","sv":1,"x":"Damar kasılmasında alfa iki reseptörlerin aktivasyonu da rol alabilir ve nazal dekonjestan spreylerde sıklıkla fenilefrin kullanılır.","p":60},{"t":"madde","sv":2,"x":"Efedrin ya da izomerlerinden psödoefedrin gibi ajanlar oral verilince daha uzun etki süresi elde edilir.","p":60},{"t":"madde","sv":2,"x":"Uzun etkili topikal dekonjestanlar ksilometazolin ve oksimetazolindir.","p":60},{"t":"madde","sv":1,"x":"Pulmoner uygulamalar, sempatomimetiklerin en önemli kullanım alanlarından biri olan bronşiyal astım ve kronik obstrüktif akciğer hastalığı yani koah tedavisini kapsar.","p":61},{"t":"aciklama","x":"Bu amaçla albuterol, yani salbutamol, terbutalin ve metaproterenol gibi beta iki selektif ilaçlar kullanılır.","p":61},{"t":"madde","sv":2,"x":"Kısa etkili preparatlar yalnız astım semptomlarının akut tedavisinde geçici olarak kullanılabilir.","p":61},{"t":"madde","sv":2,"x":"Erişkinlerde kronik astım tedavisinde uzun etkili beta iki agonistleri yalnız steroidlere ek olarak kullanılmalıdır, çünkü tek başına kullanılırsa morbiditeyi artırabilir.","p":61},{"t":"madde","sv":2,"x":"Uzun etkili beta iki agonistleri koah'ta da kullanılır; ultra uzun etkili indakaterol, olodaterol ve vilanterol günde bir kez kullanım için ef de a onayı almıştır.","p":61}]},{"baslik":"Anafilaksi ve göz uygulamaları","bloklar":[{"t":"giris","x":"Anafilaksi, yani anafilaktik şok ve erken tip I i ge e aracılı reaksiyonlar, hem solunum hem kalp damar sistemini etkiler.","p":62},{"t":"madde","sv":1,"x":"Bronkospazm, mukoz membran konjesyonu, anjiyoödem ve şiddetli hipotansiyon genellikle parenteral adrenalin uygulamasına hızlı yanıt verir.","p":62},{"t":"madde","sv":2,"x":"Adrenalin dozu olarak bin de bir adrenalin solüsyonundan sıfır virgül üç ile sıfır virgül beş mililitre verilir.","p":62},{"t":"madde","sv":2,"x":"Hipotansif hastalarda cilt kan akımı ve deri altı enjeksiyondan sonraki emilim öngörülemediğinden tercih edilen yol intramüsküler enjeksiyon olabilir.","p":62},{"t":"madde","sv":2,"x":"Kardiyovasküler işlevi bozulan bazı hastalarda intravenöz adrenalin gerekebilir.","p":62},{"t":"madde","sv":1,"x":"Adrenalinin alfa, beta bir ve beta iki reseptörlerini aktive etmesi, anafilaksinin altında yatan patofizyolojik olayların geri döndürülmesinde önemli olabilir.","p":63},{"t":"madde","sv":2,"x":"Böcek ısırığı duyarlılığı, şiddetli besin alerjisi ya da diğer anafilaksi riski taşıyan hastaların adrenalini bir otoenjektör içinde yanlarında taşıması önerilir.","p":63},{"t":"madde","sv":2,"x":"Göz uygulamalarında fenilefrin retina muayenesini kolaylaştırmak için sık kullanılan etkili bir midriyatiktir.","p":63},{"t":"madde","sv":2,"x":"Fenilefrin ayrıca hafif alerjik kızarıklık ve konjonktival kaşıntı için dekonjestan olarak da kullanılır.","p":63},{"t":"madde","sv":1,"x":"Göz damlası olarak sempatomimetikler Horner sendromundaki lezyonun yerini belirlemek için de kullanılabilir.","p":64},{"t":"madde","sv":2,"x":"Glokom, çeşitli sempatomimetiklere ve sempatoplejik ilaçlara yanıt verir.","p":64},{"t":"madde","sv":2,"x":"Apraklonidin ve brimonidin göz içi basıncını azaltan alfa iki selektif agonistlerdir ve beta bloke edici timolol glokom tedavisinde kullanım için onaylıdır.","p":64},{"t":"madde","sv":2,"x":"Genitoüriner uygulamalarda beta iki selektif ajanlar gebe uterusu gevşetir; ritodrin, terbutalin ve benzerleri erken doğumu engellemek için kullanılır.","p":64},{"t":"madde","sv":2,"x":"Amaç, fetusun yeterince olgunlaşabilmesi için doğumu yeterince geciktirmektir.","p":64}]},{"baslik":"Genitoüriner, MSS ve diğer klinik uygulamalar","bloklar":[{"t":"giris","x":"Ritodrin ve terbutalin gibi beta iki agonistleri doğumu birkaç gün erteleyebilir ve bu gecikme, yenidoğan respiratuar distres sendromu görülme sıklığını azaltan kortikosteroidlerin uygulanması için zaman tanır.","p":65},{"t":"madde","sv":1,"x":"Stres inkontinansında oral sempatomimetik tedavi bazen etkilidir; efedrin ya da psödoefedrin denenebilir.","p":65},{"t":"madde","sv":2,"x":"Santral sinir sistemi uygulamalarında amfetaminler ruh halini yükselten, yani öforik etkiye sahiptir ve bu etki suistimalin nedenidir.","p":65},{"t":"madde","sv":2,"x":"Amfetaminler ayrıca uyarıcı ve uykuyu erteleyici etkiye sahiptir; bu etki tekrar gerektiren becerilerde dikkat artışı ve elektroensefalogramda hızlanma şeklinde görülür.","p":65},{"t":"terim","ad":"hızlanma","tanim":"Bazal FHR'nin 32. hafta üzerinde en az 15 saniye 15 atım/dk, altında en az 10 saniye 10 atım/dk yükselmesidir.","p":65},{"t":"madde","sv":1,"x":"Amfetaminlerin uyarıcı etkisinin tedavi amaçlı kullanımlarından biri narkolepsidir.","p":66},{"t":"madde","sv":2,"x":"Amfetaminden farklı bir uyarıcı olan modafinil ve armodafinil narkolepside kullanım için onay almıştır.","p":66},{"t":"madde","sv":2,"x":"Obez kişilerde kısa süre uygulanan amfetaminlerle kilo kontrolünde uzun süreli iyileşme sağlandığına dair kanıt yoktur.","p":66},{"t":"terim","ad":"İyileşme","tanim":"Yaralanma sonrası doku mimarisi ve fonksiyonunun yeniden kazanılması süreci; iyileşme olarak da adlandırılır.","p":66},{"t":"madde","sv":2,"x":"Santral etkili sempatomimetikler için bir diğer kullanım alanı dikkat eksikliği hiperaktivite bozukluğudur, yani de e he be.","p":66},{"t":"madde","sv":2,"x":"De e he be'nin bulunduğu bazı hastalar düşük doz metilfenidata iyi yanıt verir.","p":66},{"t":"madde","sv":1,"x":"Metilfenidatın uzatılmış salımlı formülasyonları, özellikle okul çağındaki çocuklarda doz rejimini basitleştirebilir ve tedaviye uyumu artırabilir.","p":67},{"t":"madde","sv":2,"x":"De e he be'li çocuklarda alfa iki agonistleri klonidin ve guanfasinin yavaş ya da sürekli salan preparatları da etkilidir.","p":67},{"t":"madde","sv":2,"x":"Norepinefrin geri alım inhibitörü atomoksetin de bazen de e he be'de kullanılır.","p":67},{"t":"madde","sv":2,"x":"Alfa iki agonisti klonidinin temel kullanım alanı hipertansiyondur; diğer kullanımları da vardır.","p":67},{"t":"madde","sv":2,"x":"Klonidin bağırsaktan tuz ve su emilimini artırdığı için otonomik nöropatisi olan diyabetiklerde diyare tedavisinde etkili bulunmuştur.","p":67},{"t":"madde","sv":1,"x":"Klonidin narkotik ve alkolün kesilmesi sırasındaki ilaç özlemini azaltmada etkilidir ve sigara bırakmayı kolaylaştırabilir.","p":68},{"t":"madde","sv":2,"x":"Klonidin ayrıca menopozal sıcak basmasını azaltmak için kullanılmıştır.","p":68},{"t":"madde","sv":2,"x":"Klonidin bazen anestezi öncesinde premedikasyon olarak da kullanılır; ağrı kontrolünde opioid gereksinimini azaltır ve solunumu baskılamaz.","p":68},{"t":"madde","sv":2,"x":"Deksmedetomidin yoğun bakımda ve anestezi sırasında sedasyon için kullanılan bir alfa iki agonistidir.","p":68},{"t":"madde","sv":2,"x":"Tizanidin kas gevşetici olarak kullanılan bir alfa iki agonistidir.","p":68},{"t":"madde","sv":1,"x":"Ders kaynağı Katzung's Basic & Clinical Pharmacology'nin on altıncı baskısıdır.","p":69},{"t":"madde","sv":2,"x":"Özetle sempatomimetikler, adrenalin ve noradrenalinin etkisini direkt reseptör uyarımıyla ya da indirekt yoldan taklit eder.","p":69},{"t":"madde","sv":2,"x":"Hangi reseptörün uyarıldığı etkiyi belirler: alfa bir vazokonstriksiyon, alfa iki santral sempatik baskılama, beta bir kalp uyarımı, beta iki bronkodilatasyon yapar.","p":69},{"t":"madde","sv":2,"x":"Klinik kullanım da bu etkilerden çıkar: hipotansiyon ve şokta vazokonstriktör ve inotroplar, astımda beta iki agonistleri, hipertansiyonda alfa iki agonistleri, anafilakside adrenalin kullanılır.","p":69}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-46-sempatomimetikler",
+ "baslik": "Sempatomimetikler (Adrenoseptör Agonistler)",
+ "bolumler": [
+  {
+   "baslik": "Ders girişi: sempatomimetik ilaçlar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Bu ders sempatomimetik ilaçları, yani adrenalin ve noradrenalinin etkilerini taklit eden ilaçları işler.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dersin kapsamı",
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Konu sırası: önce reseptörlerin moleküler farmakolojisi, sonra organ etkileri, en sonda tek tek ilaçlar ve klinik kullanımlar ele alınır.",
+     "p": 0,
+     "anahtar": "Konu sırası",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Temel ilke: bir ilacın etkisini, hangi reseptörü uyardığı belirler.",
+     "p": 0,
+     "anahtar": "Temel ilke",
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Sempatomimetik tanımı ve direkt/indirekt sınıflama",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sempatik sinir sistemi hemen her organ sistemini düzenler ve kan basıncının kontrolünde özellikle etkilidir.",
+     "p": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sempatik iletim ve sempatomimetik tanımı",
+     "p": 1
+    },
+    {
+     "t": "madde",
+     "x": "Noradrenalin (norepinefrin): sempatik sinir uçlarından salınır ve postsinaptik bölgelerdeki adrenoseptörleri aktive eder.",
+     "p": 1,
+     "anahtar": "Noradrenalin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin: stres gibi uyaranlara yanıt olarak adrenal medulladan salınır ve kan yoluyla hormon gibi etki eder.",
+     "p": 1,
+     "anahtar": "Adrenalin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Noradrenalin sinaps aralığında nörotransmitter olarak, adrenalin ise kan yoluyla hormon olarak davranır.",
+     "p": 1,
+     "sv": 2
+    },
+    {
+     "t": "madde",
+     "x": "Sempatomimetik ilaçlar: adrenalin veya noradrenalinin etkilerini taklit eden ilaçlardır; kalbi hızlandırır, damarı daraltır, bronşu genişletir.",
+     "p": 1,
+     "anahtar": "Sempatomimetik ilaçlar",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Direkt ve indirekt etkili ajanlar",
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Sempatomimetikler, aktive ettikleri reseptör spektrumuna göre gruplandırılır.",
+     "p": 2,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Direkt agonist: reseptöre doğrudan bağlanıp onu aktive eder; adrenalin ve noradrenalin örnektir.",
+     "p": 2,
+     "anahtar": "Direkt agonist",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İndirekt agonist: reseptöre bağlanmaz, endojen katekolaminlerin (adrenalin, noradrenalin, dopamin) etkisini artırır.",
+     "p": 2,
+     "anahtar": "İndirekt agonist",
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "İndirekt ajanların mekanizmaları:",
+     "ogeler": [
+      "Depolanmış katekolaminin sinir ucundan boşaltılması (örnek: tiramin)",
+      "Salınmış katekolaminin geri alımının engellenmesi (kokain, trisiklik antidepresanlar)",
+      "Katekolaminin enzimatik yıkımının engellenmesi (monoamin oksidaz (MAO) inhibitörleri ve katekol-O-metiltransferaz (COMT) inhibitörleri)"
+     ],
+     "p": 2
+    },
+    {
+     "t": "aciklama",
+     "x": "Direkt ajan reseptör kapısını kendisi açar; indirekt ajan kapının önündeki noradrenalini çoğaltır.",
+     "p": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Adrenoseptörlerin G proteini yapısı ve sinyal yolakları",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Katekolaminlerin etkilerine hücre yüzeyindeki reseptörler aracılık eder; adrenoseptörler tipik G proteinine kenetli reseptörlerdir.",
+     "p": 3
+    },
+    {
+     "t": "altbaslik",
+     "x": "Reseptörün yapısı",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "Yedi geçişli yapı: reseptör proteini zarı yedi kez geçer ve hücre dışında ile hücre içinde ayrı halkalar (kangallar) oluşturur.",
+     "p": 3,
+     "anahtar": "Yedi geçişli yapı",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uçlar: N-terminal hücre dışında, C-terminal hücre içinde yer alır.",
+     "p": 3,
+     "anahtar": "Uçlar",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu yapı bütün adrenoseptörlerde ortaktır; α1, α2 ve β reseptörlerinin etkilerini ayıran fark, bağlandıkları G proteinidir.",
+     "p": 3,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "G proteinleri",
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Yapı: her G proteini α, β ve γ alt birimlerinden oluşur ve kendine özgü α alt birimine göre sınıflandırılır.",
+     "p": 4,
+     "anahtar": "Yapı",
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Adrenoseptör işlevinde özel öneme sahip G proteinleri:",
+     "ogeler": [
+      "Gs: adenilil siklazı uyarır",
+      "Gi: adenilil siklazı baskılar",
+      "Go: adenilil siklazı baskılar",
+      "Gq: α1 reseptörlerini fosfolipaz C enzimine bağlar",
+      "G11: α1 reseptörlerini fosfolipaz C enzimine bağlar"
+     ],
+     "p": 4
+    },
+    {
+     "t": "aciklama",
+     "x": "Gs cAMP'yi artırır, Gi cAMP'yi azaltır, Gq fosfolipaz C yolunu başlatır; reseptörün hangi G proteinine bağlandığını bilmek etkisini tahmin ettirir.",
+     "p": 4
+    },
+    {
+     "t": "madde",
+     "x": "Katekolamin reseptörü aktive edince guanozin difosfat (GDP), G proteininin α alt biriminden ayrılır.",
+     "p": 4,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "G proteininin çalışma döngüsü",
+     "p": 5
+    },
+    {
+     "t": "sirali",
+     "bas": "G proteini döngüsü:",
+     "ogeler": [
+      "GDP ayrıldıktan sonra guanozin trifosfat (GTP) G proteinine bağlanır",
+      "α alt birimi β-γ biriminden ayrılır",
+      "GTP bağlı α alt birimi efektörün aktivitesini düzenler",
+      "GTP, GDP ve fosfata hidrolize olunca α alt birimi β-γ ile yeniden birleşir ve inaktive olur"
+     ],
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Efektörler: adrenoseptörle aktive olan α alt biriminin efektörleri adenilil siklaz, cGMP fosfodiesteraz, fosfolipaz C ve iyon kanallarıdır.",
+     "p": 5,
+     "anahtar": "Efektörler",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "G proteini bir düğme gibi çalışır: GTP bağlıyken açık, hidrolizle kapalıdır.",
+     "p": 5
+    },
+    {
+     "t": "altbaslik",
+     "x": "Göreceli güç sıralaması",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "α reseptörler: adrenalin noradrenalinden daha güçlü ya da eşit güçtedir; ikisi de izoproterenolden çok daha güçlüdür.",
+     "p": 5,
+     "anahtar": "α reseptörler",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β reseptörler: sıra izoproterenol, adrenalin, noradrenalin biçimindedir.",
+     "p": 5,
+     "anahtar": "β reseptörler",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dopamin reseptörleri",
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin: endojen bir katekolamindir ve özgül dopamin reseptörleriyle etkileşir; bu reseptörler α ve β reseptörlerden farklıdır.",
+     "p": 6,
+     "anahtar": "Dopamin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin reseptörleri özellikle beyinde, splanik ve renal damar sistemlerinde önemlidir.",
+     "p": 6,
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Moleküler klonlamayla belirlenen dopamin reseptör alt tipleri:",
+     "ogeler": [
+      "D1",
+      "D5",
+      "D2",
+      "D3",
+      "D4"
+     ],
+     "p": 6
+    },
+    {
+     "t": "aciklama",
+     "x": "D1 ve D5 D1-benzeri, D2, D3 ve D4 ise D2-benzeri gruptadır.",
+     "p": 6
+    },
+    {
+     "t": "altbaslik",
+     "x": "Adrenoseptör tipleri tablosu",
+     "p": 7
+    },
+    {
+     "t": "tablo",
+     "bas": "Adrenoseptör tipleri, G proteinleri ve etkileri",
+     "basliklar": [
+      "Tip",
+      "Agonist",
+      "Antagonist",
+      "G proteini ve etki"
+     ],
+     "satirlar": [
+      [
+       "α1",
+       "Fenilefrin",
+       "Prazosin",
+       "Gq; IP3 ve DAG artışı"
+      ],
+      [
+       "α2",
+       "Klonidin, oksimetazolin",
+       "Yohimbin",
+       "Gi; cAMP azalır"
+      ],
+      [
+       "β",
+       "İzoproterenol",
+       "Propranolol",
+       "Gs; cAMP artar"
+      ],
+      [
+       "β1",
+       "Dobutamin",
+       "Betaksolol",
+       "Gs; cAMP artar"
+      ],
+      [
+       "β2",
+       "Albuterol",
+       "Butoksamin",
+       "Gs; cAMP artar"
+      ]
+     ],
+     "p": 7
+    },
+    {
+     "t": "tablo",
+     "bas": "Dopamin reseptör tipleri",
+     "basliklar": [
+      "Tip",
+      "G proteini ve etki",
+      "Ajan"
+     ],
+     "satirlar": [
+      [
+       "D1, D5",
+       "Gs; cAMP artar",
+       "D1 için fenoldopam agonisttir"
+      ],
+      [
+       "D2, D3, D4",
+       "Gi; cAMP azalır",
+       "D2 için bromokriptin agonisttir; D4 için klozapin antagonist olarak gösterilmiştir"
+      ]
+     ],
+     "p": 7
+    },
+    {
+     "t": "aciklama",
+     "x": "Üç eşleşme akılda tutulmalıdır: α1, Gq, damar kasılması; α2, Gi, cAMP azalması; β, Gs, cAMP artışı.",
+     "p": 7
+    }
+   ]
+  },
+  {
+   "baslik": "α, β ve dopamin reseptör tipleri ve ikinci ulaklar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Reseptör tipinin hangi G proteinine bağlandığı, hücre içinde hangi ikinci ulağın değişeceğini belirler.",
+     "p": 8
+    },
+    {
+     "t": "altbaslik",
+     "x": "α1 reseptörleri",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Gq ailesi: α1 reseptörleri Gq ailesi G proteinleri aracılığıyla fosfolipaz C enzimine bağlanır.",
+     "p": 8,
+     "anahtar": "Gq ailesi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fosfolipaz C polifosfoinozitidleri hidrolize ederek inozitol 1,4,5-trifosfat (IP3) ve diaçilgliserol (DAG) oluşturur.",
+     "p": 8,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "IP3: hücre içi depolardan kalsiyumu serbestleştirir; sitoplazmada serbest kalsiyum artar ve kalsiyum bağımlı bazı protein kinazlar aktive olur.",
+     "p": 8,
+     "anahtar": "IP3",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "DAG: kalsiyumla birlikte protein kinaz C'yi aktive eder; protein kinaz C birçok sinyal yolunu düzenler.",
+     "p": 8,
+     "anahtar": "DAG",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "α1 aktivasyonu plazma membranından kalsiyum girişini de artırır.",
+     "p": 8,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Damar düz kasında α1 uyarılır, fosfolipaz C IP3 üretir, kalsiyum artar, kas kasılır; damar daralır ve basınç yükselir.",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "α1 reseptörleri ayrıca ilk olarak peptid büyüme faktörleri için tanımlanmış, tirozin kinazları aktive eden sinyal yolaklarını da uyarır.",
+     "p": 9,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "α2 reseptörleri",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Gi aracılı inhibisyon: α2 reseptörleri adenilil siklaz aktivitesini inhibe eder ve hücre içi siklik adenozin monofosfat (cAMP) düzeyini azaltır; bu inhibisyonu inhibitör regülatör protein Gi iletir.",
+     "p": 9,
+     "anahtar": "Gi aracılı inhibisyon",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "β reseptörleri",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Gs bağlantısı: β1, β2 ve β3 alt tiplerinin hepsi adenilil siklazı aktive eden Gs proteinine bağlıdır ve hücre içi cAMP düzeyini artırır.",
+     "p": 10,
+     "anahtar": "Gs bağlantısı",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İkinci ulak: reseptör uyarısını hücre içine taşıyan küçük moleküldür; β aktivasyonunun başlıca ikinci ulağı cAMP'dir.",
+     "p": 10,
+     "anahtar": "İkinci ulak",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Karaciğerde artan cAMP sentezi, glikojen fosforilaz aktivasyonuyla sonuçlanan bir olaylar zincirini başlatır.",
+     "p": 10,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kalpte artan cAMP sentezi, kalsiyumun hücre membranından içeri akışını artırır.",
+     "p": 10,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "β uyarımında artan cAMP karaciğerde glikojen yıkımına, kalpte kalsiyum girişine ve dolayısıyla kasılma gücüne dönüşür.",
+     "p": 10
+    },
+    {
+     "t": "altbaslik",
+     "x": "β reseptörlerinin ek özellikleri",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Düz kas gevşemesi: β2 aktivasyonu bronşta, uterusta ve damarda düz kası gevşetir; iskelet kası damarında da gevşeme yapar.",
+     "p": 11,
+     "anahtar": "Düz kas gevşemesi",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Aynı reseptör astımda ve erken doğumda yarar sağlar.",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "β adrenoseptörler kalpte cAMP değişikliklerinden bağımsız olarak Gs aracılı biçimde voltaj duyarlı kalsiyum kanallarını da aktive edebilir.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Belirli koşullarda β2 reseptörleri Gq proteinlerine de bağlanabilir.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β3 adrenoseptörü: β1 ve β2'ye göre afinitesi daha düşük, ancak duyarsızlaşmaya daha dirençlidir; birçok dokuda bulunur, insanlarda fizyolojik ya da patolojik rolü açık değildir.",
+     "p": 11,
+     "anahtar": "β3 adrenoseptörü",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β3 reseptörleri mesanenin detrusor kasında da bulunur ve gevşemesine neden olur; seçici β3 agonisti mirabegron aşırı aktif mesane semptomlarının tedavisi için onaylanmıştır.",
+     "p": 11,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dopamin reseptörlerinde ikinci ulaklar",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "D1: tipik olarak adenilil siklaz uyarımıyla ilişkilidir; dopaminin damar yataklarındaki gevşetici etkisi düz kaslarda cAMP birikimine bağlıdır.",
+     "p": 12,
+     "anahtar": "D1",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "D2: adenilil siklaz aktivitesini inhibe eder, potasyum kanallarını açar ve hücre içine kalsiyum akışını azaltır.",
+     "p": 12,
+     "anahtar": "D2",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Reseptör seçiciliği",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Klinikte kullanılan adrenerjik agonistlerin çoğu temel adrenoseptör tipleri için seçicidir, ancak alt tipler için seçici değildir.",
+     "p": 12,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Seçicilik: ilacın çok düşük konsantrasyonlarda bir reseptör alt grubuna öncelikli bağlanmasıdır; her zaman tam değildir (tama yakın seçiciliğe spesifite denir) ve yüksek konsantrasyonda ilaç benzer reseptör sınıflarıyla da etkileşebilir.",
+     "p": 12,
+     "anahtar": "Seçicilik",
+     "sv": 1,
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "aciklama",
+     "x": "Fenilefrin α1 tipini, albuterol β2 tipini tercih eder; tip içindeki alt tipleri birbirinden ayırmaz.",
+     "p": 12
+    },
+    {
+     "t": "tablo",
+     "bas": "Göreceli reseptör afiniteleri",
+     "basliklar": [
+      "Ajan",
+      "Afinite örüntüsü"
+     ],
+     "satirlar": [
+      [
+       "Fenilefrin, metoksamin",
+       "α1 > α2 >> β"
+      ],
+      [
+       "Klonidin, metilnoradrenalin",
+       "α2 > α1"
+      ],
+      [
+       "Noradrenalin",
+       "α1 = α2; β1 >> β2"
+      ],
+      [
+       "Adrenalin",
+       "α1 = α2; β1 = β2"
+      ],
+      [
+       "Dobutamin",
+       "β1 > β2"
+      ],
+      [
+       "İzoproterenol",
+       "β1 = β2"
+      ],
+      [
+       "Albuterol, terbutalin, metaproterenol, ritodrin",
+       "β2 >> β1"
+      ]
+     ],
+     "p": 13
+    },
+    {
+     "t": "aciklama",
+     "x": "Dört ağırlıklı örnek akılda tutulabilir: fenilefrin α1, klonidin α2, dobutamin β1, albuterol β2; adrenalin ve noradrenalin hem α hem β etkilidir.",
+     "p": 13
+    }
+   ]
+  },
+  {
+   "baslik": "Reseptör regülasyonu ve noradrenalin transportörü (NAT)",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Adrenoseptörler aracılığıyla oluşan yanıtlar sabit değildir; reseptörlerin sayısı ve işlevi düzenlenir.",
+     "p": 14
+    },
+    {
+     "t": "altbaslik",
+     "x": "Reseptör regülasyonu ve duyarsızlaşma",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Düzenleyiciler: adrenoseptörlerin hücre yüzeyindeki sayısı ve işlevi katekolaminler, diğer hormonlar ve ilaçlar, yaş ve bazı hastalıklar tarafından değiştirilir.",
+     "p": 14,
+     "anahtar": "Düzenleyiciler",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu değişiklikler dokunun katekolaminlere yanıtını değiştirebilir ve tedavi sürecinde klinik açıdan önemlidir.",
+     "p": 14,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Duyarsızlaşma: katekolamin ya da sempatomimetik kullanımından sonra gelişebilir; doku bir süre agoniste maruz kaldıktan sonra aynı ajanla sonraki uyarılarda genellikle daha az yanıt verir.",
+     "p": 14,
+     "anahtar": "Duyarsızlaşma",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Duyarsızlaşmada birçok mekanizma rol oynar; bazıları saatler ya da günler boyunca süren, nispeten yavaş işleyen mekanizmalardır.",
+     "p": 14,
+     "sv": 2,
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "aciklama",
+     "x": "Sürekli agonist verilen tedavide etki bu nedenle zamanla azalabilir.",
+     "p": 14
+    },
+    {
+     "t": "altbaslik",
+     "x": "Noradrenalin transportörü (NAT)",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "Sinaps aralığına salınan noradrenalin postsinaptik adrenoseptörlere bağlanır; etkinin sürmesi ve sonlanması nörotransmitterin ortamdan uzaklaştırılmasına bağlıdır.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "NAT: noradrenalinin uzaklaştırılmasını sağlayan esas yoldur ve kalpteki sinapslarda salınan noradrenalinin %90'ını ortadan kaldırır.",
+     "p": 15,
+     "anahtar": "NAT",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kalan noradrenalin sinaps dışı boşluğa kaçıp kan dolaşımına girebilir ya da sinir dışı hücrelere alınıp COMT ile metabolize edilebilir.",
+     "p": 15,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "NAT çalışırsa noradrenalin geri pompalanır, kapanırsa sinapsta birikir.",
+     "p": 15
+    },
+    {
+     "t": "altbaslik",
+     "x": "Damar sisteminde ve hücre içinde",
+     "p": 16
+    },
+    {
+     "t": "madde",
+     "x": "Sinaptik yapıların daha az gelişmiş olduğu damar sisteminde de uzaklaştırmanın %60'ı veya daha fazlası NAT aracılığıyla olur.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yerleşim ve işlev: NAT genellikle presinaptik nöronal membranda bulunur ve sinaptik noradrenalini sinir hücresinin sitoplazmasına geri pompalar.",
+     "p": 16,
+     "anahtar": "Yerleşim ve işlev",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Hücre içinde noradrenalin veziküllere geri girebilir ya da MAO ile dihidroksifenilglikole (DHPG) metabolize edilir.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Benzer transportörler dopamini (DAT), serotonini (SERT) ve diğer nörotransmitterleri uzaklaştırır.",
+     "p": 16,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "İlaçların monoamin transportörlerine etkisi",
+     "p": 17
+    },
+    {
+     "t": "madde",
+     "x": "Normal geri alım: noradrenalin NAT ile sinir ucuna geri alınır ve veziküler monoamin transportörü (VMAT) aracılığıyla veziküllerde depolanır.",
+     "p": 17,
+     "anahtar": "Normal geri alım",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Amfetamin: indirekt etkilidir; NAT ile hücreye girer, noradrenalini vezikülden sitoplazmaya çıkarır ve NAT ters yönde çalışarak noradrenalini sinaps aralığına taşır.",
+     "p": 17,
+     "anahtar": "Amfetamin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kokain: indirekt etkilidir; NAT'a bağlanarak taşımayı engeller, geri alınamayan noradrenalin sinaps aralığında birikir.",
+     "p": 17,
+     "anahtar": "Kokain",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Amfetamin noradrenalini sinaps aralığına pompalar, kokain geri dönüş kapısını kapatır; ikisinde de sinaptik noradrenalin artar.",
+     "p": 17
+    },
+    {
+     "t": "altbaslik",
+     "x": "NAT blokajı",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "NAT blokajı sinaptik noradrenalin düzeyini artırır ve α ile β adrenoseptörleri daha fazla uyarır.",
+     "p": 18,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "NAT'ı bloke eden ajanlar: nonselektif psikostimülan kokain ile NAT'a selektif atomoksetin ve reboksetindir.",
+     "p": 18,
+     "anahtar": "NAT'ı bloke eden ajanlar",
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Sempatomimetiklerin tıbbi kimyası (yapı-etki)",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sempatomimetiklerin ana bileşiği feniletilamindir; bu yapıdaki değişiklikler ilacın etki aralığını belirler.",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Etki aralığı: feniletilamindeki değişiklikler, reseptöre afiniteye ve intrinsik aktiviteye bağlı olarak neredeyse saf α aktivitesinden (metoksamin) saf β aktivitesine (izoproterenol) uzanır.",
+     "p": 18,
+     "anahtar": "Etki aralığı",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Benzen halkasındaki değişiklikler",
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Katekolaminler: benzen halkasının 3 ve 4 pozisyonlarında hidroksil grubu taşıyan ilaçlardır ve maksimum α ile β aktivitesine sahiptir.",
+     "p": 19,
+     "anahtar": "Katekolaminler",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "C3 hidroksil eksikliği: halkada başka değişiklik yoksa ilacın gücünü önemli ölçüde azaltabilir; fenilefrin bu nedenle adrenalinden çok daha az etkilidir.",
+     "p": 19,
+     "anahtar": "C3 hidroksil eksikliği",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Aynı eksiklik COMT ile yıkılmayı önleyerek etki süresini uzatır.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Katekolaminler COMT ile inaktive olur; bu enzim bağırsakta ve karaciğerde bulunduğundan katekolaminler oral yolla etkili değildir.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin enjeksiyonla ya da lokal uygulanır; midodrin ve efedrin gibi katekol olmayan ilaçlar ağızdan kullanılabilir.",
+     "p": 19,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Amino grubu ve karbon eklentileri",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "Amino grubu eklentisi: alkil eklentisinin uzunluğu arttıkça β reseptör aktivitesi artma eğilimindedir; β2 selektif agonistler genelde büyük bir amino grubu eklentisi gerektirir.",
+     "p": 20,
+     "anahtar": "Amino grubu eklentisi",
+     "sv": 1
+    },
+    {
+     "t": "sirali",
+     "bas": "Amino grubu eklentisiyle β etkisinin artışı:",
+     "ogeler": [
+      "Noradrenalin",
+      "Adrenalin (metil eklenmesiyle; β2 aktivitesi artar)",
+      "İzoproterenol (izopropil eklenmesiyle; β aktivitesi daha da artar)"
+     ],
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "α karbon eklentisi: özellikle katekolamin olmayan ilaçlarda MAO oksidasyonunu engeller ve etki süresini uzatır.",
+     "p": 20,
+     "anahtar": "α karbon eklentisi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β karbon: direkt etkili agonistler genellikle β-hidroksil grubu taşır; dopamin taşımaz.",
+     "p": 20,
+     "anahtar": "β karbon",
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "α1 aktivasyonunun kardiyovasküler etkileri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Alfa ve beta adrenoseptörler çok yaygın bulunduğundan sempatomimetiklerin kardiyovasküler etkileri belirgindir.",
+     "p": 21
+    },
+    {
+     "t": "altbaslik",
+     "x": "Alt tiplerin doku dağılımı ve etkileri",
+     "p": 21
+    },
+    {
+     "t": "tablo",
+     "bas": "Adrenoseptör alt tiplerinin doku etkileri",
+     "basliklar": [
+      "Alt tip",
+      "Doku ve etki"
+     ],
+     "satirlar": [
+      [
+       "α1",
+       "Damar düz kasında kasılma; pupilada genişleme; kalpte kasılma kuvvetinde artış"
+      ],
+      [
+       "α2",
+       "Sinir uçlarında transmitter salıverilmesinin inhibisyonu; trombosit agregasyonu"
+      ],
+      [
+       "β1",
+       "Kalpte kasılma gücü ve hızında artış; renin salıverilmesinde artış"
+      ],
+      [
+       "β2",
+       "Solunum sistemi, uterus ve damar düz kasında gevşeme"
+      ],
+      [
+       "β3",
+       "Yağ hücresinde lipolizin aktivasyonu"
+      ]
+     ],
+     "p": 21
+    },
+    {
+     "t": "aciklama",
+     "x": "α1 sıkar, α2 baskılar, β1 hızlandırıp güçlendirir, β2 gevşetir, β3 yağı yıkar.",
+     "p": 21
+    },
+    {
+     "t": "altbaslik",
+     "x": "α1 aktivasyonunun damar etkileri",
+     "p": 22
+    },
+    {
+     "t": "madde",
+     "x": "Vazokonstriksiyon: α1 reseptörleri damar yataklarında yaygındır; aktivasyonları arteriyel ve venöz vazokonstriksiyona neden olur.",
+     "p": 22,
+     "anahtar": "Vazokonstriksiyon",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fenilefrin ve midodrin seçici α1 agonistleridir; uygulandıklarında periferik arter direnci artar, venöz kapasitans azalır ve kan basıncında genellikle doza bağımlı bir artış oluşur.",
+     "p": 22,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "α1 aktivasyonunun kalp fonksiyonu üzerine doğrudan etkileri nispeten önemsizdir.",
+     "p": 22,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Zincir şöyledir: α1 uyarılır, damar daralır, direnç artar, kan basıncı yükselir. Basıncı yükselten damarı kasan α1 etkisidir; β2 damarı gevşetir, α2 ise cAMP'yi azaltır.",
+     "p": 22
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta α1 uyarılmasının kan basıncını artırdığı soruldu.",
+     "p": 22,
+     "kaynak": "cikmis:a8f1566baefe"
+    },
+    {
+     "t": "madde",
+     "x": "Refleks yavaşlama: normal kardiyovasküler refleksler varsa kan basıncındaki artış baroreseptör aracılı vagal tonus artışına yol açar ve kalp hızı belirgin biçimde yavaşlar.",
+     "p": 22,
+     "anahtar": "Refleks yavaşlama",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "α1 ilacı alan kişide basınç artarken nabız düşer; bu, ilacın kalbi yavaşlatmasından değil baroreseptör refleksinden gelir.",
+     "p": 22
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kardiyak debi ve damar yatakları",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "α1 agonistinde kalp hızı azalsa da kardiyak debi aynı oranda azalmayabilir; artan venöz dönüş atış hacmini artırır.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kalbin α adrenoseptörle doğrudan uyarılması, kasılma gücünü artıran orta dereceli bir pozitif inotropik etki oluşturabilir.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Damar yataklarında ağırlıklı reseptör tipi bölgeden bölgeye değişir.",
+     "p": 23,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Cilt ve splanik damarlar: ağırlıklı olarak α reseptör içerir ve adrenalin ile noradrenaline kasılarak yanıt verir.",
+     "p": 23,
+     "anahtar": "Cilt ve splanik damarlar",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İskelet kası damarları: α mı β mı aktive olduğuna bağlı olarak kasılabilir ya da gevşeyebilir.",
+     "p": 23,
+     "anahtar": "İskelet kası damarları",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Nazal mukoza damarları: α reseptörleri taşır; sempatomimetiklerin lokal vazokonstriksiyonu bu yüzden dekonjestan etki sağlar.",
+     "p": 23,
+     "anahtar": "Nazal mukoza damarları",
+     "sv": 1
+    },
+    {
+     "t": "ornek",
+     "x": "Nezle sırasında kullanılan burun damlası bu mantıkla çalışır: burun damarı α ile daralır, mukozanın şişliği azalır.",
+     "p": 23
+    }
+   ]
+  },
+  {
+   "baslik": "α2 ve β aktivasyonunun kardiyovasküler etkileri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "α2 agonistleri sempatik aktiviteyi merkezi sinir sistemindeki etkileriyle azaltır; β uyarımı ise kalbi güçlendirir.",
+     "p": 24
+    },
+    {
+     "t": "altbaslik",
+     "x": "α2 aktivasyonunun etkileri",
+     "p": 24
+    },
+    {
+     "t": "madde",
+     "x": "Santral etki: klonidin gibi seçici α2 agonistleri sempatik aktiviteyi azaltmak için merkezi sinir sisteminde etki eder.",
+     "p": 24,
+     "anahtar": "Santral etki",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Damar etkisi: α2 adrenoseptörleri damar sisteminde de bulunur ve aktivasyonları vazokonstriksiyona yol açar; bu etki lokal uygulamada, hızlı intravenöz enjeksiyonda ya da çok yüksek oral dozlarda görülür.",
+     "p": 24,
+     "anahtar": "Damar etkisi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Sistemik yolla verildiklerinde damar etkisi, sempatik tonusu ve kan basıncını baskılayan santral α2 etkisiyle gizlenir.",
+     "p": 24,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu nedenle α2 agonistleri hipertansiyon tedavisinde sempatik tonusu baskılayan ilaçlar (sempatolitikler) olarak kullanılır.",
+     "p": 24,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Basıncı düşürmek için α2 agonisti, yükseltmek için α1 agonisti akla gelmelidir; klonidin ve metildopa ilk gruptadır.",
+     "p": 24
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta hipertansiyon tedavisinde kullanılan adrenerjik agonistin α2 agonist olduğu soruldu.",
+     "p": 24,
+     "kaynak": "cikmis:d3k2-2020-2021-q146"
+    },
+    {
+     "t": "altbaslik",
+     "x": "β aktivasyonunun kardiyovasküler etkileri",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "İzoproterenol: selektif olmayan β agonistidir; β1 ve β2 reseptörlerini aktive eder.",
+     "p": 25,
+     "anahtar": "İzoproterenol",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β1 etkisi: kontraktiliteyi artırır ve kalp hızını artıran sinüs düğümünü doğrudan aktive ederek kardiyak debiyi yükseltir.",
+     "p": 25,
+     "anahtar": "β1 etkisi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β2 etkisi: periferik direnci düşürür ve bazı damar yataklarında vazodilatasyon yapar.",
+     "p": 25,
+     "anahtar": "β2 etkisi",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Saf β uyaran ilaç kalbi güçlendirirken damarı gevşetir; basıncı yükselten α1 ilacından bu bakımdan ayrılır.",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Kalp üzerindeki doğrudan etkileri çoğunlukla β1 belirler; β2 ve daha az oranda α reseptörler de özellikle kalp yetmezliğinde rol alır.",
+     "p": 25,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "β1 aktivasyonunun kalp etkileri",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Dobutamin prototipik β1 seçici agonisttir; kalpte β1 aktivasyonu kardiyak hücrelerde kalsiyum akışını artırır.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "liste",
+     "bas": "β1 uyarımının kalp etkileri:",
+     "ogeler": [
+      "Pozitif kronotropik: sinüs düğümünde pacemaker aktivitesini ve kalp hızını artırır",
+      "Pozitif dromotropik: atriyoventriküler düğümde iletim hızını artırır ve refrakter periyodu kısaltır",
+      "Pozitif inotropik: kasılma gücünü artırır ve gevşemeyi hızlandırır"
+     ],
+     "p": 26
+    },
+    {
+     "t": "aciklama",
+     "x": "Kronotropik hızı, dromotropik iletimi, inotropik kasılma gücünü anlatır; üçü de β1 uyarımının sonucudur.",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Katekolaminlerle kalbin fizyolojik uyarılması koroner kan akımını artırır.",
+     "p": 26,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İnsan kalbinde β3 adrenoseptör ifadesi saptanmıştır ve hastalık durumlarında artar; insan hastalıklarındaki rolü araştırılmaktadır.",
+     "p": 26,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Dopamin reseptör aktivasyonu ve dozlara bağlı etkileri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Dopaminin damar etkisi doza göre yön değiştirir; düşük dozda D1 ile damar genişler, yüksek infüzyon hızında α uyarımı vazokonstriksiyona çevirir.",
+     "p": 27
+    },
+    {
+     "t": "altbaslik",
+     "x": "Düşük dozda dopamin",
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "D1 aracılı vazodilatasyon: intravenöz dopamin D1 reseptörleri aracılığıyla renal, splanik, koroner ve serebral damarlarda vazodilatasyon yapar.",
+     "p": 27,
+     "anahtar": "D1 aracılı vazodilatasyon",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Renal damarlarda D1 aktivasyonu natriüreze de neden olabilir.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Klinik kullanım: oligüride (anormal az idrar çıkışı) böbrek perfüzyonunu düzeltmek için dopaminden yararlanılır; düşük dozda böbrek damarlarını genişletir.",
+     "p": 27,
+     "anahtar": "Klinik kullanım",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Presinaptik D2 reseptörlerinin aktivasyonu noradrenalin salınımını azaltır; bunun dopaminin kardiyovasküler etkilerine katkısı belirsizdir.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin kalpteki β1 reseptörlerini de aktive eder ve düşük dozlarda periferik direnç azalabilir.",
+     "p": 27,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yüksek infüzyon hızında dopamin",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek infüzyon hızlarında α reseptörleri aktive olur ve renal damar yatağı dahil vazokonstriksiyon gelişir; sonuçta dopamin adrenalinin etkilerini taklit edebilir.",
+     "p": 28,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kalp dışı etkilerin başlangıcı: bronş ve göz",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Adrenoseptörler neredeyse tüm organ sistemlerinde bulunur.",
+     "p": 28,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bronş: bronş düz kasındaki β2 reseptörlerinin aktivasyonu bronkodilatasyona yol açar; bu yüzden β2 agonistleri astım tedavisinde önemlidir.",
+     "p": 28,
+     "anahtar": "Bronş",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Göz: irisin radyal pupiller dilatör kasındaki α1 reseptörleri aktive edilerek kas kasılır ve pupila genişler (midriyaz); fenilefrin bu etkiyi yapar.",
+     "p": 28,
+     "anahtar": "Göz",
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta siklopleji yapmaksızın midriyazis oluşturan ilacın fenilefrin olduğu soruldu.",
+     "p": 28,
+     "kaynak": "cikmis:5a5925894fda"
+    }
+   ]
+  },
+  {
+   "baslik": "Sempatomimetiklerin kalp dışı etkileri (göz, bronş, genitoüriner, bezler)",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sempatomimetikler göz, genitoüriner organlar ve bezler üzerinde de belirgin etkiler gösterir.",
+     "p": 29
+    },
+    {
+     "t": "altbaslik",
+     "x": "Göz içi basıncı",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "α2 agonistleri: aköz hümörün dışa akışını artırır ve göz içi basıncını düşürmek için kullanılabilir.",
+     "p": 29,
+     "anahtar": "α2 agonistleri",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β antagonistleri: aköz hümör üretimini azaltır ve glokom tedavisinde kullanılır; β agonistlerinin etkisi azdır.",
+     "p": 29,
+     "anahtar": "β antagonistleri",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genitoüriner organlar",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Mesane tabanı, üretra sfinkteri ve prostatta kasılmayı sağlayan α reseptörleri bulunur; bu kasılma idrar tutmayı sağlar.",
+     "p": 29,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Mesane tabanı ve prostat kasılmasında rol alan spesifik α1 alt tipi belirgin değildir, ancak α1A önemli bir role sahip olabilir.",
+     "p": 29,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu etki, α1 agonisti midodrin kullanan hastada idrar retansiyonunun istenmeyen etki olarak neden görülebildiğini açıklar.",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Duktus deferens, seminal veziküller ve prostatta α reseptör aktivasyonu normal ejakülasyonda rol alır.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Ejakülasyondan sonra erektil dokuların gevşemesi de sempatik sinirlerden salınan noradrenalinle olur.",
+     "p": 30,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bezler",
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Tükürük bezleri: amilaz ve su salgısını düzenleyen adrenoseptörler taşır; klonidin gibi α2 agonistleri ağız kuruluğu yapar.",
+     "p": 30,
+     "anahtar": "Tükürük bezleri",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Apokrin ter bezleri (avuç içi gibi bölgelerde): adrenoseptör uyarıcılarına terleme artışıyla yanıt verir; bunlar genellikle psikolojik stresle ilişkili, termoregülatör olmayan bezlerdir.",
+     "p": 30,
+     "anahtar": "Apokrin ter bezleri",
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Metabolik, endokrin ve MSS etkileri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sempatomimetikler yağ, karbonhidrat ve potasyum metabolizmasını, endokrin salgıları ve merkezi sinir sistemini etkiler.",
+     "p": 31
+    },
+    {
+     "t": "altbaslik",
+     "x": "Metabolik etkiler",
+     "p": 31
+    },
+    {
+     "t": "madde",
+     "x": "Lipoliz: yağ hücrelerindeki β3 adrenoseptörlerin aktivasyonu lipolizi artırır; kana serbest yağ asidi ve gliserol salınır.",
+     "p": 31,
+     "anahtar": "Lipoliz",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Glikojenoliz: sempatomimetikler karaciğerde glikojenolizi artırarak dolaşıma glukoz salar; insan karaciğerinde etkilere daha çok β2 reseptörleri aracılık eder, α1 de rol alıyor olabilir.",
+     "p": 31,
+     "anahtar": "Glikojenoliz",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek konsantrasyonlarda katekolaminler metabolik asidoza da yol açabilir.",
+     "p": 31,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Potasyum dengesi",
+     "p": 32
+    },
+    {
+     "t": "madde",
+     "x": "Endojen adrenalin ya da sempatomimetiklerle β2 adrenoseptör aktivasyonu hücre içine potasyum alımını artırır ve hücre dışı potasyum düşer.",
+     "p": 32,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Stres sırasında plazma potasyumu düşer; egzersizde plazma potasyumunun yükselmesi önlenir. Bu reseptörlerin blokajı egzersizde oluşan potasyum yüksekliğini şiddetlendirebilir.",
+     "p": 32,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Bazı durumlarda hiperkalemi tedavisinde adrenalin kullanılır; β2 aracılı olarak potasyum hücre içine itilir.",
+     "p": 32
+    },
+    {
+     "t": "altbaslik",
+     "x": "Endokrin etkiler",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "İnsülin: pankreas adacıklarında β reseptörler salınımı artırma, α2 reseptörler azaltma eğilimindedir; yine de insülin salınımının en önemli düzenleyicisi plazma glukoz konsantrasyonudur.",
+     "p": 33,
+     "anahtar": "İnsülin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Renin: β1 reseptörlerle uyarılır, α2 reseptörlerle inhibe edilir.",
+     "p": 33,
+     "anahtar": "Renin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenoseptörler ayrıca paratiroid hormonu, kalsitonin, tiroksin ve gastrin salınımını düzenler.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yüksek konsantrasyonlarda adrenalin, sekestre olmuş beyaz kan hücrelerinin dolaşıma katılmasını sağlar ve lökositoza yol açar.",
+     "p": 33,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Merkezi sinir sistemi etkileri",
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "Kan-beyin bariyeri: sempatomimetiklerin MSS etkisi bu bariyeri geçme yeteneklerine göre büyük ölçüde değişir; katekolaminler bariyerden neredeyse tamamen dışarıda tutulur.",
+     "p": 34,
+     "anahtar": "Kan-beyin bariyeri",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Öznel etkiler yalnız yüksek infüzyon hızlarında görülür ve sinirlilikten adrenalin hücumu hissine ya da yaklaşan bir felaket hissine kadar değişir.",
+     "p": 34,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "β adrenoseptörlerin taşikardi ve tremor gibi periferik etkileri anksiyetenin somatik belirtilerine benzer.",
+     "p": 34,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Endojen katekolaminler: adrenalin, noradrenalin, dopamin",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Belirli sempatomimetik ilaçlara endojen katekolaminlerden başlanır: adrenalin, noradrenalin ve dopamin.",
+     "p": 35
+    },
+    {
+     "t": "altbaslik",
+     "x": "Adrenalin",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin α ve β reseptörlerin her ikisine agonisttir; bu nedenle çok güçlü bir vazokonstriktör ve kardiyak uyarandır.",
+     "p": 35,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Sistolik basınç artışı: kalpteki pozitif inotropik ve kronotropik etkilere (ağırlıklı β1) ve birçok damar yatağındaki vazokonstriksiyona (α) bağlıdır.",
+     "p": 35,
+     "anahtar": "Sistolik basınç artışı",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin iskelet kası damarlarındaki β2 reseptörleri aktive ederek bu damarları genişletir.",
+     "p": 35,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Adrenalin iki yönlü çalışır: α ile birçok damarı daraltırken β2 ile iskelet kası damarını genişletir.",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Diyastolik basınç düşüşü: adrenalin enjeksiyonunda bazen görülür ve toplam periferik direncin düşmesiyle açıklanır.",
+     "p": 36,
+     "anahtar": "Diyastolik basınç düşüşü",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Egzersizde kan akışının artmasında iskelet kasındaki β2 reseptörlerinin aktivasyonunun payı vardır.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Noradrenalin",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Noradrenalin hem α1 hem α2 reseptörlere agonisttir ve β1 reseptörleri de adrenalin kadar güçle aktive eder; β2 reseptörler üzerindeki etkisi düşüktür.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu nedenle noradrenalin periferik direnci, diyastolik ve sistolik kan basıncını artırır.",
+     "p": 36,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Noradrenalinde β2 gevşetmesi zayıf olduğundan direnç ve basınç yükselir; adrenalinde β2 damar genişletmesi diyastolik basıncı düşürebilir.",
+     "p": 36
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dopamin ve fenilefrin",
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin: noradrenalin sentezinde öncül maddedir; endojen dopamin sodyum atılımının ve böbrek işlevinin düzenlenmesinde daha önemli etkilere sahip olabilir.",
+     "p": 37,
+     "anahtar": "Dopamin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bazal gangliyonlarda dopamin eksikliği Parkinson hastalığına yol açar; öncülü levodopa ile tedavi edilir.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin reseptörleri antipsikotik ilaçların da hedefidir.",
+     "p": 37,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fenilefrin: direkt etkili ve saf bir α1 agonistidir; katekol türevi olmadığı için COMT ile inaktive edilmez ve etki süresi katekolaminlere göre daha uzundur.",
+     "p": 37,
+     "anahtar": "Fenilefrin",
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Fenilefrinin pratikte üç işi:",
+     "ogeler": [
+      "Gözde pupilayı genişletir (midriyatik)",
+      "Burunda mukozayı büzer (dekonjestan)",
+      "Damarda kan basıncını yükseltir"
+     ],
+     "p": 37
+    },
+    {
+     "t": "aciklama",
+     "x": "Üç etkinin hepsi aynı α1 uyarımından gelir.",
+     "p": 37
+    }
+   ]
+  },
+  {
+   "baslik": "Direkt etkili α1 agonistleri: fenilefrin, midodrin, metoksamin",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Midodrin ve metoksamin, fenilefrin gibi direkt etkili α1 agonistleridir.",
+     "p": 38
+    },
+    {
+     "t": "altbaslik",
+     "x": "Midodrin",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Ön ilaç: midodrin enzimatik olarak seçici α1 agonisti desglimidodrine hidrolize edilir; etkiyi desglimidodrin yapar ve doruk konsantrasyonuna uygulamadan yaklaşık bir saat sonra ulaşır.",
+     "p": 38,
+     "anahtar": "Ön ilaç",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Endikasyon: otonom sinir sistemi işlevinin bozulmasına bağlı ortostatik hipotansiyondur; hasta ayağa kalktığında görülen kan basıncı düşüşünü azaltmada etkilidir.",
+     "p": 38,
+     "anahtar": "Endikasyon",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Hasta yatarken hipertansiyona yol açabilir; α1 etkisiyle idrar retansiyonu da akılda tutulmalıdır.",
+     "p": 38,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Metoksamin",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Metoksamin temel olarak direkt etkili bir α1 agonistidir ve farmakolojik olarak fenilefrin gibi davranır; parenteral kullanıma uygundur, ancak klinik uygulamaları azdır ve hipotansif durumlarla sınırlıdır.",
+     "p": 38,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "α2 agonistleri ve topikal dekonjestanlar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Seçici α2 agonistleri santral etkileriyle kan basıncını düşürür; doğrudan damara verilirse vazokonstriksiyon yapabilir.",
+     "p": 39
+    },
+    {
+     "t": "altbaslik",
+     "x": "Hipertansiyonda kullanılan α2 agonistleri",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Klonidin, metildopa, guanfasin ve guanabenz hipertansiyon tedavisinde kullanılır.",
+     "p": 39,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Klonidin ve metildopa beyindeki α2 reseptörlerini uyararak sempatik çıkışı düşürür; basıncı düşürmeleri damarı daraltmaktan değil bu santral etkiden gelir.",
+     "p": 39,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Sedasyon bu ilaçların bilinen bir yan etkisidir.",
+     "p": 39,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Deksmedetomidin ve tizanidin",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Deksmedetomidin: başlıca endikasyonu yoğun bakımda entübe edilen ve mekanik ventilasyon uygulanan hastalarda başlangıç sedasyonudur; ayrıca ağrı kontrolünde opioid gereksinimini azaltır.",
+     "p": 39,
+     "anahtar": "Deksmedetomidin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Tizanidin: santral etkili bir kas gevşetici olarak kullanılır.",
+     "p": 39,
+     "anahtar": "Tizanidin",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Üç ilaç da α2 agonistidir; fark kullanım amacındadır: klonidin hipertansiyonda, deksmedetomidin yoğun bakım sedasyonunda, tizanidin santral kas gevşetici olarak kullanılır. Bu ilaçlar antagonisti yohimbinle karıştırılmamalıdır.",
+     "p": 39
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta α2 adrenerjik agonisti olan santral etkili kas gevşetici ilacın tizanidin olduğu soruldu.",
+     "p": 39,
+     "kaynak": "cikmis:5d76925ac6c0"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Topikal dekonjestanlar ve izoproterenol",
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Oksimetazolin ve ksilometazolin: direkt etkili α agonistleridir; burun mukozasında vazokonstriksiyon yaptıkları için topikal dekonjestan olarak kullanılır.",
+     "p": 40,
+     "anahtar": "Oksimetazolin ve ksilometazolin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İzoproterenol (izoprenalin): çok güçlü bir β agonistidir ve α reseptörler üzerindeki etkisi azdır; pozitif kronotropik ve inotropik etkilere sahiptir, neredeyse yalnız β reseptörleri aktive ettiği için güçlü bir vazodilatördür.",
+     "p": 40,
+     "anahtar": "İzoproterenol",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Noradrenalinden farkı şudur: izoproterenolün α etkisi çok az olduğundan damarı sıkmaz, gevşetir ve kalbi uyarır.",
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "β selektif agonistler önemlidir; çünkü β1 ve β2 etkileri tam olmasa da birbirinden ayrılabilir ve bu, bazı kullanımlarda yan etkileri azaltmaya yeter.",
+     "p": 40,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "β agonistleri: izoproterenol, dobutamin, β2 selektifler",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Dobutamin kalbe, β2 selektif ajanlar bronş ve uterusa yönelik kullanılan β agonistleridir.",
+     "p": 41
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dobutamin",
+     "p": 41
+    },
+    {
+     "t": "madde",
+     "x": "Dobutamin başlangıçta kısmen β1 selektif sayılmıştır, ancak etkileri daha karmaşıktır; kimyasal yapısı dopamine benzer ve etkilerine daha çok α ve β reseptörlerin aktivasyonu aracılık eder.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Pozitif inotropik etkisi, ağırlıklı olarak β aktivitesine sahip izomerden kaynaklanır.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "İzoproterenole göre kronotropik etkisine kıyasla inotropik etkisi nispeten fazladır: kasılma gücü artışı belirgin, kalp hızı artışı daha azdır.",
+     "p": 41
+    },
+    {
+     "t": "altbaslik",
+     "x": "β2 selektif ajanlar",
+     "p": 41
+    },
+    {
+     "t": "madde",
+     "x": "Terbutalin, albuterol (salbutamol), metaproterenol, salmeterol, formoterol ve indakaterol gibi β2 selektif ajanlar astım tedavisinde önemlidir.",
+     "p": 41,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Astım: albuterol ve terbutalin bronş düz kasını gevşeterek hava yolunu açar.",
+     "p": 41,
+     "anahtar": "Astım",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Erken doğum: aynı β2 gevşemesi ritodrinle gebe uterusta erken doğumu geciktirir.",
+     "p": 41,
+     "anahtar": "Erken doğum",
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Karma etkili sempatomimetikler: efedrin ve psödoefedrin",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Karma etkili sempatomimetikler hem direkt hem indirekt etki gösterir; bunların başında efedrin gelir.",
+     "p": 42
+    },
+    {
+     "t": "altbaslik",
+     "x": "Efedrin",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Karma etki: efedrin hem reseptörü doğrudan uyarır hem depodaki noradrenalini boşaltır.",
+     "p": 42,
+     "anahtar": "Karma etki",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Efedrin çeşitli bitkilerde bulunur ve yaygın kullanılan bitkisel ilaç Ephedra içinde yer alır.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Farmakokinetik: biyoyararlanımı yüksektir ve dakikalar yerine saatler süren nispeten uzun bir etki süresi vardır.",
+     "p": 42,
+     "anahtar": "Farmakokinetik",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Etkileri: β reseptörleri aktive edebildiği için eskiden astımda kullanılmıştır; santral sinir sistemine girdiği için hafif uyarıcıdır.",
+     "p": 42,
+     "anahtar": "Etkileri",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Psödoefedrin",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Psödoefedrin efedrinin enantiyomerlerinden biridir ve reçetesiz satılan birçok dekonjestan karışımda bulunur.",
+     "p": 42,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Psödoefedrin metamfetaminin yasa dışı üretiminde öncül madde olarak kullanıldığı için satışı kısıtlanmıştır.",
+     "p": 43,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "İndirekt etkili sempatomimetiklerin iki mekanizması",
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Yer değiştirme: ilaç sempatik sinir uçlarına girer ve depolanmış katekolamin yapılı transmiteri yerinden boşaltır; bu ilaçlara amfetamin benzeri ya da yer değiştirici ilaçlar denir.",
+     "p": 43,
+     "anahtar": "Yer değiştirme",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Geri alım inhibisyonu: ilaç NAT işlevini bozarak salınmış transmiterlerin geri alımını inhibe eder.",
+     "p": 43,
+     "anahtar": "Geri alım inhibisyonu",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Amfetamin depoyu boşaltır; kokain ve atomoksetin geri alımı engeller.",
+     "p": 43
+    }
+   ]
+  },
+  {
+   "baslik": "İndirekt etkili sempatomimetikler: amfetamin ve benzerleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Amfetamin ve benzerleri, merkezi sinir sistemi uyarıcısı olarak kullanımları ve suistimal potansiyelleri nedeniyle önemlidir.",
+     "p": 44
+    },
+    {
+     "t": "altbaslik",
+     "x": "Amfetamin ve metamfetamin",
+     "p": 44
+    },
+    {
+     "t": "madde",
+     "x": "Amfetamin: farmakokinetiği efedrine benzer, ancak santral sinir sistemine daha kolay girer ve ruh hali ve uyanıklık üzerinde belirgin uyarıcı, iştah üzerinde azaltıcı etki gösterir.",
+     "p": 44,
+     "anahtar": "Amfetamin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Etkilerine noradrenalin ve belli bir dereceye kadar dopamin salınımı aracılık eder; reseptörü doğrudan uyarmaz, indirekt etkinin klasik örneğidir.",
+     "p": 44,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Metamfetamin (N-metilamfetamin): amfetamine çok benzer, ancak santral etkilerinin periferik etkilerine oranı daha da yüksektir.",
+     "p": 44,
+     "anahtar": "Metamfetamin",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Metilfenidat ve modafinil",
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Metilfenidat: temel farmakolojik etkileri ve suistimal potansiyeli amfetaminlere benzeyen bir amfetamin türevidir; bazı çocuklarda dikkat eksikliği hiperaktivite bozukluğunda etkili olabilir.",
+     "p": 45,
+     "anahtar": "Metilfenidat",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Modafinil ve armodafinil: kimyasal yapı, nörokimyasal profil ve davranışsal etkiler bakımından amfetaminden farklı psikostimülanlardır; etki mekanizmaları tam bilinmez.",
+     "p": 45,
+     "anahtar": "Modafinil ve armodafinil",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Her ikisi de noradrenalin ve dopamin transportörlerini inhibe eder; serotonin ve glutamatın sinaptik düzeyini artırır, GABA düzeyini düşürür.",
+     "p": 45,
+     "sv": 2
+    }
+   ]
+  },
+  {
+   "baslik": "Tiramin ve MAO inhibitörü etkileşimi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Tiramin, besinlerle alınabilen ve MAO inhibitörü kullanan hastada tehlikeli olabilen indirekt bir sempatomimetiktir.",
+     "p": 46
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tiraminin kaynağı",
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "Tiramin tirozin metabolizmasının yan ürünüdür; proteinden zengin besinlerde fermantasyon sırasında tirozinin dekarboksilasyonuyla yüksek miktarlarda oluşur.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "liste",
+     "bas": "Tiramin içeren besinler:",
+     "ogeler": [
+      "Bira",
+      "Eski peynir (özellikle çedar, gravyer ve rokfor)",
+      "Tavuk karaciğeri",
+      "Fermente sosis",
+      "Tütsülenmiş veya salamura balık",
+      "Bira mayası"
+     ],
+     "p": 46
+    },
+    {
+     "t": "madde",
+     "x": "Kırmızı şarapta miktar azdır (0-3 mg); her zaman tehlikeli miktarda tiramin yalnız peynir, sosis, salamura balık ve bira mayasında bulunur.",
+     "p": 46,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tiraminin farmakolojisi",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Ağızdan alınınca: karaciğerde MAO tarafından hemen metabolize edilir ve çok yüksek ilk geçiş etkisi (düşük biyoyararlanım) nedeniyle normalde inaktiftir.",
+     "p": 47,
+     "anahtar": "Ağızdan alınınca",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Parenteral verilince: depolanmış katekolaminlerin salınmasıyla indirekt sempatomimetik etki gösterir; etki spektrumu noradrenaline benzer.",
+     "p": 47,
+     "anahtar": "Parenteral verilince",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "MAO inhibitörü etkileşimi: özellikle MAO-A izoformunun inhibitörleriyle tedavi edilen hastalarda tiraminin etkileri büyük ölçüde şiddetlenir ve kan basıncında belirgin artışa yol açabilir.",
+     "p": 47,
+     "anahtar": "MAO inhibitörü etkileşimi",
+     "sv": 1
+    },
+    {
+     "t": "ornek",
+     "x": "Normalde karaciğerdeki MAO tiramini yıkar; MAO inhibitörü alan hastada bu yıkım durunca eski peynir yiyen kişide tiramin depodaki noradrenalini boşaltır ve kan basıncı belirgin artar.",
+     "p": 47
+    }
+   ]
+  },
+  {
+   "baslik": "Katekolamin geri alım inhibitörleri ve kokain",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Katekolamin geri alım inhibitörleri noradrenalin, dopamin ve serotonin amin transportörlerini inhibe eden, klinikte kullanılan birçok ilacı kapsar.",
+     "p": 48
+    },
+    {
+     "t": "altbaslik",
+     "x": "Geri alım inhibitörü ilaçlar",
+     "p": 48
+    },
+    {
+     "t": "madde",
+     "x": "Antidepresanlar: birçok antidepresan, özellikle eski trisiklik antidepresanlar, noradrenalin ve serotonin geri alımını farklı derecelerde inhibe edebilir.",
+     "p": 48,
+     "anahtar": "Antidepresanlar",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Atomoksetin: noradrenalin geri alım transportörünün selektif inhibitörüdür; sinapslarda noradrenalin düzeyini artırır ve dikkat eksikliği bozukluklarında kullanılır.",
+     "p": 48,
+     "anahtar": "Atomoksetin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Reboksetin: atomoksetine benzer özelliktedir, ancak esas olarak majör depresyon bozukluğu için kullanılır.",
+     "p": 48,
+     "anahtar": "Reboksetin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Sibutramin: serotonin ve noradrenalin geri alım inhibitörüdür; başlangıçta obezitenin uzun süreli tedavisi için iştah kesici olarak onaylanmıştır.",
+     "p": 48,
+     "anahtar": "Sibutramin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Duloksetin: dengeli serotonin ve noradrenalin geri alım inhibitörü etkisi olan, yaygın kullanılan bir antidepresandır.",
+     "p": 49,
+     "anahtar": "Duloksetin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Duloksetin ve bir diğer serotonin-noradrenalin transportör blokörü olan milnasipran fibromiyalji ağrısının tedavisi için onay almıştır.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kokain",
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "Kokain noradrenerjik sinapslarda geri alımın inhibisyonuna bağlı periferik sempatomimetik etkisi olan bir lokal anesteziktir.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Merkezi sinir sistemine kolayca girer ve amfetamine göre daha kısa süren, daha şiddetli amfetamin benzeri psikolojik etki yapar.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Merkezi etkisi, beynin haz merkezlerindeki nöronlara dopamin geri alımını inhibe etmesine dayanır.",
+     "p": 49,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Kokainin periferik etkisi sinapstaki noradrenalin birikimine, merkezi etkisi dopamin geri alımının engellenmesine dayanır.",
+     "p": 49
+    }
+   ]
+  },
+  {
+   "baslik": "Dopamin agonistleri ve akut hipotansiyon/şok tedavisi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Dopamin agonistleri damarı genişletir; akut hipotansiyon ve şokta ilaç seçimi altta yatan mekanizmaya göre yapılır.",
+     "p": 50
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dopamin agonistleri",
+     "p": 50
+    },
+    {
+     "t": "madde",
+     "x": "Levodopa ve santral etkili dopamin agonistleri: vücutta dopamine dönüşen levodopa ve santral etkili dopamin agonistleri Parkinson hastalığı ve prolaktinemi tedavisinde büyük öneme sahiptir.",
+     "p": 50,
+     "anahtar": "Levodopa ve santral etkili dopamin agonistleri",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Fenoldopam: bazı damar yataklarında seçici periferik vazodilatasyon yapan bir D1 reseptör agonistidir; başlıca endikasyonu ağır hipertansiyonun intravenöz tedavisidir.",
+     "p": 50,
+     "anahtar": "Fenoldopam",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Fenoldopam D1 agonisti olduğu için damarı gevşetir; adrenoseptör agonistlerinin çoğu gibi damarı sıkmaz.",
+     "p": 50
+    },
+    {
+     "t": "madde",
+     "x": "Sempatomimetiklerin başlıca tedavi alanlarından biri, sempatik sistemin kan basıncı kontrolündeki önemi nedeniyle kardiyovasküler durumlardır.",
+     "p": 50,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Akut hipotansiyon",
+     "p": 51
+    },
+    {
+     "t": "madde",
+     "x": "Nedenler: şiddetli hemoraji, kan hacminin azalması, nörolojik hastalık veya kazalar, antihipertansiflerin yüksek dozu ya da yan etkileri ve enfeksiyon.",
+     "p": 51,
+     "anahtar": "Nedenler",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Serebral, renal ve kardiyak kanlanma korunuyorsa hipotansiyonun kendisi genellikle doğrudan tedavi gerektirmez; neden saptanıp tedavi edilene dek hasta yatar pozisyona alınır ve yeterli sıvı hacmi sağlanır.",
+     "p": 51,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Acil tehdit yoksa kan basıncını yükseltmek için sempatomimetik kullanmak morbiditeyi artırabilir; hipotansif acil durumda ise serebral ve koroner kan akımını korumak için kullanılabilir.",
+     "p": 51,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uygun sıvı veya kan verildiğinde tedavi genellikle kısa sürer; vazokonstriksiyon istenirse noradrenalin, fenilefrin ve metoksamin gibi direkt etkili α agonistleri kullanılır.",
+     "p": 52,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Şok",
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Şok, hayati organların kanlanmasında önemli azalmaya ve çok sayıda sistemik etkiye yol açan karmaşık bir akut kardiyovasküler sendromdur; genellikle hipotansiyon, mental durumda değişiklik, oligüri ve metabolik asidozla seyreder.",
+     "p": 52,
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Şoka yol açan başlıca mekanizmalar:",
+     "ogeler": [
+      "Hipovolemi",
+      "Kalp yetmezliği",
+      "Damar direncinin değişmesi"
+     ],
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Şok tedavisinin başlıca dayanağı volümün yerine konması ve altta yatan hastalığın tedavisidir.",
+     "p": 52,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Şokta ilaç seçimi",
+     "p": 53
+    },
+    {
+     "t": "madde",
+     "x": "Şokta çoğu tipte refleks sempatik aktivasyonun aracılık ettiği şiddetli vazokonstriksiyon bulunur; serebral, koroner ve renal kanlanmayı düzeltmek için periferik direnci artırmak yerine azaltmak daha yararlı olabilir.",
+     "p": 53,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Şokta damar zaten sıkılmıştır; damarı daha da daraltan ilaç her hastada yarar sağlamaz, asıl hedef organ kanlanmasını düzeltmektir.",
+     "p": 53
+    },
+    {
+     "t": "madde",
+     "x": "Kardiyojenik şok ve akut kalp yetmezliği genellikle şiddetli miyokard infarktüsüne bağlıdır ve prognozu kötüdür; ileri ventrikül disfonksiyonunda dopamin veya dobutamin gibi pozitif inotropik ajanlar kısa süreli rahatlama sağlayabilir.",
+     "p": 53,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin ve dobutamin düşük ve orta dozlarda kardiyak debiyi artırabilir ve noradrenaline kıyasla daha az periferik vazokonstriksiyon yapar; amaç damarı daraltmak değil debiyi artırmaktır.",
+     "p": 54,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İzoproterenol, dopamin ve dobutamine göre kalp hızını ve kalbin işini daha fazla artırır.",
+     "p": 54,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Şok hastaları bu girişimlere yanıt vermeyebilir; o durumda kan basıncını korumak için vazokonstriktör kullanılır.",
+     "p": 54,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ortostatik hipotansiyonun fizyolojisi",
+     "p": 54
+    },
+    {
+     "t": "madde",
+     "x": "Ayakta durma: yerçekimi venöz göllenmeye yol açar ve venöz dönüş azalır.",
+     "p": 54,
+     "anahtar": "Ayakta durma",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Normal refleks: sempatik aktivasyonla kalp hızı artar, periferik arteriyel ve venöz vazokonstriksiyon olur ve kan basıncının düşmesi önlenir.",
+     "p": 54,
+     "anahtar": "Normal refleks",
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Refleksleri bozulmuş hastada bu yanıt gelişmez, venöz göllenme sürer ve basınç düşer.",
+     "p": 54
+    }
+   ]
+  },
+  {
+   "baslik": "Kronik ortostatik hipotansiyon, kardiyak ve lokal vazokonstriksiyon uygulamaları",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Kronik ortostatik hipotansiyon, kardiyak resüsitasyon ve lokal vazokonstriksiyon sempatomimetiklerin önemli klinik uygulamalarıdır.",
+     "p": 55
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kronik ortostatik hipotansiyon",
+     "p": 55
+    },
+    {
+     "t": "madde",
+     "x": "Kronik ortostatik hipotansiyon, kan basıncını düzenleyen otonomik reflekslerin bozulmasıyla gelişebilir.",
+     "p": 55,
+     "sv": 1
+    },
+    {
+     "t": "liste",
+     "bas": "Nedenler:",
+     "ogeler": [
+      "Otonomik işlevi etkileyen ilaçlar: imipramin ve diğer trisiklik antidepresanlar, idrar retansiyonu için kullanılan α blokörler, diüretikler",
+      "Periferik otonom disfonksiyona yol açan diyabet",
+      "Otonom sinir sisteminin primer dejeneratif bozuklukları"
+     ],
+     "p": 55
+    },
+    {
+     "t": "madde",
+     "x": "Tedavi yollarından biri periferik direnci artırmaktır; bu amaçla α reseptörleri aktive eden ilaçlar kullanılabilir.",
+     "p": 55,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Oral yolla etkili α1 agonisti midodrin bu endikasyonda sıklıkla kullanılır; oral efedrin ya da fenilefrin gibi diğer sempatomimetikler de denenebilir.",
+     "p": 55,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Droksidopa: dopa dekarboksilaz tarafından noradrenaline dönüştürülen sentetik moleküldür; aynı enzim Parkinson tedavisinde levodopayı dopamine çevirir. Droksidopa ortostatik hipotansiyon tedavisi için onaylanmıştır.",
+     "p": 56,
+     "anahtar": "Droksidopa",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kardiyak uygulamalar",
+     "p": 56
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin kalp durması sonrası resüsitasyon sırasında kullanılır; kan akımını koroner damarlara ve beyne yeniden dağıtarak kardiyopulmoner resüsitasyonda yararlı olabilir.",
+     "p": 56,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "İzoproterenol ve adrenalin gibi katekolaminler tam kalp bloğu ve kardiyak arrestin geçici acil tedavisinde kullanılır.",
+     "p": 56,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dobutamin enjeksiyonu farmakolojik bir kardiyak stres testi olarak kullanılır; miyokard kasılmasını güçlendirir ve koroner ile sistemik vazodilatasyon yapar.",
+     "p": 57,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Lokal vazokonstriksiyon",
+     "p": 57
+    },
+    {
+     "t": "liste",
+     "bas": "Lokal vazokonstriksiyonun amaçları:",
+     "ogeler": [
+      "Cerrahide hemostaz sağlamak",
+      "Lokal anesteziklerin uygulandıkları yerin dışına yayılmasını azaltmak",
+      "Mukoz membran konjesyonunu azaltmak"
+     ],
+     "p": 57
+    },
+    {
+     "t": "madde",
+     "x": "Bu durumların hepsinde α reseptör aktivasyonu istenir; ajan, gereken maksimum etkiye, istenen süreye ve uygulama yoluna göre seçilir.",
+     "p": 57,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yüz, ağız ve nazofarinks cerrahilerinde etkin hemostaz için lokal olarak yüksek konsantrasyonda uygulanabilen etkili ilaçlar gerekir.",
+     "p": 58,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalin: genellikle burun kanaması için burun kompreslerinde ve gingivektomide dişeti iplerinde topikal uygulanır; α uyarımıyla damarı sıkarak kanamayı azaltır.",
+     "p": 58,
+     "anahtar": "Adrenalin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kokain: nazofarinks cerrahisinde bazen kullanılır; hemostaz sağlayan bir etkiyle lokal anesteziyi birleştirir ve maksimum etki için bazen adrenalinle karıştırılır.",
+     "p": 58,
+     "anahtar": "Kokain",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Lokal anesteziğe vazokonstriktör eklenmesi",
+     "p": 59
+    },
+    {
+     "t": "madde",
+     "x": "Amaç: infiltrasyonla yapılan sinir bloğunun süresini büyük ölçüde uzatmak ve lokal anesteziğin toplam dozunu azaltmaktır.",
+     "p": 59,
+     "anahtar": "Amaç",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Vazokonstriktör lokal anesteziğin uygulandığı yerin dışına yayılmasını azaltır; anestezik bölgede daha uzun kalır, blok uzar ve toplam doz azalır.",
+     "p": 59,
+     "sv": 1
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta vazokonstriktör eklenmesiyle amaçlanmayan etkinin lokal anesteziğin advers etkilerini yok etmek olduğu soruldu.",
+     "p": 59,
+     "kaynak": "cikmis:d3k2-2020-2021-q109"
+    },
+    {
+     "t": "madde",
+     "x": "Tercih edilen ajan: 1:100.000 veya 1:200.000 oranında adrenalin (epinefrin); noradrenalin, fenilefrin ve diğer α agonistleri de kullanılır.",
+     "p": 59,
+     "anahtar": "Tercih edilen ajan",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Lokal uygulamayla bile kalp ve periferik damarlarda sistemik etkiler ortaya çıkabilir, ancak genellikle çok azdır.",
+     "p": 59,
+     "sv": 1
+    },
+    {
+     "t": "aciklama",
+     "x": "Adrenalin iskemik nekroz riski taşıdığı için parmak, burun ve kulak gibi uç organ damar yataklarında lokal anesteziyle birlikte önerilmez.",
+     "p": 59
+    }
+   ]
+  },
+  {
+   "baslik": "Dekonjestanlar ve pulmoner uygulamalar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Mukoz membran dekonjestanları ve β2 selektif ilaçlar, sempatomimetiklerin üst ve alt solunum yollarındaki başlıca kullanımlarıdır.",
+     "p": 60
+    },
+    {
+     "t": "altbaslik",
+     "x": "Mukoz membran dekonjestanları",
+     "p": 60
+    },
+    {
+     "t": "madde",
+     "x": "Mukoz membran dekonjestanları, burun mukozasının hacmini küçülterek saman nezlesi ve daha az oranda soğuk algınlığındaki rahatsızlığı azaltan α agonistleridir.",
+     "p": 60,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bu etkilere α1 reseptörleri aracılık ediyor olabilir; α2 reseptörlerin aktivasyonu da rol alabilir. Nazal dekonjestan spreylerde sıklıkla fenilefrin kullanılır.",
+     "p": 60,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Rebound hiperemi: damar daraltıcı burun damlası belirtiyi geçici rahatlatır, ancak kullanımdan sonra rebound hiperemi gelişebilir.",
+     "p": 60,
+     "anahtar": "Rebound hiperemi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Efedrin ya da izomeri psödoefedrin gibi ajanlar oral verilince daha uzun etki süresi elde edilir; uzun etkili topikal dekonjestanlar ksilometazolin ve oksimetazolindir.",
+     "p": 60,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Astım ve KOAH",
+     "p": 61
+    },
+    {
+     "t": "madde",
+     "x": "Bronşiyal astım ve kronik obstrüktif akciğer hastalığı (KOAH) tedavisi, sempatomimetiklerin en önemli kullanım alanlarındandır; bu amaçla albuterol (salbutamol), terbutalin ve metaproterenol gibi β2 selektif ilaçlar kullanılır.",
+     "p": 61,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Kısa etkili preparatlar: yalnız astım semptomlarının akut tedavisinde geçici olarak kullanılabilir.",
+     "p": 61,
+     "anahtar": "Kısa etkili preparatlar",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uzun etkili β2 agonistleri: erişkinlerde kronik astım tedavisinde yalnız steroidlere ek olarak kullanılmalıdır; tek başına kullanılırsa morbiditeyi artırabilir.",
+     "p": 61,
+     "anahtar": "Uzun etkili β2 agonistleri",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uzun etkili β2 agonistleri KOAH'ta da kullanılır; ultra uzun etkili indakaterol, olodaterol ve vilanterol günde bir kez kullanım için Gıda ve İlaç İdaresi (FDA) onayı almıştır.",
+     "p": 61,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Anafilaksi ve göz uygulamaları",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Adrenalin anafilakside hayat kurtarıcıdır; fenilefrin ve α2 agonistleri ise göz muayenesi ve glokomda kullanılır.",
+     "p": 62
+    },
+    {
+     "t": "altbaslik",
+     "x": "Anafilaksi",
+     "p": 62
+    },
+    {
+     "t": "madde",
+     "x": "Anafilaksi (anafilaktik şok) ve erken tip, immünoglobulin E (IgE) aracılı reaksiyonlar hem solunum hem kalp damar sistemini etkiler.",
+     "p": 62,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Bronkospazm, mukoz membran konjesyonu, anjiyoödem ve şiddetli hipotansiyon genellikle parenteral adrenalin uygulamasına hızlı yanıt verir.",
+     "p": 62,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Doz: 1:1000 adrenalin solüsyonundan 0,3-0,5 mL verilir.",
+     "p": 62,
+     "anahtar": "Doz",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uygulama yolu: hipotansif hastalarda cilt kan akımı ve deri altı enjeksiyondan sonraki emilim öngörülemediğinden tercih edilen yol kas içi enjeksiyon olabilir; kardiyovasküler işlevi bozulan bazı hastalarda damar içi adrenalin gerekebilir.",
+     "p": 62,
+     "anahtar": "Uygulama yolu",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Adrenalinin α, β1 ve β2 reseptörleri aktive etmesi, anafilaksinin altında yatan patofizyolojik olayların geri döndürülmesinde önemli olabilir.",
+     "p": 63,
+     "sv": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Adrenalinin anafilaksideki üç etkisi:",
+     "ogeler": [
+      "α: damarı daraltıp basıncı yükseltir",
+      "β1: kalbi güçlendirir",
+      "β2: bronşları açar"
+     ],
+     "p": 63
+    },
+    {
+     "t": "madde",
+     "x": "Böcek ısırığı duyarlılığı, şiddetli besin alerjisi ya da diğer anafilaksi riski taşıyan hastaların adrenalini bir otoenjektör içinde yanlarında taşıması önerilir.",
+     "p": 63,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Göz uygulamaları",
+     "p": 63
+    },
+    {
+     "t": "madde",
+     "x": "Fenilefrin: pupilayı genişlettiği için göz dibi muayenesini kolaylaştıran, sık kullanılan etkili bir midriyatiktir; ayrıca hafif alerjik kızarıklık ve konjonktival kaşıntıda dekonjestan olarak kullanılır.",
+     "p": 63,
+     "anahtar": "Fenilefrin",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Horner sendromu: sempatomimetik göz damlaları lezyonun yerini belirlemek için kullanılabilir.",
+     "p": 64,
+     "anahtar": "Horner sendromu",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Glokom: çeşitli sempatomimetiklere ve sempatoplejik ilaçlara yanıt verir; apraklonidin ve brimonidin göz içi basıncını azaltan α2 selektif agonistlerdir, β bloker timolol ise glokom tedavisi için onaylıdır.",
+     "p": 64,
+     "anahtar": "Glokom",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Erken doğumun önlenmesi",
+     "p": 64
+    },
+    {
+     "t": "madde",
+     "x": "β2 selektif ajanlar gebe uterusu gevşetir; ritodrin, terbutalin ve benzerleri erken doğumu engellemek için kullanılır.",
+     "p": 64,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Amaç, fetüsün yeterince olgunlaşabilmesi için doğumu yeterince geciktirmektir.",
+     "p": 64,
+     "sv": 1
+    }
+   ]
+  },
+  {
+   "baslik": "Genitoüriner, MSS ve diğer klinik uygulamalar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sempatomimetikler doğum, idrar kaçırma, narkolepsi ve dikkat eksikliği gibi çeşitli durumlarda da kullanılır.",
+     "p": 65
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genitoüriner uygulamalar",
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "Ritodrin ve terbutalin gibi β2 agonistleri doğumu birkaç gün erteleyebilir; bu gecikme, yenidoğan respiratuvar distres sendromu görülme sıklığını azaltan kortikosteroidlerin uygulanması için zaman tanır.",
+     "p": 65,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Stres inkontinansında oral sempatomimetik tedavi bazen etkilidir; efedrin ya da psödoefedrin denenebilir.",
+     "p": 65,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Merkezi sinir sistemi uygulamaları",
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "Ruh hali: amfetaminler öforik etkiye sahiptir ve bu etki suistimalin nedenidir.",
+     "p": 65,
+     "anahtar": "Ruh hali",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Uyarıcı etki: amfetaminler uykuyu erteler; tekrar gerektiren becerilerde dikkat artışı ve elektroensefalogramda (EEG) hızlanma şeklinde görülür.",
+     "p": 65,
+     "anahtar": "Uyarıcı etki",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Narkolepsi: amfetaminlerin uyarıcı etkisinin tedavi amaçlı kullanımlarından biridir; amfetaminden farklı uyarıcılar olan modafinil ve armodafinil de narkolepside kullanım için onay almıştır.",
+     "p": 66,
+     "anahtar": "Narkolepsi",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Obezite: obez kişilerde kısa süre uygulanan amfetaminlerle kilo kontrolünde uzun süreli iyileşme sağlandığına dair kanıt yoktur.",
+     "p": 66,
+     "anahtar": "Obezite",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Dikkat eksikliği hiperaktivite bozukluğu (DEHB): bazı hastalar düşük doz metilfenidata iyi yanıt verir.",
+     "p": 66,
+     "anahtar": "Dikkat eksikliği hiperaktivite bozukluğu (DEHB)",
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "DEHB tedavisinde ilaçlar",
+     "p": 67
+    },
+    {
+     "t": "madde",
+     "x": "Metilfenidatın uzatılmış salımlı formülasyonları, özellikle okul çağındaki çocuklarda doz rejimini basitleştirebilir ve tedaviye uyumu artırabilir.",
+     "p": 67,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "DEHB'li çocuklarda α2 agonistleri klonidin ve guanfasinin yavaş ya da sürekli salan preparatları da etkilidir; norepinefrin geri alım inhibitörü atomoksetin de bazen kullanılır.",
+     "p": 67,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Klonidinin diğer kullanımları",
+     "p": 67
+    },
+    {
+     "t": "madde",
+     "x": "Klonidinin temel kullanım alanı hipertansiyondur.",
+     "p": 67,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Diyare: klonidin bağırsaktan tuz ve su emilimini artırdığı için otonomik nöropatisi olan diyabetiklerde diyare tedavisinde etkili bulunmuştur.",
+     "p": 67,
+     "anahtar": "Diyare",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Yoksunluk ve sigara: narkotik ve alkolün kesilmesi sırasındaki ilaç özlemini azaltmada etkilidir ve sigara bırakmayı kolaylaştırabilir.",
+     "p": 68,
+     "anahtar": "Yoksunluk ve sigara",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Menopozal sıcak basması: klonidin sıcak basmasını azaltmak için kullanılmıştır.",
+     "p": 68,
+     "anahtar": "Menopozal sıcak basması",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Premedikasyon: klonidin bazen anestezi öncesinde kullanılır; ağrı kontrolünde opioid gereksinimini azaltır ve solunumu baskılamaz.",
+     "p": 68,
+     "anahtar": "Premedikasyon",
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Deksmedetomidin yoğun bakımda ve anestezi sırasında sedasyon için, tizanidin ise kas gevşetici olarak kullanılan α2 agonistleridir.",
+     "p": 68,
+     "sv": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ders özeti",
+     "p": 69
+    },
+    {
+     "t": "madde",
+     "x": "Sempatomimetikler adrenalin ve noradrenalinin etkisini direkt reseptör uyarımıyla ya da indirekt yoldan taklit eder.",
+     "p": 69,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Etkiyi uyarılan reseptör belirler: α1 vazokonstriksiyon, α2 santral sempatik baskılama, β1 kalp uyarımı, β2 bronkodilatasyon yapar.",
+     "p": 69,
+     "sv": 1
+    },
+    {
+     "t": "madde",
+     "x": "Klinik kullanım bu etkilerden çıkar: hipotansiyon ve şokta vazokonstriktör ve inotroplar, astımda β2 agonistleri, hipertansiyonda α2 agonistleri, anafilakside adrenalin kullanılır.",
+     "p": 69,
+     "sv": 1
+    }
+   ]
+  }
+ ]
+}
