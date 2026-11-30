@@ -1,1 +1,2305 @@
-{"surum":2,"key":"k2-59-psikiyatrik-hastaliklar-ve-genetik-analizi","baslik":"Psikiyatrik Hastalıklar ve Genetik Analizi","uretildi":"2026-11-26","kaynak_mtime":1795641269,"bolumler":[{"baslik":"Derse giriş","bloklar":[{"t":"giris","x":"Bu derste psikiyatrik hastalıkların genetik temelini ve bu temeli araştırmak için kullanılan genetik analiz yöntemlerini öğreneceğiz.","p":0},{"t":"madde","sv":1,"x":"Önce araştırma yöntemlerini, sonra kişilik, duygudurum, şizofreni, bağımlılık, anksiyete ve yeme bozukluklarındaki genetik bulguları sırayla göreceğiz.","p":0},{"t":"terim","ad":"Şizofreni","tanim":"Genellikle 25 yaşından önce başlayan, toplumun yaklaşık %1'ini etkileyen ve genç insanlarda uzun süreli yeti yitimine yol açan psikotik bozukluk.","p":0},{"t":"madde","sv":2,"x":"Sıra böyle kurulur, çünkü her hastalıktaki bulgu ikiz, aile, bağlantı ya da asosiyasyon çalışmalarından birinin sonucudur.","p":0}]},{"baslik":"Psikiyatride genetik çalışmaların amacı","bloklar":[{"t":"giris","x":"Psikiyatride genetik çalışmaların üç amacı vardır.","p":1},{"t":"sirali","bas":"","ogeler":["Birincisi, genetik ve çevresel faktörlerin hastalığın etyolojisine, yani nedenlerine ne kadar katkı yaptığını belirlemektir.","İkincisi, kalıtsal özelliği olan hastalıkların kalıtım kalıplarını ortaya koymaktır.","Üçüncüsü, hastalıkla ilişkili aday genleri, mutasyonları ve polimorfizmleri tespit etmektir."],"p":1},{"t":"terim","ad":"Tespit","tanim":"Dokuyu otoliz ve putrefaksiyondan koruyan, mimariyi stabilize eden ilk işleme basamağı.","p":1}]},{"baslik":"Genetik araştırma metotları","bloklar":[{"t":"giris","x":"Genetik araştırma metotları üç ana grupta toplanır: genetik epidemiyolojik çalışmalar, sitogenetik çalışmalar ve moleküler genetik çalışmalar.","p":2},{"t":"madde","sv":1,"x":"Genetik epidemiyolojik çalışmalar popülasyon genetiğini ve aile çalışmalarını kapsar.","p":2},{"t":"madde","sv":2,"x":"Moleküler genetik çalışmaların içinde bağlantı yani linkage analizleri, asosiyasyon analizleri ve GWAS analizleri yer alır.","p":2},{"t":"sinav","x":"İkiz çalışmaları, asosiyasyon çalışmaları ve bağlantı analizinin davranış genetiğinde kullanılan yöntemler olduğu çıkmış sınavda soruldu.","p":2},{"t":"terim","ad":"Bağlantı analizi","tanim":"Hastalık genine yakın polimorfik belirteçlerin aile içinde birlikte kalıtımının izlenmesi.","p":2},{"t":"madde","sv":2,"x":"Geçen yılın öğrencileri bu yöntem listesini en önemli yerler arasına aldı.","p":2}]},{"baslik":"Psikiyatrik hastalıkların poligenik yapısı","bloklar":[{"t":"giris","x":"Psikiyatrik hastalıklar poligeniktir, yani tek bir genle değil birçok genin katkısıyla ortaya çıkar.","p":3},{"t":"madde","sv":1,"x":"İkiz çalışmalarına göre kalıtım riski yüzde kırk ile yüzde seksen arasındadır ve genetik varyantların katkısı bozukluktan bozukluğa değişir.","p":3},{"t":"madde","sv":2,"x":"Aile çalışmalarında birinci derece akrabadaki göreceli risk, yani RR, majör depresif bozuklukta bir virgül beştir.","p":3},{"t":"madde","sv":2,"x":"Aynı göreceli risk şizofreni ve bipolar bozuklukta yedi, otizm spektrum bozukluklarında ise dokuzdur.","p":3},{"t":"ornek","x":"Örneğin şizofrenili bir hastanın kardeşinde risk genel popülasyona göre yedi kat artarken, depresyonda artış yalnız bir buçuk kattır.","p":3}]},{"baslik":"Popülasyon çalışmaları","bloklar":[{"t":"giris","x":"Popülasyon çalışmaları üç türdür: aile çalışmaları, ikiz çalışmaları ve evlat edinilenler üzerine yapılan çalışmalar.","p":4},{"t":"madde","sv":1,"x":"Popülasyon çalışmalarının her türü genetik payı çevresel paydan ayırmak için farklı bir karşılaştırma kullanır.","p":4}]},{"baslik":"Aile çalışmaları","bloklar":[{"t":"giris","x":"Aile çalışmalarında hasta bireylerin akrabalarındaki risk, genel popülasyondaki riskle karşılaştırılır.","p":5},{"t":"madde","sv":1,"x":"Çalışmayı başlatan hasta bireye indeks vaka ya da proband denir.","p":5},{"t":"terim","ad":"İndeks vaka","tanim":"İndeks vaka; ailedeki etkilenmiş birey.","p":5},{"t":"madde","sv":2,"x":"Aile çalışmalarında tanının çok net konması gerekir ve sonuçlar morbid risk oranlarıyla, yani prevalansla ifade edilir.","p":5},{"t":"madde","sv":2,"x":"Aile çalışmaları özellikle şizofreni ve bipolar bozukluk araştırmalarında sık kullanılır.","p":5}]},{"baslik":"İkiz çalışmaları","bloklar":[{"t":"giris","x":"İkiz çalışmaları, tek yumurta ikizi olan MZ ve çift yumurta ikizi olan DZ çiftlerindeki fenotipik uyumu karşılaştırarak kalıtsallığı tahmin eder.","p":6},{"t":"madde","sv":1,"x":"Kalıtsallık şizofreni ve bipolar bozuklukta yaklaşık yüzde seksen, majör depresif bozuklukta ise yüzde kırk ile yüzde elli civarındadır.","p":6},{"t":"madde","sv":1,"x":"İkiz çalışmalarında aynı ortamda yetişen ve ayrı ortamlarda yetişen MZ ikizler de karşılaştırılır.","p":7},{"t":"madde","sv":2,"x":"Birlikte büyüyen ikizler, MZ ya da DZ olsun, hemen hemen aynı çevresel etkenlere maruz kalmış kabul edilir.","p":7},{"t":"madde","sv":2,"x":"İkiz çalışmaları ayrıca paylaşılan ailevi ortamı bireysel ortamla karşılaştırmaya olanak verir.","p":7},{"t":"madde","sv":1,"x":"İkiz çalışmaları kalıtsallığı tahmin etmeye yardımcı olur, ancak kalıtsallığın kendisi de çevresel faktörlerden etkilenir.","p":8},{"t":"madde","sv":2,"x":"Genetik ve çevresel faktörler etkileşim içinde olduğu için psikiyatrik hastalıklar multifaktöriyel kabul edilir.","p":8}]},{"baslik":"Evlat edinme çalışmaları","bloklar":[{"t":"giris","x":"Evlat edinme çalışmaları da genetik ve çevresel faktörleri ayırt etmede kullanılan uygun bir yöntemdir.","p":9},{"t":"madde","sv":1,"x":"Evlat edinme çalışmalarında iki temel karşılaştırma yapılır.","p":9},{"t":"sirali","bas":"","ogeler":["Birincisinde hastalık riski, biyolojik ailesinde hastalık olan ve olmayan evlatlık çocuklar arasında karşılaştırılır.","İkincisinde hasta evlatlık çocuğun biyolojik ebeveynleri ile onu evlat edinen ebeveynleri karşılaştırılır."],"p":9},{"t":"madde","sv":2,"x":"Hastalık genetikse risk, biyolojik ailesinde hastalık olan ilk grupta daha fazla olur.","p":9}]},{"baslik":"Sitogenetik çalışmalar","bloklar":[{"t":"giris","x":"Sitogenetik çalışmalar in situ hibridizasyon gibi tekniklerle genlerin hangi kromozom bandında yerleştiğini bulur.","p":10},{"t":"madde","sv":1,"x":"Sitogenetik çalışmalar kromozomlardaki kırık noktaları üzerinden gen haritalaması yapar ve yapısal kromozom anomalilerini ortaya koyar.","p":10},{"t":"madde","sv":2,"x":"Sitogenetik çalışmaların tipik örnekleri Down, Turner ve Klinefelter sendromlarıdır.","p":10}]},{"baslik":"Moleküler genetik çalışmalar","bloklar":[{"t":"giris","x":"Moleküler genetik çalışmaların amacı, bir fenotipin kalıtım kalıbını etkileyen aday genleri ve bu genlerdeki anormal işleyişin nedenini bulmaktır.","p":11},{"t":"madde","sv":1,"x":"Moleküler genetik çalışmalarda gen haritalama yöntemi kullanılır ve kalıtım kalıbının net belirlenmesi önemlidir.","p":11},{"t":"madde","sv":2,"x":"Kalıtım kalıbı en az üç kuşağı içeren bir pedigri, yani soy ağacı çizilerek belirlenir.","p":11},{"t":"terim","ad":"Pedigri","tanim":"Aile ağacı; kalıtım örüntüsünü gösteren soy şeması.","p":11}]},{"baslik":"Kalıtım kalıpları ve kalıtım riski","bloklar":[{"t":"giris","x":"Kalıtım kalıpları tek gen kalıtımı ve multigenik kalıtım olarak ikiye ayrılır.","p":12},{"t":"madde","sv":1,"x":"Tek gen kalıtımı otozomal dominant, otozomal resesif, X'e bağlı resesif ya da X'e bağlı dominant olabilir.","p":12},{"t":"madde","sv":2,"x":"Psikiyatrik hastalıklar genellikle Mendel kalıtımına uymaz; tek genli kalıtıma örnek olarak demans ve Huntington verilir.","p":12},{"t":"madde","sv":2,"x":"Kalıtım riski şizofreni ve bipolar bozuklukta yüzde seksen, majör depresyon ve panik bozuklukta yüzde kırktır.","p":12},{"t":"terim","ad":"Panik bozukluk","tanim":"Beklenmeden gelen, yineleyici panik ataklarla karakterize bozukluk; hasta kontrolünü kaybedeceği, kalp krizi geçireceği ya da çıldıracağı korkularına kapılır ve yeni ataklar olacağına ilişkin sürekli endişe yaşar.","p":12},{"t":"madde","sv":2,"x":"Anksiyete bozukluğunda kalıtım riski yüzde otuz, alkolizmde ise yüzde altmıştır.","p":12},{"t":"terim","ad":"Anksiyete","tanim":"Genellikle içsel nitelikli bir tehlike beklentisinden kaynaklanan sıkıntılı olma hali. Belirli bir düşünce ya da endişe ile bağlantısız yaşandığında serbest dalgalanan anksiyete denir.","p":12}]},{"baslik":"Polimorfik varyasyonlar","bloklar":[{"t":"giris","x":"Polimorfik varyasyonların temeli gen yapısıdır: gen genetik bilgiyi taşır ve ekzonlarla intronlardan oluşur.","p":13},{"t":"madde","sv":1,"x":"Ekzonlardan protein ürünü oluşur, intronlardan ise protein ürünü oluşmaz.","p":13},{"t":"madde","sv":2,"x":"Mutasyon DNA dizisindeki değişikliktir; varyant, SNP, indel ve polimorfizm de aynı başlık altında sayılır.","p":13}]},{"baslik":"Varyasyon türleri","bloklar":[{"t":"giris","x":"Mutasyon ile polimorfizm sıklıkla ayrılır: popülasyonda görülme sıklığı yüzde birin altındaysa mutasyon denir.","p":14},{"t":"madde","sv":1,"x":"Popülasyonda görülme sıklığı yüzde birin üstünde olan değişikliğe ise polimorfizm denir.","p":14},{"t":"madde","sv":2,"x":"Genetik varyasyonları tespit ve ölçme yöntemlerinin gelişmesi, bireyler arasındaki farkları ve benzerlikleri çalışmayı mümkün kılmıştır.","p":14},{"t":"madde","sv":2,"x":"Slayttaki tablo altı nesil belirteci sıralar: birinci nesil RFLP bin dokuz yüz seksende, ikinci nesil VNTR ya da minisatelit bin dokuz yüz seksen beşte kullanılmıştır.","p":14},{"t":"madde","sv":2,"x":"Üçüncü nesil mikrosatelit ya da STR bin dokuz yüz seksen dokuzda, dördüncü nesil SNP iki binde kullanılmaya başlanmıştır.","p":14},{"t":"madde","sv":2,"x":"Beşinci nesil CNV yani kopya sayısı varyasyonu iki bin beşte, altıncı nesil tüm genom dizileme ise günümüzde kullanılır.","p":14},{"t":"terim","ad":"Kopya Sayısı Varyasyonu","tanim":"Genomda 1 kilobazdan büyük DNA segmentlerinin delesyonu veya duplikasyonu.","p":14},{"t":"madde","sv":1,"x":"RFLP, restriksiyon enzimleriyle kesilen DNA parçalarının uzunluklarındaki farklılıktır.","p":15},{"t":"madde","sv":2,"x":"VNTR yani minisatelit, bu slayta göre on beş ile yüz baz çifti uzunluğundadır ve genlerin içinde ya da arasında bulunabilir.","p":15},{"t":"madde","sv":2,"x":"STR yani mikrosatelit, kodlamayan bölgede yer alan, iki ile on baz çiftlik motiflerin ardışık tekrarlarından oluşan dizilerdir.","p":15},{"t":"madde","sv":2,"x":"SNP, DNA dizisinde tek bir nükleotidin farklı olmasıdır ve insan genomunda yaklaşık her üç yüz baz çiftinde bir görülür.","p":15},{"t":"madde","sv":1,"x":"CNV ise kopya sayısı varyasyonudur: her genden iki kopya beklenirken genomun büyük kesiminde genler farklı kopya sayısında bulunur.","p":15,"anahtar":"CNV"}]},{"baslik":"Ardışık tekrar dizileri","bloklar":[{"t":"giris","x":"Ardışık tekrar dizileri satellit, minisatellit ve mikrosatellit olarak üçe ayrılır; satellit DNA sentromerde yer alır.","p":16},{"t":"madde","sv":1,"x":"VNTR ve STR uzunlukları iki slaytta farklı verilir: önceki slaytta VNTR on beş ile yüz, STR iki ile on baz çiftidir.","p":16},{"t":"madde","sv":2,"x":"Ardışık tekrar slaytında ise VNTR dokuz ile seksen, STR bir ile altı baz çifti olarak yazılmıştır.","p":16},{"t":"madde","sv":2,"x":"Tekrar dizileri bireysel farklılık gösterir; genomun yüzde doksan dokuz virgül dokuzu bütün insanlarda aynı, yalnız yüzde sıfır virgül biri farklıdır.","p":16}]},{"baslik":"Genetik belirteçler","bloklar":[{"t":"giris","x":"Genetik belirteçler RFLP, VNTR, mikrosatelit, SNP ve STR'dir.","p":17},{"t":"madde","sv":1,"x":"Slayttaki sayılara göre genomda yaklaşık on milyon SNP, buna karşılık yaklaşık on bin STR bulunur.","p":17},{"t":"madde","sv":2,"x":"Ortadaki şekilde SNP tek bir harf farkı olarak, mikrosatelit ise üç erkekte beş, altı ve yedi kez tekrarlayan bir dizi olarak gösterilir.","p":17},{"t":"madde","sv":2,"x":"Yanlardaki tepe grafikleri, STR uzunluk farklarından elde edilen bireysel DNA profillerini gösterir.","p":17}]},{"baslik":"Parametrik ve parametrik olmayan analizler","bloklar":[{"t":"giris","x":"Varyasyonlar iki tür analizde kullanılır: model bağımlı yani parametrik analizler ve modelden bağımsız yani parametrik olmayan analizler.","p":18},{"t":"madde","sv":1,"x":"Parametrik analiz, kromozom yerleşimi kesin bilinen bir genetik göstergenin hastalıkla kuşaklar boyunca birlikte kalıtılıp kalıtılmadığını gösterir.","p":18},{"t":"madde","sv":2,"x":"Aynı kromozomda birbirine çok yakın genlerin mayozda crossing over ile ayrılıp bağımsız kalıtılması çok zordur.","p":18},{"t":"madde","sv":2,"x":"Yakın genlerin yavru kuşağa daima birlikte aktarılmasına bağlantılı kalıtım yani linkage denir; tam bağlantıda gösterge aleli ve hastalık birlikte kalıtılır.","p":18},{"t":"madde","sv":2,"x":"Parametrik olmayan asosiyasyon analizinde kuşaklar arası birlikte kalıtım sınanmaz; hastalıkta rolü olabilecek aday genler belirlenir.","p":18},{"t":"madde","sv":2,"x":"Asosiyasyon analizinde aday gendeki polimorfik değişikliğin aleli ile hastalık aleli arasında ilişki olup olmadığı araştırılır.","p":18}]},{"baslik":"Genetik haritalama","bloklar":[{"t":"giris","x":"Genetik harita, genlerin kromozom üzerindeki sırasını ve rekombinasyon sıklığına göre aralarındaki yaklaşık uzaklığı verir.","p":19},{"t":"madde","sv":1,"x":"Genetik haritada yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir.","p":19},{"t":"madde","sv":2,"x":"Birbirinden uzak iki gen arasındaki çift değiş tokuş saptanamadığı için uzak genlerin genetik uzaklığı güvenilir hesaplanamaz.","p":19}]},{"baslik":"Bağlantı (linkage) analizi","bloklar":[{"t":"giris","x":"Bağlantı analizinde bir hastalığın bilinen bir genetik markere bağlı olup olmadığı araştırılır ve LOD skoru kullanılır.","p":20},{"t":"madde","sv":1,"x":"LOD skoru, bir genin belli bir kromozom bölgesinde bulunma olasılığının bulunmama olasılığına oranının logaritmasıdır.","p":20},{"t":"madde","sv":2,"x":"Slayttaki soy ağaçları, bir hastalığın kuşaklar boyunca izlendiği aileleri gösterir.","p":20},{"t":"madde","sv":1,"x":"LOD skoru üç ve üzerindeyse bağlantı desteklenir, negatif değerler ise o bölgede bağlantı olmadığını gösterir.","p":21},{"t":"madde","sv":2,"x":"LOD skoru eksi iki ve daha negatifse bağlantının kesin olarak olmadığı kabul edilir.","p":21},{"t":"madde","sv":2,"x":"Bağlantı analizi için kuşaklar arası kalıtımı izlenebilen ailelere, hasta ve sağlıklı kardeş çiftlerine ya da geniş aile ağaçlarına ihtiyaç vardır.","p":21},{"t":"madde","sv":2,"x":"Huntington hastalığının patogenezindeki gen ve mutasyon bağlantı analiziyle bulunmuştur.","p":21},{"t":"liste","bas":"Klasik bağlantı çalışmaları üç koşulda en iyi sonucu verir","ogeler":["belirli bir kalıtım şekli","tek gen ya da majör gen etkisi","güvenilir tanı"],"p":22},{"t":"madde","sv":1,"x":"Çoğu psikiyatrik bozukluk bu ölçütlere uymadığı için bağlantı analiziyle sonuç almak güçtür.","p":22}]},{"baslik":"İlişki (asosiyasyon) çalışmaları","bloklar":[{"t":"giris","x":"Asosiyasyon yani ilişki çalışmalarında hastalık patogenezinde rol alan bir aday gen olması gerekir, ama kalıtım kalıbının belirlenmesi zorunlu değildir.","p":23},{"t":"sinav","x":"Asosiyasyon çalışmasında bir genin alelik varyantlarının sıklığı hasta ve kontrol gruplarında karşılaştırılır; bu tanım çıkmış sınavda soruldu.","p":23},{"t":"madde","sv":1,"x":"Asosiyasyonun bağlantı analizinden farkı, bağlantıda kalıtım şeklinin belli olması gerekirken asosiyasyonda aday genin yeterli olmasıdır.","p":23},{"t":"madde","sv":2,"x":"Alzheimer patogenezindeki ApoE geni asosiyasyon yöntemiyle bulunmuştur.","p":23},{"t":"madde","sv":1,"x":"Hastalık örnekleri bölümünde yöntemlerden hastalıklara geçiyoruz ve her bozuklukta bu yöntemlerin ne bulduğunu göreceğiz.","p":24}]},{"baslik":"Kişilik bozuklukları","bloklar":[{"t":"giris","x":"Kişilik bozukluğu, hastanın sağlıksız bir düşünme, işleyiş ve davranış tarzına sahip olduğu bir zihinsel bozukluktur.","p":25},{"t":"madde","sv":1,"x":"Kişilik bozukluğu olan kişi durumları ve insanları algılamakta zorlanır; ilişkilerinde, sosyal yaşamında, iş ve okulda ciddi sorunlar yaşar.","p":25},{"t":"madde","sv":1,"x":"Kişilik bozukluklarının genetik çalışmaları esas olarak serotonerjik ve dopaminerjik sistemin enzim ve nörotransmitter genlerini hedefler.","p":26},{"t":"madde","sv":2,"x":"A kümesi yani eksantrik ve B kümesi yani dramatik kişilik bozuklukları daha çok serotonin gen sistemiyle ilişkilidir.","p":26},{"t":"terim","ad":"Serotonin","tanim":"Trombositler ve bazı nöroendokrin hücrelerden kaynaklanan, vazokonstriksiyonun baskın olduğu vazoaktif amindir.","p":26},{"t":"madde","sv":2,"x":"C kümesi yani endişeli kişilik bozuklukları ise daha çok dopaminerjik sistemle ilişkili bulunmuştur.","p":26}]},{"baslik":"Antisosyal kişilik bozukluğu","bloklar":[{"t":"giris","x":"Antisosyal kişilik bozukluğu, başkalarını önemsememe ve toplum kurallarına uymamayla giden sorumsuz ve agresif davranışlarla tanımlanır.","p":27},{"t":"madde","sv":1,"x":"Antisosyal kişilik bozukluğu olanlar sıklıkla ciddi suçlar işler ve davranışları için pişmanlık duymazlar.","p":27},{"t":"madde","sv":2,"x":"İkiz çalışmaları özellikle suç işlemiş hastalarda genetik yatkınlık olabileceğini düşündürmüştür.","p":27},{"t":"madde","sv":2,"x":"Evlat edinme çalışmalarında biyolojik akrabası antisosyal olanların daha fazla antisosyal davranış gösterdiği bulunmuştur.","p":27},{"t":"madde","sv":1,"x":"Antisosyal davranış, serotonin taşıyıcı geninin beş HTTLPR bölgesindeki ve MAO-A promotörünün tekrar dizilerindeki S alelleriyle ilişkili bulunmuştur.","p":28},{"t":"terim","ad":"Taşıyıcı","tanim":"Bir patojeni taşıyan ve klinik bulgu göstermeden etkeni başkalarına bulaştırabilen kişidir.","p":28},{"t":"madde","sv":2,"x":"MAO-A geninin X kromozomunda bulunması, antisosyal kişilik bozukluğunun erkeklerde daha sık görülmesinin nedeni olarak düşünülür.","p":28},{"t":"madde","sv":2,"x":"SNAP-yirmi beş proteinini kodlayan genin bazı varyantları erkek antisosyal hastalarda daha sık saptanmıştır.","p":28},{"t":"madde","sv":2,"x":"Çekingen kişilik bozukluğunda beş HTTLPR ve DRD üç, obsesif kompulsif kişilik bozukluğunda DRD dört ve DRD üç değişiklikleri saptanmıştır.","p":28}]},{"baslik":"Kişilik bozuklukları","bloklar":[{"t":"giris","x":"Paranoid kişilik bozukluğunda CACNA bir C ve COMT genlerinin bazı alelleri paranoid fikirlerle ilişkili bulunmuştur.","p":29},{"t":"madde","sv":1,"x":"Paranoid skorlarda beş HTTLPR kısa alel genotipi, MMPI ölçeğinde daha düşük paranoid skorlarla ilişkili bulunmuştur.","p":29},{"t":"terim","ad":"Düşük","tanim":"Gebeliğin fetüsün yaşayabilirlik sınırına (20–24. hafta ya da 500 g) ulaşmadan spontan olarak sonlanması; düşük.","p":29},{"t":"madde","sv":2,"x":"Borderline kişilik bozukluğu en çok araştırılan kişilik bozukluklarındandır ve TPH-bir ile TPH-iki izotipleri suisidal davranışla ilişkilidir.","p":29},{"t":"madde","sv":1,"x":"Serotonin taşıyıcı geninin bazı alellerini taşıyanlarda travma sonrası duygusal sorun riski yüksek, strese tolerans düşüktür.","p":30},{"t":"madde","sv":2,"x":"Borderline kişilik bozukluğunda MAO-A geni tekrar dizileri saptanmış, DRD iki geninin bazı alelleri de borderline özelliklerle ilişkili bulunmuştur.","p":30}]},{"baslik":"Manik-depresif hastalık","bloklar":[{"t":"giris","x":"Manik-depresif hastalıkta unipolar ve bipolar formlar ikiz verileriyle karşılaştırılır.","p":31},{"t":"madde","sv":1,"x":"Konkordans yani ikizler arasındaki hastalık uyumu, MZ ikizlerde unipolar formda yüzde seksen, bipolar formda yüzde elli ile yüzde altmış ikidir.","p":31},{"t":"madde","sv":2,"x":"DZ ikiz konkordansı unipolar formda yüzde yirmi, bipolar formda yüzde sekiz ile yüzde ondur.","p":31},{"t":"madde","sv":2,"x":"Kalıtılabilirlik unipolar formda yüzde otuz üç ile yüzde kırk iki, bipolar formda yüzde altmış ile yüzde seksendir ve bazı ailelerde antisipasyon görülür.","p":31},{"t":"terim","ad":"Antisipasyon","tanim":"Hastalığın kuşaktan kuşağa daha erken yaşta ve daha ağır ortaya çıkmasıdır.","p":31},{"t":"madde","sv":1,"x":"Bipolar, unipolar ve şizoaffektif bozuklukta tekrarlama riski kardeşte yüzde yirmi ile yüzde otuzdur.","p":32},{"t":"tablo","bas":"","basliklar":["Durum","Oran"],"satirlar":[["Tek ebeveyn hastaysa çocukta risk","yüzde yirmi yedi"],["iki ebeveyn hastaysa","yüzde elli ile yüzde yetmiştir"],["ikinci derece akrabada","yüzde beştir"]],"x":"Tek ebeveyn hastaysa çocukta risk yüzde yirmi yedi, iki ebeveyn hastaysa yüzde elli ile yüzde yetmiştir; ikinci derece akrabada ise yüzde beştir.","p":32},{"t":"madde","sv":1,"x":"Bipolar bozuklukla ilişkili birçok kromozom bölgesi bildirilmiştir; dört pe on altı ve sekiz ku yirmi dört bunlardandır.","p":33},{"t":"madde","sv":2,"x":"Bipolar bozuklukta bildirilen başka bölgeler arasında on sekiz ku yirmi bir ve yirmi iki ku on iki de vardır.","p":33},{"t":"madde","sv":2,"x":"Kromozom on üç ku otuz üçteki G yetmiş iki ya da G otuz lokusu da bipolar bozuklukla ilişkili bölgeler arasındadır.","p":33},{"t":"madde","sv":1,"x":"Bipolar bozuklukta aday genler beş HTT, COMT ve BDNF'dir.","p":34},{"t":"madde","sv":2,"x":"GWAS çalışmalarıyla bipolar bozuklukta ANK üç ve L tipi voltaj bağımlı kalsiyum kanalının alfa bir C alt birimini kodlayan CACNA bir C bulunmuştur.","p":34}]},{"baslik":"Duygudurum bozuklukları","bloklar":[{"t":"giris","x":"Duygudurum, kişinin zaman içinde endişeli, öfkeli, mutsuz, neşeli, rahat, taşkın ya da çökkün bir hal içinde bulunmasıdır.","p":35},{"t":"madde","sv":1,"x":"Duygudurum bozukluklarında birinci derece akraba riski unipolar bozuklukta iki ile on kat, bipolar bozuklukta sekiz ile on sekiz kat artar.","p":35},{"t":"terim","ad":"Duygudurum","tanim":"Kişinin yaygın ve sürekli olarak, belli bir zaman dilimi içinde kendisini hissedişidir.","p":35},{"t":"madde","sv":2,"x":"Duygudurum bozukluklarının aday genleri BDNF, MAO-A, COMT, hTPH iki ve serotonin taşıyıcı geni beş HTT'dir.","p":35},{"t":"madde","sv":1,"x":"Duygudurum bozukluklarının ikiz çalışmalarında risk MZ ikizlerde yüzde altmış ile yüzde yetmiş, DZ ikizlerde yüzde yirmidir.","p":36},{"t":"madde","sv":2,"x":"Bipolar ve unipolar depresyona benzer genler yatkınlık sağlar; iki bozukluk ayrı antiteden çok şiddeti farklı tablolar olarak görülür.","p":36},{"t":"madde","sv":2,"x":"Melankolik depresyon daha şiddetlidir ve non-melankolik depresyona göre daha fazla ailevi yatkınlık gösterir.","p":36},{"t":"madde","sv":2,"x":"Majör depresyon ile genelleşmiş anksiyete bozukluğuna benzer genler yol açar, ancak çevresel risk faktörleri farklıdır.","p":36},{"t":"madde","sv":1,"x":"Duygudurum bozukluklarının kalıtımı klasik Mendel kurallarına uymaz ve poligeniktir.","p":37},{"t":"terim","ad":"Duygudurum bozukluklarının kalıtımı","tanim":"Klasik Mendel kurallarına uymayan poligenik kalıtım gösterir; bipolar bozuklukla ilişkili genler 4, 12 ve 18. kromozomlarda lokalizedir.","p":37},{"t":"madde","sv":2,"x":"Bipolar bozuklukla ilişkili genler dördüncü, on ikinci ve on sekizinci kromozomlarda lokalizedir.","p":37},{"t":"madde","sv":2,"x":"Asosiyasyon çalışmalarındaki aday genler çoğunlukla monoamin sentezinde rol alan genler ya da reseptör genleridir.","p":37},{"t":"madde","sv":2,"x":"D yirmi iki S iki yüz seksen bir ve D yirmi iki S altı yüz seksen beş markerları ile bipolar bozukluk arasında bağlantı saptanmıştır.","p":37},{"t":"madde","sv":2,"x":"D yirmi iki S iki yüz seksen bir ile D yirmi iki S altı yüz seksen beş markerlarının bulunduğu bölge şizofreniyle de ilişkilidir.","p":37},{"t":"madde","sv":1,"x":"İntihar davranışında serotonerjik nörotransmisyonun rolü bilinir ve triptofan hidroksilaz polimorfizmiyle ilişki vardır.","p":38},{"t":"madde","sv":2,"x":"Duygudurum bozukluklarında dopaminerjik mekanizmaların rolü de desteklenir; DRD üç geni bu yolağın aday genlerindendir.","p":38},{"t":"madde","sv":2,"x":"COMT, dopamin ve noradrenalin gibi katekolaminleri yıkan bir enzim olduğu için bipolar bozukluk için aday gen olmuştur.","p":38},{"t":"madde","sv":1,"x":"Dördüncü kromozomun kısa kolundaki DRD beş reseptör geni psikotik bozukluklarda aday gendir.","p":39},{"t":"madde","sv":2,"x":"Bipolar bozukluk için aday kromozom lokusları dört pe, on iki ku yirmi dört ve on sekiz ku on iki bölgeleridir.","p":39},{"t":"madde","sv":2,"x":"Bipolar bozuklukta aday lokuslardan biri de yirminci kromozomdaki yirmi pe on bir nokta iki ile yirmi ku on bir nokta iki arasıdır.","p":39}]},{"baslik":"Şizofreni","bloklar":[{"t":"giris","x":"Şizofrenide birinci derece akraba riski yüzde beş ile yüzde on, MZ ikizlerde yüzde elli, DZ ikizlerde yüzde ondur.","p":40},{"t":"madde","sv":1,"x":"Evlat edinme çalışmalarında biyolojik annesi şizofren olanlarda şizofreni, antisosyal kişilik bozukluğu ve nörotik rahatsızlık riski daha yüksek bulunmuştur.","p":40},{"t":"madde","sv":2,"x":"Şizofreni hastalarının biyolojik akrabalarında şizoaffektif bozukluk ve şizotipal kişilik bozukluğu gibi şizofreni spektrum bozuklukları daha sıktır.","p":40},{"t":"madde","sv":2,"x":"Hebefrenik ve katatonik şizofreni, paranoid şizofreniye göre daha fazla genetik yük taşır.","p":40},{"t":"madde","sv":1,"x":"Şizofreninin yaşam boyu prevalansı genel popülasyonda yüzde sıfır virgül beş ile yüzde bir, birinci derece akrabalarda yüzde altı ile yüzde ondur.","p":41},{"t":"madde","sv":2,"x":"Şizofreni prevalansı MZ ikizlerde yüzde kırk beş ile yüzde elli beş, iki şizofren ebeveynin çocuklarında yüzde ellidir.","p":41},{"t":"madde","sv":1,"x":"Şizofreni genetiğinde kalıtım biçimi bilinmez, fenotipik çeşitlilik ve lokus ya da alelik heterojenite vardır.","p":42},{"t":"terim","ad":"Alelik heterojenite","tanim":"Aynı lokus içinde değişik mutasyonların aynı hastalığa yol açmasıdır. Marfan sendromunda FBN1 mutasyonlarıyla tanıyı doğrulamayı güçleştirir.","p":42},{"t":"madde","sv":2,"x":"Şizofrenide penetrans tam değildir, yatkınlık lokusu sayısı fazladır, fenokopi denen çevresel etki ve gen çevre etkileşimi görülür.","p":42},{"t":"terim","ad":"Penetrans","tanim":"Bir mutasyon taşıyanlarda hastalığın ortaya çıkma olasılığı.","p":42},{"t":"madde","sv":2,"x":"Slayttaki tabloya göre şizofreni genleri beş HT iki A, DRD üç, disbindin, nöregülin-bir, G otuz ya da G yetmiş iki ve kromozom yirmi ikideki COMT'tur.","p":42},{"t":"madde","sv":1,"x":"Aile çalışmaları şizofreni ile duygudurum bozukluğunun ayrı kalıtıldığını göstermiştir.","p":43},{"t":"madde","sv":2,"x":"Şizofreni kalıtımı klasik Mendel kalıtımına uymaz ve poligeniktir.","p":43},{"t":"madde","sv":2,"x":"Şizofreniyle beş HT iki A reseptör polimorfizmi, COMT, dopamin üç reseptörü ve D yirmi iki S iki yüz seksen üç yatkınlık lokusu ilişkilidir.","p":43},{"t":"madde","sv":1,"x":"Şizofrenide çevresel faktörler birinci ve ikinci kuşak göçmenlik, şehir yaşamı, kış ya da ilkbaharda doğmuş olma ve ileri baba yaşıdır.","p":44},{"t":"madde","sv":2,"x":"Prenatal obstetrik komplikasyonlar, ergenlikte madde bağımlılığı, ebeveyn işsizliği ve düşük sosyoekonomik durum da şizofreni için çevresel faktörlerdir.","p":44},{"t":"madde","sv":1,"x":"Şizofreni aile çalışmalarında kardeş riski yüzde sekiz ile yüzde on dört, tek ebeveyn hastaysa çocuk riski yüzde dokuz ile yüzde on altıdır.","p":45},{"t":"madde","sv":2,"x":"İki ebeveyn hastaysa çocuk riski yüzde otuz dört ile yüzde kırk altı, ebeveyn riski ise yüzde dokuzdur.","p":45},{"t":"madde","sv":2,"x":"Şizofrenide ikinci derece akrabada risk yüzde üç, üçüncü derece akrabada yüzde bir virgül beştir.","p":45},{"t":"madde","sv":2,"x":"Hastanın erken başlangıçlı olması da akrabalardaki riski etkileyen etken olarak verilir.","p":45},{"t":"tablo","bas":"","basliklar":["Durum","Oran"],"satirlar":[["Şizofreni ikiz çalışmalarında MZ konkordansı","yüzde elli üç"],["DZ konkordansı","yüzde on beş"],["kalıtılabilirlik","yüzde seksen beştir"]],"x":"Şizofreni ikiz çalışmalarında MZ konkordansı yüzde elli üç, DZ konkordansı yüzde on beş, kalıtılabilirlik ise yüzde seksen beştir.","p":46},{"t":"madde","sv":1,"x":"Şizofrenide genom taraması çalışmaları bir ku yirmi bir ile bir ku yirmi iki ve altı pe yirmi dört ile altı pe yirmi iki arasındaki bölgeleri göstermiştir.","p":47},{"t":"madde","sv":2,"x":"Genom taramasında on üç ku otuz iki ile on üç ku otuz dört arası da şizofreniyle ilişkili bulunmuştur.","p":47},{"t":"madde","sv":2,"x":"Şizofreni yatkınlık genleri bir ku, iki ku, altı pe, sekiz pe, on üç ku ve yirmi iki ku gibi birçok kromozom bölgesine dağılmıştır.","p":47},{"t":"madde","sv":1,"x":"Şizofreninin bağlantı çalışmalarından gelen beş aday geninden DTNBP bir altıncı, NRG bir sekizinci kromozomun kısa kolundadır.","p":48},{"t":"madde","sv":2,"x":"DISC bir birinci, G yetmiş iki ya da G otuz on üçüncü, COMT ise yirmi ikinci kromozomun uzun kolundadır.","p":48},{"t":"madde","sv":1,"x":"Şizofreni GWAS çalışmalarında beş yüz kilobazdan büyük delesyonlar seyrek ama penetran kopya sayısı varyasyonları olarak bulunmuştur.","p":49},{"t":"madde","sv":1,"x":"Şizofreni, altıncı kromozomun kısa kolundaki HLA bölgesiyle, yani MHC ve C dört ile ilişkilidir.","p":49,"anahtar":"Şizofreni"},{"t":"madde","sv":2,"x":"HLA bölgesiyle ilişki, şizofrenide immün sistemin rolünü düşündürür.","p":49},{"t":"madde","sv":2,"x":"Beyin gelişimi, biliş ve hafızayla ilgili NRGN ve TCF dört genlerine yakın varyantlarla güçlü ilişki bildirilmiştir.","p":49},{"t":"madde","sv":2,"x":"ZNF sekiz yüz dört A bir çinko parmak transkripsiyon faktörüdür; risk varyantı taşıyanlarda hipokampus ile dorsolateral prefrontal korteks arasında anormal bağlantı görülür.","p":49},{"t":"terim","ad":"Transkripsiyon faktörü","tanim":"Transkripsiyon faktörü kısaltmasıdır; slaytta retinoik asit ve MITF gibi gen düzenleyiciler için kullanılır.","p":49},{"t":"madde","sv":1,"x":"Şizofreniyle ilişkili submikroskobik aberasyonlardan yirmi iki ku on bir nokta iki delesyonu şizofreni riskini yüzde yirmi beşe kadar çıkarır.","p":50},{"t":"madde","sv":2,"x":"Diğer mikrodelesyonlar bir ku yirmi bir nokta bir, iki pe on altı nokta üç ve on beş ku on bir nokta iki bölgelerindedir.","p":50},{"t":"madde","sv":2,"x":"Şizofreniyle ilişkili bir başka mikrodelesyon on beş ku on üç nokta üç, mikroduplikasyon ise on beş ku on üç nokta bir bölgesindedir.","p":50}]},{"baslik":"Endofenotipler","bloklar":[{"t":"giris","x":"Endofenotipler, poligenik hastalıklarda genetik riski temsil ettiği varsayılan objektif, kalıtsal ve ölçülebilir biyolojik belirteçlerdir.","p":51},{"t":"madde","sv":1,"x":"Endofenotipler nörobilişsel, nörogelişimsel, metabolik ve nörofizyolojik alanlarda incelenir.","p":51},{"t":"madde","sv":2,"x":"Endofenotipler belirtiler başlamadan önce biyolojik yatkınlığı gösterdiği için erken risk tespitine yarar.","p":51},{"t":"madde","sv":2,"x":"Hastalanmamış ama aynı genetik havuzu paylaşan kardeşlerde de görülebildikleri için endofenotipler genetik riski çevresel etkiden ayırmayı kolaylaştırır.","p":51}]},{"baslik":"Alkol ve madde bağımlılığı","bloklar":[{"t":"giris","x":"Alkolik ailelerde alkolizm riski normal ailelere göre dört kat fazladır ve MZ ikizlerde risk DZ ikizlerin iki katıdır.","p":52},{"t":"madde","sv":1,"x":"Ailesinde alkolizm olanlarda başlama yaşı daha genç, bağımlılık daha ağır ve antisosyal kişilik özellikleri daha sıktır.","p":52},{"t":"madde","sv":2,"x":"Alkolizmden sorumlu tek bir gen yoktur.","p":52},{"t":"madde","sv":2,"x":"Bazı genler tüketilen alkol miktarına katkı yapar; örneğin alkol dehidrogenazın hızlı ve yavaş metabolize eden polimorfizmleri vardır.","p":52},{"t":"madde","sv":2,"x":"Diğer genler alkol bağımlılığına ya da alkolle ilgili hastalıklara duyarlılığı etkiler.","p":52},{"t":"madde","sv":1,"x":"Alkol bağımlılığıyla serotonerjik yolak genleri, yani TPH ile beş HT iki A ve beş HT iki C reseptör genleri ilişkilidir.","p":53},{"t":"madde","sv":2,"x":"Alkol etkisini mezolimbik dopamin sistemini aktive ederek gösterdiği için dopamin reseptör alt tipleri de aday gen olmuştur.","p":53}]},{"baslik":"Bağımlılık","bloklar":[{"t":"giris","x":"Bağımlılıkta genetik etkiler kadın ve erkekte benzerdir, ancak bağımlılık erkeklerde kültürel normlar nedeniyle iki kattan fazla görülür.","p":54},{"t":"madde","sv":1,"x":"Bağımlılıkta yaşla birlikte genetik etkiler artarken paylaşılan aile çevresinin etkisi azalır.","p":54},{"t":"madde","sv":2,"x":"Bağımlılık riski aynı aile bireyleri arasında artmıştır.","p":54},{"t":"madde","sv":1,"x":"Kalıtılabilirlik oranları kokainde sıfır virgül yetmiş iki, kumarda sıfır virgül elli, alkol ve sigarada sıfır virgül elli ile sıfır virgül altmış arasındadır.","p":55},{"t":"madde","sv":2,"x":"Kalıtılabilirlik kannabiste sıfır virgül kırk ile sıfır virgül elli, halüsinojenlerde sıfır virgül otuz dokuzdur ve çalışmalar çoğunlukla beyaz popülasyonda yapılmıştır.","p":55}]},{"baslik":"Alkol bağımlılığı aday genler","bloklar":[{"t":"giris","x":"Alkol bağımlılığının aday genleri ardışık çalışan iki enzimi kodlar: alkol dehidrogenaz bir B yani ADH bir B ve aldehit dehidrogenaz iki yani ALDH iki.","p":56}]},{"baslik":"Flushing reaksiyonu","bloklar":[{"t":"giris","x":"Flushing reaksiyonu, alkolden hemen sonra yüz, boyun ve omuzlarda ani kızarma, sıcaklık, çarpıntı ve bulantıyla giden genetik kökenli metabolik tepkidir.","p":57},{"t":"madde","sv":1,"x":"Flushing reaksiyonunda histamin deşarjı olur; belirtiler baş ağrısı, bulantı, çarpıntı ve deride kızarmadır.","p":57},{"t":"terim","ad":"Baş ağrısı","tanim":"Başta duyulan ağrıdır; hekimlik hayatında en sık karşılaşılan yakınmadır. Primer ve sekonder olarak ayrılır.","p":57},{"t":"madde","sv":2,"x":"Asetaldehit birikimi olan kişilerde üst gastrointestinal sistem kanseri riski yüksektir.","p":57},{"t":"madde","sv":1,"x":"Flushing yatkınlığında ADH bir B His kırk yedi Arg varyantının Arg kırk yedi aleli hiperaktiftir ve kodominant modelde etkilidir.","p":58},{"t":"madde","sv":2,"x":"ALDH iki Glu dört yüz seksen yedi Lys varyantının Lys dört yüz seksen yedi aleli enzimi inaktive eder ve dominant modelde etkilidir.","p":58},{"t":"madde","sv":2,"x":"Flushing'e yol açan bu varyantlar alkol bağımlılığına karşı koruyucudur.","p":58}]},{"baslik":"Diğer aday genler","bloklar":[{"t":"giris","x":"Bağımlılıkla ilişkili diğer aday genler COMT, MAOA ve SLC altı A dörttür.","p":59},{"t":"madde","sv":1,"x":"COMT dopamin, norepinefrin ve diğer katekolaminleri metabolize eder ve prefrontal kortekste dopamin düzeyinin düzenlenmesinde rol oynar.","p":59},{"t":"madde","sv":1,"x":"COMT insanda iki formda bulunur: S-COMT toplam COMT aktivitesinin yüzde doksan beşini oluşturur, MB-COMT ise beyinde yüksek aktivite gösterir.","p":60},{"t":"madde","sv":2,"x":"COMT Val yüz elli sekiz Met polimorfizminde Met yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir.","p":60},{"t":"sinav","x":"Katekolamin yıkan ve prefrontal dopamini düzenleyen COMT'un Val yüz elli sekiz Met polimorfizmi, şizofreni, bipolar bozukluk ve OKB'de ortak aday gen olarak çıkmış sınavda soruldu.","p":60},{"t":"madde","sv":2,"x":"Nikotin bağımlılığı Val yüz elli sekiz aleliyle, geç başlangıçlı alkolizm ise Met yüz elli sekiz aleliyle ilişkilidir.","p":60},{"t":"terim","ad":"Nikotin","tanim":"Tütündeki bağımlılık yapıcı alkaloid.","p":60},{"t":"madde","sv":2,"x":"Met yüz elli sekiz aleli anksiyete ve ağrı eşiğinde azalmayla da ilişkili bulunmuştur.","p":60},{"t":"madde","sv":2,"x":"Geçen yılın öğrencileri COMT Val yüz elli sekiz Met bilgisini en önemli yerler arasına aldı.","p":60},{"t":"madde","sv":1,"x":"MAOA geni X kromozomundadır, hipokampusta etkilidir ve norepinefrin, dopamin ve serotonini metabolize eder.","p":61},{"t":"madde","sv":2,"x":"MAOA-LPR, genin yaklaşık bir virgül iki kilobaz yukarısındaki transkripsiyon kontrol bölgesinde bulunan otuz baz çiftlik tekrar bölgeleridir.","p":61},{"t":"madde","sv":2,"x":"MAOA-LPR'de üç ve dört tekrarlı aleller yaygındır; MAOA geni susturulmuş knock-out farelerde agresyon görülür.","p":61},{"t":"madde","sv":2,"x":"Brunner sendromu bin dokuz yüz doksan üçte tanımlanmıştır ve MAOA'nın sekizinci ekzonunda stop kodon varyantı vardır.","p":61},{"t":"madde","sv":2,"x":"Düşük aktiviteli MAOA varyantı antisosyal davranışla ilişkilidir.","p":61},{"t":"madde","sv":1,"x":"SLC altı A dört geninin promoter bölgesinde beş HTTLPR varyantı bulunur ve L ile S olmak üzere iki aleli vardır. beş HTTLPR'nin S aleli stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.","p":62},{"t":"terim","ad":"Promoter","tanim":"Gen transkripsiyonunu başlatan, ilişkili genin yukarısında ve aynı iplikte yer alan kodlamayan DNA bölgesi.","p":62},{"t":"madde","sv":2,"x":"GABRA altı geni GABA-A reseptörünün alfa altı alt birimini kodlar ve GABA primer inhibitör nörotransmitterdir.","p":62},{"t":"terim","ad":"Primer","tanim":"Monoklonal plazma hücre diskrazilerinde immünoglobulin hafif zincirlerinin (özellikle lambda) dokuda birikmesi.","p":62},{"t":"madde","sv":2,"x":"GABRA altıdaki Pro üç yüz seksen beş Ser varyantı alkol ve benzodiazepinlere duyarlılıkla birliktedir.","p":62}]},{"baslik":"Anksiyete bozuklukları","bloklar":[{"t":"giris","x":"Anksiyete bozuklukları sık görülür, kadınlarda daha yaygındır ve duygudurum bozukluklarıyla sıklıkla birlikte bulunur.","p":63},{"t":"madde","sv":1,"x":"Anksiyete bozukluklarının etiyolojisinde genetik, organik ve psikososyal etkenler birlikte rol oynar.","p":63},{"t":"liste","bas":"Anksiyete bozuklukları beş başlıkta incelenir","ogeler":["obsesif kompulsif bozukluk","panik bozukluk","özgül fobiler","sosyal fobi","genelleşmiş anksiyete bozukluğu"],"p":63},{"t":"terim","ad":"Obsesif kompulsif bozukluk","tanim":"İşlevselliği önemli düzeyde bozan obsesyon ve kompulsiyonlarla karakterize ruhsal bozukluk. Obsesyon belirgin anksiyeteye neden olan yineleyici ve zorla gelen düşünce, dürtü ya da düşlemlerdir; kompulsiyonlar ise anksiyeteyi azaltmayı amaçlayan yineleyici törensel davranışlardır.","p":63},{"t":"madde","sv":1,"x":"Obsesif kompulsif bozuklukta konkordans MZ ikizlerde yüzde yetmiş beş, DZ ikizlerde yüzde kırk yedidir.","p":64},{"t":"madde","sv":2,"x":"OKB'li MZ ikizlerde DZ ikizlere göre depresyon, distimi, sosyal fobi, panik, agorafobi ve yaygın anksiyete bozukluğu komorbiditesi daha sıktır.","p":64},{"t":"terim","ad":"Sosyal fobi","tanim":"Başkalarının yanında yapılan etkinliklerin küçümsenmesine ya da beğenilmemesine yol açabileceği düşüncesiyle sıkıntı duyma ve kaçınma durumudur.","p":64},{"t":"madde","sv":2,"x":"OKB hastalarının birinci derece akrabalarında OKB oranı yüzde üç virgül dörttür, hastalık on dört yaşından önce başlamışsa bu oran yüzde sekiz virgül sekize çıkar.","p":64},{"t":"madde","sv":2,"x":"OKB'nin aday genleri COMT, MAOA ve DRD dört gibi dopamin sistemi genleridir.","p":64},{"t":"madde","sv":1,"x":"Panik bozukluk kadınlarda daha sıktır ve majör depresyon, kişilik bozukluğu ve alkol madde bağımlılığıyla birlikte görülür.","p":65},{"t":"madde","sv":2,"x":"Aile çalışmaları panik bozukluğun belirli ailelerde yoğunlaştığını gösterir.","p":65},{"t":"madde","sv":2,"x":"Panik bozuklukta MZ konkordansı yüzde otuz birdir, DZ konkordansı ise saptanamamıştır.","p":65},{"t":"tablo","bas":"","basliklar":["Durum","Oran"],"satirlar":[["Panik bozuklukta birinci derece akraba riski","yüzde on"],["diğerlerinde","yüzde ikidir"],["genetik faktörlerin etkisi","yüzde otuzdur ve COMT yatkınlık genidir"]],"x":"Panik bozuklukta birinci derece akraba riski yüzde on, diğerlerinde yüzde ikidir; genetik faktörlerin etkisi yüzde otuzdur ve COMT yatkınlık genidir.","p":65},{"t":"madde","sv":1,"x":"Özgül fobiler en yaygın fobi türüdür; yükseklik, fırtına, uçak, yalnız kalma ve kapalı yer korkusu örnekleridir.","p":66},{"t":"madde","sv":2,"x":"Özgül fobiler kadınlarda daha sıktır, etiyolojideki en önemli faktörlerden biri genetiktir ve bütün çalışmalar ailesel yükü destekler.","p":66},{"t":"madde","sv":2,"x":"Enkefalinler mizaç, anksiyete, öfori ve ağrıyı düzenleyen nörotransmitterlerdir ve en önemli yıkıcı enzimlerinden biri nötral peptidazdır.","p":66},{"t":"madde","sv":2,"x":"Nötral peptidaz ile SCL-doksan arasında asosiyasyon vardır ve enkefalin metabolizması varyantlarının anksiyetedeki rolünü destekleyen bulgular mevcuttur.","p":66},{"t":"madde","sv":1,"x":"Sosyal fobinin aile içindeki sıklığı genel popülasyondan yüksektir ve hem genetik hem çevresel faktörler rol oynar.","p":67},{"t":"madde","sv":2,"x":"Sosyal fobide MZ konkordansı yüzde yirmi dört, DZ konkordansı yüzde on beştir ve kalıtsal geçiş indeksi yüzde otuz tahmin edilir.","p":67},{"t":"madde","sv":1,"x":"Genelleşmiş anksiyete bozukluğu ailesel kümelenme gösterir; birinci derece akrabalarda sıklığı yüzde yirmi, kontrollerde yüzde dörttür.","p":68},{"t":"madde","sv":2,"x":"Genelleşmiş anksiyete bozukluğunda konkordans MZ ikizlerde yüzde elli, DZ ikizlerde yüzde beştir ve genetik rol yüzde otuz bir bulunmuştur.","p":68}]},{"baslik":"Yeme bozuklukları","bloklar":[{"t":"giris","x":"Anoreksiya nervoza, birden çok etiyolojisi olduğu düşünülen ve genetik faktörlerin önemli rol oynadığı ciddi bir yeme bozukluğudur.","p":69},{"t":"madde","sv":1,"x":"Anoreksiya nervozada birinci derece akraba riski yüzde altı, kontrollerin akrabalarında yüzde birdir.","p":69},{"t":"madde","sv":2,"x":"Anoreksiya nervozada konkordans MZ ikizlerde yüzde elli beş, DZ ikizlerde yüzde yedidir ve yatkınlıkta genetik bileşenin rolü yüzde yetmiştir.","p":69},{"t":"madde","sv":2,"x":"Anoreksiya nervozada dopamin, serotonin, noradrenalin ve opiat sistemi genlerinin rolü araştırılmaktadır.","p":69},{"t":"madde","sv":1,"x":"Anoreksiya nervozada TNF-alfa salınımı artar ve TNF-alfa hipotalamik ile pe itüiter-adrenal aksı aktive ederek gıda alımını azaltır.","p":70},{"t":"madde","sv":2,"x":"Bulimiya nervozada ise beş HT iki C reseptörü varyantları üzerinde çalışılmaktadır.","p":70}]},{"baslik":"Genetik danışma","bloklar":[{"t":"giris","x":"Psikiyatrik hastalıklar kompleks ve multifaktöriyel olduğu için genetik danışmada hastalık riskini tahmin etmek zordur.","p":71},{"t":"madde","sv":1,"x":"Genetik danışmada en uygunu, aileleri aile çalışmalarının bulguları ışığında bilgilendirmektir.","p":71},{"t":"terim","ad":"Genetik danışma","tanim":"Kalıtsal hastalık taşıyan ya da taşıma riski olan kişilere ve akrabalarına hastalığın seyri, tedavisi, tekrarlama riski, çözüm yolları ve testler hakkında bilgi verilmesi.","p":71},{"t":"madde","sv":2,"x":"Psikiyatrik hastalıklar için altın standart bir tanı testi yoktur.","p":71},{"t":"madde","sv":1,"x":"Moleküler analizler bölümündeki ilk şekil GWAS akışını gösterir: nüfus örneği alınır, genetik materyal toplanır, genotipleme yapılır.","p":72},{"t":"madde","sv":2,"x":"GWAS akışında kalite kontrol ve veri seti hazırlığından sonra ilişkilendirme testi yapılır ve bulunan ilişki çoğaltılarak doğrulanır.","p":72},{"t":"liste","bas":"Soldaki şekil bir GWAS lokusunda üç soruyu sorar","ogeler":["kaç ilişkili sinyal var","nedensel varyantlar hangileri","hedef genler hangileri"],"p":72}]},{"baslik":"Moleküler analizler","bloklar":[{"t":"giris","x":"GWAS'ta hastalar ve kontroller karşılaştırılır; hastalarda daha sık görülen varyant, kromozomlar boyunca çizilen grafikte yükselen bir tepe olarak görünür.","p":73},{"t":"madde","sv":1,"x":"Moleküler analiz slaytının solunda RFLP gösterilir: restriksiyon bölgesini bozan mutasyon, jel elektroforezi ve Southern blotta normal bireyden farklı bant verir.","p":74},{"t":"madde","sv":2,"x":"Ortadaki mikrodizi yönteminde hedef DNA ya da RNA floresan boyalarla işaretlenir ve cam yüzeydeki problara hibridize edilir.","p":74},{"t":"madde","sv":2,"x":"Mikrodizide yıkama ve taramadan sonra renkli noktalardan oluşan görüntü veri analiziyle yorumlanır.","p":74},{"t":"madde","sv":2,"x":"Sağdaki prob yöntemi beş adımlıdır: birinci adım denatürasyon, ikinci adım hedef DNA'ya prob hibridizasyonudur.","p":74},{"t":"madde","sv":2,"x":"Üçüncü adımda hedefe yan yana bağlanan iki prob parçası ligasyonla birleştirilir.","p":74},{"t":"madde","sv":2,"x":"Dördüncü adımda birleşen problar çoğaltılır, beşinci adımda parçalar ayrılır ve veri analizi yapılır.","p":74},{"t":"madde","sv":1,"x":"Kopya sayısı analizi grafiklerinde her bölgenin sinyal oranı referansla karşılaştırılır ve eşik çizgilerinin dışına çıkan bölgeler dikkat çeker.","p":75},{"t":"madde","sv":1,"x":"Sanger dizilemede primer uzatılırken floresan işaretli zincir sonlandırıcı nükleotidler eklenir, parçalar kapiller elektroforezle ayrılır ve lazerle okunur.","p":76},{"t":"madde","sv":2,"x":"Alttaki kromatogramlarda hastalıktan etkilenen buzağının dizisi, heterozigot insersiyon taşıyan baba ve annesinin dizileriyle karşılaştırılır.","p":76},{"t":"sirali","bas":"Son slaytta dizileme dört adımda gösterilir","ogeler":["DNA eldesi","Kütüphane hazırlığı","Dizileme","Analiz"],"p":77},{"t":"madde","sv":1,"x":"Özetle, psikiyatrik hastalıklar poligenik ve multifaktöriyeldir; ikiz, aile ve evlat edinme çalışmaları genetik payın büyüklüğünü gösterir.","p":77},{"t":"madde","sv":2,"x":"Bağlantı ve asosiyasyon analizleri ile GWAS bu genetik payın hangi genlerden geldiğini arar.","p":77},{"t":"madde","sv":2,"x":"COMT, MAOA ve serotonin taşıyıcı geni dersteki birçok bozuklukta tekrar tekrar aday gen olarak karşımıza çıkar.","p":77}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-59-psikiyatrik-hastaliklar-ve-genetik-analizi",
+ "baslik": "Psikiyatrik Hastalıklar ve Genetik Analizi",
+ "bolumler": [
+  {
+   "baslik": "Derse giriş",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Psikiyatrik hastalıkların genetik temeli ve bu temeli araştıran analiz yöntemleri birlikte ele alınır.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Konuların sırası",
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Önce araştırma yöntemleri, ardından kişilik, duygudurum, şizofreni, bağımlılık, anksiyete ve yeme bozukluklarındaki genetik bulgular incelenir.",
+     "sv": 1,
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Her hastalıktaki bulgu ikiz, aile, bağlantı ya da asosiyasyon çalışmalarından birinin sonucudur; bu yüzden yöntemler önce öğrenilir.",
+     "sv": 1,
+     "p": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Psikiyatride genetik çalışmaların amacı",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Genetik çalışmaların hedefleri",
+     "p": 1
+    },
+    {
+     "t": "numarali",
+     "bas": "Psikiyatride genetik çalışmaların üç amacı vardır:",
+     "ogeler": [
+      "Genetik ve çevresel faktörlerin etiyolojiye katkısını belirlemek",
+      "Kalıtsal özelliği olan hastalıkların kalıtım kalıplarını ortaya koymak",
+      "Hastalıkla ilişkili aday genleri, mutasyonları ve polimorfizmleri tespit etmek"
+     ],
+     "p": 1,
+     "kaynak": "pdf:s.2"
+    }
+   ]
+  },
+  {
+   "baslik": "Genetik araştırma metotları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Yöntemlerin ana grupları",
+     "p": 2
+    },
+    {
+     "t": "numarali",
+     "bas": "Genetik araştırma metotları üç ana grupta toplanır:",
+     "ogeler": [
+      "Genetik epidemiyolojik çalışmalar: popülasyon genetiği ve aile çalışmaları",
+      "Sitogenetik çalışmalar",
+      "Moleküler genetik çalışmalar: bağlantı (linkage), asosiyasyon ve genom çapında ilişkilendirme (GWAS) analizleri"
+     ],
+     "p": 2,
+     "kaynak": "not:tbg-s05-b01"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta davranış genetiğinde kullanılan yöntemler soruldu: ikiz çalışmaları, asosiyasyon çalışmaları ve bağlantı analizi (I, II ve III).",
+     "p": 2,
+     "kaynak": "cikmis:q-No_ropsikiyatri_gis_kardiyo_-2023-2024-C__km_s_lar__240625_053302__2_-17"
+    }
+   ]
+  },
+  {
+   "baslik": "Psikiyatrik hastalıkların poligenik yapısı",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Psikiyatrik hastalıklar poligeniktir: tek bir genle değil, birçok genin katkısıyla ortaya çıkar.",
+     "p": 3
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kalıtım riski ve göreceli risk",
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmalarına göre kalıtım riski %40-80 arasındadır; genetik varyantların katkısı bozukluktan bozukluğa değişir.",
+     "sv": 1,
+     "p": 3,
+     "anahtar": "Kalıtım riski"
+    },
+    {
+     "t": "tablo",
+     "bas": "Birinci derece akrabada göreceli risk (RR)",
+     "basliklar": [
+      "Bozukluk",
+      "RR"
+     ],
+     "satirlar": [
+      [
+       "Majör depresif bozukluk (MDB)",
+       "1,5"
+      ],
+      [
+       "Şizofreni ve bipolar bozukluk",
+       "7"
+      ],
+      [
+       "Otizm spektrum bozuklukları",
+       "9"
+      ]
+     ],
+     "p": 3
+    },
+    {
+     "t": "ornek",
+     "x": "Örneğin şizofrenili bir hastanın kardeşinde risk genel popülasyona göre 7 kat artarken depresyonda artış yalnız 1,5 kattır.",
+     "p": 3
+    }
+   ]
+  },
+  {
+   "baslik": "Popülasyon çalışmaları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Popülasyon çalışmalarının türleri",
+     "p": 4
+    },
+    {
+     "t": "numarali",
+     "bas": "Popülasyon çalışmaları üç türdür:",
+     "ogeler": [
+      "Aile çalışmaları",
+      "İkiz çalışmaları",
+      "Evlat edinilenler üzerine yapılan çalışmalar"
+     ],
+     "p": 4,
+     "kaynak": "not:tbg-s05-b02"
+    },
+    {
+     "t": "aciklama",
+     "x": "Her tür, genetik payı çevresel paydan ayırmak için farklı bir karşılaştırma kullanır.",
+     "p": 4
+    }
+   ]
+  },
+  {
+   "baslik": "Aile çalışmaları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Aile çalışmasının ilkeleri",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Hasta bireylerin akrabalarındaki risk, genel popülasyondaki riskle karşılaştırılır.",
+     "sv": 1,
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "İndeks vaka (proband): çalışmayı başlatan hasta bireydir.",
+     "sv": 1,
+     "p": 5,
+     "anahtar": "İndeks vaka (proband)"
+    },
+    {
+     "t": "madde",
+     "x": "Tanı çok net konmalıdır; sonuçlar morbid risk oranlarıyla (prevalans) ifade edilir.",
+     "sv": 1,
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Özellikle şizofreni ve bipolar bozukluk araştırmalarında sık kullanılır.",
+     "sv": 1,
+     "p": 5
+    }
+   ]
+  },
+  {
+   "baslik": "İkiz çalışmaları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kalıtsallığın tahmini",
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "Monozigot (MZ) ve dizigot (DZ) ikiz çiftlerindeki fenotipik uyum karşılaştırılarak kalıtsallık tahmin edilir.",
+     "sv": 1,
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "Kalıtsallık şizofreni ve bipolar bozuklukta yaklaşık %80, majör depresif bozuklukta %40-50 civarındadır.",
+     "sv": 1,
+     "p": 6,
+     "anahtar": "Kalıtsallık"
+    },
+    {
+     "t": "madde",
+     "x": "Genetik kökenli bir hastalıkta konkordans MZ ikizlerde yüksek, DZ ikizlerde daha düşük beklenir.",
+     "sv": 1,
+     "p": 6
+    },
+    {
+     "t": "altbaslik",
+     "x": "Çevrenin hesaba katılması",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Aynı ortamda ve ayrı ortamlarda yetişen MZ ikizler de karşılaştırılır.",
+     "sv": 1,
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Birlikte büyüyen ikizler, MZ ya da DZ olsun, hemen hemen aynı çevresel etkenlere maruz kalmış kabul edilir.",
+     "sv": 1,
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmaları paylaşılan ailevi ortamı bireysel ortamla karşılaştırmaya da olanak verir.",
+     "sv": 1,
+     "p": 7
+    },
+    {
+     "t": "aciklama",
+     "x": "Kalıtsallığın kendisi de çevresel faktörlerden etkilenir; genetik ve çevresel faktörler etkileşim içinde olduğu için psikiyatrik hastalıklar multifaktöriyel kabul edilir.",
+     "p": 8,
+     "anahtar": "multifaktöriyel"
+    }
+   ]
+  },
+  {
+   "baslik": "Evlat edinme çalışmaları",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Evlat edinme çalışmaları genetik ve çevresel faktörleri ayırt etmede uygun bir yöntemdir.",
+     "p": 9
+    },
+    {
+     "t": "altbaslik",
+     "x": "Temel karşılaştırmalar",
+     "p": 9
+    },
+    {
+     "t": "numarali",
+     "bas": "Evlat edinme çalışmalarında iki temel karşılaştırma yapılır:",
+     "ogeler": [
+      "Biyolojik ailesinde hastalık olan ve olmayan evlatlık çocuklarda hastalık riski",
+      "Hasta evlatlık çocuğun biyolojik ebeveynleri ile evlat edinen ebeveynleri"
+     ],
+     "p": 9,
+     "kaynak": "pdf:s.10"
+    },
+    {
+     "t": "aciklama",
+     "x": "Hastalık genetikse risk, biyolojik ailesinde hastalık olan ilk grupta daha fazladır.",
+     "p": 9
+    }
+   ]
+  },
+  {
+   "baslik": "Sitogenetik çalışmalar",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kromozom düzeyinde inceleme",
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "İn situ hibridizasyon gibi tekniklerle genlerin hangi kromozom bandında yerleştiği bulunur.",
+     "sv": 1,
+     "p": 10,
+     "anahtar": "İn situ hibridizasyon"
+    },
+    {
+     "t": "madde",
+     "x": "Kromozomlardaki kırık noktaları üzerinden gen haritalaması yapılır ve yapısal kromozom anomalileri ortaya konur.",
+     "sv": 1,
+     "p": 10
+    },
+    {
+     "t": "madde",
+     "x": "Tipik örnekler Down, Turner ve Klinefelter sendromlarıdır.",
+     "sv": 1,
+     "p": 10
+    }
+   ]
+  },
+  {
+   "baslik": "Moleküler genetik çalışmalar",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Amaç ve yöntem",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Amaç, bir fenotipin kalıtım kalıbını etkileyen aday genleri ve bu genlerdeki anormal işleyişin nedenini bulmaktır.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Gen haritalama yöntemi kullanılır; kalıtım kalıbının net belirlenmesi önemlidir.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Pedigri: kalıtım kalıbını belirlemek için çizilen, en az 3 kuşağı içeren soy ağacıdır.",
+     "sv": 1,
+     "p": 11,
+     "anahtar": "Pedigri"
+    }
+   ]
+  },
+  {
+   "baslik": "Kalıtım kalıpları ve kalıtım riski",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Kalıtım kalıplarının sınıflaması",
+     "p": 12
+    },
+    {
+     "t": "numarali",
+     "bas": "Kalıtım kalıpları ikiye ayrılır:",
+     "ogeler": [
+      "Tek gen kalıtımı: otozomal dominant, otozomal resesif, X'e bağlı resesif ya da X'e bağlı dominant",
+      "Multigenik kalıtım"
+     ],
+     "p": 12,
+     "kaynak": "pdf:s.13"
+    },
+    {
+     "t": "madde",
+     "x": "Psikiyatrik hastalıklar genellikle Mendel kalıtımına uymaz; tek genli kalıtıma örnek demans ve Huntington hastalığıdır.",
+     "sv": 1,
+     "p": 12
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bozukluklara göre kalıtım riski",
+     "p": 12
+    },
+    {
+     "t": "tablo",
+     "bas": "Kalıtım riski",
+     "basliklar": [
+      "Bozukluk",
+      "Kalıtım riski"
+     ],
+     "satirlar": [
+      [
+       "Şizofreni ve bipolar bozukluk",
+       "%80"
+      ],
+      [
+       "Majör depresyon ve panik bozukluk",
+       "%40"
+      ],
+      [
+       "Anksiyete bozukluğu",
+       "%30"
+      ],
+      [
+       "Alkolizm",
+       "%60"
+      ]
+     ],
+     "p": 12
+    }
+   ]
+  },
+  {
+   "baslik": "Polimorfik varyasyonlar",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Gen yapısı ve değişiklikler",
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Gen genetik bilgiyi taşır ve ekzonlarla intronlardan oluşur.",
+     "sv": 1,
+     "p": 13,
+     "anahtar": "Gen"
+    },
+    {
+     "t": "madde",
+     "x": "Ekzonlardan protein ürünü oluşur, intronlardan oluşmaz.",
+     "sv": 1,
+     "p": 13
+    },
+    {
+     "t": "madde",
+     "x": "Mutasyon DNA dizisindeki değişikliktir; varyant, tek nükleotid polimorfizmi (SNP), indel ve polimorfizm de aynı başlık altında sayılır.",
+     "sv": 1,
+     "p": 13,
+     "anahtar": "Mutasyon"
+    }
+   ]
+  },
+  {
+   "baslik": "Varyasyon türleri",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Mutasyon ve polimorfizm ayrımı",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Mutasyon: popülasyonda görülme sıklığı %1'in altında olan değişikliktir.",
+     "sv": 1,
+     "p": 14,
+     "anahtar": "Mutasyon"
+    },
+    {
+     "t": "madde",
+     "x": "Polimorfizm: popülasyonda görülme sıklığı %1'in üstünde olan değişikliktir.",
+     "sv": 1,
+     "p": 14,
+     "anahtar": "Polimorfizm"
+    },
+    {
+     "t": "madde",
+     "x": "Varyasyonları tespit ve ölçme yöntemlerinin gelişmesi, bireyler arasındaki farkları ve benzerlikleri çalışmayı mümkün kılmıştır.",
+     "sv": 1,
+     "p": 14
+    },
+    {
+     "t": "altbaslik",
+     "x": "Belirteç nesilleri",
+     "p": 14
+    },
+    {
+     "t": "numarali",
+     "bas": "Genetik belirteçler altı nesilde sıralanır:",
+     "ogeler": [
+      "Birinci nesil: restriksiyon parça uzunluğu polimorfizmi (RFLP) (1980)",
+      "İkinci nesil: değişken sayıda ardışık tekrar (VNTR) ya da minisatelit (1985)",
+      "Üçüncü nesil: kısa ardışık tekrar (STR) ya da mikrosatelit (1989)",
+      "Dördüncü nesil: SNP (2000)",
+      "Beşinci nesil: CNV, kopya sayısı varyasyonu (2005)",
+      "Altıncı nesil: tüm genom dizileme (günümüzde)"
+     ],
+     "p": 14,
+     "kaynak": "pdf:s.15"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Belirteçlerin tanımları",
+     "p": 15
+    },
+    {
+     "t": "madde",
+     "x": "RFLP: restriksiyon enzimleriyle kesilen DNA parçalarının uzunluklarındaki farklılıktır.",
+     "sv": 1,
+     "p": 15,
+     "anahtar": "RFLP"
+    },
+    {
+     "t": "madde",
+     "x": "VNTR (minisatelit): yaklaşık 10-100 baz çiftlik tekrar birimlerinden oluşur; genlerin içinde ya da arasında bulunabilir.",
+     "sv": 1,
+     "p": 15,
+     "anahtar": "VNTR (minisatelit)",
+     "kaynak": "pdf:s.16"
+    },
+    {
+     "t": "madde",
+     "x": "STR (mikrosatelit): kodlamayan bölgede yer alan, 1-6 baz çiftlik motiflerin ardışık tekrarlarından oluşan dizilerdir.",
+     "sv": 1,
+     "p": 15,
+     "anahtar": "STR (mikrosatelit)"
+    },
+    {
+     "t": "madde",
+     "x": "SNP: DNA dizisinde tek bir nükleotidin farklı olmasıdır; insan genomunda yaklaşık her 300 baz çiftinde bir görülür.",
+     "sv": 1,
+     "p": 15,
+     "anahtar": "SNP"
+    },
+    {
+     "t": "madde",
+     "x": "CNV: her genden 2 kopya beklenirken genomun büyük kesiminde genler farklı kopya sayısında bulunur.",
+     "sv": 1,
+     "p": 15,
+     "anahtar": "CNV"
+    }
+   ]
+  },
+  {
+   "baslik": "Ardışık tekrar dizileri",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Tekrar dizisi türleri",
+     "p": 16
+    },
+    {
+     "t": "numarali",
+     "bas": "Ardışık tekrar dizileri üçe ayrılır:",
+     "ogeler": [
+      "Satellit: sentromerde yer alır",
+      "Minisatellit (VNTR)",
+      "Mikrosatellit (STR)"
+     ],
+     "p": 16,
+     "kaynak": "pdf:s.17"
+    },
+    {
+     "t": "madde",
+     "x": "Tekrar birimi uzunluğu STR'de (mikrosatellit) 1-6 baz çifti, VNTR'de (minisatellit) yaklaşık 10-100 baz çiftidir.",
+     "sv": 1,
+     "p": 16
+    },
+    {
+     "t": "madde",
+     "x": "Tekrar dizileri bireysel farklılık gösterir: genomun %99,9'u bütün insanlarda aynı, yalnız %0,1'i farklıdır.",
+     "sv": 1,
+     "p": 16
+    }
+   ]
+  },
+  {
+   "baslik": "Genetik belirteçler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Belirteçlerin sayısı",
+     "p": 17
+    },
+    {
+     "t": "liste",
+     "bas": "Genetik belirteçler:",
+     "ogeler": [
+      "RFLP",
+      "VNTR",
+      "Mikrosatelit",
+      "SNP",
+      "STR"
+     ],
+     "p": 17,
+     "kaynak": "pdf:s.18"
+    },
+    {
+     "t": "madde",
+     "x": "Genomda yaklaşık 10.000.000 SNP, buna karşılık yaklaşık 10.000 STR bulunur.",
+     "sv": 1,
+     "p": 17
+    },
+    {
+     "t": "aciklama",
+     "x": "SNP tek bir harf farkıdır; mikrosatelit ise kişiden kişiye farklı sayıda (örneğin 5, 6 ve 7 kez) tekrarlayan bir dizidir. STR uzunluk farklarından bireysel DNA profili elde edilir.",
+     "p": 17
+    }
+   ]
+  },
+  {
+   "baslik": "Parametrik ve parametrik olmayan analizler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Varyasyonların kullanıldığı analizler",
+     "p": 18
+    },
+    {
+     "t": "numarali",
+     "bas": "Varyasyonlar iki tür analizde kullanılır:",
+     "ogeler": [
+      "Model bağımlı (parametrik) analizler",
+      "Modelden bağımsız (parametrik olmayan) analizler"
+     ],
+     "p": 18,
+     "kaynak": "not:tbg-s05-b04"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Parametrik analiz ve bağlantı",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Parametrik analiz, kromozom yerleşimi kesin bilinen bir genetik göstergenin hastalıkla kuşaklar boyunca birlikte kalıtılıp kalıtılmadığını gösterir.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Aynı kromozomda birbirine çok yakın genlerin mayozda crossing over ile ayrılıp bağımsız kalıtılması çok zordur.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Bağlantılı kalıtım (linkage): yakın genlerin yavru kuşağa daima birlikte aktarılmasıdır; tam bağlantıda gösterge aleli ile hastalık birlikte kalıtılır.",
+     "sv": 1,
+     "p": 18,
+     "anahtar": "Bağlantılı kalıtım (linkage)"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Parametrik olmayan asosiyasyon analizi",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Kuşaklar arası birlikte kalıtım sınanmaz; hastalıkta rolü olabilecek aday genler belirlenir.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Aday gendeki polimorfik değişikliğin aleli ile hastalık aleli arasında ilişki olup olmadığı araştırılır.",
+     "sv": 1,
+     "p": 18
+    }
+   ]
+  },
+  {
+   "baslik": "Genetik haritalama",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Genetik haritanın birimi",
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Genetik harita, genlerin kromozom üzerindeki sırasını ve rekombinasyon sıklığına göre aralarındaki yaklaşık uzaklığı verir.",
+     "sv": 1,
+     "p": 19,
+     "anahtar": "Genetik harita"
+    },
+    {
+     "t": "madde",
+     "x": "Sentimorgan: %1'lik rekombinasyona eşit olan 1 harita birimidir.",
+     "sv": 1,
+     "p": 19,
+     "anahtar": "Sentimorgan"
+    },
+    {
+     "t": "madde",
+     "x": "Uzak genler arasındaki çift değiş tokuş saptanamadığı için uzak genlerin genetik uzaklığı güvenilir hesaplanamaz.",
+     "sv": 1,
+     "p": 19
+    }
+   ]
+  },
+  {
+   "baslik": "Bağlantı (linkage) analizi",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "LOD skoru",
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "Bağlantı analizinde bir hastalığın bilinen bir genetik markere bağlı olup olmadığı araştırılır.",
+     "sv": 1,
+     "p": 20
+    },
+    {
+     "t": "madde",
+     "x": "LOD skoru: bir genin belli bir kromozom bölgesinde bulunma olasılığının bulunmama olasılığına oranının logaritmasıdır.",
+     "sv": 1,
+     "p": 20,
+     "anahtar": "LOD skoru"
+    },
+    {
+     "t": "madde",
+     "x": "Analizde hastalığın kuşaklar boyunca izlendiği soy ağaçları kullanılır.",
+     "sv": 1,
+     "p": 20
+    },
+    {
+     "t": "altbaslik",
+     "x": "LOD skorunun yorumu",
+     "p": 21
+    },
+    {
+     "t": "tablo",
+     "bas": "LOD skoru değerleri",
+     "basliklar": [
+      "Değer",
+      "Anlamı"
+     ],
+     "satirlar": [
+      [
+       "3 ve üzeri",
+       "Bağlantı desteklenir"
+      ],
+      [
+       "Negatif",
+       "O bölgede bağlantı yoktur"
+      ],
+      [
+       "-2 ve daha negatif",
+       "Bağlantı kesin olarak yoktur"
+      ]
+     ],
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Kuşaklar arası kalıtımı izlenebilen ailelere, hasta ve sağlıklı kardeş çiftlerine ya da geniş aile ağaçlarına ihtiyaç vardır.",
+     "sv": 1,
+     "p": 21
+    },
+    {
+     "t": "madde",
+     "x": "Huntington hastalığının patogenezindeki gen ve mutasyon bağlantı analiziyle bulunmuştur.",
+     "sv": 1,
+     "p": 21
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yöntemin sınırları",
+     "p": 22
+    },
+    {
+     "t": "numarali",
+     "bas": "Klasik bağlantı çalışmaları üç koşulda en iyi sonucu verir:",
+     "ogeler": [
+      "Belirli bir kalıtım şekli",
+      "Tek gen ya da majör gen etkisi",
+      "Güvenilir tanı"
+     ],
+     "p": 22,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "aciklama",
+     "x": "Çoğu psikiyatrik bozukluk bu ölçütlere uymadığı için bağlantı analiziyle sonuç almak güçtür.",
+     "p": 22
+    }
+   ]
+  },
+  {
+   "baslik": "İlişki (asosiyasyon) çalışmaları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Asosiyasyonun koşulları",
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Hastalık patogenezinde rol alan bir aday gen gerekir; kalıtım kalıbının belirlenmesi zorunlu değildir.",
+     "sv": 1,
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Bir genin alelik varyantlarının sıklığı hasta ve kontrol gruplarında karşılaştırılır.",
+     "sv": 1,
+     "p": 23,
+     "anahtar": "Asosiyasyon çalışması"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta aday genin alelik varyant sıklığını hasta ve kontrol gruplarında karşılaştıran, kalıtım kalıbı gerektirmeyen yöntem soruldu: asosiyasyon (ilişki) çalışması.",
+     "p": 23,
+     "kaynak": "cikmis:d3k2-2024-2025-h40a"
+    },
+    {
+     "t": "madde",
+     "x": "Bağlantıdan farkı: bağlantıda kalıtım şekli belli olmalıdır, asosiyasyonda aday gen yeterlidir.",
+     "sv": 1,
+     "p": 23
+    },
+    {
+     "t": "madde",
+     "x": "Alzheimer patogenezindeki ApoE geni asosiyasyon yöntemiyle bulunmuştur.",
+     "sv": 1,
+     "p": 23
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yöntemden hastalıklara",
+     "p": 24
+    },
+    {
+     "t": "madde",
+     "x": "Sonraki bölümlerde her bozuklukta bu yöntemlerin ne bulduğu ele alınır.",
+     "sv": 1,
+     "p": 24
+    }
+   ]
+  },
+  {
+   "baslik": "Kişilik bozuklukları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Tanım",
+     "p": 25
+    },
+    {
+     "t": "madde",
+     "x": "Kişilik bozukluğu: hastanın sağlıksız bir düşünme, işleyiş ve davranış tarzına sahip olduğu zihinsel bozukluktur.",
+     "sv": 1,
+     "p": 25,
+     "anahtar": "Kişilik bozukluğu"
+    },
+    {
+     "t": "madde",
+     "x": "Kişi durumları ve insanları algılamakta zorlanır; ilişkilerinde, sosyal yaşamında, iş ve okulda ciddi sorunlar yaşar.",
+     "sv": 1,
+     "p": 25
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kümeler ve nörotransmitter sistemleri",
+     "p": 26
+    },
+    {
+     "t": "madde",
+     "x": "Genetik çalışmalar esas olarak serotonerjik ve dopaminerjik sistemin enzim ve nörotransmitter genlerini hedefler.",
+     "sv": 1,
+     "p": 26
+    },
+    {
+     "t": "tablo",
+     "bas": "Kümeler ve ilişkili sistem",
+     "basliklar": [
+      "Küme",
+      "İlişkili sistem"
+     ],
+     "satirlar": [
+      [
+       "A kümesi (eksantrik)",
+       "Serotonin gen sistemi"
+      ],
+      [
+       "B kümesi (dramatik)",
+       "Serotonin gen sistemi"
+      ],
+      [
+       "C kümesi (endişeli)",
+       "Dopaminerjik sistem"
+      ]
+     ],
+     "p": 26
+    }
+   ]
+  },
+  {
+   "baslik": "Antisosyal kişilik bozukluğu",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Klinik ve aile verileri",
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Antisosyal kişilik bozukluğu (ASKB): başkalarını önemsememe ve toplum kurallarına uymamayla giden sorumsuz, agresif davranışlarla tanımlanır.",
+     "sv": 1,
+     "p": 27,
+     "anahtar": "Antisosyal kişilik bozukluğu (ASKB)"
+    },
+    {
+     "t": "madde",
+     "x": "Hastalar sıklıkla ciddi suçlar işler ve davranışları için pişmanlık duymaz.",
+     "sv": 1,
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmaları özellikle suç işlemiş hastalarda genetik yatkınlık olabileceğini düşündürmüştür.",
+     "sv": 1,
+     "p": 27
+    },
+    {
+     "t": "madde",
+     "x": "Evlat edinme çalışmalarında biyolojik akrabası ASKB olanların daha fazla antisosyal davranış gösterdiği bulunmuştur.",
+     "sv": 1,
+     "p": 27
+    },
+    {
+     "t": "altbaslik",
+     "x": "Aday genler",
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "Antisosyal davranış, serotonin taşıyıcı geninin 5-HTTLPR bölgesindeki ve MAO-A promotörünün tekrar dizilerindeki S alelleriyle ilişkilidir.",
+     "sv": 1,
+     "p": 28
+    },
+    {
+     "t": "madde",
+     "x": "MAO-A geninin X kromozomunda bulunması, ASKB'nin erkeklerde daha sık görülmesinin nedeni olarak düşünülür.",
+     "sv": 1,
+     "p": 28,
+     "anahtar": "MAO-A"
+    },
+    {
+     "t": "madde",
+     "x": "SNAP-25 (sinaptozom ilişkili protein 25) proteinini kodlayan genin bazı varyantları erkek ASKB hastalarında daha sık saptanmıştır.",
+     "sv": 1,
+     "p": 28
+    },
+    {
+     "t": "altbaslik",
+     "x": "Diğer kişilik bozuklukları",
+     "p": 28
+    },
+    {
+     "t": "tablo",
+     "bas": "Kişilik bozukluğu ve saptanan gen değişiklikleri",
+     "basliklar": [
+      "Bozukluk",
+      "Gen"
+     ],
+     "satirlar": [
+      [
+       "Çekingen kişilik bozukluğu",
+       "5-HTTLPR, DRD3"
+      ],
+      [
+       "Obsesif kompulsif kişilik bozukluğu",
+       "DRD4, DRD3"
+      ]
+     ],
+     "p": 28
+    }
+   ]
+  },
+  {
+   "baslik": "Kişilik bozuklukları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Paranoid kişilik bozukluğu",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "CACNA1C ve COMT genlerinin bazı alelleri paranoid fikirlerle ilişkili bulunmuştur.",
+     "sv": 1,
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "5-HTTLPR kısa alel genotipi, MMPI ölçeğinde daha düşük paranoid skorlarla ilişkilidir.",
+     "sv": 1,
+     "p": 29
+    },
+    {
+     "t": "altbaslik",
+     "x": "Borderline kişilik bozukluğu",
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Borderline kişilik bozukluğu en çok araştırılan kişilik bozukluklarındandır.",
+     "sv": 1,
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Triptofan hidroksilazın TPH-1 ve TPH-2 izotipleri suisidal davranışla ilişkilidir.",
+     "sv": 1,
+     "p": 29
+    },
+    {
+     "t": "madde",
+     "x": "Serotonin taşıyıcı geninin bazı alellerini taşıyanlarda travma sonrası duygusal sorun riski yüksek, strese tolerans düşüktür.",
+     "sv": 1,
+     "p": 30
+    },
+    {
+     "t": "madde",
+     "x": "Borderline kişilik bozukluğunda MAO-A geni tekrar dizileri saptanmış; DRD2 geninin bazı alelleri de borderline özelliklerle ilişkili bulunmuştur.",
+     "sv": 1,
+     "p": 30
+    }
+   ]
+  },
+  {
+   "baslik": "Manik-depresif hastalık",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "İkiz verileri",
+     "p": 31
+    },
+    {
+     "t": "tablo",
+     "bas": "Unipolar ve bipolar formda ikiz verileri",
+     "basliklar": [
+      "Ölçüt",
+      "Unipolar",
+      "Bipolar"
+     ],
+     "satirlar": [
+      [
+       "MZ konkordansı",
+       "%80",
+       "%50-62"
+      ],
+      [
+       "DZ konkordansı",
+       "%20",
+       "%8-10"
+      ],
+      [
+       "Kalıtılabilirlik",
+       "%33-42",
+       "%60-80"
+      ]
+     ],
+     "p": 31
+    },
+    {
+     "t": "madde",
+     "x": "Konkordans: ikizler arasındaki hastalık uyumudur.",
+     "sv": 1,
+     "p": 31,
+     "anahtar": "Konkordans"
+    },
+    {
+     "t": "madde",
+     "x": "Antisipasyon: hastalığın sonraki kuşakta daha erken yaşta ve daha şiddetli ortaya çıkmasıdır; bazı ailelerde görülür.",
+     "sv": 1,
+     "p": 31,
+     "anahtar": "Antisipasyon"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tekrarlama riski",
+     "p": 32
+    },
+    {
+     "t": "tablo",
+     "bas": "Bipolar, unipolar ve şizoaffektif bozuklukta tekrarlama riski",
+     "basliklar": [
+      "Akraba",
+      "Risk"
+     ],
+     "satirlar": [
+      [
+       "Kardeş",
+       "%20-30"
+      ],
+      [
+       "Çocuk (tek ebeveyn hasta)",
+       "%27"
+      ],
+      [
+       "Çocuk (her iki ebeveyn hasta)",
+       "%50-70"
+      ],
+      [
+       "İkinci derece akraba",
+       "%5"
+      ]
+     ],
+     "p": 32
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kromozom bölgeleri ve aday genler",
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Bipolar bozuklukla ilişkili bildirilen bölgeler arasında 4p16, 8q24, 18q21-23 ve 22q12-13 vardır.",
+     "sv": 1,
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Kromozom 13q33'teki G72/G30 lokusu da bipolar bozuklukla ilişkilidir.",
+     "sv": 1,
+     "p": 33
+    },
+    {
+     "t": "madde",
+     "x": "Aday genler 5-HTT, COMT ve BDNF'dir.",
+     "sv": 1,
+     "p": 34
+    },
+    {
+     "t": "madde",
+     "x": "GWAS ile ANK3 ve L tipi voltaj bağımlı kalsiyum kanalının α1C alt birimini kodlayan CACNA1C bulunmuştur.",
+     "sv": 1,
+     "p": 34,
+     "anahtar": "GWAS"
+    }
+   ]
+  },
+  {
+   "baslik": "Duygudurum bozuklukları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Tanım ve aile riski",
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Duygudurum: kişinin zaman içinde endişeli, öfkeli, mutsuz, neşeli, rahat, taşkın ya da çökkün bir hal içinde bulunmasıdır.",
+     "sv": 1,
+     "p": 35,
+     "anahtar": "Duygudurum"
+    },
+    {
+     "t": "madde",
+     "x": "Birinci derece akraba riski unipolar bozuklukta 2-10 kat, bipolar bozuklukta 8-18 kat artar.",
+     "sv": 1,
+     "p": 35
+    },
+    {
+     "t": "madde",
+     "x": "Aday genler BDNF, MAO-A, COMT, hTPH2 ve serotonin taşıyıcı geni 5-HTT'dir.",
+     "sv": 1,
+     "p": 35
+    },
+    {
+     "t": "altbaslik",
+     "x": "İkiz ve klinik bulgular",
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmalarında risk MZ ikizlerde %60-70, DZ ikizlerde %20'dir.",
+     "sv": 1,
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Bipolar ve unipolar depresyona benzer genler yatkınlık sağlar; bu bozukluklar ayrı antiteden çok şiddeti farklı tablolardır.",
+     "sv": 1,
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Melankolik depresyon daha şiddetlidir ve non-melankolik depresyona göre daha fazla ailevi yatkınlık gösterir.",
+     "sv": 1,
+     "p": 36
+    },
+    {
+     "t": "madde",
+     "x": "Majör depresyon ile genelleşmiş anksiyete bozukluğuna benzer genler yol açar, ancak çevresel risk faktörleri farklıdır.",
+     "sv": 1,
+     "p": 36
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kalıtım ve kromozom bölgeleri",
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Kalıtım klasik Mendel kurallarına uymaz ve poligeniktir.",
+     "sv": 1,
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Bipolar bozuklukla ilişkili genler 4., 12. ve 18. kromozomlarda lokalizedir.",
+     "sv": 1,
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "Asosiyasyon çalışmalarındaki aday genler çoğunlukla monoamin sentezinde rol alan genler ya da reseptör genleridir.",
+     "sv": 1,
+     "p": 37
+    },
+    {
+     "t": "madde",
+     "x": "D22S281 ve D22S685 markerları ile bipolar bozukluk arasında bağlantı saptanmıştır; bu bölge şizofreniyle de ilişkilidir.",
+     "sv": 1,
+     "p": 37
+    },
+    {
+     "t": "altbaslik",
+     "x": "Nörotransmitter sistemleri",
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "İntihar davranışında serotonerjik nörotransmisyonun rolü bilinir; triptofan hidroksilaz polimorfizmiyle ilişki vardır.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "Dopaminerjik mekanizmaların rolü de desteklenir; DRD3 bu yolağın aday genlerindendir.",
+     "sv": 1,
+     "p": 38
+    },
+    {
+     "t": "madde",
+     "x": "COMT, dopamin ve noradrenalin gibi katekolaminleri yıkan bir enzim olduğu için bipolar bozuklukta aday gen olmuştur.",
+     "sv": 1,
+     "p": 38,
+     "anahtar": "COMT"
+    },
+    {
+     "t": "madde",
+     "x": "MAOA'nın bipolar bozukluğa yatkınlıkta majör bir rol oynamadığı bulunmuştur.",
+     "sv": 1,
+     "p": 38,
+     "kaynak": "pdf:s.40"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Aday lokuslar",
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "4. kromozomun kısa kolundaki DRD5 reseptör geni psikotik bozukluklarda aday gendir.",
+     "sv": 1,
+     "p": 39
+    },
+    {
+     "t": "madde",
+     "x": "Bipolar bozukluk için aday lokuslar 4p, 12q24, 18q12 ve 20p11.2-q11.2 bölgeleridir.",
+     "sv": 1,
+     "p": 39,
+     "kaynak": "pdf:s.41"
+    }
+   ]
+  },
+  {
+   "baslik": "Şizofreni",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Risk ve evlat edinme verileri",
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Birinci derece akraba riski %5-10, MZ ikizlerde %50, DZ ikizlerde %10'dur.",
+     "sv": 1,
+     "p": 40
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta şizofrenide kalıtımın rolü soruldu; aile öyküsü olanlarda riskin %20'ye kadar çıkabileceği cevaplandı.",
+     "p": 40,
+     "kaynak": "cikmis:past-1790877040101-810624"
+    },
+    {
+     "t": "madde",
+     "x": "Biyolojik annesi şizofren olan evlatlıklarda şizofreni, antisosyal kişilik bozukluğu ve nörotik rahatsızlık riski daha yüksektir.",
+     "sv": 1,
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Biyolojik akrabalarda şizoaffektif bozukluk ve şizotipal kişilik bozukluğu gibi şizofreni spektrum bozuklukları daha sıktır.",
+     "sv": 1,
+     "p": 40
+    },
+    {
+     "t": "madde",
+     "x": "Hebefrenik ve katatonik şizofreni, paranoid şizofreniye göre daha fazla genetik yük taşır.",
+     "sv": 1,
+     "p": 40
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yaşam boyu prevalans",
+     "p": 41
+    },
+    {
+     "t": "tablo",
+     "bas": "Şizofreni yaşam boyu prevalansı",
+     "basliklar": [
+      "Grup",
+      "Prevalans"
+     ],
+     "satirlar": [
+      [
+       "Genel popülasyon",
+       "%0,5-1"
+      ],
+      [
+       "Birinci derece akraba",
+       "%6-10"
+      ],
+      [
+       "MZ ikiz",
+       "%45-55"
+      ],
+      [
+       "İki şizofren ebeveynin çocuğu",
+       "%50"
+      ]
+     ],
+     "p": 41
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genetiğin özellikleri",
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Kalıtım biçimi bilinmez; fenotipik çeşitlilik ve lokus ya da alelik heterojenite vardır.",
+     "sv": 1,
+     "p": 42
+    },
+    {
+     "t": "madde",
+     "x": "Penetrans tam değildir, yatkınlık lokusu sayısı fazladır; fenokopi (çevresel etki) ve gen-çevre etkileşimi görülür.",
+     "sv": 1,
+     "p": 42,
+     "anahtar": "Fenokopi"
+    },
+    {
+     "t": "liste",
+     "bas": "Şizofreni genleri:",
+     "ogeler": [
+      "5-HT2A (kromozom 13)",
+      "DRD3 (kromozom 3)",
+      "Disbindin (kromozom 6)",
+      "Nöregülin-1 (kromozom 8)",
+      "G30/G72 (kromozom 13)",
+      "COMT (kromozom 22)"
+     ],
+     "p": 42,
+     "kaynak": "pdf:s.44"
+    },
+    {
+     "t": "madde",
+     "x": "Aile çalışmaları şizofreni ile duygudurum bozukluğunun ayrı kalıtıldığını göstermiştir.",
+     "sv": 1,
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "Şizofreni kalıtımı klasik Mendel kalıtımına uymaz ve poligeniktir.",
+     "sv": 1,
+     "p": 43
+    },
+    {
+     "t": "madde",
+     "x": "5-HT2A reseptör polimorfizmi, COMT, dopamin D3 reseptörü ve D22S283 yatkınlık lokusu şizofreniyle ilişkilidir.",
+     "sv": 1,
+     "p": 43
+    },
+    {
+     "t": "altbaslik",
+     "x": "Çevresel faktörler",
+     "p": 44
+    },
+    {
+     "t": "liste",
+     "bas": "Şizofrenide çevresel faktörler:",
+     "ogeler": [
+      "Birinci ve ikinci kuşak göçmenlik",
+      "Şehir yaşamı",
+      "Kış ya da ilkbaharda doğmuş olma",
+      "İleri baba yaşı",
+      "Prenatal obstetrik komplikasyonlar",
+      "Ergenlikte madde bağımlılığı",
+      "Ebeveyn işsizliği ve düşük sosyoekonomik durum"
+     ],
+     "p": 44,
+     "kaynak": "pdf:s.46"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Aile ve ikiz çalışmaları",
+     "p": 45
+    },
+    {
+     "t": "tablo",
+     "bas": "Şizofrenide akrabalara göre risk",
+     "basliklar": [
+      "Akraba",
+      "Risk"
+     ],
+     "satirlar": [
+      [
+       "Kardeş",
+       "%8-14"
+      ],
+      [
+       "Çocuk (tek ebeveyn hasta)",
+       "%9-16"
+      ],
+      [
+       "Çocuk (her iki ebeveyn hasta)",
+       "%34-46"
+      ],
+      [
+       "Ebeveyn",
+       "%9"
+      ],
+      [
+       "İkinci derece akraba",
+       "%3"
+      ],
+      [
+       "Üçüncü derece akraba",
+       "%1,5"
+      ]
+     ],
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "Hastanın erken başlangıçlı olması akrabalardaki riski etkiler.",
+     "sv": 1,
+     "p": 45
+    },
+    {
+     "t": "madde",
+     "x": "İkiz çalışmalarında MZ konkordansı %53, DZ konkordansı %15, kalıtılabilirlik %85'tir.",
+     "sv": 1,
+     "p": 46
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genom taraması ve aday genler",
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Genom taraması 1q21-q22, 6p24-p22 ve 13q32-34 bölgelerini göstermiştir.",
+     "sv": 1,
+     "p": 47
+    },
+    {
+     "t": "madde",
+     "x": "Yatkınlık genleri 1q, 2q, 6p, 8p, 13q ve 22q gibi birçok kromozom bölgesine dağılmıştır.",
+     "sv": 1,
+     "p": 47
+    },
+    {
+     "t": "numarali",
+     "bas": "Bağlantı çalışmalarından gelen beş aday gen:",
+     "ogeler": [
+      "DTNBP1: 6p",
+      "NRG1: 8p",
+      "DISC1: 1q",
+      "G72/G30 (DAOA): 13q",
+      "COMT: 22q"
+     ],
+     "p": 48,
+     "kaynak": "pdf:s.51"
+    },
+    {
+     "t": "altbaslik",
+     "x": "GWAS bulguları",
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "500 kilobazdan büyük delesyonlar seyrek ama penetran kopya sayısı varyasyonları olarak bulunmuştur.",
+     "sv": 1,
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "Şizofreni 6. kromozomun kısa kolundaki HLA bölgesiyle (MHC, C4) ilişkilidir; bu ilişki immün sistemin rolünü düşündürür.",
+     "sv": 1,
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "Beyin gelişimi, biliş ve hafızayla ilgili NRGN ve TCF4 genlerine yakın varyantlarla güçlü ilişki bildirilmiştir.",
+     "sv": 1,
+     "p": 49
+    },
+    {
+     "t": "madde",
+     "x": "ZNF804A bir çinko parmak transkripsiyon faktörüdür; risk varyantı taşıyanlarda hipokampus ile dorsolateral prefrontal korteks arasında anormal bağlantı görülür.",
+     "sv": 1,
+     "p": 49,
+     "anahtar": "ZNF804A"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Submikroskobik aberasyonlar",
+     "p": 50
+    },
+    {
+     "t": "madde",
+     "x": "22q11.2 delesyonu şizofreni riskini %25'e kadar çıkarır.",
+     "sv": 1,
+     "p": 50,
+     "anahtar": "22q11.2 delesyonu"
+    },
+    {
+     "t": "liste",
+     "bas": "Diğer aberasyonlar:",
+     "ogeler": [
+      "Mikrodelesyon: 1q21.1",
+      "Mikrodelesyon: 2p16.3",
+      "Mikrodelesyon: 15q11.2",
+      "Mikrodelesyon: 15q13.3",
+      "Mikroduplikasyon: 15q13.1"
+     ],
+     "p": 50,
+     "kaynak": "pdf:s.54"
+    }
+   ]
+  },
+  {
+   "baslik": "Endofenotipler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Tanım ve kullanım",
+     "p": 51
+    },
+    {
+     "t": "madde",
+     "x": "Endofenotip: poligenik hastalıklarda genetik riski temsil ettiği varsayılan objektif, kalıtsal ve ölçülebilir biyolojik belirteçtir.",
+     "sv": 1,
+     "p": 51,
+     "anahtar": "Endofenotip"
+    },
+    {
+     "t": "madde",
+     "x": "Nörobilişsel, nörogelişimsel, metabolik ve nörofizyolojik alanlarda incelenir.",
+     "sv": 1,
+     "p": 51
+    },
+    {
+     "t": "madde",
+     "x": "Belirtiler başlamadan önce biyolojik yatkınlığı gösterdiği için erken risk tespitine yarar.",
+     "sv": 1,
+     "p": 51
+    },
+    {
+     "t": "madde",
+     "x": "Hastalanmamış ama aynı genetik havuzu paylaşan kardeşlerde de görülebildiği için genetik riski çevresel etkiden ayırmayı kolaylaştırır.",
+     "sv": 1,
+     "p": 51
+    }
+   ]
+  },
+  {
+   "baslik": "Alkol ve madde bağımlılığı",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Aile ve ikiz verileri",
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Alkolik ailelerde alkolizm riski normal ailelere göre 4 kat fazladır; MZ ikizlerde risk DZ ikizlerin 2 katıdır.",
+     "sv": 1,
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Ailesinde alkolizm olanlarda başlama yaşı daha genç, bağımlılık daha ağır ve antisosyal kişilik özellikleri daha sıktır.",
+     "sv": 1,
+     "p": 52
+    },
+    {
+     "t": "altbaslik",
+     "x": "Genlerin rolü",
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Alkolizmden sorumlu tek bir gen yoktur.",
+     "sv": 1,
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Bazı genler tüketilen alkol miktarına katkı yapar; örneğin alkol dehidrogenazın hızlı ve yavaş metabolize eden polimorfizmleri vardır.",
+     "sv": 1,
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Diğer genler alkol bağımlılığına ya da alkolle ilgili hastalıklara duyarlılığı etkiler.",
+     "sv": 1,
+     "p": 52
+    },
+    {
+     "t": "madde",
+     "x": "Serotonerjik yolak genleri, yani TPH ile 5-HT2A ve 5-HT2C reseptör genleri alkol bağımlılığıyla ilişkilidir.",
+     "sv": 1,
+     "p": 53
+    },
+    {
+     "t": "madde",
+     "x": "Alkol mezolimbik dopamin sistemini aktive ettiği için dopamin reseptör alt tipleri de aday gen olmuştur.",
+     "sv": 1,
+     "p": 53
+    }
+   ]
+  },
+  {
+   "baslik": "Bağımlılık",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Cinsiyet, yaş ve aile",
+     "p": 54
+    },
+    {
+     "t": "madde",
+     "x": "Genetik etkiler kadın ve erkekte benzerdir; bağımlılık erkeklerde kültürel normlar nedeniyle iki kattan fazla görülür.",
+     "sv": 1,
+     "p": 54
+    },
+    {
+     "t": "madde",
+     "x": "Yaşla birlikte genetik etkiler artarken paylaşılan aile çevresinin etkisi azalır.",
+     "sv": 1,
+     "p": 54
+    },
+    {
+     "t": "madde",
+     "x": "Bağımlılık riski aynı aile bireyleri arasında artmıştır.",
+     "sv": 1,
+     "p": 54
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kalıtılabilirlik oranları",
+     "p": 55
+    },
+    {
+     "t": "tablo",
+     "bas": "Maddeye göre kalıtılabilirlik",
+     "basliklar": [
+      "Madde",
+      "Kalıtılabilirlik"
+     ],
+     "satirlar": [
+      [
+       "Kokain",
+       "0,72"
+      ],
+      [
+       "Kumar",
+       "0,50"
+      ],
+      [
+       "Alkol",
+       "0,50-0,60"
+      ],
+      [
+       "Sigara",
+       "0,50-0,60"
+      ],
+      [
+       "Kannabis",
+       "0,40-0,50"
+      ],
+      [
+       "Halüsinojenler",
+       "0,39"
+      ]
+     ],
+     "p": 55
+    },
+    {
+     "t": "madde",
+     "x": "Bu çalışmalar çoğunlukla beyaz popülasyonda yapılmıştır.",
+     "sv": 1,
+     "p": 55
+    }
+   ]
+  },
+  {
+   "baslik": "Alkol bağımlılığı aday genler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Ardışık çalışan enzimler",
+     "p": 56
+    },
+    {
+     "t": "numarali",
+     "bas": "Alkol bağımlılığının aday genleri ardışık çalışan iki enzimi kodlar:",
+     "ogeler": [
+      "ADH1B (alkol dehidrogenaz 1B)",
+      "ALDH2 (aldehit dehidrogenaz 2)"
+     ],
+     "p": 56,
+     "kaynak": "pdf:s.60"
+    }
+   ]
+  },
+  {
+   "baslik": "Flushing reaksiyonu",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Klinik tablo",
+     "p": 57
+    },
+    {
+     "t": "madde",
+     "x": "Flushing reaksiyonu: alkolden hemen sonra yüz, boyun ve omuzlarda ani kızarma, sıcaklık, çarpıntı ve bulantıyla giden genetik kökenli metabolik tepkidir.",
+     "sv": 1,
+     "p": 57,
+     "anahtar": "Flushing reaksiyonu"
+    },
+    {
+     "t": "madde",
+     "x": "Histamin deşarjı olur; belirtiler baş ağrısı, bulantı, çarpıntı ve deride kızarmadır.",
+     "sv": 1,
+     "p": 57
+    },
+    {
+     "t": "madde",
+     "x": "Asetaldehit birikimi olan kişilerde üst gastrointestinal sistem kanseri riski yüksektir.",
+     "sv": 1,
+     "p": 57
+    },
+    {
+     "t": "altbaslik",
+     "x": "Yatkınlık varyantları",
+     "p": 58
+    },
+    {
+     "t": "tablo",
+     "bas": "Flushing yatkınlığı yapan varyantlar",
+     "basliklar": [
+      "Varyant",
+      "Etkili alel",
+      "Model"
+     ],
+     "satirlar": [
+      [
+       "ADH1B His47Arg",
+       "Arg47, hiperaktif alel",
+       "Kodominant"
+      ],
+      [
+       "ALDH2 Glu487Lys",
+       "Lys487, enzimi inaktive eder",
+       "Dominant"
+      ]
+     ],
+     "p": 58
+    },
+    {
+     "t": "madde",
+     "x": "Flushing'e yol açan bu varyantlar alkol bağımlılığına karşı koruyucudur.",
+     "sv": 1,
+     "p": 58
+    }
+   ]
+  },
+  {
+   "baslik": "Diğer aday genler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "COMT",
+     "p": 59
+    },
+    {
+     "t": "madde",
+     "x": "Bağımlılıkla ilişkili diğer aday genler COMT, MAOA ve SLC6A4'tür.",
+     "sv": 1,
+     "p": 59
+    },
+    {
+     "t": "madde",
+     "x": "COMT dopamin, norepinefrin ve diğer katekolaminleri metabolize eder; prefrontal kortekste dopamin düzeyinin düzenlenmesinde rol oynar.",
+     "sv": 1,
+     "p": 59,
+     "anahtar": "COMT"
+    },
+    {
+     "t": "numarali",
+     "bas": "COMT insanda iki formda bulunur:",
+     "ogeler": [
+      "S-COMT: toplam COMT aktivitesinin %95'i",
+      "MB-COMT: beyinde yüksek aktivite"
+     ],
+     "p": 60,
+     "kaynak": "not:tbg-s05-b08"
+    },
+    {
+     "t": "madde",
+     "x": "COMT Val158Met polimorfizminde Met158 aleli 3-4 kat daha az aktiftir ve kodominant etki gösterir.",
+     "sv": 1,
+     "p": 60,
+     "anahtar": "COMT Val158Met"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta şizofreni, bipolar bozukluk ve OKB'de ortak aday gen soruldu: COMT Val158Met polimorfizmi.",
+     "p": 60,
+     "kaynak": "cikmis:d3-k2-tbg-007"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta katekolamin yıkan, prefrontal dopamini düzenleyen enzim geninde düşük aktiviteli alelin 3-4 kat az aktif olduğu kodominant polimorfizm soruldu: COMT Val158Met.",
+     "p": 60,
+     "kaynak": "cikmis:d3k2-2024-2025-h40b"
+    },
+    {
+     "t": "madde",
+     "x": "Nikotin bağımlılığı Val158, geç başlangıçlı alkolizm Met158 aleliyle ilişkilidir.",
+     "sv": 1,
+     "p": 60
+    },
+    {
+     "t": "madde",
+     "x": "Met158 aleli anksiyete ve ağrı eşiğinde azalmayla da ilişkilidir.",
+     "sv": 1,
+     "p": 60
+    },
+    {
+     "t": "altbaslik",
+     "x": "MAOA",
+     "p": 61
+    },
+    {
+     "t": "madde",
+     "x": "MAOA geni X kromozomundadır, hipokampusta etkilidir; norepinefrin, dopamin ve serotonini metabolize eder.",
+     "sv": 1,
+     "p": 61,
+     "anahtar": "MAOA"
+    },
+    {
+     "t": "madde",
+     "x": "MAOA-LPR: genin yaklaşık 1,2 kilobaz yukarısındaki transkripsiyon kontrol bölgesinde bulunan 30 baz çiftlik tekrar bölgeleridir.",
+     "sv": 1,
+     "p": 61,
+     "anahtar": "MAOA-LPR"
+    },
+    {
+     "t": "madde",
+     "x": "MAOA-LPR'de 3 ve 4 tekrarlı aleller yaygındır; MAOA geni susturulmuş knock-out farelerde agresyon görülür.",
+     "sv": 1,
+     "p": 61
+    },
+    {
+     "t": "madde",
+     "x": "Brunner sendromu 1993'te tanımlanmıştır; MAOA'nın 8. ekzonunda stop kodon varyantı vardır.",
+     "sv": 1,
+     "p": 61,
+     "anahtar": "Brunner sendromu"
+    },
+    {
+     "t": "madde",
+     "x": "Düşük aktiviteli MAOA varyantı antisosyal davranışla ilişkilidir.",
+     "sv": 1,
+     "p": 61
+    },
+    {
+     "t": "altbaslik",
+     "x": "SLC6A4 ve GABRA6",
+     "p": 62
+    },
+    {
+     "t": "madde",
+     "x": "SLC6A4 geninin promoter bölgesinde L ve S alelleri olan 5-HTTLPR varyantı bulunur.",
+     "sv": 1,
+     "p": 62,
+     "anahtar": "SLC6A4"
+    },
+    {
+     "t": "madde",
+     "x": "5-HTTLPR'nin S aleli stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.",
+     "sv": 1,
+     "p": 62
+    },
+    {
+     "t": "madde",
+     "x": "GABRA6 geni GABA-A reseptörünün α6 alt birimini kodlar; GABA primer inhibitör nörotransmitterdir.",
+     "sv": 1,
+     "p": 62,
+     "anahtar": "GABRA6"
+    },
+    {
+     "t": "madde",
+     "x": "GABRA6'daki Pro385Ser varyantı alkol ve benzodiazepinlere duyarlılıkla birliktedir.",
+     "sv": 1,
+     "p": 62
+    }
+   ]
+  },
+  {
+   "baslik": "Anksiyete bozuklukları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Genel özellikler",
+     "p": 63
+    },
+    {
+     "t": "madde",
+     "x": "Anksiyete bozuklukları sık görülür, kadınlarda daha yaygındır ve duygudurum bozukluklarıyla sıklıkla birlikte bulunur.",
+     "sv": 1,
+     "p": 63
+    },
+    {
+     "t": "madde",
+     "x": "Kadınlarda daha sık görülmesi hormonal etkenlerle ilişkilendirilir.",
+     "sv": 1,
+     "p": 63
+    },
+    {
+     "t": "madde",
+     "x": "Etiyolojide genetik, organik ve psikososyal etkenler birlikte rol oynar.",
+     "sv": 1,
+     "p": 63
+    },
+    {
+     "t": "numarali",
+     "bas": "Anksiyete bozuklukları beş başlıkta incelenir:",
+     "ogeler": [
+      "Obsesif kompulsif bozukluk (OKB)",
+      "Panik bozukluk",
+      "Özgül fobiler",
+      "Sosyal fobi",
+      "Genelleşmiş anksiyete bozukluğu (GAB)"
+     ],
+     "p": 63,
+     "kaynak": "pdf:s.67"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Obsesif kompulsif bozukluk",
+     "p": 64
+    },
+    {
+     "t": "madde",
+     "x": "Konkordans MZ ikizlerde %75, DZ ikizlerde %47'dir.",
+     "sv": 1,
+     "p": 64
+    },
+    {
+     "t": "madde",
+     "x": "OKB'li MZ ikizlerde DZ ikizlere göre depresyon, distimi, sosyal fobi, panik, agorafobi ve yaygın anksiyete bozukluğu komorbiditesi daha sıktır.",
+     "sv": 1,
+     "p": 64
+    },
+    {
+     "t": "madde",
+     "x": "Birinci derece akrabalarda OKB oranı %3,4'tür; hastalık 14 yaşından önce başlamışsa %8,8'e çıkar.",
+     "sv": 1,
+     "p": 64
+    },
+    {
+     "t": "madde",
+     "x": "Aday genler COMT, MAOA ve DRD4 gibi dopamin sistemi genleridir.",
+     "sv": 1,
+     "p": 64
+    },
+    {
+     "t": "altbaslik",
+     "x": "Panik bozukluk",
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "Kadınlarda daha sıktır; majör depresyon, kişilik bozukluğu ve alkol-madde bağımlılığıyla birlikte görülür.",
+     "sv": 1,
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "Aile çalışmaları panik bozukluğun belirli ailelerde yoğunlaştığını gösterir.",
+     "sv": 1,
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "MZ konkordansı %31'dir; DZ konkordansı saptanamamıştır.",
+     "sv": 1,
+     "p": 65
+    },
+    {
+     "t": "madde",
+     "x": "Birinci derece akraba riski %10, diğerlerinde %2'dir; genetik faktörlerin etkisi %30'dur ve COMT yatkınlık genidir.",
+     "sv": 1,
+     "p": 65
+    },
+    {
+     "t": "altbaslik",
+     "x": "Özgül fobiler",
+     "p": 66
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobiler en yaygın fobi türüdür; yükseklik, fırtına, uçak, yalnız kalma ve kapalı yer korkusu örnekleridir.",
+     "sv": 1,
+     "p": 66
+    },
+    {
+     "t": "madde",
+     "x": "Kadınlarda daha sıktır; etiyolojide genetik en önemli faktörlerdendir ve bütün çalışmalar ailesel yükü destekler.",
+     "sv": 1,
+     "p": 66
+    },
+    {
+     "t": "madde",
+     "x": "Enkefalinler mizaç, anksiyete, öfori ve ağrıyı düzenler; en önemli yıkıcı enzimlerinden biri nötral peptidazdır.",
+     "sv": 1,
+     "p": 66,
+     "anahtar": "Enkefalinler"
+    },
+    {
+     "t": "madde",
+     "x": "Nötral peptidaz ile SCL-90 arasında asosiyasyon vardır; enkefalin metabolizması varyantlarının anksiyetedeki rolünü destekleyen bulgular mevcuttur.",
+     "sv": 1,
+     "p": 66
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sosyal fobi ve GAB",
+     "p": 67
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal fobinin aile içi sıklığı genel popülasyondan yüksektir; genetik ve çevresel faktörler birlikte rol oynar.",
+     "sv": 1,
+     "p": 67
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal fobide MZ konkordansı %24, DZ konkordansı %15'tir; kalıtsal geçiş indeksi %30 tahmin edilir.",
+     "sv": 1,
+     "p": 67
+    },
+    {
+     "t": "madde",
+     "x": "GAB ailesel kümelenme gösterir: birinci derece akrabalarda sıklığı %20, kontrollerde %4'tür.",
+     "sv": 1,
+     "p": 68
+    },
+    {
+     "t": "madde",
+     "x": "GAB'da konkordans MZ ikizlerde %50, DZ ikizlerde %5'tir; genetik rol %31 bulunmuştur.",
+     "sv": 1,
+     "p": 68
+    }
+   ]
+  },
+  {
+   "baslik": "Yeme bozuklukları",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Anoreksiya nervoza",
+     "p": 69
+    },
+    {
+     "t": "madde",
+     "x": "Anoreksiya nervoza: birden çok etiyolojisi olduğu düşünülen ve genetik faktörlerin önemli rol oynadığı ciddi bir yeme bozukluğudur.",
+     "sv": 1,
+     "p": 69,
+     "anahtar": "Anoreksiya nervoza"
+    },
+    {
+     "t": "madde",
+     "x": "Birinci derece akraba riski %6, kontrollerin akrabalarında %1'dir.",
+     "sv": 1,
+     "p": 69
+    },
+    {
+     "t": "madde",
+     "x": "Konkordans MZ ikizlerde %55, DZ ikizlerde %7'dir; yatkınlıkta genetik bileşenin rolü %70'tir.",
+     "sv": 1,
+     "p": 69
+    },
+    {
+     "t": "madde",
+     "x": "Dopamin, serotonin, noradrenalin ve opiat sistemi genlerinin rolü araştırılmaktadır.",
+     "sv": 1,
+     "p": 69
+    },
+    {
+     "t": "madde",
+     "x": "TNF-α salınımı artar; TNF-α hipotalamik-pitüiter-adrenal aksı aktive ederek gıda alımını azaltır.",
+     "sv": 1,
+     "p": 70,
+     "anahtar": "TNF-α"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bulimiya nervoza",
+     "p": 70
+    },
+    {
+     "t": "madde",
+     "x": "Bulimiya nervozada 5-HT2C reseptörü varyantları üzerinde çalışılmaktadır.",
+     "sv": 1,
+     "p": 70
+    }
+   ]
+  },
+  {
+   "baslik": "Genetik danışma",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "Danışmanın ilkeleri",
+     "p": 71
+    },
+    {
+     "t": "madde",
+     "x": "Psikiyatrik hastalıklar kompleks ve multifaktöriyel olduğu için hastalık riskini tahmin etmek zordur.",
+     "sv": 1,
+     "p": 71
+    },
+    {
+     "t": "madde",
+     "x": "En uygunu, aileleri aile çalışmalarının bulguları ışığında bilgilendirmektir.",
+     "sv": 1,
+     "p": 71
+    },
+    {
+     "t": "madde",
+     "x": "Psikiyatrik hastalıklar için altın standart bir tanı testi yoktur.",
+     "sv": 1,
+     "p": 71
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta psikiyatrik hastalıkların moleküler temeli soruldu; epigenetik ve genetik faktörlerin etkili olduğu cevaplandı.",
+     "p": 71,
+     "kaynak": "cikmis:past-1790877040078-830959"
+    },
+    {
+     "t": "altbaslik",
+     "x": "GWAS akışı",
+     "p": 72
+    },
+    {
+     "t": "sirali",
+     "bas": "GWAS akışı:",
+     "ogeler": [
+      "Nüfus örneğinin alınması",
+      "Genetik materyalin toplanması",
+      "Genotipleme",
+      "Kalite kontrol ve veri seti hazırlığı",
+      "İlişkilendirme testi",
+      "Bulunan ilişkinin çoğaltılarak doğrulanması"
+     ],
+     "p": 72
+    },
+    {
+     "t": "numarali",
+     "bas": "Bir GWAS lokusunda üç soru sorulur:",
+     "ogeler": [
+      "Kaç ilişkili sinyal var?",
+      "Nedensel varyantlar hangileri?",
+      "Hedef genler hangileri?"
+     ],
+     "p": 72
+    }
+   ]
+  },
+  {
+   "baslik": "Moleküler analizler",
+   "bloklar": [
+    {
+     "t": "altbaslik",
+     "x": "GWAS grafiği",
+     "p": 73
+    },
+    {
+     "t": "madde",
+     "x": "GWAS'ta hastalar ve kontroller karşılaştırılır; hastalarda daha sık görülen varyant, kromozomlar boyunca çizilen grafikte yükselen bir tepe olarak görünür.",
+     "sv": 1,
+     "p": 73
+    },
+    {
+     "t": "altbaslik",
+     "x": "RFLP ve mikrodizi",
+     "p": 74
+    },
+    {
+     "t": "madde",
+     "x": "RFLP'de restriksiyon bölgesini bozan mutasyon, jel elektroforezi ve Southern blotta normal bireyden farklı bant verir.",
+     "sv": 1,
+     "p": 74
+    },
+    {
+     "t": "madde",
+     "x": "Mikrodizide hedef DNA ya da RNA floresan boyalarla işaretlenir ve cam yüzeydeki problara hibridize edilir.",
+     "sv": 1,
+     "p": 74,
+     "anahtar": "Mikrodizi"
+    },
+    {
+     "t": "madde",
+     "x": "Yıkama ve taramadan sonra renkli noktalardan oluşan görüntü veri analiziyle yorumlanır.",
+     "sv": 1,
+     "p": 74
+    },
+    {
+     "t": "altbaslik",
+     "x": "Prob yöntemi",
+     "p": 74
+    },
+    {
+     "t": "numarali",
+     "bas": "Prob yöntemi beş adımlıdır:",
+     "ogeler": [
+      "Denatürasyon",
+      "Hedef DNA'ya prob hibridizasyonu",
+      "Hedefe yan yana bağlanan prob parçalarının ligasyonla birleştirilmesi",
+      "Birleşen probların çoğaltılması",
+      "Parçaların ayrılması ve veri analizi"
+     ],
+     "p": 74
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kopya sayısı ve dizileme",
+     "p": 75
+    },
+    {
+     "t": "madde",
+     "x": "Kopya sayısı analizinde her bölgenin sinyal oranı referansla karşılaştırılır; eşik çizgilerinin dışına çıkan bölgeler dikkat çeker.",
+     "sv": 1,
+     "p": 75
+    },
+    {
+     "t": "madde",
+     "x": "Sanger dizileme: primer uzatılırken floresan işaretli zincir sonlandırıcı nükleotidler eklenir, parçalar kapiller elektroforezle ayrılır ve lazerle okunur.",
+     "sv": 1,
+     "p": 76,
+     "anahtar": "Sanger dizileme"
+    },
+    {
+     "t": "ornek",
+     "x": "Örneğin kromatogramlarda hastalıktan etkilenen buzağının dizisi, heterozigot insersiyon taşıyan baba ve annesinin dizileriyle karşılaştırılır.",
+     "p": 76
+    },
+    {
+     "t": "numarali",
+     "bas": "Dizileme dört adımda yapılır:",
+     "ogeler": [
+      "DNA eldesi",
+      "Kütüphane hazırlığı",
+      "Dizileme",
+      "Analiz"
+     ],
+     "p": 77
+    },
+    {
+     "t": "altbaslik",
+     "x": "Özet",
+     "p": 77
+    },
+    {
+     "t": "madde",
+     "x": "Psikiyatrik hastalıklar poligenik ve multifaktöriyeldir; ikiz, aile ve evlat edinme çalışmaları genetik payın büyüklüğünü gösterir.",
+     "sv": 1,
+     "p": 77
+    },
+    {
+     "t": "madde",
+     "x": "Bağlantı ve asosiyasyon analizleri ile GWAS bu genetik payın hangi genlerden geldiğini arar.",
+     "sv": 1,
+     "p": 77
+    },
+    {
+     "t": "madde",
+     "x": "COMT, MAOA ve serotonin taşıyıcı geni birçok bozuklukta aday gen olarak tekrar karşımıza çıkar.",
+     "sv": 1,
+     "p": 77
+    }
+   ]
+  }
+ ]
+}

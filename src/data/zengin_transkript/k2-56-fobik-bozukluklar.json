@@ -1,1 +1,979 @@
-{"surum":2,"key":"k2-56-fobik-bozukluklar","baslik":"Fobik Bozukluklar","uretildi":"2026-11-24","kaynak_mtime":1795448380,"bolumler":[{"baslik":"Ders girişi","bloklar":[{"t":"giris","x":"Bu derste fobik bozuklukları, yani özgül fobiyi ve sosyal anksiyete bozukluğunu, kavramdan tanıya ve gidişe kadar sırayla göreceğiz.","p":0},{"t":"madde","sv":1,"x":"Önce fobinin ne olduğunu ve sıklığını, sonra özgül fobinin nedenlerini, tanı ölçütlerini ve klinik özelliklerini işleyeceğiz.","p":0},{"t":"terim","ad":"Özgül fobi","tanim":"Belirli bir nesne ya da durumla sınırlı fobilerdir.","p":0},{"t":"madde","sv":2,"x":"Ardından sosyal anksiyete bozukluğunda aynı sırayı izleyip iki bozukluğu birbirinden ayıran noktalara odaklanacağız.","p":0},{"t":"terim","ad":"Anksiyete","tanim":"Genellikle içsel nitelikli bir tehlike beklentisinden kaynaklanan sıkıntılı olma hali. Belirli bir düşünce ya da endişe ile bağlantısız yaşandığında serbest dalgalanan anksiyete denir.","p":0}]},{"baslik":"Kavramlar ve epidemiyoloji","bloklar":[{"t":"giris","x":"Birinci bölümde korkuyu ve fobiyi tanımlıyor, iki fobik bozukluğun sıklığına ve başlangıç yaşına bakıyoruz.","p":1},{"t":"madde","sv":1,"x":"Fobi, belirli bir nesneye, duruma ya da etkinliğe karşı duyulan akılcı olmayan, aşırı ve süreğen bir korkudur.","p":2},{"t":"madde","sv":2,"x":"Akılcı olmayan, korkunun gerçek tehlikeyle orantılı olmaması demektir; süreğen ise korkunun geçici olmayıp süregelmesidir.","p":2},{"t":"aciklama","x":"Bu korku iki sonuca yol açar: kişi ya korkulan durumdan kaçınır ya da yoğun sıkıntı çekerek ona katlanır.","p":2},{"t":"madde","sv":2,"x":"Fobik bozukluk iki tanedir: özgül fobi ve sosyal anksiyete bozukluğu; ikincisine sosyal fobi de denir.","p":2},{"t":"terim","ad":"Sosyal fobi","tanim":"Başkalarının yanında yapılan etkinliklerin küçümsenmesine ya da beğenilmemesine yol açabileceği düşüncesiyle sıkıntı duyma ve kaçınma durumudur.","p":2},{"t":"madde","sv":2,"x":"Özgül fobide korku bir nesneye ya da duruma bağlıdır; slayttaki örnekler kedi, köpek, örümcek, uçak yolculuğu, yükseklik ve kan görmedir.","p":2},{"t":"aciklama","x":"Bu korku, nesnenin ya da durumun varlığıyla ya da yalnızca beklentisiyle başlayabilir.","p":2},{"t":"madde","sv":2,"x":"Özgül fobide korkunun odağı nesnenin kendisi ve olası zararıdır; örneğin köpekten korkan kişi köpeğin vereceği zarardan çekinir.","p":2},{"t":"madde","sv":2,"x":"Sosyal anksiyete bozukluğunda ise korku toplumsal ortamlarda, örneğin topluluk önünde konuşurken ya da başkalarıyla yemek yerken, utanma ve küçük düşme korkusudur.","p":2},{"t":"madde","sv":2,"x":"Sosyal anksiyete bozukluğunda korkunun odağı nesne değil, başkalarınca olumsuz değerlendirilmektir; iki bozukluğu ayıran temel nokta budur.","p":2},{"t":"madde","sv":1,"x":"Dördüncü slayt sıklığı ve başlangıç yaşını dört rakam kutusuyla verir.","p":3},{"t":"madde","sv":2,"x":"Yüzde yedi virgül dört yazan kutu, özgül fobinin yaşam boyu sıklığıdır; kaynağı Dünya Sağlık Örgütü'nün yirmi iki ülkeli çalışmasıdır.","p":3},{"t":"madde","sv":2,"x":"Sekiz yaş yazan kutu, özgül fobide ortanca başlangıç yaşını verir; ortanca, sıralanan değerlerin tam ortadaki değeridir ve bu yaş çocukluk çağına denk gelir.","p":3},{"t":"madde","sv":2,"x":"Yüzde dört virgül sıfır yazan kutu, sosyal anksiyetenin yaşam boyu sıklığıdır; kaynağı Dünya Sağlık Örgütü'nün yirmi sekiz araştırmasıdır.","p":3},{"t":"madde","sv":2,"x":"On üç yaş yazan kutu, sosyal anksiyetede ortanca başlangıcı gösterir ve bu yaş ergenliğe denk gelir.","p":3},{"t":"madde","sv":2,"x":"Kutuların altındaki ilk madde, özgül fobinin en sık görülen ruhsal bozukluklardan olduğunu söyler; toplum çalışmalarında yaşam boyu oran yüzde on bire kadar çıkar.","p":3},{"t":"madde","sv":2,"x":"Özgül fobi kadınlarda yaklaşık iki kat daha sıktır.","p":3},{"t":"madde","sv":2,"x":"Sosyal anksiyete bozukluğu için bildirilen yaşam boyu oranlar yüzde üç ile on üç arasındadır.","p":3},{"t":"madde","sv":2,"x":"Sosyal anksiyete toplumda kadınlarda biraz daha sıktır; klinik örneklemlerde, yani tedavi için başvuran hastalarda, iki cinsiyette yaklaşık eşit oranda görülür.","p":3},{"t":"madde","sv":2,"x":"İki katlık kadın fazlalığı özgül fobiye aittir; sosyal anksiyete için slayt böyle bir fark vermez.","p":3}]},{"baslik":"Özgül fobi: kavramdan etiyolojiye","bloklar":[{"t":"giris","x":"İkinci bölümde özgül fobiyi inceliyoruz: önce etiyolojisini, yani nedenlerini, sonra tanı ölçütlerini, alt tiplerini ve klinik özelliklerini göreceğiz.","p":4},{"t":"madde","sv":1,"x":"Özgül fobinin etiyolojisi slaytta altı numaralı kutuyla verilir; ilk dördü öğrenme ve evrimle, beşincisi psikanalizle, altıncısı genetikle ilgilidir.","p":5},{"t":"madde","sv":2,"x":"Birinci açıklama klasik koşullanmadır: nötr bir uyaran, korkutucu bir uyaranla birkaç kez eşleşince tek başına kaygı uyandırır ve koşullu uyaran olur.","p":5},{"t":"madde","sv":2,"x":"Watson'ın Küçük Albert deneyi bu mekanizmanın örneğidir; örneğin nötr uyaran köpekse, korkutucu bir olayla eşleştikten sonra köpek tek başına korku uyandırır.","p":5},{"t":"madde","sv":2,"x":"İkinci açıklama Mowrer'in iki etmen kuramıdır: korku klasik koşullanmayla kazanılır, kaçınma ise kaygıyı azalttığı için korkuyu sürdürür.","p":5},{"t":"madde","sv":2,"x":"Kaçınmanın kaygıyı azaltmasına olumsuz pekiştirme denir; hoş olmayan durumun ortadan kalkması davranışı güçlendirir, yani kaçınma pekişir.","p":5},{"t":"madde","sv":2,"x":"Üçüncü açıklama Seligman'ın hazırlanmışlık kavramıdır: insan, yılan, örümcek ve yükseklik gibi evrimsel tehlikelere karşı daha kolay koşullanır.","p":5},{"t":"madde","sv":2,"x":"Dördüncü açıklama gözlemsel öğrenmedir: korku, başkalarının korkusunu gözleyerek ya da tehlikeye ilişkin bilgi aktarımıyla da kazanılabilir.","p":5},{"t":"madde","sv":2,"x":"Beşinci açıklama psikanalitiktir: Freud'un Küçük Hans olgusuna dayanır ve yasaklı bilinçdışı dürtülerin bir nesneye yansıtıldığını söyler.","p":5},{"t":"aciklama","x":"Bu yansıtma yer değiştirme ve simgeleştirmeyle olur; yani dürtüyle ilgili kaygı asıl kaynağından bir nesneye aktarılır ve nesne simge olur.","p":5},{"t":"madde","sv":2,"x":"Altıncı açıklama genetiktir: özellikle kan-enjeksiyon-yaralanma tipi denen alt tipte çok yüksek ailesel yatkınlık vardır.","p":5}]},{"baslik":"DSM-5-TR özgül fobi tanı ölçütleri","bloklar":[{"t":"giris","x":"Özgül fobinin tanısı DSM-5-TR ölçütleriyle konur; bu, Amerikan Psikiyatri Birliği'nin Ruhsal Bozuklukların Tanısal ve Sayımsal El Kitabı'nın beşinci baskısının gözden geçirilmiş metnidir.","p":6},{"t":"madde","sv":1,"x":"A ölçütü, özgül bir nesne ya da durumla ilgili belirgin korku ya da kaygıdır; örnekler uçağa binme, hayvanlar, iğne ve kan görmedir.","p":6},{"t":"madde","sv":2,"x":"Çocuklarda bu korku ağlama, öfke nöbeti, donakalma ya da sıkıca sarılma biçiminde görülebilir.","p":6},{"t":"madde","sv":2,"x":"B ölçütüne göre fobik nesne ya da durum neredeyse her zaman hemen korku ya da kaygı doğurur.","p":6},{"t":"madde","sv":2,"x":"C ölçütü, durumdan etkin biçimde kaçınılmasını ya da yoğun korku ve kaygıyla katlanılmasını gerektirir.","p":6},{"t":"madde","sv":2,"x":"D ölçütünde korku, gerçek tehlikeye ve toplumsal-kültürel bağlama göre orantısızdır.","p":6},{"t":"madde","sv":2,"x":"E ölçütü süreklilik ister: tablo genellikle altı ay ya da daha uzun sürer.","p":6},{"t":"madde","sv":1,"x":"F ölçütü, korkunun klinik açıdan belirgin sıkıntı ya da işlev kaybı yaratmasıdır; işlev kaybı, günlük yaşamın aksaması demektir.","p":6,"anahtar":"F ölçütü"},{"t":"madde","sv":2,"x":"G ölçütü, tablonun başka bir ruhsal bozuklukla daha iyi açıklanamamasıdır.","p":6},{"t":"liste","bas":"Slayt bu bozuklukları sayar","ogeler":["agorafobi","obsesif kompulsif bozukluk","travma sonrası stres bozukluğu","ayrılma anksiyetesi","sosyal anksiyete"],"p":6},{"t":"terim","ad":"Obsesif kompulsif bozukluk","tanim":"İşlevselliği önemli düzeyde bozan obsesyon ve kompulsiyonlarla karakterize ruhsal bozukluk. Obsesyon belirgin anksiyeteye neden olan yineleyici ve zorla gelen düşünce, dürtü ya da düşlemlerdir; kompulsiyonlar ise anksiyeteyi azaltmayı amaçlayan yineleyici törensel davranışlardır.","p":6},{"t":"madde","sv":2,"x":"Bu bozuklukların ilk üçünü, yani agorafobiyi, obsesif kompulsif bozukluğu ve travma sonrası stres bozukluğunu, ayırıcı tanı slaytında açıklayacağız.","p":6},{"t":"madde","sv":1,"x":"Ayrılma anksiyetesi ise bağlanılan kişiden ayrılma korkusuyla giden bozukluktur.","p":6,"anahtar":"Ayrılma anksiyetesi"}]},{"baslik":"Özgül fobi alt tipleri","bloklar":[{"t":"giris","x":"Özgül fobi, korkunun kaynağına göre beş alt tipe ayrılır: hayvan, doğal çevre, kan-enjeksiyon-yaralanma, durumsal ve diğer.","p":7},{"t":"madde","sv":1,"x":"Hayvan tipinde korku kaynağı örümcek, böcek, köpek ve yılan gibi hayvanlardır.","p":7},{"t":"madde","sv":2,"x":"Doğal çevre tipinde yükseklik, fırtına ve su korkulur.","p":7},{"t":"madde","sv":2,"x":"Kan-enjeksiyon-yaralanma tipi iğneyi, kan görmeyi ve tıbbi işlemleri kapsar.","p":7},{"t":"madde","sv":2,"x":"Durumsal tipte uçak, asansör ve kapalı yer korkulur.","p":7},{"t":"madde","sv":2,"x":"Diğer grubunda boğulma ve kusma korkusu vardır; çocukta yüksek ses ve kostümlü kişilerden korku da bu gruptadır.","p":7},{"t":"madde","sv":2,"x":"Kişilerin çoğunda birden fazla fobi kaynağı vardır; ortalama üç nesne ya da durumdan korkulur.","p":7},{"t":"madde","sv":2,"x":"Fobi kaynağı arttıkça işlev kaybı, eş tanı ve tedavi arama oranı da artar; eş tanı, aynı kişide birlikte bulunan başka bir ruhsal bozukluktur.","p":7}]},{"baslik":"Özgül fobide fizyolojik yanıtlar","bloklar":[{"t":"giris","x":"Özgül fobide iki farklı fizyolojik yanıt vardır; slaytta solda çoğu özgül fobi, sağda kan-enjeksiyon-yaralanma tipi yer alır.","p":8},{"t":"madde","sv":1,"x":"Çoğu özgül fobide yanıt tek fazlı sempatik yanıttır; sempatik sistem, bedeni tehdide karşı alarma geçiren sinir sistemi koludur.","p":8},{"t":"aciklama","x":"Bu yanıtta taşikardi, yani kalp hızında artış, kan basıncında artış, kas gerginliği ve titreme görülür.","p":8},{"t":"madde","sv":2,"x":"Ayrıca hiperventilasyon, yani gereğinden hızlı soluma, nefes daralması, ellerde soğukluk ve göğüste sıkışma hissi eklenir.","p":8},{"t":"terim","ad":"Sıkışma","tanim":"Ani ve ertelenemez işeme isteği.","p":8},{"t":"madde","sv":2,"x":"Kan-enjeksiyon-yaralanma tipinde ise bifazik, yani iki fazlı bir yanıt gelişir ve yanıt vazovagal bayılmayla sonlanır.","p":8},{"t":"madde","sv":2,"x":"Sağ paneldeki birinci basamak sempatik artıştır: taşikardi ve kan basıncında yükselme.","p":8},{"t":"madde","sv":2,"x":"İkinci basamak parasempatik geri tepmedir; sempatik artışın ardından ters yönde tepki gelir, kalp yavaşlar yani bradikardi olur ve kan basıncı ani düşer.","p":8},{"t":"madde","sv":2,"x":"Üçüncü basamak baygınlık hissi ve senkoptur; senkop bayılmadır ve bu tabloya vazovagal bayılma denir.","p":8},{"t":"terim","ad":"Senkop","tanim":"Sıklıkla egzersiz sırasında ortaya çıkar; rezervi kısıtlı kalp debisi eforla yeterince artamaz ve serebral iskemi senkop veya presenkopa yol açar. Senkop gelişen tedavisiz ciddi aort darlığında 3 yıllık yaşam %50'dir.","p":8},{"t":"madde","sv":2,"x":"Oklar birinci basamaktan üçüncüye iner; önce yükselme, sonra düşme olduğu için yanıta bifazik denir.","p":8},{"t":"ornek","x":"Örneğin kan alınırken önce kalbi hızlanıp sonra bayılan bir hasta, bu tipin bifazik yanıtına uyan bir örnektir.","p":8},{"t":"madde","sv":2,"x":"Çoğu özgül fobideki tek fazlı yanıtla karıştırmayın: orada tablo artışla kalır, sonradan gelen bradikardi ve senkop kan-enjeksiyon-yaralanma tipine aittir.","p":8}]},{"baslik":"Özgül fobide eş tanılar ve gidiş","bloklar":[{"t":"giris","x":"Eş tanılar bölümünde özgül fobinin başka bir ruhsal bozuklukla birlikte görülme oranı yüzde elli ile seksendir.","p":9},{"t":"madde","sv":1,"x":"Eşlik edenler diğer anksiyete bozuklukları, duygudurum bozuklukları ve alkol-madde kullanım bozukluklarıdır.","p":9},{"t":"terim","ad":"Duygudurum","tanim":"Kişinin yaygın ve sürekli olarak, belli bir zaman dilimi içinde kendisini hissedişidir.","p":9},{"t":"madde","sv":2,"x":"Özgül fobi çoğu zaman diğer bozukluklardan önce başlar; bu yüzden ruhsal hastalığa yatkınlığın erken bir işareti olabilir.","p":9},{"t":"madde","sv":1,"x":"Gidiş sütununda ilk bilgi, özgül fobinin kronik seyirli olmasıdır; kronik, uzun süre devam eden demektir.","p":9,"anahtar":"Gidiş sütununda ilk bilgi"},{"t":"madde","sv":2,"x":"Başlangıç yaşı bimodaldır; bimodal, başlangıç yaşı dağılımının iki tepe noktası olması demektir.","p":9},{"t":"madde","sv":2,"x":"Hayvan, doğal çevre ve kan-enjeksiyon-yaralanma tipleri çocuklukta başlar; durumsal tip erken erişkinlikte tepe yapar.","p":9},{"t":"madde","sv":1,"x":"Özgül fobi, diğer anksiyete bozukluklarının dalgalı gidişinden farklı olarak daha sabit bir seyir gösterir.","p":9,"anahtar":"Özgül fobi"},{"t":"madde","sv":2,"x":"Geçen yılın öğrencileri bu sabit seyir bilgisini en önemli yerler arasına aldı.","p":9},{"t":"sinav","x":"Özgül fobiyle ilgili yanlış ifadeyi soran çıkmış sınav sorusunda cevap, dalgalı klinik gidiş gözlendiği ifadesidir; yani bu ifade özgül fobi için yanlıştır.","p":9},{"t":"madde","sv":2,"x":"Dalgalı gidiş özgül fobinin değil, diğer anksiyete bozukluklarının özelliğidir.","p":9}]},{"baslik":"Özgül fobide ayırıcı tanı","bloklar":[{"t":"giris","x":"Ayırıcı tanı, özgül fobiye benzeyen tabloları birbirinden ayırmaktır; slayt altı bozukluğu ve her birinin ayırt ettiren özelliğini verir.","p":10},{"t":"madde","sv":1,"x":"Panik bozuklukta ataklar beklenmedik gelir ve korku atağın kendisine yöneliktir; özgül fobide korku nesneye ya da duruma bağlıdır.","p":10},{"t":"terim","ad":"Panik bozukluk","tanim":"Beklenmeden gelen, yineleyici panik ataklarla karakterize bozukluk; hasta kontrolünü kaybedeceği, kalp krizi geçireceği ya da çıldıracağı korkularına kapılır ve yeni ataklar olacağına ilişkin sürekli endişe yaşar.","p":10},{"t":"madde","sv":2,"x":"Agorafobide korku en az iki agorafobik durumda görülür ve kaçamama ya da yardım alamama düşüncesiyle ilişkilidir.","p":10},{"t":"madde","sv":2,"x":"Travma sonrası stres bozukluğunda korku ve kaçınma travmayı hatırlatan uyaranlarla sınırlıdır; ayrıca kişi travmayı yeniden yaşıyormuş gibi olur, yani yeniden yaşantılama vardır.","p":10},{"t":"madde","sv":2,"x":"Obsesif kompulsif bozuklukta kaçınma obsesyonların içeriğiyle ilişkilidir; obsesyon, istenmeden gelen ısrarlı düşüncedir.","p":10},{"t":"madde","sv":2,"x":"Slayttaki örnekte kirlenme korkusu olan kişi, bu korku yüzünden köpekten kaçınır.","p":10},{"t":"madde","sv":2,"x":"Hastalık kaygısı bozukluğunda, yani hipokondriyazis tablosunda, korku bir hastalığa zaten sahip olma üzerinedir; özgül fobide hastalığa yakalanma korkusu ve kaçınma öndedir.","p":10},{"t":"madde","sv":2,"x":"Sosyal anksiyete bozukluğunda korku nesneden değil, olumsuz değerlendirilmekten kaynaklanır.","p":10},{"t":"sinav","x":"Özgül fobinin ayırıcı tanısında yer almayanı soran soru da çıkmış sınavda sorulmuştur ve doğru cevap şizofreni olmuştur.","p":10},{"t":"liste","bas":"Slayttaki altı ad şunlardır","ogeler":["panik bozukluk","agorafobi","travma sonrası stres bozukluğu","obsesif kompulsif bozukluk","hastalık kaygısı bozukluğu","sosyal anksiyete bozukluğu"],"p":10},{"t":"madde","sv":2,"x":"Şizofreni bu listede bulunmaz.","p":10}]},{"baslik":"Sosyal anksiyete bozukluğu: tanım ve klinik","bloklar":[{"t":"giris","x":"Üçüncü bölümde konu değişiyor: artık korku bir nesneye değil sosyal ortama bağlı, yani sosyal anksiyete bozukluğunu, ya da sosyal fobiyi, inceliyoruz.","p":11},{"t":"sirali","bas":"Sıra şöyle","ogeler":["Önce klinik özellikler","Sonra etiyoloji","Tanı ölçütleri","Eş tanılar","Gidiş"],"p":11},{"t":"terim","ad":"Etiyoloji","tanim":"Hastalığın nedeni ya da nedenleri.","p":11},{"t":"madde","sv":1,"x":"Sosyal anksiyete bozukluğunda kişi, önceden tanımadığı insanlarla karşılaştığı ya da başkalarının gözü üzerinde olacağı sosyal eylemlerden belirgin ve sürekli korkar.","p":12},{"t":"madde","sv":2,"x":"Kişi küçük düşeceği ya da utanç duyacağı bir biçimde davranacağından korkar.","p":12},{"t":"madde","sv":2,"x":"Korkulan durumlar slaytın sağ tarafında iki grupta toplanır: etkileşim durumları ve performans durumları.","p":12},{"t":"madde","sv":2,"x":"Etkileşim durumları sohbet etme, tanımadık insanlarla tanışma ve toplantıya katılmadır.","p":12},{"t":"madde","sv":2,"x":"Performans durumları topluluk önünde konuşma, sahneye çıkma ve izlenirken yemek yeme ya da yazı yazmadır.","p":12},{"t":"madde","sv":2,"x":"Toplantı, sözlü sunum ve yeni insanlarla tanışmanın yanı sıra yemek yemek, yazı yazmak ve karşılıklı konuşmak gibi sıradan etkinliklerde de sorun yaşanır.","p":12},{"t":"madde","sv":2,"x":"Slayta göre kızarma sosyal anksiyeteye özgü bir bedensel belirtidir; titreme, terleme ve ses titremesi ise sık görülür.","p":12}]},{"baslik":"Sosyal anksiyete etiyolojisi ve bilişsel-davranışçı model","bloklar":[{"t":"giris","x":"Sosyal anksiyete bozukluğunun etiyolojisi de altı numaralı kutuyla verilir: nörokimyasal, genetik, mizaç, çevresel, nöral devre ve bilişsel.","p":13},{"t":"madde","sv":1,"x":"Nörokimyasal açıklamada, performans durumlarındaki korku olan performans fobisinde daha fazla noradrenalin ve adrenalin salınımı ya da normal adrenerjik uyarıya aşırı duyarlılık vardır.","p":13},{"t":"terim","ad":"Aşırı duyarlılık","tanim":"Normalde koruyucu olan immün yanıtların aşırı veya uygunsuz hale gelerek immünolojik aracılı doku hasarı oluşturması. Hedef antijenler öz antijenler, kalıcı mikrobiyal antijenler veya zararsız çevresel antijenler (alerjenler) olabilir.","p":13},{"t":"madde","sv":2,"x":"Adrenerjik, adrenalin ve noradrenalinle ilgili demektir; bunun yanında dopaminle ilgili, yani dopaminerjik, işlev bozukluğu da söz konusudur.","p":13},{"t":"madde","sv":2,"x":"İkinci açıklama genetiktir: birinci derece akrabalarda risk yaklaşık üç kat artmıştır.","p":13},{"t":"madde","sv":2,"x":"Üçüncü açıklama mizaçtır: çocuklukta davranışsal ketlenme, yani yeni durum ve kişilere karşı çekingenlik, önemli bir risk etmenidir.","p":13},{"t":"madde","sv":2,"x":"Dördüncü açıklama çevresel etmenlerdir: aşırı koruyucu ya da eleştirel ebeveyn tutumu ile zorbalık ve alay edilme gibi olumsuz akran deneyimleri.","p":13},{"t":"madde","sv":2,"x":"Beşinci açıklama nöral devredir: sosyal tehdit uyaranlarına, örneğin kızgın yüz ifadesine, amigdala ve insula adlı beyin bölgeleri aşırı yanıt verir.","p":13},{"t":"madde","sv":2,"x":"Altıncı açıklama bilişseldir: olumsuz değerlendirilme beklentisi, kendine odaklanma ve güvenlik sağlayıcı davranışlar; bunlar sonraki slaytta bir döngü olarak gösterilir.","p":13},{"t":"madde","sv":1,"x":"Bilişsel-davranışçı model, sosyal anksiyetenin kendini sürdüren bir döngü olduğunu gösterir; şemada oklar saat yönünde ilerler.","p":14},{"t":"madde","sv":2,"x":"Döngü en üstteki koyu kutu olan sosyal durumla başlar.","p":14},{"t":"madde","sv":2,"x":"Sağ üstteki kutu otomatik düşüncelerdir; kutuda örnek olarak sıkıcı biri olduğumu düşünecekler cümlesi yazılıdır.","p":14},{"t":"madde","sv":2,"x":"Ok, kişiyi sağ alttaki sosyal tehlike algısı kutusuna götürür; kişi ortamı tehlikeli algılar.","p":14},{"t":"madde","sv":2,"x":"Alttaki kutu kaç ya da savaş yanıtıdır; bu, bedenin tehdide karşı hazırlanma tepkisidir ve çarpıntı, terleme, kızarma ile görülür.","p":14},{"t":"madde","sv":2,"x":"Sol alttaki kutu kendine odaklanmadır: kişi dikkatini kendine yöneltir ve kendini başkalarının gözüyle olumsuz bir imge olarak görür.","p":14},{"t":"madde","sv":2,"x":"Sol üstteki kutu kaçınma ve güvenlik sağlayıcı davranışlardır; ok yeniden en üstteki sosyal duruma döner ve döngü kapanır.","p":14},{"t":"madde","sv":2,"x":"Güvenlik sağlayıcı davranışlara örnek göz teması kurmama, az konuşma ve elini saklamadır.","p":14},{"t":"aciklama","x":"Bu davranışlar kısa vadede rahatlatır, ancak olumsuz inancın sınanmasını engeller.","p":14},{"t":"madde","sv":2,"x":"Sonuçta kaçınma pekişir ve döngü sürer.","p":14}]},{"baslik":"Sosyal anksiyete tanı ölçütleri","bloklar":[{"t":"giris","x":"Sosyal anksiyete bozukluğunun DSM-5-TR ölçütleri A ile J arasındadır; bu slaytta A'dan E'ye kadar olanlar yer alır.","p":15},{"t":"madde","sv":1,"x":"A ölçütü, başkalarınca değerlendirilebileceği bir ya da birden çok toplumsal durumda belirgin korku ya da kaygıdır.","p":15},{"t":"liste","bas":"Örnekler","ogeler":["karşılıklı konuşma","tanımadık insanlarla karşılaşma","yemek yerken gözlenme","topluluk önünde konuşmadır"],"p":15},{"t":"madde","sv":2,"x":"Çocuklarda kaygı yalnızca yetişkinlerle değil, yaşıtlarla olan ortamlarda da görülmelidir.","p":15},{"t":"madde","sv":2,"x":"B ölçütü, olumsuz değerlendirilecek biçimde davranmaktan ya da kaygı belirtisi göstermekten korkmaktır.","p":15},{"t":"aciklama","x":"Bu korkunun içeriği küçük düşme, utanma, dışlanma ve başkalarını kırmadır.","p":15},{"t":"madde","sv":2,"x":"C ölçütü, toplumsal durumların neredeyse her zaman korku ya da kaygı doğurmasıdır.","p":15},{"t":"madde","sv":2,"x":"D ölçütü, bu durumlardan kaçınılması ya da yoğun korkuyla katlanılmasıdır.","p":15},{"t":"madde","sv":2,"x":"E ölçütü, korkunun durumun yarattığı gerçek tehdide ve toplumsal-kültürel bağlama göre orantısız olmasıdır.","p":15},{"t":"madde","sv":1,"x":"F ölçütü süreklilik ister: tablo genellikle altı ay ya da daha uzun sürer; süre ölçütü özgül fobideki E ölçütüyle aynıdır.","p":16},{"t":"madde","sv":2,"x":"G ölçütü, klinik açıdan belirgin sıkıntı ya da işlev kaybıdır.","p":16},{"t":"madde","sv":2,"x":"H ölçütü, tablonun bir maddenin ya da başka bir tıbbi durumun fizyolojik etkisine bağlanamamasıdır.","p":16},{"t":"madde","sv":2,"x":"I ölçütü, tablonun panik bozukluk gibi başka bir ruhsal bozuklukla daha iyi açıklanamamasıdır.","p":16},{"t":"madde","sv":2,"x":"J ölçütü, başka bir tıbbi durum varsa korkunun açıkça ilgisiz ya da aşırı olmasıdır.","p":16},{"t":"madde","sv":2,"x":"Belirleyici, tanıya eklenen ek bir özellik etiketidir; burada yalnızca performans belirleyicisi vardır.","p":16},{"t":"madde","sv":2,"x":"Korku yalnızca topluluk önünde konuşma ya da sahneye çıkma gibi performans durumlarıyla sınırlıysa bu belirleyici konur.","p":16}]},{"baslik":"Sosyal anksiyete eş tanıları ve ayırıcı tanı","bloklar":[{"t":"giris","x":"Sosyal anksiyete bozukluğunda eş tanılar diğer anksiyete bozuklukları, duygudurum bozuklukları, alkol-madde kullanım bozuklukları ve bir yeme bozukluğu olan bulimia nervozadır.","p":17},{"t":"madde","sv":1,"x":"Çok sayıda sosyal durumdan korkanlarda çekingen kişilik bozukluğu da eşlik edebilir.","p":17},{"t":"madde","sv":2,"x":"Çekingen kişilik bozukluğu sosyal anksiyeteyle birlikte görülebildiği için slaytta hem eş tanılar listesinde hem ayırıcı tanı tablosunda yer alır.","p":17},{"t":"madde","sv":2,"x":"Ayırıcı tanıda agorafobide korku kaçamama ya da yardım alamama düşüncesiyle ilişkilidir ve kişi yalnızken de korkar.","p":17},{"t":"madde","sv":2,"x":"Panik bozuklukta ataklar beklenmedik gelir ve korku sosyal durumla sınırlı değildir.","p":17},{"t":"madde","sv":2,"x":"Çekingen kişilik bozukluğunda tablo sosyal anksiyeteye göre daha yaygın ve kalıcıdır; kişiliğin bir parçasıdır.","p":17},{"t":"madde","sv":2,"x":"Majör depresif bozuklukta geri çekilme ilgi ve enerji kaybına bağlıdır.","p":17},{"t":"madde","sv":2,"x":"Şizoid kişilik bozukluğunda sosyal ilişkiye ilgi yoktur ve korku da yoktur.","p":17},{"t":"madde","sv":2,"x":"Normal utangaçlıkta ise işlev kaybı ve belirgin sıkıntı yoktur.","p":17}]},{"baslik":"Sosyal anksiyete gidiş ve sonlanış","bloklar":[{"t":"giris","x":"Sosyal anksiyete bozukluğu kronik seyirlidir ve çoğunlukla ergenlikte başlar.","p":18},{"t":"madde","sv":1,"x":"Eğitim, iş ve ilişkiler gibi yaşamın birçok alanında önemli işlev kayıplarına yol açar.","p":18},{"t":"madde","sv":2,"x":"Hastaların büyük bölümü yıllarca yardım aramaz; sorunu bir kişilik özelliği olarak görür.","p":18},{"t":"madde","sv":2,"x":"Sağdaki koyu kutuda kötü prognoz ölçütleri sıralanır; prognoz, hastalığın ilerideki seyri ve sonucudur.","p":18},{"t":"madde","sv":2,"x":"Kutudaki ilk satır, on bir yaşından önce başlamadır.","p":18},{"t":"madde","sv":2,"x":"Artı işaretli satır, eşlik eden başka bir psikiyatrik hastalıktır.","p":18},{"t":"madde","sv":2,"x":"Aşağı ok işaretli satır, düşük eğitim düzeyidir.","p":18},{"t":"terim","ad":"Düşük","tanim":"Gebeliğin fetüsün yaşayabilirlik sınırına (20–24. hafta ya da 500 g) ulaşmadan spontan olarak sonlanması; düşük.","p":18}]},{"baslik":"Özet ve toparlama","bloklar":[{"t":"giris","x":"Özet slaytı altı numaralı madde verir; birinci madde fobiyi orantısız, süreğen korku ve kaçınma olarak özetler.","p":19},{"t":"madde","sv":1,"x":"Aynı maddeye göre DSM-5-TR'de her iki bozuklukta da süre genellikle altı aydır.","p":19},{"t":"madde","sv":2,"x":"İkinci madde, özgül fobinin en sık ruhsal bozukluklardan biri olduğunu ve slayta göre yaklaşık yüzde yedi sıklıkta görüldüğünü söyler.","p":19},{"t":"madde","sv":2,"x":"Aynı madde özgül fobinin çocuklukta başladığını ve kadınlarda iki kat sık olduğunu da belirtir.","p":19},{"t":"madde","sv":2,"x":"Üçüncü madde beş alt tipi ve kan-enjeksiyon-yaralanma tipindeki bifazik yanıtla vazovagal senkopu hatırlatır.","p":19},{"t":"madde","sv":2,"x":"Dördüncü madde, özgül fobinin bimodal başladığını ve diğer anksiyete bozukluklarına göre daha sabit seyrettiğini söyler.","p":19},{"t":"madde","sv":2,"x":"Beşinci madde, sosyal anksiyetede korkunun odağının olumsuz değerlendirilmek olduğunu ve ergenlikte başladığını belirtir.","p":19},{"t":"madde","sv":2,"x":"Aynı madde, çocukta korkunun yaşıt ortamında da görülmesi gerektiğini ekler.","p":19},{"t":"madde","sv":2,"x":"Altıncı madde, DSM-5'te sosyal fobiye de yalnızca performans belirleyicisinin eklendiğini söyler.","p":19},{"t":"madde","sv":2,"x":"Özetle fobik bozukluklarda korku, özgül fobide nesneye ya da duruma, sosyal anksiyetede başkalarınca olumsuz değerlendirilmeye bağlıdır.","p":19},{"t":"madde","sv":2,"x":"Özgül fobiyi çocukluktaki başlangıç, daha sabit seyir ve kan-enjeksiyon-yaralanma tipinin bifazik yanıtıyla hatırlayın.","p":19},{"t":"madde","sv":1,"x":"Sosyal anksiyeteyi ise ergenlikte başlangıç, kendine odaklanma ve kaçınma döngüsü ile işlev kaybıyla hatırlayın.","p":19,"anahtar":"Sosyal anksiyeteyi"}]}]}
+{
+ "surum": 2,
+ "uretici": "not_ajani",
+ "key": "k2-56-fobik-bozukluklar",
+ "baslik": "Fobik Bozukluklar",
+ "bolumler": [
+  {
+   "baslik": "Ders girişi",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Fobik bozukluklar, özgül fobi ve sosyal anksiyete bozukluğu olmak üzere kavram, etiyoloji, tanı ve gidiş başlıklarıyla incelenir.",
+     "p": 0
+    },
+    {
+     "t": "altbaslik",
+     "x": "Dersin akışı",
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Önce fobinin tanımı ve sıklığı, ardından özgül fobinin nedenleri, tanı ölçütleri ve klinik özellikleri ele alınır.",
+     "sv": 1,
+     "p": 0
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal anksiyete bozukluğu aynı sırayla işlenir; iki bozukluğu ayıran noktalar öne çıkarılır.",
+     "sv": 1,
+     "p": 0
+    }
+   ]
+  },
+  {
+   "baslik": "Kavramlar ve epidemiyoloji",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Bu bölüm korku ve fobi kavramını, iki fobik bozukluğun sıklığını ve başlangıç yaşını kapsar.",
+     "p": 1
+    },
+    {
+     "t": "altbaslik",
+     "x": "Fobinin tanımı",
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Fobi: belirli bir nesneye, duruma ya da etkinliğe karşı akılcı olmayan, aşırı ve süreğen korkudur.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Fobi",
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Akılcı olmama, korkunun gerçek tehlikeyle orantısız olmasıdır; süreğenlik, korkunun geçici olmayıp sürmesidir.",
+     "sv": 2,
+     "p": 2
+    },
+    {
+     "t": "numarali",
+     "bas": "Fobik korku iki sonuçtan birine yol açar:",
+     "ogeler": [
+      "Korkulan durumdan kaçınma",
+      "Yoğun sıkıntı çekerek duruma katlanma"
+     ],
+     "p": 2
+    },
+    {
+     "t": "altbaslik",
+     "x": "İki fobik bozukluk",
+     "p": 2
+    },
+    {
+     "t": "numarali",
+     "bas": "Fobik bozukluk iki tanedir:",
+     "ogeler": [
+      "Özgül fobi",
+      "Sosyal anksiyete bozukluğu (sosyal fobi)"
+     ],
+     "p": 2,
+     "kaynak": "pdf:s.22"
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobi: korku kedi, köpek, örümcek gibi bir nesneye ya da uçak yolculuğu, yükseklik, kan görme gibi bir duruma bağlıdır.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Özgül fobi"
+    },
+    {
+     "t": "madde",
+     "x": "Korku, nesnenin ya da durumun varlığıyla ya da yalnızca onunla karşılaşma beklentisiyle başlayabilir.",
+     "sv": 2,
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobide korkunun odağı nesnenin kendisi ve olası zararıdır; köpekten korkan kişi köpeğin vereceği zarardan çekinir.",
+     "sv": 2,
+     "p": 2
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal anksiyete bozukluğu: topluluk önünde konuşma, başkalarıyla yemek yeme gibi toplumsal ortamlarda utanma ve küçük düşme korkusudur.",
+     "sv": 1,
+     "p": 2,
+     "anahtar": "Sosyal anksiyete bozukluğu"
+    },
+    {
+     "t": "aciklama",
+     "x": "İki bozukluğu ayıran temel nokta korkunun odağıdır: sosyal anksiyetede odak nesne değil, başkalarınca olumsuz değerlendirilmektir.",
+     "p": 2
+    },
+    {
+     "t": "altbaslik",
+     "x": "Sıklık ve başlangıç yaşı",
+     "p": 3
+    },
+    {
+     "t": "tablo",
+     "bas": "Fobik bozuklukların epidemiyolojisi",
+     "basliklar": [
+      "Özellik",
+      "Özgül fobi",
+      "Sosyal anksiyete bozukluğu"
+     ],
+     "satirlar": [
+      [
+       "Yaşam boyu sıklık",
+       "%7,4",
+       "%4,0"
+      ],
+      [
+       "Ortanca başlangıç yaşı",
+       "8 yaş (çocukluk)",
+       "13 yaş (ergenlik)"
+      ],
+      [
+       "Cinsiyet",
+       "Kadınlarda 2 kat sık",
+       "Yaklaşık eşit (toplumda kadınlarda biraz sık)"
+      ],
+      [
+       "DSM-5-TR süre ölçütü",
+       "Genellikle en az 6 ay",
+       "Genellikle en az 6 ay"
+      ]
+     ],
+     "p": 3,
+     "kaynak": "pdf:s.23"
+    },
+    {
+     "t": "madde",
+     "x": "Ortanca, sıralanan değerlerin tam ortasındaki değerdir.",
+     "sv": 2,
+     "p": 3,
+     "anahtar": "Ortanca"
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobi en sık görülen ruhsal bozukluklardandır.",
+     "sv": 1,
+     "p": 3
+    },
+    {
+     "t": "madde",
+     "x": "İki katlık kadın fazlalığı özgül fobiye aittir.",
+     "sv": 2,
+     "p": 3
+    }
+   ]
+  },
+  {
+   "baslik": "Özgül fobi: kavramdan etiyolojiye",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Özgül fobinin nedenleri öğrenme, evrim, psikanaliz ve genetik başlıklarında toplanır.",
+     "p": 4
+    },
+    {
+     "t": "altbaslik",
+     "x": "Etiyolojik açıklamalar",
+     "p": 5
+    },
+    {
+     "t": "numarali",
+     "bas": "Özgül fobinin etiyolojisinde altı açıklama vardır:",
+     "ogeler": [
+      "Klasik koşullanma: nötr uyaran korkutucu uyaranla birkaç kez eşleşince tek başına kaygı uyandıran koşullu uyaran olur",
+      "Mowrer'in iki etmen kuramı: korku klasik koşullanmayla kazanılır, kaçınma kaygıyı azalttığı için korkuyu sürdürür",
+      "Seligman'ın hazırlanmışlık kavramı: insan yılan, örümcek, yükseklik gibi evrimsel tehlikelere daha kolay koşullanır",
+      "Gözlemsel öğrenme: korku başkalarının korkusunu gözleyerek ya da tehlikeye ilişkin bilgi aktarımıyla kazanılır",
+      "Psikanalitik açıklama: yasaklı bilinçdışı dürtüler yer değiştirme ve simgeleştirmeyle bir nesneye yansıtılır",
+      "Genetik etkenler: özellikle kan-enjeksiyon-yaralanma tipinde çok yüksek ailesel yatkınlık vardır"
+     ],
+     "p": 5,
+     "kaynak": "pdf:s.24"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Açıklamaların ayrıntısı",
+     "p": 5
+    },
+    {
+     "t": "ornek",
+     "x": "Watson'ın Küçük Albert deneyinde nötr nesne korkutucu bir sesle birlikte sunulmuş; birkaç eşleşmeden sonra çocuk nesneyi tek başına görünce de korkmuştur.",
+     "p": 5
+    },
+    {
+     "t": "madde",
+     "x": "Olumsuz pekiştirme: kaçınmanın kaygıyı azaltmasıdır; hoş olmayan durumun ortadan kalkması kaçınma davranışını güçlendirir.",
+     "sv": 1,
+     "p": 5,
+     "anahtar": "Olumsuz pekiştirme"
+    },
+    {
+     "t": "madde",
+     "x": "Psikanalitik açıklama Freud'un Küçük Hans olgusuna dayanır; dürtüyle ilgili kaygı asıl kaynağından bir nesneye aktarılır ve nesne simge olur.",
+     "sv": 1,
+     "p": 5
+    }
+   ]
+  },
+  {
+   "baslik": "DSM-5-TR özgül fobi tanı ölçütleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Özgül fobi tanısı Amerikan Psikiyatri Birliği'nin Ruhsal Bozuklukların Tanısal ve Sayımsal El Kitabı, beşinci baskı gözden geçirilmiş metin (DSM-5-TR) ölçütleriyle konur.",
+     "p": 6
+    },
+    {
+     "t": "altbaslik",
+     "x": "A'dan G'ye ölçütler",
+     "p": 6
+    },
+    {
+     "t": "tablo",
+     "bas": "Özgül fobi tanı ölçütleri",
+     "basliklar": [
+      "Ölçüt",
+      "İçerik"
+     ],
+     "satirlar": [
+      [
+       "A",
+       "Özgül nesne ya da durumla ilgili belirgin korku ya da kaygı (uçağa binme, hayvanlar, iğne, kan görme)"
+      ],
+      [
+       "B",
+       "Fobik nesne ya da durum neredeyse her zaman hemen korku ya da kaygı doğurur"
+      ],
+      [
+       "C",
+       "Etkin kaçınma ya da yoğun korku ve kaygıyla katlanma"
+      ],
+      [
+       "D",
+       "Korku gerçek tehlikeye ve toplumsal-kültürel bağlama göre orantısız"
+      ],
+      [
+       "E",
+       "Süreklilik: genellikle 6 ay ya da daha uzun"
+      ],
+      [
+       "F",
+       "Klinik açıdan belirgin sıkıntı ya da işlev kaybı"
+      ],
+      [
+       "G",
+       "Başka bir ruhsal bozuklukla daha iyi açıklanamaz"
+      ]
+     ],
+     "p": 6,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "madde",
+     "x": "Çocuklarda korku ağlama, öfke nöbeti, donakalma ya da sıkıca sarılma biçiminde görülebilir.",
+     "sv": 2,
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "İşlev kaybı, günlük yaşamın aksamasıdır.",
+     "sv": 2,
+     "p": 6,
+     "anahtar": "İşlev kaybı"
+    },
+    {
+     "t": "liste",
+     "bas": "G ölçütünde dışlanan bozukluklar:",
+     "ogeler": [
+      "Agorafobi",
+      "Obsesif kompulsif bozukluk",
+      "Travma sonrası stres bozukluğu",
+      "Ayrılma anksiyetesi",
+      "Sosyal anksiyete"
+     ],
+     "p": 6
+    },
+    {
+     "t": "madde",
+     "x": "Ayrılma anksiyetesi: bağlanılan kişiden ayrılma korkusuyla giden bozukluktur.",
+     "sv": 2,
+     "p": 6,
+     "anahtar": "Ayrılma anksiyetesi"
+    }
+   ]
+  },
+  {
+   "baslik": "Özgül fobi alt tipleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Özgül fobi, korkunun kaynağına göre kodlanır.",
+     "p": 7
+    },
+    {
+     "t": "altbaslik",
+     "x": "Korku kaynağına göre sınıflama",
+     "p": 7
+    },
+    {
+     "t": "numarali",
+     "bas": "Özgül fobinin beş alt tipi vardır:",
+     "ogeler": [
+      "Hayvan: örümcek, böcek, köpek, yılan",
+      "Doğal çevre: yükseklik, fırtına, su",
+      "Kan-enjeksiyon-yaralanma: iğne, kan görme, tıbbi işlemler",
+      "Durumsal: uçak, asansör, kapalı yer",
+      "Diğer: boğulma ve kusma korkusu; çocukta yüksek ses ve kostümlü kişiler"
+     ],
+     "p": 7,
+     "kaynak": "pdf:s.25"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Birden çok fobi kaynağı",
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Kişilerin çoğunda birden fazla fobi kaynağı vardır; ortalama 3 nesne ya da durumdan korkulur.",
+     "sv": 1,
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Fobi kaynağı arttıkça işlev kaybı, eş tanı ve tedavi arama oranı da artar.",
+     "sv": 1,
+     "p": 7
+    },
+    {
+     "t": "madde",
+     "x": "Eş tanı: aynı kişide birlikte bulunan başka bir ruhsal bozukluktur.",
+     "sv": 2,
+     "p": 7,
+     "anahtar": "Eş tanı"
+    }
+   ]
+  },
+  {
+   "baslik": "Özgül fobide fizyolojik yanıtlar",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Özgül fobide fobik uyarana iki farklı fizyolojik yanıt gelişir.",
+     "p": 8
+    },
+    {
+     "t": "altbaslik",
+     "x": "Tek fazlı sempatik yanıt",
+     "p": 8
+    },
+    {
+     "t": "madde",
+     "x": "Çoğu özgül fobide yanıt tek fazlı sempatik artıştır; sempatik sistem bedeni tehdide karşı alarma geçirir.",
+     "sv": 1,
+     "p": 8,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "liste",
+     "bas": "Sempatik yanıtın bulguları:",
+     "ogeler": [
+      "Taşikardi",
+      "Kan basıncında artış",
+      "Kas gerginliği",
+      "Titreme",
+      "Hiperventilasyon",
+      "Nefes daralması",
+      "Ellerde soğukluk",
+      "Göğüste sıkışma hissi"
+     ],
+     "p": 8,
+     "kaynak": "not:psk-s12-b13"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kan-enjeksiyon-yaralanma tipinde bifazik yanıt",
+     "p": 8
+    },
+    {
+     "t": "sirali",
+     "bas": "Bifazik yanıtın basamakları:",
+     "ogeler": [
+      "Sempatik artış: taşikardi ve kan basıncında yükselme",
+      "Parasempatik geri tepme: bradikardi ve kan basıncında ani düşme",
+      "Baygınlık hissi ve senkop (vazovagal bayılma)"
+     ],
+     "p": 8,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "aciklama",
+     "x": "Önce yükselme, sonra düşme olduğu için yanıta bifazik denir; tek fazlı yanıtta tablo artışla kalır, bradikardi ve senkop görülmez.",
+     "p": 8
+    },
+    {
+     "t": "ornek",
+     "x": "Kan alınırken önce kalbi hızlanıp sonra bayılan hasta bu tipin bifazik yanıtına uyar.",
+     "p": 8
+    }
+   ]
+  },
+  {
+   "baslik": "Özgül fobide eş tanılar ve gidiş",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Özgül fobi sık eş tanılı, kronik ve sabit seyirli bir bozukluktur.",
+     "p": 9
+    },
+    {
+     "t": "altbaslik",
+     "x": "Eş tanılar",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobinin başka bir ruhsal bozuklukla birlikte görülme oranı %50-80'dir.",
+     "sv": 1,
+     "p": 9,
+     "kaynak": "pdf:s.26"
+    },
+    {
+     "t": "liste",
+     "bas": "Eşlik eden bozukluklar:",
+     "ogeler": [
+      "Diğer anksiyete bozuklukları",
+      "Duygudurum bozuklukları",
+      "Alkol-madde kullanım bozuklukları"
+     ],
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobi çoğu zaman diğer bozukluklardan önce başlar; ruhsal hastalığa yatkınlığın erken bir işareti olabilir.",
+     "sv": 1,
+     "p": 9
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gidiş özellikleri",
+     "p": 9
+    },
+    {
+     "t": "madde",
+     "x": "Kronik: uzun süre devam eden seyirdir; özgül fobi kronik seyirlidir.",
+     "sv": 1,
+     "p": 9,
+     "anahtar": "Kronik",
+     "kaynak": "pdf:s.27"
+    },
+    {
+     "t": "madde",
+     "x": "Bimodal başlangıç: hayvan, doğal çevre ve kan-enjeksiyon-yaralanma tipleri çocuklukta başlar, durumsal tip erken erişkinlikte tepe yapar.",
+     "sv": 1,
+     "p": 9,
+     "anahtar": "Bimodal başlangıç"
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobi, diğer anksiyete bozukluklarının dalgalı gidişinden farklı olarak daha sabit bir klinik gidiş gösterir.",
+     "sv": 1,
+     "p": 9,
+     "anahtar": "Sabit gidiş"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta özgül fobiyle ilgili yanlış ifade soruldu; cevap dalgalı klinik gidiş gözlendiği ifadesiydi. Dalgalı gidiş diğer anksiyete bozukluklarının özelliğidir.",
+     "p": 9,
+     "kaynak": "cikmis:past-1790877042516-138078-cs3"
+    }
+   ]
+  },
+  {
+   "baslik": "Özgül fobide ayırıcı tanı",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Ayırıcı tanı, özgül fobiye benzeyen tabloları ayırt ettiren özelliklerle ayırmaktır.",
+     "p": 10
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ayırt ettiren özellikler",
+     "p": 10
+    },
+    {
+     "t": "tablo",
+     "bas": "Özgül fobinin ayırıcı tanısı",
+     "basliklar": [
+      "Bozukluk",
+      "Ayırt ettiren özellik"
+     ],
+     "satirlar": [
+      [
+       "Panik bozukluk",
+       "Ataklar beklenmedik gelir; korku atağın kendisine yöneliktir"
+      ],
+      [
+       "Agorafobi",
+       "Korku en az iki agorafobik durumda; kaçamama ya da yardım alamama düşüncesi"
+      ],
+      [
+       "Travma sonrası stres bozukluğu",
+       "Korku ve kaçınma travmayı hatırlatan uyaranlarla sınırlı; yeniden yaşantılama vardır"
+      ],
+      [
+       "Obsesif kompulsif bozukluk",
+       "Kaçınma obsesyonların içeriğiyle ilişkili; kirlenme korkusu olan kişi köpekten kaçınır"
+      ],
+      [
+       "Hastalık kaygısı bozukluğu (hipokondriyazis)",
+       "Korku bir hastalığa zaten sahip olma üzerinedir; özgül fobide hastalığa yakalanma korkusu ve kaçınma öndedir"
+      ],
+      [
+       "Sosyal anksiyete bozukluğu",
+       "Korku nesneden değil, olumsuz değerlendirilmekten kaynaklanır"
+      ]
+     ],
+     "p": 10,
+     "kaynak": "pdf:s.28"
+    },
+    {
+     "t": "madde",
+     "x": "Obsesyon: istenmeden gelen ısrarlı düşüncedir.",
+     "sv": 2,
+     "p": 10,
+     "anahtar": "Obsesyon"
+    },
+    {
+     "t": "sinav",
+     "x": "Çıkmışta özgül fobinin ayırıcı tanısında yer almayan bozukluk soruldu; cevap şizofreniydi.",
+     "p": 10,
+     "kaynak": "cikmis:d3k2-2023-2024-h43"
+    }
+   ]
+  },
+  {
+   "baslik": "Sosyal anksiyete bozukluğu: tanım ve klinik",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sosyal anksiyete bozukluğunda (sosyal fobi) korku bir nesneye değil, sosyal ortama bağlıdır.",
+     "p": 11
+    },
+    {
+     "t": "altbaslik",
+     "x": "Konunun sırası",
+     "p": 11
+    },
+    {
+     "t": "madde",
+     "x": "Klinik özellikler, etiyoloji, tanı ölçütleri, eş tanılar ve gidiş sırasıyla incelenir.",
+     "sv": 1,
+     "p": 11
+    },
+    {
+     "t": "altbaslik",
+     "x": "Klinik özellikler",
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Kişi tanımadığı insanlarla karşılaştığı ya da başkalarının gözü üzerinde olacağı sosyal eylemlerden belirgin ve sürekli korkar.",
+     "sv": 1,
+     "p": 12,
+     "kaynak": "pdf:s.34"
+    },
+    {
+     "t": "madde",
+     "x": "Kişi küçük düşeceği ya da utanç duyacağı biçimde davranmaktan korkar.",
+     "sv": 1,
+     "p": 12
+    },
+    {
+     "t": "numarali",
+     "bas": "Korkulan durumlar iki gruptur:",
+     "ogeler": [
+      "Etkileşim durumları: sohbet etme, tanımadık insanlarla tanışma, toplantıya katılma",
+      "Performans durumları: topluluk önünde konuşma, sahneye çıkma, izlenirken yemek yeme ya da yazı yazma"
+     ],
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Toplantı ve sözlü sunumun yanı sıra yemek yemek, yazı yazmak ve karşılıklı konuşmak gibi sıradan etkinliklerde de sorun yaşanır.",
+     "sv": 1,
+     "p": 12
+    },
+    {
+     "t": "madde",
+     "x": "Kızarma sosyal anksiyeteye özgü bedensel belirtidir; titreme, terleme ve ses titremesi sık görülür.",
+     "sv": 1,
+     "p": 12,
+     "anahtar": "Kızarma"
+    }
+   ]
+  },
+  {
+   "baslik": "Sosyal anksiyete etiyolojisi ve bilişsel-davranışçı model",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sosyal anksiyete bozukluğunun etiyolojisi biyolojik, mizaç, çevre ve bilişsel etmenleri kapsar.",
+     "p": 13
+    },
+    {
+     "t": "altbaslik",
+     "x": "Etiyolojik açıklamalar",
+     "p": 13
+    },
+    {
+     "t": "numarali",
+     "bas": "Sosyal anksiyetenin etiyolojisinde altı açıklama vardır:",
+     "ogeler": [
+      "Nörokimyasal: performans fobisinde daha fazla noradrenalin ve adrenalin salınımı ya da normal adrenerjik uyarıya aşırı duyarlılık; dopaminerjik işlev bozukluğu",
+      "Genetik: birinci derece akrabalarda risk yaklaşık 3 kat artmıştır",
+      "Mizaç: çocuklukta davranışsal ketlenme, yani yeni durum ve kişilere karşı çekingenlik",
+      "Çevresel: aşırı koruyucu ya da eleştirel ebeveyn tutumu, zorbalık ve alay edilme gibi olumsuz akran deneyimleri",
+      "Nöral devre: kızgın yüz ifadesi gibi sosyal tehdit uyaranlarına amigdala ve insulanın aşırı yanıtı",
+      "Bilişsel: olumsuz değerlendirilme beklentisi, kendine odaklanma ve güvenlik sağlayıcı davranışlar"
+     ],
+     "p": 13,
+     "kaynak": "pdf:s.31"
+    },
+    {
+     "t": "madde",
+     "x": "Performans fobisi: performans durumlarındaki korkudur.",
+     "sv": 2,
+     "p": 13,
+     "anahtar": "Performans fobisi"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Bilişsel-davranışçı döngü",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Bilişsel-davranışçı model sosyal anksiyeteyi kendini sürdüren bir döngü olarak açıklar.",
+     "sv": 1,
+     "p": 14,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "sirali",
+     "bas": "Döngünün halkaları:",
+     "ogeler": [
+      "Sosyal durum",
+      "Otomatik düşünceler (\"Ne kadar sıkıcı biri olduğumu düşünecekler\")",
+      "Sosyal tehlike algısı",
+      "Kaç ya da savaş yanıtı: çarpıntı, terleme, kızarma",
+      "Kendine odaklanma: kendini başkalarının gözüyle olumsuz bir imge olarak görme",
+      "Kaçınma ve güvenlik sağlayıcı davranışlar; döngü yeniden sosyal duruma döner"
+     ],
+     "p": 14,
+     "kaynak": "pdf:s.32"
+    },
+    {
+     "t": "ornek",
+     "x": "Yüzünün kızardığını fark eden kişi dikkatini kendine yöneltir ve diğerlerinin bunu anlayacağını düşünür.",
+     "p": 14
+    },
+    {
+     "t": "madde",
+     "x": "Güvenlik sağlayıcı davranışlar: göz teması kurmama, az konuşma, elini saklama gibi davranışlardır.",
+     "sv": 1,
+     "p": 14,
+     "anahtar": "Güvenlik sağlayıcı davranışlar"
+    },
+    {
+     "t": "aciklama",
+     "x": "Bu davranışlar kısa vadede rahatlatır, ancak olumsuz inancın sınanmasını engeller; kaçınma pekişir ve döngü sürer.",
+     "p": 14
+    }
+   ]
+  },
+  {
+   "baslik": "Sosyal anksiyete tanı ölçütleri",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sosyal anksiyete bozukluğunun DSM-5-TR ölçütleri A'dan J'ye uzanır.",
+     "p": 15
+    },
+    {
+     "t": "altbaslik",
+     "x": "A'dan E'ye ölçütler",
+     "p": 15
+    },
+    {
+     "t": "tablo",
+     "bas": "Sosyal anksiyete tanı ölçütleri (A-E)",
+     "basliklar": [
+      "Ölçüt",
+      "İçerik"
+     ],
+     "satirlar": [
+      [
+       "A",
+       "Başkalarınca değerlendirilebileceği toplumsal durumlarda belirgin korku ya da kaygı (karşılıklı konuşma, tanımadık insanlarla karşılaşma, yemek yerken gözlenme, topluluk önünde konuşma)"
+      ],
+      [
+       "B",
+       "Olumsuz değerlendirilecek biçimde davranmaktan ya da kaygı belirtisi göstermekten korkma (küçük düşme, utanma, dışlanma, başkalarını kırma)"
+      ],
+      [
+       "C",
+       "Toplumsal durumlar neredeyse her zaman korku ya da kaygı doğurur"
+      ],
+      [
+       "D",
+       "Kaçınma ya da yoğun korkuyla katlanma"
+      ],
+      [
+       "E",
+       "Korku gerçek tehdide ve toplumsal-kültürel bağlama göre orantısız"
+      ]
+     ],
+     "p": 15,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "madde",
+     "x": "Çocuklarda kaygı yalnız yetişkinlerle değil, yaşıtlarla olan ortamlarda da görülmelidir.",
+     "sv": 2,
+     "p": 15
+    },
+    {
+     "t": "altbaslik",
+     "x": "F'den J'ye ölçütler ve belirleyici",
+     "p": 16
+    },
+    {
+     "t": "tablo",
+     "bas": "Sosyal anksiyete tanı ölçütleri (F-J)",
+     "basliklar": [
+      "Ölçüt",
+      "İçerik"
+     ],
+     "satirlar": [
+      [
+       "F",
+       "Süreklilik: genellikle 6 ay ya da daha uzun (özgül fobideki E ölçütüyle aynı)"
+      ],
+      [
+       "G",
+       "Klinik açıdan belirgin sıkıntı ya da işlev kaybı"
+      ],
+      [
+       "H",
+       "Bir maddenin ya da başka tıbbi durumun fizyolojik etkisine bağlanamaz"
+      ],
+      [
+       "I",
+       "Panik bozukluk gibi başka bir ruhsal bozuklukla daha iyi açıklanamaz"
+      ],
+      [
+       "J",
+       "Başka bir tıbbi durum varsa korku açıkça ilgisiz ya da aşırıdır"
+      ]
+     ],
+     "p": 16,
+     "kaynak": "pdf:s.33"
+    },
+    {
+     "t": "madde",
+     "x": "Belirleyici: tanıya eklenen ek özellik etiketidir; sosyal anksiyetede yalnız performans belirleyicisi vardır.",
+     "sv": 1,
+     "p": 16,
+     "anahtar": "Belirleyici"
+    },
+    {
+     "t": "madde",
+     "x": "Performans belirleyicisi, korku yalnız topluluk önünde konuşma ya da sahneye çıkma gibi performans durumlarıyla sınırlıysa konur.",
+     "sv": 2,
+     "p": 16
+    }
+   ]
+  },
+  {
+   "baslik": "Sosyal anksiyete eş tanıları ve ayırıcı tanı",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sosyal anksiyete bozukluğu başka bozukluklarla sık birlikte görülür ve benzer tablolardan ayrılmalıdır.",
+     "p": 17
+    },
+    {
+     "t": "altbaslik",
+     "x": "Eş tanılar",
+     "p": 17
+    },
+    {
+     "t": "liste",
+     "bas": "Eşlik eden bozukluklar:",
+     "ogeler": [
+      "Diğer anksiyete bozuklukları",
+      "Duygudurum bozuklukları",
+      "Alkol-madde kullanım bozuklukları",
+      "Bulimia nervoza"
+     ],
+     "p": 17,
+     "kaynak": "pdf:s.34"
+    },
+    {
+     "t": "madde",
+     "x": "Çok sayıda sosyal durumdan korkanlarda çekingen kişilik bozukluğu eşlik edebilir; bu nedenle hem eş tanı hem ayırıcı tanı listesindedir.",
+     "sv": 1,
+     "p": 17,
+     "anahtar": "Çekingen kişilik bozukluğu"
+    },
+    {
+     "t": "altbaslik",
+     "x": "Ayırıcı tanı",
+     "p": 17
+    },
+    {
+     "t": "tablo",
+     "bas": "Sosyal anksiyetenin ayırıcı tanısı",
+     "basliklar": [
+      "Bozukluk",
+      "Ayırt ettiren özellik"
+     ],
+     "satirlar": [
+      [
+       "Agorafobi",
+       "Kaçamama ya da yardım alamama düşüncesi; kişi yalnızken de korkar"
+      ],
+      [
+       "Panik bozukluk",
+       "Ataklar beklenmedik gelir; korku sosyal durumla sınırlı değildir"
+      ],
+      [
+       "Çekingen kişilik bozukluğu",
+       "Daha yaygın ve kalıcıdır; kişiliğin parçasıdır"
+      ],
+      [
+       "Majör depresif bozukluk",
+       "Geri çekilme ilgi ve enerji kaybına bağlıdır"
+      ],
+      [
+       "Şizoid kişilik bozukluğu",
+       "Sosyal ilişkiye ilgi de korku da yoktur"
+      ],
+      [
+       "Normal utangaçlık",
+       "İşlev kaybı ve belirgin sıkıntı yoktur"
+      ]
+     ],
+     "p": 17,
+     "kaynak": "pdf:s.35"
+    }
+   ]
+  },
+  {
+   "baslik": "Sosyal anksiyete gidiş ve sonlanış",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Sosyal anksiyete bozukluğu kronik seyirlidir ve çoğunlukla ergenlikte başlar.",
+     "p": 18
+    },
+    {
+     "t": "altbaslik",
+     "x": "Gidiş özellikleri",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Eğitim, iş ve ilişkiler gibi yaşamın birçok alanında önemli işlev kayıplarına yol açar.",
+     "sv": 1,
+     "p": 18,
+     "kaynak": "pdf:s.36"
+    },
+    {
+     "t": "madde",
+     "x": "Hastaların büyük bölümü sorunu kişilik özelliği sayar ve yıllarca yardım aramaz.",
+     "sv": 1,
+     "p": 18
+    },
+    {
+     "t": "altbaslik",
+     "x": "Kötü prognoz ölçütleri",
+     "p": 18
+    },
+    {
+     "t": "madde",
+     "x": "Prognoz: hastalığın ilerideki seyri ve sonucudur.",
+     "sv": 2,
+     "p": 18,
+     "anahtar": "Prognoz"
+    },
+    {
+     "t": "numarali",
+     "bas": "Üç kötü prognoz ölçütü vardır:",
+     "ogeler": [
+      "11 yaşından önce başlama",
+      "Eşlik eden başka bir psikiyatrik hastalık",
+      "Düşük eğitim düzeyi"
+     ],
+     "p": 18,
+     "kaynak": "pdf:s.36"
+    }
+   ]
+  },
+  {
+   "baslik": "Özet ve toparlama",
+   "bloklar": [
+    {
+     "t": "giris",
+     "x": "Fobik bozukluklarda korku, özgül fobide nesneye ya da duruma, sosyal anksiyetede başkalarınca olumsuz değerlendirilmeye bağlıdır.",
+     "p": 19
+    },
+    {
+     "t": "altbaslik",
+     "x": "Temel noktalar",
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Fobi orantısız, süreğen korku ve kaçınmadır; DSM-5-TR'de iki bozuklukta da süre genellikle 6 aydır.",
+     "sv": 1,
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Özgül fobi en sık ruhsal bozukluklardandır, çocuklukta başlar ve kadınlarda 2 kat sıktır.",
+     "sv": 1,
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Kan-enjeksiyon-yaralanma tipinde bifazik yanıt ve vazovagal senkop görülür; başlangıç bimodal, seyir sabittir.",
+     "sv": 1,
+     "p": 19
+    },
+    {
+     "t": "madde",
+     "x": "Sosyal anksiyete ergenlikte başlar; çocukta korkunun yaşıt ortamında da görülmesi gerekir.",
+     "sv": 1,
+     "p": 19
+    },
+    {
+     "t": "aciklama",
+     "x": "Sosyal anksiyete; ergenlikte başlangıç, kendine odaklanma ve kaçınma döngüsü ile işlev kaybıyla ayırt edilir.",
+     "p": 19
+    }
+   ]
+  }
+ ]
+}
