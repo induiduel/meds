@@ -73,6 +73,7 @@ def metin_denet(r: Rapor, yer: str, s: str):
 
 
 def soru_denet(r: Rapor, yer: str, q: dict):
+    sn = ses_sinir(r.modul)
     for a in ("kok", "secenekler", "dogru", "cozum", "siklar", "ses_cozum", "zorluk"):
         if a not in q:
             return r.h(yer, f"alan eksik: {a}")
@@ -97,12 +98,12 @@ def soru_denet(r: Rapor, yer: str, q: dict):
         y = f"{yer} açıklama {hf}"
         metin_denet(r, y, s)
         n = kelime(s)
-        if n < 14 or n > 40: r.h(y, f"{n} kelime (14–40)")
+        if not sn["aciklama"][0] <= n <= sn["aciklama"][1]: r.h(y, f"{n} kelime ({sn['aciklama'][0]}–{sn['aciklama'][1]})")
         if GECISTIRME.search(s.strip()): r.h(y, "geçiştirme cümlesi")
         if HARF_ANMA.search(s): r.h(y, "harf anma")
     metin_denet(r, yer + " çözüm", q["cozum"])
     n = kelime(q["cozum"])
-    if n < 12 or n > 40: r.h(yer + " çözüm", f"{n} kelime (12–40)")
+    if not sn["cozum"][0] <= n <= sn["cozum"][1]: r.h(yer + " çözüm", f"{n} kelime ({sn['cozum'][0]}–{sn['cozum'][1]})")
     ses_denet(r, yer + " ses_cozum", q["ses_cozum"], 25, 60)
 
 
@@ -146,7 +147,7 @@ def ses_sinir(modul: str) -> dict:
     """Modül başına bölüm sesi sınırı (index.json → "ses_sinir": {"cumle": [a, b], "kelime": [a, b]}).
     Aynı kayıt ekran (bölüm metni), madde ve spot metni üst sınırlarını da taşır. Yalnız ayrıntılı anlatım istenen
     modülde kullanıcı kararıyla genişletilir; yoksa varsayılanlar geçerli."""
-    v = {"cumle": [5, 8], "kelime": [60, 125], "ekran": [35, 95], "madde": 18, "spot": 23}
+    v = {"cumle": [5, 8], "kelime": [60, 125], "ekran": [35, 95], "madde": 18, "spot": 23, "aciklama": [14, 40], "cozum": [12, 40]}
     try:
         for m in json.loads((KOK / "src/data/ek_moduller/index.json").read_text()).get("moduller", []):
             if m.get("id") == modul and m.get("ses_sinir"): v.update(m["ses_sinir"])

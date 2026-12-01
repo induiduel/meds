@@ -228,13 +228,13 @@
             "E": "Rekombinasyon oranlarının yüksek olması"
           },
           "dogru": "B",
-          "cozum": "Tek yumurta ikizleri aynı zigottan gelir, kalıtımsal yapıları aynıdır; aradaki farklar çevreden kaynaklanır.",
+          "cozum": "Tek yumurta ikizleri aynı döllenmiş yumurtadan geliştiği için kalıtımsal yapıları aynıdır, bu yüzden aralarındaki her fark çevreden kaynaklanır. Çift yumurta ikizleri ise ayrı yumurtalardan gelir ve onların yarısı kadar benzer. İki grup karşılaştırıldığında, özellik genetikse çift yumurta ikizleri daha az benzer çıkar. Akılda tutulacak nokta: aynı zigot aynı kalıtım demektir, fark çevreyi gösterir.",
           "siklar": {
-            "A": "Farklı zigotlardan gelişme çift yumurta ikizlerinin özelliğidir; tek yumurta ikizleri ise aynı zigottan gelişir, bu yüzden gerekçe olamaz.",
-            "B": "Tek yumurta ikizleri aynı zigottan geldiği için kalıtımsal yapıları aynıdır; böylece aralarındaki farkın çevreden geldiği anlaşılır.",
-            "C": "Tek yumurta ikizleri aynı zigottan geldiğinden aynı cinsiyettedir; cinsiyet farkı bu yöntemin dayanağı olarak anlatılmaz.",
-            "D": "Pedigri analizi ayrı bir yöntem grubudur; ikiz metodu onu gereksiz kılmaz, yöntemler birlikte kullanılır.",
-            "E": "Rekombinasyon bağlantı analiziyle ilgili bir kavramdır; ikizlerin seçilme nedeni rekombinasyon değil, aynı kalıtımsal yapıdır."
+            "A": "Farklı zigotlardan gelişme, aynı anda döllenen iki ayrı yumurtadan oluşan çift yumurta ikizlerinin özelliğidir. Bu ikizler birbirine tek yumurta ikizlerinin ancak yarısı kadar benzer. Tek yumurta ikizleri ise aynı döllenmiş yumurtadan gelişir, dolayısıyla bu ifade onların kullanılma gerekçesi olamaz.",
+            "B": "Tek yumurta yani monozigot ikizler aynı döllenmiş yumurtadan geliştiği için kalıtımsal yapıları birebir aynıdır. Bu yüzden ikisi arasında görülen her fark çevresel nedenlerden kaynaklanır. İkiz metodu bu sayede bir özellikteki genetik payı çevresel paydan ayırabilir; doğru cevap budur.",
+            "C": "Aynı zigottan gelişen tek yumurta ikizlerinin genetik yapısı aynı olduğu için cinsiyetleri de aynıdır. Cinsiyet farkı ancak ayrı yumurtalardan gelen çift yumurta ikizlerinde görülebilir. İkiz metodunun dayanağı cinsiyet farkı değil, kalıtımsal yapının özdeş olmasıdır.",
+            "D": "Pedigri ve bağlantı analizi, aile ağacı üzerinden genin kuşaklar boyu geçişini izleyen ayrı bir yöntem grubudur. İkiz metodu tek başına yeterli sayılmaz ve moleküler yöntemlerle birlikte kullanılır. Yani ikizler pedigri çizimini gereksiz kılmaz, yöntemler birbirini tamamlar.",
+            "E": "Rekombinasyon, aynı kromozomdaki genlerin ayrılıp ayrılmadığını inceleyen bağlantı analizinin konusudur. İkiz metodunda ölçülen şey rekombinasyon değil, ikizlerin birbirine ne kadar benzediğidir. Tek yumurta ikizlerinin seçilme nedeni rekombinasyon oranı değil, aynı kalıtımsal yapıyı taşımalarıdır."
           },
           "ses_cozum": "Tek yumurta ikizleri aynı zigottan geldiği için kalıtımsal yapıları aynıdır. Bu yüzden aralarındaki her fark çevreden kaynaklanır. Farklı zigottan gelişme ise çift yumurta ikizlerine aittir."
         },
@@ -250,13 +250,13 @@
             "E": "21. kromozom"
           },
           "dogru": "C",
-          "cozum": "Otistik çocuklarda genetik haritalamada en duyarlı alan yedinci kromozomun uzun kolu, yani 7q bölgesidir.",
+          "cozum": "Otistik çocuklarda yapılan genetik haritalama çalışmalarında en duyarlı alan 7q, yani yedinci kromozomun uzun koludur. Bu bölgeden RELN, FOXP2, WNT2, HOXA1 ve HOXB1 olmak üzere beş aday gen klonlanmıştır, ancak bunlar kesin neden değil aday gendir. Ayırt edici nokta: 13q Tourette'e, Xq27.3 Frajil X'e, 21. kromozom Down sendromuna aittir.",
           "siklar": {
-            "A": "13q bölgesi otizmle ilişkili en duyarlı alan olarak anlatılmadı; otizm haritalamasında öne çıkan bölge yedinci kromozomdadır.",
-            "B": "11q bölgesi otizmin duyarlı alanı olarak anlatılmadı; otizmde haritalama çalışmaları 7q bölgesini işaret eder.",
-            "C": "7q bölgesi yedinci kromozomun uzun koludur; otizm haritalamasında en duyarlı alan olarak bulunmuş ve aday genler buradan çıkmıştır.",
-            "D": "Xq27.3 bölgesi FMR1 geninin yeridir ve Frajil X sendromuyla ilgilidir; otizm haritalamasının en duyarlı alanı değildir.",
-            "E": "21. kromozom trizomisi Down sendromunu oluşturur ve mental retardasyonla ilişkilidir; otizm haritalamasında öne çıkan bölge değildir."
+            "A": "13q bölgesi bu modülde Tourette sendromuyla anılır; 13q31'deki tek ekzonlu SLITRK1 Tourette için aday gendir. Otizmle ilgili haritalama çalışmaları bu bölgeyi değil yedinci kromozomun uzun kolunu öne çıkarmıştır. Bu yüzden 13q otizmin en duyarlı alanı değildir.",
+            "B": "Otizm çalışmalarında 11q bölgesine ilişkin bir haritalama bulgusu bildirilmez. Otistik çocuklardaki genetik haritalama, klonlama ve sitogenetik bulguların hepsi tek bir bölgeyi, yedinci kromozomun uzun kolunu işaret eder. Bu nedenle 11q en duyarlı alan sayılamaz.",
+            "C": "7q, yedinci kromozomun uzun koludur ve otistik çocuklardaki genetik haritalamada en duyarlı alan olarak bulunmuştur. RELN, FOXP2, WNT2, HOXA1 ve HOXB1 aday genleri buradan klonlanmış, üç kardeşte annelerinden kalıtılan parasentrik inversiyon da bu bölgede gösterilmiştir.",
+            "D": "Xq27.3, X kromozomunun uzun kolunda FMR1 geninin bulunduğu bölgedir ve Frajil X sendromuyla ilişkilidir. Frajil X zekâ geriliği yapan bir dinamik mutasyon hastalığıdır, otizm haritalamasının en duyarlı lokusu değildir. İki tablo farklı kromozomlarda yerleşir.",
+            "E": "21. kromozom, trizomisiyle Down sendromuna yol açar ve genetik mental retardasyonun en sık nedenidir. Otizm için yapılan haritalama çalışmaları ise 21. kromozomu değil 7q bölgesini öne çıkarmıştır. Down ile otizmin genetik dayanakları karıştırılmamalıdır."
           },
           "ses_cozum": "Otizm haritalamasında en duyarlı alan yedi q bölgesidir. İks kromozomunun yirmi yedi nokta üç bölgesi ise Frajil iks sendromunun geni ef em ar birin yeridir, ikisini karıştırma."
         },
@@ -272,13 +272,13 @@
             "E": "FMR1 geni, CGG tekrarı"
           },
           "dogru": "E",
-          "cozum": "Frajil X sendromunda Xq27.3'teki FMR1 geninin 5' UTR bölgesindeki CGG üçlü tekrarı artar.",
+          "cozum": "Frajil X sendromu, Xq27.3'teki FMR1 geninin 5' UTR bölgesinde CGG üçlü tekrarının artmasıyla oluşur. Tekrar 50'nin üstünde premutasyon, 200'ün üstünde full mutasyon sayılır; full mutasyonda promoter metillenir ve protein yapılamaz. Akılda tutulacak nokta şudur: CGG Frajil X'e, CAG Huntington'a aittir; HPRT1 Lesch-Nyhan'ın, ELN ise Williams sendromunun genidir.",
           "siklar": {
-            "A": "HPRT1 Lesch-Nyhan sendromunun genidir; CGG tekrarı doğru olsa da gen eşleşmesi yanlış olduğu için Frajil X'i tanımlamaz.",
-            "B": "FMR1 doğru gendir ama CAG tekrarı Huntington hastalığına aittir; Frajil X'te artan tekrar CGG dizisidir.",
-            "C": "ELN, yani elastin geni, Williams sendromunda 7q11.23 delesyonuyla etkilenen gendir; Frajil X'in geni değildir.",
-            "D": "HD geni ve CAG tekrarı birlikte Huntington hastalığını tanımlar; Frajil X ile ilgisi yoktur.",
-            "E": "FMR1 geni Xq27.3'tedir ve 5' UTR bölgesindeki CGG tekrarının artmasıyla inaktive olur; Frajil X'in tanımı budur."
+            "A": "HPRT1, X kromozomunda yer alan ve Lesch-Nyhan sendromuyla ilişkilendirilen bilinen tek gendir. Bu hastalık HGPRTaz enzim eksikliğiyle oluşur ve bir üçlü tekrar hastalığı değildir. CGG tekrarı doğru olsa da gen yanlış eşleştirilmiştir.",
+            "B": "FMR1 geni doğru seçilmiştir, ancak tekrar dizisi yanlıştır. CAG tekrarı Huntington koresine aittir ve 4. kromozomdaki HD geninde artar. Frajil X'te artan dizi CGG'dir; iki trinükleotit tekrarının karıştırılması en sık yapılan hatadır.",
+            "C": "ELN yani elastin geni, 7q11.23 delesyonunun içinde yer alır ve Williams sendromundan sorumludur. Williams bir delesyon sendromudur, üçlü tekrar artışıyla oluşmaz. CGG tekrarı doğru olsa da Frajil X'in geni ELN değil FMR1'dir.",
+            "D": "HD geni ve CAG tekrarı birlikte Huntington koresini tanımlar; bu eşleşme kendi içinde doğrudur. Huntington otozomal dominant geçer ve gen 4. kromozomdadır. Frajil X ise X'e bağlıdır, gen FMR1, tekrar CGG'dir.",
+            "E": "Frajil X sendromunda sorumlu gen X kromozomunun uzun kolunda, Xq27.3 bölgesindeki FMR1 genidir. Hastalık genin 5' UTR denen çevrilmeyen bölgesindeki CGG üçlü tekrarının artmasıyla oluşan dinamik bir mutasyondur. Tekrar 200'ü aşınca promoter metillenir ve gen susar."
           },
           "ses_cozum": "Frajil iks sendromunun geni ef em ar birdir ve artan tekrar ce ge ge dizisidir. Ce a ge tekrarı ise Huntington hastalığına aittir; tekrar türünü genle birlikte ezberle."
         },
@@ -294,13 +294,13 @@
             "E": "Pozisyonel klonlama; protein bilinir"
           },
           "dogru": "B",
-          "cozum": "Bağlantı analizinde yakın genler birlikte kalıtılır; bir genin yeri biliniyorsa diğerininki hesaplanır, ailede birden fazla etkilenmiş olgu gerekir.",
+          "cozum": "Aynı kromozomda yakın yerleşen genler bağlı konumdadır ve kuşaktan kuşağa birlikte aktarılır; bu nedenle yeri bilinen genden yola çıkılarak komşusunun yeri hesaplanabilir. Bu yöntem bağlantı analizidir ve birlikte geçişi izleyebilmek için ailede birden fazla etkilenmiş olgu gerekir. Ayırt edici nokta: birden fazla hasta şartı bağlantıya aittir, ilişki çalışması ise hastalarda alel sıklığına bakar.",
           "siklar": {
-            "A": "İlişki çalışması bir alelin hastalarda şanstan sık olup olmadığına bakar; komşu genin kromozomdaki yerini hesaplamak için kullanılmaz.",
-            "B": "Bağlantı analizinde aynı kromozomdaki yakın genler gametlere birlikte gider; bilinen genden komşunun yeri hesaplanır ve ailede birden fazla hasta gerekir.",
-            "C": "Fonksiyonel klonlama proteinin bilindiği durumda yapılır; protein bilinmezken yapılan pozisyonel klonlamadır, ayrıca konum hesabı amacı taşımaz.",
-            "D": "İkiz metodu kalıtım ile çevre etkisini ayırmak için tek yumurta ikizlerini kullanır; gen konumu hesaplamaz.",
-            "E": "Pozisyonel klonlama proteinin bilinmediği durumda yapılır; protein biliniyorsa yapılan fonksiyonel klonlamadır, eşleşme ters kurulmuştur."
+            "A": "İlişki çalışması aday genin belirli alellerinin hastalarda şansla beklenenden daha sık bulunup bulunmadığına bakar. Genin yerini komşusundan hesaplamaya yaramaz. Üstelik bir genin yerini hesaplamak için tek hasta değil, ailede birlikte geçişi izlemeye yetecek kadar hasta gerekir.",
+            "B": "Aynı kromozomda birbirine yakın iki gen bağlı konumdadır ve gametlere birlikte gitme eğilimi gösterir. Bu yüzden bir genin yeri biliniyorsa onunla bağlantı gösteren genin yeri hesaplanabilir. Birlikte geçişi izlemek için ailede birden fazla etkilenmiş olgu bulunması şarttır.",
+            "C": "Fonksiyonel klonlama, klonlanacak DNA parçasının oluşturduğu protein biliniyorsa uygulanır. Protein bilinmiyorsa pozisyonel klonlama yapılır, yani bu ifadedeki şart da yanlış eşleşmiştir. Klonlama yöntemleri genin yerini komşu genden hesaplamak için kullanılmaz.",
+            "D": "İkiz metodu bir özellikteki genetik payı çevresel paydan ayırmak için kullanılır ve kromozom üzerinde konum hesaplamaz. Çift yumurta ikizleri bu metotta karşılaştırma grubudur. Gen yerini belirlemek için birlikte kalıtılma izlenmelidir, ikiz benzerliği bunu sağlamaz.",
+            "E": "Pozisyonel klonlama, proteini bilinmeyen bir DNA parçasının kromozomdaki konumundan yola çıkılarak bulunmasıdır. Protein biliniyorsa fonksiyonel klonlama yapılır, bu yüzden ifadedeki şart ters kurulmuştur. Ayrıca yakın komşu genin yerini hesaplamanın yöntemi bağlantı analizidir."
           },
           "ses_cozum": "Bağlantı analizinde aynı kromozomda yakın genler birlikte kalıtılır, bu yüzden bilinen genden komşunun yeri hesaplanır. Bu çalışma için ailede birden fazla etkilenmiş olgu gerekir, tek hasta yetmez."
         },
@@ -316,13 +316,13 @@
             "E": "Pedigri analizi"
           },
           "dogru": "D",
-          "cozum": "Bu ilişki çalışmasıdır; DNA parçasının proteini bilinmiyorsa pozisyonel, biliniyorsa fonksiyonel klonlama yapılır.",
+          "cozum": "Aday genin belirli alelinin hastalarda şansla beklenenden sık bulunup bulunmadığına bakan çalışma ilişki çalışmasıdır ve amacı spesifik DNA parçalarını izole etmektir. Parçanın oluşturduğu protein biliniyorsa fonksiyonel, bilinmiyorsa kromozomdaki konumdan hareketle pozisyonel klonlama yapılır. Akılda tutulacak kural: protein bilinmiyor ise yön konumdur, yani pozisyonel klonlama.",
           "siklar": {
-            "A": "Fonksiyonel klonlama, klonlanacak DNA parçasının oluşturduğu protein bilindiğinde yapılır; burada protein bilinmediği için uygun değildir.",
-            "B": "Bağlantı analizi yakın genlerin birlikte kalıtılmasını izleyen ayrı bir yöntemdir; ilişki çalışmasındaki klonlama türünü belirtmez.",
-            "C": "İkiz metodu ve rekombinant analizler ayrı yöntemlerdir; bunların birleşimi diye bir klonlama türü anlatılmadı.",
-            "D": "Pozisyonel klonlama, DNA parçasının oluşturduğu protein bilinmediğinde yapılan klonlamadır; ilişki çalışmasında bu durumda tercih edilir.",
-            "E": "Pedigri analizi aile ağacında kalıtımı izler; bir DNA parçasının klonlanması için kullanılan yöntem değildir."
+            "A": "Fonksiyonel klonlama, klonlanacak DNA parçasının oluşturduğu protein biliniyorsa yapılır. Bu soruda protein bilinmediği için uygulanamaz. İki klonlama türünü ayırmanın anahtarı proteinin bilinip bilinmemesidir; burada bu şart karşılanmaz.",
+            "B": "Bağlantı analizi aile içinde yakın genlerin birlikte geçişine bakar ve ailede birden fazla etkilenmiş olgu ister. Soruda tarif edilen, alellerin hastalarda şanstan sık bulunup bulunmadığına bakan ilişki çalışmasıdır. Bağlantı analizi bir klonlama yöntemi değildir.",
+            "C": "Rekombinant ikiz metodu diye bir yöntem tanımlanmaz; rekombinant DNA analizleri ile ikiz metodu ayrı yöntem gruplarıdır. İkiz metodu genetik payı çevreden ayırmaya yarar, DNA parçası klonlamaz. Bu ifade iki ayrı kavramın birleştirilmesiyle kurulmuştur.",
+            "D": "Soruda tarif edilen ilişki çalışmasıdır; amaç spesifik DNA parçalarını izole etmektir. Klonlanacak parçanın oluşturduğu protein bilinmiyorsa gen, kromozomdaki konumundan yola çıkılarak bulunur. Bu yönteme pozisyonel klonlama denir ve doğru cevaptır.",
+            "E": "Pedigri analizi aile ağacı çizilerek bir genin kuşaklar boyu nasıl aktarıldığını izler. Kalıtım örüntüsünü gösterir ama bir DNA parçasını klonlamaz. Proteini bilinmeyen bir parçanın izole edilmesi pedigriyle değil pozisyonel klonlamayla yapılır."
           },
           "ses_cozum": "Alelin hastalarda şanstan sık olup olmadığına bakmak ilişki çalışmasıdır. Proteini bilinmeyen parça için pozisyonel klonlama yapılır. Protein bilinseydi fonksiyonel klonlama seçilirdi; bu iki terimi birbirine karıştırma."
         },
@@ -338,13 +338,13 @@
             "E": "Asperger sendromu"
           },
           "dogru": "A",
-          "cozum": "Supravalvüler aortik stenoz, infantil hiperkalsemi, Elfin yüz ve sese aşırı duyarlılık Williams sendromunun bulgularıdır.",
+          "cozum": "Supravalvüler aortik stenoz ve infantil hiperkalsemi, mental retardasyonlu bir çocukta Williams sendromunu düşündürür; Elfin yüz ve sese aşırı duyarlılık tabloyu tamamlar. Sendrom olguların %90–95'inde ELN genini içeren 7q11.23 delesyonuyla oluşur ve otozomal dominant geçer. Ayırt edici nokta: Williams bir delesyondur, trizomiyle oluşan Down sendromuyla karıştırılmamalıdır.",
           "siklar": {
-            "A": "Williams sendromu 7q11.23 delesyonuyla oluşur; Elfin yüz, supravalvüler aortik stenoz, infantil hiperkalsemi ve sese duyarlılık tipiktir.",
-            "B": "Down sendromu 21. kromozom trizomisidir; kısa süreli hafıza ve dil sorunlarıyla anlatılır, bu bulgu grubu ona ait değildir.",
-            "C": "Prader-Willi sendromu hiperfaji, obsesyon ve ağlama ya da gülme nöbetleriyle tanınır; aortik stenoz ve hiperkalsemi bu tabloya girmez.",
-            "D": "Frajil X sendromu FMR1 genindeki CGG tekrarıyla oluşur; anlatılan kalp ve kalsiyum bulguları bu sendromun özelliği değildir.",
-            "E": "Asperger sendromu sosyal zorluk ve tekrarlayıcı davranışla giden, zekânın korunduğu bir farklılıktır; bu bedensel bulguları açıklamaz."
+            "A": "Williams sendromu olguların %90–95'inde ELN yani elastin genini içeren 7q11.23 delesyonuyla oluşur. Supravalvüler aortik stenoz, infantil hiperkalsemi, Elfin yüz ve sese aşırı duyarlılık birlikte bu sendromu düşündürür. Akıcı ama kavgacı konuşma ve yüz tanıma kaybı da eşlik eder.",
+            "B": "Down sendromu 21. kromozom trizomisiyle oluşur ve genetik mental retardasyonun en sık nedenidir. Tanımında IQ'nun 20–85 arasında değişmesi ve görsel hafızanın işitsel hafızadan biraz iyi olması vurgulanır. Supravalvüler aortik stenoz ve Elfin yüz Down'a değil Williams'a aittir.",
+            "C": "Prader-Willi sendromu hiperfaji, obsesyon, kompülsiyon ve ağlama ya da gülme nöbetleriyle seyreder. Davranış adaptasyonunda bozukluk da sıklıkla eşlik eder. Aort darlığı, hiperkalsemi ve sese aşırı duyarlılık bu sendromun bulguları arasında anlatılmaz.",
+            "D": "Frajil X sendromu FMR1 genindeki CGG tekrar artışıyla oluşan X'e bağlı mental retardasyonun en sık nedenidir. Tanısı tekrar sayısı ve promoter metilasyonuna dayanır. Aort darlığı, infantil hiperkalsemi ve Elfin yüz Frajil X'in tarif edilen bulguları değildir.",
+            "E": "Asperger sendromunda otizmdeki gibi sosyal etkileşimde zorluk ve tekrarlayıcı davranışlar vardır, ancak zekâ normal ya da ortalamanın üzerinde olabilir. Kalp ve kalsiyum bulgularıyla giden bir sendrom değildir. Bu yüzden tarif edilen tabloya uymaz."
           },
           "ses_cozum": "Supravalvüler aortik stenoz, infantil hiperkalsemi ve elf yüz birlikte Williams sendromunu gösterir. Williams hastası akıcı ama kavgacı konuşur, sese aşırı duyarlıdır; Prader Villi ise hiperfajiyle ayrılır."
         },
@@ -360,13 +360,13 @@
             "E": "Çocuktaki tekrar CAG dizisidir"
           },
           "dogru": "C",
-          "cozum": "Anne 50 üstüyle premutasyon taşıyıcısıdır; ekspansiyonla 200'ü aşan çocukta full mutasyon olur, promoter metillenir ve FMR1 susar.",
+          "cozum": "Annede 120 CGG tekrarı 50 eşiğini aştığı için premutasyondur; bu dizi stabil değildir ve gametogenezde ekspansiyonla artabilir. Çocukta tekrar 250'ye çıkarak 200 eşiğini aşmış, yani full mutasyon oluşmuştur. Bu durumda promoter metillenir, FMR1 susar ve protein yapılamaz. Akılda tutulacak eşikler: 50 üstü premutasyon, 200 üstü full mutasyon.",
           "siklar": {
-            "A": "Eşikler ters kurulmuştur; 120 tekrar 50 ile 200 arasında olduğu için annede premutasyon, 250 tekrar olan çocukta full mutasyon vardır.",
-            "B": "Premutasyon taşıyıcılarında tekrar dizisi stabil değildir; 120'den 250'ye çıkış, gametogenez sırasında gerçekleşen ekspansiyonun ta kendisidir.",
-            "C": "Tekrar 200'ün üzerine çıkınca full mutasyon oluşur; genin promoter bölgesi metillenir ve FMR1 proteini kısmen ya da tümüyle yapılamaz.",
-            "D": "Promoterin metillenmesi ve genin susması full mutasyonun özelliğidir; 120 tekrarlı premutasyon taşıyıcısı annede bu değişiklik beklenmez.",
-            "E": "CAG tekrarı Huntington hastalığına aittir; Frajil X'te artan tekrar FMR1 geninin 5' UTR bölgesindeki CGG dizisidir."
+            "A": "Tekrar sayısı 50'nin üstüne çıkınca premutasyon, 200'ün üstüne çıkınca full mutasyon olur. Annedeki 120 tekrar premutasyon aralığındadır, çocuktaki 250 tekrar ise full mutasyondur. İfade iki durumu ters çevirdiği için yanlıştır.",
+            "B": "Tekrar sayısı normalde ebeveynden çocuğa stabil geçer, ancak 50'nin üstüne çıkınca dizi stabil olmaz. Gametogenezde kuşaktan kuşağa artabilir ve buna ekspansiyon denir. Burada sayı 120'den 250'ye çıktığı için geçiş stabil değil, belirgin bir ekspansiyondur.",
+            "C": "Annede 120 tekrar premutasyondur; dizi stabil olmadığı için gametogenezde artarak çocukta 250'ye çıkmıştır. CGG sayısı 200'ü aşınca promoter metillenir, FMR1 geni aktivitesini kaybeder ve protein yapılamaz. Klinik tablo bu susturmanın sonucudur; doğru cevap budur.",
+            "D": "Promoter metilasyonu ve gen susması full mutasyonda, yani tekrar 200'ü aştığında görülür. Annede 120 tekrar vardır ve bu premutasyon aralığıdır; sağlıklı olması da bununla uyumludur. Bu nedenle annede promoter tamamen metilli değildir.",
+            "E": "CAG tekrarı Huntington koresine aittir ve 4. kromozomdaki HD geninde artar. Frajil X'te artan dizi FMR1 geninin 5' UTR bölgesindeki CGG tekrarıdır. Ekspansiyon tekrarın türünü değiştirmez, çocuktaki tekrar da CGG'dir."
           },
           "ses_cozum": "Annenin yüz yirmi tekrarı ellinin üstünde olduğu için premutasyondur ve stabil değildir. Çocukta iki yüzü aşan tekrar full mutasyondur; promoter metillenir ve gen susar, yani protein yapılamaz."
         },
@@ -382,13 +382,13 @@
             "E": "Prader-Willi'de kompülsiyon"
           },
           "dogru": "D",
-          "cozum": "Sherman paradoksunda asemptomatik taşıyıcı baba geni taşıyıcı kızına iletir, zekâ geriliği erkek torunda ortaya çıkar.",
+          "cozum": "Sherman paradoksunda belirtisiz taşıyıcı baba Frajil X genini taşıyıcı kızına iletir, zekâ geriliği ise erkek torunda ortaya çıkar. Bunun nedeni tekrarın kuşaktan kuşağa artabilmesi, yani dinamik mutasyondur. Böylece hastalık normal görünümlü taşıyıcılarla fark edilmeden aktarılır. Akılda tutulacak zincir: sağlıklı baba, taşıyıcı kız, etkilenen erkek torun.",
           "siklar": {
-            "A": "Williams sendromu otozomal dominant geçer ve 7q11.23 delesyonuyla oluşur; kuşak atlayıp erkek torunda çıkan bu tabloyu açıklamaz.",
-            "B": "Down sendromu 21. kromozom trizomisidir; asemptomatik dede ve anne üzerinden erkek toruna geçen bir aile profili göstermez.",
-            "C": "7q parasentrik inversiyonu üç kardeşte anneden kalıtılan bir otizm bulgusudur; bu kuşak atlayan zekâ geriliği tablosunu tanımlamaz.",
-            "D": "Sherman paradoksu Frajil X'in tipik aile profilidir; taşıyıcı baba geni kızına iletir, zekâ geriliği probandın erkek torununda ortaya çıkar.",
-            "E": "Prader-Willi sendromunda kompülsiyon ve hiperfaji görülür; anlatılan babadan kıza, kızdan oğula geçen aile profili ona ait değildir."
+            "A": "Williams sendromu çoğunlukla ELN genini içeren 7q11.23 delesyonuyla oluşur ve otozomal dominant geçer. Belirtisiz taşıyıcılar üzerinden kuşak atlayarak erkek toruna çıkan bir geçiş örüntüsü bu sendroma özgü değildir. Tablo yeni delesyonla açıklanamaz.",
+            "B": "Down sendromu 21. kromozom trizomisiyle oluşan sayısal bir kromozom anomalisidir. Belirtisiz baba ve sağlıklı kız üzerinden erkek torunda ortaya çıkan bir taşıyıcı zinciri tarif etmez. Bu kalıtım örüntüsü dinamik mutasyonlara özgüdür.",
+            "C": "Otizmde 7q bölgesinde bildirilen inversiyon parasentriktir ve üç kardeşin annelerinden kalıttığı gösterilmiştir. Babadan kıza, kızdan erkek toruna atlayan ve kuşakla belirginleşen bir örüntü anlatılmaz. Bu nedenle tablo otizmle açıklanmaz.",
+            "D": "Sherman paradoksunda belirtisiz taşıyıcı baba Frajil X genini taşıyıcı kızına iletir. Zekâ geriliği ise bu kızın erkek çocuğunda, yani torunda ortaya çıkar. Böylece hastalık normal görünümlü taşıyıcılarla fark edilmeden aktarılır; tablo tam olarak budur.",
+            "E": "Prader-Willi sendromunda hiperfaji, obsesyon ve kompülsiyon görülür; kompülsiyon bir davranış bulgusudur, kalıtım örüntüsü değildir. Sağlıklı baba ve kız üzerinden erkek torunda zekâ geriliği çıkmasını açıklamaz. Bu örüntü Frajil X'e özgüdür."
           },
           "ses_cozum": "Belirtisiz babadan sağlıklı kıza, ondan etkilenen erkek toruna geçiş Frajil iks sendromundaki Sherman paradoksudur. Bu yüzden Frajil iks sendromunda taşıyıcılık taraması ve prognostik analiz büyük önem taşır."
         }
@@ -617,13 +617,13 @@
             "E": "Mitokondriyal"
           },
           "dogru": "D",
-          "cozum": "Lesch-Nyhan sendromu X'e bağlı resesif geçer; yalnız erkek çocuklar etkilenir, kadın taşıyıcılar genellikle belirti vermez.",
+          "cozum": "Lesch-Nyhan sendromu X'e bağlı resesif geçer ve X kromozomundaki HPRT1 geniyle ilişkilidir; HGPRTaz eksikliği aşırı ürik asit üretimine yol açar. Resesif ve X'e bağlı olduğu için yalnız erkek çocuklar etkilenir. Kadın taşıyıcılar genellikle belirti vermez, yalnız yaşlandıklarında eklem sorunları gelişebilir. Ayırt edici nokta: hastalık ailede kalıtılabilir ya da yeni mutasyonla oluşabilir.",
           "siklar": {
-            "A": "Otozomal dominant kalıtım Huntington koresi ve Tourette sendromunda anlatıldı; Lesch-Nyhan'da yalnız erkeklerin etkilenmesi buna uymaz.",
-            "B": "X'e bağlı dominant kalıtımda taşıyıcı kadınlar da hasta olurdu; Lesch-Nyhan'da kadın taşıyıcılar genellikle belirti vermez.",
-            "C": "Otozomal resesif kalıtımda iki cinsiyet eşit etkilenirdi; Lesch-Nyhan'da yalnız erkek çocukların etkilenmesi bunu dışlar.",
-            "D": "X'e bağlı resesif kalıtımda erkekler hasta, kadınlar taşıyıcıdır; Lesch-Nyhan'ın HPRT1 geni Xq26-q27.2'dedir ve bu tabloya uyar.",
-            "E": "Mitokondriyal kalıtım anneden tüm çocuklara geçer; Lesch-Nyhan için böyle bir kalıtım anlatılmadı, geni X kromozomundadır."
+            "A": "Otozomal dominant kalıtımda bozuk genin tek kopyası yeter ve iki cinsiyet de etkilenir; Huntington koresi ve Tourette sendromu bu yolla geçer. Lesch-Nyhan'da ise yalnız erkek çocuklar etkilenir. Bu bulgu otozomal dominant kalıtımla bağdaşmaz.",
+            "B": "X'e bağlı dominant kalıtımda taşıyıcı kadınların da belirgin biçimde etkilenmesi beklenir. Lesch-Nyhan'da ise kadın taşıyıcılar genellikle belirti vermez, yalnız yaşlandıklarında eklem sorunları gelişebilir. Bu nedenle kalıtım dominant değildir.",
+            "C": "Otozomal resesif kalıtımda gen otozomal bir kromozomdadır ve iki cinsiyet eşit etkilenir. Lesch-Nyhan'ın bilinen tek geni HPRT1 ise X kromozomunda yer alır. Hastalığın yalnız erkeklerde görülmesi otozomal resesif geçişle açıklanamaz.",
+            "D": "Lesch-Nyhan sendromu X'e bağlı resesif geçer; ilişkili tek gen X kromozomundaki HPRT1'dir. Erkekler tek X taşıdığı için yalnız erkek çocuklar etkilenir. Kadın taşıyıcılar genellikle belirtisizdir, ancak yaşlandıklarında eklem sorunları gelişebilir.",
+            "E": "Mitokondriyal kalıtımda hastalık anne yoluyla aktarılır ve gen mitokondri DNA'sındadır. Lesch-Nyhan'ın geni HPRT1 ise X kromozomundadır ve HGPRTaz enzimini kodlar. Bu nedenle mitokondriyal kalıtım bu hastalık için geçerli değildir."
           },
           "ses_cozum": "Lesch Nyhan sendromu iks kromozomuna bağlı resesiftir, bu yüzden yalnız erkek çocuklar etkilenir. Kadın taşıyıcılar genellikle belirti vermez. Otozomal dominant geçiş ise Huntington ve Tourette için anlatıldı."
         },
@@ -639,13 +639,13 @@
             "E": "Çocuklukta başlar"
           },
           "dogru": "C",
-          "cozum": "Huntington koresi otozomal dominanttır, CAG trinükleotit tekrarlarıyla oluşur ve HD geni 4. kromozomdadır.",
+          "cozum": "Huntington koresi otozomal dominant geçen, CAG trinükleotit tekrarlarının artmasıyla oluşan nörodejeneratif bir hastalıktır. Sorumlu HD geni 4. kromozomdadır ve hastalık genellikle 30–50 yaşları arasında sinsi başlar. Kore, demans ve rijidite klasik tablodur. Akılda tutulacak nokta şudur: CAG ve 4. kromozom Huntington'a, CGG ve X kromozomu Frajil X'e aittir.",
           "siklar": {
-            "A": "X'e bağlı resesif geçiş Lesch-Nyhan sendromuna aittir; Huntington ise tek bozuk kopyanın yettiği otozomal dominant bir hastalıktır.",
-            "B": "CGG tekrarı Frajil X sendromunda FMR1 geninde artan dizidir; Huntington'da artan tekrar CAG dizisidir.",
-            "C": "Huntington koresi CAG trinükleotit tekrarlarının artmasıyla oluşan bir hastalıktır; HD geni 4. kromozom üzerinde haritalanmış ve izole edilmiştir.",
-            "D": "7q bölgesi otistik çocuklarda haritalamanın en duyarlı lokusudur; Huntington'ın HD geni ise 4. kromozom üzerindedir.",
-            "E": "Huntington genelde 30 ile 50 yaş arasında sinsi başlar; çocuklukta başlama Tourette sendromunun özelliğidir."
+            "A": "X'e bağlı resesif kalıtım Lesch-Nyhan sendromuna aittir ve yalnız erkeklerin etkilenmesine yol açar. Huntington koresi ise otozomal dominant geçer; bozuk genin tek kopyası yeterlidir ve her iki cinsiyet etkilenebilir. Bu ifade iki hastalığı karıştırır.",
+            "B": "CGG tekrarı Frajil X sendromuna aittir ve X kromozomundaki FMR1 geninin 5' UTR bölgesinde artar. Huntington'da artan dizi CAG'dir ve 4. kromozomdaki HD genindedir. CGG ile CAG ayrımı bu iki hastalığı birbirinden ayırır.",
+            "C": "Huntington koresi otozomal dominant geçer ve CAG trinükleotit tekrarlarının artmasıyla oluşur. Sorumlu HD geni önce 4. kromozomda haritalanmış, sonra izole edilmiştir. Klasik tabloda demans, rijidite ve hastalığa adını veren istemsiz kore hareketleri bulunur.",
+            "D": "7q bölgesi otizmde en duyarlı lokustur; 7q11.23 delesyonu ise Williams sendromunu oluşturur. Huntington'ın HD geni 7. değil 4. kromozom üzerinde haritalanmıştır. Bu nedenle gen konumu yanlış verilmiştir.",
+            "E": "Huntington koresi genellikle 30–50 yaşları arasında sinsi başlar. Belirtiler erişkin yaşta çıktığı için hasta çoğu zaman geni çocuklarına aktarmış olur. Çocuklukta başlama Tourette gibi 5–10 yaşta başlayan tablolar için anlatılır."
           },
           "ses_cozum": "Huntington koresi ce a ge tekrarıyla oluşur ve geni dördüncü kromozomdadır. Ce ge ge tekrarı ise Frajil iks sendromuna aittir; tekrar türünü genle birlikte hatırla."
         },
@@ -661,13 +661,13 @@
             "E": "APOE ε4"
           },
           "dogru": "E",
-          "cozum": "APOE geninin ε4 aleli geç başlangıçlı Alzheimer için başlıca genetik risk faktörüdür.",
+          "cozum": "Geç başlangıçlı Alzheimer için başlıca genetik risk faktörü APOE geninin ε4 alelidir. Bu alel hastalığı kesin oluşturmaz, yatkınlık yaratır ve yatkınlık APOE genotiplemesiyle saptanabilir. Risk heterozigotlarda 3 kat, homozigotlarda 15 kat artar. Ayırt edici nokta: SLITRK1 Tourette'in, FMR1 premutasyonu ise Frajil X'in kavramıdır.",
           "siklar": {
-            "A": "APOE ε2, genin yaygın üç alelinden biridir; artmış hastalık riski ε4 aleline aittir, bu alel risk olarak anılmaz.",
-            "B": "APOE ε3 genin yaygın üç alelinden biridir; Alzheimer riskini artıran alel olarak anlatılan ise ε4 alelidir.",
-            "C": "FMR1 premutasyonu Frajil X sendromunda CGG tekrar sayısının 50'yi aşmasıdır; Alzheimer'ın risk aleli değildir.",
-            "D": "SLITRK1, 13q31 bölgesinde Tourette sendromu için tanımlanmış tek ekzonlu aday gendir; Alzheimer ile ilişkisi yoktur.",
-            "E": "APOE ε4 aleli geç başlangıçlı Alzheimer ile ilişkilidir; risk heterozigotlarda 3 kat, homozigotlarda 15 kat artar."
+            "A": "APOE geninin ε2 aleli, Alzheimer için başlıca genetik risk faktörü olarak tanımlanmaz. Başlıca risk aleli ε4'tür ve riski taşınan kopya sayısına göre artırır. Bu nedenle ε2 burada aranan alel değildir.",
+            "B": "APOE geninin ε3 aleli de geç başlangıçlı Alzheimer için başlıca risk aleli olarak anılmaz. Riski artırdığı gösterilen alel ε4'tür; heterozigotlarda 3 kat, homozigotlarda 15 kat risk artışı bildirilir. ε3 bu nedenle yanlıştır.",
+            "C": "FMR1 premutasyonu Frajil X sendromunda CGG tekrar sayısının 50'yi aşmasıdır ve dizi kuşaktan kuşağa artabilir. Alzheimer'ın genetik riskiyle ilgisi yoktur. Alzheimer'da yatkınlık APOE genotiplemesiyle saptanır.",
+            "D": "SLITRK1, 13q31 bölgesindeki tek ekzonlu bir gendir ve Tourette sendromu için aday gen olarak tanımlanmıştır. Alzheimer hastalığıyla ilişkilendirilmez. Alzheimer'ın başlıca genetik risk faktörü APOE ε4 alelidir.",
+            "E": "APOE geninin ε4 aleli özellikle geç başlangıçlı Alzheimer için başlıca genetik risk faktörüdür. Hastalığı kesin oluşturmaz, artmış risk taşıyan bir yatkınlık alelidir. Risk heterozigotlarda 3 kat, homozigotlarda 15 kat artar; bu sıçrama taşınan alel sayısının önemini gösterir."
           },
           "ses_cozum": "Alzheimer için başlıca genetik risk apo e geninin epsilon dört alelidir. Epsilon iki ve epsilon üç yaygın alellerdir ama artmış risk epsilon dörde aittir, özellikle geç başlangıçlı formda."
         },
@@ -683,13 +683,13 @@
             "E": "Son evre"
           },
           "dogru": "B",
-          "cozum": "Uzak bellek sorunları, hayat hikâyesini unutma, evden kaçma ve halüsinasyon Alzheimer'ın orta evresinin bulgularıdır.",
+          "cozum": "Alzheimer evrelerini ayırmanın anahtarı bellek kaybının yeridir: erken evrede yakın bellek, orta evrede uzak bellek bozulur, ileri evrede ikisi de tamamen kaybolur. Hayat hikâyesini unutma uzak bellek sorunudur; evden kaçma ve halüsinasyon da orta evrenin davranış bulgularıdır. Hasta aile üyelerini henüz tanıyabildiği için tablo orta evreyle uyumludur.",
           "siklar": {
-            "A": "Erken evrede yakın bellek kaybı, eşyaların yerini bulamama ve dil sorunları vardır; uzak bellek henüz korunur.",
-            "B": "Orta evrede uzak bellek sorunları başlar; hasta hayat hikâyesini unutur, evden kaçar, ajitasyon ve halüsinasyon görülür.",
-            "C": "İleri evrede hasta aile üyelerini tanıyamaz, yürüyemez ve bellek tamamen kaybolur; tablo bu kadar ağır değildir.",
-            "D": "Başlangıç öncesi evre diye bir evre anlatılmadı; evreler erken, orta ve ileri olarak üçe ayrılır.",
-            "E": "Son evre ifadesi ileri evreyle aynı ağır tabloyu anlatır; aile üyelerini tanıyamama ve total inkontinans burada yoktur."
+            "A": "Erken evrenin ana bulgusu yakın bellek kaybıdır; hasta yeni bilgiyi öğrenip saklayamaz, eşyalarının yerini bulamaz ve bildiği yolda kaybolur. Hayat hikâyesini unutma uzak bellek sorunudur ve erken evrede beklenmez. Bu yüzden tarif edilen tablo erken evre değildir.",
+            "B": "Orta evrede yakın bellek kaybına uzak bellek sorunları eklenir; hasta kendi hayat hikâyesindeki olayları unutur. Günlük işlerde yardım gerekir, evden kaçma, ajitasyon, halüsinasyon ve şiddet içeren davranışlar görülür. Tarif edilen tablo tam olarak orta evredir.",
+            "C": "İleri evrede yakın ve uzak bellek tamamen kaybolur; hasta aile üyelerini tanıyamaz ve konuşulanı anlayamaz. Yürüme kaybolur, yatağa bağımlı kalır ve total inkontinans gelişir. Evden kaçabilen bir hasta henüz bu evreye ulaşmamıştır.",
+            "D": "Alzheimer evreleri erken, orta ve ileri olarak bellek kaybının yerine göre ayrılır. Başlangıç öncesi diye tanımlanmış bir evre anlatılmaz. Üstelik hastada açık bellek kaybı ve davranış bulguları olduğu için hastalık zaten başlamıştır.",
+            "E": "Son evre diye ayrı bir dönem tanımlanmaz; ileri evrenin sonunda yatağa bağımlı hastada ölüm genellikle bir enfeksiyona bağlı gerçekleşir. Evden kaçabilen ve halüsinasyon gören bir hasta bu döneme uymaz. Tarif edilen bulgular orta evreye aittir."
           },
           "ses_cozum": "Hayat hikâyesini unutmak uzak bellek kaybıdır ve orta evreyi gösterir. Erken evrede yalnız yakın bellek bozulur, ileri evrede ise hasta aile üyelerini bile tanıyamaz ve bellek tamamen kaybolur."
         },
@@ -705,13 +705,13 @@
             "E": "CGG tekrarına bağlıdır"
           },
           "dogru": "C",
-          "cozum": "Lesch-Nyhan'da kompülsif kendine zarar verme görülür; çocuk parmak ve dudaklarını ısırır, bu sırada ağrı hissi vardır.",
+          "cozum": "Pürin metabolizması bozukluğu ve kendini ısırma Lesch-Nyhan sendromunu gösterir. Hastalığın en önemli klinik anormalliği kompülsif kendine zarar vermedir; çocuk parmaklarını ısırır, dudaklarını ve ağız mukozasını çiğner. Bu davranış sırasında ağrı hissi vardır, yani neden ağrısızlık değil kompülsiyondur. Akılda tutulacak ikili: yalnız erkekler etkilenir ve ağrı hissedilir.",
           "siklar": {
-            "A": "Lesch-Nyhan'da çocuk kendine zarar verirken ağrı hissi vardır; bu davranış ağrısızlıktan değil kompülsiyondan kaynaklanır.",
-            "B": "Lesch-Nyhan X'e bağlı resesif geçer ve yalnız erkek çocukları etkiler; kız çocuklarda sık görülmez.",
-            "C": "Lesch-Nyhan sendromunun en önemli davranış bulgusu kompülsif, kendine zarar veren davranıştır ve bu sırada ağrı hissedilir.",
-            "D": "Huntington erişkinde demans, kore ve kişilik değişikliğiyle anlatılır; çocukta parmak ısırma onun bulgusu değildir.",
-            "E": "CGG tekrarı Frajil X sendromuna aittir; Lesch-Nyhan HPRT1 geni mutasyonu ve HGPRTaz eksikliğiyle oluşur."
+            "A": "Lesch-Nyhan'da kendine zarar verme sırasında ağrı hissi vardır. Davranış ağrısızlıktan değil, kompülsiyondan kaynaklanır. Ağrı hissinin olmadığını düşünmek bu hastalıkta en sık yapılan yanılgıdır.",
+            "B": "Lesch-Nyhan X'e bağlı resesif geçtiği için yalnız erkek çocuklar etkilenir. Kadın taşıyıcılar genellikle belirti vermez, yalnız yaşlandıklarında eklem sorunları gelişebilir. Bu nedenle davranış kız çocuklarında daha sık değildir.",
+            "C": "Pürin metabolizması bozukluğu olan erkek çocukta parmak ve dudak ısırma Lesch-Nyhan sendromunu gösterir. Bu hastalığın en önemli klinik anormalliği kompülsif kendine zarar vermedir ve bu sırada ağrı hissi vardır. Hasta agresiftir, çevresine de zarar verebilir.",
+            "D": "Huntington koresinin tipik bulgusu istemsiz, ani başlangıçlı, kısa süreli kore hareketleri ile demans ve rijiditedir. Kendini ısırarak zarar verme Huntington'ın tarif edilen bulgusu değildir. Ayrıca Huntington bir pürin metabolizması bozukluğu değildir.",
+            "E": "CGG tekrarı Frajil X sendromunun dinamik mutasyonudur ve FMR1 geninde artar. Lesch-Nyhan ise HPRT1 genindeki bozuklukla HGPRTaz enziminin eksikliğinden kaynaklanır. Bu davranışın tekrar dizisiyle bir ilgisi yoktur."
           },
           "ses_cozum": "Pürin metabolizması bozukluğu ve kendini ısırma Lesch Nyhan sendromunu gösterir. Bu davranış kompülsiftir. Sık karıştırılan nokta şudur: çocuk kendini ısırırken ağrı hissi vardır, ağrısızlık yoktur."
         },
@@ -727,13 +727,13 @@
             "E": "Risk yalnız kızlarda artar"
           },
           "dogru": "D",
-          "cozum": "Alkolik evden uzaklaştırılsa da çocukta risk 4 kat artmıştır; genetik pay %60, yapı heterojen ve poligeniktir.",
+          "cozum": "Alkolik evden uzaklaştırılan çocukta bağımlılık riski yine 4 kat artmış olarak kalır; bu, riskin aile ortamından değil genetik yapıdan geldiğini gösterir. Aile öyküsü olanların çocuklarında risk 3–8 kat artmıştır ve bu artış genlerle ortak çevreyi birlikte yansıtır. Genetik pay %60, çevre payı %40'tır. Akılda tutulacak nokta: yapı heterojen ve poligeniktir, tek gen yoktur.",
           "siklar": {
-            "A": "Çocuk alkolik evden uzaklaştırılsa bile risk 4 kat artmış olarak kalır; genetik pay nedeniyle ortadan kalkmaz.",
-            "B": "Çevre payı %40, genetik payı %60 olarak verilir; risk yalnız çevreye bağlı olsaydı evden uzaklaşınca kaybolurdu.",
-            "C": "Alkol bağımlılığının genetik yapısı heterojen ve poligenik olarak tanımlanır; bu yüzden risk tek bir genle açıklanmaz.",
-            "D": "Alkolik evden uzaklaştırılan çocukta risk 4 kat artmış olarak sürer; bu, genetik etkinin varlığını gösterir.",
-            "E": "Alkol bağımlılığında artmış riskin yalnız kızlarla sınırlı olduğu anlatılmadı; aile hikâyesi risk için temel etkendir."
+            "A": "Çocuk alkolik evden uzaklaştırılsa bile bağımlılık riski 4 kat artmış olarak kalır. Bu bulgu riskin yalnız aile ortamından değil genetik yapıdan kaynaklandığını gösterir. Bu yüzden risk tamamen ortadan kalkmaz.",
+            "B": "Evlat edinme bulgusu riskin yalnız çevreye bağlı olmadığını gösterir. Alkol bağımlılığında genetik pay %60, çevre payı %40 olarak verilir; genetik pay ağır basar. Çevre değişse de genetik yatkınlık çocukta kalır.",
+            "C": "Alkol bağımlılığında genetik yapı heterojen ve poligeniktir, yani tek bir genle açıklanamaz. Genetik faktörler alkol metabolizması, dürtüsellik ve alkole verilen yanıt gibi birden çok yoldan etki eder. Tek gen açıklaması bu nedenle yanlıştır.",
+            "D": "Alkolik ailenin çocuğu doğumdan sonra başka aileye verilse de bağımlılık riski 4 kat artmış olarak sürer. Bu, riskin aile ortamından değil genetik yapıdan kaynaklandığını gösterir. Genetik pay %60'tır ve yapı heterojen, poligeniktir.",
+            "E": "Evlat edinme bulgusunda riskin yalnız kızlarda arttığına dair bir bilgi yoktur. Artmış risk cinsiyetten bağımsız olarak çocuğun taşıdığı genetik yatkınlıkla ilişkilidir. Bu ifade kaynaktaki bulguya dayanmaz."
           },
           "ses_cozum": "Alkolik evden uzaklaştırılan çocukta risk dört kat artmış olarak sürer. Genetik pay yüzde altmış, çevre payı yüzde kırktır ve yapı tek gen değil, heterojen ve poligeniktir."
         },
@@ -749,13 +749,13 @@
             "E": "Erkeklerde daha çok obsesyonla seyreder"
           },
           "dogru": "B",
-          "cozum": "Tourette otozomal dominant ve yüksek penetranslıdır; hasta bir kişinin çocuğunda hastalığı geliştirme olasılığı %50'dir.",
+          "cozum": "Tourette sendromu otozomal dominant kalıtıma uyar ve yüksek penetrans gösterir; bu yüzden hasta bir ebeveynin çocuğunda hastalık gelişme olasılığı %50'dir. Erkek/kadın oranı 4/1'dir; erkeklerde daha çok tiklerle, kızlarda obsesif-kompulsif davranışlarla seyreder. SLITRK1 aday gen olsa da moleküler patoloji tam bilinmediği için genetik analiz testi yoktur.",
           "siklar": {
-            "A": "Kızlarda Tourette sendromu daha çok obsesif-kompulsif davranışlarla seyreder; tiklerle seyir ise erkeklerde öne çıkar.",
-            "B": "Tourette otozomal dominant ve yüksek penetranslı kalıtılır; hasta bireyin çocuğunda hastalığı geliştirme olasılığı %50'dir.",
-            "C": "Tourette'in moleküler patolojisi tam bilinmez ve genetik analiz testi yoktur; SLITRK1 yalnız aday gendir.",
-            "D": "Tourette sendromu yüksek penetranslı otozomal dominant kalıtım kalıbına uyar; resesif kalıtım bu hastalık için anlatılmadı.",
-            "E": "Erkeklerde Tourette sendromu daha çok tiklerle seyreder; obsesif-kompulsif davranışlarla seyir ise kızlarda öne çıkar."
+            "A": "Tourette sendromu kızlarda daha çok obsesif-kompulsif davranışlarla, erkeklerde ise tiklerle seyreder. Bu ifade iki cinsiyetin seyrini ters çevirmiştir. Erkek/kadın oranının 4/1 olduğu da ayrıca hatırlanmalıdır.",
+            "B": "Tourette otozomal dominant kalıtıma uyar ve yüksek penetrans gösterir. Bu nedenle hasta bir babanın her çocuğunda hastalığı geliştirme olasılığı %50'dir. Motor ve vokal tiklerin birlikteliğiyle tanınan bu tablo genetik ve çevresel faktörlerin etkileşimiyle oluşur.",
+            "C": "13q31'deki tek ekzonlu SLITRK1 aday gen olarak tanımlanmıştır. Ancak Tourette'in moleküler patolojisi tam bilinmediği için genetik analiz testi yoktur. Bu nedenle genetik testle kesin tanı konamaz.",
+            "D": "Tourette otozomal resesif değil, otozomal dominant kalıtıma uyar ve yüksek penetranslıdır. Bu yüzden hasta bir ebeveynin çocuğunda risk %50'dir. Resesif kalıtım bu riski açıklamaz.",
+            "E": "Erkeklerde Tourette daha çok tiklerle seyreder; obsesif-kompulsif davranışlar ise kızlarda öne çıkar. Bu ifade de cinsiyet seyrini ters vermiştir. Erkekler kadınlardan dört kat daha sık etkilenir."
           },
           "ses_cozum": "Tourette otozomal dominant ve yüksek penetranslıdır, bu yüzden hastanın çocuğunda risk yüzde ellidir. Cinsiyet ayrımını ters çevirme: erkekte tik, kızda obsesif kompulsif davranış öne çıkar."
         },
@@ -771,13 +771,13 @@
             "E": "Alkol bağımlılığı – heterojen ve poligenik yapı"
           },
           "dogru": "A",
-          "cozum": "Alzheimer'ın ileri evresinde yakın ve uzak bellek tamamen kaybolur; yakın bellek ilk bozulan bellektir.",
+          "cozum": "Yanlış eşleştirme Alzheimer'ın ileri evresiyle ilgili olandır: bu evrede yakın ve uzak bellek tamamen kaybolur ve hasta aile üyelerini tanıyamaz. Yakın bellek erken evrede ilk bozulan bellektir. Diğer eşleştirmeler doğrudur: Lesch-Nyhan X'e bağlı resesif HPRT1, Tourette 13q31 SLITRK1, Huntington otozomal dominant CAG, alkol bağımlılığı heterojen ve poligeniktir.",
           "siklar": {
-            "A": "Alzheimer'da yakın bellek erken evrede bozulur ve ileri evrede yakın ile uzak bellek tamamen kaybolur; bu eşleştirme yanlıştır.",
-            "B": "HPRT1, Lesch-Nyhan sendromuyla ilişkilendirilen bilinen tek gendir ve kalıtım X'e bağlı resesiftir; bu eşleştirme doğrudur.",
-            "C": "SLITRK1, 13q31 bölgesinde Tourette sendromu için tanımlanan tek ekzonlu aday gendir; bu eşleştirme anlatılanla uyumludur.",
-            "D": "Huntington koresi otozomal dominant geçer ve CAG trinükleotit tekrarıyla oluşur; bu eşleştirme anlatılanla uyumludur.",
-            "E": "Alkol bağımlılığında genetik pay %60'tır ve yapı heterojen ve poligenik olarak tanımlanır; bu eşleştirme doğrudur."
+            "A": "Bu eşleştirme yanlıştır ve sorunun cevabıdır. Alzheimer'ın ileri evresinde yakın ve uzak bellek tamamen kaybolur; hasta aile üyelerini bile tanıyamaz. Yakın bellek erken evrede ilk bozulan bellektir, ileri evrede korunması mümkün değildir.",
+            "B": "Lesch-Nyhan sendromu X'e bağlı resesif geçer ve ilişkili bilinen tek gen X kromozomundaki HPRT1'dir. Enzim eksikliği aşırı ürik asit üretimine yol açar. Eşleştirme doğrudur, bu yüzden yanlış olanı soran bu soruda cevap olamaz.",
+            "C": "Tourette için 13q31 bölgesindeki tek ekzonlu SLITRK1 aday gen olarak tanımlanmıştır. Moleküler patoloji tam bilinmese de bu eşleştirme doğru bilgidir. Yanlış olanın arandığı bu soruda cevap değildir.",
+            "D": "Huntington koresi otozomal dominant geçer ve 4. kromozomdaki HD geninde CAG tekrarının artmasıyla oluşur. Eşleştirme kaynaktaki bilgiyle birebir uyumludur. Bu nedenle yanlış eşleştirme bu değildir.",
+            "E": "Alkol bağımlılığında genetik pay %60'tır ve genetik yapı heterojen ve poligeniktir, yani tek bir genle açıklanamaz. Eşleştirme doğrudur. Yanlış olanı soran bu soruda cevap olamaz."
           },
           "ses_cozum": "Alzheimer'da yakın bellek ilk bozulan bellektir ve ileri evrede yakın ile uzak bellek tamamen kaybolur. Huntington, Lesch Nyhan, Tourette ve alkol eşleştirmelerinin hepsi anlatılanla uyumludur."
         }

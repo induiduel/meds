@@ -230,13 +230,13 @@
             "E": "Dengeli translokasyon"
           },
           "dogru": "C",
-          "cozum": "Ring 14 ve ring 20 taşıyıcılarında tedaviye dirençli epilepsi görülür; 6q del ve 22q dup dismorfik yüz ekler.",
+          "cozum": "Ring 14 ve ring 20 halka kromozomlarını taşıyan bireylerde epilepsi tedaviye dirençli seyreder. Ring 20'de buna uzamış, yüksek voltajlı yavaş dalga eşlik eder. 6q delesyonu ve 22q duplikasyonu da epilepsi yapar, ancak bu dengesiz düzenlemelerde öne çıkan ek bulgular dismorfik yüz ve mental retardasyondur. Ayırıcı nokta: dirençli epilepsi denince halka kromozom düşünülür.",
           "siklar": {
-            "A": "6q delesyonu epilepsiyle birlikte dismorfik yüz ve mental retardasyonla anılan bir yeniden düzenlemedir; dirençli epilepsiyle özdeşleşen anomali değildir.",
-            "B": "22q duplikasyonu da dismorfik yüz, mental retardasyon ve epilepsi tablosu yapar; tedaviye dirençli epilepsiyle anılan anomali halka kromozomdur.",
-            "C": "Ring 14, iki ucu birleşmiş on dördüncü kromozomdur ve tedaviye dirençli epilepsiyle ilişkilidir; ring 20 ile birlikte bu tabloyu verir.",
-            "D": "Trizomi 21 bu bölümde epilepsiye özgü bir yeniden düzenleme olarak anılmaz; dirençli epilepsi için öne çıkan anomali halka kromozomlardır.",
-            "E": "Dengeli translokasyonda kopya kaybı ya da fazlalığı olmaz; epilepside sorun yaratan düzenlemeler dengesiz translokasyon, delesyon ve duplikasyondur."
+            "A": "6q delesyonu, kromozomun uzun kolundan bir parçanın kaybıyla oluşan dengesiz bir yeniden düzenlemedir. Bu tabloda epilepsiye dismorfik yüz ve mental retardasyon eşlik eder. Ancak tedaviye dirençli epilepsiyle özdeşleşen anomali bu delesyon değil, iki ucu birleşmiş halka kromozomlardır.",
+            "B": "22q duplikasyonu, yirmi ikinci kromozomun uzun kolunda bir parçanın fazladan bulunmasıdır. Kopya fazlalığı dismorfik yüz, mental retardasyon ve epilepsiden oluşan bir tablo yapar. Yine de bu soruda aranan, tedaviye dirençli epilepsiyle doğrudan anılan halka kromozom anomalisidir.",
+            "C": "Ring 14, on dördüncü kromozomun iki ucunun birleşerek halka oluşturmasıdır. Halka kromozom taşıyıcılarında epilepsi ilaçlara yanıt vermez ve tedaviye dirençli seyreder. Aynı tablo ring 20 taşıyıcılarında da görülür; ring 20'de buna uzamış, yüksek voltajlı yavaş dalga eşlik eder.",
+            "D": "Trizomi 21, yirmi birinci kromozomun fazladan bir kopyasıyla oluşan sayısal bir anomalidir. Bu bölümde epilepsiye yol açan yeniden düzenlemeler arasında anılmaz. Tedaviye dirençli epilepsi denince akla gelmesi gereken anomaliler ring 14 ve ring 20 gibi halka kromozomlardır.",
+            "E": "Dengeli translokasyonda iki kromozom arasında parça değişir ama genetik malzemede kayıp ya da fazlalık olmaz. Bu yüzden taşıyıcı genellikle etkilenmez. Epilepside sorun yaratan düzenlemeler dengesiz translokasyon, delesyon ve duplikasyon gibi kopya sayısını değiştiren değişikliklerdir."
           },
           "ses_cozum": "Ring on dört ve ring yirmi tedaviye dirençli epilepsiyle ilişkili halka kromozomlardır. Altı ku delesyonu ve yirmi iki ku duplikasyonu ise dismorfik yüz ve mental retardasyonla birlikte epilepsi yapar."
         },
@@ -252,13 +252,13 @@
             "E": "HCN1"
           },
           "dogru": "A",
-          "cozum": "Dravet sendromunda voltaj kapılı sodyum kanalını kodlayan SCN1A geni olguların %90'ından fazlasında mutasyonludur.",
+          "cozum": "Dravet sendromu, bebeklikte başlayan şiddetli miyoklonik epilepsidir. Olguların yüzde doksanından fazlasında voltaj kapılı sodyum kanalını kodlayan SCN1A geninde mutasyon bulunur. PCDH19 etyolojiyle ilişkili bir adezyon genidir; SCN1B, GABRG2 ve HCN1 ise yalnız nadir olgularda mutasyonludur. Potasyum kanalı genleri KCNQ2 ve KCNQ3 ise benign ailesel neonatal nöbetlere aittir.",
           "siklar": {
-            "A": "SCN1A voltaj kapılı sodyum kanalını kodlar ve Dravet sendromu olgularının yüzde doksanından fazlasında mutasyonludur; bu yüzden en sık gendir.",
-            "B": "PCDH19 kalsiyuma bağımlı hücre adezyonundan sorumlu gendir; Dravet etyolojisiyle ilişkilidir ama olguların büyük çoğunluğunu açıklamaz.",
-            "C": "CHRNA4 nöral asetilkolin reseptörünü kodlar ve otozomal dominant nokturnal frontal lob epilepsisine yol açar; Dravet sendromunun ana geni değildir.",
-            "D": "KCNQ2 voltaj kapılı potasyum kanalını kodlar ve benign ailesel neonatal nöbetlerle ilişkilidir; Dravet sendromunda öne çıkan gen değildir.",
-            "E": "HCN1 Dravet sendromunda yalnız nadiren mutasyonlu bulunan genlerden biridir; olguların yüzde doksanını açıklayan gen sodyum kanalı genidir."
+            "A": "SCN1A geni voltaj kapılı sodyum kanalını kodlar ve Dravet sendromu olgularının yüzde doksanından fazlasında mutasyonludur. Kanal işlevinin bozulması nöronların uyarılabilirliğini değiştirerek ağır bebeklik epilepsisine yol açar. Bu yüksek oran nedeniyle Dravet denince ilk düşünülmesi gereken gen budur.",
+            "B": "PCDH19 geni kalsiyuma bağımlı hücre adezyonundan sorumlu bir proteini kodlar. Dravet sendromu etyolojisiyle ilişkili genler arasında sayılır. Ancak olguların büyük çoğunluğunu açıklamaz; yüzde doksanın üzerindeki pay sodyum kanalını kodlayan SCN1A genine aittir.",
+            "C": "CHRNA4 geni nöral nikotinik asetilkolin reseptörünün bir alt birimini kodlar. Mutasyonu otozomal dominant geçen nokturnal frontal lob epilepsisine yol açar ve nöbetler uykuda ortaya çıkar. Dravet sendromunun ana geni değildir, bu iki epilepsi farklı kanal sistemlerine bağlıdır.",
+            "D": "KCNQ2 geni voltaj kapılı potasyum kanalını kodlar ve KCNQ3 ile birlikte benign ailesel neonatal nöbetlerle ilişkilidir. Bu tablo iyi seyirlidir ve gelişim geriliği beklenmez. Dravet sendromunda öne çıkan kanal potasyum değil sodyum kanalıdır.",
+            "E": "HCN1 geni, SCN1B ve GABRG2 ile birlikte Dravet sendromunda yalnız nadiren mutasyonlu bulunan genlerdendir. Bu genler küçük bir olgu grubunu açıklar. Olguların yüzde doksanından fazlasında sorumlu olan gen ise voltaj kapılı sodyum kanalını kodlayan SCN1A'dır."
           },
           "ses_cozum": "Dravet sendromunda en sık olanı es se en bir a mutasyonudur ve olguların yüzde doksanından fazlasında bulunur. Pe ce de ha on dokuz de ilişkilidir ama hücre adezyonu genidir ve daha az olguyu açıklar."
         },
@@ -274,13 +274,13 @@
             "E": "SCA8"
           },
           "dogru": "E",
-          "cozum": "SCA8'de CTG tekrar artışı vardır; SCA1, 3, 6 ve 17 CAG tekrarıyla oluşan poliglutamin hastalıklarıdır.",
+          "cozum": "SCA8'de ataksin sekiz geninde CTG tekrar artışı vardır. SCA1, SCA3, SCA6 ve SCA17 ise CAG tekrarıyla oluşur; CAG glutamin kodladığı için bu tiplere poliglutamin hastalıkları denir. Klinikte SCA8 horizontal nistagmus, spastisite ve azalmış vibrasyon duyusuyla tanınır. Akılda tutmak için CTG tekrarı SCA8'i, intronda pentanükleotid tekrarı ise SCA10'u gösterir.",
           "siklar": {
-            "A": "SCA1 ataksin bir geninde CAG tekrar artışıyla oluşur ve poliglutamin hastalığıdır; CTG tekrarı taşıyan tip değildir.",
-            "B": "SCA3, yani Machado-Joseph hastalığı, ataksin üç geninde CAG tekrarıyla gelişir; poliglutamin grubundadır, CTG tekrarı yoktur.",
-            "C": "SCA6 CACNA1A geninde CAG tekrar artışıyla oluşur ve geç dekatlarda başlar; tekrar türü CTG değildir.",
-            "D": "SCA17 TBP geninde CAG tekrarıyla oluşur ve Huntington köresine benzeyen tek tiptir; CTG tekrarıyla ilişkili değildir.",
-            "E": "SCA8 ataksin sekiz geninde CTG tekrar artışıyla oluşur; horizontal nistagmus, spastisite ve azalmış vibrasyon duyusu yapar."
+            "A": "SCA1, ataksin bir geninde CAG tekrar artışıyla oluşan bir spinoserebellar ataksidir. CAG üçlüsü glutamin kodladığından uzayan tekrar proteinde poliglutamin dizisi oluşturur. Bu nedenle SCA1 poliglutamin hastalıkları grubundadır ve CTG tekrarı taşıyan tip değildir.",
+            "B": "SCA3, Machado-Joseph hastalığı adıyla da bilinir ve ataksin üç geninde CAG tekrar artışıyla gelişir. Poliglutamin grubunda yer alır ve spastisite, polinöropati gibi bulgularla seyreder. Tekrar türü CAG olduğu için CTG tekrarı soran bu soruda doğru cevap değildir.",
+            "C": "SCA6, kalsiyum kanalı alt birimini kodlayan CACNA1A geninde CAG tekrar artışıyla oluşur. Geç dekatlarda başlar ve dizartri, nistagmus gibi bulgular verir. En yaygın dört SCA tipinden biridir ama tekrar türü CTG değil, poliglutamin oluşturan CAG'dir.",
+            "D": "SCA17, TBP geninde CAG tekrar artışıyla oluşan poliglutamin hastalığıdır. Huntington köresine benzeyen tek SCA tipidir ve demans eşlik edebilir. Bu soruda aranan CTG tekrarı olduğu için SCA17 doğru seçenek değildir.",
+            "E": "SCA8, ataksin sekiz geninde CTG tekrar artışıyla oluşur ve bu yönüyle CAG tekrarlı poliglutamin tiplerinden ayrılır. Klinikte horizontal nistagmus, spastisite ve azalmış vibrasyon duyusu görülür. Tekrar türünü soran sorularda SCA8 CTG ile, SCA10 ise pentanükleotid tekrarıyla akılda tutulur."
           },
           "ses_cozum": "Ce te ge tekrarı taşıyan spinoserebellar ataksi tipi es si e sekizdir. Bir, üç, altı ve on yedinci tipler ce a ge tekrarıyla oluşan poliglutamin hastalıklarıdır."
         },
@@ -296,13 +296,13 @@
             "E": "SCA12"
           },
           "dogru": "B",
-          "cozum": "İntronda pentanükleotid tekrarı ve serebellar bulgulara eklenen nöbet SCA10'u gösterir; Friedreich'teki intron tekrarı GAA'dır.",
+          "cozum": "İntron dokuzda pentanükleotid tekrar artışı, dördüncü dekatta başlangıç ve serebellar ataksiye eklenen nöbetler SCA10'u gösterir. Diğer SCA tiplerinin çoğu üçlü CAG tekrarıyla oluşur. Friedreich ataksisinde de tekrar intronda bulunur, ancak bu tekrar GAA üçlüsüdür ve hastalık resesif geçip genellikle yirmi yaştan önce başlar. Beşli tekrar ve nöbet birlikteliği SCA10'un ayırıcı ipucudur.",
           "siklar": {
-            "A": "SCA2 ataksin iki geninde CAG tekrarıyla oluşur; tremor, miyoklonus ve sakkadik yavaşlama yapar, pentanükleotid tekrarı taşımaz.",
-            "B": "SCA10 intron dokuzda pentanükleotid tekrar artışıyla oluşur, dördüncü dekatta başlar ve serebellar bulgulara nöbet ekler; tablo tam uyar.",
-            "C": "SCA7 CAG tekrarıyla oluşur; optik atrofi ve pigmenter retinopati gibi göz bulgularıyla anılır, nöbet ve beşli tekrar onun özelliği değildir.",
-            "D": "Friedreich ataksisi de intronda tekrar taşır ama bu tekrar GAA üçlüsüdür ve hastalık otozomal resesiftir; genellikle yirmi yaştan önce başlar.",
-            "E": "SCA12 PPP2R2B geninde CAG tekrarıyla oluşur; baş ve ellerde tremor ile demans yapar, nöbet ve pentanükleotid tekrarı beklenmez."
+            "A": "SCA2, ataksin iki geninde CAG tekrar artışıyla oluşan bir spinoserebellar ataksidir. Tremor, miyoklonus ve yavaş sakkadik göz hareketleri yapar; sakkadik yavaşlama onu SCA1'den ayırır. Pentanükleotid tekrarı taşımaz ve nöbet beklenen bulgusu değildir.",
+            "B": "SCA10, intron dokuzda pentanükleotid, yani beşli nükleotid tekrar artışıyla oluşur. Genellikle dördüncü dekatta başlar ve serebellar ataksiye nöbetler eklenir. Kırk yaşında başlangıç, ataksiyle nöbet birlikteliği ve intronda beşli tekrar bu tabloyu bütünüyle karşılar.",
+            "C": "SCA7, CAG tekrar artışıyla oluşan bir poliglutamin hastalığıdır. Ataksiye optik atrofi ve pigmenter retinopati gibi göz bulguları eşlik eder ve görme kaybı öne çıkar. Nöbet ve intronda beşli tekrar bu tipin özelliği değildir.",
+            "D": "Friedreich ataksisinde de intronda tekrar artışı vardır, ancak bu tekrar GAA üçlüsüdür. Hastalık otozomal resesif geçer ve genellikle yirmi yaştan önce başlar. Bu nedenle kırk yaşında başlayan, pentanükleotid tekrarlı ve nöbetli bir ataksi tablosuna uymaz.",
+            "E": "SCA12, PPP2R2B geninde CAG tekrar artışıyla oluşur. Baş ve ellerde tremor ile ilerleyen dönemde demans yapar. Tekrar türü üçlü CAG olduğundan pentanükleotid tekrarına uymaz ve nöbet de bu tipin beklenen bulgusu değildir."
           },
           "ses_cozum": "İntronda beşli tekrar ve serebellar bulgulara eklenen nöbet es si e onu gösterir. Friedreich ataksisi de intronda tekrar taşır ama bu ge a a üçlüsüdür ve kalıtım resesiftir."
         },
@@ -318,13 +318,13 @@
             "E": "Friedreich ataksisi"
           },
           "dogru": "D",
-          "cozum": "Bir yaştan önce başlayan, uzun ve yarım vücudu tutan nöbetler ile sonradan gelişim geriliği Dravet sendromunu gösterir.",
+          "cozum": "Dravet sendromu bebeklik ya da erken çocukluk döneminde başlayan şiddetli miyoklonik epilepsidir. Nöbetler bir yaşından önce başlar, uzun sürer ve vücudun yarısını tutar. Çocuk başlangıçta normal gelişir, nöbetler arttıkça gelişimi geriler. Olguların yüzde doksanından fazlasında SCN1A mutasyonu bulunur; iyi seyirli neonatal nöbetler ise KCNQ2 ve KCNQ3 ile ilişkilidir.",
           "siklar": {
-            "A": "Benign ailesel neonatal nöbet KCNQ2 ve KCNQ3 genleriyle ilişkili, iyi seyirli bir tablodur; gelişim geriliğiyle giden ağır bir epilepsi beklenmez.",
-            "B": "Ring 20 sendromunda uzamış yüksek voltajlı yavaş dalga ve dirençli epilepsi vardır; tanım bir halka kromozoma dayanır, verilen klinik kalıp değildir.",
-            "C": "Nokturnal frontal lob epilepsisi CHRNA4 mutasyonuyla otozomal dominant geçer; vücudun yarısını tutan uzun bebeklik nöbetleriyle tanınmaz.",
-            "D": "Dravet sendromunda nöbetler bir yaşından önce başlar, uzundur ve vücudun yarısını etkiler; çocuk önce normal gelişir, sonra yaşıtlarının gerisinde kalır.",
-            "E": "Friedreich ataksisi genellikle yirmi yaştan önce başlayan, ilerleyici ataksi ve derin duyu kaybıyla giden resesif bir hastalıktır; bebeklik epilepsisi değildir."
+            "A": "Benign ailesel neonatal nöbet, potasyum kanalı genleri KCNQ2 ve KCNQ3 ile ilişkili bir tablodur. Adından da anlaşılacağı gibi iyi seyirlidir ve yenidoğan döneminde ortaya çıkar. Nöbetlerle birlikte gelişim geriliği yapan ağır bir bebeklik epilepsisi beklenmez.",
+            "B": "Ring 20 sendromu, yirminci kromozomun halka oluşturduğu bir kromozom anomalisidir. Taşıyıcılarda uzamış, yüksek voltajlı yavaş dalga ve tedaviye dirençli epilepsi görülür. Tanım bir kromozom bulgusuna dayanır; vücudun yarısını tutan uzun bebeklik nöbetleri ve sonradan gerileyen gelişim bu tanının kalıbı değildir.",
+            "C": "Nokturnal frontal lob epilepsisi, CHRNA4 mutasyonuyla oluşan ve otozomal dominant geçen bir epilepsidir. Nöbetler adından da anlaşılacağı gibi uykuda ortaya çıkar. Bir yaştan önce başlayan, uzun süren ve vücudun yarısını tutan nöbetlerle tanınmaz.",
+            "D": "Dravet sendromu, bebeklik ya da erken çocuklukta başlayan şiddetli miyoklonik epilepsidir. Nöbetler bir yaşından önce başlar, uzun sürer ve sıklıkla vücudun yarısını etkiler. Çocuk başta normal gelişir, nöbetler arttıkça yaşıtlarının gerisinde kalır; olguların çoğunda SCN1A mutasyonu vardır.",
+            "E": "Friedreich ataksisi otozomal resesif ataksilerin en sık görülenidir ve genellikle yirmi yaştan önce başlar. İlerleyici ataksi ve derin duyu kaybıyla seyreder, intronda GAA tekrarı taşır. Bebeklikte başlayan bir epilepsi sendromu değildir."
           },
           "ses_cozum": "Bir yaştan önce başlayan, uzun ve yarım vücudu tutan nöbetler ile sonradan gelen gelişim geriliği Dravet sendromunu gösterir. Benign ailesel neonatal nöbet ise iyi seyirlidir ve potasyum kanalı genleriyle ilişkilidir."
         },
@@ -340,13 +340,13 @@
             "E": "SCA8"
           },
           "dogru": "A",
-          "cozum": "Huntington köresine benzeyen tek SCA tipi SCA17'dir; demans ve hipogonadotropik hipogonadizm de görülebilir.",
+          "cozum": "Huntington köresine benzeyen tek SCA tipi SCA17'dir. TBP geninde CAG tekrar artışıyla oluşur ve poliglutamin hastalıkları arasında yer alır. Ataksiye demans, ekstrapiramidal bulgular ve hipogonadotropik hipogonadizm eşlik edebilir. SCA1'de de kognitif etkilenme görülebilir, ancak kore benzeri tablo ve hipogonadizm birlikteliği SCA17'yi ayırır.",
           "siklar": {
-            "A": "SCA17 TBP geninde CAG tekrarıyla oluşur; demans, ekstrapiramidal bulgu ve hipogonadotropik hipogonadizm yapar ve Huntington köresine benzeyen tek tiptir.",
-            "B": "SCA3, yani Machado-Joseph hastalığı, spastisite, miks polinöropati ve huzursuz bacakla anılır; Huntington benzeri tablo onun özelliği değildir.",
-            "C": "SCA6 CACNA1A geninde gelişir ve dizartri, nistagmus ile geç başlar; demans ve hipogonadizm beklenen bulguları değildir.",
-            "D": "SCA1 serebellar bulgular ve yüzde ellide kognitif etkilenmeyle gider; Huntington köresine benzeyen tip olarak ayrılmaz.",
-            "E": "SCA8 CTG tekrarlı tiptir ve horizontal nistagmus, spastisite ile azalmış vibrasyon duyusu yapar; bu tabloyla uyuşmaz."
+            "A": "SCA17, TBP geninde CAG tekrar artışıyla oluşan poliglutamin hastalığıdır. Ataksiye demans, ekstrapiramidal bulgular ve hipogonadotropik hipogonadizm eşlik edebilir. Huntington köresine benzeyen tek SCA tipi olması, bu tabloda onu diğerlerinden ayıran temel ipucudur.",
+            "B": "SCA3, yani Machado-Joseph hastalığı, ataksin üç geninde CAG tekrarıyla gelişir. Spastisite, miks polinöropati ve huzursuz bacak gibi bulgularla anılır. Huntington köresine benzeyen tablo ve hipogonadotropik hipogonadizm bu tipin özelliği değildir.",
+            "C": "SCA6, CACNA1A geninde CAG tekrar artışıyla oluşan ve geç dekatlarda başlayan bir ataksidir. Dizartri ve nistagmus gibi daha sınırlı serebellar bulgular verir. Demans ve hipogonadizm ile Huntington benzeri bir tablo beklenmez.",
+            "D": "SCA1, ataksin bir geninde CAG tekrarıyla oluşur ve serebellar bulgulara olguların yaklaşık yarısında kognitif etkilenme eşlik eder. Patolojide Purkinje hücreleri etkilenir. Yine de Huntington köresine benzeyen tip olarak ayrılmaz; bu özellik SCA17'ye aittir.",
+            "E": "SCA8, CAG değil CTG tekrar artışıyla oluşan bir spinoserebellar ataksidir. Horizontal nistagmus, spastisite ve azalmış vibrasyon duyusu yapar. Demans, hipogonadizm ve Huntington benzeri tabloyla uyuşmaz."
           },
           "ses_cozum": "Huntington köresine benzeyen tek spinoserebellar ataksi tipi es si e on yedidir ve hipogonadotropik hipogonadizm yapabilir. Es si e üç ise spastisite ve miks polinöropatiyle ayrılır."
         },
@@ -362,13 +362,13 @@
             "E": "Marinesco-Sjögren sendromu"
           },
           "dogru": "D",
-          "cozum": "Akraba evliliğinde önce OR ataksiler düşünülür; Arts sendromu ise X'e bağlı kalıtılan ataksiler grubundadır.",
+          "cozum": "Akraba evliliği yapan ailede çocuklukta başlayan ilerleyici ataksi önce otozomal resesif ataksileri düşündürür. Friedreich ataksisi, ataksi telenjiektazi, Charlevoix-Saguenay spastik ataksisi ve Marinesco-Sjögren sendromu bu gruptadır. Arts sendromu ise fragil iks tremor ataksi sendromu ve sideroblastik anemili ataksi ile birlikte iks kromozomuna bağlı ataksiler arasında yer alır.",
           "siklar": {
-            "A": "Friedreich ataksisi otozomal resesif ataksilerin en sık görülenidir; akraba evliliğiyle uyumlu bu kalıtım grubunda yer alır.",
-            "B": "Ataksi telenjiektazi ataksi, immün yetmezlik ve kanser riskini birleştiren otozomal resesif bir hastalıktır; bu gruba aittir.",
-            "C": "Charlevoix-Saguenay spastik ataksisi adında da belirtildiği gibi otozomal resesif geçen ataksilerdendir; listede yer alır.",
-            "D": "Arts sendromu iks kromozomuna bağlı kalıtılan ataksilerdendir; fragil iks tremor ataksi sendromu ve sideroblastik anemili ataksiyle aynı gruptadır.",
-            "E": "Marinesco-Sjögren sendromu infantil dönemde başlayan, yavaş ilerleyen ve otozomal resesif geçen bir ataksidir; bu grubun adlarındandır."
+            "A": "Friedreich ataksisi otozomal resesif ataksilerin en sık görülenidir. Anne ve baba taşıyıcı olduğunda çocukta ortaya çıkar, bu yüzden akraba evliliği riski artırır. İntronda GAA tekrarı taşır ve bu kalıtım grubunun tipik üyesidir.",
+            "B": "Ataksi telenjiektazi, ataksiyi immün yetmezlik ve artmış kanser riskiyle birleştiren otozomal resesif bir hastalıktır. Akraba evliliği yapan ailelerde görülme olasılığı artar. Bu nedenle sorulan resesif ataksiler grubuna dahildir.",
+            "C": "Charlevoix-Saguenay spastik ataksisi, adındaki otozomal resesif ifadesinden de anlaşılacağı gibi resesif geçen ataksilerdendir. Ataksiye spastisite eşlik eder. Akraba evliliğiyle uyumlu bu kalıtım grubunda yer alır.",
+            "D": "Arts sendromu iks kromozomuna bağlı kalıtılan ataksilerdendir. Aynı grupta fragil iks tremor ataksi sendromu ve sideroblastik anemili ataksi de bulunur. Akraba evliliğinde öncelikle düşünülen otozomal resesif ataksiler arasında yer almadığı için aranan seçenek budur.",
+            "E": "Marinesco-Sjögren sendromu infantil dönemde başlayan ve yavaş ilerleyen bir ataksidir. Otozomal resesif kalıtılır, bu yüzden akraba evliliği olan ailelerde beklenir. Sorulan kalıtım grubunun üyelerindendir."
           },
           "ses_cozum": "Akraba evliliğinde önce otozomal resesif ataksiler düşünülür; Friedreich, ataksi telenjiektazi, Marinesco Sjögren ve Charlevoix Saguenay bu gruptadır. Arts sendromu ise iks kromozomuna bağlı kalıtılan ataksilerdendir."
         },
@@ -384,13 +384,13 @@
             "E": "Friedreich – kognitif bozulma"
           },
           "dogru": "C",
-          "cozum": "NARP, MERRF ile birlikte mitokondriyal kalıtılan ataksilerdendir; diğer eşleştirmelerin her birinde grup ya da bulgu yanlıştır.",
+          "cozum": "NARP, nöropati, ataksi ve retinitis pigmentozayı birleştiren mitokondriyal bir hastalıktır ve MERRF ile birlikte mitokondriyal kalıtılan ataksilerdendir. Diğer eşleştirmelerde grup ya da bulgu yanlıştır: MERRF mitokondriyal, FXTAS iks kromozomuna bağlıdır. SCA10 pentanükleotid tekrarıyla oluşur, Friedreich ataksisinde ise kognitif işlev korunur.",
           "siklar": {
-            "A": "MERRF mitokondriyal kalıtılan ataksilerdendir ve oksidatif fosforilasyon bozukluğuyla gelişir; iks kromozomuna bağlı gruba girmez.",
-            "B": "FXTAS FMR1 geninde CGG tekrarıyla oluşan, iks kromozomuna bağlı bir ataksidir; mitokondriyal grupta yer almaz.",
-            "C": "NARP nöropati, ataksi ve retinitis pigmentozayı birleştirir ve MERRF ile birlikte mitokondriyal kalıtılan ataksilerdendir; eşleştirme doğrudur.",
-            "D": "SCA10 en sık tipler arasındadır ama intron dokuzda pentanükleotid tekrarıyla oluşur; CAG tekrarı taşımaz.",
-            "E": "Friedreich ataksisinde ilerleyici ataksi ve derin duyu kaybı olur ama kognitif işlevler normaldir; kognitif bozulma eşleştirmesi yanlıştır."
+            "A": "MERRF, miyoklonik epilepsi ve düzensiz kırmızı liflerle giden mitokondriyal bir hastalıktır. Oksidatif fosforilasyon bozukluğuyla gelişir ve anneden geçer. Bu yüzden iks kromozomuna bağlı ataksiler grubuna değil, mitokondriyal kalıtılan ataksilere girer.",
+            "B": "FXTAS, FMR1 geninde CGG tekrar artışıyla oluşan fragil iks tremor ataksi sendromudur. Kalıtımı iks kromozomuna bağlıdır ve Arts sendromuyla aynı gruptadır. Mitokondriyal kalıtılan ataksiler arasında yer almadığı için eşleştirme yanlıştır.",
+            "C": "NARP, nöropati, ataksi ve retinitis pigmentoza bulgularının baş harflerinden oluşan mitokondriyal bir hastalıktır. Bazı ailelerde Leigh sendromuyla birlikte görülebilir. MERRF ile birlikte mitokondriyal kalıtılan ataksiler arasında sayıldığı için eşleştirme doğrudur.",
+            "D": "SCA10 en sık görülen tipler arasında anılır, ancak intron dokuzda pentanükleotid tekrar artışıyla oluşur. CAG tekrarı taşımaz, bu yüzden poliglutamin hastalığı değildir. Ataksiye nöbet eklenmesi de onu diğer tiplerden ayırır.",
+            "E": "Friedreich ataksisinde ilerleyici ataksi ve derin duyu kaybı olur. Bulgular omurilik ve periferik sinir tutulumundan kaynaklanır, kognitif işlevler ise korunur. Bu nedenle Friedreich ile kognitif bozulmayı eşleştirmek yanlıştır."
           },
           "ses_cozum": "Narp, merf ile birlikte mitokondriyal kalıtılan ataksilerdendir. Fragil iks tremor ataksi sendromu iks kromozomuna bağlıdır, es si e on beşli tekrar taşır ve Friedreich ataksisinde kognisyon normaldir."
         }
@@ -644,13 +644,13 @@
             "E": "Alport sendromu"
           },
           "dogru": "D",
-          "cozum": "En sık dört sendromik form Waardenburg, Usher, Pendred ve Alport'tur; GJB2 nonsendromik işitme kaybının genidir.",
+          "cozum": "Herediter işitme kayıplarında en sık görülen dört sendromik form Waardenburg, Usher, Pendred ve Alport sendromlarıdır. Bu formlarda işitme kaybına pigmentasyon, retinitis pigmentoza, guatr ya da nefrit gibi başka bulgular eşlik eder. GJB2 ise konneksin 26'yı kodlar ve başka bulgu olmayan resesif nonsendromik işitme kayıplarının yaklaşık yarısından sorumludur.",
           "siklar": {
-            "A": "Waardenburg sendromu beyaz perçem, heterokromi ve pigmentasyon bozukluğuyla giden, en sık dört sendromik formdan biridir.",
-            "B": "Usher sendromu işitme kaybını retinitis pigmentozayla birleştirir ve en sık dört sendromik form arasındadır.",
-            "C": "Pendred sendromu konjenital işitme kaybı ve guatrla giden resesif sendromdur; en sık dört sendromik formdandır.",
-            "D": "GJB2 ilişkili işitme kaybı başka bulgu eşlik etmeyen nonsendromik gruptadır; bu nedenle sendromik listede yer almaz.",
-            "E": "Alport sendromu kalıtsal nefrit ve göz bulgusuyla giden, iks kromozomuna bağlı sendromik bir formdur ve listede yer alır."
+            "A": "Waardenburg sendromu beyaz perçem, heterokromi ve telekantus gibi pigmentasyon ve yüz bulgularıyla giden sendromik bir işitme kaybıdır. Tip birde PAX3, tip ikide MITF genleri sorumludur. Herediter işitme kayıplarında en sık görülen dört sendromik formdan biridir.",
+            "B": "Usher sendromu konjenital sensörinöral işitme kaybını retinitis pigmentozayla birleştirir. Otozomal resesif geçer ve hem işitme hem görme kaybının en sık nedenidir. En sık görülen dört sendromik form arasında yer alır.",
+            "C": "Pendred sendromu konjenital işitme kaybı ile guatrın birlikte görüldüğü resesif bir sendromdur. Sorumlu gen pendrin proteinini kodlayan SLC26A4'tür. Herediter işitme kayıplarının en sık dört sendromik formundan biridir.",
+            "D": "GJB2 geni konneksin 26'yı kodlar ve otozomal resesif nonsendromik işitme kayıplarının yaklaşık yarısından sorumludur. Nonsendromik kayıpta işitme kaybına başka organ bulgusu eşlik etmez. Bu yüzden GJB2 ilişkili işitme kaybı sendromik formlar listesinde yer almaz.",
+            "E": "Alport sendromu kalıtsal nefrit, işitme bozukluğu ve göz bulgularıyla giden sendromik bir formdur. Çoğunlukla iks kromozomuna bağlı kalıtılır ve COL4A5 geniyle ilişkilidir. Herediter işitme kayıplarında en sık dört sendromik formdan biridir."
           },
           "ses_cozum": "En sık dört sendromik form Waardenburg, Usher, Pendred ve Alport sendromlarıdır. Ge je be iki ise başka bulgu eşlik etmeyen nonsendromik işitme kaybının en sık genidir."
         },
@@ -666,13 +666,13 @@
             "E": "Multifaktöriyel kalıtılır"
           },
           "dogru": "B",
-          "cozum": "NF1, NF1 genindeki mutasyonla oluşan otozomal dominant tek gen hastalığıdır; penetrans tam, ekspresivite değişkendir.",
+          "cozum": "NF1, on yedinci kromozomda yer alan tümör baskılayıcı NF1 genindeki mutasyonla oluşan otozomal dominant tek gen hastalığıdır. Penetransı tamdır, yani mutasyonu taşıyan herkes etkilenir. Ekspresivite ise değişkendir; aynı ailedeki bireylerde bulguların ağırlığı farklı olabilir. Fakomatozlar içinde iks kromozomuna bağlı geçen örnek inkontinensiya pigmentidir.",
           "siklar": {
-            "A": "Otozomal resesif kalıtımda anne baba sağlıklı taşıyıcıdır; NF1 ise olguların yarısında aile öyküsü olan dominant bir hastalıktır.",
-            "B": "NF1 otozomal dominant kalıtılan tek gen hastalığıdır; tam penetranslıdır ama aynı ailede bile ekspresivite değişkendir.",
-            "C": "İks kromozomuna bağlı kalıtım fakomatozlardan inkontinensiya pigmentiye uyar; NF1 geni ise on yedinci kromozomda yer alır.",
-            "D": "Mitokondriyal kalıtım anneden geçen ve oksidatif fosforilasyonu bozan hastalıklara aittir; NF1 böyle bir hastalık değildir.",
-            "E": "Multifaktöriyel kalıtım epilepsilerin yarısında görülür; NF1 tek gen mutasyonuyla oluştuğu için bu gruba girmez."
+            "A": "Otozomal resesif kalıtımda hastalık iki mutant alel gerektirir ve anne baba genellikle sağlıklı taşıyıcıdır. NF1 ise tek alelin bozulmasıyla ortaya çıkar ve olguların yaklaşık yarısında aile öyküsü bulunur. Bu nedenle resesif kalıtım NF1'e uymaz.",
+            "B": "NF1, on yedinci kromozomdaki tümör baskılayıcı NF1 genindeki mutasyonla oluşan otozomal dominant bir tek gen hastalığıdır. Penetrans tamdır, yani mutasyonu taşıyan herkes etkilenir. Ancak aynı ailede bile bulguların ağırlığı, yani ekspresivite, kişiden kişiye değişir.",
+            "C": "İks kromozomuna bağlı kalıtım fakomatozlar içinde inkontinensiya pigmentiye uyar. NF1 geni ise on yedinci kromozomun uzun kolunda yer alan otozomal bir gendir. Gen yerleşimi otozomal olduğu için iks kromozomuna bağlı kalıtım söz konusu değildir.",
+            "D": "Mitokondriyal kalıtım yalnız anneden geçen ve oksidatif fosforilasyonu bozan hastalıklara aittir; MERRF, MELAS ve MIDD bu gruba örnektir. NF1 ise çekirdekteki bir genin mutasyonuyla oluşur. Bu yüzden mitokondriyal kalıtım bu hastalık için doğru değildir.",
+            "E": "Multifaktöriyel kalıtımda birden çok gen ile çevresel etkenler birlikte rol oynar; epilepsilerin yaklaşık yarısı bu yolla kalıtılır. NF1 ise tek bir gendeki mutasyonla ortaya çıkan Mendel tipi bir hastalıktır. Bu nedenle multifaktöriyel gruba girmez."
           },
           "ses_cozum": "Nörofibromatozis tip bir otozomal dominant kalıtılan tek gen hastalığıdır ve olguların yarısında ailede benzer öykü bulunur. Penetrans tamdır ama aynı ailenin bireylerinde bile ekspresivite değişkendir."
         },
@@ -688,13 +688,13 @@
             "E": "Tuberin"
           },
           "dogru": "E",
-          "cozum": "TSC1 hamartin, TSC2 tuberin proteinini kodlar; her iki gendeki mutasyonlar mTOR aktivitesini bozar.",
+          "cozum": "Tüberosklerozda iki gen sorumludur: TSC1 hamartin, TSC2 ise tuberin proteinini kodlar. Her iki gendeki mutasyonlar mTOR aktivitesinin düzenlenmesini bozar. TSC2 mutasyonları sporadik olgularda daha sık görülür ve daha ağır klinik yapar. Karıştırılan proteinler ise merlin (NF2), nörofibromin (NF1) ve konneksin 26'dır (GJB2).",
           "siklar": {
-            "A": "Hamartin TSC1 geninin ürünüdür; TSC2 ile karıştırılması en sık hatadır, iki gen farklı proteinleri kodlar.",
-            "B": "Merlin, NF2 geninin kodladığı proteindir ve schwannom gelişimiyle ilişkilidir; tüberoskleroz genleriyle bir ilgisi bulunmaz.",
-            "C": "Nörofibromin, NF1 geninin kodladığı tümör baskılayıcı bir proteindir; tüberoskleroz genlerinden herhangi birinin ürünü değildir.",
-            "D": "Konneksin 26 GJB2 geninin ürünüdür ve gap junction kanallarının oluşumunda görev alır; işitme kaybıyla ilişkilidir.",
-            "E": "Tuberin TSC2 geninin kodladığı proteindir; TSC2 mutasyonları sıklıkla sporadik olgularda görülür ve daha ağır klinik yapar."
+            "A": "Hamartin, TSC1 geninin kodladığı proteindir. Tuberin ile birlikte çalışarak mTOR aktivitesini baskılar. TSC1 ile TSC2'nin ürünlerinin karıştırılması en sık hatadır; TSC2'nin ürünü hamartin değil tuberindir.",
+            "B": "Merlin, yirmi ikinci kromozomdaki NF2 geninin kodladığı proteindir. Mutasyonu nörofibromatozis tip ikide schwannom gelişimiyle ilişkilidir. Tüberoskleroz genlerinin ürünü değildir; bu nedenle TSC2'nin proteini olarak yanlıştır.",
+            "C": "Nörofibromin, on yedinci kromozomdaki NF1 geninin kodladığı tümör baskılayıcı proteindir. Eksikliği nörofibromatozis tip birde nörofibrom ve cafe-au-lait lekesi gelişimine yol açar. Tüberoskleroz genlerinin ürünü olmadığı için bu soruda yanlıştır.",
+            "D": "Konneksin 26, GJB2 geninin ürünüdür ve iç kulakta gap junction kanallarının oluşumunda görev alır. Mutasyonları resesif nonsendromik işitme kaybına yol açar. Tüberosklerozla bir ilgisi yoktur.",
+            "E": "Tuberin, TSC2 geninin kodladığı proteindir ve hamartinle birlikte mTOR aktivitesini düzenler. Mutasyonda bu baskılayıcı etki ortadan kalkar ve hamartomlar gelişir. TSC2 mutasyonları sıklıkla sporadik olgularda görülür ve TSC1'e göre daha ağır klinik tablo yapar."
           },
           "ses_cozum": "Te es ce iki geni tuberini, te es ce bir geni hamartini kodlar ve ikisi de em tor aktivitesini bozar. Merlin ise nörofibromatozis tip ikinin proteinidir."
         },
@@ -710,13 +710,13 @@
             "E": "Perrault sendromu"
           },
           "dogru": "C",
-          "cozum": "İşitme kaybıyla retinitis pigmentoza birlikteliği, OR geçişli Usher sendromunu gösterir; en sık neden odur.",
+          "cozum": "Konjenital iki taraflı sensörinöral işitme kaybı ile retinitis pigmentozanın birlikteliği Usher sendromunu gösterir. Usher otozomal resesif geçer; akraba evliliği bu geçişi destekler. İşitme ve görme kaybının birlikte görüldüğü durumların en sık nedenidir. Ayırıcı ipucu eşlik eden bulgudur: guatr Pendred'i, nefrit Alport'u, beyaz perçem ve heterokromi Waardenburg'u düşündürür.",
           "siklar": {
-            "A": "Pendred sendromunda konjenital işitme kaybına guatr eşlik eder; göz bulgusu olan retinitis pigmentoza beklenmez.",
-            "B": "Alport sendromu iks kromozomuna bağlıdır; işitme bozukluğuna kalıtsal nefrit ve oküler değişiklik eşlik eder, retinitis pigmentoza öne çıkmaz.",
-            "C": "Usher sendromu konjenital iki taraflı sensörinöral işitme kaybı ve retinitis pigmentozayla giden resesif sendromdur; işitme ve görme kaybının en sık nedenidir.",
-            "D": "Waardenburg sendromu dominant geçer ve beyaz perçem, heterokromi ile pigmentasyon bozukluğu yapar; retinitis pigmentoza onun bulgusu değildir.",
-            "E": "Perrault sendromu sağırlığa ptozis ve 46,XX saf gonadal disgenezi ekler; retinitis pigmentozayla birlikte anılan bir sendrom değildir."
+            "A": "Pendred sendromu konjenital sensörinöral işitme kaybı ile guatrın birlikte görüldüğü resesif bir sendromdur. Sorumlu gen pendrin proteinini kodlayan SLC26A4'tür. Tabloda tiroit bulgusu öne çıkar; retinitis pigmentoza gibi bir göz bulgusu beklenmez.",
+            "B": "Alport sendromu çoğunlukla iks kromozomuna bağlı geçer ve COL4A5 geniyle ilişkilidir. İşitme bozukluğuna kalıtsal nefrit ve oküler değişiklikler eşlik eder. Böbrek tutulumu tablonun merkezindedir ve retinitis pigmentoza öne çıkan bulgusu değildir.",
+            "C": "Usher sendromu konjenital, iki taraflı sensörinöral işitme kaybı ile retinitis pigmentozanın birlikte görüldüğü otozomal resesif bir sendromdur. Akraba evliliği resesif geçişi destekler. İşitme ve görme kaybının birlikte görüldüğü durumların en sık nedenidir.",
+            "D": "Waardenburg sendromu genellikle dominant geçer ve beyaz perçem, heterokromi, telekantus gibi pigmentasyon ve yüz bulguları yapar. Tip birde PAX3, tip ikide MITF genleri sorumludur. Retinitis pigmentoza bu sendromun bulgusu değildir.",
+            "E": "Perrault sendromunda sağırlığa ptozis ve kadınlarda 46,XX saf gonadal disgenezi eşlik eder. Tabloyu üreme sistemi bulguları belirler. Retinitis pigmentozayla birlikte anılan bir sendrom olmadığı için bu olguya uymaz."
           },
           "ses_cozum": "İşitme ve görme kaybı birlikteyse en sık neden Usher sendromudur ve bu sendrom resesif geçer. Pendred sendromu ise konjenital işitme kaybına retinitis pigmentoza değil, guatr ekler."
         },
@@ -732,13 +732,13 @@
             "E": "KCNQ1"
           },
           "dogru": "A",
-          "cozum": "Nefrit, işitme bozukluğu ve göz bulgusu Alport sendromunu gösterir; X'e bağlı formda olguların %80'inde COL4A5 mutasyonu vardır.",
+          "cozum": "Kalıtsal nefrit, işitme bozukluğu ve göz bulgularının birlikteliği Alport sendromunu gösterir. Erkek hastada ve annenin erkek kardeşinde görülmesi iks kromozomuna bağlı kalıtımı düşündürür. Bu formda olguların yaklaşık yüzde sekseninde tip dört kollajen geni COL4A5 mutasyonludur. Guatrlı işitme kaybı SLC26A4'ü, uzun QT'li sağırlık KCNQ1'i akla getirmelidir.",
           "siklar": {
-            "A": "COL4A5 tip dört kollajen genidir; Alport sendromu olgularının yüzde sekseninde mutasyonludur ve iks kromozomuna bağlı kalıtımla uyumludur.",
-            "B": "GJB2 konneksin 26'yı kodlar ve başka bulgu olmayan resesif nonsendromik işitme kaybının genidir; nefrit açıklamaz.",
-            "C": "SLC26A4 pendrin proteinini kodlar ve Pendred sendromunda işitme kaybı ile guatr yapar; böbrek tutulumu beklenmez.",
-            "D": "STK11 Peutz-Jeghers sendromunun tümör baskılayıcı genidir; hamartomatöz polip ve pigmentasyon yapar, işitme kaybı yapmaz.",
-            "E": "KCNQ1 Jervell ve Lange-Nielsen sendromunda uzun QT ile derin işitme kaybına yol açar; nefrit bu tabloya ait değildir."
+            "A": "COL4A5, tip dört kollajenin bir zincirini kodlayan ve iks kromozomunda yer alan gendir. Bu kollajen böbrek, iç kulak ve gözdeki bazal membranların yapısında bulunur. Alport sendromu olgularının yaklaşık yüzde sekseninde mutasyonludur ve dayıda görülen böbrek yetmezliği iks kromozomuna bağlı kalıtımla uyumludur.",
+            "B": "GJB2 geni konneksin 26'yı kodlar ve iç kulakta gap junction kanalları oluşturur. Mutasyonu başka bulgu eşlik etmeyen resesif nonsendromik işitme kaybına yol açar. Böbrek ya da göz tutulumu yapmadığından nefritli bu tabloyu açıklamaz.",
+            "C": "SLC26A4 geni pendrin proteinini kodlar ve Pendred sendromundan sorumludur. Bu sendromda konjenital işitme kaybına guatr eşlik eder. Böbrek tutulumu ve kalıtsal nefrit beklenmediği için bu olguya uymaz.",
+            "D": "STK11, Peutz-Jeghers sendromundan sorumlu tümör baskılayıcı gendir. Mutasyonu gastrointestinal hamartomatöz polipler ve dudaklarda pigmentasyon yapar. İşitme kaybı ya da nefritle ilişkili değildir.",
+            "E": "KCNQ1 geni potasyum kanalını kodlar ve mutasyonu Jervell ve Lange-Nielsen sendromuna yol açar. Bu sendromda derin işitme kaybına uzun QT eşlik eder. Kalıtsal nefrit bu tabloya ait değildir."
           },
           "ses_cozum": "Nefrit, işitme bozukluğu ve göz bulgusu Alport sendromunu gösterir ve olguların yüzde sekseninde ce o el dört a beş mutasyonu vardır. Ka ce en ku bir ise uzun ku te ile sağırlık yapar."
         },
@@ -754,13 +754,13 @@
             "E": "35delG"
           },
           "dogru": "D",
-          "cozum": "Maternal kalıtılmış diyabet ve sağırlıkta, MELAS'ta olduğu gibi, en sık mutasyon A3243G'dir.",
+          "cozum": "Maternal kalıtılmış diyabet ve sağırlık mitokondriyal bir hastalıktır ve anneden geçer. En sık görülen mutasyon, lösin taşıyan transfer RNA genindeki A3243G'dir; aynı mutasyon MELAS'ta da en sık değişikliktir. A8344G, T8356C ve G8363A ise lizin transfer RNA genindeki MERRF mutasyonlarıdır. 35delG ise çekirdekteki GJB2 geninin mutasyonudur.",
           "siklar": {
-            "A": "A8344G MERRF'te lizin taşıyan transfer RNA genindeki en bilinen mutasyondur; diyabet ve sağırlık tablosunun en sık mutasyonu değildir.",
-            "B": "T8356C de MERRF'te lizin transfer RNA genindeki üç mutasyondan biridir; MIDD için beklenen değişiklik değildir.",
-            "C": "G8363A, MERRF'teki lizin taşıyan transfer RNA mutasyonlarındandır; miyoklonik epilepsi tablosuna aittir, diyabetli sağırlığa değil.",
-            "D": "A3243G lösin taşıyan transfer RNA genindeki mutasyondur; MELAS ve maternal kalıtılmış diyabet ve sağırlıkta en sık görülen değişikliktir.",
-            "E": "35delG mitokondriyal değil, GJB2 genindeki en sık nükleer mutasyondur; resesif nonsendromik işitme kaybında görülür, anneden geçen diyabetli sağırlıkta değil."
+            "A": "A8344G, lizin taşıyan transfer RNA genindeki mitokondriyal bir mutasyondur. MERRF, yani miyoklonik epilepsi ve düzensiz kırmızı lifler tablosunun en bilinen mutasyonudur. Maternal kalıtılmış diyabet ve sağırlıkta en sık görülen değişiklik değildir.",
+            "B": "T8356C, MERRF'te lizin taşıyan transfer RNA geninde bulunan mutasyonlardan biridir. Miyoklonik epilepsi ve kas bulgularıyla giden bu tabloya aittir. Diyabet ve sağırlık birlikteliğinde beklenen mutasyon değildir.",
+            "C": "G8363A da MERRF'te lizin taşıyan transfer RNA genindeki mutasyonlardandır. Bu üç lizin mutasyonu miyoklonik epilepsi tablosunu oluşturur. Anneden geçen diyabetli sağırlığın en sık mutasyonu lösin transfer RNA'sındaki A3243G'dir.",
+            "D": "A3243G, lösin taşıyan transfer RNA genindeki mitokondriyal mutasyondur. Hem MELAS'ta hem de maternal kalıtılmış diyabet ve sağırlıkta en sık görülen değişikliktir. Anneden geçen kalıtım ve diyabetle sensörinöral işitme kaybının birlikteliği bu mutasyonu düşündürür.",
+            "E": "35delG mitokondriyal değil, çekirdekteki GJB2 geninde bulunan en sık mutasyondur. GJB2 mutasyonu olan olguların yüzde altmış ile yetmişinde saptanır ve resesif nonsendromik işitme kaybı yapar. Anneden geçen diyabetli sağırlıkla ilişkili değildir."
           },
           "ses_cozum": "Maternal kalıtılmış diyabet ve sağırlıkta en sık mutasyon a üç bin iki yüz kırk üç gedir, melasta da aynıdır. A sekiz bin üç yüz kırk dört ge ise merfin mutasyonudur."
         },
@@ -776,13 +776,13 @@
             "E": "%2"
           },
           "dogru": "A",
-          "cozum": "İşitme kayıplı çocukta GJB2 ve GJB6 mutasyonu negatifse tekrarlama riski %14 olarak verilir.",
+          "cozum": "Aile öyküsü negatif ama işitme kayıplı çocuğu olan ailede sonraki çocuk için genel risk yüzde on sekizdir. Çocukta GJB2 ve GJB6 mutasyonları negatif bulunursa bu risk yüzde on dörde iner. Akraba evliliğinde risk yüzde yirmi beş, ebeveynlerde GJB2 mutasyonu pozitifse yüzde yüzdür. Yüzde elli ise GJB2'nin resesif nonsendromik kayıplardaki payıdır.",
           "siklar": {
-            "A": "Yüzde on dört, işitme kayıplı çocukta GJB2 ve GJB6 mutasyonları negatif bulunduğunda sonraki çocuk için verilen tekrarlama riskidir.",
-            "B": "Yüzde yirmi beş risk akraba evliliği söz konusu olduğunda verilir; bu ailede akrabalıktan söz edilmemektedir.",
-            "C": "Yüzde elli, resesif nonsendromik işitme kayıplarında GJB2 mutasyonlarının payıdır; tekrarlama riski olarak kullanılan bir oran değildir.",
-            "D": "Yüzde on sekiz, aile öyküsü negatif ama işitme kayıplı çocuğu olan ailede genel risk olarak verilir; GJB2 ve GJB6 negatifliği bu oranı düşürür.",
-            "E": "Yüzde iki, iks kromozomuna bağlı ve mitokondriyal nonsendromik formların payıdır; tekrarlama riskiyle ilgisi yoktur."
+            "A": "Yüzde on dört, işitme kayıplı çocukta GJB2 ve GJB6 mutasyonlarının negatif bulunduğu durumda sonraki çocuk için verilen tekrarlama riskidir. Bu iki gende mutasyon olmaması resesif GJB2 kaynaklı nedeni büyük ölçüde dışlar. Bu yüzden genel yüzde on sekizlik risk bir miktar azalır.",
+            "B": "Yüzde yirmi beş, resesif kalıtılan bir hastalıkta iki taşıyıcı ebeveynin her gebeliği için geçerli olan klasik orandır. İşitme kaybı danışmanlığında akraba evliliği olan ailelerde verilir. Bu ailede akrabalıktan söz edilmediği ve genetik test negatif olduğu için uygun değildir.",
+            "C": "Yüzde elli, otozomal resesif nonsendromik işitme kayıplarında GJB2 mutasyonlarının payını gösterir. Bir nedenin sıklığını anlatır, bir aileye verilen tekrarlama riski değildir. Bu soruda kullanılması oranların karıştırılması anlamına gelir.",
+            "D": "Yüzde on sekiz, aile öyküsü olmayan ama işitme kayıplı bir çocuğu bulunan ailede sonraki çocuk için verilen genel risktir. Bu soruda ek olarak GJB2 ve GJB6 mutasyonlarının negatif olduğu bilinmektedir. Bu bilgi riski azaltır ve yüzde on dörde indirir.",
+            "E": "Yüzde iki, nonsendromik işitme kayıplarında iks kromozomuna bağlı ve mitokondriyal formların payını anlatan bir sıklıktır. Kalıtım biçimlerinin dağılımıyla ilgilidir. Bir ailedeki sonraki çocuk için verilen tekrarlama riskiyle ilgisi yoktur."
           },
           "ses_cozum": "Çocukta ge je be iki ve ge je be altı negatifse tekrarlama riski yüzde on dörttür. Yüzde on sekiz genetik inceleme yapılmadan, öyküsü negatif ailede verilen orandır."
         },
@@ -798,13 +798,13 @@
             "E": "X'e bağlı kalıtılır"
           },
           "dogru": "B",
-          "cozum": "Peutz-Jeghers OD kalıtılır; %90'dan fazlasında germline STK11 mutasyonu vardır ve %25'i de novodur, bu yüzden öykü olmayabilir.",
+          "cozum": "Gastrointestinal hamartomatöz polipler ve dudak pigmentasyonu Peutz-Jeghers sendromunu gösterir. Sendrom otozomal dominant geçer ve tümör baskılayıcı STK11 genindeki mutasyonla oluşur. Olguların yüzde doksanından fazlasında germline STK11 mutasyonu bulunur. Yaklaşık yüzde yirmi beşi de novo olduğu için aile öyküsünün olmaması tanıyı dışlamaz.",
           "siklar": {
-            "A": "Peutz-Jeghers otozomal dominant geçer ve sorumlu geni STK11'dir; TSC2 ise tüberoskleroz sendromunun tuberin genidir.",
-            "B": "Peutz-Jeghers olgularının yüzde yirmi beşinde mutasyon de novo ortaya çıkar; ailede öykü olmaması bu nedenle tanıyı dışlamaz.",
-            "C": "Germline STK11 mutasyonu olguların yüzde doksanından fazlasında bulunur; olguların azında değil, büyük çoğunluğunda vardır.",
-            "D": "NF1 cafe-au-lait lekesi ve nörofibromla giden nörofibromatozis tip birin genidir; hamartomatöz polip tablosunu açıklamaz.",
-            "E": "Peutz-Jeghers otozomal dominant bir sendromdur; fakomatozlar arasında iks kromozomuna bağlı geçen tek örnek inkontinensiya pigmentidir."
+            "A": "Peutz-Jeghers sendromu otozomal resesif değil, otozomal dominant geçer. Sorumlu gen tümör baskılayıcı STK11'dir. TSC2 ise tüberoskleroz sendromunda tuberin proteinini kodlayan gendir; bu nedenle hem kalıtım hem gen yanlıştır.",
+            "B": "Peutz-Jeghers olgularının yaklaşık yüzde yirmi beşinde STK11 mutasyonu ebeveynden gelmez, de novo ortaya çıkar. Bu yüzden ailede benzer öykü olmaması tanıyı dışlamaz. Hamartomatöz polip ve dudak pigmentasyonu olan öyküsüz hasta bu bilgiyle tam uyumludur.",
+            "C": "Germline STK11 mutasyonu Peutz-Jeghers olgularının yüzde doksanından fazlasında bulunur. Yani mutasyon olguların azında değil, büyük çoğunluğunda saptanır. Bu yüksek oran genetik testin tanıda değerli olduğunu gösterir ve ifadeyi yanlış yapar.",
+            "D": "NF1 geni nörofibromin proteinini kodlar ve nörofibromatozis tip birden sorumludur. Bu hastalık cafe-au-lait lekeleri ve nörofibromlarla tanınır. Gastrointestinal hamartomatöz polip ve dudak pigmentasyonu tablosunu açıklamaz.",
+            "E": "Peutz-Jeghers sendromu otozomal dominant kalıtılır, iks kromozomuna bağlı değildir. Fakomatozlar arasında iks kromozomuna bağlı geçen örnek inkontinensiya pigmentidir. Bu nedenle kalıtım biçimi olarak yanlıştır."
           },
           "ses_cozum": "Peutz Jeghers otozomal dominant geçer, olguların yüzde doksanından fazlasında germline es te ka on bir mutasyonu vardır. Yüzde yirmi beşi de novo olduğu için ailede öykü bulunmayabilir."
         }
