@@ -14,84 +14,108 @@
      "baslik": "Nörodejenerasyon nedir?",
      "ekran": "Nörodejenerasyon, nöronların doğrudan etkilenip nöral işlev kaybıyla sonuçlanan olaylar dizisidir.\n\n- **Rejenerasyon yok:** sinir hücrelerinin rejenerasyon yeteneği olmaması en önemli nedendir\n- **Mutasyon:** nörodejenerasyonun büyük kısmı mutasyonlara bağlı ortaya çıkar\n- **CAG tekrarı:** birçok hastalıkta mutant gende CAG trinükleotid tekrarı artar\n- **Fazla glutamin:** tekrar, hücrede fazla sayıda glutamin oluşturur\n\n> [!IMPORTANT] Fazla glutamin yanlış protein katlanmasına ve toksik kaskadlara yol açar.",
      "ses": [
-      "Nörodejenerasyon, insan beynindeki nöronların doğrudan etkilenip nöral işlev kaybıyla sonuçlanan olaylar dizisidir.",
-      "En önemli nedenlerden biri, sinir hücrelerinin rejenerasyon yeteneğinin olmamasıdır.",
-      "Ölen nöronun yerine yenisi gelmez, bu yüzden kayıp birikerek ilerler.",
-      "Nörodejenerasyonun büyük kısmı mutasyonlara bağlı ortaya çıkar.",
-      "Birçok hastalığın ortak özelliği, mutasyona uğrayan genlerde ce a ge trinükleotid tekrarının artmasıdır.",
-      "Her fazladan ce a ge tekrarı, hücrede fazla sayıda glutamin oluşmasına yol açar.",
-      "Fazla glutamin yanlış protein katlanmasına, hücre içi yerleşim bozukluğuna ve diğer proteinlerle anormal etkileşime neden olur.",
-      "Sonuçta toksik kaskadlar başlar ve nöron işlevini yitirir."
+      "Nörodejenerasyon, insan beynindeki nöronların doğrudan etkilendiği ve nöral işlev kayıplarıyla sonuçlanan olaylar dizisidir.",
+      "Nöronlar sinir sisteminin yapı taşlarıdır ama normalde çoğalmaz ve kendilerini yenileyemezler.",
+      "Bu nedenle sinir hücrelerinin rejenerasyon yeteneğinin olmaması, nörodejenerasyonun en önemli nedenlerinden biridir.",
+      "Hasar gören ya da ölen nöronun yerine yenisi gelmez, kayıp birikerek ilerler.",
+      "Sonuçta hareketle ilgili sorunlar, yani ataksi, ya da zihinsel işlevlerle ilgili sorunlar, yani demans ortaya çıkar.",
+      "Nörodejenerasyonun büyük kısmı mutasyonlara bağlı olarak ortaya çıkar.",
+      "Birçok hastalığın ortak özelliği, mutasyona uğrayan genlerde ce a ge trinükleotid tekrarlarının artmasıdır.",
+      "Ce a ge üçlüsü glutamini kodladığı için, tekrar arttıkça hücrede fazla sayıda glutamin oluşur.",
+      "Fazla glutamin içeren protein doğru şeklini alamaz, yani önce yanlış protein katlanması gelişir.",
+      "Ardından hücre içi yerleşim bozuklukları ve diğer proteinlerle anormal etkileşimler gelişir.",
+      "Bu üç bozukluk birleşerek toksik formdaki kaskadları başlatır, nöron önce işlevini yitirir, sonra yapısı da bozulur.",
+      "Kısacası zincir şöyledir: ce a ge tekrarı artar, glutamin fazlalaşır, protein yanlış katlanır, toksik kaskad nöronu bozar."
      ]
     },
     {
      "baslik": "Ortak mekanizma: yanlış katlanma ve yıkım eksikliği",
      "ekran": "Temel sorun, yapısal olarak normal olmayan proteinlerin işlev bozukluğu yaratmasıdır.\n\n- **Yanlış konfigürasyon:** protein toksik etki kazanır ya da işlevini kaybeder\n- **Örnekler:** Alzheimer, Parkinson ve prion hastalığında temel mekanizma budur\n- **Alzheimer örneği:** beta amiloid kalıntıları ve nörofibriler yumak oluşumu\n- **Degradasyon eksikliği:** yanlış katlanmış protein ortadan kaldırılamaz, birikir\n\n> [!IMPORTANT] Hastalığı bozan iki halka: yanlış katlanma + protein degradasyon eksikliği.",
      "ses": [
-      "İkinci önemli nokta, yapısal olarak normal olmayan proteinlerin hücre, doku ve organlarda işlev bozukluğu yaratmasıdır.",
-      "Yanlış konfigürasyondaki protein ya toksik etki kazanır ya da işlevini kaybeder.",
-      "Alzheimer, Parkinson ve prion hastalığındaki temel mekanizma budur.",
-      "Alzheimer'da beta amiloid kalıntıları ve nörofibriler yumaklar bunun en iyi örnekleridir.",
-      "Diğer faktör, yanlış katlanmış proteinlerin sağlıklı biçimde ortadan kaldırılamamasıdır.",
-      "Buradaki sorun protein degradasyon süreçlerindeki eksikliklerden kaynaklanır.",
-      "Degradasyon işlemezse hücre ve dokularda anormal protein kalıntıları birikir.",
-      "Burada ayırt etmen gereken, katlanma bozukluğu ile yıkım eksikliğinin birlikte hastalığı doğurmasıdır."
+      "İkinci temel nokta, yapısal olarak normal olmayan proteinlerin hücre, doku ve organlarda işlev bozukluğu oluşturmasıdır.",
+      "Protein yanlış konfigürasyona girdiğinde hücreye zarar vermesinin iki farklı yolu vardır.",
+      "Ya protein yeni bir toksik etki kazanır, ya da normal işlevini kaybeder.",
+      "Alzheimer, Parkinson ve prion hastalığı gibi tablolarda temel mekanizma tam olarak budur.",
+      "Alzheimer'da beta amiloid kalıntıları ile nörofibriler yumakların oluşumu bu durumun en iyi örnekleridir.",
+      "Mekanizmanın ikinci halkası, yanlış katlanmış ya da işlenmemiş proteinlerin sağlıklı biçimde ortadan kaldırılamamasıdır.",
+      "Bu aşamadaki temel sorun, protein degradasyon süreçlerindeki eksikliklerden kaynaklanır.",
+      "Degradasyon doğru işlemezse, anormal proteinler hücre ya da dokularda kalıntı olarak birikir.",
+      "Hücrede ya da dokuda biriken bu protein kalıntıları, hastalıkların oluşumundaki temel etken olarak kabul edilir.",
+      "Yani yalnız yanlış katlanma yetmez; hatalı proteinin temizlenememesi de hastalık tablosunu belirgin biçimde ağırlaştırır.",
+      "Ayrıca bu hastalıklarda merkezi sinir sistemi makromoleküllerinde artmış oksidatif hasar bulguları gözlenir.",
+      "Reaktif oksijen türleri kolinerjik iletimi engeller, oksidatif stres ve apoptozu artırarak nörodejenerasyona katkı yapar."
      ]
     },
     {
      "baslik": "Hastalıkları ayıran: etkilenen doku",
      "ekran": "Bu hastalıkları birbirinden ayıran en önemli fark, etkilenen hücre ya da doku tipidir.\n\n- **Alzheimer:** hipokampus ve nörokortekste yaygın, ciddi nöron hasarı\n- **Parkinson:** korteks korunur; substantia nigra hücreleri hasarlı\n- **En sık sekiz:** Alzheimer, Parkinson, ALS, Huntington, MS, prion, SCA, SMA\n- **Alzheimer kliniği:** demansın en sık tipi, bilişsel bozulma, davranış değişikliği\n\n> [!IMPORTANT] Alzheimer'ın fenotipi β-amiloid plakları ve nörofibriler iplikçiklerdir.",
      "ses": [
-      "Bu hastalıkları birbirinden ayıran en önemli fark, bozukluktan etkilenen hücre ya da doku tipinin farklı olmasıdır.",
+      "Bu hastalıkları birbirinden ayıran en önemli fark, süreçte etkilenen hücre ya da doku tipinin farklı olmasıdır.",
       "Alzheimer'da nöronların yaygın hasarı hipokampus ve nörokortekste çok ciddi düzeydedir.",
-      "Parkinson'da ise korteks nöronları korunur, hasar substantia nigra hücrelerindedir.",
-      "En sık görülen sekiz hastalık Alzheimer, Parkinson, a le se, Huntington, em se, prion, spinoserebellar ataksi ve spinal müsküler atrofidir.",
-      "Alzheimer demansın en sık görülen tipidir.",
-      "Günlük yaşam aktivitelerinde azalma, bilişsel bozulma, nöropsikiyatrik belirtiler ve davranış değişikliği yapar.",
-      "Başlangıç yaşı orta yaş ile geç erişkinlik arasındadır.",
-      "Fenotipi beta amiloid plakları ve nörofibriler iplikçiklerdir, sonunda nöronal işlev bozukluğu ve ölüm gelir."
+      "Parkinson'da ise tam tersine beyin ve korteks nöronları hasardan korunur.",
+      "Parkinson'daki yaygın hasar substantia nigradaki dopaminerjik nöronlardadır, bu yüzden tablo hareket bozukluğu olarak başlar.",
+      "En sık görülen nörodejeneratif hastalıklar, bu bölümün de iskeletini oluşturan sekiz başlıkta toplanır.",
+      "Bunlar Alzheimer, Parkinson, a le se, Huntington, em se, prion hastalığı, spinoserebellar ataksi ve spinal müsküler atrofidir.",
+      "Demanslar nörodejeneratif hastalıkların en büyük kısmını oluşturur, en yaygın demans nedeni de Alzheimer'dır.",
+      "Alzheimer demans olgularının yaklaşık yüzde altmış ile yetmişini oluşturur.",
+      "Klinikte günlük yaşam aktivitelerinde azalma, bilişsel yeteneklerde bozulma, nöropsikiyatrik belirtiler ve davranış değişiklikleri görülür.",
+      "Hafıza kaybı sinsi başlar, yakın hafıza, dil, konsantrasyon ve görsel uzamsal işlevler giderek kaybolur.",
+      "Başlangıç yaşı orta yaş ile geç erişkinlik arasındadır, olguların yüzde doksan beşten fazlası ileri yaştadır.",
+      "Fenotipte beta amiloid plakları ve nörofibriler iplikçikler bulunur, sonunda serebral nöronal işlev bozukluğu ve ölüm gelir."
      ]
     },
     {
      "baslik": "Alzheimer: genetik mi sporadik mi?",
      "ekran": "Alzheimer olgularının çoğu sporadiktir; ailesel olgular başlangıç yaşına göre ayrılır.\n\n- **Dağılım:** %5 erken başlangıçlı ailesel, %15–25 geç ailesel, %75 sporadik\n- **Erken başlangıç, OD:** APP (kr 21), PSEN1 (kr 14), PSEN2 (kr 1)\n- **Geç başlangıç:** APOE geninde ε4 aleli (kr 19), başlıca genetik risk\n- **ε4 riski:** heterozigotta 3 kat, homozigotta 15 kat\n- **Alleller:** ε2, ε3, ε4; ApoE genotiplendirmesiyle yatkınlık saptanır\n\n> [!NOTE] Olguların %1'den azı Down sendromludur; ailesel olguların %10'unda OD kalıtım vardır.",
      "ses": [
-      "Alzheimer olgularının yüzde yetmiş beşi sporadiktir.",
-      "Yüzde beşi erken başlangıçlı ailesel, yüzde on beş ile yirmi beşi geç başlangıçlı ailesel olgudur.",
-      "Erken başlangıçlı otozomal dominant formda a pe pe, presenilin bir ve presenilin iki mutasyonları vardır.",
-      "Geç başlangıçlı form ise apo e genindeki epsilon dört aleli ile ilişkilidir.",
-      "Apo e dört, Alzheimer için başlıca genetik risk faktörüdür.",
-      "Sık karıştırılan nokta şudur: presenilinler geç başlangıçlı formun risk belirteci değildir.",
-      "Epsilon dört riski heterozigotlarda üç kat, homozigotlarda on beş kat artırır.",
-      "Apo e genotiplendirmesi yapılarak hastalık yatkınlık riski saptanabilir."
+      "Alzheimer olgularının büyük çoğunluğu, yani yüzde yetmiş beşi sporadiktir.",
+      "Olguların yüzde beşi erken başlangıçlı ailesel, yüzde on beş ile yirmi beşi geç başlangıçlı ailesel olgudur.",
+      "Ailesel olguların yalnız yüzde onunda otozomal dominant kalıtım vardır, diğerlerinde kalıtım multifaktöriyeldir.",
+      "Olguların yüzde birden azı Down sendromludur, bu hastalarda a pe pe geni yirmi birinci kromozomdadır.",
+      "Alzheimer ile ilişkili yirmiden fazla gen lokusu tanımlanmıştır.",
+      "Bu genler bağışıklık, inflamatuvar yanıt, lipid metabolizması ve endozomal vezikül döngüsüyle de ilişkilidir.",
+      "Erken başlangıçlı otozomal dominant form üç genle ilişkilidir.",
+      "Bunlar yirmi birinci kromozomdaki a pe pe, on dördüncü kromozomdaki presenilin bir ve birinci kromozomdaki presenilin ikidir.",
+      "Geç başlangıçlı form ise on dokuzuncu kromozomdaki apo e geninin epsilon dört aleliyle ilişkilidir.",
+      "Apo e dört, Alzheimer için başlıca genetik risk faktörüdür ve hem erken hem geç başlangıçlı formda risk taşır.",
+      "Yaygın üç alel epsilon iki, epsilon üç ve epsilon dörttür, artmış risk epsilon dörde aittir.",
+      "Risk heterozigotlarda üç kat, homozigotlarda on beş kat artar, apo e genotiplendirmesiyle yatkınlık saptanabilir."
      ]
     },
     {
      "baslik": "Alzheimer algoritması: genden plağa",
      "ekran": "Alzheimer'ın kesin tanısı histopatolojiktir ve süreç genden birikime adım adım ilerler.\n\n- **APP:** Aβ peptitlerinin öncü molekülü; mutasyonu atılımı ve kümeleşmeyi değiştirir\n- **PSEN1-2:** APP'yi parçalayan γ sekretazın katalitik alt ünitesi\n- **APOE:** normalde Aβ atılımını artırır; ε4 daha az etkilidir\n- **Birikim:** Aβ plak, intranöronal nörofibriler yumak, hiperfosforile tau\n- **BOS (ELISA):** Aβ42 azalır; total tau ve fosforile tau-181 artar\n\n> [!IMPORTANT] Aβ birikimi hücreler arası iletişimi bozar, apoptozu artırır, doku işlevsiz kalır.",
      "ses": [
-      "Alzheimer şemasını genden plağa doğru kur.",
-      "A pe pe, beta amiloid peptitlerinin öncü molekülüdür ve mutasyonu atılımı ile kümeleşmeyi değiştirir.",
-      "Presenilin bir ve iki, a pe pe'yi parçalayan gama sekretazın katalitik alt ünitesidir.",
-      "Normal apo e beta amiloidin atılımını artırır, epsilon dört varyantı bunu daha az etkili yapar.",
-      "Biriken beta amiloid hücreler arası iletişimi bozar, apoptozu artırır ve doku işlevsiz kalır.",
-      "Kesin tanı beyin dokusunda nörofibriler yumak, beta amiloid plak ve hiperfosforile tau birikimiyle konur.",
-      "Beyin omurilik sıvısında eliza ile bakılan üç belirteç vardır.",
-      "Beta amiloid kırk iki azalır, total tau ve fosforile tau yüz seksen bir artar."
+      "Alzheimer'ın kesin tanısı histopatolojiktir ve süreç genden birikime adım adım ilerler.",
+      "Zincirin ilk halkası a pe pe'dir, yani beta amiloid peptitlerinin öncü molekülüdür.",
+      "A pe pe mutasyonları beta amiloidin atılımını ve kümeleşme özelliklerini değiştirir.",
+      "Presenilin bir ve presenilin iki, a pe pe'yi parçalayan gama sekretazların katalitik alt ünitesidir.",
+      "Normal apo e, beta amiloidin proteolitik atılımını artırır, epsilon dört varyantı ise bu işte daha az etkilidir.",
+      "Böylece beta amiloid ve tau birikiminin genetik nedenleri a pe pe, presenilin bir ve presenilin iki mutasyonlarıdır.",
+      "Beyinde biriken beta amiloid hücreler arası iletişimi bozar.",
+      "İletişim bozulunca nöronlarda apoptoz artar, hücre kaybı birikir ve doku sonunda işlevsiz hale gelir.",
+      "Bu nedenle kesin tanı histopatolojiktir ve beyin dokusunda üç bulgunun birlikte gösterilmesiyle konur.",
+      "Bunlar intranöronal nörofibriler yumak, beta amiloid plak ve hiperfosforile tau proteini birikimidir.",
+      "Beyin omurilik sıvısında eliza ile bakılan, onaylanmış üç belirteç vardır.",
+      "Beta amiloid bir kırk iki düzeyi azalır, total tau ve fosforile tau yüz seksen bir düzeyleri artar."
      ]
     },
     {
      "baslik": "Parkinson ve Alzheimer ile farkı",
      "ekran": "Parkinson, Alzheimer'dan sonra ikinci sıradaki, ilerleyici bir hareket bozukluğudur.\n\n- **Bulgular:** bradikinezi, postüral instabilite, rijidite, istirahat tremoru\n- **Patoloji:** substantia nigrada pigmentli dopaminerjik nöron kaybı ve Lewy cisimcikleri\n- **Eşik:** belirti için nigradaki hücrelerin en az %60–80'i kaybolmalı\n- **Genetik:** %10 monogenik ailesel, %90 sporadik; OD SNCA, LRRK2; OR Parkin, PINK1\n- **Lewy farkı:** LRRK2'de çoğunda var; Parkin'de çoğunda yok\n\n> [!IMPORTANT] Lewy cisimciği Parkinson'a aittir; Alzheimer'da plak, yumak ve tau vardır.",
      "ses": [
-      "Parkinson, ileri yaşta Alzheimer'dan sonra ikinci sırada görülen, ilerleyici bir hareket bozukluğudur.",
-      "Tipik bulguları bradikinezi, postüral instabilite, rijidite ve istirahat tremorudur.",
-      "Substantia nigrada pigmentli dopaminerjik nöronlar kaybolur, sağ kalan nöronlarda Lewy cisimcikleri birikir.",
-      "Belirti çıkması için nigradaki hücrelerin en az yüzde altmış ile seksenini kaybetmesi gerekir.",
+      "Parkinson, ileri yaşta görülen nörodejeneratif hastalıklar içinde Alzheimer'dan sonra ikinci sıradadır.",
+      "Temelde ilerleyici bir hareket bozukluğudur, bilişten çok motor işlevleri bozar.",
+      "Tipik belirtileri bradikinezi, postüral instabilite, rijidite ve istirahat tremorudur.",
+      "Substantia nigra başta olmak üzere beyin sapındaki pigmentli dopaminerjik nöronlar kaybolur.",
+      "Sağ kalan nöronlarda ise Lewy cisimciği denen birikintiler görülür, hastalığın patolojik imzası budur.",
+      "Substantia nigrada yaklaşık sekiz yüz bin hücre vardır, belirti çıkması için bunların en az yüzde altmış ile sekseni kaybolmalıdır.",
       "Olguların yüzde onu monogenik ailesel, yüzde doksanı sporadiktir.",
-      "Otozomal dominant genler alfa sinüklein ve el er er ka iki, resesif genler parkin ve pink birdir.",
-      "El er er ka iki hastalarının çoğunda Lewy cisimciği vardır, juvenil formun en sık nedeni olan parkinde çoğunda yoktur.",
-      "Alzheimer ile karşılaştırırken hatırla: Lewy ve nigra Parkinson'a, plak ve yumak Alzheimer'a aittir."
+      "Otozomal dominant genler arasında alfa sinüklein ve el er er ka iki, otozomal resesif genler arasında pink bir ve parkin vardır.",
+      "Alfa sinüklein duplikasyonu klasik, triplikasyonu ise şiddetli Parkinson fenotipi verir.",
+      "El er er ka iki mutasyonlu hastaların çoğunda Lewy cisimcikleri bulunur.",
+      "Parkin homozigot mutasyonları juvenil Parkinson'un en sık nedenidir ve bu olguların çok büyük kısmında Lewy cisimciği yoktur.",
+      "Alzheimer ile ayırırken: Lewy cisimciği ve substantia nigra Parkinson'a, plak, yumak ve tau Alzheimer'a aittir."
      ]
     }
    ],
@@ -401,42 +425,54 @@
      "baslik": "ALS ve Huntington: nereyi etkiler?",
      "ekran": "ALS motor nöronları, Huntington ise hareket ve bilişi CAG tekrarıyla bozar.\n\n- **ALS yeri:** beyin ve omurilikte motor nöron; üst ve alt motor nöron birlikte\n- **ALS kaybı:** piramidal ve Betz hücreleri, kortikospinal trakt, ön boynuz\n- **ALS genetiği:** %90 sporadik; ailesel en yaygın C9ORF72, SOD1 %20\n- **Huntington:** OD, HTT'de CAG genişlemesi; kore, distoni, bilişsel bozulma\n\n> [!IMPORTANT] ALS motor nöron hastalığının en yaygın şeklidir; Huntington genelde 30–50 yaşta başlar.",
      "ses": [
-      "A le se, beyin ve omurilikteki motor nöronları etkileyip istemli kas hareketinin kontrolünü kaybettirir.",
-      "Motor nöron hastalığının en yaygın şeklidir, üst ve alt motor nöron birlikte tutulur.",
-      "Piramidal ve Betz hücrelerinde, kortikospinal traktta ve ön boynuzda belirgin aksonal kayıp görülür.",
-      "Olguların yüzde doksanı sporadik, yüzde onu ailesel geçişlidir.",
-      "Ailesel a le se'nin en yaygın nedeni ce dokuz o ar ef yetmiş iki tekrarıdır.",
-      "Es o de bir ise ailesel olguların yüzde yirmisinde görülür.",
-      "Huntington ise otozomal dominant geçer ve huntingtin genindeki ce a ge tekrarının genişlemesiyle oluşur.",
-      "Sık karıştırılan nokta, a le se'nin motor nöronu, Huntington'ın hareket ve bilişi bozmasıdır."
+      "A le se, beyin ve omurilikteki motor nöronları etkileyip istemli kas hareketinin kontrolünü kaybettiren ilerleyici bir hastalıktır.",
+      "Çoğunlukla orta ve ileri yaşta görülür, sağ kalım üç ile beş yıl kadardır.",
+      "Motor nöron hastalığının en yaygın şeklidir ve üst ile alt motor nöron patolojisini birlikte içerir.",
+      "Kortikal motor hücreler, yani piramidal ve Betz hücreleri kaybolur.",
+      "Kortikospinal traktta ve ön boynuz hücrelerinde belirgin aksonal kayıp ve gliozis görülür.",
+      "Olguların yüzde doksanı sporadik, yüzde onu ailesel geçişlidir, ailesel formlar genellikle otozomal dominanttır.",
+      "Ailesel a le se'nin en yaygın nedeni, dokuzuncu kromozomdaki ce dokuz o ar ef yetmiş iki geninde uzamış altılı tekrardır.",
+      "Es o de bir mutasyonu ailesel olguların yüzde yirmisinde görülür ve proteinin antioksidan işlevini kaybettirir.",
+      "Huntington ise otozomal dominant geçen, ilerleyici bir nörodejeneratif hastalıktır.",
+      "Huntingtin proteinindeki poliglutamini kodlayan ce a ge trinükleotid tekrarının genişlemesiyle oluşur.",
+      "Kore, distoni, koordinasyon bozukluğu, bilişsel bozulma ve davranış sorunlarıyla seyreder, belirtiler genelde otuz ile elli yaşta başlar.",
+      "İkisini ayırırken: a le se motor nöron kaybıdır, Huntington ise ce a ge tekrarıyla hareket ve bilişi birlikte bozar."
      ]
     },
     {
      "baslik": "MS: nereyi etkiler, etiyolojisi ne?",
      "ekran": "MS, genç erişkinlerde SSS'yi etkileyen kronik, otoimmün ve demiyelinizan bir hastalıktır.\n\n- **Mekanizma:** CD4+ Th1 ve Th17 hücreleri miyelini yabancı antijen sanır\n- **Çevresel:** organik çözücü, cıva, böcek ilacı, radyasyon teması\n- **Coğrafya ve virüs:** kuzeyde yüksek, ekvatorda düşük; varisella zoster maruziyeti\n- **Diğer faktörler:** kan-beyin bariyeri hasarı, diyet ve vitamin yetmezliği, alerji\n- **Genetik:** MZ ikizde %24, DZ ikizde %2,4 risk\n\n> [!IMPORTANT] MS'te genetik ve çevre birlikte etkilidir; kadınlarda iki kat sıktır.",
      "ses": [
-      "Em se, genç erişkinlerde merkezi sinir sistemini etkileyen kronik, otoimmün ve demiyelinizan bir hastalıktır.",
+      "Em se, genelde genç erişkinlerde merkezi sinir sistemini etkileyen kronik, otoimmün ve demiyelinizan bir hastalıktır.",
+      "Kadınlarda erkeklere göre iki kat sık görülür, kronik dönemde akson kaybı ortaya çıkar.",
       "Ce de dört pozitif yardımcı te hücrelerinden te ha bir ve te ha on yedi, miyelin kılıfını yabancı antijen olarak algılar.",
-      "Hastalık, genetik olarak yatkın kişide çevresel faktörlerin birleşmesiyle gelişir.",
-      "Çevresel faktörler organik çözücü, cıva, böcek ilacı ve radyasyon temasıdır.",
-      "Kuzey Avrupa ve Kuzey Amerika'da sık, ekvator bölgesinde seyrektir, geçmişte varisella zoster virüsüne maruz kalma da etkilidir.",
-      "Kan beyin bariyeri hasarı, anne karnındaki biyokimyasal olaylar, diyet ve vitamin yetmezliği, alerjik reaksiyonlar da sayılır.",
-      "Tek yumurta ikizinde risk yüzde yirmi dört, çift yumurta ikizinde yüzde iki virgül dörttür.",
-      "Burada ayırt etmen gereken, otoimmün ve demiyelinizan ifadesinin a le se'ye değil em se'ye ait olmasıdır."
+      "Bu hücreler miyeline karşı otoreaksiyon geliştirir, sinyal yavaşlar ya da kaybolur.",
+      "Hastalık, genetik olarak yatkın kişide çevresel ve enfeksiyöz etkenlerin birleşmesiyle gelişir.",
+      "Çevresel faktörler organik çözücüler, cıva, böcek ilaçları ve radyasyon temasıdır.",
+      "Coğrafi dağılımda Kuzey Avrupa, Amerika ve Kanada'nın kuzeyinde sık, ekvator bölgesinde seyrektir.",
+      "Geçmişte varisella zoster virüsüne maruz kalmak da etkili sayılır.",
+      "Kan beyin bariyeri hasarı, anne karnındaki biyokimyasal olaylar, diyet ve vitamin yetmezliği ile alerjik reaksiyonlar da listededir.",
+      "Genetik payı ikiz verisi gösterir: tek yumurta ikizinde risk yüzde yirmi dört, çift yumurta ikizinde yüzde iki virgül dörttür.",
+      "Birinci derece akrabada em se ortaya çıkma olasılığı yüzde yirmidir.",
+      "Otoimmün ve demiyelinizan ifadesi a le se'ye değil em se'ye aittir; a le se motor nöron kaybıdır."
      ]
     },
     {
      "baslik": "Prion hastalığı: CJD tipleri, klinik ve tanı",
      "ekran": "Prion hastalıkları yalnız SSS'yi etkileyen ve daima ölüme götüren bir gruptur.\n\n- **CJD 3 sınıf:** sporadik %95; genetik (gCJD, FFI, GSS) %5–15; edinilmiş (kuru, iCJD, vCJD) <%1\n- **Patoloji:** nöron kaybı, gliozis, inflamasyon yok, süngerimsi vakuoller\n- **Klinik:** hızlı demans, %90'dan fazlasında irkilmeyle tetiklenen miyoklonus\n- **Tanı:** miyoklonus ve yürüme bozukluğuyla hızlı seyir; PRNP mutasyonları, D178N\n- **Kalıtılan 2 sendrom:** GSS (çok merkezli amiloid plak) ve FFI (talamus, uykusuzluk)\n\n> [!IMPORTANT] Ortalama başlangıç 62 yaş, belirtilerden sonra yaklaşık 1 yılda ölüm.",
      "ses": [
-      "Prion hastalıkları yalnız merkezi sinir sistemini etkileyen ve daima ölüme götüren bir gruptur.",
-      "Kroyzfelt Yakob hastalığının üç sınıfı vardır: sporadik yüzde doksan beş, genetik yüzde beş ile on beş, edinilmiş yüzde birden az.",
-      "Ailesel olan genetik formdur, ölümcül ailesel uykusuzluk ve Gerstman Ştroysler Şaynker sendromu buraya girer.",
-      "Edinilmiş form kuru, iyatrojenik ve varyant formları kapsar.",
-      "Patolojide nöron kaybı, gliozis, inflamasyon yokluğu ve süngerimsi vakuoller görülür.",
-      "Olguların yüzde doksanından fazlasında irkilmeyle tetiklenen miyoklonus vardır, demans hızla ilerler.",
-      "Tanıda belirgin miyoklonus ve yürüme bozukluğuyla hızlı seyir öne çıkar, pe er en pe mutasyonları aranır.",
-      "Gerstman sendromunda çok merkezli amiloid plaklar, ölümcül ailesel uykusuzlukta talamusta nöron kaybı vardır."
+      "Prion hastalıkları insan ve hayvanlarda görülen, yalnız merkezi sinir sistemini etkileyen ve daima ölüme götüren bir gruptur.",
+      "Kroyzfelt Yakob hastalığı üç sınıfa ayrılır.",
+      "Sporadik form yaklaşık yüzde doksan beşi oluşturur.",
+      "Genetik form yüzde beş ile on beştir, genetik Kroyzfelt Yakob, ölümcül ailesel uykusuzluk ve Gerstman Ştroysler Şaynker sendromunu içerir.",
+      "Edinilmiş form yüzde birden azdır ve kuru, iyatrojenik ve varyant formları kapsar.",
+      "Patolojide nöron kaybı, glial çoğalma, inflamatuvar yanıt yokluğu ve süngerimsi küçük vakuoller görülür.",
+      "Proteaza dirençli anormal prion proteini nöronlarda birikir, apoptoz ve hücre ölümüne yol açar.",
+      "Klinikte demans hızla ilerler, olguların yüzde doksanından fazlasında irkilmeyle tetiklenen miyoklonus vardır.",
+      "Belirgin miyoklonus ve yürüme bozukluğuyla hızlı seyir, onu daha yaygın demans nedenlerinden ayırır.",
+      "Genetik tarafta pe er en pe geni mutasyonları ve de yüz yetmiş sekiz en mutasyonu öne çıkar.",
+      "Kalıtılan iki sendromdan Gerstman sendromunda korteks, bazal ganglion ve beyincikte çok merkezli amiloid plaklar vardır.",
+      "Ölümcül ailesel uykusuzlukta talamusta nöron kaybı ve ilerleyici uykusuzluk görülür; başlangıç ortalama altmış iki yaş, ölüm yaklaşık bir yılda."
      ]
     },
     {
@@ -444,13 +480,17 @@
      "ekran": "SCA'lar yavaş ilerleyen serebellar sendromla seyreden, heterojen OD hastalıklardır.\n\n- **En yaygın 4 tip:** SCA1, SCA2, SCA3 ve SCA6\n- **En yaygın:** SCA3 (Machado-Joseph), ATXN3 geninde CAG tekrar artışı\n- **Tekrar sınırı:** 6–34 stabil; 36'dan fazlası hastalık yapan alel\n- **Mekanizma:** genişlemiş CAG proteine toksik işlev kazancı sağlar\n- **Tanı:** ilk test SCA tekrar genişleme gen paneli\n\n> [!NOTE] SCA2 yavaş sakkadik göz hareketiyle SCA1'den ayrılır; SCA6'da CACNA1A'da CAG artışı vardır.",
      "ses": [
       "Spinoserebellar ataksiler, yavaş ilerleyen serebellar sendromla seyreden, genetik ve klinik olarak heterojen otozomal dominant hastalıklardır.",
-      "En yaygın dört tip spinoserebellar ataksi bir, iki, üç ve altıdır.",
+      "Genetik lokuslara göre sınıflandırılır ve tanımlanma sırasına göre numaralandırılır.",
+      "En yaygın dört tip spinoserebellar ataksi bir, iki, üç ve altıdır, belirtiler tipik olarak orta yaşta başlar.",
       "Otozomal dominant ataksilerin en yaygını üçüncü tiptir, yani Machado Joseph hastalığıdır.",
       "Bu tipte ataksin üç geninde ce a ge tekrar artışı vardır.",
-      "Altı ile otuz dört tekrar stabildir, otuz altıdan fazlası hastalık yapan kararsız aleldir.",
+      "Birinci tipte ataksin bir, ikinci tipte ataksin iki geninde yine ce a ge tekrarı artar.",
+      "Altıncı tipte ise kalsiyum kanalı alt birimini kodlayan se a se en a bir a geninde ce a ge artışı vardır.",
+      "Altı ile otuz dört tekrar stabildir, otuz altıdan fazlası kararsız ve hastalık yapan aleldir.",
+      "Tekrar uzadıkça başlangıç yaşı ve sakatlığın ilerleme hızı değişir.",
       "Hastalık normal işlev kaybıyla değil, mutant proteinin toksik işlev kazancıyla gelişir.",
-      "İkinci tip yavaş sakkadik göz hareketiyle birinci tipten ayrılır.",
-      "Tanıda ilk uygun test, tekrar genişleme gen panelidir."
+      "İkinci tip, yavaş sakkadik göz hareketleriyle birinci tipten ayrılır, diğer bulguları benzerdir.",
+      "Tanıda en etkili yol genetik testtir, çoğu durumda ilk uygun test tekrar genişleme gen panelidir."
      ]
     },
     {
@@ -458,13 +498,17 @@
      "ekran": "SMA, omurilik ön boynuz hücreleri ve alt beyin sapı motor çekirdeklerinin dejenerasyonudur.\n\n- **Kalıtım:** 5q13.2'de SMN1 bialelik delesyonu, OR; en sık ekzon 7 delesyonu\n- **SMN2:** SMN1 ile %99'dan fazla aynı; ekzon 7'de C>T, çoğu protein kesik\n- **Telafi:** SMN2 mRNA'larının %10–15'i tam protein yapar\n- **Kopya sayısı:** SMN2 kopyası arttıkça hastalık hafifler; ≥4 kopya hafif fenotip\n- **Tipler:** tip 0 en ağır, tip 4 en hafif; SMN2 kopyası tip arttıkça artar\n\n> [!IMPORTANT] SMA'da biliş etkilenmez; bebek ölümlerinin en yaygın monogenik nedenidir.",
      "ses": [
       "Es em a, omurilikteki ön boynuz hücrelerinin ve alt beyin sapındaki motor çekirdeklerin dejenerasyonudur.",
-      "Otozomal resesif geçer, es em en bir geninin bialelik delesyonundan kaynaklanır.",
-      "En yaygın mutasyon ekzon yedinin delesyonudur ve biliş etkilenmez.",
-      "Es em en iki, es em en bir ile yüzde doksan dokuzdan fazla aynıdır ama ekzon yedide ce yerine te vardır.",
-      "Bu yüzden es em en iki çoğunlukla kesik protein yapar, yalnız yüzde on ile on beşi tam protein üretir.",
-      "Hastalık şiddeti es em en iki kopya sayısıyla ters orantılıdır, dört ve üzeri kopya hafif fenotip verir.",
+      "Sonuçta ilerleyici kas zayıflığı ve atrofi gelişir, ancak biliş etkilenmez.",
+      "Kalıtım otozomal resesiftir, beşinci kromozomun beş ku on üç nokta iki bölgesindeki es em en bir geninin bialelik delesyonu söz konusudur.",
+      "En yaygın mutasyon ekzon yedinin delesyonudur, tipik hastaların yaklaşık yüzde doksan dördü bu bölgede homozigot delesyon taşır.",
+      "Es em en iki, es em en bir ile yüzde doksan dokuzdan fazla aynıdır.",
+      "Temel fark, es em en ikinin yedinci ekzonunda ce yerine te bulunmasıdır.",
+      "Bu değişiklik yüzünden es em en iki mesajcı ribonükleik asitlerinin çoğu kesik ve işlevsiz protein yapar.",
+      "Yalnız yüzde on ile on beşi ekzon yediyi içerir ve tam uzunlukta işlevsel protein üretir.",
+      "Bu nedenle es em en iki kopya sayısı arttıkça kayıp daha fazla telafi edilir, hastalık şiddeti kopya sayısıyla ters orantılıdır.",
+      "Dört ve üzeri kopya hafif fenotiple ilişkilidir, hastalık bebek ölümlerinin en yaygın monogenik nedenidir.",
       "Tip sıfırda bir kopya, tip birde iki ile üç, tip ikide üç kopya bulunur.",
-      "Tip üçte üç ile dört, en hafif tip dörtte dört ile sekiz kopya bulunur."
+      "Tip üçte üç ile dört, en hafif tip dörtte dört ile sekiz kopya bulunur; tip sıfır en ağır tiptir."
      ]
     },
     {
@@ -472,13 +516,17 @@
      "ekran": "Açıklanamayan zayıflık ya da hipotonisi olan bebekte SMA düşünülür.\n\n- **Tanı:** moleküler testle SMN1 ekzon 7 homozigot delesyonunun gösterilmesi\n- **Nusinersen:** intratekal; SMN2'yi değiştirir\n- **Risdiplam:** günlük ağızdan; SMN2'yi değiştirir\n- **Onasemnogene abeparvovec:** tek seferlik intravenöz; mutant SMN1'i normal SMN1 ile değiştirir\n- **Seçim:** <2 yaşta üçü de; ≥2 yaşta nusinersen ya da risdiplam\n\n> [!IMPORTANT] Gen tedavisi SMN1'e, nusinersen ve risdiplam SMN2'ye etki eder.",
      "ses": [
       "Açıklanamayan zayıflığı ya da hipotonisi olan her bebekte es em a düşünülür.",
-      "Motor beceri kaybı, proksimal zayıflık, arefleksi ve dil fasikülasyonları tanıyı destekler.",
-      "Kesin tanı moleküler testle es em en bir ekzon yedinin homozigot delesyonunu göstermektir.",
-      "Nusinersen intratekal enjeksiyonla verilir ve es em en ikiyi değiştirir.",
-      "Risdiplam günlük ağızdan verilir ve o da es em en ikiye etki eder.",
+      "Motor güçlük öyküsü, motor beceri kaybı ve proksimal kas zayıflığı tanıyı düşündüren ipuçlarıdır.",
+      "Hiporefleksi ya da arefleksi, dil fasikülasyonları ve alt motor nöron hastalığı belirtileri de tabloyu destekler.",
+      "Kesin tanı, moleküler genetik testle es em en bir yedinci ekzonunun homozigot delesyonunun gösterilmesiyle konur.",
+      "Tedavide üç ilaç vardır ve hedefledikleri gen farklıdır.",
+      "Nusinersen intratekal enjeksiyonla verilir, sekiz haftada dört yükleme dozunun ardından dört ayda bir bakım dozu yapılır.",
+      "Nusinersen es em en iki üzerinden etki eder.",
+      "Risdiplam bir şırıngayla her gün ağızdan verilir ve o da es em en ikiyi değiştirir.",
       "Onasemnojen abeparvovek tek seferlik damar içi infüzyondur, mutant es em en biri normal es em en bir ile değiştirir.",
-      "İki yaşından küçük, ventilatöre bağlı olmayan çocukta üçü de, iki yaş ve üstünde nusinersen ya da risdiplam önerilir.",
-      "Sık karıştırılan nokta, gen tedavisinin es em en bire, diğer ikisinin es em en ikiye yönelmesidir."
+      "İki yaşından küçük, ventilatöre bağlı olmayan çocukta üç ilacın her biri önerilir.",
+      "İki yaş ve üstünde ise nusinersen ya da risdiplam önerilir, ventilatöre bağımlı ya da çok zayıf hastalar fayda görmeyebilir.",
+      "Ayırt etmen gereken nokta, gen tedavisinin es em en bire, nusinersen ile risdiplamın es em en ikiye yönelmesidir."
      ]
     }
    ],

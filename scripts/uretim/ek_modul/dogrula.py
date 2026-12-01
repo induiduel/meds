@@ -141,8 +141,21 @@ def ekran_denet(r: Rapor, yer: str, s: str):
     if n < 35 or n > 95: r.h(yer, f"ekran {n} kelime (35–90)")
 
 
+def ses_sinir(modul: str) -> dict:
+    """Modül başına bölüm sesi sınırı (index.json → "ses_sinir": {"cumle": [a, b], "kelime": [a, b]}).
+    Yalnız ayrıntılı anlatım istenen modülde kullanıcı kararıyla genişletilir; yoksa varsayılan 5–8 cümle / 60–125 kelime."""
+    v = {"cumle": [5, 8], "kelime": [60, 125]}
+    try:
+        for m in json.loads((KOK / "src/data/ek_moduller/index.json").read_text()).get("moduller", []):
+            if m.get("id") == modul and m.get("ses_sinir"): v.update(m["ses_sinir"])
+    except Exception:
+        pass
+    return v
+
+
 def konu_denet(r: Rapor, k: dict):
     y = f"konu {k.get('id')}"
+    sn = ses_sinir(r.modul)
     for a in ("id", "baslik", "ozet", "gorsel", "gorsel_alt", "bolumler", "akilda", "yap", "yapma", "spotlar", "etkinlikler", "sorular"):
         if a not in k:
             return r.h(y, f"alan eksik: {a}")
@@ -150,8 +163,9 @@ def konu_denet(r: Rapor, k: dict):
     for i, b in enumerate(k["bolumler"], 1):
         ekran_denet(r, f"{y} bölüm {i} ekran", b.get("ekran", ""))
         ses = b.get("ses") or []
-        if not 5 <= len(ses) <= 8: r.h(f"{y} bölüm {i}", f"{len(ses)} ses cümlesi (5–8)")
-        ses_denet(r, f"{y} bölüm {i} ses", " ".join(ses), 60, 125, 22)
+        (ca, cb), (ka, kb) = sn["cumle"], sn["kelime"]
+        if not ca <= len(ses) <= cb: r.h(f"{y} bölüm {i}", f"{len(ses)} ses cümlesi ({ca}–{cb})")
+        ses_denet(r, f"{y} bölüm {i} ses", " ".join(ses), ka, kb, 22)
     for g in [{"dosya": k["gorsel"]}] + list(k.get("ek_gorseller") or []):
         if not (KOK / "public/ek_moduller" / r.modul / g["dosya"]).exists(): r.u(y, f"görsel dosyası yok: {g['dosya']}")
     ak = k["akilda"]
