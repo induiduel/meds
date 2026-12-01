@@ -41,7 +41,7 @@ export const EkPdfBolum: React.FC<{ src: string; sayfa: number; kutu: number[]; 
     if (!el) return;
     // dar ekranda kap içeriğe göre uzar (CSS): yükseklik sınırı pencereden alınır, bölüm genişliğe tam oturur
     const olc = () => {
-      const dar = el.clientWidth < 600;
+      const dar = el.clientWidth < 600 && !el.closest('.is-tam'); // tam ekranda kap yüksekliği sabittir, bölüm ona sığar
       setOlcu({ w: Math.max(0, el.clientWidth - 24), h: Math.max(0, (dar ? window.innerHeight * 0.6 : el.clientHeight) - 24) });
     };
     const ro = new ResizeObserver(olc);

@@ -332,3 +332,23 @@
 
 .ekm-hata { margin-top: .75rem; padding: .7rem .85rem; border-radius: 10px; border-left: 3px solid var(--color-warning, #c77700); background: color-mix(in srgb, var(--color-warning, #c77700) 10%, transparent); font-size: .9rem; line-height: 1.5; }
 .ekm-hata p { margin: .2rem 0; }
+
+/* ——— sesli ders · PDF ile · tam ekran (EkModullerV15 Ders → .ekm-tamkap.is-tam): oynatıcı üstte, kitapçık + notlar ekranı kaplar ——— */
+.ekm-tamkap { display: flex; flex-direction: column; gap: inherit; min-width: 0; container-type: inline-size; }
+.ekm-tamkap:not(.is-tam) { gap: 12px; }
+.ekm-tamkap.is-tam {
+  position: fixed; inset: 0; z-index: 1000; gap: 10px;
+  padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  background: var(--color-canvas); overflow: hidden;
+}
+.ekm-tamkap.is-tam:fullscreen { background: var(--color-canvas); }
+.ekm-tamkap.is-tam::backdrop { background: var(--color-canvas); }
+.ekm-tamkap.is-tam > .ekm-cubuk { flex: none; position: static; }
+.ekm-tamkap.is-tam .ekm-pdf-bolme { flex: 1; min-height: 0; grid-template-rows: minmax(0, 1fr) minmax(0, 34%); align-items: stretch; }
+.ekm-tamkap.is-tam .ekm-pdf-kutu, .ekm-tamkap.is-tam .ekm-pdf-yan { height: auto; min-height: 0; }
+.ekm-tamkap.is-tam .ekm-pdf-kutu.is-bolum .ekm-pdfb { flex: 1; min-height: 0; }
+.ekm-tamkap.is-tam .ekm-pdf-yan { overflow: auto; overscroll-behavior: contain; padding: 2px; margin: 0; }
+.ekm-tam-dugme.is-on { background: var(--color-accent-soft); color: var(--color-accent); }
+@container (min-width: 900px) {
+  .ekm-tamkap.is-tam .ekm-pdf-bolme { grid-template-columns: minmax(0, 1.9fr) minmax(300px, 1fr); grid-template-rows: minmax(0, 1fr); }
+}

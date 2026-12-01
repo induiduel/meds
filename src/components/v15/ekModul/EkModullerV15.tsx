@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, BookOpenCheck, Check, ChevronRight, FileDown, FileText, GraduationCap, Headphones, Lightbulb, ListChecks, NotebookText, Tent, ThumbsDown, ThumbsUp, Timer, Volume2, X, Zap } from 'lucide-react';
 import { icKonum } from '../../../siteHaritasi';
 import { linkClick, navigateTo } from '../../../router';
@@ -317,20 +317,49 @@ const Ders: React.FC<{ m: EkModul; konuId: string }> = ({ m, konuId }) => {
   const [kipSec, setKipSec] = useState<DersKip>(() => { try { return localStorage.getItem(KIP_KEY) === 'not' ? 'not' : 'pdf'; } catch { return 'pdf'; } });
   const kip: DersKip = pdfVar ? kipSec : 'not';
   const kipDegis = (k: DersKip) => { setKipSec(k); try { localStorage.setItem(KIP_KEY, k); } catch { /* yok */ } };
+  // tam ekran (yalnız PDF ile kipinde): oynatıcı + kitapçık + notlar ekranı kaplar, canlı takip aynen sürer.
+  // Fullscreen API varsa öğe tam ekrana alınır (Esc çıkar); yoksa (iOS Safari) sabit katman olarak açılır.
+  const tamKap = useRef<HTMLDivElement>(null);
+  const [tam, setTam] = useState(false);
+  const tamDegis = () => {
+    const el = tamKap.current;
+    if (tam) {
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => undefined);
+      setTam(false);
+      return;
+    }
+    setTam(true);
+    el?.requestFullscreen?.().catch(() => undefined);
+  };
+  useEffect(() => {
+    const f = () => { if (!document.fullscreenElement) setTam(false); };
+    document.addEventListener('fullscreenchange', f);
+    return () => document.removeEventListener('fullscreenchange', f);
+  }, []);
+  useEffect(() => {
+    if (!tam || document.fullscreenElement) return;
+    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setTam(false); };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [tam]);
+  useEffect(() => { if (kip !== 'pdf' && tam) tamDegis(); }, [kip]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (sira.i < 0 || kip === 'pdf') return;
     document.getElementById(`ekm-b-${sira.i}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }, [sira.i, kip]);
   return (
     <div className={`ekm ekm-ders${kip === 'pdf' ? ' ekm-pdfkip' : ''}`}>
+      <div ref={tamKap} className={`ekm-tamkap${tam ? ' is-tam' : ''}`} role={tam ? 'dialog' : undefined} aria-modal={tam || undefined} aria-label={tam ? `${konu.baslik} · tam ekran sesli ders` : undefined}>
       <OynatCubugu sira={sira} n={klipler.length} etiket="Dersi dinle" birim="Bölüm" gecis={sonraki ? { acik: gecis, degis: gecisDegis } : undefined} />
-      {pdfVar && (
+      {pdfVar && !tam && (
         <div className="ekm-kip" role="group" aria-label="Ders görünümü">
           <button type="button" className={kip === 'pdf' ? 'is-on' : ''} aria-pressed={kip === 'pdf'} onClick={() => kipDegis('pdf')}><FileText aria-hidden /> PDF ile</button>
           <button type="button" className={kip === 'not' ? 'is-on' : ''} aria-pressed={kip === 'not'} onClick={() => kipDegis('not')}><NotebookText aria-hidden /> Notlar</button>
         </div>
       )}
-      {kip === 'pdf' ? <EkPdfDers m={m} konu={konu} klipler={klipler} sira={sira} /> : (<>
+      {kip === 'pdf' && <EkPdfDers m={m} konu={konu} klipler={klipler} sira={sira} tam={tam} tamDegis={tamDegis} />}
+      </div>
+      {kip === 'pdf' ? null : (<>
       <figure className="ekm-gorsel v15-card">
         <img src={gorselUrl(m.ozet.id, konu.gorsel)} alt={konu.gorsel_alt} />
         <figcaption>{konu.ozet}</figcaption>

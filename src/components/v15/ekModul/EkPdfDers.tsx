@@ -1,6 +1,6 @@
 import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { guvenliLazy } from '../../../utils/guvenliLazy';
-import { ExternalLink, Maximize2, Minus, Plus, Scan, Volume2 } from 'lucide-react';
+import { ExternalLink, Expand, Maximize2, Minus, Plus, Scan, Shrink, Volume2 } from 'lucide-react';
 import type { PdfMarks } from '../../learn/pdf/PdfDocView';
 import { gorselUrl, pdfKlip, type EkKonu, type EkModul } from './ekVeri';
 import { EkMd, type Sira } from './ekOrtak';
@@ -18,7 +18,7 @@ const GORUNUM_KEY = 'medsoru_ek_modul_pdf_gorunum';
 const Z_MIN = 0.6, Z_MAX = 3;
 const pct = (b: number[]): React.CSSProperties => ({ left: `${b[0] * 100}%`, top: `${b[1] * 100}%`, width: `${(b[2] - b[0]) * 100}%`, height: `${(b[3] - b[1]) * 100}%` });
 
-export const EkPdfDers: React.FC<{ m: EkModul; konu: EkKonu; klipler: string[]; sira: Sira }> = ({ m, konu, klipler, sira }) => {
+export const EkPdfDers: React.FC<{ m: EkModul; konu: EkKonu; klipler: string[]; sira: Sira; tam?: boolean; tamDegis?: () => void }> = ({ m, konu, klipler, sira, tam, tamDegis }) => {
   const esle = m.pdfEsle!;
   const src = `${gorselUrl(m.ozet.id, esle.pdf)}?v=${esle.bayt}`;
   const [zoom, setZoom] = useState(1);
@@ -79,7 +79,12 @@ export const EkPdfDers: React.FC<{ m: EkModul; konu: EkKonu; klipler: string[]; 
           <button type="button" className="ekm-kucuk" onClick={() => setZoom((z) => Math.max(Z_MIN, +(z - 0.2).toFixed(2)))} aria-label="Uzaklaştır"><Minus aria-hidden /></button>
           <button type="button" className="ekm-kucuk" onClick={() => setZoom((z) => Math.min(Z_MAX, +(z + 0.2).toFixed(2)))} aria-label="Yakınlaştır"><Plus aria-hidden /></button>
           </>}
-          <a className="ekm-kucuk" href={src} target="_blank" rel="noreferrer" aria-label="Kitapçığı yeni sekmede aç"><ExternalLink aria-hidden /></a>
+          {!tam && <a className="ekm-kucuk" href={src} target="_blank" rel="noreferrer" aria-label="Kitapçığı yeni sekmede aç"><ExternalLink aria-hidden /></a>}
+          {tamDegis && (
+            <button type="button" className={`ekm-kucuk ekm-tam-dugme${tam ? ' is-on' : ''}`} onClick={tamDegis} aria-pressed={!!tam} aria-label={tam ? 'Tam ekrandan çık' : 'Tam ekran'} title={tam ? 'Tam ekrandan çık (Esc)' : 'Tam ekran'}>
+              {tam ? <Shrink aria-hidden /> : <Expand aria-hidden />}
+            </button>
+          )}
         </div>
         {hata ? (
           <p className="ekm-bos">{hata} <a href={src} target="_blank" rel="noreferrer">Kitapçığı yeni sekmede aç</a></p>

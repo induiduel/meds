@@ -49,7 +49,7 @@
      "ekran": "İkiz çalışmaları, MZ ve DZ ikiz çiftleri arasındaki fenotipik uyumu karşılaştırarak kalıtsallığı tahmin eder. MZ ikizler genetik olarak aynı olduğundan, uyum onlarda belirgin yüksekse aradaki fark genetik payı yansıtır.\n\n- **Karşılaştırma:** MZ ve DZ ikizler birbiriyle karşılaştırılır; ayrıca aynı ortamda ve ayrı ortamlarda büyüyen MZ ikizler de ayrı ayrı incelenir.\n- **Ortam:** Birlikte büyüyen ikizler hemen hemen aynı çevresel etkenlere maruz kaldığı için, bu yöntemle paylaşılan ailevi ortamın etkisi bireysel ortamın etkisinden ayrıştırılır.\n- **Kalıtsallık:** Psikiyatrik hastalıklarda kalıtım riski %40 ile %80 arasında değişir; şizofreni ve bipolar bozuklukta bu oran yaklaşık %80 bulunmuştur.\n- **Majör depresif bozukluk:** Kalıtsallık %40–50 civarındadır, yani bu bozuklukta genetik pay şizofreni ve bipolar bozukluğa göre daha düşüktür.\n\n> [!IMPORTANT] Kalıtsallık sabit değildir ve çevresel faktörlerden etkilenir; genetik ve çevre etkileşim içinde olduğu için psikiyatrik hastalıklar multifaktöriyeldir.",
      "ses": [
       "İkiz çalışmaları tek yumurta ve çift yumurta ikizleri arasındaki fenotipik uyumu karşılaştırarak kalıtsallığı tahmin eder.",
-      "Tek yumurta ikizleri genetik olarak aynıdır, çift yumurta ikizleri ise sıradan kardeşler kadar gen paylaşır.",
+      "Tek yumurta ikizleri genetik olarak aynıdır.",
       "Bu yüzden uyum tek yumurta ikizlerinde belirgin yüksekse, aradaki fark genetik payı yansıtır.",
       "Aynı ortamda ve ayrı ortamlarda yetişen tek yumurta ikizleri de birbiriyle karşılaştırılır.",
       "Beraber büyüyen ikizler, tek ya da çift yumurta olsun, hemen hemen aynı çevresel etkenlere maruz kalmış sayılır.",
@@ -412,7 +412,7 @@
    "bolumler": [
     {
      "baslik": "COMT: bipolar bozuklukta aday gen",
-     "ekran": "COMT, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir yıkım enzimidir; taşıyıcı ya da reseptör değildir. Dopamin yıkımını etkilediği için duygudurum bozukluklarının genetiğinde öne çıkmıştır.\n\n- **Görev:** COMT, dopamin (DA), noradrenalin (NE) ve diğer katekolaminleri yıkarak bu nörotransmitterlerin düzeyini belirler.\n- **Yer:** Özellikle prefrontal kortekste dopamin düzeylerinin regülasyonunda rol oynar.\n- **Neden aday:** Duygudurum bozukluklarında dopaminerjik mekanizmaların rolünü destekleyen çalışmalar olduğu için dopamini yıkan bu enzimin geni akla gelmiştir; aynı tarafta DRD3 geni de anılır.\n- **Komşu bulgu:** İntihar davranışında ise dopamin değil serotonerjik iletimin rolü bilinir ve bu davranış triptofan hidroksilaz polimorfizmiyle ilişkilendirilir.\n\n> [!IMPORTANT] COMT enzimini kodlayan gen bipolar bozukluk için aday gen olmuştur; şizofrenide 22. kromozomun uzun kolundaki aday gen olarak, panik bozuklukta da yatkınlık geni olarak anılır.",
+     "ekran": "COMT, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir yıkım enzimidir. Dopamin yıkımını etkilediği için duygudurum bozukluklarının genetiğinde öne çıkmıştır.\n\n- **Görev:** COMT, dopamin (DA), noradrenalin (NE) ve diğer katekolaminleri yıkarak bu nörotransmitterlerin düzeyini belirler.\n- **Yer:** Özellikle prefrontal kortekste dopamin düzeylerinin regülasyonunda rol oynar.\n- **Neden aday:** Duygudurum bozukluklarında dopaminerjik mekanizmaların rolünü destekleyen çalışmalar olduğu için dopamini yıkan bu enzimin geni akla gelmiştir; aynı tarafta DRD3 geni de anılır.\n- **Komşu bulgu:** İntihar davranışında ise dopamin değil serotonerjik iletimin rolü bilinir ve bu davranış triptofan hidroksilaz polimorfizmiyle ilişkilendirilir.\n\n> [!IMPORTANT] COMT enzimini kodlayan gen bipolar bozukluk için aday gen olmuştur; şizofrenide 22. kromozomun uzun kolundaki aday gen olarak, panik bozuklukta da yatkınlık geni olarak anılır.",
      "ses": [
       "Ko mt, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir enzimdir.",
       "Prefrontal kortekste dopamin düzeylerinin regülasyonunda rol oynar.",
@@ -423,7 +423,7 @@
       "Ko mt yalnız bipolar bozuklukta değil, şizofrenide ve panik bozuklukta da yatkınlık geni olarak anılır.",
       "Şizofrenide bağlantı çalışmalarında yirmi ikinci kromozomun uzun kolunda yer alan aday gen olarak geçer.",
       "Paranoid kişilik bozukluğunda da ko mtnin bazı alelleri paranoid fikirlerle ilişkili bulunmuştur.",
-      "Burada ayırt etmen gereken nokta şu: ko mt yıkım enzimidir, taşıyıcı ya da reseptör değildir.",
+      "Burada ayırt etmen gereken nokta şu: ko mt katekolaminleri metabolize eden bir enzimdir.",
       "Ko mt, ma o a ve es el si altı a dört birlikte diğer aday genler başlığında sayılır."
      ]
     },
@@ -446,7 +446,7 @@
     },
     {
      "baslik": "MAOA ve SLC6A4 kısaca",
-     "ekran": "COMT dışında iki aday gen daha bilinmelidir: MAOA ve SLC6A4. MAOA bir yıkım enzimini, SLC6A4 ise serotonin taşıyıcısını kodlar.\n\n- **MAOA:** X kromozomunda yerleşiktir ve hipokampusta etkilidir; noradrenalin, dopamin ve serotonini metabolize eder.\n- **Brunner sendromu:** MAOA geninin 8. ekzonunda stop kodon varyantı bulunur, bu nedenle enzim işlev göremez.\n- **MAOA-LPR:** Genin transkripsiyon kontrol bölgesinde 30 bp'lik tekrarlar bulunur; düşük aktiviteli varyant antisosyal davranışla ilişkilidir ve gen X'te olduğu için antisosyal kişilik bozukluğu erkeklerde daha sıktır.\n- **SLC6A4:** Serotonin taşıyıcısını kodlar ve promoter bölgesinde uzun (L) ile kısa (S) alelleri olan 5-HTTLPR varyantını taşır.\n- **S aleli:** Stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.\n\n> [!NOTE] Knock-out farelerde MAOA yokluğu agresyonla birliktedir.",
+     "ekran": "COMT dışında iki aday gen daha bilinmelidir: MAOA ve SLC6A4. MAOA bir yıkım enzimini, SLC6A4 ise serotonin taşıyıcısını kodlar.\n\n- **MAOA:** X kromozomunda yerleşiktir ve hipokampusta etkilidir; noradrenalin, dopamin ve serotonini metabolize eder.\n- **Brunner sendromu:** MAOA geninin 8. ekzonunda stop kodon varyantı bulunur.\n- **MAOA-LPR:** Genin transkripsiyon kontrol bölgesinde 30 bp'lik tekrarlar bulunur; düşük aktiviteli varyant antisosyal davranışla ilişkilidir ve gen X'te olduğu için antisosyal kişilik bozukluğu erkeklerde daha sıktır.\n- **SLC6A4:** Serotonin taşıyıcısını kodlar ve promoter bölgesinde uzun (L) ile kısa (S) alelleri olan 5-HTTLPR varyantını taşır.\n- **S aleli:** Stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.\n\n> [!NOTE] Knock-out farelerde MAOA yokluğu agresyonla birliktedir.",
      "ses": [
       "Ma o a geni X kromozomu üzerinde yerleşiktir ve hipokampusta etkilidir.",
       "Ma o a; noradrenalin, dopamin ve serotonini metabolize eder.",
@@ -480,7 +480,7 @@
     },
     {
      "baslik": "Genetik testlerin adları",
-     "ekran": "Genetik testleri adlarıyla ve temel adımlarıyla tanımak yeterlidir. Her test, ayırt edici bir adımıyla diğerlerinden kolayca ayrılır.\n\n- **Sitogenetik:** Karyotip ve in situ hibridizasyon, genin kromozom bandını ve kırık noktalarını gösterir; Down, Turner ve Klinefelter gibi yapısal ve sayısal anomaliler tipik örneklerdir.\n- **RFLP–Southern blot ve MLPA:** RFLP, Southern blot ile birlikte anılır; MLPA ise sırasıyla denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımlarıyla yürür.\n- **Sanger dizileme:** Zincir sonlanması ilkesine dayanır ve oluşan parçalar kapiller elektroforezle ayrılır.\n- **Yeni nesil dizileme:** Ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür.\n- **GWAS:** Varyant sıklığı hasta ve kontrolde karşılaştırılır, ilişki bulunan lokuslarda moleküler analiz yapılır; yani ilişki çalışmasının tüm genoma yayılmış hâlidir.\n\n> [!IMPORTANT] Ligasyon adımı MLPA'ya, zincir sonlanması ise Sanger dizilemeye aittir.",
+     "ekran": "Genetik testleri adlarıyla ve temel adımlarıyla tanımak yeterlidir. Her test, ayırt edici bir adımıyla diğerlerinden kolayca ayrılır.\n\n- **Sitogenetik:** Karyotip ve in situ hibridizasyon, genin kromozom bandını ve kırık noktalarını gösterir; Down, Turner ve Klinefelter sendromları yapısal anomalilerin tipik örnekleridir.\n- **RFLP–Southern blot ve MLPA:** RFLP, Southern blot ile birlikte anılır; MLPA ise sırasıyla denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımlarıyla yürür.\n- **Sanger dizileme:** Zincir sonlanması ilkesine dayanır ve oluşan parçalar kapiller elektroforezle ayrılır.\n- **Yeni nesil dizileme:** Ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür.\n- **GWAS:** Varyant sıklığı hasta ve kontrolde karşılaştırılır, ilişki bulunan lokuslarda moleküler analiz yapılır; yani ilişki çalışmasının tüm genoma yayılmış hâlidir.\n\n> [!IMPORTANT] Ligasyon adımı MLPA'ya, zincir sonlanması ise Sanger dizilemeye aittir.",
      "ses": [
       "Sitogenetik testler karyotip ve in situ hibridizasyondur.",
       "Bu testler genin hangi kromozom bandında yerleştiğini ve kromozomdaki kırık noktalarını gösterir.",
@@ -515,7 +515,7 @@
    ],
    "spotlar": [
     {
-     "metin": "**COMT**, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir yıkım enzimidir. Taşıyıcı ya da reseptör olmadığı için onu MAOA ile birlikte yıkım enzimleri arasında düşünmek gerekir.",
+     "metin": "**COMT**, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir yıkım enzimidir. Prefrontal kortekste dopamin düzeylerinin regülasyonunda rol oynar ve MAOA, SLC6A4 ile birlikte diğer aday genler arasında sayılır.",
      "ses": "Ko mt, dopamin ve noradrenalin gibi katekolaminleri metabolize eden enzimdir."
     },
     {
@@ -597,13 +597,13 @@
       "E": "Triptofanı hidroksilleyerek dönüştürmek"
      },
      "dogru": "A",
-     "cozum": "COMT, dopamin, noradrenalin ve diğer katekolaminleri metabolize eden bir enzimdir. Prefrontal kortekste dopamin düzeylerinin düzenlenmesinde rol oynar. Bu nedenle bir yıkım enzimi olarak düşünülmelidir. Geri alım taşıyıcısı, reseptör ya da sentez enzimi işlevleri başka genlere aittir.",
+     "cozum": "COMT, dopamin, noradrenalin ve diğer katekolaminleri metabolize eden bir enzimdir. Prefrontal kortekste dopamin düzeylerinin düzenlenmesinde rol oynar. Bu nedenle duygudurum bozukluklarında dopaminerjik mekanizmalar üzerinden bipolar bozukluk için aday gen olmuştur. Serotonin taşıyıcısı SLC6A4 geninin, dopamin reseptörü ise DRD3 geninin konusudur.",
      "siklar": {
-      "A": "COMT, dopamin, noradrenalin ve diğer katekolaminleri metabolize ederek yıkan enzimdir. Prefrontal kortekste dopamin düzeyinin düzenlenmesinde önemli rol oynar. Bu enzimin temel görevi budur; taşıma, reseptör ya da sentez işlevi yoktur.",
-      "B": "Serotoninin sinaps aralığından geri alınması, SLC6A4 geninin kodladığı serotonin taşıyıcısının işidir. Bu genin promoter bölgesindeki 5-HTTLPR varyantı depresyon yatkınlığıyla anılır. COMT ise taşıyıcı değil bir yıkım enzimidir.",
-      "C": "Dopamin reseptörüne örnek olarak DRD3 geni duygudurum bozukluklarında aday gen olarak anılır. Reseptör sinyali alan bir proteindir. COMT ise dopamine bağlanan reseptör değil, katekolaminleri yıkan enzimdir.",
-      "D": "GABA, beyindeki primer inhibitör nörotransmitterdir ve GABRA6 bu reseptörün alfa altı alt birimini kodlar. COMT GABA sentezinde görev almaz. Bu ifade GABA sistemine ait bir işlevi tarif eder.",
-      "E": "Triptofan hidroksilaz serotonin yolunda yer alan bir enzimdir ve polimorfizmi intiharla ilişkilendirilmiştir. Serotonerjik iletimi etkiler. COMT ise triptofanla değil dopamin ve noradrenalin gibi katekolaminlerle ilgilidir."
+      "A": "COMT, dopamin, noradrenalin ve diğer katekolaminleri metabolize ederek yıkan enzimdir. Prefrontal kortekste dopamin düzeyinin düzenlenmesinde önemli rol oynar. Bu nedenle bipolar bozukluk için aday gen olmuştur.",
+      "B": "Serotonin taşıyıcısını kodlayan gen SLC6A4'tür ve COMT, MAOA ile birlikte diğer aday genler arasında sayılır. Bu genin promoter bölgesindeki 5-HTTLPR varyantı depresyon yatkınlığıyla anılır. COMT ise katekolaminleri metabolize eden enzimdir.",
+      "C": "Dopamin reseptörüne örnek olarak DRD3 geni duygudurum bozukluklarında aday gen olarak anılır. Dopaminerjik tarafta COMT ile birlikte anılır. COMT ise reseptör değil, katekolaminleri metabolize eden enzimdir.",
+      "D": "GABA, beyindeki primer inhibitör nörotransmitterdir ve GABRA6 bu reseptörün alfa altı alt birimini kodlar. COMT ise GABA ile değil dopamin ve noradrenalin gibi katekolaminlerle ilişkilidir.",
+      "E": "İntihar davranışında serotonerjik nörotransmisyonun rolü bilinir ve bu davranış triptofan hidroksilaz polimorfizmiyle ilişkilendirilir. COMT ise triptofanla değil dopamin ve noradrenalin gibi katekolaminlerle ilgilidir."
      },
      "ses_cozum": "Ko mt dopamin ve noradrenalin gibi katekolaminleri yıkan bir enzimdir. Serotonin geri alımı ise es el si altı a dört geninin kodladığı taşıyıcının işidir. İkisi ayrı genlerdir."
     },
@@ -666,9 +666,9 @@
      "cozum": "COMT Val158Met polimorfizminde Met158 aleli Val158'e göre üç ile dört kat daha az aktiftir ve kodominant etki gösterir. Nikotin Val158 ile, geç başlangıçlı alkolizm, anksiyete ve ağrı eşiğinde azalma ise Met158 ile ilişkilendirilir. X kromozomunda yerleşik olan gen COMT değil MAOA'dır.",
      "siklar": {
       "A": "Daha az aktif olan alel valin değil metiyonin alelidir. Val158 daha aktif alel olarak nikotinle ilişkilendirilmiştir. Bu ifade iki alelin aktivite farkını tersine çevirir.",
-      "B": "Met158 aleli Val158'e göre üç ile dört kat daha az aktiftir ve kodominant etki gösterir. Bu yüzden prefrontal dopamin yıkımı daha yavaş olur. Doğru ifade budur.",
+      "B": "Met158 aleli Val158'e göre üç ile dört kat daha az aktiftir ve kodominant etki gösterir. Daha aktif Val158 ise nikotinle ilişkilendirilmiştir. Doğru ifade budur.",
       "C": "Nikotinle ilişkilendirilen alel Val158'dir. Met158 ise geç başlangıçlı alkolizm, anksiyete ve ağrı eşiğinde azalmayla anılır. İki alelin klinik ilişkileri burada yer değiştirmiştir.",
-      "D": "X kromozomunda yerleşik olan gen MAOA'dır ve Brunner sendromu ile MAOA-LPR varyantı bu genle ilişkilidir. COMT polimorfizmi için X'e bağlı bir yerleşimden söz edilmez. İki gen birbirine karıştırılmıştır.",
+      "D": "X kromozomunda yerleşik olan gen MAOA'dır ve Brunner sendromu ile MAOA-LPR varyantı bu genle ilişkilidir. COMT ise şizofreni bağlantı çalışmalarında 22q bölgesinde anılır. İki gen birbirine karıştırılmıştır.",
       "E": "Ağrı eşiğinde azalma ve anksiyete az aktif olan Met158 aleliyle birlikte anılır. Val158 ise nikotinle ilişkilendirilir. Bu ifade klinik özelliği daha aktif olan yanlış alele yükler."
      },
      "ses_cozum": "Ko mt valin yüz elli sekiz metiyonin polimorfizminde az aktif olan metiyonin alelidir, üç ile dört kat daha az çalışır. Valin aleli ise nikotinle ilişkilendirilmiştir."
@@ -713,7 +713,7 @@
       "B": "MAOA-LPR'de üç ve dört tekrarlı aleller yaygındır ve tekrar sayısı MAOA aktivitesini etkiler. Düşük aktiviteli varyant antisosyal davranışla anılır. Stresli olaylarla depresyon ilişkisi bu gene değil SLC6A4'e aittir.",
       "C": "5-HTTLPR'nin L aleli uzun aleldir. Stresli yaşam olaylarında depresyon ve intihar yatkınlığı bu alelle değil, kısa S aleliyle ilişkilendirilir. Aynı varyantın iki alelini karıştırmamak gerekir.",
       "D": "GABRA6 Pro385Ser varyantı alkol ve benzodiazepinlere duyarlılıkla birliktedir. GABA beyindeki primer inhibitör nörotransmitterdir. Bu varyant stresli yaşam olaylarıyla tetiklenen depresyon ve intihar yatkınlığıyla ilişkilendirilmez.",
-      "E": "Serotonin taşıyıcı geni SLC6A4'ün promoter bölgesindeki 5-HTTLPR varyantının kısa S aleli, stresli yaşam olaylarından sonra depresyon ve intihar eğilimine yatkınlık yaratır. Gen-çevre etkileşiminin tipik örneğidir. Doğru varyant budur."
+      "E": "Serotonin taşıyıcı geni SLC6A4'ün promoter bölgesindeki 5-HTTLPR varyantının kısa S aleli, stresli yaşam olaylarından sonra depresyon ve intihar eğilimine yatkınlık yaratır. Doğru varyant budur."
      },
      "ses_cozum": "Stresle depresyon ve intihar yatkınlığı, es el si altı a dört genindeki beş ha te te el pe er varyantının kısa es alelidir. Uzun el aleli bu yatkınlıkla anılmaz."
     },
@@ -733,8 +733,8 @@
      "siklar": {
       "A": "MLPA; denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımlarıyla yürüyen moleküler bir testtir. Problar hedefe bağlandıktan sonra birleştirilir ve çoğaltılır. Ligasyon adımı bu testi diğerlerinden ayırır.",
       "B": "Sanger dizileme zincir sonlanması ilkesine dayanır ve oluşan parçalar kapiller elektroforezle ayrılarak dizi okunur. Ligasyon adımı içermez. Ayırt ettirici özelliği zincir sonlanmasıdır.",
-      "C": "Karyotip, kromozomların sayı ve yapısını inceleyen sitogenetik bir testtir. Down, Turner ve Klinefelter gibi tablolar karyotiple tanınır. Tarif edilen moleküler adımları içermez.",
-      "D": "Yeni nesil dizileme ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür. Çok sayıda DNA parçasını aynı anda okur. Soruda verilen ligasyonlu sıra bu teste ait değildir.",
+      "C": "Karyotip, kromozomların sayı ve yapısını inceleyen sitogenetik bir testtir. Down, Turner ve Klinefelter sendromları sitogenetik çalışmaların tipik örnekleridir. Tarif edilen moleküler adımları içermez.",
+      "D": "Yeni nesil dizileme ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür. Ayırt ettirici basamağı kütüphane hazırlığıdır. Soruda verilen ligasyonlu sıra bu teste ait değildir.",
       "E": "GWAS, genom boyunca varyant sıklığını hasta ve kontrol gruplarında karşılaştıran bir çalışma tasarımıdır. Tek bir laboratuvar test protokolü değildir. Bu adımlar bir çalışma tasarımını değil bir testi tarif eder."
      },
      "ses_cozum": "Ligasyon adımı em el pe ayı tanıtan ipucudur; sıra denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırmadır. Sanger dizileme ise zincir sonlanmasına ve kapiller elektroforeze dayanır."
@@ -757,7 +757,7 @@
       "B": "SNP analizi, DNA dizisinde tek bir nükleotidin farklı olduğu noktaları saptar. Bağlantı ve ilişki çalışmalarında belirteç olarak kullanılır. Kromozom bandı ve kırık noktası düzeyinde bilgi vermez.",
       "C": "İn situ hibridizasyon ve karyotip sitogenetik testlerdir. Genin hangi kromozom bandında olduğunu ve yapısal anomalilerdeki kırık noktalarını doğrudan gösterir. Soruda istenen test grubu budur.",
       "D": "MLPA; denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımlarıyla belirli DNA bölgelerini inceler. Moleküler bir testtir. Kromozom bandını görüntüleyen sitogenetik bir yöntem değildir.",
-      "E": "Yeni nesil dizileme ekstraksiyonla başlar, kütüphane hazırlığı ve dizilemeyle sürer, analizle biter. DNA dizisini yüksek hacimde okur. Kromozom bandını ya da kırık noktasını görüntülemez."
+      "E": "Yeni nesil dizileme ekstraksiyonla başlar, kütüphane hazırlığı ve dizilemeyle sürer, analizle biter. Moleküler bir dizileme yöntemidir. Kromozom bandını ya da kırık noktasını görüntülemez."
      },
      "ses_cozum": "Genin kromozom bandını ve kırık noktalarını sitogenetik testler gösterir: in situ hibridizasyon ve karyotip. Dizileme yöntemleri ise nükleotid dizisini okur, bant göstermez. Bu ayrım test adlarını tanımanın temelidir."
     }
