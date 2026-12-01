@@ -304,3 +304,40 @@ export const Etkinlik: React.FC<{ e: EkEtkinlik }> = ({ e }) => (
     {e.tur === 'dogru_yanlis' ? <DogruYanlis e={e} /> : e.tur === 'sirala' ? <Sirala e={e} /> : <Esle e={e} />}
   </section>
 );
+
+
+/**
+ * Sesli ders / sesli çözüm "PDF ile" tam ekranı: oynatıcı + kitapçık + yan alan ekranı kaplar, canlı takip aynen sürer.
+ * Fullscreen API varsa kap öğe tam ekrana alınır (Esc çıkar); yoksa (iOS Safari) `.is-tam` sabit katman olarak açılır.
+ * kapat: kip PDF'ten çıkınca tam ekran da kapanır.
+ */
+export function useTamEkran(acikKalabilir: boolean) {
+  const kap = useRef<HTMLDivElement>(null);
+  const [tam, setTam] = useState(false);
+  const degis = useCallback(() => {
+    if (tam) {
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => undefined);
+      setTam(false);
+      return;
+    }
+    setTam(true);
+    kap.current?.requestFullscreen?.().catch(() => undefined);
+  }, [tam]);
+  useEffect(() => {
+    const f = () => { if (!document.fullscreenElement) setTam(false); };
+    document.addEventListener('fullscreenchange', f);
+    return () => document.removeEventListener('fullscreenchange', f);
+  }, []);
+  useEffect(() => {
+    if (!tam || document.fullscreenElement) return;
+    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setTam(false); };
+    window.addEventListener('keydown', k);
+    return () => window.removeEventListener('keydown', k);
+  }, [tam]);
+  useEffect(() => {
+    if (acikKalabilir || !tam) return;
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => undefined);
+    setTam(false);
+  }, [acikKalabilir, tam]);
+  return { kap, tam, degis };
+}

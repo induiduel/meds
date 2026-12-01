@@ -9,7 +9,7 @@ import {
   EK_MODULLER, denemeKur, ekDenemeYaz, ekDinlendi, ekKurullar, ekModulYukle, ekSoruYaz, genelSorular, gorselUrl, konuSorulari, konulariAl, pdfKlip, useEkIlerleme,
   type EkModul, type SetSoru,
 } from './ekVeri';
-import { EkMd, Etkinlik, GECIS_KEY, OynatCubugu, dk, otoGecisAcik, useSira } from './ekOrtak';
+import { EkMd, Etkinlik, GECIS_KEY, OynatCubugu, dk, otoGecisAcik, useSira, useTamEkran } from './ekOrtak';
 import { HocaSetCoz, HocaSetler, TUMU, tumSet } from './EkHoca';
 import { FoyKonu, FoyListe } from './EkFoy';
 import { EkPdfDers } from './EkPdfDers';
@@ -317,32 +317,7 @@ const Ders: React.FC<{ m: EkModul; konuId: string }> = ({ m, konuId }) => {
   const [kipSec, setKipSec] = useState<DersKip>(() => { try { return localStorage.getItem(KIP_KEY) === 'not' ? 'not' : 'pdf'; } catch { return 'pdf'; } });
   const kip: DersKip = pdfVar ? kipSec : 'not';
   const kipDegis = (k: DersKip) => { setKipSec(k); try { localStorage.setItem(KIP_KEY, k); } catch { /* yok */ } };
-  // tam ekran (yalnız PDF ile kipinde): oynatıcı + kitapçık + notlar ekranı kaplar, canlı takip aynen sürer.
-  // Fullscreen API varsa öğe tam ekrana alınır (Esc çıkar); yoksa (iOS Safari) sabit katman olarak açılır.
-  const tamKap = useRef<HTMLDivElement>(null);
-  const [tam, setTam] = useState(false);
-  const tamDegis = () => {
-    const el = tamKap.current;
-    if (tam) {
-      if (document.fullscreenElement) document.exitFullscreen().catch(() => undefined);
-      setTam(false);
-      return;
-    }
-    setTam(true);
-    el?.requestFullscreen?.().catch(() => undefined);
-  };
-  useEffect(() => {
-    const f = () => { if (!document.fullscreenElement) setTam(false); };
-    document.addEventListener('fullscreenchange', f);
-    return () => document.removeEventListener('fullscreenchange', f);
-  }, []);
-  useEffect(() => {
-    if (!tam || document.fullscreenElement) return;
-    const k = (e: KeyboardEvent) => { if (e.key === 'Escape') setTam(false); };
-    window.addEventListener('keydown', k);
-    return () => window.removeEventListener('keydown', k);
-  }, [tam]);
-  useEffect(() => { if (kip !== 'pdf' && tam) tamDegis(); }, [kip]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { kap: tamKap, tam, degis: tamDegis } = useTamEkran(kip === 'pdf');
   useEffect(() => {
     if (sira.i < 0 || kip === 'pdf') return;
     document.getElementById(`ekm-b-${sira.i}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });

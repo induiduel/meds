@@ -1,6 +1,6 @@
 import React, { Suspense, useEffect, useState } from 'react';
 import { guvenliLazy } from '../../../utils/guvenliLazy';
-import { ExternalLink } from 'lucide-react';
+import { Expand, ExternalLink, Shrink } from 'lucide-react';
 import { gorselUrl, hocaPdfKlip, type EkModul } from './ekVeri';
 import type { Sira } from './ekOrtak';
 
@@ -11,7 +11,7 @@ const EkPdfBolum = guvenliLazy(() => import('./EkPdfBolum').then((x) => ({ defau
  * satırı yanar (soru okunurken kök ve sırayla şıklar, çözümde doğru şık ve çözüm kutusunun satırları). Eşleme önceden
  * üretilir (hoca_pdf_esle.json; scripts/uretim/ek_modul/pdf_esle_hoca.py). Ses durmuşken ekrandaki sorunun bloğu açık durur.
  */
-export const EkPdfHoca: React.FC<{ m: EkModul; klipler: string[]; soru: number; sira: Sira }> = ({ m, klipler, soru, sira }) => {
+export const EkPdfHoca: React.FC<{ m: EkModul; klipler: string[]; soru: number; sira: Sira; tam?: boolean; tamDegis?: () => void }> = ({ m, klipler, soru, sira, tam, tamDegis }) => {
   const esle = m.hocaPdf!;
   const src = `${gorselUrl(m.ozet.id, esle.pdf)}?v=${esle.bayt}`;
   const [hata, setHata] = useState('');
@@ -42,7 +42,12 @@ export const EkPdfHoca: React.FC<{ m: EkModul; klipler: string[]; soru: number; 
     <section className="ekm-pdf-kutu is-bolum v15-card ekm-hoca-pdf" aria-label="Çözümlü soru kitapçığı">
       <div className="ekm-pdf-ust">
         <b>{goster ? `Sayfa ${goster.s} · ${e ? (cozum ? 'çözüm anlatılıyor' : 'soru okunuyor') : 'çözümlü kitapçık'}` : 'Çözümlü kitapçık'}</b>
-        <a className="ekm-kucuk" href={src} target="_blank" rel="noreferrer" aria-label="Kitapçığı yeni sekmede aç"><ExternalLink aria-hidden /></a>
+        {!tam && <a className="ekm-kucuk" href={src} target="_blank" rel="noreferrer" aria-label="Kitapçığı yeni sekmede aç"><ExternalLink aria-hidden /></a>}
+        {tamDegis && (
+          <button type="button" className={`ekm-kucuk ekm-tam-dugme${tam ? ' is-on' : ''}`} onClick={tamDegis} aria-pressed={!!tam} aria-label={tam ? 'Tam ekrandan çık' : 'Tam ekran'} title={tam ? 'Tam ekrandan çık (Esc)' : 'Tam ekran'}>
+            {tam ? <Shrink aria-hidden /> : <Expand aria-hidden />}
+          </button>
+        )}
       </div>
       {hata || !goster ? (
         <p className="ekm-bos">{hata || 'Bu sorunun kitapçık eşlemesi yok.'} <a href={src} target="_blank" rel="noreferrer">Kitapçığı yeni sekmede aç</a></p>

@@ -352,3 +352,8 @@
 @container (min-width: 900px) {
   .ekm-tamkap.is-tam .ekm-pdf-bolme { grid-template-columns: minmax(0, 1.9fr) minmax(300px, 1fr); grid-template-rows: minmax(0, 1fr); }
 }
+/* tam ekran · hoca soruları sesli çözüm: kitapçık bloğu kaba sığar, soru kartı yanda/altta kayar */
+.ekm-tamkap.is-tam > .ekm-oyn { flex: none; position: static; }
+.ekm-tamkap.is-tam .ekm-hoca-pdf { height: auto; }
+.ekm-tamkap.is-tam .ekm-hoca-pdf .ekm-pdfb { flex: 1; height: auto; min-height: 0; }
+.ekm-tamkap.is-tam .ekm-hoca-yan { overflow: auto; overscroll-behavior: contain; padding: 2px; }

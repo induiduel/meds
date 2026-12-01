@@ -1,10 +1,10 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1004,
-  "baslik": "Ek modül sesli derste tam ekran + kaynak temizliği",
+  "onem": 1005,
+  "baslik": "Ek modüllerde tam ekran sesli ders ve sesli çözüm",
   "maddeler": [
-    "Ek modül sesli derste \"PDF ile\" görünümüne tam ekran düğmesi eklendi: oynatıcı, kitapçık ve notlar ekranı kaplar, anlatılan satır canlı izlenir (Esc ile çıkılır).",
-    "Tıbbi Genetik sınav modülünde slaytta yer almayan bilgiler temizlendi; etkilenen sesler ve PDF'ler yenilendi."
+    "Tüm ek modüllerde \"PDF ile\" sesli derste tam ekran düğmesi var; kitapçık ve notlar canlı takiple ekranı kaplar.",
+    "Hoca soruları sesli çözümünde de \"PDF ile\" görünüm tam ekrana alınabiliyor (Esc ile çıkılır)."
   ],
   "eklenen": [],
   "degisen": [],

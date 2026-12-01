@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Check, ChevronRight, Eye, FileText, LayoutList, RotateCcw, Shuffle, X } from 'lucide-react';
 import { hocaPdfKlip, type EkModul, type HocaSet, type HocaSoru } from './ekVeri';
-import { useSira } from './ekOrtak';
+import { useSira, useTamEkran } from './ekOrtak';
 import { EkSesliOynatici } from './EkSesliOynatici';
 import { EkPdfHoca } from './EkPdfHoca';
 
@@ -84,6 +84,7 @@ export const HocaSetCoz: React.FC<{ set: HocaSet; m?: EkModul }> = ({ set, m }) 
   const [kipSec, setKipSec] = useState<'pdf' | 'kart'>(() => { try { return localStorage.getItem(KIP_KEY) === 'kart' ? 'kart' : 'pdf'; } catch { return 'pdf'; } });
   const kip = pdfVar ? kipSec : 'kart';
   const kipDegis = (k: 'pdf' | 'kart') => { setKipSec(k); try { localStorage.setItem(KIP_KEY, k); } catch { /* yok */ } };
+  const { kap: tamKap, tam, degis: tamDegis } = useTamEkran(kip === 'pdf');
 
   return (
     <div className={`ekm ekm-soru ekm-hoca${kip === 'pdf' ? ' ekm-pdfkip' : ''}`}>
@@ -93,17 +94,18 @@ export const HocaSetCoz: React.FC<{ set: HocaSet; m?: EkModul }> = ({ set, m }) 
         <span className="ekm-zorluk">{dogruN} doğru</span>
         <button type="button" className={`ekm-kucuk is-oto${karisik ? ' is-on' : ''}`} onClick={() => bastan(!karisik)} aria-pressed={karisik}><Shuffle aria-hidden /> Karışık</button>
       </div>
+      <div ref={tamKap} className={`ekm-tamkap${tam ? ' is-tam' : ''}`} role={tam ? 'dialog' : undefined} aria-modal={tam || undefined} aria-label={tam ? `${set.ad} · tam ekran sesli çözüm` : undefined}>
       {m && <EkSesliOynatici m={m} sira={sira} klipler={klipler} grup={2} birim="Soru" ad={(p, k) => `Soru ${p + 1} · ${k % 2 ? 'çözüm' : 'soru okunuyor'}`} />}
-      {pdfVar && (
+      {pdfVar && !tam && (
         <div className="ekm-kip" role="group" aria-label="Çözüm görünümü">
           <button type="button" className={kip === 'pdf' ? 'is-on' : ''} aria-pressed={kip === 'pdf'} onClick={() => kipDegis('pdf')}><FileText aria-hidden /> PDF ile</button>
           <button type="button" className={kip === 'kart' ? 'is-on' : ''} aria-pressed={kip === 'kart'} onClick={() => kipDegis('kart')}><LayoutList aria-hidden /> Yalnız soru</button>
         </div>
       )}
-      {set.anahtarsiz && <p className="ekm-not">Hocanın bu bölümde cevap anahtarı yok; doğru cevaplar hocanın diğer sorularındaki bilgilere göre işaretlendi.</p>}
+      {set.anahtarsiz && !tam && <p className="ekm-not">Hocanın bu bölümde cevap anahtarı yok; doğru cevaplar hocanın diğer sorularındaki bilgilere göre işaretlendi.</p>}
 
       <div className={kip === 'pdf' ? 'ekm-pdf-bolme ekm-hoca-bolme' : 'ekm-hoca-tek'}>
-      {kip === 'pdf' && m && <EkPdfHoca m={m} klipler={klipler} soru={i} sira={sira} />}
+      {kip === 'pdf' && m && <EkPdfHoca m={m} klipler={klipler} soru={i} sira={sira} tam={tam} tamDegis={tamDegis} />}
       <div className="ekm-hoca-yan">
       <article className="ekm-soru-kart v15-card">
         {qt === 'bosluk' && (
@@ -178,6 +180,7 @@ export const HocaSetCoz: React.FC<{ set: HocaSet; m?: EkModul }> = ({ set, m }) 
           ? <button type="button" className="v15-btn" onClick={() => (sira.i >= 0 ? git(i + 1) : ileri())}>Sonraki <ChevronRight aria-hidden /></button>
           : <button type="button" className="v15-btn" onClick={() => bastan()}><RotateCcw aria-hidden /> Baştan</button>}
       </nav>
+      </div>
       </div>
       </div>
       {bitti && <p className="ekm-puan v15-card"><b>{dogruN} / {n}</b><span>Set tamamlandı. Bilemediklerin için ilgili konunun dersine dön.</span></p>}
