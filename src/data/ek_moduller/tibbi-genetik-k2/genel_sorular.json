@@ -1,0 +1,464 @@
+{
+  "sorular": [
+    {
+      "no": 1,
+      "konu": "1a",
+      "zorluk": "kolay",
+      "kok": "Holoprozensefalinin en sık nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "A": "Trizomi 21",
+        "B": "Trizomi 13",
+        "C": "Monozomi X",
+        "D": "Trizomi 18",
+        "E": "Triploidi"
+      },
+      "dogru": "B",
+      "cozum": "Holoprozensefalinin en sık nedeni trizomi 13'tür; trizomi 18 ve triploidi ile birlikte olguların %25'ini açıklar.",
+      "siklar": {
+        "A": "Trizomi 21 Down sendromudur; genetik mental retardasyonun en sık nedenidir ama holoprozensefali nedenleri arasında sayılmaz.",
+        "B": "Trizomi 13 ön beynin hemisferlere bölünememesine yol açan holoprozensefalinin en sık kromozomal nedenidir. Soru ön beynin bölünme kusurunun en sık nedenini istemektedir.",
+        "C": "Monozomi X Turner sendromudur; kısa boy ve gonadal disgenezi yapar, ön beyin bölünme kusuruyla ilişkilendirilmez.",
+        "D": "Trizomi 18 holoprozensefali nedenleri arasında geçer ama en sık neden değildir; ilk sırada trizomi 13 vardır.",
+        "E": "Triploidi de holoprozensefali yapabilen kromozomal anomalilerdendir, fakat sıklık sıralamasında trizomi 13'ün gerisinde kalır. Soru ön beynin bölünme kusurunun en sık nedenini istemektedir."
+      },
+      "ses_cozum": "Holoprozensefalinin en sık nedeni trizomi on üçtür. Trizomi on sekiz ve triploidi de bu grupta yer alır ama ilk sırada değildir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 2,
+      "konu": "1a",
+      "zorluk": "orta",
+      "kok": "Kafatasının dar ve uzun olduğu, en sık görülen izole kraniyosinostoz tipi hangisidir?",
+      "secenekler": {
+        "A": "Koronal kraniyosinostoz",
+        "B": "Trigonosefali",
+        "C": "Lambdoid kraniyosinostoz",
+        "D": "Sagital kraniyosinostoz",
+        "E": "Pansinostoz"
+      },
+      "dogru": "D",
+      "cozum": "Sagital kraniyosinostoz en sık izole tiptir; dar-uzun kafa (skafosefali) yapar, olguların çoğu sporadiktir.",
+      "siklar": {
+        "A": "Koronal kraniyosinostoz ikinci sıklıktadır; iki taraflıysa kısa ve geniş kafa, tek taraflıysa plajiyosefali yapar.",
+        "B": "Trigonosefali metopik sütürün erken kapanmasıdır; kafayı üçgen biçimine sokar ve sıklıkta üçüncü sıradadır. Soru dar ve uzun kafa yapısını veren en sık izole formu istemektedir.",
+        "C": "Lambdoid sütür bu derste kraniyosinostozun üç ana formu arasında sayılmaz; sagital, koronal ve metopik formlar öğretilir.",
+        "D": "Sagital kraniyosinostoz en sık izole tiptir; kafatası dar ve uzun olur, buna skafosefali ya da tekne kafa denir.",
+        "E": "Pansinostozda bütün sütürler kapanır ve yonca yaprağı kafatası oluşur; en sık tip değildir. Soru dar ve uzun kafa yapısını veren en sık izole formu istemektedir."
+      },
+      "ses_cozum": "Dar ve uzun kafa sagital sütürün erken kapandığını gösterir ve en sık izole tip budur. Koronal ikinci, trigonosefali üçüncü sıradadır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 3,
+      "konu": "1a",
+      "zorluk": "kolay",
+      "kok": "PAX6 geninde homozigot işlev kaybı mutasyonunda beklenen bulgu hangisidir?",
+      "secenekler": {
+        "A": "Göz yapılarının yokluğu",
+        "B": "Aniridi",
+        "C": "Sinpolidaktili",
+        "D": "Ailesel diş agenezisi",
+        "E": "Heterokromi"
+      },
+      "dogru": "A",
+      "cozum": "PAX6 heterozigot mutasyonu aniridi, homozigot mutasyonu ise göz yapılarının tamamen yokluğunu yapar.",
+      "siklar": {
+        "A": "Göz yapılarının tamamen yokluğu PAX6'nın iki alelinin de bozulduğu homozigot durumda görülür. Soru iki alelin birden bozulduğu durumun göz bulgusunu istemektedir.",
+        "B": "Aniridi PAX6'nın tek alelinin bozulduğu heterozigot durumun bulgusudur; homozigot tablo bundan çok daha ağırdır.",
+        "C": "Sinpolidaktili HOXD13 mutasyonunun bulgusudur; parmak kaynaşması ve fazla parmakla giden ekstremite anomalisidir. Soru iki alelin birden bozulduğu durumun göz bulgusunu istemektedir.",
+        "D": "Ailesel diş agenezisi MSX1 mutasyonuna bağlıdır; MSX ailesi kraniyofasiyal ve diş gelişimini yönetir. Soru iki alelin birden bozulduğu durumun göz bulgusunu istemektedir.",
+        "E": "Heterokromi Waardenburg sendromunun bulgusudur; nöral krista göçü bozulduğunda pigment hücreleri etkilenir. Soru iki alelin birden bozulduğu durumun göz bulgusunu istemektedir."
+      },
+      "ses_cozum": "Paks altı tek alelde bozulursa aniridi, iki alelde bozulursa göz yapılarının tamamen yokluğu görülür. Sinpolidaktili ise hoks de on üç bulgusudur. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 4,
+      "konu": "1b",
+      "zorluk": "orta",
+      "kok": "Aşağıdakilerden hangisi FGFR3 grubu iskelet displazilerinden biri değildir?",
+      "secenekler": {
+        "A": "Akondroplazi",
+        "B": "Hipokondroplazi",
+        "C": "Osteogenezis imperfekta",
+        "D": "Tanatoforik displazi tip 1",
+        "E": "Tanatoforik displazi tip 2"
+      },
+      "dogru": "C",
+      "cozum": "FGFR3 grubu akondroplazi, hipokondroplazi ve tanatoforik displaziden oluşur; osteogenezis imperfekta tip 1 kollajen hastalığıdır.",
+      "siklar": {
+        "A": "Akondroplazi FGFR3 grubunun en bilinen üyesidir; olguların büyük kısmında G380R mutasyonu vardır ve çoğu de novodur.",
+        "B": "Hipokondroplazi akondroplazinin hafif şeklidir ve FGFR3 genindeki mutasyonlarla gelişir; bu grubun üyesidir. Soru FGFR3 grubunun üç üyesi dışında kalan hastalığı istemektedir.",
+        "C": "Osteogenezis imperfekta tip 1 kollajen bozukluğudur; FGFR3 grubunda değil, kollajen hastalıkları arasında yer alır.",
+        "D": "Tanatoforik displazi tip 1 FGFR3'teki R248C mutasyonuyla gelişir; genellikle letal seyreden bir grup üyesidir.",
+        "E": "Tanatoforik displazi tip 2 FGFR3'teki K650E mutasyonuyla gelişir ve aynı gruba aittir. Soru FGFR3 grubunun üç üyesi dışında kalan hastalığı istemektedir."
+      },
+      "ses_cozum": "Ef ge ef er üç grubunda akondroplazi, hipokondroplazi ve tanatoforik displazi vardır. Osteogenezis imperfekta ise tip bir kollajen hastalığıdır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 5,
+      "konu": "1b",
+      "zorluk": "kolay",
+      "kok": "Lens ektopisi, aort dilatasyonu ve araknodaktili ile giden otozomal dominant sendromda bozulan protein hangisidir?",
+      "secenekler": {
+        "A": "Tip IV kollajen",
+        "B": "Distrofin",
+        "C": "Elastin",
+        "D": "Merlin",
+        "E": "Fibrillin 1"
+      },
+      "dogru": "E",
+      "cozum": "Marfan sendromu FBN1 genindeki mutasyonla fibrillin 1 sentezinin bozulmasıdır; olguların yaklaşık %30'u sporadiktir.",
+      "siklar": {
+        "A": "Tip IV kollajen Alport sendromunda bozulur; kalıtsal nefrit, işitme kaybı ve göz değişiklikleri yapar.",
+        "B": "Distrofin Duchenne ve Becker müsküler distrofisinde bozulan kas proteinidir; lens ya da aort bulgusu vermez.",
+        "C": "Elastin geni Williams sendromundaki delesyonda yer alır; supravalvüler aort stenozu yapar, aort dilatasyonu değil.",
+        "D": "Merlin nörofibromatozis tip 2'de bozulan proteindir; iki taraflı akustik schwannom ve menenjiom yapar. Soru lens, aort ve iskelet bulgularını birleştiren proteini istemektedir.",
+        "E": "Fibrillin 1 mikrofibrillerin yapısına girer; bozulunca Marfan sendromunun lens, aort ve iskelet bulguları ortaya çıkar."
+      },
+      "ses_cozum": "Bu üçlü Marfan sendromunu anlatır ve bozulan protein fibrillin birdir. Elastin ise Vilyams sendromunda, merlin nörofibromatozis ikide bozulur. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 6,
+      "konu": "2a",
+      "zorluk": "kolay",
+      "kok": "Dravet sendromu olgularının %90'ından fazlasında mutasyon saptanan gen hangisidir?",
+      "secenekler": {
+        "A": "KCNQ2",
+        "B": "CHRNA4",
+        "C": "SCN1A",
+        "D": "PCDH19",
+        "E": "ATM"
+      },
+      "dogru": "C",
+      "cozum": "Dravet sendromunda olguların %90'ından fazlasında voltaj kapılı Na⁺ kanalını kodlayan SCN1A geninde mutasyon vardır.",
+      "siklar": {
+        "A": "KCNQ2 voltaj kapılı potasyum kanalını kodlar ve benign ailesel neonatal nöbetlerle ilişkilidir. Soru Dravet olgularının büyük çoğunluğunu açıklayan geni istemektedir.",
+        "B": "CHRNA4 epilepsiyle ilişkilendirilen ilk gendir ve otozomal dominant nokturnal frontal lob epilepsisi yapar. Soru Dravet olgularının büyük çoğunluğunu açıklayan geni istemektedir.",
+        "C": "SCN1A voltaj kapılı sodyum kanalını kodlar ve Dravet sendromunun büyük çoğunluğundan sorumludur. Soru Dravet olgularının büyük çoğunluğunu açıklayan geni istemektedir.",
+        "D": "PCDH19 Dravet etiyolojisiyle ilişkili ikinci gendir ama olguların büyük kısmını değil küçük bir bölümünü açıklar.",
+        "E": "ATM ataksi telenjiektazinin genidir; ataksi, immün yetmezlik ve kanser riski yapar, epilepsiyle anılmaz. Soru Dravet olgularının büyük çoğunluğunu açıklayan geni istemektedir."
+      },
+      "ses_cozum": "Dravet sendromunun ana geni sodyum kanalını kodlayan es se en bir adır. Pe se de he on dokuz de ilişkilidir ama çok daha az olguyu açıklar."
+    },
+    {
+      "no": 7,
+      "konu": "2a",
+      "zorluk": "orta",
+      "kok": "Spinoserebellar ataksi tiplerinden hangisinde tekrar dizisi CAG değil CTG'dir?",
+      "secenekler": {
+        "A": "SCA8",
+        "B": "SCA1",
+        "C": "SCA3",
+        "D": "SCA6",
+        "E": "SCA17"
+      },
+      "dogru": "A",
+      "cozum": "SCA 1, 2, 3, 6, 7, 12 ve 17'de CAG tekrarı artar; SCA8'de CTG, SCA10'da pentanükleotid tekrarı vardır.",
+      "siklar": {
+        "A": "SCA8 ataksin 8 geninde CTG tekrarının arttığı tiptir; CAG kuralının dışındaki iki istisnadan biridir.",
+        "B": "SCA1 ataksin 1 geninde CAG tekrarı artışıyla gelişir; tekrar arttıkça hastalık erken başlar ve ağırlaşır.",
+        "C": "SCA3 Machado-Joseph hastalığı olarak da bilinir; ataksin 3 geninde CAG tekrarı artar. Soru CAG yerine CTG tekrarı taşıyan istisna tipi istemektedir.",
+        "D": "SCA6 CACNA1A geninde CAG tekrarı artışıyla gelişir ve klinik bulguları geç dekatlarda başlar. Soru CAG yerine CTG tekrarı taşıyan istisna tipi istemektedir.",
+        "E": "SCA17 TBP geninde CAG tekrarı artışıyla gelişir ve Huntington koresine benzeyen tek SCA tipidir."
+      },
+      "ses_cozum": "Sekizinci tipte tekrar se te gedir; onuncu tipte ise beşli nükleotid tekrarı vardır. Diğer sayılan tiplerin hepsi se a ge tekrarlıdır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 8,
+      "konu": "2a",
+      "zorluk": "orta",
+      "kok": "Otozomal resesif ataksilerin en sık görüleni ve tekrar dizisi hangisidir?",
+      "secenekler": {
+        "A": "Ataksi telenjiektazi – ATM nokta mutasyonu",
+        "B": "SCA3 – CAG tekrarı",
+        "C": "FXTAS – CGG tekrarı",
+        "D": "Friedreich ataksisi – GAA tekrarı",
+        "E": "NARP – MT-ATP6 mutasyonu"
+      },
+      "dogru": "D",
+      "cozum": "Friedreich ataksisi OR ataksilerin en sığıdır; frataksin geninin intron 1'inde GAA tekrarı artar.",
+      "siklar": {
+        "A": "Ataksi telenjiektazi otozomal resesiftir ama en sık OR ataksi değildir; ATM geni mutasyonu tekrar artışı değildir.",
+        "B": "SCA3 otozomal dominant spinoserebellar ataksidir; Machado-Joseph hastalığı olarak bilinir, resesif grupta yer almaz. Soru resesif ataksilerin en sığını ve tekrar dizisini birlikte istemektedir.",
+        "C": "FXTAS X'e bağlı ataksidir; FMR1 geninde CGG tekrarı artar ve genellikle elli yaşından sonra başlar.",
+        "D": "Friedreich ataksisi resesif ataksilerin en sığıdır; frataksin geninin intron birinde GAA tekrarı artar. Soru resesif ataksilerin en sığını ve tekrar dizisini birlikte istemektedir.",
+        "E": "NARP mitokondriyal ataksidir; MT-ATP6 genindeki mutasyon ATP sentazı bozar, resesif kalıtılmaz. Soru resesif ataksilerin en sığını ve tekrar dizisini birlikte istemektedir."
+      },
+      "ses_cozum": "Resesif ataksilerin en sığı Fridrayh ataksisidir ve tekrar dizisi ge a a dır. Frajil iks tremor ataksi sendromu ise iks kromozomuna bağlıdır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 9,
+      "konu": "2b",
+      "zorluk": "kolay",
+      "kok": "Tüberoz skleroz kompleksinde TSC1 ve TSC2 genlerinin kodladığı proteinler hangisinde doğru verilmiştir?",
+      "secenekler": {
+        "A": "Nörofibromin – merlin",
+        "B": "Hamartin – tuberin",
+        "C": "Frataksin – ataksin",
+        "D": "Fibrillin – elastin",
+        "E": "Connexin 26 – pendrin"
+      },
+      "dogru": "B",
+      "cozum": "TSC1 hamartin, TSC2 tuberin kodlar; mutasyonlar mTOR aktivitesini bozar ve santral sinir sistemini etkiler.",
+      "siklar": {
+        "A": "Nörofibromin NF1, merlin NF2 geninin ürünüdür; bunlar nörofibromatozis tiplerinin proteinleridir. Soru tüberoz sklerozun iki geninin ürünlerini istemektedir.",
+        "B": "Hamartin TSC1, tuberin TSC2 geninin ürünüdür; ikisinin bozulması mTOR yolağını bozarak hamartom oluşturur. Soru tüberoz sklerozun iki geninin ürünlerini istemektedir.",
+        "C": "Frataksin Friedreich ataksisinin, ataksin ise spinoserebellar ataksilerin proteinidir; tüberoz sklerozla ilgisi yoktur. Soru tüberoz sklerozun iki geninin ürünlerini istemektedir.",
+        "D": "Fibrillin Marfan sendromunun, elastin Williams sendromunun proteinidir; bağ dokusu hastalıklarında bozulurlar. Soru tüberoz sklerozun iki geninin ürünlerini istemektedir.",
+        "E": "Connexin 26 GJB2'nin, pendrin SLC26A4'ün ürünüdür; ikisi de işitme kaybıyla ilişkili proteinlerdir. Soru tüberoz sklerozun iki geninin ürünlerini istemektedir."
+      },
+      "ses_cozum": "Te es se bir hamartin, te es se iki tuberin kodlar. Nörofibromin ve merlin ise nörofibromatozisin proteinleridir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 10,
+      "konu": "2b",
+      "zorluk": "zor",
+      "kok": "Aile öyküsü olmayan, işitme kayıplı çocukta GJB2 ve GJB6 mutasyonları negatif bulundu. Sonraki çocuk için tekrarlama riski nedir?",
+      "secenekler": {
+        "A": "%25",
+        "B": "%50",
+        "C": "%18",
+        "D": "%14",
+        "E": "%10"
+      },
+      "dogru": "D",
+      "cozum": "Aile öyküsü olmayan ailede risk %18'dir; GJB2 ve GJB6 mutasyonları negatifse risk %14'e iner, akraba evliliğinde %25'tir.",
+      "siklar": {
+        "A": "Yüzde yirmi beş akraba evliliği olan ailelerde verilen tekrarlama riskidir; soruda akraba evliliği belirtilmemiştir.",
+        "B": "Yüzde elli otozomal dominant kalıtımda etkilenmiş ebeveynden geçiş riskidir; bu ailede aile öyküsü yoktur.",
+        "C": "Yüzde on sekiz aile öyküsü olmayan ama işitme kayıplı çocuğu olan ailedeki genel risktir; test sonucu hesaba katılmamıştır.",
+        "D": "Yüzde on dört GJB2 ve GJB6 mutasyonlarının negatif çıktığı durumdaki tekrarlama riskidir; soruya uyan değerdir.",
+        "E": "Yüzde on ebeveynlerden birinde işitme kaybı bulunan ailedeki risk olarak geçer; bu soruda ebeveyn etkilenmemiştir."
+      },
+      "ses_cozum": "Ge je be iki ve ge je be altı negatifse tekrarlama riski yüzde on dörttür. Yüzde on sekiz test yapılmadan önceki genel risktir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 11,
+      "konu": "2b",
+      "zorluk": "orta",
+      "kok": "Kalıtsal nefrit, işitme kaybı ve göz değişiklikleriyle giden, olguların çoğunda COL4A5 mutasyonu bulunan sendrom hangisidir?",
+      "secenekler": {
+        "A": "Alport sendromu",
+        "B": "Pendred sendromu",
+        "C": "Usher sendromu",
+        "D": "Norrie sendromu",
+        "E": "Waardenburg sendromu"
+      },
+      "dogru": "A",
+      "cozum": "Alport sendromu tip IV kollajen hastalığıdır; bazal membran bozulur, %80'de COL4A5 mutasyonu vardır.",
+      "siklar": {
+        "A": "Alport sendromu kalıtsal nefrit, işitme kaybı ve göz değişiklikleriyle giden tip IV kollajen hastalığıdır.",
+        "B": "Pendred sendromu konjenital işitme kaybı ve guatrla gider; SLC26A4 geni bozulur, böbrek tutulumu beklenmez.",
+        "C": "Usher sendromu işitme kaybı ile retinitis pigmentozanın birlikteliğidir; nefrit yapmaz ve resesif kalıtılır. Soru nefrit, işitme kaybı ve göz bulgusu üçlüsünü istemektedir.",
+        "D": "Norrie sendromu X'e bağlı retinal displazidir; infantil körlük ve işitme kaybı yapar, nefrit bulgusu yoktur.",
+        "E": "Waardenburg sendromu heterokromi, beyaz perçem ve işitme kaybı verir; böbrek tutulumu tabloda yer almaz."
+      },
+      "ses_cozum": "Nefrit, işitme kaybı ve göz bulgusu üçlüsü Alport sendromudur. Pendred guatrla, Aşır retinitis pigmentozayla ayrılır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 12,
+      "konu": "2b",
+      "zorluk": "zor",
+      "kok": "Peutz-Jeghers sendromu için hangisi doğrudur?",
+      "secenekler": {
+        "A": "Otozomal resesif kalıtılır",
+        "B": "Gen NF1, 17q11.2'dedir",
+        "C": "Olguların %25'i de novo",
+        "D": "Germline mutasyon nadiren saptanır",
+        "E": "Hamartin proteini bozulur"
+      },
+      "dogru": "C",
+      "cozum": "Peutz-Jeghers OD kalıtılır; %90'dan fazlasında germline STK11 mutasyonu vardır ve olguların %25'i de novodur.",
+      "siklar": {
+        "A": "Peutz-Jeghers sendromu otozomal dominant kalıtılır; resesif kalıtım bu sendromun özelliği değildir. Soru Peutz-Jeghers sendromunun kalıtım ve mutasyon özelliklerini sorgulamaktadır.",
+        "B": "NF1 geni 17q11.2'de nörofibromatozis tip 1'in genidir; Peutz-Jeghers sendromunun geni STK11'dir. Soru Peutz-Jeghers sendromunun kalıtım ve mutasyon özelliklerini sorgulamaktadır.",
+        "C": "Peutz-Jeghers olgularının dörtte birinde de novo mutasyon görülür; geri kalanlarda aile öyküsü vardır. Soru Peutz-Jeghers sendromunun kalıtım ve mutasyon özelliklerini sorgulamaktadır.",
+        "D": "Olguların yüzde doksanından fazlasında germline STK11 mutasyonu saptanır; germline mutasyon nadir değildir. Soru Peutz-Jeghers sendromunun kalıtım ve mutasyon özelliklerini sorgulamaktadır.",
+        "E": "Hamartin TSC1 geninin ürünüdür ve tüberoz sklerozda bozulur; Peutz-Jeghers ile ilişkili değildir. Soru Peutz-Jeghers sendromunun kalıtım ve mutasyon özelliklerini sorgulamaktadır."
+      },
+      "ses_cozum": "Pöyts Yegers sendromu dominanttır ve es te ka on bir genine bağlıdır. Olguların dörtte biri de novo, büyük çoğunluğu germline mutasyonludur. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 13,
+      "konu": "3a",
+      "zorluk": "orta",
+      "kok": "Bağlantı analizi ile ilişki çalışması karşılaştırıldığında hangisi ilişki çalışmasının özelliğidir?",
+      "secenekler": {
+        "A": "Ailede birden çok etkilenmiş birey gerekir",
+        "B": "Markerın kuşaklar boyu kalıtımı izlenir",
+        "C": "LOD skoru 3 ve üzeri aranır",
+        "D": "Kalıtım kalıbının bilinmesi zorunludur",
+        "E": "Aday gen alel sıklığı karşılaştırılır"
+      },
+      "dogru": "E",
+      "cozum": "İlişki çalışmasında aday gen gerekir, kalıtım kalıbı gerekmez; alel sıklığı hasta ve kontrol gruplarında karşılaştırılır.",
+      "siklar": {
+        "A": "Ailede birden çok etkilenmiş birey gerekmesi bağlantı analizinin şartıdır; ilişki çalışması hasta ve kontrol gruplarıyla yapılır.",
+        "B": "Markerın kuşaklar boyunca birlikte kalıtılıp kalıtılmadığını izlemek bağlantı analizinin temel mantığıdır. Soru ilişki çalışmasını bağlantı analizinden ayıran özelliği istemektedir.",
+        "C": "LOD skoru bağlantı analizinde kullanılır; üç ve üzeri bağlantıyı destekler, ilişki çalışmasının ölçütü değildir.",
+        "D": "Kalıtım kalıbının bilinmesi bağlantı analizinde en iyi sonucu verir; ilişki çalışmasında bu zorunlu değildir.",
+        "E": "İlişki çalışmasında aday genin alelleri hasta ve kontrol popülasyonunda karşılaştırılır; ApoE bu yolla bulunmuştur."
+      },
+      "ses_cozum": "İlişki çalışmasında aday genin alelleri hastalarda ve kontrollerde karşılaştırılır. Aile, kuşak takibi ve lod skoru bağlantı analizinin özelliğidir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 14,
+      "konu": "3a",
+      "zorluk": "kolay",
+      "kok": "Frajil X sendromunda tam mutasyon için gerekli CGG tekrar sayısı ve sonucu hangisidir?",
+      "secenekler": {
+        "A": "50'nin üstü – gen aşırı eksprese olur",
+        "B": "200 üstü – promoter metillenir",
+        "C": "35'in altı – kararsız kalıtılır",
+        "D": "41'in üstü – poliglutamin birikir",
+        "E": "67'nin üstü – frataksin azalır"
+      },
+      "dogru": "B",
+      "cozum": "CGG tekrarı 50'yi geçince premutasyon, 200'ü geçince tam mutasyon olur; promoter metillenir ve FMR1 proteini yapılamaz.",
+      "siklar": {
+        "A": "Elliyi geçen tekrar premutasyondur ve kuşakta genişleme eğilimi taşır; gen aşırı eksprese olmaz, tam mutasyon değildir.",
+        "B": "İki yüzü geçen CGG tekrarında promoter metillenir, gen susar ve FMR1 proteini kısmen ya da tamamen yapılamaz.",
+        "C": "Düşük tekrar sayısı normal aralıktır ve kuşaktan kuşağa kararlı geçer; kararsızlık premutasyonda başlar. Soru Frajil X tam mutasyonunun eşiğini ve sonucunu istemektedir.",
+        "D": "Kırk biri aşan CAG tekrarı SCA1'in patojenik sınırıdır ve poliglutamin birikimi yapar; Frajil X'le ilgisi yoktur.",
+        "E": "Altmış yediyi aşan GAA tekrarı Friedreich ataksisinde patojeniktir ve frataksin azalır; Frajil X değildir."
+      },
+      "ses_cozum": "Se ge ge tekrarı iki yüzü geçince tam mutasyon olur. Promoter metillenir ve ef em er bir proteini yapılamaz. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 15,
+      "konu": "3b",
+      "zorluk": "orta",
+      "kok": "Tourette sendromu için hangisi yanlıştır?",
+      "secenekler": {
+        "A": "Motor ve vokal tiklerle karakterizedir",
+        "B": "Erkeklerde yaklaşık dört kat sıktır",
+        "C": "Aday genlerden biri SLITRK1'dir",
+        "D": "Tanıyı doğrulayan rutin genetik analiz testi vardır",
+        "E": "Kızlarda obsesif-kompulsif davranış öne çıkar"
+      },
+      "dogru": "D",
+      "cozum": "Tourette sendromunun moleküler patolojisi tam bilinmez ve genetik analiz testi yoktur; diğer ifadeler doğrudur.",
+      "siklar": {
+        "A": "Tourette sendromu tekrarlayan basit motor ve vokal tiklerle karakterize nöropsikiyatrik bir bozukluktur; ifade doğrudur.",
+        "B": "Tourette sendromunda erkek kadın oranı dörde birdir; erkeklerde daha sık görülmesi doğru bir bilgidir.",
+        "C": "SLITRK1 on üçüncü kromozomda yer alan ve Tourette için tanımlanmış tek ekzonlu aday gendir; ifade doğrudur.",
+        "D": "Tourette sendromunun moleküler patolojisi tam bilinmediği için tanıyı doğrulayan genetik analiz testi bulunmaz. Soru Tourette sendromu hakkında yanlış olan ifadeyi aramaktadır.",
+        "E": "Hastalık erkeklerde daha çok tiklerle, kızlarda ise obsesif kompulsif davranışlarla seyreder; ifade doğrudur. Soru Tourette sendromu hakkında yanlış olan ifadeyi aramaktadır."
+      },
+      "ses_cozum": "Turet sendromunun genetik analiz testi yoktur, bu yüzden bu ifade yanlıştır. Tikler, erkek baskınlığı ve aday gen bilgisi doğrudur. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 16,
+      "konu": "4a",
+      "zorluk": "kolay",
+      "kok": "Nörodejeneratif hastalıkları birbirinden ayıran en önemli fark hangisidir?",
+      "secenekler": {
+        "A": "Etkilenen hücre ya da doku tipi",
+        "B": "CAG tekrarının varlığı",
+        "C": "Protein yıkımının bozulması",
+        "D": "Nöronların rejenerasyon yapamaması",
+        "E": "Yanlış katlanmış protein birikimi"
+      },
+      "dogru": "A",
+      "cozum": "Ortak mekanizmalar paylaşılır; hastalıkları ayıran, bozukluktan etkilenen hücre ya da doku tipinin farklı olmasıdır.",
+      "siklar": {
+        "A": "Etkilenen hücre ya da doku tipi hastalıkları ayırır; Alzheimer'da hipokampus, Parkinson'da substantia nigra etkilenir.",
+        "B": "CAG tekrarı birçok nörodejeneratif hastalıkta ortak mekanizmadır; ortak olduğu için hastalıkları birbirinden ayırmaz. Soru ortak mekanizmaları değil hastalıkları ayıran özelliği istemektedir.",
+        "C": "Protein yıkımının bozulması birikimin ortak nedenidir; birçok hastalıkta görüldüğü için ayırıcı özellik değildir. Soru ortak mekanizmaları değil hastalıkları ayıran özelliği istemektedir.",
+        "D": "Nöronların kendini yenileyememesi nörodejenerasyonun genel nedenidir; bütün hastalıklarda ortaktır. Soru ortak mekanizmaları değil hastalıkları ayıran özelliği istemektedir.",
+        "E": "Yanlış katlanmış protein birikimi Alzheimer, Parkinson ve prionda ortak mekanizmadır; ayırıcı değildir. Soru ortak mekanizmaları değil hastalıkları ayıran özelliği istemektedir."
+      },
+      "ses_cozum": "Nörodejeneratif hastalıklar mekanizmayı paylaşır; onları ayıran etkilenen hücre ve dokudur. Alzheimer'da hipokampus, Parkinson'da substantia nigra tutulur. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 17,
+      "konu": "4a",
+      "zorluk": "zor",
+      "kok": "Juvenil Parkinson hastalığının en sık nedeni olan ve olguların çoğunda Lewy cisimciği bulunmayan mutasyon hangisidir?",
+      "secenekler": {
+        "A": "SNCA triplikasyonu",
+        "B": "LRRK2 (PARK8)",
+        "C": "Parkin homozigot",
+        "D": "PINK1 (PARK6)",
+        "E": "APOE ε4"
+      },
+      "dogru": "C",
+      "cozum": "PARK2 (parkin) homozigot mutasyonları juvenil Parkinson'un en sık nedenidir; olguların çoğunda Lewy cisimciği yoktur.",
+      "siklar": {
+        "A": "SNCA triplikasyonu otozomal dominant ve şiddetli Parkinson fenotipi yapar; Lewy cisimciği yokluğuyla tanınmaz. Soru juvenil başlangıç ve Lewy cisimciği yokluğunu birlikte aramaktadır.",
+        "B": "LRRK2 mutasyonlu hastalarda dopaminerjik nöron kaybı vardır ve çoğu hastada Lewy cisimcikleri bulunur. Soru juvenil başlangıç ve Lewy cisimciği yokluğunu birlikte aramaktadır.",
+        "C": "Parkin homozigot mutasyonu juvenil Parkinson'un en sık nedenidir ve bu olguların çoğunda Lewy cisimciği yoktur.",
+        "D": "PINK1 mutasyonları erken başlangıçlı Parkinson'un ikinci sık nedenidir ve mitokondriyal işlevi bozar. Soru juvenil başlangıç ve Lewy cisimciği yokluğunu birlikte aramaktadır.",
+        "E": "APOE ε4 geç başlangıçlı Alzheimer'ın başlıca risk alelidir; Parkinson genetiğinde yer almaz. Soru juvenil başlangıç ve Lewy cisimciği yokluğunu birlikte aramaktadır."
+      },
+      "ses_cozum": "Juvenil Parkinsonun en sık nedeni parkin geninin iki alelde bozulmasıdır. Bu olguların çoğunda Levi cisimciği bulunmaz. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 18,
+      "konu": "4b",
+      "zorluk": "orta",
+      "kok": "Prion hastalıklarının sınıflamasında aşağıdakilerden hangisi genetik gruptadır?",
+      "secenekler": {
+        "A": "Kuru",
+        "B": "Varyant CJD",
+        "C": "İatrojenik CJD",
+        "D": "Sporadik ölümcül uykusuzluk",
+        "E": "GSS sendromu"
+      },
+      "dogru": "E",
+      "cozum": "Genetik grup gCJD, ölümcül ailesel uykusuzluk ve GSS'den oluşur; kuru, iCJD ve vCJD edinseldir.",
+      "siklar": {
+        "A": "Kuru edinsel prion hastalığıdır; olguların yüzde birinden azını oluşturan edinsel grupta yer alır. Soru prion sınıflamasının genetik grubundaki hastalığı aramaktadır.",
+        "B": "Varyant Creutzfeldt-Jakob hastalığı edinsel gruptadır; genetik geçişle değil dış kaynaklı bulaşla ortaya çıkar. Soru prion sınıflamasının genetik grubundaki hastalığı aramaktadır.",
+        "C": "İatrojenik Creutzfeldt-Jakob tıbbi işlemle bulaşan edinsel formdur; genetik grupta sayılmaz. Soru prion sınıflamasının genetik grubundaki hastalığı aramaktadır.",
+        "D": "Sporadik ölümcül uykusuzluk sporadik gruptadır; ailesel olan ölümcül ailesel uykusuzlukla karıştırılmamalıdır. Soru prion sınıflamasının genetik grubundaki hastalığı aramaktadır.",
+        "E": "Gerstmann-Sträussler-Scheinker sendromu genetik prion hastalığıdır; ailesel CJD ve ölümcül ailesel uykusuzlukla aynı gruptadır. Soru prion sınıflamasının genetik grubundaki hastalığı aramaktadır."
+      },
+      "ses_cozum": "Genetik prion grubunda ailesel Kreutzfeld Yakob, ölümcül ailesel uykusuzluk ve Gerstman Ştroysler Şaynker sendromu vardır. Kuru ve varyant form edinseldir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 19,
+      "konu": "4b",
+      "zorluk": "zor",
+      "kok": "Spinal müsküler atrofide SMN2 genini hedefleyen ve her gün ağızdan verilen ilaç hangisidir?",
+      "secenekler": {
+        "A": "Nusinersen",
+        "B": "Risdiplam",
+        "C": "Onasemnogen abeparvovek",
+        "D": "Ataluren",
+        "E": "Drisapersen"
+      },
+      "dogru": "B",
+      "cozum": "Risdiplam günlük ağızdan verilir ve SMN2'yi değiştirir; nusinersen intratekal, onasemnogen tek doz IV gen tedavisidir.",
+      "siklar": {
+        "A": "Nusinersen de SMN2'yi hedefler ama intratekal enjeksiyonla, yükleme dozlarından sonra dört ayda bir verilir.",
+        "B": "Risdiplam SMN2'yi hedefleyen ve şırıngayla her gün ağızdan verilen SMA ilacıdır. Soru SMN2'yi hedefleyen ve her gün ağızdan alınan ilacı istemektedir.",
+        "C": "Onasemnogen abeparvovek bozuk SMN1'i normal genle değiştiren tek seferlik damar içi gen tedavisidir. Soru SMN2'yi hedefleyen ve her gün ağızdan alınan ilacı istemektedir.",
+        "D": "Ataluren bu derste SMA tedavisinde sayılan üç ilaç arasında yer almaz; SMN2 ya da SMN1 hedefli değildir.",
+        "E": "Drisapersen SMA'nın onaylı üç tedavisi arasında geçmez; SMN genleriyle ilgili bir tedavi olarak anlatılmaz."
+      },
+      "ses_cozum": "Her gün ağızdan verilen ve es em en ikiyi hedefleyen ilaç risdiplamdır. Nusinersen beline iğneyle, onasemnogen tek doz damardan verilir. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    },
+    {
+      "no": 20,
+      "konu": "5b",
+      "zorluk": "orta",
+      "kok": "COMT enzimi ve geni için hangisi doğrudur?",
+      "secenekler": {
+        "A": "X kromozomunda yerleşiktir",
+        "B": "Serotonin taşıyıcısını kodlar",
+        "C": "Brunner sendromundan sorumludur",
+        "D": "Katekolamin yıkar; Met158 az aktif",
+        "E": "GABA reseptör alt birimini kodlar"
+      },
+      "dogru": "D",
+      "cozum": "COMT dopamin ve noradrenalin gibi katekolaminleri yıkar; Val158Met'te Met158 aleli 3–4 kat daha az aktiftir.",
+      "siklar": {
+        "A": "X kromozomunda yerleşik olan MAOA'dır; hipokampusta etkilidir ve noradrenalin, dopamin ve serotonini yıkar. Soru COMT enzimi hakkında doğru olan ifadeyi aramaktadır.",
+        "B": "Serotonin taşıyıcısını SLC6A4 kodlar; promoterdeki 5-HTTLPR kısa aleli strese bağlı depresyona yatkınlık verir. Soru COMT enzimi hakkında doğru olan ifadeyi aramaktadır.",
+        "C": "Brunner sendromu MAOA'nın sekizinci ekzonundaki stop kodon varyantıyla ilişkilidir; COMT ile ilgisi yoktur. Soru COMT enzimi hakkında doğru olan ifadeyi aramaktadır.",
+        "D": "COMT katekolaminleri yıkan enzimdir; Met158 aleli üç dört kat az aktiftir ve bipolar için aday gendir.",
+        "E": "GABA reseptörünün alfa altı alt birimini GABRA6 kodlar; alkol ve benzodiazepin duyarlılığıyla ilişkilidir. Soru COMT enzimi hakkında doğru olan ifadeyi aramaktadır."
+      },
+      "ses_cozum": "Ko mt katekolaminleri yıkan enzimdir ve metiyonin aleli daha az aktiftir. İks kromozomunda olan ve Brunner sendromuna yol açan ise ma o a dır. Bu bilgi ayıklanmış önemli başlıklar arasındadır, tekrar ederken mutlaka gözden geçir."
+    }
+  ]
+}
