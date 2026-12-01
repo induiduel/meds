@@ -129,22 +129,24 @@ def sorular_denet(r: Rapor, yer: str, sorular: list, adet: int | None, dagilim: 
 
 
 def ekran_denet(r: Rapor, yer: str, s: str):
+    sn = ses_sinir(r.modul)
     metin_denet(r, yer, s)
     madde = [x for x in s.splitlines() if x.strip().startswith("- ")]
     if not 3 <= len(madde) <= 5: r.h(yer, f"{len(madde)} madde (3–5)")
     for x in madde:
         if not re.match(r"- \*\*[^*]+\*\*", x.strip()): r.h(yer, f"madde «- **Anahtar:** …» biçiminde değil: {x[:40]}")
-        if kelime(x) > 18: r.h(yer, f"madde {kelime(x)} kelime (en çok 16): {x[:40]}")
+        if kelime(x) > sn["madde"]: r.h(yer, f"madde {kelime(x)} kelime (en çok {sn['madde']}): {x[:40]}")
     if len(re.findall(r"^> \[!(IMPORTANT|NOTE)\]", s, re.M)) > 1: r.h(yer, "birden çok vurgu kutusu")
     if s.lstrip().startswith(("-", ">")): r.h(yer, "giriş cümlesi yok")
     n = kelime(s)
-    if n < 35 or n > 95: r.h(yer, f"ekran {n} kelime (35–90)")
+    if not sn["ekran"][0] <= n <= sn["ekran"][1]: r.h(yer, f"ekran {n} kelime ({sn['ekran'][0]}–{sn['ekran'][1]})")
 
 
 def ses_sinir(modul: str) -> dict:
     """Modül başına bölüm sesi sınırı (index.json → "ses_sinir": {"cumle": [a, b], "kelime": [a, b]}).
-    Yalnız ayrıntılı anlatım istenen modülde kullanıcı kararıyla genişletilir; yoksa varsayılan 5–8 cümle / 60–125 kelime."""
-    v = {"cumle": [5, 8], "kelime": [60, 125]}
+    Aynı kayıt ekran (bölüm metni), madde ve spot metni üst sınırlarını da taşır. Yalnız ayrıntılı anlatım istenen
+    modülde kullanıcı kararıyla genişletilir; yoksa varsayılanlar geçerli."""
+    v = {"cumle": [5, 8], "kelime": [60, 125], "ekran": [35, 95], "madde": 18, "spot": 23}
     try:
         for m in json.loads((KOK / "src/data/ek_moduller/index.json").read_text()).get("moduller", []):
             if m.get("id") == modul and m.get("ses_sinir"): v.update(m["ses_sinir"])
@@ -179,7 +181,7 @@ def konu_denet(r: Rapor, k: dict):
     for i, s in enumerate(k["spotlar"], 1):
         metin_denet(r, f"{y} spot {i}", s.get("metin", ""))
         if "**" not in s.get("metin", ""): r.h(f"{y} spot {i}", "kalın anahtar yok")
-        if kelime(s.get("metin", "")) > 23: r.h(f"{y} spot {i}", "metin 22 kelimeyi aşıyor")
+        if kelime(s.get("metin", "")) > sn["spot"]: r.h(f"{y} spot {i}", f"metin {sn['spot']} kelimeyi aşıyor")
         ses_denet(r, f"{y} spot {i} ses", s.get("ses", ""), None, 26, 26)
     et = k["etkinlikler"]
     if len(et) != 2 or et[0].get("tur") == et[1].get("tur"): r.h(y, "2 farklı türde etkinlik olmalı")

@@ -12,7 +12,7 @@
       "bolumler": [
         {
           "baslik": "Davranış genetiğinde kalıtımı inceleme yöntemleri",
-          "ekran": "Davranışın kalıtımı üç yöntem grubuyla incelenir.\n\n- **Pedigri ve bağlantı analizi:** aile ağacında genin kuşaklar boyu izlenmesi\n- **Rekombinant DNA analizleri:** DNA düzeyinde moleküler inceleme\n- **İkiz metodu:** moleküler yöntemlerle birlikte kullanılır\n- **Tek yumurta ikizleri:** aynı zigottan gelir, kalıtımsal yapıları aynıdır\n\n> [!IMPORTANT] Monozigot ikizler arasındaki farklar çevresel nedenlerden kaynaklanır.",
+          "ekran": "Davranış genetiği, organizmanın genetik yapısının davranışı nasıl etkilediğini ve kalıtımla çevrenin bu etkide nasıl etkileştiğini inceler. Davranışın kalıtımını araştırmak için birbirini tamamlayan üç yöntem grubu kullanılır.\n\n- **Pedigri ve bağlantı analizi:** Aile ağacı çizilir ve bir genin kuşaktan kuşağa nasıl aktarıldığı izlenir; böylece özelliğin hangi kalıtım örüntüsüyle geçtiği aile içinde görülebilir.\n- **Rekombinant DNA analizleri:** İnceleme doğrudan DNA düzeyinde yapılır, yani gen aile ağacındaki dağılımından değil, moleküler yapısından yola çıkılarak araştırılır.\n- **İkiz metodu:** Tek başına yeterli sayılmaz ve moleküler yöntemlerle birlikte kullanılır; amacı bir özellikteki genetik payı çevresel paydan ayırmaktır.\n- **Tek yumurta ikizleri:** Aynı döllenmiş yumurtadan geliştikleri için kalıtımsal yapıları aynıdır. Çift yumurta ikizleri ise birbirine bunun yarısı kadar benzer, bu yüzden iki grubun karşılaştırılması genetik etkiyi ortaya koyar.\n\n> [!IMPORTANT] Monozigot ikizlerin genetik yapısı aynı olduğu için aralarında görülen her fark çevresel nedenlerden kaynaklanır.",
           "ses": [
             "Davranış genetiği, organizmanın genetik yapısının davranış üzerindeki etkisini ve kalıtımla çevrenin etkileşimini inceler.",
             "Davranışın kalıtımını incelemek için üç yöntem grubu kullanılır.",
@@ -29,7 +29,7 @@
         },
         {
           "baslik": "Otizm: tanım, Asperger ve gen aramanın üç yolu",
-          "ekran": "Otizm, merkezi sinir sisteminin gelişimsel bir bozukluğudur.\n\n- **Üç özellik:** sosyal etkileşimde bozukluk, iletişimde gerilik, tekrarlayıcı hareketler\n- **İletişim:** dil, konuşma ve sözel olmayan iletişimde gerilik\n- **Asperger sendromu:** sosyal zorluk ve tekrarlayıcı davranış var, zekâ normal ya da üstünde\n- **Duyarlı gen aramanın üç yolu:** kromozom anomalisi, ilişki çalışması, bağlantı analizi\n\n> [!IMPORTANT] Asperger sendromu, Otizm Spektrum Bozukluğu içinde nörogelişimsel bir farklılıktır.",
+          "ekran": "Otizm, merkezi sinir sisteminin gelişimsel bir bozukluğudur ve üç temel özelliğin birlikte bulunmasıyla tanınır. Duyarlı genlerin saptanması, hastalığın altında yatan patofizyolojiyi anlamak için önemli ipuçları sağlar.\n\n- **Üç özellik:** Sosyal etkileşimde bozukluk, iletişimde gerilik ve stereotipik denen tekrarlayıcı hareketler otizmin tanımını oluşturur; üçü bir arada olduğunda tablo otizm olarak kabul edilir.\n- **İletişim:** Gerilik yalnız konuşmayla sınırlı değildir; dil gelişimi, konuşma ve jest, mimik gibi sözel olmayan iletişim de birlikte etkilenir.\n- **Asperger sendromu:** Sosyal etkileşimde zorluk ve tekrarlayıcı davranışlar otizmdeki gibi vardır. Onu ayıran nokta zekâdır, çünkü zekâ normal ya da ortalamanın üzerinde olabilir.\n- **Duyarlı gen aramanın üç yolu:** Otistik hastalarda kromozom anomalileri saptanır, asosiyasyon denen ilişki çalışmaları yapılır ve genetik bağlantı analizleri uygulanır; üçü birlikte moleküler mekanizmayı aydınlatır.\n\n> [!IMPORTANT] Asperger sendromu, Otizm Spektrum Bozukluğu içinde bir hastalıktan çok nörogelişimsel bir farklılık olarak kabul edilir.",
           "ses": [
             "Otizm, merkezi sinir sisteminin gelişimsel bir bozukluğudur ve üç özellikle tanınır.",
             "Birincisi sosyal etkileşimde bozukluk, ikincisi dil, konuşma ve sözel olmayan iletişimde geriliktir.",
@@ -46,7 +46,7 @@
         },
         {
           "baslik": "Otizmle ilişkili lokus: 7q ve aday genler",
-          "ekran": "Otistik çocuklarda yapılan genetik haritalama çalışmaları tek bölgeyi öne çıkarır.\n\n- **En duyarlı alan:** yedinci kromozomun uzun kolu, 7q bölgesi\n- **Aday genler:** RELN, FOXP2, WNT2, HOXA1, HOXB1\n- **Sitogenetik:** bazı olgularda frajil bölgelerde artış, submikroskobik delesyon\n- **Parasentrik inversiyon:** üç kardeşte anneden kalıtılan 7q inversiyonu\n\n> [!IMPORTANT] Otizmde en duyarlı lokus 7q bölgesidir; bu genler sorumlu olabilir, kesin neden değildir.",
+          "ekran": "Otistik çocuklarda yapılan genetik haritalama çalışmaları, otizmle ilişkili lokus olarak tek bir bölgeyi öne çıkarmıştır. Klonlama ve sitogenetik bulgular da aynı bölgeyi işaret eder.\n\n- **En duyarlı alan:** Haritalama çalışmalarında otizme en duyarlı alan 7q bölgesi bulunmuştur; 7q, yedinci kromozomun uzun kolu anlamına gelir.\n- **Aday genler:** Bu bölgede yapılan klonlama çalışmaları RELN, FOXP2, WNT2, HOXA1 ve HOXB1 olmak üzere beş aday gen ortaya koymuştur ve beşi de 7q bölgesinden klonlanmıştır.\n- **Sitogenetik:** Bazı olgularda kromozom frajil bölgelerinde sayısal artış ve ışık mikroskobunda görülemeyen submikroskobik delesyonlar bildirilmiştir; birden fazla otistiğin bulunduğu multipleks ailelerde ise sitogenetik anomali oldukça azdır.\n- **Parasentrik inversiyon:** Üç kardeşin annelerinden kalıttıkları 7q bölgesinde parasentrik inversiyon taşıdığı gösterilmiştir. Bu ters dönme sentromeri içine almaz ve kromozomun tek kolunda kalır.\n\n> [!IMPORTANT] Otizmde en duyarlı lokus 7q bölgesidir; buradaki genlerin otizmden sorumlu olabileceği bildirilmiştir, ancak kesin neden değil aday gendirler.",
           "ses": [
             "Otistik çocuklarda yapılan genetik haritalama çalışmalarında en duyarlı alan yedi q bölgesi olarak bulunmuştur.",
             "Yedi q, yedinci kromozomun uzun kolu demektir; otizmle ilişkili lokus olarak bu bölge öne çıkar.",
@@ -63,7 +63,7 @@
         },
         {
           "baslik": "Bağlantı analizi ile ilişki çalışması farkı",
-          "ekran": "İki yöntem de gen arar ama mantıkları farklıdır.\n\n- **Bağlantı analizi:** aynı kromozomda yakın iki gen gametlere birlikte gider\n- **Bağlantıda konum:** bir genin yeri biliniyorsa bağlı genin yeri hesaplanır\n- **Bağlantı şartı:** ailede birden fazla etkilenmiş olgu gerekir\n- **İlişki çalışması:** aday gen belirlenir, alel hastalarda şanstan sık mı bakılır\n- **Klonlama:** protein biliniyorsa fonksiyonel, bilinmiyorsa pozisyonel\n\n> [!IMPORTANT] Hasta iki kardeş bir marker alelini şanstan sık paylaşıyorsa o lokus hastalıkla ilişkilidir.",
+          "ekran": "Bağlantı analizi ile ilişki çalışması ikisi de hastalık genini arar, ancak farklı mantıkla çalışır. Bağlantı analizi aile içinde birlikte geçişe, ilişki çalışması ise hastalarda alel sıklığına bakar.\n\n- **Bağlantı analizi:** Aynı kromozomda birbirine yakın ama ayrı lokuslara yerleşmiş iki gen bağlı konumdadır, bu nedenle gametlere bağımsız olarak değil birlikte gitme eğilimi gösterir.\n- **Bağlantıda konum:** Bağlı genler birlikte aktarıldığı için bir genin kromozomdaki yeri biliniyorsa, onunla bağlantı gösteren diğer genin yeri de hesaplanabilir.\n- **Bağlantı şartı:** Birlikte geçişin izlenebilmesi için ailede birden fazla etkilenmiş olgu bulunması gerekir; tek hastalı bir aile bu analiz için yeterli değildir.\n- **İlişki çalışması:** Amaç spesifik DNA parçalarını izole etmektir; aday gen belirlenir ve belirli alellerin hastalarda şansla beklenenden daha sık bulunup bulunmadığına bakılır.\n- **Klonlama:** Klonlanacak DNA parçasının oluşturduğu protein biliniyorsa fonksiyonel klonlama yapılır. Protein bilinmiyorsa gen, kromozomdaki konumundan yola çıkılarak pozisyonel klonlamayla bulunur.\n\n> [!IMPORTANT] Hasta iki kardeş bir markerın bir alelini şanstan beklenenden fazla paylaşıyorsa, o lokus hastalıkla ilişkili kabul edilir.",
           "ses": [
             "Bağlantı analizi ile ilişki çalışması ikisi de gen arar, ama mantıkları farklıdır.",
             "Bağlantı analizinde aynı kromozom üzerinde birbirine yakın, fakat ayrı lokuslara yerleşmiş iki gen bağlı konumdadır.",
@@ -80,7 +80,7 @@
         },
         {
           "baslik": "Mental retardasyonda en iyi bilinen dört sendrom",
-          "ekran": "Yaklaşık 750 genetik hastalık mental retardasyonla ilişkilendirilmiştir; dördü öne çıkar.\n\n- **Down sendromu:** 21. kromozom trizomisi, genetik MR'nin en sık nedeni, IQ 20–85\n- **Williams sendromu:** OD, 7q11.23 delesyonu, ELN geni, Elfin yüz, IQ 50–60\n- **Williams davranışı:** akıcı kavgacı konuşma, sese aşırı duyarlılık, anksiyete\n- **Prader-Willi sendromu:** hiperfaji, obsesyon ve kompülsiyon, ağlama/gülme nöbetleri\n- **Fragil X sendromu:** dördüncü sendrom, ayrıntısı sonraki bölümde\n\n> [!IMPORTANT] Supravalvüler aortik stenoz ve infantil hiperkalsemi Williams sendromunu gösterir.",
+          "ekran": "Bugün yaklaşık 750 farklı genetik hastalık mental retardasyonla ilişkilendirilmiştir. Bunlar arasında en iyi bilinenleri Down, Williams, Prader-Willi ve Fragil X sendromlarıdır.\n\n- **Down sendromu:** 21. kromozom trizomisiyle oluşur ve genetik mental retardasyonun en sık nedenidir. IQ 20–85 arasında değişir, görsel hafıza işitsel hafızadan biraz daha iyidir.\n- **Williams sendromu:** Otozomal dominant geçer ve olguların %90–95'inde ELN yani elastin genini içeren 7q11.23 delesyonu sorumludur. Kısa boy, Elfin yüz görülür ve IQ genellikle 50–60'tır.\n- **Williams davranışı:** Hastalar zengin kelime hazinesiyle akıcı ama kavgacı üslupta konuşur, yüz tanıma yetisini kaybetmiştir; sese aşırı duyarlılık, anksiyete ve aşırı korku da dikkat çeker.\n- **Prader-Willi sendromu:** Hiperfaji, obsesyon, kompülsiyon ve ağlama ya da gülme nöbetleriyle seyreder; bunlara sıklıkla davranış adaptasyonunda bozukluk da eşlik eder.\n- **Fragil X sendromu:** Dördüncü önemli sendromdur ve dinamik mutasyon mekanizması nedeniyle ayrıntısı bir sonraki bölümde ayrıca ele alınır.\n\n> [!IMPORTANT] Supravalvüler aortik stenoz ve infantil hiperkalsemi, mental retardasyonlu bir çocukta Williams sendromunu düşündürür.",
           "ses": [
             "Bugün yaklaşık yedi yüz elli farklı genetik hastalık mental retardasyonla ilişkilendirilmiştir.",
             "En iyi bilinen dördü Down, Williams, Fragil iks ve Prader Villi sendromlarıdır.",
@@ -98,7 +98,7 @@
         },
         {
           "baslik": "Frajil X: FMR1 geni, CGG tekrarı ve premutasyon",
-          "ekran": "Frajil X, X kromozomunun ucundaki frajil bölgeyle tanımlanan bir dinamik mutasyon hastalığıdır.\n\n- **Gen:** FMR1, Xq27.3; X'e bağlı kalıtım\n- **Tekrar:** 5' UTR bölgesinde CGG üçlü tekrarı\n- **Premutasyon:** CGG sayısı 50'nin üstünde, tekrar stabil değil, ekspansiyon\n- **Full mutasyon:** CGG 200'ün üzerinde; promoter metillenir, gen susar\n- **Sherman paradoksu:** taşıyıcı baba → taşıyıcı kız → etkilenen erkek torun\n\n> [!IMPORTANT] En sık tek gen hastalığı ve en sık X'e bağlı MR nedenidir.",
+          "ekran": "Frajil X sendromu, en sık görülen tek gen hastalığı ve X'e bağlı mental retardasyonun en sık nedenidir. Erkeklerde orta derece mental retardasyonun ise Down sendromundan sonra ikinci en sık nedenidir.\n\n- **Gen:** Sorumlu gen, X kromozomunun uzun kolunda Xq27.3 bölgesindeki FMR1 genidir; bu nedenle hastalık X'e bağlı kalıtım gösterir.\n- **Tekrar:** Hastalık, genin 5' UTR denen çevrilmeyen bölgesindeki CGG üçlü tekrarının artmasıyla oluşan bir dinamik mutasyondur.\n- **Premutasyon:** Normalde tekrar sayısı ebeveynden çocuğa stabil geçer. Sayı 50'nin üstüne çıkınca dizi stabil olmaz ve gametogenezde kuşaktan kuşağa artabilir; buna ekspansiyon denir.\n- **Full mutasyon:** CGG sayısı 200'ün üzerine çıktığında promoter metillenir, gen aktivitesini kaybeder ve protein yapılamaz; klinik tablo bu susturmanın sonucudur.\n- **Sherman paradoksu:** Belirtisiz taşıyıcı baba geni taşıyıcı kızına iletir ve zekâ geriliği erkek torunda ortaya çıkar; böylece hastalık normal görünümlü taşıyıcılarla fark edilmeden aktarılır.\n\n> [!IMPORTANT] Frajil X'teki tekrar CGG'dir; Huntington hastalığındaki CAG tekrarıyla karıştırılmamalıdır.",
           "ses": [
             "Frajil iks sendromu en sık görülen tek gen hastalığı ve iks kromozomuna bağlı mental retardasyonun en sık nedenidir.",
             "Erkeklerde orta derece mental retardasyonun Down sendromundan sonraki en sık nedenidir.",
@@ -133,31 +133,31 @@
       ],
       "spotlar": [
         {
-          "metin": "**Tek yumurta ikizleri** arasındaki farklar çevresel nedenlerden kaynaklanır.",
+          "metin": "**Tek yumurta ikizleri** aynı döllenmiş yumurtadan geliştiği için kalıtımsal yapıları aynıdır. Bu nedenle aralarında görülen her fark çevresel nedenlerden kaynaklanır ve ikiz metodu genetik payı çevreden ayırmayı sağlar.",
           "ses": "Tek yumurta ikizlerinin kalıtımı aynı olduğu için aralarındaki farklar çevreden gelir."
         },
         {
-          "metin": "Otizmde en duyarlı alan **7q bölgesidir**.",
+          "metin": "Otistik çocuklardaki genetik haritalama çalışmalarında en duyarlı alan **7q bölgesi**, yani yedinci kromozomun uzun kolu bulunmuştur. Klonlama ve sitogenetik bulgular da, parasentrik inversiyon dahil, aynı bölgeyi işaret eder.",
           "ses": "Otizmde genetik haritalamanın en duyarlı alanı yedinci kromozomun uzun kolu, yani yedi q bölgesidir."
         },
         {
-          "metin": "**RELN, FOXP2, WNT2, HOXA1, HOXB1** otizmin aday genleridir.",
+          "metin": "**RELN, FOXP2, WNT2, HOXA1 ve HOXB1** genlerinin beşi de 7q bölgesinden klonlanmış otizm aday genleridir. Otizmden sorumlu olabilecekleri bildirilmiştir, ancak kesin neden olarak kabul edilmezler.",
           "ses": "Relin, foks pi iki, vint iki, hoks a bir ve hoks be bir otizmin aday genleridir."
         },
         {
-          "metin": "**Bağlantı analizi** için ailede birden fazla etkilenmiş olgu gerekir.",
+          "metin": "**Bağlantı analizi** aile içinde birlikte geçişe baktığı için ailede birden fazla etkilenmiş olgu gerektirir. İlişki çalışması ise belirli alellerin hastalarda şansla beklenenden daha sık bulunup bulunmadığını araştırır.",
           "ses": "Bağlantı analizi yapabilmek için ailede birden fazla hasta birey bulunmalıdır."
         },
         {
-          "metin": "**Down sendromu** genetik mental retardasyonun en sık nedenidir.",
+          "metin": "**Down sendromu** 21. kromozom trizomisiyle oluşur ve genetik mental retardasyonun en sık nedenidir. IQ 20–85 arasında değişir ve görsel hafıza işitsel hafızadan biraz daha iyidir.",
           "ses": "Genetik mental retardasyonun en sık nedeni yirmi birinci kromozom trizomisi olan Down sendromudur."
         },
         {
-          "metin": "**Williams sendromu** 7q11.23 delesyonu ve ELN geniyle ilişkilidir.",
+          "metin": "**Williams sendromu** olguların %90–95'inde ELN genini içeren 7q11.23 delesyonuyla oluşur. Supravalvüler aortik stenoz, infantil hiperkalsemi, Elfin yüz ve akıcı ama kavgacı konuşma bu sendromu düşündürür.",
           "ses": "Williams sendromu, elastin genini içeren yedi q on bir nokta yirmi üç delesyonundan kaynaklanır."
         },
         {
-          "metin": "**Frajil X**: FMR1 geninde CGG tekrarı, X'e bağlı kalıtım.",
+          "metin": "**Frajil X** sendromunda X kromozomundaki FMR1 geninin 5' UTR bölgesinde CGG tekrarı artar. Tekrar 200'ü aşınca promoter metillenir ve gen susar; Huntington'daki CAG tekrarıyla karıştırılmamalıdır.",
           "ses": "Frajil iks sendromunda ef em ar bir geninde ce ge ge tekrarı artar ve kalıtım iks kromozomuna bağlıdır."
         }
       ],
@@ -413,7 +413,7 @@
       "bolumler": [
         {
           "baslik": "Lesch-Nyhan sendromu",
-          "ekran": "Lesch-Nyhan, pürin metabolizmasında aşırı ürik asit üretimiyle giden bir hastalıktır.\n\n- **Kalıtım:** X'e bağlı resesif, yalnız erkek çocuklar etkilenir\n- **Enzim ve gen:** HGPRTaz eksikliği, HPRT1 geni\n- **Bulgular:** hiperürisemi, distoni, koreoatetoz, spastisite, böbrek yetmezliği\n- **Davranış:** kompülsif kendine zarar verme, parmak ve dudak ısırma\n\n> [!IMPORTANT] Kendine zarar verirken ağrı hissi vardır; davranış kompülsiftir.",
+          "ekran": "Lesch-Nyhan sendromu, pürin metabolizmasında aşırı ürik asit üretimiyle giden kalıtsal bir hastalıktır. Hastalık ailede kalıtılabilir ya da yeni bir mutasyonla ortaya çıkabilir.\n\n- **Kalıtım:** X'e bağlı resesif geçtiği için yalnız erkek çocuklar etkilenir; kadın taşıyıcılar genellikle belirti vermez ve yalnız yaşlandıklarında eklem sorunları gelişebilir.\n- **Enzim ve gen:** Hipoksantin guanin fosforibozil transferaz yani HGPRTaz enzimi eksiktir; hastalıkla ilişkilendirilen bilinen tek gen X kromozomundaki HPRT1 genidir.\n- **Bulgular:** Hiperürisemi ve böbrek yetmezliğinin yanında distoni ve koreoatetoz gibi ekstrapiramidal, spastisite ve hiperrefleksi gibi piramidal bulgular görülür; zekâ geriliği genellikle orta derecededir.\n- **Davranış:** En önemli klinik anormallik kompülsif kendine zarar vermedir; çocuk parmaklarını ısırır, dudaklarını ve ağız mukozasını çiğner, agresiftir ve çevresine de zarar verebilir.\n\n> [!IMPORTANT] Kendine zarar verirken ağrı hissi vardır; yani davranış ağrısızlıktan değil kompülsiyondan kaynaklanır.",
           "ses": [
             "Lesch Nyhan sendromu iks kromozomuna bağlı resesif kalıtılan bir pürin metabolizma bozukluğudur.",
             "Hipoksantin guanin fosforibozil transferaz enzimi eksik olduğu için aşırı ürik asit üretilir.",
@@ -431,7 +431,7 @@
         },
         {
           "baslik": "Huntington koresi",
-          "ekran": "Huntington, genelde 30–50 yaşta sinsi başlayan bir hastalıktır.\n\n- **Kalıtım:** otozomal dominant\n- **Genetik:** CAG trinükleotit tekrarı, HD geni 4. kromozomda\n- **Klinik:** nöbetlerin eşlik ettiği demans, rijidite ve kore\n- **Kore:** istemsiz, ani başlangıçlı ve kısa süreli hareket bozukluğu\n- **Kişilik:** inatçılık, ilgisizlik, irritabilite, depresyon, paranoya\n\n> [!IMPORTANT] Huntington'da tekrar CAG, Frajil X'te CGG'dir.",
+          "ekran": "Huntington koresi genellikle 30–50 yaşları arasında sinsi başlayan nörodejeneratif bir hastalıktır. Belirtiler erişkin yaşta ortaya çıktığı için hasta çoğu zaman geni çocuklarına aktarmış olur.\n\n- **Kalıtım:** Otozomal dominant geçer, yani bozuk genin tek bir kopyası hastalığın ortaya çıkması için yeterlidir ve her iki cinsiyet etkilenebilir.\n- **Genetik:** Hastalık CAG trinükleotit tekrarlarının artmasıyla oluşur; sorumlu HD geni önce 4. kromozom üzerinde haritalanmış, ardından izole edilmiştir.\n- **Klinik:** Klasik tabloda nöbetlerin eşlik ettiği demans, rijidite ve kore vardır; muayenede hiperrefleksi, bradikinezi ve anormal göz hareketleri, ilerleyen dönemde afazi, apraksi, agnozi ve amnezi görülür.\n- **Kore:** Hastalığa adını veren bulgudur ve istemsiz, ani başlangıçlı, kısa süreli hareketlerden oluşan bir hareket bozukluğudur.\n- **Kişilik:** Hastalık kişiliği de değiştirir; inatçılık, karamsarlık ve ilgisizliğe irritabilite, anksiyete, depresyon ve paranoya eklenir.\n\n> [!IMPORTANT] Huntington'da tekrar CAG'dir ve 4. kromozomdadır; Frajil X'te ise tekrar CGG'dir ve X kromozomundadır.",
           "ses": [
             "Huntington koresi genelde otuz ile elli yaş arasında sinsi başlayan bir hastalıktır.",
             "Otozomal dominant geçer, yani tek bozuk kopya hastalık için yeterlidir.",
@@ -448,7 +448,7 @@
         },
         {
           "baslik": "Alzheimer: erken ve orta evre",
-          "ekran": "Alzheimer, bellek, düşünce ve davranışı bozan ilerleyici nörodejeneratif bir hastalıktır.\n\n- **Erken evre:** yakın bellek kaybı, yeni bilgi öğrenmede bozulma\n- **Erken evre ek:** eşyaların yerini bulamama, bildiği yolda kaybolma, dil sorunları\n- **Orta evre:** uzak bellek sorunları, kendi hayat hikâyesini unutma\n- **Orta evre ek:** günlük işte yardım, evden kaçma, ajitasyon, halüsinasyon\n\n> [!IMPORTANT] Erken evrede yakın bellek, orta evrede uzak bellek bozulur.",
+          "ekran": "Alzheimer, bellek, düşünce ve davranışı bozan ve günlük yaşam aktivitelerini giderek azaltan ilerleyici nörodejeneratif bir hastalıktır. Demansın en sık nedenidir ve evreleri bellek kaybının yerine göre ayrılır.\n\n- **Erken evre:** Ana bulgu yakın bellek kaybıdır; hastanın yeni bilgiyi öğrenme ve saklama yetisi bozulur, kişilik değişiklikleri de bu dönemde başlar.\n- **Erken evre ek:** Hasta eşyalarının yerini bulamaz, bildiği yolda kaybolur ve eğlendiği şeylere ilgisini kaybeder; tekrarlayıcı anlatım ve nesne isimlerini bulmada güçlük gibi dil sorunları görülür.\n- **Orta evre:** Uzak bellek sorunları eklenir; hasta kendi hayat hikâyesindeki olayları unutur, kim olduğunun farkına varamaz ve güncel olayların ayrıntılarını hatırlayamaz.\n- **Orta evre ek:** Yemek yapmak, araba kullanmak gibi basit görevler güçleştiği için günlük işlerde yardım gerekir; evden kaçma, ajitasyon, depresyon, halüsinasyon ve şiddet içeren davranışlar görülür.\n\n> [!IMPORTANT] Evreleri ayırmanın anahtarı bellek kaybının yeridir: erken evrede yakın bellek, orta evrede uzak bellek bozulur.",
           "ses": [
             "Alzheimer, günlük yaşam aktivitelerinde azalma ve kognitif işlevlerde bozulmayla giden ilerleyici nörodejeneratif bir hastalıktır.",
             "Bellek, düşünce ve davranış etkilenir; demansın en sık nedeni Alzheimer hastalığıdır.",
@@ -465,7 +465,7 @@
         },
         {
           "baslik": "Alzheimer: ileri evre ve APOE geni",
-          "ekran": "İleri evrede bellek tamamen kaybolur ve hasta tümüyle bağımlı hâle gelir.\n\n- **İleri evre:** aile üyelerini tanıyamama, konuşulanları anlayamama\n- **Bakım:** yemek, giyinme, banyo yapamama; yürüme kaybı, total inkontinans\n- **Ölüm:** genellikle enfeksiyona bağlı\n- **APOE geni:** ε4 aleli geç başlangıçlı Alzheimer için başlıca genetik risk\n- **ε4 riski:** heterozigotta 3 kat, homozigotta 15 kat\n\n> [!IMPORTANT] Yakın ve uzak bellek ileri evrede tamamen kaybolur.",
+          "ekran": "İleri evrede bellek kaybının yakından uzağa yayılışı tamamlanır ve hasta tümüyle bağımlı hâle gelir. Hastalığın genetik yönünde ise başlıca risk faktörü APOE genidir.\n\n- **İleri evre:** Hasta kendi aile üyelerini tanıyamaz ve kendisine konuşulanları anlayamaz, çünkü bu evrede hem yakın hem uzak bellek tamamen kaybolmuştur.\n- **Bakım:** Yemek yeme, giyinme ve banyo yapamaz; yürüme kaybolduğu için yatağa bağımlı kalır, dekübit ülseri gelişir ve total inkontinans ortaya çıkar.\n- **Ölüm:** Yatağa bağımlı ve bakıma muhtaç hâle gelen hastada ölüm genellikle bir enfeksiyona bağlı olarak gerçekleşir.\n- **APOE geni:** ε4 aleli özellikle geç başlangıçlı Alzheimer için başlıca genetik risk faktörüdür; hastalığı kesin oluşturmaz, artmış risk taşıyan bir yatkınlık alelidir.\n- **ε4 riski:** Risk heterozigotlarda 3 kat, homozigotlarda 15 kat artar; bu sıçrama taşınan alel sayısının önemini gösterir ve APOE genotiplemesiyle yatkınlık saptanabilir.\n\n> [!IMPORTANT] Yakın ve uzak bellek ileri evrede tamamen kaybolur; hasta aile üyelerini bile tanıyamaz.",
           "ses": [
             "İleri evrede hasta kendi aile üyelerini tanıyamaz ve kendisine konuşulanları anlayamaz.",
             "Yemek yemek, giyinmek ve banyo yapmak gibi günlük aktivitelerini yapamaz hâle gelir.",
@@ -482,7 +482,7 @@
         },
         {
           "baslik": "Alkol bağımlılığı",
-          "ekran": "Alkol bağımlılığında genetik ve çevre birlikte rol oynar.\n\n- **Belirtiler:** suçluluk, bırakmada başarısızlık, bağımlılığı reddetme, alkolsüzken agresiflik\n- **Aile riski:** bağımlıların çocuklarında 3–8 kat artmış risk\n- **Evlat edinme:** alkolik evden uzaklaştırılsa da 4 kat risk\n- **Pay:** genetik %60 (heterojen, poligenik), çevre %40\n- **Davranış:** agresiflik, konfüzyon, motivasyon eksikliği, kötü hijyen\n\n> [!IMPORTANT] Alkol bağımlılığı tek gene değil, heterojen ve poligenik genetik yapıya bağlıdır.",
+          "ekran": "Alkol bağımlılığında genetik ve çevre birlikte rol oynar, ancak genetik pay ağır basar. Genetik faktörler alkol metabolizması, dürtüsellik ve alkole verilen yanıt üzerinden etki eder.\n\n- **Belirtiler:** Kişi alkol aldığı için suçluluk duyar, bırakmada başarısız olur ve bağımlılığını reddeder; alkolden başkalarını sorumlu tutar ve alkolsüzken kızgın, agresif davranır.\n- **Aile riski:** Aile öyküsü olan alkol bağımlılarının çocuklarında bağımlılık riski 3–8 kat artmıştır; bu artış ailede hem paylaşılan genlerin hem de ortak çevrenin etkisini birlikte yansıtır.\n- **Evlat edinme:** Çocuk alkolik evden uzaklaştırılsa bile risk 4 kat artmış olarak kalır; bu bulgu, riskin yalnız aile ortamından değil genetik yapıdan kaynaklandığını gösterir.\n- **Pay:** Bağımlılıkta genetik pay %60, çevre payı %40 olarak verilir; genetik yapı heterojen ve poligeniktir, yani tek bir genle açıklanamaz.\n- **Davranış:** Bağımlılarda agresif ve sinirli tutum, konfüzyon, çekingenlik ve motivasyon eksikliği görülür; kötü hijyen, uygunsuz cinsel davranış ve duyguları kontrol etmede zayıflık da eşlik eder.\n\n> [!IMPORTANT] Alkol bağımlılığı tek bir gene değil, heterojen ve poligenik bir genetik yapıya bağlıdır.",
           "ses": [
             "Alkol bağımlılığında genetik ve çevre birlikte rol oynar.",
             "Kişi alkol aldığı için suçluluk duyar, alkolü bırakmada başarısız olur ve alkol alışkanlığını reddeder.",
@@ -499,7 +499,7 @@
         },
         {
           "baslik": "Tourette sendromu",
-          "ekran": "Tourette, tekrarlayan motor ve vokal tiklerle giden nöropsikiyatrik ve nörogelişimsel bir bozukluktur.\n\n- **Motor tik:** başı ani çevirme, omuz silkme, göz kırpma\n- **Vokal tik:** homurdanma, boğaz temizleme; karmaşıkta ekolali ve koprolali\n- **Seyir:** 5–10 yaşta başlar; stres artırır, gevşeme hafifletir\n- **Genetik:** OD, yüksek penetrans, E/K 4/1, çocukta risk %50\n- **Aday gen:** 13q31'de SLITRK1; genetik analiz testi yok\n\n> [!IMPORTANT] Erkeklerde tiklerle, kızlarda obsesif-kompulsif davranışlarla seyreder.",
+          "ekran": "Tourette sendromu, tekrarlayan motor ve vokal tiklerle karakterize nöropsikiyatrik ve nörogelişimsel bir davranış bozukluğudur. Genetik ve çevresel faktörlerin etkileşimiyle oluşur.\n\n- **Motor tik:** Başı ani çevirme, omuz silkme ve göz kırpma basit motor tiklerdir; karmaşık tiklerde zıplama ve nesnelere dürtüsel dokunma görülür.\n- **Vokal tik:** Basit vokal tikler homurdanma ve boğaz temizlemedir; karmaşık tiklerde ses tekrarı olan ekolali ve küfür etme olan koprolali ortaya çıkar.\n- **Seyir:** Belirtiler genellikle 5–10 yaşta baş ve boyun tikleriyle başlar; şiddet günden güne değişebilir, stres ve gerginlik kötüleştirir, gevşeme ve konsantrasyon hafifletir.\n- **Genetik:** Otozomal dominant kalıtıma uyar ve yüksek penetrans gösterir; bu nedenle hastanın çocuğunda hastalık gelişme olasılığı %50'dir, erkek/kadın oranı ise 4/1'dir.\n- **Aday gen:** 13q31 bölgesindeki tek ekzonlu SLITRK1 aday gen olarak tanımlanmıştır; yine de moleküler patoloji tam bilinmediği için genetik analiz testi yoktur.\n\n> [!IMPORTANT] Hastalık erkeklerde daha çok tiklerle, kızlarda ise obsesif-kompulsif davranışlarla seyreder.",
           "ses": [
             "Tourette sendromu tekrarlayan basit motor ve vokal tiklerle karakterize nöropsikiyatrik ve nörogelişimsel bir davranış bozukluğudur.",
             "Motor tikler başını ani çevirme, omuz silkme ve göz kırpmadır; vokal tikler homurdanma ve boğaz temizlemedir.",
@@ -535,31 +535,31 @@
       ],
       "spotlar": [
         {
-          "metin": "**Lesch-Nyhan**: X'e bağlı resesif, HGPRTaz eksikliği, aşırı ürik asit.",
+          "metin": "**Lesch-Nyhan** sendromu X'e bağlı resesif geçer ve HGPRTaz eksikliği nedeniyle aşırı ürik asit üretilir. Kalıtım X'e bağlı resesif olduğu için yalnız erkek çocuklar etkilenir, taşıyıcı kadınlar genellikle belirtisizdir.",
           "ses": "Lesch Nyhan sendromu iks kromozomuna bağlı resesiftir ve enzim eksikliğiyle aşırı ürik asit üretilir."
         },
         {
-          "metin": "Lesch-Nyhan'da **kendine zarar verme** kompülsiftir ve ağrı hissi vardır.",
+          "metin": "Lesch-Nyhan'daki **kendine zarar verme** davranışında çocuk parmaklarını ısırır, dudaklarını çiğner. Bu sırada ağrı hissi vardır; yani davranış ağrısızlıktan değil kompülsiyondan kaynaklanır ve hasta çevresindekilere de zarar verebilir.",
           "ses": "Lesch Nyhan sendromundaki kendine zarar verme kompülsiftir ve bu sırada ağrı hissedilir."
         },
         {
-          "metin": "**Huntington**: otozomal dominant, CAG tekrarı, 4. kromozom.",
+          "metin": "**Huntington** koresi otozomal dominant geçer ve 4. kromozomdaki HD geninde CAG tekrarının artmasıyla oluşur. Genellikle 30–50 yaşta sinsi başlar ve demans, rijidite ile koreyle seyreder.",
           "ses": "Huntington koresi otozomal dominanttır, ce a ge tekrarıyla oluşur ve geni dördüncü kromozomdadır."
         },
         {
-          "metin": "Alzheimer **erken evresinde** yakın bellek kaybı vardır.",
+          "metin": "Alzheimer'ın **erken evresinde** yakın bellek kaybı vardır ve hasta yeni bilgiyi öğrenip saklayamaz. Uzak bellek ise orta evrede bozulur; evreleri ayırmanın anahtarı bellek kaybının yeridir.",
           "ses": "Alzheimer hastalığının erken evresinde yakın bellek kaybolur ve yeni bilgi öğrenmek zorlaşır."
         },
         {
-          "metin": "Alzheimer **ileri evresinde** hasta aile üyelerini tanıyamaz.",
+          "metin": "Alzheimer'ın **ileri evresinde** yakın ve uzak bellek tamamen kaybolduğu için hasta aile üyelerini tanıyamaz. Yatağa bağımlı hâle gelir ve ölüm genellikle bir enfeksiyona bağlı olur.",
           "ses": "Alzheimer hastalığının ileri evresinde hasta aile üyelerini tanıyamaz, bellek tamamen kaybolur."
         },
         {
-          "metin": "**APOE ε4** aleli geç başlangıçlı Alzheimer için başlıca genetik risktir.",
+          "metin": "**APOE ε4** aleli geç başlangıçlı Alzheimer için başlıca genetik risktir, ancak hastalığı kesin oluşturmaz. Risk heterozigotlarda 3 kat, homozigotlarda 15 kat artar; bu nedenle taşınan alel sayısı önemlidir.",
           "ses": "Apo e geninin epsilon dört aleli geç başlangıçlı Alzheimer için başlıca genetik risk faktörüdür."
         },
         {
-          "metin": "**Tourette** otozomal dominant, yüksek penetranslıdır; E/K oranı 4/1.",
+          "metin": "**Tourette** sendromu otozomal dominant geçer ve yüksek penetrans gösterir, bu yüzden hastanın çocuğunda risk %50'dir. Erkek/kadın oranı 4/1'dir ve erkeklerde tiklerle, kızlarda obsesif-kompulsif davranışlarla seyreder.",
           "ses": "Tourette sendromu otozomal dominant ve yüksek penetranslıdır, erkeklerde kadınlardan dört kat sık görülür."
         }
       ],
