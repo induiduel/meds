@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="İskelet displazilerinin genlerine ve letal ya da nonletal oluşuna göre sınıflaması">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E" font-size="17">
+    <text x="400" y="48" font-size="26" font-weight="700" text-anchor="middle">Hangi gen, letal mi?</text>
+    <rect x="40" y="72" width="720" height="212" rx="18" fill="#FFFFFF"/>
+    <text x="64" y="106" font-size="20" font-weight="700" fill="#3E6E8E">COL2A1 · tip 2 kollajenopatiler</text>
+    <rect x="64" y="122" width="324" height="144" rx="14" fill="#F4EEE2"/>
+    <text x="84" y="152" font-weight="700" fill="#C0623B">Letal</text>
+    <text x="84" y="182">Akondrogenezis tip 2</text>
+    <text x="84" y="210">Hipokondrogenezis</text>
+    <text x="84" y="238">Platispondilik displazi</text>
+    <rect x="412" y="122" width="324" height="144" rx="14" fill="#F4EEE2"/>
+    <text x="432" y="152" font-weight="700" fill="#2F5D50">Nonletal</text>
+    <text x="432" y="182">Stickler sendromu</text>
+    <text x="432" y="210">SED congenita</text>
+    <text x="432" y="238">Kniest displazi</text>
+    <rect x="40" y="300" width="720" height="232" rx="18" fill="#FFFFFF"/>
+    <text x="64" y="334" font-size="20" font-weight="700" fill="#3E6E8E">Diğer genler</text>
+    <g font-weight="700" fill="#3E6E8E"><text x="64" y="370">COL1A1/COL1A2</text><text x="64" y="404">FLNB</text><text x="64" y="438">SLC26A2</text><text x="64" y="472">Tip 1 kollajen</text></g>
+    <text x="232" y="370">Fibrokondrogenezis · OR</text>
+    <text x="232" y="404">Atelosteogenezis</text>
+    <text x="232" y="438">Diastrofik displazi</text>
+    <text x="232" y="472">Osteogenezis imperfekta</text>
+    <g font-weight="700"><text x="736" y="370" text-anchor="end" fill="#C0623B">Letal</text><text x="736" y="404" text-anchor="end" fill="#C0623B">Tip 2 letal</text><text x="736" y="438" text-anchor="end" fill="#2F5D50">Zeka normal</text><text x="736" y="472" text-anchor="end" fill="#D9A441">Tip I hafif, II letal</text></g>
+    <text x="64" y="510" font-size="16">OI: kırılganlık, mavi sklera, dentinogenezis imperfekta, işitme kaybı</text>
+  </g>
+</svg>

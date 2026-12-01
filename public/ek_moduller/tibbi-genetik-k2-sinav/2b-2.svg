@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="NF1, NF2, TSC1, TSC2 ve Peutz-Jeghers için kalıtım, gen ürünü ve bariz bulgu karşılaştırma tablosu">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
+    <text x="400" y="48" font-size="25" font-weight="700" fill="#1E2A2E" text-anchor="middle">Fakomatoz: gen → ürün → bulgu</text>
+    <rect x="24" y="76" width="752" height="40" rx="10" fill="#2F5D50"/>
+    <text x="36" y="99" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Hastalık</text>
+    <text x="186" y="99" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Kalıtım / yer</text>
+    <text x="356" y="99" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Gen ürünü</text>
+    <text x="526" y="99" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Bariz bulgu</text>
+    <rect x="24" y="116" width="752" height="40" fill="#FFFFFF"/>
+    <text x="36" y="139" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="start">NF1</text>
+    <text x="186" y="139" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">OD · 17q11.2</text>
+    <text x="356" y="139" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Nörofibromin (TSG)</text>
+    <text x="526" y="139" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Cafe-au-lait, Lisch nodülü</text>
+    <rect x="24" y="156" width="752" height="40" fill="#FBF8F1"/>
+    <text x="36" y="179" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="start">NF2</text>
+    <text x="186" y="179" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">OD · 22q12</text>
+    <text x="356" y="179" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Merlin</text>
+    <text x="526" y="179" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Schwannom, meningiom</text>
+    <rect x="24" y="196" width="752" height="40" fill="#FFFFFF"/>
+    <text x="36" y="219" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="start">TSC1</text>
+    <text x="186" y="219" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">OD</text>
+    <text x="356" y="219" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Hamartin</text>
+    <text x="526" y="219" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Hamartom; mTOR bozulur</text>
+    <rect x="24" y="236" width="752" height="40" fill="#FBF8F1"/>
+    <text x="36" y="259" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="start">TSC2</text>
+    <text x="186" y="259" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">OD, çoğu sporadik</text>
+    <text x="356" y="259" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Tuberin</text>
+    <text x="526" y="259" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Klinik daha ağır</text>
+    <rect x="24" y="276" width="752" height="40" fill="#FFFFFF"/>
+    <text x="36" y="299" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="start">Peutz-Jeghers</text>
+    <text x="186" y="299" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">OD</text>
+    <text x="356" y="299" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">STK11 (&gt;%90)</text>
+    <text x="526" y="299" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">GİS polip + pigmentasyon</text>
+    <rect x="24" y="76" width="752" height="240" rx="10" fill="none" stroke="#2F5D50" stroke-width="2"/>
+    <rect x="24" y="330" width="372" height="120" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+    <text x="210" y="358" font-size="18" font-weight="700" fill="#2F5D50" text-anchor="middle">Ekspresivite</text>
+    <text x="42" y="388" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="start">NF1: tam penetrans, değişken</text>
+    <text x="42" y="412" font-size="15" font-weight="700" fill="#C0623B" text-anchor="start">NF2: aile içinde değişken değil</text>
+    <text x="42" y="436" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="start">NF1 de novo %30–50</text>
+    <rect x="404" y="330" width="372" height="120" rx="14" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+    <text x="590" y="358" font-size="18" font-weight="700" fill="#C0623B" text-anchor="middle">Akılda tut</text>
+    <text x="422" y="388" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="start">NF1 tanısı: en az 2 ölçüt</text>
+    <text x="422" y="412" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="start">TSC1/2 mutasyonu: %85–90</text>
+    <text x="422" y="436" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="start">Peutz-Jeghers %25 de novo</text>
+  </g>
+</svg>

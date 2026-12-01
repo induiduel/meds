@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Kraniyosinostozun üç formu: sagital, koronal ve metopik sütürün erken kapanması ile oluşan kafa şekilleri">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" text-anchor="middle" fill="#1E2A2E">
+    <text x="400" y="48" font-size="26" font-weight="700">Kraniyosinostoz: hangi sütür, hangi kafa?</text>
+    <text x="400" y="78" font-size="16">Kafatası üstten görünüş · kırmızı çizgi erken kapanan sütür</text>
+    <g transform="translate(150,0)">
+      <rect x="-115" y="98" width="230" height="350" rx="18" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="206" rx="46" ry="82" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5"/>
+      <line x1="0" y1="128" x2="0" y2="284" stroke="#C0623B" stroke-width="5"/>
+      <text y="324" font-size="20" font-weight="700" fill="#2F5D50">Sagital</text>
+      <text y="352" font-size="16">1. sıra, en sık izole tip</text>
+      <text y="378" font-size="16">%72 sporadik</text>
+      <text y="412" font-size="17" font-weight="700" fill="#C0623B">Dar uzun kafa</text>
+    </g>
+    <g transform="translate(400,0)">
+      <rect x="-115" y="98" width="230" height="350" rx="18" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="206" rx="82" ry="58" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5"/>
+      <path d="M-76,186 Q0,166 76,186" stroke="#C0623B" stroke-width="5" fill="none"/>
+      <text y="324" font-size="20" font-weight="700" fill="#2F5D50">Koronal</text>
+      <text y="352" font-size="16">2. sıra</text>
+      <text y="378" font-size="16">İleri baba yaşı</text>
+      <text y="412" font-size="17" font-weight="700" fill="#C0623B">Kısa geniş kafa</text>
+    </g>
+    <g transform="translate(650,0)">
+      <rect x="-115" y="98" width="230" height="350" rx="18" fill="#FFFFFF"/>
+      <path d="M0,128 L66,250 Q0,292 -66,250 Z" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5" stroke-linejoin="round"/>
+      <line x1="0" y1="132" x2="0" y2="200" stroke="#C0623B" stroke-width="5"/>
+      <text y="324" font-size="20" font-weight="700" fill="#2F5D50">Metopik</text>
+      <text y="352" font-size="16">3. sıra</text>
+      <text y="378" font-size="16">Trigonosefali</text>
+      <text y="412" font-size="17" font-weight="700" fill="#C0623B">Üçgen kafa</text>
+    </g>
+  </g>
+</svg>

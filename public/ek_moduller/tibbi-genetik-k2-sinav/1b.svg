@@ -1,30 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Solda FGFR3 grubu şiddet sırası, sağda DMD ve BMD okuma çerçevesi karşılaştırması">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="FGFR3 grubunun üç hastalığı şiddet sırasıyla, mutasyonları ve ortak mekanizmasıyla">
   <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
-  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
-    <text x="200" y="56" font-size="24" font-weight="700" fill="#1E2A2E" text-anchor="middle">FGFR3 grubu</text>
-    <g font-size="19">
-      <rect x="50" y="90" width="300" height="70" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
-      <text x="70" y="122" font-weight="700" fill="#2F5D50">Hipokondroplazi</text><text x="70" y="148" font-size="16" fill="#1E2A2E">Hafif, 2–4 yaşta belirgin</text>
-      <rect x="50" y="180" width="300" height="70" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
-      <text x="70" y="212" font-weight="700" fill="#2F5D50">Akondroplazi</text><text x="70" y="238" font-size="16" fill="#1E2A2E">En sık; proksimal kısalık, ömür normal</text>
-      <rect x="50" y="270" width="300" height="70" rx="14" fill="#FFFFFF" stroke="#C8553D" stroke-width="4"/>
-      <text x="70" y="302" font-weight="700" fill="#C8553D">Tanatoforik displazi</text><text x="70" y="328" font-size="16" fill="#1E2A2E">Çok dar toraks, letal</text>
-      <path d="M375,100 L375,330" stroke="#C8553D" stroke-width="6"/><path d="M363,316 L375,340 L387,316" fill="#C8553D"/>
-      <text x="200" y="384" font-size="16" fill="#1E2A2E" text-anchor="middle">Şiddet yukarıdan aşağı artar</text>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" text-anchor="middle" fill="#1E2A2E">
+    <text x="400" y="50" font-size="26" font-weight="700">FGFR3 grubu: hafiften ağıra</text>
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#D9A441"/><stop offset="1" stop-color="#C0623B"/></linearGradient></defs>
+    <rect x="60" y="84" width="680" height="16" rx="8" fill="url(#g)"/>
+    <text x="60" y="126" font-size="15" text-anchor="start">Hafif</text>
+    <text x="740" y="126" font-size="15" text-anchor="end">Letal</text>
+    <g transform="translate(160,0)">
+      <rect x="-110" y="144" width="220" height="230" rx="18" fill="#FFFFFF"/>
+      <text y="182" font-size="20" font-weight="700" fill="#2F5D50">Hipokondroplazi</text>
+      <text y="214" font-size="16">Akondroplazinin</text><text y="236" font-size="16">hafif şekli</text>
+      <text y="276" font-size="18" font-weight="700" fill="#3E6E8E">N540K</text>
+      <text y="316" font-size="16">Bulgular</text><text y="340" font-size="16" font-weight="700" fill="#C0623B">2-4 yaşta</text>
     </g>
-    <text x="600" y="56" font-size="24" font-weight="700" fill="#1E2A2E" text-anchor="middle">DMD – BMD</text>
-    <g font-size="17">
-      <rect x="440" y="90" width="320" height="120" rx="14" fill="#FFFFFF" stroke="#C8553D" stroke-width="4"/>
-      <text x="460" y="120" font-size="20" font-weight="700" fill="#C8553D">Duchenne</text>
-      <text x="460" y="146" fill="#1E2A2E">Çerçeve bozulur → distrofin yok</text>
-      <text x="460" y="170" fill="#1E2A2E">En sık, en ağır; 1/3500 erkek</text>
-      <text x="460" y="194" fill="#1E2A2E">5 yaştan önce, Gowers (+)</text>
-      <rect x="440" y="230" width="320" height="120" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
-      <text x="460" y="260" font-size="20" font-weight="700" fill="#2F5D50">Becker</text>
-      <text x="460" y="286" fill="#1E2A2E">Çerçeve korunur → kusurlu distrofin</text>
-      <text x="460" y="310" fill="#1E2A2E">1/30.000; geç, yavaş, hafif</text>
-      <text x="460" y="334" fill="#1E2A2E">Kalp tutulumu daha ciddi</text>
+    <g transform="translate(400,0)">
+      <rect x="-110" y="144" width="220" height="230" rx="18" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+      <text y="182" font-size="20" font-weight="700" fill="#2F5D50">Akondroplazi</text>
+      <text y="214" font-size="16">Kalıtsal iskelet</text><text y="236" font-size="16">displazisinde en sık</text>
+      <text y="276" font-size="18" font-weight="700" fill="#3E6E8E">G380R (%95)</text>
+      <text y="316" font-size="16">%80-90+ de novo,</text><text y="340" font-size="16" font-weight="700" fill="#C0623B">ileri baba yaşı</text>
     </g>
-    <text x="400" y="440" font-size="18" fill="#1E2A2E" text-anchor="middle">İkisi de X'e bağlı resesif · Xp21 distrofin · taşıyıcı kadında belirti olabilir</text>
+    <g transform="translate(640,0)">
+      <rect x="-110" y="144" width="220" height="230" rx="18" fill="#FFFFFF"/>
+      <text y="182" font-size="20" font-weight="700" fill="#2F5D50">Tanatoforik</text>
+      <text y="214" font-size="16">Genellikle letal</text>
+      <text y="262" font-size="17" font-weight="700" fill="#3E6E8E">Tip 1: R248C</text>
+      <text y="288" font-size="17" font-weight="700" fill="#3E6E8E">Tip 2: K650E</text>
+      <text y="324" font-size="16">Çok kısa ekstremite,</text><text y="346" font-size="16">çok dar toraks</text>
+    </g>
+    <rect x="60" y="394" width="680" height="58" rx="16" fill="#2F5D50"/>
+    <text x="400" y="430" font-size="18" fill="#FFFFFF">Ortak mekanizma: büyüme plağında artmış sinyal → büyüme baskılanır</text>
   </g>
 </svg>

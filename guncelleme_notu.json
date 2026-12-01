@@ -1,10 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 999,
-  "baslik": "Yeni: Tıbbi Genetik — Sınav Öncesi (Ayıklanmış) sesli ders",
+  "onem": 1000,
+  "baslik": "Tıbbi Genetik sınav modülü: zengin görseller ve tek modül",
   "maddeler": [
-    "Ek modüller › Tıbbi Genetik — Sınav Öncesi: beş dersin yalnız soru gelmesi beklenen başlıkları, PDF'le birlikte ilerleyen yaklaşık 47 dakikalık EMA sesli ders.",
-    "Her konuda spot bilgiler, etkinlikler ve sesli çözümlü sekiz soru; toplam 80 soru."
+    "Tıbbi Genetik — Sınav Öncesi: her konuya yeni karşılaştırma tabloları ve şemalar (30 görsel); ders kitapçığı yenilendi.",
+    "Eski 'Olası Sorular' modülü kaldırıldı; sınav öncesi tekrar ve 20 soruluk karma deneme yeni modüle taşındı.",
+    "Yeni PDF'ler: spot bilgiler, sınav öncesi özet ve soru kitapçığı."
   ],
   "eklenen": [],
   "degisen": [],

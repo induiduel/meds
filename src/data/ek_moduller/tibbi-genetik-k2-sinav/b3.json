@@ -8,7 +8,7 @@
       "baslik": "Otizm, mental retardasyon ve Frajil X",
       "ozet": "Davranış genetiği yöntemleri, otizm ve 7q, bağlantı ile ilişki farkı, mental retardasyon sendromları ve Frajil X.",
       "gorsel": "3a.svg",
-      "gorsel_alt": "Solda yedinci kromozomda işaretli 7q bölgesi, sağda en iyi bilinen dört mental retardasyon sendromu ve dışarıda Turner.",
+      "gorsel_alt": "Yedinci kromozomun uzun kolunda otizmle ilişkili 7q bölgesi, buradaki beş aday gen ve sitogenetik bulgular.",
       "bolumler": [
         {
           "baslik": "Davranış genetiğinde kalıtımı inceleme yöntemleri",
@@ -373,6 +373,16 @@
           },
           "ses_cozum": "Belirtisiz babadan sağlıklı kıza, ondan etkilenen erkek toruna geçiş Frajil iks sendromundaki Sherman paradoksudur. Bu yüzden Frajil iks sendromunda taşıyıcılık taraması ve prognostik analiz büyük önem taşır."
         }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "3a-2.svg",
+          "alt": "Down, Williams, Prader-Willi ve Frajil X sendromlarının genetik nedeni ve ayırt edici bulguları."
+        },
+        {
+          "dosya": "3a-3.svg",
+          "alt": "Frajil X'te CGG tekrar sayısına göre normal, premutasyon ve full mutasyon aralıkları ile Sherman paradoksu."
+        }
       ]
     },
     {
@@ -380,7 +390,7 @@
       "baslik": "Lesch-Nyhan, Huntington, Alzheimer, alkol ve Tourette",
       "ozet": "Lesch-Nyhan ve Huntington'ın ana hatları, Alzheimer evreleri ve APOE, alkol bağımlılığı ve Tourette sendromu.",
       "gorsel": "3b.svg",
-      "gorsel_alt": "Davranış genetiğinde ele alınan hastalıkların bulgularını özetleyen üç kutu.",
+      "gorsel_alt": "Lesch-Nyhan, Huntington, Alzheimer, alkol bağımlılığı ve Tourette için gen, kalıtım ve ayırt edici ipucu tablosu.",
       "bolumler": [
         {
           "baslik": "Lesch-Nyhan sendromu",
@@ -731,6 +741,16 @@
             "E": "Alkol bağımlılığında genetik pay %60'tır ve yapı heterojen ve poligenik olarak tanımlanır; bu eşleştirme doğrudur."
           },
           "ses_cozum": "Alzheimer'da yakın bellek ilk bozulan bellektir ve ileri evrede yakın ile uzak bellek tamamen kaybolur. Huntington, Lesch Nyhan, Tourette ve alkol eşleştirmelerinin hepsi anlatılanla uyumludur."
+        }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "3b-2.svg",
+          "alt": "Alzheimer'ın erken, orta ve ileri evrelerinde bellek kaybı ile APOE ε4 aleline bağlı risk artışı."
+        },
+        {
+          "dosya": "3b-3.svg",
+          "alt": "Alkol, APOE, Tourette ve Huntington'da sınavda sorulan yaş, risk katı ve oranlar ile CAG–CGG ayrımı."
         }
       ]
     }

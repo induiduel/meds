@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Genetik testlerin adları ve ayırt edici adımları: sitogenetik, MLPA, Sanger dizileme, yeni nesil dizileme ve GWAS">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
+    <text x="400" y="48" font-size="26" font-weight="700" fill="#1E2A2E" text-anchor="middle">Genetik test → ayırt edici adım</text>
+    <g font-size="16">
+    <rect x="30" y="70" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+    <text x="50" y="98" font-size="18" font-weight="700" fill="#3E6E8E">Sitogenetik</text>
+    <text x="50" y="122" fill="#1E2A2E">Karyotip, in situ hibridizasyon → kromozom bandı ve kırık noktaları</text>
+    <rect x="30" y="144" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+    <text x="50" y="172" font-size="18" font-weight="700" fill="#2F5D50">RFLP–Southern blot ve MLPA</text>
+    <text x="50" y="196" fill="#1E2A2E">Denatürasyon → hibridizasyon → <tspan font-weight="700" fill="#C0623B">ligasyon</tspan> → amplifikasyon → fragman ayırma</text>
+    <rect x="30" y="218" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+    <text x="50" y="246" font-size="18" font-weight="700" fill="#C0623B">Sanger dizileme</text>
+    <text x="50" y="270" fill="#1E2A2E"><tspan font-weight="700" fill="#C0623B">Zincir sonlanması</tspan> ve kapiller elektroforez</text>
+    <rect x="30" y="292" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+    <text x="50" y="320" font-size="18" font-weight="700" fill="#1E2A2E">Yeni nesil dizileme</text>
+    <text x="50" y="344" fill="#1E2A2E">Ekstraksiyon → kütüphane hazırlığı → dizileme → analiz</text>
+    <rect x="30" y="366" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+    <text x="50" y="394" font-size="18" font-weight="700" fill="#3E6E8E">GWAS</text>
+    <text x="50" y="418" fill="#1E2A2E">Varyant sıklığı hasta ve kontrol grubunda karşılaştırılır</text>
+    </g>
+    <text x="400" y="458" font-size="16" font-weight="700" fill="#C0623B" text-anchor="middle">Ligasyon = MLPA · Zincir sonlanması = Sanger</text>
+  </g>
+</svg>

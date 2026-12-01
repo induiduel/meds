@@ -8,7 +8,7 @@
       "baslik": "Epilepsiler, Dravet ve kalıtsal ataksiler",
       "ozet": "Dört nörolojik grup, dirençli epilepsi, Dravet sendromu, SCA tekrarları ve OR, X'e bağlı, mt ataksi adları.",
       "gorsel": "2a.svg",
-      "gorsel_alt": "Ataksilerin OD, OR, X'e bağlı ve mitokondriyal gruplara ayrıldığı, SCA tiplerinin tekrar türüne göre gösterildiği şema.",
+      "gorsel_alt": "Kalıtsal ataksilerin OD spinoserebellar, OR Friedreich başta olmak üzere, X'e bağlı FXTAS ve mitokondriyal MERRF-NARP gruplarına ayrıldığı şema.",
       "bolumler": [
         {
           "baslik": "Dört grup ve genetik epilepsi sınıflaması",
@@ -369,6 +369,16 @@
           },
           "ses_cozum": "Narp, merf ile birlikte mitokondriyal kalıtılan ataksilerdendir. Fragil iks tremor ataksi sendromu iks kromozomuna bağlıdır, es si e on beşli tekrar taşır ve Friedreich ataksisinde kognisyon normaldir."
         }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "2a-2.svg",
+          "alt": "SCA tiplerini tekrar türü ve ayırt edici bulguyla eşleyen, SCA8 CTG ve SCA10 beşli tekrarı vurgulayan tablo."
+        },
+        {
+          "dosya": "2a-3.svg",
+          "alt": "Ring 20 ve ring 14 ile dirençli epilepsi, CHRNA4 ve KCNQ2/3 iyon kanalı genleri ve Dravet sendromu genlerini gösteren şema."
+        }
       ]
     },
     {
@@ -376,7 +386,7 @@
       "baslik": "Fakomatozlar ve herediter işitme kayıpları",
       "ozet": "NF1, NF2, TSC, Peutz-Jeghers; sendromik, nonsendromik ve mitokondriyal işitme kayıpları, GJB2 ve tanı algoritması.",
       "gorsel": "2b.svg",
-      "gorsel_alt": "Sekiz fakomatoz adı ile işitme kayıplarının sendromik, nonsendromik ve mitokondriyal dallara ayrıldığı şema.",
+      "gorsel_alt": "Sekiz fakomatoz adı ile herediter işitme kaybının sendromik %30, nonsendromik %70 ve mitokondriyal dallarını gösteren şema.",
       "bolumler": [
         {
           "baslik": "Fakomatozlar, NF1 ve NF2",
@@ -746,6 +756,16 @@
             "E": "Peutz-Jeghers otozomal dominant bir sendromdur; fakomatozlar arasında iks kromozomuna bağlı geçen tek örnek inkontinensiya pigmentidir."
           },
           "ses_cozum": "Peutz Jeghers otozomal dominant geçer, olguların yüzde doksanından fazlasında germline es te ka on bir mutasyonu vardır. Yüzde yirmi beşi de novo olduğu için ailede öykü bulunmayabilir."
+        }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "2b-2.svg",
+          "alt": "NF1, NF2, TSC1, TSC2 ve Peutz-Jeghers için kalıtım, gen ürünü ve bariz bulguyu karşılaştıran tablo."
+        },
+        {
+          "dosya": "2b-3.svg",
+          "alt": "Sendromik işitme kaybı sendromlarının kalıtım ve bulguları, nonsendromik dağılım, GJB2 ve %18-%14-%25 tekrarlama riskleri."
         }
       ]
     }

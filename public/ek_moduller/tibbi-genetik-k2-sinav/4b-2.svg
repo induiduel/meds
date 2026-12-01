@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="SMA: SMN1 ve SMN2 farkı, tiplere göre SMN2 kopya sayısı ve üç tedavinin hedef geni">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <text x="400" y="46" font-size="26" font-weight="700" text-anchor="middle">SMA: SMN1 bozuk, SMN2 telafi eder</text>
+    <g font-size="15">
+      <rect x="40" y="68" width="350" height="96" rx="14" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+      <text x="56" y="94" font-size="18" font-weight="700" fill="#C0623B">SMN1 (5q13.2)</text>
+      <text x="56" y="120">Bialelik delesyon, OR</text>
+      <text x="56" y="144">En sık: ekzon 7 delesyonu</text>
+      <rect x="410" y="68" width="350" height="96" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+      <text x="426" y="94" font-size="18" font-weight="700" fill="#2F5D50">SMN2</text>
+      <text x="426" y="120">Ekzon 7'de C&gt;T; çoğu protein kesik</text>
+      <text x="426" y="144">mRNA'nın %10–15'i tam protein</text>
+    </g>
+    <text x="40" y="198" font-size="19" font-weight="700" fill="#2F5D50">Tipler: SMN2 kopyası arttıkça tablo hafifler</text>
+    <g font-size="16">
+      <rect x="40" y="212" width="720" height="38" rx="10" fill="#2F5D50"/>
+      <text x="60" y="237" font-weight="700" fill="#FFFFFF">Tip</text><text x="170" y="237" font-weight="700" fill="#FFFFFF">SMN2 kopyası</text><text x="400" y="237" font-weight="700" fill="#FFFFFF">Ad</text>
+      <rect x="40" y="256" width="720" height="34" rx="8" fill="#FFFFFF"/><text x="60" y="279" font-weight="700" fill="#C0623B">0 (en ağır)</text><text x="250" y="279">1</text><text x="400" y="279">—</text>
+      <rect x="40" y="294" width="720" height="34" rx="8" fill="#FFFFFF"/><text x="60" y="317" font-weight="700">1</text><text x="250" y="317">2–3</text><text x="400" y="317">Werdnig-Hoffmann</text>
+      <rect x="40" y="332" width="720" height="34" rx="8" fill="#FFFFFF"/><text x="60" y="355" font-weight="700">2</text><text x="250" y="355">3</text><text x="400" y="355">Dubowitz</text>
+      <rect x="40" y="370" width="720" height="34" rx="8" fill="#FFFFFF"/><text x="60" y="393" font-weight="700">3</text><text x="250" y="393">3–4</text><text x="400" y="393">Kugelberg-Welander</text>
+      <rect x="40" y="408" width="720" height="34" rx="8" fill="#FFFFFF"/><text x="60" y="431" font-weight="700" fill="#2F5D50">4 (en hafif)</text><text x="250" y="431">4–8</text><text x="400" y="431">Erişkin</text>
+    </g>
+    <text x="40" y="474" font-size="19" font-weight="700" fill="#C0623B">Tedavi: hangi gene etki eder?</text>
+    <g font-size="15">
+      <rect x="40" y="486" width="228" height="60" rx="12" fill="#FFFFFF"/>
+      <text x="154" y="510" font-weight="700" text-anchor="middle">Nusinersen</text><text x="154" y="532" text-anchor="middle">intratekal → SMN2</text>
+      <rect x="286" y="486" width="228" height="60" rx="12" fill="#FFFFFF"/>
+      <text x="400" y="510" font-weight="700" text-anchor="middle">Risdiplam</text><text x="400" y="532" text-anchor="middle">günlük oral → SMN2</text>
+      <rect x="532" y="486" width="228" height="60" rx="12" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+      <text x="646" y="510" font-weight="700" text-anchor="middle">Onasemnogene</text><text x="646" y="532" text-anchor="middle">tek doz IV → SMN1</text>
+    </g>
+  </g>
+</svg>

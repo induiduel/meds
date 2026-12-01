@@ -1,30 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Solda yedinci kromozomda işaretli 7q bölgesi ve otizmde duyarlı gen aramanın üç yolu; sağda en iyi bilinen dört mental retardasyon sendromu, dışarıda Turner">
-  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
-  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
-    <text x="200" y="52" font-size="26" font-weight="700" text-anchor="middle" fill="#2F5D50">OTİZM</text>
-    <rect x="80" y="80" width="44" height="70" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="5"/>
-    <rect x="80" y="156" width="44" height="210" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="5"/>
-    <rect x="84" y="230" width="36" height="90" fill="#C8553D"/>
-    <text x="102" y="400" font-size="20" font-weight="700" text-anchor="middle">7. kromozom</text>
-    <path d="M128,275 L170,275" stroke="#C8553D" stroke-width="5"/>
-    <text x="176" y="268" font-size="24" font-weight="700" fill="#C8553D">7q</text>
-    <text x="176" y="294" font-size="17">en duyarlı bölge</text>
-    <g font-size="17">
-      <text x="176" y="110" font-weight="700">Duyarlı gen arama:</text>
-      <text x="176" y="136">1 Kromozom anomalisi</text>
-      <text x="176" y="160">2 İlişki çalışması</text>
-      <text x="176" y="184">3 Bağlantı analizi</text>
-    </g>
-    <line x1="400" y1="40" x2="400" y2="440" stroke="#2F5D50" stroke-width="3" stroke-dasharray="8 8"/>
-    <text x="600" y="52" font-size="24" font-weight="700" text-anchor="middle" fill="#2F5D50">MENTAL RETARDASYON</text>
-    <g font-size="20" font-weight="700" text-anchor="middle">
-      <rect x="440" y="90" width="150" height="70" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/><text x="515" y="133">Down</text>
-      <rect x="610" y="90" width="150" height="70" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/><text x="685" y="133">Williams</text>
-      <rect x="440" y="180" width="150" height="70" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/><text x="515" y="223">Frajil X</text>
-      <rect x="610" y="180" width="150" height="70" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/><text x="685" y="223">Prader-Willi</text>
-      <rect x="525" y="320" width="150" height="60" rx="16" fill="#FBEFE3" stroke="#C8553D" stroke-width="4" stroke-dasharray="10 6"/><text x="600" y="358" fill="#C8553D">Turner ✗</text>
-    </g>
-    <text x="600" y="290" font-size="16" text-anchor="middle">En iyi bilinen 4 sendrom · ~750 genetik hastalık</text>
-    <text x="600" y="410" font-size="16" text-anchor="middle">IQ &lt; 70–75 + en az 2 beceri alanı</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Yedinci kromozomun uzun kolunda otizmle ilişkili 7q bölgesi ve buradaki beş aday gen"><rect width="800" height="480" rx="28" fill="#F4EEE2"/><g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+<text x="400" y="50" font-size="26" font-weight="700" text-anchor="middle">Otizmin lokusu: 7q</text>
+<text x="400" y="80" font-size="17" text-anchor="middle">Genetik haritalamada en duyarlı alan</text>
+<rect x="120" y="110" width="44" height="90" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+<rect x="128" y="200" width="28" height="14" fill="#2F5D50"/>
+<rect x="120" y="214" width="44" height="220" rx="20" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+<rect x="124" y="290" width="36" height="80" fill="#C0623B"/>
+<text x="100" y="160" font-size="18" font-weight="700" text-anchor="end">7p</text>
+<text x="100" y="335" font-size="18" font-weight="700" text-anchor="end" fill="#C0623B">7q</text>
+<text x="142" y="462" font-size="16" text-anchor="middle">7. kromozom</text>
+<line x1="164" y1="330" x2="250" y2="250" stroke="#C0623B" stroke-width="3"/>
+<rect x="250" y="110" width="510" height="190" rx="18" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+<text x="275" y="145" font-size="20" font-weight="700" fill="#C0623B">Klonlamayla bulunan 5 aday gen</text>
+<g font-size="19" font-weight="700" fill="#2F5D50" text-anchor="middle">
+<rect x="275" y="165" width="140" height="44" rx="12" fill="#E7EFEA"/><text x="345" y="194">RELN</text>
+<rect x="435" y="165" width="140" height="44" rx="12" fill="#E7EFEA"/><text x="505" y="194">FOXP2</text>
+<rect x="595" y="165" width="140" height="44" rx="12" fill="#E7EFEA"/><text x="665" y="194">WNT2</text>
+<rect x="355" y="222" width="140" height="44" rx="12" fill="#E7EFEA"/><text x="425" y="251">HOXA1</text>
+<rect x="515" y="222" width="140" height="44" rx="12" fill="#E7EFEA"/><text x="585" y="251">HOXB1</text></g>
+<text x="275" y="288" font-size="16">Sorumlu olabilir, kesin neden değil</text>
+<rect x="250" y="320" width="510" height="130" rx="18" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+<text x="275" y="352" font-size="19" font-weight="700" fill="#3E6E8E">Sitogenetik bulgular</text>
+<text x="275" y="382" font-size="17">• Frajil bölgelerde sayısal artış</text>
+<text x="275" y="408" font-size="17">• Submikroskobik delesyonlar</text>
+<text x="275" y="434" font-size="17">• 3 kardeşte anneden 7q parasentrik inversiyon</text>
+</g></svg>

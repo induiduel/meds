@@ -8,7 +8,7 @@
    "baslik": "Çalışma Türleri, Bağlantı ve İlişki Analizi",
    "ozet": "Popülasyon çalışmaları, parametrik analiz, genetik haritalama, LOD skoru ve ilişki çalışması farkı.",
    "gorsel": "5a.svg",
-   "gorsel_alt": "Popülasyon çalışmaları ile bağlantı ve ilişki analizinin karşılaştırmalı şeması.",
+   "gorsel_alt": "Üç yöntem grubu ve aile, ikiz, evlat edinme olarak ayrılan popülasyon çalışmalarının ağaç şeması.",
    "bolumler": [
     {
      "baslik": "Üç yöntem grubu ve popülasyon çalışmaları",
@@ -373,6 +373,16 @@
      },
      "ses_cozum": "Bağlantılı kalıtım, yani linkaj, model bağımlı parametrik analizin temelidir. Modelden bağımsız analiz ise hastalık ile gösterge arasında ilişki arar, bu yüzden bu eşleştirme yanlıştır. Bu ayrımı iyi bil."
     }
+   ],
+   "ek_gorseller": [
+    {
+     "dosya": "5a-2.svg",
+     "alt": "Hastalıklara göre aile çalışması göreceli riski, ikiz çalışması kalıtsallığı ve evlat edinmedeki iki karşılaştırma."
+    },
+    {
+     "dosya": "5a-3.svg",
+     "alt": "Bağlantı analizi ile ilişki çalışmasının koşulları, LOD eşikleri ve örnekleriyle karşılaştırması."
+    }
    ]
   },
   {
@@ -380,7 +390,7 @@
    "baslik": "COMT, Ortak Genler ve Genetik Testler",
    "ozet": "COMT ve Val158Met, MAOA ile SLC6A4, genetik belirteçler ve genetik testlerin adları.",
    "gorsel": "5b.svg",
-   "gorsel_alt": "Aday genler ve genetik test türlerinin özet şeması.",
+   "gorsel_alt": "COMT, MAOA ve SLC6A4 aday genlerinin görev, varyant ve bulgu eşlemesi.",
    "bolumler": [
     {
      "baslik": "COMT: bipolar bozuklukta aday gen",
@@ -717,6 +727,16 @@
       "E": "Yeni nesil dizileme kütüphane hazırlığı ve dizilemeyle DNA dizisini okur; kromozom bandını görüntülemez. Ekstraksiyonla başlayıp analizle biter."
      },
      "ses_cozum": "Genin kromozom bandını ve kırık noktalarını sitogenetik testler gösterir: in situ hibridizasyon ve karyotip. Dizileme yöntemleri ise nükleotid dizisini okur, bant göstermez. Bu ayrım test adlarını tanımanın temelidir."
+    }
+   ],
+   "ek_gorseller": [
+    {
+     "dosya": "5b-2.svg",
+     "alt": "RFLP, VNTR, STR, SNP ve CNV genetik belirteçlerinin ad ve tanım tablosu."
+    },
+    {
+     "dosya": "5b-3.svg",
+     "alt": "Genetik test adlarının ayırt edici adımlarıyla eşlemesi."
     }
    ]
   }

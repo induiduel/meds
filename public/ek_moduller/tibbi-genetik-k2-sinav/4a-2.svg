@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Alzheimer akışı: APP, PSEN1-2 içeren gama sekretazla kesilir, APOE atılımı ε4'te zayıftır, Aβ plak ve tau birikir, BOS'ta Aβ42 azalır ve tau artar">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2F5D50"/></marker></defs>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E" text-anchor="middle">
+    <text x="400" y="46" font-size="26" font-weight="700">Alzheimer: genden plağa</text>
+    <g font-size="16">
+      <rect x="40" y="80" width="220" height="110" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+      <text x="150" y="112" font-size="20" font-weight="700" fill="#2F5D50">APP (kr 21)</text>
+      <text x="150" y="140">Aβ peptitlerinin</text>
+      <text x="150" y="162">öncü molekülü</text>
+      <rect x="290" y="80" width="220" height="110" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+      <text x="400" y="112" font-size="20" font-weight="700" fill="#2F5D50">γ sekretaz</text>
+      <text x="400" y="140">Katalitik alt ünite:</text>
+      <text x="400" y="162">PSEN1 (kr 14), PSEN2 (kr 1)</text>
+      <rect x="540" y="80" width="220" height="110" rx="16" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+      <text x="650" y="112" font-size="20" font-weight="700" fill="#2F5D50">APOE (kr 19)</text>
+      <text x="650" y="140">Aβ atılımını artırır;</text>
+      <text x="650" y="162" fill="#C0623B" font-weight="700">ε4 daha az etkili</text>
+      <line x1="260" y1="135" x2="286" y2="135" stroke="#2F5D50" stroke-width="4" marker-end="url(#o)"/>
+      <line x1="400" y1="190" x2="400" y2="222" stroke="#2F5D50" stroke-width="4" marker-end="url(#o)"/>
+      <line x1="650" y1="190" x2="520" y2="236" stroke="#2F5D50" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#o)"/>
+      <rect x="200" y="228" width="400" height="104" rx="16" fill="#2F5D50"/>
+      <text x="400" y="260" font-size="20" font-weight="700" fill="#FFFFFF">Birikim</text>
+      <text x="400" y="288" fill="#FFFFFF">Aβ plak (hücreler arası)</text>
+      <text x="400" y="312" fill="#FFFFFF">Nörofibriler yumak + hiperfosforile tau</text>
+      <line x1="400" y1="332" x2="400" y2="364" stroke="#2F5D50" stroke-width="4" marker-end="url(#o)"/>
+      <rect x="140" y="370" width="520" height="56" rx="14" fill="#FFFFFF"/>
+      <text x="400" y="404">Hücreler arası iletişim bozulur, apoptoz artar, doku işlevsiz</text>
+      <rect x="40" y="446" width="720" height="90" rx="16" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+      <text x="400" y="476" font-size="18" font-weight="700" fill="#C0623B">BOS (ELISA)</text>
+      <text x="220" y="512" font-size="18" font-weight="700" fill="#3E6E8E">Aβ42 ↓</text>
+      <text x="540" y="512" font-size="18" font-weight="700" fill="#C0623B">Total tau ↑ · fosforile tau-181 ↑</text>
+    </g>
+  </g>
+</svg>

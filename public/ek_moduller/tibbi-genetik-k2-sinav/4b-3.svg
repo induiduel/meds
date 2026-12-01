@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="CJD'nin üç sınıfı ve kalıtılan iki sendrom ile SCA'da CAG tekrar sınırları ve en yaygın dört tip">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E" text-anchor="middle">
+    <text x="400" y="46" font-size="26" font-weight="700">CJD sınıfları ve SCA tekrar sınırı</text>
+    <rect x="310" y="64" width="180" height="44" rx="12" fill="#D9A441"/>
+    <text x="400" y="93" font-size="19" font-weight="700">CJD</text>
+    <path d="M400 108V122M150 122H650M150 122V136M400 122V136M650 122V136" stroke="#1E2A2E" stroke-width="3" fill="none"/>
+    <g font-size="15">
+      <rect x="40" y="136" width="220" height="100" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+      <text x="150" y="164" font-size="18" font-weight="700" fill="#2F5D50">Sporadik</text>
+      <text x="150" y="194" font-size="22" font-weight="700">%95</text>
+      <rect x="290" y="136" width="220" height="100" rx="14" fill="#FFFFFF" stroke="#C0623B" stroke-width="3"/>
+      <text x="400" y="164" font-size="18" font-weight="700" fill="#C0623B">Genetik %5–15</text>
+      <text x="400" y="192">gCJD, FFI, GSS</text>
+      <text x="400" y="216">PRNP, D178N</text>
+      <rect x="540" y="136" width="220" height="100" rx="14" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+      <text x="650" y="164" font-size="18" font-weight="700" fill="#3E6E8E">Edinilmiş &lt;%1</text>
+      <text x="650" y="192">Kuru, iCJD, vCJD</text>
+      <rect x="40" y="250" width="350" height="56" rx="12" fill="#FFFFFF"/>
+      <text x="215" y="274" font-weight="700">GSS</text><text x="215" y="296">Çok merkezli amiloid plak</text>
+      <rect x="410" y="250" width="350" height="56" rx="12" fill="#FFFFFF"/>
+      <text x="585" y="274" font-weight="700">FFI</text><text x="585" y="296">Talamus, uykusuzluk</text>
+    </g>
+    <text x="400" y="350" font-size="20" font-weight="700" fill="#2F5D50">SCA3 (ATXN3): CAG tekrar sayısı</text>
+    <rect x="60" y="366" width="400" height="48" rx="10" fill="#2F5D50"/>
+    <rect x="460" y="366" width="40" height="48" fill="#FFFFFF" stroke="#1E2A2E" stroke-dasharray="4 4"/>
+    <rect x="500" y="366" width="240" height="48" rx="10" fill="#C0623B"/>
+    <text x="260" y="396" font-size="17" font-weight="700" fill="#FFFFFF">6–34: stabil</text>
+    <text x="620" y="396" font-size="17" font-weight="700" fill="#FFFFFF">&gt;36: hastalık</text>
+    <text x="400" y="440" font-size="15">Genişlemiş CAG → toksik işlev kazancı · İlk test: SCA tekrar gen paneli</text>
+    <g font-size="15">
+      <rect x="40" y="462" width="166" height="76" rx="12" fill="#FFFFFF"/><text x="123" y="490" font-weight="700">SCA1</text><text x="123" y="514">yaygın dört tipten</text>
+      <rect x="224" y="462" width="166" height="76" rx="12" fill="#FFFFFF"/><text x="307" y="490" font-weight="700">SCA2</text><text x="307" y="514">yavaş sakkad</text>
+      <rect x="410" y="462" width="166" height="76" rx="12" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/><text x="493" y="490" font-weight="700" fill="#2F5D50">SCA3</text><text x="493" y="514">en yaygın</text>
+      <rect x="594" y="462" width="166" height="76" rx="12" fill="#FFFFFF"/><text x="677" y="490" font-weight="700">SCA6</text><text x="677" y="514">CACNA1A CAG</text>
+    </g>
+  </g>
+</svg>

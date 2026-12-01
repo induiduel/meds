@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Genetik belirteçlerin tablosu: RFLP, VNTR, STR, SNP ve CNV adları ile tanımları">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
+    <text x="400" y="48" font-size="26" font-weight="700" fill="#1E2A2E" text-anchor="middle">Genetik belirteçler: ad → tanım</text>
+    <g font-size="17">
+    <rect x="30" y="72" width="740" height="58" rx="12" fill="#FFFFFF"/>
+    <rect x="30" y="72" width="200" height="58" rx="12" fill="#2F5D50"/>
+    <text x="130" y="107" font-weight="700" fill="#FFFFFF" text-anchor="middle">RFLP</text>
+    <text x="250" y="107" fill="#1E2A2E">Restriksiyon enzimiyle oluşan parça uzunluk farkı</text>
+    <rect x="30" y="140" width="740" height="58" rx="12" fill="#FFFFFF"/>
+    <rect x="30" y="140" width="200" height="58" rx="12" fill="#3E6E8E"/>
+    <text x="130" y="165" font-weight="700" fill="#FFFFFF" text-anchor="middle">VNTR</text>
+    <text x="130" y="187" font-size="15" fill="#FFFFFF" text-anchor="middle">minisatelit</text>
+    <text x="250" y="175" fill="#1E2A2E">Genlerin içinde ya da arasında ardışık tekrar</text>
+    <rect x="30" y="208" width="740" height="58" rx="12" fill="#FFFFFF"/>
+    <rect x="30" y="208" width="200" height="58" rx="12" fill="#3E6E8E"/>
+    <text x="130" y="233" font-weight="700" fill="#FFFFFF" text-anchor="middle">STR</text>
+    <text x="130" y="255" font-size="15" fill="#FFFFFF" text-anchor="middle">mikrosatelit</text>
+    <text x="250" y="243" fill="#1E2A2E">Kodlamayan bölgede kısa motiflerin ardışık tekrarı</text>
+    <rect x="30" y="276" width="740" height="58" rx="12" fill="#FFFFFF"/>
+    <rect x="30" y="276" width="200" height="58" rx="12" fill="#C0623B"/>
+    <text x="130" y="311" font-weight="700" fill="#FFFFFF" text-anchor="middle">SNP</text>
+    <text x="250" y="311" fill="#1E2A2E">Tek nükleotid farkı; yaklaşık her 300 bp'de bir</text>
+    <rect x="30" y="344" width="740" height="58" rx="12" fill="#FFFFFF"/>
+    <rect x="30" y="344" width="200" height="58" rx="12" fill="#D9A441"/>
+    <text x="130" y="379" font-weight="700" fill="#1E2A2E" text-anchor="middle">CNV</text>
+    <text x="250" y="379" fill="#1E2A2E">Kopya sayısı varyasyonu; beklenen 2 kopyadan farklı</text>
+    </g>
+    <text x="400" y="440" font-size="17" font-weight="700" fill="#2F5D50" text-anchor="middle">Sıklık %1'in altında → mutasyon · %1'in üstünde → polimorfizm</text>
+  </g>
+</svg>

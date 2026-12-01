@@ -8,7 +8,7 @@
    "baslik": "Ortak mekanizma, Alzheimer ve Parkinson",
    "ozet": "Nörodejenerasyonun ortak mekanizması, hastalıkları ayıran doku farkı, Alzheimer ve Parkinson karşılaştırması.",
    "gorsel": "4a.svg",
-   "gorsel_alt": "Alzheimer ve Parkinson yan yana iki sütunda; etkilenen bölge, birikim, genler ve BOS belirteçleri.",
+   "gorsel_alt": "Ortak mekanizma şeridi altında Alzheimer ve Parkinson'un bölge, birikim, gen ve klinik karşılaştırması.",
    "bolumler": [
     {
      "baslik": "Nörodejenerasyon nedir?",
@@ -378,6 +378,16 @@
      },
      "ses_cozum": "Alzheimer'da beta amiloid plak, nörofibriler yumak ve hiperfosforile tau görülür, hasar hipokampus ve nörokortekstedir. Parkinson'da korteks korunur, nigrada dopaminerjik kayıp ve Lewy cisimcikleri vardır. Bunu ters eşleştirme."
     }
+   ],
+   "ek_gorseller": [
+    {
+     "dosya": "4a-2.svg",
+     "alt": "APP, γ sekretaz (PSEN1-2) ve APOE'den Aβ plak ve tau birikimine, BOS'ta Aβ42 azalması ve tau artışına giden akış."
+    },
+    {
+     "dosya": "4a-3.svg",
+     "alt": "Alzheimer olgularının ailesel-sporadik dağılımı, APOE ε4 riski ve Parkinson genlerinin kalıtım ve Lewy tablosu."
+    }
    ]
   },
   {
@@ -736,6 +746,16 @@
       "E": "Huntington otozomal resesif değil otozomal dominant geçer; aile öyküsünde her kuşakta görülmesi bunu destekler."
      },
      "ses_cozum": "Huntington, huntingtin genindeki ce a ge tekrar genişlemesiyle oluşur ve otozomal dominant geçer. Es em a'da ise neden delesyondur, a le se'deki tekrar da ce dokuz o ar ef yetmiş ikideki altılı tekrardır."
+    }
+   ],
+   "ek_gorseller": [
+    {
+     "dosya": "4b-2.svg",
+     "alt": "SMA'da SMN1-SMN2 farkı, tiplere göre SMN2 kopya sayısı ve üç tedavinin hedef geni."
+    },
+    {
+     "dosya": "4b-3.svg",
+     "alt": "CJD'nin üç sınıfı ile GSS ve FFI, SCA3'te CAG tekrar sınırları ve en yaygın dört SCA tipi."
     }
    ]
   }

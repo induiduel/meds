@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Marfan sendromunda FBN1 bozukluğunun etkilediği dört alan: iskelet, aort, mitral kapak ve göz">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <text x="400" y="48" font-size="26" font-weight="700" text-anchor="middle">Marfan: FBN1 bozulunca dört alan</text>
+    <g stroke="#2F5D50" stroke-width="7" stroke-linecap="round" fill="none">
+      <circle cx="400" cy="112" r="24" fill="#FFFFFF"/>
+      <line x1="400" y1="136" x2="400" y2="290"/>
+      <line x1="400" y1="160" x2="352" y2="262"/><line x1="400" y1="160" x2="448" y2="262"/>
+      <line x1="400" y1="290" x2="372" y2="420"/><line x1="400" y1="290" x2="428" y2="420"/>
+    </g>
+    <circle cx="410" cy="190" r="10" fill="#C0623B"/>
+    <circle cx="391" cy="108" r="5" fill="#3E6E8E"/>
+    <g stroke="#1E2A2E" stroke-width="1.5" stroke-dasharray="4 4"><line x1="386" y1="108" x2="276" y2="130"/><line x1="402" y1="190" x2="276" y2="300"/><line x1="440" y1="244" x2="524" y2="300"/><line x1="420" y1="190" x2="524" y2="130"/></g>
+    <rect x="40" y="86" width="236" height="110" rx="16" fill="#FFFFFF"/>
+    <text x="58" y="118" font-size="19" font-weight="700" fill="#3E6E8E">Göz</text>
+    <text x="58" y="148" font-size="16">Lens ektopisi</text>
+    <rect x="40" y="250" width="236" height="110" rx="16" fill="#FFFFFF"/>
+    <text x="58" y="282" font-size="19" font-weight="700" fill="#C0623B">Kalp</text>
+    <text x="58" y="312" font-size="16">Aort dilatasyonu</text>
+    <text x="58" y="338" font-size="16">Mitral valv prolapsusu</text>
+    <rect x="524" y="86" width="236" height="110" rx="16" fill="#FFFFFF"/>
+    <text x="542" y="118" font-size="19" font-weight="700" fill="#2F5D50">Gen</text>
+    <text x="542" y="148" font-size="16">FBN1 → fibrillin 1</text>
+    <text x="542" y="174" font-size="16">OD · ~1/10000</text>
+    <rect x="524" y="250" width="236" height="126" rx="16" fill="#FFFFFF"/>
+    <text x="542" y="282" font-size="19" font-weight="700" fill="#2F5D50">İskelet</text>
+    <text x="542" y="310" font-size="16">Uzun boy, araknodaktili</text>
+    <text x="542" y="334" font-size="16">Pektus ekskavatum</text>
+    <text x="542" y="358" font-size="16">Eklem hipermobilitesi</text>
+    <rect x="40" y="396" width="236" height="60" rx="16" fill="#2F5D50"/>
+    <text x="158" y="432" font-size="16" fill="#FFFFFF" text-anchor="middle">%25-35 de novo</text>
+    <rect x="524" y="396" width="236" height="60" rx="16" fill="#2F5D50"/>
+    <text x="642" y="422" font-size="15" fill="#FFFFFF" text-anchor="middle">Tanı güçlüğü: yüksek</text>
+    <text x="642" y="442" font-size="15" fill="#FFFFFF" text-anchor="middle">allelik heterojenite</text>
+  </g>
+</svg>

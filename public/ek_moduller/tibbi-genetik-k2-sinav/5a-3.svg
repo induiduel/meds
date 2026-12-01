@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Bağlantı analizi ile ilişki çalışmasının karşılaştırması: LOD skoru eşikleri, koşullar ve örnek hastalıklar">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
+    <text x="400" y="48" font-size="26" font-weight="700" fill="#1E2A2E" text-anchor="middle">Bağlantı mı, ilişki mi?</text>
+    <rect x="30" y="72" width="360" height="300" rx="18" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="4"/>
+    <text x="210" y="106" font-size="21" font-weight="700" fill="#3E6E8E" text-anchor="middle">Bağlantı (linkage)</text>
+    <text x="210" y="130" font-size="15" fill="#1E2A2E" text-anchor="middle">Parametrik, model bağımlı</text>
+    <text x="50" y="164" font-size="16" fill="#1E2A2E">• Bilinen markere bağlı mı?</text>
+    <text x="50" y="192" font-size="16" fill="#1E2A2E">• Belli kalıtım şekli gerekir</text>
+    <text x="50" y="220" font-size="16" fill="#1E2A2E">• Tek ya da majör gen</text>
+    <text x="50" y="248" font-size="16" fill="#1E2A2E">• Güvenilir tanı şart</text>
+    <rect x="50" y="268" width="320" height="58" rx="12" fill="#F4EEE2"/>
+    <text x="210" y="292" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="middle">LOD ≥ 3 → bağlantı var</text>
+    <text x="210" y="316" font-size="16" font-weight="700" fill="#C0623B" text-anchor="middle">LOD ≤ −2 → bağlantı dışlanır</text>
+    <text x="210" y="356" font-size="17" font-weight="700" fill="#3E6E8E" text-anchor="middle">Örnek: Huntington</text>
+    <rect x="410" y="72" width="360" height="300" rx="18" fill="#FFFFFF" stroke="#C0623B" stroke-width="4"/>
+    <text x="590" y="106" font-size="21" font-weight="700" fill="#C0623B" text-anchor="middle">İlişki (asosiyasyon)</text>
+    <text x="590" y="130" font-size="15" fill="#1E2A2E" text-anchor="middle">Parametrik olmayan</text>
+    <text x="430" y="164" font-size="16" fill="#1E2A2E">• Aday gen gerekir</text>
+    <text x="430" y="192" font-size="16" fill="#1E2A2E">• Kalıtım kalıbı zorunlu değil</text>
+    <text x="430" y="220" font-size="16" fill="#1E2A2E">• Hastalık ile gösterge ilişkisi</text>
+    <rect x="430" y="240" width="320" height="86" rx="12" fill="#F4EEE2"/>
+    <text x="590" y="270" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="middle">Alel sıklığı:</text>
+    <text x="590" y="294" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="middle">hasta grubu ile kontrol</text>
+    <text x="590" y="316" font-size="16" font-weight="700" fill="#2F5D50" text-anchor="middle">grubu karşılaştırılır</text>
+    <text x="590" y="356" font-size="17" font-weight="700" fill="#C0623B" text-anchor="middle">Örnek: Alzheimer ApoE</text>
+    <rect x="30" y="388" width="740" height="68" rx="14" fill="#2F5D50"/>
+    <text x="400" y="416" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Genetik harita: %1 rekombinasyon = 1 harita birimi = 1 sentimorgan</text>
+    <text x="400" y="442" font-size="16" fill="#FFFFFF" text-anchor="middle">Uzak iki gendeki çift değiş tokuş saptanamaz; uzaklık güvenilir hesaplanamaz</text>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Frajil X'te CGG tekrar sayısına göre premutasyon ve full mutasyon ile Sherman paradoksu"><rect width="800" height="480" rx="28" fill="#F4EEE2"/><g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+<text x="400" y="48" font-size="25" font-weight="700" text-anchor="middle">Frajil X: CGG tekrarı büyüdükçe</text>
+<text x="400" y="78" font-size="17" text-anchor="middle">FMR1 geni, Xq27.3 · 5' UTR bölgesinde CGG üçlüsü</text>
+<rect x="60" y="110" width="200" height="56" rx="10" fill="#E7EFEA"/>
+<rect x="260" y="110" width="250" height="56" fill="#F3DFB0"/>
+<rect x="510" y="110" width="230" height="56" rx="10" fill="#EBC1B0"/>
+<g font-size="18" font-weight="700" text-anchor="middle">
+<text x="160" y="145" fill="#2F5D50">Normal</text>
+<text x="385" y="145" fill="#9A6F1E">Premutasyon</text>
+<text x="625" y="145" fill="#C0623B">Full mutasyon</text>
+<text x="260" y="196">50</text><text x="510" y="196">200</text></g>
+<line x1="260" y1="104" x2="260" y2="176" stroke="#1E2A2E" stroke-width="2"/>
+<line x1="510" y1="104" x2="510" y2="176" stroke="#1E2A2E" stroke-width="2"/>
+<text x="400" y="222" font-size="16" text-anchor="middle">CGG tekrar sayısı →</text>
+<g font-size="16">
+<text x="275" y="252">&gt;50: tekrar stabil değil</text>
+<text x="275" y="276">Kuşakta ekspansiyon</text>
+<text x="520" y="252">&gt;200: promoter metillenir</text>
+<text x="520" y="276">Gen susar</text></g>
+<rect x="60" y="305" width="680" height="150" rx="18" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+<text x="85" y="338" font-size="20" font-weight="700" fill="#3E6E8E">Sherman paradoksu</text>
+<g font-size="17" text-anchor="middle">
+<rect x="90" y="358" width="170" height="56" rx="12" fill="#E7EFEA"/><text x="175" y="392">Taşıyıcı baba</text>
+<rect x="315" y="358" width="170" height="56" rx="12" fill="#F3DFB0"/><text x="400" y="392">Taşıyıcı kız</text>
+<rect x="540" y="358" width="180" height="56" rx="12" fill="#EBC1B0"/><text x="630" y="384">Etkilenen</text><text x="630" y="406">erkek torun</text>
+<text x="287" y="394" font-size="24" fill="#3E6E8E">→</text><text x="512" y="394" font-size="24" fill="#3E6E8E">→</text></g>
+<text x="400" y="440" font-size="16" text-anchor="middle">Zekâ geriliği torunda ortaya çıkar</text>
+</g></svg>

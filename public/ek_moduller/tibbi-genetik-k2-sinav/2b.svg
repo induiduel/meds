@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Fakomatozlar ve işitme kayıpları" font-family="Arial, sans-serif"><rect width="800" height="480" rx="24" fill="#F4F1EA"/><text x="400" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#1F2F45">Fakomatozlar ve işitme kayıpları</text><rect x="20" y="70" width="240" height="390" rx="14" fill="#FFFFFF" stroke="#4FA3C7" stroke-width="3"/><rect x="20" y="70" width="240" height="40" rx="14" fill="#4FA3C7"/><rect x="20" y="96" width="240" height="14" fill="#4FA3C7"/><text x="140.0" y="97" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">Fakomatozlar</text><text x="34" y="136" font-size="15" fill="#1F2F45">NF1 · NF2</text><text x="34" y="162" font-size="15" fill="#1F2F45">Tüberoz skleroz</text><text x="34" y="188" font-size="15" fill="#1F2F45">Ataksi telenjiektazi</text><text x="34" y="214" font-size="15" fill="#1F2F45">Sturge-Weber</text><text x="34" y="240" font-size="15" fill="#1F2F45">von Hippel-Lindau</text><text x="34" y="266" font-size="15" fill="#1F2F45">İnkontinensiya pigmenti</text><text x="34" y="292" font-size="15" fill="#1F2F45">Peutz-Jeghers</text><text x="34" y="318" font-size="15" fill="#1F2F45">Gorlin</text><rect x="280" y="70" width="500" height="190" rx="14" fill="#FFFFFF" stroke="#E8604C" stroke-width="3"/><rect x="280" y="70" width="500" height="40" rx="14" fill="#E8604C"/><rect x="280" y="96" width="500" height="14" fill="#E8604C"/><text x="530.0" y="97" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">Sendromik (%30)</text><text x="294" y="136" font-size="15" fill="#1F2F45">OD: BOR, Waardenburg, Treacher-Collins,</text><text x="294" y="162" font-size="15" fill="#1F2F45">      NF2, Stickler, CHARGE</text><text x="294" y="188" font-size="15" fill="#1F2F45">OR: Pendred, JLNS, Usher, Perrault</text><text x="294" y="214" font-size="15" fill="#1F2F45">X'e bağlı: Alport, Norrie</text><rect x="280" y="280" width="240" height="180" rx="14" fill="#FFFFFF" stroke="#7A9E4F" stroke-width="3"/><rect x="280" y="280" width="240" height="40" rx="14" fill="#7A9E4F"/><rect x="280" y="306" width="240" height="14" fill="#7A9E4F"/><text x="400.0" y="307" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">Nonsendromik (%70)</text><text x="294" y="346" font-size="15" fill="#1F2F45">OR (DFNB) %80</text><text x="294" y="372" font-size="15" fill="#1F2F45">GJB2 = konneksin 26</text><text x="294" y="398" font-size="15" fill="#1F2F45">OD (DFNA) · X (DFN3)</text><rect x="540" y="280" width="240" height="180" rx="14" fill="#FFFFFF" stroke="#9B6BB0" stroke-width="3"/><rect x="540" y="280" width="240" height="40" rx="14" fill="#9B6BB0"/><rect x="540" y="306" width="240" height="14" fill="#9B6BB0"/><text x="660.0" y="307" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">Mitokondriyal</text><text x="554" y="346" font-size="15" fill="#1F2F45">KSS · MERRF</text><text x="554" y="372" font-size="15" fill="#1F2F45">MELAS · MIDD</text><text x="554" y="398" font-size="15" fill="#1F2F45">MERRF: A8344G</text><text x="554" y="424" font-size="15" fill="#1F2F45">MELAS/MIDD: A3243G</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Sekiz fakomatoz adı ile herediter işitme kaybının sendromik yüzde 30, nonsendromik yüzde 70 ve mitokondriyal dallarını gösteren şema">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif">
+    <text x="400" y="48" font-size="25" font-weight="700" fill="#1E2A2E" text-anchor="middle">Fakomatozlar ve işitme kaybı</text>
+    <rect x="24" y="76" width="360" height="380" rx="14" fill="#FFFFFF" stroke="#2F5D50" stroke-width="3"/>
+    <text x="204" y="108" font-size="21" font-weight="700" fill="#2F5D50" text-anchor="middle">Fakomatozlar</text>
+    <text x="204" y="134" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="middle">SSS + göz + deri lezyonu</text>
+    <circle cx="52" cy="170" r="11" fill="#2F5D50"/>
+    <text x="52" y="175" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="74" y="176" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Nörofibromatozis (NF1, NF2)</text>
+    <circle cx="52" cy="204" r="11" fill="#2F5D50"/>
+    <text x="52" y="209" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="74" y="210" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Tüberoskleroz (TSC)</text>
+    <circle cx="52" cy="238" r="11" fill="#2F5D50"/>
+    <text x="52" y="243" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="74" y="244" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Ataksi telenjiektazi</text>
+    <circle cx="52" cy="272" r="11" fill="#2F5D50"/>
+    <text x="52" y="277" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="74" y="278" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Sturge-Weber</text>
+    <circle cx="52" cy="306" r="11" fill="#2F5D50"/>
+    <text x="52" y="311" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+    <text x="74" y="312" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">von Hippel-Lindau</text>
+    <circle cx="52" cy="340" r="11" fill="#2F5D50"/>
+    <text x="52" y="345" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+    <text x="74" y="346" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">İnkontinensiya pigmenti</text>
+    <circle cx="52" cy="374" r="11" fill="#2F5D50"/>
+    <text x="52" y="379" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+    <text x="74" y="380" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Peutz-Jeghers</text>
+    <circle cx="52" cy="408" r="11" fill="#2F5D50"/>
+    <text x="52" y="413" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+    <text x="74" y="414" font-size="16" font-weight="400" fill="#1E2A2E" text-anchor="start">Gorlin</text>
+    <rect x="404" y="76" width="372" height="380" rx="14" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="3"/>
+    <text x="590" y="108" font-size="21" font-weight="700" fill="#3E6E8E" text-anchor="middle">Herediter işitme kaybı</text>
+    <rect x="420" y="128" width="164" height="150" rx="12" fill="#C0623B"/>
+    <text x="502" y="160" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sendromik</text>
+    <text x="502" y="190" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">%30</text>
+    <text x="502" y="218" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">Waardenburg</text>
+    <text x="502" y="238" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">Usher · Pendred</text>
+    <text x="502" y="258" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">Alport</text>
+    <rect x="596" y="128" width="164" height="150" rx="12" fill="#2F5D50"/>
+    <text x="678" y="160" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">Nonsendromik</text>
+    <text x="678" y="190" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">%70</text>
+    <text x="678" y="218" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">OR %80</text>
+    <text x="678" y="238" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">En sık gen: GJB2</text>
+    <text x="678" y="258" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="middle">DFNA · DFNB · DFN</text>
+    <rect x="420" y="294" width="340" height="146" rx="12" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+    <text x="590" y="322" font-size="17" font-weight="700" fill="#B07F1F" text-anchor="middle">Mitokondriyal (ikisi de olabilir)</text>
+    <text x="590" y="352" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="middle">KSS · MERRF · MELAS · MIDD</text>
+    <text x="590" y="380" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="middle">Hastaların %70&#x27;inde işitme kaybı</text>
+    <text x="590" y="408" font-size="15" font-weight="400" fill="#1E2A2E" text-anchor="middle">MERRF A8344G · MELAS/MIDD A3243G</text>
+  </g>
+</svg>

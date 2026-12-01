@@ -1,36 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Bağlantı analizi ile asosiyasyon çalışmasının karşılaştırması">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Psikiyatrik genetikte üç yöntem grubu: genetik epidemiyolojik, sitogenetik ve moleküler genetik; popülasyon çalışmaları aile, ikiz ve evlat edinme olarak ayrılır">
   <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
-  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
-    <text x="400" y="52" font-size="28" font-weight="700" text-anchor="middle">Bağlantı mı, asosiyasyon mu?</text>
-    <rect x="40" y="84" width="340" height="356" rx="20" fill="#FFFFFF" stroke="#24384F" stroke-width="3"/>
-    <rect x="420" y="84" width="340" height="356" rx="20" fill="#FFFFFF" stroke="#C8553D" stroke-width="3"/>
-    <text x="210" y="124" font-size="24" font-weight="700" text-anchor="middle" fill="#24384F">Bağlantı (linkage)</text>
-    <text x="590" y="124" font-size="24" font-weight="700" text-anchor="middle" fill="#C8553D">Asosiyasyon (ilişki)</text>
-    <g stroke="#24384F" stroke-width="3" fill="none">
-      <rect x="150" y="146" width="28" height="28" fill="#24384F"/><circle cx="246" cy="160" r="14"/>
-      <path d="M178 160 H232 M210 160 V196 M160 196 H260 M160 196 V214 M260 196 V214"/>
-      <rect x="146" y="214" width="28" height="28" fill="#24384F"/><circle cx="260" cy="228" r="14"/>
-    </g>
-    <g font-size="18">
-      <text x="64" y="282">• Aile ağacı, kuşaklar boyu kalıtım</text>
-      <text x="64" y="314">• Belli kalıtım şekli gerekir</text>
-      <text x="64" y="346">• Parametrik (model bağımlı)</text>
-      <text x="64" y="378">• LOD ≥3 destekler, ≤−2 dışlar</text>
-      <text x="64" y="410">• Örnek: Huntington</text>
-    </g>
-    <g font-size="18" font-weight="700" text-anchor="middle">
-      <rect x="456" y="146" width="120" height="80" rx="12" fill="#FBEFE3" stroke="#C8553D" stroke-width="2"/>
-      <rect x="604" y="146" width="120" height="80" rx="12" fill="#EEF3EE" stroke="#24384F" stroke-width="2"/>
-      <text x="516" y="182">Hasta</text><text x="516" y="208" font-size="15" font-weight="400">alel sıklığı</text>
-      <text x="664" y="182">Kontrol</text><text x="664" y="208" font-size="15" font-weight="400">alel sıklığı</text>
-      <text x="590" y="192" font-size="26">≠</text>
-    </g>
-    <g font-size="18">
-      <text x="444" y="282">• Aday gen yeterli</text>
-      <text x="444" y="314">• Kalıtım kalıbı zorunlu değil</text>
-      <text x="444" y="346">• Parametrik olmayan</text>
-      <text x="444" y="378">• Hasta–kontrol karşılaştırması</text>
-      <text x="444" y="410">• Örnek: Alzheimer ApoE</text>
-    </g>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="48" font-size="26" font-weight="700" fill="#1E2A2E">Psikiyatrik genetikte üç yöntem grubu</text>
+    <rect x="30" y="74" width="230" height="130" rx="16" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+    <text x="145" y="106" font-size="19" font-weight="700" fill="#2F5D50">Genetik</text>
+    <text x="145" y="130" font-size="19" font-weight="700" fill="#2F5D50">epidemiyolojik</text>
+    <text x="145" y="160" font-size="16" fill="#1E2A2E">Popülasyon genetiği</text>
+    <text x="145" y="184" font-size="16" fill="#1E2A2E">ve aile çalışmaları</text>
+    <rect x="285" y="74" width="230" height="130" rx="16" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="4"/>
+    <text x="400" y="118" font-size="19" font-weight="700" fill="#3E6E8E">Sitogenetik</text>
+    <text x="400" y="152" font-size="16" fill="#1E2A2E">Kromozom bandı</text>
+    <text x="400" y="176" font-size="16" fill="#1E2A2E">ve yapısal anomali</text>
+    <rect x="540" y="74" width="230" height="130" rx="16" fill="#FFFFFF" stroke="#C0623B" stroke-width="4"/>
+    <text x="655" y="118" font-size="19" font-weight="700" fill="#C0623B">Moleküler genetik</text>
+    <text x="655" y="152" font-size="16" fill="#1E2A2E">Bağlantı (linkage),</text>
+    <text x="655" y="176" font-size="16" fill="#1E2A2E">asosiyasyon, GWAS</text>
+    <path d="M145,204 L145,232 L400,232 L400,248" stroke="#2F5D50" stroke-width="4" fill="none"/>
+    <rect x="250" y="248" width="300" height="44" rx="22" fill="#2F5D50"/>
+    <text x="400" y="277" font-size="19" font-weight="700" fill="#FFFFFF">Popülasyon çalışmaları</text>
+    <path d="M400,292 L400,310 M140,310 L660,310 M140,310 L140,326 M400,310 L400,326 M660,310 L660,326" stroke="#2F5D50" stroke-width="4" fill="none"/>
+    <rect x="40" y="326" width="200" height="118" rx="16" fill="#FFFFFF" stroke="#D9A441" stroke-width="4"/>
+    <text x="140" y="356" font-size="19" font-weight="700" fill="#1E2A2E">Aile</text>
+    <text x="140" y="384" font-size="16" fill="#1E2A2E">Proband (indeks vaka)</text>
+    <text x="140" y="408" font-size="16" fill="#1E2A2E">Akraba riski ile</text>
+    <text x="140" y="430" font-size="16" fill="#1E2A2E">popülasyon riski</text>
+    <rect x="300" y="326" width="200" height="118" rx="16" fill="#FFFFFF" stroke="#D9A441" stroke-width="4"/>
+    <text x="400" y="356" font-size="19" font-weight="700" fill="#1E2A2E">İkiz</text>
+    <text x="400" y="384" font-size="16" fill="#1E2A2E">MZ ile DZ uyumu</text>
+    <text x="400" y="408" font-size="16" fill="#1E2A2E">Kalıtsallık tahmini</text>
+    <rect x="560" y="326" width="200" height="118" rx="16" fill="#FFFFFF" stroke="#D9A441" stroke-width="4"/>
+    <text x="660" y="356" font-size="19" font-weight="700" fill="#1E2A2E">Evlat edinme</text>
+    <text x="660" y="384" font-size="16" fill="#1E2A2E">Gen: biyolojik aile</text>
+    <text x="660" y="408" font-size="16" fill="#1E2A2E">Ortam: evlat edinen</text>
+    <text x="400" y="468" font-size="16" fill="#C0623B">Bağlantı analizi popülasyon çalışması değildir; moleküler genetik grubundadır</text>
   </g>
 </svg>

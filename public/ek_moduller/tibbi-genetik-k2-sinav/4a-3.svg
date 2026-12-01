@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Alzheimer olgularının dağılımı ve APOE ε4 riski ile Parkinson genlerinin kalıtım ve Lewy cisimciği tablosu">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <text x="400" y="46" font-size="26" font-weight="700" text-anchor="middle">Kalıtım: kim ailesel, kim sporadik?</text>
+    <text x="40" y="90" font-size="19" font-weight="700" fill="#2F5D50">Alzheimer olguları</text>
+    <rect x="40" y="104" width="36" height="44" fill="#C0623B"/>
+    <rect x="76" y="104" width="144" height="44" fill="#D9A441"/>
+    <rect x="220" y="104" width="540" height="44" fill="#2F5D50"/>
+    <text x="490" y="133" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">%75 sporadik</text>
+    <text x="148" y="133" font-size="15" font-weight="700" text-anchor="middle">%15–25 geç</text>
+    <g font-size="15">
+      <rect x="40" y="160" width="14" height="14" fill="#C0623B"/><text x="62" y="173">%5 erken başlangıçlı ailesel: APP, PSEN1, PSEN2 (OD)</text>
+      <rect x="40" y="184" width="14" height="14" fill="#D9A441"/><text x="62" y="197">Geç ailesel: APOE ε4 aleli başlıca genetik risk</text>
+    </g>
+    <rect x="40" y="216" width="720" height="62" rx="14" fill="#FFFFFF"/>
+    <text x="60" y="254" font-size="17" font-weight="700" fill="#2F5D50">APOE ε4 riski</text>
+    <text x="290" y="254" font-size="17">heterozigot <tspan font-weight="700" fill="#C0623B">3 kat</tspan></text>
+    <text x="520" y="254" font-size="17">homozigot <tspan font-weight="700" fill="#C0623B">15 kat</tspan></text>
+    <text x="40" y="318" font-size="19" font-weight="700" fill="#C0623B">Parkinson: %10 monogenik ailesel, %90 sporadik</text>
+    <g font-size="16">
+      <rect x="40" y="334" width="720" height="40" rx="10" fill="#C0623B"/>
+      <text x="60" y="360" font-weight="700" fill="#FFFFFF">Gen</text>
+      <text x="260" y="360" font-weight="700" fill="#FFFFFF">Kalıtım</text>
+      <text x="460" y="360" font-weight="700" fill="#FFFFFF">Not</text>
+      <rect x="40" y="380" width="720" height="40" rx="10" fill="#FFFFFF"/>
+      <text x="60" y="406" font-weight="700">SNCA</text><text x="260" y="406">OD</text>
+      <rect x="40" y="426" width="720" height="40" rx="10" fill="#FFFFFF"/>
+      <text x="60" y="452" font-weight="700">LRRK2</text><text x="260" y="452">OD</text><text x="460" y="452">Lewy cisimciği çoğunda var</text>
+      <rect x="40" y="472" width="720" height="40" rx="10" fill="#FFFFFF"/>
+      <text x="60" y="498" font-weight="700">Parkin</text><text x="260" y="498">OR</text><text x="460" y="498" fill="#C0623B">Lewy çoğunda yok</text>
+      <rect x="40" y="518" width="720" height="32" rx="10" fill="#FFFFFF"/>
+      <text x="60" y="540" font-weight="700">PINK1</text><text x="260" y="540">OR</text>
+    </g>
+  </g>
+</svg>

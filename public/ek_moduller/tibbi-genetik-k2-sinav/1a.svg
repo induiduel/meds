@@ -1,33 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Üç beyin anomalisi: holoprozensefalide yarım küreler ayrılmaz, lizensefalide yüzey düzdür, nöral tüp defektinde tüp kapanmaz">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Dört beyin gelişim kusuru: holoprozensefali, lizensefali, nöral tüp defekti ve primer mikrosefali, her birinin geni ve ayırt edici bulgusuyla">
   <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
   <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" text-anchor="middle">
-    <text x="400" y="52" font-size="26" font-weight="700" fill="#1E2A2E">Beyinde ne bozuluyor?</text>
-    <g transform="translate(140,0)">
-      <ellipse cx="0" cy="200" rx="100" ry="80" fill="#FFFFFF" stroke="#2F5D50" stroke-width="6"/>
-      <line x1="0" y1="125" x2="0" y2="170" stroke="#C8553D" stroke-width="5" stroke-dasharray="8 8"/>
-      <circle cx="0" cy="230" r="14" fill="#2F5D50"/>
-      <text y="326" font-size="21" font-weight="700" fill="#2F5D50">Holoprozensefali</text>
-      <text y="354" font-size="17" fill="#1E2A2E">Orta hat çizgisi eksik</text>
-      <text y="378" font-size="17" fill="#1E2A2E">Lobar &lt; semilobar &lt; alobar</text>
-      <text y="402" font-size="17" fill="#C8553D">Siklops: tek göz</text>
+    <text x="400" y="50" font-size="26" font-weight="700" fill="#1E2A2E">Beyinde ne bozuluyor?</text>
+    <g transform="translate(110,0)">
+      <rect x="-92" y="78" width="184" height="370" rx="18" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="160" rx="62" ry="50" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5"/>
+      <line x1="0" y1="112" x2="0" y2="140" stroke="#C0623B" stroke-width="4" stroke-dasharray="6 6"/>
+      <circle cx="0" cy="172" r="11" fill="#2F5D50"/>
+      <text y="240" font-size="19" font-weight="700" fill="#2F5D50">Holoprozensefali</text>
+      <text y="268" font-size="15" fill="#1E2A2E">Ön beyin ikiye</text>
+      <text y="288" font-size="15" fill="#1E2A2E">ayrılamaz</text>
+      <text y="318" font-size="16" font-weight="700" fill="#3E6E8E">SHH</text>
+      <text y="346" font-size="15" fill="#1E2A2E">En sık kromozomal:</text>
+      <text y="366" font-size="15" font-weight="700" fill="#C0623B">Trizomi 13</text>
+      <text y="396" font-size="15" fill="#1E2A2E">Alobar en ağır:</text>
+      <text y="416" font-size="15" fill="#1E2A2E">tek ventrikül, siklopi</text>
     </g>
-    <g transform="translate(400,0)">
-      <ellipse cx="0" cy="200" rx="100" ry="80" fill="#FFFFFF" stroke="#2F5D50" stroke-width="6"/>
-      <line x1="0" y1="122" x2="0" y2="278" stroke="#2F5D50" stroke-width="4"/>
-      <text y="326" font-size="21" font-weight="700" fill="#2F5D50">Lizensefali</text>
-      <text y="354" font-size="17" fill="#1E2A2E">Kıvrım az ya da yok</text>
-      <text y="378" font-size="17" fill="#1E2A2E">Düz yüzey, kalın korteks</text>
-      <text y="402" font-size="17" fill="#C8553D">Katman düzeni kaybı</text>
+    <g transform="translate(303,0)">
+      <rect x="-92" y="78" width="184" height="370" rx="18" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="160" rx="62" ry="50" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5"/>
+      <text y="240" font-size="19" font-weight="700" fill="#2F5D50">Lizensefali</text>
+      <text y="268" font-size="15" fill="#1E2A2E">Kıvrımsız düz beyin</text>
+      <text y="298" font-size="16" font-weight="700" fill="#3E6E8E">LIS1 (17p13.3)</text>
+      <text y="326" font-size="15" fill="#1E2A2E">X'e bağlı formu:</text>
+      <text y="346" font-size="16" font-weight="700" fill="#3E6E8E">DCX</text>
+      <text y="396" font-size="15" fill="#C0623B">Küçük beyinle</text>
+      <text y="416" font-size="15" fill="#C0623B">karıştırma</text>
     </g>
-    <g transform="translate(660,0)">
-      <path d="M-30,120 L-30,280 M30,120 L30,280" stroke="#2F5D50" stroke-width="8" fill="none"/>
-      <path d="M-30,120 Q0,100 30,120" stroke="#2F5D50" stroke-width="8" fill="none"/>
-      <path d="M-30,280 Q0,300 30,280" stroke="#C8553D" stroke-width="8" fill="none" stroke-dasharray="10 10"/>
-      <text y="326" font-size="21" font-weight="700" fill="#2F5D50">Nöral tüp defekti</text>
-      <text y="354" font-size="17" fill="#1E2A2E">Spina bifida, anensefali</text>
-      <text y="378" font-size="17" fill="#1E2A2E">Kraniyoraşizis</text>
-      <text y="402" font-size="17" fill="#C8553D">Folik asit %75 önler</text>
+    <g transform="translate(497,0)">
+      <rect x="-92" y="78" width="184" height="370" rx="18" fill="#FFFFFF"/>
+      <path d="M-26,112 L-26,208 M26,112 L26,208" stroke="#2F5D50" stroke-width="7" fill="none"/>
+      <path d="M-26,112 Q0,96 26,112" stroke="#2F5D50" stroke-width="7" fill="none"/>
+      <path d="M-26,208 Q0,222 26,208" stroke="#C0623B" stroke-width="7" fill="none" stroke-dasharray="8 8"/>
+      <text y="240" font-size="19" font-weight="700" fill="#2F5D50">Nöral tüp defekti</text>
+      <text y="268" font-size="15" fill="#1E2A2E">Spina bifida,</text>
+      <text y="288" font-size="15" fill="#1E2A2E">anensefali, kraniyoraşizis</text>
+      <text y="318" font-size="15" fill="#1E2A2E">3. hafta sonu kapanır:</text>
+      <text y="338" font-size="15" fill="#1E2A2E">önce kraniyal uç</text>
+      <text y="386" font-size="15" fill="#1E2A2E">Folik asit</text>
+      <text y="408" font-size="16" font-weight="700" fill="#C0623B">%75'ini önler</text>
     </g>
-    <text x="400" y="452" font-size="18" fill="#1E2A2E">Gelişim genleri: HOX · OTX · MSX · PAX6 (göz)</text>
+    <g transform="translate(690,0)">
+      <rect x="-92" y="78" width="184" height="370" rx="18" fill="#FFFFFF"/>
+      <ellipse cx="0" cy="164" rx="36" ry="30" fill="#F4EEE2" stroke="#2F5D50" stroke-width="5"/>
+      <ellipse cx="0" cy="160" rx="62" ry="50" fill="none" stroke="#D9A441" stroke-width="3" stroke-dasharray="6 6"/>
+      <text y="240" font-size="19" font-weight="700" fill="#2F5D50">Primer mikrosefali</text>
+      <text y="268" font-size="15" fill="#1E2A2E">Küçük beyin ve</text>
+      <text y="288" font-size="15" fill="#1E2A2E">kafatası</text>
+      <text y="318" font-size="16" font-weight="700" fill="#3E6E8E">MCPH genleri</text>
+      <text y="396" font-size="15" fill="#C0623B">Belirgin malformasyon</text>
+      <text y="416" font-size="15" fill="#C0623B">yok</text>
+    </g>
   </g>
 </svg>

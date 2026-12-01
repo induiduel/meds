@@ -8,7 +8,7 @@
       "baslik": "Gelişim genleri, sinir sistemi ve kafa-yüz anomalileri",
       "ozet": "HOX, OTX, MSX ve PAX6; sinir sistemi, holoprozensefali, kafa-yüz sendromları ve kraniyosinostoz tipleri.",
       "gorsel": "1a.svg",
-      "gorsel_alt": "Beyin şemasında holoprozensefali bölünme kusuru, lizensefali düz yüzey ve nöral tüp kapanma kusuru yan yana gösteriliyor.",
+      "gorsel_alt": "Holoprozensefali, lizensefali, nöral tüp defekti ve primer mikrosefali; her birinin geni ve ayırt edici bulgusu yan yana gösteriliyor.",
       "bolumler": [
         {
           "baslik": "HOX A, B, C, D genleri",
@@ -378,6 +378,16 @@
           },
           "ses_cozum": "Kulak, brankial fistül ve böbrek üçlüsü branko oto renal sendromu gösterir ve e ye a bir geni sorumludur. Treacher Collins'te de işitme kaybı vardır ama böbrek ve fistül bulgusu yoktur."
         }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "1a-2.svg",
+          "alt": "HOX, OTX, MSX, PAX ve kraniyofasiyal genleri ilgili hastalık ya da bulguyla eşleyen tablo."
+        },
+        {
+          "dosya": "1a-3.svg",
+          "alt": "Sagital, koronal ve metopik sütürün erken kapanmasıyla oluşan kafa şekilleri sıklık sırasıyla gösteriliyor."
+        }
       ]
     },
     {
@@ -385,7 +395,7 @@
       "baslik": "İskelet displazileri, FGFR3 grubu ve Marfan",
       "ozet": "İskelet displazilerinin adları, FGFR3 grubundaki üç hastalık, kollajen displazileri ve Marfan sendromu.",
       "gorsel": "1b.svg",
-      "gorsel_alt": "Solda FGFR3 grubunun üç hastalığı şiddet sırasıyla, sağda Marfan sendromunda uzun boy, ince uzun parmaklar ve aort dilatasyonu gösteriliyor.",
+      "gorsel_alt": "FGFR3 grubunun üç hastalığı hafiften letale sıralanmış, her birinin mutasyonu ve ortak büyüme plağı mekanizması gösteriliyor.",
       "bolumler": [
         {
           "baslik": "İskelet displazilerine genel bakış",
@@ -736,6 +746,16 @@
             "E": "Osteogenezis imperfekta tip 1 kollajen defektidir ve kemik kırılganlığıyla tanınır; FGFR3 mutasyonu bu tabloyu açıklamaz."
           },
           "ses_cozum": "İki ile dört yaş arasında belirginleşen orantısız kısalık ve bu mutasyon hipokondroplaziyi gösterir, akondroplazinin hafif şeklidir. Tanatoforik displazi de aynı gendedir ama doğumda letal seyreder."
+        }
+      ],
+      "ek_gorseller": [
+        {
+          "dosya": "1b-2.svg",
+          "alt": "COL2A1 kollajenopatileri letal ve nonletal diye ayrılmış, diğer displaziler genleri ve seyirleriyle listeleniyor."
+        },
+        {
+          "dosya": "1b-3.svg",
+          "alt": "Marfan sendromunda FBN1 bozukluğunun göz, kalp ve iskelet bulguları vücut şeması üzerinde gösteriliyor."
         }
       ]
     }

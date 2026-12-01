@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Alzheimer ve Parkinson"><rect width="800" height="480" rx="24" fill="#F7F5F0"/><text x="400" y="48" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#1F2F45">Alzheimer ve Parkinson</text><rect x="38" y="80" width="354" height="370" rx="18" fill="#FFFFFF" stroke="#4FA3C7" stroke-width="4"/><rect x="38" y="80" width="354" height="56" rx="18" fill="#4FA3C7"/><text x="215" y="117" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Alzheimer</text><text x="215" y="180" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Hipokampus + korteks</text><text x="215" y="228" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Aβ plak</text><text x="215" y="276" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Nörofibriler yumak</text><text x="215" y="324" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Erken: APP, PSEN1/2</text><text x="215" y="372" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Geç: APOE ε4</text><text x="215" y="420" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">BOS: Aβ42↓ tau↑</text><rect x="408" y="80" width="354" height="370" rx="18" fill="#FFFFFF" stroke="#E8604C" stroke-width="4"/><rect x="408" y="80" width="354" height="56" rx="18" fill="#E8604C"/><text x="585" y="117" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Parkinson</text><text x="585" y="180" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Substantia nigra</text><text x="585" y="228" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Dopaminerjik kayıp</text><text x="585" y="276" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Lewy cisimciği</text><text x="585" y="324" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">OD: SNCA, LRRK2</text><text x="585" y="372" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">OR: Parkin, PINK1</text><text x="585" y="420" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1F2F45">Parkin: Lewy yok</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-label="Ortak mekanizma şeridi altında Alzheimer ve Parkinson karşılaştırması: etkilenen bölge, birikim, genler ve ayırt edici bulgu">
+  <rect width="800" height="560" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <text x="400" y="46" font-size="26" font-weight="700" text-anchor="middle">Alzheimer mi, Parkinson mu?</text>
+    <rect x="40" y="66" width="720" height="58" rx="14" fill="#FFFFFF" stroke="#D9A441" stroke-width="3"/>
+    <text x="400" y="91" font-size="16" font-weight="700" text-anchor="middle" fill="#2F5D50">Ortak mekanizma: yanlış katlanma + degradasyon eksikliği → birikim</text>
+    <text x="400" y="113" font-size="15" text-anchor="middle">Ayıran fark: etkilenen hücre ya da doku tipi</text>
+    <rect x="40" y="140" width="350" height="44" rx="12" fill="#2F5D50"/>
+    <text x="215" y="169" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Alzheimer</text>
+    <rect x="410" y="140" width="350" height="44" rx="12" fill="#C0623B"/>
+    <text x="585" y="169" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Parkinson</text>
+    <g font-size="16">
+      <rect x="40" y="196" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="56" y="220" font-weight="700" fill="#2F5D50">Bölge</text>
+      <text x="56" y="244">Hipokampus ve nörokorteks</text>
+      <text x="56" y="264">(yaygın, ciddi nöron hasarı)</text>
+      <rect x="410" y="196" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="426" y="220" font-weight="700" fill="#C0623B">Bölge</text>
+      <text x="426" y="244">Substantia nigra; korteks korunur</text>
+      <text x="426" y="264">Belirti için %60–80 kayıp</text>
+      <rect x="40" y="284" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="56" y="308" font-weight="700" fill="#2F5D50">Birikim</text>
+      <text x="56" y="332">Aβ plak, nörofibriler yumak,</text>
+      <text x="56" y="352">hiperfosforile tau</text>
+      <rect x="410" y="284" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="426" y="308" font-weight="700" fill="#C0623B">Birikim</text>
+      <text x="426" y="332">Lewy cisimcikleri; pigmentli</text>
+      <text x="426" y="352">dopaminerjik nöron kaybı</text>
+      <rect x="40" y="372" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="56" y="396" font-weight="700" fill="#2F5D50">Genler</text>
+      <text x="56" y="420">Erken OD: APP, PSEN1, PSEN2</text>
+      <text x="56" y="440">Geç: APOE ε4 aleli</text>
+      <rect x="410" y="372" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="426" y="396" font-weight="700" fill="#C0623B">Genler</text>
+      <text x="426" y="420">OD: SNCA, LRRK2</text>
+      <text x="426" y="440">OR: Parkin, PINK1</text>
+      <rect x="40" y="460" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="56" y="484" font-weight="700" fill="#2F5D50">Klinik</text>
+      <text x="56" y="508">Demansın en sık tipi;</text>
+      <text x="56" y="528">bilişsel bozulma, davranış</text>
+      <rect x="410" y="460" width="350" height="76" rx="12" fill="#FFFFFF"/>
+      <text x="426" y="484" font-weight="700" fill="#C0623B">Klinik</text>
+      <text x="426" y="508">Bradikinezi, rijidite,</text>
+      <text x="426" y="528">istirahat tremoru, postüral inst.</text>
+    </g>
+  </g>
+</svg>

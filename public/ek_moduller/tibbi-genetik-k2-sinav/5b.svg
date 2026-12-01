@@ -1,34 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="COMT, MAOA ve SLC6A4 ortak aday genleri ve ilişkili bozukluklar">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Üç aday gen: COMT, MAOA ve SLC6A4; her birinin görevi, varyantı ve ilişkili bulgusu">
   <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
-  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
-    <text x="400" y="52" font-size="28" font-weight="700" text-anchor="middle">Ortak aday genler: C-M-S</text>
-    <g text-anchor="middle">
-      <rect x="40" y="90" width="230" height="340" rx="20" fill="#FFFFFF" stroke="#24384F" stroke-width="3"/>
-      <rect x="285" y="90" width="230" height="340" rx="20" fill="#FFFFFF" stroke="#C8553D" stroke-width="3"/>
-      <rect x="530" y="90" width="230" height="340" rx="20" fill="#FFFFFF" stroke="#4F7A5A" stroke-width="3"/>
-      <text x="155" y="134" font-size="28" font-weight="700" fill="#24384F">COMT</text>
-      <text x="400" y="134" font-size="28" font-weight="700" fill="#C8553D">MAOA</text>
-      <text x="645" y="134" font-size="28" font-weight="700" fill="#4F7A5A">SLC6A4</text>
-      <g font-size="17">
-        <text x="155" y="170">Katekolamin yıkımı</text>
-        <text x="155" y="198">Val158Met</text>
-        <text x="155" y="226">Met158: 3–4 kat az aktif</text>
-        <text x="155" y="254">kodominant</text>
-        <text x="155" y="306" font-weight="700">Şizofreni</text>
-        <text x="155" y="334" font-weight="700">Bipolar bozukluk</text>
-        <text x="155" y="362" font-weight="700">OKB</text>
-        <text x="400" y="170">X kromozomunda</text>
-        <text x="400" y="198">MAOA-LPR tekrarı</text>
-        <text x="400" y="226">Düşük aktivite</text>
-        <text x="400" y="306" font-weight="700">Antisosyal davranış</text>
-        <text x="400" y="334" font-weight="700">Brunner sendromu</text>
-        <text x="645" y="170">Serotonin taşıyıcı</text>
-        <text x="645" y="198">5-HTTLPR: L ve S</text>
-        <text x="645" y="226">S aleli + stres</text>
-        <text x="645" y="306" font-weight="700">Depresyon</text>
-        <text x="645" y="334" font-weight="700">İntihar eğilimi</text>
-      </g>
-      <text x="400" y="462" font-size="17">Anoreksiya: TNF-α ↑ · Bulimiya: 5HT2C reseptörü</text>
-    </g>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="48" font-size="26" font-weight="700" fill="#1E2A2E">Aday genler: gen → varyant → bulgu</text>
+    <rect x="24" y="74" width="240" height="380" rx="18" fill="#FFFFFF" stroke="#2F5D50" stroke-width="4"/>
+    <rect x="24" y="74" width="240" height="52" rx="18" fill="#2F5D50"/>
+    <text x="144" y="108" font-size="22" font-weight="700" fill="#FFFFFF">COMT</text>
+    <text x="144" y="152" font-size="16" fill="#1E2A2E">DA, NE yıkım enzimi</text>
+    <text x="144" y="176" font-size="16" fill="#1E2A2E">Prefrontal DA düzeyi</text>
+    <text x="144" y="206" font-size="16" font-weight="700" fill="#2F5D50">Bipolar aday geni</text>
+    <text x="144" y="242" font-size="16" fill="#1E2A2E">S-COMT: aktivitenin %95'i</text>
+    <text x="144" y="266" font-size="16" fill="#1E2A2E">MB-COMT: beyinde yüksek</text>
+    <text x="144" y="302" font-size="17" font-weight="700" fill="#C0623B">Val158Met</text>
+    <text x="144" y="328" font-size="15" fill="#1E2A2E">Met158: 3–4 kat az aktif</text>
+    <text x="144" y="350" font-size="15" fill="#1E2A2E">kodominant</text>
+    <text x="144" y="380" font-size="15" fill="#1E2A2E">Met158: geç alkolizm,</text>
+    <text x="144" y="402" font-size="15" fill="#1E2A2E">anksiyete, ağrı eşiği ↓</text>
+    <text x="144" y="432" font-size="15" fill="#1E2A2E">Val158: nikotin</text>
+    <rect x="280" y="74" width="240" height="380" rx="18" fill="#FFFFFF" stroke="#3E6E8E" stroke-width="4"/>
+    <rect x="280" y="74" width="240" height="52" rx="18" fill="#3E6E8E"/>
+    <text x="400" y="108" font-size="22" font-weight="700" fill="#FFFFFF">MAOA</text>
+    <text x="400" y="152" font-size="16" fill="#1E2A2E">X kromozomunda</text>
+    <text x="400" y="176" font-size="16" fill="#1E2A2E">NE, DA, serotonin yıkar</text>
+    <text x="400" y="216" font-size="17" font-weight="700" fill="#C0623B">Brunner sendromu</text>
+    <text x="400" y="242" font-size="15" fill="#1E2A2E">8. ekzonda stop kodon</text>
+    <text x="400" y="282" font-size="17" font-weight="700" fill="#C0623B">MAOA-LPR</text>
+    <text x="400" y="308" font-size="15" fill="#1E2A2E">30 bp tekrar</text>
+    <text x="400" y="332" font-size="15" fill="#1E2A2E">Düşük aktiviteli varyant:</text>
+    <text x="400" y="354" font-size="15" fill="#1E2A2E">antisosyal davranış</text>
+    <text x="400" y="394" font-size="15" fill="#1E2A2E">Knock-out fare:</text>
+    <text x="400" y="416" font-size="15" fill="#1E2A2E">agresyon</text>
+    <rect x="536" y="74" width="240" height="380" rx="18" fill="#FFFFFF" stroke="#D9A441" stroke-width="4"/>
+    <rect x="536" y="74" width="240" height="52" rx="18" fill="#D9A441"/>
+    <text x="656" y="108" font-size="22" font-weight="700" fill="#1E2A2E">SLC6A4</text>
+    <text x="656" y="152" font-size="16" fill="#1E2A2E">Serotonin taşıyıcısı</text>
+    <text x="656" y="192" font-size="17" font-weight="700" fill="#C0623B">5-HTTLPR</text>
+    <text x="656" y="218" font-size="15" fill="#1E2A2E">Promoter bölgesinde</text>
+    <text x="656" y="242" font-size="15" fill="#1E2A2E">L ve S alelleri</text>
+    <text x="656" y="282" font-size="17" font-weight="700" fill="#C0623B">S aleli</text>
+    <text x="656" y="308" font-size="15" fill="#1E2A2E">Stresli olaylarda</text>
+    <text x="656" y="332" font-size="15" fill="#1E2A2E">depresyon ve intihar</text>
+    <text x="656" y="356" font-size="15" fill="#1E2A2E">eğilimine yatkınlık</text>
   </g>
 </svg>
