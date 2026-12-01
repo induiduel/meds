@@ -1,0 +1,743 @@
+{
+  "no": 1,
+  "baslik": "Beyin ve İskelet Sistemi Gelişimi Genetiği",
+  "ozet": "Gelişim genleri, sinir sistemi ve kafa-yüz anomalileri, iskelet displazileri, FGFR3 grubu ve Marfan sendromunun sınav öncesi tekrarı.",
+  "konular": [
+    {
+      "id": "1a",
+      "baslik": "Gelişim genleri, sinir sistemi ve kafa-yüz anomalileri",
+      "ozet": "HOX, OTX, MSX ve PAX6; sinir sistemi, holoprozensefali, kafa-yüz sendromları ve kraniyosinostoz tipleri.",
+      "gorsel": "1a.svg",
+      "gorsel_alt": "Beyin şemasında holoprozensefali bölünme kusuru, lizensefali düz yüzey ve nöral tüp kapanma kusuru yan yana gösteriliyor.",
+      "bolumler": [
+        {
+          "baslik": "HOX A, B, C, D genleri",
+          "ekran": "Gelişimi yöneten genlerin başında **HOX** genleri gelir; ilk kez Drosophila'da tanımlanmıştır.\n\n- **Homeobox:** tüm HOX genlerinde bulunan 180 bp'lik ortak dizi\n- **Pozisyonel kimlik:** her hücreye nerede olduğunu ve nasıl davranacağını bildirir\n- **Mutasyon:** homeotik transformasyon; sinekte anten yerine bacak\n- **İnsanda:** HOX A, B, C ve D genleri bulunur\n- **HOXD13:** sinpolidaktili; HOXA13 el-ayak-genital sendromu\n\n> [!IMPORTANT] İnsanda HOX mutasyonları ekstremite ve genital organ malformasyonlarına yol açar.",
+          "ses": [
+            "Gelişimi yöneten genlerin başında hoks genleri gelir ve ilk kez meyve sineği Drosophila'da tanımlanmıştır.",
+            "Bütün hoks genlerinde yüz seksen baz çiftlik ortak bir dizi bulunur, buna homeoboks denir.",
+            "Hoks genleri hücrelerin pozisyonel kimliğini belirler, yani her hücreye nerede olduğunu ve nasıl davranacağını bildirir.",
+            "Bu genlerde mutasyon olunca homeotik transformasyon gelişir; sinekte antenin yerine bacak çıkar.",
+            "İnsanda dört grup vardır: hoks a, hoks be, hoks ce ve hoks de genleri.",
+            "Hoks de on üç mutasyonu sinpolidaktili, hoks a on üç mutasyonu ise el ayak genital sendromu yapar.",
+            "Burada ayırt etmen gereken nokta şu: insanda hoks mutasyonları ekstremite ve genital organ malformasyonlarına yol açar.",
+            "Hoks genleri ayrıca sinir sistemi, aksiyal iskelet ve ürogenital yol gelişiminde de görev alır."
+          ]
+        },
+        {
+          "baslik": "OTX, MSX ve PAX6",
+          "ekran": "HOX dışında kafa, diş ve göz gelişiminde üç gen öne çıkar.\n\n- **OTX2:** anterior kafa oluşumunda önemli\n- **OTX1 mutantı:** serebral korteks, mezensefalon, serebellum ve duyu organı anomalileri\n- **MSX ailesi:** homeobox üyesi; kraniyofasiyal ve diş gelişimi\n- **MSX1:** familyal diş agenezisi\n- **PAX6:** göz gelişiminin korunmuş geni; heterozigot aniridi, homozigot göz yapılarının tamamen yokluğu\n\n> [!NOTE] PAX3 Waardenburg tip 1, PAX6 aniridi: iki PAX geni sık karıştırılır.",
+          "ses": [
+            "Hoks dışında kafa, diş ve göz için üç gen öne çıkar.",
+            "O te iks iki, gelişim sırasında anterior kafa oluşumunda önemli olan gendir.",
+            "O te iks bir mutantlarında serebral korteks, mezensefalon, serebellum ve duyu organı anomalileri görülür.",
+            "Em es iks ailesi de bir homeoboks üyesidir ve kraniyofasiyal ile diş gelişiminde etkilidir.",
+            "Em es iks bir mutasyonu familyal diş agenezisinden sorumludur.",
+            "Paks altı, göz gelişimini düzenleyen korunmuş bir gendir ve iki tip DNA bağlayıcı bölgeli transkripsiyon faktörü kodlar.",
+            "Heterozigot fonksiyon kaybında aniridi yani iris yokluğu, homozigot mutasyonda ise göz yapılarının tamamen yokluğu görülür.",
+            "Sık karıştırılan nokta: paks altı aniridi verir, paks üç ise Waardenburg tip bir sendromuna yol açar."
+          ]
+        },
+        {
+          "baslik": "SSS gelişimi ve temel yolaklar",
+          "ekran": "Sinir sistemi nörulasyonla başlar: nöral plak ve kıvrımlar birleşerek **nöral tüpü** oluşturur.\n\n- **Notokord:** nöral plak oluşumunu indükler\n- **3. hafta sonu:** nöral tüp kapanır; önce kraniyal, sonra kaudal uç\n- **Nöral tüp defektleri:** spina bifida, anensefali, kraniyoraşizis\n- **Folik asit:** defektlerin %75'ini önler; Shh için kolesterol gerekir\n- **Nöral krista yolakları:** BMP, FGF, Wnt ve Notch sinyalleri\n\n> [!IMPORTANT] Gelişimin temel yolakları adlarıyla bilinir: BMP, FGF, Wnt, Notch; morfogen olarak Shh ve retinoik asit.",
+          "ses": [
+            "Sinir sistemi nörulasyonla başlar; nöral plak ve nöral kıvrımlar birleşerek nöral tüpü oluşturur.",
+            "Notokord, nöral plak oluşumunu indükleyen yapıdır.",
+            "Üçüncü haftanın sonunda nöral tüp kapanır; kapanma orta hattan başlar, önce kraniyal sonra kaudal uç kapanır.",
+            "Nörulasyon bozulursa spina bifida, anensefali ve kraniyoraşizis gibi nöral tüp defektleri gelişir.",
+            "Gebelikte folik asit desteği bu defektlerin yüzde yetmiş beşini önler.",
+            "Sonik hedgehog sinyalinin çalışması için de kolesterol gereklidir.",
+            "Nöral krista gelişiminde dört yolak adıyla bilinir: be em pe, ef ge ef, vint ve noç sinyalleri.",
+            "Vint sinyali beta katenin aracılığıyla, noç sinyali de nöral krista formasyonunu destekleyerek çalışır."
+          ]
+        },
+        {
+          "baslik": "Waardenburg, lizensefali ve mikrosefali",
+          "ekran": "Nöral krista göçü ve beyin gelişimi bozulunca adı bilinecek hastalıklar ortaya çıkar.\n\n- **Waardenburg:** telekantus, heterokromi, saçta hipopigmente alan, işitme kaybı; tip I ve III PAX3, tip II MITF\n- **Waardenburg-anoftalmi:** mikroftalmiden anoftalmiye göz bulgusu ve ekstremite anomalisi; SMOC1\n- **Lizensefali:** kıvrımsız düz beyin; LIS1 (17p13.3), X'e bağlı formu DCX\n- **Primer mikrosefali:** malformasyonsuz küçük beyin ve kafatası; MCPH genleri\n\n> [!NOTE] Nöral krista sendromlarının en önemlisi Waardenburg sendromudur.",
+          "ses": [
+            "Nöral krista göçü bozulunca ortaya çıkan sendromların en önemlisi Waardenburg sendromudur.",
+            "Waardenburg'da telekantus, heterokromi, saçta hipopigmente alan ve işitme kaybı görülür; tip bir ve üçte paks üç bozuktur.",
+            "Tip ikide ise pigment hücresi geni em i te ef bozuktur.",
+            "Waardenburg anoftalmi sendromunda mikroftalmiden anoftalmiye uzanan göz bulgusuna ekstremite anomalileri eşlik eder ve es em o ce bir geni sorumludur.",
+            "Lizensefali düz beyin demektir; kıvrımlar azalır ya da kaybolur ve korteks kalınlaşır.",
+            "Lizensefalide lis bir geni bozuktur, X'e bağlı formunda ise de ce iks geni sorumludur.",
+            "Primer mikrosefalide beyinde malformasyon olmadan beyin ve kafatası küçüktür, değişik derecede zihinsel yetersizlik eşlik eder.",
+            "Primer mikrosefali genleri bölünme sırasında sentrozomal mekanizmayı etkiler."
+          ]
+        },
+        {
+          "baslik": "Holoprozensefali ve somitler",
+          "ekran": "**Holoprozensefali (HPE)** ön beynin en sık gelişim kusurudur: ön beyin iki yarı küreye ayrılamaz.\n\n- **Neden:** SHH geni heterozigot mutasyonu; %80'de yüz orta hat kusuru\n- **Kromozomal:** Tri 13 (en sık), Tri 18 ve triploidi, HPE'nin %25'i\n- **Formlar:** alobar (en ağır, siklopi, tek ventrikül), semilobar, lobar\n- **Somitler:** 3. haftada paraksiyel mezodermden köken alır\n- **Somit hatası:** Notch yolağı bozukluğu, vertebra malformasyonu, spondilokostal dizostoz\n\n> [!IMPORTANT] HPE'nin en sık kromozomal nedeni trizomi 13'tür.",
+          "ses": [
+            "Holoprozensefali, ön beynin en sık görülen gelişim kusurudur; ön beyin sağ ve sol yarı küreye ayrılamaz.",
+            "Beynin ön kısmı ile birlikte yüzün orta hat yapıları da bozulur ve olguların yüzde sekseninde yüz orta hat kusuru vardır.",
+            "Genetik nedeni sonik hedgehog, yani es ha ha genindeki heterozigot mutasyondur.",
+            "Kromozomal nedenlerde trizomi on üç en sık nedendir; trizomi on sekiz ve triploidi ile birlikte vakaların yüzde yirmi beşini açıklar.",
+            "En ağır form alobar holoprozensefalidir; tek ventrikül, siklopi ve tek burun deliği görülür.",
+            "Semilobar formda hemisferler arası fissür kısmen vardır, lobar formda hemisferler ayrılmıştır ama mikrosefali eşlik eder.",
+            "Somitler ise üçüncü haftada paraksiyel mezodermden köken alır ve sonra vertebraları oluşturur.",
+            "Somit hatası noç yolağı bozukluğuyla vertebra malformasyonuna yani spondilokostal dizostoza yol açar."
+          ]
+        },
+        {
+          "baslik": "Kraniyofasiyal sendromlar ve kraniyosinostoz",
+          "ekran": "Kafa-yüz gelişiminde nöral krista hücreleri kafatası, yüz ve faringeal iskeleti oluşturur; göçü bozulursa sendromlar gelişir.\n\n- **Faringeal ark:** branchio-oto-renal (EYA1), Goldenhar (OD)\n- **Yüz orta hattı:** frontonazal displazi (ALX), kraniyofrontonazal (EPHB1, X'e bağlı)\n- **Sekonder:** Treacher Collins (TCOF1, OD), 22q11 delesyonu (DiGeorge)\n- **Kraniyosinostoz:** sütürün erken kapanması; primer ya da sekonder, izole ya da sendromik\n- **Üç form:** sagital (en sık, %72 sporadik), koronal (2., ileri baba yaşı), trigonosefali (metopik, 3.)\n\n> [!IMPORTANT] Sagital kraniyosinostoz dar uzun kafa, koronal kısa geniş kafa, trigonosefali üçgen kafa yapar.",
+          "ses": [
+            "Kafa ve yüz gelişiminde nöral krista hücreleri kafatası, yüz ve faringeal iskeletin kemik ve kıkırdağını oluşturur.",
+            "Faringeal ark anomalisi olarak branko oto renal sendrom ile Goldenhar sendromunu adıyla bil.",
+            "Yüz orta hattında frontonazal displazi, X'e bağlı olarak da kraniyofrontonazal sendrom görülür.",
+            "Triçır Kolins sendromu ile yirmi iki ku on bir delesyonu yani DiGeorge sendromu da kraniyofasiyal anomali yapar.",
+            "Kraniyosinostoz, bir ya da daha fazla kafatası sütürünün erken kapanmasıdır ve izole ya da sendromik olabilir.",
+            "En sık tipi sagital kraniyosinostozdur; dar uzun, tekne biçimli kafa yapar ve çoğu izole, sporadiktir.",
+            "İkinci sıradaki koronal kraniyosinostoz kısa geniş kafa ya da diyagonal deformasyon yapar ve ileri baba yaşıyla ilişkilidir.",
+            "Üçüncü sırada trigonosefali vardır; metopik sütür erken kapanır ve kafa üçgen biçim alır."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "Sa-Ko-Me",
+        "acilim": "Sagital 1. · Koronal 2. · Metopik (trigonosefali) 3.",
+        "not": "Kraniyosinostozun üç formunu sıklık sırasıyla tek nefeste hatırlatır."
+      },
+      "yap": [
+        "HOX'u ekstremite ve genital malformasyonla eşle",
+        "PAX6'yı aniridiyle, PAX3'ü Waardenburg'la eşle",
+        "HPE'de en sık kromozomal nedeni trizomi 13 bil",
+        "Kraniyosinostoz formlarını kafa şekliyle eşle"
+      ],
+      "yapma": [
+        "MSX1'i göz gelişimine bağlama",
+        "Lizensefaliyi küçük beyinle karıştırma",
+        "Alobar HPE'yi en hafif form sanma",
+        "Trigonosefaliyi koronal sütüre bağlama"
+      ],
+      "spotlar": [
+        {
+          "metin": "**HOXD13** mutasyonu sinpolidaktili yapar.",
+          "ses": "Hoks de on üç mutasyonu sinpolidaktili yapar."
+        },
+        {
+          "metin": "**MSX1** mutasyonu familyal diş agenezisinden sorumludur.",
+          "ses": "Em es iks bir mutasyonu familyal diş agenezisinden sorumludur."
+        },
+        {
+          "metin": "**PAX6** heterozigot mutasyonu aniridi, homozigot mutasyonu göz yapılarının tamamen yokluğunu yapar.",
+          "ses": "Paks altı tek kopya bozuksa aniridi, iki kopya bozuksa göz yapılarının tamamen yokluğu görülür."
+        },
+        {
+          "metin": "**Folik asit** nöral tüp defektlerinin %75'ini önler.",
+          "ses": "Gebelikte folik asit nöral tüp defektlerinin yüzde yetmiş beşini önler."
+        },
+        {
+          "metin": "**Lizensefali** LIS1 ile, X'e bağlı formu DCX ile gelişir.",
+          "ses": "Lizensefali lis bir geniyle, X'e bağlı formu ise de ce iks geniyle gelişir."
+        },
+        {
+          "metin": "**Alobar HPE** en ağır formdur: tek ventrikül, siklopi, tek burun deliği.",
+          "ses": "Alobar holoprozensefali en ağır formdur; tek ventrikül, siklopi ve tek burun deliği görülür."
+        },
+        {
+          "metin": "**Sagital kraniyosinostoz** en sık izole tiptir; dar uzun kafa yapar.",
+          "ses": "Sagital kraniyosinostoz en sık izole tiptir ve dar uzun, tekne biçimli kafa yapar."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Gen ile hastalığı eşle",
+          "ciftler": [
+            {
+              "sol": "PAX6",
+              "sag": "Aniridi"
+            },
+            {
+              "sol": "MSX1",
+              "sag": "Familyal diş agenezisi"
+            },
+            {
+              "sol": "SMOC1",
+              "sag": "Waardenburg-anoftalmi"
+            },
+            {
+              "sol": "LIS1",
+              "sag": "Düz beyin"
+            },
+            {
+              "sol": "SHH",
+              "sag": "Holoprozensefali"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "Nöral tüpte önce kaudal uç kapanır.",
+              "dogru": false,
+              "aciklama": "Önce kraniyal, sonra kaudal uç kapanır."
+            },
+            {
+              "metin": "HPE'nin en sık kromozomal nedeni trizomi 13'tür.",
+              "dogru": true,
+              "aciklama": "Tri 13, Tri 18 ve triploidi HPE'nin %25'ini oluşturur; en sık Tri 13."
+            },
+            {
+              "metin": "Primer mikrosefalide beyinde belirgin malformasyon vardır.",
+              "dogru": false,
+              "aciklama": "Malformasyon olmadan beyin boyutu küçüktür."
+            },
+            {
+              "metin": "Koronal kraniyosinostoz ileri baba yaşıyla ilişkilidir.",
+              "dogru": true,
+              "aciklama": "Koronal tip %61 sporadiktir ve ileri paternal yaşla ilişkilidir."
+            },
+            {
+              "metin": "Trigonosefali sagital sütürün erken kapanmasıdır.",
+              "dogru": false,
+              "aciklama": "Trigonosefali metopik sütürün erken kapanmasıdır."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "İnsanda HOX genlerindeki mutasyonlar en çok hangi malformasyonlara yol açar?",
+          "secenekler": {
+            "A": "Göz, lens ve iris malformasyonları",
+            "B": "Ekstremite ve genital organ malformasyonları",
+            "C": "Diş, çene ve damak malformasyonları",
+            "D": "Kalp kapağı ve büyük damar malformasyonları",
+            "E": "Kafatası sütür malformasyonları"
+          },
+          "dogru": "B",
+          "cozum": "İnsanda HOX A, B, C, D mutasyonları ekstremite ve genital organ malformasyonu yapar; HOXD13 sinpolidaktili örneğidir.",
+          "siklar": {
+            "A": "Göz gelişimini yöneten korunmuş gen PAX6'dır; göz ve lens anomalileri HOX ailesiyle değil bu genle ilişkilendirilir.",
+            "B": "HOX genleri pozisyonel kimliği belirler ve insanda mutasyonları ekstremite ile genital organ malformasyonlarına yol açar; sinpolidaktili buna örnektir.",
+            "C": "Diş ve kraniyofasiyal gelişimde etkili homeobox ailesi MSX'tir; MSX1 mutasyonu familyal diş agenezisi yapar, HOX değil.",
+            "D": "Kalp kapağı ve büyük damar tutulumu bu derste HOX mutasyonlarına bağlanmaz; HOX tutulumu uzuvlarda ve genital bölgede belirgindir.",
+            "E": "Sütürlerin erken kapanması kraniyosinostozdur; bu tablo HOX mutasyonlarının tipik sonucu olarak anlatılmaz, genetik ve sekonder nedenleri ayrıdır."
+          },
+          "ses_cozum": "Hoks mutasyonları insanda ekstremite ve genital organ malformasyonu yapar, sinpolidaktili bunun örneğidir. Göz anomalisi düşündüğünde akla gelmesi gereken gen ise paks altıdır. Diş eksikliği için de em es iks bir genini düşün."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Familyal diş agenezisinden sorumlu homeobox geni hangisidir?",
+          "secenekler": {
+            "A": "OTX2",
+            "B": "PAX6",
+            "C": "HOXA13",
+            "D": "MSX1",
+            "E": "LIS1"
+          },
+          "dogru": "D",
+          "cozum": "MSX ailesi kraniyofasiyal ve diş gelişiminde etkilidir; MSX1 mutasyonu familyal diş agenezisi yapar.",
+          "siklar": {
+            "A": "OTX2 anterior kafa oluşumunda önemli olan gendir; diş gelişimiyle değil ön kafanın şekillenmesiyle ilişkilidir.",
+            "B": "PAX6 göz gelişimini düzenleyen korunmuş gendir; mutasyonu aniridi ya da göz yapılarının yokluğuna yol açar, diş eksikliğine değil.",
+            "C": "HOXA13 ekstremite ve genital yapıyla ilişkilidir ve mutasyonu el-ayak-genital sendromu yapar; diş gelişimi bu genin alanı değildir.",
+            "D": "MSX ailesi kraniyofasiyal ve diş gelişiminde çalışan homeobox genleridir; MSX1 mutasyonu ailesel diş agenezisinin nedenidir.",
+            "E": "LIS1 nöral progenitör proliferasyonu ve migrasyonunda görevlidir; mutasyonu lizensefali yani düz beyin yapar, diş eksikliği yapmaz."
+          },
+          "ses_cozum": "Em es iks ailesi kraniyofasiyal ve diş gelişiminde çalışır, em es iks bir mutasyonu familyal diş agenezisi yapar. Paks altı ise dişe değil göze ait gendir."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Kraniyosinostozun en sık görülen izole tipi hangisidir?",
+          "secenekler": {
+            "A": "Koronal kraniyosinostoz",
+            "B": "Trigonosefali",
+            "C": "Sagital kraniyosinostoz",
+            "D": "Plajiyosefali",
+            "E": "Pansinostoz"
+          },
+          "dogru": "C",
+          "cozum": "Sagital kraniyosinostoz en sık izole tiptir; koronal ikinci, trigonosefali ise üçüncü sıklıktaki tiptir.",
+          "siklar": {
+            "A": "Koronal kraniyosinostoz ikinci en sık tiptir; kısa geniş kafa ya da diyagonal deformasyon yapar ve ileri baba yaşıyla ilişkilidir.",
+            "B": "Trigonosefali metopik sütürün erken kapanmasıdır ve üçüncü sıklıktaki tiptir; kafatasını belirgin biçimde üçgen şekle sokar.",
+            "C": "Sagital kraniyosinostoz en sık görülen izole tiptir; dar uzun, tekne biçimli kafa yapar ve çoğu sporadiktir.",
+            "D": "Plajiyosefali ayrı bir sütür tipi değil, tek taraflı koronal kapanmanın yaptığı diyagonal kafatası deformasyonudur.",
+            "E": "Pansinostoz yani yonca yaprağı kafatası nadir bir tablodur; antenatal görülebilir ve FGFR3 analizi gerektirir, en sık tip değildir."
+          },
+          "ses_cozum": "Sıklık sırası sagital, koronal ve trigonosefalidir; sagital tip dar uzun, tekne biçimli kafa yapar. Koronal tip ikinci sıradadır ve ileri baba yaşıyla ilişkilidir, bu yüzden en sık tip değildir."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Yenidoğanda telekantus, heterokromi, saçta beyaz perçem ve işitme kaybı var; üst ekstremite anomalisi yok. Tip I düşünülüyorsa hangi gen bozuktur?",
+          "secenekler": {
+            "A": "MITF",
+            "B": "SMOC1",
+            "C": "PAX6",
+            "D": "EYA1",
+            "E": "PAX3"
+          },
+          "dogru": "E",
+          "cozum": "Waardenburg tip I ve tip III'te PAX3 bozuktur; tip II'de MITF sorumludur.",
+          "siklar": {
+            "A": "MITF pigment hücrelerinin gelişimi için gereken transkripsiyon faktörüdür; Waardenburg tip II'den sorumludur, tip I'den değil.",
+            "B": "SMOC1 Waardenburg-anoftalmi sendromunun genidir; bu tabloda göz bulgusu mikroftalmiden anoftalmiye uzanır ve ekstremite anomalisi eşlik eder.",
+            "C": "PAX6 göz gelişimini düzenler ve aniridi yapar; heterokromi ve işitme kaybıyla giden nöral krista sendromundan sorumlu değildir.",
+            "D": "EYA1 branchio-oto-renal sendromunun genidir; işitme kaybı ortak olsa da preaurikular pit, brankial fistül ve renal displazi beklenir.",
+            "E": "PAX3 Waardenburg sendromu tip I ve tip III'te bozuk olan gendir; telekantus, heterokromi, beyaz perçem ve işitme kaybı tabloyu verir."
+          },
+          "ses_cozum": "Waardenburg tip bir ve tip üçte paks üç bozuktur. Em i te ef de Waardenburg yapar ama tip ikiden sorumludur, bu yüzden tip bir tablosunda doğru gen paks üçtür."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Fetal MR'de ön beyin iki hemisfere hiç ayrılmamış, tek ventrikül ve siklopi var. Bu tablo için en uygun eşleşme hangisidir?",
+          "secenekler": {
+            "A": "Lobar HPE, en hafif form",
+            "B": "Lizensefali, LIS1 mutasyonu",
+            "C": "Alobar HPE, SHH yolağı",
+            "D": "Semilobar HPE, kısmi fissür",
+            "E": "Primer mikrosefali, MCPH genleri"
+          },
+          "dogru": "C",
+          "cozum": "Ayrılmamış hemisfer, tek ventrikül ve siklopi alobar HPE'dir; SHH heterozigot mutasyonu HPE'nin genetik nedenidir.",
+          "siklar": {
+            "A": "Lobar holoprozensefalide iki hemisfer ayrılmıştır ve genellikle yalnız mikrosefali eşlik eder; tek ventrikül ve siklopi bu formda beklenmez.",
+            "B": "Lizensefali kıvrımların azaldığı düz beyin tablosudur; hemisferlerin ayrılamaması değil, kalın korteks ve laminasyon kaybı görülür.",
+            "C": "Alobar holoprozensefali en ağır formdur; ön beyin hiç ayrılmaz, tek ventrikül, siklopi ve tek burun deliği görülür, SHH sorumludur.",
+            "D": "Semilobar holoprozensefalide hemisferler arası fissür kısmen vardır; ayrılmanın hiç olmadığı bu ağır tabloyu açıklamaz.",
+            "E": "Primer mikrosefalide malformasyon yoktur, yalnız beyin ve kafatası küçüktür; burada belirgin orta hat malformasyonu vardır."
+          },
+          "ses_cozum": "Hemisferlerin hiç ayrılmaması, tek ventrikül ve siklopi alobar holoprozensefalinin tablosudur ve sonik hedgehog yolağıyla ilişkilidir. Semilobar formda fissür kısmen vardır, bu yüzden bu tabloya uymaz."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Holoprozensefalili bir fetüste karyotip isteniyor. Kromozomal nedenler içinde en sık görülen hangisidir?",
+          "secenekler": {
+            "A": "Trizomi 13",
+            "B": "Trizomi 18",
+            "C": "Triploidi",
+            "D": "22q11 delesyonu",
+            "E": "Turner sendromu"
+          },
+          "dogru": "A",
+          "cozum": "Tri 13, Tri 18 ve triploidi HPE'nin %25'inin nedenidir; en sık olanı trizomi 13'tür.",
+          "siklar": {
+            "A": "Trizomi 13 holoprozensefalinin en sık kromozomal nedenidir; trizomi 18 ve triploidiyle birlikte vakaların yüzde yirmi beşini açıklar.",
+            "B": "Trizomi 18 de holoprozensefali yapabilen kromozom anomalileri arasındadır, ancak bu grupta en sık neden trizomi 13'tür, trizomi 18 değildir.",
+            "C": "Triploidi holoprozensefaliyle ilişkili üç kromozomal nedenden biridir; en sık olan değildir, trizomi 13'ün gerisinde kalır.",
+            "D": "22q11 delesyonu DiGeorge sendromudur; kardiyak anomali, yarık damak, hipokalsemi ve T hücre eksikliği yapar, holoprozensefali nedeni değildir.",
+            "E": "Turner sendromu bu derste holoprozensefalinin kromozomal nedenleri arasında anılmaz; HPE ile eşleşen üçlü trizomi 13, 18 ve triploididir."
+          },
+          "ses_cozum": "Holoprozensefalinin kromozomal nedenleri trizomi on üç, trizomi on sekiz ve triploididir, en sık olanı trizomi on üçtür. Trizomi on sekiz de bu gruptadır ama sıklıkta ikinci planda kalır."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Bebekte kafatası kısa ve geniş, babanın yaşı ileri. Erken kapanan sütür ve kraniyosinostoz tipi için en uygun eşleşme hangisidir?",
+          "secenekler": {
+            "A": "Sagital sütür, skafosefali",
+            "B": "Metopik sütür, trigonosefali",
+            "C": "Sagital sütür, dolikosefali",
+            "D": "Koronal sütür, brakisefali",
+            "E": "Tüm sütürler, yonca yaprağı kafa"
+          },
+          "dogru": "D",
+          "cozum": "Bilateral koronal kraniyosinostoz kısa geniş kafa (brakisefali) yapar ve ileri paternal yaşla ilişkilidir.",
+          "siklar": {
+            "A": "Sagital sütürün erken kapanması skafosefali yani dar uzun, tekne biçimli kafa yapar; kısa geniş kafa bu tipin tersidir.",
+            "B": "Metopik sütürün erken kapanması trigonosefalidir ve kafatası üçgen şekil alır; kısa geniş kafa ve baba yaşı bununla eşleşmez.",
+            "C": "Dolikosefali de sagital tipin dar uzun kafa görünümüdür; kafatasının kısa ve geniş olduğu bir tabloyu açıklamaz.",
+            "D": "Bilateral koronal kraniyosinostoz kısa geniş kafa yani brakisefali yapar, ikinci en sık tiptir ve ileri paternal yaşla ilişkilidir.",
+            "E": "Yonca yaprağı kafatası pansinostozdur, antenatal saptanabilir ve FGFR3 analizi gerektirir; tek tip kısa geniş kafa değildir."
+          },
+          "ses_cozum": "Kısa geniş kafa bilateral koronal sütür kapanmasının sonucudur, buna brakisefali denir ve ileri baba yaşıyla ilişkilidir. Sagital kapanma ise tam tersine dar uzun kafa yapar."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Çocukta işitme kaybı, preaurikular pit, brankial fistül ve renal displazi var. Hangi sendrom ve gen eşleşmesi doğrudur?",
+          "secenekler": {
+            "A": "Goldenhar sendromu, OD kalıtım",
+            "B": "Treacher Collins, TCOF1",
+            "C": "Waardenburg tip II, MITF",
+            "D": "DiGeorge sendromu, 22q11 delesyonu",
+            "E": "Branchio-oto-renal sendrom, EYA1"
+          },
+          "dogru": "E",
+          "cozum": "İşitme kaybı, preaurikular pit, brankial fistül ve renal displazi branchio-oto-renal sendromdur; EYA1 mutasyonu neden olur.",
+          "siklar": {
+            "A": "Goldenhar sendromu birinci ve ikinci faringeal arkın anormal gelişimidir; kulak, mandibula ve asimetrik yüz bulguları verir, renal displazi tipik değildir.",
+            "B": "Treacher Collins sendromunda yarık damak, işitme kaybı, mandibula ve zigomatik hipoplazi görülür; brankial fistül ve renal displazi beklenmez.",
+            "C": "Waardenburg tip II işitme kaybı ve pigment bozukluğuyla gider; preaurikular pit, fistül ve böbrek tutulumu bu tablonun parçası değildir.",
+            "D": "DiGeorge sendromu kardiyak anomali, yarık damak, hipokalsemi ve T hücre eksikliği yapar; brankial fistülle giden renal displazi beklenmez.",
+            "E": "Branchio-oto-renal sendrom işitme kaybı, preaurikular pit, brankial fistül ve renal displaziyle tanınan faringeal ark anomalisidir; EYA1 sorumludur."
+          },
+          "ses_cozum": "Kulak, brankial fistül ve böbrek üçlüsü branko oto renal sendromu gösterir ve e ye a bir geni sorumludur. Treacher Collins'te de işitme kaybı vardır ama böbrek ve fistül bulgusu yoktur."
+        }
+      ]
+    },
+    {
+      "id": "1b",
+      "baslik": "İskelet displazileri, FGFR3 grubu ve Marfan",
+      "ozet": "İskelet displazilerinin adları, FGFR3 grubundaki üç hastalık, kollajen displazileri ve Marfan sendromu.",
+      "gorsel": "1b.svg",
+      "gorsel_alt": "Solda FGFR3 grubunun üç hastalığı şiddet sırasıyla, sağda Marfan sendromunda uzun boy, ince uzun parmaklar ve aort dilatasyonu gösteriliyor.",
+      "bolumler": [
+        {
+          "baslik": "İskelet displazilerine genel bakış",
+          "ekran": "İskelet displazileri iskeletin yapı ve şekil anomalilerine yol açan, sıklıkla kötü prognozlu kemik gelişim patolojileridir.\n\n- **Sıklık:** yaklaşık 1/5000\n- **En sık tipler:** akondroplazi, osteogenezis imperfekta, tanatoforik displazi, fibrokondrogenezis, akondrogenezis\n- **Köken:** çoğu genetik ama genelde de novo; aile öyküsü yol göstermez\n- **Önde gelen bulgu:** orantısız boy kısalığı, ekstremite kısalığı\n- **Eşlik edenler:** yarık damak, kosta anomalisine bağlı solunum bozukluğu\n\n> [!NOTE] Belirtiler çoğu kez çocuklukta belirginleşir ama intrauterin dönemde de görülebilir.",
+          "ses": [
+            "İskelet displazileri iskeletin yapı ve şekil anomalilerine yol açan, sıklıkla kötü prognozlu kemik gelişim patolojileridir.",
+            "Sıklıkları yaklaşık beş binde birdir.",
+            "En sık karşılaşılan tipler akondroplazi, osteogenezis imperfekta, tanatoforik displazi, fibrokondrogenezis ve akondrogenezistir.",
+            "Büyük çoğunluğu genetik kökenlidir, ama genelde de novo mutasyon olduğu için aile öyküsü yol göstermez.",
+            "Önde gelen bulgu orantısız boy kısalığıdır ve çoğu kez ekstremite kısalığı eşlik eder.",
+            "Yarık damak, kosta anomalisine bağlı solunum bozukluğu ve eklem hareketlerinde simetrik anormallik de görülebilir.",
+            "Belirtiler çoğunlukla çocuklukta belirginleşir, ancak yenidoğan ve intrauterin dönemde de ortaya çıkabilir.",
+            "Bu fetusların önemli bir kısmı intrauterin ya da erken neonatal dönemde kaybedilir."
+          ]
+        },
+        {
+          "baslik": "FGFR3 grubu: üç hastalık",
+          "ekran": "**FGFR3 grubu** üç hastalıktan oluşur: akondroplazi, hipokondroplazi ve tanatoforik displazi.\n\n- **Akondroplazi:** kalıtsal iskelet displazileri içinde en sık; G380R mutasyonu (%95)\n- **Hipokondroplazi:** akondroplazinin hafif şekli; N540K, bulgular 2-4 yaşta\n- **Tanatoforik displazi:** genellikle letal; tip 1 R248C, tip 2 K650E\n- **Ortak mekanizma:** büyüme plağında artmış sinyal büyümeyi baskılar\n\n> [!IMPORTANT] Şiddet sırası: hipokondroplazi en hafif, akondroplazi orta, tanatoforik displazi en ağır ve letal.",
+          "ses": [
+            "Ef ge ef er üç grubu üç hastalıktan oluşur: akondroplazi, hipokondroplazi ve tanatoforik displazi.",
+            "Üçünde de büyüme plağında artmış sinyal iletimi kemik büyümesini olumsuz etkiler.",
+            "Akondroplazi kalıtsal iskelet displazileri içinde en sık görülenidir ve vakaların yüzde doksan beşinde aynı mutasyon vardır.",
+            "Hipokondroplazi akondroplazinin hafif şeklidir ve bulgular iki ile dört yaş arasında belirginleşir.",
+            "Hipokondroplazide orantısız alt ve üst ekstremite kısalığıyla giden boy kısalığı görülür.",
+            "Tanatoforik displazi genellikle letaldir; çok kısa ekstremiteler, çok dar toraks ve erken bebeklikte ölümle seyreder.",
+            "Tanatoforik displazinin tip bir ve tip iki olmak üzere iki tipi vardır ve her birinde ayrı mutasyon bulunur.",
+            "Şiddet sırasını ezberle: hipokondroplazi en hafif, akondroplazi orta, tanatoforik displazi en ağır ve letal."
+          ]
+        },
+        {
+          "baslik": "Akondroplazi: genetik ve klinik",
+          "ekran": "Akondroplazi OD geçişlidir ama vakaların çoğu **de novo** mutasyondur.\n\n- **De novo:** %80-90'dan fazlası; babanın germ hücresinde, ileri baba yaşıyla artar\n- **Doğumda:** kısa ekstremite, dar toraks, büyük baş, basık burun kökü\n- **Kısalık:** ekstremitelerin proksimal kesimi kısa; el yelpaze görünümünde\n- **Seyir:** motor gelişim gecikir, dorso-lomber kifoz; zeka ve yaşam süresi normal\n- **Komplikasyon:** spinal kanal darlığıyla bası, hidrosefali, obstrüktif apne, otit\n\n> [!NOTE] Akondroplazi kadınlarda daha sık görülür; erişkin boyu erkekte yaklaşık 130 cm.",
+          "ses": [
+            "Akondroplazi otozomal dominant geçişlidir ama vakaların yüzde seksen ile doksanından fazlası de novo mutasyondur.",
+            "Bu yeni mutasyon babanın germ hücrelerinde oluşur ve ileri baba yaşıyla sıklığı artar.",
+            "Bebek kısa ekstremiteler, dar toraks, büyük baş ve basık burun köküyle doğar.",
+            "Ekstremitelerin proksimal kesimleri kısadır, parmaklar kısa ve geniştir, el yelpazeye benzer.",
+            "Motor gelişim gecikir, çocuk on sekiz ile yirmi dört aylıkken yürür ve dorso lomber kifoz gelişir.",
+            "Zeka normaldir ve komplikasyonu olmayan hastada yaşam süresi normaldir.",
+            "En önemli komplikasyon spinal kanal darlığına bağlı medulla spinalis basısıdır.",
+            "Hidrosefali, obstrüktif apne, tekrarlayan otit ve buna bağlı işitme kaybı da görülebilir."
+          ]
+        },
+        {
+          "baslik": "Tip 2 kollajenopatiler",
+          "ekran": "**COL2A1** mutasyonları tip 2 kollajenopatileri yapar; letal ya da nonletal olabilir.\n\n- **Letal olanlar:** akondrogenezis tip 2, hipokondrogenezis, platispondilik displazi\n- **Nonletal olanlar:** Stickler sendromu, SED congenita, Kniest displazi\n- **Akondrogenezis tip 2:** OD, ileri kemik hipoplazisi; pulmoner hipoplaziyle kayıp\n- **Hipokondrogenezis:** hidropik yenidoğan; kemik bulguları akondrogenezisten hafif\n- **SED congenita:** OD; kısa gövde, epifizlerde gecikmiş ossifikasyon, odontoid hipoplazi\n\n> [!IMPORTANT] Hangisi letal, hangisi nonletal: Stickler ve SED congenita yaşamla bağdaşır.",
+          "ses": [
+            "Ce o el iki a bir genindeki mutasyonlar tip iki kollajenopatileri yapar ve bunlar letal ya da nonletal olabilir.",
+            "Letal olanlar akondrogenezis tip iki, hipokondrogenezis ve platispondilik displazidir.",
+            "Nonletal olanlar Stickler sendromu, spondiloepifizyal displazi kongenita ve Kniest displazisidir.",
+            "Akondrogenezis tip iki otozomal dominant kalıtılan letal bir displazidir; omurga, kostalar ve ekstremiteler ileri derecede hipoplaziktir.",
+            "Bu hastalarda pulmoner hipoplazi gelişir ve hastaların kaybedilmesine yol açar.",
+            "Hipokondrogenezis hidropik, çok kısa boylu yenidoğan tablosudur; kemik bulguları akondrogenezise göre daha hafiftir.",
+            "Spondiloepifizyal displazi kongenitada gövde kısadır, epifizlerde ossifikasyon gecikir ve odontoid hipoplazi sık görülür.",
+            "Ayırt etmen gereken nokta, Stickler ve spondiloepifizyal displazi kongenitanın nonletal grupta olmasıdır."
+          ]
+        },
+        {
+          "baslik": "Diğer displaziler ve osteogenezis imperfekta",
+          "ekran": "Kollajen tip 1 ve diğer genlerle giden displazileri birer cümleyle bil.\n\n- **Fibrokondrogenezis:** COL1A1/COL1A2, OR, letal\n- **Atelosteogenezis:** FLNB; tip 2 neonatal letal\n- **Diastrofik displazi:** SLC26A2; kısa ekstremite, skolyoz, zeka normal\n- **Osteogenezis imperfekta:** tip 1 kollajen defekti; kemik kırılganlığı, mavi sklera, dentinogenezis imperfekta, işitme kaybı\n- **OI tipleri:** tip I en sık ve hafif, tip II letal; çoğu OD\n\n> [!NOTE] OI tanısında deri fibroblastında tip III/I kollajen oranı yüksek bulunur.",
+          "ses": [
+            "Fibrokondrogenezis kollajen tip bir genlerindeki mutasyonla gelişen, otozomal resesif ve letal bir displazidir.",
+            "Atelosteogenezis filamin be geni mutasyonlarıyla gelişir ve tip iki formu neonatal dönemde letaldir.",
+            "Diastrofik displazide kısa ekstremite, skolyoz ve osteoartrit vardır ama zeka normaldir.",
+            "Osteogenezis imperfekta kollajen tip bir biyosentezindeki defekttir ve kemik kırılganlığıyla karakterizedir.",
+            "Mavi sklera, dentinogenezis imperfekta, boy kısalığı ve işitme kaybı tabloya eşlik eder.",
+            "Çoğu otozomal dominant geçer; tip bir en sık ve hafif form, tip iki ise letal formdur.",
+            "Sklera maviliği ayırıcı tanıda önemli bir bulgudur.",
+            "Kesin tanıda deri fibroblastında tip üç ile tip bir kollajen oranı yüksek bulunur."
+          ]
+        },
+        {
+          "baslik": "Marfan sendromu",
+          "ekran": "**Marfan sendromu** OD geçişli, yaklaşık 1/10000 sıklıkta kalıtsal bir bağ dokusu hastalığıdır.\n\n- **Gen:** FBN1; fibrillin 1 glikoprotein sentez bozukluğu\n- **Mutasyon:** %25-35 de novo; olguların %30'u sporadik\n- **Dört alan:** iskelet anomalisi, aort dilatasyonu, mitral valv prolapsusu, göz bozukluğu\n- **Bulgular:** lens ektopisi, araknodaktili, uzun boy, pektus ekskavatum, eklem hipermobilitesi\n- **Tanı güçlüğü:** yüksek allelik heterojenite\n\n> [!IMPORTANT] Allelik heterojenite aynı lokusta farklı mutasyon, lokus heterojenitesi farklı lokusların aynı fenotipi yapmasıdır.",
+          "ses": [
+            "Marfan sendromu otozomal dominant geçişli, yaklaşık on binde bir görülen kalıtsal bir hastalıktır.",
+            "Mikrofibrillerin yapısına giren fibrillin bir glikoproteininin sentez bozukluğuyla oluşur ve ef be en bir geni sorumludur.",
+            "Hastaların yüzde yirmi beş ile otuz beşinde de novo mutasyon vardır.",
+            "Tablo iskelet anomalileri, aort dilatasyonu, mitral valv prolapsusu ve göz bozukluklarıyla seyreder.",
+            "Lens ektopisi, araknodaktili, eklemlerde gevşeklik, uzun boy ve pektus ekskavatum tipik bulgulardır.",
+            "Ekstremiteler ve parmaklar ince uzundur, oturma yüksekliğinin boya oranı azalmıştır.",
+            "Ef be en bir mutasyonuyla tanıyı doğrulamak zordur, çünkü yüksek oranda allelik heterojenite görülür.",
+            "Sık karıştırılan nokta: allelik heterojenite aynı lokusta farklı mutasyonlardır, lokus heterojenitesi ise farklı lokusların aynı fenotipi yapmasıdır."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "Hipo < Akondro < Tanato",
+        "acilim": "Hipokondroplazi hafif · Akondroplazi orta · Tanatoforik letal",
+        "not": "FGFR3 grubunun üç hastalığını şiddet sırasıyla hatırlatır."
+      },
+      "yap": [
+        "FGFR3 grubunu üç hastalıkla say",
+        "Akondroplazide ileri baba yaşını ve de novo mutasyonu hatırla",
+        "OI'yi mavi sklera ve kırılganlıkla eşle",
+        "Marfan'ı FBN1 ve fibrillin 1 ile eşle"
+      ],
+      "yapma": [
+        "Akondroplazide zekayı geri sanma",
+        "Tanatoforik displaziyi hafif form sanma",
+        "Stickler sendromunu letal gruba koyma",
+        "Allelik ve lokus heterojenitesini karıştırma"
+      ],
+      "spotlar": [
+        {
+          "metin": "İskelet displazilerinin önde gelen bulgusu **orantısız boy kısalığıdır**.",
+          "ses": "İskelet displazilerinin önde gelen bulgusu orantısız boy kısalığıdır."
+        },
+        {
+          "metin": "**Akondroplazi** kalıtsal iskelet displazileri içinde en sık görülenidir.",
+          "ses": "Akondroplazi kalıtsal iskelet displazileri içinde en sık görülenidir."
+        },
+        {
+          "metin": "Akondroplazide de novo mutasyon **babanın germ hücresinde** oluşur, ileri baba yaşıyla artar.",
+          "ses": "Akondroplazide yeni mutasyon babanın germ hücresinde oluşur ve ileri baba yaşıyla artar."
+        },
+        {
+          "metin": "**Hipokondroplazi** akondroplazinin hafif şeklidir; bulgular 2-4 yaşta belirginleşir.",
+          "ses": "Hipokondroplazi akondroplazinin hafif şeklidir ve bulgular iki ile dört yaş arasında belirginleşir."
+        },
+        {
+          "metin": "**Tanatoforik displazi** genellikle letaldir: çok kısa ekstremite, çok dar toraks.",
+          "ses": "Tanatoforik displazi genellikle letaldir; çok kısa ekstremiteler ve çok dar toraks görülür."
+        },
+        {
+          "metin": "**Osteogenezis imperfekta** tip 1 kollajen defektidir; mavi sklera ayırıcı tanıda önemlidir.",
+          "ses": "Osteogenezis imperfekta tip bir kollajen defektidir ve mavi sklera ayırıcı tanıda önemlidir."
+        },
+        {
+          "metin": "**Marfan** fibrillin 1 bozukluğudur: aort dilatasyonu, mitral prolapsus, lens ektopisi.",
+          "ses": "Marfan sendromu fibrillin bir bozukluğudur; aort dilatasyonu, mitral prolapsus ve lens ektopisi görülür."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "sirala",
+          "baslik": "Akondroplazi nasıl oluşur?",
+          "soru": "Olayları doğru sıraya diz",
+          "adimlar": [
+            "İleri baba yaşı",
+            "Babanın germ hücresinde de novo FGFR3 mutasyonu",
+            "Büyüme plağında artmış sinyal iletimi",
+            "Kemik büyümesinin baskılanması",
+            "Orantısız boy kısalığı"
+          ],
+          "aciklama": "Akondroplazinin çoğu babadan gelen yeni FGFR3 mutasyonudur; artmış sinyal büyümeyi baskılar."
+        },
+        {
+          "tur": "esle",
+          "baslik": "Hastalık ile geni eşle",
+          "ciftler": [
+            {
+              "sol": "Akondroplazi",
+              "sag": "FGFR3"
+            },
+            {
+              "sol": "Stickler sendromu",
+              "sag": "COL2A1"
+            },
+            {
+              "sol": "Diastrofik displazi",
+              "sag": "SLC26A2"
+            },
+            {
+              "sol": "Atelosteogenezis",
+              "sag": "FLNB"
+            },
+            {
+              "sol": "Marfan sendromu",
+              "sag": "FBN1"
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Aşağıdakilerden hangisi FGFR3 grubunda yer almaz?",
+          "secenekler": {
+            "A": "Akondroplazi",
+            "B": "Hipokondroplazi",
+            "C": "Tanatoforik displazi tip 1",
+            "D": "Osteogenezis imperfekta",
+            "E": "Tanatoforik displazi tip 2"
+          },
+          "dogru": "D",
+          "cozum": "FGFR3 grubu akondroplazi, hipokondroplazi ve tanatoforik displaziden oluşur; OI tip 1 kollajen defektidir.",
+          "siklar": {
+            "A": "Akondroplazi FGFR3 mutasyonuyla gelişen ve kalıtsal iskelet displazileri içinde en sık görülen hastalıktır; grubun temel üyesidir.",
+            "B": "Hipokondroplazi FGFR3 mutasyonuyla gelişen, akondroplazinin hafif şeklidir; bulgular iki ile dört yaş arasında belirginleşir.",
+            "C": "Tanatoforik displazi tip 1 FGFR3 grubunun letal üyesidir; çok kısa ekstremite ve çok dar toraksla seyreder.",
+            "D": "Osteogenezis imperfekta tip 1 kollajen biyosentezindeki defektle gelişir ve COL1A1 ile COL1A2 genleriyle ilişkilidir; FGFR3 grubunda değildir.",
+            "E": "Tanatoforik displazi tip 2 de FGFR3 mutasyonuyla gelişir ve genellikle letaldir; grubun ağır ucunda yer alır."
+          },
+          "ses_cozum": "Ef ge ef er üç grubu akondroplazi, hipokondroplazi ve tanatoforik displaziden oluşur. Osteogenezis imperfekta ise tip bir kollajen defektidir, bu gruba girmez. Bu nedenle gruba girmeyen tek hastalık odur."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Osteogenezis imperfektada ayırıcı tanıda önemli olan bulgu hangisidir?",
+          "secenekler": {
+            "A": "Lens ektopisi",
+            "B": "Mavi sklera",
+            "C": "Siklopi",
+            "D": "Yelpaze el",
+            "E": "Odontoid hipoplazi"
+          },
+          "dogru": "B",
+          "cozum": "OI'de kemik kırılganlığına mavi sklera, dentinogenezis imperfekta ve işitme kaybı eşlik eder; sklera maviliği ayırıcı tanıda önemlidir.",
+          "siklar": {
+            "A": "Lens ektopisi Marfan sendromunun göz bulgusudur ve fibrillin 1 bozukluğuyla ilişkilidir; osteogenezis imperfektanın ayırt edici bulgusu değildir.",
+            "B": "Mavi sklera osteogenezis imperfektada kemik kırılganlığına eşlik eden ve ayırıcı tanıda önemli olan göz bulgusudur.",
+            "C": "Siklopi alobar holoprozensefalide orta hatta tek göz bulunmasıdır; kemik kırılganlığı hastalığıyla hiçbir ilgisi yoktur.",
+            "D": "Yelpaze görünümlü el akondroplazide üçüncü ve dördüncü parmakların ayrı durmasıyla oluşur; osteogenezis imperfektanın bulgusu değildir.",
+            "E": "Odontoid hipoplazi spondiloepifizyal displazi kongenitada sık görülen anomalidir; kollajen tip 1 defektinin ayırt edici bulgusu değildir."
+          },
+          "ses_cozum": "Osteogenezis imperfektada kemik kırılganlığına mavi sklera eşlik eder ve sklera maviliği ayırıcı tanıda önemlidir. Lens ektopisi de bir göz bulgusudur ama Marfan sendromuna aittir, kırılganlıkla gitmez."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Marfan sendromundan sorumlu gen hangisidir?",
+          "secenekler": {
+            "A": "COL2A1",
+            "B": "FGFR3",
+            "C": "FBN1",
+            "D": "SLC26A2",
+            "E": "COL1A1"
+          },
+          "dogru": "C",
+          "cozum": "Marfan sendromu, FBN1 geninin kodladığı fibrillin 1 glikoproteininin sentez bozukluğuyla oluşan kalıtsal bir hastalıktır.",
+          "siklar": {
+            "A": "COL2A1 tip 2 kollajen genidir; mutasyonları akondrogenezis tip 2, Stickler sendromu ve SED congenita gibi tip 2 kollajenopatileri yapar.",
+            "B": "FGFR3 akondroplazi, hipokondroplazi ve tanatoforik displaziyi yapan gendir; uzun boy ve aort dilatasyonuyla giden tablo bu gene ait değildir.",
+            "C": "FBN1 mikrofibrillerin yapısına giren fibrillin 1 glikoproteinini kodlar; bu proteinin sentez bozukluğu Marfan sendromunu oluşturur.",
+            "D": "SLC26A2 diastrofik displazinin genidir; kısa ekstremite, skolyoz ve osteoartritle gider, Marfan'daki uzun ekstremitelerle uyuşmaz.",
+            "E": "COL1A1 tip 1 kollajen genidir; osteogenezis imperfekta ve fibrokondrogenezisle ilişkilidir, Marfan sendromuyla ilişkili değildir."
+          },
+          "ses_cozum": "Marfan sendromu ef be en bir geninin kodladığı fibrillin bir bozukluğudur. Ce o el bir a bir ise kollajen tip bir genidir ve osteogenezis imperfektayla ilişkilidir."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Kısa ekstremiteli bir bebeğin ailesinde iskelet displazisi yok; baba 45 yaşında. Akondroplazi için en doğru açıklama hangisidir?",
+          "secenekler": {
+            "A": "Mutasyon çoğunlukla annenin oositinde oluşur",
+            "B": "Hastalık otozomal resesif geçer",
+            "C": "Mutasyon genellikle de novo ve babadan kaynaklanır",
+            "D": "Zeka geriliği eşlik etmesi beklenir",
+            "E": "Bebek yenidoğan döneminde kaybedilir"
+          },
+          "dogru": "C",
+          "cozum": "Akondroplazide vakaların %80-90'dan fazlası de novo'dur; mutasyon babanın germ hücresinde oluşur ve ileri baba yaşıyla artar.",
+          "siklar": {
+            "A": "Akondroplazideki yeni mutasyon annenin oositinde değil babanın germ hücrelerinde oluşur; bu yüzden ileri baba yaşıyla ilişkilidir.",
+            "B": "Akondroplazi otozomal dominant geçiş gösterir; aile öyküsünün olmaması resesif geçişi değil, de novo mutasyonu düşündürür.",
+            "C": "Akondroplazide vakaların büyük çoğunluğu de novo mutasyondur; mutasyon babanın germ hücresinde oluşur ve ileri baba yaşıyla sıklığı artar.",
+            "D": "Akondroplazili hastalarda zeka normaldir; motor gelişim gecikse de zihinsel gerilik hastalığın beklenen bulgusu değildir.",
+            "E": "Komplikasyonu olmayan akondroplazide yaşam süresi normaldir; yenidoğan döneminde kayıp tanatoforik displazi gibi letal formlara aittir."
+          },
+          "ses_cozum": "Aile öyküsü olmayan akondroplazi genellikle de novo mutasyondur ve mutasyon babanın germ hücresinde oluşur, ileri baba yaşıyla artar. Hastalık otozomal dominanttır, resesif değildir. Zeka da normaldir."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Doğumda çok kısa ekstremiteler, çok dar toraks, makrosefali ve femurlarda kavisleşme olan bebek kısa sürede kaybediliyor. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Tanatoforik displazi",
+            "B": "Hipokondroplazi",
+            "C": "Akondroplazi",
+            "D": "Diastrofik displazi",
+            "E": "Spondiloepifizyal displazi congenita"
+          },
+          "dogru": "A",
+          "cozum": "Tanatoforik displazi FGFR3 grubunun letal formudur; çok kısa ekstremite, çok dar toraks ve erken ölümle seyreder.",
+          "siklar": {
+            "A": "Tanatoforik displazi FGFR3 grubunun genellikle letal formudur; çok kısa ekstremite, çok dar toraks, makrosefali ve femurda kavisleşme görülür.",
+            "B": "Hipokondroplazi akondroplazinin hafif şeklidir ve bulgular iki ile dört yaşta belirginleşir; doğumda ölümcül tablo yapmaz.",
+            "C": "Akondroplazide de kısa ekstremite ve büyük baş vardır, ancak zeka ve yaşam süresi normaldir; erken ölüm beklenmez.",
+            "D": "Diastrofik displazide kısa ekstremite, normal kafatası ve skolyoz görülür; zeka normaldir ve tablo letal seyirli değildir.",
+            "E": "Spondiloepifizyal displazi kongenita nonletal bir tip 2 kollajenopatidir; kısa gövde ve odontoid hipoplazi beklenir."
+          },
+          "ses_cozum": "Çok kısa ekstremite, çok dar toraks ve erken ölüm tanatoforik displaziyi gösterir. Akondroplazide de kısa ekstremite vardır ama yaşam süresi normaldir. Bu yüzden letal form tanatoforik displazidir."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "COL2A1 mutasyonu saptanan ve yaşamla bağdaşan bir tip 2 kollajenopati hangisidir?",
+          "secenekler": {
+            "A": "Akondrogenezis tip 2",
+            "B": "Hipokondrogenezis",
+            "C": "Platispondilik displazi",
+            "D": "Fibrokondrogenezis",
+            "E": "Stickler sendromu"
+          },
+          "dogru": "E",
+          "cozum": "Tip 2 kollajenopatilerde Stickler, SED congenita ve Kniest nonletal; akondrogenezis tip 2, hipokondrogenezis ve platispondilik displazi letaldir.",
+          "siklar": {
+            "A": "Akondrogenezis tip 2 COL2A1 kaynaklıdır ama letaldir; ileri kemik hipoplazisi ve pulmoner hipoplaziyle hasta kaybedilir.",
+            "B": "Hipokondrogenezis letal grupta yer alır; hidropik yenidoğanların çoğu solunum yetmezliği nedeniyle yenidoğan döneminde kaybedilir.",
+            "C": "Platispondilik displazi de tip 2 kollajenopatilerin letal grubunda yer alır; yaşamla bağdaşan bir form değildir.",
+            "D": "Fibrokondrogenezis letaldir ve COL2A1 değil COL1A1 ile COL1A2 genlerindeki mutasyonla gelişir, otozomal resesif kalıtılır.",
+            "E": "Stickler sendromu COL2A1 mutasyonuyla gelişen nonletal tip 2 kollajenopatidir; SED congenita ve Kniest displaziyle aynı gruptadır."
+          },
+          "ses_cozum": "Tip iki kollajenopatilerde Stickler sendromu, spondiloepifizyal displazi kongenita ve Kniest displazisi nonletal gruptadır. Akondrogenezis tip iki ve hipokondrogenezis ise aynı genle gelişse de letal seyreder ve yaşamla bağdaşmaz."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Uzun boylu gençte lens ektopisi, araknodaktili ve aort dilatasyonu var; FBN1'de birçok farklı mutasyon tanımlı olduğu için genetik doğrulama zor. Bu güçlüğün adı nedir?",
+          "secenekler": {
+            "A": "Lokus heterojenitesi",
+            "B": "Allelik heterojenite",
+            "C": "Germline mozaisizm",
+            "D": "Değişken ekspresivite",
+            "E": "Uniparental dizomi"
+          },
+          "dogru": "B",
+          "cozum": "Marfan'da tanıyı FBN1 ile doğrulamak zordur çünkü yüksek allelik heterojenite vardır: aynı lokusta değişik mutasyonlar.",
+          "siklar": {
+            "A": "Lokus heterojenitesi iki ya da daha fazla farklı lokustaki mutasyonların aynı fenotipi oluşturmasıdır; burada sorun tek gen içindeki mutasyon çeşitliliğidir.",
+            "B": "Allelik heterojenite aynı lokus içinde değişik mutasyonların bulunmasıdır; Marfan'da FBN1 ile tanı doğrulamasını bu durum zorlaştırır.",
+            "C": "Germline mozaisizm ebeveynin germ hücrelerinin bir kısmında mutasyon bulunmasıdır; tek gendeki çok sayıda farklı mutasyonu tanımlamaz.",
+            "D": "Değişken ekspresivite aynı mutasyonun kişiden kişiye farklı şiddette bulgu vermesidir; mutasyon çeşitliliğinden doğan tanı güçlüğünü anlatmaz.",
+            "E": "Uniparental dizomi bir kromozom çiftinin iki kopyasının da aynı ebeveynden gelmesidir; FBN1 içindeki mutasyon çeşitliliğiyle ilgili değildir."
+          },
+          "ses_cozum": "Marfan'da tanıyı ef be en bir ile doğrulamak zordur, çünkü aynı lokusta çok sayıda farklı mutasyon vardır; buna allelik heterojenite denir. Lokus heterojenitesi ise farklı lokusların aynı fenotipi yapmasıdır."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "İki yaşında boy kısalığı ve orantısız ekstremite kısalığı belirginleşen çocukta FGFR3'te N540K mutasyonu bulunuyor. Tanı ve seyir için en uygun ifade hangisidir?",
+          "secenekler": {
+            "A": "Tanatoforik displazi, letal seyir",
+            "B": "Akondrogenezis tip 2, pulmoner hipoplazi",
+            "C": "Diastrofik displazi, skolyozla seyir",
+            "D": "Hipokondroplazi, akondroplazinin hafif şekli",
+            "E": "Osteogenezis imperfekta, kırık eğilimi"
+          },
+          "dogru": "D",
+          "cozum": "N540K mutasyonu hipokondroplazide sıktır; akondroplazinin hafif şeklidir ve bulgular 2-4 yaşta belirginleşir.",
+          "siklar": {
+            "A": "Tanatoforik displazi FGFR3 grubundadır ama letaldir ve doğumda çok kısa ekstremite ile dar toraksla tanınır; iki yaşta belirginleşen tabloya uymaz.",
+            "B": "Akondrogenezis tip 2 COL2A1 kaynaklı letal bir displazidir; pulmoner hipoplaziyle kayıp beklenir, FGFR3 mutasyonuyla ilişkili değildir.",
+            "C": "Diastrofik displazi SLC26A2 geni mutasyonlarıyla gelişir; skolyoz ve osteoartrit görülür ama FGFR3 grubunda değildir.",
+            "D": "Hipokondroplazi FGFR3'te sık N540K mutasyonuyla gelişen, akondroplazinin hafif şeklidir; bulgular iki ile dört yaş arasında belirginleşir.",
+            "E": "Osteogenezis imperfekta tip 1 kollajen defektidir ve kemik kırılganlığıyla tanınır; FGFR3 mutasyonu bu tabloyu açıklamaz."
+          },
+          "ses_cozum": "İki ile dört yaş arasında belirginleşen orantısız kısalık ve bu mutasyon hipokondroplaziyi gösterir, akondroplazinin hafif şeklidir. Tanatoforik displazi de aynı gendedir ama doğumda letal seyreder."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+ "no": 5,
+ "baslik": "Psikiyatrik Hastalıklar ve Genetik Analiz",
+ "ozet": "Popülasyon çalışmaları, bağlantı ile ilişki analizi, COMT ve ortak genler, genetik test adları.",
+ "konular": [
+  {
+   "id": "5a",
+   "baslik": "Çalışma Türleri, Bağlantı ve İlişki Analizi",
+   "ozet": "Popülasyon çalışmaları, parametrik analiz, genetik haritalama, LOD skoru ve ilişki çalışması farkı.",
+   "gorsel": "5a.svg",
+   "gorsel_alt": "Popülasyon çalışmaları ile bağlantı ve ilişki analizinin karşılaştırmalı şeması.",
+   "bolumler": [
+    {
+     "baslik": "Üç yöntem grubu ve popülasyon çalışmaları",
+     "ekran": "Psikiyatrik genetikte araştırma yöntemleri üç ana grupta toplanır; popülasyon çalışmaları bunların ilkidir.\n\n- **Genetik epidemiyolojik:** popülasyon genetiği ve aile çalışmaları\n- **Sitogenetik:** genin kromozom bandını ve yapısal anomalileri bulur\n- **Moleküler genetik:** bağlantı (linkage), asosiyasyon ve GWAS analizleri\n- **Popülasyon çalışmaları:** aile, ikiz ve evlat edinme çalışmaları\n\n> [!IMPORTANT] Popülasyon çalışmalarının üç türü: aile, ikiz, evlat edinme.",
+     "ses": [
+      "Psikiyatrik genetikte araştırma yöntemleri üç ana gruba ayrılır: genetik epidemiyolojik, sitogenetik ve moleküler genetik çalışmalar.",
+      "Genetik epidemiyolojik grup, popülasyon genetiğini ve aile çalışmalarını kapsar.",
+      "Sitogenetik çalışmalar genin hangi kromozom bandında olduğunu ve kromozomdaki yapısal anomalileri bulur.",
+      "Moleküler genetik grubunda bağlantı yani linkaj, asosiyasyon ve ci vas analizleri yer alır.",
+      "Popülasyon çalışmalarının üç türü vardır: aile çalışmaları, ikiz çalışmaları ve evlat edinme çalışmaları.",
+      "Burada ayırt etmen gereken nokta şu: bu üçlü genetik payı çevresel paydan ayırmaya çalışır.",
+      "Psikiyatrik hastalıklar poligeniktir, yani tek bir gen değil birçok gen birlikte katkı verir.",
+      "Sık karıştırılan nokta, bağlantı analizinin popülasyon çalışması sanılmasıdır; o moleküler genetik grubundadır."
+     ]
+    },
+    {
+     "baslik": "Aile çalışmaları",
+     "ekran": "Aile çalışmasında hasta bireylerin akrabalarındaki risk genel popülasyondaki riskle karşılaştırılır.\n\n- **Proband:** çalışmayı başlatan hasta birey; indeks vaka da denir\n- **Tanı:** bu çalışmalarda çok net konmalıdır\n- **Ölçüt:** morbid risk oranları, yani prevalans kullanılır\n- **Kullanım:** şizofreni ve bipolar bozukluk çalışmalarında sık\n\n> [!NOTE] Majör depresif bozuklukta birinci derece akrabada göreceli risk 1,5; şizofreni ve bipolar bozuklukta 7 ve üzeri.",
+     "ses": [
+      "Aile çalışmasında hasta bireylerin akrabalarındaki risk, genel popülasyondaki riskle karşılaştırılır.",
+      "Çalışmayı başlatan hasta bireye indeks vaka ya da proband denir.",
+      "Bu tip çalışmalarda tanının çok net konması gerekir, yoksa akrabalardaki risk yanlış hesaplanır.",
+      "Karşılaştırmada morbid risk oranları, yani prevalans kullanılır.",
+      "Aile çalışması şizofreni ve bipolar bozukluk araştırmalarında sık kullanılan bir yöntemdir.",
+      "Majör depresif bozuklukta birinci derece akrabalarda göreceli risk bir buçuk kat artar.",
+      "Şizofreni ve bipolar bozuklukta bu göreceli risk yedi ve üzerindedir.",
+      "Aklında kalsın: proband sözcüğünü gördüğün an aile çalışmasını düşün."
+     ]
+    },
+    {
+     "baslik": "İkiz çalışmaları",
+     "ekran": "İkiz çalışmaları MZ ve DZ ikiz çiftleri arasındaki fenotipik uyumu karşılaştırarak kalıtsallığı tahmin eder.\n\n- **Karşılaştırma:** MZ ve DZ ikizler; aynı ve ayrı ortamda büyüyen MZ ikizler\n- **Ortam:** paylaşılan ailevi ortam ile bireysel ortam karşılaştırılır\n- **Kalıtsallık:** şizofreni ve bipolar bozuklukta yaklaşık %80\n- **Majör depresif bozukluk:** kalıtsallık %40–50\n\n> [!IMPORTANT] Kalıtsallık çevresel faktörlerden etkilenir; genetik ve çevre etkileşir, hastalık multifaktöriyeldir.",
+     "ses": [
+      "İkiz çalışmaları tek yumurta ve çift yumurta ikizleri arasındaki fenotipik uyumu karşılaştırarak kalıtsallığı tahmin eder.",
+      "Aynı ortamda ve ayrı ortamlarda yetişen tek yumurta ikizleri de birbiriyle karşılaştırılır.",
+      "Beraber büyüyen ikizler hemen hemen aynı çevresel etkenlere maruz kalmış sayılır.",
+      "Bu yöntemle paylaşılan ailevi ortam ile bireysel ortamın etkisi de ayrıştırılır.",
+      "Kalıtsallık şizofreni ve bipolar bozuklukta yaklaşık yüzde seksen bulunmuştur.",
+      "Majör depresif bozuklukta ise kalıtsallık yüzde kırk ile elli civarındadır.",
+      "Sık karıştırılan nokta şu: kalıtsallık sabit değildir, çevresel faktörlerden etkilenir.",
+      "Genetik ve çevresel faktörler etkileşim içindedir, bu yüzden psikiyatrik hastalıklar multifaktöriyeldir."
+     ]
+    },
+    {
+     "baslik": "Evlat edinme çalışmaları",
+     "ekran": "Evlat edinme çalışmaları genetik ve çevresel faktörleri ayırt etmede uygun bir yöntemdir.\n\n- **Birinci yol:** biyolojik ailesinde hastalık olan ve olmayan evlatlıklar karşılaştırılır\n- **İkinci yol:** hasta evlatlığın biyolojik ve evlat edinen ebeveynleri karşılaştırılır\n- **Yorum:** hastalık genetikse risk biyolojik ailesi hasta grupta fazladır\n- **Güç:** genler biyolojik aileden, ortam evlat edinen aileden gelir\n\n> [!NOTE] Evlat edinme çalışmasında iki temel karşılaştırma yapılır.",
+     "ses": [
+      "Evlat edinme çalışmaları genetik ve çevresel faktörleri ayırt etmede uygun bir yöntemdir.",
+      "Mantığı basit: genler biyolojik aileden, yetiştirme ortamı ise evlat edinen aileden gelir.",
+      "Birinci yolda biyolojik ailesinde hastalık olan ve olmayan evlatlıkların hastalık riski karşılaştırılır.",
+      "Hastalık genetikse risk, biyolojik ailesinde hastalık olan evlatlıklarda daha fazla çıkar.",
+      "İkinci yolda hasta evlatlığın biyolojik ebeveynleri ile evlat edinen ebeveynleri karşılaştırılır.",
+      "Hastalık biyolojik ebeveynlerde daha sıksa genetik payın ağır bastığı düşünülür.",
+      "Burada ayırt etmen gereken nokta, evlat edinmede ayrılan şeyin aile ortamı olmasıdır.",
+      "İkiz çalışması ise aynı ortamı paylaşan, genetik benzerliği farklı çiftleri karşılaştırır."
+     ]
+    },
+    {
+     "baslik": "Parametrik analiz ve genetik haritalama",
+     "ekran": "Varyasyonlar model bağımlı ve modelden bağımsız olmak üzere iki tür analizde kullanılır.\n\n- **Parametrik (model bağımlı):** yeri bilinen göstergenin hastalıkla kuşaklar boyu birlikte kalıtımı\n- **Bağlantılı kalıtım (linkage):** çok yakın genler crossing over ile ayrılmaz, birlikte aktarılır\n- **Parametrik olmayan:** asosiyasyon; hastalık ile gösterge arasında ilişki aranır\n- **Genetik harita:** genlerin sırası ve rekombinasyon sıklığına göre uzaklığı\n- **Birim:** %1 rekombinasyon = 1 harita birimi = 1 sentimorgan\n\n> [!IMPORTANT] Uzak iki gen arasındaki çift değiş tokuş saptanamaz; uzaklık güvenilir hesaplanamaz.",
+     "ses": [
+      "Parametrik yani model bağımlı analiz, kromozom yeri kesin bilinen bir göstergenin hastalıkla kuşaklar boyu birlikte kalıtımına bakar.",
+      "Aynı kromozomda birbirine çok yakın genler mayozda krosing over ile ayrılmaz, yavru kuşağa daima birlikte aktarılır.",
+      "Bu olaya bağlantılı kalıtım, yani linkaj denir.",
+      "Parametrik olmayan yani modelden bağımsız analizde hastalık ile genetik gösterge arasında anlamlı bir ilişki aranır.",
+      "Genetik harita, genlerin kromozom üzerindeki sırasını ve rekombinasyon sıklığına göre aralarındaki yaklaşık uzaklığı verir.",
+      "Yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir.",
+      "Uzak iki gen arasındaki çift değiş tokuş saptanamaz, bu yüzden uzaklık güvenilir hesaplanamaz.",
+      "Kısacası parametrik analiz bağlantı tarafına, parametrik olmayan analiz asosiyasyon tarafına düşer."
+     ]
+    },
+    {
+     "baslik": "Bağlantı analizi ile ilişki çalışması",
+     "ekran": "Bağlantı analizi ile ilişki (asosiyasyon) çalışması aynı soruya farklı yoldan gider.\n\n- **Bağlantı:** hastalığın bilinen bir genetik markere bağlı olup olmadığı aranır\n- **LOD skoru:** ≥3 bağlantıyı destekler, −2 ve daha negatif bağlantıyı dışlar\n- **Bağlantı koşulu:** belli kalıtım şekli, tek ya da majör gen, güvenilir tanı\n- **İlişki çalışması:** aday gen gerekir, kalıtım kalıbı zorunlu değil\n- **Örnek:** Huntington → bağlantı; Alzheimer ApoE → ilişki\n\n> [!IMPORTANT] Alel sıklığının hasta ve kontrol grubunda karşılaştırılması ilişki çalışmasıdır.",
+     "ses": [
+      "Bağlantı analizinde hastalığın bilinen bir genetik markere bağlı olup olmadığı araştırılır ve lod skoru kullanılır.",
+      "Lod skoru, genin bir bölgede bulunma olasılığının bulunmama olasılığına oranının logaritmasıdır.",
+      "Lod skoru üç ve üzeriyse bağlantı desteklenir, eksi iki ve daha negatifse bağlantı kesin olarak yoktur.",
+      "Bağlantı için kuşaklar boyu izlenebilen geniş aile ağaçlarına ya da hasta ve sağlıklı kardeş çiftlerine ihtiyaç vardır.",
+      "Belirli kalıtım şekli, tek ya da majör gen etkisi ve güvenilir tanı varsa bağlantı en iyi sonucu verir.",
+      "İlişki çalışmasında ise bir aday gen gerekir, kalıtım kalıbının belirlenmesi zorunlu değildir.",
+      "Aday genin alel sıklığı hasta ve kontrol gruplarında karşılaştırılır.",
+      "Huntington geni bağlantı analiziyle, Alzheimerdeki apo e geni ilişki çalışmasıyla bulunmuştur."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "Bağlantı = Aile, İlişki = Aday",
+    "acilim": "Bağlantı: aile ağacı, belli kalıtım şekli, LOD · İlişki: aday gen, hasta–kontrol alel sıklığı",
+    "not": "İki yöntemi soru kökündeki ipucundan tek bakışta ayırmana yarar."
+   },
+   "yap": [
+    "Popülasyon çalışmaları: aile, ikiz, evlat edinme",
+    "1 sentimorgan = %1 rekombinasyon",
+    "LOD ≥3 destekler, −2 ve altı dışlar",
+    "Parametrik analiz bağlantı, parametrik olmayan ilişkidir"
+   ],
+   "yapma": [
+    "Bağlantı analizini popülasyon çalışması sanma",
+    "İlişki çalışmasında kalıtım kalıbını zorunlu sanma",
+    "Kalıtsallığı çevreden bağımsız sanma",
+    "Huntington ile ApoE yöntemini karıştırma"
+   ],
+   "spotlar": [
+    {
+     "metin": "**Popülasyon çalışmaları** üç türdür: aile, ikiz ve evlat edinme.",
+     "ses": "Popülasyon çalışmaları üç türdür: aile, ikiz ve evlat edinme çalışmaları."
+    },
+    {
+     "metin": "Aile çalışmasını başlatan hasta bireye **proband** ya da indeks vaka denir.",
+     "ses": "Aile çalışmasını başlatan hasta bireye proband ya da indeks vaka denir."
+    },
+    {
+     "metin": "**Kalıtsallık** şizofreni ve bipolar bozuklukta yaklaşık %80, majör depresyonda %40–50.",
+     "ses": "Kalıtsallık şizofreni ve bipolar bozuklukta yaklaşık yüzde seksen, majör depresyonda yüzde kırk ile elli civarındadır."
+    },
+    {
+     "metin": "Evlat edinmede hastalık genetikse risk **biyolojik ailesi hasta** evlatlıklarda fazladır.",
+     "ses": "Hastalık genetikse risk, biyolojik ailesinde hastalık olan evlatlıklarda daha fazladır."
+    },
+    {
+     "metin": "**1 sentimorgan** = %1 rekombinasyon = 1 harita birimi.",
+     "ses": "Bir sentimorgan, yüzde birlik rekombinasyona yani bir harita birimine eşittir."
+    },
+    {
+     "metin": "**LOD** 3 ve üzeri bağlantıyı destekler; −2 ve daha negatif bağlantıyı dışlar.",
+     "ses": "Lod skoru üç ve üzeriyse bağlantı desteklenir, eksi iki ve daha negatifse bağlantı kesin olarak yoktur."
+    },
+    {
+     "metin": "**İlişki çalışması** aday gen ister; alel sıklığı hasta ve kontrolde karşılaştırılır.",
+     "ses": "İlişki çalışması aday gen ister ve alel sıklığını hasta ile kontrol grubunda karşılaştırır."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "esle",
+     "baslik": "Yöntemi tanı",
+     "ciftler": [
+      {
+       "sol": "Proband",
+       "sag": "Aile çalışması"
+      },
+      {
+       "sol": "MZ–DZ konkordansı",
+       "sag": "İkiz çalışması"
+      },
+      {
+       "sol": "LOD skoru",
+       "sag": "Bağlantı analizi"
+      },
+      {
+       "sol": "Hasta–kontrol alel sıklığı",
+       "sag": "İlişki çalışması"
+      },
+      {
+       "sol": "Biyolojik ve evlat edinen aile",
+       "sag": "Evlat edinme çalışması"
+      }
+     ]
+    },
+    {
+     "tur": "dogru_yanlis",
+     "baslik": "Efsane mi, gerçek mi?",
+     "ifadeler": [
+      {
+       "metin": "İlişki çalışmasında kalıtım kalıbının belirlenmesi zorunludur.",
+       "dogru": false,
+       "aciklama": "Kalıtım kalıbı ilişki çalışmasında zorunlu değildir; aday gen yeterlidir."
+      },
+      {
+       "metin": "LOD skoru −2 ve daha negatifse bağlantı kesin olarak yoktur.",
+       "dogru": true,
+       "aciklama": "−2 ve altı bağlantının yokluğunu, 3 ve üzeri varlığını destekler."
+      },
+      {
+       "metin": "Uzak iki gen arasındaki çift değiş tokuş kolayca saptanır.",
+       "dogru": false,
+       "aciklama": "Saptanamaz; bu yüzden uzak genlerin uzaklığı güvenilir hesaplanamaz."
+      },
+      {
+       "metin": "Alzheimer ApoE geni bağlantı analiziyle bulunmuştur.",
+       "dogru": false,
+       "aciklama": "ApoE ilişki çalışmasıyla, Huntington geni bağlantı analiziyle bulunmuştur."
+      }
+     ]
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "Aşağıdakilerden hangisi popülasyon çalışmalarından biri değildir?",
+     "secenekler": {
+      "A": "Aile çalışması",
+      "B": "İkiz çalışması",
+      "C": "Evlat edinme çalışması",
+      "D": "Bağlantı analizi",
+      "E": "Morbid risk karşılaştırmalı aile çalışması"
+     },
+     "dogru": "D",
+     "cozum": "Popülasyon çalışmaları aile, ikiz ve evlat edinme çalışmalarıdır; bağlantı analizi moleküler genetik grubundadır.",
+     "siklar": {
+      "A": "Aile çalışması hasta akrabalarındaki riski genel popülasyonla karşılaştırır ve popülasyon çalışmalarının ilk türüdür. Proband ve morbid risk bu türe aittir.",
+      "B": "İkiz çalışması tek ve çift yumurta ikizlerindeki uyumu karşılaştırarak kalıtsallığı tahmin eden bir popülasyon çalışmasıdır.",
+      "C": "Evlat edinme çalışması genetik ve çevresel faktörleri ayırmak için kullanılan üçüncü popülasyon çalışması türüdür.",
+      "D": "Bağlantı analizi hastalığın bilinen bir markere bağlılığını LOD skoruyla araştırır; moleküler genetik yöntemdir, popülasyon çalışması değildir.",
+      "E": "Morbid risk oranları aile çalışmasında kullanılır; bu seçenek de aile çalışmasını tarif ettiği için popülasyon çalışmasıdır."
+     },
+     "ses_cozum": "Popülasyon çalışmalarının üç türü aile, ikiz ve evlat edinme çalışmalarıdır. Bağlantı analizi ise moleküler genetik grubunda yer alır ve lod skoru kullanır, bu yüzden listeye uymaz."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "Aile çalışmasında çalışmayı başlatan hasta bireye ne ad verilir?",
+     "secenekler": {
+      "A": "Proband",
+      "B": "Kontrol",
+      "C": "Aday gen",
+      "D": "Marker",
+      "E": "Konkordans"
+     },
+     "dogru": "A",
+     "cozum": "Hasta birey indeks vaka ya da proband olarak adlandırılır; akrabalarındaki risk genel popülasyonla karşılaştırılır.",
+     "siklar": {
+      "A": "Proband, aile çalışmasını başlatan hasta bireydir; indeks vaka da denir ve akrabalarının riski bu kişiden yola çıkılarak hesaplanır.",
+      "B": "Kontrol grubu ilişki çalışmasında hastalarla alel sıklığı karşılaştırılan sağlıklı gruptur; aile çalışmasını başlatan hasta değildir.",
+      "C": "Aday gen ilişki çalışmasında hastalık patogenezinde rol aldığı düşünülen gendir; bir birey değil, araştırılan bir gendir.",
+      "D": "Marker yeri bilinen genetik göstergedir ve bağlantı analizinde kullanılır; hasta bireyi değil DNA bölgesini anlatır.",
+      "E": "Konkordans ikiz çiftlerinde hastalık uyumunu anlatan kavramdır; aile çalışmasını başlatan kişiye verilen ad değildir."
+     },
+     "ses_cozum": "Aile çalışmasını başlatan hasta bireye proband ya da indeks vaka denir. Marker ise bir kişi değil, yeri bilinen genetik göstergedir ve bağlantı analizinde kullanılır. Bu kavram yalnız aile çalışmasına aittir."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Genetik haritalarda 1 sentimorgan neye karşılık gelir?",
+     "secenekler": {
+      "A": "%10 rekombinasyon",
+      "B": "%1 rekombinasyon",
+      "C": "LOD skorunun 3 olması",
+      "D": "Tek nükleotid farkı",
+      "E": "İki kopya gen"
+     },
+     "dogru": "B",
+     "cozum": "Genetik haritalarda %1'lik rekombinasyon 1 harita birimine, yani 1 sentimorgana eşittir. Bu bir uzaklık birimidir.",
+     "siklar": {
+      "A": "Yüzde onluk rekombinasyon on sentimorgan eder; bir sentimorganın tanımı bundan on kat küçüktür. Oran on kat büyük olur.",
+      "B": "Yüzde birlik rekombinasyon bir harita birimine, yani bir sentimorgana eşittir; genetik uzaklık bu sıklıkla hesaplanır.",
+      "C": "LOD skorunun üç olması bağlantıyı destekleyen eşiktir; uzaklık birimi değil, olasılık oranının logaritmasıdır. İki kavramı birbirine karıştırma.",
+      "D": "Tek nükleotid farkı SNP'nin tanımıdır; bir belirteç türünü anlatır, harita uzaklık birimiyle ilgisi yoktur.",
+      "E": "İki kopya gen, CNV tanımında teoride beklenen kopya sayısıdır; genetik haritadaki uzaklık birimi değildir."
+     },
+     "ses_cozum": "Genetik haritada uzaklık rekombinasyon sıklığıyla ölçülür ve yüzde birlik rekombinasyon bir sentimorgandır. Lod skorunun üç olması ise uzaklık değil, bağlantıyı destekleyen eşik değeridir. İkisini birbirine karıştırma."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "Bir aday genin alel sıklığı hasta ve sağlıklı kontrol grubunda karşılaştırılıyor; kalıtım kalıbı bilinmiyor. Bu hangi yaklaşımdır?",
+     "secenekler": {
+      "A": "Bağlantı analizi",
+      "B": "Evlat edinme çalışması",
+      "C": "İlişki çalışması",
+      "D": "Sitogenetik çalışma",
+      "E": "İkiz çalışması"
+     },
+     "dogru": "C",
+     "cozum": "İlişki çalışmasında aday gen gerekir, kalıtım kalıbı zorunlu değildir ve alel sıklığı hasta ile kontrolde karşılaştırılır.",
+     "siklar": {
+      "A": "Bağlantı analizi kuşaklar boyu izlenen ailelerde bilinen bir markere bağlılığı arar; belli kalıtım şekli ister.",
+      "B": "Evlat edinme çalışması biyolojik ve evlat edinen aileyi karşılaştırır; alel sıklığına değil hastalık riskine bakar.",
+      "C": "İlişki çalışmasında aday genin alelik varyantlarının sıklığı hasta ve kontrol popülasyonlarında karşılaştırılır; kalıtım kalıbı zorunlu değildir.",
+      "D": "Sitogenetik çalışma in situ hibridizasyonla genin kromozom bandını ve yapısal anomalileri bulur; alel sıklığı karşılaştırmaz.",
+      "E": "İkiz çalışması tek ve çift yumurta ikizlerinde fenotipik uyumu karşılaştırır; hasta ve kontrol alel sıklığıyla ilgilenmez."
+     },
+     "ses_cozum": "Aday gen, hasta ve kontrol grubu, alel sıklığı ve bilinmeyen kalıtım kalıbı ilişki çalışmasını gösterir. Bağlantı analizi ise kuşaklar boyu izlenebilen aileler ve belli bir kalıtım şekli ister."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Bir aile ağacında bir bölge için LOD skoru −2,5 bulunuyor. Doğru yorum hangisidir?",
+     "secenekler": {
+      "A": "Bağlantı desteklenir",
+      "B": "Bağlantı kesin olarak yoktur",
+      "C": "Sonuç ilişki çalışmasını kanıtlar",
+      "D": "Gen 1 sentimorgan uzaktadır",
+      "E": "Hastalık tek genlidir"
+     },
+     "dogru": "B",
+     "cozum": "LOD 3 ve üzeri bağlantıyı destekler; −2 ve daha negatif değerler bağlantının kesin olarak yokluğunu gösterir.",
+     "siklar": {
+      "A": "Bağlantının desteklenmesi için LOD skorunun üç ve üzerinde olması gerekir; eksi değer bunun tam tersini gösterir.",
+      "B": "LOD skoru eksi iki ve daha negatif olduğunda o kromozom bölgesinde bağlantı kesin olarak yok kabul edilir.",
+      "C": "İlişki çalışması hasta ve kontrolde alel sıklığını karşılaştırır; LOD skoru bağlantı analizine ait bir ölçüttür.",
+      "D": "Sentimorgan rekombinasyon sıklığına dayalı harita birimidir; LOD skorundan doğrudan uzaklık okunmaz. Uzaklık rekombinasyon sıklığına göre bulunur.",
+      "E": "Tek gen etkisi bağlantının en iyi sonuç verdiği koşuldur; negatif LOD skoru hastalığın tek genli olduğunu göstermez."
+     },
+     "ses_cozum": "Lod skoru eksi iki ve daha negatifse bağlantı kesin olarak yoktur. Bağlantıyı desteklemek için ise skorun üç ve üzerinde olması gerekir. Negatif lod değerleri o bölgede bağlantı olmadığını gösterir."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Biyolojik ailesinde şizofreni olan ve olmayan evlatlıkların riskini karşılaştıran çalışmada hastalık genetikse ne beklenir?",
+     "secenekler": {
+      "A": "Risk iki grupta eşittir",
+      "B": "Risk biyolojik ailesi sağlıklı grupta fazladır",
+      "C": "Risk biyolojik ailesi hasta grupta fazladır",
+      "D": "Risk evlat edinen aileye göre belirlenir",
+      "E": "Kalıtsallık sıfır çıkar"
+     },
+     "dogru": "C",
+     "cozum": "Evlat edinme çalışmasında hastalık genetikse risk, biyolojik ailesinde hastalık olan evlatlıklarda daha fazladır.",
+     "siklar": {
+      "A": "Risklerin eşit çıkması genetik etkinin olmadığını düşündürür; genetik bir hastalıkta gruplar arasında fark beklenir.",
+      "B": "Biyolojik ailesi sağlıklı evlatlıklar genetik yük taşımaz; genetik bir hastalıkta bu grubun riski daha düşük olur.",
+      "C": "Genler biyolojik aileden geldiği için hastalık genetikse risk, biyolojik ailesinde hastalık olan evlatlıklarda daha fazla bulunur.",
+      "D": "Evlat edinen aile ortamı temsil eder; riskin ona göre belirlenmesi çevresel bir etkiyi düşündürür, genetiği değil.",
+      "E": "Şizofrenide kalıtsallık yaklaşık yüzde seksendir; genetik bir hastalıkta kalıtsallığın sıfır çıkması beklenmez. Bu oran güçlü bir genetik payı gösterir."
+     },
+     "ses_cozum": "Evlat edinmede genler biyolojik aileden, ortam evlat edinen aileden gelir. Hastalık genetikse risk biyolojik ailesinde hastalık olan evlatlıklarda daha yüksektir. Ortamın değil genin etkisi böyle ortaya çıkar."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Hangisi klasik bağlantı (linkage) çalışmasının en iyi sonuç verdiği koşullardan biri değildir?",
+     "secenekler": {
+      "A": "Hastalığın belirli bir kalıtım şekli olması",
+      "B": "Tek ya da majör gen etkisi",
+      "C": "Güvenilir, patolojiyle desteklenen tanı",
+      "D": "Kalıtım kalıbının bilinmemesi",
+      "E": "Kuşaklar boyu izlenebilen aileler"
+     },
+     "dogru": "D",
+     "cozum": "Bağlantı; belli kalıtım şekli, tek ya da majör gen ve güvenilir tanı ister. Kalıtım kalıbının zorunlu olmaması ilişki çalışmasının özelliğidir.",
+     "siklar": {
+      "A": "Belirli bir kalıtım şekli, klasik bağlantı çalışmasının en iyi sonuç verdiği koşullardan biridir. Huntington bu koşula uyan örnektir.",
+      "B": "Tek gen ya da majör gen etkisi bağlantı analizini kolaylaştırır; Huntington geni bu yolla bulunmuştur.",
+      "C": "Tanının güvenilir ve patolojik bulgularla desteklenmesi bağlantı çalışmasının başarı koşullarındandır. Belirsiz tanı akrabalardaki ve kuşaklardaki eşleşmeyi bozar.",
+      "D": "Kalıtım kalıbının belirlenmesinin zorunlu olmaması ilişki çalışmasının özelliğidir; bağlantı ise belli bir kalıtım şekli ister.",
+      "E": "Kuşaklar arası kalıtımı izleyebileceğimiz aileler ya da kardeş çiftleri bağlantı analizinin temel gereksinimidir. Kardeş çiftleri de toplanabilir."
+     },
+     "ses_cozum": "Bağlantı çalışması belli bir kalıtım şekli, tek ya da majör gen ve güvenilir tanıyla en iyi sonucu verir. Kalıtım kalıbının bilinmemesine izin veren yaklaşım ilişki çalışmasıdır."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Hangi eşleştirme yanlıştır?",
+     "secenekler": {
+      "A": "Huntington geni – bağlantı analizi",
+      "B": "Alzheimer ApoE geni – ilişki çalışması",
+      "C": "Model bağımlı analiz – parametrik",
+      "D": "Morbid risk oranı – aile çalışması",
+      "E": "Modelden bağımsız analiz – bağlantılı kalıtım"
+     },
+     "dogru": "E",
+     "cozum": "Bağlantılı kalıtım (linkage) model bağımlı, yani parametrik analizin konusudur; modelden bağımsız analiz ilişki çalışmasıdır.",
+     "siklar": {
+      "A": "Huntington patogenezindeki gen ve mutasyon bağlantı analiziyle tespit edilmiştir; bu eşleştirme doğrudur. Huntington tek gen kalıtımının da örneğidir.",
+      "B": "Alzheimer patogenezindeki ApoE geni hasta ve kontrolde alel sıklığı karşılaştırılarak, yani ilişki çalışmasıyla bulunmuştur.",
+      "C": "Model bağımlı analiz parametrik analizdir ve yeri bilinen göstergenin kuşaklar boyu birlikte kalıtımına bakar; eşleştirme doğrudur.",
+      "D": "Morbid risk oranları yani prevalans, aile çalışmasında akrabalardaki riski genel popülasyonla karşılaştırmak için kullanılır.",
+      "E": "Bağlantılı kalıtım yakın genlerin birlikte aktarılmasıdır ve parametrik analizin temelidir; modelden bağımsız analiz ise ilişki aramaktır."
+     },
+     "ses_cozum": "Bağlantılı kalıtım, yani linkaj, model bağımlı parametrik analizin temelidir. Modelden bağımsız analiz ise hastalık ile gösterge arasında ilişki arar, bu yüzden bu eşleştirme yanlıştır. Bu ayrımı iyi bil."
+    }
+   ]
+  },
+  {
+   "id": "5b",
+   "baslik": "COMT, Ortak Genler ve Genetik Testler",
+   "ozet": "COMT ve Val158Met, MAOA ile SLC6A4, genetik belirteçler ve genetik testlerin adları.",
+   "gorsel": "5b.svg",
+   "gorsel_alt": "Aday genler ve genetik test türlerinin özet şeması.",
+   "bolumler": [
+    {
+     "baslik": "COMT: bipolar bozuklukta aday gen",
+     "ekran": "COMT, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir enzimdir.\n\n- **Görev:** DA, NE ve diğer katekolaminleri yıkar\n- **Yer:** prefrontal kortekste DA düzeylerinin regülasyonunda rol oynar\n- **Neden aday:** duygudurum bozukluklarında dopaminerjik mekanizmaların rolü\n- **Komşu bulgu:** intiharda serotonerjik iletim, triptofan hidroksilaz polimorfizmi\n\n> [!IMPORTANT] COMT enzimini kodlayan gen bipolar bozukluk için aday gen olmuştur.",
+     "ses": [
+      "Ko mt, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir enzimdir.",
+      "Prefrontal kortekste dopamin düzeylerinin regülasyonunda rol oynar.",
+      "Duygudurum bozukluklarında dopaminerjik mekanizmaların rolü olduğunu destekleyen çalışmalar vardır.",
+      "Bu nedenle ko mt enzimini kodlayan gen, bipolar bozukluk için aday bir gen olmuştur.",
+      "Dopaminerjik tarafta anılan bir başka aday gen de de er de üç genidir.",
+      "İntihar davranışında ise serotonerjik nörotransmisyonun rolü bilinir ve triptofan hidroksilaz polimorfizmiyle ilişkilidir.",
+      "Burada ayırt etmen gereken nokta şu: ko mt yıkım enzimidir, taşıyıcı ya da reseptör değildir.",
+      "Ko mt, ma o a ve es el si altı a dört birlikte diğer aday genler başlığında sayılır."
+     ]
+    },
+    {
+     "baslik": "COMT formları ve Val158Met",
+     "ekran": "COMT'un insanda 2 formu ve sık anılan bir polimorfizmi vardır.\n\n- **S-COMT:** total COMT aktivitesinin %95'ini oluşturur\n- **MB-COMT:** beyinde yüksek aktivite gösterir\n- **Val158Met:** Met158 aleli 3–4 kat daha az aktif, kodominant etkili\n- **Val158:** nikotin ile ilişkili\n- **Met158:** geç başlangıçlı alkolizm, anksiyete, ağrı eşiğinde azalma\n\n> [!NOTE] Az aktif olan alel Met158'dir; Val158 değil.",
+     "ses": [
+      "Ko mtnin insanda iki formu bulunur: çözünür olan es ko mt ve zara bağlı olan em be ko mt.",
+      "Es ko mt, toplam ko mt aktivitesinin yüzde doksan beşini oluşturur.",
+      "Em be ko mt ise beyinde yüksek aktivite gösterir.",
+      "En çok anılan polimorfizm valin yüz elli sekiz metiyonindir.",
+      "Metiyonin yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etki gösterir.",
+      "Valin yüz elli sekiz aleli nikotinle ilişkilendirilmiştir.",
+      "Metiyonin yüz elli sekiz aleli geç başlangıçlı alkolizm, anksiyete ve ağrı eşiğinde azalmayla birlikte anılır.",
+      "Sık karıştırılan nokta, az aktif alelin valin sanılmasıdır; az aktif olan metiyonindir."
+     ]
+    },
+    {
+     "baslik": "MAOA ve SLC6A4 kısaca",
+     "ekran": "COMT dışında iki aday gen daha bilinmelidir: MAOA ve SLC6A4.\n\n- **MAOA:** X kromozomunda; NE, DA ve serotonini metabolize eder\n- **Brunner sendromu:** MAOA 8. ekzonunda stop kodon varyantı\n- **MAOA-LPR:** 30 bp tekrar; düşük aktiviteli varyant antisosyal davranış\n- **SLC6A4:** promoter bölgesinde 5-HTTLPR, L ve S alelleri\n- **S aleli:** stresli olaylarda depresyon ve intihar eğilimine yatkınlık\n\n> [!NOTE] Knock-out farelerde MAOA yokluğu agresyonla birliktedir.",
+     "ses": [
+      "Ma o a geni X kromozomu üzerinde yerleşiktir ve hipokampusta etkilidir.",
+      "Ma o a; noradrenalin, dopamin ve serotonini metabolize eder.",
+      "Bu genin devre dışı bırakıldığı knock out farelerde agresyon görülür.",
+      "Brunner sendromunda ma o a geninin sekizinci ekzonunda stop kodon varyantı vardır.",
+      "Ma o a el pe er bölgesinde otuz baz çiftlik tekrarlar bulunur; düşük aktiviteli varyant antisosyal davranışla ilişkilidir.",
+      "Es el si altı a dört geni serotonin taşıyıcısını kodlar ve promoter bölgesinde beş ha te te el pe er varyantı taşır.",
+      "Bu varyantın uzun el ve kısa es olmak üzere iki aleli vardır.",
+      "Es aleli stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır."
+     ]
+    },
+    {
+     "baslik": "Genetik belirteçler",
+     "ekran": "Genetik belirteçler DNA'daki bireysel farklılıklardır; adlarını ve tanımlarını ayrı bil.\n\n- **RFLP:** restriksiyon enzimleriyle oluşan parça uzunluk farkı\n- **VNTR (minisatelit):** genlerin içinde ya da arasında ardışık tekrar\n- **STR (mikrosatelit):** kodlamayan bölgede kısa motiflerin ardışık tekrarı\n- **SNP:** tek nükleotid farkı, yaklaşık her 300 bp'de bir\n- **CNV:** kopya sayısı varyasyonu; beklenen 2 kopyadan farklı sayı\n\n> [!NOTE] Sıklık %1'in altındaysa mutasyon, üstündeyse polimorfizm denir.",
+     "ses": [
+      "Genetik belirteçler, bireyler arasında farklılık gösteren DNA bölgeleridir.",
+      "Er ef el pe, restriksiyon enzimleriyle kesilen DNA parçalarının uzunluklarındaki farklılıktır.",
+      "Ve en te er yani minisatelit, genlerin içinde ya da arasında bulunabilen ardışık tekrar dizisidir.",
+      "Es te er yani mikrosatelit, kodlamayan bölgede kısa motiflerin ardışık tekrarlarından oluşur.",
+      "Snip, DNA dizisinde tek bir nükleotidin farklı olmasıdır ve yaklaşık her üç yüz baz çiftinde bir görülür.",
+      "Si en ve ise kopya sayısı varyasyonudur; bir genden iki kopya beklenirken farklı sayıda kopya bulunur.",
+      "Popülasyonda sıklığı yüzde birin altındaysa mutasyon, üstündeyse polimorfizm denir.",
+      "Kuşak sırası er ef el pe, ve en te er, es te er, snip, si en ve ve tüm genom dizilemesidir."
+     ]
+    },
+    {
+     "baslik": "Genetik testlerin adları",
+     "ekran": "Genetik testleri isim ve temel adımlarıyla tanıman yeterlidir.\n\n- **Sitogenetik:** karyotip ve in situ hibridizasyon; kromozom bandı ve kırık noktaları\n- **RFLP–Southern blot ve MLPA:** denatürasyon, hibridizasyon, ligasyon, amplifikasyon, fragman ayırma\n- **Sanger dizileme:** zincir sonlanması ve kapiller elektroforez\n- **Yeni nesil dizileme:** ekstraksiyon, kütüphane hazırlığı, dizileme, analiz\n- **GWAS:** varyant sıklığı hasta ve kontrolde karşılaştırılır\n\n> [!IMPORTANT] Ligasyon adımı MLPA'ya, zincir sonlanması Sanger dizilemeye aittir.",
+     "ses": [
+      "Sitogenetik testler karyotip ve in situ hibridizasyondur; genin kromozom bandını ve kırık noktalarını gösterir.",
+      "Down, Turner ve Klinefelter sendromları sitogenetik çalışmanın tipik örnekleridir.",
+      "Er ef el pe, Southern blot ile birlikte anılır.",
+      "Em el pe a adımları denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırmadır.",
+      "Sanger dizileme zincir sonlanması ilkesine dayanır ve parçalar kapiller elektroforezle ayrılır.",
+      "Yeni nesil dizileme ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür.",
+      "Ci vas çalışmasında varyant sıklığı hasta ve kontrol grubunda karşılaştırılır, ardından lokuslarda moleküler analiz yapılır.",
+      "Sık karıştırılan nokta şu: ligasyon adımı em el pe aya, zincir sonlanması Sanger dizilemeye aittir."
+     ]
+    }
+   ],
+   "akilda": {
+    "kod": "Met = Az",
+    "acilim": "Met158 aleli 3–4 kat az aktif · Val158 nikotin",
+    "not": "COMT polimorfizminde hangi alelin az aktif olduğunu karıştırmamanı sağlar."
+   },
+   "yap": [
+    "COMT'u katekolamin yıkım enzimi olarak bil",
+    "Met158 az aktif, kodominant diye hatırla",
+    "MAOA: X kromozomu, Brunner sendromu",
+    "Ligasyon MLPA'ya, zincir sonlanması Sanger'e"
+   ],
+   "yapma": [
+    "COMT'u serotonin taşıyıcısı sanma",
+    "S-COMT ile MB-COMT oranlarını karıştırma",
+    "5-HTTLPR'de L aleline yatkınlık yükleme",
+    "VNTR ile STR tanımlarını karıştırma"
+   ],
+   "spotlar": [
+    {
+     "metin": "**COMT** dopamin ve noradrenalin gibi katekolaminleri metabolize eden enzimdir.",
+     "ses": "Ko mt, dopamin ve noradrenalin gibi katekolaminleri metabolize eden enzimdir."
+    },
+    {
+     "metin": "COMT geni **bipolar bozukluk** için aday gen olmuştur.",
+     "ses": "Ko mt enzimini kodlayan gen bipolar bozukluk için aday gen olmuştur."
+    },
+    {
+     "metin": "**S-COMT** total COMT aktivitesinin %95'ini oluşturur.",
+     "ses": "Es ko mt, toplam ko mt aktivitesinin yüzde doksan beşini oluşturur."
+    },
+    {
+     "metin": "**Met158** aleli 3–4 kat daha az aktiftir ve kodominant etkilidir.",
+     "ses": "Metiyonin yüz elli sekiz aleli üç ile dört kat daha az aktiftir ve kodominant etkilidir."
+    },
+    {
+     "metin": "**MAOA** X kromozomundadır; 8. ekzon stop kodonu Brunner sendromudur.",
+     "ses": "Ma o a X kromozomundadır ve sekizinci ekzondaki stop kodon varyantı Brunner sendromudur."
+    },
+    {
+     "metin": "**5-HTTLPR S aleli** stresli olaylarda depresyon ve intihar eğilimine yatkınlık yaratır.",
+     "ses": "Beş ha te te el pe er kısa es aleli stresli olaylarda depresyon ve intihar eğilimine yatkınlık yaratır."
+    },
+    {
+     "metin": "**SNP** tek nükleotid farkıdır; insan genomunda yaklaşık her 300 bp'de bir görülür.",
+     "ses": "Snip tek nükleotid farkıdır ve yaklaşık her üç yüz baz çiftinde bir görülür."
+    }
+   ],
+   "etkinlikler": [
+    {
+     "tur": "esle",
+     "baslik": "Belirteci tanı",
+     "ciftler": [
+      {
+       "sol": "RFLP",
+       "sag": "Kesim parçası uzunluk farkı"
+      },
+      {
+       "sol": "STR",
+       "sag": "Mikrosatelit kısa tekrar"
+      },
+      {
+       "sol": "SNP",
+       "sag": "Tek nükleotid farkı"
+      },
+      {
+       "sol": "CNV",
+       "sag": "Kopya sayısı değişikliği"
+      },
+      {
+       "sol": "VNTR",
+       "sag": "Minisatelit tekrar"
+      }
+     ]
+    },
+    {
+     "tur": "sirala",
+     "baslik": "MLPA adımları",
+     "soru": "Doğru sıraya diz",
+     "adimlar": [
+      "Denatürasyon",
+      "Hibridizasyon",
+      "Ligasyon",
+      "Amplifikasyon",
+      "Fragman ayırma"
+     ],
+     "aciklama": "MLPA'yı diğer testlerden ayıran adım ligasyondur."
+    }
+   ],
+   "sorular": [
+    {
+     "no": 1,
+     "zorluk": "kolay",
+     "kok": "COMT enziminin temel görevi hangisidir?",
+     "secenekler": {
+      "A": "Katekolaminleri metabolize etmek",
+      "B": "Serotonini sinaps aralığından geri almak",
+      "C": "Dopamine bağlanan reseptör olarak çalışmak",
+      "D": "GABA'yı inhibitör olarak sentezlemek",
+      "E": "Triptofanı hidroksilleyerek dönüştürmek"
+     },
+     "dogru": "A",
+     "cozum": "COMT, dopamin ve noradrenalin gibi katekolaminleri metabolize eden bir enzimdir. Prefrontal dopamini düzenler.",
+     "siklar": {
+      "A": "COMT dopamin, noradrenalin ve diğer katekolaminleri metabolize eden enzimdir; prefrontal kortekste dopamin düzeyini düzenler.",
+      "B": "Serotoninin geri alımı SLC6A4 geninin kodladığı serotonin taşıyıcısının işidir; COMT bir yıkım enzimidir. İki görevi birbirine karıştırma.",
+      "C": "Dopamin reseptörüne örnek DRD3 genidir; COMT reseptör değil, katekolaminleri yıkan bir enzimdir. İkisi de dopaminerjik yolla ilgili ama işlevleri farklıdır.",
+      "D": "GABA primer inhibitör nörotransmitterdir; COMT GABA sentezinde değil katekolamin yıkımında görev alır. GABRA6 bu alt birimin genidir.",
+      "E": "Triptofan hidroksilaz serotonin yolunda yer alan ve intiharla ilişkilendirilen enzimdir; COMT ile karıştırılmamalıdır. Bu enzim polimorfizmi serotonerjik iletimle ilişkilidir."
+     },
+     "ses_cozum": "Ko mt dopamin ve noradrenalin gibi katekolaminleri yıkan bir enzimdir. Serotonin geri alımı ise es el si altı a dört geninin kodladığı taşıyıcının işidir. İkisi ayrı genlerdir."
+    },
+    {
+     "no": 2,
+     "zorluk": "kolay",
+     "kok": "Total COMT aktivitesinin yaklaşık %95'ini hangi form oluşturur?",
+     "secenekler": {
+      "A": "MB-COMT",
+      "B": "Val158",
+      "C": "S-COMT",
+      "D": "MAOA",
+      "E": "Met158"
+     },
+     "dogru": "C",
+     "cozum": "İnsanda COMT'un 2 formu vardır; S-COMT total aktivitenin %95'ini oluşturur, MB-COMT beyinde yüksek aktivite gösterir.",
+     "siklar": {
+      "A": "MB-COMT zara bağlı formdur ve beyinde yüksek aktivite gösterir; toplam aktivitenin büyük kısmını oluşturmaz.",
+      "B": "Val158 bir form değil, COMT polimorfizminin alelidir; nikotin ile ilişkilendirilmiştir. Val158 ve Met158 aynı genin iki alelidir.",
+      "C": "S-COMT, COMT'un çözünür formudur ve total COMT aktivitesinin yüzde doksan beşini oluşturur. Az olan kısım zara bağlı forma kalır.",
+      "D": "MAOA ayrı bir gendir ve X kromozomunda yer alır; COMT'un bir formu değildir. Noradrenalin, dopamin ve serotonini metabolize eder.",
+      "E": "Met158 COMT polimorfizminin daha az aktif alelidir; bir form değil, aleldir. Üç ile dört kat daha az aktiftir."
+     },
+     "ses_cozum": "Toplam ko mt aktivitesinin yüzde doksan beşini çözünür form olan es ko mt oluşturur. Em be ko mt ise beyinde yüksek aktivite gösteren zara bağlı formdur."
+    },
+    {
+     "no": 3,
+     "zorluk": "kolay",
+     "kok": "Kodlamayan bölgede kısa motiflerin ardışık tekrarından oluşan belirteç hangisidir?",
+     "secenekler": {
+      "A": "RFLP",
+      "B": "SNP",
+      "C": "CNV",
+      "D": "VNTR",
+      "E": "STR"
+     },
+     "dogru": "E",
+     "cozum": "STR yani mikrosatelit, kodlamayan bölgede kısa motiflerin ardışık tekrarlarından oluşur. VNTR ise minisatelittir.",
+     "siklar": {
+      "A": "RFLP restriksiyon enzimleriyle kesilen DNA parçalarının uzunluk farkıdır; tekrar dizisi değildir. Southern blot ile birlikte anılır.",
+      "B": "SNP DNA dizisinde tek bir nükleotidin farklı olmasıdır; ardışık tekrar içermez. Yaklaşık her üç yüz baz çiftinde bir görülür.",
+      "C": "CNV kopya sayısı varyasyonudur; bir genin beklenen iki kopyadan farklı sayıda bulunmasını anlatır. Tekrar dizisi değil, kopya sayısı farkıdır.",
+      "D": "VNTR yani minisatelit de tekrar dizisidir ama genlerin içinde ya da arasında bulunur ve daha uzun birimlerden oluşur.",
+      "E": "STR yani mikrosatelit, kodlamayan bölgede kısa motiflerin ardışık tekrarlarından oluşan belirteçtir. Genlerin içine değil kodlamayan bölgeye yerleşir."
+     },
+     "ses_cozum": "Kodlamayan bölgede kısa motiflerin ardışık tekrarı mikrosatelit yani es te erdir. Ve en te er de tekrar dizisidir ama minisatelittir ve genlerin içinde ya da arasında bulunabilir."
+    },
+    {
+     "no": 4,
+     "zorluk": "orta",
+     "kok": "COMT Val158Met polimorfizmi için hangisi doğrudur?",
+     "secenekler": {
+      "A": "Val158 aleli 3–4 kat daha az aktiftir",
+      "B": "Met158 aleli 3–4 kat daha az aktiftir",
+      "C": "Met158 nikotin ile ilişkilidir",
+      "D": "Polimorfizm X kromozomundadır",
+      "E": "Val158 ağrı eşiğinde azalma yapar"
+     },
+     "dogru": "B",
+     "cozum": "Met158 aleli 3–4 kat daha az aktiftir ve kodominant etki gösterir; nikotin Val158 ile ilişkilidir.",
+     "siklar": {
+      "A": "Daha az aktif olan alel valin değil metiyonindir; valin yüz elli sekiz aleli nikotinle ilişkilendirilmiştir.",
+      "B": "Met158 aleli Val158'e göre üç ile dört kat daha az aktiftir ve kodominant etki gösterir.",
+      "C": "Nikotin ile ilişkilendirilen alel Val158'dir; Met158 ise geç başlangıçlı alkolizm ve anksiyeteyle anılır. İki alelin ilişkilerini karıştırma.",
+      "D": "X kromozomunda yerleşik olan gen MAOA'dır; COMT polimorfizmi için böyle bir yerleşim bilgisi verilmez.",
+      "E": "Ağrı eşiğinde azalma ve anksiyete Met158 aleliyle birlikte anılır; Val158 ile değil. Az aktif alelle birlikte düşünülür."
+     },
+     "ses_cozum": "Ko mt valin yüz elli sekiz metiyonin polimorfizminde az aktif olan metiyonin alelidir, üç ile dört kat daha az çalışır. Valin aleli ise nikotinle ilişkilendirilmiştir."
+    },
+    {
+     "no": 5,
+     "zorluk": "orta",
+     "kok": "Antisosyal davranışla ilişkili düşük aktiviteli tekrar varyantı ve Brunner sendromu hangi genle ilgilidir?",
+     "secenekler": {
+      "A": "COMT",
+      "B": "SLC6A4",
+      "C": "DRD3",
+      "D": "MAOA",
+      "E": "GABRA6"
+     },
+     "dogru": "D",
+     "cozum": "MAOA X kromozomundadır; MAOA-LPR düşük aktiviteli varyantı antisosyal davranış, 8. ekzon stop kodonu Brunner sendromu ile ilişkilidir.",
+     "siklar": {
+      "A": "COMT katekolaminleri yıkar ve Val158Met polimorfizmiyle anılır; Brunner sendromu ile ilişkili değildir. Bipolar bozuklukta aday gendir.",
+      "B": "SLC6A4 serotonin taşıyıcı genidir; 5-HTTLPR S aleli depresyon ve intihar eğilimiyle anılır, antisosyal davranışla değil.",
+      "C": "DRD3 dopaminerjik bir aday gendir; duygudurum bozukluklarında anılır ama Brunner sendromuyla ilgisi yoktur. Bu ilişki kısa S aleline aittir.",
+      "D": "MAOA geninin 8. ekzonundaki stop kodon varyantı Brunner sendromudur; MAOA-LPR düşük aktiviteli varyantı antisosyal davranışla ilişkilidir.",
+      "E": "GABRA6 GABA-A alfa altı alt birimini kodlar; Pro385Ser varyantı alkol ve benzodiazepin duyarlılığıyla birliktedir."
+     },
+     "ses_cozum": "Brunner sendromu ma o a geninin sekizinci ekzonundaki stop kodon varyantıdır ve düşük aktiviteli ma o a varyantı antisosyal davranışla ilişkilidir. Es el si altı a dört ise depresyon ve intihar eğilimiyle anılır."
+    },
+    {
+     "no": 6,
+     "zorluk": "orta",
+     "kok": "Stresli yaşam olaylarından sonra depresyon ve intihar eğilimine yatkınlık hangi varyantla ilişkilendirilir?",
+     "secenekler": {
+      "A": "COMT Val158 aleli",
+      "B": "MAOA 4 tekrarlı alel",
+      "C": "SLC6A4 5-HTTLPR L aleli",
+      "D": "GABRA6 Pro385Ser",
+      "E": "SLC6A4 5-HTTLPR S aleli"
+     },
+     "dogru": "E",
+     "cozum": "SLC6A4 promoter bölgesindeki 5-HTTLPR'nin S aleli stresli yaşam olaylarında depresyon ve intihar eğilimine yatkınlık yaratır.",
+     "siklar": {
+      "A": "Val158 COMT aleli nikotin ile ilişkilendirilmiştir; stresle depresyon yatkınlığının varyantı değildir. Az aktif Met158 ise anksiyeteyle anılır.",
+      "B": "MAOA-LPR'de 3–4 tekrarlı aleller yaygındır; MAOA aktivitesiyle ilgilidir, stresle depresyon ilişkisi 5-HTTLPR'ye aittir.",
+      "C": "5-HTTLPR'nin L aleli uzun aleldir; stresle depresyon ve intihar yatkınlığı kısa olan S aleliyle ilişkilidir.",
+      "D": "GABRA6 Pro385Ser varyantı alkol ve benzodiazepinlere duyarlılıkla birliktedir; depresyon yatkınlığıyla değil. GABA primer inhibitör nörotransmitterdir.",
+      "E": "Serotonin taşıyıcı geni SLC6A4'ün promoter bölgesindeki 5-HTTLPR S aleli, stresli olaylarda depresyon ve intihar eğilimine yatkınlık yaratır."
+     },
+     "ses_cozum": "Stresle depresyon ve intihar yatkınlığı, es el si altı a dört genindeki beş ha te te el pe er varyantının kısa es alelidir. Uzun el aleli bu yatkınlıkla anılmaz."
+    },
+    {
+     "no": 7,
+     "zorluk": "zor",
+     "kok": "Bir laboratuvarda denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımları uygulanıyor. Kullanılan test hangisidir?",
+     "secenekler": {
+      "A": "MLPA",
+      "B": "Sanger dizileme",
+      "C": "Karyotip",
+      "D": "Yeni nesil dizileme",
+      "E": "GWAS"
+     },
+     "dogru": "A",
+     "cozum": "Ligasyon adımını içeren bu sıra MLPA'ya aittir; Sanger zincir sonlanmasına, yeni nesil dizileme kütüphane hazırlığına dayanır.",
+     "siklar": {
+      "A": "MLPA; denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırma adımlarıyla yürür; ligasyon bu testi ayırt ettirir.",
+      "B": "Sanger dizileme zincir sonlanması ilkesine dayanır ve kapiller elektroforez kullanır; ligasyon adımı içermez. Ayırt ettirici adımı zincir sonlanmasıdır.",
+      "C": "Karyotip sitogenetik bir testtir ve kromozomları inceler; bu moleküler adımları içermez. Down, Turner ve Klinefelter tipik örnekleridir.",
+      "D": "Yeni nesil dizileme ekstraksiyon, kütüphane hazırlığı, dizileme ve analiz basamaklarıyla yürür. Ligasyon adımı bu sıralamada yoktur.",
+      "E": "GWAS varyant sıklığını hasta ve kontrol grubunda karşılaştıran bir çalışmadır; tek bir laboratuvar test protokolü değildir."
+     },
+     "ses_cozum": "Ligasyon adımı em el pe ayı tanıtan ipucudur; sıra denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırmadır. Sanger dizileme ise zincir sonlanmasına ve kapiller elektroforeze dayanır."
+    },
+    {
+     "no": 8,
+     "zorluk": "zor",
+     "kok": "Genin kromozom bandını ve kırık noktalarını göstermek için hangi test grubu kullanılır?",
+     "secenekler": {
+      "A": "Sanger zincir sonlanmalı dizileme",
+      "B": "Tek nükleotid (SNP) analizi",
+      "C": "İn situ hibridizasyon ve karyotip",
+      "D": "MLPA ligasyon analizi",
+      "E": "Yeni nesil kütüphane dizilemesi"
+     },
+     "dogru": "C",
+     "cozum": "Sitogenetik çalışmalar in situ hibridizasyon ve karyotiple genin kromozom bandını ve kırık noktalarını gösterir.",
+     "siklar": {
+      "A": "Sanger dizileme nükleotid dizisini zincir sonlanmasıyla okur; kromozom bandını göstermez. Parçalar kapiller elektroforezle ayrılır.",
+      "B": "SNP analizi tek nükleotid farklarını saptar; kromozom bandı ve kırık noktası düzeyinde bilgi vermez.",
+      "C": "İn situ hibridizasyon ve karyotip sitogenetik testlerdir; genin hangi kromozom bandında olduğunu ve kırık noktalarını gösterir.",
+      "D": "MLPA ligasyon ve amplifikasyonla belirli bölgeleri inceler; kromozom bandını görüntüleyen sitogenetik test değildir. Adımları denatürasyon, hibridizasyon, ligasyon, amplifikasyon ve fragman ayırmadır.",
+      "E": "Yeni nesil dizileme kütüphane hazırlığı ve dizilemeyle DNA dizisini okur; kromozom bandını görüntülemez. Ekstraksiyonla başlayıp analizle biter."
+     },
+     "ses_cozum": "Genin kromozom bandını ve kırık noktalarını sitogenetik testler gösterir: in situ hibridizasyon ve karyotip. Dizileme yöntemleri ise nükleotid dizisini okur, bant göstermez. Bu ayrım test adlarını tanımanın temelidir."
+    }
+   ]
+  }
+ ]
+}

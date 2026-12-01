@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Bağlantı analizi ile asosiyasyon çalışmasının karşılaştırması">
+  <rect width="800" height="480" rx="28" fill="#F4EEE2"/>
+  <g font-family="Inter, 'Liberation Sans', Arial, sans-serif" fill="#1E2A2E">
+    <text x="400" y="52" font-size="28" font-weight="700" text-anchor="middle">Bağlantı mı, asosiyasyon mu?</text>
+    <rect x="40" y="84" width="340" height="356" rx="20" fill="#FFFFFF" stroke="#24384F" stroke-width="3"/>
+    <rect x="420" y="84" width="340" height="356" rx="20" fill="#FFFFFF" stroke="#C8553D" stroke-width="3"/>
+    <text x="210" y="124" font-size="24" font-weight="700" text-anchor="middle" fill="#24384F">Bağlantı (linkage)</text>
+    <text x="590" y="124" font-size="24" font-weight="700" text-anchor="middle" fill="#C8553D">Asosiyasyon (ilişki)</text>
+    <g stroke="#24384F" stroke-width="3" fill="none">
+      <rect x="150" y="146" width="28" height="28" fill="#24384F"/><circle cx="246" cy="160" r="14"/>
+      <path d="M178 160 H232 M210 160 V196 M160 196 H260 M160 196 V214 M260 196 V214"/>
+      <rect x="146" y="214" width="28" height="28" fill="#24384F"/><circle cx="260" cy="228" r="14"/>
+    </g>
+    <g font-size="18">
+      <text x="64" y="282">• Aile ağacı, kuşaklar boyu kalıtım</text>
+      <text x="64" y="314">• Belli kalıtım şekli gerekir</text>
+      <text x="64" y="346">• Parametrik (model bağımlı)</text>
+      <text x="64" y="378">• LOD ≥3 destekler, ≤−2 dışlar</text>
+      <text x="64" y="410">• Örnek: Huntington</text>
+    </g>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <rect x="456" y="146" width="120" height="80" rx="12" fill="#FBEFE3" stroke="#C8553D" stroke-width="2"/>
+      <rect x="604" y="146" width="120" height="80" rx="12" fill="#EEF3EE" stroke="#24384F" stroke-width="2"/>
+      <text x="516" y="182">Hasta</text><text x="516" y="208" font-size="15" font-weight="400">alel sıklığı</text>
+      <text x="664" y="182">Kontrol</text><text x="664" y="208" font-size="15" font-weight="400">alel sıklığı</text>
+      <text x="590" y="192" font-size="26">≠</text>
+    </g>
+    <g font-size="18">
+      <text x="444" y="282">• Aday gen yeterli</text>
+      <text x="444" y="314">• Kalıtım kalıbı zorunlu değil</text>
+      <text x="444" y="346">• Parametrik olmayan</text>
+      <text x="444" y="378">• Hasta–kontrol karşılaştırması</text>
+      <text x="444" y="410">• Örnek: Alzheimer ApoE</text>
+    </g>
+  </g>
+</svg>

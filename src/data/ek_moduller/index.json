@@ -59,6 +59,23 @@
       "pdf": []
     },
     {
+      "id": "tibbi-genetik-k2-sinav",
+      "kurul": 2,
+      "ad": "Tıbbi Genetik — Sınav Öncesi (Ayıklanmış)",
+      "tur": "Sınav öncesi sesli ders",
+      "aciklama": "Beş tıbbi genetik dersinin yalnız soru gelmesi beklenen, ayıklanmış başlıkları: PDF'le birlikte ilerleyen EMA sesli anlatım, spot bilgiler, etkinlikler ve her konuda sekiz soru. Bir saatte bitirilecek biçimde kısaltıldı.",
+      "kapak": "kapak.svg",
+      "sinavSoru": 0,
+      "pdf": [
+        {
+          "id": "ders",
+          "ad": "Ders kitapçığı",
+          "aciklama": "Ayıklanmış başlıkların resimli ders notu; sesli ders bu kitapçıkla birlikte ilerler",
+          "dosya": "pdf/tibbi-genetik-k2-sinav-ders-kitapcigi.pdf"
+        }
+      ]
+    },
+    {
       "id": "tibbi-genetik-k2",
       "kurul": 2,
       "ad": "Tıbbi Genetik — Olası Sorular",
