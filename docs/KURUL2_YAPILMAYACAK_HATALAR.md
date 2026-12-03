@@ -32,7 +32,7 @@
 | `hatalar/veri_cikmis.md` | çıkmış soru verisi, eşleme, yıl/kurul etiketi | 29 |
 | `hatalar/dagitim_sunucu.md` | dağıtım, Oracle, sunucu, önbellek/SW, çevrimdışı, kimlik | 35 |
 | `hatalar/on_yuz_disa_aktarim.md` | soru dışa aktarıcı, PDF/DOCX dışa aktarım, baskı geometrisi, KMB mp4 | 12 |
-| `hatalar/on_yuz_oynatici_ders.md` | sesli ders oynatıcısı, ders ekranı, ders hattı ön yüz kayıtları | 27 |
+| `hatalar/on_yuz_oynatici_ders.md` | sesli ders oynatıcısı, ders ekranı, ders hattı ön yüz kayıtları | 28 |
 | `hatalar/on_yuz_tasarim_tema.md` | tasarım, tema, kabuk, düzen, cihaz güvenli alanı | 27 |
 | `hatalar/on_yuz_sayfa_denetimi.md` | sayfa denetimi bulguları, öğrenci sayfaları, veri/eşitleme ekranları | 42 |
 | `hatalar/yonetim_basarim.md` | yönetim paneli ve ön yüz başarımı | 21 |
@@ -565,4 +565,5 @@
 - **H764** · Çözücü başlangıcı soru-cozucu.css'i import etmiyordu; mobil/tablette tür çubuğu stilsiz → hatalar/on_yuz_tasarim_tema.md
 - **H765** · K2'de elenen + hiç atanmamış çıkmışlar çözücüye girmiyordu; K2+ çıkmış elenmez, kaynak_notu ile çözülür → hatalar/soru_cozucu.md
 - **H766** · PDF anlatım oynatıcısı: kayan panelde büyük padding (border-box) satırı aştı; dvh zoom'a bölünmedi; offsetTop kaydırması → hatalar/on_yuz_oynatici_ders.md
+- **H768** · Çerezli medya preload ile açılışta istenince kapı 500 → <audio> hata durumunda kalır; preload none + yeniden deneme; telefonda PDF 2× → hatalar/on_yuz_oynatici_ders.md
 - **H767** · Ek modül ses metninde gen/enzim adı rakamla yazılınca kapı düştü; gen adı okunuşuyla yazılır (LRRK2 → el er er ka iki) → hatalar/on_yuz_ses.md

@@ -28,6 +28,7 @@ type Yon = 'yan-yana' | 'ust-alt';
 const DOSYA = import.meta.glob('../../../data/ek_moduller/*/anlatim.json');
 const HIZLAR = [0.8, 1, 1.15, 1.3, 1.5, 1.75, 2];
 const TAKIP_ARA = 5000;
+const OLCEKLER = [1, 1.5, 2, 2.5];
 const GORUNUMLER: { id: Gorunum; ad: string; ikon: React.ReactNode }[] = [
   { id: 'metin', ad: 'Metin', ikon: <ScrollText aria-hidden /> },
   { id: 'ikisi', ad: 'Metin + PDF', ikon: <Columns2 aria-hidden /> },
@@ -141,7 +142,9 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
   const [t, setT] = useState(() => Number(yerel.al(`ekpa:${id}:t`)) || 0);
   const [calar, setCalar] = useState(false);
   const [hiz, setHiz] = useState(() => Number(yerel.al('ekpa:hiz')) || 1);
-  const [yakin, setYakin] = useState(() => yerel.al('ekpa:yakin') === '1');
+  // PDF büyütme kademesi: telefonda varsayılan 2× (1× sayfada yazı ~5 px kalıyordu)
+  const [olcekSeviye, setOlcekSeviye] = useState(() => Number(yerel.al('ekpa:olcek')) || (darMi() ? 2 : 1));
+  const [kaydir, setKaydir] = useState({ x: 0, y: 0 }); // elle sürükleme (sayfa kesri); işaretli blok değişince sıfırlanır
   const [gorunum, setGorunum] = useState<Gorunum>(() => (yerel.al('ekpa:gorunum') as Gorunum) || 'ikisi');
   const [yon, setYon] = useState<Yon>(() => (yerel.al('ekpa:yon') as Yon) || (darMi() ? 'ust-alt' : 'yan-yana'));
   const [ters, setTers] = useState(() => yerel.al('ekpa:ters') === '1');
@@ -154,7 +157,7 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
   useEffect(() => { yerel.yaz('ekpa:yon', yon); }, [yon]);
   useEffect(() => { yerel.yaz('ekpa:ters', ters ? '1' : '0'); }, [ters]);
   useEffect(() => { yerel.yaz('ekpa:altyazi', altyazi ? '1' : '0'); }, [altyazi]);
-  useEffect(() => { yerel.yaz('ekpa:yakin', yakin ? '1' : '0'); }, [yakin]);
+  useEffect(() => { yerel.yaz('ekpa:olcek', String(olcekSeviye)); }, [olcekSeviye]);
   useEffect(() => { if (au.current) au.current.playbackRate = hiz; yerel.yaz('ekpa:hiz', String(hiz)); }, [hiz]);
 
   // o anki cümle: t'den küçük-eşit son başlangıç; cümle arasındaki sessizlikte önceki cümle kalır
@@ -166,22 +169,34 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
   const c = duz[i];
   const bol = v.bolumler[c.bi];
 
-  // süre akışı: çalarken 250 ms'de bir (cümle geçişi + çubuk); kelime takibi KelimeIzi'de
+  // Ses yükleme (H767): ses YALNIZ oynat'a basınca istenir (preload="none"). Açılışta önceden istenince medya çerezi henüz
+  // yazılmamışsa erişim kapısı 500 döner, <audio> hata durumunda kalır ve sonraki play() "desteklenen kaynak yok" ile düşer.
+  // Hata olursa iki kez yeniden yüklenir (load + kaldığı saniye); mesaj yalnız bunlar da başarısızsa çıkar.
+  const konum = useRef(t);   // istenen konum (meta veri gelmeden ayarlanan sarma burada bekler)
+  const istek = useRef(false); // kullanıcı oynatmak istiyor
+  const deneme = useRef(0);
   useEffect(() => {
     const a = au.current!;
     a.playbackRate = hiz;
     let tik = 0;
-    const oku = () => setT(a.currentTime);
+    const oku = () => { if (a.readyState > 0) { konum.current = a.currentTime; setT(a.currentTime); } };
     const oyna = () => { setCalar(true); window.clearInterval(tik); tik = window.setInterval(oku, 250); };
     const dur = () => { setCalar(false); window.clearInterval(tik); oku(); };
-    const hataF = () => setHata(true);
-    const ilk = () => { const s = Number(yerel.al(`ekpa:${id}:t`)) || 0; if (s > 1 && s < sure - 2) a.currentTime = s; };
-    a.addEventListener('play', oyna); a.addEventListener('pause', dur); a.addEventListener('ended', dur);
-    a.addEventListener('seeked', oku); a.addEventListener('error', hataF); a.addEventListener('loadedmetadata', ilk, { once: true });
+    const caliyor = () => { deneme.current = 0; setHata(false); };
+    const meta = () => { a.playbackRate = hiz; if (Math.abs(a.currentTime - konum.current) > 1 && konum.current < sure - 2) a.currentTime = konum.current; };
+    const hataF = () => {
+      if (!istek.current) return; // yalnız oynatma isteğinde (önceden yükleme yok, yine de güvence)
+      if (deneme.current < 2) {
+        deneme.current += 1;
+        window.setTimeout(() => { a.load(); a.play().catch(() => undefined); }, 1200 * deneme.current);
+      } else { setHata(true); istek.current = false; }
+    };
+    a.addEventListener('play', oyna); a.addEventListener('pause', dur); a.addEventListener('ended', dur); a.addEventListener('playing', caliyor);
+    a.addEventListener('seeked', oku); a.addEventListener('error', hataF); a.addEventListener('loadedmetadata', meta);
     return () => {
       window.clearInterval(tik);
-      a.removeEventListener('play', oyna); a.removeEventListener('pause', dur); a.removeEventListener('ended', dur);
-      a.removeEventListener('seeked', oku); a.removeEventListener('error', hataF); a.removeEventListener('loadedmetadata', ilk);
+      a.removeEventListener('play', oyna); a.removeEventListener('pause', dur); a.removeEventListener('ended', dur); a.removeEventListener('playing', caliyor);
+      a.removeEventListener('seeked', oku); a.removeEventListener('error', hataF); a.removeEventListener('loadedmetadata', meta);
     };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const sonKayit = useRef(0);
@@ -189,11 +204,22 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
 
   const git = useCallback((sn: number) => {
     const a = au.current!;
-    a.currentTime = Math.min(Math.max(0, sn), sure - 0.2);
-    setT(a.currentTime);
+    const h = Math.min(Math.max(0, sn), sure - 0.2);
+    konum.current = h;
+    if (a.readyState > 0) a.currentTime = h;
+    setT(h);
     setTakipDurdu(false);
   }, [sure]);
-  const oynatDur = useCallback(() => { const a = au.current!; if (a.paused) { setHata(false); a.play().catch(() => setHata(true)); } else a.pause(); }, []);
+  const oynatDur = useCallback(() => {
+    const a = au.current!;
+    if (!a.paused) { istek.current = false; a.pause(); return; }
+    istek.current = true;
+    deneme.current = 0;
+    setHata(false);
+    if (a.error || a.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) a.load();
+    // ret yalnız tarayıcı izin vermezse (NotAllowedError) gösterilir; kaynak hatası 'error' olayında yeniden denenir
+    a.play().catch((e: DOMException) => { if (e?.name === 'NotAllowedError') setHata(true); });
+  }, []);
   const cumleGit = useCallback((d: number) => { const n = Math.min(Math.max(0, i + d), duz.length - 1); git(duz[n].t0); }, [i, duz, git]);
   const bolumGit = useCallback((d: number) => {
     if (d < 0 && t - (bol.bas || 0) > 3) { git(bol.bas || 0); return; }
@@ -214,14 +240,14 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
     if (!ms) return;
     const a = au.current!;
     const h: [MediaSessionAction, MediaSessionActionHandler][] = [
-      ['play', () => void a.play()], ['pause', () => a.pause()],
-      ['seekbackward', () => git(a.currentTime - 10)], ['seekforward', () => git(a.currentTime + 10)],
+      ['play', () => oynatDur()], ['pause', () => a.pause()],
+      ['seekbackward', () => git(konum.current - 10)], ['seekforward', () => git(konum.current + 10)],
       ['previoustrack', () => bolumGit(-1)], ['nexttrack', () => bolumGit(1)],
       ['seekto', (d) => { if (d.seekTime != null) git(d.seekTime); }],
     ];
     for (const [k, f] of h) { try { ms.setActionHandler(k, f); } catch { /* desteklenmiyor */ } }
     return () => { for (const [k] of h) { try { ms.setActionHandler(k, null); } catch { /* */ } } };
-  }, [git, bolumGit]);
+  }, [git, bolumGit, oynatDur]);
   useEffect(() => {
     try { navigator.mediaSession?.setPositionState?.({ duration: sure, playbackRate: hiz, position: Math.min(t, sure) }); } catch { /* */ }
   }, [Math.floor(t / 5), hiz, sure]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -309,29 +335,49 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
     if (!s.length) return null;
     return { x0: Math.min(...s.map((r) => r[0])), y0: Math.min(...s.map((r) => r[1])), x1: Math.max(...s.map((r) => r[2])), y1: Math.max(...s.map((r) => r[3])) };
   }, [c]);
-  // kamera: sayfa tam genişlikte, dikeyde işaretli bloğu izler; yakınlaştırma açıkken satırları kesmeden en çok 1.35 kat
+  // kamera: dikeyde işaretli bloğu izler. Büyütmede blok sahneye sığıyorsa ortalanır, sığmıyorsa bloğun sol başı gösterilir
+  // (satır başı okunur); kullanıcı sürükleyerek yana/aşağı bakabilir, yeni blokta kamera yeniden kendisi izler.
+  useEffect(() => { setKaydir({ x: 0, y: 0 }); }, [c.bi, c.pi]);
   const kamera = useMemo(() => {
     if (!kutu) return { transform: 'translate(0,0) scale(1)' };
-    const olcek = yakin ? Math.max(1, Math.min(1.35, 0.96 / Math.max(0.2, kutu.x1 - kutu.x0 + 0.04))) : 1;
+    const olcek = olcekSeviye;
     const gx = 1 / olcek;
-    const tx = Math.min(Math.max((kutu.x0 + kutu.x1) / 2 - gx / 2, 0), 1 - gx);
+    const bw = kutu.x1 - kutu.x0;
+    const ox = bw + 0.04 <= gx ? (kutu.x0 + kutu.x1) / 2 - gx / 2 : kutu.x0 - 0.02;
+    const tx = Math.min(Math.max(ox + kaydir.x, 0), Math.max(0, 1 - gx));
     const pencere = Math.min(1, sahneOran / v.oran / olcek);
     const bh = kutu.y1 - kutu.y0;
     const ust = bh < pencere * 0.6 ? kutu.y0 - pencere * 0.3 : kutu.y0 - pencere * 0.06;
-    const ty = Math.min(Math.max(ust, 0), Math.max(0, 1 - pencere));
+    const ty = Math.min(Math.max(ust + kaydir.y, 0), Math.max(0, 1 - pencere));
     return { transform: `translate(${-tx * 100 * olcek}%, ${-ty * 100 * olcek}%) scale(${olcek})` };
-  }, [yakin, kutu, v.oran, sahneOran]);
+  }, [olcekSeviye, kutu, v.oran, sahneOran, kaydir]);
+  // sahnede sürükleme = kaydırma; kıpırdamadan dokunma = oynat/duraklat
+  const surukle = useRef<{ x: number; y: number; kx: number; ky: number; oynadi: boolean } | null>(null);
+  const sahneBas = (e: React.PointerEvent) => { surukle.current = { x: e.clientX, y: e.clientY, kx: kaydir.x, ky: kaydir.y, oynadi: false }; };
+  const sahneKay = (e: React.PointerEvent) => {
+    const s0 = surukle.current, el = sahne.current;
+    if (!s0 || !el) return;
+    const dx = e.clientX - s0.x, dy = e.clientY - s0.y;
+    if (!s0.oynadi && Math.hypot(dx, dy) < 8) return;
+    s0.oynadi = true;
+    const w = el.clientWidth * olcekSeviye; // sayfanın ekrandaki genişliği (px)
+    setKaydir({ x: s0.kx - dx / w, y: s0.ky - dy / (w * v.oran) });
+  };
+  const sahneBirak = () => { const s0 = surukle.current; surukle.current = null; if (s0 && !s0.oynadi) oynatDur(); };
 
   const pdfPanel = (
     <div className="ekpa-pdf">
       <div className="ekpa-pdf-bar">
         <span>Sayfa <b>{c.sayfa}</b>/{v.sayfaSayisi}</span>
-        <button type="button" className={yakin ? 'acik' : ''} onClick={() => setYakin((x) => !x)} aria-pressed={yakin} title="Anlatılan yere yaklaş"><ZoomIn aria-hidden /></button>
+        <button type="button" className={`ekpa-olcek${olcekSeviye > 1 ? ' acik' : ''}`} onClick={() => setOlcekSeviye((x) => OLCEKLER[(OLCEKLER.indexOf(x) + 1) % OLCEKLER.length] ?? 1)} title="PDF'i büyüt">
+          <ZoomIn aria-hidden /><span>{String(olcekSeviye).replace('.', ',')}×</span>
+        </button>
         {gorunum === 'pdf' && (
           <button type="button" className={altyazi ? 'acik' : ''} onClick={() => setAltyazi((x) => !x)} aria-pressed={altyazi} title="Alt yazı"><Captions aria-hidden /></button>
         )}
       </div>
-      <div className="ekpa-sahne" ref={sahne} onClick={oynatDur} role="button" tabIndex={-1} aria-label={calar ? 'Duraklat' : 'Oynat'}>
+      <div className="ekpa-sahne" ref={sahne} onPointerDown={sahneBas} onPointerMove={sahneKay} onPointerUp={sahneBirak} onPointerCancel={() => { surukle.current = null; }}
+        role="button" tabIndex={-1} aria-label={calar ? 'Duraklat' : 'Oynat'}>
         <div className="ekpa-kamera" style={kamera}>
           <div className="ekpa-sayfa-kap" style={{ aspectRatio: `1 / ${v.oran}` }}>
             <img key={c.sayfa} src={sayfaUrl(id, c.sayfa)} alt={`PDF sayfa ${c.sayfa}`} draggable={false} />
@@ -354,7 +400,7 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
 
   return (
     <div className={`ekpa ekpa-g-${gorunum} ekpa-${yon}${ters ? ' ekpa-ters' : ''}${tam ? ' ekpa-tam' : ''}`} ref={kap}>
-      <audio ref={au} src={src} preload="metadata" />
+      <audio ref={au} src={src} preload="none" />
       <div className="ekpa-ust">
         <div className="ekpa-gorunum" role="radiogroup" aria-label="Görünüm">
           {GORUNUMLER.map((g) => (

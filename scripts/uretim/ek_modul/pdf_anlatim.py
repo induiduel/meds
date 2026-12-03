@@ -118,11 +118,11 @@ def capalari_esle(bolumler, sayfalar):
 def gorseller(pdf: Path, hedef: Path, n: int):
     hedef.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
-        subprocess.run(["pdftoppm", "-png", "-scale-to-x", "1400", "-scale-to-y", "-1", str(pdf), f"{td}/s"], check=True)
+        subprocess.run(["pdftoppm", "-png", "-scale-to-x", "2000", "-scale-to-y", "-1", str(pdf), f"{td}/s"], check=True)
         from PIL import Image
         for f in sorted(Path(td).glob("s-*.png")):
             no = int(f.stem.split("-")[1])
-            Image.open(f).convert("RGB").save(hedef / f"s{no:02d}.webp", "WEBP", quality=82, method=6)
+            Image.open(f).convert("RGB").save(hedef / f"s{no:02d}.webp", "WEBP", quality=78, method=6)
     return sorted(hedef.glob("s*.webp"))
 
 
@@ -148,6 +148,8 @@ def hazirla(m: str) -> int:
         es = eski_ses.get(bid)
         if es and es.get("v") == o["v"]:  # ses zamanı metin değişmedikçe korunur
             o["ses"] = es["ses"]
+            if "bas" in es:  # bölümün tam.mp3 içindeki başlangıcı (yoksa takip ve bölüm atlama 0. saniyeye düşer)
+                o["bas"] = es["bas"]
             zl = iter(z for p in es["parcalar"] for z in (c.get("z") for c in p["cumleler"]))
             for p in o["parcalar"]:
                 for c in p["cumleler"]:
