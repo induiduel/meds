@@ -17,6 +17,7 @@ import { SpotCozucuIstatistikModal } from './stats/SpotCozucuIstatistikModal';
 import { cozucuyaGit, onemeGit } from './spotsYol';
 import { KurulBos, kurulKimlikten } from '../kurul/KurulSuzgec';
 import { KurulSecici, kurulIcerikVar, useSeciliKurul } from '../kurul/KurulSecici';
+import '../../styles/soru-cozucu.css';
 
 /** Seçili kurulun branşları (Kurul 1: önek yok; Kurul 2+: k2noroloji). Adreste kurul yoksa seçicinin vurguladığı
  * varsayılan kurul kullanılır: vurgu ile liste aynı kurulu gösterir (eski hata: Kurul 2 vurgulu, liste süzgeçsizdi). */

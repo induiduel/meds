@@ -1,9 +1,9 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1018,
-  "baslik": "Yalnız çıkmışlar ekranında kaldığın yerden devam",
+  "onem": 1019,
+  "baslik": "Soru çözücü ekranı telefon ve tablette düzeldi",
   "maddeler": [
-    "Yalnız çıkmışlar ekranının üstünde \"Kaldığın yerden devam\" kartı: çıkmışı yarım kalan en son konuyu, çözülen sayısıyla gösterir; dokununca ilk çözülmemiş çıkmıştan açılır."
+    "Soru çözücü: Karışık / Örnek sorular / Çıkmışlar seçicisi telefon ve tablette artık düzgün ve ekrana sığıyor."
   ],
   "eklenen": [],
   "degisen": [],
