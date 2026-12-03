@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import type { Brans } from '../brans';
 import { icerikGizli } from '../../../services/siteAyar';
+import CIKMIS_NO from 'virtual:cozucu-cikmis-no';
 
 /**
  * Sesli soru çözücü — veri ve ilerleme deposu (branş geneli: patoloji, enfeksiyon, üroloji).
@@ -158,4 +159,17 @@ export const ozet = (p: DersIlerleme | undefined, toplam: number) => {
   const d2 = s.filter((x) => x === 'd2').length;
   const y = s.filter((x) => x === 'y').length;
   return { d, d2, y, cozulen: s.length, toplam, tamam: s.length >= toplam && toplam > 0 };
+};
+
+/** Soru türü süzgeci: karisik = hepsi · ornek = çıkmış dışı (örnek + benzer) · cikmis = yalnız çıkmış */
+export type SoruTurSecim = 'karisik' | 'ornek' | 'cikmis';
+/** derste o türden soru sayısı (dizinden) */
+export const turSay = (d: { soru: number; cikmis?: number }, t: SoruTurSecim) => (t === 'cikmis' ? d.cikmis || 0 : t === 'ornek' ? d.soru - (d.cikmis || 0) : d.soru);
+/** Seçilen türe göre ilerleme özeti: hangi no'nun çıkmış olduğu derlemede üretilen dizinden (virtual:cozucu-cikmis-no) */
+export const turOzet = (p: DersIlerleme | undefined, brans: Brans, d: { kod: string; soru: number; cikmis?: number }, t: SoruTurSecim) => {
+  const toplam = turSay(d, t);
+  if (t === 'karisik' || !p) return ozet(p, toplam);
+  const c = new Set((CIKMIS_NO as Record<string, number[]>)[`${brans}/${d.kod}`] || []);
+  const s = Object.fromEntries(Object.entries(p.s).filter(([no]) => c.has(Number(no)) === (t === 'cikmis')));
+  return ozet({ ...p, s }, toplam);
 };

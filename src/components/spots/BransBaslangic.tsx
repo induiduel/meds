@@ -8,7 +8,7 @@ import { navigateTo } from '../../router';
 import { kanonik } from '../../siteHaritasi';
 import { Baslangic, type BaslangicSatir } from '../ui/Baslangic';
 import { BRANSLAR, bransTanim, type Brans } from './brans';
-import { cozucuDizinYukle, ozet, setAdi, useIlerleme, type CDizin } from './cozucu/cozucuVeri';
+import { cozucuDizinYukle, ozet, setAdi, turOzet, turSay, useIlerleme, type CDizin, type SoruTurSecim } from './cozucu/cozucuVeri';
 import { ONEM_SON_KEY, dizinYukle as onemDizinYukle, useOgrenilen, type Dizin } from './onem/onemVeri';
 import { useSpotCozucuStats } from '../../services/spotCozucuIstatistik';
 import { getAsistanSureGruplari, getCozucuSureGruplari } from './sure/spotsSureVeri';
@@ -43,12 +43,11 @@ const useDizinler = <T,>(yukle: (b: Brans) => Promise<T>) => {
 };
 
 /* ── Soru çözücü ─────────────────────────────────────────────────────── */
-type Tur = 'karisik' | 'ornek' | 'cikmis';
+type Tur = SoruTurSecim;
 const TURLER: { id: Tur; ad: string; ikon: typeof Shuffle }[] = [
   { id: 'karisik', ad: 'Karışık', ikon: Shuffle }, { id: 'ornek', ad: 'Örnek sorular', ikon: BookOpen }, { id: 'cikmis', ad: 'Çıkmışlar', ikon: History },
 ];
-/** derste o türden soru sayısı (örnek = çıkmış dışı: örnek + benzer) */
-const turSay = (d: { soru: number; cikmis?: number }, t: Tur) => (t === 'cikmis' ? d.cikmis || 0 : t === 'ornek' ? d.soru - (d.cikmis || 0) : d.soru);
+
 export const CozucuBaslangic: React.FC = () => {
   const dizinler = useDizinler<CDizin>(cozucuDizinYukle);
   const ilerleme = useIlerleme();
@@ -67,7 +66,7 @@ export const CozucuBaslangic: React.FC = () => {
       const turN = dz.dersler.reduce((n, d) => n + turSay(d, tur), 0);
       if (!turN) return [];
       let toplam = 0, cozulen = 0;
-      for (const d of dz.dersler) { const o = ozet(ilerleme[d.kod], d.soru); toplam += d.soru; cozulen += Math.min(d.soru, o.cozulen); }
+      for (const d of dz.dersler) { const o = turOzet(ilerleme[d.kod], b.id, d, tur); toplam += o.toplam; cozulen += Math.min(o.toplam, o.cozulen); }
       const konu = new Set(dz.dersler.map((d) => d.no)).size;
       return [{
         id: b.id,
@@ -85,9 +84,9 @@ export const CozucuBaslangic: React.FC = () => {
   const toplam = useMemo(() => {
     if (!dizinler) return null;
     let soru = 0;
-    for (const b of branslar) for (const d of dizinler[b.id]?.dersler || []) soru += d.soru;
+    for (const b of branslar) for (const d of dizinler[b.id]?.dersler || []) soru += turSay(d, tur);
     return soru;
-  }, [dizinler, branslar]);
+  }, [dizinler, branslar, tur]);
 
   const son = stats.lastCozucu;
   const sonDers = son ? dizinler?.[son.brans]?.dersler.find((d) => d.kod === son.kod) : undefined;
@@ -106,7 +105,7 @@ export const CozucuBaslangic: React.FC = () => {
         ikon={Headphones}
         baslik="Soru çözücü"
         aciklama="Soruyu sesli dinle, cevapla; her seçeneğin nedenini ders sunumundan öğren."
-        ozet={toplam !== null ? <><b>{satirlar?.length ?? 0}</b> ders · <b>{sayi(toplam)}</b> soru{stats.cozulenSoru > 0 && <> · <b>%{stats.dogrulukOrani}</b> doğru</>}</> : undefined}
+        ozet={toplam !== null ? <><b>{satirlar?.length ?? 0}</b> ders · <b>{sayi(toplam)}</b> {tur === 'cikmis' ? 'çıkmış ' : tur === 'ornek' ? 'örnek ' : ''}soru{stats.cozulenSoru > 0 && <> · <b>%{stats.dogrulukOrani}</b> doğru</>}</> : undefined}
         devam={devam}
         listeAd={`Kurul ${kurul} dersleri`}
         satirlar={satirlar}

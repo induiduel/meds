@@ -8,6 +8,7 @@ import { splitLearningDecks } from './scripts/altyapi/vite/splitLearningDecks.ts
 import { surumDosyasi } from './scripts/altyapi/vite/surumDosyasi.ts';
 import { cevrimdisiManifest } from './scripts/altyapi/vite/cevrimdisiManifest.ts';
 import { yonetimGirisi } from './scripts/altyapi/vite/yonetimGirisi.ts';
+import { cozucuTurNo } from './scripts/altyapi/vite/cozucuTurNo.ts';
 
 dotenv.config();
 
@@ -94,7 +95,7 @@ function v16LucideEklentisi(): Plugin {
 export default defineConfig(({ mode }) => {
   return {
     base: process.env.VITE_BASE || '/',
-    plugins: [v16LucideEklentisi(), splitLearningDecks(__dirname), surumDosyasi(__dirname), cevrimdisiManifest(__dirname), yonetimGirisi(), react(), tailwindcss()],
+    plugins: [v16LucideEklentisi(), splitLearningDecks(__dirname), surumDosyasi(__dirname), cevrimdisiManifest(__dirname), yonetimGirisi(), cozucuTurNo(__dirname), react(), tailwindcss()],
     resolve: {
       alias: [
         { find: '@', replacement: path.resolve(__dirname, '.') },

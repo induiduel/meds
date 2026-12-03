@@ -3,7 +3,7 @@ import { guvenliLazy } from '../../../utils/guvenliLazy';
 import React, { useEffect, useMemo, useState } from 'react';
 import { BookOpen, Check, Clock, Headphones, History, Play, RotateCcw, Shuffle } from 'lucide-react';
 import { kurulKimlikten } from '../../kurul/KurulSuzgec';
-import { cozucuDizinYukle, ilerlemeYaz, ozet, setAdi, useIlerleme, type CDizin } from './cozucuVeri';
+import { cozucuDizinYukle, ilerlemeYaz, ozet, setAdi, turOzet, turSay, useIlerleme, type CDizin, type SoruTurSecim } from './cozucuVeri';
 import { KonuDugmeleri, KonuSureEtiketi } from '../../takip/KonuTakip';
 import { bransTanim, type Brans } from '../brans';
 import { getCozucuSureGruplari, dk } from '../sure/spotsSureVeri';
@@ -31,10 +31,8 @@ const urlYaz = (p: Record<string, string | null>) => {
     history.replaceState(history.state, '', u.pathname + u.search + u.hash);
   } catch { /* yok */ }
 };
-type Tur = 'karisik' | 'ornek' | 'cikmis';
+type Tur = SoruTurSecim;
 const TURLER: { id: Tur; ad: string }[] = [{ id: 'karisik', ad: 'Karışık' }, { id: 'ornek', ad: 'Örnek sorular' }, { id: 'cikmis', ad: 'Çıkmışlar' }];
-/** derste o türden soru sayısı (örnek = çıkmış dışı: örnek + benzer) */
-const turSay = (d: { soru: number; cikmis?: number }, t: Tur) => (t === 'cikmis' ? d.cikmis || 0 : t === 'ornek' ? d.soru - (d.cikmis || 0) : d.soru);
 const katla = (s: string) => s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i');
 
 export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji' }) => {
@@ -67,9 +65,9 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
 
   const genel = useMemo(() => {
     const t = { d: 0, d2: 0, y: 0, toplam: 0 };
-    dizin?.dersler.forEach((d) => { const o = ozet(ilerleme[d.kod], d.soru); t.d += o.d; t.d2 += o.d2; t.y += o.y; t.toplam += d.soru; });
+    dizin?.dersler.forEach((d) => { const o = turOzet(ilerleme[d.kod], brans, d, tur); t.d += o.d; t.d2 += o.d2; t.y += o.y; t.toplam += o.toplam; });
     return t;
-  }, [dizin, ilerleme]);
+  }, [dizin, ilerleme, brans, tur]);
   const dersler = useMemo(() => {
     const q = katla(ara.trim());
     return (dizin?.dersler || []).filter((d) => turSay(d, tur) > 0 && (!q || katla(`${d.no} ${d.baslik}`).includes(q)));
@@ -153,14 +151,14 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
       <ul className="scs-liste is-satir">
         {dersler.map((d) => {
           const p = ilerleme[d.kod];
-          const o = ozet(p, d.soru);
+          const o = turOzet(p, brans, d, tur);
           const y = o.d2 + o.y;
-          const w = (n: number) => `${(n / d.soru) * 100}%`;
+          const w = (n: number) => `${(Math.min(n, o.toplam) / (o.toplam || 1)) * 100}%`;
           const devam = !o.tamam && o.cozulen > 0;
           return (
             <li key={d.kod} className={`scs-row${o.tamam ? ' is-tamam' : ''}`}>
               <button type="button" className="scs-row-b" onClick={() => ac(d.kod, turMod)}
-                aria-label={`${d.no}. ${d.baslik}${setAdi(d) ? `, ${setAdi(d)}` : ''}: ${o.tamam ? 'yeniden çöz' : devam ? `devam et, ${o.cozulen}/${d.soru}` : 'çözmeye başla'}`}>
+                aria-label={`${d.no}. ${d.baslik}${setAdi(d) ? `, ${setAdi(d)}` : ''}: ${o.tamam ? 'yeniden çöz' : devam ? `devam et, ${o.cozulen}/${o.toplam}` : 'çözmeye başla'}`}>
                 <span className="scs-no">{d.no}</span>
                 <span className="scs-ad">
                   <b>{d.baslik}</b>
