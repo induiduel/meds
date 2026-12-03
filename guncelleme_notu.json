@@ -1,11 +1,9 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1011,
-  "baslik": "Soru çözücüde soru türü seçici: karışık, örnek, çıkmış",
+  "onem": 1012,
+  "baslik": "Sesli ders: iPad ses sorunu için tanı kaydı",
   "maddeler": [
-    "Soru türü seçici: soru çözücünün giriş ekranında ve her dersin sayfasında Karışık / Örnek sorular / Çıkmışlar arasında tek dokunuşla geç; sayılar seçilen türe göre değişir.",
-    "Örnek sorular: bir derse dokununca yalnız örnek sorular (çıkmışlar hariç) sesli çözücüde açılır; Çıkmışlar seçiliyken yalnız çıkmışlar.",
-    "Çıkmışlar seçiliyken tüm derslerin çıkmışlarına konu konu giden bağlantı görünür."
+    "iPad'de ara/çıkmış soru sesinin neden çalmadığını bulmak için ses oynatıcısına geçici tanı kaydı eklendi (yalnız iPad/iPhone)."
   ],
   "eklenen": [],
   "degisen": [],

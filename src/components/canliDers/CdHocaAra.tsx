@@ -4,7 +4,7 @@
 // sayfa kapanınca ders bir sonraki slayttan sürer. Araç çubuğundaki ünlem (CdHocaAraDugme) tüm soruları ardışık oynatır.
 // Veri: src/data/k<N>hocaara_cozucu/{index,<kod>}.json (scripts/uretim/hoca_ara_soru/kur.py birlestir); aynı sorular ders dışında
 // /soru-cozucu?brans=k<N>hocaara ile çözülür. Ses tek oynatıcıdan sırayla çalınır; ders sesi çalarsa ara ses susar.
-import { getCustomApiUrl } from '../../services/api';
+import { getCustomApiUrl, safeJsonFetch } from '../../services/api';
 import React, { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronLeft, ChevronRight, CircleAlert, Pause, Play, X } from 'lucide-react';
@@ -98,6 +98,7 @@ function ac(veri: AraDers, liste: AraSoru[], hepsi: boolean, devam: number | nul
   const caliyordu = s.playing;
   if (caliyordu) cdDuraklat();
   ayarla({ veri, liste, i: 0, hepsi, caliyordu: caliyordu || devam != null, devam });
+  tani('soru-acildi', { n: liste.length, hepsi, dersCaliyordu: caliyordu });
 }
 
 /* ── tek ses oynatıcısı: her çalış öncekini keser; eski onended'ler jetonla düşer ──
@@ -110,6 +111,18 @@ const SESSIZ = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAA
 let ses: HTMLAudioElement | null = null;
 let jeton = 0;
 let acildi = false;
+/** Geçici tanı (H762 devamı, 2026-12-03): yalnız iOS/iPadOS'ta ara soru sesinin akışı sunucu günlüğüne yazılır
+ *  (/api/admin/console-logs, kaynak 'hoca-ara-ses'). Kök neden bulununca kaldırılacak. */
+const IOS = typeof navigator !== 'undefined' && (/iPad|iPhone|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1));
+function tani(olay: string, ek: Record<string, unknown> = {}) {
+  if (!IOS) return;
+  const el = ses;
+  const durum = el ? { paused: el.paused, rs: el.readyState, ns: el.networkState, err: el.error?.code, t: +el.currentTime.toFixed(2), vol: el.volume, muted: el.muted, rate: el.playbackRate } : null;
+  try {
+    void safeJsonFetch('/api/admin/console-logs', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ level: 'info', source: 'hoca-ara-ses', message: JSON.stringify({ olay, acildi, ...ek, durum, ua: navigator.userAgent.slice(0, 160) }) }) } as RequestInit);
+  } catch { /* tanı */ }
+}
 function sesOge(): HTMLAudioElement {
   if (!ses) { ses = new Audio(); ses.preload = 'auto'; ses.setAttribute('playsinline', ''); }
   return ses;
@@ -119,7 +132,7 @@ function kilidiAc() {
   const el = sesOge();
   if (el.src && !el.paused) { acildi = true; return; }
   el.src = SESSIZ;
-  el.play().then(() => { acildi = true; if (el.src === SESSIZ) el.pause(); }).catch(() => { /* sonraki dokunuşta yeniden */ });
+  el.play().then(() => { acildi = true; if (el.src === SESSIZ) el.pause(); tani('kilit-acildi'); }).catch((e) => { tani('kilit-red', { hata: e?.name, msj: String(e?.message || '').slice(0, 120) }); });
 }
 if (typeof window !== 'undefined') {
   const f = () => { kilidiAc(); if (acildi) ['pointerdown', 'touchend', 'keydown'].forEach((t) => window.removeEventListener(t, f, true)); };
@@ -161,12 +174,14 @@ function sesCal(url: string | null, okumaSn: number, onT: (t: number) => void, o
       };
       el.ontimeupdate = () => { if (benim()) onT(el.currentTime); };
       el.onended = () => { if (benim()) coz(true); };
-      el.onerror = hata;
+      el.onerror = () => { tani('yukleme-hata', { url: url.slice(-90), deneme }); hata(); };
+      el.onplaying = () => { if (benim()) tani('caliyor', { url: url.slice(-60), deneme }); el.onplaying = null; };
       el.src = deneme ? `${url}${url.includes('?') ? '&' : '?'}yd=${Date.now()}` : url;
       // Ders sesiyle aynı hız ve ton (2026-11-25); iOS src değişince hızı sıfırlar, bu yüzden src'den sonra uygulanır
       hizUygula(el);
       el.onloadedmetadata = () => hizUygula(el);
       el.play().catch((e) => {
+        tani('play-red', { hata: e?.name, msj: String(e?.message || '').slice(0, 120), url: url.slice(-60), benim: benim() });
         if (!benim()) return;
         if (e?.name === 'NotSupportedError') hata();
         // iPad: dokunuşsuz çalma engellendi → atlamak yerine bekle; oynat düğmesi aynı ögeyi sürdürür
