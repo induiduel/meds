@@ -49,7 +49,8 @@ const kapali = (brans: Brans, kod: string) => icerikGizli('cozucu', `${brans}_co
 export const cozucuVar = (brans: Brans = 'patoloji') => !!DOSYA[yol(brans, 'index')];
 /** Branş check-up'ı: dizindeki tüm derslerin soruları tek pakette (sesli liste › branş › Check-up) */
 export const TUM_KOD = '_tum';
-/** Bir konunun tüm setleri tek pakette (setlere bölünmüş konu: kod "e04-1", "e04-2" → KONU_ONEK + no) */
+/** Bir konunun tüm setleri tek pakette (setlere bölünmüş konu: kod "e04-1", "e04-2" → KONU_ONEK + "<branş>/<no>";
+ *  branş kodda: ilerleme deposu koda bağlı, konu numaraları branşlar arasında çakışır) */
 export const KONU_ONEK = '_konu:';
 const tumPaket = async (brans: Brans, konuNo?: string): Promise<CDers> => {
   const dz = await cozucuDizinYukle(brans);
@@ -71,7 +72,7 @@ const tumPaket = async (brans: Brans, konuNo?: string): Promise<CDers> => {
   });
   if (konuNo !== undefined) {
     const ilk = dersler.find(Boolean);
-    return { kod: `${KONU_ONEK}${konuNo}`, no: ilk?.no ?? 0, baslik: ilk?.baslik ?? '', sorular, klip, klipSes };
+    return { kod: `${KONU_ONEK}${brans}/${konuNo}`, no: ilk?.no ?? 0, baslik: ilk?.baslik ?? '', sorular, klip, klipSes };
   }
   return { kod: TUM_KOD, no: 0, baslik: 'Check-up · tüm konular', sorular, klip, klipSes };
 };
@@ -80,7 +81,7 @@ export const cozucuDersYukle = (kod: string, brans: Brans = 'patoloji'): Promise
   let p = bellek.get(a);
   if (!p) {
     if (kod === TUM_KOD || kod.startsWith(KONU_ONEK)) {
-      p = tumPaket(brans, kod === TUM_KOD ? undefined : kod.slice(KONU_ONEK.length));
+      p = tumPaket(brans, kod === TUM_KOD ? undefined : kod.slice(kod.lastIndexOf('/') + 1));
       p.catch(() => bellek.delete(a));
       bellek.set(a, p);
       return p;

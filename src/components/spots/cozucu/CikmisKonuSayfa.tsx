@@ -7,7 +7,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, History, Layers, Play } from 'lucide-react';
 import { guvenliLazy } from '../../../utils/guvenliLazy';
 import { BRANSLAR, type Brans } from '../brans';
-import { KONU_ONEK, TUM_KOD, cozucuDizinYukle, type CDizin } from './cozucuVeri';
+import { KONU_ONEK, TUM_KOD, cozucuDizinYukle, ozet, useIlerleme, type CDizin } from './cozucuVeri';
 import { cozucuyaGit } from '../spotsYol';
 import { BaslangicGeri } from '../../ui/Baslangic';
 import { KurulBos, kurulKimlikten } from '../../kurul/KurulSuzgec';
@@ -43,7 +43,7 @@ export const CikmisKonuSayfa: React.FC = () => {
         const k = String(d.no);
         const v = birlesik.get(k);
         if (v) { v.cikmis += d.cikmis || 0; v.ses = v.ses && d.ses; }
-        else birlesik.set(k, { kod: `${KONU_ONEK}${k}`, no: d.no, baslik: d.baslik, cikmis: d.cikmis || 0, ses: d.ses });
+        else birlesik.set(k, { kod: `${KONU_ONEK}${b.id}/${k}`, no: d.no, baslik: d.baslik, cikmis: d.cikmis || 0, ses: d.ses });
       }
       const konular = [...birlesik.values()];
       const toplam = konular.reduce((t, d) => t + (d.cikmis || 0), 0);
@@ -51,6 +51,7 @@ export const CikmisKonuSayfa: React.FC = () => {
     }).sort((x, y) => y.toplam - x.toplam);
   }, [dizinler, branslar]);
 
+  const ilerleme = useIlerleme();
   const genel = dersler?.reduce((t, d) => t + d.toplam, 0) ?? 0;
 
   return (
@@ -84,16 +85,16 @@ export const CikmisKonuSayfa: React.FC = () => {
                 </div>
                 {acik && (
                   <ul className="scs-liste is-satir ckz-konular">
-                    {konular.map((d) => (
-                      <li key={d.kod} className="scs-row">
+                    {konular.map((d) => { const o = ozet(ilerleme[d.kod], d.cikmis); return (
+                      <li key={d.kod} className={`scs-row${o.tamam ? ' is-tamam' : ''}`}>
                         <button type="button" className="scs-row-b" onClick={() => setCozucu({ brans: b.id, kod: d.kod })}
                           aria-label={`${d.no}. ${d.baslik}: ${d.cikmis} çıkmış soruyu çöz`}>
                           <span className="scs-no">{d.no}</span>
-                          <span className="scs-ad"><b>{d.baslik}</b><small>{d.cikmis} çıkmış soru{d.ses ? '' : ' · ses hazırlanıyor'}</small></span>
+                          <span className="scs-ad"><b>{d.baslik}</b><small>{o.cozulen ? `${Math.min(o.cozulen, d.cikmis)}/${d.cikmis} çıkmış çözüldü · ${o.d} ilk denemede doğru` : `${d.cikmis} çıkmış soru`}{d.ses ? '' : ' · ses hazırlanıyor'}</small></span>
                           <span className="scs-durum"><Play aria-hidden />Çöz</span>
                         </button>
                       </li>
-                    ))}
+                    ); })}
                   </ul>
                 )}
               </li>
