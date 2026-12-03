@@ -48,6 +48,20 @@ def statik_katalog():
     js = json.loads((KOK / 'src/data/deckPdfSources.json').read_text()).get('decks', {})
     for k, v in js.items():
         kat.setdefault(k, [{'available': True}] if v.get('files') else [])
+    # Blok özet / Son Prova desteleri (H770): sunucu lecturePdfLocator.ts::ozetPdf ile data/son_prova/pdf/<key>.pdf'ten açar.
+    # PDF git dışı (.gitignore): dagit.sh worktree'sinde yok, deploy-code.sh asıl kopyadan (_kok.MEDS) gönderir.
+    import subprocess
+    om = re.search(r"const OZET_DECK_RE = /(.+?)/;", ts)
+    ozet_re: str = om.group(1) if om else r'(?!)'
+    ortak = subprocess.run(['git', '-C', str(KOK), 'rev-parse', '--path-format=absolute', '--git-common-dir'],
+                           capture_output=True, text=True).stdout.strip()
+    kokler = [KOK] + ([pathlib.Path(ortak).parent] if ortak else [])
+    for f in sorted((KOK / 'data/sesli_anlatim/hizalama').glob('*.json')):
+        deck = json.loads(f.read_text()).get('deckId') or ''
+        m = re.match(ozet_re, deck)
+        if m and deck not in kat:
+            ps = [k / 'data/son_prova/pdf' / f'{m.group(1)}.pdf' for k in kokler]
+            kat[deck] = [{'available': any(p.is_file() and p.stat().st_size > 0 for p in ps)}]
     return kat
 
 katalog = statik_katalog() if a.statik else json.load(urllib.request.urlopen(f'{a.sunucu}/api/lecture-pdf/decks', timeout=30))['decks']

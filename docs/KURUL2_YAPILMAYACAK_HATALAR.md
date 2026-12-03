@@ -567,3 +567,4 @@
 - **H766** · PDF anlatım oynatıcısı: kayan panelde büyük padding (border-box) satırı aştı; dvh zoom'a bölünmedi; offsetTop kaydırması → hatalar/on_yuz_oynatici_ders.md
 - **H768** · Çerezli medya preload ile açılışta istenince kapı 500 → <audio> hata durumunda kalır; preload none + yeniden deneme; telefonda PDF 2× → hatalar/on_yuz_oynatici_ders.md
 - **H767** · Ek modül ses metninde gen/enzim adı rakamla yazılınca kapı düştü; gen adı okunuşuyla yazılır (LRRK2 → el er er ka iki) → hatalar/on_yuz_ses.md
+- **H770** · dagit.sh "PDF'i kayıtsız sesli ders" ile durdu (ilk Kurul 2 blok özeti): statik PDF kapısı sunucunun özet PDF yolunu (`ozetPdf`, `data/son_prova/pdf`) bilmiyordu → kapı OZET_DECK_RE'yi sunucudan okur, PDF'i worktree + asıl kopyada arar → hatalar/dagitim_sunucu.md

@@ -363,3 +363,9 @@
 - **Kök neden:** (1) `canli()` canlı API'ye panel anahtarı göndermiyordu; erişim kapısından (H647) beri anahtarsız istek reddediliyor (anonim istek bilerek 500 `INTERNAL_ERROR` döner — c2ea37ab kararı, kullanıcı 2026-11-26 "500 kalsın"; hata değil). (2) Kelime zamanı yerelde `--oracle` olmadan üretilmişti; `kelime_zaman.py --oracle` yerel dosyayı "güncel" sayınca `oracle_gonder()`'i hiç çağırmıyordu, canlı varyantta `kelimeZaman` boş kaldı.
 - **Çözüm:** `canli()` isteğine `_kok.panel_basligi()` eklendi; kelime zamanı `oracle_gonder()` ile gönderildi, iki ders 0 eksik.
 - **Kural:** Yeni derste kelime zamanı doğrudan `kelime_zaman.py --key <key> --oracle --gpu` ile üretilir (ya da `betik_tamamla.py <kod> --gpu`); canlı API'yi okuyan her betik `_kok.panel_basligi()` gönderir. Yayın öncesi `betik_tamamla.py <kod>` ✓ kelime_zaman şart.
+
+### H770 — İlk Kurul 2 blok özetinde dagit.sh PDF kapısında durdu (2026-12-03, k2-90-blok-ozet-psikiyatri)
+- **Belirti:** `dagit.sh` 74 çıkışıyla durdu: "deckId k2p-k2-90-blok-ozet-psikiyatri sunucuda açılabilir PDF yok". Oysa sunucu PDF'i açıyordu (`/api/lecture-pdf/deck/...` available: true).
+- **Kök neden:** `ders_pdf_kapisi.py --statik` kataloğu yalnız `SANAL_DESTELER` ve `deckPdfSources.json`'dan kuruyordu. Sunucunun üçüncü yolunu (`lecturePdfLocator.ts::ozetPdf`: `OZET_DECK_RE` → `data/son_prova/pdf/<key>.pdf`) bilmiyordu. Kurul 1 blok özetleri `k2-` önekinin dışında kaldığı için açık görünmemişti. Ayrıca PDF git dışı olduğu için dagit worktree'sinde bulunmaz.
+- **Çözüm:** Kapı `OZET_DECK_RE`'yi sunucu kaynağından okur. Eşleşen destede PDF'i hem `--kok` (worktree) altında hem `git --git-common-dir` ile bulunan asıl kopyada arar; boş ya da eksikse yine HATA verir (sınandı).
+- **Önleme:** Sunucuya yeni bir PDF çözüm yolu eklendiğinde statik kapıya da aynı kural eklenir; kapı sunucunun regex'ini kopyalamaz, kaynaktan okur.
