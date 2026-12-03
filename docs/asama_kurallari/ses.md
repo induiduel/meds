@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 41 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 42 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -147,4 +147,7 @@
 - H711 — Yeni ders yalnız Oracle'a eklenince yerel betikler dersi bulamıyor; cümle zamanı sırası (2026-11-27, k2-63) — betik denetler: `sesli_cek.sh`
 ### H712 — Ortak okunuş "mg/gün"ü "mg, gün", "mmol/L"yi "mmol/lee" diye çeviriyor (2026-11-27, k2-63 tespiti)
 - **Kural:** Bileşik birimler (mg/gün, mg/kg, mmol/L, mL/dk) `ses_metin` birim tablosuna tek okunuşla girer ("miligram bölü gün" ya da "günde … miligram"); eklenince `sinama_okunus.py`'ye örnek konur.
+
+### H767 · Ek modül ses metninde gen/enzim adı rakamla yazılınca EMA kapısı düştü (2026-12-03)
+- **Kural:** `ses` alanı ekran metninin kopyası değildir; her gen, enzim, varyant ve pozisyon adı okunuşuyla yazılır. Kapı düştüğünde gen adını sessizce silmek değil, okunuşunu yazmak gerekir.
 

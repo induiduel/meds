@@ -565,3 +565,4 @@
 - **H764** · Çözücü başlangıcı soru-cozucu.css'i import etmiyordu; mobil/tablette tür çubuğu stilsiz → hatalar/on_yuz_tasarim_tema.md
 - **H765** · K2'de elenen + hiç atanmamış çıkmışlar çözücüye girmiyordu; K2+ çıkmış elenmez, kaynak_notu ile çözülür → hatalar/soru_cozucu.md
 - **H766** · PDF anlatım oynatıcısı: kayan panelde büyük padding (border-box) satırı aştı; dvh zoom'a bölünmedi; offsetTop kaydırması → hatalar/on_yuz_oynatici_ders.md
+- **H767** · Ek modül ses metninde gen/enzim adı rakamla yazılınca kapı düştü; gen adı okunuşuyla yazılır (LRRK2 → el er er ka iki) → hatalar/on_yuz_ses.md
