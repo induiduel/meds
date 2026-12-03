@@ -1,4 +1,5 @@
 import { kayitHaritasi, okunanAralik } from './okunanKelime';
+import { kokAyir } from './soruKoku';
 import { IlerlemeSeridi } from './IlerlemeSeridi';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
@@ -952,7 +953,17 @@ export const SoruCozucu: React.FC<Props> = ({
                   : q.zorluk ? <><b>Örnek soru</b><span>{q.zorluk === 'zor' ? 'Zor' : q.zorluk === 'kolay' ? 'Kolay' : 'Orta'}</span></>
                   : <><b>Örnek soru</b><span>2026-27</span></>}
               </div>
-              <h2 className={okunan?.yer === 'kok' && caliyor ? 'is-aktif' : ''}>{q.soru}</h2>
+              <h2 className={`sc-kok${okunan?.yer === 'kok' && caliyor ? ' is-aktif' : ''}`}>{(() => {
+                const p = kokAyir(q.soru);
+                if (!p) return q.soru;
+                return <>
+                  {p.giris && <span className="sc-kok-giris">{p.giris} </span>}
+                  <span className="sc-onculler">
+                    {p.onculler.map((o) => <span key={o.no} className="sc-oncul"><b>{o.no}</b> <span>{o.metin}</span> </span>)}
+                  </span>
+                  {p.soru && <span className="sc-kok-soru">{p.soru}</span>}
+                </>;
+              })()}</h2>
               <div className="sc-siklar" role="group" aria-label="Seçenekler">
                 {HARFLER.map((h, n) => {
                   const dogruMu = cozuldu && h === q.dogru;

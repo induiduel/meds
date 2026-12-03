@@ -490,3 +490,10 @@
 .bsl15-ust .scs-tur, .bsl15-ust .scs-tur-link { flex: 1 1 100%; min-width: 0; box-sizing: border-box; }
 @media (max-width: 420px) { .scs-tur-b { gap: 4px; padding: 0 6px; font-size: 13px; } .scs-tur-b small { font-size: 10.5px; } }
 .scs-row-tur { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+/* soru kökü: giriş + öncüller (I., II., …) + soru cümlesi ayrı bloklar */
+.sc-kok > span { display: block; }
+.sc-kok-giris { margin-bottom: 8px; }
+.sc-onculler { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 10px; padding-left: 2px; }
+.sc-oncul { display: grid; grid-template-columns: 2.4em 1fr; align-items: baseline; font-weight: 500; }
+.sc-oncul > b { font-variant-numeric: tabular-nums; color: var(--color-accent); }
+.sc-kok-soru { font-weight: 700; }
