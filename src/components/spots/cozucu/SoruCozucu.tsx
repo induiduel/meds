@@ -74,6 +74,8 @@ interface Props {
   onClose: () => void;
   onDersDegis?: (kod: string) => void;
   mod?: 'yanlis' | 'cikmis' | 'ornek';
+  /** yanlis kipinde yalnız bu türün yanlışları (ornek = çıkmış dışı) */
+  yanlisTur?: 'ornek' | 'cikmis';
   ozelSorular?: CSoru[];
   ozelBaslik?: string;
   ozetAnlatim?: string;
@@ -139,6 +141,7 @@ const turkceSes = (): SpeechSynthesisVoice | null => {
 export const SoruCozucu: React.FC<Props> = ({
   kod: kod0,
   brans = 'patoloji',
+  yanlisTur,
   onClose,
   onDersDegis,
   mod,
@@ -279,7 +282,7 @@ export const SoruCozucu: React.FC<Props> = ({
       setSonuc(k?.s || {});
       const kalinan = k ? (k.q !== undefined ? d.sorular.findIndex((x) => x.no === k.q) : k.i) : -1;
       if (mod === 'yanlis' && k) {
-        const y = d.sorular.filter((x) => k.s[x.no] && k.s[x.no] !== 'd').map((x) => x.no);
+        const y = d.sorular.filter((x) => k.s[x.no] && k.s[x.no] !== 'd' && (!yanlisTur || (x.tur === 'cikmis') === (yanlisTur === 'cikmis'))).map((x) => x.no);
         if (y.length) { setListe(y); setTekrar(true); }
       } else if (mod === 'cikmis' || mod === 'ornek') {
         const c = d.sorular.filter((x) => (x.tur === 'cikmis') === (mod === 'cikmis')).map((x) => x.no);
@@ -288,7 +291,7 @@ export const SoruCozucu: React.FC<Props> = ({
       setDers(d);
     }).catch(() => canli && setHata(true));
     return () => { canli = false; };
-  }, [kod, mod, brans, ozelSorular, ozelBaslik]);
+  }, [kod, mod, brans, ozelSorular, ozelBaslik, yanlisTur]);
   // ilerleme: tam akışta konum + sonuçlar; tekrar modunda yalnız sonuçlar
   useEffect(() => {
     if (!ders || devamSor !== null) return;

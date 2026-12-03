@@ -172,7 +172,7 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
               </button>
               <div className="scs-row-ek">
                 {tur === 'karisik' && !!d.cikmis && <button type="button" onClick={() => ac(d.kod, 'cikmis')}><History aria-hidden />Yalnız çıkmışlar · {d.cikmis}</button>}
-                {y > 0 && <button type="button" onClick={() => ac(d.kod, 'yanlis')}><RotateCcw aria-hidden />Yanlışlarım · {y}</button>}
+                {y > 0 && <button type="button" onClick={() => ac(d.kod, 'yanlis')}><RotateCcw aria-hidden />{tur === 'cikmis' ? 'Çıkmış yanlışlarım' : tur === 'ornek' ? 'Örnek yanlışlarım' : 'Yanlışlarım'} · {y}</button>}
                 <span className="scs-row-takip">
                   <CihazdaIsaret paket={`cozucu:${brans}:${d.kod}`} />
                   <KonuSureEtiketi modul="cozucu" konu={`${brans}/${d.kod}`} />
@@ -216,7 +216,7 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
 
       {acik && (
         <React.Suspense fallback={null}>
-          <SoruCozucu key={`${brans}-${acik.kod}-${acik.mod || ''}`} brans={brans} kod={acik.kod} mod={acik.mod} onClose={kapat} onDersDegis={(k) => urlYaz({ ders: k, coz: '1' })} />
+          <SoruCozucu key={`${brans}-${acik.kod}-${acik.mod || ''}-${turMod || ''}`} brans={brans} kod={acik.kod} mod={acik.mod} yanlisTur={acik.mod === 'yanlis' ? turMod : undefined} onClose={kapat} onDersDegis={(k) => urlYaz({ ders: k, coz: '1' })} />
         </React.Suspense>
       )}
     </div>

@@ -1,10 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1013,
+  "onem": 1014,
   "baslik": "Sesli ders: iPad ses sorunu için tanı kaydı",
   "maddeler": [
     "iPad'de ara/çıkmış soru sesinin neden çalmadığını bulmak için ses oynatıcısına geçici tanı kaydı eklendi (yalnız iPad/iPhone).",
-    "İlerleme seçilen türe göre: Örnek sorular ya da Çıkmışlar seçiliyken çözüldü sayısı, yüzde ve ilerleme çubuğu yalnız o türden soruları sayar."
+    "İlerleme seçilen türe göre: Örnek sorular ya da Çıkmışlar seçiliyken çözüldü sayısı, yüzde ve ilerleme çubuğu yalnız o türden soruları sayar.",
+    "Yanlışlarım da seçilen türe göre: Çıkmışlar seçiliyken yalnız çıkmış yanlışların, Örnek sorular seçiliyken yalnız örnek yanlışların tekrar edilir."
   ],
   "eklenen": [],
   "degisen": [],
