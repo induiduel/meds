@@ -115,6 +115,8 @@ function CanliDersListe() {
     try { history.replaceState(history.state, '', location.pathname + location.search + h); } catch { /* yok */ }
   };
   const blok = useMemo(() => (kurul ? hamBlok.filter((d) => (d.kurul ?? kurulKimlikten(d.key)) === kurul) : hamBlok), [hamBlok, kurul]);
+  // Kurul 2 blok özetleri (Psikiyatri Blok Özet …) listenin üstünde kısayol kartı olarak da görünür
+  const blokK2 = useMemo(() => hamBlok.filter((d) => (d.kurul ?? kurulKimlikten(d.key)) === 2), [hamBlok]);
   const [sureAcik, setSureAcik] = useState(() => location.hash === '#sureler');
   const [gunlukModalKey, setGunlukModalKey] = useState<string | null>(null);
   const listeN = useCdListe((s) => s.keys.length);
@@ -360,6 +362,11 @@ function CanliDersListe() {
               {siradaki && <SiradakiKart d={siradaki} ilk={!son} />}
             </div>
           )}
+          {gorunum === 'tum' && (kurul === 2 || !kurul) && blokK2.length > 0 && (
+            <div className="cdl-kahraman" aria-label="Kurul 2 sınav hazırlık kısayolu">
+              {blokK2.map((d) => <BlokKisayol key={d.key} d={d} onTumu={() => setGorunum('blok')} />)}
+            </div>
+          )}
           {hata ? (
             <div className="cd-bos">
               <p>{hata}</p>
@@ -583,6 +590,23 @@ function SiradakiKart({ d, ilk }: { d: CdListeDers; ilk: boolean }) {
       <div className="cdl-kart-eylem">
         <button type="button" className="cd-btn" onClick={() => dersAc(d.key)}><BookOpen aria-hidden /> Dersi aç</button>
         {v && <OynatDugme d={d} v={v} />}
+      </div>
+    </section>
+  );
+}
+
+/** Kurul 2 blok özet kısayolu: sınav öncesi tek derste toplu tekrar (ör. Psikiyatri Blok Özet) */
+function BlokKisayol({ d, onTumu }: { d: CdListeDers; onTumu: () => void }) {
+  const v = cdTercihVaryant(d.varyantlar) || d.varsayilan;
+  return (
+    <section className="cdl-kart is-sira" aria-label={`Sınava hazırlık: ${d.baslik}`}>
+      <small className="cdl-kart-ust">Sınava hazırlık · Blok özet</small>
+      <b className="cdl-kart-ad">{d.baslik}</b>
+      <span className="cdl-kart-alt">Çıkmışlar, hoca vurguları ve bilinmesi gerekenler{v ? ` · ${fmtSure(v.sureSn)}` : ''}</span>
+      <div className="cdl-kart-eylem">
+        <button type="button" className="cd-btn" onClick={() => dersAc(d.key)}><BookOpen aria-hidden /> Dersi aç</button>
+        {v && <OynatDugme d={d} v={v} />}
+        <button type="button" className="cd-btn is-ince" onClick={onTumu}><Layers aria-hidden /> Tüm blok özetler</button>
       </div>
     </section>
   );
