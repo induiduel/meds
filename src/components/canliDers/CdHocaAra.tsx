@@ -100,9 +100,31 @@ function ac(veri: AraDers, liste: AraSoru[], hepsi: boolean, devam: number | nul
   ayarla({ veri, liste, i: 0, hepsi, caliyordu: caliyordu || devam != null, devam });
 }
 
-/* ── tek ses oynatıcısı: her çalış öncekini keser; eski onended'ler jetonla düşer ── */
+/* ── tek ses oynatıcısı: her çalış öncekini keser; eski onended'ler jetonla düşer ──
+ * iOS/iPadOS Safari (H-iPad 2026-12-03): bir <audio> ögesi ancak kullanıcı dokunuşu içinde play() edilmişse sonradan
+ * dokunuşsuz çalabilir. Ara soru slayt bitince (dokunuşsuz) açıldığı için her seferinde `new Audio()` kurmak iPad'de
+ * NotAllowedError veriyordu; hata "geç" sayılıp soru sessizce akıp kapanıyordu. Artık TEK öge kullanılır, ilk dokunuşta
+ * sessiz bir klip çalınarak kilidi açılır; yeniden denemede de aynı öge korunur. Yine de engellenirse soru beklemede
+ * kalır ve öğrenci oynat düğmesine dokununca sürer (onEngel). */
+const SESSIZ = 'data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
 let ses: HTMLAudioElement | null = null;
 let jeton = 0;
+let acildi = false;
+function sesOge(): HTMLAudioElement {
+  if (!ses) { ses = new Audio(); ses.preload = 'auto'; ses.setAttribute('playsinline', ''); }
+  return ses;
+}
+function kilidiAc() {
+  if (acildi) return;
+  const el = sesOge();
+  if (el.src && !el.paused) { acildi = true; return; }
+  el.src = SESSIZ;
+  el.play().then(() => { acildi = true; if (el.src === SESSIZ) el.pause(); }).catch(() => { /* sonraki dokunuşta yeniden */ });
+}
+if (typeof window !== 'undefined') {
+  const f = () => { kilidiAc(); if (acildi) ['pointerdown', 'touchend', 'keydown'].forEach((t) => window.removeEventListener(t, f, true)); };
+  ['pointerdown', 'touchend', 'keydown'].forEach((t) => window.addEventListener(t, f, true));
+}
 function hizUygula(el: HTMLAudioElement) {
   const r = cdDurum().rate || 1;
   const x = el as HTMLAudioElement & { mozPreservesPitch?: boolean; webkitPreservesPitch?: boolean };
@@ -110,8 +132,8 @@ function hizUygula(el: HTMLAudioElement) {
   el.defaultPlaybackRate = r;
   el.playbackRate = r;
 }
-function sesDur() { jeton++; if (ses) { ses.onended = null; ses.ontimeupdate = null; ses.pause(); } }
-function sesCal(url: string | null, okumaSn: number, onT: (t: number) => void): Promise<boolean> {
+function sesDur() { jeton++; if (ses) { ses.onended = null; ses.ontimeupdate = null; ses.onerror = null; ses.pause(); } }
+function sesCal(url: string | null, okumaSn: number, onT: (t: number) => void, onEngel?: () => void): Promise<boolean> {
   sesDur();
   const j = jeton;
   return new Promise((coz) => {
@@ -125,29 +147,31 @@ function sesCal(url: string | null, okumaSn: number, onT: (t: number) => void): 
       }, 100);
       return;
     }
-    // Yükleme hatasında ("Format error"/"no supported source", canlıda aralıklı; dosya ve sunucu yanıtı sağlam) klip
-    // YENİ bir ses ögesiyle, önbellek kıran ekle BİR kez yeniden yüklenir; ikinci hatada eskisi gibi geçilir.
-    // Aynı hata hem play() reddi hem error olayı olarak gelir ve eski ögenin olayı yeni adres atandıktan sonra düşebilir:
-    // her olay yalnız kendi ögesi hâlâ etkinse işlenir (yoksa tek hata iki kez sayılıp klip atlanıyordu). İzin reddi denenmez.
+    // Yükleme hatasında ("Format error"/"no supported source", canlıda aralıklı) klip önbellek kıran ekle BİR kez yeniden
+    // yüklenir; ikinci hatada geçilir. Aynı hata hem play() reddi hem error olayı olarak gelebilir: yalnız kendi denemesi
+    // hâlâ etkinse işlenir (yoksa tek hata iki kez sayılıp klip atlanıyordu).
     let deneme = 0;
+    const el = sesOge();
     const yukle = () => {
-      const el = deneme || !ses ? new Audio() : ses;
-      if (ses && el !== ses) { ses.onended = null; ses.ontimeupdate = null; ses.onerror = null; ses.pause(); ses.removeAttribute('src'); }
-      ses = el;
-      const benim = () => j === jeton && ses === el;
+      const d = deneme;
+      const benim = () => j === jeton && ses === el && d === deneme;
       const hata = () => {
         if (!benim()) return;
         if (deneme++ === 0) { console.warn('[hoca-ara] klip yüklenemedi, yeniden deneniyor:', url); yukle(); } else coz(true);
       };
-      // Ders sesiyle aynı hız ve ton (kullanıcı kararı 2026-11-25): sesli dersin hız seçimi ara soruya da uygulanır
-      hizUygula(el);
       el.ontimeupdate = () => { if (benim()) onT(el.currentTime); };
       el.onended = () => { if (benim()) coz(true); };
       el.onerror = hata;
       el.src = deneme ? `${url}${url.includes('?') ? '&' : '?'}yd=${Date.now()}` : url;
+      // Ders sesiyle aynı hız ve ton (2026-11-25); iOS src değişince hızı sıfırlar, bu yüzden src'den sonra uygulanır
+      hizUygula(el);
+      el.onloadedmetadata = () => hizUygula(el);
       el.play().catch((e) => {
         if (!benim()) return;
-        if (e?.name === 'NotSupportedError') hata(); else if (e?.name !== 'AbortError') coz(true);
+        if (e?.name === 'NotSupportedError') hata();
+        // iPad: dokunuşsuz çalma engellendi → atlamak yerine bekle; oynat düğmesi aynı ögeyi sürdürür
+        else if (e?.name === 'NotAllowedError') onEngel?.();
+        else if (e?.name !== 'AbortError') coz(true);
       });
     };
     yukle();
@@ -264,7 +288,7 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
     return sesCal(url, okumaSn(parcalar.map((x) => x.metin).join(' ')), (t) => {
       const n = konum(t);
       vurguYap(n ? n.p?.vurgu ?? null : parcalar[0]?.vurgu ?? null);
-    });
+    }, () => setDurdu(true));
   }, [klip]); // eslint-disable-line react-hooks/exhaustive-deps
 
   // okunan kelime (CSS Highlight API, .ha-sayfa ile kapsamlı): sesle her karede
@@ -299,7 +323,7 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
     const dur = () => id !== akis.current;
     setEvre('coz');
     if (yanlis) {
-      if (!(await sesCal(ortakUrl('yanlis'), 0.8, () => {})) || dur()) return;
+      if (!(await sesCal(ortakUrl('yanlis'), 0.8, () => {}, () => setDurdu(true))) || dur()) return;
       if (!(await cal(`s-${no}-${yanlis}`, [{ metin: q.siklar[yanlis], vurgu: yanlis, sel: `.ha-siklar > .ha-sik:nth-child(${HARFLER.indexOf(yanlis) + 1}) small` }])) || dur()) return;
     }
     if (!(await cal(dogruSecti ? `d-${no}` : `c-${no}`, [{ metin: q.cozum, vurgu: q.dogru }])) || dur()) return; // çözüm metni ekranda yazılı değil: kelime vurgusu yok
@@ -356,7 +380,7 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
   };
   const duraklat = () => {
     if (!ses) return;
-    if (durdu) { ses.play().catch(() => {}); setDurdu(false); } else { ses.pause(); setDurdu(true); }
+    if (durdu) { acildi = true; ses.play().catch(() => {}); setDurdu(false); } else { ses.pause(); setDurdu(true); }
   };
   const cozuldu = evre === 'coz' || evre === 'anlat' || evre === 'bitti';
   const sira = Math.min(a.i, liste.length - 1);

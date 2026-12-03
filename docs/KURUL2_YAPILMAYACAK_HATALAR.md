@@ -557,3 +557,4 @@
 - **H756** · Not ajanı: "**Kavram:**" PDF'te yıldızlı; kapı "yüzde hipoestezi" yanlış alarmı → hatalar/on_yuz_disa_aktarim.md
 - **H757** · İlaç atlası klinik vakaları: şık 2–3 cümle, kalıp dolgu yasak, yazardan ayrı denetçi, not hatası [DIŞ] ile düzeltilir → hatalar/soru_cozucu.md
 - **H758** · <audio> adresi göreli → medya çerezi gitmez, canlıda 500; ses adresine getCustomApiUrl() öneki şart → hatalar/soru_cozucu.md
+- **H762** · iPad dokunuşsuz new Audio() engellenir; tek öge + kilit açma → hatalar/on_yuz_ses.md
