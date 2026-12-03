@@ -6,7 +6,7 @@ import { navigateTo, pathFor } from '../../router';
 import { kanonik } from '../../siteHaritasi';
 import type { Brans } from './brans';
 
-type P = Partial<Record<'brans' | 'ders' | 'coz' | 'asistan' | 'm', string | null | undefined>>;
+type P = Partial<Record<'brans' | 'ders' | 'coz' | 'asistan' | 'm' | 'tur', string | null | undefined>>;
 
 const yap = (yol: string, p: P) => {
   const sp = new URLSearchParams();

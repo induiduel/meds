@@ -3,7 +3,7 @@
  * Branş satırına dokununca ?brans=<id> eklenir (geri tuşu buraya döner); "Kaldığın yerden devam" son çalışılan yere götürür.
  */
 import React, { useEffect, useMemo, useState } from 'react';
-import { BarChart3, Clock, Eraser, Headphones, HelpCircle, History, Lightbulb, Star } from 'lucide-react';
+import { BarChart3, BookOpen, Clock, Eraser, Headphones, HelpCircle, History, Lightbulb, Shuffle, Star } from 'lucide-react';
 import { navigateTo } from '../../router';
 import { kanonik } from '../../siteHaritasi';
 import { Baslangic, type BaslangicSatir } from '../ui/Baslangic';
@@ -43,6 +43,12 @@ const useDizinler = <T,>(yukle: (b: Brans) => Promise<T>) => {
 };
 
 /* ── Soru çözücü ─────────────────────────────────────────────────────── */
+type Tur = 'karisik' | 'ornek' | 'cikmis';
+const TURLER: { id: Tur; ad: string; ikon: typeof Shuffle }[] = [
+  { id: 'karisik', ad: 'Karışık', ikon: Shuffle }, { id: 'ornek', ad: 'Örnek sorular', ikon: BookOpen }, { id: 'cikmis', ad: 'Çıkmışlar', ikon: History },
+];
+/** derste o türden soru sayısı (örnek = çıkmış dışı: örnek + benzer) */
+const turSay = (d: { soru: number; cikmis?: number }, t: Tur) => (t === 'cikmis' ? d.cikmis || 0 : t === 'ornek' ? d.soru - (d.cikmis || 0) : d.soru);
 export const CozucuBaslangic: React.FC = () => {
   const dizinler = useDizinler<CDizin>(cozucuDizinYukle);
   const ilerleme = useIlerleme();
@@ -51,12 +57,15 @@ export const CozucuBaslangic: React.FC = () => {
   const [istatistik, setIstatistik] = useState(false);
   const kurul = useSeciliKurul();
   const branslar = useMemo(() => kurulBranslari(kurul), [kurul]);
+  const [tur, setTur] = useState<Tur>('karisik');
 
   const satirlar = useMemo<BaslangicSatir[] | null>(() => {
     if (!dizinler) return null;
     return sirala(branslar.flatMap((b) => {
       const dz = dizinler[b.id];
       if (!dz?.dersler.length) return [];
+      const turN = dz.dersler.reduce((n, d) => n + turSay(d, tur), 0);
+      if (!turN) return [];
       let toplam = 0, cozulen = 0;
       for (const d of dz.dersler) { const o = ozet(ilerleme[d.kod], d.soru); toplam += d.soru; cozulen += Math.min(d.soru, o.cozulen); }
       const konu = new Set(dz.dersler.map((d) => d.no)).size;
@@ -64,13 +73,14 @@ export const CozucuBaslangic: React.FC = () => {
         id: b.id,
         n: toplam,
         ad: sadeAd(b.tam),
-        alt: `${konu} konu · ${sayi(toplam)} soru${cozulen ? ` · ${sayi(cozulen)} çözüldü` : ''}`,
+        alt: `${konu} konu · ${tur === 'karisik' ? `${sayi(toplam)} soru` : `${sayi(turN)} ${tur === 'cikmis' ? 'çıkmış' : 'örnek'} soru`}${cozulen ? ` · ${sayi(cozulen)} çözüldü` : ''}`,
         pay: toplam ? cozulen / toplam : 0,
         durum: cozulen ? `%${yuzde(cozulen, toplam)}` : undefined,
-        onSec: () => cozucuyaGit({ brans: b.id }),
+        onSec: () => cozucuyaGit({ brans: b.id, tur: tur === 'karisik' ? null : tur }),
       }];
     }));
-  }, [dizinler, ilerleme, branslar]);
+  }, [dizinler, ilerleme, branslar, tur]);
+  const turToplam = (t: Tur) => branslar.reduce((n, b) => n + (dizinler?.[b.id]?.dersler || []).reduce((m, d) => m + turSay(d, t), 0), 0);
 
   const toplam = useMemo(() => {
     if (!dizinler) return null;
@@ -100,7 +110,28 @@ export const CozucuBaslangic: React.FC = () => {
         devam={devam}
         listeAd={`Kurul ${kurul} dersleri`}
         satirlar={satirlar}
-        ust={<KurulSecici secili={kurul} yol={(k) => `/sorular/soru-cozucu/kurul${k}`} icerik={(k) => kurulIcerikVar('soru_cozucu', k)} />}
+        ust={
+          <>
+            <KurulSecici secili={kurul} yol={(k) => `/sorular/soru-cozucu/kurul${k}`} icerik={(k) => kurulIcerikVar('soru_cozucu', k)} />
+            {dizinler && (
+              <div className="scs-tur" role="group" aria-label="Soru türü">
+                {TURLER.map((t) => {
+                  const n = turToplam(t.id);
+                  return (
+                    <button key={t.id} type="button" className={`scs-tur-b${tur === t.id ? ' is-secili' : ''}`} aria-pressed={tur === t.id} disabled={!n} onClick={() => setTur(t.id)}>
+                      <t.ikon aria-hidden /><span>{t.ad}</span><small>{sayi(n)}</small>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+            {tur === 'cikmis' && (
+              <button type="button" className="scs-tur-link" onClick={() => navigateTo(kanonik(`/soru-cozucu?kurul=${kurul}&cikmis=1`))}>
+                <History aria-hidden />Tüm derslerin çıkmışları, konu konu ve setlere bölünmeden
+              </button>
+            )}
+          </>
+        }
         bos={<KurulBos kurul={kurul} ne="soru çözücü dersi" />}
         alt={
           <>

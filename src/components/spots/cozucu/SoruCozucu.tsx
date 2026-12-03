@@ -66,13 +66,14 @@ import '../../../styles/soru-cozucu.css';
  * "Öğren" düğmesi (Ö tuşu) sorunun Öğren destesindeki karşılığını yan panelde/alt sayfada açar (OgrenYeri).
  */
 
-/** mod: yanlis = yalnız yanlış/yardımlı çözülenler · cikmis = yalnız çıkmış sorular (ikisinde de konum kaydedilmez) */
+/** mod: yanlis = yalnız yanlış/yardımlı çözülenler · cikmis = yalnız çıkmış sorular · ornek = çıkmış dışı (örnek + benzer)
+ *  sorular (üçünde de konum kaydedilmez) */
 interface Props {
   kod: string;
   brans?: Brans;
   onClose: () => void;
   onDersDegis?: (kod: string) => void;
-  mod?: 'yanlis' | 'cikmis';
+  mod?: 'yanlis' | 'cikmis' | 'ornek';
   ozelSorular?: CSoru[];
   ozelBaslik?: string;
   ozetAnlatim?: string;
@@ -280,8 +281,8 @@ export const SoruCozucu: React.FC<Props> = ({
       if (mod === 'yanlis' && k) {
         const y = d.sorular.filter((x) => k.s[x.no] && k.s[x.no] !== 'd').map((x) => x.no);
         if (y.length) { setListe(y); setTekrar(true); }
-      } else if (mod === 'cikmis') {
-        const c = d.sorular.filter((x) => x.tur === 'cikmis').map((x) => x.no);
+      } else if (mod === 'cikmis' || mod === 'ornek') {
+        const c = d.sorular.filter((x) => (x.tur === 'cikmis') === (mod === 'cikmis')).map((x) => x.no);
         if (c.length) { setListe(c); setTekrar(true); }
       } else if (k && kalinan > 0 && kalinan < d.sorular.length && Object.keys(k.s).length < d.sorular.length) setDevamSor(kalinan);
       setDers(d);
@@ -786,7 +787,7 @@ export const SoruCozucu: React.FC<Props> = ({
         <div className="sc-ders">
           <button type="button" className="sc-ders-b" onClick={() => !ozelSorular?.length && setDersMenu((v) => !v)} aria-expanded={ozelSorular?.length ? undefined : dersMenu} aria-haspopup={ozelSorular?.length ? undefined : 'listbox'}>
             <span className="sc-ders-no">{ders?.kod === '_tum' ? '✓' : (ders?.no ?? '…')}</span>
-            <span className="sc-ders-t"><small>{ozelSorular?.length ? 'Sınav Çalışması' : bt.ad} · {kaynak?.etiket || 'soru çözücü'}{ders && setAdi(ders) ? ` · ${setAdi(ders)}` : ''}{mod === 'cikmis' && tekrar ? ' · çıkmış sorular' : tekrar ? ' · yanlışların tekrarı' : ''}</small><b>{ders?.baslik ?? 'Yükleniyor…'}</b></span>
+            <span className="sc-ders-t"><small>{ozelSorular?.length ? 'Sınav Çalışması' : bt.ad} · {kaynak?.etiket || 'soru çözücü'}{ders && setAdi(ders) ? ` · ${setAdi(ders)}` : ''}{mod === 'cikmis' && tekrar ? ' · çıkmış sorular' : mod === 'ornek' && tekrar ? ' · örnek sorular' : tekrar ? ' · yanlışların tekrarı' : ''}</small><b>{ders?.baslik ?? 'Yükleniyor…'}</b></span>
             {!ozelSorular?.length && <ChevronDown aria-hidden />}
           </button>
           {dersMenu && dizin && !ozelSorular?.length && (
@@ -1049,7 +1050,7 @@ export const SoruCozucu: React.FC<Props> = ({
         {ders && devamSor === null && bitti && (
           <div className="sc-icerik">
             <section className="sc-kart sc-son">
-              <small className="sc-etiket">{mod === 'cikmis' && tekrar ? 'Çıkmış sorular bitti' : tekrar ? 'Yanlışların tekrarı bitti' : 'Ders bitti'}</small>
+              <small className="sc-etiket">{mod === 'cikmis' && tekrar ? 'Çıkmış sorular bitti' : mod === 'ornek' && tekrar ? 'Örnek sorular bitti' : tekrar ? 'Yanlışların tekrarı bitti' : 'Ders bitti'}</small>
               <h1>{ders.baslik}</h1>
               <div className="sc-skor">
                 <div className="is-d"><b>{say('d')}</b><span>ilk denemede doğru</span></div>

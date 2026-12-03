@@ -471,3 +471,20 @@
 @media (prefers-reduced-motion: reduce) { .ckz-ok { transition: none; } }
 .ckz-ders-ad .scs-cubuk { height: 4px; margin-top: 5px; max-width: 260px; }
 .ckz-tum-ek { padding: 0 12px 10px; margin-top: 0; }
+
+/* Soru türü seçici (Karışık / Örnek sorular / Çıkmışlar): branş sayfası ve başlangıç ekranı */
+.scs-tur { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--color-line); border-radius: 12px; background: var(--color-canvas); }
+.scs-tur-b { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 0; border-radius: 9px; background: none; color: inherit; font: 500 13.5px inherit; cursor: pointer; transition: background-color .15s, color .15s; }
+.scs-tur-b svg { width: 16px; height: 16px; flex: none; }
+.scs-tur-b span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.scs-tur-b small { font: 600 11.5px var(--font-mono, ui-monospace, monospace); opacity: .7; }
+.scs-tur-b:hover:not(:disabled) { color: var(--color-accent); }
+.scs-tur-b.is-secili { background: var(--color-white); color: var(--color-accent); box-shadow: 0 1px 2px color-mix(in srgb, var(--color-ink) 12%, transparent); }
+.scs-tur-b:focus-visible, .scs-tur-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+.scs-tur-b:disabled { opacity: .45; cursor: default; }
+.scs-tur-link { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; min-height: 36px; padding: 0 2px; border: 0; background: none; color: var(--color-accent); font: 500 13px inherit; cursor: pointer; text-align: left; }
+.scs-tur-link svg { width: 15px; height: 15px; flex: none; }
+.scs-tur-link:hover { text-decoration: underline; }
+@media (max-width: 420px) { .scs-tur-b svg { display: none; } }
+@media (prefers-reduced-motion: reduce) { .scs-tur-b { transition: none; } }
+.bsl15-ust .scs-tur, .bsl15-ust .scs-tur-link { flex: 1 1 100%; }

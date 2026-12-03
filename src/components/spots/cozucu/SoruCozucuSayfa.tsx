@@ -1,7 +1,8 @@
-import { icKonum, icUrl } from '../../../siteHaritasi';
+import { icKonum, icUrl, kanonik } from '../../../siteHaritasi';
 import { guvenliLazy } from '../../../utils/guvenliLazy';
 import React, { useEffect, useMemo, useState } from 'react';
-import { Check, Clock, Headphones, History, Play, RotateCcw } from 'lucide-react';
+import { BookOpen, Check, Clock, Headphones, History, Play, RotateCcw, Shuffle } from 'lucide-react';
+import { kurulKimlikten } from '../../kurul/KurulSuzgec';
 import { cozucuDizinYukle, ilerlemeYaz, ozet, setAdi, useIlerleme, type CDizin } from './cozucuVeri';
 import { KonuDugmeleri, KonuSureEtiketi } from '../../takip/KonuTakip';
 import { bransTanim, type Brans } from '../brans';
@@ -17,7 +18,8 @@ import CihazdaIsaret from '../../cevrimdisi/CihazdaIsaret';
 
 /**
  * Soru çözücü (/soru-cozucu?brans=…, başlangıç ekranında branş seçildikten sonra): ders/set listesi + ilerleme. Ders
- * seçilince tam ekran çözücü açılır (&ders=<kod>&coz=1; yanlışların tekrarı &coz=yanlis, çıkmışlar &coz=cikmis).
+ * seçilince tam ekran çözücü açılır (&ders=<kod>&coz=1; yanlışların tekrarı &coz=yanlis, çıkmışlar &coz=cikmis, örnekler &coz=ornek).
+ * Soru türü seçici (?tur=karisik|ornek|cikmis): listedeki sayıları ve derse dokununca açılan kipi belirler.
  */
 const SoruCozucu = guvenliLazy(() => import('./SoruCozucu'));
 
@@ -29,6 +31,10 @@ const urlYaz = (p: Record<string, string | null>) => {
     history.replaceState(history.state, '', u.pathname + u.search + u.hash);
   } catch { /* yok */ }
 };
+type Tur = 'karisik' | 'ornek' | 'cikmis';
+const TURLER: { id: Tur; ad: string }[] = [{ id: 'karisik', ad: 'Karışık' }, { id: 'ornek', ad: 'Örnek sorular' }, { id: 'cikmis', ad: 'Çıkmışlar' }];
+/** derste o türden soru sayısı (örnek = çıkmış dışı: örnek + benzer) */
+const turSay = (d: { soru: number; cikmis?: number }, t: Tur) => (t === 'cikmis' ? d.cikmis || 0 : t === 'ornek' ? d.soru - (d.cikmis || 0) : d.soru);
 const katla = (s: string) => s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i');
 
 export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji' }) => {
@@ -38,10 +44,12 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
   const [hata, setHata] = useState(false);
   const [ara, setAra] = useState('');
   const [sureAcik, setSureAcik] = useState(() => location.hash === '#sureler');
-  const [acik, setAcik] = useState<{ kod: string; mod?: 'yanlis' | 'cikmis' } | null>(() => {
+  const [acik, setAcik] = useState<{ kod: string; mod?: 'yanlis' | 'cikmis' | 'ornek' } | null>(() => {
     const k = urlOku('ders'); const c = urlOku('coz');
-    return k && c ? { kod: k, mod: c === 'yanlis' || c === 'cikmis' ? c : undefined } : null;
+    return k && c ? { kod: k, mod: c === 'yanlis' || c === 'cikmis' || c === 'ornek' ? c : undefined } : null;
   });
+  const [tur, setTurHam] = useState<Tur>(() => { const t = urlOku('tur'); return t === 'ornek' || t === 'cikmis' ? t : 'karisik'; });
+  const setTur = (t: Tur) => { setTurHam(t); urlYaz({ tur: t === 'karisik' ? null : t }); };
   const ilerleme = useIlerleme();
   const stats = useSpotCozucuStats();
   const cozucuSureGruplari = useMemo(() => getCozucuSureGruplari(), [ilerleme]);
@@ -54,7 +62,7 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
 
   useEffect(() => { setDizin(null); setHata(false); cozucuDizinYukle(brans).then(setDizin).catch(() => setHata(true)); }, [brans]);
 
-  const ac = (kod: string, mod?: 'yanlis' | 'cikmis') => { setAcik({ kod, mod }); urlYaz({ ders: kod, coz: mod || '1' }); };
+  const ac = (kod: string, mod?: 'yanlis' | 'cikmis' | 'ornek') => { setAcik({ kod, mod }); urlYaz({ ders: kod, coz: mod || '1' }); };
   const kapat = () => { setAcik(null); urlYaz({ coz: null }); };
 
   const genel = useMemo(() => {
@@ -64,8 +72,10 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
   }, [dizin, ilerleme]);
   const dersler = useMemo(() => {
     const q = katla(ara.trim());
-    return (dizin?.dersler || []).filter((d) => !q || katla(`${d.no} ${d.baslik}`).includes(q));
-  }, [dizin, ara]);
+    return (dizin?.dersler || []).filter((d) => turSay(d, tur) > 0 && (!q || katla(`${d.no} ${d.baslik}`).includes(q)));
+  }, [dizin, ara, tur]);
+  const turToplam = (t: Tur) => (dizin?.dersler || []).reduce((n, d) => n + turSay(d, t), 0);
+  const turMod = tur === 'karisik' ? undefined : tur;
 
   if (hata) return <p className="scs-bos">Soru çözücü yüklenemedi.</p>;
   if (!dizin) return <p className="scs-bos">Yükleniyor…</p>;
@@ -112,6 +122,23 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
         </button>
       )}
 
+      <div className="scs-tur" role="group" aria-label="Soru türü">
+        {TURLER.map((t) => {
+          const n = turToplam(t.id);
+          return (
+            <button key={t.id} type="button" className={`scs-tur-b${tur === t.id ? ' is-secili' : ''}`} aria-pressed={tur === t.id} disabled={!n} onClick={() => setTur(t.id)}>
+              {t.id === 'cikmis' ? <History aria-hidden /> : t.id === 'ornek' ? <BookOpen aria-hidden /> : <Shuffle aria-hidden />}
+              <span>{t.ad}</span><small>{n.toLocaleString('tr-TR')}</small>
+            </button>
+          );
+        })}
+      </div>
+      {tur === 'cikmis' && (
+        <button type="button" className="scs-tur-link" onClick={() => navigateTo(kanonik(`/soru-cozucu?cikmis=1&kurul=${kurulKimlikten(brans)}`))}>
+          <History aria-hidden />Tüm derslerin çıkmışları, konu konu ve setlere bölünmeden
+        </button>
+      )}
+
       <div className="scs-arac">
         <div className="scs-ara">
           <input type="search" value={ara} onChange={(e) => setAra(e.target.value)} placeholder={`Ders ara (ör. ${bt.araOrnek})`} aria-label="Ders ara" />
@@ -132,13 +159,13 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
           const devam = !o.tamam && o.cozulen > 0;
           return (
             <li key={d.kod} className={`scs-row${o.tamam ? ' is-tamam' : ''}`}>
-              <button type="button" className="scs-row-b" onClick={() => ac(d.kod)}
+              <button type="button" className="scs-row-b" onClick={() => ac(d.kod, turMod)}
                 aria-label={`${d.no}. ${d.baslik}${setAdi(d) ? `, ${setAdi(d)}` : ''}: ${o.tamam ? 'yeniden çöz' : devam ? `devam et, ${o.cozulen}/${d.soru}` : 'çözmeye başla'}`}>
                 <span className="scs-no">{d.no}</span>
                 <span className="scs-ad">
                   <b>{d.baslik}</b>
                   <small>
-                    {setAdi(d) ? `${setAdi(d)} · ` : ''}{d.soru} soru{d.sure ? ` · ~${dk(d.sure)} dk` : ''}
+                    {setAdi(d) ? `${setAdi(d)} · ` : ''}{tur === 'karisik' ? `${d.soru} soru` : `${turSay(d, tur)} ${tur === 'cikmis' ? 'çıkmış' : 'örnek'} soru`}{tur === 'karisik' && d.sure ? ` · ~${dk(d.sure)} dk` : ''}
                     {o.cozulen ? ` · ${o.d}/${o.cozulen} ilk denemede doğru` : ''}{d.ses ? '' : ' · ses hazırlanıyor'}
                   </small>
                   {o.cozulen > 0 && <span className="scs-cubuk" aria-hidden><i className="is-d" style={{ width: w(o.d) }} /><i className="is-d2" style={{ width: w(o.d2) }} /><i className="is-y" style={{ width: w(o.y) }} /></span>}
@@ -146,7 +173,7 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
                 <span className={`scs-durum${devam ? ' is-devam' : ''}`}>{o.tamam ? <><Check aria-hidden />Bitti</> : devam ? <>Devam</> : <><Play aria-hidden />Başla</>}</span>
               </button>
               <div className="scs-row-ek">
-                {!!d.cikmis && <button type="button" onClick={() => ac(d.kod, 'cikmis')}><History aria-hidden />Yalnız çıkmışlar · {d.cikmis}</button>}
+                {tur === 'karisik' && !!d.cikmis && <button type="button" onClick={() => ac(d.kod, 'cikmis')}><History aria-hidden />Yalnız çıkmışlar · {d.cikmis}</button>}
                 {y > 0 && <button type="button" onClick={() => ac(d.kod, 'yanlis')}><RotateCcw aria-hidden />Yanlışlarım · {y}</button>}
                 <span className="scs-row-takip">
                   <CihazdaIsaret paket={`cozucu:${brans}:${d.kod}`} />
