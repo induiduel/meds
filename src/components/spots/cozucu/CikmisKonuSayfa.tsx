@@ -115,6 +115,17 @@ export const CikmisKonuSayfa: React.FC = () => {
     return konular.length ? [{ ...x, konular }] : [];
   }), [dersler, q]);
   const genel = dersler?.reduce((t, d) => t + d.toplam, 0) ?? 0;
+  /** kaldığın yer: çıkmışı yarım kalan konulardan setleri en son yazılan (ilerleme 'at') */
+  const son = useMemo(() => {
+    let en: { b: Brans; dersAd: string; konu: NonNullable<typeof dersler>[number]['konular'][number]; o: Ozet; at: string } | null = null;
+    for (const { b, konular } of dersler || []) for (const konu of konular) {
+      const o = setOzet(ilerleme, b.id, konu.setler);
+      if (!o.cozulen || o.tamam) continue;
+      const at = konu.setler.reduce((m, x) => { const t = ilerleme[x.kod]?.at || ''; return t > m ? t : m; }, '');
+      if (!en || at > en.at) en = { b: b.id, dersAd: sadeAd(b.tam), konu, o, at };
+    }
+    return en;
+  }, [dersler, ilerleme]);
 
   return (
     <div className="scs ckz">
@@ -132,6 +143,14 @@ export const CikmisKonuSayfa: React.FC = () => {
         <div className="scs-ara ckz-ara">
           <input type="search" value={ara} onChange={(e) => setAra(e.target.value)} placeholder="Konu ara" aria-label="Konu ara" />
         </div>
+      )}
+
+      {son && !q && (
+        <button type="button" className="scs-devam" onClick={() => setCozucu({ brans: son.b, kod: son.konu.kod, mod: 'cikmis' })}>
+          <span className="scs-devam-ic" aria-hidden><Play /></span>
+          <span className="scs-devam-t"><small>Kaldığın yerden devam · {son.dersAd}</small><b>{son.konu.no}. {son.konu.baslik}</b></span>
+          <span className="scs-devam-n">{son.o.cozulen}/{son.o.toplam}</span>
+        </button>
       )}
 
       {!dersler ? <p className="scs-bos">Yükleniyor…</p> : !dersler.length ? <KurulBos kurul={kurul} ne="çıkmış sorulu ders" /> : !gorunen.length ? <p className="scs-bos">“{ara}” ile eşleşen konu yok.</p> : (
