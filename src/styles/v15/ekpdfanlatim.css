@@ -1,0 +1,74 @@
+/* Ek modül · PDF anlatımı (EkPdfAnlatim.tsx): video gibi sahne + işaretli satırlar + kelime kelime alt yazı */
+.ekpa { --ekpa-sahne: 62%; max-width: 980px; margin: 0 auto; padding: 0 0 32px; display: flex; flex-direction: column; gap: 10px; }
+.ekpa-ust { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--color-ink-2); }
+.ekpa-bolum { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ekpa-bolum b { color: var(--color-accent); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.ekpa-sayfa { flex: none; font-variant-numeric: tabular-nums; color: var(--color-ink-3); }
+
+.ekpa-sahne { position: relative; width: 100%; padding-top: var(--ekpa-sahne); overflow: hidden; border-radius: 12px;
+  background: var(--color-field); border: 1px solid var(--color-line); cursor: pointer; }
+.ekpa-kamera { position: absolute; inset: 0 0 auto 0; transform-origin: 0 0; transition: transform 900ms cubic-bezier(.4, 0, .2, 1); will-change: transform; }
+.ekpa-sayfa-kap { position: relative; width: 100%; background: #fff; }
+.ekpa-sayfa-kap img { display: block; width: 100%; height: 100%; user-select: none; animation: ekpa-belir 400ms ease; }
+.ekpa-blok { position: absolute; border-radius: 6px; background: color-mix(in srgb, var(--color-accent) 7%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-accent) 45%, transparent); transition: all 500ms ease; pointer-events: none; }
+.ekpa-satir { position: absolute; background: color-mix(in srgb, #ffd84d 38%, transparent); mix-blend-mode: multiply; border-radius: 2px;
+  pointer-events: none; animation: ekpa-satir 450ms ease both; transform-origin: left center; }
+.ekpa-buyuk-oynat { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--color-accent); color: var(--color-white); box-shadow: 0 6px 20px rgb(0 0 0 / .25); pointer-events: none; }
+.ekpa-buyuk-oynat svg { width: 28px; height: 28px; margin-left: 3px; }
+
+.ekpa-altyazi { margin: 0; min-height: 3.2em; padding: 10px 14px; border-radius: 10px; background: var(--color-canvas);
+  border: 1px solid var(--color-line-soft); font-size: 18px; line-height: 1.55; color: var(--color-ink-3); }
+.ekpa-altyazi span { transition: color 120ms; }
+.ekpa-altyazi .ok { color: var(--color-ink); }
+.ekpa-altyazi .su { color: var(--color-accent); font-weight: 600; }
+.ekpa-hata { margin: 0; color: var(--color-bad); font-size: 14px; }
+
+.ekpa-zaman-cubuk { position: relative; }
+.ekpa-zaman-cubuk input { width: 100%; margin: 0; appearance: none; height: 6px; border-radius: 3px; cursor: pointer;
+  background: linear-gradient(to right, var(--color-accent) var(--ekpa-dolu), var(--color-line) var(--ekpa-dolu)); }
+.ekpa-zaman-cubuk input::-webkit-slider-thumb { appearance: none; width: 16px; height: 16px; border-radius: 50%; background: var(--color-accent); border: 2px solid var(--color-white); }
+.ekpa-zaman-cubuk input::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--color-accent); border: 2px solid var(--color-white); }
+.ekpa-isaretler { position: absolute; inset: 0; pointer-events: none; }
+.ekpa-isaretler i { position: absolute; top: 0; width: 2px; height: 6px; background: var(--color-canvas); opacity: .9; }
+.ekpa-dugmeler { display: flex; align-items: center; gap: 4px; margin-top: 8px; flex-wrap: wrap; }
+.ekpa-dugmeler button, .ekpa-dugmeler select { height: 40px; min-width: 40px; display: inline-grid; place-items: center; border-radius: 8px;
+  border: 1px solid transparent; background: transparent; color: var(--color-ink); cursor: pointer; font: inherit; }
+.ekpa-dugmeler button:hover, .ekpa-dugmeler select:hover { background: var(--color-field); }
+.ekpa-dugmeler button.acik { color: var(--color-accent); background: var(--color-accent-soft); }
+.ekpa-dugmeler svg { width: 20px; height: 20px; }
+.ekpa-dugmeler .ekpa-ana { width: 48px; height: 48px; border-radius: 50%; background: var(--color-accent); color: var(--color-white); }
+.ekpa-dugmeler .ekpa-ana:hover { background: var(--color-accent); filter: brightness(1.08); }
+.ekpa-dugmeler select { padding: 0 6px; border-color: var(--color-line); font-size: 14px; }
+.ekpa-sure { font-size: 13px; color: var(--color-ink-2); font-variant-numeric: tabular-nums; margin-right: auto; min-width: 92px; }
+.ekpa-sag { display: inline-flex; gap: 4px; margin-left: auto; }
+
+.ekpa-dokum { list-style: none; margin: 0; padding: 6px; max-height: 46vh; overflow: auto; border: 1px solid var(--color-line); border-radius: 10px; }
+.ekpa-dokum-b { width: 100%; display: flex; gap: 6px; align-items: baseline; text-align: left; padding: 8px 10px; border: 0; border-radius: 8px;
+  background: transparent; color: var(--color-ink-2); cursor: pointer; font: inherit; font-size: 14px; }
+.ekpa-dokum-b small { margin-left: auto; color: var(--color-ink-3); font-variant-numeric: tabular-nums; }
+.ekpa-dokum-b.su { color: var(--color-accent); background: var(--color-accent-soft); font-weight: 600; }
+.ekpa-dokum p { margin: 4px 10px 10px; font-size: 15px; line-height: 1.6; color: var(--color-ink-3); }
+.ekpa-dokum p span { cursor: pointer; }
+.ekpa-dokum p .ok { color: var(--color-ink-2); }
+.ekpa-dokum p .su { color: var(--color-ink); background: var(--color-accent-soft); border-radius: 3px; }
+.ekpa-indir { align-self: flex-start; display: inline-flex; gap: 6px; align-items: center; font-size: 14px; color: var(--color-accent); }
+.ekpa-indir svg { width: 16px; height: 16px; }
+
+/* tam ekran: sahne ekranı doldurur */
+.ekpa-tam { max-width: none; height: 100vh; padding: 12px 16px; background: var(--color-canvas); overflow: auto; }
+.ekpa-tam .ekpa-sahne { padding-top: 0; flex: 1 1 auto; min-height: 50vh; }
+
+@media (max-width: 600px) {
+  .ekpa { --ekpa-sahne: 78%; gap: 8px; }
+  .ekpa-altyazi { font-size: 16px; }
+  .ekpa-sure { min-width: 0; width: 100%; }
+  .ekpa-dugmeler button { min-width: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ekpa-kamera, .ekpa-blok { transition: none; }
+  .ekpa-satir, .ekpa-sayfa-kap img { animation: none; }
+}
+@keyframes ekpa-satir { from { transform: scaleX(0); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+@keyframes ekpa-belir { from { opacity: .3; } to { opacity: 1; } }

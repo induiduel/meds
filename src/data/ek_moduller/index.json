@@ -116,6 +116,24 @@
           90
         ]
       }
+    },
+    {
+      "id": "genetik-tam-puan-sesli",
+      "kurul": 2,
+      "ad": "Tıbbi Genetik Tam Puan Notu · Sesli",
+      "tur": "Sesli PDF anlatımı",
+      "tip": "pdf-anlatim",
+      "aciklama": "Kurul 2 tıbbi genetik tam puan notu baştan sona EMA sesiyle anlatılır: PDF sayfası ekranda, anlatılan satırlar işaretli, alt yazı kelime kelime ilerler. Video gibi oynatılır, arka planda da çalar.",
+      "kapak": "kapak.webp",
+      "sinavSoru": 0,
+      "pdf": [
+        {
+          "id": "kaynak",
+          "ad": "Tam puan notu (PDF)",
+          "aciklama": "Anlatılan notun kendisi, 22 sayfa",
+          "dosya": "pdf/genetik-tam-puan-notu.pdf"
+        }
+      ]
     }
   ]
 }

@@ -16,6 +16,7 @@ import { EkPdfDers } from './EkPdfDers';
 import '../../../styles/v15/ekmodul.css';
 
 const IlacAtlasi = React.lazy(() => import('./ilac/IlacAtlasi'));
+const EkPdfAnlatim = React.lazy(() => import('./EkPdfAnlatim'));
 
 /**
  * v15 · Ek modüller (/dersler/ek-moduller/kurul<N>/<modül>/<bölüm>/<konu>; iç /ek-moduller/<modül>?kurul=&b=&konu=).
@@ -108,6 +109,13 @@ const Modul: React.FC<{ id: string; a: Adres }> = ({ id, a }) => {
     return (
       <React.Suspense fallback={<div className="ekm"><span className="v15-skel ekm-skel" aria-hidden /></div>}>
         <IlacAtlasi m={m} b={a.b} konu={a.konu} yol={atlasYol(kurul, id)} />
+      </React.Suspense>
+    );
+  }
+  if (m.ozet.tip === 'pdf-anlatim') {
+    return (
+      <React.Suspense fallback={<div className="ekm"><span className="v15-skel ekm-skel" aria-hidden /></div>}>
+        <EkPdfAnlatim m={m} geri={adres(kurul)} />
       </React.Suspense>
     );
   }
