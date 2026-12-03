@@ -81,6 +81,8 @@ const IskeletKart: React.FC<{ i: number }> = ({ i }) => (
 const SpotsV15 = guvenliLazy(() => import('../v15/SpotsV15'));
 const OnemListesi = guvenliLazy(() => import('./OnemListesi'));
 const SoruCozucuSayfa = guvenliLazy(() => import('./cozucu/SoruCozucuSayfa'));
+const CikmisKonuSayfa = guvenliLazy(() => import('./cozucu/CikmisKonuSayfa'));
+const cikmisModu = () => { try { return new URLSearchParams(icKonum().search).get('cikmis') === '1'; } catch { return false; } };
 type Gorunum = 'spot' | 'onem' | 'cozucu';
 const okuGorunum = (): Gorunum => {
   try { const g = new URLSearchParams(icKonum().search).get('gorunum'); return g === 'onem' || g === 'cozucu' ? g : 'spot'; } catch { return 'spot'; }
@@ -150,6 +152,7 @@ export const ExamSpotsView: React.FC<{ gorunum?: Gorunum }> = ({ gorunum: g = 's
 
   if (g !== 'spot') {
     const geri = () => (g === 'cozucu' ? cozucuyaGit() : onemeGit());
+    if (!brans && g === 'cozucu' && cikmisModu()) return <React.Suspense fallback={<p className="scs-bos">Yükleniyor…</p>}><CikmisKonuSayfa /></React.Suspense>;
     if (!brans) return g === 'cozucu' ? <CozucuBaslangic /> : <OnemBaslangic />;
     return (
       <>

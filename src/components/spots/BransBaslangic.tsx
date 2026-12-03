@@ -3,7 +3,9 @@
  * Branş satırına dokununca ?brans=<id> eklenir (geri tuşu buraya döner); "Kaldığın yerden devam" son çalışılan yere götürür.
  */
 import React, { useEffect, useMemo, useState } from 'react';
-import { BarChart3, Clock, Eraser, Headphones, HelpCircle, Lightbulb, Star } from 'lucide-react';
+import { BarChart3, Clock, Eraser, Headphones, HelpCircle, History, Lightbulb, Star } from 'lucide-react';
+import { navigateTo } from '../../router';
+import { kanonik } from '../../siteHaritasi';
 import { Baslangic, type BaslangicSatir } from '../ui/Baslangic';
 import { BRANSLAR, bransTanim, type Brans } from './brans';
 import { cozucuDizinYukle, ozet, setAdi, useIlerleme, type CDizin } from './cozucu/cozucuVeri';
@@ -110,6 +112,7 @@ export const CozucuBaslangic: React.FC = () => {
                 <li><Headphones aria-hidden /><span><b>Çözümü dinle:</b> tüm seçenekleri tek tek açıklar, doğru cevabı ve nedenini söyler.</span></li>
               </ul>
             </details>
+            <button type="button" className="bs-link" onClick={() => navigateTo(kanonik(`/soru-cozucu?kurul=${kurul}&cikmis=1`))}><History aria-hidden />Yalnız çıkmışlar</button>
             <button type="button" className="bs-link" onClick={() => setSure(true)}><Clock aria-hidden />Süreler</button>
             <button type="button" className="bs-link" onClick={() => setIstatistik(true)}><BarChart3 aria-hidden />İstatistikler</button>
           </>
