@@ -1,0 +1,715 @@
+{
+  "no": 4,
+  "baslik": "Nörodejeneratif Hastalıklar ve Genetiği",
+  "ozet": "Ortak katlanma mekanizması, Alzheimer genetiği ve evreleri, Parkinson'un LRRK2-Parkin ayrımı, ALS, Huntington, MS, prion, SCA ve SMA tipleri.",
+  "konular": [
+    {
+      "id": "4a",
+      "baslik": "Ortak mekanizma, Alzheimer ve Parkinson",
+      "ozet": "Protein yanlış katlanması, etkilenen doku ayrımı, Alzheimer genetiği ve biyobelirteçleri, Parkinson genleri ve Lewy cisimciği kuralı.",
+      "gorsel": "4a.svg",
+      "gorsel_alt": "Ortak mekanizma şeridi altında Alzheimer ve Parkinson karşılaştırması: etkilenen bölge, birikim, genler ve ayırt edici bulgu.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Nörodejenerasyon ve ortak mekanizma",
+          "ekran": "Nörodejeneratif hastalıklarda sinir hücreleri ilerleyici biçimde hasar görür ve ölür.\n\n- **Seyir:** tedavi edilemez ve zayıflatıcıdır; hareket ya da zihin sorunu yapar\n- **Oksidatif hasar:** makromoleküllerde artmış hasar, nöronlarda stres ve apoptoz\n- **CAG artışı:** glutamin birikir, protein yanlış katlanır ve toksik kaskad başlar\n- **İki halka:** yanlış katlanma ve yıkılamayıp birikme\n- **Grubun en sık üyeleri:** Alzheimer, Parkinson, ALS, Huntington, MS, prion, SCA ve SMA\n\n> [!IMPORTANT] Nörodejeneratif hastalıklarda ortak mekanizma protein yanlış katlanmasıdır; hastalıkları ayıran ise etkilenen doku tipidir.",
+          "ses": [
+            "Nörodejeneratif hastalıklarda sinir hücreleri ilerleyici biçimde hasar görür ve ölür.",
+            "Hastalıklar tedavi edilemez ve zayıflatıcıdır; hareket ya da zihin sorunu yapar.",
+            "Merkezi sinir sisteminin makromoleküllerinde oksidatif hasar artar.",
+            "Serbest radikaller kortikal nöronlarda strese ve apoptoza yol açar.",
+            "CAG tekrarı artınca glutamin birikir; protein yanlış katlanır, yanlış yerleşir ve toksik kaskad başlar.",
+            "İki halka vardır: yanlış katlanma ve yıkılamayıp birikme.",
+            "Hastalıkları birbirinden ayıran en önemli fark, etkilenen hücre ve doku tipinin farklı olmasıdır.",
+            "Bu grupta Alzheimer ve demanslar, Parkinson, ALS, Huntington, MS, prion hastalıkları, spinoserebellar ataksiler ve spinal müsküler atrofi sayılır."
+          ]
+        },
+        {
+          "baslik": "Alzheimer: patoloji ve genetik",
+          "ekran": "Alzheimer'da β-amiloid plakları hücre dışında, nörofibriler yumaklar hücre içinde birikir.\n\n- **Kesin tanı:** histopatolojik; nörofibriler yumak, β-amiloid plak ve hiperfosforile tau\n- **Erken başlangıçlı ailesel:** APP, PSEN1 ve PSEN2; gama sekretazın katalitik alt birimidir\n- **Geç başlangıçlı:** APOE ε4; heterozigotta üç kat, homozigotta on beş kat risk\n- **Dağılım:** yüzde beş erken ailesel, yüzde on beş ile yirmi beş geç ailesel, yüzde yetmiş beş sporadik\n- **BOS:** amiloid beta kırk iki azalır; total tau ve fosforile tau yükselir\n\n> [!IMPORTANT] Geç başlangıçlı Alzheimer risk belirteci sorulursa APOE ε4'tür; PSEN1 ve PSEN2 erken başlangıçlı ailesel gruptadır.",
+          "ses": [
+            "Alzheimer'da beta amiloid plakları hücre dışında birikir.",
+            "Nörofibriler yumaklar ise hücre içinde hiperfosforile tau proteininden oluşur.",
+            "Bu ikisi birlikte serebral nöronal işlev bozukluğuna ve hücre ölümüne yol açar.",
+            "Kesin tanı histopatolojiktir: yumak, plak ve hiperfosforile tau birikimi birlikte gösterilir.",
+            "Erken başlangıçlı ailesel form APP, PSEN bir ve PSEN iki genleriyle gider.",
+            "PSEN bir ve iki, gama sekretaz enziminin katalitik alt birimidir.",
+            "Geç başlangıçlı formda APOE e dört risk alelidir; heterozigotta risk üç kat, homozigotta on beş kat artar.",
+            "Beyin omurilik sıvısında amiloid beta kırk iki azalır; total tau ve fosforile tau yükselir."
+          ]
+        },
+        {
+          "baslik": "Parkinson hastalığı",
+          "ekran": "Parkinson hareket bozukluğu yapan, ilerleyici ve Alzheimer'dan sonra ikinci sıklıkta bir hastalıktır.\n\n- **Klinik:** bradikinezi, postüral instabilite, rijidite ve istirahat tremoru\n- **Patoloji:** substantia nigra dopaminerjik nöron kaybı ve Lewy cisimciği, alfa sinüklein\n- **Eşik:** belirti için nigral hücrelerin yüzde altmış ile sekseninin kaybı gerekir\n- **Otozomal dominant:** SNCA, LRRK2 ve VPS35\n- **Otozomal resesif:** Parkin, PINK1, DJ-1 ve ATP13A2\n\n> [!IMPORTANT] LRRK2 mutasyonlu hastalarda Lewy cisimciği vardır; Parkin homozigot mutasyonunda çoğunlukla yoktur ve hastalık juvenil başlar.",
+          "ses": [
+            "Parkinson temelde bir hareket bozukluğudur ve ilerleyicidir; Alzheimer'dan sonra ikinci sıklıkta görülen nörodejeneratif hastalıktır.",
+            "Tipik belirtiler bradikinezi, postüral instabilite, rijidite ve istirahat tremorudur.",
+            "Substantia nigra başta olmak üzere beyin sapındaki dopaminerjik nöronlar kaybolur.",
+            "Sağ kalan nöronlarda alfa sinükleinden oluşan Lewy cisimciği görülür.",
+            "Belirti ortaya çıkması için nigral hücrelerin yüzde altmış ile sekseninin kaybolması gerekir.",
+            "Olguların yüzde onu monogenik, yüzde doksanı sporadiktir.",
+            "Otozomal dominant grupta es en ce a, el er er ka iki ve ve pe es otuz beş yer alır.",
+            "Resesif grupta Parkin ve pink bir bulunur; devamında de ce bir ve a te pe on üç a iki vardır."
+          ]
+        },
+        {
+          "baslik": "Parkinson: LRRK2 ve Parkin tuzağı",
+          "ekran": "Parkinson genlerinde iki isim soru olur: LRRK2 ve Parkin.\n\n- **LRRK2:** otozomal dominant; dopaminerjik nöron kaybı ve gliyoz; çoğu hastada Lewy cisimciği vardır\n- **Parkin:** PARK2, otozomal resesif; juvenil Parkinson'un en sık nedeni, başlangıç yaklaşık yirmi bir yaş\n- **Parkin belirteci:** olguların büyük kısmında Lewy cisimciği bulunmaz\n- **Parkin işlevi:** nöronları sitotoksik etkilere karşı savunmasız bırakır\n- **Diğerleri:** PINK1 mitokondri bozukluğu, DJ-1 katlanma, ATP13A2 bazal gangliada demir\n\n> [!IMPORTANT] Kural şudur: LRRK2 Lewy var, Parkin Lewy yok; soru ters kurulursa da bu kural değişmez.",
+          "ses": [
+            "Parkinson genlerinde iki isim sıkça sorulur: el er er ka iki ve Parkin.",
+            "el er er ka iki otozomal dominant gruptadır; dopaminerjik nöron kaybı ve gliyoz yapar.",
+            "el er er ka iki mutasyonlu hastaların çoğunda Lewy cisimciği bulunur.",
+            "Parkin ise otozomal resesif gruptadır ve juvenil Parkinson'un en sık nedenidir.",
+            "Parkin mutasyonlu hastalarda başlangıç yaklaşık yirmi bir yaştır.",
+            "Bu hastaların büyük kısmında Lewy cisimciği bulunmaz; bu en önemli belirteçtir ve parkin işlev kaybı nöronları sitotoksik etkilere savunmasız bırakır.",
+            "pink bir erken Parkinson'da ikinci sıklıkta gelir ve mitokondri bozukluğu yapar.",
+            "de ce bir katlanmada, a te pe on üç a iki bazal gangliada demir birikiminde rol alır."
+          ]
+        },
+        {
+          "baslik": "Alzheimer-Parkinson ayrımı ve tuzaklar",
+          "ekran": "Alzheimer ve Parkinson'u birbirinden ayıran şey etkilenen bölge ve birikimdir.\n\n- **Alzheimer:** hipokampus ve neokorteks; β-amiloid plak ve tau yumağı\n- **Parkinson:** substantia nigra; alfa sinüklein ve Lewy cisimciği\n- **Tuzak 1:** Alzheimer'da Lewy cisimciği beklenmez\n- **Tuzak 2:** Alzheimer patogenezinde alfa sinüklein kanıtlanmamıştır\n- **Tuzak 3:** L-DOPA Parkinson belirtilerini azaltır ama ilerlemeyi durdurmaz\n\n> [!IMPORTANT] Alzheimer'da görülmeyen bulgu sorulursa substantia nigra dopamin azalması ve Lewy cisimciği elenir; ikisi de Parkinson'a aittir.",
+          "ses": [
+            "Alzheimer ve Parkinson'u ayıran temel özellik etkilenen bölge ve biriken proteindir.",
+            "Alzheimer'da hipokampus ve neokorteks yaygın olarak etkilenir; amiloid plak ve tau yumağı birikir.",
+            "Parkinson'da korteks korunur; hasar substantia nigra dopaminerjik nöronlarındadır.",
+            "Alzheimer'da Lewy cisimciği beklenmez, çünkü o Parkinson bulgusudur.",
+            "Alzheimer patogenezinde alfa sinükleinin rolü kanıtlanmamıştır.",
+            "Levodopa Parkinson belirtilerini azaltır ama hastalığın ilerlemesini durdurmaz.",
+            "Bu üç tuzağı ayırt etmek nörodejenerasyon sorularının yarısını çözer.",
+            "Yine de tek tek hastalık genlerini ve birikimlerini bilmek gerekir."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "L-V / P-Y",
+        "acilim": "LRRK2 Lewy var · Parkin Lewy yok",
+        "not": "Parkinson genlerinde Lewy cisimciği kuralını korur."
+      },
+      "yap": [
+        "Ortak mekanizmayı protein yanlış katlanması olarak bil",
+        "Alzheimer'da APOE e4'ü geç başlangıçla eşle",
+        "BOS'ta amiloid beta azalmasını hatırla",
+        "LRRK2 ve Parkin ayrımını Lewy cisimciği üzerinden kur",
+        "Parkinson'da hücre kaybı eşiğini yüzde altmış-seksen bil"
+      ],
+      "yapma": [
+        "PSEN1 ve PSEN2'yi geç başlangıç riski sayma",
+        "Alzheimer'a Lewy cisimciği yazma",
+        "Levodopanın ilerlemeyi durdurduğunu söyleme",
+        "Parkin mutasyonunda Lewy var deme",
+        "Alzheimer hasarını substantia nigrada gösterme"
+      ],
+      "spotlar": [
+        {
+          "metin": "Nörodejenerasyonun ortak mekanizması **protein yanlış katlanmasıdır**.",
+          "ses": "Nörodejenerasyonun ortak mekanizması protein yanlış katlanmasıdır."
+        },
+        {
+          "metin": "**Alzheimer**'da hücre dışı β-amiloid plak, hücre içi tau yumağı vardır.",
+          "ses": "Alzheimer'da hücre dışında beta amiloid plak, hücre içinde tau yumağı vardır."
+        },
+        {
+          "metin": "Geç başlangıçlı Alzheimer risk aleli **APOE ε4**'tür.",
+          "ses": "Geç başlangıçlı Alzheimer risk aleli APOE e dörttür."
+        },
+        {
+          "metin": "BOS'ta **amiloid beta kırk iki azalır**, tau yükselir.",
+          "ses": "Beyin omurilik sıvısında amiloid beta kırk iki azalır ve tau yükselir."
+        },
+        {
+          "metin": "**LRRK2** otozomal dominant ve Lewy var; **Parkin** resesif ve Lewy yok.",
+          "ses": "el er er ka iki otozomal dominanttır ve Lewy vardır; Parkin resesiftir ve Lewy yoktur."
+        },
+        {
+          "metin": "**Parkin** juvenil Parkinson'un en sık nedenidir.",
+          "ses": "Parkin juvenil Parkinson'un en sık nedenidir."
+        },
+        {
+          "metin": "**L-DOPA** belirtiyi azaltır, ilerlemeyi durdurmaz.",
+          "ses": "Levodopa belirtiyi azaltır ama ilerlemeyi durdurmaz."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Gen ve hastalık eşleştirme",
+          "ciftler": [
+            {
+              "sol": "APP",
+              "sag": "Erken Alzheimer"
+            },
+            {
+              "sol": "APOE e4",
+              "sag": "Geç Alzheimer"
+            },
+            {
+              "sol": "LRRK2",
+              "sag": "Lewy var"
+            },
+            {
+              "sol": "Parkin",
+              "sag": "Juvenil Parkinson"
+            },
+            {
+              "sol": "SNCA",
+              "sag": "Alfa sinüklein"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "PSEN1 ve PSEN2 erken başlangıçlı ailesel Alzheimer genleridir.",
+              "dogru": true,
+              "aciklama": "Gama sekretazın katalitik alt birimini kodlarlar."
+            },
+            {
+              "metin": "Alzheimer'da substantia nigra dopamin kaybı tipik bulgudur.",
+              "dogru": false,
+              "aciklama": "Bu bulgu Parkinson'a özgüdür."
+            },
+            {
+              "metin": "Parkin mutasyonlu olguların çoğunda Lewy cisimciği bulunmaz.",
+              "dogru": true,
+              "aciklama": "Parkin için ayırt edici belirteç budur."
+            },
+            {
+              "metin": "LRRK2 mutasyonu otozomal resesif geçer.",
+              "dogru": false,
+              "aciklama": "LRRK2 otozomal dominant gruptadır; Parkin resesiftir."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Alzheimer, Parkinson, ALS ve Huntington hastalıklarının ortak mekanizması hangisidir?",
+          "secenekler": {
+            "A": "Protein katlanma bozuklukları",
+            "B": "Otoimmün demiyelinizasyon",
+            "C": "İyon kanalı blokajı",
+            "D": "Enfeksiyöz ajan",
+            "E": "Mitokondriyal DNA delesyonu"
+          },
+          "dogru": "A",
+          "cozum": "Bu hastalıklarda proteinler yanlış katlanır ve yıkılamayınca birikir; toksik kaskad nöron ölümüne yol açar.",
+          "siklar": {
+            "A": "Protein katlanma bozuklukları bu dört hastalığın ortak nedenidir; toksik birikim nöron ölümüne götürür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Otoimmün demiyelinizasyon multipl sklerozun özelliğidir; bu dörtlünün ortak mekanizması değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "İyon kanalı blokajı epilepsi ve zehirlenmelerle ilişkilidir; nörodejenerasyonun temeli değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Enfeksiyöz ajan prion hastalığında görülür ama listedeki dört hastanın ortak nedeni değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Mitokondriyal delesyon bazı hastalıklarda görülür; ortak mekanizma olarak kabul edilmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap protein katlanma bozuklukları. Bu hastalıklarda protein yanlış katlanır ve birikir; birikim nöronları zehirler. MS'te otoimmün demiyelinizasyon, prion hastalığında ise ayrı bir bulaşıcı protein vardır."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Geç başlangıçlı Alzheimer hastalığında bilinen risk aleli hangisidir?",
+          "secenekler": {
+            "A": "PSEN1 tablosu",
+            "B": "PSEN2",
+            "C": "APP",
+            "D": "APOE e4",
+            "E": "HTT"
+          },
+          "dogru": "D",
+          "cozum": "Geç başlangıçlı Alzheimer'da APOE e4 risk alelidir; heterozigotta risk üç kat, homozigotta on beş kat artar. PSEN1 ve PSEN2 erken başlangıçlı gruptadır.",
+          "siklar": {
+            "A": "PSEN bir erken başlangıçlı ailesel Alzheimer genidir; geç başlangıç riski değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "PSEN iki de erken başlangıçlı ailesel grupta yer alır, geç başlangıçta değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "APP erken başlangıçlı ailesel formda görülür; geç başlangıç belirteci değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "APOE e dört geç başlangıçlı Alzheimer'ın bilinen risk alelidir ve dozla riski artırır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "HTT Huntington genidir; Alzheimer riskiyle ilişkisi yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap APOE e dört. Geç başlangıçlı Alzheimer'da bu alel riski artırır; iki kopya varsa risk daha da yükselir. PSEN bir ve iki ile APP erken başlangıçlı ailesel formun genleridir."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Alzheimer hastalığında beyin omurilik sıvısında beklenen değişiklik hangisidir?",
+          "secenekler": {
+            "A": "Amiloid beta kırk iki artar, tau azalır",
+            "B": "İkisi de değişmez",
+            "C": "Yalnız amiloid beta artar",
+            "D": "Yalnız tau azalır",
+            "E": "Amiloid beta kırk iki azalır, tau artar"
+          },
+          "dogru": "E",
+          "cozum": "Alzheimer'da beyin omurilik sıvısında amiloid beta kırk iki azalır; total tau ve fosforile tau yükselir, bu üçlü biyobelirteç olarak kullanılır.",
+          "siklar": {
+            "A": "Amiloid beta kırk ikinin artması ve taunun azalması Alzheimer'da beklenen yönün tersidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "İki belirteç de değişir; değişmezlik ifadesi hastalıkla uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Yalnız amiloid beta artışı tarif edilmez; hastalıkta amiloid beta kırk iki düşer. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Yalnız tau azalması beklenmez; Alzheimer'da tau yükselir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Amiloid beta kırk iki azalırken total ve fosforile tau yükselir; bu üçlü tanıya yardım eder."
+          },
+          "ses_cozum": "Doğru cevap amiloid beta kırk ikinin azalması ve taunun artması. Bu üçlü değişiklik Alzheimer'ın biyobelirtecidir ve tanıya yardım eder. Ters yön ve değişmezlik ifadeleri hastalıkla uyuşmaz."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Yirmi bir yaşında başlayan parkinsonizm, ailede akrabalık ve otozomal resesif geçiş öyküsü var; biyopside Lewy cisimciği saptanmıyor. En olası gen hangisidir?",
+          "secenekler": {
+            "A": "LRRK2",
+            "B": "SNCA",
+            "C": "Parkin",
+            "D": "VPS35",
+            "E": "APP"
+          },
+          "dogru": "C",
+          "cozum": "Parkin homozigot mutasyonları juvenil Parkinson'un en sık nedenidir; başlangıç yaklaşık yirmi bir yaştır ve olguların çoğunda Lewy cisimciği bulunmaz.",
+          "siklar": {
+            "A": "LRRK2 otozomal dominanttır ve çoğu hastada Lewy cisimciği vardır; bu olguyla uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "SNCA da dominant gruptadır ve Lewy cisimciği yapar; resesif juvenil tablo değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Parkin resesif geçer, juvenil başlangıç yapar ve çoğunda Lewy cisimciği yoktur; olguya uyar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "VPS35 dominant grupta yer alır; juvenil resesif tablo ve Lewy yokluğu onun özelliği değildir.",
+            "E": "APP Alzheimer genidir; parkinsonizm ve Lewy yokluğu ile ilişkisi yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Parkin. Resesif geçiş, yirmi bir yaşında başlangıç ve Lewy cisimciğinin bulunmaması Parkin mutasyonunun klasik tablosudur. el er er ka iki ve es en ce a dominanttır ve Lewy cisimciği yapar."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Kırk yaşında istirahat tremoru, bradikinezi ve rijidite saptanan hastada hangi patolojik bulgu beklenir?",
+          "secenekler": {
+            "A": "Hipokampusta tau yumağı",
+            "B": "Substantia nigrada dopamin kaybı",
+            "C": "Beyaz cevherde demiyelinizasyon",
+            "D": "Motor nöronda TDP-43 birikimi",
+            "E": "Kaudat çekirdekte atrofi"
+          },
+          "dogru": "B",
+          "cozum": "İstirahat tremoru, bradikinezi ve rijidite Parkinson hastalığının bulgularıdır; patolojide substantia nigrada dopaminerjik nöron kaybı ve Lewy cisimciği görülür.",
+          "siklar": {
+            "A": "Hipokampusta tau yumağı Alzheimer hastalığının bulgusudur; bu hareket tablosuna uymaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Substantia nigrada dopaminerjik nöron kaybı Parkinson'da beklenen patolojik bulgudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Beyaz cevherde demiyelinizasyon multipl sklerozun özelliğidir; tremor ve rijidite yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Motor nöronda TDP kırk üç birikimi ALS ile ilişkilidir; bu parkinsonizm tablosu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Kaudat atrofisi Huntington hastalığında görülür; istirahat tremoru beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap substantia nigrada dopaminerjik nöron kaybı. İstirahat tremoru, bradikinezi ve rijidite Parkinson tablosudur ve bu bölgeyi etkiler. Kaudat atrofisi Huntington'a, demiyelinizasyon ise multipl skleroz ile ilişkilidir."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Alzheimer hastalığında etkilenen başlıca bölgeler hangileridir?",
+          "secenekler": {
+            "A": "Substantia nigra ve beyin sapı",
+            "B": "Hipokampus ve neokorteks",
+            "C": "Bazal gangliyon ve kaudat",
+            "D": "Omurilik ön boynuz",
+            "E": "Serebellum ve omurilik"
+          },
+          "dogru": "B",
+          "cozum": "Alzheimer'da yaygın hasar hipokampus ve neokortekste yoğunlaşır; Parkinson'da ise korteks korunur ve hasar substantia nigradadır.",
+          "siklar": {
+            "A": "Substantia nigra ve beyin sapı Parkinson hastalığının etkilenen bölgeleridir, Alzheimer'ın değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Alzheimer'da hipokampus ve neokorteks yaygın olarak etkilenir; bellek kaybı bu dağılımla açıklanır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Bazal gangliyon ve kaudat Huntington hastalığında öne çıkar; Alzheimer'ın ana bölgesi değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Omurilik ön boynuz tutulumu spinal müsküler atrofi ve ALS'te görülür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Serebellum ve omurilik tutulumu ataksi tablolarında öne çıkar, Alzheimer'da değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap hipokampus ve neokorteks. Alzheimer'da bellek devreleri bu bölgelerde yaygın hasar görür. Substantia nigra Parkinson'a, kaudat Huntington'a, ön boynuz ise SMA ve ALS'e aittir."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Alzheimer patogenezinde rolü kanıtlanmamış protein hangisidir?",
+          "secenekler": {
+            "A": "Amiloid beta",
+            "B": "Hiperfosforile tau",
+            "C": "Alfa sinüklein",
+            "D": "Presenilin 1",
+            "E": "Presenilin 2"
+          },
+          "dogru": "C",
+          "cozum": "Alfa sinüklein Parkinson hastalığının ve Lewy cisimciklerinin proteinidir; Alzheimer patogenezinde rolü kanıtlanmamıştır.",
+          "siklar": {
+            "A": "Amiloid beta Alzheimer'da plakların temel bileşenidir ve patogenezde rol alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Hiperfosforile tau Alzheimer'da yumakları oluşturur ve hastalık sürecinde yer alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Alfa sinüklein Parkinson ve Lewy cisimciği ile ilişkilidir; Alzheimer patogenezinde rolü kanıtlanmamıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Presenilin bir erken başlangıçlı ailesel Alzheimer genidir ve gama sekretazda görev alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Presenilin iki de erken başlangıçlı ailesel grupta yer alır ve patogenezde rol oynar. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap alfa sinüklein. Bu protein Parkinson ve Lewy cisimciğiyle ilişkilidir; Alzheimer patogenezinde rolü kanıtlanmamıştır. Amiloid beta, tau ve presenilinler ise Alzheimer sürecinde yer alır."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Alzheimer hastalığında kesin tanı için histopatolojik olarak gösterilmesi gereken üçlü hangisidir?",
+          "secenekler": {
+            "A": "Nörofibriler yumak, β-amiloid plak, hiperfosforile tau",
+            "B": "Lewy cisimciği, alfa sinüklein, nöron kaybı tablosu",
+            "C": "Demiyelinizasyon, akson kaybı, glioz",
+            "D": "TDP-43 birikimi, motor nöron kaybı, glioz",
+            "E": "Prion proteini, süngerimsi değişim, glioz"
+          },
+          "dogru": "A",
+          "cozum": "Alzheimer'ın kesin tanısı nörofibriler yumak, β-amiloid plak ve hiperfosforile tau birikiminin histopatolojik gösterilmesiyle konur.",
+          "siklar": {
+            "A": "Nörofibriler yumak, beta amiloid plak ve hiperfosforile tau Alzheimer'ın histopatolojik üçlüsüdür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Lewy cisimciği ve alfa sinüklein Parkinson hastalığının bulgularıdır; Alzheimer tanısında yer almaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Demiyelinizasyon ve akson kaybı multipl sklerozun patolojisidir; Alzheimer ile uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "TDP kırk üç birikimi ve motor nöron kaybı ALS'in bulgularıdır, Alzheimer'ın değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Prion proteini ve süngerimsi değişim Creutzfeldt Jakob hastalığının patolojisidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap nörofibriler yumak, beta amiloid plak ve hiperfosforile tau. Bu üçlü Alzheimer'ın kesin tanı üçlüsüdür. Lewy cisimciği Parkinson'a, demiyelinizasyon MS'e, prion proteini ise Creutzfeldt Jakob'a aittir."
+        }
+      ]
+    },
+    {
+      "id": "4b",
+      "baslik": "ALS, Huntington, MS, prion, SCA ve SMA",
+      "ozet": "Motor nöron hastalıkları, demiyelinizan süreç, prion sınıfları, SCA tekrar tipleri, SMA tipleri, tanı ve üç ilacın hedefi.",
+      "gorsel": "4b.svg",
+      "gorsel_alt": "Altı kart: ALS, Huntington, MS, prion, SCA ve SMA için etkilenen yapı, kalıtım ve ayırt edici bulgu.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "ALS ve Huntington",
+          "ekran": "ALS hem üst hem alt motor nöronu tutan, en yaygın motor nöron hastalığıdır.\n\n- **P Seyir:** ilerleyici dejenerasyon; sağ kalım üç ile beş yıl\n- **Etiyoloji:** yüzde doksan sporadik, yüzde on ailesel; risk faktörü yaş ve aile öyküsü\n- **Ailesel:** C9ORF72 GGGGCC tekrarı en sık; SOD1 ikinci sıklıkta, işlev kaybı yapar\n- **Huntington:** HTT, CAG; kore, distoni, demans; juvenil formda kore siliktir\n- **Huntington tanı:** kaudat atrofisi ve aile öyküsü destekler\n\n> [!IMPORTANT] ALS otoimmün ve demiyelinizan değildir; o tanım multipl skleroza aittir. Bu iki hastalık sık karıştırılır.",
+          "ses": [
+            "ALS beyin ve omurilikteki motor nöronları etkiler; istemli kas hareketinin kontrolü kaybolur.",
+            "Motor nöronlarda dejenerasyon ve ölüm olur, yerini gliyoz alır.",
+            "Hem üst hem alt motor nöron tutulur ve hastalık motor nöron hastalıklarının en yaygınıdır.",
+            "Etiyoloji bilinmiyor; olguların yüzde doksanı sporadik, yüzde onu aileseldir.",
+            "Sağ kalım genellikle üç ile beş yıldır; bilinen risk faktörleri yaş ve aile öyküsüdür.",
+            "Ailesel ALS'de en sık neden ce dokuz o er ef yetmiş iki genindeki altı harfli tekrardır ve FTD ile de ilişkilidir.",
+            "es o de bir ikinci sıklıkta gelir ve antioksidan işlev kaybı yapar.",
+            "Huntington ise HTT geninde CAG artışıyla gider; kore, distoni ve demans yapar, juvenil formda kore siliktir."
+          ]
+        },
+        {
+          "baslik": "Multipl skleroz",
+          "ekran": "Multipl skleroz genç erişkinlerde merkezi sinir sistemini tutan kronik, otoimmün ve demiyelinizan bir hastalıktır.\n\n- **Klinik:** tekrarlayan kötüleşme ve iyileşme dönemleri, farklı bölgeleri tutan epizodlar\n- **Epidemiyoloji:** kadında iki kat sık; kronik dönemde akson kaybı\n- **Mekanizma:** CD4 Th1 ve Th17 hücreleri miyelin bileşenlerine otoreaktif olur\n- **Formlar:** ataklı, sekonder ilerleyici ve primer ilerleyici\n- **İkiz verisi:** tek yumurtada konkordans yüzde yirmi dört, çift yumurtada yüzde iki nokta dört\n\n> [!IMPORTANT] Atak ve düzelme dönemleriyle farklı bölgeleri tutan epizodlar multipl sklerozu anlatır; motor nöron hastalığından ayrıdır.",
+          "ses": [
+            "Multipl skleroz genç erişkinlerde merkezi sinir sistemini etkileyen kronik bir hastalıktır.",
+            "Otoimmün ve demiyelinizan bir süreçtir; kadınlarda iki kat sık görülür.",
+            "Kronik dönemde akson kaybı da eklenir.",
+            "Mekanizmada CD dört pozitif Th bir ve Th on yedi hücreleri miyelin bileşenlerini yabancı algılar.",
+            "Bu otoreaksiyon nöronların miyelin kılıfını bozar.",
+            "Etiyolojide çevresel, etnik, coğrafi ve viral etkenler sayılır.",
+            "Üç form vardır: ataklarla seyreden, sekonder ilerleyici ve ataksız primer ilerleyici.",
+            "Tek yumurta ikizlerinde konkordans yüzde yirmi dört, çift yumurtada yüzde iki nokta dörttür; tekrarlayan düzelme ve kötüleşme dönemleri tipiktir."
+          ]
+        },
+        {
+          "baslik": "Prion hastalıkları",
+          "ekran": "Prion hastalıkları yalnız merkezi sinir sistemini tutan ve daima ölümcül olan hastalıklardır.\n\n- **Mekanizma:** normal PrPc yanlış katlanır, proteaza dirençli PrPsc olur\n- **Sınıflar:** sporadik CJD, genetik CJD ve edinilmiş CJD\n- **Edinilmiş:** kuru, iyatrojenik CJD ve varyant CJD\n- **Patoloji:** nöron kaybı, glial proliferasyon, inflamasyon yok, süngerimsi vakuoller\n- **Klinik:** demans, davranış değişikliği, afazi, apraksi; irkilmeyle miyoklonus\n\n> [!IMPORTANT] Creutzfeldt Jakob'u diğer demanslardan ayıran tablo belirgin miyoklonus, yürüme bozukluğu ve hızlı ilerleyen seyirdir.",
+          "ses": [
+            "Prion hastalıkları yalnız merkezi sinir sistemini tutar ve daima ölümcüldür.",
+            "Normal prion proteini yanlış katlanır ve proteaza dirençli hale gelir.",
+            "Oluşan protein prion olarak adlandırılır ve dokuda birikir.",
+            "Creutzfeldt Jakob hastalığının üç sınıfı vardır: sporadik, genetik ve edinilmiş.",
+            "Edinilmiş grup kuru, iyatrojenik hastalık ve varyant formu içerir.",
+            "Nöropatolojide nöron kaybı, glial proliferasyon, süngerimsi vakuoller görülür; belirgin inflamasyon yoktur.",
+            "Klinikte demans, davranış anormallikleri, afazi ve apraksi vardır.",
+            "Olguların yüzde doksanından fazlasında irkilmeyle tetiklenen miyoklonus görülür."
+          ]
+        },
+        {
+          "baslik": "SMA: genetik ve tipler",
+          "ekran": "Spinal müsküler atrofi omuriliğin ön boynuz hücrelerini ve alt beyin sapı motor çekirdeklerini bozar.\n\n- **Gen:** 5q13.2; SMN1 bialelik delesyon ya da mutasyonu; en sık ekzon 7 homozigot delesyonu\n- **SMN1-SMN2 farkı:** SMN2 ekzon 7'deki tek baz değişimi splicingte ekzon 7'yi atlar\n- **Kural:** SMN2 kopya sayısı arttıkça hastalık hafifler\n- **Tip 1:** 2-3 kopya; Werdnig-Hoffmann, ilk altı ayda, asla desteksiz oturamaz\n- **Tip 4:** 4-8 kopya; erişkin ve en hafif form\n\n> [!IMPORTANT] SMA'da SMN2 kopya sayısı arttıkça hastalık hafifler; \"arttıkça ağırlaşır\" ifadesi yanlıştır.",
+          "ses": [
+            "Spinal müsküler atrofi omuriliğin ön boynuz hücrelerini ve alt beyin sapı motor çekirdeklerini etkiler.",
+            "İlerleyici kas zayıflığı ve atrofi gelişir; biliş korunur.",
+            "Hastalık beşinci kromozomun uzun kolunda yer alır ve otozomal resesif geçer.",
+            "SMN bir genindeki bialelik delesyon ya da mutasyon sorumludur.",
+            "En sık olarak ekzon yedi homozigot delesyonu görülür.",
+            "SMN bir ve SMN iki yüzde doksan dokuz aynıdır; fark ekzon yedideki tek baz değişimidir.",
+            "Bu değişim splicing sırasında ekzon yediyi atlar ve çoğu mesajcı RNA kesik kalır.",
+            "Kopya sayısı arttıkça hastalık hafifler; tip bir iki üç kopyayla en ağır, tip dört dört ile sekiz kopyayla en hafiftir."
+          ]
+        },
+        {
+          "baslik": "SMA tanı, ayırıcı tanı ve tedavi",
+          "ekran": "SMA tanısında kesin yöntem moleküler testtir.\n\n- **Şüphe:** açıklanamayan hipotoni, motor beceri kaybı, dil fasikülasyonu ve arefleksi\n- **Kesin tanı:** SMN1 ekzon 7 homozigot delesyonu\n- **Ayırıcı tanı:** erişkin SMA'da ALS ve spinobulber kas atrofisi; MS değil\n- **Nusinersen:** SMN2 splicingini düzeltir, intratekal; kopya sayısını artırmaz\n- **Onasemnogene:** mutasyonlu SMN1 yerine normal gen koyar; tek doz IV gen tedavisi\n\n> [!IMPORTANT] Üç ilacın hedefini ayır: nusinersen ve risdiplam SMN2 splicingini düzeltir, onasemnogene ise SMN1 genini yerine koyar.",
+          "ses": [
+            "SMA tanısında kesin yöntem moleküler testtir.",
+            "Açıklanamayan zayıflık ve hipotoni olan her bebekte hastalıktan şüphelenilir.",
+            "Motor güçlük öyküsü, motor beceri kaybı, proksimal zayıflık ve arefleksi ipucudur.",
+            "Kesin tanı SMN bir geninin ekzon yedi homozigot delesyonunun gösterilmesiyle konur.",
+            "Erişkin SMA ayırıcı tanısında ALS ve spinobulber kas atrofisi düşünülür; multipl skleroz değil.",
+            "Nusinersen SMN iki splicingini düzeltir, intratekal verilir ve kopya sayısını artırmaz.",
+            "Risdiplam de SMN iki splicingini düzeltir ve ağızdan kullanılır.",
+            "Onasemnogene mutasyonlu SMN bir geninin yerine normal gen koyar; tek doz damar içi gen tedavisidir."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "1-2-3-4",
+        "acilim": "Tip 1 en ağır · Tip 4 en hafif",
+        "not": "SMA tiplerinde SMN2 kopya sayısı arttıkça hafifler."
+      },
+      "yap": [
+        "ALS'i üst ve alt motor nöron tutulumuyla tanı",
+        "Ailesel ALS'de C9ORF72 tekrarını hatırla",
+        "MS'i atak-düzelme dönemleriyle eşle",
+        "CJD'yi hızlı seyir ve miyoklonusla tanı",
+        "SMA'da SMN2 kopya sayısı ile şiddet ilişkisini kur"
+      ],
+      "yapma": [
+        "MS'i erişkin SMA ayırıcı tanısına yazma",
+        "SOD1'i en sık ailesel ALS geni sanma",
+        "SMA'da kopya sayısı arttıkça ağırlaşır deme",
+        "Nusinersen'in kopya sayısını artırdığını söyleme",
+        "Prion hastalığında belirgin inflamasyon tarif etme"
+      ],
+      "spotlar": [
+        {
+          "metin": "**ALS** hem üst hem alt motor nöronu tutar; sağ kalım üç ile beş yıldır.",
+          "ses": "ALS hem üst hem alt motor nöronu tutar; sağ kalım üç ile beş yıldır."
+        },
+        {
+          "metin": "Ailesel ALS'de en sık **C9ORF72 GGGGCC** tekrarı vardır.",
+          "ses": "Ailesel ALS'de en sık görülen gen değişikliği ce dokuz o er ef yetmiş iki tekrarıdır."
+        },
+        {
+          "metin": "**MS** atak ve düzelme dönemleriyle gider; kadında iki kat sıktır.",
+          "ses": "Multipl skleroz atak ve düzelme dönemleriyle gider ve kadında iki kat sık görülür."
+        },
+        {
+          "metin": "**CJD** hızlı seyir ve irkilmeyle miyoklonusla ayrılır.",
+          "ses": "Creutzfeldt Jakob hızlı seyir ve irkilmeyle tetiklenen miyoklonusla ayrılır."
+        },
+        {
+          "metin": "**SMA**'da SMN2 kopya sayısı arttıkça hastalık hafifler.",
+          "ses": "Spinal müsküler atrofide SMN iki kopya sayısı arttıkça hastalık hafifler."
+        },
+        {
+          "metin": "**Nusinersen ve risdiplam** SMN2 splicingini düzeltir; kopya sayısını artırmaz.",
+          "ses": "Nusinersen ve risdiplam SMN iki splicingini düzeltir ama kopya sayısını artırmaz."
+        },
+        {
+          "metin": "**Onasemnogene** SMN1 genini yerine koyan gen tedavisidir.",
+          "ses": "Onasemnogene, SMN bir genini yerine koyan gen tedavisidir."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Hastalık ve ayırt edici bulgu",
+          "ciftler": [
+            {
+              "sol": "ALS",
+              "sag": "Üst-alt motor nöron"
+            },
+            {
+              "sol": "MS",
+              "sag": "Atak ve düzelme"
+            },
+            {
+              "sol": "CJD",
+              "sag": "Süngerimsi vakuol"
+            },
+            {
+              "sol": "SMA",
+              "sag": "Ön boynuz hücresi"
+            },
+            {
+              "sol": "Huntington",
+              "sag": "Kaudat atrofisi"
+            }
+          ]
+        },
+        {
+          "tur": "sirala",
+          "baslik": "SMA tiplerini şiddete diz",
+          "soru": "En ağır tipten en hafif tipe doğru sırala.",
+          "adimlar": [
+            "Tip 1 Werdnig-Hoffmann",
+            "Tip 2 ara form",
+            "Tip 3 Kugelberg-Welander",
+            "Tip 4 erişkin form"
+          ],
+          "aciklama": "Kopya sayısı arttıkça şiddet azalır; tip 1 en ağır, tip 4 en hafiftir."
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Alt ve üst motor nöronu tutan, en yaygın motor nöron hastalığı hangisidir?",
+          "secenekler": {
+            "A": "Parkinson hastalığı",
+            "B": "Multipl skleroz",
+            "C": "Spinal müsküler atrofi",
+            "D": "Miyotonik distrofi",
+            "E": "ALS"
+          },
+          "dogru": "E",
+          "cozum": "ALS hem üst hem alt motor nöronu tutar ve motor nöron hastalıklarının en yaygınıdır; sağ kalım genellikle üç ile beş yıldır.",
+          "siklar": {
+            "A": "Parkinson bazal gangliyon hastalığıdır; motor nöron hastalığı grubunda değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Multipl skleroz demiyelinizan bir hastalıktır; motor nöron hastalığı olarak sınıflanmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "SMA alt motor nöronu tutar; üst motor nöron tutulumu onun tanımında yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Miyotonik distrofi kas membranı hastalığıdır; motor nöron tutulumu göstermez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "ALS iki motor nöron seviyesini birlikte tutar ve bu grubun en yaygın hastalığıdır. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ALS. Hem üst hem alt motor nöronu tutar ve motor nöron hastalıklarının en yaygınıdır. MS demiyelinizan, SMA yalnız alt motor nöron, Parkinson ise bazal gangliyon hastalığıdır."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "ALS için yanlış olan ifade hangisidir?",
+          "secenekler": {
+            "A": "Olguların yüzde doksanı sporadiktir",
+            "B": "Üst ve alt motor nöron tutulur",
+            "C": "Otoimmün ve demiyelinizan bir hastalıktır",
+            "D": "C9ORF72 tekrarı ailesel formda sıktır",
+            "E": "Sağ kalım genellikle üç ile beş yıldır"
+          },
+          "dogru": "C",
+          "cozum": "ALS otoimmün ve demiyelinizan değildir; bu tanım multipl skleroza aittir. ALS motor nöron dejenerasyonuyla gider.",
+          "siklar": {
+            "A": "Olguların yüzde doksanı sporadik, yüzde onu aileseldir; bu ifade doğrudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "ALS iki motor nöron seviyesini birlikte tutar; bu ifade doğrudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Otoimmün ve demiyelinizan tanımı multipl skleroza aittir; ALS için yanlıştır ve aranan cevaptır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Ailesel ALS'de ce dokuz o er ef yetmiş iki tekrarı en sıktır; ifade doğrudur.",
+            "E": "Sağ kalım genellikle üç ile beş yıldır; bu bilgi doğrudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap otoimmün ve demiyelinizan tanımı. Bu tanım multipl skleroza aittir, ALS'e değil. Diğer ifadeler ALS'in sporadik sıklığı, motor nöron tutulumu, ailesel geni ve sağ kalımıyla uyumludur."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "SMA'da kesin tanı için gösterilmesi gereken değişiklik hangisidir?",
+          "secenekler": {
+            "A": "SMN2 kopya sayısının artması",
+            "B": "SMN1 ekzon 7 homozigot delesyonu",
+            "C": "Distrofin gen delesyonu",
+            "D": "CAG tekrar artışı",
+            "E": "FMR1 premutasyonu"
+          },
+          "dogru": "B",
+          "cozum": "SMA'da kesin tanı moleküler testte SMN1 ekzon 7 homozigot delesyonunun gösterilmesiyle konur; olguların yaklaşık yüzde doksan dördünde bu bulgu vardır.",
+          "siklar": {
+            "A": "SMN iki kopya sayısı şiddeti belirler ama tanı koydurmaz; artışı hastalık yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "SMN bir geninin ekzon yedi homozigot delesyonu SMA tanısının kesin moleküler bulgusudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Distrofin delesyonu Duchenne ve Becker distrofileriyle ilişkilidir, SMA ile değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "CAG tekrar artışı Huntington ve spinoserebellar ataksilerde görülür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "FMR1 premutasyonu Frajil iks ve FXTAS ile ilişkilidir; SMA tanısında kullanılmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap SMN bir geninin ekzon yedi homozigot delesyonu. Bu bulgu SMA tanısını kesinleştirir. Kopya sayısı şiddeti belirler ama tek başına tanı koydurmaz; distrofin ve CAG değişiklikleri başka hastalıklara aittir."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "İlk altı ayda başlayan hipotoni, asla desteksiz oturamama ve iki yaş öncesi solunum yetmezliği olan bebekte en olası SMA tipi hangisidir?",
+          "secenekler": {
+            "A": "Tip 0",
+            "B": "Tip 1",
+            "C": "Tip 2",
+            "D": "Tip 3",
+            "E": "Tip 4"
+          },
+          "dogru": "B",
+          "cozum": "Tip 1 Werdnig-Hoffmann formudur; ilk altı ayda başlar, hasta asla desteksiz oturamaz ve iki yaş öncesi solunum yetmezliği gelişir. En ağır klinik tablo olarak sorulan tiptir.",
+          "siklar": {
+            "A": "Tip sıfır doğum öncesi başlar ve birkaç hafta içinde ağırdır; bu olguda altı ay sınırı tarif edilmiştir.",
+            "B": "Tip bir ilk altı ayda başlar, desteksiz oturma olmaz ve erken solunum yetmezliği gelişir; olguya uyar.",
+            "C": "Tip iki oturur ama bağımsız yürüyemez; ilk altı ay hipotonisi ve erken solunum yetmezliği beklemez.",
+            "D": "Tip üç yürür ve sonradan kaybedebilir; ağır erken tablo değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Tip dört erişkin formudur ve en hafiftir; bebeklikte görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap tip bir. İlk altı ayda başlar, hasta desteksiz oturamaz ve erken solunum yetmezliği gelişir. Tip iki oturabilir, tip üç yürüyebilir, tip dört ise erişkin ve en hafif formdur."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "SMA için doğru olan ifade hangisidir?",
+          "secenekler": {
+            "A": "Kas kaybı geri dönüşümlüdür",
+            "B": "Otozomal dominant kalıtılır",
+            "C": "Kardeşte tekrarlama riski yüzde ellidir",
+            "D": "Taramada önce erkek eşten örnek alınır",
+            "E": "Evlilik sonrası tarama önerilir"
+          },
+          "dogru": "D",
+          "cozum": "SMA taramasında önce erkek eşten örnek alınır; şüpheli pozitiflik yoksa çift takipten çıkarılır. Kalıtım resesiftir ve tekrarlama riski yüzde yirmi beştir.",
+          "siklar": {
+            "A": "SMA'da kas kaybı ilerleyicidir ve geri dönüşümlü değildir; ifade yanlıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Hastalık otozomal resesif geçer; dominant ifadesi yanlıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Kardeşte tekrarlama riski yüzde yirmi beştir; yüzde elli değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Taramada önce erkek eşten örnek alınır ve şüpheli pozitiflik yoksa çift takipten çıkarılır; doğru ifadedir.",
+            "E": "Tarama evlilik öncesinde önerilir; evlilik sonrası ifadesi yanlıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap taramada önce erkek eşten örnek alınması. Şüpheli bir sonuç yoksa çift takipten çıkarılır. Hastalık resesiftir, risk yirmi beşte birdir ve tarama evlilik öncesinde planlanır."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "SMN1 ve SMN2 genleri arasındaki temel fark hangisidir?",
+          "secenekler": {
+            "A": "SMN2 ekzon 7'deki baz değişimi splicingte ekzon atlatır",
+            "B": "SMN2 tamamen farklı bir protein kodlar",
+            "C": "SMN1 yalnız kasda, SMN2 yalnız sinirde bulunur",
+            "D": "SMN1 kopya sayısı hastalığı hafifletir",
+            "E": "SMN2 proteini tamamen işlevsizdir"
+          },
+          "dogru": "A",
+          "cozum": "SMN1 ve SMN2 yüzde doksan dokuz aynıdır; fark SMN2 ekzon 7'deki tek baz değişimidir. Bu değişim splicingte ekzon 7'yi atlatır ve proteinin çoğu kesik kalır.",
+          "siklar": {
+            "A": "SMN iki ekzon yedideki baz değişimi splicingte ekzon yediyi atlatır ve proteinin çoğu kesik kalır; doğru ifadedir.",
+            "B": "İki gen yüzde doksan dokuz aynıdır; tamamen farklı protein kodlamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "İki gen de benzer dokularda ifade edilir; doku dağılımı temel fark değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Hastalığı hafifleten SMN iki kopya sayısıdır; SMN bir kopya sayısı değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "SMN iki bir miktar tam uzunlukta protein üretir; tamamen işlevsiz ifadesi yanlıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap SMN iki ekzon yedideki baz değişimi. Bu değişim splicingte ekzon yediyi atlatır ve proteinin çoğu kesik kalır. İki gen yüzde doksan dokuz aynıdır; tamamen farklı protein kodlamaz."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Multipl skleroz için tipik olan klinik seyir hangisidir?",
+          "secenekler": {
+            "A": "Tekrarlayan kötüleşme ve iyileşme dönemleri",
+            "B": "Üst ve alt motor nöronun birlikte hızlı kaybı",
+            "C": "Bebeklikte başlayan hipotoni",
+            "D": "Ellerinde istirahat tremoru ve rijidite",
+            "E": "İrkiltiyle tetiklenen miyoklonus"
+          },
+          "dogru": "A",
+          "cozum": "Multipl sklerozda atak ve düzelme dönemleriyle farklı bölgeleri tutan epizodlar görülür; hastalık kadınlarda iki kat sıktır ve tanı bu seyirle konur.",
+          "siklar": {
+            "A": "Tekrarlayan kötüleşme ve iyileşme dönemleri multipl sklerozun tipik seyrini anlatır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "İki motor nöron seviyesinin hızlı kaybı ALS'in tablosudur, MS'in değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Bebeklikte hipotoni spinal müsküler atrofiyle gider; MS genç erişkin hastalığıdır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "İstirahat tremoru ve rijidite Parkinson hastalığının bulgusudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "İrkiltiyle miyoklonus Creutzfeldt Jakob hastalığında öne çıkar; MS'te tipik değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap tekrarlayan kötüleşme ve iyileşme dönemleri. MS'te farklı bölgeleri tutan epizodlar bu seyirle birleşir. Motor nöron kaybı ALS'e, bebeklik hipotonisi SMA'ya, miyoklonus ise prion hastalığına aittir."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "SMN1 genini yerine koyan, tek doz damar içi uygulanan SMA tedavisi hangisidir?",
+          "secenekler": {
+            "A": "Nusinersen",
+            "B": "Risdiplam",
+            "C": "Onasemnogene abeparvovec",
+            "D": "Spinraza ile aynı etki",
+            "E": "Kortikosteroid"
+          },
+          "dogru": "C",
+          "cozum": "Onasemnogene abeparvovec mutasyonlu SMN1 geninin yerine normal geni koyar; tek seferlik damar içi gen tedavisidir ve iki yaş altı çocuklarda onaylıdır.",
+          "siklar": {
+            "A": "Nusinersen SMN iki splicingini düzeltir ve intratekal uygulanır; gen yerine koymaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Risdiplam de splicing düzeltir ve ağızdan kullanılır; gen tedavisi değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Onasemnogene SMN bir genini yerine koyar ve tek doz damar içi verilir; doğru yanıttır.",
+            "D": "Spinraza nusinersenin ticari adıdır; aynı etki ifadesi ve gen yerine koyma tanımı yanlıştır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Kortikosteroid SMA'nın temel tedavisi değildir; hastalığın genetik temelini düzeltmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap onasemnogene abeparvovec. Bu ilaç bozuk SMN bir geninin yerine normal geni koyar ve tek doz damar içi verilir. Nusinersen ve risdiplam ise gen yerine koymaz, splicingi düzeltir."
+        }
+      ]
+    }
+  ]
+}

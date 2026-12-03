@@ -1,9 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1026,
-  "baslik": "Yeni ek modül: Tıbbi Genetik Tam Puan Notu, sesli",
+  "onem": 1027,
+  "baslik": "Tıbbi Genetik modülü: 10 konu sesli ders + 80 soru",
   "maddeler": [
-    "Ek modüller (Kurul 2): Genetik tam puan notu baştan sona sesli anlatılıyor; PDF sayfası ekranda, anlatılan satır işaretli, alt yazı kelime kelime ilerliyor. Video gibi oynatılır, ekran kilitliyken de çalar."
+    "Ek modüller (Kurul 2): Genetik tam puan notu 10 konuya ayrıldı; EMA sesli ders PDF kitapçıkla birlikte ilerliyor, anlatılan satır işaretli.",
+    "Her konuda spot bilgiler, akılda tutma kodu, yap-yapma listesi, iki etkinlik ve 8 sesli çözümlü soru (toplam 80).",
+    "Dört PDF kitapçığı: ders, spot bilgiler, sınav öncesi özet ve soru kitapçığı; sesli oynatıcı tam ekran ve arka planda sürüyor."
   ],
   "eklenen": [],
   "degisen": [],

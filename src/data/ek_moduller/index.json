@@ -118,6 +118,41 @@
       }
     },
     {
+      "id": "tibbi-genetik-tam-puan",
+      "kurul": 2,
+      "ad": "Tıbbi Genetik — Tam Puan Notu",
+      "tur": "Sesli derslere ek modül",
+      "aciklama": "Kurul 2 tıbbi genetik tam puan notu: gelişim genleri, beyin ve iskelet, nöroloji, davranış genetiği, nörodejenerasyon ve psikiyatri. PDF ile birlikte ilerleyen EMA sesli anlatım, spot bilgiler ve her konuda sorular.",
+      "kapak": "kapak.svg",
+      "sinavSoru": 0,
+      "pdf": [
+        {
+          "id": "ders",
+          "ad": "Ders kitapçığı",
+          "aciklama": "On konunun resimli ders notu; sesli ders bu kitapçıkla birlikte ilerler",
+          "dosya": "pdf/tibbi-genetik-tam-puan-ders-kitapcigi.pdf"
+        },
+        {
+          "id": "spot",
+          "ad": "Spot bilgiler",
+          "aciklama": "Konu konu tek cümlelik bilgiler ve akılda tutma kodları",
+          "dosya": "pdf/tibbi-genetik-tam-puan-spot-bilgiler.pdf"
+        },
+        {
+          "id": "sinav",
+          "ad": "Sınav öncesi özet",
+          "aciklama": "Sınav sabahı için sekiz kısa tekrar bölümü",
+          "dosya": "pdf/tibbi-genetik-tam-puan-sinav-oncesi.pdf"
+        },
+        {
+          "id": "soru",
+          "ad": "Soru kitapçığı",
+          "aciklama": "80 soru, cevap anahtarı ve açıklamalı çözümler",
+          "dosya": "pdf/tibbi-genetik-tam-puan-sorular.pdf"
+        }
+      ]
+    },
+    {
       "id": "genetik-tam-puan-sesli",
       "kurul": 2,
       "ad": "Tıbbi Genetik Tam Puan Notu · Sesli",

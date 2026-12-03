@@ -1,0 +1,729 @@
+{
+  "no": 1,
+  "baslik": "Beyin ve İskelet Sistemi Gelişimi Genetiği",
+  "ozet": "Gelişim genleri, nöral tüp ve nöral krista, beyin gelişim kusurları, iskelet displazileri, FGFR3 grubu ve distrofinopatiler.",
+  "konular": [
+    {
+      "id": "1a",
+      "baslik": "Gelişim genleri, sinir sistemi ve kafa-yüz anomalileri",
+      "ozet": "HOX, OTX, MSX ve PAX genleri, nöral tüp kapanması, nöral krista sinyalleri, holoprozensefali, lizensefali ve kraniyosinostozlar.",
+      "gorsel": "1a.svg",
+      "gorsel_alt": "Dört beyin gelişim kusuru: holoprozensefali, lizensefali, nöral tüp defekti ve primer mikrosefali, her birinin geni ve ayırt edici bulgusuyla.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Homeobox ve HOX genleri",
+          "ekran": "Homeotik gen, bir vücut segmentinin hangi yapıya dönüşeceğini belirleyen gendir.\n\n- **Homeobox:** tüm HOX genlerinde ortak olan 180 baz çiftlik dizidir\n- **Homeodomain:** ürünü olan ve DNA'ya bağlanarak başka genleri açıp kapatan transkripsiyon faktörüdür\n- **Görev:** hücreye embriyoda nerede olduğunu ve bölgesine uygun yapıyı nasıl kuracağını bildirir\n- **İnsanda:** HOX A, B, C ve D olmak üzere dört küme vardır\n- **Örnek:** HOXD13 sinpolidaktili, HOXA13 el-ayak-genital sendromu yapar\n\n> [!IMPORTANT] Homeotik transformasyon, bir organın yerine başka bir organın gelişmesidir; meyve sineğinde anten yerine bacak çıkar.",
+          "ses": [
+            "Homeotik gen, bir vücut segmentinin hangi yapıya dönüşeceğini belirleyen gendir.",
+            "Meyve sineğinde bu gen bozulunca antenin yerine bacak çıkar; bu olaya homeotik transformasyon denir.",
+            "Bütün hoks genlerinde ortak olan yüz seksen baz çiftlik bir homeobox dizisi vardır.",
+            "Bu dizinin ürünü homeodomain proteinidir ve DNA'ya bağlanarak başka genleri açar ya da kapatır.",
+            "Yani hoks genleri hücreye embriyoda nerede olduğunu ve neye dönüşeceğini bildirir.",
+            "İnsanda hoks a, be, ce ve de olmak üzere dört küme bulunur.",
+            "Bu genlerdeki bozukluklar ekstremite ve genital organ malformasyonları yapar.",
+            "Mesela hoks di on üç sinpolidaktiliye, hoks a on üç ise el ayak genital sendromuna yol açar."
+          ]
+        },
+        {
+          "baslik": "Kafa ve göz gelişimi: OTX, MSX ve PAX",
+          "ekran": "Kafa ve göz gelişiminde OTX, MSX ve PAX aileleri görev alır.\n\n- **OTX2:** ön kafa ve ön beyin oluşumunu yönetir\n- **OTX1:** bozulunca serebral korteks, orta beyin, serebellum ve duyu organları etkilenir\n- **MSX:** kafa, yüz ve diş gelişimini yönetir; MSX1 mutasyonu ailesel diş agenezisi yapar\n- **PAX6:** göz gelişiminin korunmuş genidir; tek kopya kaybı aniridi, iki kopya kaybı gözün tam yokluğunu verir\n- **Diğerleri:** PAX3 Waardenburg tip 1 ve 3, MITF tip 2, SOX9 kamptomelik displazi\n\n> [!IMPORTANT] Aniridi sorusunda doğru gen PAX6'dır; PAX2, PAX3, PITX2 ve SOX9 komşu genlerdir.",
+          "ses": [
+            "Kafa ve göz gelişiminde otks, ems ve paks aileleri görev alır.",
+            "Otks iki ön kafa ve ön beyin oluşumunu yönetir.",
+            "Otks bir mutant olduğunda serebral korteks, orta beyin, serebellum ve duyu organları etkilenir.",
+            "Ems genleri kafa, yüz ve diş gelişimini yönetir; ems bir bozulunca ailesel diş agenezisi görülür.",
+            "Paks altı göz gelişiminin türler arasında korunmuş genidir.",
+            "Tek kopyası bozulursa iris yokluğu, yani aniridi ortaya çıkar; iki kopya birden bozulursa göz yapıları tamamen oluşmaz.",
+            "Bu yüzden aniridi sorusunun doğru cevabı paks altıdır.",
+            "Diğer eşleşmeleri de bil: paks üç Waardenburg bir ve üç, mit ef iki, soks dokuz kamptomelik displazi yapar."
+          ]
+        },
+        {
+          "baslik": "Nöral tüp ve nöral krista",
+          "ekran": "Primitif düğümden kraniyale göç eden mezenşim notokordu yapar, notokord da nöral plağı uyarır.\n\n- **Sıra:** nöral plak, nöral oluk, nöral kıvrımlar ve nöral tüp\n- **Kapanma:** üçüncü haftanın sonunda birleşir; orta hattan başlar, önce kraniyal uç kapanır\n- **Defektler:** en sık spina bifida, anensefali ve kraniyoraşizistir\n- **Folik asit:** nöral tüp defektlerinin yaklaşık yüzde yetmişini önler\n- **Nöral krista sinyalleri:** BMP, FGF, Wnt ve Notch isim düzeyinde bilinir\n\n> [!IMPORTANT] Nöral kıvrımların kraniyal uçta belirginleşmesi beyin gelişiminin ilk göstergesidir.",
+          "ses": [
+            "Primitif düğümden kraniyale göç eden mezenşim notokordu yapar, notokord da nöral plağı uyarır.",
+            "Nöral plak ektodermden gelişir ve beyin ile omuriliği oluşturur.",
+            "Sıra şöyledir: önce nöral plak, sonra nöral oluk, ardından nöral kıvrımlar ve en son nöral tüp.",
+            "Kıvrımlar kraniyal uçta daha belirgindir; bu beyin gelişiminin ilk göstergesidir.",
+            "Üçüncü haftanın sonunda kıvrımlar birleşir ve kapanma önce kraniyal uçtan başlar.",
+            "En sık nöral tüp defektleri spina bifida, anensefali ve kraniyoraşizistir.",
+            "Folik asit bu defektlerin yaklaşık yüzde yetmişini önler.",
+            "Nöral krista gelişiminde BMP, FGF, Wnt ve Notch sinyalleri önemlidir; bu dördünü isim olarak bil."
+          ]
+        },
+        {
+          "baslik": "Holoprozensefali ve lizensefali",
+          "ekran": "Holoprozensefali, ön beynin hemisferlere ayrılamadığı en sık ön beyin gelişim kusurudur.\n\n- **Sıklık:** 250 gebelikte 1, canlı doğumda 10 binde 1; yüzde seksende yüz orta hat kusuru eşlik eder\n- **Neden:** en sık trizomi 13; SHH heterozigot mutasyonu da etkendir\n- **Tipler:** lobar, semilobar ve en ağır olan alobar; alobarda tek ventrikül ve siklopi görülür\n- **Lizensefali:** kıvrımların azalması ya da yokluğu, düz beyin; LIS1 ve DCX genleri\n- **Primer mikrosefali:** başka malformasyon olmadan küçük beyin; genetik olarak heterojen\n\n> [!IMPORTANT] Tek ventrikül, siklopi ve orta hat yarığı üçlüsü holoprozensefaliyi anlatır; komşu tablo lizensefali ve şizensefalidir.",
+          "ses": [
+            "Holoprozensefali, ön beynin hemisferlere ayrılamadığı bir orta hat kusurudur.",
+            "Bu, ön beynin en sık gelişim kusurudur; iki yüz elli gebelikte bir görülür.",
+            "Olguların yüzde seksende yüz orta hat kusuru da eşlik eder.",
+            "En sık nedeni trizomi on üçtür; trizomi on sekiz ve triploidi de pay alır.",
+            "Tipleri lobar, semilobar ve alobardır; alobar en ağırıdır, tek ventrikül ve siklopi yapar.",
+            "Lizensefali ise kıvrımların azalması ya da hiç olmamasıdır; beyin düz görünür.",
+            "Lizensefalide lis bir ve de ce iks genleri sorumludur; bu iki adı unutma.",
+            "Tek ventrikül ve siklopi duyduğunda holoprozensefali düşün, lizensefaliye kayma."
+          ]
+        },
+        {
+          "baslik": "Somitler ve kraniyofasiyal sendromlar",
+          "ekran": "Somitler, üçüncü haftada paraksiyel mezodermden gelişen geçici düzenleyici yapılardır.\n\n- **Sayı:** beşinci hafta sonunda 42 ile 44 arasında\r\n- **Bölümler:** sklerotom omur ve kaburga, dermatom deri, miyotom kas yapar\n- **Sinyal:** Notch yolu ve DLL ligandı etkilidir\n- **Hata:** vertebra malformasyonu; aksiyel iskelet anomalisi spondilokostal dizostozistir\n- **Kraniyofasiyal:** BOR EYA1, Goldenhar birinci ve ikinci faringeal ark, Treacher Collins TCOF1, DiGeorge 22q11 delesyonu\n\n> [!IMPORTANT] Somit sayısı embriyo yaşının belirlenmesinde kullanılır; yüzeydeki kübik kabartılar olarak görülür.",
+          "ses": [
+            "Somitler üçüncü haftada paraksiyel mezodermdeki epitel hücrelerinin farklılaşmasıyla oluşur.",
+            "Kübik cisimlerdir ve beşinci hafta sonunda kırk iki ile kırk dört arasında bulunur.",
+            "Embriyo yüzeyindeki kübik kabartılar embriyo yaşını belirlemede kullanılır.",
+            "Geçici düzenleyici yapılardır; Notch sinyali ve DLL ligandı etkilidir.",
+            "Sklerotom omur ve kaburgayı, dermatom deriyi, miyotom kası yapar.",
+            "Somit hatası vertebra malformasyonu demektir; aksiyel iskelet anomalisinin adı spondilokostal dizostozistir.",
+            "Kraniyofasiyal sendromlarda brankio oto renal eya bir, Goldenhar birinci ve ikinci faringeal ark, Treacher Collins tee ce o ef bir ile gider.",
+            "DiGeorge ise yirmi ikinci kromozomun uzun kolundaki delesyonla ortaya çıkar."
+          ]
+        },
+        {
+          "baslik": "Kraniyosinostozlar",
+          "ekran": "Kraniyosinostoz, kraniyal sütürlerin erken kapanmasıdır; izole ya da sendromik olabilir.\n\n- **Sagittal:** en sık izole tip; dar ve uzun kafa, skafosefali; erkek kız oranı 3,5'e 1\r\n- **Koronal:** ikinci sıklıkta; iki taraflıysa kısa ve geniş kafa, tek taraflıysa plajiyosefali\n- **Trigonosefali:** metopik sütür; üçgen kafatası, üçüncü sıklıkta\n- **Hafıza:** sagittal sık ve uzun-dar, koronal kısa-geniş, trigono üçgen\n- **Ayırım:** sendromik formda ek iskelet ve yüz bulguları eşlik eder\n\n> [!IMPORTANT] Şöyle hatırla: sagittal uzun-dar, koronal kısa-geniş, trigono üçgen kafa yapar.",
+          "ses": [
+            "Kraniyosinostoz kraniyal sütürlerin erken kapanmasıdır.",
+            "İzole ya da sendromik olabilir; primer genetik veya sekonder nedenli olur.",
+            "Sagittal sütür en sık görülen izole tiptir ve dar uzun kafa yapar.",
+            "Bu kafa şekline skafosefali ya da dolikosefali denir; erkek kız oranı üç buçuğa birdir.",
+            "Koronal sütür ikinci sıklıkta gelir.",
+            "İki taraflı kapandığında kısa geniş kafa, yani brakisefali; tek taraflı olduğunda plajiyosefali olur.",
+            "Metopik sütürün erken kapanması trigonosefali yapar ve üçgen kafatası oluşturur.",
+            "Aklında şu kalsın: sagittal uzun dar, koronal kısa geniş, trigono üçgen."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "H-O-P",
+        "acilim": "HOX konum · OTX ön kafa · PAX6 göz",
+        "not": "Gelişim genlerini görevleriyle üç harfte eşler."
+      },
+      "yap": [
+        "HOX mutasyonunu ekstremite ve genital malformasyonla eşle",
+        "Aniridi sorusunda doğrudan PAX6 işaretle",
+        "Nöral tüp defektlerinde folik asitin koruyuculuğunu hatırla",
+        "Holoprozensefaliyi tek ventrikül ve siklopiyle tanı",
+        "Kraniyosinostozda kafa şeklini sütürle eşle"
+      ],
+      "yapma": [
+        "OTX2 ile OTX1'i aynı görev sanma",
+        "Lizensefaliyi holoprozensefaliyle karıştırma",
+        "FOX genini HOX yerine koyma",
+        "Koronal kapanmayı uzun-dar kafa sanma",
+        "Nöral krista sinyallerine BMP ve FGF dışında isim uydurma"
+      ],
+      "spotlar": [
+        {
+          "metin": "**HOX genleri** vücut ekseni boyunca pozisyonel kimliği belirler.",
+          "ses": "Hoks genleri vücut ekseni boyunca pozisyonel kimliği belirler."
+        },
+        {
+          "metin": "**OTX2** ön kafa, **PAX6** göz, **MSX1** diş gelişimini yönetir.",
+          "ses": "Otks iki ön kafayı, paks altı gözü, ems bir dişi yönetir."
+        },
+        {
+          "metin": "Aniridinin geni **PAX6**; tek kopya kaybı yeterlidir.",
+          "ses": "Aniridinin geni paks altıdır ve tek kopya kaybı yeterlidir."
+        },
+        {
+          "metin": "Holoprozensefalinin en sık nedeni **trizomi 13**; alobar en ağır tipidir.",
+          "ses": "Holoprozensefalinin en sık nedeni trizomi on üçtür, alobar en ağır tipidir."
+        },
+        {
+          "metin": "**Lizensefali** düz beyin yapar; genleri LIS1 ve DCX'tir.",
+          "ses": "Lizensefali düz beyin yapar; iki geni lis bir ve de ce iks olarak bilinir."
+        },
+        {
+          "metin": "Kraniyosinostozda **sagittal** uzun-dar, **koronal** kısa-geniş kafa verir.",
+          "ses": "Kraniyosinostozda sagittal uzun dar, koronal kısa geniş kafa verir."
+        },
+        {
+          "metin": "Nöral tüp defektlerinin yaklaşık **yüzde yetmişini** folik asit önler.",
+          "ses": "Nöral tüp defektlerinin yaklaşık yüzde yetmişini folik asit önler."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Gen ve bulgu eşleştirme",
+          "ciftler": [
+            {
+              "sol": "PAX6",
+              "sag": "Aniridi"
+            },
+            {
+              "sol": "OTX2",
+              "sag": "Ön kafa"
+            },
+            {
+              "sol": "MSX1",
+              "sag": "Diş agenezisi"
+            },
+            {
+              "sol": "HOXD13",
+              "sag": "Sinpolidaktili"
+            },
+            {
+              "sol": "SHH",
+              "sag": "Holoprozensefali"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "Anirididen PAX6 geni sorumludur.",
+              "dogru": true,
+              "aciklama": "PAX6 göz gelişiminin korunmuş genidir."
+            },
+            {
+              "metin": "Holoprozensefali en sık trizomi 18 nedeniyle olur.",
+              "dogru": false,
+              "aciklama": "En sık neden trizomi 13'tür; trizomi 18 de pay alır ama ilk sırada değildir."
+            },
+            {
+              "metin": "Lizensefali düz beyin görünümüyle gider.",
+              "dogru": true,
+              "aciklama": "Kıvrımların azalması ya da yokluğu düz beyin yapar."
+            },
+            {
+              "metin": "Sagittal sütür kapanması kısa ve geniş kafa oluşturur.",
+              "dogru": false,
+              "aciklama": "Sagittal kapanma dar ve uzun kafa yapar; kısa-geniş olan koronaldır."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Gelişim genlerinden biri değildir?",
+          "secenekler": {
+            "A": "HOX",
+            "B": "MSX",
+            "C": "OTX",
+            "D": "PAX6",
+            "E": "FGFR3"
+          },
+          "dogru": "E",
+          "cozum": "FGFR3 bir tirozin kinaz reseptörüdür; HOX, MSX, OTX ve PAX6 ise transkripsiyon faktörü olan gelişim genleridir.",
+          "siklar": {
+            "A": "HOX, konumsal kimliği belirleyen homeodomain transkripsiyon faktörüdür ve gelişim genleri arasında sayılır, bu yüzden sorudaki grup içindedir.",
+            "B": "MSX kafa, yüz ve diş gelişimini yöneten bir transkripsiyon faktörüdür; gelişim genidir ve grupta bulunur.",
+            "C": "OTX ön beyin oluşumunda görev alan bir transkripsiyon faktörüdür; gelişim genleri arasında sayılır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "PAX6 göz gelişiminin korunmuş transkripsiyon faktörüdür ve gelişim genleri arasındadır, grupta yer alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "FGFR3 hücre zarında oturan bir tirozin kinaz reseptörüdür; transkripsiyon faktörü değildir, bu yüzden listede farklı durur."
+          },
+          "ses_cozum": "Doğru cevap ef ge e er üç. Hoks, ems, otks ve paks altı transkripsiyon faktörü olan gelişim genleridir. Ef ge e er üç ise hücre zarında oturan bir tirozin kinaz reseptörüdür, bu yüzden aynı gruba girmez."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Vücut ekseni boyunca pozisyonel kimliği belirleyen gen ailesi hangisidir?",
+          "secenekler": {
+            "A": "HOX",
+            "B": "PAX3",
+            "C": "MITF",
+            "D": "SOX9",
+            "E": "TBX5"
+          },
+          "dogru": "A",
+          "cozum": "HOX genleri hücreye embriyoda nerede olduğunu ve bölgesine uygun yapıyı bildirir; bu göreve pozisyonel kimlik denir.",
+          "siklar": {
+            "A": "HOX genleri vücut ekseni boyunca konumsal kimliği belirler ve homeotik transformasyondan sorumlu tutulur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "PAX3 kafa yüz gelişiminde ve Waardenburg tip bir ile üçte görev alır, eksen kimliği vermez.",
+            "C": "MITF melanosit gelişimini yönetir ve Waardenburg tip iki ile ilişkilidir; eksen kimliğiyle ilgisi yoktur.",
+            "D": "SOX9 kıkırdak gelişiminde ve kamptomelik displazide rol alır; vücut ekseni kimliğini vermez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "TBX5 kalp ve üst ekstremite gelişiminde görevlidir ve Holt Oram sendromu yapar; eksen geni değildir."
+          },
+          "ses_cozum": "Doğru cevap hoks. Hoks genleri hücreye vücudun neresinde olduğunu söyleyen konumsal kimliği verir. Diğer seçenekler kafa yüz, melanosit, kıkırdak ve kalp gelişiminde görev alır, eksen kimliği vermez."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Aniridi ile ilişkili gen hangisidir?",
+          "secenekler": {
+            "A": "PAX2",
+            "B": "PAX3",
+            "C": "PAX6",
+            "D": "PITX2",
+            "E": "SOX9"
+          },
+          "dogru": "C",
+          "cozum": "PAX6 göz gelişiminin korunmuş genidir; heterozigot fonksiyon kaybı aniridi, homozigot kaybı göz yapılarının yokluğunu verir.",
+          "siklar": {
+            "A": "PAX2 renal kolobom sendromuyla ilişkilidir; iris yokluğunun bilinen geni değildir ve bu yüzden uygun değildir.",
+            "B": "PAX3 Waardenburg tip bir ve üç ile ilişkilidir; gözde aniridi yapmaz, farklı bulgulara gider.",
+            "C": "PAX6 göz gelişimini yönetir; tek kopyasının kaybı iris yokluğu olan aniridiye yol açar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "PITX2 ön segment gelişiminde görev alır ve Rieger sendromuyla ilişkilidir, aniridinin geni değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "SOX9 kamptomelik displaziye yol açar; göz gelişiminin ana geni olarak kabul edilmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap paks altı. Göz gelişiminin korunmuş geni paks altıdır ve tek kopyasının bozulması aniridi yapar. Diğer paks ve pitks genleri farklı sendromlara gider, iris yokluğu yapmaz."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Yenidoğanda tek ventrikül, siklopi ve orta hat yarığı saptanıyor. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Lizensefali",
+            "B": "Şizensefali (yarık korteks)",
+            "C": "Dandy-Walker",
+            "D": "Holoprozensefali",
+            "E": "Anensefali"
+          },
+          "dogru": "D",
+          "cozum": "Tek ventrikül, siklopi ve orta hat yarığı holoprozensefalinin alobar tipinin tipik üçlüsüdür; ön beyin hemisferlere ayrılamamıştır.",
+          "siklar": {
+            "A": "Lizensefali kıvrımların azalması ya da yokluğuyla düz beyin yapar; tek ventrikül ve siklopi bu tabloda beklenmez.",
+            "B": "Şizensefalide yarık korteksi boydan boya geçer, siklopi görülmez; bu yüzden olguyu açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Dandy Walker arka fossa anomalisidir; dördüncü ventrikül genişler, ön beyin bölünmesi etkilenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Holoprozensefalinin alobar tipinde tek ventrikül, siklopi ve orta hat yarığı birlikte bulunur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Anensefali kalvaryum ve beyin dokusunun büyük bölümünün yokluğudur; ventrikül ve siklopi tarif edilmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap holoprozensefali. Tek ventrikül, siklopi ve orta hat yarığı üçlüsü ön beynin bölünemediğini anlatır. Lizensefali düz beyin yapar, şizensefali yarık korteksle gider; siklopi onlarda beklenmez."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Kıvrımları belirgin azalmış, korteksi kalın ve düz beyin görünümü olan çocukta hangi gen çifti akla gelir?",
+          "secenekler": {
+            "A": "FBN1 ve COL1A1",
+            "B": "LIS1 ve DCX",
+            "C": "SMN1 ve SMN2",
+            "D": "TSC1 ve TSC2",
+            "E": "APP ve PSEN1"
+          },
+          "dogru": "B",
+          "cozum": "Lizensefali, LIS1 ve X'e bağlı DCX mutasyonlarıyla oluşur; girus ve sulkus gelişimi yetersiz kalır, korteks kalınlaşır.",
+          "siklar": {
+            "A": "FBN1 Marfan, COL1A1 osteogenezis imperfekta ile ilişkilidir; beyin kıvrımlarını etkilemez ve bu tabloyu açıklamaz.",
+            "B": "LIS1 ile DCX lizensefalinin bilinen genleridir; düz beyin ve kalın korteks tablosunu birlikte açıklar.",
+            "C": "SMN1 ve SMN2 spinal müsküler atrofiyle ilişkilidir; beyin korteksinin kıvrım yapısı bu hastalıkta normaldir.",
+            "D": "TSC1 ve TSC2 tüberoskleroz yapar; kortekste tüberler görülür ama düz beyin tablosu oluşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "APP ve PSEN1 erken başlangıçlı Alzheimer ile ilişkilidir; çocukluk çağında lizensefali yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap lis bir ile de ce iks. Bu iki gen bozulunca kıvrımlar azalır, korteks kalınlaşır ve beyin düz görünür. Marfan, SMA, tüberoskleroz ve Alzheimer genleri farklı tabloların genleridir."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Dar ve uzun kafası olan, sagittal sütürü erken kapanmış bir bebekte en olası kafa şekli hangisidir?",
+          "secenekler": {
+            "A": "Brakisefali",
+            "B": "Plajiyosefali",
+            "C": "Skafosefali",
+            "D": "Trigonosefali",
+            "E": "Oksisefali"
+          },
+          "dogru": "C",
+          "cozum": "Sagittal sütürün erken kapanması kafayı öne arkaya uzatır; bu dar ve uzun şekle skafosefali ya da dolikosefali denir.",
+          "siklar": {
+            "A": "Brakisefali kısa ve geniş kafadır; iki taraflı koronal sütür kapanmasında ortaya çıkar, sagittal kapanmaya uymaz.",
+            "B": "Plajiyosefali tek taraflı koronal sütür kapanmasına bağlı asimetrik düzleşmedir; bu olguda tarif edilmemiştir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Skafosefali sagittal sütürün erken kapanmasıyla oluşan dar ve uzun kafa şeklidir, olguya uyar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Trigonosefali metopik sütür kapanmasıyla üçgen kafatası oluşturur; kafa şekli bu tanıma uymaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Oksisefali lambdoid sütür kapanmasıyla arka kafada düzleşme yapar; öne arkaya uzama beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap skafosefali. Sagittal sütür erken kapanınca kafa öne arkaya uzar ve dar bir şekil alır. Brakisefali koronal, trigonosefali metopik sütüre bağlıdır; oksisefali arka sütürle ilgilidir."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Aşağıdakilerden hangisi nöral tüp defektlerini önlemede en çok kanıtlanmış uygulamadır?",
+          "secenekler": {
+            "A": "Gebelikte folik asit desteği",
+            "B": "Gebelikte A vitamini yüklemesi",
+            "C": "Doğum sonrası erken cerrahi",
+            "D": "Annede demir tedavisi",
+            "E": "Yenidoğanda kalsiyum desteği"
+          },
+          "dogru": "A",
+          "cozum": "Folik asit, nöral tüp defektlerinin yaklaşık yüzde yetmişini önler; korunma gebelik öncesinde başlamalıdır.",
+          "siklar": {
+            "A": "Folik asit nöral tüpün kapanmasını destekler ve defektlerin yaklaşık yüzde yetmişini önler; en güçlü kanıt buradadır.",
+            "B": "A vitamini yüklemesi nöral tüpü korumaz; yüksek dozda teratojen olabilir, bu yüzden önerilmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Erken cerrahi doğum sonrası bakımı iyileştirir ama defektin oluşmasını engelleme gücü yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Demir eksikliği anemiyi düzeltir; nöral tüp kapanmasında kanıtlanmış koruyuculuğu bulunmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Kalsiyum desteği kemik sağlığıyla ilgilidir; nöral tüp defektini önlediğine dair kanıt yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap folik asit desteği. Gebelik öncesinde başlanan folik asit nöral tüp defektlerinin yaklaşık yüzde yetmişini önler. A vitamini yüklemesi korumaz, hatta yüksek dozda zararlı olabilir; diğer seçenekler defektin oluşmasını engellemez."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Schwann hücreleri, melanositler ve yüz iskeleti bileşenlerinin ortak kökeni hangisidir?",
+          "secenekler": {
+            "A": "Notokord",
+            "B": "Nöral plak",
+            "C": "Paraksiyel mezoderm",
+            "D": "Nöral tüp",
+            "E": "Nöral krista"
+          },
+          "dogru": "E",
+          "cozum": "Nöral krista hücreleri göç ederek Schwann hücrelerini, melanositleri ve yüz iskeletinin mezenşimini oluşturur.",
+          "siklar": {
+            "A": "Notokord nöral plağı uyarır ve omurga gelişimine katkı verir; melanosit ve schwann hücresi yapmaz.",
+            "B": "Nöral plak nöral tüpe dönüşerek beyin ve omuriliği oluşturur; göç eden krista hücresi değildir.",
+            "C": "Paraksiyel mezoderm somitleri ve iskelet kasını yapar; periferik sinir kılıfı üretmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Nöral tüp merkezi sinir sistemini oluşturur; periferik sinir kılıfı ve melanosit yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Nöral krista göç eden hücreleriyle Schwann hücresi, melanosit ve yüz iskeleti mezenşimini oluşturur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap nöral krista. Göç eden nöral krista hücreleri schwann hücresini, melanositi ve yüz iskeletinin mezenşimini yapar. Nöral tüp merkezi sinir sistemini kurar, mezoderm ise kas ve kemiğe gider."
+        }
+      ]
+    },
+    {
+      "id": "1b",
+      "baslik": "İskelet displazileri, FGFR3 grubu, Marfan ve distrofinopatiler",
+      "ozet": "Kollajen hastalıkları, FGFR3 grubunun şiddet sırası, Marfan sendromu ve DMD ile BMD'nin okuma çerçevesi mantığı.",
+      "gorsel": "1b.svg",
+      "gorsel_alt": "FGFR3 grubunun üç hastalığı şiddet sırasıyla, mutasyonları ve ortak mekanizmasıyla.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "İskelet displazilerine genel bakış",
+          "ekran": "İskelet displazilerinde genelde de novo mutasyon, orantısız boy kısalığı ve ekstremite kısalığı vardır.\n\n- **Osteogenezis imperfekta:** cam kemik; tip I kollajen defekti, mavi sklera, kemik kırılganlığı\n- **Tip II kollajenopatiler:** COL2A1; letal olanlar akondrogenezis tip 2 ve hipokondrogenezis\n- **Letal olmayanlar:** Stickler, SED konjenita ve Kniest\n- **Diğerleri:** fibrokondrogenezis OR ve letal, atelosteogenezis FLNB, diastrofik displazi SLC26A2\n- **Aile öyküsü:** çoğu de novo olduğu için genellikle yol göstermez\n\n> [!IMPORTANT] Tip I kollajen kemik kırılganlığı, tip II kollajen kıkırdak ve epifiz, tip IV kollajen Alport hastalığı yapar.",
+          "ses": [
+            "İskelet displazilerinin ortak özelliği orantısız boy kısalığı ve ekstremitelerde kısalıktır.",
+            "Genelde de novo mutasyon vardır, bu yüzden aile öyküsü çoğu zaman yol göstermez.",
+            "Osteogenezis imperfekta cam kemik hastalığıdır ve tip bir kollajen defektidir.",
+            "Bu hastalarda mavi sklera, dentinogenezis imperfekta, işitme kaybı ve kolay kırılma görülür.",
+            "Tip iki kollajenopatiler kıkırdak ve epifizi etkiler; akondrogenezis tip iki ve hipokondrogenezis letaldir.",
+            "Stickler, sed konjenita ve Kniest ise letal olmayan gruptadır.",
+            "Fibrokondrogenezis diğerlerinden farklı olarak otozomal resesif ve letaldir.",
+            "Atelosteogenezis ef el en be, diastrofik displazi es el ce yirmi altı a iki geniyle gider."
+          ]
+        },
+        {
+          "baslik": "FGFR3 grubu: akondroplazi ve şiddet sırası",
+          "ekran": "FGFR3 grubunda üç hastalık şiddet sırasıyla dizilir.\n\n- **Akondroplazi:** en sık kalıtsal iskelet displazisi; OD ama yüzde seksen doksan de novo, ileri baba yaşı risk\n- **Mutasyon:** vakaların yüzde doksan beşinde aynı G380R değişimi vardır\n- **Bulgular:** rizomelik kısa ekstremite, büyük baş, basık burun kökü, yelpaze el, normal zekâ\n- **Hipokondroplazi:** akondroplazinin hafif şekli, 2-4 yaşta belirginleşir\n- **Tanatoforik displazi:** çok dar toraks ve solunum yetmezliği nedeniyle genelde letal\n\n> [!IMPORTANT] Şiddet sırası hipokondroplazi, akondroplazi ve tanatoforik displazidir; sonuncusu genelde erken bebeklikte öldürür.",
+          "ses": [
+            "Ef ge e er üç grubunda üç hastalık şiddet sırasıyla dizilir.",
+            "Akondroplazi en sık görülen kalıtsal iskelet displazisidir.",
+            "Otozomal dominanttır ama vakaların yüzde seksen ile doksanı de novo mutasyondur.",
+            "Bu mutasyon babanın germ hücresinde olur; ileri baba yaşı riski artırır.",
+            "Vakaların yüzde doksan beşinde aynı G üç yüz seksen er değişimi bulunur.",
+            "Kısa ekstremite, uzun dar toraks, büyük baş, basık burun kökü ve yelpaze el görülür; zekâ normaldir.",
+            "Hipokondroplazi bunun hafif şeklidir ve iki ile dört yaşta belirginleşir.",
+            "Tanatoforik displazide toraks çok dardır, solunum bozulur ve hastalık genelde letaldir."
+          ]
+        },
+        {
+          "baslik": "Marfan sendromu",
+          "ekran": "Marfan sendromu FBN1 yani fibrillin-1 mutasyonuyla giden otozomal dominant bir bağ dokusu hastalığıdır.\n\n- **Sıklık:** 10 binde 1; olguların yüzde yirmi beş ile otuz beşi de novo\n- **İskelet:** uzun boy, araknodaktili, hipermobilite, pektus ekskavatum\n- **Kalp:** aort dilatasyonu ve mitral kapak prolapsusu en tehlikeli tutulumdur\n- **Göz:** lens ektopisi görülür\n- **Tanı zorluğu:** allelik heterojenite yüksektir; ailede bağlantı analizi kullanılabilir\n\n> [!IMPORTANT] Marfan'da hayatı tehdit eden tutulum aort kökü dilatasyonudur; lens ektopisi ise göz bulgusudur.",
+          "ses": [
+            "Marfan sendromu fibrillin bir genindeki mutasyonla gider ve otozomal dominanttır.",
+            "On binde bir görülür; olguların yüzde yirmi beş ile otuz beşi de novo mutasyondur.",
+            "Hastada yüz uzun, deri gevşek ve elastikiyeti azdır.",
+            "Boy uzundur, eklemlerde hipermobilite, uzun ince parmaklar ve göğüs kemiğinde çukurlaşma vardır.",
+            "En tehlikeli tutulum aort genişlemesi ve mitral kapak prolapsusudur.",
+            "Gözde lens yer değiştirmesi, yani lens ektopisi görülür.",
+            "Bu gen çok fazla farklı mutasyon taşıdığı için tanıyı doğrulamak zordur.",
+            "Ailede bağlantı analizi tanıya yardım edebilir."
+          ]
+        },
+        {
+          "baslik": "DMD ve BMD: okuma çerçevesi",
+          "ekran": "Duchenne ve Becker distrofileri Xp21'deki distrofin geninden kaynaklanır.\n\n- **Kalıtım:** X'e bağlı resesif; hastalık erkekte görülür, olguların yaklaşık üçte biri de novo\n- **Distrofin:** hücre iskeletini aktin üzerinden hücre zarına ve laminine bağlar\n- **Duchenne:** distrofin yoktur, okuma çerçevesi bozulur; en sık ve en ağır formdur\n- **Becker:** kısalmış ama kısmen işlevli distrofin; daha geç ve hafif, kardiyomiyopati belirgin\n- **Belirleyici:** silinen ekzon sayısı değil, okuma çerçevesinin korunup korunmamasıdır\n\n> [!IMPORTANT] Taşıyıcı kadınların bir bölümü çarpık X inaktivasyonu nedeniyle semptomatiktir; taşıyıcılar her zaman sessiz değildir.",
+          "ses": [
+            "Duchenne ve Becker distrofileri X kromozomundaki distrofin geninden kaynaklanır.",
+            "Kalıtım X'e bağlı resesiftir, hastalık erkekte görülür; olguların yaklaşık üçte biri de novo mutasyondur.",
+            "Distrofin hücre iskeletini aktin üzerinden zara ve laminine bağlar.",
+            "Distrofin yoksa kasılma sırasında zar yırtılır, kas hücresi ölür ve yerini yağlı doku alır.",
+            "Duchenne'de distrofin hiç yoktur çünkü okuma çerçevesi bozulmuştur.",
+            "Becker'de protein kısalmış ama kısmen işlevlidir; hastalık daha geç başlar ve daha hafif seyreder.",
+            "Belirleyici olan silinen ekzon sayısı değil, okuma çerçevesinin korunup korunmamasıdır.",
+            "Taşıyıcı kadınların bir kısmı çarpık X inaktivasyonu yüzünden bulgu verir."
+          ]
+        },
+        {
+          "baslik": "Tuzaklar ve ayırıcı noktalar",
+          "ekran": "İskelet ve kas sorularında en çok karışan çiftler şunlardır.\n\n- **Akondroplazi ile akondrogenezis:** ilki FGFR3 ve yaşamla bağdaşır, ikincisi COL2A1 ve letaldir\n- **Hipokondroplazi ile hipokondrogenezis:** ilki hafif, ikincisi letal ve hidropiktir\n- **Kollajen tipleri:** tip I kemik, tip II kıkırdak, tip IV bazal membran ve Alport\n- **DMD ile BMD:** ayıran şey çerçevenin bozulup bozulmamasıdır\n- **Miyotonik distrofi:** DMPK geninde CTG tekrarı olan iskelet kası hastalığıdır\n\n> [!IMPORTANT] Akondroplazi, tanatoforik displazi ve hipokondroplazi FGFR3 grubudur; akondrogenezis ise COL2A1 ile giden ayrı bir letal tablodur.",
+          "ses": [
+            "İskelet ve kas sorularında en çok karışan çiftleri netleştirelim.",
+            "Akondroplazi ef ge e er üç grubundadır ve yaşamla bağdaşır.",
+            "Akondrogenezis ise ce o el iki a bir ile giden letal bir tablodur.",
+            "Hipokondroplazi akondroplazinin hafif şeklidir; hipokondrogenezis ise letal ve hidropiktir.",
+            "Kollajen tiplerini ayır: tip bir kemik, tip iki kıkırdak, tip dört bazal membran ve Alport.",
+            "Duchenne ile Becker'i ayıran şey okuma çerçevesinin bozulup bozulmamasıdır; silinen ekzon sayısı tek başına yetmez.",
+            "Miyotonik distrofi ise de em pi ke geninde ce te ge tekrarı olan bir iskelet kası hastalığıdır.",
+            "Bu dört tuzağı ayırt edersen iskelet kası sorularında puan kaybetmezsin."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "H-A-T",
+        "acilim": "Hipokondroplazi hafif · Akondroplazi orta · Tanatoforik letal",
+        "not": "FGFR3 grubunun şiddet sırasını korur."
+      },
+      "yap": [
+        "İskelet displazilerinde de novo mutasyonu hatırla",
+        "Akondroplaziyi en sık iskelet displazisi olarak bil",
+        "Duchenne ve Becker ayrımını okuma çerçevesiyle kur",
+        "Marfan'da aort dilatasyonunu en tehlikeli tutulum say",
+        "Kollajen tiplerini dokuyla eşle"
+      ],
+      "yapma": [
+        "Akondroplaziyi akondrogenezis ile karıştırma",
+        "Hipokondroplaziyi letal sanma",
+        "DMD'de taşıyıcıların hep sessiz olduğunu söyleme",
+        "Marfan'ı kollajen mutasyonuyla açıklama",
+        "Tanatoforik displazide uzun yaşam bekleme"
+      ],
+      "spotlar": [
+        {
+          "metin": "**Akondroplazi** en sık kalıtsal iskelet displazisidir; FGFR3 ve G380R.",
+          "ses": "Akondroplazi en sık kalıtsal iskelet displazisidir; geni ef ge e er üç, değişimi ge üç yüz seksen er."
+        },
+        {
+          "metin": "Şiddet sırası **hipokondroplazi, akondroplazi, tanatoforik** displazidir.",
+          "ses": "Şiddet sırası hipokondroplazi, akondroplazi ve tanatoforik displazidir."
+        },
+        {
+          "metin": "**Osteogenezis imperfekta** tip I kollajen defekti; mavi sklera ve kolay kırılma.",
+          "ses": "Osteogenezis imperfekta tip bir kollajen defektidir; mavi sklera ve kolay kırılma yapar."
+        },
+        {
+          "metin": "**Marfan** FBN1 mutasyonudur; aort dilatasyonu ve lens ektopisi.",
+          "ses": "Marfan, ef be en bir mutasyonudur; aort genişlemesi ve lens ektopisi yapar."
+        },
+        {
+          "metin": "**DMD**'de distrofin yoktur; **BMD**'de kısalmış ama işlevli protein vardır.",
+          "ses": "Duchenne'de distrofin yoktur; Becker'de kısalmış ama işlevli protein vardır."
+        },
+        {
+          "metin": "Distrofinopatide belirleyici olan **okuma çerçevesinin** korunmasıdır.",
+          "ses": "Distrofinopatide belirleyici olan okuma çerçevesinin korunmasıdır."
+        },
+        {
+          "metin": "**Miyotonik distrofi** DMPK geninde CTG tekrarıyla gider.",
+          "ses": "Miyotonik distrofi de em pi ke geninde ce te ge tekrarıyla gider."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "Akondroplazi vakalarının çoğu de novo mutasyondur ve ileri baba yaşı riski artırır.",
+              "dogru": true,
+              "aciklama": "Vakaların yüzde seksen ile doksanı de novo, babanın germ hücresinde oluşur."
+            },
+            {
+              "metin": "Tanatoforik displazi hafif seyirli bir iskelet displazisidir.",
+              "dogru": false,
+              "aciklama": "Dar toraks ve solunum yetmezliği nedeniyle genelde letaldir."
+            },
+            {
+              "metin": "Marfan sendromunda en tehlikeli tutulum aort dilatasyonudur.",
+              "dogru": true,
+              "aciklama": "Aort kökü genişlemesi diseksiyon riski taşır."
+            },
+            {
+              "metin": "Duchenne distrofisinde taşıyıcı kadınlar hiçbir zaman bulgu vermez.",
+              "dogru": false,
+              "aciklama": "Çarpık X inaktivasyonu nedeniyle bir bölümü semptomatiktir."
+            }
+          ]
+        },
+        {
+          "tur": "sirala",
+          "baslik": "FGFR3 grubunu şiddete diz",
+          "soru": "Hastalıkları hafiften ağıra doğru sırala.",
+          "adimlar": [
+            "Hipokondroplazi",
+            "Akondroplazi",
+            "Tanatoforik displazi",
+            "Letal seyir"
+          ],
+          "aciklama": "Hipokondroplazi hafif, akondroplazi normal yaşamla uyumlu, tanatoforik displazi genelde letaldir."
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "En sık görülen kalıtsal iskelet displazisi hangisidir?",
+          "secenekler": {
+            "A": "Akondrogenezis",
+            "B": "Osteogenezis imperfekta",
+            "C": "Akondroplazi",
+            "D": "Tanatoforik displazi",
+            "E": "Diastrofik displazi"
+          },
+          "dogru": "C",
+          "cozum": "Akondroplazi en sık kalıtsal iskelet displazisidir; olguların yüzde doksan beşinde FGFR3 geninde aynı G380R mutasyonu bulunur.",
+          "siklar": {
+            "A": "Akondrogenezis, kollajen iki a bir kaynaklı letal bir kollajenopatidir ve akondroplaziden çok daha nadir görülür.",
+            "B": "Osteogenezis imperfekta tip bir kollajen hastalığıdır; sık görülür ama akondroplazi kadar değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Akondroplazi en sık kalıtsal iskelet displazisidir ve ef ge e er üç mutasyonuyla gider.",
+            "D": "Tanatoforik displazi de aynı gen grubundadır ama çok daha nadir ve genelde letal seyreder.",
+            "E": "Diastrofik displazi es el ce yirmi altı a iki mutasyonuyla giden nadir bir resesif displazidir."
+          },
+          "ses_cozum": "Doğru cevap akondroplazi. En sık kalıtsal iskelet displazisidir ve çoğunda aynı gen değişimi vardır. Akondrogenezis ve diastrofik displazi nadir, tanatoforik displazi ise genelde letaldir; bu tabloları birbirine karıştırma."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Cam kemik hastalığı olarak bilinen osteogenezis imperfektada hangi kollajen bozuktur?",
+          "secenekler": {
+            "A": "Tip I kollajen",
+            "B": "Tip II kollajen",
+            "C": "Tip III kollajen",
+            "D": "Tip IV kollajen",
+            "E": "Tip VII kollajen"
+          },
+          "dogru": "A",
+          "cozum": "Osteogenezis imperfekta tip I kollajen defektidir; COL1A1 ve COL1A2 mutasyonları kemik kırılganlığı, mavi sklera ve dentinogenezis imperfekta yapar.",
+          "siklar": {
+            "A": "Tip bir kollajen kemikte baskındır; defekti kolay kırılma ve mavi sklera ile giden cam kemik hastalığını yapar.",
+            "B": "Tip iki kollajen kıkırdak ve epifizde bulunur; defekti akondrogenezis gibi letal kollajenopatilere yol açar.",
+            "C": "Tip üç kollajen damar ve deride bulunur; damar kırılganlığı sendromlarıyla ilişkilidir, kemikte baskın değildir.",
+            "D": "Tip dört kollajen bazal membranda bulunur; Alport hastalığına yol açar, kemik kırılganlığı yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Tip yedi kollajen deri ile epidermis bağlantısında görev alır; buğu hastalığı ile ilişkilidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap tip bir kollajen. Kemikte baskın olan tip bir kollajenin bozukluğu kolay kırılma, mavi sklera ve diş bozukluğu yapar. Tip iki kıkırdakta, tip dört bazal membranda bulunur ve farklı hastalıklara gider."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Marfan sendromuna neden olan gen hangisidir?",
+          "secenekler": {
+            "A": "COL1A1",
+            "B": "FBN1",
+            "C": "FGFR3",
+            "D": "COL2A1",
+            "E": "SLC26A2"
+          },
+          "dogru": "B",
+          "cozum": "Marfan sendromu FBN1 yani fibrillin-1 genindeki mutasyonla gider; aort, lens ve iskelet bağ dokusu etkilenir.",
+          "siklar": {
+            "A": "Kollajen bir a bir tip bir kollajeni kodlar; mutasyonu osteogenezis imperfekta yapar, Marfan ile ilgisi yoktur.",
+            "B": "Ef be en bir, fibrillin bir proteinini kodlar; mutasyonu Marfan sendromuna yol açar ve aort ile gözü etkiler.",
+            "C": "Ef ge e er üç akondroplazi ve tanatoforik displazi gibi iskelet displazileriyle ilişkilidir, Marfan ile değil.",
+            "D": "Kollajen iki a bir tip iki kollajeni kodlar; letal kollajenopatilerin genidir ve Marfan tablosu yapmaz.",
+            "E": "Es el ce yirmi altı a iki diastrofik displaziyle ilişkilidir; Marfan sendromu ile bağlantısı bulunmaz."
+          },
+          "ses_cozum": "Doğru cevap ef be en bir. Fibrillin bir genindeki mutasyon Marfan sendromunu yapar; aort, lens ve iskelet bağ dokusu etkilenir. Kollajen ve ef ge e er üç genleri farklı iskelet hastalıklarına gider."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Bir erkek çocukta beş yaşından önce başlayan kas zayıflığı, Gowers belirtisi, baldırda psödohipertrofi ve çok yüksek kreatin kinaz saptanıyor. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Becker müsküler distrofisi",
+            "B": "Spinal müsküler atrofi",
+            "C": "Miyotonik distrofi",
+            "D": "Duchenne müsküler distrofisi",
+            "E": "Fasiyoskapulohumeral distrofi"
+          },
+          "dogru": "D",
+          "cozum": "Erken başlangıç, Gowers belirtisi, psödohipertrofi ve çok yüksek kreatin kinaz Duchenne müsküler distrofisinin klasik tablosudur; distrofin yoktur.",
+          "siklar": {
+            "A": "Becker daha geç başlar, daha hafif seyreder ve hastalar genellikle on altı yaşa kadar yürüyebilir.",
+            "B": "Spinal müsküler atrofide alt motor nöron tutulur; psödohipertrofi ve Gowers belirtisi beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Miyotonik distrofide kasılmadan sonra gevşeme gecikir; çocukluk çağında bu tablo görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Duchenne müsküler distrofisi beş yaştan önce başlar; Gowers belirtisi ve psödohipertrofi tipiktir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Fasiyoskapulohumeral distrofi yüz ve omuz kaslarıyla başlar; bu yaşta baldır hipertrofisi yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Duchenne müsküler distrofisi. Beş yaştan önce başlaması, Gowers belirtisi ve baldırda yağlı psödohipertrofi klasik tablodur. Becker daha geç başlar; spinal müsküler atrofide alt motor nöron tutulur."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Duchenne ve Becker distrofisini birbirinden ayıran temel özellik hangisidir?",
+          "secenekler": {
+            "A": "Silinen ekzon sayısı",
+            "B": "Kreatin kinaz yüksekliği",
+            "C": "Kas biyopsisinde yağlı doku varlığı",
+            "D": "Okuma çerçevesinin bozulup bozulmaması",
+            "E": "Hastanın cinsiyeti"
+          },
+          "dogru": "D",
+          "cozum": "Duchenne'de okuma çerçevesi bozulur ve distrofin hiç yapılmaz; Becker'de çerçeve korunur, kısalmış ama kısmen işlevli protein üretilir.",
+          "siklar": {
+            "A": "Silinen ekzon sayısı tek başına belirleyici değildir; esas olan çerçevenin korunup korunmamasıdır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Kreatin kinaz her iki hastalıkta da yükselir, bu yüzden ayırıcı tanıda belirleyici olamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Yağlı doku yerleşimi iki hastalıkta da görülür; kas biyopsisi ayrım sağlamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Çerçevenin bozulması distrofinin hiç yapılmamasına, korunması kısalmış işlevli proteine yol açar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "İki hastalık da X'e bağlı resesif olduğu için çoğunlukla erkeklerde görülür, cinsiyet ayırmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap okuma çerçevesinin bozulup bozulmaması. Çerçeve bozulunca distrofin hiç üretilmez ve Duchenne olur; çerçeve korununca kısalmış ama işlevli protein çıkar ve Becker olur. Ekzon sayısı tek başına ayırmaz."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Akondroplazide motor gelişim gecikmesi ve yelpaze el bulgularına ek olarak en doğru ifade hangisidir?",
+          "secenekler": {
+            "A": "Zekâ genelde normaldir ve yaşam süresi çoğunlukla normaldir",
+            "B": "Zekâ genelde ağırdır ve erken ölüm vardır",
+            "C": "Toraks çok dardır ve solunum yetmezliği letaldir",
+            "D": "Hastalık otozomal resesif kalıtılır",
+            "E": "Aile öyküsü tanıda her zaman belirleyicidir"
+          },
+          "dogru": "A",
+          "cozum": "Akondroplazide zekâ normaldir, prognoz iyi ve yaşam süresi normaldir; kısa ekstremite, büyük baş ve yelpaze el öne çıkar.",
+          "siklar": {
+            "A": "Akondroplazide zekâ normaldir, prognoz iyi ve yaşam süresi genellikle normaldir; bu ifade tabloya uyar.",
+            "B": "Ağır zekâ geriliği ve erken ölüm akondroplaziye değil, başka doğumsal tablolara aittir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Çok dar toraks ve solunum yetmezliği tanatoforik displazinin özelliğidir, akondroplazinin değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Akondroplazi otozomal dominanttır; olguların çoğu de novo mutasyonla ortaya çıkar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "De novo oranı yüksek olduğu için aile öyküsü çoğu zaman yol göstermez, bu yüzden yanlıştır."
+          },
+          "ses_cozum": "Doğru cevap zekânın normal ve yaşam süresinin çoğunlukla normal olması. Akondroplazide prognoz iyidir. Dar toraks ve letal seyir tanatoforik displazide, zekâ geriliği ise farklı tablolarda görülür."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Bir kız çocuğunda Duchenne distrofisi saptanıyor. Aşağıdakilerden hangisi bu durumu açıklamaz?",
+          "secenekler": {
+            "A": "Turner sendromu",
+            "B": "Uniparental dizomi",
+            "C": "Manifesting heterozigotluk",
+            "D": "Babanın hasta, annenin taşıyıcı olması",
+            "E": "Kromozom 21 trizomisi"
+          },
+          "dogru": "E",
+          "cozum": "Kızda Duchenne, X kromozomu kaybı, uniparental dizomi, manifesting heterozigotluk ya da baba hasta anne taşıyıcı olduğunda görülür; trizomi 21 bu mekanizmalar arasında yoktur.",
+          "siklar": {
+            "A": "Turner sendromunda tek X vardır; bozuk X tek kopya kaldığı için hastalık bu kızlarda ortaya çıkar.",
+            "B": "Uniparental dizomide bozuk X'in iki kopyası kalabilir; bu kızlarda hastalık görülebilir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Manifesting heterozigotlukta çarpık X inaktivasyonu sağlam kopyayı susturur ve hastalık belirir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Baba hasta ve anne taşıyıcıysa kız iki bozuk X alabilir; bu mekanizma hastalığı açıklar.",
+            "E": "Yirmi birinci kromozomun üç kopyası distrofin genini etkilemez; kızda Duchenne'yi açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap trizomi yirmi bir. Kızda Duchenne, tek X kalması, iki bozuk X kalması veya çarpık X inaktivasyonu ile açıklanır. Yirmi birinci kromozomun üç kopyası olması distrofin geniyle ilgili değildir."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Bir ailede Marfan sendromu var; FBN1'de bilinen ailevi mutasyon saptanamıyor. Tanıyı desteklemek için en uygun yaklaşım hangisidir?",
+          "secenekler": {
+            "A": "Karyotip analizi",
+            "B": "Ailede bağlantı analizi",
+            "C": "Serum kollajen düzeyi",
+            "D": "Kas biyopsisi",
+            "E": "Yalnız aort görüntülemesi"
+          },
+          "dogru": "B",
+          "cozum": "FBN1 allelik heterojenitesi yüksek olduğu için mutasyon doğrudan gösterilemeyebilir; ailede hastalıkla birlikte kalıtılan işaretleyicileri izleyen bağlantı analizi tanıya yardım eder.",
+          "siklar": {
+            "A": "Karyotip sayısal ve büyük yapısal kromozom değişikliklerini gösterir; tek gen mutasyonunu yakalayamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Bağlantı analizi aile içinde hastalıkla birlikte giden işaretleyicileri kullanır ve tanıyı destekler. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Serum kollajen düzeyi Marfan tanısında kullanılmaz; tanı klinik ve genetik temellidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Kas biyopsisi Marfan'ın bağ dokusu tutulumunu göstermez; kas hastalıklarında anlamlıdır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Aort görüntülemesi tutulumu izler ama tanıyı moleküler düzeyde kesinleştirmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ailede bağlantı analizi. Ef be en bir çok farklı mutasyon taşıdığı için bozukluğu doğrudan bulmak zor olabilir. Aile içinde hastalıkla birlikte giden işaretleyicileri izlemek tanıya yardım eder; karyotip ve kas biyopsisi bu iş için uygun değildir."
+        }
+      ]
+    }
+  ]
+}

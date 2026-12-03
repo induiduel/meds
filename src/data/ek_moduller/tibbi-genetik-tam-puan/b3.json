@@ -1,0 +1,715 @@
+{
+  "no": 3,
+  "baslik": "Davranış Genetiği",
+  "ozet": "Davranış genetiği yöntemleri, otizm, mental retardasyon sendromları, Frajil X ve Sherman paradoksu; Lesch-Nyhan, Huntington, Alzheimer evreleri, alkol ve Tourette.",
+  "konular": [
+    {
+      "id": "3a",
+      "baslik": "Otizm, mental retardasyon ve Frajil X",
+      "ozet": "Pedigri ve bağlantı analizi, ikiz yöntemi, otizmde 7q, MR'nin dört sendromu ve Frajil X tekrar basamakları.",
+      "gorsel": "3a.svg",
+      "gorsel_alt": "Yedinci kromozomun uzun kolunda otizmle ilişkili 7q bölgesi ve buradaki beş aday gen.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Davranış genetiğinde yöntemler",
+          "ekran": "Davranış genetiği kalıtımı üç yöntem grubuyla inceler.\n\n- **Birinci grup:** pedigri analizi ve bağlantı analizi\n- **İkinci grup:** rekombinant DNA analizleri\n- **Üçüncü grup:** ikiz metodu ve moleküler yöntemler\n- **İkiz mantığı:** tek yumurta ikizleri aynı zigottan gelir, farkları çevreseldir\n- **Kural:** tek yumurta benzerliği çift yumurtadan belirgin yüksekse genetik pay büyüktür\n\n> [!IMPORTANT] Davranış genetiği yöntemleri sorusunda ikiz, ilişki ve bağlantı doğrudur; mutasyon analizi bu listede yer almaz.",
+          "ses": [
+            "Davranış genetiği kalıtımı üç yöntem grubuyla inceler.",
+            "Birinci grup pedigri analizi ve bağlantı analizidir.",
+            "İkinci grup rekombinant DNA analizlerini içerir.",
+            "Üçüncü grup ikiz metodu ve moleküler yöntemlerdir.",
+            "Tek yumurta ikizleri aynı zigottan geliştikleri için kalıtsal yapıları aynıdır.",
+            "Bu ikizler arasındaki farklar çevresel nedenlerden kaynaklanır; bu yüzden davranış genetiğinde kullanılırlar.",
+            "Mantık şudur: tek yumurta benzerliği çift yumurtadan belirgin yüksekse genetik pay büyüktür.",
+            "Minnesota ikiz çalışması ayrı büyüyen özdeş ikizleri incelemiştir; Turkheimer üç yasa, Chabris ise poligenik dördüncü yasayı ekler."
+          ]
+        },
+        {
+          "baslik": "Otizm ve 7q bölgesi",
+          "ekran": "Otizm sosyal etkileşim, iletişim ve tekrarlayıcı davranışların bozulduğu gelişimsel bir bozukluktur.\n\n- **Tanım:** sosyal etkileşimde bozukluk, dil ve sözel olmayan iletişimde gerilik, stereotipik hareketler\n- **En duyarlı bölge:** 7. kromozomun uzun kolu, yani 7q\n- **Aday genler:** RELN, FOXP2, WNT2, HOXA1 ve HOXB1\n- **Üç yaklaşım:** kromozom anomalisi, ilişki analizi ve bağlantı analizi\n- **Konkordans:** tek yumurtada yüksek, çift yumurtada belirgin düşük\n\n> [!IMPORTANT] Otizmde en duyarlı bölge 7q'dur; Ritvo çalışmasında tek yumurta konkordansı yüzde doksan altı, çift yumurtada yüzde otuz bulunmuştur.",
+          "ses": [
+            "Otizm merkezi sinir sisteminin gelişimsel bir bozukluğudur.",
+            "Sosyal etkileşimde bozukluk, dil ve sözel olmayan iletişimde gerilik vardır.",
+            "Tekrarlayıcı yani stereotipik hareketler tabloya eşlik eder.",
+            "Haritalama çalışmalarında en duyarlı bölge yedinci kromozomun uzun kolu, yani yedi ku bölgesidir.",
+            "Bu bölgedeki aday genler relin, foks p iki, wnt iki, hoks a bir ve hoks be birdir.",
+            "Duyarlı gen için üç yaklaşım kullanılır: kromozom anomalisi, ilişki analizi ve bağlantı analizi.",
+            "Otizmde tek yumurta ikizlerinde konkordans çift yumurtadan yüksektir.",
+            "Ritvo çalışmasında bu oran tek yumurtada yüzde doksan altı, çift yumurtada yüzde otuz bulunmuştur."
+          ]
+        },
+        {
+          "baslik": "Mental retardasyonun dört sendromu",
+          "ekran": "Zihinsel yetersizlik IQ 70-75 altı ve en az iki uyumsal beceri alanında sınırlılıkla tanımlanır.\n\n- **Down:** trizomi 21; genetik zihinsel yetersizliğin en sık nedeni\n- **Williams:** 7q11.23 delesyonu, ELN; elfin yüz, supravalvüler aort darlığı, akıcı konuşma\n- **Frajil X:** FMR1, X'e bağlı, CGG tekrarı; en sık X'e bağlı zihinsel yetersizlik nedeni\n- **Prader-Willi:** hiperfaji, obsesyon-kompülsiyon, gülme ve ağlama nöbetleri\n- **Tuzak:** Turner sendromunda zekâ genelde normaldir, bu dörtlü içinde sayılmaz\n\n> [!IMPORTANT] Zihinsel yetersizlik gösteren sendrom sorusunda Turner dışlanır; Turner'da zekâ genellikle normal, yalnız görsel-uzaysal güçlük vardır.",
+          "ses": [
+            "Zihinsel yetersizlik, zeka katsayısının yetmiş ile yetmiş beşin altında olması ve en az iki uyumsal beceri alanında sınırlılıkla tanımlanır.",
+            "Toplumun yaklaşık yüzde üçünü etkiler ve yedi yüz elli kadar genetik hastalıkla ilişkilidir.",
+            "En iyi bilinen dört sendrom Down, Williams, Frajil X ve Prader Willi'dir.",
+            "Down trizomi yirmi birle gider ve genetik zihinsel yetersizliğin en sık nedenidir.",
+            "Williams yedinci kromozomun uzun kolundaki delesyonla gider; peri yüzü, aort darlığı ve akıcı konuşma vardır.",
+            "Frajil iks, ef em er bir geni ve CGG tekrarıyla gider; en sık iks kromozomuna bağlı zihinsel yetersizlik nedenidir.",
+            "Prader Willi hiperfaji, obsesyon kompülsiyon ve gülme ağlama nöbetleriyle gelir.",
+            "Turner sendromunda zekâ genellikle normaldir; bu yüzden zihinsel yetersizlik sorusunda dışlanır."
+          ]
+        },
+        {
+          "baslik": "Frajil X: tekrar basamakları",
+          "ekran": "Frajil X, FMR1 geninin 5' bölgesindeki CGG tekrarının artmasıyla gider.\n\n- **Normal:** 5-50 tekrar\n- **Premutasyon:** 50-200 tekrar; mRNA artar, FMRP biraz azalır\n- **Tam mutasyon:** 200 üzeri; promoter metillenir, gen susar, FMRP yapılmaz\n- **Premutasyon bulguları:** ileri yaşta tremor-ataksi ve kadında primer over yetmezliği\n- **Klinik:** uzun ince yüz, büyük kulak, makroorşidizm, ekolali\n\n> [!IMPORTANT] Premutasyon taşıyıcısı normal görünümlüdür; tekrar kuşaktan kuşağa artabilir ve kritik düzeye ulaşınca tam mutasyon olur.",
+          "ses": [
+            "Frajil iks, ef em er bir geninin beşinci bölgesindeki CGG tekrarının artmasıyla gider.",
+            "Normalde beş ile elli tekrar bulunur.",
+            "Elli ile iki yüz arası premutasyondur; mesajcı RNA artar ama protein biraz azalır.",
+            "İki yüzün üzerinde tam mutasyon olur; promoter metillenir, gen susar ve protein hiç yapılmaz.",
+            "Premutasyon taşıyıcılarında tekrar dizileri stabil değildir ve kuşaktan kuşağa artabilir.",
+            "Bu yüzden taşıyıcılar normal görünümlü olduğu halde hastalık kuşaklar boyunca tanınmadan kalıtılabilir.",
+            "Premutasyonda ileri yaşta tremor ve ataksi, kadında ise primer over yetmezliği görülür.",
+            "Klinikte uzun ince yüz, büyük kulaklar, ergenlik sonrası büyük testisler ve ekolali vardır."
+          ]
+        },
+        {
+          "baslik": "Sherman paradoksu",
+          "ekran": "Sherman paradoksu, Frajil X'in kuşaklar arası sessiz kalıtımını açıklar.\n\n- **Mekanizma:** belirti vermeyen baba geni taşıyıcı kızına iletir\n- **Sonuç:** zihinsel yetersizlik genellikle probandın erkek torunlarında ortaya çıkar\n- **Neden:** premutasyon taşıyıcısı normal görünümlüdür, tam mutasyon sonraki kuşakta oluşur\n- **Önemi:** taşıyıcılık taraması ve prognostik analiz bu yüzden önemlidir\n- **Klinik ek:** tam mutasyonlu kızların yaklaşık üçte biri hafif etkilenir\n\n> [!IMPORTANT] Sherman paradoksunda hasta görünen kuşak atlanır; kız torun taşıyıcı kalır, erkek torunda hastalık belirir.",
+          "ses": [
+            "Sherman paradoksu Frajil iks'in kuşaklar arası sessiz kalıtımını açıklar.",
+            "Belirti vermeyen baba, geni taşıyıcı kızına iletir.",
+            "Kızı da normal görünümlüdür ama tekrar sayısı sonraki kuşakta artabilir.",
+            "Zihinsel yetersizlik tipik olarak probandın erkek torunlarında ortaya çıkar.",
+            "Bunun nedeni premutasyon taşıyıcısının normal görünümlü olmasıdır.",
+            "Hastalık bu yüzden kuşaklar boyunca tanınmadan kalıtılabilir.",
+            "Bu yüzden Frajil iks'te taşıyıcılık taraması ve prognostik analiz büyük önem taşır.",
+            "Tam mutasyonlu kızların yaklaşık üçte biri hafif zihinsel yetersizlik gösterir."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "50-200-500",
+        "acilim": "50 premutasyon başlar · 200 tam mutasyon",
+        "not": "Frajil X tekrar basamaklarını sayıyla hatırlatır."
+      },
+      "yap": [
+        "Frajil X basamaklarını 50 ve 200 sınırlarıyla bil",
+        "Sherman paradoksunu baba-kız-erkek torun zinciriyle anlat",
+        "Otizmde 7q ve beş aday geni eşle",
+        "Zihinsel yetersizlikte Turner'ı dışla",
+        "Williams'ı elfin yüz ve aort darlığıyla tanı"
+      ],
+      "yapma": [
+        "Premutasyonu tam mutasyon sanma",
+        "Frajil X'i otozomal dominant sayma",
+        "Otizmde 15q bölgesini en duyarlı yer ilan etme",
+        "Morris sendromunu Turner ile karıştırma",
+        "Taşıyıcı babanın hasta olduğunu söyleme"
+      ],
+      "spotlar": [
+        {
+          "metin": "Davranış genetiğinde **pedigri ve bağlantı** analizi birinci gruptur.",
+          "ses": "Davranış genetiğinde pedigri ve bağlantı analizi birinci gruptur."
+        },
+        {
+          "metin": "Otizmde en duyarlı bölge **7q**; aday genler RELN, FOXP2 ve WNT2'dir.",
+          "ses": "Otizmde en duyarlı bölge yedi ku; aday genler relin, foks p iki ve wnt ikidir."
+        },
+        {
+          "metin": "Genetik zihinsel yetersizliğin en sık nedeni **Down** sendromudur.",
+          "ses": "Genetik zihinsel yetersizliğin en sık nedeni Down sendromudur."
+        },
+        {
+          "metin": "**Frajil X** premutasyonu 50-200, tam mutasyonu 200 üzeridir.",
+          "ses": "Frajil iks premutasyonu elli ile iki yüz, tam mutasyonu iki yüz üzeridir."
+        },
+        {
+          "metin": "**Sherman paradoksu** taşıyıcı babanın kızına geçişidir; hastalık erkek torunda belirir.",
+          "ses": "Sherman paradoksunda taşıyıcı baba geni kızına geçirir; hastalık erkek torunda belirir."
+        },
+        {
+          "metin": "**Williams** 7q11.23 delesyonu ve ELN; elfin yüz ve aort darlığı.",
+          "ses": "Williams yedi ku on bir nokta yirmi üç delesyonu ve elastin geniyle gider; peri yüzü ve aort darlığı yapar."
+        },
+        {
+          "metin": "Zihinsel yetersizlikte **Turner** dışlanır; zekâ genelde normaldir.",
+          "ses": "Zihinsel yetersizlikte Turner dışlanır çünkü zekâ genellikle normaldir."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Sendrom ve neden eşleştirme",
+          "ciftler": [
+            {
+              "sol": "Down",
+              "sag": "Trizomi 21"
+            },
+            {
+              "sol": "Williams",
+              "sag": "7q11.23 delesyonu"
+            },
+            {
+              "sol": "Frajil X",
+              "sag": "CGG tekrarı"
+            },
+            {
+              "sol": "Prader-Willi",
+              "sag": "Hiperfaji"
+            },
+            {
+              "sol": "Turner",
+              "sag": "45,X"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "Frajil X tam mutasyonunda promoter metillenir ve FMRP yapılmaz.",
+              "dogru": true,
+              "aciklama": "İki yüzden fazla tekrarda gen susar."
+            },
+            {
+              "metin": "Premutasyon taşıyıcıları hep klinik bulgu verir.",
+              "dogru": false,
+              "aciklama": "Taşıyıcılar normal görünümlüdür; bulgu her zaman yoktur."
+            },
+            {
+              "metin": "Otizmde tek yumurta ikizlerinde konkordans çift yumurtadan yüksektir.",
+              "dogru": true,
+              "aciklama": "Ritvo çalışmasında oranlar belirgin farklıdır."
+            },
+            {
+              "metin": "Williams sendromunda konuşma akıcılığı tipik olarak bozuktur.",
+              "dogru": false,
+              "aciklama": "Williams'ta kelime hazinesi zengin ve konuşma akıcıdır."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Davranış genetiğinde kalıtımı incelemede öne çıkan yöntem çifti hangisidir?",
+          "secenekler": {
+            "A": "Pedigri ve bağlantı analizi",
+            "B": "Manyetik rezonans ve EEG",
+            "C": "Kas biyopsisi ve enzim tayini",
+            "D": "Karyotip ve kan sayımı",
+            "E": "Amino asit taraması ve işitme testi"
+          },
+          "dogru": "A",
+          "cozum": "Davranış genetiğinde birinci yöntem grubu pedigri analizi ve bağlantı analizidir; bunlara rekombinant DNA analizleri ile ikiz metodu eklenir.",
+          "siklar": {
+            "A": "Pedigri ve bağlantı analizi, davranış genetiğinde kalıtımı izlemenin birinci grubudur ve doğru yanıttır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Görüntüleme ve elektroensefalografi yapısal ve işlevsel inceleme yapar; kalıtım izlemez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Kas biyopsisi ve enzim tayini kas hastalıklarında kullanılır; davranış genetiğinin yöntemi değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Karyotip büyük kromozom değişikliklerini gösterir; kan sayımı ise davranışla ilgisizdir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Amino asit taraması ve işitme testi metabolik ya da duysal taramadır; kalıtım analizi değildir."
+          },
+          "ses_cozum": "Doğru cevap pedigri ve bağlantı analizi. Davranış genetiğinde bu ikili birinci yöntem grubudur. Görüntüleme, enzim tayini ve tarama testleri kalıtımı izlemediği için bu sorunun yanıtı olamaz."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Otizmle ilişkili en duyarlı kromozom bölgesi hangisidir?",
+          "secenekler": {
+            "A": "4p16",
+            "B": "7q",
+            "C": "15q11",
+            "D": "17p13",
+            "E": "22q12"
+          },
+          "dogru": "B",
+          "cozum": "Otizmde haritalama çalışmalarında en duyarlı bölge 7. kromozomun uzun kolu 7q'dur; aday genler RELN, FOXP2, WNT2, HOXA1 ve HOXB1'dir.",
+          "siklar": {
+            "A": "Dört p on altı Huntington geninin bulunduğu yerdir; otizmle ilişkili bölge değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Yedi ku bölgesi otizmin en duyarlı bölgesidir ve beş aday gen burada sayılır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "On beş ku on bir Prader Willi ve Angelman bölgesidir; otizmin duyarlı bölgesi değildir.",
+            "D": "On yedi p on üç lizensefaliyle ilişkilidir; otizm haritalamasında öne çıkmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Yirmi iki ku on iki nörofibromatozis tip ikiyle ilişkilidir; otizmin duyarlı bölgesi değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap yedi ku. Otizmde en duyarlı bölge yedinci kromozomun uzun koludur ve aday genler de bu bölgede bulunur. Diğer seçenekler Huntington, Prader Willi, lizensefali ve nörofibromatozis bölgeleridir."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Genetik zihinsel yetersizliğin en sık nedeni hangisidir?",
+          "secenekler": {
+            "A": "Frajil X",
+            "B": "Williams sendromu",
+            "C": "Down sendromu",
+            "D": "Prader-Willi",
+            "E": "Turner sendromu"
+          },
+          "dogru": "C",
+          "cozum": "Down sendromu trizomi 21 ile gider ve genetik zihinsel yetersizliğin en sık nedenidir; Frajil X ise en sık X'e bağlı nedendir.",
+          "siklar": {
+            "A": "Frajil iks en sık iks kromozomuna bağlı zihinsel yetersizlik nedenidir; genel sıklıkta Down'dan sonra gelir.",
+            "B": "Williams nedeni bilinen dört sendromdan biridir ama en sık neden değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Down sendromu trizomi yirmi birle gider ve genetik zihinsel yetersizliğin en sık nedenidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Prader Willi hiperfaji ve obsesyonla giden bir sendromdur; en sık neden değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Turner sendromunda zekâ genelde normaldir; zihinsel yetersizlik nedeni olarak sayılmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Down sendromu. Trizomi yirmi bir genetik zihinsel yetersizliğin en sık nedenidir. Frajil iks iks kromozomuna bağlı grubun en sık nedenidir; Turner ise zekâyı genelde etkilemez."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Bir erkek torunda zihinsel yetersizlik, uzun ince yüz ve makroorşidizm saptanıyor; annesinin dedesi normal görünümlüymüş. Kalıtımı en iyi açıklayan durum hangisidir?",
+          "secenekler": {
+            "A": "Sherman paradoksu",
+            "B": "Antisipasyon",
+            "C": "Genomik damgalama",
+            "D": "Mitokondriyal kalıtım",
+            "E": "Uniparental dizomi"
+          },
+          "dogru": "A",
+          "cozum": "Frajil X'te belirti vermeyen baba geni taşıyıcı kızına iletir ve hastalık erkek torunda belirir; bu kuşak atlaması Sherman paradoksu olarak adlandırılır.",
+          "siklar": {
+            "A": "Sherman paradoksu, taşıyıcı babanın kızı üzerinden erkek toruna geçişini ve kuşak atlamasını açıklar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Antisipasyon tekrarın kuşaktan kuşağa artıp hastalığı erken başlatmasıdır; kuşak atlamasını tek başına açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Genomik damgalama ebeveyn kökenine göre ifadeyi değiştirir; bu ailede tarif edilen tablo değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Mitokondriyal kalıtım anne soyundan geçer ve erkekler hastalığı iletmez; olguyla uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Uniparental dizomi iki kromozomun tek ebeveynden gelmesidir; bu tabloyu açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Sherman paradoksu. Frajil iks'te taşıyıcı baba normal görünür, geni kızına geçirir ve hastalık erkek torunda ortaya çıkar. Antisipasyon tekrar artışını anlatır ama bu kuşak atlamasının adı Sherman paradoksudur."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "FMR1 geninde 120 CGG tekrarı saptanan bir erkekte en olası durum hangisidir?",
+          "secenekler": {
+            "A": "Tam mutasyon, FMRP yok",
+            "B": "Premutasyon, FMRP azalır",
+            "C": "Normal tekrar sayısı",
+            "D": "Promoter tamamen metillenmiş",
+            "E": "Gen delesyonu"
+          },
+          "dogru": "B",
+          "cozum": "Elli ile iki yüz tekrar arası premutasyondur; mesajcı RNA artar, FMRP biraz azalır ve hasta normal görünümlü olabilir.",
+          "siklar": {
+            "A": "Tam mutasyon iki yüzün üzerinde olur; yüz yirmi tekrar bu sınırın altındadır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Yüz yirmi tekrar premutasyon aralığındadır; protein biraz azalır ve klinik bulgu silik kalır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Normal aralık beş ile elli tekrardır; yüz yirmi bu aralığın üstündedir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Promoter metillenmesi tam mutasyonda görülür; premutasyonda gen susmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Gen delesyonu farklı bir mekanizmadır; tekrar artışıyla giden tablo değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap premutasyon. Elli ile iki yüz arasındaki tekrar sayısı premutasyondur ve protein biraz azalır. Tam mutasyon iki yüzün üzerindedir; bu olguda gen susmadığı için tam mutasyon denmez."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Elfin yüz, supravalvüler aort darlığı ve zengin kelime hazinesi olan çocukta hangi gen bölgesi beklenir?",
+          "secenekler": {
+            "A": "15q11-q13",
+            "B": "Xq27.3",
+            "C": "4p16.3",
+            "D": "7q11.23",
+            "E": "22q11.2"
+          },
+          "dogru": "D",
+          "cozum": "Williams sendromu 7q11.23 delesyonu ile gider; elastin geni kaybolur, elfin yüz, aort darlığı ve akıcı konuşma ortaya çıkar.",
+          "siklar": {
+            "A": "On beş ku on bir on üç Prader Willi ve Angelman bölgesidir; Williams bulgularıyla uyuşmaz.",
+            "B": "İks ku yirmi yedi üç Frajil iks bölgesidir; elfin yüz ve aort darlığı yapmaz.",
+            "C": "Dört p on altı üç Huntington bölgesidir; bu çocukluk tablosunu açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Yedi ku on bir nokta yirmi üç delesyonu Williams sendromunu yapar ve bulgularla uyar.",
+            "E": "Yirmi iki ku on bir nokta iki DiGeorge bölgesidir; kalp ve timus bulguları öne çıkar."
+          },
+          "ses_cozum": "Doğru cevap yedi ku on bir nokta yirmi üç. Bu bölgenin delesyonu Williams sendromunu yapar; peri yüzü, aort darlığı ve akıcı konuşma görülür. Diğer bölgeler farklı sendromların yerleridir."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Aşağıdaki sendromlardan hangisi klasik olarak zihinsel yetersizlikle giden dörtlü içinde sayılmaz?",
+          "secenekler": {
+            "A": "Down",
+            "B": "Frajil X",
+            "C": "Williams",
+            "D": "Prader-Willi",
+            "E": "Turner"
+          },
+          "dogru": "E",
+          "cozum": "Turner sendromunda zekâ genellikle normaldir; yalnız görsel-uzaysal ve matematik alanlarında güçlük olabilir, bu yüzden dörtlü dışındadır.",
+          "siklar": {
+            "A": "Down trizomi yirmi birle zihinsel yetersizliğin en sık nedeni olarak dörtlü içindedir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Frajil iks en sık iks kromozomuna bağlı zihinsel yetersizlik nedeni olarak dörtlü içindedir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Williams zihinsel yetersizlikle giden ve nedeni bilinen dört sendromdan biridir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Prader Willi zihinsel yetersizlik ve davranış bulgularıyla dörtlü içinde yer alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Turner sendromunda zekâ genellikle normaldir; bu yüzden dörtlünün dışında tutulur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Turner. Turner sendromunda zekâ genellikle normaldir, yalnız görsel uzaysal alanda güçlük olabilir. Down, Frajil iks, Williams ve Prader Willi ise zihinsel yetersizlikle giden klasik dörtlüdür."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Ayrı büyüyen tek yumurta ikizlerinde aynı davranış özelliğinin benzer çıkması hangi yöntemin temel mantığını destekler?",
+          "secenekler": {
+            "A": "Evlat edinme çalışması",
+            "B": "Aile çalışması",
+            "C": "İkiz metodu",
+            "D": "Bağlantı analizi",
+            "E": "Popülasyon taraması"
+          },
+          "dogru": "C",
+          "cozum": "İkiz metodunda ayrı ortamda büyüyen tek yumurta ikizlerinin benzerliği, ortak çevre olmadan da genetik payın büyük olduğunu gösterir.",
+          "siklar": {
+            "A": "Evlat edinme çalışması biyolojik ve evlat edinen aileyi karşılaştırır; ikiz benzerliğini doğrudan ölçmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Aile çalışması hasta bireyin akrabalarındaki riski genel toplumla karşılaştırır; ikiz karşılaştırması yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "İkiz metodu ayrı büyüyen tek yumurta ikizlerinde genetik payı doğrudan sınar ve bu gözlemle uyuşur.",
+            "D": "Bağlantı analizi hastalığın bir genetik işaretleyiciyle birlikte kalıtımını inceler; ikiz mantığı değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Popülasyon taraması hastalık sıklığını belirler; ikiz benzerliğinin mantığını açıklamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ikiz metodu. Ayrı büyüyen tek yumurta ikizlerinin benzerliği, ortak çevre olmadan da genetik etkinin güçlü olduğunu gösterir. Aile ve evlat edinme çalışmaları farklı karşılaştırmalar yapar."
+        }
+      ]
+    },
+    {
+      "id": "3b",
+      "baslik": "Lesch-Nyhan, Huntington, Alzheimer, alkol ve Tourette",
+      "ozet": "Kendine zarar veren pürin hastalığı, Huntington CAG artışı, Alzheimer evreleri, flushing varyantları, Tourette tanımı ve konkordansı.",
+      "gorsel": "3b.svg",
+      "gorsel_alt": "Lesch-Nyhan, Huntington, Alzheimer, alkol bağımlılığı ve Tourette için gen, kalıtım ve ayırt edici bulgu tablosu.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Lesch-Nyhan sendromu",
+          "ekran": "Lesch-Nyhan sendromu pürin metabolizmasının X'e bağlı resesif bir hastalığıdır.\n\n- **Gen:** HPRT1; hipoksantin guanin fosforibozil transferaz enzimi eksik\n- **Sonuç:** hiperürisemi; yalnız erkeklerde görülür\n- **En önemli bulgu:** kompülsif kendine zarar verme, ağrı hissi korunmuştur\n- **Ek bulgular:** distoni, koreatetoz, zihinsel yetersizlik\n- **Ayırt eden:** kendine zarar verme varsa Lesch-Nyhan ve pürin metabolizması düşünülür\n\n> [!IMPORTANT] Lesch-Nyhan'da kendine zarar verme kompülsiftir ama ağrı duyusu vardır; bu ayrıntı sınav sorusunun anahtarıdır.",
+          "ses": [
+            "Lesch Nyhan sendromu pürin metabolizmasının iks kromozomuna bağlı resesif bir hastalığıdır.",
+            "Hipoksantin guanin fosforibozil transferaz enzimi eksiktir ve hiperürisemi gelişir.",
+            "Yalnız erkeklerde görülür.",
+            "En önemli bulgu kompülsif kendine zarar vermedir.",
+            "Bu hastalarda ağrı hissi korunmuştur; yani zarar verirken acıyı duyarlar.",
+            "Distoni, koreatetoz ve zihinsel yetersizlik tabloya eşlik eder.",
+            "Kendine zarar verme ve pürin metabolizması birlikte sorulursa bu hastalığı düşün.",
+            "Bu ayrıntı sınav sorusunun anahtarıdır."
+          ]
+        },
+        {
+          "baslik": "Huntington hastalığı",
+          "ekran": "Huntington hastalığı otozomal dominant geçen, CAG tekrar artışıyla giden bir hastalıktır.\n\n- **Gen:** HTT, 4p16.3; otuz beşin üzerinde CAG tekrarı\n- **Klinik:** otuz ile elli yaş arasında sinsi başlangıç, kore, rijidite, demans\n- **Mekanizma:** poliglutamin birikimi; kaudat çekirdek atrofisi\n- **Antisipasyon:** babadan geçişte tekrar kararsızdır, hastalık daha erken başlar\n- **Juvenil form:** yirmi yaş altında kore belirgin değildir; distoni, ataksi ve nöbet öne çıkar\n\n> [!IMPORTANT] Huntington'da juvenil formda kore belirgin değildir; tekrar arttıkça başlangıç erkene kayar, geriye değil.",
+          "ses": [
+            "Huntington hastalığı otozomal dominant geçen ve CAG tekrar artışıyla giden bir hastalıktır.",
+            "Geni dört p on altı nokta üçteki HTT genidir; otuz beşin üzerinde tekrar hastalık yapar.",
+            "Hastalık otuz ile elli yaş arasında sinsi başlar.",
+            "Kore, rijidite, koordinasyon bozukluğu ve demans görülür.",
+            "Poliglutamin birikir ve kaudat çekirdekte atrofi gelişir.",
+            "Babadan geçişte tekrar kararsızdır; buna antisipasyon denir ve hastalık daha erken başlar.",
+            "Tekrar arttıkça başlangıç erken yaşa kayar, ileriye değil.",
+            "Yirmi yaş altındaki juvenil formda kore belirgin değildir; distoni, ataksi ve nöbet öne çıkar."
+          ]
+        },
+        {
+          "baslik": "Alzheimer evreleri",
+          "ekran": "Alzheimer evreleri bellek kaybının yayılımıyla ilerler.\n\n- **Erken:** yakın bellek kaybı, yeni bilgiyi öğrenememe, kişilik değişikliği, bildiği yolda kaybolma\n- **Orta:** uzak bellek bozulur, günlük işlerde yardım gerekir, ajitasyon ve halüsinasyon\n- **İleri:** aile üyelerini tanıyamama, yürüme kaybı, total inkontinans, tüm bellek kaybı\n- **Ölüm nedeni:** genellikle enfeksiyondur\n- **Ayırım:** substantia nigra dopamin kaybı Alzheimer'da değil Parkinson'da beklenir\n\n> [!IMPORTANT] Alzheimer'da Lewy cisimciği ve substantia nigra dopamin kaybı yoktur; bunlar Parkinson bulgusudur.",
+          "ses": [
+            "Alzheimer evreleri bellek kaybının yayılımıyla ilerler.",
+            "Erken evrede yakın bellek bozulur; hasta yeni bilgiyi öğrenemez ve eşyaların yerini bulamaz.",
+            "Kişilik değişikliği, ilgi kaybı ve bildiği yolda kaybolma erken dönemde görülür.",
+            "Orta evrede uzak bellek de bozulur; hasta kendi hayat hikayesini unutabilir.",
+            "Günlük işlerde yardım gerekir; evden kaçma, ajitasyon ve halüsinasyon görülür.",
+            "İleri evrede aile üyelerini tanıyamaz, yeme içme ve banyo yapamaz.",
+            "Yürüme kaybı, yatak yarası ve total inkontinans gelişir; ölüm genellikle enfeksiyonla olur.",
+            "Substantia nigra kaynaklı dopamin azalması Alzheimer'da değil Parkinson'da beklenir."
+          ]
+        },
+        {
+          "baslik": "Alkol bağımlılığı ve flushing",
+          "ekran": "Alkol bağımlılığında genetik pay yaklaşık yüzde altmış, çevre payı yüzde kırktır.\n\n- **Mekanizma:** etanol önce alkol dehidrogenazla asetaldehite, sonra aldehit dehidrogenazla asetata döner\n- **Flushing:** alkolden hemen sonra kızarıklık, sıcaklık, çarpıntı ve bulantı\n- **ADH1B Arg47:** hiperaktif varyant, kodominant; koruyucudur\n- **ALDH2 Lys487:** enzimi inaktive eder, dominant; koruyucudur\n- **Risk:** alkolik ailede risk dört kat artar; tek yumurta ikizlerinde konkordans yüksektir\n\n> [!IMPORTANT] Flushing varyantları alkol bağımlılığına karşı koruyucudur; asetaldehit birikimi rahatsızlık yaratarak içmeyi azaltır.",
+          "ses": [
+            "Alkol bağımlılığında genetik pay yaklaşık yüzde altmış, çevre payı yüzde kırktır.",
+            "Etanol önce alkol dehidrogenazla asetaldehite dönüşür.",
+            "Sonra aldehit dehidrogenaz asetaldehiti asetata çevirir.",
+            "Flushing reaksiyonu alkolden hemen sonra kızarıklık, sıcaklık, çarpıntı ve bulantıyla gider.",
+            "Bu tablo asetaldehit birikimine bağlıdır.",
+            "Alkol dehidrogenaz bir be arginin kırk yedi varyantı hiperaktiftir ve kodominant etkilidir.",
+            "Aldehit dehidrogenaz iki lizin dört yüz seksen yedi varyantı enzimi inaktive eder ve dominanttır.",
+            "Bu iki varyant koruyucudur; alkolik ailede risk dört kat artar, tek yumurta ikizlerinde konkordans yüksektir."
+          ]
+        },
+        {
+          "baslik": "Tourette sendromu",
+          "ekran": "Tourette sendromu tekrarlayan motor ve vokal tiklerle giden nörogelişimsel bir bozukluktur.\n\n- **Motor tik:** başını ani çevirme, omuz silkme, kol sıçratma\n- **Vokal tik:** homurdanma, boğaz temizleme, yüksek sesli soluk\n- **Başlangıç:** genelde 5-10 yaş, ilk olarak baş-boyun motor tikleri\n- **Karmaşık tik:** zıplama, dönme, ekolali ve koprolali\n- **Kalıtım:** erkek kız oranı 4'e 1; otozomal dominant örüntü, tek yumurta konkordansı yüzde 89-94\n\n> [!IMPORTANT] Tourette tanımı için bir yıldan uzun süren motor ve vokal tikler gerekir; komorbid OKB ve DEHB sık eşlik eder.",
+          "ses": [
+            "Tourette sendromu tekrarlayan motor ve vokal tiklerle giden nöropsikiyatrik ve nörogelişimsel bir bozukluktur.",
+            "Motor tikler başını ani çevirme, omuz silkme ve kol sıçratma gibi hareketlerdir.",
+            "Vokal tikler homurdanma, boğaz temizleme ve yüksek sesli solukla kendini gösterir.",
+            "Belirtiler genellikle beş ile on yaş arasında başlar ve ilk olarak baş boyun motor tikleri görülür.",
+            "Stres, fiziksel egzersiz ve soğuk tiklerin sıklığını ve şiddetini artırır.",
+            "Basit tik göz kırpma ve burun çekmedir; karmaşık tik zıplama, dönme, ekolali ve koprolalidir.",
+            "Erkek kız oranı dörde birdir; kalıtım otozomal dominant örüntü izler ama karmaşıktır.",
+            "Tek yumurta ikizlerinde konkordans yüzde seksen dokuz ile doksan dört arasındadır; komorbid OKB ve DEHB sık eşlik eder."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "K-P-A",
+        "acilim": "Kendine zarar pürin · Parkinson Lewy · Alzheimer tau",
+        "not": "Üç hastalığın ayırt edici birikimini hatırlatır."
+      },
+      "yap": [
+        "Lesch-Nyhan'da ağrı duyusunun korunduğunu bil",
+        "Huntington'da babadan geçişte antisipasyonu hatırla",
+        "Alzheimer'da Lewy cisimciği olmadığını unutma",
+        "Flushing varyantlarını koruyucu olarak not et",
+        "Tourette tanımını bir yıllık süreyle kur"
+      ],
+      "yapma": [
+        "Juvenil Huntington'da kore belirginmiş gibi anlatma",
+        "Alzheimer'a substantia nigra kaybı yazma",
+        "Flushing varyantlarını risk artırıcı sayma",
+        "Tourette'i saf motor tik olarak tanımlama",
+        "Lesch-Nyhan'a otozomal dominant kalıtım yazma"
+      ],
+      "spotlar": [
+        {
+          "metin": "**Lesch-Nyhan** HPRT1 eksikliği; kompülsif kendine zarar ve hiperürisemi.",
+          "ses": "Lesch Nyhan'da HPRT bir enzimi eksiktir; kompülsif kendine zarar ve hiperürisemi vardır."
+        },
+        {
+          "metin": "**Huntington** HTT 4p16.3 ve CAG artışı; babadan geçişte antisipasyon.",
+          "ses": "Huntington, HTT geni dört p on altı nokta üç ve CAG artışıyla gider; babadan geçişte antisipasyon olur."
+        },
+        {
+          "metin": "**Alzheimer**'da β-amiloid plak ve hiperfosforile tau yumağı vardır.",
+          "ses": "Alzheimer'da amiloid plak ve hiperfosforile tau yumağı vardır."
+        },
+        {
+          "metin": "Alzheimer'da **Lewy cisimciği** ve substantia nigra kaybı beklenmez.",
+          "ses": "Alzheimer'da Lewy cisimciği ve substantia nigra kaybı beklenmez."
+        },
+        {
+          "metin": "**ADH1B Arg47** ve **ALDH2 Lys487** varyantları alkole karşı koruyucudur.",
+          "ses": "ADH bir be arginin kırk yedi ve ALDH iki lizin dört yüz seksen yedi varyantları alkole karşı koruyucudur."
+        },
+        {
+          "metin": "**Tourette** bir yıldan uzun motor ve vokal tiklerle tanımlanır.",
+          "ses": "Tourette bir yıldan uzun süren motor ve vokal tiklerle tanımlanır."
+        },
+        {
+          "metin": "Alzheimer'da ölüm genellikle **enfeksiyon** nedeniyle olur.",
+          "ses": "Alzheimer'da ölüm genellikle enfeksiyon nedeniyle olur."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Hastalık ve ayırt edici bulgu",
+          "ciftler": [
+            {
+              "sol": "Lesch-Nyhan",
+              "sag": "Kendine zarar"
+            },
+            {
+              "sol": "Huntington",
+              "sag": "Kore ve demans"
+            },
+            {
+              "sol": "Alzheimer",
+              "sag": "Tau yumağı"
+            },
+            {
+              "sol": "Tourette",
+              "sag": "Motor ve vokal tik"
+            },
+            {
+              "sol": "Parkinson",
+              "sag": "Lewy cisimciği"
+            }
+          ]
+        },
+        {
+          "tur": "sirala",
+          "baslik": "Alzheimer evrelerini diz",
+          "soru": "Bellek kaybının ilerleyişini erken evreden ileri evreye sırala.",
+          "adimlar": [
+            "Yakın bellek kaybı",
+            "Uzak bellek bozulması",
+            "Aile üyelerini tanıyamama",
+            "Total inkontinans"
+          ],
+          "aciklama": "Hastalık yakın bellekten başlar, uzak belleğe yayılır, son evrede yürüme ve sfinkter kontrolü kaybolur."
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Kompülsif kendine zarar verme, hiperürisemi ve yalnız erkeklerde görülme ile giden hastalık hangisidir?",
+          "secenekler": {
+            "A": "Prader-Willi",
+            "B": "Tourette sendromu",
+            "C": "Huntington hastalığı",
+            "D": "Frajil X",
+            "E": "Lesch-Nyhan sendromu"
+          },
+          "dogru": "E",
+          "cozum": "Lesch-Nyhan HPRT1 eksikliğiyle giden X'e bağlı resesif bir pürin metabolizması hastalığıdır; kompülsif kendine zarar verme en önemli bulgusudur.",
+          "siklar": {
+            "A": "Prader Willi hiperfaji ve obsesyonla gider; pürin metabolizması normaldir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Tourette motor ve vokal tiklerle gider; hiperürisemi ve kendine zarar verme onun bulgusu değildir.",
+            "C": "Huntington erişkin yaşta kore ve demansla gider; pürin metabolizmasıyla ilişkisi yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Frajil iks CGG tekrarıyla gider; hiperürisemi ve kendine zarar verme görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Lesch Nyhan pürin metabolizması bozukluğudur; kendine zarar verme ve hiperürisemi ile bu olguya uyar."
+          },
+          "ses_cozum": "Doğru cevap Lesch Nyhan sendromu. Pürin metabolizması bozuktur, hiperürisemi vardır ve kendine zarar verme kompülsiftir. Tourette tiklerle, Huntington koreyle, Frajil iks ve Prader Willi ise kendi bulgularıyla gider."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Huntington hastalığı için doğru olan hangisidir?",
+          "secenekler": {
+            "A": "Otozomal resesif ve GAA tekrarı",
+            "B": "X'e bağlı ve CGG tekrarı",
+            "C": "Otozomal dominant ve CAG tekrar artışı",
+            "D": "Mitokondriyal ve nokta mutasyonu",
+            "E": "Otozomal dominant ve CTG tekrarı"
+          },
+          "dogru": "C",
+          "cozum": "Huntington otozomal dominant geçer ve HTT geninde CAG tekrar artışıyla gider; tekrar arttıkça hastalık daha erken başlar.",
+          "siklar": {
+            "A": "Otozomal resesif ve GAA tekrarı Friedreich ataksisinin özelliğidir; Huntington ile uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "İks kromozomuna bağlı ve CGG tekrarı Frajil iks'in özelliğidir, Huntington'ın değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Huntington otozomal dominanttır ve HTT geninde CAG tekrar artışıyla gider; doğru yanıt budur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Mitokondriyal geçiş ve nokta mutasyonu bu hastalığın mekanizması değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "CTG tekrarı sekizinci SCA ve miyotonik distrofide görülür; Huntington CAG ile gider. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap otozomal dominant kalıtım ve CAG tekrar artışı. Huntington, HTT geninde CAG artışıyla gider ve dominant geçer. GAA Friedreich'te, CGG Frajil iks'te, CTG ise sekizinci SCA'da görülür."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Alzheimer hastalığında nöron sitoplazmasında hiperfosforile tau'dan oluşan yapı hangisidir?",
+          "secenekler": {
+            "A": "Lewy cisimciği",
+            "B": "Nörofibriler yumak",
+            "C": "Amiloid plak",
+            "D": "Negri cisimciği",
+            "E": "Bunina cisimciği"
+          },
+          "dogru": "B",
+          "cozum": "Nörofibriler yumaklar nöron içinde hiperfosforile tau proteininden oluşur; β-amiloid plakları ise hücre dışındadır.",
+          "siklar": {
+            "A": "Lewy cisimciği alfa sinükleinden oluşur ve Parkinson hastalığıyla ilişkilidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Nörofibriler yumak hiperfosforile tau birikimidir ve hücre içinde yer alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Amiloid plak hücre dışında beta amiloid birikimidir; tau yumağı değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Negri cisimciği kuduz hastalığında görülür; Alzheimer'la ilgisi yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Bunina cisimciği ALS ile ilişkilidir; tau birikimi değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap nörofibriler yumak. Bu yapı hücre içinde hiperfosforile tau birikimidir ve Alzheimer'ın karakteristik bulgusudur. Lewy cisimciği alfa sinükleindir ve Parkinson'a aittir; amiloid plak ise hücre dışındadır."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Alkolden kısa süre sonra kızarıklık, çarpıntı ve bulantı gelişen kişide hangi enzim varyantı beklenir?",
+          "secenekler": {
+            "A": "HTT geninde CAG tekrar artışı",
+            "B": "LRRK2 geninde nokta mutasyonu",
+            "C": "PSEN1 mutasyonu",
+            "D": "ALDH2 Lys487 varyantı",
+            "E": "FMR1 premutasyonu"
+          },
+          "dogru": "D",
+          "cozum": "Flushing reaksiyonu asetaldehit birikimine bağlıdır; aldehit dehidrogenaz 2'yi inaktive eden Lys487 varyantı alkol alımında rahatsızlık yaratarak koruyucu olur.",
+          "siklar": {
+            "A": "HTT CAG artışı Huntington yapar; alkolle kızarıklık tablosu oluşturmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "LRRK2 mutasyonu Parkinson hastalığıyla ilişkilidir; alkol reaksiyonu yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "PSEN1 erken başlangıçlı ailesel Alzheimer genidir; flushing ile bağlantısı yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Aldehit dehidrogenaz iki lizin dört yüz seksen yedi varyantı enzimi inaktive eder ve asetaldehit birikimiyle flushing yapar.",
+            "E": "FMR1 premutasyonu tremor ataksi ve over yetmezliğiyle gider, alkol reaksiyonu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap aldehit dehidrogenaz iki lizin dört yüz seksen yedi varyantı. Bu varyant enzimi inaktive eder, asetaldehit birikir ve flushing gelişir. Diğer seçenekler farklı hastalıkların gen değişiklikleridir."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Otuz beş yaşında başlayan kore, rijidite ve demans saptanan hastada babadan geçiş öyküsü var. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Alzheimer hastalığı",
+            "B": "Parkinson hastalığı",
+            "C": "Huntington hastalığı",
+            "D": "Lesch-Nyhan sendromu",
+            "E": "Tourette sendromu"
+          },
+          "dogru": "C",
+          "cozum": "Huntington 30-50 yaş arasında kore, rijidite ve demansla başlar; babadan geçişte antisipasyon nedeniyle hastalık daha erken ortaya çıkar.",
+          "siklar": {
+            "A": "Alzheimer daha ileri yaşta bellek kaybıyla başlar; kore ve rijidite onun tipik bulgusu değildir.",
+            "B": "Parkinson istirahat tremoru ve bradikineziyle gider; kore ve erken demans beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Huntington kore, rijidite ve demansı erişkin yaşta birleştirir; babadan geçişte antisipasyon görülür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Lesch Nyhan çocuklukta kendine zarar verme ve hiperürisemiyle gider; bu yaş tablosu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Tourette tiklerle gider; kore ve demans onun bulgusu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Huntington. Erken erişkin yaşta kore, rijidite ve demans; babadan geçişte antisipasyon klasik tablodur. Alzheimer ileri yaşta bellek kaybıyla, Parkinson tremor ve bradikineziyle gider."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Bir yılı aşkın süredir motor ve vokal tikleri olan, zıplama ve koprolali gösteren çocukta en olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Tourette sendromu",
+            "B": "Alzheimer hastalığı",
+            "C": "Lesch-Nyhan",
+            "D": "Prader-Willi",
+            "E": "Huntington hastalığı"
+          },
+          "dogru": "A",
+          "cozum": "Tourette bir yıldan uzun süren motor ve vokal tiklerle tanımlanır; zıplama, dönme, ekolali ve koprolali karmaşık tiklerdir.",
+          "siklar": {
+            "A": "Motor ve vokal tikler bir yıldan uzun sürüyorsa Tourette tanısı düşünülür; karmaşık tikler tabloya uyar.",
+            "B": "Alzheimer erişkin yaşta bellek kaybıyla gider; tikler bu hastalığın bulgusu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Lesch Nyhan kendine zarar verme ve hiperürisemiyle gider; tikel temel bulgu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Prader Willi hiperfaji ve obsesyonla gider; motor ve vokal tik beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Huntington kore ve demansla gider; çocuklukta tik tablosu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Tourette sendromu. Bir yıldan uzun motor ve vokal tikler tanı için gereklidir; zıplama ve koprolali karmaşık tik örnekleridir. Diğer seçenekler farklı yaş ve farklı bulgularla gider."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Alzheimer hastalığının mikroskobik bulguları arasında yer almayan hangisidir?",
+          "secenekler": {
+            "A": "Nörofibriler yumak",
+            "B": "β-amiloid plak",
+            "C": "Hiperfosforile tau birikimi",
+            "D": "Lewy cisimciği",
+            "E": "Nöron kaybı"
+          },
+          "dogru": "D",
+          "cozum": "Alzheimer'da nörofibriler yumak, β-amiloid plak, hiperfosforile tau ve nöron kaybı görülür; Lewy cisimciği Parkinson hastalığının bulgusudur.",
+          "siklar": {
+            "A": "Nörofibriler yumak Alzheimer'ın hücre içi karakteristik bulgusudur; listede yer alır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Beta amiloid plak hücre dışı birikimdir ve Alzheimer'ın temel bulgusudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Hiperfosforile tau birikimi yumakların yapısını oluşturur ve Alzheimer'da görülür. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Lewy cisimciği alfa sinüklein birikimidir ve Parkinson'la gider, Alzheimer'da beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Nöron kaybı Alzheimer'da yaygındır ve mikroskobik olarak izlenir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Lewy cisimciği. Alzheimer'da tau yumağı, amiloid plak ve nöron kaybı vardır. Lewy cisimciği alfa sinükleinden oluşur ve Parkinson hastalığının bulgusudur; bu yüzden Alzheimer'da beklenmez."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Alzheimer'da ortaya çıkması beklenmeyen bulgu hangisidir?",
+          "secenekler": {
+            "A": "Hipokampus ve neokortekste yaygın hasar",
+            "B": "Substantia nigra dopaminerjik nöron kaybı",
+            "C": "BOS'ta amiloid beta kırk iki azalması",
+            "D": "BOS'ta fosforile tau artışı",
+            "E": "Geç başlangıçta APOE e4 risk aleli"
+          },
+          "dogru": "B",
+          "cozum": "Substantia nigra dopaminerjik nöron kaybı Parkinson hastalığının bulgusudur; Alzheimer'da hasar hipokampus ve neokortekste yoğunlaşır.",
+          "siklar": {
+            "A": "Alzheimer'da hipokampus ve neokorteks yaygın olarak etkilenir; bu bulgu beklenir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Substantia nigra dopaminerjik nöron kaybı Parkinson'a özgüdür; Alzheimer'da beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Beyin omurilik sıvısında amiloid beta kırk iki azalması Alzheimer'ın biyobelirtecidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Fosforile tau artışı Alzheimer'da beklenen biyobelirteç değişikliğidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "APOE e4 aleli geç başlangıçlı Alzheimer için bilinen risk alelidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap substantia nigra dopaminerjik nöron kaybı. Bu bulgu Parkinson hastalığına özgüdür, Alzheimer'da görülmez. Alzheimer'da hipokampus ve neokorteks etkilenir; sıvıda amiloid beta azalır, tau artar ve APOE dört riski yükseltir."
+        }
+      ]
+    }
+  ]
+}

@@ -108,3 +108,9 @@
 - **Kök neden:** Zengin blok metni Markdown olarak işlenmez (kalınlık yalnız `anahtar` alanından); talimat bunu yazmıyor, kapı Markdown işaretini denetlemiyordu. Kapının okunuş kalıbı `yüzde \w+` her "yüz+de" sözcüğünü yakalıyordu.
 - **Çözüm:** 6 notta `**X:**` → `anahtar` alanına taşındı; kapıya Markdown işareti HATA'sı; okunuş kalıbı yalnız "yüzde + sayı sözcüğü"; TALIMAT §2'ye "Markdown YASAK" maddesi.
 - **Kural:** Kapı yazarı doğal Türkçeden uzaklaştırıyorsa kapı daraltılır (yanlış alarm), yazar zorlanmaz; her toplu yayından önce PDF gözle denetlenir.
+
+## H757 — Not ajanına yanlış dersin PDF'i verildi (k2-13 omurga tümörü ← spinal travma PDF'i) (2026-11-30)
+- **Belirti:** k2-13 "Medulla spinalis lezyonları: omurga tümörleri" girdi paketine "spinal travmalar" PDF'i kondu; yazar PDF'te konu bulamadı.
+- **Kök neden:** `hazirla.py` dosya adı değişen PDF'i bulmak için ders kodu önekiyle (`y25-k2-13-*`) yedek arama yapıyordu; geçen yılın ders numaraları bu yılınkinden farklı.
+- **Çözüm:** Yedek arama yalnız konu sözcükleri örtüşürse kabul edilir; içeriği okunarak doğrulanmış eşleşmeler `ELLE_PDF` listesinde (k2-13 → y25-k2-64 omurga tümörleri). Önceki 15 dersin eşleşmesi denetlendi, temiz; k2-13 doğru PDF'le yeniden denetlendi.
+- **Kural:** Ders–PDF eşlemesi numarayla değil konuyla yapılır; eşleşme belirsizse PDF verilmez (yanlış PDF, PDF'siz paketten kötüdür). `girdi.json` PDF adını taşır, yazar raporda konu uyuşmazlığını bildirir.

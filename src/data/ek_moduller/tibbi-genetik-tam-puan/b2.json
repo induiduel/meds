@@ -1,0 +1,729 @@
+{
+  "no": 2,
+  "baslik": "Nörolojik Hastalıklar ve Genetiği",
+  "ozet": "Epilepsi genetiği, ring kromozomlar, Dravet, ataksi sınıflaması, spinoserebellar ataksiler, fakomatozlar ve herediter işitme kayıpları.",
+  "konular": [
+    {
+      "id": "2a",
+      "baslik": "Epilepsiler, Dravet ve kalıtsal ataksiler",
+      "ozet": "Dirençli epilepside ring kromozomlar, Dravet sendromu, ataksi sınıflaması, SCA tekrar tipleri, Friedreich ve mitokondriyal ataksiler.",
+      "gorsel": "2a.svg",
+      "gorsel_alt": "Kalıtsal ataksilerin otozomal dominant spinoserebellar, otozomal resesif Friedreich başta olmak üzere, X'e bağlı ve mitokondriyal gruplara ayrıldığı şema.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Epilepsi genetiği ve ring kromozomlar",
+          "ekran": "Epilepsinin kalıtımı üç ana başlıkta incelenir.\n\n- **Mendel:** tek gen hastalıklarına bağlı epilepsiler\n- **Multifaktöriyel:** tüm epilepsilerin yaklaşık yarısı\n- **Sitogenetik:** delesyon, duplikasyon, dengesiz translokasyon ve halka kromozom\n- **Ring 20:** uzamış yüksek voltajlı yavaş dalga ve dirençli epilepsi\n- **Ring 14:** dirençli epilepsinin sorulduğu kromozom anomalisidir\n\n> [!IMPORTANT] Tedaviye dirençli epilepsi sorusunda ring kromozom 14 aranır; ring 20 yüksek voltajlı yavaş dalgayla anılır.",
+          "ses": [
+            "Epilepsi tek bir hastalık değil, farklı nedenlerin ortak belirtisidir.",
+            "Kalıtımı üç başlıkta incelenir: tek gen, multifaktöriyel ve sitogenetik.",
+            "Tek gen yani Mendel tipi epilepsiler belirli genlerdeki mutasyonlarla gider.",
+            "Multifaktöriyel grup tüm epilepsilerin yaklaşık yarısını oluşturur.",
+            "Sitogenetik grupta delesyon, duplikasyon, dengesiz translokasyon ve halka kromozom vardır.",
+            "Halka kromozom yirmi taşıyıcılarında uzamış yüksek voltajlı yavaş dalga ve dirençli epilepsi görülür.",
+            "Dirençli epilepsi sorusunun cevabı ise halka kromozom on dörttür.",
+            "Bu iki halka kromozomu karıştırmamak için yirmiyi yavaş dalga, on dördü dirençli epilepsi ile eşle."
+          ]
+        },
+        {
+          "baslik": "Dravet sendromu ve kanal genleri",
+          "ekran": "Dravet sendromu bebeklikte başlayan, tedaviye dirençli şiddetli miyoklonik epilepsidir.\n\n- **Gen:** olguların yüzde doksanından fazlasında SCN1A, voltaj kapılı sodyum kanalı\n- **Klinik:** ateşle tetiklenen uzun nöbetler, tekrarlayıcı ve dirençli seyir\n- **KCNQ2 ve KCNQ3:** benign ailesel neonatal nöbet\n- **CHRNA4:** otozomal dominant nokturnal frontal lob epilepsisi; epilepsiyle ilişkilendirilen ilk gen\n- **Sendromik epilepsi:** dismorfik yüz, zihinsel gerilik ya da otizm varsa ilk test a-CGH'dir\n\n> [!IMPORTANT] Sendromik epilepside ilk basamak a-CGH, yapılamazsa karyotip, ardından WES'tir; doğrudan panel istenmez.",
+          "ses": [
+            "Dravet sendromu bebeklikte başlayan şiddetli miyoklonik bir epilepsidir.",
+            "Nöbetler tedaviye dirençlidir ve ateşle tetiklenen uzun nöbetler görülür.",
+            "Olguların yüzde doksanından fazlasında es ce en bir a geni bozuktur.",
+            "Bu gen voltaj kapılı bir sodyum kanalını kodlar.",
+            "Diğer kanal genlerini de bil: ku en ku iki ve ku en ku üç benign ailesel neonatal nöbet yapar.",
+            "Kolinerjik reseptör geni olan ce en er a dört ise otozomal dominant nokturnal frontal lob epilepsisiyle gider.",
+            "Bu gen epilepsiyle ilişkilendirilen ilk gendir.",
+            "Dismorfik yüz, zihinsel gerilik ya da otizm eşlik ediyorsa ilk genetik test kopya sayısı dizisidir; yapılamazsa karyotip, ardından tüm ekzom dizileme gelir."
+          ]
+        },
+        {
+          "baslik": "Ataksi: tanım ve sınıflama",
+          "ekran": "Ataksi, kas güçsüzlüğü ya da parezi olmadan denge ve koordinasyon kaybıdır.\n\n- **Gruplar:** herediter, non-herediter, konjenital ve sporadik\n- **Herediterler:** otozomal dominant, otozomal resesif, X'e bağlı ve mitokondriyal\n- **Tanı:** en az üç kuşaklı pedigri çizilir\n- **Akrabalık:** varsa önce otozomal resesif tipler düşünülür\n- **SCA:** herediter ataksilerin en sık ve en kalabalık grubudur\n\n> [!IMPORTANT] Ataksi kas gücü kaybı değildir; güç korunmuşken denge ve koordinasyon bozulur.",
+          "ses": [
+            "Ataksi, kas bozukluğu ya da parezi olmadan denge ve koordinasyon kaybıdır.",
+            "Yani kas gücü korunmuş olabilir ama hasta dengesini kuramaz.",
+            "Ataksiler dört gruba ayrılır: herediter, non-herediter, konjenital ve sporadik.",
+            "Herediter ataksiler kalıtım kalıbına göre otozomal dominant, resesif, X'e bağlı ve mitokondriyal olur.",
+            "Tanıda en az üç kuşağı gösteren bir pedigri çizilir.",
+            "Akrabalık varsa önce otozomal resesif tipler düşünülür.",
+            "Spinoserebellar ataksiler herediter ataksilerin en sık ve en kalabalık grubudur.",
+            "Bu grubu bilmeden ataksi sorularını çözmek zordur."
+          ]
+        },
+        {
+          "baslik": "Spinoserebellar ataksiler ve tekrar tipleri",
+          "ekran": "Spinoserebellar ataksiler otozomal dominant, sinsi başlangıçlı ve ilerleyicidir.\n\n- **Mekanizma:** ataksin genlerinde CAG tekrar artışı; poliglutamin birikimi ve toksik işlev kazanımı\n- **En yaygın dört tip:** SCA1, SCA2, SCA3 ve SCA6\n- **SCA3:** Machado-Joseph hastalığı, otozomal dominant SCA'ların en yaygını\n- **SCA2:** yavaş sakkadik göz hareketiyle ayrılır\n- **SCA8:** CTG tekrarı; SCA10 ise ATTCT beşli tekrarıdır\n\n> [!IMPORTANT] CAG dışı tekrar sorulursa SCA8'de CTG, SCA10'da ATTCT akla gelir; diğer SCA tipleri CAG ile gider.",
+          "ses": [
+            "Spinoserebellar ataksiler otozomal dominant, sinsi başlangıçlı ve ilerleyici hastalıklardır.",
+            "Serebellum ve omurilik birlikte tutulur.",
+            "Mekanizma, ataksin genlerinde CAG tekrar sayısının artmasıdır.",
+            "Tekrar arttıkça poliglutamin birikir, protein yanlış katlanır ve toksik işlev kazanır.",
+            "Tekrar sayısı arttıkça hastalık daha erken başlar ve daha ağır seyreder.",
+            "En yaygın dört tip bir, iki, üç ve altıdır.",
+            "Üçüncü tip Machado Joseph hastalığıdır ve otozomal dominant ataksilerin en yaygınıdır.",
+            "İkinci tip yavaş sakkadik göz hareketiyle ayrılır; sekizinci tip ise CAG değil CTG tekrarı taşır, onuncu tipte ATTCT beşli tekrarı vardır."
+          ]
+        },
+        {
+          "baslik": "OR, X'e bağlı ve mitokondriyal ataksiler",
+          "ekran": "Otozomal resesif ataksilerin en sık ve en önemlisi Friedreich ataksisidir.\n\n- **Friedreich:** FXN geni birinci intronunda GAA tekrarı; frataksin azalır, mitokondriyal demir-kükürt kümesi bozulur\n- **Klinik:** yirmi yaş öncesi başlangıç, ataksi ve kardiyomiyopati\n- **Ataksi-telenjiektazi:** ATM geni; ataksi, immün yetmezlik, kanser riski ve telenjiektazi\n- **X'e bağlı:** FXTAS, FMR1 premutasyonu; elli yaş sonrası tremor ve ataksi\n- **Mitokondriyal:** MERRF ve NARP; Leigh tablosu yüksek heteroplazmide görülür\n\n> [!IMPORTANT] FXN birinci intronunda GAA tekrarı sorusunun cevabı Friedreich ataksisidir; GAA'yı CAG ile karıştırma.",
+          "ses": [
+            "Otozomal resesif ataksilerin en sık ve en önemlisi Friedreich ataksisidir.",
+            "Friedreich ataksisinde ef iks en geninin birinci intronunda GAA tekrarı vardır.",
+            "Frataksin proteini azalır, mitokondriyal demir kükürt kümesi bozulur ve serbest radikal artar.",
+            "Hastalık yirmi yaş öncesinde başlar; ataksiye kardiyomiyopati eşlik eder.",
+            "Ataksi telenjiektazi ise a te em geniyle gider; ataksiye immün yetmezlik, kanser riski ve telenjiektazi eklenir.",
+            "Aynı hastalık hem resesif ataksi hem fakomatoz grubunda sayılır.",
+            "İks kromozomuna bağlı grupta ef em er bir premutasyonuyla giden tremor ve ataksi sendromu vardır; elli yaş sonrası başlar.",
+            "Mitokondriyal grupta MERF ve NARP bulunur; çok yüksek heteroplazmide Leigh tablosu görülür."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "C-A-T-G",
+        "acilim": "CAG ataksi · ATTCT on · CTG sekiz · GAA Friedreich",
+        "not": "Ataksi tekrarlarını ilk harfleriyle ayırır."
+      },
+      "yap": [
+        "Dirençli epilepside ring 14'ü işaretle",
+        "Dravet'i SCN1A ve ateşle tetiklenen nöbetle eşle",
+        "Sendromik epilepside ilk testi a-CGH bil",
+        "En yaygın dört SCA'yı bir, iki, üç, altı diye say",
+        "Friedreich'i GAA tekrarı ve kardiyomiyopatiyle tanı"
+      ],
+      "yapma": [
+        "SCA8'i CAG tekrarı sanma",
+        "Ataksiyi kas güçsüzlüğü olarak tanımlama",
+        "SCA2 ile SCA3'ün bulgularını yer değiştirme",
+        "Ataksi-telenjiektaziyi dominant kalıtım sanma",
+        "FXTAS'ı tam mutasyon yerine premutasyonla ilişkilendirmeyi unutma"
+      ],
+      "spotlar": [
+        {
+          "metin": "Dirençli epilepsi ile giden kromozom anomalisi **ring 14**'tür.",
+          "ses": "Dirençli epilepsi ile giden kromozom anomalisi halka on dörttür."
+        },
+        {
+          "metin": "**Dravet** bebeklikte başlar; en sık gen SCN1A'dır.",
+          "ses": "Dravet bebeklikte başlar; en sık geni es ce en bir a."
+        },
+        {
+          "metin": "Sendromik epilepside ilk test **a-CGH**, ardından karyotip ve WES'tir.",
+          "ses": "Sendromik epilepside ilk test kopya sayısı dizisi, ardından karyotip ve tüm ekzom dizilemedir."
+        },
+        {
+          "metin": "**SCA8** CTG, **SCA10** ATTCT tekrarıyla gider.",
+          "ses": "Sekizinci SCA ce te ge, onuncu SCA a te te ce te tekrarıyla gider."
+        },
+        {
+          "metin": "**Friedreich** FXN birinci intronunda GAA tekrarı ve kardiyomiyopatidir.",
+          "ses": "Friedreich, ef iks en birinci intronunda GAA tekrarı ve kardiyomiyopatidir."
+        },
+        {
+          "metin": "**SCA3** Machado-Joseph hastalığıdır; dominant SCA'ların en yaygınıdır.",
+          "ses": "Üçüncü SCA Machado Joseph hastalığıdır; dominant ataksilerin en yaygınıdır."
+        },
+        {
+          "metin": "**Ataksi-telenjiektazi** ATM geniyle gider; IgA düşüklüğü ve kanser riski vardır.",
+          "ses": "Ataksi telenjiektazi a te em geniyle gider; immünoglobulin a düşüklüğü ve kanser riski vardır."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Hastalık ve gen eşleştirme",
+          "ciftler": [
+            {
+              "sol": "Dravet",
+              "sag": "SCN1A"
+            },
+            {
+              "sol": "Friedreich",
+              "sag": "FXN"
+            },
+            {
+              "sol": "Ataksi-telenjiektazi",
+              "sag": "ATM"
+            },
+            {
+              "sol": "SCA6",
+              "sag": "CACNA1A"
+            },
+            {
+              "sol": "FXTAS",
+              "sag": "FMR1"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "SCA8 CTG tekrarıyla gider.",
+              "dogru": true,
+              "aciklama": "Sekizinci SCA'da CAG değil CTG tekrarı vardır."
+            },
+            {
+              "metin": "Friedreich ataksisinde kardiyomiyopati beklenmez.",
+              "dogru": false,
+              "aciklama": "Kardiyomiyopati tablonun önemli parçasıdır."
+            },
+            {
+              "metin": "Dravet sendromunda nöbetler ateşle tetiklenebilir.",
+              "dogru": true,
+              "aciklama": "Ateşle tetiklenen uzun nöbetler tipiktir."
+            },
+            {
+              "metin": "Dirençli epilepsi ring 20 ile ilişkilidir.",
+              "dogru": false,
+              "aciklama": "Sorulan cevap ring 14'tür; ring 20 yüksek voltajlı yavaş dalgayla anılır."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Tedaviye dirençli epilepsi ile ilişkili kromozom anomalisi hangisidir?",
+          "secenekler": {
+            "A": "t(14;21)",
+            "B": "İnversiyon 5",
+            "C": "Ring 5",
+            "D": "Marker 15",
+            "E": "Ring 14"
+          },
+          "dogru": "E",
+          "cozum": "Ring kromozom 14 dirençli epilepsiyle ilişkilendirilir; ring 20 ise uzamış yüksek voltajlı yavaş dalga ve dirençli epilepsiyle anılır.",
+          "siklar": {
+            "A": "On dört ile yirmi bir arasındaki translokasyon Down sendromuyla ilişkilidir; dirençli epilepsi tablosu yapmaz.",
+            "B": "Beşinci kromozomun inversiyonu farklı bir sendromla gider; dirençli epilepsinin cevabı değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Halka beş kromozomu epilepsi sorusunun klasik cevapları arasında yer almaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Marker on beş bağımsız bir ek kromozomdur; dirençli epilepsiyle öne çıkmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Halka on dört kromozomu tedaviye dirençli epilepsiyle birlikte rapor edilir ve doğru yanıttır. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap halka on dört kromozomu. Dirençli epilepsi sorusunda bu kromozom anomalisi aranır ve sıklıkla bu yanıt istenir. Diğer seçenekler farklı sendromlarla ilişkilidir ve dirençli epilepsinin klasik yanıtı değildir."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Bebeklikte başlayan, ateşle tetiklenen uzun nöbetlerle giden şiddetli miyoklonik epilepsi hangisidir?",
+          "secenekler": {
+            "A": "Dravet sendromu",
+            "B": "Benign ailesel neonatal nöbet",
+            "C": "Nokturnal frontal lob epilepsisi",
+            "D": "Juvenil miyoklonik epilepsi",
+            "E": "Absans epilepsi"
+          },
+          "dogru": "A",
+          "cozum": "Dravet sendromu bebeklikte başlar, ateşle tetiklenen uzun nöbetlerle gider ve tedaviye dirençlidir; olguların çoğunda SCN1A mutasyonu vardır.",
+          "siklar": {
+            "A": "Nokturnal frontal lob epilepsisi uykuda ortaya çıkar; bebeklikte ateşle tetiklenen tablo değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Benign ailesel neonatal nöbet ilk günlerde görülür ve adından da anlaşılacağı gibi selim seyreder.",
+            "C": "Dravet sendromu bebeklikte başlar, ateşle tetiklenen uzun nöbetlerle gider ve çoğunda sodyum kanalı geni bozuktur.",
+            "D": "Juvenil miyoklonik epilepsi ergenlikte başlar; ateşle tetiklenen bebeklik nöbetleri beklemez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Absans epilepside kısa dalma nöbetleri vardır; ateşle tetiklenen uzun dirençli seyir görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Dravet sendromu. Bebeklikte başlar, ateş uzun nöbetleri tetikler ve seyir dirençlidir. Diğer seçenekler farklı yaş ve farklı nöbet tipleriyle gider, bu tabloyu karşılamaz."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "En yaygın dört spinoserebellar ataksi tipi hangi grupta doğru verilmiştir?",
+          "secenekler": {
+            "A": "SCA1, SCA2, SCA3, SCA6",
+            "B": "SCA1, SCA5, SCA7, SCA8",
+            "C": "SCA2, SCA4, SCA9, SCA10",
+            "D": "SCA3, SCA6, SCA8, SCA17",
+            "E": "SCA1, SCA4, SCA6, SCA12"
+          },
+          "dogru": "A",
+          "cozum": "En yaygın dört tip SCA1, SCA2, SCA3 ve SCA6'dır; SCA3 Machado-Joseph hastalığıdır ve dominant SCA'ların en yaygınıdır.",
+          "siklar": {
+            "A": "On yedinci tip Huntington benzeri nadir bir tablodur; en yaygın dörtlüye girmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Beşinci ve sekizinci tipler daha nadirdir; sekizinci tip ayrıca CAG değil CTG tekrarı taşır.",
+            "C": "Dördüncü ve dokuzuncu tipler yaygın dörtlü içinde sayılmaz; bu gruplama hatalıdır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Bir, iki, üç ve altıncı tipler en yaygın dört spinoserebellar ataksidir ve doğru sıralamadır.",
+            "E": "Dördüncü ve on ikinci tipler yaygın grup dışındadır; bu sıralama kabul edilen dörtlü değildir."
+          },
+          "ses_cozum": "Doğru cevap bir, iki, üç ve altı. Bu dört tip en yaygın spinoserebellar ataksilerdir. Üçüncü tip Machado Joseph hastalığıdır; diğer seçeneklerdeki tipler daha nadir görülür."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "Yirmi yaşından önce başlayan ataksi, kardiyomiyopati ve birinci intronunda GAA tekrarı saptanan hastada en olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Ataksi-telenjiektazi",
+            "B": "Friedreich ataksisi",
+            "C": "SCA3",
+            "D": "FXTAS",
+            "E": "MERRF"
+          },
+          "dogru": "B",
+          "cozum": "Friedreich ataksisinde FXN geninin birinci intronunda GAA tekrarı vardır; frataksin azalır, ataksi ve kardiyomiyopati yirmi yaş öncesinde başlar.",
+          "siklar": {
+            "A": "Friedreich ataksisi GAA tekrarı, erken başlangıç ve kardiyomiyopati üçlüsüyle bu olguya uyar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Ataksi telenjiektazi a te em geniyle gider; telenjiektazi ve immün yetmezlik öne çıkar, GAA tekrarı yoktur.",
+            "C": "Üçüncü SCA CAG tekrarıyla gider ve genellikle erişkinde başlar; kardiyomiyopati beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "FXTAS elli yaş sonrası tremor ve ataksiyle gider; çocukluk ve gençlikte görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "MERF mitokondriyal bir miyoklonik epilepsi tablosudur; GAA tekrarı ve bu yaş profiliyle uyuşmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Friedreich ataksisi. Birinci introndaki GAA tekrarı, yirmi yaş öncesi başlangıç ve kardiyomiyopati birlikte bu hastalığı anlatır. Diğer seçenekler farklı tekrarlar ve farklı yaş profilleriyle gider."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Yavaş sakkadik göz hareketi ve belirgin serebellar ataksi ile ayrılan spinoserebellar ataksi tipi hangisidir?",
+          "secenekler": {
+            "A": "SCA1",
+            "B": "SCA6",
+            "C": "SCA3",
+            "D": "SCA2",
+            "E": "SCA7"
+          },
+          "dogru": "D",
+          "cozum": "SCA2 yavaş sakkadik göz hareketleriyle diğer tiplerden ayrılır; SCA3 Machado-Joseph, SCA6 saf serebellar ataksi, SCA7 ise retinopati ile gider.",
+          "siklar": {
+            "A": "Birinci tip serebellar ataksi yapar ama yavaş sakkadik göz hareketi onun ayırt edici bulgusu değildir.",
+            "B": "Altıncı tip kalsiyum kanalı geniyle giden saf serebellar ataksidir; göz hareketi bulgusu öne çıkmaz.",
+            "C": "Üçüncü tip Machado Joseph hastalığıdır; ayırt edici özelliği farklı bir bulgu kümesidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "İkinci tip yavaş sakkadik göz hareketiyle ayrılır ve bu olgudaki bulguya uyar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Yedinci tip pigmenter retinopati ve optik atrofiyle gider; yavaş sakkad onun işareti değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ikinci tip. Yavaş sakkadik göz hareketi ikinci tipi diğerlerinden ayırır. Üçüncü tip Machado Joseph, altıncı tip saf serebellar, yedinci tip ise retinopati ile bilinir."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "CTG üçlü tekrar artışının görüldüğü spinoserebellar ataksi tipi hangisidir?",
+          "secenekler": {
+            "A": "SCA1",
+            "B": "SCA2",
+            "C": "SCA3",
+            "D": "SCA8",
+            "E": "SCA17"
+          },
+          "dogru": "D",
+          "cozum": "SCA8 CTG tekrarıyla gider; diğer klasik tipler CAG tekrarı taşır. Klinikte yatay nistagmus, spastisite ve azalmış vibrasyon duyusu görülür.",
+          "siklar": {
+            "A": "Birinci tip ataksin geninde CAG tekrarı taşır; CTG tekrarı onun mekanizması değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "İkinci tip de CAG tekrarıyla gider; bu yüzden CTG sorusunun cevabı olamaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Üçüncü tip CAG tekrarı taşır ve Machado Joseph hastalığıdır; CTG ile gitmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Sekizinci tip tek CAG dışı tekrar taşıyan klasik tiptir; CTG tekrarıyla gider ve doğru yanıttır.",
+            "E": "On yedinci tip CAG tekrarıyla giden ve Huntington benzeri seyreden bir ataksidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap sekizinci tip. Klasik tipler CAG tekrarı taşırken sekizinci tip CTG tekrarıyla gider. Bu yüzden CTG sorusunda diğer CAG tiplerini eleyip sekizinci tipi işaretle."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "Ataksi, tekrarlayan akciğer enfeksiyonları, telenjiektazi ve lenfoma öyküsü olan çocukta en olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Friedreich ataksisi",
+            "B": "SCA6",
+            "C": "Ataksi-telenjiektazi",
+            "D": "MERRF",
+            "E": "NARP"
+          },
+          "dogru": "C",
+          "cozum": "Ataksi-telenjiektazi ATM mutasyonuyla gider; ataksiye immün yetmezlik, tekrarlayan enfeksiyonlar, telenjiektazi ve artmış kanser riski eklenir.",
+          "siklar": {
+            "A": "Friedreich ataksisinde kardiyomiyopati öne çıkar; telenjiektazi ve immün yetmezlik beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Altıncı SCA saf serebellar ataksidir; immün yetmezlik ve telenjiektazi bu tabloda yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Ataksi telenjiektazi ataksi, immün yetmezlik, telenjiektazi ve kanser riski dörtlüsüyle olguya uyar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "MERF miyoklonik epilepsi ve düzensiz kırmızı liflerle gider; telenjiektazi görülmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "NARP nöropati, ataksi ve retinitis pigmentoza üçlüsüdür; immün yetmezlik ve lenfoma beklemez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ataksi telenjiektazi. Ataksiye immün yetmezlik, tekrarlayan enfeksiyon, telenjiektazi ve kanser riski eklendiğinde bu hastalık düşünülür. Friedreich'te kardiyomiyopati, MERF ve NARP'ta ise farklı bulgular öne çıkar."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Otuz beş yaşında başlayan, kore, distoni ve bilişsel bozulma ile ilerleyen, babadan geçişte daha erken başlayan hastalıkta hangi mekanizma beklenir?",
+          "secenekler": {
+            "A": "FXN geninde GAA tekrar artışı",
+            "B": "HTT geninde CAG tekrar artışı",
+            "C": "FMR1 geninde CGG premutasyonu",
+            "D": "ATM geninde nonsense mutasyon",
+            "E": "SOD1 geninde işlev kaybı"
+          },
+          "dogru": "B",
+          "cozum": "Huntington hastalığı HTT geninde CAG tekrar artışıyla gider; babadan geçişte spermatogenezde tekrar kararsızdır ve antisipasyon nedeniyle hastalık daha erken başlar.",
+          "siklar": {
+            "A": "FXN GAA tekrarı Friedreich ataksisi yapar; kore ve demans tablosu oluşturmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "HTT geninde CAG artışı Huntington yapar ve babadan geçişte antisipasyonla daha erken başlar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "FMR1 premutasyonu ileri yaşta tremor ve ataksi yapar; kore ve demans beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "ATM mutasyonu ataksi telenjiektaziye yol açar; koreiform hareket bu tabloda yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "SOD1 işlev kaybı ailesel ALS ile ilişkilidir; kore ve bilişsel bozulma yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap HT bir geninde CAG tekrar artışı. Huntington'da kore, distoni ve demans vardır; babadan geçişte tekrar kararsız olduğu için hastalık daha erken başlar. Diğer seçenekler farklı hastalıkların mekanizmalarıdır."
+        }
+      ]
+    },
+    {
+      "id": "2b",
+      "baslik": "Fakomatozlar ve herediter işitme kayıpları",
+      "ozet": "Sekiz fakomatoz, NF1 ve NF2, tüberoskleroz, sendromik ve nonsendromik işitme kayıpları, GJB2 ve genetik tanı algoritması.",
+      "gorsel": "2b.svg",
+      "gorsel_alt": "Sekiz fakomatoz adı ile herediter işitme kaybının sendromik yüzde otuz, nonsendromik yüzde yetmiş ve mitokondriyal dallarını gösteren şema.",
+      "ek_gorseller": [],
+      "bolumler": [
+        {
+          "baslik": "Fakomatozlar: tanım ve sekiz hastalık",
+          "ekran": "Fakomatozlar merkezi sinir sistemi, göz ve deri lezyonlarının birlikte görüldüğü multisistemik hastalıklardır.\n\n- **Sekiz hastalık:** nörofibromatozis, tüberoskleroz, ataksi-telenjiektazi, Sturge-Weber\n- **Devamı:** von Hippel-Lindau, inkontinensia pigmenti, Peutz-Jeghers ve Gorlin\n- **Kalıtım:** çoğu otozomal dominant; ataksi-telenjiektazi resesif\n- **İstisna:** inkontinensia pigmenti X'e bağlı dominanttır\n- **Sturge-Weber:** GNAQ mutasyonuyla gider\n\n> [!IMPORTANT] Sekiz fakomatozun yedisi dominant ya da resesif değil, çoğu otozomal dominanttır; iki istisna ataksi-telenjiektazi ve inkontinensia pigmentidir.",
+          "ses": [
+            "Fakomatozlar merkezi sinir sistemi, göz ve deri lezyonlarının birlikte görüldüğü hastalıklardır.",
+            "Sekiz hastalık bu grupta sayılır.",
+            "Bunlar nörofibromatozis, tüberoskleroz, ataksi telenjiektazi ve Sturge Weber'dir.",
+            "Liste von Hippel Lindau, inkontinensia pigmenti, Peutz Jeghers ve Gorlin ile tamamlanır.",
+            "Bu hastalıkların çoğu otozomal dominant kalıtılır.",
+            "İki istisnayı unutma: ataksi telenjiektazi resesif, inkontinensia pigmenti iks kromozomuna bağlı dominanttır.",
+            "Sturge Weber ise günak genindeki mutasyonla gider.",
+            "Bu sekiz ismi sayabilmek fakomatoz sorularının çoğunu çözer."
+          ]
+        },
+        {
+          "baslik": "NF1, NF2 ve tüberoskleroz",
+          "ekran": "Nörofibromatozis tip 1 ve tip 2 farklı genlerle giden iki ayrı hastalıktır.\n\n- **NF1:** 17q11.2, nörofibromin; cafe-au-lait lekeleri, deri nörofibromları, Lisch nodülleri\n- **Tanı:** NIH kriterlerinden iki ve üzeri kriterin bulunması\n- **NF2:** merlin, 22q12; bilateral vestibüler schwannom\n- **Tüberoskleroz:** TSC1 hamartin ve TSC2 tuberin; hamartom ve epilepsi\n- **Şiddet:** TSC2 mutasyonu TSC1'e göre daha ağır seyreder\n\n> [!IMPORTANT] NF1 tanısı için iki ve üzeri NIH kriteri gerekir; tek bir cafe-au-lait lekesi tanı koydurmaz.",
+          "ses": [
+            "Nörofibromatozis tip bir ve tip iki farklı genlerle giden iki ayrı hastalıktır.",
+            "Tip bir on yedinci kromozomda yer alır ve nörofibromin proteinini etkiler.",
+            "Cafe au lait lekeleri, deri nörofibromları ve Lisch nodülleri tipik bulgulardır.",
+            "Tanı için ulusal sağlık enstitüsünün kriterlerinden iki veya daha fazlası gerekir.",
+            "Tip iki ise yirmi ikinci kromozomdaki merlin geniyle gider ve iki taraflı vestibüler schwannom yapar.",
+            "Tüberosklerozda iki gen vardır: TSC bir hamartin, TSC iki tuberin kodlar.",
+            "Hastalık hamartomlar ve epilepsiyle gider; TSC iki mutasyonu daha ağır seyreder.",
+            "Bu iki hastalığı genleri ve baş bulguları üzerinden ayır."
+          ]
+        },
+        {
+          "baslik": "Herediter işitme: sendromik ve nonsendromik",
+          "ekran": "Herediter işitme kayıplarının yaklaşık yüzde otuzu sendromik, yüzde yetmişi nonsendromiktir.\n\n- **En sık dört sendrom:** Waardenburg, Usher, Pendred ve Alport\n- **Otozomal dominant:** BOR, Waardenburg, Treacher Collins, NF2, Stickler ve CHARGE\n- **Otozomal resesif:** Pendred SLC26A4, Jervell-Lange-Nielsen KCNQ1, Usher ve Perrault\n- **X'e bağlı:** Alport ve Norrie\n- **Nonsendromik:** GJB2 ve GJB6; GJB2 konneksin 26'yı kodlar\n\n> [!IMPORTANT] İşitme ve görme kaybı birlikteyse en sık neden Usher'dir; işitme ve guatr birlikteyse Pendred akla gelir.",
+          "ses": [
+            "Herediter işitme kayıplarının yaklaşık yüzde otuzu sendromik, yüzde yetmişi nonsendromiktir.",
+            "Nonsendromikte işitme kaybına başka bir bulgu eşlik etmez.",
+            "Sendromiklerde ek olarak göz, böbrek, kalp ya da tiroid bulguları vardır.",
+            "En sık dört sendrom Waardenburg, Usher, Pendred ve Alport'tur.",
+            "Otozomal dominant grupta brankio oto renal, Waardenburg, Treacher Collins, nörofibromatozis tip iki ve Stickler sayılır.",
+            "Otozomal resesif grupta Pendred işitme ile guatrı, Jervell Lange Nilsen işitme ile uzun ku te aralığını, Perrault işitme ile yumurtalık yetmezliğini birleştirir.",
+            "İşitme ve görme kaybı birlikteyse en sık neden Usher sendromudur.",
+            "İks kromozomuna bağlı grupta Alport ve Norrie vardır; Alport böbrek, işitme ve gözü birlikte tutar."
+          ]
+        },
+        {
+          "baslik": "Alport ve nonsendromik GJB2",
+          "ekran": "Alport sendromu kalıtsal nefrit, işitme bozukluğu ve oküler değişikliklerle gider.\n\n- **Mekanizma:** tip IV kollajen defekti; bazal membran bozulur, böbrek ve kulak birlikte etkilenir\n- **Gen:** olguların yüzde seksende COL4A5 mutasyonu\n- **Nonsendromik:** GJB2 13q11-12'de yer alır ve konneksin 26'yı kodlar\n- **Sıklık:** nonsendromiklerin yüzde sekseni otozomal resesif; resesiflerin yarısı GJB2\n- **Mutasyon:** olguların yüzde altmış yetmişinde 35delG\n\n> [!IMPORTANT] Otozomal resesif nonsendromik işitme kaybında en sık gen GJB2'dir; olguların çoğunda 35delG mutasyonu bulunur.",
+          "ses": [
+            "Alport sendromu kalıtsal nefrit, işitme bozukluğu ve göz değişiklikleriyle gider.",
+            "Hastalık tip dört kollajen defektidir; bazal membran bozulur.",
+            "Bu yüzden böbrek ve kulak birlikte etkilenir.",
+            "Olguların yüzde seksende kollajen dört a beş mutasyonu vardır.",
+            "Nonsendromik işitme kaybında ise ge je be iki geni öne çıkar; on üçüncü kromozomda yer alır.",
+            "Bu gen konneksin yirmi altı proteinini kodlar ve gap junction kanallarını kurar.",
+            "Nonsendromiklerin yüzde sekseni otozomal resesiftir; resesiflerin yarısı da ge je be iki kaynaklıdır.",
+            "Bu gende olguların yüzde altmış ile yetmişinde otuz beş del ge mutasyonu saptanır."
+          ]
+        },
+        {
+          "baslik": "Tanı algoritması ve tekrarlama riskleri",
+          "ekran": "İşitme kaybı saptanan her bebekte genetik tanı basamakları izlenir.\n\n- **İlk adım:** üç kuşağı içeren pedigri ve kapsamlı fizik muayene\n- **Odyometri:** tip, başlama yaşı, progresyon, yan ve şiddet değerlendirilir\n- **Kalıtsal-edinsel ayrımı:** pedigride iki grup ayrı ayrı izlenir\n- **Risk:** öykü negatif ve bir işitme kayıplı çocuk varsa yüzde on sekiz\n- **Risk:** GJB2 ve GJB6 negatifse yüzde on dört; akrabalık varsa yüzde yirmi beş\n\n> [!IMPORTANT] Ebeveynlerin ikisi de GJB2 homozigot ise sonraki çocukta risk yüzde yüzdür; iki ebeveyn etkilenmişse risk yüzde ondur.",
+          "ses": [
+            "İşitme kaybı saptanan her yenidoğan ve bebekte genetik tanı basamakları izlenir.",
+            "Önce üç kuşağı içeren bir pedigri çizilir ve kapsamlı fizik muayene yapılır.",
+            "Erişkinde başlama yaşı ve kaybın diğer özellikleri dikkate alınır.",
+            "Pedigride kalıtsal ve edinsel kayıp birbirinden ayrılır.",
+            "Odyometrik değerlendirmede tip, başlama yaşı, progresyon, yan, şiddet ve vestibüler fonksiyon bakılır.",
+            "Öyküsü negatif ama bir işitme kayıplı çocuğu olan ailede sonraki çocukta risk yüzde on sekizdir.",
+            "Çocukta ge je be iki ve ge je be altı negatifse risk yüzde on dörde düşer, akrabalık varsa yüzde yirmi beşe çıkar.",
+            "Bir ebeveyn etkilenmişse risk yüzde on, iki ebeveyn de homozigotsa yüzde yüzdür."
+          ]
+        }
+      ],
+      "akilda": {
+        "kod": "N-T-A-İ",
+        "acilim": "Nörofibromatozis · Tüberoskleroz · Ataksi-telenjiektazi · İnkontinensia",
+        "not": "Fakomatozları ve kalıtım istisnalarını hatırlatır."
+      },
+      "yap": [
+        "Fakomatozların çoğunu otozomal dominant bil",
+        "NF1 tanısını NIH kriterleriyle kur",
+        "Tüberosklerozu TSC1 ve TSC2 ile eşle",
+        "İşitme ve guatr birlikteliğinde Pendred düşün",
+        "Nonsendromik işitmede GJB2 ve 35delG'yi hatırla"
+      ],
+      "yapma": [
+        "Ring 14'ü fakomatoz listesine ekleme",
+        "NF2'yi GJB2 ile açıklama",
+        "Alport'u X'e bağlı yerine dominant sanma",
+        "Usher'ı işitme ve guatr ile eşleştirme",
+        "İn kontinensia pigmentiyi otozomal dominant sayma"
+      ],
+      "spotlar": [
+        {
+          "metin": "**NF1** 17q11.2 ve nörofibromin; tanı için iki NIH kriteri gerekir.",
+          "ses": "Tip bir nörofibromatozis on yedinci kromozomda yer alır ve nörofibromin proteinini etkiler; tanı için iki kriter gerekir."
+        },
+        {
+          "metin": "**NF2** merlin ve 22q12'dir; bilateral vestibüler schwannom yapar.",
+          "ses": "Tip iki nörofibromatozis merlin geniyle gider ve iki taraflı vestibüler schwannom yapar."
+        },
+        {
+          "metin": "**Tüberoskleroz** TSC1 hamartin ve TSC2 tuberin ile gider; epilepsi eşlik eder.",
+          "ses": "Tüberoskleroz TSC bir hamartin ve TSC iki tuberin genleriyle gider; epilepsi eşlik eder."
+        },
+        {
+          "metin": "İşitme ve görme birlikteyse **Usher**, işitme ve guatr birlikteyse **Pendred** düşün.",
+          "ses": "İşitme ve görme birlikteyse Usher, işitme ve guatr birlikteyse Pendred düşün."
+        },
+        {
+          "metin": "**Alport** tip IV kollajen ve COL4A5; nefrit, işitme ve göz tutulumu.",
+          "ses": "Alport tip dört kollajen ve kollajen dört a beş ile gider; nefrit, işitme ve göz tutulumu yapar."
+        },
+        {
+          "metin": "Otozomal resesif nonsendromik işitmede en sık neden **GJB2** ve 35delG'dir.",
+          "ses": "Otozomal resesif nonsendromik işitmede en sık neden ge je be iki ve otuz beş del ge mutasyonudur."
+        },
+        {
+          "metin": "**Ataksi-telenjiektazi** resesif, **inkontinensia pigmenti** X'e bağlı dominanttır.",
+          "ses": "Ataksi telenjiektazi resesif, inkontinensia pigmenti ise iks kromozomuna bağlı dominanttır."
+        }
+      ],
+      "etkinlikler": [
+        {
+          "tur": "esle",
+          "baslik": "Sendrom ve gen eşleştirme",
+          "ciftler": [
+            {
+              "sol": "NF1",
+              "sag": "Nörofibromin"
+            },
+            {
+              "sol": "NF2",
+              "sag": "Merlin"
+            },
+            {
+              "sol": "Tüberoskleroz",
+              "sag": "TSC1-TSC2"
+            },
+            {
+              "sol": "Alport",
+              "sag": "Tip IV kollajen"
+            },
+            {
+              "sol": "Pendred",
+              "sag": "SLC26A4"
+            }
+          ]
+        },
+        {
+          "tur": "dogru_yanlis",
+          "baslik": "Doğru mu, yanlış mı?",
+          "ifadeler": [
+            {
+              "metin": "İşitme ve görme kaybı birlikteyse en sık neden Usher sendromudur.",
+              "dogru": true,
+              "aciklama": "Usher işitme kaybına retinitis pigmentoza ekler."
+            },
+            {
+              "metin": "Fakomatozların hepsi otozomal dominant kalıtılır.",
+              "dogru": false,
+              "aciklama": "Ataksi-telenjiektazi resesif, inkontinensia pigmenti X'e bağlıdır."
+            },
+            {
+              "metin": "NF1 tanısı için tek bir deri bulgusu yeterlidir.",
+              "dogru": false,
+              "aciklama": "Tanı için iki ve üzeri NIH kriteri gerekir."
+            },
+            {
+              "metin": "TSC2 mutasyonu TSC1'e göre daha ağır seyredebilir.",
+              "dogru": true,
+              "aciklama": "TSC2 mutasyonlu olgular genelde daha ağır seyreder."
+            }
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "no": 1,
+          "zorluk": "kolay",
+          "kok": "Otozomal resesif herediter işitme kaybında en sık sorumlu gen hangisidir?",
+          "secenekler": {
+            "A": "COL4A5",
+            "B": "KCNQ2",
+            "C": "NF2",
+            "D": "GJB2",
+            "E": "PAX3"
+          },
+          "dogru": "D",
+          "cozum": "Resesif nonsendromik işitme kayıplarının yarısı GJB2 mutasyonlarına bağlıdır; GJB2 konneksin 26'yı kodlar ve olguların çoğunda 35delG görülür.",
+          "siklar": {
+            "A": "Kollajen dört a beş Alport sendromuyla ilişkilidir; resesif nonsendromik işitmenin en sık geni değildir.",
+            "B": "Ku en ku iki benign ailesel neonatal nöbet yapar; işitme kaybıyla bilinen gen değildir.",
+            "C": "Nörofibromatozis tip iki merlin geniyle gider ve işitme kaybı sendromik grupta ele alınır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Ge je be iki konneksin yirmi altıyı kodlar ve resesif nonsendromik işitme kaybının en sık nedenidir.",
+            "E": "Paks üç Waardenburg sendromuyla ilişkilidir; sendromik grupta yer alır, nonsendromik değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap ge je be iki. Resesif nonsendromik işitme kayıplarının yarısı bu gendeki mutasyonlara bağlıdır ve çoğunda otuz beş del ge görülür. Diğer seçenekler farklı sendromların genleridir."
+        },
+        {
+          "no": 2,
+          "zorluk": "kolay",
+          "kok": "Sendromik işitme kayıpları arasında yer almaz?",
+          "secenekler": {
+            "A": "Waardenburg sendromu",
+            "B": "Usher sendromu",
+            "C": "Pendred sendromu",
+            "D": "Alport sendromu",
+            "E": "GJB2 işitme kaybı"
+          },
+          "dogru": "E",
+          "cozum": "GJB2 ilişkili işitme kaybı nonsendromiktir; başka sistem bulgusu eşlik etmez. Waardenburg, Usher, Pendred ve Alport ise sendromik gruptadır.",
+          "siklar": {
+            "A": "Waardenburg pigment bozukluğu, heterokromi ve işitme kaybıyla gider; sendromik gruptadır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Usher işitme kaybına retinitis pigmentoza ekler ve sendromik grupta sayılır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Pendred işitme kaybına guatr ekleyen resesif bir sendromdur, bu gruptadır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Alport nefrit, işitme ve göz tutulumuyla giden sendromik bir hastalıktır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Ge je be iki ilişkili işitme kaybı nonsendromiktir; ek sistem bulgusu olmadığı için listede farklıdır."
+          },
+          "ses_cozum": "Doğru cevap ge je be iki ilişkili işitme kaybı. Bu kayıp nonsendromiktir, yani başka sistem bulgusu eşlik etmez. Waardenburg, Usher, Pendred ve Alport ise ek bulgularla giden sendromik hastalıklardır."
+        },
+        {
+          "no": 3,
+          "zorluk": "kolay",
+          "kok": "Tüberosklerozda sorumlu gen çifti hangisidir?",
+          "secenekler": {
+            "A": "TSC1 ve TSC2",
+            "B": "NF1 ve NF2",
+            "C": "COL4A5 ve COL4A3",
+            "D": "GJB2 ve GJB6",
+            "E": "SLC26A4 ve KCNQ1"
+          },
+          "dogru": "A",
+          "cozum": "Tüberoskleroz TSC1 hamartin ve TSC2 tuberin genlerindeki mutasyonlarla gider; hamartomlar ve epilepsi görülür, TSC2 daha ağır seyreder.",
+          "siklar": {
+            "A": "TSC bir hamartin, TSC iki tuberin kodlar; bu iki gen tüberosklerozun sorumlusudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Nörofibromatozis tip bir ve iki farklı hastalıklardır; tüberosklerozun genleri değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Kollajen dört a genleri Alport sendromuyla ilişkilidir; tüberosklerozla bağlantısı yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Ge je be iki ve altı nonsendromik işitme kaybıyla ilişkilidir; tüberoskleroz yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Es el ce yirmi altı a dört Pendred, ku en ku bir uzun ku te sendromuyla gider."
+          },
+          "ses_cozum": "Doğru cevap TSC bir ve TSC iki. Bu iki gen tüberosklerozun bilinen sorumlularıdır ve TSC iki daha ağır seyreder. Diğer seçenekler nörofibromatozis, Alport ve işitme kaybı genleridir."
+        },
+        {
+          "no": 4,
+          "zorluk": "orta",
+          "kok": "İşitme kaybı, guatr ve sensörinöral sağırlık birlikteliği olan ailede en olası sendrom hangisidir?",
+          "secenekler": {
+            "A": "Usher sendromu",
+            "B": "Pendred sendromu",
+            "C": "Alport sendromu",
+            "D": "Waardenburg tip 2",
+            "E": "Norrie hastalığı"
+          },
+          "dogru": "B",
+          "cozum": "Pendred sendromu konjenital işitme kaybına guatr ekler; pendrin proteinini kodlayan SLC26A4 geni olguların yarısından sorumludur.",
+          "siklar": {
+            "A": "Usher işitme kaybına retinitis pigmentoza ekler; guatr bu sendromun parçası değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Pendred işitme kaybı ve guatr birlikteliğiyle gider; es el ce yirmi altı a dört geni sorumludur.",
+            "C": "Alport nefrit, işitme ve göz tutulumuyla gider; guatr beklenmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Waardenburg tip iki pigment bozukluğu ve işitme kaybı yapar; tiroid bulgusu yoktur. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Norrie retinal displazi ve doğuştan körlükle gider; guatr ve işitme tablosu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap Pendred sendromu. İşitme kaybı ile guatrın birlikte olması bu sendromu düşündürür; geni de es el ce yirmi altı a dörttür. Usher gözü, Alport böbreği tutar, guatr onlarda yoktur."
+        },
+        {
+          "no": 5,
+          "zorluk": "orta",
+          "kok": "Bilateral vestibüler schwannom, işitme kaybı ve 22q12'de merlin geni mutasyonu olan hastada tanı hangisidir?",
+          "secenekler": {
+            "A": "NF1",
+            "B": "NF2",
+            "C": "Tüberoskleroz",
+            "D": "Sturge-Weber",
+            "E": "Peutz-Jeghers"
+          },
+          "dogru": "B",
+          "cozum": "NF2 merlin geni ve 22q12 ile gider; bilateral vestibüler schwannom tipik bulgusudur ve işitme kaybı yapar.",
+          "siklar": {
+            "A": "NF1 on yedinci kromozomdaki nörofibromin geniyle gider; vestibüler schwannom onun bulgusu değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "NF2 yirmi ikinci kromozomdaki merlin geniyle gider ve iki taraflı vestibüler schwannom yapar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Tüberoskleroz TSC genleriyle gider; hamartom ve epilepsi öne çıkar, schwannom değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Sturge Weber günak geniyle gider; yüzde porto şarabı lekesi ve göz tutulumu vardır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Peutz Jeghers polipozis ve mukokutanöz pigmentasyonla gider; vestibüler schwannom yapmaz. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap NF iki. Yirmi ikinci kromozomdaki merlin geni bozulunca iki taraflı vestibüler schwannom ve işitme kaybı gelişir. Tip bir nörofibromatozis farklı gen ve farklı deri bulgularıyla gider."
+        },
+        {
+          "no": 6,
+          "zorluk": "orta",
+          "kok": "Alport sendromunda tutulan kollajen tipi ve en sık mutasyon hangisidir?",
+          "secenekler": {
+            "A": "Tip I kollajen ve COL1A1",
+            "B": "Tip II kollajen ve COL2A1",
+            "C": "Tip IV kollajen ve COL4A5",
+            "D": "Tip VII kollajen ve COL7A1",
+            "E": "Tip III kollajen ve COL3A1"
+          },
+          "dogru": "C",
+          "cozum": "Alport sendromu tip IV kollajen defektidir; olguların yüzde seksende COL4A5 mutasyonu bulunur ve bazal membran bozulduğu için böbrek ile kulak birlikte etkilenir.",
+          "siklar": {
+            "A": "Tip bir kollajen kemikte bulunur; mutasyonu osteogenezis imperfekta yapar, Alport değil. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Tip iki kollajen kıkırdak ve epifizdedir; letal kollajenopatilere yol açar. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Tip dört kollajen bazal membranda bulunur ve kollajen dört a beş mutasyonu Alport yapar.",
+            "D": "Tip yedi kollajen deri ile epidermis bağlantısındadır; buğu hastalığıyla ilişkilidir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Tip üç kollajen damar ve deridedir; damar kırılganlığı sendromlarına yol açar. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap tip dört kollajen ve kollajen dört a beş. Alport bazal membranda bulunan tip dört kollajenin bozukluğudur; bu yüzden böbrek ve kulak birlikte etkilenir. Diğer tipler farklı dokularda bulunur."
+        },
+        {
+          "no": 7,
+          "zorluk": "zor",
+          "kok": "İşitme kaybı olan bir ailede öykü negatif, çocukta GJB2 ve GJB6 mutasyonu yok ve ebeveynler arasında akrabalık bulunmuyor. Sonraki çocuk için yaklaşık tekrarlama riski nedir?",
+          "secenekler": {
+            "A": "Yüzde 14",
+            "B": "Yüzde 18",
+            "C": "Yüzde 25",
+            "D": "Yüzde 50",
+            "E": "Yüzde 100"
+          },
+          "dogru": "A",
+          "cozum": "Öyküsü negatif ailede bir işitme kayıplı çocuk varsa risk yüzde 18'dir; çocukta GJB2 ve GJB6 negatifse bu risk yüzde 14'e düşer. Akrabalık olsaydı yüzde 25 olurdu.",
+          "siklar": {
+            "A": "Ge je be iki ve altı negatif olduğunda risk yüzde on dörde düşer; olgudaki koşullar bu seçeneğe uyar.",
+            "B": "Yüzde on sekiz, gen testi negatif olmayan ailelerdeki genel risktir; bu olguda daha düşüktür.",
+            "C": "Yüzde yirmi beş akrabalık varsa geçerlidir; bu ailede akrabalık bulunmadığı belirtilmiştir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "Yüzde elli otozomal dominant geçişte bir ebeveyn hasta olduğunda beklenir; bu olguda tarif edilmemiştir.",
+            "E": "Yüzde yüz yalnız iki ebeveyn de homozigot mutasyon taşıyorsa söz konusudur. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap yüzde on dört. Öyküsü negatif ailede bir etkilenmiş çocuk varsa risk yüzde on sekizdir; çocukta iki gen de negatif çıkınca risk yüzde on dörde düşer. Akrabalık olsaydı yüzde yirmi beş olurdu."
+        },
+        {
+          "no": 8,
+          "zorluk": "zor",
+          "kok": "Sekiz fakomatoz grubunda kalıtım istisnası olarak X'e bağlı dominant geçen hastalık hangisidir?",
+          "secenekler": {
+            "A": "Nörofibromatozis tip 1",
+            "B": "Tüberoskleroz",
+            "C": "Sturge-Weber",
+            "D": "İnkontinensia pigmenti",
+            "E": "Von Hippel-Lindau"
+          },
+          "dogru": "D",
+          "cozum": "İnkontinensia pigmenti X'e bağlı dominant geçer ve NEMO geniyle gider; fakomatozların çoğu otozomal dominanttır, ataksi-telenjiektazi ise resesiftir.",
+          "siklar": {
+            "A": "Nörofibromatozis tip bir otozomal dominanttır; fakomatozların tipik kalıtımını izler, istisna değildir. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "B": "Tüberoskleroz da otozomal dominanttır; X'e bağlı geçiş göstermez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "C": "Sturge Weber çoğunlukla sporadik günak mutasyonuyla gider; X'e bağlı dominant kalıtım tarif edilmez. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "D": "İnkontinensia pigmenti iks kromozomuna bağlı dominant geçer ve bu yönüyle gruptaki istisnadır. Bu yüzden sorudaki duruma uygun bir yanıt değildir.",
+            "E": "Von Hippel Lindau otozomal dominanttır; X'e bağlı geçiş göstermez. Bu yüzden sorudaki duruma uygun bir yanıt değildir."
+          },
+          "ses_cozum": "Doğru cevap inkontinensia pigmenti. Bu hastalık iks kromozomuna bağlı dominant geçer ve fakomatozlar arasında kalıtım istisnasıdır. Diğer seçeneklerin çoğu otozomal dominant, ataksi telenjiektazi ise resesiftir."
+        }
+      ]
+    }
+  ]
+}

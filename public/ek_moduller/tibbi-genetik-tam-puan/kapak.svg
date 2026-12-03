@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="DNA sarmalı">
+<defs><clipPath id="k"><rect width="800" height="480" rx="28"/></clipPath></defs>
+<g clip-path="url(#k)">
+<rect width="800" height="480" fill="#1F2F45"/>
+<g stroke="#4FA3C7" stroke-width="5" stroke-linecap="round" opacity=".9">
+<path d="M300 30 C 500 90, 500 150, 300 210 C 100 270, 100 330, 300 390 C 500 450, 500 470, 300 480"/>
+<path d="M500 30 C 300 90, 300 150, 500 210 C 700 270, 700 330, 500 390 C 300 450, 300 470, 500 480"/>
+</g>
+<g stroke="#E8604C" stroke-width="4" opacity=".85">
+<line x1="330" y1="60" x2="470" y2="60"/><line x1="390" y1="110" x2="410" y2="110"/>
+<line x1="330" y1="165" x2="470" y2="165"/><line x1="390" y1="240" x2="410" y2="240"/>
+<line x1="330" y1="295" x2="470" y2="295"/><line x1="390" y1="360" x2="410" y2="360"/>
+<line x1="330" y1="420" x2="470" y2="420"/>
+</g>
+<text x="400" y="240" font-size="42" font-weight="900" fill="#F4F1EA" text-anchor="middle" font-family="Inter, Liberation Sans, Arial, sans-serif" opacity=".12">GENETİK</text>
+</g></svg>
