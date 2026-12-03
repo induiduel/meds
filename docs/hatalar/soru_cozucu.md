@@ -230,3 +230,9 @@
 - **Kök neden:** Renk belirteçleri CSS'te değil JS ile satır içi atanır (utils/appearance.ts) → iframe'de tanımsız. Katlama/cevap durumu React state'te; DOM kopyası yalnız ekranda görüneni alır.
 - **Çözüm:** `ilac/yazdir.ts` ortak motor: yalnız `.ia/.ekm` kuralları süzülüp önbelleğe alınır (~80 KB), sabit açık baskı paleti, `baskiModu` deposu (useBaskiModu) yazdırırken listeleri/çözümleri açar, ekran öğeleri temizlenir, rAF arka planda durduğu için zaman aşımlı bekleme. Her sayfaya yüzen PDF düğmesi, her bant başlığına bölüm PDF'i. PDF oluşturucu önizlemesi 40 ilaç, baskı tam liste.
 - **Kural:** Yazdırma/dışa aktarım kopyası ekran durumuna (katlı, seçilmemiş) bağlı kalmaz; baskı kipiyle tam içerik üretilir. JS ile atanan tema belirteçlerine baskıda güvenilmez, sabit palet verilir.
+
+### H763 — Kurul 2 çıkmış ara katmanı bayattı; 5 dersin çıkmışı sesli derste açılmıyordu (2026-12-03, kullanıcı sordu)
+- **Belirti:** k2-25/59/60/61/63'te sesli çözücüde çıkmış var ama sesli derste çıkmış ara sorusu yok; k2-14 #65 atlanıyordu.
+- **Kök neden:** `k2cikmisara/` yalnız `cikmis_ara/kur.py birlestir` ile türetilir; sonradan eklenen dersler/sesler için kimse yeniden çalıştırmadı. k2-14'te ses yeniden üretilmiş, `birlestir.py` çalışmadığından yayın eski klip sürümünü taşıyordu.
+- **Kalıcı çözüm:** iki birleştirme yeniden koşuldu (538 soru, 0 atlanan, kapı 0 HATA).
+- **Önleme:** çözücü/ses değişen her derste sırayla `spot_cozucu/birlestir.py <brans>` → `cikmis_ara/kur.py birlestir 2` → `dogrula 2`; `kur.py` UYARI'sı (atlanan) 0 olmalı.

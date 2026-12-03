@@ -558,3 +558,6 @@
 - **H757** · İlaç atlası klinik vakaları: şık 2–3 cümle, kalıp dolgu yasak, yazardan ayrı denetçi, not hatası [DIŞ] ile düzeltilir → hatalar/soru_cozucu.md
 - **H758** · <audio> adresi göreli → medya çerezi gitmez, canlıda 500; ses adresine getCustomApiUrl() öneki şart → hatalar/soru_cozucu.md
 - **H762** · iPad dokunuşsuz new Audio() engellenir; tek öge + kilit açma → hatalar/on_yuz_ses.md
+- **H760** · Çok derste geçen ilaçta birleşen maddeler tekrar/çelişki; ayıklama katmanı (ayikla/*.duzelt.json) şart → hatalar/soru_cozucu.md
+- **H761** · Atlas PDF: iframe'de JS renk belirteci yok, katlı içerik eksik basılır; ortak motor yazdir.ts + baskiModu → hatalar/soru_cozucu.md
+- **H763** · Çözücü/ses sonrası cikmis_ara birlestir koşulmazsa yeni dersin çıkmış arası sesli derste yok → hatalar/soru_cozucu.md

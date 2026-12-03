@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 37 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 40 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -144,4 +144,16 @@
 
 ### H758 — Ek modül sesleri canlıda hiç çalmıyordu: göreli klip adresi medya çerezini taşımıyor (2026-11-30)
 - **Kural:** `<audio>/<img>/PDF` için kurulan her `/api/...` adresi `getCustomApiUrl()` önekiyle kurulur. Canlı ses sınaması `fetch` ile değil, `new Audio(url)` + `loadedmetadata` ya da yamasız XHR ile yapılır.
+
+
+### H760 — İlaç atlası: birden çok derste geçen ilaçlarda birleşen maddeler tekrar ve çelişki üretiyordu (2026-11-30)
+- **Kural:** Yeni ders/ilaç eklenince çok derste geçen ilaçlar için ayıklama turu yeniden yapılır; sınav maddesi ≤8, ayırt edici ≤5. Birleşik kartta iki madde birbirini yalanlayamaz.
+
+
+### H761 — İlaç atlası PDF: yazdırma çerçevesinde renk belirteçleri yoktu, katlı içerik eksik basılıyordu (2026-11-30)
+- **Kural:** Yazdırma/dışa aktarım kopyası ekran durumuna (katlı, seçilmemiş) bağlı kalmaz; baskı kipiyle tam içerik üretilir. JS ile atanan tema belirteçlerine baskıda güvenilmez, sabit palet verilir.
+
+
+### H763 — Kurul 2 çıkmış ara katmanı bayattı; 5 dersin çıkmışı sesli derste açılmıyordu (2026-12-03, kullanıcı sordu)
+- **Önleme:** çözücü/ses değişen her derste sırayla `spot_cozucu/birlestir.py <brans>` → `cikmis_ara/kur.py birlestir 2` → `dogrula 2`; `kur.py` UYARI'sı (atlanan) 0 olmalı.
 
