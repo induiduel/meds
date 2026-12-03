@@ -47,9 +47,9 @@
    "kod": "2f05",
    "no": 5,
    "baslik": "Opioid Analjezikler ve Antagonistleri",
-   "soru": 34,
+   "soru": 36,
    "ornek": 16,
-   "cikmis": 18,
+   "cikmis": 20,
    "ses": true,
    "sayfa": [
     3,
@@ -60,29 +60,29 @@
    "kod": "2f06-1",
    "no": 6,
    "baslik": "Kolinoseptör Bloke Edici İlaçlar",
-   "soru": 35,
-   "ornek": 32,
-   "cikmis": 3,
+   "soru": 36,
+   "ornek": 31,
+   "cikmis": 5,
    "ses": true,
    "set": 1,
    "setSay": 3,
    "sayfa": [
     2,
-    18
+    34
    ]
   },
   {
    "kod": "2f06-2",
    "no": 6,
    "baslik": "Kolinoseptör Bloke Edici İlaçlar",
-   "soru": 35,
+   "soru": 36,
    "ornek": 27,
-   "cikmis": 8,
+   "cikmis": 9,
    "ses": true,
    "set": 2,
    "setSay": 3,
    "sayfa": [
-    21,
+    18,
     38
    ]
   },
@@ -90,40 +90,74 @@
    "kod": "2f06-3",
    "no": 6,
    "baslik": "Kolinoseptör Bloke Edici İlaçlar",
-   "soru": 35,
-   "ornek": 32,
+   "soru": 36,
+   "ornek": 33,
    "cikmis": 3,
    "ses": true,
    "set": 3,
    "setSay": 3,
    "sayfa": [
-    36,
+    35,
     50
    ]
   },
   {
-   "kod": "2f01",
+   "kod": "2f01-1",
    "no": 7,
    "baslik": "Genel Anestezik İlaçların Farmakolojisi",
-   "soru": 36,
-   "ornek": 24,
-   "cikmis": 12,
+   "soru": 27,
+   "ornek": 11,
+   "cikmis": 16,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
     3,
+    35
+   ]
+  },
+  {
+   "kod": "2f01-2",
+   "no": 7,
+   "baslik": "Genel Anestezik İlaçların Farmakolojisi",
+   "soru": 27,
+   "ornek": 13,
+   "cikmis": 14,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    26,
     57
    ]
   },
   {
-   "kod": "2f02",
+   "kod": "2f02-1",
    "no": 9,
    "baslik": "MSS İlaçları Farmakolojisine Giriş",
-   "soru": 31,
-   "ornek": 26,
-   "cikmis": 5,
+   "soru": 25,
+   "ornek": 12,
+   "cikmis": 13,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
     2,
+    43
+   ]
+  },
+  {
+   "kod": "2f02-2",
+   "no": 9,
+   "baslik": "MSS İlaçları Farmakolojisine Giriş",
+   "soru": 25,
+   "ornek": 14,
+   "cikmis": 11,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    34,
     57
    ]
   },
@@ -131,29 +165,29 @@
    "kod": "2f03-1",
    "no": 21,
    "baslik": "Sedatif ve Hipnotik İlaçlar",
-   "soru": 23,
-   "ornek": 9,
-   "cikmis": 14,
+   "soru": 25,
+   "ornek": 8,
+   "cikmis": 17,
    "ses": true,
    "set": 1,
    "setSay": 2,
    "sayfa": [
     2,
-    48
+    50
    ]
   },
   {
    "kod": "2f03-2",
    "no": 21,
    "baslik": "Sedatif ve Hipnotik İlaçlar",
-   "soru": 23,
-   "ornek": 16,
-   "cikmis": 7,
+   "soru": 25,
+   "ornek": 17,
+   "cikmis": 8,
    "ses": true,
    "set": 2,
    "setSay": 2,
    "sayfa": [
-    19,
+    18,
     54
    ]
   },
@@ -161,9 +195,9 @@
    "kod": "2f04",
    "no": 25,
    "baslik": "Antiepileptik İlaçlar",
-   "soru": 27,
+   "soru": 39,
    "ornek": 26,
-   "cikmis": 1,
+   "cikmis": 13,
    "ses": true,
    "sayfa": [
     3,
@@ -174,9 +208,9 @@
    "kod": "2f07-1",
    "no": 41,
    "baslik": "Otonom Sinir Sistemi Farmakolojisi",
-   "soru": 29,
+   "soru": 32,
    "ornek": 25,
-   "cikmis": 4,
+   "cikmis": 7,
    "ses": true,
    "set": 1,
    "setSay": 3,
@@ -189,23 +223,23 @@
    "kod": "2f07-2",
    "no": 41,
    "baslik": "Otonom Sinir Sistemi Farmakolojisi",
-   "soru": 29,
-   "ornek": 27,
-   "cikmis": 2,
+   "soru": 32,
+   "ornek": 25,
+   "cikmis": 7,
    "ses": true,
    "set": 2,
    "setSay": 3,
    "sayfa": [
     18,
-    55
+    56
    ]
   },
   {
    "kod": "2f07-3",
    "no": 41,
    "baslik": "Otonom Sinir Sistemi Farmakolojisi",
-   "soru": 29,
-   "ornek": 26,
+   "soru": 31,
+   "ornek": 28,
    "cikmis": 3,
    "ses": true,
    "set": 3,
@@ -219,9 +253,9 @@
    "kod": "2f08",
    "no": 46,
    "baslik": "Sempatomimetikler (Adrenoseptör Agonistler)",
-   "soru": 21,
+   "soru": 29,
    "ornek": 16,
-   "cikmis": 5,
+   "cikmis": 13,
    "ses": true,
    "sayfa": [
     3,
@@ -232,9 +266,9 @@
    "kod": "2f09-1",
    "no": 47,
    "baslik": "Adrenoseptör Antagonist İlaçlar",
-   "soru": 30,
-   "ornek": 25,
-   "cikmis": 5,
+   "soru": 31,
+   "ornek": 24,
+   "cikmis": 7,
    "ses": true,
    "set": 1,
    "setSay": 2,
@@ -247,9 +281,9 @@
    "kod": "2f09-2",
    "no": 47,
    "baslik": "Adrenoseptör Antagonist İlaçlar",
-   "soru": 29,
-   "ornek": 29,
-   "cikmis": 0,
+   "soru": 31,
+   "ornek": 30,
+   "cikmis": 1,
    "ses": true,
    "set": 2,
    "setSay": 2,
@@ -262,24 +296,24 @@
    "kod": "2f10-1",
    "no": 48,
    "baslik": "Lokal Anestezik İlaçlar",
-   "soru": 31,
+   "soru": 33,
    "ornek": 26,
-   "cikmis": 5,
+   "cikmis": 7,
    "ses": true,
    "set": 1,
    "setSay": 2,
    "sayfa": [
     3,
-    60
+    64
    ]
   },
   {
    "kod": "2f10-2",
    "no": 48,
    "baslik": "Lokal Anestezik İlaçlar",
-   "soru": 30,
+   "soru": 33,
    "ornek": 27,
-   "cikmis": 3,
+   "cikmis": 6,
    "ses": true,
    "set": 2,
    "setSay": 2,
@@ -292,29 +326,44 @@
    "kod": "2f11-1",
    "no": 51,
    "baslik": "Kolinoseptör Aktive Edici ve Kolinesteraz İnhibitörleri",
-   "soru": 40,
-   "ornek": 29,
-   "cikmis": 11,
+   "soru": 29,
+   "ornek": 19,
+   "cikmis": 10,
    "ses": true,
    "set": 1,
-   "setSay": 2,
+   "setSay": 3,
    "sayfa": [
     4,
-    30
+    32
    ]
   },
   {
    "kod": "2f11-2",
    "no": 51,
    "baslik": "Kolinoseptör Aktive Edici ve Kolinesteraz İnhibitörleri",
-   "soru": 40,
-   "ornek": 32,
-   "cikmis": 8,
+   "soru": 29,
+   "ornek": 24,
+   "cikmis": 5,
    "ses": true,
    "set": 2,
-   "setSay": 2,
+   "setSay": 3,
    "sayfa": [
-    22,
+    16,
+    39
+   ]
+  },
+  {
+   "kod": "2f11-3",
+   "no": 51,
+   "baslik": "Kolinoseptör Aktive Edici ve Kolinesteraz İnhibitörleri",
+   "soru": 27,
+   "ornek": 18,
+   "cikmis": 9,
+   "ses": true,
+   "set": 3,
+   "setSay": 3,
+   "sayfa": [
+    32,
     45
    ]
   },
@@ -322,9 +371,9 @@
    "kod": "2f12",
    "no": 58,
    "baslik": "Alkoller",
-   "soru": 29,
+   "soru": 30,
    "ornek": 20,
-   "cikmis": 9,
+   "cikmis": 10,
    "ses": true,
    "sayfa": [
     3,
@@ -335,9 +384,9 @@
    "kod": "2f13-1",
    "no": 60,
    "baslik": "Miyorelaksan İlaçlar (İskelet Kası Gevşeticileri)",
-   "soru": 30,
+   "soru": 31,
    "ornek": 29,
-   "cikmis": 1,
+   "cikmis": 2,
    "ses": true,
    "set": 1,
    "setSay": 2,
@@ -365,9 +414,9 @@
    "kod": "2f14-1",
    "no": 63,
    "baslik": "Antidepresan İlaçlar",
-   "soru": 36,
-   "ornek": 34,
-   "cikmis": 2,
+   "soru": 40,
+   "ornek": 31,
+   "cikmis": 9,
    "ses": true,
    "set": 1,
    "setSay": 2,
@@ -380,14 +429,14 @@
    "kod": "2f14-2",
    "no": 63,
    "baslik": "Antidepresan İlaçlar",
-   "soru": 36,
-   "ornek": 36,
+   "soru": 39,
+   "ornek": 39,
    "cikmis": 0,
    "ses": true,
    "set": 2,
    "setSay": 2,
    "sayfa": [
-    14,
+    13,
     29
    ]
   }

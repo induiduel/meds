@@ -44,15 +44,32 @@
  },
  "dersler": [
   {
-   "kod": "2a01",
+   "kod": "2a01-1",
    "no": 27,
    "baslik": "Periyodik Sağlık Muayeneleri",
-   "soru": 37,
-   "ornek": 20,
-   "cikmis": 17,
+   "soru": 24,
+   "ornek": 8,
+   "cikmis": 16,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
     3,
+    118
+   ]
+  },
+  {
+   "kod": "2a01-2",
+   "no": 27,
+   "baslik": "Periyodik Sağlık Muayeneleri",
+   "soru": 23,
+   "ornek": 12,
+   "cikmis": 11,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    66,
     132
    ]
   },
@@ -60,9 +77,9 @@
    "kod": "2a02-1",
    "no": 36,
    "baslik": "Aile Hekimliğine Yaklaşım",
-   "soru": 33,
+   "soru": 36,
    "ornek": 28,
-   "cikmis": 5,
+   "cikmis": 8,
    "ses": true,
    "set": 1,
    "setSay": 2,
@@ -75,9 +92,9 @@
    "kod": "2a02-2",
    "no": 36,
    "baslik": "Aile Hekimliğine Yaklaşım",
-   "soru": 33,
+   "soru": 35,
    "ornek": 30,
-   "cikmis": 3,
+   "cikmis": 5,
    "ses": true,
    "set": 2,
    "setSay": 2,
@@ -90,29 +107,29 @@
    "kod": "2a04-1",
    "no": 61,
    "baslik": "Nikotin Bağımlılığı ve Tedavisi",
-   "soru": 28,
-   "ornek": 26,
-   "cikmis": 2,
+   "soru": 32,
+   "ornek": 25,
+   "cikmis": 7,
    "ses": true,
    "set": 1,
    "setSay": 2,
    "sayfa": [
     2,
-    18
+    23
    ]
   },
   {
    "kod": "2a04-2",
    "no": 61,
    "baslik": "Nikotin Bağımlılığı ve Tedavisi",
-   "soru": 28,
-   "ornek": 26,
-   "cikmis": 2,
+   "soru": 31,
+   "ornek": 28,
+   "cikmis": 3,
    "ses": true,
    "set": 2,
    "setSay": 2,
    "sayfa": [
-    20,
+    18,
     50
    ]
   }

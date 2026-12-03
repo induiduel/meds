@@ -47,9 +47,9 @@
    "kod": "2t01",
    "no": 16,
    "baslik": "Nörolojik Rehabilitasyona Giriş ve Genel İlkeler",
-   "soru": 23,
+   "soru": 24,
    "ornek": 20,
-   "cikmis": 3,
+   "cikmis": 4,
    "ses": true,
    "sayfa": [
     3,
@@ -57,15 +57,32 @@
    ]
   },
   {
-   "kod": "2t02",
+   "kod": "2t02-1",
    "no": 28,
    "baslik": "Sık Görülen Nörolojik Hastalıklarda Rehabilitasyon",
-   "soru": 38,
-   "ornek": 21,
-   "cikmis": 17,
+   "soru": 25,
+   "ornek": 5,
+   "cikmis": 20,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
-    5,
+    3,
+    44
+   ]
+  },
+  {
+   "kod": "2t02-2",
+   "no": 28,
+   "baslik": "Sık Görülen Nörolojik Hastalıklarda Rehabilitasyon",
+   "soru": 24,
+   "ornek": 16,
+   "cikmis": 8,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    19,
     44
    ]
   }
