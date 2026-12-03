@@ -204,6 +204,12 @@ def ses(m: str) -> int:
         b["bas"] = round(t, 3)
         liste.append(f"file '{f}'")
         t += sure(f)
+    # bölüm klipleri de sunulur (H769): oynatıcı bölüm bölüm çalar; 19 MB'lık tek dosya telefonda açılmıyordu.
+    # Dosya adı bölüm kimliği (b01…), adreste ?v=<bölüm özeti> → metin değişince önbellek tazelenir.
+    import shutil
+    for b in d["bolumler"]:
+        shutil.copyfile(parca_dir / f"{b['id']}-{b['v']}.mp3", ses_dir / f"{b['id']}.tmp.mp3")
+        os.replace(ses_dir / f"{b['id']}.tmp.mp3", ses_dir / f"{b['id']}.mp3")
     lf = parca_dir / "liste.txt"
     lf.write_text("\n".join(liste))
     gecici = ses_dir / "tam.tmp.mp3"
@@ -247,6 +253,9 @@ def dogrula(m: str) -> int:
         son = max(b["bas"] + b["ses"]["sure"] for b in d["bolumler"] if b.get("ses") and "bas" in b) if all("bas" in b for b in d["bolumler"]) else 0
         if abs(son - d["tam"]["sure"]) > 1.5:
             hata.append(f"tam.mp3 süresi ({d['tam']['sure']}) bölüm toplamıyla ({son:.1f}) tutmuyor")
+    for b in d["bolumler"]:
+        if not (ses_dir / f"{b['id']}.mp3").exists():
+            hata.append(f"{b['id']}: bölüm klibi yok → ses")
     # sayfa kapsamı: her PDF sayfası en az bir çapayla anlatılıyor mu
     anlatilan = {p["sayfa"] for b in d["bolumler"] for p in b["parcalar"]}
     for s in range(1, d["sayfaSayisi"] + 1):

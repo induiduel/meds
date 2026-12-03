@@ -19,7 +19,7 @@ import '../../../styles/v15/ekpdfanlatim.css';
  */
 interface Cumle { m: string; z: [number, number] | null }
 interface Parca { sayfa: number; satirlar: [number, number, number, number][]; cumleler: Cumle[] }
-interface Bolum { id: string; baslik: string; bas?: number; ses?: { sure: number }; parcalar: Parca[] }
+interface Bolum { id: string; baslik: string; v: string; bas?: number; ses?: { sure: number }; parcalar: Parca[] }
 interface Anlatim { sayfaSayisi: number; oran: number; tam?: { sure: number; v: string }; bolumler: Bolum[] }
 interface Duz { m: string; t0: number; t1: number; bi: number; pi: number; sayfa: number; satirlar: Parca['satirlar'] }
 type Gorunum = 'ikisi' | 'pdf' | 'metin';
@@ -134,7 +134,16 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
     m: c.m, t0: (b.bas || 0) + c.z![0], t1: (b.bas || 0) + c.z![1], bi, pi, sayfa: p.sayfa, satirlar: p.satirlar,
   })))), [v]);
   const sure = v.tam!.sure;
-  const src = `${(getCustomApiUrl() || '').replace(/\/$/, '')}/api/ek-modul/ses/${id}/tam.mp3?v=${v.tam!.v}`;
+  // Bölüm klipleri (H769): 40 dk'lık tek tam.mp3 telefonda açılmadı; ek modüllerin çalışan yolu gibi küçük klipler.
+  // Genel zaman t = bölüm başlangıcı (bas) + klip içi saniye.
+  const taban = `${(getCustomApiUrl() || '').replace(/\/$/, '')}/api/ek-modul/ses/${id}`;
+  const klipAdres = useCallback((bi: number) => `${taban}/${v.bolumler[bi].id}.mp3?v=${v.bolumler[bi].v}`, [taban, v]);
+  const basOf = useCallback((bi: number) => v.bolumler[bi].bas || 0, [v]);
+  const bolumuBul = useCallback((sn: number) => {
+    let r = 0;
+    for (let k = 0; k < v.bolumler.length; k++) if ((v.bolumler[k].bas || 0) <= sn + 0.01) r = k;
+    return r;
+  }, [v]);
   const au = useRef<HTMLAudioElement>(null);
   const kap = useRef<HTMLDivElement>(null);
   const metinRef = useRef<HTMLDivElement>(null);
@@ -169,36 +178,66 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
   const c = duz[i];
   const bol = v.bolumler[c.bi];
 
-  // Ses yükleme (H767): ses YALNIZ oynat'a basınca istenir (preload="none"). Açılışta önceden istenince medya çerezi henüz
-  // yazılmamışsa erişim kapısı 500 döner, <audio> hata durumunda kalır ve sonraki play() "desteklenen kaynak yok" ile düşer.
+  // Ses yükleme: ses YALNIZ oynat'a basınca istenir (H768: önceden istenince medya çerezi gelmeden kapı 500 dönüyordu).
+  // Element bir anda tek bölüm klibi taşır (aktif); bölüm bitince aynı elementte sonrakine geçer (kilit ekranında da sürer).
   // Hata olursa iki kez yeniden yüklenir (load + kaldığı saniye); mesaj yalnız bunlar da başarısızsa çıkar.
-  const konum = useRef(t);   // istenen konum (meta veri gelmeden ayarlanan sarma burada bekler)
-  const istek = useRef(false); // kullanıcı oynatmak istiyor
+  const konum = useRef(t);      // istenen genel konum
+  const aktif = useRef(-1);     // elementteki bölüm klibi (-1: henüz yok)
+  const bekleyen = useRef<number | null>(null); // klip yüklenince gidilecek klip içi saniye
+  const istek = useRef(false);  // kullanıcı oynatmak istiyor
   const deneme = useRef(0);
+  const hizRef = useRef(hiz);
+  hizRef.current = hiz;
+  const yukle = useCallback((bi: number, ic: number, oynat: boolean) => {
+    const a = au.current!;
+    if (aktif.current !== bi || !a.src) {
+      aktif.current = bi;
+      bekleyen.current = ic;
+      a.src = klipAdres(bi);
+      a.load();
+    } else if (a.readyState > 0) a.currentTime = ic;
+    else bekleyen.current = ic;
+    if (oynat) a.play().catch((e: DOMException) => { if (e?.name === 'NotAllowedError') setHata(true); });
+  }, [klipAdres]);
   useEffect(() => {
     const a = au.current!;
-    a.playbackRate = hiz;
     let tik = 0;
-    const oku = () => { if (a.readyState > 0) { konum.current = a.currentTime; setT(a.currentTime); } };
+    const oku = () => {
+      if (a.readyState > 0 && aktif.current >= 0 && bekleyen.current == null) {
+        konum.current = basOf(aktif.current) + a.currentTime;
+        setT(konum.current);
+      }
+    };
     const oyna = () => { setCalar(true); window.clearInterval(tik); tik = window.setInterval(oku, 250); };
     const dur = () => { setCalar(false); window.clearInterval(tik); oku(); };
+    const bitti = () => {
+      const n = aktif.current + 1;
+      if (n < v.bolumler.length) { konum.current = basOf(n); yukle(n, 0, true); }
+      else { setCalar(false); window.clearInterval(tik); istek.current = false; }
+    };
     const caliyor = () => { deneme.current = 0; setHata(false); };
-    const meta = () => { a.playbackRate = hiz; if (Math.abs(a.currentTime - konum.current) > 1 && konum.current < sure - 2) a.currentTime = konum.current; };
+    const meta = () => {
+      a.playbackRate = hizRef.current;
+      const b = bekleyen.current;
+      bekleyen.current = null;
+      if (b != null && b > 0.3) a.currentTime = Math.min(b, Math.max(0, a.duration - 0.3));
+    };
     const hataF = () => {
-      if (!istek.current) return; // yalnız oynatma isteğinde (önceden yükleme yok, yine de güvence)
+      if (!istek.current) return;
       if (deneme.current < 2) {
         deneme.current += 1;
-        window.setTimeout(() => { a.load(); a.play().catch(() => undefined); }, 1200 * deneme.current);
+        const bi = aktif.current, ic = konum.current - basOf(bi);
+        window.setTimeout(() => { bekleyen.current = ic; a.load(); a.play().catch(() => undefined); }, 1200 * deneme.current);
       } else { setHata(true); istek.current = false; }
     };
-    a.addEventListener('play', oyna); a.addEventListener('pause', dur); a.addEventListener('ended', dur); a.addEventListener('playing', caliyor);
+    a.addEventListener('play', oyna); a.addEventListener('pause', dur); a.addEventListener('ended', bitti); a.addEventListener('playing', caliyor);
     a.addEventListener('seeked', oku); a.addEventListener('error', hataF); a.addEventListener('loadedmetadata', meta);
     return () => {
       window.clearInterval(tik);
-      a.removeEventListener('play', oyna); a.removeEventListener('pause', dur); a.removeEventListener('ended', dur); a.removeEventListener('playing', caliyor);
+      a.removeEventListener('play', oyna); a.removeEventListener('pause', dur); a.removeEventListener('ended', bitti); a.removeEventListener('playing', caliyor);
       a.removeEventListener('seeked', oku); a.removeEventListener('error', hataF); a.removeEventListener('loadedmetadata', meta);
     };
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [basOf, yukle, v]);
   const sonKayit = useRef(0);
   useEffect(() => { if (Math.abs(t - sonKayit.current) > 5) { sonKayit.current = t; yerel.yaz(`ekpa:${id}:t`, String(Math.floor(t))); } }, [t, id]);
 
@@ -206,20 +245,20 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
     const a = au.current!;
     const h = Math.min(Math.max(0, sn), sure - 0.2);
     konum.current = h;
-    if (a.readyState > 0) a.currentTime = h;
     setT(h);
     setTakipDurdu(false);
-  }, [sure]);
+    if (aktif.current >= 0) { const bi = bolumuBul(h); yukle(bi, h - basOf(bi), !a.paused); }
+  }, [sure, bolumuBul, basOf, yukle]);
   const oynatDur = useCallback(() => {
     const a = au.current!;
     if (!a.paused) { istek.current = false; a.pause(); return; }
     istek.current = true;
     deneme.current = 0;
     setHata(false);
-    if (a.error || a.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) a.load();
-    // ret yalnız tarayıcı izin vermezse (NotAllowedError) gösterilir; kaynak hatası 'error' olayında yeniden denenir
-    a.play().catch((e: DOMException) => { if (e?.name === 'NotAllowedError') setHata(true); });
-  }, []);
+    const bi = bolumuBul(konum.current);
+    if (a.error) aktif.current = -1; // hata durumundaki element baştan yüklenir
+    yukle(bi, konum.current - basOf(bi), true);
+  }, [bolumuBul, basOf, yukle]);
   const cumleGit = useCallback((d: number) => { const n = Math.min(Math.max(0, i + d), duz.length - 1); git(duz[n].t0); }, [i, duz, git]);
   const bolumGit = useCallback((d: number) => {
     if (d < 0 && t - (bol.bas || 0) > 3) { git(bol.bas || 0); return; }
@@ -400,7 +439,7 @@ const Oynatici: React.FC<{ m: EkModul; v: Anlatim }> = ({ m, v }) => {
 
   return (
     <div className={`ekpa ekpa-g-${gorunum} ekpa-${yon}${ters ? ' ekpa-ters' : ''}${tam ? ' ekpa-tam' : ''}`} ref={kap}>
-      <audio ref={au} src={src} preload="none" />
+      <audio ref={au} preload="none" />
       <div className="ekpa-ust">
         <div className="ekpa-gorunum" role="radiogroup" aria-label="Görünüm">
           {GORUNUMLER.map((g) => (
