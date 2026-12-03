@@ -7,6 +7,9 @@ import type { AppRoute } from '../router';
 
 export const TASARRUF_ACIK = true;
 
+/** Tasarruf kipinden muaf, siteyi tam kullanan öğrenci hesapları (küçük harf; kullanıcı kararı 2026-12-03) */
+export const TAM_ERISIM_EPOSTALARI = new Set<string>(['zehraduzel19@gmail.com']);
+
 /** Tasarruf kabuğunun açtığı sayfalar; geri kalanı yokmuş gibi ilk sayfaya döner */
 export const TASARRUF_SAYFALAR: { tab: AppRoute; ad: string }[] = [
   { tab: 'canli_ders', ad: 'Sesli dersler' },
@@ -36,8 +39,9 @@ export function botTasarrufTercihi(): boolean | null {
 export function botTasarrufAyarla(acik: boolean) { try { localStorage.setItem(BOT_KEY, acik ? '1' : '0'); } catch { /* yok */ } location.reload(); }
 
 /** rolBilindi: moderatör rolü sunucudan gelmeden öğrenci kabuğu açılmaz (yanıp sönme olmasın); bot: aiTest oturumu */
-export function tasarrufAcik(yonetici: boolean, moderator: boolean, rolBilindi: boolean, bot = false): boolean {
+export function tasarrufAcik(yonetici: boolean, moderator: boolean, rolBilindi: boolean, bot = false, email?: string | null): boolean {
   if (!TASARRUF_ACIK) return false;
+  if (email && TAM_ERISIM_EPOSTALARI.has(email.trim().toLowerCase())) return false;
   // Bot (aiTest) oturumu varsayılan normal moddadır (kullanıcı kararı 2026-11-27); yalnız ?tasarruf=1 ile tasarruf kipine girer
   if (bot) return botTasarrufTercihi() === true;
   if (yonetici || moderator) return onizleme();
