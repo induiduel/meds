@@ -824,7 +824,7 @@ export function Gorunumler(p: GorunumBaglami) {
         )}
 
         {/* TAB: /guncellemeler — sürüm sürüm eklenen / değişen / düzeltilen / kaldırılanlar + geliştirme notları */}
-        {gorunenTab === 'guncellemeler' && (
+        {gorunenTab === 'guncellemeler' && isAdmin && (
           <Suspense fallback={<ViewFallback />}>
             <GuncellemeGunluguView />
           </Suspense>

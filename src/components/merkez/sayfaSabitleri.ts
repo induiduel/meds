@@ -9,6 +9,7 @@ import type { AppRoute } from '../../router';
 export const GIZLI_SAYFALAR = new Set<AppRoute>([
   'quick_add', 'genetik_checkup', 'patoloji_checkup', 'olasi_sorular', 'questions', 'matrix',
   'kamp', 'son_prova', 'spots', 'summaries',
+  'guncellemeler', // 2026-12-03 kullanıcı kararı: güncelleme notları yalnız yöneticiye
 ]);
 
 /** Öğrenciye kapatılan sayfalar (2026-10-21, kullanıcı kararı): yalnız yönetici adresle açabilir */

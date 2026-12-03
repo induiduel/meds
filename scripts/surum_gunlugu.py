@@ -17,6 +17,9 @@ from pathlib import Path
 KOK = Path(__file__).resolve().parent.parent
 CIKTI = KOK / 'src/data/surum_gunlugu.json'
 NOT = 'guncelleme_notu.json'
+# Kullanıcı kararıyla silinen sürüm notları (2026-12-03: kişisel e-posta sızmıştı)
+GIZLI_SURUMLER = {1021, 1022}
+GIZLI_ALT = ('Zehra', '@', 'e-posta adresini')
 ELLE = KOK / 'scripts/surum_gunlugu_turler.json'   # madde metni → tür (elle gözden geçirilmiş; öncelikli)
 TURLER = ('eklenen', 'degisen', 'duzeltilen', 'silinen')
 
@@ -71,7 +74,7 @@ def dosya_ozeti(eski: str | None, yeni: str) -> dict:
 
 
 def notlar(commitler: list[tuple[str, str, str]]) -> list[dict]:
-    return [{'tur': ELLE_COMMIT.get(h) or commit_turu(k), 'metin': temiz_konu(k), 'commit': h, 'tarih': t} for h, t, k in commitler]
+    return [{'tur': ELLE_COMMIT.get(h) or commit_turu(k), 'metin': temiz_konu(k), 'commit': h, 'tarih': t} for h, t, k in commitler if not any(a in k for a in GIZLI_ALT)]
 
 
 ONBELLEK = KOK / 'node_modules/.cache/surum_gunlugu.anahtar'
@@ -108,10 +111,11 @@ def main() -> int:
         except Exception: continue
         onem = int(n.get('onem') or 0)
         if onem <= son_onem: continue
+        if onem in GIZLI_SURUMLER: n = {'baslik': 'Bakım güncellemesi'}
         if not surumler:                                   # ilk sürüm öncesi → günlük ara sürümler
             for bh, bt, bk in bekleyen[:-1]: ara.setdefault(bt[:10], []).append((bh, bt, bk))
             bekleyen = bekleyen[-1:]
-        maddeler = [str(m) for m in n.get('maddeler') or []]
+        maddeler = [str(m) for m in n.get('maddeler') or [] if '@' not in str(m)]
         ogrenci = {tur: [str(x) for x in n.get(tur) or []] for tur in TURLER}
         if not any(ogrenci.values()):
             for m in maddeler: ogrenci[madde_turu(m)].append(m)
