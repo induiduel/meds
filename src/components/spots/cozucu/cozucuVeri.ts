@@ -173,3 +173,14 @@ export const turOzet = (p: DersIlerleme | undefined, brans: Brans, d: { kod: str
   const s = Object.fromEntries(Object.entries(p.s).filter(([no]) => c.has(Number(no)) === (t === 'cikmis')));
   return ozet({ ...p, s }, toplam);
 };
+
+/** Paket (branş check-up'ı, çıkmış konu/tüm paketi): soruları başka derslerden toplanır, sonuçları asıl derse yazılır */
+export const paketMi = (kod: string) => kod === TUM_KOD || kod.startsWith(`${TUM_KOD}:`) || kod.startsWith(KONU_ONEK);
+/** Bir dersin yalnız seçilen türdeki sonuçlarını siler (çıkmış ekranındaki Sıfırla; diğer türün ilerlemesi kalır) */
+export const turSifirla = (brans: Brans, kod: string, t: SoruTurSecim) => {
+  const p = oku()[kod];
+  if (!p) return;
+  if (t === 'karisik') { ilerlemeYaz(kod, null); return; }
+  const c = new Set((CIKMIS_NO as Record<string, number[]>)[`${brans}/${kod}`] || []);
+  ilerlemeYaz(kod, { s: Object.fromEntries(Object.entries(p.s).filter(([no]) => c.has(Number(no)) !== (t === 'cikmis'))) });
+};

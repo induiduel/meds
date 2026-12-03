@@ -488,3 +488,4 @@
 @media (max-width: 420px) { .scs-tur-b svg { display: none; } }
 @media (prefers-reduced-motion: reduce) { .scs-tur-b { transition: none; } }
 .bsl15-ust .scs-tur, .bsl15-ust .scs-tur-link { flex: 1 1 100%; }
+.scs-row-tur { display: inline-flex; flex-wrap: wrap; gap: 6px; }

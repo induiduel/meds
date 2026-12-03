@@ -1,10 +1,16 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1016,
-  "baslik": "Kurul 2: sesli derste çıkmış ara soruları tamamlandı",
+  "onem": 1015,
+  "baslik": "Sesli ders: iPad ses sorunu için tanı kaydı",
   "maddeler": [
-    "Sesli derste çıkmış ara soruları 5 derse daha eklendi: Antiepileptik ilaçlar, Psikiyatrik hastalıklar ve genetik analizi, Miyorelaksan ilaçlar, Nikotin bağımlılığı ve tedavisi, Antidepresan ilaçlar.",
-    "İntrakraniyal kitlelerde belirti ve bulgular dersinde sesi eksik görünen çıkmış soru düzeltildi."
+    "iPad'de ara/çıkmış soru sesinin neden çalmadığını bulmak için ses oynatıcısına geçici tanı kaydı eklendi (yalnız iPad/iPhone).",
+    "İlerleme seçilen türe göre: Örnek sorular ya da Çıkmışlar seçiliyken çözüldü sayısı, yüzde ve ilerleme çubuğu yalnız o türden soruları sayar.",
+    "Yanlışlarım da seçilen türe göre: Çıkmışlar seçiliyken yalnız çıkmış yanlışların, Örnek sorular seçiliyken yalnız örnek yanlışların tekrar edilir.",
+    "\"Kaldığın yerden devam\" da seçilen türe göre: o türün yarım kalan dersini gösterir ve çözücü o türün ilk çözülmemiş sorusundan açılır.",
+    "Her konu satırında tür düğmeleri: sayfada hangi tür seçili olursa olsun konuyu Karışık, Örnekler ya da Çıkmışlar olarak tek dokunuşla aç.",
+    "Soru çözücü giriş ekranında seçilen tür adreste tutulur: sayfa yenilense de seçimin kalır.",
+    "Yalnız çıkmışlar ekranında açık çözücüden geri tuşuyla konu listesine dönülür.",
+    "Çıkmış ilerlemesi tek: \"Tümünü çöz\", konu konu çözme ve normal soru çözücü aynı ilerlemeyi paylaşır; bir yerde çözdüğün çıkmış öbür yerlerde de çözüldü sayılır."
   ],
   "eklenen": [],
   "degisen": [],

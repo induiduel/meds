@@ -40,7 +40,7 @@ const dersteDinle = async (yolu: string) => {
   navigateTo(yolu);
 };
 import {
-  HARFLER, TERCIH_KEY, VARSAYILAN_SES, cozucuDersYukle, cozucuDizinYukle, ilerlemeOku, ilerlemeYaz, klipYolu, sesListesi, setAdi,
+  HARFLER, TERCIH_KEY, VARSAYILAN_SES, cozucuDersYukle, cozucuDizinYukle, ilerlemeOku, ilerlemeYaz, klipYolu, paketMi, sesListesi, setAdi,
   type CDers, type CDizin, type CSoru, type Harf, type Klip, type Sonuc,
 } from './cozucuVeri';
 import { bransTanim, type Brans } from '../brans';
@@ -278,7 +278,18 @@ export const SoruCozucu: React.FC<Props> = ({
     setDers(null); setHata(false); setListe(null); setTekrar(false); setI(0); setBitti(false); setDevamSor(null);
     (kaynak ? kaynak.ders(kod) : cozucuDersYukle(kod, brans)).then((d) => {
       if (!canli) return;
-      const k = ilerlemeOku()[kod];
+      const ham = ilerlemeOku();
+      let k = ham[kod];
+      // paket: sonuçlar sorunun asıl dersinden okunur (konu, tümü ve normal çözücü aynı ilerlemeyi paylaşır);
+      // paket anahtarında kalmış eski sonuçlar da alınır ve ilk kayıtta asıl derse taşınır
+      if (paketMi(kod)) {
+        const s: Record<string, Sonuc> = {};
+        for (const x of d.sorular) {
+          const r = (x.kaynak && ham[x.kaynak.kod]?.s[x.kaynak.no]) || k?.s[x.no];
+          if (r) s[x.no] = r;
+        }
+        k = { i: k?.i ?? 0, q: k?.q, at: k?.at ?? '', s };
+      }
       setSonuc(k?.s || {});
       const kalinan = k ? (k.q !== undefined ? d.sorular.findIndex((x) => x.no === k.q) : k.i) : -1;
       if (mod === 'yanlis' && k) {
@@ -286,7 +297,12 @@ export const SoruCozucu: React.FC<Props> = ({
         if (y.length) { setListe(y); setTekrar(true); }
       } else if (mod === 'cikmis' || mod === 'ornek') {
         const c = d.sorular.filter((x) => (x.tur === 'cikmis') === (mod === 'cikmis')).map((x) => x.no);
-        if (c.length) { setListe(c); setTekrar(true); }
+        if (c.length) {
+          setListe(c); setTekrar(true);
+          // kaldığın yer: bu türün ilk çözülmemiş sorusu (hepsi çözüldüyse baştan)
+          const ilk = c.findIndex((no) => !k?.s[no]);
+          if (ilk > 0) setI(ilk);
+        }
       } else if (k && kalinan > 0 && kalinan < d.sorular.length && Object.keys(k.s).length < d.sorular.length) setDevamSor(kalinan);
       setDers(d);
     }).catch(() => canli && setHata(true));
@@ -297,9 +313,19 @@ export const SoruCozucu: React.FC<Props> = ({
     if (!ders || devamSor !== null) return;
     if (ozelSorular?.length) { onOzelSonuc?.(sonuc); return; }
     // ders.kod: ders değişirken bu etki eski dersin durumuyla bir kez daha çalışır; kayıt yine eski derse gider
-    ilerlemeYaz(ders.kod, tekrar ? { s: sonuc } : { s: sonuc, i: bitti ? 0 : i, q: bitti ? undefined : sorular[i]?.no });
+    if (paketMi(ders.kod)) {
+      // sonuçlar asıl derslere (yalnız değişen ders yazılır); paket anahtarında yalnız konum kalır
+      const grup: Record<string, Record<string, Sonuc>> = {};
+      for (const x of ders.sorular) { const r = sonuc[x.no]; if (r && x.kaynak) (grup[x.kaynak.kod] ||= {})[x.kaynak.no] = r; }
+      const ham = ilerlemeOku();
+      for (const [kd, yeni] of Object.entries(grup)) {
+        const eski = ham[kd]?.s || {};
+        if (Object.entries(yeni).some(([n, r]) => eski[n] !== r)) ilerlemeYaz(kd, { s: { ...eski, ...yeni } });
+      }
+      ilerlemeYaz(ders.kod, tekrar ? { s: {} } : { s: {}, i: bitti ? 0 : i, q: bitti ? undefined : sorular[i]?.no });
+    } else ilerlemeYaz(ders.kod, tekrar ? { s: sonuc } : { s: sonuc, i: bitti ? 0 : i, q: bitti ? undefined : sorular[i]?.no });
     // paket (kaynak) dersi "kaldığın yer" kaydına girmez: o bağlantı /soru-cozucu'yu açar
-    if (!ozelSorular?.length && ders && !kaynak) {
+    if (!ozelSorular?.length && ders && !kaynak && !ders.kod.includes(':')) {
       kaydetCozucuZiyaret({
         brans,
         kod: ders.kod,

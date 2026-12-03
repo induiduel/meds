@@ -84,7 +84,8 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
   const dersSay = new Set(dizin.dersler.map((d) => d.no)).size;
   // Kaldığın yer: en son çalışılan, bitmemiş ders
   const son = dizin.dersler
-    .map((d) => ({ d, p: ilerleme[d.kod], o: ozet(ilerleme[d.kod], d.soru) }))
+    .filter((d) => turSay(d, tur) > 0)
+    .map((d) => ({ d, p: ilerleme[d.kod], o: turOzet(ilerleme[d.kod], brans, d, tur) }))
     .filter((x) => x.p && x.o.cozulen > 0 && !x.o.tamam)
     .sort((a, b) => String(b.p!.at || '').localeCompare(String(a.p!.at || '')))[0];
 
@@ -113,10 +114,10 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
       </header>
 
       {son && (
-        <button type="button" className="scs-devam" onClick={() => ac(son.d.kod)}>
+        <button type="button" className="scs-devam" onClick={() => ac(son.d.kod, turMod)}>
           <span className="scs-devam-ic" aria-hidden><Play /></span>
           <span className="scs-devam-t"><small>Kaldığın yerden devam</small><b>{son.d.no}. {son.d.baslik}{setAdi(son.d) ? ` · ${setAdi(son.d)}` : ''}</b></span>
-          <span className="scs-devam-n">{son.o.cozulen}/{son.d.soru}</span>
+          <span className="scs-devam-n">{son.o.cozulen}/{son.o.toplam}</span>
         </button>
       )}
 
@@ -171,7 +172,15 @@ export const SoruCozucuSayfa: React.FC<{ brans?: Brans }> = ({ brans = 'patoloji
                 <span className={`scs-durum${devam ? ' is-devam' : ''}`}>{o.tamam ? <><Check aria-hidden />Bitti</> : devam ? <>Devam</> : <><Play aria-hidden />Başla</>}</span>
               </button>
               <div className="scs-row-ek">
-                {tur === 'karisik' && !!d.cikmis && <button type="button" onClick={() => ac(d.kod, 'cikmis')}><History aria-hidden />Yalnız çıkmışlar · {d.cikmis}</button>}
+                {/* konuyu sayfada seçili türden başka bir türde aç (satırın kendisi seçili türü açar) */}
+                <span className="scs-row-tur" role="group" aria-label={`${d.no}. ${d.baslik}: başka türde çöz`}>
+                  {TURLER.filter((t) => t.id !== tur && turSay(d, t.id) > 0 && (t.id === 'karisik' || turSay(d, t.id) < d.soru)).map((t) => (
+                    <button key={t.id} type="button" onClick={() => ac(d.kod, t.id === 'karisik' ? undefined : t.id)}>
+                      {t.id === 'cikmis' ? <History aria-hidden /> : t.id === 'ornek' ? <BookOpen aria-hidden /> : <Shuffle aria-hidden />}
+                      {t.id === 'karisik' ? 'Karışık' : t.id === 'cikmis' ? 'Çıkmışlar' : 'Örnekler'} · {turSay(d, t.id)}
+                    </button>
+                  ))}
+                </span>
                 {y > 0 && <button type="button" onClick={() => ac(d.kod, 'yanlis')}><RotateCcw aria-hidden />{tur === 'cikmis' ? 'Çıkmış yanlışlarım' : tur === 'ornek' ? 'Örnek yanlışlarım' : 'Yanlışlarım'} · {y}</button>}
                 <span className="scs-row-takip">
                   <CihazdaIsaret paket={`cozucu:${brans}:${d.kod}`} />

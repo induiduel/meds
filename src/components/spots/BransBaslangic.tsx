@@ -5,7 +5,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { BarChart3, BookOpen, Clock, Eraser, Headphones, HelpCircle, History, Lightbulb, Shuffle, Star } from 'lucide-react';
 import { navigateTo } from '../../router';
-import { kanonik } from '../../siteHaritasi';
+import { icKonum, icUrl, kanonik } from '../../siteHaritasi';
 import { Baslangic, type BaslangicSatir } from '../ui/Baslangic';
 import { BRANSLAR, bransTanim, type Brans } from './brans';
 import { cozucuDizinYukle, ozet, setAdi, turOzet, turSay, useIlerleme, type CDizin, type SoruTurSecim } from './cozucu/cozucuVeri';
@@ -56,7 +56,18 @@ export const CozucuBaslangic: React.FC = () => {
   const [istatistik, setIstatistik] = useState(false);
   const kurul = useSeciliKurul();
   const branslar = useMemo(() => kurulBranslari(kurul), [kurul]);
-  const [tur, setTur] = useState<Tur>('karisik');
+  // seçim adreste (?tur=): yenilemede ve geri dönüşte korunur
+  const [tur, setTurHam] = useState<Tur>(() => {
+    try { const t = new URLSearchParams(icKonum().search).get('tur'); return t === 'ornek' || t === 'cikmis' ? t : 'karisik'; } catch { return 'karisik'; }
+  });
+  const setTur = (t: Tur) => {
+    setTurHam(t);
+    try {
+      const u = icUrl();
+      if (t === 'karisik') u.searchParams.delete('tur'); else u.searchParams.set('tur', t);
+      history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+    } catch { /* yok */ }
+  };
 
   const satirlar = useMemo<BaslangicSatir[] | null>(() => {
     if (!dizinler) return null;
@@ -90,12 +101,14 @@ export const CozucuBaslangic: React.FC = () => {
 
   const son = stats.lastCozucu;
   const sonDers = son ? dizinler?.[son.brans]?.dersler.find((d) => d.kod === son.kod) : undefined;
-  const devam = son && kurulKimlikten(son.brans) === kurul && (!dizinler || sonDers) && !(sonDers && ozet(ilerleme[sonDers.kod], sonDers.soru).tamam)
+  // seçilen tür: son dersin o türden sorusu yoksa ya da o türü bittiyse kart çıkmaz; sayı o türün ilerlemesi
+  const sonTur = son && sonDers ? turOzet(ilerleme[sonDers.kod], son.brans, sonDers, tur) : null;
+  const devam = son && kurulKimlikten(son.brans) === kurul && (!dizinler || sonDers) && !(sonTur && (sonTur.tamam || !sonTur.toplam))
     ? {
-        etiket: `Kaldığın yerden devam · ${bransTanim(son.brans).ad}`,
+        etiket: `Kaldığın yerden devam · ${bransTanim(son.brans).ad}${tur === 'cikmis' ? ' · çıkmışlar' : tur === 'ornek' ? ' · örnek sorular' : ''}`,
         ad: `${son.dersNo}. ${son.baslik}${sonDers && setAdi(sonDers) ? ` · ${setAdi(sonDers)}` : ''}`,
-        sag: son.toplamSoru ? `${Math.min(son.soruNo, son.toplamSoru)}/${son.toplamSoru}` : undefined,
-        onClick: () => cozucuyaGit({ brans: son.brans, ders: son.kod, coz: '1' }),
+        sag: tur !== 'karisik' && sonTur ? `${sonTur.cozulen}/${sonTur.toplam}` : son.toplamSoru ? `${Math.min(son.soruNo, son.toplamSoru)}/${son.toplamSoru}` : undefined,
+        onClick: () => cozucuyaGit({ brans: son.brans, ders: son.kod, coz: tur === 'karisik' ? '1' : tur, tur: tur === 'karisik' ? null : tur }),
       }
     : null;
 

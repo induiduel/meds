@@ -1,8 +1,9 @@
 /**
  * Soru çözücü › Yalnız çıkmışlar (/soru-cozucu?cikmis=1): seçili kurulun dersleri (branş) ve her dersin konuları,
  * yalnız çıkmış soru sayılarıyla. "Tümünü çöz" branş paketini (TUM_KOD:<branş>), konu satırı o konunun tüm setlerini
- * (KONU_ONEK<branş>/<no>) sesli çözücüde açar (mod 'cikmis': süzgeç SoruCozucu'da, x.tur === 'cikmis'; 'yanlis': o paketin
- * yanlış/yardımlı çözülenleri — pakete yalnız çıkmış sonucu yazıldığından yine yalnız çıkmışlar). İlerleme paket anahtarında.
+ * (KONU_ONEK<branş>/<no>) sesli çözücüde açar (mod 'cikmis': süzgeç SoruCozucu'da, x.tur === 'cikmis'; 'yanlis' +
+ * yanlisTur 'cikmis': yalnız çıkmış yanlışlar). İlerleme ortak: paket sonuçları sorunun asıl dersine yazılır (SoruCozucu,
+ * paketMi), burada setlerin çıkmış sonuçları toplanır (turOzet) — konu, Tümünü çöz ve normal çözücü aynı sayıyı görür.
  * Açık çözücü adreste (?cd=<paket>&cm=cikmis|yanlis&cb=<branş>; ders/coz DEĞİL: branşsız ?ders= ExamSpotsView'da patoloji
  * sayfasını açar): yenilemede yeniden açılır.
  */
@@ -11,7 +12,7 @@ import { Check, ChevronDown, History, Layers, Play, RotateCcw } from 'lucide-rea
 import { guvenliLazy } from '../../../utils/guvenliLazy';
 import { icKonum, icUrl } from '../../../siteHaritasi';
 import { BRANSLAR, bransOku, type Brans } from '../brans';
-import { KONU_ONEK, TUM_KOD, cozucuDizinYukle, ilerlemeYaz, ozet, useIlerleme, type CDizin } from './cozucuVeri';
+import { KONU_ONEK, TUM_KOD, cozucuDizinYukle, turOzet, turSifirla, useIlerleme, type CDizin, type CDizinDers, type DersIlerleme } from './cozucuVeri';
 import { cozucuyaGit } from '../spotsYol';
 import { BaslangicGeri } from '../../ui/Baslangic';
 import { KurulBos, kurulKimlikten } from '../../kurul/KurulSuzgec';
@@ -33,16 +34,25 @@ const urlOku = (): Acik | null => {
     return kod && cb && (c === 'cikmis' || c === 'yanlis') ? { brans: bransOku(cb), kod, mod: c } : null;
   } catch { return null; }
 };
-const urlYaz = (a: Acik | null) => {
+/** Açılış geçmişe eklenir (geri tuşu çözücüyü kapatır, listeye döner); kapatma ya o kaydı geri alır ya da adresi temizler */
+const urlYaz = (a: Acik | null, ekle = false) => {
   try {
     const u = icUrl();
     if (a) { u.searchParams.set('cd', a.kod); u.searchParams.set('cm', a.mod); u.searchParams.set('cb', a.brans); }
     else ['cd', 'cm', 'cb'].forEach((k) => u.searchParams.delete(k));
-    history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+    const yol = u.pathname + u.search + u.hash;
+    if (ekle) history.pushState({ ...(history.state || {}), ckzCozucu: true }, '', yol);
+    else history.replaceState(history.state, '', yol);
   } catch { /* yok */ }
 };
 
-type Ozet = ReturnType<typeof ozet>;
+type Ozet = ReturnType<typeof turOzet>;
+/** setlerin (ya da konuların) çıkmış ilerlemesini toplar */
+const topla = (o: Ozet[]): Ozet => {
+  const t = o.reduce((a, x) => ({ d: a.d + x.d, d2: a.d2 + x.d2, y: a.y + x.y, cozulen: a.cozulen + Math.min(x.cozulen, x.toplam), toplam: a.toplam + x.toplam }), { d: 0, d2: 0, y: 0, cozulen: 0, toplam: 0 });
+  return { ...t, tamam: t.toplam > 0 && t.cozulen >= t.toplam };
+};
+const setOzet = (ilerleme: Record<string, DersIlerleme>, b: Brans, setler: CDizinDers[]) => topla(setler.map((x) => turOzet(ilerleme[x.kod], b, x, 'cikmis')));
 /** ilk denemede doğru / yardımla / çözümü dinlendi çubuğu */
 const Cubuk: React.FC<{ o: Ozet; toplam: number }> = ({ o, toplam }) => {
   if (!o.cozulen) return null;
@@ -59,7 +69,17 @@ export const CikmisKonuSayfa: React.FC = () => {
   const [acikBrans, setAcikBrans] = useState<Brans | null>(null);
   const [ara, setAra] = useState('');
   const [cozucu, setCozucuHam] = useState<Acik | null>(urlOku);
-  const setCozucu = (a: Acik | null) => { setCozucuHam(a); urlYaz(a); };
+  const setCozucu = (a: Acik | null) => {
+    if (a) { setCozucuHam(a); urlYaz(a, true); return; }
+    // bu sayfanın eklediği kayıttaysak geri al (popstate durumu temizler); yenilemeyle gelindiyse adresi temizle
+    if (history.state?.ckzCozucu) history.back();
+    else { setCozucuHam(null); urlYaz(null); }
+  };
+  useEffect(() => {
+    const f = () => setCozucuHam(urlOku());
+    window.addEventListener('popstate', f);
+    return () => window.removeEventListener('popstate', f);
+  }, []);
   const ilerleme = useIlerleme();
 
   useEffect(() => {
@@ -74,13 +94,13 @@ export const CikmisKonuSayfa: React.FC = () => {
   const dersler = useMemo(() => {
     if (!dizinler) return null;
     return branslar.flatMap((b) => {
-      const birlesik = new Map<string, { kod: string; no: number; baslik: string; cikmis: number; ses: boolean }>();
+      const birlesik = new Map<string, { kod: string; no: number; baslik: string; cikmis: number; ses: boolean; setler: CDizinDers[] }>();
       for (const d of dizinler[b.id]?.dersler || []) {
         if (!(d.cikmis || 0)) continue;
         const k = String(d.no);
         const v = birlesik.get(k);
-        if (v) { v.cikmis += d.cikmis || 0; v.ses = v.ses && d.ses; }
-        else birlesik.set(k, { kod: `${KONU_ONEK}${b.id}/${k}`, no: d.no, baslik: d.baslik, cikmis: d.cikmis || 0, ses: d.ses });
+        if (v) { v.cikmis += d.cikmis || 0; v.ses = v.ses && d.ses; v.setler.push(d); }
+        else birlesik.set(k, { kod: `${KONU_ONEK}${b.id}/${k}`, no: d.no, baslik: d.baslik, cikmis: d.cikmis || 0, ses: d.ses, setler: [d] });
       }
       const konular = [...birlesik.values()];
       const toplam = konular.reduce((t, d) => t + d.cikmis, 0);
@@ -119,7 +139,7 @@ export const CikmisKonuSayfa: React.FC = () => {
           {gorunen.map(({ b, konular, toplam }) => {
             const acik = !!q || acikBrans === b.id;
             const tk = tumKod(b.id);
-            const ot = ozet(ilerleme[tk], toplam);
+            const ot = setOzet(ilerleme, b.id, konular.flatMap((x) => x.setler));
             return (
               <li key={b.id} className={`ckz-ders${acik ? ' is-acik' : ''}`}>
                 <div className="ckz-ders-ust">
@@ -139,13 +159,13 @@ export const CikmisKonuSayfa: React.FC = () => {
                 {acik && ot.cozulen > 0 && (
                   <div className="scs-row-ek ckz-tum-ek">
                     {ot.d2 + ot.y > 0 && <button type="button" onClick={() => setCozucu({ brans: b.id, kod: tk, mod: 'yanlis' })}><RotateCcw aria-hidden />Tümündeki yanlışlarım · {ot.d2 + ot.y}</button>}
-                    <button type="button" onClick={() => ilerlemeYaz(tk, null)}>Tümünü sıfırla</button>
+                    <button type="button" onClick={() => { if (confirm(`${sadeAd(b.tam)}: tüm çıkmış ilerlemen silinsin mi?`)) konular.forEach((x) => x.setler.forEach((st) => turSifirla(b.id, st.kod, 'cikmis'))); }}>Tümünü sıfırla</button>
                   </div>
                 )}
                 {acik && (
                   <ul className="scs-liste is-satir ckz-konular">
                     {konular.map((d) => {
-                      const o = ozet(ilerleme[d.kod], d.cikmis);
+                      const o = setOzet(ilerleme, b.id, d.setler);
                       const devam = !o.tamam && o.cozulen > 0;
                       const y = o.d2 + o.y;
                       return (
@@ -163,7 +183,7 @@ export const CikmisKonuSayfa: React.FC = () => {
                           {o.cozulen > 0 && (
                             <div className="scs-row-ek">
                               {y > 0 && <button type="button" onClick={() => setCozucu({ brans: b.id, kod: d.kod, mod: 'yanlis' })}><RotateCcw aria-hidden />Yanlışlarım · {y}</button>}
-                              <button type="button" onClick={() => ilerlemeYaz(d.kod, null)}>Sıfırla</button>
+                              <button type="button" onClick={() => d.setler.forEach((st) => turSifirla(b.id, st.kod, 'cikmis'))}>Sıfırla</button>
                             </div>
                           )}
                         </li>
@@ -179,7 +199,7 @@ export const CikmisKonuSayfa: React.FC = () => {
 
       {cozucu && (
         <React.Suspense fallback={null}>
-          <SoruCozucu key={`${cozucu.brans}-${cozucu.kod}-${cozucu.mod}`} brans={cozucu.brans} kod={cozucu.kod} mod={cozucu.mod} onClose={() => setCozucu(null)} />
+          <SoruCozucu key={`${cozucu.brans}-${cozucu.kod}-${cozucu.mod}`} brans={cozucu.brans} kod={cozucu.kod} mod={cozucu.mod} yanlisTur="cikmis" onClose={() => setCozucu(null)} />
         </React.Suspense>
       )}
     </div>
