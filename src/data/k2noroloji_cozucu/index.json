@@ -47,9 +47,9 @@
    "kod": "2n01",
    "no": 1,
    "baslik": "Nörolojik Hastaya Yaklaşım",
-   "soru": 23,
+   "soru": 30,
    "ornek": 20,
-   "cikmis": 3,
+   "cikmis": 10,
    "ses": true,
    "sayfa": [
     2,
@@ -60,9 +60,9 @@
    "kod": "2n02",
    "no": 2,
    "baslik": "Bilinç Bozukluğu Olan Hastaya Yaklaşım",
-   "soru": 22,
+   "soru": 36,
    "ornek": 21,
-   "cikmis": 1,
+   "cikmis": 15,
    "ses": true,
    "sayfa": [
     2,
@@ -73,12 +73,12 @@
    "kod": "2n03",
    "no": 5,
    "baslik": "Nörolojik Muayene",
-   "soru": 21,
+   "soru": 38,
    "ornek": 20,
-   "cikmis": 1,
+   "cikmis": 18,
    "ses": true,
    "sayfa": [
-    12,
+    6,
     71
    ]
   },
@@ -86,9 +86,9 @@
    "kod": "2n04",
    "no": 10,
    "baslik": "Baş Ağrısına Yaklaşım",
-   "soru": 25,
+   "soru": 27,
    "ornek": 19,
-   "cikmis": 6,
+   "cikmis": 8,
    "ses": true,
    "sayfa": [
     3,
@@ -99,22 +99,22 @@
    "kod": "2n05",
    "no": 17,
    "baslik": "Polinöropatiler",
-   "soru": 26,
+   "soru": 37,
    "ornek": 18,
-   "cikmis": 8,
+   "cikmis": 19,
    "ses": true,
    "sayfa": [
-    9,
-    20
+    5,
+    21
    ]
   },
   {
    "kod": "2n06",
    "no": 18,
    "baslik": "Bazal Gangliyonlar ve Ekstrapiramidal Sistem",
-   "soru": 25,
+   "soru": 27,
    "ornek": 20,
-   "cikmis": 5,
+   "cikmis": 7,
    "ses": true,
    "sayfa": [
     2,
@@ -122,15 +122,32 @@
    ]
   },
   {
-   "kod": "2n07",
+   "kod": "2n07-1",
    "no": 24,
    "baslik": "Epilepsi",
-   "soru": 40,
-   "ornek": 31,
-   "cikmis": 9,
+   "soru": 22,
+   "ornek": 17,
+   "cikmis": 5,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
     3,
+    44
+   ]
+  },
+  {
+   "kod": "2n07-2",
+   "no": 24,
+   "baslik": "Epilepsi",
+   "soru": 21,
+   "ornek": 14,
+   "cikmis": 7,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    21,
     50
    ]
   },
@@ -138,9 +155,9 @@
    "kod": "2n08",
    "no": 31,
    "baslik": "Medulla Spinalis Hastalıkları",
-   "soru": 38,
+   "soru": 39,
    "ornek": 31,
-   "cikmis": 7,
+   "cikmis": 8,
    "ses": true,
    "sayfa": [
     2,
@@ -151,14 +168,14 @@
    "kod": "2n09-1",
    "no": 32,
    "baslik": "Felçler",
-   "soru": 31,
+   "soru": 33,
    "ornek": 26,
-   "cikmis": 5,
+   "cikmis": 7,
    "ses": true,
    "set": 1,
    "setSay": 2,
    "sayfa": [
-    3,
+    1,
     33
    ]
   },
@@ -166,9 +183,9 @@
    "kod": "2n09-2",
    "no": 32,
    "baslik": "Felçler",
-   "soru": 30,
-   "ornek": 29,
-   "cikmis": 1,
+   "soru": 32,
+   "ornek": 30,
+   "cikmis": 2,
    "ses": true,
    "set": 2,
    "setSay": 2,
@@ -181,9 +198,9 @@
    "kod": "2n10",
    "no": 62,
    "baslik": "Kraniyal Sinir Muayenesi",
-   "soru": 28,
+   "soru": 33,
    "ornek": 23,
-   "cikmis": 5,
+   "cikmis": 10,
    "ses": true,
    "sayfa": [
     3,

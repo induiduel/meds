@@ -47,9 +47,9 @@
    "kod": "2p01",
    "no": 3,
    "baslik": "SSS Hücresel Reaksiyonları ve Ödem / Herniasyon",
-   "soru": 26,
+   "soru": 33,
    "ornek": 21,
-   "cikmis": 5,
+   "cikmis": 12,
    "ses": true,
    "sayfa": [
     9,
@@ -60,9 +60,9 @@
    "kod": "2p02",
    "no": 4,
    "baslik": "Serebrovasküler Hastalıklar ve İnme",
-   "soru": 28,
+   "soru": 32,
    "ornek": 23,
-   "cikmis": 5,
+   "cikmis": 9,
    "ses": true,
    "sayfa": [
     13,
@@ -70,38 +70,72 @@
    ]
   },
   {
-   "kod": "2p03",
+   "kod": "2p03-1",
    "no": 5,
    "baslik": "Santral Sinir Sistemi Enfeksiyonları",
-   "soru": 32,
-   "ornek": 20,
-   "cikmis": 12,
+   "soru": 25,
+   "ornek": 7,
+   "cikmis": 18,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
-    6,
+    5,
+    39
+   ]
+  },
+  {
+   "kod": "2p03-2",
+   "no": 5,
+   "baslik": "Santral Sinir Sistemi Enfeksiyonları",
+   "soru": 24,
+   "ornek": 13,
+   "cikmis": 11,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    25,
     55
    ]
   },
   {
-   "kod": "2p04",
+   "kod": "2p04-1",
    "no": 30,
    "baslik": "Nörodejeneratif Hastalıklar",
-   "soru": 35,
-   "ornek": 20,
-   "cikmis": 15,
+   "soru": 24,
+   "ornek": 12,
+   "cikmis": 12,
    "ses": true,
+   "set": 1,
+   "setSay": 2,
    "sayfa": [
     5,
     66
    ]
   },
   {
+   "kod": "2p04-2",
+   "no": 30,
+   "baslik": "Nörodejeneratif Hastalıklar",
+   "soru": 23,
+   "ornek": 8,
+   "cikmis": 15,
+   "ses": true,
+   "set": 2,
+   "setSay": 2,
+   "sayfa": [
+    23,
+    65
+   ]
+  },
+  {
    "kod": "2p05-1",
    "no": 40,
    "baslik": "Santral Sinir Sistemi Tümörleri",
-   "soru": 32,
-   "ornek": 29,
-   "cikmis": 3,
+   "soru": 35,
+   "ornek": 31,
+   "cikmis": 4,
    "ses": true,
    "set": 1,
    "setSay": 3,
@@ -114,24 +148,24 @@
    "kod": "2p05-2",
    "no": 40,
    "baslik": "Santral Sinir Sistemi Tümörleri",
-   "soru": 32,
+   "soru": 35,
    "ornek": 27,
-   "cikmis": 5,
+   "cikmis": 8,
    "ses": true,
    "set": 2,
    "setSay": 3,
    "sayfa": [
     26,
-    44
+    49
    ]
   },
   {
    "kod": "2p05-3",
    "no": 40,
    "baslik": "Santral Sinir Sistemi Tümörleri",
-   "soru": 30,
-   "ornek": 28,
-   "cikmis": 2,
+   "soru": 34,
+   "ornek": 26,
+   "cikmis": 8,
    "ses": true,
    "set": 3,
    "setSay": 3,

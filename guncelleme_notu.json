@@ -1,8 +1,10 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1024,
-  "baslik": "Bakım güncellemesi",
-  "maddeler": [],
+  "onem": 1025,
+  "baslik": "Kurul 2 çıkmışlarında sınav etiketleri düzeltildi",
+  "maddeler": [
+    "Soru çözücü: Kurul 2 patoloji ve nörolojide dört çıkmışın sınav etiketi düzeltildi; yanlışlıkla \"Kurul 2\" ya da dosya adı görünüyordu, artık Final/Bütünleme olarak gösteriliyor."
+  ],
   "eklenen": [],
   "degisen": [],
   "duzeltilen": [],
