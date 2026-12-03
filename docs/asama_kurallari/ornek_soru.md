@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 40 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 41 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -156,4 +156,8 @@
 
 ### H763 — Kurul 2 çıkmış ara katmanı bayattı; 5 dersin çıkmışı sesli derste açılmıyordu (2026-12-03, kullanıcı sordu)
 - **Önleme:** çözücü/ses değişen her derste sırayla `spot_cozucu/birlestir.py <brans>` → `cikmis_ara/kur.py birlestir 2` → `dogrula 2`; `kur.py` UYARI'sı (atlanan) 0 olmalı.
+
+
+### H765 — Kurul 2'de çıkmışların yarısının sesli çözümü yoktu: elenen ve hiç atanmamış çıkmışlar çözücüye girmiyordu (2026-12-03, kullanıcı bildirdi)
+- **Kural:** Kurul 2'de çıkmış ELENMEZ: ders dışıysa başka K2 dersi/ders notu/yerleşik bilgiyle çözülür ve `kaynak_notu` yazılır; yalnız aynı sorunun kopyası (`tekrar:`), çözülemeyecek kadar bozuk kök ya da iki doğru şık dışarıda kalır ve raporlanır. `pastQuestions.json`'a K2 çıkmışı eklenince aday dosyaları yeniden taranır (atanmamış çıkmış sayısı 0 olmalı). Önem örneği değiştiren her iş aynı dersin `cozucu_ders_dogrula.py`'sini de 0 HATA geçirir.
 

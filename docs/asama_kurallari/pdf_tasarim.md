@@ -1,6 +1,6 @@
 # Aşama kuralları — pdf_tasarim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 27 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 29 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### Sesli ders PDF/DOCX dışa aktarımı (2026-10-20)
 - **Yazıyla sayı:** konuşma metni okunuş için "iki virgül bir", "yüzde kırkına" yazar; öğrenciye verilen dosyada bunlar
@@ -112,7 +112,14 @@
 ### H756 — Not ajanı notlarında "**Kavram:**" PDF'te yıldızlarla basıldı; kapı "yüzde hipoestezi"yi okunuş sandı (2026-11-29)
 - **Kural:** Kapı yazarı doğal Türkçeden uzaklaştırıyorsa kapı daraltılır (yanlış alarm), yazar zorlanmaz; her toplu yayından önce PDF gözle denetlenir.
 
+
+### H759 — Not ajanına yanlış dersin PDF'i verildi (k2-13 omurga tümörü ← spinal travma PDF'i) (2026-11-30)
+- **Kural:** Ders–PDF eşlemesi numarayla değil konuyla yapılır; eşleşme belirsizse PDF verilmez (yanlış PDF, PDF'siz paketten kötüdür). `girdi.json` PDF adını taşır, yazar raporda konu uyuşmazlığını bildirir.
+
 ### H761 — İlaç atlası PDF: yazdırma çerçevesinde renk belirteçleri yoktu, katlı içerik eksik basılıyordu (2026-11-30)
 - **Kural:** Yazdırma/dışa aktarım kopyası ekran durumuna (katlı, seçilmemiş) bağlı kalmaz; baskı kipiyle tam içerik üretilir. JS ile atanan tema belirteçlerine baskıda güvenilmez, sabit palet verilir.
 
+
+### H764 — Soru çözücü başlangıcı mobil/tablette stilsiz (2026-12-03)
+- **Kural:** başka modülün sınıfını kullanan bileşen o CSS'i kendisi import eder.
 

@@ -114,7 +114,7 @@ Kullanıcı "tasarruf modunda" / "tasarruf kipiyle" derse hat `--mod tasarruf` i
 |---|---|---|
 | **E0 Hazırlık** (LLM yok) | `python3 scripts/hat/tam_hat/hazirlik.py <klasör> --ders <key>`: hoca dökümü (GPU) ∥ sayfa metni ∥ sayfa görüntüleri ∥ öğrenci notu ∥ çıkmış aday | GPU tek iş; CPU en çok 2 iş, her biri `CPUQuota=200%` `MemoryMax=2G` |
 | **E1 Kaynak** | değerlendirme paketi ∥ `soru_uslup_ornek.py` | — |
-| **E2 Yazım** (alt ajanlar) | anlatım metni ∥ ~~Öğren destesi~~ (ASKIDA 2026-11-02, kullanıcı aksi demedikçe üretilmez) ∥ örnek sorular + çözücü ∥ atomik envanter | En çok **3 alt ajan** aynı anda (RAM 15 GB, Claude oturumları korunur) |
+| **E2 Yazım** (alt ajanlar) | anlatım metni ∥ ~~Öğren destesi~~ (ASKIDA 2026-11-02, kullanıcı aksi demedikçe üretilmez) ∥ örnek sorular + çözücü ∥ atomik envanter | En çok **3 alt ajan** aynı anda (RAM 15 GB, Claude oturumları korunur) — boş kaynak istisnası §0.1 |
 | **E3 Ses + yerleşim** | EMA sesi (GPU) → cümle/kelime zamanı ∥ çıkmış chip ∥ terim/kısaltma ∥ ders içerik paketi | GPU işleri sırayla (tek kart) |
 | **E4 Çapa + çizim** | çapa → çizim partileri (bölüm başına alt ajan, en çok 3) | — |
 | **E5 Kapılar + tek denetçi** | bütün betik kapıları ∥ `pdf_tarama.py` → **tek denetçi** | — |
@@ -203,3 +203,14 @@ E0 `hazirlik.py` → `ogrenci_onem.json` (geçmiş yıl öğrenci derlemesinin A
 istemine `oku.py --ders <k2-xx>` özeti (≤45 satır) + `docs/OGRENCI_ONEM/<ders>.md` bağlantısı girer; önem listesi, anlatım, örnek soru ve ara
 soru bu belgedeki öncelik haritasına ve soru payına uyar. E5'te `scripts/uretim/ogrenci_onem/kapi.py <ders>` 0 HATA (eksik bilgi listesi §3 kısmi
 düzeltmeyle yalnız o bilgilere uygulanır). Yöntem: `docs/OGRENCI_ONEM_YONTEMI.md`.
+
+
+## §0.1 Boş kaynak istisnası (kullanıcı kararı 2026-12-03)
+
+3 alt ajan sınırı taban sınırdır; makine boştaysa aşılır. Her yeni ajan/iş başlatmadan hemen önce ölç (`free -g`, `uptime`, `nvidia-smi`):
+- **RAM:** `available` ≥ 3 GB kalacaksa bir alt ajan daha açılır (alt ajan başına ~0,5 GB say). Üst sınır **6** eş zamanlı alt ajan.
+- **CPU:** 1 dk yük ortalaması < çekirdek sayısının %60'ı (20 çekirdekte < 12) olmalı; değilse yeni ajan açılmaz.
+- **GPU:** yalnız kural 10'un sayılı istisnaları (EMA/XTTS ses vb.) ve yalnız `meds-gpuguard` etkin + saat kilidiyle. Boş GPU, yazımı
+  bitmiş + denetlenmiş dersin EMA sesini yazım sürerken paralel üretmek için kullanılır (tek GPU işi; `cozucu_ses.lock`). GPU'da LLM,
+  Ollama, LoRA açılmaz — bu istisna kural 10'u genişletmez.
+- Eşik aşılırsa (available < 3 GB, yük ≥ %60, GPU ısısı GPU_KULLANIM.md eşiğinde) yeni iş açılmaz; çalışanlar bitince yeniden ölçülür.

@@ -244,3 +244,4 @@
 ### H714 — Yeni/onarılmış sesli ders sesinin düşük bit kopyası elle üretiliyordu (2026-11-27)
 - **Önleme:** Türetilmiş ses kopyası kaynağın değişmesine (aynı ad, yeni içerik) duyarlı eşitlenir: varlık değil boyut karşılaştırılır.
 
+

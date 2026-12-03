@@ -372,3 +372,9 @@
 - **Kök neden:** Üretim (`dusuk_bit.py`) elle çalıştırılıyordu; ayrıca `sesli_cek.sh` `--ignore-existing` kullandığından Oracle'da onarılan ses (aynı ad) yerele hiç gelmiyor, kopyası yenilenemiyordu.
 - **Çözüm:** `deploy/oracle/ses_dusuk_esitle.sh`: Oracle sesleri boyut farkıyla yerele (`--size-only --update`, silme yok, yerelde daha yeni ezilmez) → `dusuk_bit.py` (yalnız eksik/eskimiş) → `ses_dusuk/` Oracle'a → canlıda kaç varyantın kopyası var raporu. `dagit.sh` her dağıtımın sonunda çağırır (`MEDS_DAGIT_DUSUK=0` atlar). İlk çalışmada 1 yeni ses yakalandı; canlı 383/383.
 - **Önleme:** Türetilmiş ses kopyası kaynağın değişmesine (aynı ad, yeni içerik) duyarlı eşitlenir: varlık değil boyut karşılaştırılır.
+
+### H764 — Soru çözücü başlangıcı mobil/tablette stilsiz (2026-12-03)
+- **Belirti:** `/sorular/soru-cozucu/kurul2` doğrudan açılınca Karışık/Örnek/Çıkmışlar çubuğu ve "Tüm derslerin çıkmışları" bağlantısı çıplak, simgeler metnin üstünde.
+- **Kök neden:** `BransBaslangic.tsx` `.scs-tur*` sınıflarını kullanıyor ama `soru-cozucu.css`'i import etmiyordu; stil yalnız başka çözücü parçası önceden yüklendiyse geliyordu. Stil gelince `.bsl15-ust .scs-tur` min-content genişliğiyle 375 px'te taşıyordu.
+- **Çözüm:** bileşen CSS'ini kendisi import eder; `.bsl15-ust .scs-tur` `min-width:0; box-sizing:border-box`, ≤420 px sıkı düğme.
+- **Kural:** başka modülün sınıfını kullanan bileşen o CSS'i kendisi import eder.

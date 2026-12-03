@@ -1,9 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1022,
-  "baslik": "Bir öğrenci hesabına sitenin tamamı açıldı",
+  "onem": 1023,
+  "baslik": "Kurul 2 çıkmışlarının tamamına sesli çözüm eklendi",
   "maddeler": [
-    "Erişim: Bir öğrenci hesabı tasarruf kipinden çıkarıldı; sitenin tüm sayfalarını kullanabiliyor."
+    "Soru çözücü: Kurul 2 derslerinde çözücüde olmayan çıkmış soruların hepsi eklendi; her biri EMA sesiyle okunup çözülüyor (önceden ders anlatımı dışı ya da sonradan gelen çıkmışlar eksik kalıyordu).",
+    "Sesli ders: derste açılan çıkmış ara soru sayısı 620'den 1012'ye çıktı.",
+    "Doğruluk: cevap anahtarı ders anlatımıyla çelişen birkaç soruda doğru cevap verilip farkı çözümde belirtiliyor."
   ],
   "eklenen": [],
   "degisen": [],

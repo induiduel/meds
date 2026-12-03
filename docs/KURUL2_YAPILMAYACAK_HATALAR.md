@@ -25,7 +25,7 @@
 |---|---|---|
 | `hatalar/ses.md` | EMA sesi, okunuş, hoca dökümü, cümle/kelime zamanı | 23 |
 | `hatalar/cizim.md` | canlı çizim, çapa, lazer, panel, PDF işareti | 32 |
-| `hatalar/soru_cozucu.md` | örnek soru, şık açıklaması, sesli çözücü, önem listesi | 18 |
+| `hatalar/soru_cozucu.md` | örnek soru, şık açıklaması, sesli çözücü, önem listesi | 19 |
 | `hatalar/ders_metni_anlatim.md` | anlatım metni, slayt sadakati, öğrenci denetçisi | 21 |
 | `hatalar/ders_metni_terim_kisaltma.md` | terim ve kısaltma katmanı, PDF metin ayrıştırma, cümle sayacı | 19 |
 | `hatalar/ders_metni_degerlendirme.md` | değerlendirme kapısı, sayfa haritası, ders içerik paketi, ders analizi, öğrenci sentez notu | 17 |
@@ -557,7 +557,10 @@
 - **H756** · Not ajanı: "**Kavram:**" PDF'te yıldızlı; kapı "yüzde hipoestezi" yanlış alarmı → hatalar/on_yuz_disa_aktarim.md
 - **H757** · İlaç atlası klinik vakaları: şık 2–3 cümle, kalıp dolgu yasak, yazardan ayrı denetçi, not hatası [DIŞ] ile düzeltilir → hatalar/soru_cozucu.md
 - **H758** · <audio> adresi göreli → medya çerezi gitmez, canlıda 500; ses adresine getCustomApiUrl() öneki şart → hatalar/soru_cozucu.md
-- **H762** · iPad dokunuşsuz new Audio() engellenir; tek öge + kilit açma → hatalar/on_yuz_ses.md
+- **H759** · Not ajanı: ders koduyla PDF yedek araması yanlış dersin PDF'ini verdi (y25 numaraları farklı) → hatalar/on_yuz_disa_aktarim.md
 - **H760** · Çok derste geçen ilaçta birleşen maddeler tekrar/çelişki; ayıklama katmanı (ayikla/*.duzelt.json) şart → hatalar/soru_cozucu.md
 - **H761** · Atlas PDF: iframe'de JS renk belirteci yok, katlı içerik eksik basılır; ortak motor yazdir.ts + baskiModu → hatalar/soru_cozucu.md
+- **H762** · iPad dokunuşsuz new Audio() engellenir; tek öge + kilit açma → hatalar/on_yuz_ses.md
 - **H763** · Çözücü/ses sonrası cikmis_ara birlestir koşulmazsa yeni dersin çıkmış arası sesli derste yok → hatalar/soru_cozucu.md
+- **H764** · Çözücü başlangıcı soru-cozucu.css'i import etmiyordu; mobil/tablette tür çubuğu stilsiz → hatalar/on_yuz_tasarim_tema.md
+- **H765** · K2'de elenen + hiç atanmamış çıkmışlar çözücüye girmiyordu; K2+ çıkmış elenmez, kaynak_notu ile çözülür → hatalar/soru_cozucu.md

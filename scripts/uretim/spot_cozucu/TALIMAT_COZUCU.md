@@ -24,6 +24,9 @@ Bu yüzden her `siklar` açıklaması **tek başına** anlaşılır olmalı (ön
   `sinav` = temsilcinin `sinav` alanı. `soru` = temsilcinin `kok`u; `soru`, `secenekler`, `dogru` **BİREBİR** kopyalanır (yazım hatası bile
   düzeltilmez; yalnız baş/son boşluk).
 - `elenen_cikmis`teki sorular ALINMAZ.
+  ⚠️ **Kurul 2+ (H765, kullanıcı kararı 2026-12-03):** çıkmış ELENMEZ. Ders dışıysa başka K2 dersi / ders notu / yerleşik bilgiyle
+  çözülür (`kaynak_notu: {tur: bu_ders|baska_ders|ders_notu|genel, ders, sayfa}`); anahtar ders anlatımıyla çelişirse `dogru` düzeltilir,
+  `anahtar_orijinal` yazılır, çözümde fark söylenir. `elenen_cikmis`e yalnız `tekrar:<id>`, çözülemeyecek kadar bozuk kök, iki doğru şık girer.
 
 ## Kesin kurallar
 1. **Tek kaynak ders PDF'i.** Açıklamalardaki her tıbbi bilgi PDF metninde geçmeli (aynı ya da açıkça eşdeğer ifade). Kitap/genel bilgi
