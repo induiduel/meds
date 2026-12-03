@@ -469,3 +469,5 @@
 .ckz-konular { border: 0; border-top: 1px solid var(--color-line); border-radius: 0; }
 @media (max-width: 420px) { .ckz-tum span { display: none; } }
 @media (prefers-reduced-motion: reduce) { .ckz-ok { transition: none; } }
+.ckz-ders-ad .scs-cubuk { height: 4px; margin-top: 5px; max-width: 260px; }
+.ckz-tum-ek { padding: 0 12px 10px; margin-top: 0; }

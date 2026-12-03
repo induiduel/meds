@@ -80,8 +80,10 @@ export const cozucuDersYukle = (kod: string, brans: Brans = 'patoloji'): Promise
   const a = `${brans}/${kod}`;
   let p = bellek.get(a);
   if (!p) {
-    if (kod === TUM_KOD || kod.startsWith(KONU_ONEK)) {
-      p = tumPaket(brans, kod === TUM_KOD ? undefined : kod.slice(kod.lastIndexOf('/') + 1));
+    // TUM_KOD + ":<branş>": aynı paket, ilerleme branşa özel anahtarda (çıkmış çözücü › Tümünü çöz)
+    if (kod === TUM_KOD || kod.startsWith(`${TUM_KOD}:`) || kod.startsWith(KONU_ONEK)) {
+      p = kod.startsWith(KONU_ONEK) ? tumPaket(brans, kod.slice(kod.lastIndexOf('/') + 1))
+        : tumPaket(brans).then((d) => ({ ...d, kod, baslik: 'Tüm çıkmışlar' }));
       p.catch(() => bellek.delete(a));
       bellek.set(a, p);
       return p;
