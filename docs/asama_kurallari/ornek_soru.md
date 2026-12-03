@@ -159,5 +159,5 @@
 
 
 ### H765 — Kurul 2'de çıkmışların yarısının sesli çözümü yoktu: elenen ve hiç atanmamış çıkmışlar çözücüye girmiyordu (2026-12-03, kullanıcı bildirdi)
-- **Kural:** Kurul 2'de çıkmış ELENMEZ: ders dışıysa başka K2 dersi/ders notu/yerleşik bilgiyle çözülür ve `kaynak_notu` yazılır; yalnız aynı sorunun kopyası (`tekrar:`), çözülemeyecek kadar bozuk kök ya da iki doğru şık dışarıda kalır ve raporlanır. `pastQuestions.json`'a K2 çıkmışı eklenince aday dosyaları yeniden taranır (atanmamış çıkmış sayısı 0 olmalı). Önem örneği değiştiren her iş aynı dersin `cozucu_ders_dogrula.py`'sini de 0 HATA geçirir.
+- **Kural:** Kurul 2'de çıkmış ELENMEZ: ders dışıysa başka K2 dersi/ders notu/yerleşik bilgiyle çözülür ve `kaynak_notu` yazılır; yalnız aynı sorunun kopyası (`tekrar:`), çözülemeyecek kadar bozuk kök ya da iki doğru şık dışarıda kalır ve raporlanır. `pastQuestions.json`'a K2 çıkmışı eklenince aday dosyaları yeniden taranır (atanmamış çıkmış sayısı 0 olmalı). Önem örneği değiştiren her iş aynı dersin `cozucu_ders_dogrula.py`'sini de 0 HATA geçirir. Commit'te yol listesi tırnaklı glob (`'src/data/k2*_cozucu'`) ile kurulmaz — eşleşmeyip veriyi sessizce dışarıda bıraktı (ilk commit yalnız `k2cikmisara` taşıdı); açık dizin adları kullanılır ve `git show --stat HEAD` ile beklenen dizinler doğrulanır.
 
