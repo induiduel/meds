@@ -1,10 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1006,
+  "onem": 1007,
   "baslik": "Soru çözücüde yalnız çıkmışlar: ders ders, konu konu",
   "maddeler": [
     "Soru çözücü: Yalnız çıkmışlar: başlangıç ekranındaki yeni düğmeyle kurulun dersleri ve konuları yalnız çıkmış soru sayılarıyla listelenir.",
-    "Konu konu çöz: her konunun çıkmışlarını sesli asistanla çöz; \"Tümünü çöz\" dersin bütün çıkmışlarını tek seferde açar."
+    "Konu konu çöz: her konunun çıkmışlarını sesli asistanla çöz; \"Tümünü çöz\" dersin bütün çıkmışlarını tek seferde açar.",
+    "Çıkmış çözücüde setlere bölünmüş konular tek satırda: konunun bütün çıkmışları tek seferde çözülür."
   ],
   "eklenen": [],
   "degisen": [],

@@ -7,7 +7,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, History, Layers, Play } from 'lucide-react';
 import { guvenliLazy } from '../../../utils/guvenliLazy';
 import { BRANSLAR, type Brans } from '../brans';
-import { TUM_KOD, cozucuDizinYukle, setAdi, type CDizin } from './cozucuVeri';
+import { KONU_ONEK, TUM_KOD, cozucuDizinYukle, type CDizin } from './cozucuVeri';
 import { cozucuyaGit } from '../spotsYol';
 import { BaslangicGeri } from '../../ui/Baslangic';
 import { KurulBos, kurulKimlikten } from '../../kurul/KurulSuzgec';
@@ -33,11 +33,19 @@ export const CikmisKonuSayfa: React.FC = () => {
     return () => { canli = false; };
   }, [branslar]);
 
-  /** yalnız çıkmışı olan dersler/konular; setlere bölünmüş konu satır satır kalır (her set ayrı dosya) */
+  /** yalnız çıkmışı olan dersler/konular; setlere bölünmüş konu tek satır (setler KONU_ONEK paketinde birleşir) */
   const dersler = useMemo(() => {
     if (!dizinler) return null;
     return branslar.flatMap((b) => {
-      const konular = (dizinler[b.id]?.dersler || []).filter((d) => (d.cikmis || 0) > 0);
+      const birlesik = new Map<string, { kod: string; no: number; baslik: string; cikmis: number; ses: boolean }>();
+      for (const d of dizinler[b.id]?.dersler || []) {
+        if (!(d.cikmis || 0)) continue;
+        const k = String(d.no);
+        const v = birlesik.get(k);
+        if (v) { v.cikmis += d.cikmis || 0; v.ses = v.ses && d.ses; }
+        else birlesik.set(k, { kod: `${KONU_ONEK}${k}`, no: d.no, baslik: d.baslik, cikmis: d.cikmis || 0, ses: d.ses });
+      }
+      const konular = [...birlesik.values()];
       const toplam = konular.reduce((t, d) => t + (d.cikmis || 0), 0);
       return toplam ? [{ b, konular, toplam }] : [];
     }).sort((x, y) => y.toplam - x.toplam);
@@ -79,9 +87,9 @@ export const CikmisKonuSayfa: React.FC = () => {
                     {konular.map((d) => (
                       <li key={d.kod} className="scs-row">
                         <button type="button" className="scs-row-b" onClick={() => setCozucu({ brans: b.id, kod: d.kod })}
-                          aria-label={`${d.no}. ${d.baslik}${setAdi(d) ? `, ${setAdi(d)}` : ''}: ${d.cikmis} çıkmış soruyu çöz`}>
+                          aria-label={`${d.no}. ${d.baslik}: ${d.cikmis} çıkmış soruyu çöz`}>
                           <span className="scs-no">{d.no}</span>
-                          <span className="scs-ad"><b>{d.baslik}</b><small>{setAdi(d) ? `${setAdi(d)} · ` : ''}{d.cikmis} çıkmış soru{d.ses ? '' : ' · ses hazırlanıyor'}</small></span>
+                          <span className="scs-ad"><b>{d.baslik}</b><small>{d.cikmis} çıkmış soru{d.ses ? '' : ' · ses hazırlanıyor'}</small></span>
                           <span className="scs-durum"><Play aria-hidden />Çöz</span>
                         </button>
                       </li>
