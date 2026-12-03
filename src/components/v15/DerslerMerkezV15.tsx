@@ -1,12 +1,12 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Headphones, Video } from 'lucide-react';
+import { Headphones, Layers, Video } from 'lucide-react';
 import { linkClick, navigateTo, pathFor, type AppRoute } from '../../router';
 import { NAV_ITEMS } from '../shell/navModel';
 import { KURUL_NOLAR, kurulKaydet, useSeciliKurul } from '../kurul/KurulSecici';
 import { MERKEZ_ARACLARI } from '../merkez/merkezModel';
 import { menudeGorunur } from '../../services/siteAyar';
 import { useV15Baslik } from './baslik';
-import { KlinikDizin } from './klinik/KlinikDizin';
+import { KlinikDizin, type DizinOge } from './klinik/KlinikDizin';
 import KurulSecV15 from './KurulSecV15';
 import { useHazirVideolar } from './VideoDersV15';
 import { icerikGizli, kurulGizli, useSiteAyar } from '../../services/siteAyar';
@@ -30,7 +30,7 @@ const git = (url: string) => linkClick(() => navigateTo(url));
 
 export default function DerslerMerkezV15() {
   const kurul = useSeciliKurul();
-  const { dersler, hata } = useDersListesi();
+  const { dersler, hata, blok } = useDersListesi();
   const ilerleme = useIlerleme();
   useSiteAyar();
   // O01 giriş: yalnız sunucuda hazır ders videosu varken görünür
@@ -51,6 +51,7 @@ export default function DerslerMerkezV15() {
   }, [kurul]);
 
   const kuruldakiler = useMemo(() => (dersler ? dersler.filter((d) => dersKurulu(d) === kurul) : null), [dersler, kurul]);
+  const kurulBlok = useMemo(() => (blok || []).filter((d) => dersKurulu(d) === kurul), [blok, kurul]);
   const branslar = useMemo(() => (dersler ? kurulBranslari(dersler, kurul) : []), [dersler, kurul]);
 
   // Devam et: kaldığın yer kaydı olan dersler (en yeni önce); yoksa kurulda bitmemiş ilk ders
@@ -90,11 +91,17 @@ export default function DerslerMerkezV15() {
       <KlinikDizin
         harf="A"
         baslik="Çalışma araçları"
-        ogeler={ANA.filter((id) => menudeGorunur(id)).map((id) => {
+        ogeler={ANA.filter((id) => menudeGorunur(id)).map((id): DizinOge => {
           const it = NAV_ITEMS[id];
           const a = MERKEZ_ARACLARI.dersler.find((x) => x.id === id);
           return { id, ad: it.label, ne: a?.ne, url: aracYolu(id, kurul), ikon: it.icon, meta: sayi[id] || undefined };
-        })}
+        }).concat(
+          // Blok özet (ör. Psikiyatri Blok Özet): sınava hazırlık kısayolu, yalnız o kurulun blok özetleri
+          kurulBlok.map((d) => ({
+            id: d.key, ad: d.baslik, ne: 'Sınava hazırlık: branşın tüm derslerini çıkmışlar, hoca vurguları ve bilinmesi gerekenlerle tek sesli derste bitirmek istiyorsan',
+            url: pathFor('canli_ders', d.key), ikon: Layers, meta: 'Blok özet',
+          })),
+        )}
       />
 
       <section className="d15-devam" aria-labelledby="d15-devam-h">
@@ -134,7 +141,7 @@ export default function DerslerMerkezV15() {
       <KlinikDizin
         harf="B"
         baslik="Diğer araçlar"
-        baslangic={ANA.filter((id) => menudeGorunur(id)).length + 1}
+        baslangic={ANA.filter((id) => menudeGorunur(id)).length + kurulBlok.length + 1}
         ogeler={[
           ...digerAraclar.map((a) => ({ id: a.id, ad: NAV_ITEMS[a.id].label, ne: a.ne, url: aracYolu(a.id, kurul), ikon: NAV_ITEMS[a.id].icon })),
           ...(videolar?.length ? [{ id: 'video', ad: 'Video dersler', ne: 'Tam ekran, resim içinde resim', url: '/video-ders', ikon: Video, meta: String(videolar.length) }] : []),
