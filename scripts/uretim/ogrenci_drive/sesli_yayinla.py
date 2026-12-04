@@ -45,8 +45,10 @@ def gizli() -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    for a in ("key", "no", "baslik", "v2", "deck", "pdf-yol", "pdf-ad", "sayfa", "file-id"):
+    for a in ("key", "no", "baslik", "v2", "deck", "pdf-yol", "pdf-ad", "sayfa"):
         ap.add_argument(f"--{a}", required=True)
+    # V1 kaydında Drive kimliği olmayabilir (ör. k2-07 farmakoloji): boşsa dosya kaydına yazılmaz
+    ap.add_argument("--file-id", default="")
     ap.add_argument("--api", default="http://127.0.0.1:3310")
     a = ap.parse_args()
     V, k = Path(a.v2), a.key
@@ -65,7 +67,7 @@ def main() -> int:
              "sayfalar": json.loads((V / "konusma_sayfalari.json").read_text(encoding="utf-8")),
              "capalar": json.loads(capa.read_text(encoding="utf-8")) if capa.exists() else None,
              "deckId": a.deck,
-             "dosya": {"path": a.pdf_yol, "name": a.pdf_ad, "pages": int(a.sayfa), "fileId": a.file_id}}
+             "dosya": {"path": a.pdf_yol, "name": a.pdf_ad, "pages": int(a.sayfa), **({"fileId": a.file_id} if a.file_id else {})}}
     req = urllib.request.Request(f"{a.api}/api/sesli-anlatim/ders-ekle", json.dumps(govde).encode(),
                                  {"Content-Type": "application/json", "x-panel-secret": gizli()})
     with urllib.request.urlopen(req, timeout=60) as r:

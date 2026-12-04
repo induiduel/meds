@@ -1,11 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1037,
-  "baslik": "Soru dışa aktarıcı: kurulun her dersi ayrı PDF, tekrar sayısına göre",
+  "onem": 1038,
+  "baslik": "Farmakoloji sınav özetleri: her ders 5–15 dakikada",
   "maddeler": [
-    "Soru çöz › Dışa aktar: Kurul seçip tek tıkla o kurulun her dersi için ayrı PDF indirebilirsin; kayıtlı şablonunla ya da şu anki ayarlarla oluşturulur.",
-    "Tekrar sayısı: Her soruda kaç farklı yılda sorulduğu yazabilir; \"Tekrar sayısına göre\" sıralamasıyla en çok sorulanlar en başta gelir.",
-    "Tekrarları teke indir: Farklı yıllarda aynen sorulan soru belgede bir kez basılır."
+    "Kurul 2 farmakoloji derslerine \"ÖZET\" sürümü eklendi: en çok sorulan, en çok vurgulanan ve mutlaka bilinmesi gereken kısımlar orijinal PDF üzerinde, metin takibiyle.",
+    "Ders çalış › Çalışma araçları altında \"Farmakoloji · Sınav özetleri\" girişi; ders satırındaki ÖZET düğmesiyle de açılır.",
+    "Tam ders varsayılan kalır; özet ayrı sürüm olarak seçilir."
   ],
   "eklenen": [],
   "degisen": [],

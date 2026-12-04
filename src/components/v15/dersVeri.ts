@@ -2,7 +2,7 @@ import { useCdKonumSurum } from '../canliDers/CdIlerlemeTemizle';
 import { useEffect, useMemo, useState } from 'react';
 import { pathFor } from '../../router';
 import { cdKonumListesi, cdListeGetir, cdSurumler, type CdListeDers, type CdSurum } from '../canliDers/canliDersStore';
-import { cdBransKisa, cdBransSlug, cdNo, cdTekSurum } from '../canliDers/canliDersKategori';
+import { cdAnaKey, cdBransKisa, cdBransSlug, cdNo, cdTekSurum, CD_SURUM_RE } from '../canliDers/canliDersKategori';
 import { bittiMi, sesliKonuId, useTakip } from '../../services/calismaTakip';
 import { kurulKimlikten } from '../kurul/KurulSuzgec';
 import { icerikGizli, useSiteAyar } from '../../services/siteAyar';
@@ -24,8 +24,8 @@ export function useDersListesi(donem: '2026-2027' | '2025-2026' = '2026-2027'): 
         if (!canli) return;
         const temiz = ds.filter((x) => !/-son-prova-|-blok-ozet-/.test(x.key));
         const ek = new Map<string, string[]>();
-        for (const x of temiz) if (/-v[23]$/.test(x.key)) ek.set(x.key.slice(0, -3), [...(ek.get(x.key.slice(0, -3)) || []), x.key].sort());
-        setD({ dersler: cdTekSurum(temiz).map((x) => (ek.has(x.key) ? { ...x, surumlar: ek.get(x.key) } : x)), hata: null, hepsi: temiz, blok: ds.filter((x) => /-blok-ozet-/.test(x.key) && !/-v[23]$/.test(x.key)) });
+        for (const x of temiz) if (CD_SURUM_RE.test(x.key)) ek.set(cdAnaKey(x.key), [...(ek.get(cdAnaKey(x.key)) || []), x.key].sort());
+        setD({ dersler: cdTekSurum(temiz).map((x) => (ek.has(x.key) ? { ...x, surumlar: ek.get(x.key) } : x)), hata: null, hepsi: temiz, blok: ds.filter((x) => /-blok-ozet-/.test(x.key) && !CD_SURUM_RE.test(x.key)) });
       },
       (e) => canli && setD({ dersler: [], hata: e?.message || 'Ders listesi alınamadı.' }),
     );
@@ -116,7 +116,7 @@ export { dersSirala, dersNumaralari, type DersSiraTur } from '../canliDers/canli
 
 /** Dersin V1/V2/V3 sürümleri (ders sürümü …-v2 + adlandırılmış ses sürümleri); ana ders ya da sürüm anahtarından çağrılabilir */
 export function dersSurumleri(key: string, d: DersListeDurum): CdSurum[] {
-  const ana = key.replace(/-v[23]$/, '');
+  const ana = cdAnaKey(key);
   const hepsi = d.hepsi || d.dersler || [];
   const bas = (d.dersler || []).find((x) => x.key === ana) || hepsi.find((x) => x.key === ana);
   if (!bas) return [];

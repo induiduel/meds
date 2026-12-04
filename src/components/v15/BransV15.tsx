@@ -19,21 +19,24 @@ export default function BransV15() {
   const sp = new URLSearchParams(icKonum().search);
   const slug = sp.get('brans') || '';
   const kurulQ = Number(sp.get('kurul')) || null;
+  // ?ozet=1 (Çalışma araçları › Sınav özetleri): yalnız 5–15 dk'lık sınav özeti (…-oz) olan dersler, satır özeti açar
+  const ozetKipi = sp.get('ozet') === '1';
   const liste0 = useDersListesi();
   const { dersler, hata } = liste0;
   const ilerleme = useIlerleme();
+  const ozetOf = (key: string) => dersSurumleri(key, liste0).find((s) => s.ozet);
 
   const liste = useMemo(() => {
     if (!dersler) return null;
-    return dersSirala(dersler.filter((d) => (!kurulQ || dersKurulu(d) === kurulQ) && cdBransSlug(dersBransi(d)) === slug), cdSiraTur());
-  }, [dersler, slug, kurulQ]);
+    return dersSirala(dersler.filter((d) => (!kurulQ || dersKurulu(d) === kurulQ) && cdBransSlug(dersBransi(d)) === slug && (!ozetKipi || !!ozetOf(d.key))), cdSiraTur());
+  }, [dersler, slug, kurulQ, ozetKipi, liste0]);
   const ad = liste?.[0] ? cdBransKisa(dersBransi(liste[0])) : slug.replace(/-/g, ' ');
   const kurul = kurulQ ?? (liste?.[0] ? dersKurulu(liste[0]) : 1);
   const bitenN = liste ? liste.filter((d) => ilerleme(d).bitti).length : 0;
 
   useV15Baslik({
-    baslik: ad.charAt(0).toLocaleUpperCase('tr-TR') + ad.slice(1),
-    alt: liste ? `Kurul ${kurul} · ${liste.length} ders${bitenN ? ` · ${bitenN} bitti` : ''}` : `Kurul ${kurul}`,
+    baslik: ad.charAt(0).toLocaleUpperCase('tr-TR') + ad.slice(1) + (ozetKipi ? ' · Sınav özetleri' : ''),
+    alt: liste ? `Kurul ${kurul} · ${liste.length} ${ozetKipi ? 'özet ders (5–15 dk)' : 'ders'}${bitenN ? ` · ${bitenN} bitti` : ''}` : `Kurul ${kurul}`,
     geri: merkezYolu(kurul),
   });
 
@@ -61,19 +64,22 @@ export default function BransV15() {
       ) : liste.length ? (
         <ul className="b15-list v15-card" role="list">
           {liste.map((d) => {
-            const i = ilerleme(d);
+            const oz = ozetKipi ? ozetOf(d.key) : undefined;
+            const od = oz ? (liste0.hepsi || []).find((x) => x.key === oz.key) : undefined;
+            const i = ilerleme(od || d);
             const hoca = hocaYaz(d.hoca);
+            const hedef = dersYolu(oz?.key || d.key);
             return (
               <li key={d.key}>
-                <a className="b15-row" href={dersYolu(d.key)} onClick={linkClick(() => navigateTo(dersYolu(d.key)))}>
+                <a className="b15-row" href={hedef} onClick={linkClick(() => navigateTo(hedef))}>
                   <span className={`v15-tile ${i.bitti ? 'is-ok' : i.t != null ? '' : 'is-n'}`}>{i.bitti ? <Check aria-hidden /> : <Headphones aria-hidden />}</span>
                   <span className="b15-row-t">
                     <b>{dersAdi(d)}</b>
-                    <span>{[hoca, sureDk(dersSurumleri(d.key, liste0).find((x) => x.yeni)?.sureSn || i.sure)].filter(Boolean).join(' · ')}</span>
+                    <span>{[oz ? 'Sınav özeti' : hoca, sureDk((oz || dersSurumleri(d.key, liste0).find((x) => x.yeni))?.sureSn || i.sure)].filter(Boolean).join(' · ')}</span>
                   </span>
                   <Halka pct={i.pct} etiket={i.bitti ? 'Bitti' : `%${i.pct} dinlendi`} />
                 </a>
-                <SurumListe dk={d.key} d={liste0} />
+                {!ozetKipi && <SurumListe dk={d.key} d={liste0} />}
               </li>
             );
           })}

@@ -11,7 +11,7 @@ import KurulSecV15 from './KurulSecV15';
 import { useHazirVideolar } from './VideoDersV15';
 import { icerikGizli, kurulGizli, useSiteAyar } from '../../services/siteAyar';
 import IcerikKapaliV15 from './IcerikKapaliV15';
-import { bransYolu, dersAdi, dersKurulu, dersSirala, dersYolu, kurulBranslari, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
+import { bransYolu, dersAdi, dersKurulu, dersSirala, dersSurumleri, dersYolu, kurulBranslari, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
 import { cdBransKisa } from '../canliDers/canliDersKategori';
 import '../../styles/v15/dersler.css';
 
@@ -30,7 +30,8 @@ const git = (url: string) => linkClick(() => navigateTo(url));
 
 export default function DerslerMerkezV15() {
   const kurul = useSeciliKurul();
-  const { dersler, hata, blok } = useDersListesi();
+  const liste0 = useDersListesi();
+  const { dersler, hata, blok } = liste0;
   const ilerleme = useIlerleme();
   useSiteAyar();
   // O01 giriş: yalnız sunucuda hazır ders videosu varken görünür
@@ -53,6 +54,10 @@ export default function DerslerMerkezV15() {
   const kuruldakiler = useMemo(() => (dersler ? dersler.filter((d) => dersKurulu(d) === kurul) : null), [dersler, kurul]);
   const kurulBlok = useMemo(() => (blok || []).filter((d) => dersKurulu(d) === kurul), [blok, kurul]);
   const branslar = useMemo(() => (dersler ? kurulBranslari(dersler, kurul) : []), [dersler, kurul]);
+  // Sınav özetleri (…-oz): kısa sesli özet sürümü olan branşlar (ör. Farmakoloji), branş sayfasının özet kipine gider
+  const ozetBrans = useMemo(() => branslar
+    .map((b) => ({ b, n: b.dersler.filter((d) => dersSurumleri(d.key, liste0).some((s) => s.ozet)).length }))
+    .filter((x) => x.n > 0), [branslar, liste0]);
 
   // Devam et: kaldığın yer kaydı olan dersler (en yeni önce); yoksa kurulda bitmemiş ilk ders
   const devam = useMemo(() => {
@@ -101,6 +106,11 @@ export default function DerslerMerkezV15() {
             id: d.key, ad: d.baslik, ne: 'Sınava hazırlık: branşın tüm derslerini çıkmışlar, hoca vurguları ve bilinmesi gerekenlerle tek sesli derste bitirmek istiyorsan',
             url: pathFor('canli_ders', d.key), ikon: Layers, meta: 'Blok özet',
           })),
+          ozetBrans.map(({ b, n }) => ({
+            id: `ozet-${b.ad}`, ad: `${b.kisa} · Sınav özetleri`,
+            ne: 'Her dersin en çok sorulan, en çok vurgulanan ve mutlaka bilinmesi gereken kısımlarını orijinal PDF üzerinde 5–15 dakikada dinlemek istiyorsan',
+            url: `${bransYolu(kurul, b.ad)}?ozet=1`, ikon: Headphones, meta: `${n} ders`,
+          })),
         )}
       />
 
@@ -141,7 +151,7 @@ export default function DerslerMerkezV15() {
       <KlinikDizin
         harf="B"
         baslik="Diğer araçlar"
-        baslangic={ANA.filter((id) => menudeGorunur(id)).length + kurulBlok.length + 1}
+        baslangic={ANA.filter((id) => menudeGorunur(id)).length + kurulBlok.length + ozetBrans.length + 1}
         ogeler={[
           ...digerAraclar.map((a) => ({ id: a.id, ad: NAV_ITEMS[a.id].label, ne: a.ne, url: aracYolu(a.id, kurul), ikon: NAV_ITEMS[a.id].icon })),
           ...(videolar?.length ? [{ id: 'video', ad: 'Video dersler', ne: 'Tam ekran, resim içinde resim', url: '/video-ders', ikon: Video, meta: String(videolar.length) }] : []),

@@ -34,10 +34,14 @@ export const cdBransSlug = (ad: string) => {
 export const cdBransKisa = (brans: string) => KISA[brans] || brans.replace(/^Tıbbi\s+/, '');
 const bransAdi = (d: CdListeDers) => d.brans || 'Diğer';
 
-/** Aynı dersin V2/V3'ü (`…-v2`, `…-v3`) V1'i varsa ayrı ders sayılmaz (Bitirdiklerim, sınav planı) */
+/** Ders sürümü eki: V2/V3 (`…-v2`, `…-v3`) ve kısa sınav özeti (`…-oz`, 5–15 dk, aynı orijinal PDF) */
+export const CD_SURUM_RE = /-(v[23]|oz)$/;
+/** Sürüm anahtarından ana dersin anahtarı (sürüm değilse kendisi) */
+export const cdAnaKey = (key: string) => key.replace(CD_SURUM_RE, '');
+/** Aynı dersin V2/V3'ü ve sınav özeti V1'i varsa ayrı ders sayılmaz (Bitirdiklerim, sınav planı) */
 export const cdTekSurum = <T extends { key: string }>(ds: T[]): T[] => {
   const ks = new Set(ds.map((d) => d.key));
-  return ds.filter((d) => !(/-v[23]$/.test(d.key) && ks.has(d.key.slice(0, -3))));
+  return ds.filter((d) => !(CD_SURUM_RE.test(d.key) && ks.has(cdAnaKey(d.key))));
 };
 
 /** Grup başlığındaki sayı: Part 1/2 tek konu (PDF) sayılır */

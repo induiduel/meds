@@ -17,7 +17,7 @@ export default function SurumSecV15({ surumler, aktif, sinif = 'sl15-surum' }: {
     <span className={sinif} role="group" aria-label="Ders sürümü">
       {surumler.map((s) => {
         const on = !!aktif && aktif.key === s.key && (aktif.vid || '') === (s.vid || '');
-        const baslik = `${s.ad}${s.yeni ? ' · güncel' : ' · önceki sürüm'}${s.sureSn ? ` · ${fmtSure(s.sureSn)}` : ''}`;
+        const baslik = `${s.ozet ? 'Sınav özeti: en çok sorulan ve vurgulananlar' : s.ad}${s.ozet ? '' : s.yeni ? ' · güncel' : ' · önceki sürüm'}${s.sureSn ? ` · ${fmtSure(s.sureSn)}` : ''}`;
         return (
           <a key={`${s.key}:${s.vid || ''}`} href={dersYolu(s.key)} className={`${on ? 'is-on' : ''}${s.yeni ? ' is-yeni' : ''}`}
             aria-current={on ? 'true' : undefined} title={baslik}
