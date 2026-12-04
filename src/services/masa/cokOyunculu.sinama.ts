@@ -1,6 +1,6 @@
 /**
  * Çok oyunculu uçtan uca sınama: gerçek WebSocket üzerinden 4 insan istemcisi her oyunu oynar.
- * `MEDS_MASA_TEST=1 MEDS_MASA_DEVIR_MS=1500 npx tsx src/services/masa/cokOyunculu.sinama.ts` (hata → çıkış ≠ 0).
+ * `MEDS_MASA_TEST=1 MEDS_MASA_DEVIR_MS=1500 MEDS_MASA_KURUCU_DEVIR_MS=1000 npx tsx src/services/masa/cokOyunculu.sinama.ts` (hata → çıkış ≠ 0).
  * İnsanların hamlesi motor.botHamle ile seçilir ama ağdan (ws) gönderilir; sunucu yolu (kimlik, oda, sıra, görünüm, sonEl) gerçektir.
  * Senaryolar: (1) her oyun türünde 2 el tam oyun, (2) sırası gelen oyuncu kopar → bot devralır → geri gelince koltuğunu alır,
  * (3) kurucu kopar → kalan oyuncu durdur/devam ve sonraki eli yönetebilir.
@@ -120,8 +120,13 @@ async function main() {
     // kurucu (sırası gelsin gelmesin) kopar
     kur.ws.close();
     await kosul(() => !S.bagliSet(oda).has(kur.ben), 2000, 'kopma');
-    // kurucu yokken diğerinin durdur / devam yetkisi
+    // kısa kopmada yetki geçmez (kurucu atılamaz, durdurulamaz)
+    yolla(ist[1], { t: 'cikar', hedef: kur.ben }); yolla(ist[1], { t: 'durdur' }); await bekle(200);
+    assert.ok(!oda.durdu && oda.kurucu === kur.ben && oda.oyuncular.some((k: any) => k.id === kur.ben), 'kısa kopmada kurucu yetkisi geçti');
+    // süre dolunca kurucu rolü işlem yapan bağlı oyuncuya geçer
+    await bekle(1100);
     yolla(ist[1], { t: 'durdur' }); await kosul(() => oda.durdu, 2000, 'kurucusuz durdur');
+    assert.equal(oda.kurucu, ist[1].ben, 'kurucu rolü devredilmedi');
     yolla(ist[1], { t: 'devam' }); await kosul(() => !oda.durdu, 2000, 'kurucusuz devam');
     // el kurucusuz biter: kurucunun sırası gelince 1,5 sn sonra bot oynar
     await elOyna(oda, diger, 120_000);

@@ -79,9 +79,10 @@ export function benOnde<T extends { id: string }>(oyuncular: T[], ben: string): 
   return i <= 0 ? oyuncular : [...oyuncular.slice(i), ...oyuncular.slice(0, i)];
 }
 
-/** Kurucu yetkisi: kurucuysan ya da kurucu bağlı değilken oyuncuysan (sunucu sunucu.ts isle() ile aynı kural; kopan kurucu masayı kilitlemesin) */
-export function kurucuYetkisi(oda: { kurucu: string; ben: string; izliyor?: boolean; oyuncular: { id: string; bagli?: boolean }[] }): boolean {
+/** Kurucu yetkisi: kurucuysan ya da kurucu 30 sn'den uzun kopukken oyuncuysan (sunucu ilk işlemde rolü sana devreder; sunucu.ts KURUCU_DEVIR_MS) */
+export function kurucuYetkisi(oda: { kurucu: string; ben: string; izliyor?: boolean; oyuncular: { id: string; bagli?: boolean; kopSn?: number }[] }): boolean {
   if (oda.kurucu === oda.ben) return true;
   if (oda.izliyor) return false;
-  return !oda.oyuncular.find((o) => o.id === oda.kurucu)?.bagli;
+  const k = oda.oyuncular.find((o) => o.id === oda.kurucu);
+  return !!k && !k.bagli && (k.kopSn ?? 0) >= 30;
 }

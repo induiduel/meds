@@ -56,6 +56,8 @@ const BOT_ADLARI = ['Defne', 'Aras', 'Mira', 'Kaan', 'Ece', 'Poyraz', 'Lina'];
 const KOD = /^[A-Z0-9]{5}$/;
 /** Sırası gelen kopuk oyuncunun yerine botun geçmesi için beklenen süre */
 const KOPUK_DEVIR_MS = Number(process.env.MEDS_MASA_DEVIR_MS) || 60_000;
+/** Kopuk kurucunun rolünün bağlı oyuncuya geçmesi için beklenen süre (kısa kopmada rol korunur) */
+const KURUCU_DEVIR_MS = Number(process.env.MEDS_MASA_KURUCU_DEVIR_MS) || 30_000;
 const HEX = /^#[0-9a-f]{6}$/i;
 const rng: Rng = () => crypto.randomInt(0x100000000) / 0x100000000;
 const kodUret = () => Array.from({ length: 5 }, () => 'ABCDEFGHJKLMNPRSTUVYZ23456789'[crypto.randomInt(29)]).join('');
@@ -221,8 +223,14 @@ class MasaSunucu {
     const id = this.sid(oda, b.id);
     const koltuk = oda.oyuncular.find((k) => k.id === id);
     if (!koltuk) return this.izleyiciIsle(b, oda, m);
-    // Kurucu bağlı değilse yetkileri bağlı oyunculara geçer (kurucu kopunca durdurulmuş/sırası kopukta kalan masa kilitlenmesin)
-    const kurucu = oda.kurucu === id || !this.bagliSet(oda).has(oda.kurucu);
+    // Kurucu KURUCU_DEVIR_MS'den uzun kopuksa kurucu rolü işlem yapan bağlı oyuncuya geçer (ayril() ile aynı devir;
+    // kısa kopmada — sayfa yenileme — kimse kurucuyu atamaz, ayarı değiştiremez). Masa kopuk kurucuda kilitlenmesin.
+    if (oda.kurucu !== id && !this.bagliSet(oda).has(oda.kurucu)) {
+      const anahtar = `${oda.kod}:${oda.kurucu}`;
+      if (!this.kopZ.has(anahtar)) this.kopZ.set(anahtar, Date.now());
+      if (Date.now() - this.kopZ.get(anahtar)! >= KURUCU_DEVIR_MS) { oda.kurucu = id; this.yayin(oda, [], true); }
+    }
+    const kurucu = oda.kurucu === id;
     const yalnizKurucu = () => { if (!kurucu) this.hata(b, 'Bunu yalnız odayı kuran yapabilir.'); return kurucu; };
     const motor = MOTORLAR[oda.tur];
     const [, enCok] = OYUNCU_SINIR[oda.tur];
