@@ -5,7 +5,7 @@
  */
 import type { AppRoute } from '../router';
 
-export const TASARRUF_ACIK = true;
+export const TASARRUF_ACIK = false;
 
 /** Tasarruf kipinden muaf, siteyi tam kullanan öğrenci hesapları (küçük harf; kullanıcı kararı 2026-12-03) */
 export const TAM_ERISIM_EPOSTALARI = new Set<string>(['zehraduzel19@gmail.com']);
