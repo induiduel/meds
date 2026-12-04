@@ -54,6 +54,8 @@ interface Deps {
 const TURLER: OyunTur[] = ['yedili', 'takim', 'yuzbir', 'uno', 'go', 'cizgi', 'xox', 'remi', 'kastet', 'duz', 'pisti', 'domino'];
 const BOT_ADLARI = ['Defne', 'Aras', 'Mira', 'Kaan', 'Ece', 'Poyraz', 'Lina'];
 const KOD = /^[A-Z0-9]{5}$/;
+/** Sırası gelen kopuk oyuncunun yerine botun geçmesi için beklenen süre */
+const KOPUK_DEVIR_MS = Number(process.env.MEDS_MASA_DEVIR_MS) || 60_000;
 const HEX = /^#[0-9a-f]{6}$/i;
 const rng: Rng = () => crypto.randomInt(0x100000000) / 0x100000000;
 const kodUret = () => Array.from({ length: 5 }, () => 'ABCDEFGHJKLMNPRSTUVYZ23456789'[crypto.randomInt(29)]).join('');
@@ -68,6 +70,7 @@ class MasaSunucu {
   private tum = new Set<Bag>();
   private botZaman = new Map<string, any>();
   private sureZaman = new Map<string, any>();
+  private devirZaman = new Map<string, any>();
   /** kod → izleyici bağlantı kimliği → ad + istediği bot koltuğu (oyun başlamışken gelenler) */
   private izleyici = new Map<string, Map<string, { ad: string; istek?: string }>>();
   /** `kod:koltuk` → bağlantının koptuğu an */
@@ -218,7 +221,8 @@ class MasaSunucu {
     const id = this.sid(oda, b.id);
     const koltuk = oda.oyuncular.find((k) => k.id === id);
     if (!koltuk) return this.izleyiciIsle(b, oda, m);
-    const kurucu = oda.kurucu === id;
+    // Kurucu bağlı değilse yetkileri bağlı oyunculara geçer (kurucu kopunca durdurulmuş/sırası kopukta kalan masa kilitlenmesin)
+    const kurucu = oda.kurucu === id || !this.bagliSet(oda).has(oda.kurucu);
     const yalnizKurucu = () => { if (!kurucu) this.hata(b, 'Bunu yalnız odayı kuran yapabilir.'); return kurucu; };
     const motor = MOTORLAR[oda.tur];
     const [, enCok] = OYUNCU_SINIR[oda.tur];
@@ -495,6 +499,7 @@ class MasaSunucu {
     this.izleyici.delete(kod);
     clearTimeout(this.botZaman.get(kod)); this.botZaman.delete(kod);
     clearTimeout(this.sureZaman.get(kod)); this.sureZaman.delete(kod);
+    clearTimeout(this.devirZaman.get(kod)); this.devirZaman.delete(kod);
     void this.kaydet(kod);
   }
 
@@ -603,6 +608,27 @@ class MasaSunucu {
     if (kalici) this.kaydetPlanla(oda);
     this.botPlanla(oda);
     this.surePlanla(oda);
+    this.kopukDevirPlanla(oda);
+  }
+
+  /** Sıra bağlantısı kopuk insandaysa KOPUK_DEVIR_MS sonra yerine bot oynar (geri gelince koltuğunu geri alır) — masa kilitlenmesin */
+  private kopukDevirPlanla(oda: Oda) {
+    clearTimeout(this.devirZaman.get(oda.kod)); this.devirZaman.delete(oda.kod);
+    if (oda.asama !== 'oyun' || oda.durdu || oda.durum == null || !this.baglar.get(oda.kod)?.size) return;
+    let sira: string | undefined;
+    try { sira = (MOTORLAR[oda.tur].gorunum(oda.durum, null) as { sira?: string }).sira; } catch { return; }
+    const k = sira ? oda.oyuncular.find((x) => x.id === sira) : undefined;
+    if (!k || k.bot || this.bagliSet(oda).has(k.id)) return;
+    const anahtar = `${oda.kod}:${k.id}`;
+    if (!this.kopZ.has(anahtar)) this.kopZ.set(anahtar, Date.now()); // sunucu yeniden açıldıysa kopma anı bilinmez
+    const kalan = Math.max(0, this.kopZ.get(anahtar)! + KOPUK_DEVIR_MS - Date.now());
+    this.devirZaman.set(oda.kod, setTimeout(() => {
+      this.devirZaman.delete(oda.kod);
+      if (this.odalar.get(oda.kod) !== oda || oda.asama !== 'oyun' || oda.durdu || k.bot || this.bagliSet(oda).has(k.id)) return;
+      if ((MOTORLAR[oda.tur].gorunum(oda.durum, null) as { sira?: string }).sira !== k.id) return;
+      k.bot = true;
+      this.yayin(oda, [{ t: 'botDevraldi', o: k.id }]);
+    }, kalan + 50));
   }
 
   /** Süreli oyunlarda sıradakinin süresi bitince el kaybettirilir (bot zamanlayıcısı kalıbı; durakta işlemez) */

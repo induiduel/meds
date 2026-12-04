@@ -4,7 +4,7 @@ import { motion } from 'motion/react';
 import { ArrowRight, BarChart3, Crown, Handshake, Home, Layers, RotateCcw, Star, Trophy } from 'lucide-react';
 import { masa } from '../../services/masa/istemci';
 import { OYUN_ADI, type ElSonuc, type OdaGorunum, type OyuncuBilgi } from '../../services/masa/tipler';
-import { azHareket, sesCal, titret } from './ortak';
+import { azHareket, sesCal, titret, kurucuYetkisi } from './ortak';
 import { Avatar, Konfeti, SkorTablo, birim, cezaBilgi, puanYaz, sadeAd, useSayac } from './kabukOrtak';
 
 const TESELLI = ['Bir sonraki el senin.', 'Şans bu el karşı taraftaydı.', 'Az kaldı, bir sonraki elde toparlarsın.', 'Her el yeni bir başlangıç.'];
@@ -73,7 +73,7 @@ export function ElSonu({ oda, sonuc, macBitti, macaGec }: { oda: OdaGorunum; son
 
   const sirali = [...sonuc.satirlar].sort((a, b) => Number(b.kazandi) - Number(a.kazandi) || b.puan - a.puan);
   const cezalilar = (sonuc.satirlar || []).filter((s) => s?.cezalar?.length);
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const kurucuBagli = !!oda.oyuncular.find((o) => o.id === oda.kurucu)?.bagli;
   const elMetni = `${OYUN_ADI[oda.tur]} · ${oda.elNo}. el${oda.ayar.elSayisi ? ` / ${oda.ayar.elSayisi}` : ''}`;
 
@@ -178,7 +178,7 @@ export function MacSonu({ oda, istatAc }: { oda: OdaGorunum; istatAc: () => void
   const oynandi = oda.eller.length > 0;
   const birinci = oynandi && ben?.sira === 1;
   const berabere = birinci && liste.filter((x) => x.sira === 1).length > 1;
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const kursu = liste.slice(0, 3);
   // Kürsü dizilişi: 2 · 1 · 3
   const dizi = kursu.length === 3 ? [kursu[1], kursu[0], kursu[2]] : kursu.length === 2 ? [kursu[1], kursu[0]] : kursu;

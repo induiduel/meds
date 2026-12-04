@@ -78,3 +78,10 @@ export function benOnde<T extends { id: string }>(oyuncular: T[], ben: string): 
   const i = oyuncular.findIndex((o) => o.id === ben);
   return i <= 0 ? oyuncular : [...oyuncular.slice(i), ...oyuncular.slice(0, i)];
 }
+
+/** Kurucu yetkisi: kurucuysan ya da kurucu bağlı değilken oyuncuysan (sunucu sunucu.ts isle() ile aynı kural; kopan kurucu masayı kilitlemesin) */
+export function kurucuYetkisi(oda: { kurucu: string; ben: string; izliyor?: boolean; oyuncular: { id: string; bagli?: boolean }[] }): boolean {
+  if (oda.kurucu === oda.ben) return true;
+  if (oda.izliyor) return false;
+  return !oda.oyuncular.find((o) => o.id === oda.kurucu)?.bagli;
+}

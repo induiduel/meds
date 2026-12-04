@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { ArrowDownUp, BookOpen, Bot, Box, DoorOpen, Flag, Home, Menu, Pause, Play, Smile, Square, Trophy, UserPlus, Vibrate, Volume2, VolumeX } from 'lucide-react';
 import { masa } from '../../services/masa/istemci';
 import { OYUN_ADI, TEPKILER, unoModTanim, type OdaGorunum, type OkeyGorunum } from '../../services/masa/tipler';
-import { oyuncuAdi, sesCal, tercihYaz, titret, useTercih } from './ortak';
+import { oyuncuAdi, sesCal, tercihYaz, titret, useTercih, kurucuYetkisi } from './ortak';
 import { DavetYapragi } from './MasaLobi';
 import { SohbetDugme } from './MasaSohbet';
 import { Avatar, Onay, SkorTablo, Yaprak, cezaBilgi, puanYaz, sadeAd, tasMi } from './kabukOrtak';
@@ -20,7 +20,7 @@ export default function MasaUstCubuk({ oda, baglanti, gecikme, kurallarAc, merke
   const tepkiKap = useRef<HTMLDivElement>(null);
   const sonTepki = useRef(0);
 
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const okey = tasMi(oda.tur);
   const oyunda = oda.asama === 'oyun';
   const sira = oda.oyun?.sira;

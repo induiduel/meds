@@ -10,6 +10,7 @@ import { OyunModu, UnoModu } from './ModSecici';
 import { kategoriAdi, oyuncuYazi } from './oyunKatalog';
 import '../../styles/masa/lobi.css';
 import type { KuralSekme } from './MasaKurallar';
+import { kurucuYetkisi } from './ortak';
 
 const PALETLER: { ad: string; renkler: string[] }[] = [
   { ad: 'Klasik', renkler: [...VARSAYILAN_RENKLER] },
@@ -47,7 +48,7 @@ const OZET: Record<string, string[]> = {
 interface Arkadas { kimlik: string; ad: string; foto?: string }
 
 export default function MasaLobi({ oda, baglanti, kurallarAc }: { oda: OdaGorunum; baglanti: string; kurallarAc: (s?: KuralSekme) => void }) {
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const [enAz, enCok] = OYUNCU_SINIR[oda.tur];
   const okey = tasMi(oda.tur);
   const tahta = tahtaMi(oda.tur);

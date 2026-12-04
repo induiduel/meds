@@ -8,6 +8,7 @@ import { Bot, Eye, RefreshCw, UserCheck, WifiOff, X } from 'lucide-react';
 import { masa, useMasa } from '../../services/masa/istemci';
 import type { OdaGorunum } from '../../services/masa/tipler';
 import { sadeAd } from './kabukOrtak';
+import { kurucuYetkisi } from './ortak';
 
 /** Saniyede bir yenilenen saat */
 function useSaat(acik = true) {
@@ -74,7 +75,7 @@ export function KopukKatman() {
 /** Rakiplerin bağlantı durumu: kopuk koltuk rozetleri ve sırası kopuk oyuncudaysa bekleme kartı */
 export function RakipBaglanti({ oda }: { oda: OdaGorunum }) {
   const kopuklar = useKopSure(oda);
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const oyunda = oda.asama === 'oyun' && !oda.durdu;
   const siradaki = oyunda ? kopuklar.find((k) => k.o.id === oda.oyun?.sira) : undefined;
   if (!kopuklar.length) return null;
@@ -98,7 +99,7 @@ export function RakipBaglanti({ oda }: { oda: OdaGorunum }) {
             </div>
             {kurucu
               ? <button type="button" className="mk-dugme is-ana" onClick={() => masa.botDevral(siradaki.o.id)}><Bot size={18} /> Bot devralsın</button>
-              : <small className="mk-sira-bekle-not">Kurucu isterse yerine bot oynatabilir.</small>}
+              : <small className="mk-sira-bekle-not">1 dakika içinde dönmezse yerine bot oynar.</small>}
           </motion.div>
         )}
       </AnimatePresence>
@@ -109,7 +110,7 @@ export function RakipBaglanti({ oda }: { oda: OdaGorunum }) {
 /** İzleyici şeridi: izleyiciye koltuk isteme, kurucuya gelen istekleri onaylama */
 export function IzleyiciSerit({ oda }: { oda: OdaGorunum }) {
   const [ac, setAc] = useState(false);
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const botlar = oda.oyuncular.filter((o) => o.bot);
   const benimIstek = oda.izleyiciler?.find((i) => i.id === oda.ben)?.istek;
   const istekler = kurucu ? (oda.izleyiciler || []).filter((i) => i.istek) : [];

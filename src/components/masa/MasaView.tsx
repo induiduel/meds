@@ -12,7 +12,7 @@ import { auth } from '../../services/auth';
 import { IzleyiciSerit, KopukKatman, RakipBaglanti } from './MasaBaglanti';
 import { OYUN_ADI, type OdaAyar, type OdaGorunum, type OyunTur } from '../../services/masa/tipler';
 import { lockScroll, unlockScroll } from '../../utils/scrollLock';
-import { azHareket, sesCal } from './ortak';
+import { azHareket, sesCal, kurucuYetkisi } from './ortak';
 import { Bildirimler, HataSiniri, Yaprak, bildir, sadeAd } from './kabukOrtak';
 import MasaMerkez from './MasaMerkez';
 import MasaLobi from './MasaLobi';
@@ -230,7 +230,7 @@ function MasaOyun({ oda, baglanti, gecikme, ucanlar, kurallarAc, istatAc, merkez
     if (oda.asama === 'oyun') gorulen.current = 0;
   }, [oda.kod, oda.asama, oda.elNo, sonucVar]);
 
-  const kurucu = oda.kurucu === oda.ben;
+  const kurucu = kurucuYetkisi(oda);
   const { bekliyor: bekleyen } = useMasa();
   const bekliyor = bekleyen?.ne === 'Hamlen gönderiliyor';
   const Masa = oda.tur === 'pisti' ? PistiMasa : oda.tur === 'domino' ? DominoMasa : oda.tur === 'uno' ? UnoMasa : oda.tur === 'go' ? GoMasa : oda.tur === 'cizgi' ? CizgiMasa : oda.tur === 'xox' ? XoxMasa : OkeyMasa;
