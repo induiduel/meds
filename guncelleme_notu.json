@@ -1,9 +1,11 @@
 {
   "_aciklama": "Önemli güncelleme duyurusu. 'onem' sayısını 1 artırıp derleyince (vite build) açık sekmelerdeki öğrencilere 'Siteyi güncelle' diyaloğu çıkar. Küçük düzeltmelerde dokunma (diyalog çıkmaz, yeni sürüm sonraki açılışta sessizce yüklenir). 'yenilikler': her yeni özellik için {ad, nerede:{ad,yol}, amac, islevler[], ipucu?} — açılış penceresi ve /guncellemeler sayfası bunları kart olarak gösterir; 'maddeler' kısa ek notlardır ('Başlık: açıklama' biçimi kalın başlıkla gösterilir).",
-  "onem": 1034,
-  "baslik": "Ders çalış ekranında Psikiyatri Blok Özet",
+  "onem": 1035,
+  "baslik": "Patoloji ve Nöroloji Blok Özet sesli derslerde",
   "maddeler": [
-    "Ders çalış › Çalışma araçları listesine Kurul 2 için \"Psikiyatri · Blok Özet\" satırı eklendi; tek dokunuşla sesli özet derse gider."
+    "Sesli ders › Blok özetler (Kurul 2): Patoloji Blok Özet eklendi. 5 dersin en önemli, çıkmışta sorulan bilgileri 26 slaytta, 19 dakikalık sesli anlatımla.",
+    "Nöroloji Blok Özet eklendi. 10 dersin çıkmış odaklı kısa konu anlatımı 76 slaytta, 57 dakikalık sesli anlatımla.",
+    "Okunan cümlenin maddesi PDF slaytında işaretlenir; Ders çalış ekranında kısayolları var."
   ],
   "eklenen": [],
   "degisen": [],

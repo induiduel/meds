@@ -1,0 +1,4813 @@
+{
+ "mdSha1": "ea384c6d6a9b4e7e3650331bb80ba5c006be54d2",
+ "p": [
+  [
+   {
+    "ses": "Tanının temeli anamnezdir, çünkü yakınma, başlangıç şekli ve gidiş hem lokalizasyonu hem etyolojiyi büyük ölçüde aydınlatır.",
+    "sayfa": 3,
+    "satir": [
+     "İyi anamnez = doğru yönelim; 'uyuşma' duyu kusuru mu, kuvvet kaybı mı? sorgula"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastanın uyuşma dediği şeyin duyu kusuru mu yoksa kuvvet kaybı mı olduğu muayeneden önce mutlaka sorgulanır.",
+    "sayfa": 3,
+    "satir": [
+     "İyi anamnez = doğru yönelim; 'uyuşma' duyu kusuru mu, kuvvet kaybı mı? sorgula"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: akut başlangıç dakikalar ya da saatler içinde yerleşir ve tipik örneği hemiplejidir.",
+    "sayfa": 3,
+    "satir": [
+     "Akut başlangıç: dakika–saat → tipik örnek hemipleji"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Haftalar, aylar ya da yıllar içinde sinsi yerleşen tablo beyin tümörü ve dejeneratif hastalıkları düşündürür.",
+    "sayfa": 3,
+    "satir": [
+     "Sinsi: hafta–ay–yıl → beyin tümörü, dejeneratif hastalık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kötüleşme ve iyileşme dönemleriyle dalgalı giden tablonun örneği relapsing-remitting multipl sklerozdur, yani MS.",
+    "sayfa": 3,
+    "satir": [
+     "Dalgalı gidiş: kötüleşme–iyileşme → relapsing-remitting MS"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Migren ve trigeminal nevraljide nörolojik bulgu ve laboratuvar bulgusu yoktur, tanı yalnız öyküyle konur.",
+    "sayfa": 3,
+    "satir": [
+     "Migren, trigeminal nevralji: tanı öyküyle; BT/MR tanıyı doğrulamak için"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Doğal gidiş tedavi sonucunu değerlendirmek için de önemlidir, düzelmenin tedaviye mi doğal seyre mi bağlı olduğu sorulur.",
+    "sayfa": 3,
+    "satir": [
+     "Dalgalı gidiş: kötüleşme–iyileşme → relapsing-remitting MS"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu hastalıklarda bilgisayarlı tomografi ve manyetik rezonans tanıyı koymak için değil, tanının doğruluğunu göstermek için çekilir.",
+    "sayfa": 3,
+    "satir": [
+     "Migren, trigeminal nevralji: tanı öyküyle; BT/MR tanıyı doğrulamak için"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Epilepsi de klinik tanıdır, elektroensefalografinin yani EEG'nin normal olması hastayı tanıdan uzaklaştırmaz.",
+    "sayfa": 3,
+    "satir": [
+     "Epilepsi klinik tanı: normal EEG tanıyı dışlamaz"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ağrı sübjektif bir yakınmadır, yeri ve nitelikleri ancak tek tek sorulan sorularla ortaya çıkar.",
+    "sayfa": 4,
+    "satir": [
+     "Ağrı sübjektif: yeri, niteliği sorularla ortaya konur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ağrının nereye yayıldığı da sorulur, bel ağrısının bacak arkasına vurması tek bir köke yönlendirir.",
+    "sayfa": 4,
+    "satir": [
+     "Ağrı sübjektif: yeri, niteliği sorularla ortaya konur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hekim hastanın asıl sıkıntısının ne olduğunu, ne söylemek istediğini anlamadan muayeneye geçmez.",
+    "sayfa": 4,
+    "satir": [
+     "Hastanın asıl sıkıntısı anlaşılmadan muayeneye geçilmez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastayı dinledikten sonra nesi olduğunu anlamayan hekim, muayeneden sonra da anlayamaz.",
+    "sayfa": 4,
+    "satir": [
+     "Hastanın asıl sıkıntısı anlaşılmadan muayeneye geçilmez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hasta bilinçsizse ya da konuşma bozukluğu varsa öykü yakınından veya hastayı getiren kişiden alınır.",
+    "sayfa": 4,
+    "satir": [
+     "Bilinçsiz ya da konuşma bozukluğu → öykü yakınından ya da getirenden"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hasta bir muamma gibi duruyorsa onu ikinci kez dinlemek gerekir.",
+    "sayfa": 4,
+    "satir": [
+     "Muamma gibi duran hasta → ikinci kez dinlenir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci kez dinlemenin bilmeceyi çözme şansı bütün araştırma yöntemlerinden daha büyüktür.",
+    "sayfa": 4,
+    "satir": [
+     "Muamma gibi duran hasta → ikinci kez dinlenir"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlk izlenim bile tanı koydurur, çünkü yürüyüş, yüz, bakış ve ses tonu hasta odaya girerken ipucu verir.",
+    "sayfa": 5,
+    "satir": [
+     "Parkinson: maske yüz, monoton konuşma, salya, kol sallamama, fleksör postür, yavaş yürüyüş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: maske yüz, monoton konuşma, yürürken kolları sallamama ve yavaş yürüyüş Parkinson hastalığını düşündürür.",
+    "sayfa": 5,
+    "satir": [
+     "Parkinson: maske yüz, monoton konuşma, salya, kol sallamama, fleksör postür, yavaş yürüyüş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parkinson hastasında bunlara salya akması ve vücudun öne eğik fleksör postürü de eşlik eder.",
+    "sayfa": 5,
+    "satir": [
+     "Parkinson: maske yüz, monoton konuşma, salya, kol sallamama, fleksör postür, yavaş yürüyüş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiplejik hastada kol gövdeye yapışıktır ve yürürken etkilenen bacak oraklanarak ilerler.",
+    "sayfa": 5,
+    "satir": [
+     "Hemiplejik: kol gövdeye yapışık, bacak oraklanır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parkinsonda iki kol da yürürken sallanmaz, hemiplejide ise yalnız tutulan taraftaki kol gövdeye yapışık kalır.",
+    "sayfa": 5,
+    "satir": [
+     "Parkinson: maske yüz, monoton konuşma, salya, kol sallamama, fleksör postür, yavaş yürüyüş",
+     "Hemiplejik: kol gövdeye yapışık, bacak oraklanır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kas distrofisinde karın öndedir ve ördeğe benzeyen badi badi yürüyüş görülür.",
+    "sayfa": 5,
+    "satir": [
+     "Kas distrofisi: karın önde, badi-badi (ördek) yürüyüş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dizartri ve afazi ise hastanın konuşmasından, daha muayeneye geçmeden hemen fark edilir.",
+    "sayfa": 5,
+    "satir": [
+     "Dizartri ve afazi konuşmadan hemen fark edilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden muayene hasta kapıdan girerken başlar ve yürüyüşü, yüzü ve konuşması birlikte gözlenir.",
+    "sayfa": 5,
+    "satir": [
+     "Dizartri ve afazi konuşmadan hemen fark edilir"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Nörolojik yaklaşım sabit bir sırayla ilerler, önce öykü, sonra ilk izlenim ve muayene gelir.",
+    "sayfa": 6,
+    "satir": [
+     "Sıra: öykü → ilk izlenim + muayene → lokalizasyon → etyoloji → laboratuvar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından bulgular birleştirilir, lezyonun yeri ve nedeni bulunur, en son laboratuvar incelemeleriyle tanı desteklenir.",
+    "sayfa": 6,
+    "satir": [
+     "Sıra: öykü → ilk izlenim + muayene → lokalizasyon → etyoloji → laboratuvar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sıra acil hastada da bozulmaz, yalnız tedavi bilgi toplanırken eş zamanlı başlar.",
+    "sayfa": 6,
+    "satir": [
+     "Sıra: öykü → ilk izlenim + muayene → lokalizasyon → etyoloji → laboratuvar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Lezyonun yeri bulunduktan sonra yaş, öykü ve gidiş birlikte değerlendirilerek natürü sorgulanır.",
+    "sayfa": 6,
+    "satir": [
+     "Önce lezyonun yeri, sonra natürü sorulur"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bulgular bir araya gelince hemipleji ya da parapleji gibi bir sendrom oluşur ve lezyonun yeri buradan çıkarılır.",
+    "sayfa": 7,
+    "satir": [
+     "Afazi + sağ hemipleji → sol hemisfer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bazen bulgular sendrom oluşturmaz ve yalnız tek bir bölgeye, örneğin tek bir köke karşılık gelir.",
+    "sayfa": 7,
+    "satir": [
+     "Afazi + sağ hemipleji → sol hemisfer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Afaziyle birlikte sağ hemipleji piramidal yol ve konuşma alanını birlikte tutar, bu yüzden lezyon sol hemisferdedir.",
+    "sayfa": 7,
+    "satir": [
+     "Afazi + sağ hemipleji → sol hemisfer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Diplopi, vertigo, piramidal bulgu ve serebellar bulgu birlikteliğinde lezyon beyin sapındadır.",
+    "sayfa": 7,
+    "satir": [
+     "Diplopi + vertigo + piramidal + serebellar bulgu → beyin sapı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parapleji, gövdede seviye veren duyu kaybı ve sfinkter bozukluğu birlikteliği medulla spinalis lezyonunu gösterir.",
+    "sayfa": 7,
+    "satir": [
+     "Parapleji + gövdede seviyeli duyu kaybı + sfinkter bozukluğu → medulla spinalis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: sağ yarıda güçsüzlük ve refleks artışı kolu da tuttuğu için lezyon dorsal omurilikte olamaz.",
+    "sayfa": 7,
+    "satir": [
+     "Hemiparezi + DTR artışı: kol tutulduğu için dorsal spinal kord olamaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çok önemli: bel ve bacak arkasına vuran ağrı ile aşil refleksinin alınamaması birinci sakral kök, yani S1 tutulumudur.",
+    "sayfa": 7,
+    "satir": [
+     "Bel–bacak arkası ağrısı + aşil refleksi yok → S1 kökü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece tek bir refleks kaybı bile ağrının yayılımıyla birleşince tek bir kökü gösterebilir.",
+    "sayfa": 7,
+    "satir": [
+     "Bel–bacak arkası ağrısı + aşil refleksi yok → S1 kökü"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Natür sorulurken yaş, risk etmenleri, başlangıç hızı ve öykü birlikte tartılır.",
+    "sayfa": 8,
+    "satir": [
+     "Hemipleji + HT/DM → damarsal; yavaş ağırlaşan → yer kaplayan; malignite öyküsü → metastaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiplejide hipertansiyon ve diyabet varsa ilk sırada damarsal etyoloji düşünülür.",
+    "sayfa": 8,
+    "satir": [
+     "Hemipleji + HT/DM → damarsal; yavaş ağırlaşan → yer kaplayan; malignite öyküsü → metastaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemipleji yavaş yerleşip giderek ağırlaşıyorsa yer kaplayan lezyon, malignite öyküsü varsa metastaz akla gelir.",
+    "sayfa": 8,
+    "satir": [
+     "Hemipleji + HT/DM → damarsal; yavaş ağırlaşan → yer kaplayan; malignite öyküsü → metastaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Damarsal neden ani yerleşir, yer kaplayan lezyon ise yavaş ve giderek ağırlaşan bir seyirle gelir.",
+    "sayfa": 8,
+    "satir": [
+     "Hemipleji + HT/DM → damarsal; yavaş ağırlaşan → yer kaplayan; malignite öyküsü → metastaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: genç hastada sinir sisteminin farklı bölgelerini tutup düzelen ve tekrarlayan epizodlar multipl skleroz düşündürür.",
+    "sayfa": 8,
+    "satir": [
+     "Genç, farklı bölgeleri tutup düzelen, tekrarlayan epizodlar → MS; yaşlı + ateroskleroz → SVO"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı beyin sapı tablosu yaşlı ve aterosklerozlu hastada ise serebrovasküler olayı düşündürür.",
+    "sayfa": 8,
+    "satir": [
+     "Genç, farklı bölgeleri tutup düzelen, tekrarlayan epizodlar → MS; yaşlı + ateroskleroz → SVO"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinsi başlayıp ilerleyen parapleji medulla spinalis basısını düşündürür.",
+    "sayfa": 8,
+    "satir": [
+     "Sinsi ilerleyen parapleji → medulla basısı; aşı/viral sonrası → post-infeksiyöz miyelit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aşı ya da viral enfeksiyon sonrası gelişen parapleji ise post-infeksiyöz miyelittir.",
+    "sayfa": 8,
+    "satir": [
+     "Sinsi ilerleyen parapleji → medulla basısı; aşı/viral sonrası → post-infeksiyöz miyelit"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Laboratuvar incelemeleri öykü ve muayeneyle kurulan tanıyı desteklemek için istenir.",
+    "sayfa": 9,
+    "satir": [
+     "Genel: biyokimya, bakteriyolojik yöntemler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Genel yöntemler biyokimya ve bakteriyolojik incelemelerdir.",
+    "sayfa": 9,
+    "satir": [
+     "Genel: biyokimya, bakteriyolojik yöntemler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinir sistemine özgü, yani spesifik inceleme beyin omurilik sıvısı incelemesidir.",
+    "sayfa": 9,
+    "satir": [
+     "Spesifik: BOS incelemesi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Elektroensefalografi ve elektromiyografi, yani EMG, kullanılan elektrofizyolojik incelemelerdir.",
+    "sayfa": 9,
+    "satir": [
+     "Elektrofizyoloji: EEG, EMG, uyarılmış potansiyeller"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uyarılmış potansiyeller de aynı grupta yer alır.",
+    "sayfa": 9,
+    "satir": [
+     "Elektrofizyoloji: EEG, EMG, uyarılmış potansiyeller"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Görüntülemede beyin bilgisayarlı tomografisi ve beyin manyetik rezonansı kullanılır.",
+    "sayfa": 9,
+    "satir": [
+     "Görüntüleme: beyin BT, beyin MR"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Acil getirilen hasta bilinçsiz ya da afazik olabilir ve geri dönüşü olmayan noktaya gelmeden müdahale edilir, zaman beyindir.",
+    "sayfa": 10,
+    "satir": [
+     "Acil hasta bilinçsiz/afazik olabilir: zaman beyindir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Getiren kişi de bilgi sahibi olmayabilir, bu yüzden zaman hem hastanın hem hekimin aleyhine işler.",
+    "sayfa": 10,
+    "satir": [
+     "Acil hasta bilinçsiz/afazik olabilir: zaman beyindir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilgi toplanırken tedaviye de başlanır, vital bulgular stabil hale getirilir, hava yolu açık tutulur ve nöbet durdurulur.",
+    "sayfa": 10,
+    "satir": [
+     "Bilgi toplarken tedavi: vital bulgu, hava yolu, nöbeti durdur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Solunum yolu açık tutulurken bilinç düzeyi ve pupiller de en baştan kaydedilir.",
+    "sayfa": 10,
+    "satir": [
+     "Bilgi toplarken tedavi: vital bulgu, hava yolu, nöbeti durdur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastanın giderek kapanması, yani ilerleyici seyir, ilk gören hekimin kaçırmaması gereken işarettir.",
+    "sayfa": 10,
+    "satir": [
+     "Tanı/tedavi edilemeyen, giderek kapanan hasta → nöroloji kliniğine"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlk gören hekim hastanın giderek kapandığını fark etmeli ve tanı konamayan hastayı nöroloji kliniğine göndermelidir.",
+    "sayfa": 10,
+    "satir": [
+     "Tanı/tedavi edilemeyen, giderek kapanan hasta → nöroloji kliniğine"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Öykü ve muayene bulguları açık ve anlaşılır yazılır, anlaşılmaz kısaltma kullanılmaz.",
+    "sayfa": 10,
+    "satir": [
+     "Sevk yazısı: deyim değil gözlenen; bilinç düzeyi, saat, pupil büyüklüğü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sevk yazısında epilepsi, miyokloni, kore gibi deyimler yerine gözlenen yazılır.",
+    "sayfa": 10,
+    "satir": [
+     "Sevk yazısı: deyim değil gözlenen; bilinç düzeyi, saat, pupil büyüklüğü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilinç düzeyi, saati ve pupil büyüklükleri kaydedilir, hemiparezi de açıklanarak yazılır.",
+    "sayfa": 10,
+    "satir": [
+     "Sevk yazısı: deyim değil gözlenen; bilinç düzeyi, saat, pupil büyüklüğü"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bilinç değişikliklerinin yüzde seksen beşi metabolik ve sistemik, yüzde on beşi santral sinir sistemine, yani SSS'ye ait nedenlerdendir.",
+    "sayfa": 11,
+    "satir": [
+     "Nedenlerin %85'i metabolik/sistemik, %15'i SSS kaynaklı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uyanıklık, rostral pons ve mezensefalondan çıkan asendan retiküler aktive edici sistem, yani ARAS ile talamus, hipotalamus ve korteks bağlantısına dayanır.",
+    "sayfa": 11,
+    "satir": [
+     "Bilinç: rostral pons–mezensefalon ARAS → talamus, bazal ön beyin, hipotalamus, korteks"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: somnolan hasta çabuk uyandırılır ve farkındadır, bırakılınca uyur ve seslenince anlamsız sözcüklerle sayıklayabilir.",
+    "sayfa": 11,
+    "satir": [
+     "Somnolan: çabuk uyandırılır, farkında | Stupor: zor uyandırılır, farkındalık azalmış"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Stuporda hasta ancak zorlukla uyandırılır ve farkındalığı azalmıştır.",
+    "sayfa": 11,
+    "satir": [
+     "Somnolan: çabuk uyandırılır, farkında | Stupor: zor uyandırılır, farkındalık azalmış"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Komada hasta uyandırılamaz ve farkında değildir, vejetatif durumdaki hasta ise uyandırılabilir ama farkında değildir.",
+    "sayfa": 11,
+    "satir": [
+     "Koma: uyandırılamaz, farkında değil | Vejetatif: uyandırılır ama farkında değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sistemik nedenler arasında hipoksi, hipoglisemi, hiponatremi, Wernicke, üremik ve hepatik ensefalopati ile sepsis vardır.",
+    "sayfa": 11,
+    "satir": [
+     "Sistemik: hipoglisemi, hiponatremi, Wernicke, üremik/hepatik ensefalopati, sepsis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Serotonin sendromu, nöroleptik malign sendrom, ilaç ve alkol çekilmesi de sistemik nedenlerdendir.",
+    "sayfa": 11,
+    "satir": [
+     "Sistemik: hipoglisemi, hiponatremi, Wernicke, üremik/hepatik ensefalopati, sepsis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "SSS nedenleri travma, subaraknoid kanama dahil kafa içi kanama, iskemik inme, yer kaplayan oluşum, enfeksiyon ve nöbetlerdir.",
+    "sayfa": 11,
+    "satir": [
+     "SSS: travma, SAK dahil kanama, inme, kitle, enfeksiyon, nöbet"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bilinçte asendan retiküler aktive edici sistemle birlikte santral tegmental fasikül ve doğrudan afferent sistemler rol alır.",
+    "sayfa": 12,
+    "satir": [
+     "ARAS + santral tegmental fasikül + direkt afferent sistemler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ağ rostral pons ve mezensefalondaki santral gri cevherden çıkan uyarıcı etkinlikle çalışır.",
+    "sayfa": 12,
+    "satir": [
+     "ARAS + santral tegmental fasikül + direkt afferent sistemler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Doğrudan afferent sistemler raphe çekirdeği, locus ceruleus ve parabrachialis çekirdeğidir.",
+    "sayfa": 12,
+    "satir": [
+     "Direkt afferent: raphe, locus ceruleus, parabrachialis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uyarılabilirlik, ARAS'ın talamusun intralaminer ve sentromedyan çekirdekleriyle bağlantı bütünlüğüne dayanır.",
+    "sayfa": 12,
+    "satir": [
+     "ARAS → talamus intralaminer ve sentromedyan çekirdekleri, bazal ön beyin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bağlantı ağına bazal ön beyin, hipotalamus ve serebral korteks de katılır.",
+    "sayfa": 12,
+    "satir": [
+     "ARAS → talamus intralaminer ve sentromedyan çekirdekleri, bazal ön beyin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilinç bozukluğu tanımları konfüzyon, deliryum, letarji, demans, stupor, koma ve beyin ölümüdür.",
+    "sayfa": 12,
+    "satir": [
+     "Tanımlar: konfüzyon, deliryum, letarji, demans, stupor, koma, beyin ölümü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vejetatif durum komadan hastanın uyandırılabilmesiyle ayrılır, ama iki tabloda da farkındalık yoktur.",
+    "sayfa": 12,
+    "satir": [
+     "Vejetatif ↔ koma: uyandırılabilmesiyle ayrılır"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Endokrin hipo ya da hiperfonksiyon, düşük kardiyak debiyle yaygın hipoperfüzyon, hipovolemi ve anemi de sistemik nedenlerdir.",
+    "sayfa": 13,
+    "satir": [
+     "Endokrin hipo/hiperfonksiyon, düşük kardiyak debi, hipovolemi, anemi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hiperkapni, hiperglisemi ve hipertansif ensefalopati de SSS'yi yaygın etkileyen sistemik nedenlere girer.",
+    "sayfa": 13,
+    "satir": [
+     "Hiperkapni, hiperglisemi, hipertansif ensefalopati"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Toksik madde maruziyeti ve ilaç etkileşimi de beyni yaygın etkileyerek bilinci bozar.",
+    "sayfa": 13,
+    "satir": [
+     "Toksik madde, ilaç etkileşimi, ilaç ya da alkol çekilmesi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üremik ensefalopati beyni yaygın etkilese de sistemik bir nedendir, SSS'ye ait nedenlerle karıştırılmamalıdır.",
+    "sayfa": 13,
+    "satir": [
+     "Üremik ensefalopati → sistemik neden, SSS değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "SSS'ye ait nedenlerden nöbetler, status epileptikus ya da postiktal dönem şeklinde bilinç bozukluğu yapar.",
+    "sayfa": 13,
+    "satir": [
+     "Nöbet: status epileptikus ya da postiktal dönem"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Demans da SSS'ye ait nedenler arasında sayılır.",
+    "sayfa": 13,
+    "satir": [
+     "Nöbet: status epileptikus ya da postiktal dönem"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlk aşamada primer amaç fokal yapısal SSS lezyonlarını global metabolik problemlerden ayırmaktır.",
+    "sayfa": 14,
+    "satir": [
+     "Primer amaç: fokal yapısal SSS lezyonu ↔ global metabolik sorun ayrımı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Muayene, stabilizasyon, laboratuvar, görüntüleme ve tedavi birbirini beklemez, hepsi eş zamanlı yürütülür.",
+    "sayfa": 14,
+    "satir": [
+     "O2, iki geniş damar yolu, EKG, kardiyak monitörizasyon; stick kan şekeri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Oksijen, iki geniş damar yolu, elektrokardiyografi ve kardiyak monitörizasyon eş zamanlı planlanır.",
+    "sayfa": 14,
+    "satir": [
+     "O2, iki geniş damar yolu, EKG, kardiyak monitörizasyon; stick kan şekeri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Stick kan şekerine hemen bakılır, çünkü hipoglisemi gerçek bir acildir, opioid aşırı dozu da sorgulanır.",
+    "sayfa": 14,
+    "satir": [
+     "O2, iki geniş damar yolu, EKG, kardiyak monitörizasyon; stick kan şekeri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konfüze hastada dilde ısırık postiktal dönemi, yani nöbeti düşündürür.",
+    "sayfa": 14,
+    "satir": [
+     "Dilde ısırık → postiktal dönem (nöbet); skalpte gizli travma ara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Skalp ayrıntılı muayene edilir, çünkü küçük gizli travmalar sıklıkla atlanır.",
+    "sayfa": 14,
+    "satir": [
+     "Dilde ısırık → postiktal dönem (nöbet); skalpte gizli travma ara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Koma nedeni alkol gibi görünse de altta subaraknoid ya da subdural kanama aranır.",
+    "sayfa": 14,
+    "satir": [
+     "Alkol kokusu olsa da altta SAK/subdural kanama ara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Lokalizan değeri olan bulgular motor yanıtlar, pupil çapı ve reaktivitesi, göz hareketleri ve solunum şeklidir, ateş bunlardan değildir.",
+    "sayfa": 14,
+    "satir": [
+     "Lokalizan bulgu: motor yanıt, pupil, göz hareketleri, solunum şekli; ateş değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vital bulgularda hiper ya da hipoventilasyon, hipotansiyon, kan gazında hipoksi ya da hiperkarbi, ateş ve hipotermi aranır.",
+    "sayfa": 14,
+    "satir": [
+     "Lokalizan bulgu: motor yanıt, pupil, göz hareketleri, solunum şekli; ateş değil"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Fizik muayenede bilinç düzeyi, pupiller, uyaranlara yanıt ve travma belirtisiyle birlikte koma skalası da belirlenir.",
+    "sayfa": 15,
+    "satir": [
+     "GKS = göz 4 + motor 6 + sözel 5 → en düşük 3, en yüksek 15"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: Glasgow Koma Skalası göz dört, motor altı, sözel beş puandan oluşur, en düşük üç, en yüksek on beştir.",
+    "sayfa": 15,
+    "satir": [
+     "GKS = göz 4 + motor 6 + sözel 5 → en düşük 3, en yüksek 15"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Göz açma spontansa dört, sözel uyaranla üç, ağrılı uyaranla iki, hiç açmıyorsa bir puandır.",
+    "sayfa": 15,
+    "satir": [
+     "Göz: 4 spontan, 3 sözle, 2 ağrıyla, 1 yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Motor yanıtta emre uyma altı, ağrıyı lokalize etme beş, fleksör yanıt dört puandır.",
+    "sayfa": 15,
+    "satir": [
+     "Motor: 6 emre uyar, 5 ağrıyı lokalize, 4 fleksör, 3 dekortike, 2 deserebre, 1 yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dekortike postür üç, deserebre postür iki, motor yanıtın olmaması bir puan alır.",
+    "sayfa": 15,
+    "satir": [
+     "Motor: 6 emre uyar, 5 ağrıyı lokalize, 4 fleksör, 3 dekortike, 2 deserebre, 1 yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sözel yanıtta oryante beş, dezoryante dört, uygunsuz cevap üç, homurtu iki, yanıt yoksa bir puandır.",
+    "sayfa": 15,
+    "satir": [
+     "Sözel: 5 oryante, 4 dezoryante, 3 uygunsuz, 2 homurtu, 1 yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dörtlü test ve hepatik koma skalası diğer koma skorlarıdır, motor postürler ise hemisferik, mezensefalik ve pontin hasarı ayırmaya yardım eder.",
+    "sayfa": 15,
+    "satir": [
+     "Motor: 6 emre uyar, 5 ağrıyı lokalize, 4 fleksör, 3 dekortike, 2 deserebre, 1 yok"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Metabolik ensefalopati ve diensefalik lezyonda pupil küçük ve reaktiftir.",
+    "sayfa": 16,
+    "satir": [
+     "Metabolik ve diensefalik → küçük, reaktif"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü kraniyal siniri tutan unkal lezyonda pupil dilate ve fikse, mezensefalik lezyonda orta büyüklükte ve fiksedir.",
+    "sayfa": 16,
+    "satir": [
+     "Unkal (KS III) → dilate, fikse | mezensefalik → orta, fikse | pons → iğne ucu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pretektal lezyonda ise pupil büyük, fikse ve hippusludur.",
+    "sayfa": 16,
+    "satir": [
+     "Unkal (KS III) → dilate, fikse | mezensefalik → orta, fikse | pons → iğne ucu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pons lezyonunda pupil iğne ucu kadardır.",
+    "sayfa": 16,
+    "satir": [
+     "Unkal (KS III) → dilate, fikse | mezensefalik → orta, fikse | pons → iğne ucu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İleri miyotik pupil opiat intoksikasyonunu, ışığa yanıtsız midriyatik pupil ise atropin, barbitürat ya da hipoksiyi düşündürür.",
+    "sayfa": 16,
+    "satir": [
+     "Opiat intoksikasyonu → ileri miyotik; atropin, barbitürat, hipoksi → midriyatik yanıtsız"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Okülosefalik refleks, baş otuz derece yükseltilmişken her iki yana çevrilerek ve göz hareketleri izlenerek bakılır.",
+    "sayfa": 16,
+    "satir": [
+     "Okülosefalik: baş 30° iken iki yana çevrilir, gözler izlenir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vestibülo-oküler refleks ise kalorik testte kulağa soğuk su verilerek değerlendirilir.",
+    "sayfa": 16,
+    "satir": [
+     "Vestibülo-oküler: kalorik test, soğuk su"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilinci kapalı hastada bu iki refleksin yanıtı beyin sapının sağlam ya da hasarlı olmasına göre değişir.",
+    "sayfa": 16,
+    "satir": [
+     "Yanıt beyin sapı sağlam ↔ hasarlı oluşuna göre değişir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden pupiller ve kornea refleksiyle birlikte göz hareketleri komada beyin sapı işlevinin başlıca göstergesidir.",
+    "sayfa": 16,
+    "satir": [
+     "Yanıt beyin sapı sağlam ↔ hasarlı oluşuna göre değişir"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kan şekeri mutlaka bakılır, özellikle diyabette ve kronik alkolizmde neden hipoglisemidir.",
+    "sayfa": 17,
+    "satir": [
+     "Kan şekeri: diyabet ve kronik alkolizmde neden hipoglisemi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Elektrolitlerde en sık sodyum bozulur ve hiponatremi sık nedendir, tümörlü hastada kalsiyum bozukluğu sıktır.",
+    "sayfa": 17,
+    "satir": [
+     "En sık elektrolit bozukluğu hiponatremi; tümörde kalsiyum"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kan gazında asidoz salisilat ve metanol zehirlenmesini, karboksihemoglobin karbonmonoksit ve duman zehirlenmesini gösterir.",
+    "sayfa": 17,
+    "satir": [
+     "Asidoz → salisilat, metanol; karboksihemoglobin → CO, duman"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tam kan sayımında trombositopeni kanama ve sepsisi düşündürür, bu yüzden kanama profili de istenir.",
+    "sayfa": 17,
+    "satir": [
+     "Asidoz → salisilat, metanol; karboksihemoglobin → CO, duman"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yanıtsız hastada önce hava yolu, solunum ve dolaşım sağlanır, sonra bilincin gerçekten kapalı olup olmadığı belirlenir.",
+    "sayfa": 17,
+    "satir": [
+     "Önce hava yolu, solunum, dolaşım; bilinç kapalı değilse psikojen, locked-in"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilinç kapalı değilse psikojen tablo, locked-in sendromu ve nöromüsküler paralizi düşünülür.",
+    "sayfa": 17,
+    "satir": [
+     "Önce hava yolu, solunum, dolaşım; bilinç kapalı değilse psikojen, locked-in"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilinç kapalıysa tetkikler alınırken damar içi glukoz, nalokson ve flumazenil verilir.",
+    "sayfa": 17,
+    "satir": [
+     "Bilinç kapalı: tetkikle birlikte IV glukoz, nalokson, flumazenil"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bilinci kapalı hastada kan gazları, glukoz, elektrolitler, kalsiyum, magnezyum, üre ve kreatinin hemen istenir.",
+    "sayfa": 18,
+    "satir": [
+     "Kan gazı, glukoz, elektrolit, Ca, Mg, üre, kreatinin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Amonyak, AST ve toksik tarama da aynı anda gönderilir.",
+    "sayfa": 18,
+    "satir": [
+     "Ayrıca amonyak, AST, toksik tarama"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Belirgin beyin sapı bulgusu varsa posterior fossada yapısal lezyon, transtentoryal herniasyon, toksik ve metabolik nedenler düşünülür.",
+    "sayfa": 18,
+    "satir": [
+     "Beyin sapı bulgusu var → posterior fossa lezyonu, herniasyon; BT/MR, glukoz, tiamin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu hastada tomografi ya da MR çekilirken glukoz ve tiamin verilir, metabolik ve toksik tarama yapılır.",
+    "sayfa": 18,
+    "satir": [
+     "Beyin sapı bulgusu var → posterior fossa lezyonu, herniasyon; BT/MR, glukoz, tiamin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beyin sapı bulgusu yoksa lateral şift yapan tek serebral lezyon, biserebral yapısal, talamik, metabolik, toksik ya da enfeksiyöz neden aranır.",
+    "sayfa": 18,
+    "satir": [
+     "Bulgu yok → lateral şift yapan serebral, biserebral, talamik, toksik, enfeksiyöz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu grupta acil tomografi, metabolik ve ilaç taraması ile beyin omurilik sıvısı incelemesi yapılır.",
+    "sayfa": 18,
+    "satir": [
+     "Bulgu yok → lateral şift yapan serebral, biserebral, talamik, toksik, enfeksiyöz"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sinir sistemi anatomik olarak basamaklanır, merkezi sinir sistemi, periferik sinir sistemi, kas-sinir bileşkesi ve kas.",
+    "sayfa": 19,
+    "satir": [
+     "Basamak: MSS (supra-, infratentoriyal, medulla spinalis) → PSS → kas-sinir bileşkesi → kas"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Merkezi sinir sistemi de supratentoriyal bölge, infratentoriyal bölge ve medulla spinalis olarak ayrılır.",
+    "sayfa": 19,
+    "satir": [
+     "Basamak: MSS (supra-, infratentoriyal, medulla spinalis) → PSS → kas-sinir bileşkesi → kas"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Muayene bulguları bu basamaklardan hangisinin tutulduğunu bulmaya yöneliktir, örneğin atrofi ikinci motor nöron ya da kas düzeyini düşündürür.",
+    "sayfa": 19,
+    "satir": [
+     "Basamak: MSS (supra-, infratentoriyal, medulla spinalis) → PSS → kas-sinir bileşkesi → kas"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Mental durumda önce uyanıklık düzeyi uyanık, uykuya meyilli, uykulu ve koma olarak değerlendirilir.",
+    "sayfa": 19,
+    "satir": [
+     "Uyanıklık: uyanık, uykuya meyilli, uykulu, koma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu düzeylerin bozukluk karşılıkları konfüzyon, somnolans ya da letarji, stupor ve komadır.",
+    "sayfa": 19,
+    "satir": [
+     "Bozukluk: konfüzyon, somnolans-letarji, stupor, koma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konuşmada akıcılık, anlama, tekrarlama, isimlendirme, okuma ve yazma ayrı ayrı sınanır.",
+    "sayfa": 19,
+    "satir": [
+     "Konuşma: akıcılık, anlama, tekrarlama, isimlendirme, okuma, yazma"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Muayene beş işlev başlığında yapılır, mental durum, kraniyal sinirler, motor sistem, duyu sistemi ve serebellar sistem.",
+    "sayfa": 20,
+    "satir": [
+     "Beş başlık: mental durum, kraniyal sinir, motor, duyu, serebellar sistem"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konuşmada motor disfazi Broca, sensoriyel afazi Wernicke afazisidir.",
+    "sayfa": 20,
+    "satir": [
+     "Motor disfazi = Broca, sensoriyel afazi = Wernicke"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bellek anlık, kısa dönem ve uzun dönem olarak sınanır, bozukluğunda amnezi ve deliryum görülür.",
+    "sayfa": 20,
+    "satir": [
+     "Beş başlık: mental durum, kraniyal sinir, motor, duyu, serebellar sistem"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Koku birinci, görme ikinci, göz küresi hareketleri üçüncü, dördüncü ve altıncı kraniyal sinirle sınanır.",
+    "sayfa": 20,
+    "satir": [
+     "KS I koku; KS II görme; KS III, IV, VI göz hareketi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yüz duyusu ve çiğneme kasları beşinci sinirle, mimik kaslar yedinci sinirle değerlendirilir.",
+    "sayfa": 20,
+    "satir": [
+     "KS V yüz duyusu + çiğneme | KS VII mimik kaslar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Duyma sekizinci, damak hareketleri dokuzuncu ve onuncu, baş rotasyonu ve omuz elevasyonu on birinci, dil on ikinci sinirdir.",
+    "sayfa": 20,
+    "satir": [
+     "KS VIII duyma; IX–X damak; XI baş rotasyonu, omuz elevasyonu; XII dil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Anosmi nedenleri arasında iki taraflı anosmi yapan kafa travması ve olfaktor oluk menenjiomu vardır.",
+    "sayfa": 20,
+    "satir": [
+     "Anosmi: iki taraflı → kafa travması; olfaktor oluk menenjiomu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Koku burun mukozasını tahriş etmeyen nane ve limon gibi kokularla sınanır.",
+    "sayfa": 20,
+    "satir": [
+     "Anosmi: iki taraflı → kafa travması; olfaktor oluk menenjiomu"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Amorozis fugax tek gözde ani ve geçici görme kaybıdır, genelde karotid arterden kopan emboliye bağlıdır, bu yüzden boyun oskültasyonu yapılır.",
+    "sayfa": 21,
+    "satir": [
+     "Amorozis fugax: tek gözde ani, geçici görme kaybı → karotid embolisi; boyun oskültasyonu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çok önemli: papil ödeminin en sık nedeni kafa içi basınç artışı sendromu, yani KİBAS'tır.",
+    "sayfa": 21,
+    "satir": [
+     "Papil ödemi: en sık neden KİBAS; kenar silik, optik çukur kayıp, venler kalın, pulsasyon yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Papil ödeminde papilla kenarı silikleşir, optik çukur kaybolur, retinal venler kalınlaşır ve pulsasyon kaybolur.",
+    "sayfa": 21,
+    "satir": [
+     "Papil ödemi: en sık neden KİBAS; kenar silik, optik çukur kayıp, venler kalın, pulsasyon yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: KİBAS'ın klasik ana bulguları baş ağrısı, bulantı kusma ve papil ödemdir.",
+    "sayfa": 21,
+    "satir": [
+     "KİBAS triadı: baş ağrısı + bulantı-kusma + papil ödem"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Abdusens siniri lateral rektusu uyarır, lezyonunda göz dışa bakamaz.",
+    "sayfa": 21,
+    "satir": [
+     "KS VI: göz dışa bakamaz | KS IV: aşağı-içe bakamaz, merdiven inemez, baş karşıya eğik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Troklear felçte göz aşağı ve içe bakamaz, hasta kitap okurken ve merdiven inerken yakınır, başını karşı tarafa eğer.",
+    "sayfa": 21,
+    "satir": [
+     "KS VI: göz dışa bakamaz | KS IV: aşağı-içe bakamaz, merdiven inemez, baş karşıya eğik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Okülomotor lezyonda göz aşağı, yukarı ve içe bakamaz, ptozis ve midriyazis olur, ışık refleksi alınamaz.",
+    "sayfa": 21,
+    "satir": [
+     "KS III: ptozis, midriyazis, ışık refleksi yok; göz aşağı, yukarı, içe bakamaz"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Optik sinir muayenesinde görme keskinliği Snellen ve Jaeger kartlarıyla ölçülür.",
+    "sayfa": 22,
+    "satir": [
+     "Görme keskinliği Snellen, Jaeger; görme alanı dört kadran; göz dibi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Görme alanı dört kadranda ayrı ayrı bakılır, ardından göz dibi muayenesi yapılır.",
+    "sayfa": 22,
+    "satir": [
+     "Görme keskinliği Snellen, Jaeger; görme alanı dört kadran; göz dibi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Göz dibinde papil ödemi aranır, en sık nedeni kafa içi basınç artışıdır.",
+    "sayfa": 22,
+    "satir": [
+     "Görme keskinliği Snellen, Jaeger; görme alanı dört kadran; göz dibi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Göz hareketlerinde hastadan başını sabit tutması istenir ve gözler bütün kadranlarda izlenir.",
+    "sayfa": 22,
+    "satir": [
+     "Göz hareketi: baş sabit, tüm kadranlar; kapak, pupilla, nistagmus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sırada göz kapağı ve pupilla da değerlendirilir, varsa nistagmus not edilir.",
+    "sayfa": 22,
+    "satir": [
+     "Göz hareketi: baş sabit, tüm kadranlar; kapak, pupilla, nistagmus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vestibülokoklear sinirde işitme Rinne, Weber ve Schwabach testleriyle sınanır.",
+    "sayfa": 22,
+    "satir": [
+     "KS VIII işitme: Rinne, Weber, Schwabach | vestibüler: duruş, yürüyüş, kalorik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vestibüler işlev ise duruş, yürüyüş, nistagmus, denge ve kalorik testlerle değerlendirilir.",
+    "sayfa": 22,
+    "satir": [
+     "KS VIII işitme: Rinne, Weber, Schwabach | vestibüler: duruş, yürüyüş, kalorik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vagus muayenesinde burundan konuşma da aranır, sinir ayrıca göğüs ve karın organlarına parasempatik lif verir.",
+    "sayfa": 22,
+    "satir": [
+     "Vagus: burundan konuşma; göğüs ve karına parasempatik lif"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kornea refleksinin getirici kolu beşinci, götürücü kolu yedinci sinirdir, çene refleksinde ise iki kol da beşinci sinirdir.",
+    "sayfa": 23,
+    "satir": [
+     "Kornea refleksi: getirici V, götürücü VII | Çene refleksi: iki kol da V"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Trigeminal patolojide yüzde hipoestezi, kornea refleksi kaybı, trigeminal motor bozukluk ve trigeminal nevralji görülür.",
+    "sayfa": 23,
+    "satir": [
+     "Kornea refleksi: getirici V, götürücü VII | Çene refleksi: iki kol da V"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fasiyal sinir mimik kasları uyarır, dilin ön üçte iki tat duyusunu taşır ve gözyaşı bezine parasempatik lif verir.",
+    "sayfa": 23,
+    "satir": [
+     "VII: mimik, dilin ön 2/3 tadı, gözyaşı bezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Santral fasiyal paralizide yalnız yüzün alt yarısı zayıftır, hasta gözünü kapatıp sıkabilir ve aynı tarafta her zaman hemiparezi vardır.",
+    "sayfa": 23,
+    "satir": [
+     "Santral fasiyal: yalnız alt yüz, alın korunur, hep aynı tarafta hemiparezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Periferik fasiyal paralizide yüz yarısının tamamı tutulur, kaş kaldırılamaz, göz kapatılamaz ve ıslık çalınamaz.",
+    "sayfa": 23,
+    "satir": [
+     "Periferik fasiyal: yüz yarısının tamamı; kaş kalkmaz, göz kapanmaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Glossofaringeal sinir dilin arka üçte bir duyusunu sağlar, aksesuar sinir sternokleidomastoid ve trapezi uyarır.",
+    "sayfa": 23,
+    "satir": [
+     "IX: dilin arka 1/3 duyusu, parotis | XI: SKM ve trapez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vagus farenks ve ses tellerinin motor siniridir, muayenede aaa dedirtme, yutma ve öğürme refleksine bakılır.",
+    "sayfa": 23,
+    "satir": [
+     "IX: dilin arka 1/3 duyusu, parotis | XI: SKM ve trapez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hipoglossusun tek taraflı lezyonunda dilde atrofi olur ve dil lezyon tarafına kayar.",
+    "sayfa": 23,
+    "satir": [
+     "XII tek taraflı lezyon: atrofi, dil lezyon tarafına kayar"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kas kuvveti sıfırdan beşe derecelenir, beş tam güç, dört uygulanan kuvvete bir miktar direnç demektir.",
+    "sayfa": 24,
+    "satir": [
+     "Kuvvet 5 tam | 4 biraz direnç | 3 yer çekimini yener, dirence yenik | 2 yer çekimini yenemez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üç, yer çekimine direnç gösterip uygulanan kuvveti yenememek, iki ise yer çekimine bile direnç gösterememektir.",
+    "sayfa": 24,
+    "satir": [
+     "Kuvvet 5 tam | 4 biraz direnç | 3 yer çekimini yener, dirence yenik | 2 yer çekimini yenemez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Birde gözle hareket yoktur ama dokunmayla kasılma hissedilir, sıfırda hiç hareket yoktur.",
+    "sayfa": 24,
+    "satir": [
+     "Kuvvet 1 dokunmayla kasılma hissedilir | 0 hiç hareket yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Birinci motor nöron tutulumunda tonus artar, refleksler canlıdır, patolojik refleks pozitiftir ve atrofi yoktur.",
+    "sayfa": 24,
+    "satir": [
+     "1. motor nöron: tonus ↑, refleks canlı, Babinski +, atrofi yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: ikinci motor nöron tutulumunda tonus ve refleksler azalır, atrofi gelişir, patolojik refleks görülmez.",
+    "sayfa": 24,
+    "satir": [
+     "2. motor nöron: tonus ↓, refleks ↓, atrofi, fasikülasyon, patolojik refleks yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası da çıkmışta soruldu: ikinci motor nöron hasarında beklenen bulgu fasikülasyondur.",
+    "sayfa": 24,
+    "satir": [
+     "2. motor nöron: tonus ↓, refleks ↓, atrofi, fasikülasyon, patolojik refleks yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nöromusküler kavşak zaafında tonus, refleks ve trofi değişmez, çizgili kas hastalığında ise atrofi vardır.",
+    "sayfa": 24,
+    "satir": [
+     "Nöromusküler kavşak: tonus, refleks, trofi değişmez | Çizgili kas: atrofi var"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Motor muayenede yürüyüş, kas kuvveti, tonus ve trofik kusur sırayla değerlendirilir.",
+    "sayfa": 25,
+    "satir": [
+     "Motor muayene: yürüyüş, kas kuvveti, tonus, trofik kusur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Motor bulgu terimleri parazi, pleji, monoparazi, hemiparazi, paraparazi ve kuadriparazidir, spastisite ve rijidite de bu gruptadır.",
+    "sayfa": 25,
+    "satir": [
+     "Terimler: parazi, pleji, mono-, hemi-, para-, kuadriparazi, spastisite, rijidite"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Refleksler derin tendon refleksleri, karın cildi ve kremaster gibi yüzeyel refleksler, patolojik refleksler ve ilkel refleksler olarak incelenir.",
+    "sayfa": 25,
+    "satir": [
+     "Refleks türleri: derin tendon, yüzeyel (karın cildi, kremaster), patolojik, ilkel"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dizestezi, ağrı oluşturmayan bir uyarıyla hoş olmayan ağrılı bir duyumun algılanmasıdır.",
+    "sayfa": 25,
+    "satir": [
+     "Dizestezi: ağrısız uyaranla hoş olmayan ağrılı duyum"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parestezide dış uyaran yoktur, dizestezide ise uyaran vardır ama ağrılı ve hoş olmayan biçimde algılanır.",
+    "sayfa": 25,
+    "satir": [
+     "Dizestezi: ağrısız uyaranla hoş olmayan ağrılı duyum"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hiperestezide uyarı normalden şiddetli hissedilir, hipoestezi duyu azlığı, anestezi ise duyu yokluğudur.",
+    "sayfa": 25,
+    "satir": [
+     "Hiperestezi şiddetli | hipoestezi azalmış | anestezi yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal duyular bozulduğunda agrafestezi ve astereognozi görülür.",
+    "sayfa": 25,
+    "satir": [
+     "Kortikal duyu bozukluğu: agrafestezi, astereognozi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Patolojik refleksler taban cildi refleksi, yani Babinski ve Hoffman refleksidir.",
+    "sayfa": 26,
+    "satir": [
+     "Patolojik refleks: Babinski, Hoffman"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Refleks derecesi sıfır yok, bir hipoaktif, iki normal, üç hiperaktif, dört aşırı artmış, beş klonustur.",
+    "sayfa": 26,
+    "satir": [
+     "Refleks derecesi: 0 yok, 1 hipoaktif, 2 normal, 3 hiperaktif, 4 aşırı, 5 klonus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parestezi dış uyaran olmadan karıncalanma ve uyuşmadır, allodini ise ağrı oluşturmayacak uyaranla ağrı hissedilmesidir.",
+    "sayfa": 26,
+    "satir": [
+     "Parestezi: uyaransız karıncalanma | Allodini: ağrısız uyaranla ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yüzeyel duyuda dokunma, ağrı ve sıcaklık, derin duyuda pozisyon, vibrasyon ve Romberg sınanır.",
+    "sayfa": 26,
+    "satir": [
+     "Kortikal duyu: stereognozi, iki nokta ayrımı, grafestezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal duyular stereognozi, iki nokta ayrımı, grafestezi ve taktil lokalizasyondur.",
+    "sayfa": 26,
+    "satir": [
+     "Kortikal duyu: stereognozi, iki nokta ayrımı, grafestezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Serebellar muayenede denge, tonus, parmak burun ve diz topuk testleri ile ardışık hareketler, yani diadokinezi değerlendirilir.",
+    "sayfa": 26,
+    "satir": [
+     "Serebellar: ataksi, disartri, hipotoni, dismetri, disdiadokinezi; spastisite değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Serebellar bulgular ataksi, disartri, hipotoni, dismetri ve disdiadokinezidir, spastisite ise motor sistem bulgusudur.",
+    "sayfa": 26,
+    "satir": [
+     "Serebellar: ataksi, disartri, hipotoni, dismetri, disdiadokinezi; spastisite değil"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Birinci sinir lezyonunda anosmi görülür, kafa travmasında kribriform plakadan geçen koku lifleri hasar görür.",
+    "sayfa": 27,
+    "satir": [
+     "KS I lezyonu → anosmi; travmada kribriform plakadan geçen lifler hasarlanır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ön kafa tabanı tümörleri de anosmi nedenidir ve koku iki tarafta ayrı ayrı sınanır.",
+    "sayfa": 27,
+    "satir": [
+     "KS I lezyonu → anosmi; travmada kribriform plakadan geçen lifler hasarlanır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kiazmada burun tarafındaki lifler çaprazlaşır, bu yüzden kiazma lezyonu bitemporal hemianopsi yapar.",
+    "sayfa": 27,
+    "satir": [
+     "Kiazma lezyonu → bitemporal hemianopsi (burun tarafı lifleri çaprazlaşır)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Görme keskinliği Snellen kartıyla, renkli görme Ishihara kartlarıyla değerlendirilir.",
+    "sayfa": 27,
+    "satir": [
+     "Görme keskinliği Snellen; renkli görme Ishihara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci sinir muayenesinde görme alanı ve oftalmoskopla optik disk, damarlar ve makula da incelenir.",
+    "sayfa": 27,
+    "satir": [
+     "Görme keskinliği Snellen; renkli görme Ishihara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Işık refleksinde uyarı optik sinirle gelir, pretektal çekirdekten geçer ve üçüncü sinirin parasempatik lifleriyle pupillayı küçültür.",
+    "sayfa": 27,
+    "satir": [
+     "Işık refleksi: optik sinirle gelir → pretektal → KS III parasempatik ile gider"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Işık tutulan gözün küçülmesi doğrudan, karşı gözün de küçülmesi konsensüel yanıttır.",
+    "sayfa": 27,
+    "satir": [
+     "Işık tutulan göz küçülür = doğrudan | karşı göz = konsensüel"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Koku muayenesinde burun mukozasını tahriş etmeyen kokular kullanılır.",
+    "sayfa": 28,
+    "satir": [
+     "Koku: tahriş etmeyen koku; ayrım, eşik, adlandırma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İki burun deliği ayrı ayrı sınanır, çünkü tek taraflı koku kaybı ancak böyle yakalanır.",
+    "sayfa": 28,
+    "satir": [
+     "Koku: tahriş etmeyen koku; ayrım, eşik, adlandırma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu muayenede koku ayrımı, koku eşiği ve kokuyu adlandırma ayrı ayrı değerlendirilir.",
+    "sayfa": 28,
+    "satir": [
+     "Koku: tahriş etmeyen koku; ayrım, eşik, adlandırma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Görme keskinliği ölçülürken iki göz ayrı ayrı değerlendirilir.",
+    "sayfa": 28,
+    "satir": [
+     "Görme keskinliği: iki göz ayrı ayrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kontrast duyarlılığı azalan kontrastlı satırlarla ölçülür, renkli görmeden ayrı bir basamaktır.",
+    "sayfa": 28,
+    "satir": [
+     "Kontrast duyarlılığı: azalan kontrastlı satırlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Görme muayenesi keskinlik, renkli görme, kontrast, görme alanı ve gözdibi basamaklarından oluşur.",
+    "sayfa": 28,
+    "satir": [
+     "Kontrast duyarlılığı: azalan kontrastlı satırlar"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yatay hareketlerde gözü dışa çevirmek abdüksiyon, buruna doğru içe çevirmek addüksiyondur.",
+    "sayfa": 29,
+    "satir": [
+     "Dışa = abdüksiyon | buruna doğru içe = addüksiyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Lateral rektus abdüksiyonu, medial rektus addüksiyonu yapar ve bu iki kas yatay bakışı sağlar.",
+    "sayfa": 29,
+    "satir": [
+     "Dışa = abdüksiyon | buruna doğru içe = addüksiyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gözü yukarı kaldırmak elevasyon, aşağı indirmek depresyon adını alır.",
+    "sayfa": 29,
+    "satir": [
+     "Yukarı = elevasyon | aşağı = depresyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üst rektus elevasyonu, alt rektus depresyonu yapar, alt oblik ise gözü ekstorsiyona getirir.",
+    "sayfa": 29,
+    "satir": [
+     "Üst rektus elevasyon | alt rektus depresyon | alt oblik ekstorsiyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pupilla muayenesinde ışık refleksinin yanında akomodasyon, yani uyum refleksi de bakılır.",
+    "sayfa": 29,
+    "satir": [
+     "Pupilla: ışık refleksi + akomodasyon (uyum) refleksi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uyum refleksinin kaybı tam üçüncü sinir felcinin bileşenlerinden biridir.",
+    "sayfa": 29,
+    "satir": [
+     "Pupilla: ışık refleksi + akomodasyon (uyum) refleksi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Lateral rektus gözü dışa, medial rektus içe çevirir, üst oblik intorsiyon, alt oblik ekstorsiyon yaptırır.",
+    "sayfa": 30,
+    "satir": [
+     "Lateral rektus abdüksiyon | medial rektus addüksiyon | üst oblik intorsiyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü sinir yalnız üst obliği, altıncı sinir yalnız lateral rektusu besler, kalan dört kas ve kapağı kaldıran kas üçüncü sinirdedir.",
+    "sayfa": 30,
+    "satir": [
+     "KS IV yalnız üst oblik, KS VI yalnız lateral rektus; kalan kaslar + levator → KS III"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü sinir medial, üst ve alt rektusu, alt obliği ve kapağı kaldıran kası besler.",
+    "sayfa": 30,
+    "satir": [
+     "KS IV yalnız üst oblik, KS VI yalnız lateral rektus; kalan kaslar + levator → KS III"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü sinir ayrıca iris sfinkterini ve silier kası çalıştırır, parasempatik bölümü Edinger-Westphal çekirdeğidir.",
+    "sayfa": 30,
+    "satir": [
+     "KS III ayrıca iris sfinkteri, silier kas; parasempatik = Edinger-Westphal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu parasempatik lifler iris sfinkteriyle pupillayı daraltır, silier kası da çalıştırır.",
+    "sayfa": 30,
+    "satir": [
+     "KS III ayrıca iris sfinkteri, silier kas; parasempatik = Edinger-Westphal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: üçüncü, dördüncü ve altıncı sinirlerin birlikte hasarlandığı hastada lezyon sinüs kavernozustadır.",
+    "sayfa": 30,
+    "satir": [
+     "III + IV + VI birlikte (± V1: alın, kornea duyusu) → sinüs kavernozus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ptoz ve dış, yukarı, aşağı bakış kısıtlılığına alın ve kornea duyusunda azalma eklenirse yine sinüs kavernozus düşünülür.",
+    "sayfa": 30,
+    "satir": [
+     "III + IV + VI birlikte (± V1: alın, kornea duyusu) → sinüs kavernozus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Göz muayenesinin amacı göz hareketlerini, göz kapağını ve pupillayı değerlendirmek, varsa nistagmusu saptamaktır.",
+    "sayfa": 30,
+    "satir": [
+     "KS III ayrıca iris sfinkteri, silier kas; parasempatik = Edinger-Westphal"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tam üçüncü sinir felcinde göz aşağı ve dışa kayar, çünkü sağlam kalan üst oblik ve lateral rektus gözü bu yöne çeker.",
+    "sayfa": 31,
+    "satir": [
+     "Tam KS III felci: göz aşağı-dışa, ptoz, midriyazis, uyum refleksi yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Buna kapak düşüklüğü, pupilla genişlemesi ve uyum refleksi kaybı eşlik eder.",
+    "sayfa": 31,
+    "satir": [
+     "Tam KS III felci: göz aşağı-dışa, ptoz, midriyazis, uyum refleksi yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü sinir felcinde göz yukarı ve içe kayar, dikey çift görme merdiven inerken belirginleşir.",
+    "sayfa": 31,
+    "satir": [
+     "KS IV felci: göz yukarı-içe; merdiven inerken dikey çift görme; Bielschowsky testi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bielschowsky baş eğme testinde baş etkilenen tarafa eğilince çift görme artar ve dördüncü sinir felci ortaya çıkar.",
+    "sayfa": 31,
+    "satir": [
+     "KS IV felci: göz yukarı-içe; merdiven inerken dikey çift görme; Bielschowsky testi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: travma sonrası gözün laterale bakışı bozuksa lateral rektusu besleyen abdusens siniri tutulmuştur.",
+    "sayfa": 31,
+    "satir": [
+     "KS VI felci: lateral rektus çalışmaz → laterale bakış bozuk, göz içe kayık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Altıncı sinir felcinde göz dışa çevrilemez ve içe kayık kalır.",
+    "sayfa": 31,
+    "satir": [
+     "KS VI felci: lateral rektus çalışmaz → laterale bakış bozuk, göz içe kayık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Medial longitudinal fasikül lezyonunda, yani internükleer oftalmoplejide lezyon tarafındaki göz içe bakamaz.",
+    "sayfa": 31,
+    "satir": [
+     "INO (MLF lezyonu): lezyon tarafı göz içe bakamaz, öteki göz dışa bakarken nistagmus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı tabloda öteki göz dışa bakarken nistagmus yapar, çünkü altıncı sinir çekirdeği emri bu fasikülle karşı üçüncü çekirdeğe iletir.",
+    "sayfa": 31,
+    "satir": [
+     "INO (MLF lezyonu): lezyon tarafı göz içe bakamaz, öteki göz dışa bakarken nistagmus"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Beşinci sinir yüz duyusunu taşır ve maseter ile temporalis kaslarını çalıştırır.",
+    "sayfa": 32,
+    "satir": [
+     "KS V: yüz duyusu + maseter, temporalis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kornea refleksinde afferent dal beşinci sinirin göz dalı, efferent dal yedinci sinirdir ve yanıt göz kırpmadır.",
+    "sayfa": 32,
+    "satir": [
+     "Kornea refleksi: afferent V1, efferent VII; duyu sağlam + refleks yok → VII"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kornea refleksi alınmıyor ama yüz duyusu sağlamsa sorun gözü kapatan kasları çalıştıran yedinci sinirdedir.",
+    "sayfa": 32,
+    "satir": [
+     "Kornea refleksi: afferent V1, efferent VII; duyu sağlam + refleks yok → VII"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yedinci sinir mimik kaslarını çalıştırır, gözü kapatır ve dilin ön üçte ikisinin tat duyusunu taşır.",
+    "sayfa": 32,
+    "satir": [
+     "KS VII: mimik, göz kapama, dilin ön 2/3 tadı, stapedius"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Periferik fasyal paralizide alın dahil yarım yüzün tamamı felçtir, göz kapanmaz ve kaş kalkmaz.",
+    "sayfa": 32,
+    "satir": [
+     "Periferik fasyal: alın dahil yarım yüz | Santral: alın korunur (iki taraflı innervasyon)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Santral fasyal paralizide alın kasları iki taraflı innervasyon sayesinde korunur ve yalnız yüzün alt yarısı tutulur.",
+    "sayfa": 32,
+    "satir": [
+     "Periferik fasyal: alın dahil yarım yüz | Santral: alın korunur (iki taraflı innervasyon)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Normalde Weber testinde ses orta hatta duyulur ve Rinne pozitiftir.",
+    "sayfa": 32,
+    "satir": [
+     "Normal: Weber orta hat, Rinne + | İletim: Weber hasta kulağa, Rinne − | Sensörinöral: Weber sağlama"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İletim tipi kayıpta Weber hasta kulağa kayar ve Rinne negatiftir, sensörinöral kayıpta Weber sağlam kulağa kayar.",
+    "sayfa": 32,
+    "satir": [
+     "Normal: Weber orta hat, Rinne + | İletim: Weber hasta kulağa, Rinne − | Sensörinöral: Weber sağlama"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yedinci sinir parotis dışındaki tükürük bezlerine parasempatik lif verir ve stapedius kasını çalıştırır.",
+    "sayfa": 33,
+    "satir": [
+     "KS VII: parotis dışı tükürük bezleri parasempatik + stapedius motor"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bezler arasında parotis yer almaz, parotise giden lif dokuzuncu sinirdedir.",
+    "sayfa": 33,
+    "satir": [
+     "KS VII: parotis dışı tükürük bezleri parasempatik + stapedius motor"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sekizinci sinir işitme ve dengeden sorumludur, muayenesinde nistagmus da aranır.",
+    "sayfa": 33,
+    "satir": [
+     "KS VIII muayenesinde nistagmus da değerlendirilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İşitme kaybının tipi Weber ve Rinne testleriyle, denge sorunu ise nistagmusla birlikte değerlendirilir.",
+    "sayfa": 33,
+    "satir": [
+     "KS VIII muayenesinde nistagmus da değerlendirilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dokuzuncu sinir stilofaringeus kasını ve parotis bezini çalıştırır.",
+    "sayfa": 33,
+    "satir": [
+     "KS IX: stilofaringeus + parotis bezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dokuzuncu sinir dilin arka üçte birinden, yedinci sinir ön üçte ikisinden tat taşır, tat kaybının yeri bu yüzden siniri gösterir.",
+    "sayfa": 33,
+    "satir": [
+     "KS IX: stilofaringeus + parotis bezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dil kaslarından palatoglossus onuncu sinirle çalışır, farenks ve larenksin duyusu da onuncu sinirle taşınır.",
+    "sayfa": 33,
+    "satir": [
+     "Palatoglossus → KS X; geri kalan tüm dil kasları → KS XII"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "On ikinci sinir palatoglossus dışındaki bütün dil kaslarını çalıştırır.",
+    "sayfa": 33,
+    "satir": [
+     "Palatoglossus → KS X; geri kalan tüm dil kasları → KS XII"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Öğürme refleksinde afferent dal dokuzuncu, efferent dal onuncu sinirdir.",
+    "sayfa": 34,
+    "satir": [
+     "Öğürme refleksi: afferent IX, efferent X; IX dilin arka 1/3 tat ve duyusu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dokuzuncu sinir ayrıca dilin arka üçte birinin tat ve dokunma duyusunu taşır.",
+    "sayfa": 34,
+    "satir": [
+     "Öğürme refleksi: afferent IX, efferent X; IX dilin arka 1/3 tat ve duyusu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "On birinci sinir trapez ve sternokleidomastoidi çalıştırır, on ikinci sinir dil kaslarını çalıştırır.",
+    "sayfa": 34,
+    "satir": [
+     "XI: trapez + SKM → omuz kaldırma, baş çevirme | XII: dil kasları"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Onuncu sinir farenks ve larenks kaslarını çalıştırır, organların parasempatik innervasyonunu sağlar.",
+    "sayfa": 34,
+    "satir": [
+     "XI: trapez + SKM → omuz kaldırma, baş çevirme | XII: dil kasları"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: tek taraflı supranükleer lezyonda yedinci sinirin alt yüz işlevi ve on ikinci sinirin dil işlevi bozulur.",
+    "sayfa": 34,
+    "satir": [
+     "Tek taraflı supranükleer lezyon → VII (alt yüz) + XII (dil) bozulur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden supranükleer lezyonda abdusens ve aksesuar sinirin motor işlevi korunur.",
+    "sayfa": 34,
+    "satir": [
+     "Tek taraflı supranükleer lezyon → VII (alt yüz) + XII (dil) bozulur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dil dışarı çıkarılınca felçli tarafa sapar.",
+    "sayfa": 34,
+    "satir": [
+     "Dil felçli tarafa sapar: atrofi var → sinirin kendisi | atrofi yok → karşı kortikobulber yol"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çok önemli: dil sağa sapıyor ve atrofi yoksa lezyon sol hipoglossal sinirin supranükleer, yani kortikobulber yolundadır.",
+    "sayfa": 34,
+    "satir": [
+     "Dil felçli tarafa sapar: atrofi var → sinirin kendisi | atrofi yok → karşı kortikobulber yol"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Atrofiyle birlikte sapma ise lezyonun sinirin kendisinde olduğunu gösterir.",
+    "sayfa": 34,
+    "satir": [
+     "Dil felçli tarafa sapar: atrofi var → sinirin kendisi | atrofi yok → karşı kortikobulber yol"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Baş ağrısı hekimlikteki en sık yakınmadır ve büyük çoğunluğu iyi seyirlidir.",
+    "sayfa": 35,
+    "satir": [
+     "Baş ağrısı hekimlikte en sık yakınma; çoğu iyi seyirli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ömür boyu en az bir kez baş ağrısı yaşama oranı erkekte yüzde doksan üç, kadında yüzde doksan dokuzdur.",
+    "sayfa": 35,
+    "satir": [
+     "Baş ağrısı hekimlikte en sık yakınma; çoğu iyi seyirli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: primer baş ağrıları migren, gerilim tipi, trigeminal otonomik baş ağrısı ve diğer primer sendromlardır.",
+    "sayfa": 35,
+    "satir": [
+     "Primer (IHS 1–4): migren, gerilim tipi, trigeminal otonomik, diğer primer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani trigeminal otonomik baş ağrısı primerdir, sekonder gruba koyma.",
+    "sayfa": 35,
+    "satir": [
+     "Primer (IHS 1–4): migren, gerilim tipi, trigeminal otonomik, diğer primer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sekonder baş ağrıları travma, damarsal nedenler, enfeksiyon, madde, homeostaz bozukluğu, kraniyal yapılar ve psikiyatrik nedenlerdir.",
+    "sayfa": 35,
+    "satir": [
+     "Sekonder (5–12): travma, damarsal, enfeksiyon, madde, homeostaz, kraniyal yapı, psikiyatrik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Primer baş ağrısı bizzat hastalıktır, yaşamı tehdit etmez ve çoğunlukla ileri tetkik istemez.",
+    "sayfa": 35,
+    "satir": [
+     "Primer = hastalığın kendisi, tetkik çoğunlukla gerekmez | Sekonder = semptom, yaşamı tehdit edebilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sekonder baş ağrısı ise altta yatan hastalığın belirtisidir, yaşamı tehdit edebilir ve ivedi inceleme ister.",
+    "sayfa": 35,
+    "satir": [
+     "Primer = hastalığın kendisi, tetkik çoğunlukla gerekmez | Sekonder = semptom, yaşamı tehdit edebilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ayrımı anamnez yapar, primer ağrıda tıbbi ve nörolojik muayene çoğunlukla normaldir.",
+    "sayfa": 35,
+    "satir": [
+     "Anamnez tanının temeli; primer ağrıda muayene çoğunlukla normal"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yeni başlayan ani ve çok şiddetli ağrı, on yaşından önce ya da elli yaşından sonra başlama sekonder nedeni düşündürür.",
+    "sayfa": 36,
+    "satir": [
+     "Yeni, ani, çok şiddetli ağrı; <10 ya da >50 yaşta başlama; çocukta oksipital"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çocukta oksipital yerleşimli ağrı da aynı listededir.",
+    "sayfa": 36,
+    "satir": [
+     "Yeni, ani, çok şiddetli ağrı; <10 ya da >50 yaşta başlama; çocukta oksipital"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: erkek cinsiyet sekonder baş ağrısı düşündüren öykü özelliğidir.",
+    "sayfa": 36,
+    "satir": [
+     "Erkek cinsiyet, son 6 ayda başlayan dirençli ağrı, gebelik/lohusalık, dirençli kusma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Son altı ayda başlayıp tedaviye direnen ağrı, gebelikte ya da doğum sonrası başlama ve dirençli kusma da uyarıdır.",
+    "sayfa": 36,
+    "satir": [
+     "Erkek cinsiyet, son 6 ayda başlayan dirençli ağrı, gebelik/lohusalık, dirençli kusma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Onkoloji hastasında baş ağrısı varsa metastaz mutlaka düşünülür, eforla, ıkınma ya da öksürükle başlayan ağrı da şüphelidir.",
+    "sayfa": 36,
+    "satir": [
+     "Malignite, sistemik hastalık; eforla, ıkınma ya da öksürükle başlama"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hoca bunu özellikle vurguladı: hayatımın en şiddetli baş ağrısı diyen hastada önce subaraknoid kanama, yani SAK düşünülür.",
+    "sayfa": 36,
+    "satir": [
+     "\"Hayatımın en şiddetli baş ağrısı\" → önce SAK"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Muayenede bilinç bozukluğu, nöbet, fokal bulgu, papilödem, ateşle ense sertliği, anizokori ve Horner sendromu sekonder nedeni gösterir.",
+    "sayfa": 36,
+    "satir": [
+     "Muayene: bilinç bozukluğu, nöbet, fokal bulgu, papilödem, ense sertliği, anizokori, Horner"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kilo kaybı ile üçüncü, beşinci ve yedinci kraniyal sinir tutulumu da sekonder nedeni düşündüren muayene bulgularıdır.",
+    "sayfa": 36,
+    "satir": [
+     "Muayene: bilinç bozukluğu, nöbet, fokal bulgu, papilödem, ense sertliği, anizokori, Horner"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aura, fotofobi ve fonofobi bu listede yoktur, bunlar migrenin özellikleridir.",
+    "sayfa": 36,
+    "satir": [
+     "Aura, fotofobi, fonofobi uyarı DEĞİL → migren özelliği"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Öykü primer ile sekonder ayrımını sağlar ve hastayı gereksiz tetkikten korur.",
+    "sayfa": 37,
+    "satir": [
+     "Sor: tip, başlangıç, sıklık, yer, şiddet, aura/prodrom, bulantı, foto-fonofobi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Öyküde ağrının tipi, başlangıcı, sıklığı, yeri, şiddeti, aura ve prodrom, bulantı, kusma, fotofobi ve fonofobi mutlaka sorulur.",
+    "sayfa": 37,
+    "satir": [
+     "Sor: tip, başlangıç, sıklık, yer, şiddet, aura/prodrom, bulantı, foto-fonofobi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tetikleyiciler, uyku, duygusal etkenler, aile öyküsü ve daha önce kullanılan tedaviler de sorgulanır.",
+    "sayfa": 37,
+    "satir": [
+     "Ayrıca tetikleyici, uyku, duygusal etken, aile öyküsü, önceki tedaviler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bilgisayarlı beyin tomografisi kanama, hidrosefali ve tümörü gösterir.",
+    "sayfa": 37,
+    "satir": [
+     "BT: kanama, hidrosefali, tümör; inme, KİBAS, LP öncesi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tomografi inme şüphesinde, kafa içi basınç artışında ve lomber ponksiyon öncesinde istenir.",
+    "sayfa": 37,
+    "satir": [
+     "BT: kanama, hidrosefali, tümör; inme, KİBAS, LP öncesi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Manyetik rezonans arka çukur tümörünü, inmeyi ve demiyelinizan plağı gösterir.",
+    "sayfa": 37,
+    "satir": [
+     "MR: arka çukur tümörü, inme, demiyelinizan plak"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Lomber ponksiyon menenjit, subaraknoid kanama ve HANDLE sendromunda kullanılır.",
+    "sayfa": 37,
+    "satir": [
+     "LP: menenjit, SAK, HANDLE | Waters grafisi, sedimantasyon, ağrı günlüğü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Waters ve direkt grafiler, kan testleri, sedimantasyon ve baş ağrısı günlüğü diğer yardımcılardır.",
+    "sayfa": 37,
+    "satir": [
+     "LP: menenjit, SAK, HANDLE | Waters grafisi, sedimantasyon, ağrı günlüğü"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Migren doktora en sık başvurulan baş ağrısıdır, kadınların yüzde yirmisinde, erkeklerin yüzde sekizinde görülür.",
+    "sayfa": 38,
+    "satir": [
+     "Kadın %20, erkek %8; doktora en sık başvurulan baş ağrısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Elli yaş üstünde migren sıklığı yüzde ikiye düşer.",
+    "sayfa": 38,
+    "satir": [
+     "Kadın %20, erkek %8; doktora en sık başvurulan baş ağrısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ataklar dört ile yetmiş iki saat sürer, ağrı tek taraflı, zonklayıcı, orta ya da şiddetlidir ve fiziksel aktiviteyle artar.",
+    "sayfa": 38,
+    "satir": [
+     "Atak 4–72 sa: tek taraflı, zonklayıcı, aktiviteyle artar + bulantı, kusma, foto/fonofobi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: tek taraflı zonklayıcı ağrıya bulantı, kusma, fotofobi ve fonofobi eşlik ediyorsa aurasız migren düşünülür.",
+    "sayfa": 38,
+    "satir": [
+     "Atak 4–72 sa: tek taraflı, zonklayıcı, aktiviteyle artar + bulantı, kusma, foto/fonofobi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Migren tanısı tamamen öyküye dayanır, kriterlere uyan beş atak gerekir, tetkikler ve muayene normaldir.",
+    "sayfa": 38,
+    "satir": [
+     "Tanı öyküye dayanır: kriterlere uyan 5 atak; tetkik ve muayene normal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Migrenin dönemleri sırasıyla prodrom, aura, ağrı ve postdromdur.",
+    "sayfa": 38,
+    "satir": [
+     "Dönemler: prodrom → aura → ağrı → postdrom"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aura migrenlilerin yüzde on ile on beşinde görülür ve beş ile altmış dakika sürer.",
+    "sayfa": 38,
+    "satir": [
+     "Aura %10–15, 5–60 dk: hemianopsi, kırık çizgi, uyuşma, konuşma bozukluğu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemianopsi, ışık ve kırık çizgi görme, uyuşma ya da konuşma bozukluğu şeklindedir, aura öyküsünde ilk akla gelen migrendir.",
+    "sayfa": 38,
+    "satir": [
+     "Aura %10–15, 5–60 dk: hemianopsi, kırık çizgi, uyuşma, konuşma bozukluğu"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Migren poligenik bir kanalopatidir, familyal hemiplejik migren otozomal dominant geçer.",
+    "sayfa": 39,
+    "satir": [
+     "Poligenik kanalopati; familyal hemiplejik migren OD"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal yayılan depresyonun klinik karşılığı auradır, trigeminovasküler sistem uyarılınca CGRP, madde P ve VIP ile vazodilatasyon ve ağrı oluşur.",
+    "sayfa": 39,
+    "satir": [
+     "Kortikal yayılan depresyon = aura → trigeminovasküler sistem: CGRP, madde P, VIP"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal yayılan depresyon dakikada iki ile altı milimetre hızla yayılan bir dalgadır.",
+    "sayfa": 39,
+    "satir": [
+     "Kortikal yayılan depresyon = aura → trigeminovasküler sistem: CGRP, madde P, VIP"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Atakta nonspesifik olarak aspirin, parasetamolle kafein, naproksen, diklofenak ve ibuprofen kullanılır.",
+    "sayfa": 39,
+    "satir": [
+     "Atak nonspesifik: aspirin, parasetamol+kafein, naproksen, diklofenak, ibuprofen"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Spesifik atak ilaçları ergo türevleri serotonin bir B ve bir D reseptör agonisti triptanlardır, ergo uzun kullanımda damar daraltıcı risk taşır.",
+    "sayfa": 39,
+    "satir": [
+     "Atak spesifik: ergo türevleri, triptanlar (5-HT1B/1D agonisti)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiplejik, uzamış auralı ve baziler migrende vazokonstriktör ilaç verilmez, sigara, oral kontraseptif ve obezite inme riskini artırır.",
+    "sayfa": 39,
+    "satir": [
+     "Hemiplejik, uzamış auralı, baziler migrende vazokonstriktör yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ayda üçten fazla, komplike, uzamış ya da dayanılmaz atakta profilaksi yapılır.",
+    "sayfa": 39,
+    "satir": [
+     "Profilaksi (>3 atak/ay, komplike, uzamış): propranolol, topiramat, valproat, amitriptilin, venlafaksin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilakside beta bloker propranolol, antiepileptik topiramat ve valproat, trisiklik amitriptilin ve venlafaksin kullanılır.",
+    "sayfa": 39,
+    "satir": [
+     "Profilaksi (>3 atak/ay, komplike, uzamış): propranolol, topiramat, valproat, amitriptilin, venlafaksin"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gerilim tipi baş ağrısı en sık primer baş ağrısıdır.",
+    "sayfa": 40,
+    "satir": [
+     "En sık primer baş ağrısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ağrı iki taraflı, künt ve sıkıştırıcıdır, hafif ya da orta şiddettedir, günlük aktiviteyi engellemez ve bulantı ile kusma olmaz.",
+    "sayfa": 40,
+    "satir": [
+     "İki taraflı, künt sıkıştırıcı, hafif–orta; aktiviteyi engellemez, bulantı-kusma yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İki taraflı ve sıkıştırıcı oluşu, tek taraflı ve zonklayıcı migren ağrısından ayırır.",
+    "sayfa": 40,
+    "satir": [
+     "İki taraflı, künt sıkıştırıcı, hafif–orta; aktiviteyi engellemez, bulantı-kusma yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Atakta basit analjezikler ve nonsteroid antiinflamatuar ilaçlar verilir, haftada iki günden sık ya da dört saatten uzun ağrıda profilaksi yapılır.",
+    "sayfa": 40,
+    "satir": [
+     "Atak: basit analjezik, NSAİİ; profilaksi: haftada >2 gün, >4 sa, ilaç aşırı kullanımı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Basit analjeziklerin yanında kombinasyon ilaçlar da kullanılabilir.",
+    "sayfa": 40,
+    "satir": [
+     "Atak: basit analjezik, NSAİİ; profilaksi: haftada >2 gün, >4 sa, ilaç aşırı kullanımı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç aşırı kullanımı olan hastada da profilaksiye geçilir.",
+    "sayfa": 40,
+    "satir": [
+     "Atak: basit analjezik, NSAİİ; profilaksi: haftada >2 gün, >4 sa, ilaç aşırı kullanımı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilakside birinci seçenek amitriptilindir, ikinci seçenekler mirtazapin ve venlafaksindir.",
+    "sayfa": 40,
+    "satir": [
+     "Profilakside 1. seçenek amitriptilin, sonra mirtazapin, venlafaksin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilaksiye gevşeme, egzersiz ve stresle başa çıkma yöntemleri de eklenir.",
+    "sayfa": 40,
+    "satir": [
+     "İlaç dışı: gevşeme, egzersiz, stresle başa çıkma"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Trigeminal otonomik grupta küme baş ağrısı, paroksismal hemikrania, SUNCT, hemikrania kontinua ve olası trigeminal otonomik sefaljiler vardır.",
+    "sayfa": 41,
+    "satir": [
+     "Küme: erkek, gece uyandıran, 15–180 dk, aynı tarafta göz kızarma, yaşarma, ptoz, burun akıntısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Küme baş ağrısı erkekte sıktır, geceleri uykudan uyandırır ve on beş ile yüz seksen dakika süren en şiddetli ağrıdır.",
+    "sayfa": 41,
+    "satir": [
+     "Küme: erkek, gece uyandıran, 15–180 dk, aynı tarafta göz kızarma, yaşarma, ptoz, burun akıntısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı tarafta gözde kızarma, yaşarma, ptoz ve burun akıntısı olur.",
+    "sayfa": 41,
+    "satir": [
+     "Küme: erkek, gece uyandıran, 15–180 dk, aynı tarafta göz kızarma, yaşarma, ptoz, burun akıntısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Küme atakları günde bir ile sekiz kez gelir ve olguların yüzde seksen beşi epizodiktir.",
+    "sayfa": 41,
+    "satir": [
+     "Küme: erkek, gece uyandıran, 15–180 dk, aynı tarafta göz kızarma, yaşarma, ptoz, burun akıntısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Küme atağında on beş ile yirmi dakika, dakikada beş ile sekiz litre oksijen verilir, ergo ve triptan diğer seçeneklerdir.",
+    "sayfa": 41,
+    "satir": [
+     "Küme atağı: oksijen 5–8 L/dk, 15–20 dk; ergo, triptan"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Paroksismal hemikrania kadında sıktır, iki ile otuz dakika sürer ve indometazinle tam kontrol edilir, hemikrania kontinua da indometazine yanıtlıdır.",
+    "sayfa": 41,
+    "satir": [
+     "Paroksismal hemikrania: kadın, 2–30 dk → indometazin; hemikrania kontinua da"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "SUNCT saniyeler süren tek taraflı ağrıdır ve lamotrijin, topiramat, valproat gibi antiepileptiklere yanıt verir.",
+    "sayfa": 41,
+    "satir": [
+     "SUNCT: 5–240 sn → lamotrijin, topiramat, valproat"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Analjeziği on günden fazla kullanmak ilaç aşırı kullanım baş ağrısı yapar, tedavi ilacı tamamen kesip köprü tedavisi vermektir.",
+    "sayfa": 41,
+    "satir": [
+     "İlaç aşırı kullanımı: analjezik >10 gün → kronik ağrı; tedavi ilacı kesmek"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç aşırı kullanım baş ağrısı dünyada en sık üçüncü baş ağrısıdır.",
+    "sayfa": 41,
+    "satir": [
+     "İlaç aşırı kullanımı: analjezik >10 gün → kronik ağrı; tedavi ilacı kesmek"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Motor lifler omurilik ön boynuzundaki alfa motor nörondan çıkar, duysal liflerin hücre gövdesi ise arka kök ganglionundadır.",
+    "sayfa": 42,
+    "satir": [
+     "Motor lif: ön boynuz alfa motor nöron → ön kök → kas | duysal gövde: arka kök ganglionu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ön ve arka kök birleşip otuz bir çift spinal siniri yapar, bunların üçü sakraldir.",
+    "sayfa": 42,
+    "satir": [
+     "31 çift spinal sinir: 8 servikal, 12 torasik, 5 lumbal, 3 sakral, 1 koksigeal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Duysal nöronlar bipolardır, periferik uzantıları duyu aferenti olur, santral uzantıları arka kökle omuriliğe girer.",
+    "sayfa": 42,
+    "satir": [
+     "Motor lif: ön boynuz alfa motor nöron → ön kök → kas | duysal gövde: arka kök ganglionu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tip A lifleri en kalın ve miyelinlidir, vibrasyon ve propriosepsiyon taşır.",
+    "sayfa": 42,
+    "satir": [
+     "Tip A: 2–20 µm, kalın miyelinli; vibrasyon, propriosepsiyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bir motor nöronun ulaştığı kaslar miyotom, bir duysal kökün sorumlu olduğu deri alanı dermatomdur.",
+    "sayfa": 42,
+    "satir": [
+     "Motor lif: ön boynuz alfa motor nöron → ön kök → kas | duysal gövde: arka kök ganglionu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tip A liflerinin ileti hızı saniyede on ile yetmiş metredir, Tip C liflerinde ise saniyede iki metrenin altındadır.",
+    "sayfa": 42,
+    "satir": [
+     "Tip A: 2–20 µm, kalın miyelinli; vibrasyon, propriosepsiyon",
+     "Tip C: <1 µm, miyelinsiz, en yavaş; ağrı ve ısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tip B lifleri ince miyelinli preganglionik otonom liflerdir.",
+    "sayfa": 42,
+    "satir": [
+     "Tip B: ~3 µm, ince miyelinli, preganglionik otonom"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tip B lifleri bir ölçüde ağrı ve ısı da taşır.",
+    "sayfa": 42,
+    "satir": [
+     "Tip B: ~3 µm, ince miyelinli, preganglionik otonom"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: miyelinsiz lif Tip C'dir, en ince ve en yavaş liftir, ağrı ve ısı taşır.",
+    "sayfa": 42,
+    "satir": [
+     "Tip C: <1 µm, miyelinsiz, en yavaş; ağrı ve ısı"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hücre içinde potasyum fazla, sodyum düşüktür, zar sodyuma geçirgen olmadığı için denge sodyum potasyum pompasıyla korunur.",
+    "sayfa": 43,
+    "satir": [
+     "Hücre içi K fazla, Na düşük; Na-K pompası; dinlenimde −70 mV"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dinlenim halinde zar potansiyeli eksi yetmiş milivolttur.",
+    "sayfa": 43,
+    "satir": [
+     "Hücre içi K fazla, Na düşük; Na-K pompası; dinlenimde −70 mV"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinir uyarıldığında sodyum dengelenir, potansiyel artı otuz milivolta çıkar ve oluşan aksiyon potansiyeli sinir boyunca iletilir.",
+    "sayfa": 43,
+    "satir": [
+     "Uyarı → Na dengelenir, +30 mV → aksiyon potansiyeli sinir boyunca iletilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Spinal sinirler brakiyal ve lumbosakral pleksusları oluşturur, periferik sinirler de bu pleksuslardan çıkar.",
+    "sayfa": 43,
+    "satir": [
+     "Spinal sinirler → brakiyal ve lumbosakral pleksus → periferik sinirler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Miyelin kalınlığı ve lif çapı arttıkça ileti hızlanır.",
+    "sayfa": 43,
+    "satir": [
+     "Uyarı → Na dengelenir, +30 mV → aksiyon potansiyeli sinir boyunca iletilir"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: yaralanmanın distalinde akson bozulup miyelin parçalanır ve makrofajlarla temizlenirse buna Wallerian dejenerasyon denir.",
+    "sayfa": 44,
+    "satir": [
+     "Wallerian: yaralanma distalinde akson bozulur, miyelin globüllere parçalanır, makrofaj fagosite eder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Segmental demiyelinizasyonda akson sağlamdır, hasar Schwann hücresindedir, kas denerve olmadığı için prognoz iyidir.",
+    "sayfa": 44,
+    "satir": [
+     "Segmental demiyelinizasyon: akson sağlam, hasar Schwann'da; kas denerve olmaz → prognoz iyi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Remiyelinizasyon on beş gün ile altı ay arasında olur, örnekleri AIDP ve KIDP'dir.",
+    "sayfa": 44,
+    "satir": [
+     "Remiyelinizasyon 15 gün–6 ay; örnek AIDP, KIDP"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distal aksonal dejenerasyonda akson periferden geriye doğru ölür, distal kısım dejenere olur ve miyelin kaybı sekonderdir.",
+    "sayfa": 44,
+    "satir": [
+     "Distal aksonal (dying back): distalde dejenerasyon, miyelin kaybı sekonder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aksonal nöropatide tipik olan budur, yani distal dejenerasyonla birlikte sekonder miyelin kaybı.",
+    "sayfa": 44,
+    "satir": [
+     "Distal aksonal (dying back): distalde dejenerasyon, miyelin kaybı sekonder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distal aksonal dejenerasyonda iyileşme yavaştır, hücre gövdesi hasarlıysa kasın innervasyonu çevre sinirlerden sağlanır.",
+    "sayfa": 44,
+    "satir": [
+     "Distal aksonal (dying back): distalde dejenerasyon, miyelin kaybı sekonder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distal aksonal dejenerasyon prognozu en kötü zararlanmadır, örnekleri poliomiyelit ve vinkristindir.",
+    "sayfa": 44,
+    "satir": [
+     "Distal aksonal → prognozu en kötü; örnek polio, vinkristin"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Çok önemli: miyelin hasar görmüş ama akson korunmuşsa bu nöropraksidir ve en hafif derecedir.",
+    "sayfa": 45,
+    "satir": [
+     "Nöropraksi: yalnız miyelin zararı, akson sağlam; en hafif"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nöropraksi sinirin tek bir yerindeki hasar olduğundan tedaviye en iyi yanıt veren derecedir.",
+    "sayfa": 45,
+    "satir": [
+     "Nöropraksi: yalnız miyelin zararı, akson sağlam; en hafif"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aksonotmeziste akson kaybına değişik derecelerde bağ dokusu hasarı eşlik eder.",
+    "sayfa": 45,
+    "satir": [
+     "Aksonotmezis: akson kaybı + değişik derecede bağ doku hasarı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nörotmeziste akson kaybına endonöral tüp, perinöryum ve epinöryumun ağır hasarı eklenir.",
+    "sayfa": 45,
+    "satir": [
+     "Nörotmezis: akson kaybı + endonöral tüp, perinöryum, epinöryum ağır hasarı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aksonotmeziste tedaviye yanıt olasılığı azalır, nörotmezis ise en ağır derecedir.",
+    "sayfa": 45,
+    "satir": [
+     "Aksonotmezis: akson kaybı + değişik derecede bağ doku hasarı",
+     "Nörotmezis: akson kaybı + endonöral tüp, perinöryum, epinöryum ağır hasarı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sıralama hafiften ağıra nöropraksi, aksonotmezis ve nörotmezistir.",
+    "sayfa": 45,
+    "satir": [
+     "Hafiften ağıra: nöropraksi → aksonotmezis → nörotmezis"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: sinir hücre gövdesinin hasarı nöronopatidir, örnekleri motor nöron hastalığı, poliomiyelit ve varisella zosterdir.",
+    "sayfa": 46,
+    "satir": [
+     "Hücre gövdesi → nöronopati: motor nöron hastalığı, polio, varisella zoster"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Akson hasarı aksonopatidir, toksik, metabolik ve nutrisyonel polinöropatiler bu gruptadır.",
+    "sayfa": 46,
+    "satir": [
+     "Akson → aksonopati: toksik, metabolik, nutrisyonel"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Miyelin kılıf hasarı miyelinopatidir, akut inflamatuar demiyelinizan polinöropati yani Guillain-Barré sendromu ve kronik karşılığı KIDP buradadır.",
+    "sayfa": 46,
+    "satir": [
+     "Miyelin → miyelinopati: AIDP = Guillain-Barré, kronik karşılığı KIDP"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Enfeksiyon ya da aşı sonrası aşağıdan yukarı ilerleyen, solunum yetmezliğine gidebilen akut demiyelinizan tablo Guillain-Barré sendromudur.",
+    "sayfa": 46,
+    "satir": [
+     "GBS: akut demiyelinizan, aşağıdan yukarı güçsüzlük, enfeksiyon/aşı sonrası; NMK hastalığı değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Guillain-Barré periferik sinir hastalığıdır, nöromüsküler kavşak hastalığı değildir.",
+    "sayfa": 46,
+    "satir": [
+     "GBS: akut demiyelinizan, aşağıdan yukarı güçsüzlük, enfeksiyon/aşı sonrası; NMK hastalığı değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Polinöropatiye yedinci kranial sinir tutulumu eklenmişse ayırıcı tanı listesinin başında Guillain-Barré sendromu yer alır.",
+    "sayfa": 46,
+    "satir": [
+     "GBS: akut demiyelinizan, aşağıdan yukarı güçsüzlük, enfeksiyon/aşı sonrası; NMK hastalığı değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Mononöropati multipleks farklı sinirlerin ayrı zamanlarda asimetrik tutulmasıdır ve PAN gibi nekrotizan vaskülitlerde görülür.",
+    "sayfa": 46,
+    "satir": [
+     "Mononöropati multipleks: asimetrik, çok odaklı; PAN, Churg-Strauss vasküliti"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Mononöropati multipleks yapan nekrotizan vaskülitlerden biri de Churg-Strauss alerjik granülomatozudur.",
+    "sayfa": 46,
+    "satir": [
+     "Mononöropati multipleks: asimetrik, çok odaklı; PAN, Churg-Strauss vasküliti"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vaskülitte siniri besleyen damar tutulduğu için o sinir etkilenir.",
+    "sayfa": 46,
+    "satir": [
+     "Mononöropati multipleks: asimetrik, çok odaklı; PAN, Churg-Strauss vasküliti"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Negatif fenomen var olan bir duyunun kaybı, pozitif fenomen ise olmayan bir duyunun kendiliğinden ortaya çıkmasıdır.",
+    "sayfa": 47,
+    "satir": [
+     "Negatif fenomen = duyu kaybı: kalın lif → keçelenme, gece dengesizlik",
+     "Pozitif fenomen: kalın lif → parestezi | ince lif → dizestezi, hiperaljezi, kozalji"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Negatif fenomen duyu kaybıdır, kalın lif kaybında hasta keçelenme ve özellikle gece dengesiz yürüyüş tarif eder.",
+    "sayfa": 47,
+    "satir": [
+     "Negatif fenomen = duyu kaybı: kalın lif → keçelenme, gece dengesizlik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: ince lif kaybında ağrı ve ısı duyusu gider, negatif fenomen olarak ağrısız yanık ve travma görülür.",
+    "sayfa": 47,
+    "satir": [
+     "İnce lif kaybı → ağrısız yanık ve travma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pozitif fenomen kalın liflerde parestezi ve karıncalanma, ince liflerde ağrılı dizestezi, hiperaljezi ve kozaljidir.",
+    "sayfa": 47,
+    "satir": [
+     "Pozitif fenomen: kalın lif → parestezi | ince lif → dizestezi, hiperaljezi, kozalji"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dizestezi, normal dokunmanın hasta tarafından ağrılı hissedilmesidir.",
+    "sayfa": 47,
+    "satir": [
+     "Pozitif fenomen: kalın lif → parestezi | ince lif → dizestezi, hiperaljezi, kozalji"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kalın lif duyusu dokunma, iki nokta ayrımı, vibrasyon ve pozisyonla, ince lif duyusu ısı ve ağrıyla sınanır.",
+    "sayfa": 47,
+    "satir": [
+     "Negatif fenomen = duyu kaybı: kalın lif → keçelenme, gece dengesizlik",
+     "İnce lif kaybı → ağrısız yanık ve travma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kozalji travmatik sinir lezyonundan sonra o bölgede süren yanıcı ağrı ve ağrılı uyarana aşırı duyarlılıktır.",
+    "sayfa": 47,
+    "satir": [
+     "Kozalji: travmatik sinir lezyonu sonrası süren yanıcı ağrı + aşırı duyarlılık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ağrılı nöropatilerin en sıkları diyabetik polinöropati ve kriptojenik duysal polinöropatidir.",
+    "sayfa": 47,
+    "satir": [
+     "En sık ağrılı nöropati: diyabetik polinöropati"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Motor belirtiler distal ya da proksimal güçsüzlük, kramp ve fasikülasyondur.",
+    "sayfa": 48,
+    "satir": [
+     "Motor: distal/proksimal güçsüzlük, kramp, fasikülasyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ortostatik baş dönmesi, terleme değişikliği, mesane ve seks işlev bozukluğu varsa önce amiloid nöropati düşünülür.",
+    "sayfa": 48,
+    "satir": [
+     "Otonom bulgu (ortostaz, terleme, mesane, seks) → önce amiloid nöropati"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ortostatik baygınlık ve sıcak intoleransı da otonom tutulumun belirtileridir.",
+    "sayfa": 48,
+    "satir": [
+     "Otonom bulgu (ortostaz, terleme, mesane, seks) → önce amiloid nöropati"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Polinöropatide duyu kaybı simetrik ve eldiven çorap tarzındadır, eklem pozisyon duyusu kaybında Romberg pozitiftir.",
+    "sayfa": 48,
+    "satir": [
+     "Polinöropatide duyu kaybı simetrik eldiven-çorap; pozisyon kaybında Romberg +"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kas erimesi aksonal nöropatide olur, demiyelinizanda olmaz, proksimal güçsüzlük inflamatuar polinöropatiyi düşündürür.",
+    "sayfa": 48,
+    "satir": [
+     "Kas erimesi aksonalda olur, demiyelinizanda olmaz; proksimal tutulum → inflamatuar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aksonal nöropatide ilk erimeyi üstte birinci dorsal interosseöz, altta ekstansör digitorum brevis kasında görürsün.",
+    "sayfa": 48,
+    "satir": [
+     "Kas erimesi aksonalda olur, demiyelinizanda olmaz; proksimal tutulum → inflamatuar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Polinöropatiye yedinci kranial sinir tutulumu eşlik ederse Guillain-Barré, lepra ve Lyme düşünülür.",
+    "sayfa": 48,
+    "satir": [
+     "+ 7. sinir → GBS, lepra, Lyme | + piramidal bulgu → MNH, B12 eksikliği"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Piramidal bulgu eşlik ederse motor nöron hastalığı, servikal miyelopati ve B12 eksikliği akla gelir.",
+    "sayfa": 48,
+    "satir": [
+     "+ 7. sinir → GBS, lepra, Lyme | + piramidal bulgu → MNH, B12 eksikliği"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yedinci sinir listesine KIDP, sarkoidoz, HIV ve Tangier, piramidal bulgu listesine HIV, karaciğer hastalığı ve adrenomiyelonöropati de girer.",
+    "sayfa": 48,
+    "satir": [
+     "+ 7. sinir → GBS, lepra, Lyme | + piramidal bulgu → MNH, B12 eksikliği"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Eklem pozisyon duyusu kaybolan hastanın yürüyüşü ataksiktir ve Romberg testi pozitif çıkar.",
+    "sayfa": 49,
+    "satir": [
+     "Romberg +: arka kök ganglionu duysal nöronopatisi, arka kordon lezyonu (B12 eks.)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Romberg pozitifliği arka kök ganglionunu tutan duysal nöronopatilerde ve omuriliğin arka kordonunu tutan lezyonlarda görülür.",
+    "sayfa": 49,
+    "satir": [
+     "Romberg +: arka kök ganglionu duysal nöronopatisi, arka kordon lezyonu (B12 eks.)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "B12 eksikliğinde arka kordon tutulumu subakut kombine dejenerasyon tablosudur.",
+    "sayfa": 49,
+    "satir": [
+     "Romberg +: arka kök ganglionu duysal nöronopatisi, arka kordon lezyonu (B12 eks.)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Trofik değişiklikler mavi ve soğuk ekstremite, deride kıl kaybı ve gevrek parmaktır.",
+    "sayfa": 49,
+    "satir": [
+     "Trofik: mavi soğuk ekstremite, kutanöz kıl kaybı, gevrek parmak"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fasikülasyon egzersiz ve perküsyonla artar, kas gücü ise Medical Research Council yani MRC ölçeğiyle sıfırdan beşe puanlanır.",
+    "sayfa": 49,
+    "satir": [
+     "Fasikülasyon egzersiz ve perküsyonla artar; güç MRC 0–5"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tendon refleksinde kas iğciği gerilir, afferent lifler uyarılır, alfa motor nörona monosinaptik bağlantı kurulur, gama motor lifler iğciği ayarlar.",
+    "sayfa": 49,
+    "satir": [
+     "Refleks yayı: iğcik gerilir → afferent → alfa motor nöron (monosinaptik) + gama motor lif"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Refleks yayının herhangi bir basamağı etkilenirse derin tendon refleksi kaybolur.",
+    "sayfa": 49,
+    "satir": [
+     "Refleks yayı: iğcik gerilir → afferent → alfa motor nöron (monosinaptik) + gama motor lif"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Biseps C5-6, triseps C6-8, patella L2-4, Aşil S1-2 düzeyindedir.",
+    "sayfa": 49,
+    "satir": [
+     "Refleksler: biseps C5-6, triseps C6-8, patella L2-4, Aşil S1-2"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Biseps muskulokutanöz, triseps radiyal, patella femoral, Aşil refleksi ise siyatik sinir üzerinden alınır.",
+    "sayfa": 49,
+    "satir": [
+     "Sinirler: biseps muskulokutanöz, triseps radiyal, patella femoral, Aşil siyatik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ekstrapiramidal sistem motor işlevlerin yürütülmesinde piramidal sistem dışında kalan anatomik yapılardır.",
+    "sayfa": 50,
+    "satir": [
+     "Ekstrapiramidal sistem: motor işlevde piramidal sistem dışındaki yapılar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikospinal, kortikobulber ve kortikopontin yollar inen yollardır, kontrol eden ve modüle eden döngüler ise geri dönen yollardır.",
+    "sayfa": 50,
+    "satir": [
+     "İnen yollar: kortikospinal, kortikobulber, kortikopontin | geri dönen yollar: bazal ganglia ve serebellar döngüler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geri dönen yollar kortiko bazal ganglia talamo kortikal ve kortiko serebellar talamo kortikal döngülerdir.",
+    "sayfa": 50,
+    "satir": [
+     "İnen yollar: kortikospinal, kortikobulber, kortikopontin | geri dönen yollar: bazal ganglia ve serebellar döngüler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bazal ganglia döngüsü ile serebellar döngü birbirine paralel ve birbirinden bağımsız çalışır.",
+    "sayfa": 50,
+    "satir": [
+     "İnen yollar: kortikospinal, kortikobulber, kortikopontin | geri dönen yollar: bazal ganglia ve serebellar döngüler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: bazal gangliyonlarda modülatör nörotransmitter asetilkolindir, uyarmaz, baskılamaz, iletiyi düzenler.",
+    "sayfa": 50,
+    "satir": [
+     "Asetilkolin = modülatör: uyarmaz, baskılamaz, iletiyi düzenler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "GABA inhibitör, glutamat ise uyarıcı nörotransmitterdir, substance P ve enkefalin nöropeptit grubundadır.",
+    "sayfa": 50,
+    "satir": [
+     "GABA inhibitör, glutamat eksitatör; substance P, enkefalin nöropeptit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dopamin D1 reseptörü üzerinden uyarır, D2 reseptörü üzerinden bastırır.",
+    "sayfa": 50,
+    "satir": [
+     "Dopamin: D1 → uyarıcı | D2 → bastırıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Şıklarda bu eşleşme ters verilebilir, doğrusu D1 uyarıcı, D2 bastırıcıdır.",
+    "sayfa": 50,
+    "satir": [
+     "Dopamin: D1 → uyarıcı | D2 → bastırıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Korteksteki kaynak alanlar lateral premotor, suplementer ve singulat motor alanlardır, motor programı hazırlar, sıralar ve duysal bilgiyle bütünleştirir.",
+    "sayfa": 50,
+    "satir": [
+     "Kaynak alanlar: lateral premotor, suplementer, singulat motor → motor program hazırlanır, sıralanır"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bazal gangliyonlar striatum, globus pallidus eksternus ve internus, substantia nigra ve subtalamik nükleustan oluşur, subtalamik nükleusun öbür adı Korpus Luysii'dir.",
+    "sayfa": 51,
+    "satir": [
+     "Striatum (putamen, kaudat), GPe, GPi, SN pars kompakta ve retikulata, subtalamik nükleus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Striatum putamen, kaudat ve ventral striatumdan oluşur ve korteksten bilgiyi alan giriş tarafıdır.",
+    "sayfa": 51,
+    "satir": [
+     "Striatum (putamen, kaudat), GPe, GPi, SN pars kompakta ve retikulata, subtalamik nükleus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: bazal gangliyonların efferent çıkış çekirdeği globus pallidus internus ve substantia nigra pars retikulatadır.",
+    "sayfa": 51,
+    "satir": [
+     "Çıkış çekirdeği: GPi ve SNr → talamus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pars retikulata çıkış tarafındadır, pars kompakta ise ayrı bir bölümdür ve hasarı Parkinson ile ilişkilidir.",
+    "sayfa": 51,
+    "satir": [
+     "Çıkış çekirdeği: GPi ve SNr → talamus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Korteksten gelen ileti önce striatuma girer, iki yol da çıkış çekirdeğinden talamusa ulaşır.",
+    "sayfa": 51,
+    "satir": [
+     "Çıkış çekirdeği: GPi ve SNr → talamus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Direkt yol korteksten striatuma, oradan globus pallidus internusa, talamusa ve yeniden kortekse gider.",
+    "sayfa": 51,
+    "satir": [
+     "Direkt yol: korteks → striatum → GPi/SNr → talamus → korteks"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İndirekt yolda globus pallidus eksternustan sonra talamus değil subtalamik nükleus gelir.",
+    "sayfa": 51,
+    "satir": [
+     "İndirekt yol: korteks → putamen → GPe → subtalamik nükleus → GPi/SNr → talamus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İndirekt yolda araya globus pallidus eksternus ve subtalamik nükleus girer, bu iki yapı yalnız indirekt yoldadır.",
+    "sayfa": 51,
+    "satir": [
+     "İndirekt yol: korteks → putamen → GPe → subtalamik nükleus → GPi/SNr → talamus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İskeletomotor devre dışında göz hareketlerini kontrol eden okülomotor, asosiyatif ve limbik devreler de vardır.",
+    "sayfa": 51,
+    "satir": [
+     "İskeletomotor dışında okülomotor, asosiyatif, limbik devreler"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bazal gangliyonlar hareketi başlatır ve planlar, hızını ve büyüklüğünü ayarlar, bisiklete binme gibi öğrenilmiş hareketleri otomatik yaptırır ve kas tonusunu düzenler.",
+    "sayfa": 52,
+    "satir": [
+     "Hareketi başlatır, planlar; hız ve büyüklüğü ayarlar, öğrenilmiş hareketi otomatikleştirir, tonus ayarlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ardışık ve eş zamanlı hareketlerin uygulanması da bazal gangliyonların işidir.",
+    "sayfa": 52,
+    "satir": [
+     "Hareketi başlatır, planlar; hız ve büyüklüğü ayarlar, öğrenilmiş hareketi otomatikleştirir, tonus ayarlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İstirahatte bazal ganglia talamusu inhibe ederek korteksin uyarılabilirliğini kontrol altında tutar.",
+    "sayfa": 52,
+    "satir": [
+     "İstirahatte talamusu inhibe ederek korteksi kontrol altında tutar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani direkt yol hareketin seçilmesini, indirekt yol çevredeki gereksiz hareketin bastırılmasını sağlar.",
+    "sayfa": 52,
+    "satir": [
+     "Odaklama: istenen bileşen direkt yolla güçlenir, istenmeyen indirekt yolla bastırılır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Odaklamada hareketin istenen bileşenleri direkt yolla kuvvetlenir, istenmeyen bileşenleri indirekt yolla bastırılır.",
+    "sayfa": 52,
+    "satir": [
+     "Odaklama: istenen bileşen direkt yolla güçlenir, istenmeyen indirekt yolla bastırılır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hareket başladığında bazal ganglia korteksten omuriliğe giden uyarıların bir kopyasını alır.",
+    "sayfa": 52,
+    "satir": [
+     "Ölçekleme: komutun kopyası bilinçsiz derin duyuyla kıyaslanır, düzeltme talamusla kortekse"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ölçeklemede omuriliğe giden komutun kopyası parietal korteksten gelen bilinçsiz derin duyuyla kıyaslanır ve düzeltme talamus üzerinden kortekse bildirilir.",
+    "sayfa": 52,
+    "satir": [
+     "Ölçekleme: komutun kopyası bilinçsiz derin duyuyla kıyaslanır, düzeltme talamusla kortekse"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bazal ganglion hastalıklarının nedenleri dejeneratif, kalıtsal, vasküler, enfeksiyöz, doğum travması ve ilaçlardır.",
+    "sayfa": 53,
+    "satir": [
+     "Etiyoloji: dejeneratif, kalıtsal, vasküler, enfeksiyon, doğum travması, ilaçlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Etiyolojideki ilaçlar başlı başına bir grup oluşturur, nöroleptiklerin yan etkileri bu gruptadır.",
+    "sayfa": 53,
+    "satir": [
+     "Etiyoloji: dejeneratif, kalıtsal, vasküler, enfeksiyon, doğum travması, ilaçlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu hastalıkların klinik tabloları tremor, kore, atetoz, distoni ve hemiballismustur.",
+    "sayfa": 53,
+    "satir": [
+     "Klinik: tremor, kore, atetoz, distoni, hemiballismus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ayırımda tremor ritmiktir, kore ani ve hızlıdır, atetoz ellerde yavaş kıvrılmadır.",
+    "sayfa": 53,
+    "satir": [
+     "Tremor ritmik | kore ani-hızlı | atetoz yavaş kıvrılma | distoni uzun aks | ballismus fırlatıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distoni uzun akslarda yavaş kıvrılmadır, hemiballismus ise yarım vücutta fırlatıcı ve geniş amplitüdlüdür.",
+    "sayfa": 53,
+    "satir": [
+     "Tremor ritmik | kore ani-hızlı | atetoz yavaş kıvrılma | distoni uzun aks | ballismus fırlatıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiballismusta hasta yatak yüzeyine sürtünmekten derisini bile soyabilir.",
+    "sayfa": 53,
+    "satir": [
+     "Tremor ritmik | kore ani-hızlı | atetoz yavaş kıvrılma | distoni uzun aks | ballismus fırlatıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Atetoz ile kore birleşince koreatetoz olur, kernikterus dışında doğuştan beyin hasarında da görülür.",
+    "sayfa": 53,
+    "satir": [
+     "Tremor ritmik | kore ani-hızlı | atetoz yavaş kıvrılma | distoni uzun aks | ballismus fırlatıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çocuk, kız ve romatizma öyküsü Sydenham koresini, erişkin yaş, aile öyküsü ve demans Huntington koresini düşündürür.",
+    "sayfa": 53,
+    "satir": [
+     "Çocuk + romatizma → Sydenham | erişkin + aile öyküsü + demans → Huntington"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nöroleptiğe bağlı akut distoni ve tardif diskinezi kore başlığında değil, ilaçlara bağlı tablolarda yer alır.",
+    "sayfa": 53,
+    "satir": [
+     "Çocuk + romatizma → Sydenham | erişkin + aile öyküsü + demans → Huntington"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tremor birbirine antagonist kasların kasılmasıyla oluşan, az ya da çok ritmik harekettir.",
+    "sayfa": 54,
+    "satir": [
+     "Tremor: antagonist kasların kasılmasıyla az ya da çok ritmik hareket"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tremorun statik, postural, intensiyonel ve esansiyel olmak üzere dört tipi vardır.",
+    "sayfa": 54,
+    "satir": [
+     "Tipler: statik, postural, intensiyonel, esansiyel"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çok önemli: bazal ganglion hastalıklarında görülen statik tremor, istirahat tremoru ve Parkinson tremoru aynı tremordur.",
+    "sayfa": 54,
+    "satir": [
+     "Statik = istirahat = Parkinson tremoru: 4–7 Hz, hap yapma / para sayma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Frekansı dört ile yedi hertzdir ve ellerde hap yapma ya da para sayma şeklindedir.",
+    "sayfa": 54,
+    "satir": [
+     "Statik = istirahat = Parkinson tremoru: 4–7 Hz, hap yapma / para sayma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parkinson hastalığındaki tipik tremor sorulursa yanıt istirahat tremorudur, postural, intensiyonel ve esansiyel tremor çeldiricidir.",
+    "sayfa": 54,
+    "satir": [
+     "Statik = istirahat = Parkinson tremoru: 4–7 Hz, hap yapma / para sayma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ayakta pedal hareketi şeklinde görülür, dudak, çene ve dilde de olabilir.",
+    "sayfa": 54,
+    "satir": [
+     "Ayakta pedal hareketi; dudak, çene, dilde de olabilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: hareket sırasında hedefe yaklaştıkça belirginleşen tremor intensiyonel tremordur.",
+    "sayfa": 54,
+    "satir": [
+     "İntensiyonel: hareket hedefe yaklaştıkça artar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani istirahat tremoru el dinlenirken, intensiyonel tremor el hedefe uzanırken ortaya çıkar.",
+    "sayfa": 54,
+    "satir": [
+     "Statik = istirahat = Parkinson tremoru: 4–7 Hz, hap yapma / para sayma",
+     "İntensiyonel: hareket hedefe yaklaştıkça artar"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kore amaçsız, düzensiz, ani ve hızlı hareketlerdir, ellerde ayaklara göre sıktır.",
+    "sayfa": 55,
+    "satir": [
+     "Kore: amaçsız, düzensiz, ani, hızlı; ellerde sık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kore ağırlaştığında yazı yazmayı ve yemek yemeyi engeller.",
+    "sayfa": 55,
+    "satir": [
+     "Kore: amaçsız, düzensiz, ani, hızlı; ellerde sık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sydenham koresi akut eklem romatizmasının majör belirtisidir ve kız çocuklarda sıktır.",
+    "sayfa": 55,
+    "satir": [
+     "Sydenham: akut eklem romatizması, kız çocuk | Huntington: OD, 20–50 yaş, demans"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Huntington koresi otozomal dominanttır, yirmi ile elli yaş arasında başlar, ilerleyici demans ve kişilik bozukluğu yapar.",
+    "sayfa": 55,
+    "satir": [
+     "Sydenham: akut eklem romatizması, kız çocuk | Huntington: OD, 20–50 yaş, demans"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Atetoz dansöz hareketine benzeyen kıvrılmadır, koreden farkı ani ve hızlı olmamasıdır, koreatetoz kernikterusta görülür.",
+    "sayfa": 55,
+    "satir": [
+     "Atetoz: dansöz gibi kıvrılma, ani ve hızlı DEĞİL; koreatetoz → kernikterus"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: vücudun bir yarısını tutan, proksimalden başlayan ani ve fırlatıcı istemsiz hareket hemiballismustur.",
+    "sayfa": 55,
+    "satir": [
+     "Hemiballismus: vücudun bir yarısı, proksimalden başlayan ani, fırlatıcı, geniş amplitüdlü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiballismusta hasta kolunu, bacağını duvara çarpıp yaralanabilir.",
+    "sayfa": 55,
+    "satir": [
+     "Hemiballismus: vücudun bir yarısı, proksimalden başlayan ani, fırlatıcı, geniş amplitüdlü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distoni gövde ve ekstremitelerin uzun aksları üzerinde yavaş kıvrılmayla anormal postur yapar, boyunda lokalize olanı spazmodik tortikolistir.",
+    "sayfa": 55,
+    "satir": [
+     "Distoni: uzun akslarda yavaş kıvrılma, anormal postur; boyunda spazmodik tortikolis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Distonide torsiyona katılan kaslar zamanla hipertrofik olur, tortikoliste sternokleidomastoid kasılmasıyla baş karşı tarafa, yana ya da geriye döner, geriye bükülmeye retrokolis denir.",
+    "sayfa": 55,
+    "satir": [
+     "Distoni: uzun akslarda yavaş kıvrılma, anormal postur; boyunda spazmodik tortikolis"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: nöroleptiklerin ekstrapiramidal yan etkileri akut distoni, akatizi, parkinsonizm, perioral tremor ve tardif diskinezidir.",
+    "sayfa": 56,
+    "satir": [
+     "Nöroleptiklerin ekstrapiramidal yan etkileri: akut distoni, akatizi, parkinsonizm, perioral tremor, tardif diskinezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Miyelosupresyon ve retinopati ise hareket bozukluğu değildir, ekstrapiramidal yan etki listesine girmez.",
+    "sayfa": 56,
+    "satir": [
+     "Nöroleptiklerin ekstrapiramidal yan etkileri: akut distoni, akatizi, parkinsonizm, perioral tremor, tardif diskinezi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Akut distoni fenotiazin ya da butirofenonun tek dozuyla gelişir, yüz, boyun, dil ve çenede kasılma ve tortikolis yapar.",
+    "sayfa": 56,
+    "satir": [
+     "Akut distoni: tek dozla; yüz, boyun, dil, çene kasılması; okülojir kriz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gözlerin bir tarafa zorunlu kayması akut okülojir distonik krizdir.",
+    "sayfa": 56,
+    "satir": [
+     "Akut distoni: tek dozla; yüz, boyun, dil, çene kasılması; okülojir kriz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Okülojir krize panik ve huzursuzluk eşlik eder.",
+    "sayfa": 56,
+    "satir": [
+     "Akut distoni: tek dozla; yüz, boyun, dil, çene kasılması; okülojir kriz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hoca bunu özellikle vurguladı: lityum ve tipik antipsikotikler parkinsonizm yapar, bu yüzden doz ayarlanır ve ekstrapiramidal yan etkisi olmayan ilaç seçilir.",
+    "sayfa": 56,
+    "satir": [
+     "İlaca bağlı parkinsonizm: lityum, tipik antipsikotikler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tardif diskinezi uzun süreli nöroleptik kullanımıyla ağız ve dilde çiğneme ve yalanma hareketidir, genellikle kalıcıdır.",
+    "sayfa": 56,
+    "satir": [
+     "Tardif diskinezi: uzun kullanım; ağız-dil çiğneme, yalanma; genellikle kalıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tardif diskinezi antiparkinson ilaçlarla şiddetlenebilir, L-dopa tedavisinde de diskineziler görülür.",
+    "sayfa": 56,
+    "satir": [
+     "Tardif diskinezi: uzun kullanım; ağız-dil çiğneme, yalanma; genellikle kalıcı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Akut distoni tek dozla, tardif diskinezi ise uzun kullanım sonrasında ortaya çıkar.",
+    "sayfa": 56,
+    "satir": [
+     "Akut distoni: tek dozla; yüz, boyun, dil, çene kasılması; okülojir kriz",
+     "Tardif diskinezi: uzun kullanım; ağız-dil çiğneme, yalanma; genellikle kalıcı"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Epilepsi nöbeti beyinde anormal, aşırı ya da senkron nöronal aktiviteye bağlı geçici belirti ve bulgulardır.",
+    "sayfa": 57,
+    "satir": [
+     "Klinik tanı: 24 saat arayla ≥2 tetiklenmemiş nöbet | tek nöbet + 10 yılda ≥%60 risk | epilepsi sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Epilepsi hastalığından söz etmek için en az bir nöbet geçirmiş olmak şarttır.",
+    "sayfa": 57,
+    "satir": [
+     "Klinik tanı: 24 saat arayla ≥2 tetiklenmemiş nöbet | tek nöbet + 10 yılda ≥%60 risk | epilepsi sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Epilepsi tanısı için üç durumdan biri yeter: yirmi dört saat arayla en az iki tetiklenmemiş nöbet, tek nöbetle on yılda en az yüzde altmış tekrar riski ya da bir epilepsi sendromu.",
+    "sayfa": 57,
+    "satir": [
+     "Klinik tanı: 24 saat arayla ≥2 tetiklenmemiş nöbet | tek nöbet + 10 yılda ≥%60 risk | epilepsi sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Metabolik ya da toksik neden, kafa travması veya serebrovasküler hastalığın akut döneminde gelen nöbet tetiklenmiş, yani akut semptomatik nöbettir ve epilepsi sayılmaz.",
+    "sayfa": 57,
+    "satir": [
+     "Akut semptomatik (tetiklenmiş): metabolik/toksik, travma, SVH → epilepsi sayılmaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: hipoglisemi gibi metabolik nedenler, travma ve damar hastalığı nöbet tetikleyicilerinin hepsidir.",
+    "sayfa": 57,
+    "satir": [
+     "Akut semptomatik (tetiklenmiş): metabolik/toksik, travma, SVH → epilepsi sayılmaz",
+     "Hipoglisemi = metabolik tetikleyici; epilepsiyi de taklit eder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aralıklı ışık ya da sıcak suyla gelen nöbet ise tetikleyiciye rağmen tetiklenmiş sayılmaz, buna refleks nöbet denir.",
+    "sayfa": 57,
+    "satir": [
+     "Işık, sıcak su ile gelen nöbet → refleks nöbet, tetiklenmiş sayılmaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hipoglisemi aynı zamanda senkop, psikojen nöbet ve geçici iskemik atakla birlikte epilepsiyi taklit eden durumlar arasındadır.",
+    "sayfa": 57,
+    "satir": [
+     "Hipoglisemi = metabolik tetikleyici; epilepsiyi de taklit eder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlk nöbetli erişkinde tekrar riskini en çok akut beyin hasarıyla gelen nöbet artırır, ardından epileptojenik lezyon ve EEG anomalisi gelir.",
+    "sayfa": 57,
+    "satir": [
+     "Tekrar riskini en çok artıran: akut beyin hasarıyla gelen nöbet (2,55 kat)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Nörogörüntülemede tekrar riskini artıran ilk bulgu hipokampal sklerozdur, ardından kortikal gelişim anomalileri, tümörler ve kortikal damar hastalıkları gelir.",
+    "sayfa": 58,
+    "satir": [
+     "Görüntüleme: hipokampal skleroz, kortikal gelişim anomalisi, tümör, kortikal SVH, nörosistiserkozis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nörosistiserkozis, porensefalik kist ve travmatik beyin hasarı da riskli görüntüleme bulgularıdır.",
+    "sayfa": 58,
+    "satir": [
+     "Görüntüleme: hipokampal skleroz, kortikal gelişim anomalisi, tümör, kortikal SVH, nörosistiserkozis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal gelişim anomalileri fokal kortikal displazi, tuberoskleroz, lizensefali, heterotopi, polimikrogiri ve hipotalamik hamartomdur.",
+    "sayfa": 58,
+    "satir": [
+     "Gelişim anomalisi: fokal kortikal displazi, tuberoskleroz, lizensefali, heterotopi | gangliogliom, DNET = tümör"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gangliogliom ve disembriyoblastik nöroepitelyal tümör, yani DNET, gelişim anomalisi değil tümör grubundadır.",
+    "sayfa": 58,
+    "satir": [
+     "Gelişim anomalisi: fokal kortikal displazi, tuberoskleroz, lizensefali, heterotopi | gangliogliom, DNET = tümör"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Riskli EEG bulguları epileptiform deşarjlar ve temporal lob epilepsisinde temporal aralıklı ritmik delta aktivitesi, yani TIRDA'dır.",
+    "sayfa": 58,
+    "satir": [
+     "EEG: epileptiform deşarj; temporal lobda TIRDA → EEG bulgusu, görüntüleme değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "TIRDA bir görüntüleme bulgusu değil, EEG bulgusudur.",
+    "sayfa": 58,
+    "satir": [
+     "EEG: epileptiform deşarj; temporal lobda TIRDA → EEG bulgusu, görüntüleme değil"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Fokal nöbet tek hemisferden çıkar ve sınıflarken önce farkındalığın korunup korunmadığına bakılır.",
+    "sayfa": 59,
+    "satir": [
+     "Fokal nöbet tek hemisferden; önce farkındalık korunmuş mu bakılır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Frontal lob nöbetinde tonik ve postüral bulgular, zorlu baş dönmesi, uykuda küme halinde gelme ve pedal çevirme gibi otomatizmalar görülür, tablo histeriyle karışabilir.",
+    "sayfa": 59,
+    "satir": [
+     "Frontal: tonik-postüral bulgular, zorlu baş dönmesi, uykuda küme, pedal çevirme, histeriyle karışır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Zorlu baş dönmesi karşı taraftaki frontal lobu gösterir.",
+    "sayfa": 59,
+    "satir": [
+     "Frontal: tonik-postüral bulgular, zorlu baş dönmesi, uykuda küme, pedal çevirme, histeriyle karışır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: fokal motor nöbet bittikten sonra aynı ekstremitede dakikalar ile saatler içinde düzelen geçici güçsüzlüğe Todd paralizisi denir.",
+    "sayfa": 59,
+    "satir": [
+     "Todd paralizisi: fokal motor nöbet sonrası aynı ekstremitede dakikalar–saatler süren güçsüzlük"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Jaksonyen yayılım ise motor hareketin nöbet sırasında komşu vücut kısımlarına ilerlemesidir, nöbet sonrası güçsüzlük değildir.",
+    "sayfa": 59,
+    "satir": [
+     "Todd paralizisi: fokal motor nöbet sonrası aynı ekstremitede dakikalar–saatler süren güçsüzlük"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Todd paralizisi en sık frontal lob epilepsisinde görülür.",
+    "sayfa": 59,
+    "satir": [
+     "Todd paralizisi → en sık frontal lob epilepsisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Temporal lob nöbetleri fokal nöbetlerin yarısından fazlasıdır ve en sık otonom bulgu yükselen epigastrik duyumsamadır.",
+    "sayfa": 59,
+    "satir": [
+     "Temporal: fokal nöbetlerin >%50'si; en sık otonom bulgu yükselen epigastrik his, deja vu, oroalimanter otomatizma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Temporal lob epilepsisinde özgeçmişte febril nöbet ve pozitif aile öyküsü sıktır.",
+    "sayfa": 59,
+    "satir": [
+     "Temporal: fokal nöbetlerin >%50'si; en sık otonom bulgu yükselen epigastrik his, deja vu, oroalimanter otomatizma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Deja vu ve motor duraklamayla başlayıp ağız ve dil otomatizmalarıyla süren nöbet temporal lob için tipiktir.",
+    "sayfa": 59,
+    "satir": [
+     "Temporal: fokal nöbetlerin >%50'si; en sık otonom bulgu yükselen epigastrik his, deja vu, oroalimanter otomatizma"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Jeneralize nöbetler iki hemisferdeki yaygın ağlardan çıkar, motor bulgular iki yanlı başlar ve farkındalık sınıflamada kullanılmaz.",
+    "sayfa": 60,
+    "satir": [
+     "Absans: tipik ani başlar–biter, 3 Hz diken-dalga | atipik sinsi, <2,5 Hz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tipik absans ani başlar ve ani biter, EEG'de üç hertz diken dalga verir, atipik absans ise sinsi başlar ve daha yavaştır.",
+    "sayfa": 60,
+    "satir": [
+     "Absans: tipik ani başlar–biter, 3 Hz diken-dalga | atipik sinsi, <2,5 Hz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Febril nöbet çocuklukta en sık nöbettir, altı ay ile beş yaş arasında görülür ve basit olanında sürekli ilaç verilmez, diazepamla profilaksi yapılabilir.",
+    "sayfa": 60,
+    "satir": [
+     "Febril nöbet: çocuklukta en sık, 6 ay–5 yaş; basitte sürekli ilaç yok, diazepam profilaksisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ateş nöbetten önce olmayabilir ama hemen sonrasında mutlaka vardır.",
+    "sayfa": 60,
+    "satir": [
+     "Febril nöbet: çocuklukta en sık, 6 ay–5 yaş; basitte sürekli ilaç yok, diazepam profilaksisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "On beş dakikadan uzun süren, fokal olan ya da yirmi dört saatte tekrarlayan febril nöbet komplike sayılır.",
+    "sayfa": 60,
+    "satir": [
+     "Komplike febril: >15 dk, fokal, 24 saatte tekrar, Todd parezisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Komplike febril nöbette akut nörolojik sendrom ya da Dravet gibi bir ensefalopati araştırılır.",
+    "sayfa": 60,
+    "satir": [
+     "Komplike febril: >15 dk, fokal, 24 saatte tekrar, Todd parezisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Febril nöbet sonrası epilepsi riski yüzde bir ile bir buçuktur, üç komplike özellik birlikteyse yüzde kırk dokuza çıkar ve antiepileptik bu riski azaltmaz.",
+    "sayfa": 60,
+    "satir": [
+     "Komplike febril: >15 dk, fokal, 24 saatte tekrar, Todd parezisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yüksek amplitüdlü, kaotik hipsaritmi West sendromunu, santrotemporal keskin dalgalar Rolandik epilepsiyi gösterir.",
+    "sayfa": 60,
+    "satir": [
+     "Hipsaritmi → West sendromu; Rolandik → santrotemporal keskin dalga"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: tedaviye dirençli epilepsiyle ilişkili kromozom anomalisi Ring kromozom on dörttür, tuberoskleroz bu listede yoktur.",
+    "sayfa": 60,
+    "satir": [
+     "Dirençli epilepsiyle ilişkili kromozom: Ring 14 (ve Ring 20)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: senkopta bilinçsiz süre saniyelerdir, epilepside dakikalardır, epileptik nöbetin on dakika sürdüğü ifadesi yanlıştır.",
+    "sayfa": 61,
+    "satir": [
+     "Bilinçsiz süre: senkop saniyeler | epilepsi dakikalar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Senkop hemen daima ayaktayken, solukluk ve terlemeyle gelir.",
+    "sayfa": 61,
+    "satir": [
+     "Senkop: ayaktayken, solukluk, terleme"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Senkopta renk beyaz, başlangıç yavaş ve düzelme hızlıdır, epilepside ise morarma, idrar kaçırma ve yavaş düzelme görülür.",
+    "sayfa": 61,
+    "satir": [
+     "Senkop: ayaktayken, solukluk, terleme",
+     "Epilepsi: dilin yan tarafı ısırılır, uykuda gelir, postiktal konfüzyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Psikojen atakta pelvik ve asenkron hareket, göz açmaya direnç, ağlama ve indüklenebilme sıktır.",
+    "sayfa": 61,
+    "satir": [
+     "Psikojen: pelvik-asenkron hareket, göz açmaya direnç, ağlama, indüklenebilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Psikojen atak uykuda olmaz, yalnızken çok nadirdir, dil ısırılırsa ucu ısırılır ve EEG'de iktal bulgu yoktur.",
+    "sayfa": 61,
+    "satir": [
+     "Psikojen: pelvik-asenkron hareket, göz açmaya direnç, ağlama, indüklenebilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Epilepside ise dilin yan tarafı ısırılır, nöbet uykuda gelebilir ve postiktal konfüzyon sıktır.",
+    "sayfa": 61,
+    "satir": [
+     "Epilepsi: dilin yan tarafı ısırılır, uykuda gelir, postiktal konfüzyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tetikleyici epilepside uykusuzluk ve stres, psikojen atakta stresli olay ve kalabalık, senkopta açlık, sıcak ve uzun süre ayakta kalmadır.",
+    "sayfa": 61,
+    "satir": [
+     "Senkop: ayaktayken, solukluk, terleme",
+     "Psikojen: pelvik-asenkron hareket, göz açmaya direnç, ağlama, indüklenebilir",
+     "Epilepsi: dilin yan tarafı ısırılır, uykuda gelir, postiktal konfüzyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Erişkinde panik atak, geçici iskemik atak, migren, narkolepsi ve geçici global amnezi de epilepsiyi taklit eder.",
+    "sayfa": 61,
+    "satir": [
+     "Diğer taklitçiler: panik atak, TİA, migren, narkolepsi, geçici global amnezi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: karbamazepin, pregabalin, lamotrijin ve valproik asidin hepsi epilepsi tedavisinde kullanılır.",
+    "sayfa": 62,
+    "satir": [
+     "Karbamazepin, valproat, fenitoin, fenobarbital, lamotrijin, levetirasetam, topiramat, pregabalin, gabapentin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karbamazepin enzim indüksiyonu ve otoindüksiyon yapar, bu yüzden yarılanma süresi tek dozdan sonraki yirmi dört ile kırk beş saatten kronik kullanımda sekiz ile yirmi dört saate iner.",
+    "sayfa": 62,
+    "satir": [
+     "Karbamazepin: otoindüksiyon; yarılanma tek dozda 24–45 sa → kronikte 8–24 sa"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karbamazepinin mikrozomal enzimleri indüklemediği ifadesi bu nedenle yanlıştır.",
+    "sayfa": 62,
+    "satir": [
+     "Karbamazepin: otoindüksiyon; yarılanma tek dozda 24–45 sa → kronikte 8–24 sa"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karbamazepin yüzde doksan beş oranında karaciğerde yıkılır, aktif metaboliti karbamazepin epoksittir.",
+    "sayfa": 62,
+    "satir": [
+     "Karbamazepin: otoindüksiyon; yarılanma tek dozda 24–45 sa → kronikte 8–24 sa"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Valproat enzim inhibisyonu yapar, fenitoin ve fenobarbital ise enzim indükleyicidir.",
+    "sayfa": 62,
+    "satir": [
+     "Valproat enzim inhibitörü; fenitoin, fenobarbital indükleyici"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Okskarbazepin ise yalnız zayıf enzim indüksiyonu yapar.",
+    "sayfa": 62,
+    "satir": [
+     "Valproat enzim inhibitörü; fenitoin, fenobarbital indükleyici"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Levetirasetam yüzde altmış altı oranında idrarla değişmeden atılır ve ilaç etkileşimi yoktur.",
+    "sayfa": 62,
+    "satir": [
+     "Levetirasetam: %66 idrarla değişmeden, CYP yok, etkileşim yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pregabalin, gabapentin ve zonisamidde de ilaç etkileşimi yoktur, lamotrijinin yarılanması ise valproatla uzar.",
+    "sayfa": 62,
+    "satir": [
+     "Levetirasetam: %66 idrarla değişmeden, CYP yok, etkileşim yok",
+     "Valproat enzim inhibitörü; fenitoin, fenobarbital indükleyici"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Status epileptikus nöbetin alışılmıştan uzun sürmesi ya da hasta eski durumuna dönmeden nöbetlerin arka arkaya tekrarlamasıdır.",
+    "sayfa": 63,
+    "satir": [
+     "Nöbet uzar ya da hasta düzelmeden nöbetler tekrarlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Erken evrede damar yolu varsa damar içi diazepam, yoksa kas içi ya da bukkal midazolam veya rektal diazepam verilir.",
+    "sayfa": 63,
+    "satir": [
+     "Erken: IV diazepam; damar yolu yoksa IM/bukkal midazolam, rektal diazepam"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: dirençli evrede damar içi fenitoin, valproat, levetirasetam, fenobarbital ya da lakozamid verilir, pregabalin bu basamakta yoktur.",
+    "sayfa": 63,
+    "satir": [
+     "Dirençli: IV fenitoin, valproat, levetirasetam, fenobarbital, lakozamid; pregabalin yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Süper dirençli statusta yoğun bakımda midazolam, propofol, pentotal ya da ketamin infüzyonu uygulanır.",
+    "sayfa": 63,
+    "satir": [
+     "Süper dirençli: yoğun bakımda midazolam, propofol, pentotal, ketamin infüzyonu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Her basamakta hava yolu, kan basıncı, şeker, elektrolit, antiepileptik düzeyi ve toksin taraması izlenir, yoğun bakımda EEG monitorizasyonu yapılır.",
+    "sayfa": 63,
+    "satir": [
+     "Her basamakta: hava yolu, KB, şeker, elektrolit, AE düzeyi, toksin; yoğun bakımda EEG"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Omurilikte sekiz servikal, on iki torakal, beş lomber, beş sakral ve bir koksigeal segment vardır.",
+    "sayfa": 64,
+    "satir": [
+     "Servikal 7 vertebra, 8 sinir: C8 → C7–T1 arasından çıkar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: servikalde yedi vertebra ama sekiz sinir vardır ve C8 siniri C7 ile T1 vertebraları arasından çıkar.",
+    "sayfa": 64,
+    "satir": [
+     "Servikal 7 vertebra, 8 sinir: C8 → C7–T1 arasından çıkar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikospinal lifler bulbusta çaprazlaştıktan sonra omurilikte aynı tarafta, lateral kortikospinal yolda iner.",
+    "sayfa": 64,
+    "satir": [
+     "Kortikospinal yol bulbusta çaprazlaşır, kordda aynı tarafta iner"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Arka kolon lifleri de omurilikte aynı tarafta seyreder ve ancak bulbusta karşıya geçer.",
+    "sayfa": 64,
+    "satir": [
+     "Arka kolon kordda aynı tarafta; çaprazlaşma bulbusta"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pozisyon ve titreşim lifleri fasikulus grasilis ve kuneatusta yükselir, bulbusta çaprazlaşıp medial lemniskusa katılır.",
+    "sayfa": 64,
+    "satir": [
+     "Arka kolon kordda aynı tarafta; çaprazlaşma bulbusta"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Arka kolonlarda bacak lifleri medialde, kol lifleri lateralde yer alır.",
+    "sayfa": 64,
+    "satir": [
+     "Arka kolon kordda aynı tarafta; çaprazlaşma bulbusta"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: Brown-Séquard sendromunda lezyon tarafında ve lezyon altında üst motor nöron felci olur.",
+    "sayfa": 64,
+    "satir": [
+     "Yarı kesi: lezyon tarafı altında ÜMN felci + pozisyon-titreşim kaybı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı tarafta pozisyon ve titreşim duyusu kaybolurken karşı tarafta ağrı ve ısı duyusu kaybı görülür.",
+    "sayfa": 64,
+    "satir": [
+     "Yarı kesi: lezyon tarafı altında ÜMN felci + pozisyon-titreşim kaybı",
+     "Yarı kesi: karşı tarafta ağrı ve ısı kaybı"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: tam kesinin akut döneminde, yani spinal şokta felç flask ve arefleksiktir, refleksler artmaz.",
+    "sayfa": 65,
+    "satir": [
+     "Spinal şok (akut): flask, arefleksik felç; refleksler ARTMAZ"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Spinal şok geçince tablo spastik ve hiperrefleksik parapleji ya da kuadriplejiye döner.",
+    "sayfa": 65,
+    "satir": [
+     "Sonra spastik, hiperrefleksik parapleji/kuadripleji"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tam kesi lezyon altında tüm duyularda kayıp yapar, lezyon düzeyinde radiküler ağrı olur.",
+    "sayfa": 65,
+    "satir": [
+     "Lezyon altında tüm duyular kayıp; düzeyde radiküler ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Otonom bulgu olarak idrar yapamama, idrar kaçırma ve konstipasyon görülür, lezyon altında ekstansör plantar yanıt çıkar.",
+    "sayfa": 65,
+    "satir": [
+     "Lezyon altında tüm duyular kayıp; düzeyde radiküler ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Mesane sakral düzeyde flask ve geniş, daha üst düzeyde spastik ve küçüktür.",
+    "sayfa": 65,
+    "satir": [
+     "Lezyon altında tüm duyular kayıp; düzeyde radiküler ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parapleji, gövdede seviye veren duyu kaybı ve sfinkter bozukluğu birlikteyse lezyon medulla spinalistedir.",
+    "sayfa": 65,
+    "satir": [
+     "Parapleji + gövdede seviye veren duyu kaybı + sfinkter bozukluğu → medulla spinalis"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Miyelit saatler içinde yukarı yayılıp C3 düzeyinin üstüne çıkarsa solunum felci yapar.",
+    "sayfa": 65,
+    "satir": [
+     "Miyelit C3 üstüne çıkarsa solunum felci"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Miyelit omuriliğin enflamatuvar hastalığıdır, gri cevher tutulursa poliomiyelit, beyaz cevher tutulursa lökomiyelit, ikisi birden tutulursa transvers miyelit denir.",
+    "sayfa": 65,
+    "satir": [
+     "Gri cevher → poliomiyelit | beyaz → lökomiyelit | ikisi → transvers miyelit"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Çok önemli: anterior spinal arter infarktı lezyon altında akut pleji, ağrı ve ısı duyusu kaybı ve sfinkter kusuru yapar.",
+    "sayfa": 66,
+    "satir": [
+     "Akut pleji + lezyon altında ağrı-ısı kaybı + sfinkter kusuru"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Arka kolonlar korunduğu için pozisyon ve titreşim gibi derin duyular korunur.",
+    "sayfa": 66,
+    "satir": [
+     "Arka kolon korunur → derin duyu korunur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: omuriliğin ön kısmında hasar varsa en olası neden spinal iskemik hasardır.",
+    "sayfa": 66,
+    "satir": [
+     "Medulla spinalisin anterior hasarı → spinal iskemik hasar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Spinal iskemi beyne göre nadirdir, nedenleri aort diseksiyonu ya da rüptürü, aort dallarının tıkanması ve aortun otuz dakikadan uzun klemplenmesidir.",
+    "sayfa": 66,
+    "satir": [
+     "Medulla spinalisin anterior hasarı → spinal iskemik hasar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tablo sırt ya da ense ağrısıyla başlar, başta spinal şok olur, tanı MR ile konur ve infarktlar sıklıkla alt torakal sınır bölgelerde görülür.",
+    "sayfa": 66,
+    "satir": [
+     "Sırt/ense ağrısıyla başlar, başta spinal şok; tanı MR; watershed: alt torakal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Posterior spinal arter infarktı ise seyrektir.",
+    "sayfa": 66,
+    "satir": [
+     "Sırt/ense ağrısıyla başlar, başta spinal şok; tanı MR; watershed: alt torakal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Omurilik içine kanama yani hematomiyelide akut parapleji ve seviye veren duyu kusuru olur, beyin omurilik sıvısı kanlı ve ksantokromiktir.",
+    "sayfa": 66,
+    "satir": [
+     "Hematomiyeli: travma, vasküler malformasyon, antikoagülan; BOS kanlı, ksantokromik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hematomiyelinin nedenleri travma, vasküler malformasyon ve antikoagülan kullanımıdır.",
+    "sayfa": 66,
+    "satir": [
+     "Hematomiyeli: travma, vasküler malformasyon, antikoagülan; BOS kanlı, ksantokromik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: siringomiyelide omurilik içinde, sıklıkla servikal bölgede, içi sıvı dolu bir kavite oluşur.",
+    "sayfa": 67,
+    "satir": [
+     "Omurilik içinde sıvı dolu santral kavite; sıklıkla servikal, bulbusa uzanabilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kavite dördüncü ventrikül çıkışının konjenital tıkanmasıyla ya da kazanılmış nedenlerle gelişebilir.",
+    "sayfa": 67,
+    "satir": [
+     "Konjenital (4. ventrikül çıkış tıkanması) ya da kazanılmış nedenli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çaprazlaşan spinotalamik lifler basıya uğradığı için ilk bulgu kollarda pelerin tarzında ağrı ve ısı kaybıdır, dokunma ve derin duyu korunur.",
+    "sayfa": 67,
+    "satir": [
+     "İlk bulgu: pelerin tarzında ağrı-ısı kaybı; dokunma ve derin duyu korunur = disosiye"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tabloya disosiye duyu kaybı denir.",
+    "sayfa": 67,
+    "satir": [
+     "İlk bulgu: pelerin tarzında ağrı-ısı kaybı; dokunma ve derin duyu korunur = disosiye"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tam kesi tüm duyuları kaldırır, ağrı ve ısıyla sınırlı kayıp siringomiyeli ve anterior spinal arter infarktına özgüdür.",
+    "sayfa": 67,
+    "satir": [
+     "İlk bulgu: pelerin tarzında ağrı-ısı kaybı; dokunma ve derin duyu korunur = disosiye"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kavite ön boynuza yayılınca segmental atrofi, yana yayılınca lezyon altında spastik paralizi gelişir.",
+    "sayfa": 67,
+    "satir": [
+     "Ön boynuza yayılım → segmental atrofi; yana → lezyon altı spastisite"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Arka kordon da tutulunca vibrasyon ve pozisyon duyusu kaybolur.",
+    "sayfa": 67,
+    "satir": [
+     "Ön boynuza yayılım → segmental atrofi; yana → lezyon altı spastisite"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Poliomiyelit ön boynuz hücrelerinin harabiyetiyle olur, fekal oral yolla bulaşır ve hastaların yüzde doksan ile doksan beşi asemptomatik geçirir.",
+    "sayfa": 68,
+    "satir": [
+     "Poliomiyelit: ön boynuz harabiyeti, fekal-oral; %90–95 asemptomatik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nonparalitik formda ateş, halsizlik, ense sertliği ve meningeal irritasyon olur, beyin omurilik sıvısı normaldir.",
+    "sayfa": 68,
+    "satir": [
+     "Poliomiyelit: ön boynuz harabiyeti, fekal-oral; %90–95 asemptomatik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Paralitik formda asimetrik flask felç gelişir, duyu normal kalır ve beyin omurilik sıvısında mononükleer pleositoz ile normal glukoz bulunur.",
+    "sayfa": 68,
+    "satir": [
+     "Paralitik form: asimetrik flask felç, duyu normal; BOS mononükleer pleositoz, glukoz normal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Paralitik formda üçüncü haftadan itibaren atrofi başlar, bulber tutulum nadirdir.",
+    "sayfa": 68,
+    "satir": [
+     "Paralitik form: asimetrik flask felç, duyu normal; BOS mononükleer pleositoz, glukoz normal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Post-polio sendromu poliomiyelitten bir ile iki dekat sonra kas güçsüzlüğünün yeniden artmasıdır.",
+    "sayfa": 68,
+    "satir": [
+     "Post-polio: 1–2 dekat sonra güçsüzlükte yeniden artış"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "HTLV-I tropikal spastik paraparezi yapar, tüberküloz miyelopatisi ise genellikle Pott hastalığına sekonder epidural basıyla gelişir.",
+    "sayfa": 68,
+    "satir": [
+     "HTLV-I → tropikal spastik paraparezi; Tbc miyelopati → Pott hastalığına sekonder"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sifilizde beyin omurilik sıvısında VDRL ya da Kolmer pozitifliği tanı koydurur, nontreponemal testler negatifse TPHA ve FTA-ABS kullanılır.",
+    "sayfa": 68,
+    "satir": [
+     "Sifilitik tanı: BOS'ta VDRL/Kolmer; negatifse TPHA, FTA-ABS"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Subakut kombine dejenerasyon B12 eksikliğiyle olur ve en sık karşılaşılan miyelopati nedenidir.",
+    "sayfa": 69,
+    "satir": [
+     "Subakut kombine dejenerasyon: B12 eksikliği, en sık miyelopati nedeni"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Arka ve lateral kolon birlikte tutulur, parestezi, duysal ataksi, Romberg pozitifliği ve spastisite görülür, ağrı ve ısı duyumu normaldir.",
+    "sayfa": 69,
+    "satir": [
+     "Arka + lateral kolon: parestezi, duysal ataksi, Romberg +, spastisite; ağrı-ısı normal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nedenler arasında pernisiyöz anemi, gastrektomi, proton pompa inhibitörleri ve metformin vardır, en ağır hasar servikal ve üst dorsal omurilikte olur.",
+    "sayfa": 69,
+    "satir": [
+     "Arka + lateral kolon: parestezi, duysal ataksi, Romberg +, spastisite; ağrı-ısı normal"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: B12 eksikliğini folat eksikliğinden ayıran tipik bulgu nörolojik şikayetlerin olmasıdır.",
+    "sayfa": 69,
+    "satir": [
+     "B12'yi folattan ayıran: nörolojik şikayet; anemi olmayabilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tabes dorsalis sifiliz enfeksiyonundan on beş ile yirmi yıl sonra arka kordonu tutar, Argyll Robertson pupillası ve Charcot eklemi görülür.",
+    "sayfa": 69,
+    "satir": [
+     "Tabes dorsalis: 15–20 yıl sonra, arka kordon; Argyll Robertson, Charcot eklemi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tabeste şiddetli Romberg pozitifliği, duysal ataksi, refleks kaybı, parlayıcı ağrılar ve Aşil sıkılmasına duyarsızlık yani Abadie belirtisi görülür.",
+    "sayfa": 69,
+    "satir": [
+     "Tabes dorsalis: 15–20 yıl sonra, arka kordon; Argyll Robertson, Charcot eklemi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Argyll Robertson pupillasında ışık refleksi kayıptır, akomodasyon korunur ve pupil miyotiktir.",
+    "sayfa": 69,
+    "satir": [
+     "Tabes dorsalis: 15–20 yıl sonra, arka kordon; Argyll Robertson, Charcot eklemi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: intradural intramedüller tümör ependimomdur, astrositom da bu gruptadır.",
+    "sayfa": 70,
+    "satir": [
+     "İntramedüller: ependimom, astrositom"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Menenjiom ve nörofibrom ekstramedüller tümörlerdir, metastatik tümörler ise sıklıkla ekstradural yerleşir.",
+    "sayfa": 70,
+    "satir": [
+     "Ekstramedüller intradural: menenjiom, nörofibrom; metastaz çoğu ekstradural"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konus medüllaris lezyonu ani ve iki yanlı başlar, sfinkter tutulumu erken ve tamdır, duyu simetriktir, patella korunur ama Aşil kaybolur.",
+    "sayfa": 70,
+    "satir": [
+     "Konus: ani, bilateral, sfinkter erken, simetrik duyu, ağrı hafif; patella korunur, Aşil kayıp"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konusta perianal süvari yaması tarzında simetrik duyu kusuru, impotans ve taşma inkontinansı sıktır.",
+    "sayfa": 70,
+    "satir": [
+     "Konus: ani, bilateral, sfinkter erken, simetrik duyu, ağrı hafif; patella korunur, Aşil kayıp"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kauda ekuina lezyonunda başlangıç yavaş ve tek yanlıdır, ağrı ön plandadır, sfinkter geç bozulur ve duyu asimetriktir.",
+    "sayfa": 70,
+    "satir": [
+     "Kauda: yavaş, tek yanlı, ağrı ön planda, sfinkter geç, asimetrik duyu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kauda ekuina L3 altındaki kök lezyonudur, arefleksik, atrofili ve asimetrik güçsüzlük yapar.",
+    "sayfa": 70,
+    "satir": [
+     "Kauda: yavaş, tek yanlı, ağrı ön planda, sfinkter geç, asimetrik duyu"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Friedreich ataksisi otozomal resesif bir trinükleotid tekrar hastalığıdır ve ikinci dekatın başında başlar.",
+    "sayfa": 71,
+    "satir": [
+     "Friedreich ataksisi: OR trinükleotid tekrar, 2. dekat başı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kifoskolyoz, yüksek ayak arkusu, periferik nöropati, ataksi ve kardiyak iletim bozukluğu görülür.",
+    "sayfa": 71,
+    "satir": [
+     "Friedreich: kifoskolyoz, pes kavus, nöropati, ataksi, DTR kaybı + Babinski, kardiyak iletim bozukluğu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Derin tendon refleks kaybıyla Babinski pozitifliğinin birlikte olması Friedreich ataksisini düşündürür.",
+    "sayfa": 71,
+    "satir": [
+     "Friedreich: kifoskolyoz, pes kavus, nöropati, ataksi, DTR kaybı + Babinski, kardiyak iletim bozukluğu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Herediter spastik parapleji yavaş ilerleyen spastisite, parezi, refleks artışı ve Babinski yanıtı yapar, çoğunlukla otozomal dominanttır.",
+    "sayfa": 71,
+    "satir": [
+     "Herediter spastik parapleji: yavaş spastisite, refleks artışı, Babinski; çoğu OD"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: birden başlayan, bir damar alanına uyan ve yirmi dört saat içinde tamamen düzelen fokal kayıp geçici iskemik ataktır.",
+    "sayfa": 72,
+    "satir": [
+     "GİA: ani, bir damar alanına uyan fokal kayıp; <24 saat, kalıcı hasar yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geçici iskemik atak ile hafif inme birbirinin devamıdır, bu yüzden atak geçiren hasta inme riski taşır.",
+    "sayfa": 72,
+    "satir": [
+     "GİA: ani, bir damar alanına uyan fokal kayıp; <24 saat, kalıcı hasar yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geçici iskemik atak ile iskemik inme arasındaki en önemli fark nörogörüntülemede lezyon olup olmamasıdır.",
+    "sayfa": 72,
+    "satir": [
+     "GİA ile inmeyi ayıran: nörogörüntülemede lezyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: inmede başlangıç anidir ve hemipleji gibi fokal kayıp dakikalar içinde yerleşir, ilerleme uzadıkça damar kaynağı olasılığı azalır.",
+    "sayfa": 72,
+    "satir": [
+     "İnme: ani başlangıç, dakikalar içinde hemipleji gibi fokal kayıp"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Şahitsiz ya da uykuda başlayan inmede başlangıç, hastanın son normal görüldüğü zaman kabul edilir.",
+    "sayfa": 72,
+    "satir": [
+     "Uykuda başlayan inmede başlangıç = son normal görülme zamanı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fokal belirtiler tek yarıda güçsüzlük, disfazi, hemisensoriyel bozukluk, tek gözde geçici körlük, hemianopsi ve ihmaldir.",
+    "sayfa": 72,
+    "satir": [
+     "İnme: ani başlangıç, dakikalar içinde hemipleji gibi fokal kayıp"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Baygınlık hissi, konfüzyon ve yaygın güçsüzlük fokal belirti değildir, vertigo ve dizartri de tek başına fokal sayılmaz.",
+    "sayfa": 72,
+    "satir": [
+     "Fokal olmayan: baygınlık, konfüzyon, yaygın güçsüzlük; vertigo, dizartri tek başına fokal değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Vertigo, diplopi ve ataksi birlikte ya da başka fokal belirtiyle olunca iskemiyi düşündürür.",
+    "sayfa": 72,
+    "satir": [
+     "Fokal olmayan: baygınlık, konfüzyon, yaygın güçsüzlük; vertigo, dizartri tek başına fokal değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beyin damar hastalıkları asemptomatik, fokal işlev bozukluğuyla giden, vasküler demans ve hipertansif ensefalopati diye sınıflanır, fokal grupta geçici iskemik atak ve inme vardır.",
+    "sayfa": 72,
+    "satir": [
+     "Sınıflama: asemptomatik | fokal (GİA, inme: iskemik/kanayıcı) | vasküler demans | hipertansif ensefalopati"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İnmelerin yüzde sekseni beyin infarktı, yüzde on beşi intraserebral kanama, yüzde beşi subaraknoid kanamadır.",
+    "sayfa": 73,
+    "satir": [
+     "İnme: %80 infarkt, %15 intraserebral kanama, %5 SAK"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İnme koroner kalp hastalığı ve kanserlerden sonra üçüncü ölüm nedenidir.",
+    "sayfa": 73,
+    "satir": [
+     "Üçüncü ölüm nedeni (koroner ve kanserden sonra)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İnmeli hastaların yüzde yirmisi erken dönemde, yüzde otuzu bir yıl içinde ölür.",
+    "sayfa": 73,
+    "satir": [
+     "Üçüncü ölüm nedeni (koroner ve kanserden sonra)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yaş, cins, ailede inme öyküsü, ırk ve düşük doğum tartısı değiştirilemeyen risk faktörleridir.",
+    "sayfa": 73,
+    "satir": [
+     "Değiştirilemez: yaş, cins, aile öyküsü, ırk, düşük doğum tartısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: hipertansiyon değiştirilebilen, yani tedavi edilebilen risk faktörüdür ve bu grupta kalp hastalığı, sigara, diyabet ve lipid yüksekliği de vardır.",
+    "sayfa": 73,
+    "satir": [
+     "Değiştirilebilir, kesin: hipertansiyon, kalp hastalığı, sigara, diyabet, lipid, asemptomatik karotis darlığı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Obezite, fiziksel inaktivite ve orak hücreli anemi de değiştirilebilen gruptadır.",
+    "sayfa": 73,
+    "satir": [
+     "Değiştirilebilir, kesin: hipertansiyon, kalp hastalığı, sigara, diyabet, lipid, asemptomatik karotis darlığı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yüksek riskli kardiyak emboli kaynakları mekanik protez kapak, atriyal fibrilasyon, dört haftadan yeni miyokard infarktüsü ve infektif endokardittir.",
+    "sayfa": 73,
+    "satir": [
+     "Yüksek riskli emboli: mekanik kapak, AF, <4 hafta Mİ, endokardit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İskemik inme trombotik, embolik ve daha nadir olarak hemodinamik nedenlerle oluşur.",
+    "sayfa": 73,
+    "satir": [
+     "Yüksek riskli emboli: mekanik kapak, AF, <4 hafta Mİ, endokardit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Metabolik sendrom, hiperhomosistinemi, alkol, migren ve uyku apnesi ilişkisi kesin olmayan risk faktörleridir.",
+    "sayfa": 73,
+    "satir": [
+     "Kesin olmayan: metabolik sendrom, hiperhomosistinemi, alkol, migren, uyku apnesi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İnme tanısı yatak başında konur ama kanama ile iskemi ayrımı yatak başında yapılamaz.",
+    "sayfa": 74,
+    "satir": [
+     "Yatak başında kanama–iskemi ayrımı yapılamaz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: akut inmede ilk seçilecek tetkik kontrastsız beyin tomografisidir, tromboliz öncesi kanamayı da bununla dışlarız.",
+    "sayfa": 74,
+    "satir": [
+     "İlk tetkik: kontrastsız BT; yanına difüzyon MR"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kontrastsız tomografiye difüzyon manyetik rezonans eklenir ve iskemik alanda damar alanına uyan difüzyon kısıtlılığı görülür.",
+    "sayfa": 74,
+    "satir": [
+     "İlk tetkik: kontrastsız BT; yanına difüzyon MR"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Penumbra kurtarılabilir beyin dokusudur ve reperfüzyon tedavisinin hedefidir.",
+    "sayfa": 74,
+    "satir": [
+     "Penumbra: kurtarılabilir doku, reperfüzyonun hedefi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Penumbra alanı perfüzyon görüntülemesiyle gösterilir.",
+    "sayfa": 74,
+    "satir": [
+     "Penumbra: kurtarılabilir doku, reperfüzyonun hedefi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hemiparezi, afazi ya da ihmal ve homonim hemianopsi birlikteyse tam anterior sendrom vardır.",
+    "sayfa": 74,
+    "satir": [
+     "Tam anterior: hemiparezi + afazi/ihmal + homonim hemianopsi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parsiyel anterior sendromda üç bileşenden ikisi vardır, posterior sendrom ise oksipital, beyin sapı ve serebellar bulgularla gider.",
+    "sayfa": 74,
+    "satir": [
+     "Tam anterior: hemiparezi + afazi/ihmal + homonim hemianopsi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikal bulgu ve hemianopsi olmadan motor ya da duyusal bulgu varsa laküner sendrom düşünülür.",
+    "sayfa": 74,
+    "satir": [
+     "Laküner: kortikal bulgu ve hemianopsi yok; derin penetran arter"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Laküner infarkt kapsula interna gibi derin bölgeleri sulayan penetran arterlerin tıkanmasıyla oluşur.",
+    "sayfa": 74,
+    "satir": [
+     "Laküner: kortikal bulgu ve hemianopsi yok; derin penetran arter"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Dört buçuk saat geçmişse, tomografide kanama ya da geniş hipodansite varsa veya kan basıncı yüz seksen beşe yüz onu aşıyorsa tromboliz yapılmaz.",
+    "sayfa": 75,
+    "satir": [
+     "Tromboliz yok: >4,5 saat, BT'de kanama/geniş hipodansite, KB >185/110, trombosit <100 bin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Doku plazminojen aktivatörü kilogram başına sıfır virgül dokuz miligram, en çok doksan miligram verilir, yüzde onu bolus yapılır.",
+    "sayfa": 75,
+    "satir": [
+     "tPA 0,9 mg/kg, en çok 90 mg; %10 bolus, kalanı 60 dk"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi tanı konar konmaz başlar, ilk bir buçuk saatte verilen tedavinin yararı en yüksektir.",
+    "sayfa": 75,
+    "satir": [
+     "tPA 0,9 mg/kg, en çok 90 mg; %10 bolus, kalanı 60 dk"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Trombosit sayısı yüz binin altındaysa da tromboliz yapılmaz, bu da trombolizin kontrendikasyonlarındandır.",
+    "sayfa": 75,
+    "satir": [
+     "Tromboliz yok: >4,5 saat, BT'de kanama/geniş hipodansite, KB >185/110, trombosit <100 bin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlk kırk sekiz saatte başlanan aspirinin yararı gösterilmiştir, erken antikoagülanın ek yararı yoktur.",
+    "sayfa": 75,
+    "satir": [
+     "İlk 48 saatte aspirin 160–300 mg; erken antikoagülan yararsız"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kan basıncı ilk yirmi dört saatte iki yüz yirmiye yüz yirminin altındaysa düşürülmez.",
+    "sayfa": 75,
+    "satir": [
+     "KB 220/120 altındaysa ilk 24 saatte düşürülmez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kan şekeri yüz kırk ile yüz seksen arasında tutulur, ödeme karşı baş yirmi ile otuz derece kaldırılır.",
+    "sayfa": 75,
+    "satir": [
+     "Kan şekeri 140–180; baş 20–30 derece"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastaların yüzde kırkından fazlasında hiperglisemi görülür.",
+    "sayfa": 75,
+    "satir": [
+     "Kan şekeri 140–180; baş 20–30 derece"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sitotoksik ödem üç ile beşinci günde tepe yapar, hipo-osmolar sıvıdan kaçınılır.",
+    "sayfa": 75,
+    "satir": [
+     "Kan şekeri 140–180; baş 20–30 derece"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kalp krizi, aort diseksiyonu ya da kalp yetersizliği eşlik ediyorsa iki yüz yirmiye yüz yirmi sınırı beklenmeden müdahale edilir.",
+    "sayfa": 76,
+    "satir": [
+     "Düşürmek gerekirse hedef %15 azaltma; hipotansiyon ve düşük hacim düzeltilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kan basıncı düşürülmesi gerektiğinde hedef yüzde on beş azaltmadır, hızlı ve aşırı düşürme perfüzyonu bozar.",
+    "sayfa": 76,
+    "satir": [
+     "Düşürmek gerekirse hedef %15 azaltma; hipotansiyon ve düşük hacim düzeltilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hipotansiyon ve düşük hacim ise beyin perfüzyonunu azalttığı için mutlaka düzeltilir.",
+    "sayfa": 76,
+    "satir": [
+     "Düşürmek gerekirse hedef %15 azaltma; hipotansiyon ve düşük hacim düzeltilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Modifiye Rankin ölçeği sıfırdan altıya puanlanır, sıfır hiç belirti yok, ikiye kadar bağımsız, üç ile beş bağımlı, altı ölümdür.",
+    "sayfa": 76,
+    "satir": [
+     "Modifiye Rankin 0–6: 0 belirtisiz, ≤2 bağımsız, 3–5 bağımlı, 6 ölüm"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Burası çıkmışta soruldu: inme sonrası pnömoni, idrar yolu enfeksiyonu, venöz tromboemboli, nöbet ve ödem gibi komplikasyonların hepsi görülebilir.",
+    "sayfa": 77,
+    "satir": [
+     "Pnömoni ve idrar yolu enfeksiyonu → hızlı etken tedavisi, profilaktik değil",
+     "Pulmoner emboli ölümlerin %10'u; VTE'de pnömatik kompresyon",
+     "Kanama sonrası nöbet %5–10; profilaktik antiepileptik yok",
+     "Serebral ödem: mannitol, hipertonik salin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu enfeksiyonlarda profilaktik antibiyotik değil, etkene yönelik hızlı tedavi yapılır.",
+    "sayfa": 77,
+    "satir": [
+     "Pnömoni ve idrar yolu enfeksiyonu → hızlı etken tedavisi, profilaktik değil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İdrar yolu enfeksiyonu inme sonrası sık görülür ama rutin idrar sondası önerilmez ve erken mobilizasyon sağlanır.",
+    "sayfa": 77,
+    "satir": [
+     "Rutin idrar sondası önerilmez; erken mobilizasyon; mesane-bağırsak disfonksiyonu görülür"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burası çıkmışta soruldu: inme sonrası mesane ve bağırsak işlev bozukluğu da görülür, görülmez diyen ifade yanlıştır.",
+    "sayfa": 77,
+    "satir": [
+     "Rutin idrar sondası önerilmez; erken mobilizasyon; mesane-bağırsak disfonksiyonu görülür"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pulmoner emboli ölümlerin yüzde onundan sorumludur ve venöz tromboemboliden korunmada pnömatik kompresyon uygulanır.",
+    "sayfa": 77,
+    "satir": [
+     "Pulmoner emboli ölümlerin %10'u; VTE'de pnömatik kompresyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kanama sonrası nöbet riski yüzde beş ile ondur ama profilaktik antiepileptik önerilmez.",
+    "sayfa": 77,
+    "satir": [
+     "Kanama sonrası nöbet %5–10; profilaktik antiepileptik yok"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geniş hematomla gelen ödemde mannitol ve hipertonik salin gibi hiperosmolar tedaviler kullanılır.",
+    "sayfa": 77,
+    "satir": [
+     "Serebral ödem: mannitol, hipertonik salin"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hemorajik inme tüm inmelerin yüzde on beş ile yirmisidir ve otuz günlük mortalitesi yüzde altmış birdir.",
+    "sayfa": 78,
+    "satir": [
+     "Tüm inmelerin %15–20'si; 30 günlük mortalite %61"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sağ kalanların yalnız yüzde yirmisi altıncı ayda bağımsızdır.",
+    "sayfa": 78,
+    "satir": [
+     "Tüm inmelerin %15–20'si; 30 günlük mortalite %61"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hipertansif kanama akut, antikoagülana bağlı kanama subakut başlar, kanamaların yüzde kırkı ventriküllere açılır.",
+    "sayfa": 78,
+    "satir": [
+     "Tüm inmelerin %15–20'si; 30 günlük mortalite %61"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "En sık kanama yeri putamendir, talamik kanamada ise talamik ağrı sıktır.",
+    "sayfa": 78,
+    "satir": [
+     "En sık yer putamen (%40–50); talamik kanamada talamik ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Lober ve talamik kanama yüzde yirmi ile otuz, serebellar yüzde sekiz ile on, pontin yüzde beş ile sekizdir.",
+    "sayfa": 78,
+    "satir": [
+     "En sık yer putamen (%40–50); talamik kanamada talamik ağrı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geniş pons kanamasında hasta dakikalar içinde komaya girer, gözler fikse, pupillalar miyotiktir.",
+    "sayfa": 78,
+    "satir": [
+     "Pons: dakikalar içinde koma, fikse göz, miyotik pupil"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Serebellar kanamada arka kafa çukuru genişleyemediği için kafa içi basınç hızla artar.",
+    "sayfa": 78,
+    "satir": [
+     "Serebellar: vertigo, kusma, ataksi; arka çukur dar → KİB hızla artar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kanamada ilk dört ile altı saatte sistolik basınç yüz otuz ile yüz kırka indirilir, serebellar ve geniş lober hematomda dekompresif cerrahi yarar sağlar.",
+    "sayfa": 78,
+    "satir": [
+     "Serebellar: vertigo, kusma, ataksi; arka çukur dar → KİB hızla artar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastaların üçte birinde hematom ilk üç saatte büyür, altmış santimetreküpü aşan hematomda mortalite yüzde doksanın üstündedir.",
+    "sayfa": 78,
+    "satir": [
+     "Hacim = AxBxC/2; 1/3'ünde ilk 3 saatte büyür; >60 cm³ mortalite >%90"
+    ],
+    "sekil": null
+   }
+  ]
+ ]
+}
