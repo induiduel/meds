@@ -68,6 +68,8 @@ const davetDogru = (kod: string): boolean => {
 /** Kısa kod kaba kuvvete karşı GENEL yanlış deneme sınırı (IP/hesap değiştirerek aşılamaz; sayaç kendini boşaltmaz):
  *  saatte DAVET_GENEL_SINIR yanlış denemeden sonra davetiye kodu bir saat kapalı, e-posta kodu yolu açık kalır. */
 const DAVET_GENEL_SINIR = 30;
+/** Kilit devreye girince yöneticiye anlık bildirim (registerYerelKimlik kurar) */
+let davetUyari: (() => void) | null = null;
 const davetYanlislar: number[] = [];
 const davetKilitli = (): boolean => {
   const sinir = Date.now() - 60 * 60_000;
@@ -79,7 +81,10 @@ const davetSina = (kod: string): 'dogru' | 'yanlis' | 'kilitli' => {
   if (davetKilitli()) return 'kilitli';
   if (davetDogru(kod)) return 'dogru';
   davetYanlislar.push(Date.now());
-  if (davetYanlislar.length >= DAVET_GENEL_SINIR) console.warn('[Kimlik] davetiye kodu genel sınıra ulaştı: 1 saat kapalı');
+  if (davetYanlislar.length === DAVET_GENEL_SINIR) {
+    console.warn('[Kimlik] davetiye kodu genel sınıra ulaştı: 1 saat kapalı');
+    try { davetUyari?.(); } catch { /* yok */ }
+  }
   return 'yanlis';
 };
 const DAVET_KILITLI_MSG = 'Davetiye koduyla doğrulama şu an geçici olarak kapalı. E-postana gelen 6 haneli kodla doğrulayabilirsin.';
@@ -131,6 +136,9 @@ type Hesap = {
 const ogrNo = (v: unknown) => String(v || '').replace(/\D/g, '').slice(0, 12);
 
 export function registerYerelKimlik(app: express.Express, d: Deps) {
+  davetUyari = () => d.yoneticiyeBildir?.('Davetiye kodu kilitlendi',
+    `Son 1 saatte ${DAVET_GENEL_SINIR} yanlış davetiye kodu denendi; davetle doğrulama 1 saat kapalı (e-posta kodu açık). Kod tahmin ediliyor olabilir: MEDS_DAVET_KODU'yu uzatmayı düşün.`,
+    '/manage');
   let sema = false;
   const semaKur = async () => {
     if (sema) return true;
