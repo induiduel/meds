@@ -48,6 +48,10 @@ export interface AQ extends PdfQuestion {
   etiketler: string[];
   /** arama için katlanmış metin */
   ara: string;
+  /** aynı sorunun (kök + doğru cevap) yüklenen tüm kaynaklarda kaç kez geçtiği; tekrarHesapla doldurur */
+  tekrar?: number;
+  /** tekrarın görüldüğü yıllar (yeni önce) */
+  tekrarYillar?: string[];
 }
 
 /** Metin alanı: yalnız metin/sayı kabul edilir (veride boolean `false` gibi işaretler metne dönüşmesin) */
@@ -320,4 +324,30 @@ export function secenekler(list: AQ[], f: Suzgec, alan: SecenekAlan): { v: strin
   if (alan === 'kurullar') return arr.sort((a, b) => Number(a.v) - Number(b.v));
   if (alan === 'zorluk') { const o = ['kolay', 'orta', 'zor', '—']; return arr.sort((a, b) => o.indexOf(a.v) - o.indexOf(b.v)); }
   return arr.sort((a, b) => b.n - a.n || a.v.localeCompare(b.v, 'tr'));
+}
+
+/* ---------------------------------------------------------------------------
+ * Tekrar sayısı: aynı soru farklı yıllarda ayrı kayıt olarak durur (her yıla ayrı kayıt kuralı).
+ * Parmak izi = katlanmış kök (noktalama/boşluk atılmış) + doğru şık metni. Liste kopyalanır, kaynak bellek bozulmaz.
+ * ------------------------------------------------------------------------- */
+const izNormal = (t: string) => katla(t || '').replace(/<[^>]+>/g, ' ').replace(/[^a-z0-9]+/g, '');
+export const tekrarIzi = (q: AQ) => {
+  const dogru = q.options.find((o) => o.key === q.answer)?.text || q.answer || '';
+  return `${izNormal(q.stem).slice(0, 400)}|${izNormal(dogru).slice(0, 120)}`;
+};
+export function tekrarHesapla(list: AQ[]): AQ[] {
+  const g = new Map<string, AQ[]>();
+  for (const q of list) { const k = tekrarIzi(q); const l = g.get(k); if (l) l.push(q); else g.set(k, [q]); }
+  const bilgi = new Map<string, { n: number; yillar: string[] }>();
+  for (const [k, l] of g) {
+    const yillar = [...new Set(l.map((q) => s(q.year)).filter(Boolean))].sort((x, y) => y.localeCompare(x, 'tr', { numeric: true }));
+    // yıl bilgisi olan kayıtlarda tekrar = farklı yıl sayısı (aynı yılın kopyası ikinci tekrar sayılmaz); yoksa kayıt sayısı
+    bilgi.set(k, { n: Math.max(1, yillar.length || l.length), yillar });
+  }
+  return list.map((q) => { const b = bilgi.get(tekrarIzi(q))!; return { ...q, tekrar: b.n, tekrarYillar: b.yillar }; });
+}
+/** Tekrarları teke indir: her gruptan ilk kayıt (liste sırası korunur) kalır, tekrar sayısını taşır */
+export function tekrarTekil(list: AQ[]): AQ[] {
+  const gor = new Set<string>();
+  return list.filter((q) => { const k = tekrarIzi(q); if (gor.has(k)) return false; gor.add(k); return true; });
 }

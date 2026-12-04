@@ -50,9 +50,10 @@ export const ALANLAR: { id: Alan; ad: string; alt: string }[] = [
 export const alanAdi = (id: Alan) => ALANLAR.find((x) => x.id === id)?.ad || id;
 export type RenkAlan = 'yok' | Alan;
 export type CozumYeri = 'yok' | 'altinda' | 'sayfaAlti' | 'arkada' | 'sonda';
-export type Sirala = 'kaynak' | 'ders' | 'konu' | 'yil' | 'yilEski' | 'zorluk' | 'zorlukZor' | 'numara' | 'kisa' | 'uzun' | 'alfabetik' | 'rastgele';
+export type Sirala = 'kaynak' | 'ders' | 'konu' | 'yil' | 'yilEski' | 'zorluk' | 'zorlukZor' | 'numara' | 'kisa' | 'uzun' | 'alfabetik' | 'rastgele' | 'tekrar';
 export const SIRALAMALAR: { id: Sirala; ad: string }[] = [
   { id: 'kaynak', ad: 'Kaynak sırası' },
+  { id: 'tekrar', ad: 'Tekrar sayısına göre (çok önce)' },
   { id: 'ders', ad: 'Derse göre (A→Z)' },
   { id: 'konu', ad: 'Konuya göre (A→Z)' },
   { id: 'yil', ad: 'Yıla göre (yeni önce)' },
@@ -212,7 +213,7 @@ export interface Ayar {
   renkOzel: Record<string, string>;
   /** Ders renk anahtarında sitedeki sabit ders renkleri (Patoloji pembe, Farmakoloji mor …); kapalıysa palet sırası */
   dersRenkleri: boolean;
-  etiket: { ders: boolean; konu: boolean; yil: boolean; kaynak: boolean; kurul: boolean; zorluk: boolean; tur: boolean; etiket: boolean };
+  etiket: { ders: boolean; konu: boolean; yil: boolean; kaynak: boolean; kurul: boolean; zorluk: boolean; tur: boolean; etiket: boolean; tekrar: boolean };
   etiketYeri: 'ust' | 'alt';
   /** etiket yazı boyutu (soru puntosuna oran) */
   etiketBoyut: number;
@@ -245,6 +246,8 @@ export interface Ayar {
   numaraBas: number;
   grupNumara: boolean;
   tohum: number;
+  /** aynı sorunun tekrarlarından yalnız birini bas (tekrar sayısı etiketi bilgiyi taşır) */
+  tekrarTekil: boolean;
   /* sayfaya sığdır */
   sigdir: Sigdir;
   /** hedef sayfa sayısı (0 = kendiliğinden: seyrek son sayfa kaldırılır) */
@@ -502,12 +505,12 @@ const ORTAK: Ayar = {
   numaraStil: 'kalin', sikHarfStil: 'kalin', baslikOran: 1.45, sikGirinti: 0, punto: 10.5, satir: 1.3, paragraf: 2, soruArasi: 6, iki: false, kokKalin: true, secenekDuzen: 'alt',
   numara: '1.', harf: 'A)', metinRenk: '#111827', vurgu: '#1d4ed8', tema: 'klasik', renkler: {}, paletOzel: [], ayirici: 'yok', yazmaSatiri: 0,
   renkAlan: 'yok', renkStil: 'serit', palet: 'canli', renkOzel: {}, dersRenkleri: true,
-  etiket: { ders: false, konu: false, yil: false, kaynak: false, kurul: false, zorluk: false, tur: false, etiket: false }, etiketYeri: 'ust',
+  etiket: { ders: false, konu: false, yil: false, kaynak: false, kurul: false, zorluk: false, tur: false, etiket: false, tekrar: false }, etiketYeri: 'ust',
   etiketBoyut: 0.72, etiketDizilim: 'sol', etiketSekil: 'hap', etiketRenk: 'gri', etiketZemin: '#e2e8f0', etiketMetin: '#334155', etiketKalin: true,
   grupRenkli: true,
   dogruIsaret: false, isaretStil: 'kalin', cozumYeri: 'sonda', cozumIcerik: { harf: true, aciklama: true, siklar: false, kaynak: false, yalnizDogru: false },
   cevapAnahtari: true, optik: false, arkaAyna: true,
-  gruplar: [], grupSirasi: 'olagan', grupStil: 'cizgi', grupSayi: false, grupYeniSayfa: false, sirala: 'kaynak', sikKaristir: false, numaraBas: 1, grupNumara: false, tohum: 1,
+  gruplar: [], grupSirasi: 'olagan', grupStil: 'cizgi', grupSayi: false, grupYeniSayfa: false, sirala: 'kaynak', sikKaristir: false, numaraBas: 1, grupNumara: false, tohum: 1, tekrarTekil: false,
   sigdir: 'yok', sigdirHedef: 0,
 };
 

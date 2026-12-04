@@ -85,6 +85,7 @@ const sirala = (list: AQ[], a: Ayar): AQ[] => {
   const uz = (x: AQ) => x.stem.length + x.options.reduce((t, o) => t + o.text.length, 0);
   switch (a.sirala) {
     case 'rastgele': return karistir(list, a.tohum);
+    case 'tekrar': return [...list].sort((x, y) => (y.tekrar || 1) - (x.tekrar || 1) || tr(y.year || '', x.year || '') || no(x, y) || ilk(x, y));
     case 'ders': return [...list].sort((x, y) => tr(x.ders, y.ders) || tr(x.konu, y.konu) || no(x, y) || ilk(x, y));
     case 'konu': return [...list].sort((x, y) => tr(x.konu, y.konu) || no(x, y) || ilk(x, y));
     case 'yil': return [...list].sort((x, y) => tr(y.year || '', x.year || '') || tr(x.ders, y.ders) || no(x, y) || ilk(x, y));
@@ -226,6 +227,7 @@ export function etiketler(h: HS, a: Ayar): Etiket[] {
   ekle(e.kaynak, 'kaynak', kaynakAdi(q.kaynak));
   ekle(e.tur, 'tur', q.tur);
   ekle(e.zorluk, 'zorluk', q.difficulty ? buyuk(q.difficulty) : '');
+  ekle(e.tekrar, 'etiket', (q.tekrar || 1) > 1 ? `${q.tekrar} kez soruldu` : '');
   if (e.etiket) for (const t of q.etiketler.slice(0, 6)) ekle(true, 'etiket', t);
   // renk anahtarı etiketi kapalı olsa da "etiket" renk stilinde rengin anlamı görünsün
   if (a.renkAlan !== 'yok' && a.renkStil === 'etiket' && !out.some((x) => x.renkli)) out.unshift({ ad: deger(q, a.renkAlan), alan: a.renkAlan, renkli: true, renk: h.renk || etiketRengi(h, a.renkAlan, a) });

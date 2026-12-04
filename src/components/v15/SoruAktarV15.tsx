@@ -5,7 +5,7 @@ import {
   RotateCcw, Save, Search, Shuffle, SlidersHorizontal, Trash2, Type, X,
 } from 'lucide-react';
 import { useV15Baslik } from './baslik';
-import { BOS_SUZGEC, KAYNAKLAR, kaynakYukle, miniDesteler, secenekler, suz, type AQ, type KaynakId, type Suzgec } from './soruAktar/kaynak';
+import { BOS_SUZGEC, KAYNAKLAR, kaynakYukle, miniDesteler, secenekler, suz, tekrarHesapla, tekrarTekil, type AQ, type KaynakId, type Suzgec } from './soruAktar/kaynak';
 import {
   AGIRLIKLAR, ALANLAR, EN_COK_GRUP, KAGIT, LOGO_EN_COK, PALETLER, PX_MM, RENK_GRUP_AD, RENK_OGELERI, SIRALAMALAR, TASARIMLAR, TEMALAR, VARSAYILAN, YAZI, YAZI_TUR_AD,
   alanAdi, ayarNormal, karistir, ogeRenk, sayfaAraligi, tasarimUygula, temaUygula, yaprakOlcu, yaziBaglantilari,
@@ -491,7 +491,8 @@ export default function SoruAktarV15() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [suzgec.kaynaklar.includes('mini'), miniAnahtar]);
 
-  const tum = useMemo(() => suzgec.kaynaklar.flatMap((k) => veri[k] || []), [suzgec.kaynaklar, veri]);
+  // tekrar sayısı yüklenen tüm kaynaklar üzerinden (yıllar arası) hesaplanır; süzgeçten bağımsızdır
+  const tum = useMemo(() => tekrarHesapla(suzgec.kaynaklar.flatMap((k) => veri[k] || [])), [suzgec.kaynaklar, veri]);
   const aramaG = useDeferredValue(suzgec.arama);
   const suzA = useMemo(() => ({ ...suzgec, arama: aramaG }), [suzgec, aramaG]);
   const suzulmus = useMemo(() => suz(tum, suzA), [tum, suzA]);
@@ -505,11 +506,12 @@ export default function SoruAktarV15() {
     etiketler: secenekler(tum, suzA, 'etiketler'),
   }), [tum, suzA]);
   const secili = useMemo(() => {
-    const l = suzulmus.filter((q) => !cikarilan.has(q.key));
+    let l = suzulmus.filter((q) => !cikarilan.has(q.key));
+    if (ayar.tekrarTekil) l = tekrarTekil(l);
     if (sinir.mod === 'ilk') return l.slice(0, sinir.n);
     if (sinir.mod === 'rastgele') return karistir(l, ayar.tohum + 7).slice(0, sinir.n);
     return l;
-  }, [suzulmus, cikarilan, sinir, ayar.tohum]);
+  }, [suzulmus, cikarilan, sinir, ayar.tohum, ayar.tekrarTekil]);
   const hs = useMemo<HS[]>(() => hazirla(secili, ayar), [secili, ayar]);
   const lejant = useMemo(() => renkHaritasi(secili, ayar), [secili, ayar]);
   const yukleniyor = suzgec.kaynaklar.some((k) => durum[k] === 'y');
@@ -589,6 +591,52 @@ export default function SoruAktarV15() {
     }
   };
 
+  /* ---- kurul toplu: seçili kurulun her dersi ayrı PDF, şablona göre, tekrar sayısı çok olan önce ---- */
+  const [topluSablon, setTopluSablon] = useState('');
+  const topluKurul = suzgec.kurullar.length === 1 ? suzgec.kurullar[0] : 0;
+  const topluDersler = useMemo(() => {
+    if (!topluKurul) return [] as { v: string; n: number }[];
+    const m = new Map<string, number>();
+    for (const q of tum) if (q.kurul === topluKurul && q.ders) m.set(q.ders, (m.get(q.ders) || 0) + 1);
+    return [...m].map(([v, n]) => ({ v, n })).sort((x, y) => x.v.localeCompare(y.v, 'tr'));
+  }, [tum, topluKurul]);
+  const topluIndir = async () => {
+    if (!topluKurul || !topluDersler.length || uretim) return;
+    const t = sablon.find((x) => x.ad === topluSablon);
+    const taban = t ? ayarNormal(t.ayar) : ayar;
+    const tSuz: Suzgec = t?.suzgec ? { ...BOS_SUZGEC, ...t.suzgec, kaynaklar: suzgec.kaynaklar, desteler: suzgec.desteler, arama: '' } : { ...suzgec, arama: '' };
+    const tSinir = t?.sinir || sinir;
+    let tamam = 0; let bos = 0;
+    try {
+      for (const [i, d] of topluDersler.entries()) {
+        let l = suz(tum, { ...tSuz, kurullar: [topluKurul], dersler: [d.v] }).filter((q) => !cikarilan.has(q.key));
+        if (taban.tekrarTekil) l = tekrarTekil(l);
+        // sınır tekrar sırasından sonra uygulanır: "İlk N" en çok tekrar edenleri alır
+        l = [...l].sort((x, y) => (y.tekrar || 1) - (x.tekrar || 1));
+        if (tSinir.mod === 'ilk') l = l.slice(0, tSinir.n);
+        else if (tSinir.mod === 'rastgele') l = karistir(l, taban.tohum + 7).slice(0, tSinir.n);
+        if (!l.length) { bos++; continue; }
+        const a: Ayar = {
+          ...taban, bicim: 'pdf', sirala: 'tekrar', etiket: { ...taban.etiket, tekrar: true },
+          baslik: d.v, altBaslik: taban.altBaslik || `Kurul ${topluKurul} · tekrar sayısına göre`,
+        };
+        setUretim(`${i + 1}/${topluDersler.length} · ${d.v} (${l.length} soru) PDF hazırlanıyor…`);
+        const b = ciktiSuz(await sayfala(hazirla(l, a), a), a);
+        if (!b.sayfalar.length) { bos++; continue; }
+        const ad = `Kurul${topluKurul}_${safeFileName(d.v)}_${l.length}_soru.pdf`;
+        const html = belgeHtml(b, a, { baslik: a.baslik });
+        downloadBlob(await renderPdfOnServer(html, a.baslik, ad), ad);
+        tamam++;
+      }
+      toast.success('Kurul PDF\'leri indirildi', `Kurul ${topluKurul}: ${tamam} ders PDF'i${bos ? ` · ${bos} ders boş kaldı` : ''}`);
+    } catch (e: any) {
+      console.warn('[soru-aktar] toplu', e);
+      toast.error('Toplu PDF yarıda kaldı', `${tamam} ders indirildi. ${e?.message || ''}`.trim());
+    } finally {
+      setUretim(null);
+    }
+  };
+
   const ac = useCallback((k: string) => setCikarilan((s) => { const n = new Set(s); if (n.has(k)) n.delete(k); else n.add(k); return n; }), []);
   const kaynakAc = (k: KaynakId) => setS({ kaynaklar: suzgec.kaynaklar.includes(k) ? suzgec.kaynaklar.filter((x) => x !== k) : [...suzgec.kaynaklar, k] });
   const suzgecSay = suzgec.kurullar.length + suzgec.dersler.length + suzgec.konular.length + suzgec.yillar.length + suzgec.turler.length + suzgec.zorluk.length + suzgec.etiketler.length + (suzgec.cevapli ? 1 : 0) + (suzgec.aciklamali ? 1 : 0) + (suzgec.arama ? 1 : 0);
@@ -634,6 +682,21 @@ export default function SoruAktarV15() {
           <Anahtar ad="Yalnız cevaplı" acik={suzgec.cevapli} degis={(v) => setS({ cevapli: v })} />
           <Anahtar ad="Yalnız açıklamalı" acik={suzgec.aciklamali} degis={(v) => setS({ aciklamali: v })} />
         </div>
+      </Bolum>
+      <Bolum
+        baslik="Kurulun tüm dersleri · ayrı PDF"
+        alt="Seçili kurulun her dersi için ayrı PDF üretir. Sorular tekrar sayısına göre sıralanır (en çok sorulan en başta) ve her soruda kaç kez sorulduğu yazar. Kurul süzgecinden tek kurul seç."
+      >
+        <label className="sx15-sel"><span>Şablon</span>
+          <select value={topluSablon} onChange={(e) => setTopluSablon(e.target.value)}>
+            <option value="">Şu anki ayarlar</option>
+            {sablon.map((x) => <option key={x.ad} value={x.ad}>{x.ad}</option>)}
+          </select>
+        </label>
+        <p className="v15-cap">{topluKurul ? `Kurul ${topluKurul}: ${topluDersler.length} ders · ${topluDersler.map((d) => `${d.v} (${d.n})`).join(', ')}` : 'Önce Kurul süzgecinden tek bir kurul seç.'}</p>
+        <button type="button" className="v15-btn is-soft sx15-kb" disabled={!topluKurul || !topluDersler.length || !!uretim} onClick={() => void topluIndir()}>
+          <FileDown aria-hidden />{topluKurul ? `${topluDersler.length} ders PDF'ini indir` : 'Kurul seç'}
+        </button>
       </Bolum>
       <Bolum baslik="Soru sayısı">
         <Seg ad="Soru sayısı" deger={sinir.mod} degis={(mod) => setSinir((s) => ({ ...s, mod }))} ogeler={[{ v: 'hepsi', ad: 'Tümü' }, { v: 'ilk', ad: 'İlk N' }, { v: 'rastgele', ad: 'Rastgele N' }]} />
@@ -704,6 +767,7 @@ export default function SoruAktarV15() {
           </select>
         </label>
         {ayar.sirala === 'rastgele' && <button type="button" className="v15-btn is-ghost sx15-kb" onClick={() => set({ tohum: ayar.tohum + 1 })}><Shuffle aria-hidden />Yeniden karıştır</button>}
+        <Anahtar ad="Tekrarları teke indir" alt="Aynı soru farklı yıllarda geçiyorsa yalnız biri basılır; tekrar sayısı etiketi kaç kez sorulduğunu gösterir" acik={ayar.tekrarTekil} degis={(v) => set({ tekrarTekil: v })} />
         <Anahtar ad="Şıkları karıştır" alt="Cevap anahtarı yeni sıraya göre yazılır" acik={ayar.sikKaristir} degis={(v) => set({ sikKaristir: v })} />
         <Kaydir ad="İlk soru numarası" deger={ayar.numaraBas} min={1} max={500} degis={(v) => set({ numaraBas: Math.round(v) })} />
       </Bolum>
@@ -969,7 +1033,7 @@ export default function SoruAktarV15() {
       </Bolum>
       <Bolum baslik="Etiketler" alt="Her sorunun üstünde ya da altında gösterilecek bilgiler.">
         <div className="sx15-cipler">
-          {([['kurul', 'Kurul'], ['ders', 'Ders'], ['konu', 'Konu'], ['yil', 'Yıl'], ['kaynak', 'Kaynak'], ['tur', 'Tür'], ['zorluk', 'Zorluk'], ['etiket', 'Soru etiketleri']] as [keyof Ayar['etiket'], string][]).map(([k, ad]) => (
+          {([['kurul', 'Kurul'], ['ders', 'Ders'], ['konu', 'Konu'], ['yil', 'Yıl'], ['kaynak', 'Kaynak'], ['tur', 'Tür'], ['zorluk', 'Zorluk'], ['etiket', 'Soru etiketleri'], ['tekrar', 'Tekrar sayısı']] as [keyof Ayar['etiket'], string][]).map(([k, ad]) => (
             <button key={k} type="button" aria-pressed={ayar.etiket[k]} className={`sx15-cip${ayar.etiket[k] ? ' is-on' : ''}`} onClick={() => set({ etiket: { ...ayar.etiket, [k]: !ayar.etiket[k] } })}>{ayar.etiket[k] && <Check aria-hidden />}<span>{ad}</span></button>
           ))}
         </div>
