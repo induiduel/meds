@@ -63,6 +63,7 @@ const DuyuruBandi = guvenliLazy(() => import('./components/system/DuyuruBandi'))
 // Erişim sınırı (2026-11-23): izinli listede olmayan hesap bu ekranı görür, veri/veritabanı yüklenmez
 import { erisimEpostasiIzinli, erisimIzinliMi, rolIzniKaydet } from './services/erisimSiniri';
 const ErisimKapali = guvenliLazy(() => import('./components/system/ErisimKapali'));
+const EpostaDogrula = guvenliLazy(() => import('./components/system/EpostaDogrula'));
 const GirisSayfasi = guvenliLazy(() => import('./components/giris/GirisSayfasi'));
 
 const ManageV16 = guvenliLazy(() => import('./components/manage16/ManageV16'));
@@ -85,7 +86,7 @@ import {
   clearLocalAdminSession,
   safeStorage,
   updateUserProfileData,
-  AppUser,
+  AppUser, epostaDogrulamaGerekli, auth as kimlikAuth
 } from './services/auth';
 import { isAdminAppMode, getStoredPanelSecret, setStoredPanelSecret } from './config/deployment';
 import { GIRIS_YOLU, girisSonrasiAdres } from './app/girisYolu';
@@ -360,6 +361,11 @@ export default function App() {
   // Erişim sınırı (2026-11-23, kullanıcı kararı): site yalnız Arzu Türk + yönetici. İzinli listede olmayan
   // hesap giriş yapabilir ama kabuk/veri kurulmaz; yalnız hata ekranı (services/erisimSiniri.ts, sunucuyla AYNI liste).
   const erisimEngelli = !!currentUser && aiTest !== true && !erisimIzinliMi(currentUser.email);
+  // 2026-12-04: e-postası doğrulanmamış hesap siteye girmez; davetiye kodu / e-posta koduyla doğrular (EpostaDogrula).
+  // Alan jeton yenilemesinde gelir; dinleyiciyle güncel tutulur. Sunucu kapısı da aynı hesaba veri vermez (erisimKapisi.ts).
+  const [dogrulamaYok, setDogrulamaYok] = useState(() => epostaDogrulamaGerekli());
+  useEffect(() => kimlikAuth.onIdTokenChanged(() => setDogrulamaYok(epostaDogrulamaGerekli())), []);
+  useEffect(() => { setDogrulamaYok(epostaDogrulamaGerekli()); }, [currentUser]);
   // 2026-11-24: listede olmayan hesabın rolü sunucudan doğrulanır; moderatör/yönetici ise önbelleğe yazılıp sayfa
   // yeniden kurulur (main.tsx eşitlemeyi atlamıştı). Rol geri alındıysa önbellek silinir, hata ekranına dönülür.
   useEffect(() => {
@@ -1399,6 +1405,14 @@ export default function App() {
     return (
       <Suspense fallback={<ViewFallback />}>
         <ErisimKapali currentUser={currentUser} onLogout={() => void handleGoogleLogout()} />
+      </Suspense>
+    );
+  }
+  const dogrulamaEngeli = !!currentUser && aiTest !== true && !isAdmin && dogrulamaYok;
+  if (dogrulamaEngeli) {
+    return (
+      <Suspense fallback={<ViewFallback />}>
+        <EpostaDogrula email={currentUser?.email || ''} onLogout={() => void handleGoogleLogout()} />
       </Suspense>
     );
   }

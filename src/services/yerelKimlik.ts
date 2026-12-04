@@ -5,12 +5,13 @@
  * Jeton imzası/doğrulaması kimlikDogrulama.ts'de. İstemci: src/services/auth.ts.
  *
  * Uçlar (/api/kimlik/*):
- *   POST kayit        { email, sifre, ad?, ogrenciNo? }   → yeni hesap + oturum
+ *   POST kayit        { email, sifre, ad?, ogrenciNo?, davetKodu? } → yeni hesap + oturum (doğru davet → e-posta doğrulanmış)
  *   POST giris        { email, sifre }                    → oturum (email alanı e-posta YA DA öğrenci no olabilir)
  *   POST sifre-talebi { kimlik, yeniSifre, ad, ogrenciNo, aciklama? } → yönetici onayına giden şifre talebi (e-posta gerekmez)
  *   POST sifre-talebi/durum { id, takip }                 → bekliyor | reddedildi | onaylandi (+ ilk sorguda oturum)
  *   POST yenile       { yenileme }                        → yeni erişim jetonu (yenileme jetonu aynı kalır)
  *   POST cikis        { yenileme }                        → oturum silinir
+ *   POST davet        (Bearer) { kod }                   → davetiye kodu (MEDS_DAVET_KODU) e-postayı doğrulanmış sayar
  *   POST kod-gonder   { email, amac: 'sifre'|'giris' }    → e-postaya 6 haneli kod (15 dk, 5 deneme)
  *   POST kod-dogrula  { email, kod, amac, yeniSifre? }    → şifre belirlenir / kodla giriş, oturum
  *   POST sifre        (Bearer) { yeniSifre }              → açık oturumdaki hesabın şifresi
@@ -57,6 +58,13 @@ const KOD_OMRU_DK = 15;
 const lc = (v: unknown) => String(v || '').trim().toLowerCase();
 const EPOSTA = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const sha = (s: string) => crypto.createHash('sha256').update(s).digest('hex');
+/** Davetiye kodu yalnız sunucu .env'inde (MEDS_DAVET_KODU; depo herkese açık, koda yazılmaz). Tanımsızsa davetle doğrulama kapalı. */
+const davetDogru = (kod: string): boolean => {
+  const bekle = String(process.env.MEDS_DAVET_KODU || '').trim();
+  if (!bekle || !kod) return false;
+  const a = Buffer.from(sha(kod)), b = Buffer.from(sha(bekle));
+  return crypto.timingSafeEqual(a, b);
+};
 
 /* ---------------- şifre özeti (scrypt) ---------------- */
 const SCRYPT = { N: 16384, r: 8, p: 1, len: 64 };
@@ -175,9 +183,11 @@ export function registerYerelKimlik(app: express.Express, d: Deps) {
     const sifre = String(req.body?.sifre || '');
     const ad = String(req.body?.ad || '').trim().slice(0, 80) || email.split('@')[0];
     const ogrenciNo = String(req.body?.ogrenciNo || '').replace(/\D/g, '').slice(0, 12) || null;
+    const davet = String(req.body?.davetKodu || '').trim();
     if (!EPOSTA.test(email)) return hata(res, 400, 'E-posta adresi geçersiz.');
     if (!sifreGecerli(sifre)) return hata(res, 400, 'Şifre en az 6 karakter olmalı.');
     if (sinirAsildi(`kayit:${ipOf(req)}`, 10, 60 * 60_000)) return hata(res, 429, 'Çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.');
+    if (davet && !davetDogru(davet)) return hata(res, 400, 'Davetiye kodu hatalı. Kodu kontrol et ya da boş bırakıp e-postanla doğrula.', { kod: 'davet-hatali' });
     const var_ = await hesapEposta(email);
     if (var_) {
       if (!var_.sifre_ozeti) {
@@ -191,8 +201,8 @@ export function registerYerelKimlik(app: express.Express, d: Deps) {
     }
     const uid = yeniUid();
     await pgDb.query(
-      `insert into auth_hesaplar (uid, email, sifre_ozeti, ad, kaynak, ogrenci_no) values ($1, $2, $3, $4, 'yerel', $5)`,
-      [uid, email, await sifreOzeti(sifre), ad, ogrenciNo]);
+      `insert into auth_hesaplar (uid, email, sifre_ozeti, ad, kaynak, ogrenci_no, eposta_dogrulandi) values ($1, $2, $3, $4, 'yerel', $5, $6)`,
+      [uid, email, await sifreOzeti(sifre), ad, ogrenciNo, !!davet]);
     const h = (await hesapUid(uid))!;
     try { d.hesapAcildi?.({ uid, email, ad, ogrenciNo }); } catch { /* yok */ }
     res.json(await oturumAc(h, req));
@@ -247,6 +257,22 @@ export function registerYerelKimlik(app: express.Express, d: Deps) {
     const yenileme = String(req.body?.yenileme || '');
     if (yenileme && (await semaKur())) await pgDb.query('delete from auth_oturumlar where id = $1', [sha(yenileme)]).catch(() => {});
     res.json({ ok: true });
+  });
+
+  /* ---------------- davetiye kodu (açık oturum) ---------------- */
+  // Doğru kod hesabın e-postasını doğrulanmış sayar → erişim kapısı (erisimKapisi.ts) açılır
+  app.post('/api/kimlik/davet', async (req, res) => {
+    if (!(await hazir(res))) return;
+    const u = erisimJetonuDogrula(bearerToken(req));
+    if (!u?.uid) return hata(res, 401, 'Oturum yok.', { kod: 'oturum-yok' });
+    if (sinirAsildi(`davet:${u.uid}`, 8, 15 * 60_000) || sinirAsildi(`davet-ip:${ipOf(req)}`, 20, 15 * 60_000)) {
+      return hata(res, 429, 'Çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.');
+    }
+    if (!davetDogru(String(req.body?.kod || '').trim())) return hata(res, 400, 'Davetiye kodu hatalı.', { kod: 'davet-hatali' });
+    await pgDb.query('update auth_hesaplar set eposta_dogrulandi = true, guncelleme = now() where uid = $1', [u.uid]);
+    const h = await hesapUid(u.uid);
+    if (!h) return hata(res, 401, 'Hesap bulunamadı.', { kod: 'oturum-yok' });
+    res.json({ ok: true, user: disHesap(h) });
   });
 
   /* ---------------- e-posta kodu ---------------- */

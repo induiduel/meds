@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Sheet } from './ui/Sheet';
-import { X, AlertCircle, CheckCircle2, Eye, EyeOff, ShieldCheck, ArrowLeft, Loader2, Mail, Lock, User, Hash, Activity } from 'lucide-react';
+import { X, AlertCircle, CheckCircle2, Eye, EyeOff, ShieldCheck, ArrowLeft, Loader2, Mail, Lock, User, Hash, Activity, Ticket } from 'lucide-react';
 import { Segmented } from './ui/kit';
 import { registerWithEmailPassword, loginWithEmailPassword, sifreBelirlemeGerekli, ADMIN_EMAIL, AppUser } from '../services/auth';
 import { validateNamePolicy } from '../utils/namePolicy';
@@ -40,6 +40,7 @@ export const UserAuthModal: React.FC<UserAuthModalProps> = ({
   const [showPass, setShowPass] = useState(false);
   const [displayName, setDisplayName] = useState('');
   const [studentNumber, setStudentNumber] = useState('');
+  const [davetKodu, setDavetKodu] = useState('');
   const [adminPassword, setAdminPassword] = useState('');
   const [busy, setBusy] = useState<'' | 'form'>('');
   const [kodAkisi, setKodAkisi] = useState<KodAmaci | null>(null);
@@ -128,7 +129,7 @@ export const UserAuthModal: React.FC<UserAuthModalProps> = ({
     }
     setBusy('form');
     try {
-      finish(await registerWithEmailPassword(email, password, displayName.trim(), num), null, 'Kayıt tamamlandı, giriş yapıldı');
+      finish(await registerWithEmailPassword(email, password, displayName.trim(), num, davetKodu), null, 'Kayıt tamamlandı, giriş yapıldı');
     } catch (err: any) {
       if (sifreBelirlemeGerekli(err)) {
         setMode('login');
@@ -232,6 +233,10 @@ export const UserAuthModal: React.FC<UserAuthModalProps> = ({
               auto: mode === 'login' ? 'current-password' : 'new-password', end: passToggle,
               hint: mode === 'register' ? (password.length >= 6 ? '✓ Yeterli uzunlukta' : 'En az 6 karakter') : undefined,
             })}
+            {mode === 'register' && field({
+              id: 'au-davet', label: 'Davetiye kodu', icon: Ticket, value: davetKodu, set: (v) => setDavetKodu(v.trim()), auto: 'off',
+              hint: 'Kodun varsa yaz: e-postan hemen onaylanır. Yoksa kayıttan sonra e-postana gelen kodla doğrularsın.',
+            })}
             {mode === 'login' && (
               <div className="flex justify-end -mt-1 mb-1">
                 <button
@@ -301,6 +306,8 @@ export const UserAuthModal: React.FC<UserAuthModalProps> = ({
       setDisplayName={setDisplayName}
       studentNumber={studentNumber}
       setStudentNumber={(v) => setStudentNumber(v.replace(/\D/g, ''))}
+      davetKodu={davetKodu}
+      setDavetKodu={(v) => setDavetKodu(v.trim())}
       adminPassword={adminPassword}
       setAdminPassword={setAdminPassword}
       onLogin={onLogin}

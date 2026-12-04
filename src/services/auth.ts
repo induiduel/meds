@@ -61,7 +61,7 @@ export const safeStorage = {
  * Oturum deposu + Firebase Auth benzeri `auth` nesnesi
  * ==================================================================== */
 
-type SunucuHesap = { uid: string; email: string; displayName: string | null; photoURL: string | null; sifreVar?: boolean };
+type SunucuHesap = { uid: string; email: string; displayName: string | null; photoURL: string | null; sifreVar?: boolean; epostaDogrulandi?: boolean };
 type Kayit = { user: SunucuHesap; token: string; exp: number; yenileme: string };
 
 export interface KimlikKullanici {
@@ -87,7 +87,8 @@ const kayitOku = (): Kayit | null => {
 
 let kayit: Kayit | null = typeof window !== 'undefined' ? kayitOku() : null;
 // Açılış: önceki sürümden kalan oturumda jeton çerezi yok ya da süresi geçmiş olabilir (ses/PDF 403) — yaz, gerekirse yenile
-if (kayit) setTimeout(() => { if (kayit) { jetonCereziYaz(kayit.token, kayit.exp); void jetonAl(false).catch(() => {}); } }, 0);
+// 2026-12-04: eski kayıtta epostaDogrulandi alanı yoksa bir kez zorla yenilenir (doğrulama ekranı kararı bu alanla verilir)
+if (kayit) setTimeout(() => { if (kayit) { jetonCereziYaz(kayit.token, kayit.exp); void jetonAl(kayit.user.epostaDogrulandi === undefined).catch(() => {}); } }, 0);
 // Uzun ses dinlemede çerez jetonu bitmesin (ses parça istekleri yeni jeton ister): 4 dk'da bir, yalnız bitmeye yakınsa yeniler
 if (typeof window !== 'undefined') setInterval(() => { if (kayit && navigator.onLine !== false) void jetonAl(false).catch(() => {}); }, 240_000);
 const durumDinleyicileri = new Set<Dinleyici>();
@@ -454,7 +455,8 @@ export const registerWithEmailPassword = async (
   email: string,
   pass: string,
   displayName?: string,
-  studentNumber?: string
+  studentNumber?: string,
+  davetKodu?: string,
 ): Promise<AppUser> => {
   const cleanEmail = email.trim().toLowerCase();
   const cleanPass = pass.trim();
@@ -469,7 +471,7 @@ export const registerWithEmailPassword = async (
   const cleanNum = studentNumber ? studentNumber.replace(/\D/g, '').slice(0, 12) : null;
   const cleanName = displayName?.trim() || cleanEmail.split('@')[0];
 
-  const j = await kimlikIstek('kayit', { email: cleanEmail, sifre: cleanPass, ad: cleanName, ogrenciNo: cleanNum });
+  const j = await kimlikIstek('kayit', { email: cleanEmail, sifre: cleanPass, ad: cleanName, ogrenciNo: cleanNum, davetKodu: davetKodu?.trim() || undefined });
   const appUser: AppUser = {
     uid: j.user.uid,
     email: j.user.email,
@@ -497,6 +499,19 @@ export const registerWithEmailPassword = async (
   } catch (err) {}
 
   return appUser;
+};
+
+/** Oturum açık ama e-posta doğrulanmamış (yönetici hariç): site yerine doğrulama ekranı açılır (sunucu da veri vermez).
+ *  Alan hiç gelmemişse (eski kayıt) engellenmez; açılıştaki jeton yenilemesi alanı getirir. */
+export const epostaDogrulamaGerekli = (): boolean =>
+  !!kayit && kayit.user.epostaDogrulandi === false && String(kayit.user.email || '').toLowerCase() !== ADMIN_EMAIL.toLowerCase();
+
+/** Açık oturumda davetiye kodu: doğruysa hesap doğrulanmış olur */
+export const davetKoduGir = async (kod: string): Promise<void> => {
+  const temiz = kod.trim();
+  if (!temiz) throw new Error('Davetiye kodunu yaz.');
+  const j = await kimlikIstek('davet', { kod: temiz }, await jetonAl(false));
+  if (kayit) kayitYaz({ ...kayit, user: { ...kayit.user, ...j.user } });
 };
 
 /** Hata iletisini öğrenciye gösterilecek metne çevirir (sunucu iletileri zaten Türkçe). */

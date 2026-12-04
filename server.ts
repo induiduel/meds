@@ -511,7 +511,8 @@ async function epostaDogrulandiOnbellekli(uid: string, email: string): Promise<b
   if (o && Date.now() - o.t < 60_000) return o.v;
   const r = await pgDb.query('select 1 from auth_hesaplar where uid = $1 and lower(email) = $2 and eposta_dogrulandi and not devre_disi', [uid, email]);
   const v = (r.rows?.length || 0) > 0;
-  _dogrulamaOnbellek.set(k, { v, t: Date.now() });
+  // Yalnız olumlu sonuç önbelleğe girer: davetiye kodu girilince erişim beklemeden açılsın
+  if (v) _dogrulamaOnbellek.set(k, { v, t: Date.now() });
   return v;
 }
 app.use(erisimKapisi({

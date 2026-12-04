@@ -15,7 +15,7 @@
 import type express from 'express';
 import { isRequestAdminVerified } from './adminAuth';
 import { requestUser } from './kimlikDogrulama';
-import { ERISIM_SINIRI_ACIK, erisimEpostasiIzinli, ERISIM_KAPALI_KODU, ERISIM_KAPALI_MESAJI } from './erisimSiniri';
+import { ERISIM_DOGRULAMA_SART, ERISIM_SINIRI_ACIK, erisimEpostasiIzinli, ERISIM_KAPALI_KODU, ERISIM_KAPALI_MESAJI } from './erisimSiniri';
 
 /** Kapıdan muaf yollar (kimlik ve tanı uçları; veri döndürmezler) */
 const MUAF = [
@@ -42,7 +42,12 @@ export function erisimKapisi(opts: {
 } = {}): express.RequestHandler {
   const izinli = async (u: { uid?: string; email?: string | null } | null | undefined): Promise<boolean> => {
     if (!u?.uid) return false;
-    if (!ERISIM_SINIRI_ACIK) return true; // sınır kapalı: geçerli jetonlu her hesap
+    if (!ERISIM_SINIRI_ACIK) {
+      // Liste sınırı kapalı: e-postası doğrulanmış (davetiye kodu / e-posta kodu) her hesap ya da yönetici rolü
+      if (!ERISIM_DOGRULAMA_SART) return true;
+      try { if (opts.rolIzinli?.(u.uid)) return true; } catch { /* */ }
+      try { return !!(await opts.epostaDogrulandi?.(u.uid, String(u.email || '').trim().toLowerCase())); } catch { return false; }
+    }
     try { if (opts.rolIzinli?.(u.uid)) return true; } catch { /* */ }
     const email = String(u.email || '').trim().toLowerCase();
     if (!erisimEpostasiIzinli(email)) return false;

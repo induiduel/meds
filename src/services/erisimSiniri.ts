@@ -23,6 +23,10 @@ export const ERISIM_EPOSTALARI: readonly string[] = [
  *  tasarruf kipinde açılır (src/tasarruf/bayrak.ts). Sınırı geri açmak için true. */
 export const ERISIM_SINIRI_ACIK = false;
 
+/** 2026-12-04 kullanıcı kararı: e-postası doğrulanmamış hesap siteye giremez. Doğrulama: kayıtta ya da sonradan
+ *  davetiye kodu (sunucu .env MEDS_DAVET_KODU, /api/kimlik/davet) veya e-postaya gelen 6 haneli kod. Yönetici muaf. */
+export const ERISIM_DOGRULAMA_SART = true;
+
 const IZINLI = new Set(ERISIM_EPOSTALARI.map((e) => e.trim().toLowerCase()));
 
 /** E-posta izinli mi (boş e-posta izinli sayılmaz). */

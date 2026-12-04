@@ -34,6 +34,9 @@ export interface AuthCardV12Props {
   setDisplayName: (v: string) => void;
   studentNumber: string;
   setStudentNumber: (v: string) => void;
+  /** Davetiye kodu (kayıt): doğruysa e-posta hemen onaylanır (sunucu .env MEDS_DAVET_KODU) */
+  davetKodu?: string;
+  setDavetKodu?: (v: string) => void;
   adminPassword: string;
   setAdminPassword: (v: string) => void;
   onLogin: (e: React.FormEvent) => void;
@@ -156,6 +159,10 @@ export const AuthCardV12: React.FC<AuthCardV12Props> = (p) => {
                     : 'En az 6 karakter'
                   : undefined,
               hintOk: mode === 'register' && p.password.length >= 6,
+            })}
+            {mode === 'register' && p.setDavetKodu && field({
+              id: 'davet', label: 'Davetiye kodu (varsa)', value: p.davetKodu || '', set: p.setDavetKodu, auto: 'off',
+              hint: 'Kodun varsa e-postan hemen onaylanır; yoksa kayıttan sonra e-postana gelen kodla doğrularsın.',
             })}
             <button type="submit" className="e12-btn is-pri is-lg is-block" disabled={disabled}>
               {p.busy === 'form' ? spin : null}
