@@ -65,6 +65,24 @@ const davetDogru = (kod: string): boolean => {
   const a = Buffer.from(sha(kod)), b = Buffer.from(sha(bekle));
   return crypto.timingSafeEqual(a, b);
 };
+/** Kısa kod kaba kuvvete karşı GENEL yanlış deneme sınırı (IP/hesap değiştirerek aşılamaz; sayaç kendini boşaltmaz):
+ *  saatte DAVET_GENEL_SINIR yanlış denemeden sonra davetiye kodu bir saat kapalı, e-posta kodu yolu açık kalır. */
+const DAVET_GENEL_SINIR = 30;
+const davetYanlislar: number[] = [];
+const davetKilitli = (): boolean => {
+  const sinir = Date.now() - 60 * 60_000;
+  while (davetYanlislar.length && davetYanlislar[0] < sinir) davetYanlislar.shift();
+  return davetYanlislar.length >= DAVET_GENEL_SINIR;
+};
+/** 'dogru' | 'yanlis' | 'kilitli' — yanlış deneme genel sayaca yazılır */
+const davetSina = (kod: string): 'dogru' | 'yanlis' | 'kilitli' => {
+  if (davetKilitli()) return 'kilitli';
+  if (davetDogru(kod)) return 'dogru';
+  davetYanlislar.push(Date.now());
+  if (davetYanlislar.length >= DAVET_GENEL_SINIR) console.warn('[Kimlik] davetiye kodu genel sınıra ulaştı: 1 saat kapalı');
+  return 'yanlis';
+};
+const DAVET_KILITLI_MSG = 'Davetiye koduyla doğrulama şu an geçici olarak kapalı. E-postana gelen 6 haneli kodla doğrulayabilirsin.';
 
 /* ---------------- şifre özeti (scrypt) ---------------- */
 const SCRYPT = { N: 16384, r: 8, p: 1, len: 64 };
@@ -187,7 +205,11 @@ export function registerYerelKimlik(app: express.Express, d: Deps) {
     if (!EPOSTA.test(email)) return hata(res, 400, 'E-posta adresi geçersiz.');
     if (!sifreGecerli(sifre)) return hata(res, 400, 'Şifre en az 6 karakter olmalı.');
     if (sinirAsildi(`kayit:${ipOf(req)}`, 10, 60 * 60_000)) return hata(res, 429, 'Çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.');
-    if (davet && !davetDogru(davet)) return hata(res, 400, 'Davetiye kodu hatalı. Kodu kontrol et ya da boş bırakıp e-postanla doğrula.', { kod: 'davet-hatali' });
+    if (davet) {
+      const r = davetSina(davet);
+      if (r === 'kilitli') return hata(res, 429, DAVET_KILITLI_MSG, { kod: 'davet-kilitli' });
+      if (r === 'yanlis') return hata(res, 400, 'Davetiye kodu hatalı. Kodu kontrol et ya da boş bırakıp e-postanla doğrula.', { kod: 'davet-hatali' });
+    }
     const var_ = await hesapEposta(email);
     if (var_) {
       if (!var_.sifre_ozeti) {
@@ -268,7 +290,9 @@ export function registerYerelKimlik(app: express.Express, d: Deps) {
     if (sinirAsildi(`davet:${u.uid}`, 8, 15 * 60_000) || sinirAsildi(`davet-ip:${ipOf(req)}`, 20, 15 * 60_000)) {
       return hata(res, 429, 'Çok fazla deneme yapıldı. Biraz sonra tekrar deneyin.');
     }
-    if (!davetDogru(String(req.body?.kod || '').trim())) return hata(res, 400, 'Davetiye kodu hatalı.', { kod: 'davet-hatali' });
+    const sonuc = davetSina(String(req.body?.kod || '').trim());
+    if (sonuc === 'kilitli') return hata(res, 429, DAVET_KILITLI_MSG, { kod: 'davet-kilitli' });
+    if (sonuc === 'yanlis') return hata(res, 400, 'Davetiye kodu hatalı.', { kod: 'davet-hatali' });
     await pgDb.query('update auth_hesaplar set eposta_dogrulandi = true, guncelleme = now() where uid = $1', [u.uid]);
     const h = await hesapUid(u.uid);
     if (!h) return hata(res, 401, 'Hesap bulunamadı.', { kod: 'oturum-yok' });
