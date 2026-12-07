@@ -218,3 +218,9 @@
 - **Kök neden:** Yazar ajanın toplu düzeltme betiği satırları sayfa öneki (`'15|'`) ile arıyordu; önek sayfanın tüm cümlelerine uyduğu için hepsi tek cümleyle değiştirildi. `anlatim_kapi.py`'nin dört alt kapısından hiçbiri birebir yinelenen cümleyi saymıyordu.
 - **Çözüm:** p015 yeniden yazıldı; `anlatim_kapi.py`'ye `[yineleme]` denetimi eklendi (≥25 karakterlik aynı `ses` derste ikinci kez geçerse HATA). Yayındaki dersler temiz, sentetik yineleme HATA veriyor.
 - **Kural:** Toplu düzeltme betiği tek kayda uyan anahtarla (cümle kimliği) değiştirir; önek/kalıp eşlemesiyle toplu ezme yapılmaz. Kapı geçse de denetçi aşaması atlanmaz.
+
+### H774 — Arşiv metin kapısı düzeltilirken `slayt.sekil` tarifleri bir sonraki görselli sayfaya kaydı (2026-12-06, y25-k3-01-v2)
+- **Belirti:** Bağımsız denetçi ~19 sayfada şekil tarifinin başka sayfanın görselini anlattığını buldu (s39 "kolera yatağı" s41'de…).
+- **Kök neden:** Ajan görüntüyü arşiv taslağının seyrek `sayfa_goruntu/<n>.png` klasöründen sıralı listeyle eşledi; adlar sözlük sırasıyla dizildiği (1, 101, 102…) ve sayfalar eksik olduğu için eşleme kaydı.
+- **Çözüm:** Tüm sekil alanları tam hattın `op/s-NNN.png` görüntüleriyle sayfa numarasıyla yeniden yazıldı; denetçi her sayfayı açarak doğruladı.
+- **Kural:** Sayfa görüntüsü yalnız sayfa numarasıyla açılır (`op/s-NNN.png`); klasör listesi sırasıyla sayfa eşlenmez; sekil ekleyen her adımdan sonra denetçi tüm sekil sayfalarını açar.

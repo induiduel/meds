@@ -1,0 +1,117 @@
+{
+ "surum": "k3hocaara-v1",
+ "ses": "EMA",
+ "sesler": [
+  {
+   "id": "ema",
+   "ad": "EMA",
+   "varsayilan": true
+  }
+ ],
+ "ortak": {
+  "yanlis": {
+   "v": "1e0f04980772",
+   "sure": 1.2
+  },
+  "dene": {
+   "v": "542e22f41067",
+   "sure": 1.464
+  },
+  "oc-bas": {
+   "v": "d4294f978922",
+   "sure": 4.056
+  },
+  "oc-yol": {
+   "v": "78ce651ad1c9",
+   "sure": 2.736
+  },
+  "oc-ele": {
+   "v": "82d7cc9f8aaf",
+   "sure": 3.888
+  },
+  "oc-elendi": {
+   "v": "7262be77f830",
+   "sure": 2.424
+  },
+  "oc-kalan": {
+   "v": "fa784d764914",
+   "sure": 4.656
+  },
+  "oc-son": {
+   "v": "86b08b507f99",
+   "sure": 3.84
+  }
+ },
+ "dersler": [
+  {
+   "kod": "3a01",
+   "key": "k3-01-bakteriyel-ishaller",
+   "no": 1,
+   "baslik": "Bakteriyel İshaller",
+   "soru": 13,
+   "ornek": 13,
+   "cikmis": 0,
+   "ses": true,
+   "sayfa": [
+    4,
+    57
+   ]
+  },
+  {
+   "kod": "3a02",
+   "key": "k3-02-gastroenteritler",
+   "no": 2,
+   "baslik": "Akut Gastroenteritler",
+   "soru": 8,
+   "ornek": 8,
+   "cikmis": 0,
+   "ses": true,
+   "sayfa": [
+    3,
+    15
+   ]
+  },
+  {
+   "kod": "3y01",
+   "key": "y25-k3-01-gastroenteritler-ve-bakteriyel-ishaller-v2",
+   "no": 1,
+   "baslik": "Gastroenteritler ve Bakteriyel İshaller",
+   "soru": 10,
+   "ornek": 10,
+   "cikmis": 0,
+   "ses": true,
+   "sayfa": [
+    9,
+    118
+   ]
+  },
+  {
+   "kod": "3y02",
+   "key": "y25-k3-02-gis-motilite-bozukluklari-v2",
+   "no": 2,
+   "baslik": "GİS Motilite Bozuklukları",
+   "soru": 9,
+   "ornek": 9,
+   "cikmis": 0,
+   "ses": true,
+   "sayfa": [
+    10,
+    65
+   ]
+  },
+  {
+   "kod": "3y03",
+   "key": "y25-k3-03-ailesel-akdeniz-atesi-v2",
+   "no": 3,
+   "baslik": "Ailesel Akdeniz Ateşi",
+   "soru": 6,
+   "ornek": 6,
+   "cikmis": 0,
+   "ses": true,
+   "sayfa": [
+    5,
+    26
+   ]
+  }
+ ]
+}

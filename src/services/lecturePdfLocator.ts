@@ -436,6 +436,18 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 2/Tıbbi Farmakoloji /13)İskelet Kası Gevşeticileri.pdf', name: '13)İskelet Kası Gevşeticileri.pdf', pages: 51, fileId: '1rBa9mdpxv-HUmD0Vq0r8HjybS-E5jXfD' } as SourceFile],
   },
+  // 2026-12-06 Gastroenteritler (k3-02): deste yok, okul PDF'i sanal desteyle bağlı (Drive adı "1)Akut Gastrienteritler.pdf").
+  'k3p-k3-02-gastroenteritler': {
+    title: 'Gastroenteritler',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/1)Akut Gastrienteritler.pdf', name: '1)Akut Gastrienteritler.pdf', pages: 25, fileId: '12qI7soXeNIuMz50VBplooYZX8LPVGUH7' } as SourceFile],
+  },
+  // 2026-12-06 Bakteriyel İshaller (k3-01): deste yok, okul PDF'i sanal desteyle bağlı.
+  'k3p-k3-01-bakteriyel-ishaller': {
+    title: 'Bakteriyel İshaller',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/2)Bakteriyel İshaller.pdf', name: '2)Bakteriyel İshaller.pdf', pages: 65, fileId: '1jzbKpT0CkSq_t-57zF6iXppAzZvVXQPj' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],

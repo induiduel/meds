@@ -28,6 +28,15 @@ from pathlib import Path
 MEDS = _kok.MEDS
 sys.path.insert(0, str(MEDS / 'scripts'))
 HIZ = MEDS / 'data/sesli_anlatim/hizalama'
+# Arşiv 25-26 sesli dersleri (y25-k<N>-…, 2026-12-06): hizalama kendi kökünde; --kok <sesli_anlatim kökü> ile de verilebilir.
+HIZ_ARSIV = MEDS / 'data/arsiv_25_26/sesli_anlatim/hizalama'
+KOK_EZ: Path | None = None
+ARSIV_RE = re.compile(r'^y\d{2}-')
+
+
+def hiz_yol(key: str) -> Path:
+    if KOK_EZ is not None: return KOK_EZ / 'hizalama' / f'{key}.json'
+    return (HIZ_ARSIV if ARSIV_RE.match(key) else HIZ) / f'{key}.json'
 kelime = lambda s: len(re.findall(r'\w+', str(s or '')))  # noqa: E731
 cumleler = lambda s: [c for c in re.split(r'(?<=[.!?])(?<!\d\.)\s+', str(s or '').strip()) if c.strip()]  # noqa: E731
 GEREK_KLIP = lambda n: [f'q-{n}', f'i-{n}', f'c-{n}', f'd-{n}', f'a-{n}'] + [f's-{n}-{h}' for h in 'ABCDE']  # noqa: E731
@@ -37,7 +46,7 @@ def kimlik(key: str):
     """Kod: <N>a<sıra>. H491 (2026-11-05): aynı ders numarası arşivde/sınamada başka anahtarla doluysa (ör. eski k2-07
     SINAMA 2a07) yeni ders HARF EKİ alır (2a07b, 2a07c…); başka dersin numarasını (2a17) asla almaz. Dizinde bu anahtara
     kayıtlı kod varsa o kullanılır (kalıcı kimlik)."""
-    m = re.match(r'^k([2-6])-(\d{2})', key)
+    m = re.match(r'^(?:y\d{2}-)?k([2-6])-(\d{2})', key)
     if not m: sys.exit(f'ders anahtarı k<N>-<sıra>-… olmalı: {key}')
     brans = f'k{m[1]}hocaara'
     dizin = MEDS / 'src/data' / f'{brans}_cozucu' / 'index.json'
@@ -48,13 +57,14 @@ def kimlik(key: str):
     for kod, k in dolu.items():
         if k == key:
             return brans, kod, MEDS.parent / 'meds_temp/spot_cozucu' / brans
-    taban = f'{m[1]}a{m[2]}'
+    # arşiv dersi ayrı kod ailesi (<N>y<sıra>): canlı dersin <N>a<sıra> kodunu işgal etmez
+    taban = f'{m[1]}{"y" if ARSIV_RE.match(key) else "a"}{m[2]}'
     kod = next(k for k in [taban] + [taban + h for h in 'bcdefgh'] if k not in dolu)
     return brans, kod, MEDS.parent / 'meds_temp/spot_cozucu' / brans
 
 
 def hizalama(key: str) -> dict:
-    p = HIZ / f'{key}.json'
+    p = hiz_yol(key)
     if not p.exists(): sys.exit(f'hizalama yok: {p} (önce ders-ekle + hizalama)')
     return json.load(open(p, encoding='utf-8'))
 
@@ -170,7 +180,7 @@ def birlestir(kurul='2'):
         if onayli is not None and kod not in onayli:
             print(f'UYARI {kod} ({key}): onayli.json listesinde yok (denetçi GEÇER sonrası eklenir) — atlandı')
             continue
-        if not (HIZ / f'{key}.json').exists():
+        if not hiz_yol(key).exists():
             # Sesli dersi olmayan anahtar (SINAMA ya da arşive alınmış eski ders): ara soru duracak paragraf yok → set yayından
             # çıkar. Önce bütün birleştirme burada sys.exit ile yarıda kalıyor, önceki dersleri yazıp dizini yazmıyordu (H622).
             print(f'UYARI {kod} ({key}): sesli ders hizalaması yok — atlandı, dizinden çıkarıldı')
@@ -189,7 +199,7 @@ def birlestir(kurul='2'):
                             'ipucu': q['ipucu']['metin'], 'siklar': {h: q['siklar'][h]['metin'] for h in 'ABCDE'}, 'cozum': q['cozum']['metin'],
                             'sayfa': q['sayfa'], 'ara': {'dosya': ds, 'sayfa': sy, 'paragraf': son_paragraf(hz, ds, sy)}, 'anlatim': q['anlatim']['metin']})
         klip = {x: {'v': kay[x]['h'], 'sure': kay[x]['sure'], 'zaman': kay[x]['zaman']} for x in gerek if x in kay}
-        no = int(re.match(r'k\d-(\d+)', key)[1])
+        no = int(re.search(r'k\d-(\d+)', key)[1])
         json.dump({'kod': kod, 'key': key, 'no': no, 'baslik': o['baslik'], 'klasor': kod, 'sorular': sorular, 'klip': klip},
                   open(CD / f'{kod}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         sy = [x for q in tam for x in q['sayfa']]
@@ -205,6 +215,8 @@ def birlestir(kurul='2'):
 
 if __name__ == '__main__':
     a = sys.argv[1:]
+    if '--kok' in a:
+        i = a.index('--kok'); KOK_EZ = Path(a[i + 1]).resolve(); del a[i:i + 2]
     kom = a[0] if a else ''
     if kom == 'iskele': iskele(a[1])
     elif kom == 'dogrula': sys.exit(dogrula(a[1], '--ses' in a))

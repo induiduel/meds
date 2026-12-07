@@ -94,6 +94,12 @@ def main() -> int:
     sys.path.insert(0, str(KOK / "scripts" / "uretim" / "ses_ortak"))
     from ses_metin import yol_sec
     MD.YAZIM = yol_sec(ders=a.key) == "uzun"  # Kurul 1 ("bitisik") eski davranışta kalır
+    # H779: kelime tavanı sayfa sayısıyla ölçeklenir (H618: max(6000, sayfa×140)); arşiv hattı (k3_metin) bunu yapıyordu,
+    # tam hat kapısı yapmıyordu → 65 sayfalık derste 6000 tavanı yanlış HATA. Ortamda açık değer verilmişse o kalır.
+    import os
+    if not os.environ.get("MEDS_METIN_MAX_W") and a.sayfalar.exists():
+        _n = len(json.loads(a.sayfalar.read_text(encoding="utf-8")))
+        MD.MAX_W = max(MD.MAX_W, _n * 140)
     print(f"metin_denetle kipi: {'okunuş (--yazim)' if MD.YAZIM else 'yazım'}")
     buf = io.StringIO()
     with redirect_stdout(buf):

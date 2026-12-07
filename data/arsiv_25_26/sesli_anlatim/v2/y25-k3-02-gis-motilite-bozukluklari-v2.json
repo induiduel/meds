@@ -1,0 +1,5158 @@
+{
+ "surum": 2,
+ "ders_id": "k3-02",
+ "anahtar": "y25-k3-02-gis-motilite-bozukluklari-v2",
+ "baslik": "GİS Motilite Bozuklukları",
+ "bolumler": [
+  {
+   "id": "k3-02-b01",
+   "baslik": "Giriş",
+   "paragraflar": [
+    {
+     "id": "k3-02-p001",
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "ses": "Gastrointestinal sistem motilite bozuklukları, sindirim kanalının hareket bozukluklarıdır ve radyolojik bulgularıyla tanınır.",
+       "ekran": "GİS motilite bozuklukları, sindirim kanalının hareket bozukluklarıdır ve radyolojik bulgularıyla tanınır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "motilite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "GIS Motilite Bozuklukları"
+        ]
+       },
+       "id": "k3-02-c0001"
+      },
+      {
+       "ses": "Önce özofagusun normal yapısını ve hareketini, sonra akalazya ile diffüz özofageal spazmı göreceğiz.",
+       "ekran": "Önce özofagusun normal yapısını ve hareketini, sonra akalazya ile diffüz özofageal spazmı göreceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": []
+       },
+       "id": "k3-02-c0002"
+      },
+      {
+       "ses": "Ardından mide, ince bağırsak ve kalın bağırsak genişlemelerine geçip Hirschsprung hastalığı ve mekonyum plak sendromuyla bitireceğiz.",
+       "ekran": "Ardından mide, ince bağırsak ve kalın bağırsak genişlemelerine geçip Hirschsprung hastalığı ve mekonyum plak sendromuyla bitireceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": []
+       },
+       "id": "k3-02-c0003"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b02",
+   "baslik": "Özofagus anatomisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p002",
+     "sayfa": 2,
+     "cumleler": [
+      {
+       "ses": "Özofagus anatomisi şemasında yemek borusunun bölümleri, uzunlukları ve üç darlığı gösterilir.",
+       "ekran": "Özofagus anatomisi şemasında yemek borusunun bölümleri, uzunlukları ve üç darlığı gösterilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "üç darlığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [],
+        "sekil": "Özofagus anatomisi şeması: bölümler, mesafeler ve darlıklar"
+       },
+       "id": "k3-02-c0004"
+      },
+      {
+       "ses": "Servikal bölüm yaklaşık beş santimetre, torakal bölüm yaklaşık yirmi santimetre, abdominal bölüm ise iki ile beş santimetredir.",
+       "ekran": "Servikal bölüm yaklaşık 5 santimetre, torakal bölüm yaklaşık 20 santimetre, abdominal bölüm ise 2 ile 5 santimetredir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [],
+        "sekil": "Özofagus anatomisi şeması: bölümler, mesafeler ve darlıklar"
+       },
+       "id": "k3-02-c0005"
+      },
+      {
+       "ses": "Birinci darlık se altı düzeyindeki krikofaringeal darlık, ikincisi te dört düzeyindeki bronkoaortik darlık, üçüncüsü te on bir düzeyindeki diyafragmatik darlıktır.",
+       "ekran": "Birinci darlık C6 düzeyindeki krikofaringeal darlık, ikincisi T4 düzeyindeki bronkoaortik darlık, üçüncüsü T11 düzeyindeki diyafragmatik darlıktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "diyafragmatik darlık",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [],
+        "sekil": "Özofagus anatomisi şeması: bölümler, mesafeler ve darlıklar"
+       },
+       "id": "k3-02-c0006"
+      },
+      {
+       "ses": "Endoskopide kesici dişlerden kardiyaya uzaklık erkekte kırk, kadında otuz sekiz santimetre olarak ölçülür.",
+       "ekran": "Endoskopide kesici dişlerden kardiyaya uzaklık erkekte 40, kadında 38 santimetre olarak ölçülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [],
+        "sekil": "Özofagus anatomisi şeması: bölümler, mesafeler ve darlıklar"
+       },
+       "id": "k3-02-c0007"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b03",
+   "baslik": "Özofagus tabakaları ve innervasyonu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p003",
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Özofagus duvarı içten dışa mukoza, submukoza, kas tabakaları ve adventisyadan oluşur.",
+       "ekran": "Özofagus duvarı içten dışa mukoza, submukoza, kas tabakaları ve adventisyadan oluşur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [],
+        "sekil": "Özofagus tabakaları ve pleksuslar şeması"
+       },
+       "id": "k3-02-c0008"
+      },
+      {
+       "ses": "Mukoza çok katlı yassı epitelle döşelidir; kas tabakasında içte sirküler, dışta longitudinal kas bulunur.",
+       "ekran": "Mukoza çok katlı yassı epitelle döşelidir; kas tabakasında içte sirküler, dışta longitudinal kas bulunur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "içte sirküler",
+         "tur": "terim"
+        },
+        {
+         "metin": "Mukoza çok katlı yassı",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-1790877035513-623134"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [],
+        "sekil": "Özofagus tabakaları ve pleksuslar şeması"
+       },
+       "id": "k3-02-c0009"
+      },
+      {
+       "ses": "Sinir ağının iki pleksusu vardır: submukozadaki Meissner pleksusu ve iki kas tabakası arasındaki Auerbach, yani myenterik pleksus.",
+       "ekran": "Sinir ağının iki pleksusu vardır: submukozadaki Meissner pleksusu ve iki kas tabakası arasındaki Auerbach, yani myenterik pleksus.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Meissner",
+         "tur": "terim"
+        },
+        {
+         "metin": "Auerbach",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [],
+        "sekil": "Özofagus tabakaları ve pleksuslar şeması"
+       },
+       "id": "k3-02-c0010"
+      },
+      {
+       "ses": "Bu pleksusları şimdiden tanımak gerekir, çünkü Hirschsprung hastalığı bu pleksuslardaki ganglion hücrelerinin yokluğuyla ortaya çıkar.",
+       "ekran": "Bu pleksusları şimdiden tanımak gerekir, çünkü Hirschsprung hastalığı bu pleksuslardaki ganglion hücrelerinin yokluğuyla ortaya çıkar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [],
+        "sekil": "Özofagus tabakaları ve pleksuslar şeması"
+       },
+       "id": "k3-02-c0011"
+      },
+      {
+       "ses": "Sağ yani arka vagus ile sol yani ön vagus, özofageal pleksusu oluşturarak duvara ulaşır.",
+       "ekran": "Sağ yani arka vagus ile sol yani ön vagus, özofageal pleksusu oluşturarak duvara ulaşır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [],
+        "sekil": "Özofagus tabakaları ve pleksuslar şeması"
+       },
+       "id": "k3-02-c0012"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b04",
+   "baslik": "Özofagus işlevi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p004",
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Özofagusun temel işlevi besinleri farinksten mideye iletmektir ve bu basit görünen iş kompleks bir fizyolojik olaydır.",
+       "ekran": "Özofagusun temel işlevi besinleri farinksten mideye iletmektir ve bu basit görünen iş kompleks bir fizyolojik olaydır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0013"
+      },
+      {
+       "ses": "Yutma üç bölümdür: istemli faz, farinks fazı ve özofagus fazı.",
+       "ekran": "Yutma üç bölümdür: istemli faz, farinks fazı ve özofagus fazı.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0014"
+      },
+      {
+       "ses": "Primer peristaltizm yutmanın farinks fazında başlayan dalgadır ve sekiz ile on saniyede mideye ulaşır.",
+       "ekran": "Primer peristaltizm yutmanın farinks fazında başlayan dalgadır ve 8 ile 10 saniyede mideye ulaşır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Primer peristaltizm",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0015"
+      },
+      {
+       "ses": "Sekonder peristaltizm, primer dalga yetersiz kalıp besin takıldığında özofagus çeperinin gerilmesiyle intramural sinir sisteminden kaynaklanır.",
+       "ekran": "Sekonder peristaltizm, primer dalga yetersiz kalıp besin takıldığında özofagus çeperinin gerilmesiyle intramural sinir sisteminden kaynaklanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sekonder peristaltizm",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0016"
+      },
+      {
+       "ses": "Farinks ve özofagusun üst üçte biri çizgili kastır ve glossofaringeus ile vagus içindeki iskelet sinir uyarılarıyla kontrol edilir.",
+       "ekran": "Farinks ve özofagusun üst üçte biri çizgili kastır ve glossofaringeus ile vagus içindeki iskelet sinir uyarılarıyla kontrol edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "çizgili kas",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0017"
+      },
+      {
+       "ses": "Özofagusun alt üçte ikisi ise düz kastır ve vagusun intramural sinir pleksuslarıyla kontrol edilir.",
+       "ekran": "Özofagusun alt üçte ikisi ise düz kastır ve vagusun intramural sinir pleksuslarıyla kontrol edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "düz kas",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 1 slaytı"
+       },
+       "id": "k3-02-c0018"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b05",
+   "baslik": "Alt özofageal sfinkter işlevi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p005",
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Özofagusun ikinci işlevi mide içeriğinin yukarı geçişini engellemektir.",
+       "ekran": "Özofagusun ikinci işlevi mide içeriğinin yukarı geçişini engellemektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 2 slaytı"
+       },
+       "id": "k3-02-c0019"
+      },
+      {
+       "ses": "Bu görevi, anatomik olarak farklı olmayan ama tonik olarak kasılı duran alt gastroözofageal sfinkter üstlenir.",
+       "ekran": "Bu görevi, anatomik olarak farklı olmayan ama tonik olarak kasılı duran alt gastroözofageal sfinkter üstlenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tonik olarak kasılı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 2 slaytı"
+       },
+       "id": "k3-02-c0020"
+      },
+      {
+       "ses": "Özofagus salgısı tümüyle mukoid niteliktedir ve yutmayı kolaylaştırır.",
+       "ekran": "Özofagus salgısı tümüyle mukoid niteliktedir ve yutmayı kolaylaştırır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 2 slaytı"
+       },
+       "id": "k3-02-c0021"
+      },
+      {
+       "ses": "Basit müköz bezlerin salgıladığı müsin, yeni gelen besinlerin mukozaya zarar vermesini önler.",
+       "ekran": "Basit müköz bezlerin salgıladığı müsin, yeni gelen besinlerin mukozaya zarar vermesini önler.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [],
+        "sekil": "Özofagusun işlevi 2 slaytı"
+       },
+       "id": "k3-02-c0022"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b06",
+   "baslik": "Özofagus epiteli",
+   "paragraflar": [
+    {
+     "id": "k3-02-p006",
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Özofagusun çok katlı skuamöz epiteli ile midenin tek katlı kolumnar epiteli, kardiyoözofageal bileşkede kesin bir sınırla ayrılır.",
+       "ekran": "Özofagusun çok katlı skuamöz epiteli ile midenin tek katlı kolumnar epiteli, kardiyoözofageal bileşkede kesin bir sınırla ayrılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Özofagus (çok katlı skuamöz epitel) ve"
+        ]
+       },
+       "id": "k3-02-c0023"
+      },
+      {
+       "ses": "Özofagus ile mide epiteli arasındaki bu kesin sınıra Z hattı denir.",
+       "ekran": "Özofagus ile mide epiteli arasındaki bu kesin sınıra Z hattı denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Z hattı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "kardiyoözofagial bileşkede Z hattı (Z line) denilen kesin bir sınırla"
+        ],
+        "sekil": "Kardiyoözofageal bileşke çizimleri: skuamöz epitel ile kolumnar epitel arasındaki Z hattı (SCJ) ve GEJ"
+       },
+       "id": "k3-02-c0024"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b07",
+   "baslik": "Primer peristaltizm",
+   "paragraflar": [
+    {
+     "id": "k3-02-p007",
+     "sayfa": 7,
+     "cumleler": [
+      {
+       "ses": "Normal özofageal motilitede iki tip peristaltik kasılma vardır.",
+       "ekran": "Normal özofageal motilitede iki tip peristaltik kasılma vardır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Normal Özofageal Motilite"
+        ]
+       },
+       "id": "k3-02-c0025"
+      },
+      {
+       "ses": "Primer peristaltik hareketler yutmayla başlar ve besini kardiyaya ulaştırır.",
+       "ekran": "Primer peristaltik hareketler yutmayla başlar ve besini kardiyaya ulaştırır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Primer peristaltik hareketler (yutmayla başlar, kardiaya ulaştır)"
+        ]
+       },
+       "id": "k3-02-c0026"
+      },
+      {
+       "ses": "Sekonder peristaltik hareketler aort topuzu düzeyinden başlar ve ritmik olarak kardiyaya ulaşır.",
+       "ekran": "Sekonder peristaltik hareketler aort topuzu düzeyinden başlar ve ritmik olarak kardiyaya ulaşır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aort topuzu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Sekonder peristaltik hareketler (Aort topuzu düzeyinden başlar,"
+        ]
+       },
+       "id": "k3-02-c0027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b08",
+   "baslik": "Üst özofageal sfinkter",
+   "paragraflar": [
+    {
+     "id": "k3-02-p008",
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Özofagusun iki ucunda reflüyü engelleyen sfinkter mekanizmaları bulunur.",
+       "ekran": "Özofagusun iki ucunda reflüyü engelleyen sfinkter mekanizmaları bulunur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "özofageal reflüyü engeller"
+        ],
+        "sekil": "Özofageal sfinkterler çizimi: üstte üst özofageal sfinkter, altta kardiyadaki alt özofageal sfinkter okla gösterilmiş"
+       },
+       "id": "k3-02-c0028"
+      },
+      {
+       "ses": "Üst özofageal sfinkter krikofaringeus kasıdır ve özofageal reflüyü engeller.",
+       "ekran": "Üst özofageal sfinkter krikofaringeus kasıdır ve özofageal reflüyü engeller.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "krikofaringeus",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "özofageal reflüyü engeller"
+        ]
+       },
+       "id": "k3-02-c0029"
+      },
+      {
+       "ses": "Alt özofageal sfinkter ise gastroözofageal reflüyü engeller.",
+       "ekran": "Alt özofageal sfinkter ise gastroözofageal reflüyü engeller.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gastroözofageal reflüyü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "özofageal reflüyü engeller"
+        ]
+       },
+       "id": "k3-02-c0030"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b09",
+   "baslik": "Özofageal motilite bozukluğu mekanizması",
+   "paragraflar": [
+    {
+     "id": "k3-02-p009",
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Özofageal motilite bozuklukları iki temel yoldan gelişir: peristaltik hareketlerin bozulması ve sfinkter hareketlerinin bozulması.",
+       "ekran": "Özofageal motilite bozuklukları iki temel yoldan gelişir: peristaltik hareketlerin bozulması ve sfinkter hareketlerinin bozulması.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Özofageal Motilite bozuklukları"
+        ]
+       },
+       "id": "k3-02-c0031"
+      },
+      {
+       "ses": "Peristaltik hareketler zayıflayabilir, kaybolabilir ya da ilerlemeyen tersiyer kasılmalarla yer değiştirebilir.",
+       "ekran": "Peristaltik hareketler zayıflayabilir, kaybolabilir ya da ilerlemeyen tersiyer kasılmalarla yer değiştirebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tersiyer kasılmalarla",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Peristaltik hareketler zayıflayabilir, kaybolabilir ya da non-progresif"
+        ]
+       },
+       "id": "k3-02-c0032"
+      },
+      {
+       "ses": "Tersiyer kasılma, besini ileri itmeyen, ilerleyici olmayan kasılma demektir.",
+       "ekran": "Tersiyer kasılma, besini ileri itmeyen, ilerleyici olmayan kasılma demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": []
+       },
+       "id": "k3-02-c0033"
+      },
+      {
+       "ses": "Alt sfinkterin beklenenden fazla gevşemesi gastroözofageal reflü hastalığına neden olabilir.",
+       "ekran": "Alt sfinkterin beklenenden fazla gevşemesi gastroözofageal reflü hastalığına neden olabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "fazla gevşemesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Sfinkterik hareketler bozulabilir. Beklenenden fazla gevşeme GÖR’e"
+        ]
+       },
+       "id": "k3-02-c0034"
+      },
+      {
+       "ses": "Sfinkterde gevşeme hiç olmayabilir de.",
+       "ekran": "Sfinkterde gevşeme hiç olmayabilir de.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "neden olabilir. Ya da gevşeme olmayabilir."
+        ]
+       },
+       "id": "k3-02-c0035"
+      },
+      {
+       "ses": "Bu mekanizmalar birleşerek akalazya, diffüz özofageal spazm ve ara formları oluşturur.",
+       "ekran": "Bu mekanizmalar birleşerek akalazya, diffüz özofageal spazm ve ara formları oluşturur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Birleşik mekanizmalarla Akalazya, Diffüz Özofageal Spazm,"
+        ]
+       },
+       "id": "k3-02-c0036"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b10",
+   "baslik": "Akalazya radyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p010",
+     "sayfa": 10,
+     "cumleler": [
+      {
+       "ses": "Akalazya, alt özofageal sfinkterin tam gevşeyememesi ve peristaltizmin bozulmasıyla giden bir motilite bozukluğudur.",
+       "ekran": "Akalazya, alt özofageal sfinkterin tam gevşeyememesi ve peristaltizmin bozulmasıyla giden bir motilite bozukluğudur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tam gevşeyememesi",
+         "tur": "terim"
+        },
+        {
+         "metin": "Akalazya, alt özofageal sfinkterin",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "q-22_final_230619_145249-19",
+        "past-1790877044024-938442"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": []
+       },
+       "id": "k3-02-c0037"
+      },
+      {
+       "ses": "Fazla gevşeme akalazyaya değil reflüye yol açar; akalazyayı fazla gevşemeye bağlayan ifade çıkmış sınavda yanlış şık olarak soruldu.",
+       "ekran": "Fazla gevşeme akalazyaya değil reflüye yol açar; akalazyayı fazla gevşemeye bağlayan ifade çıkmış sınavda yanlış şık olarak soruldu.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "fazla gevşeme",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "530677ae4f1e"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": []
+       },
+       "id": "k3-02-c0038"
+      },
+      {
+       "ses": "Akalazyanın radyolojisinde özofagusta orta veya ileri derecede genişleme görülür.",
+       "ekran": "Akalazyanın radyolojisinde özofagusta orta veya ileri derecede genişleme görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Özofagusda orta veya ileri derecede dilatasyon"
+        ]
+       },
+       "id": "k3-02-c0039"
+      },
+      {
+       "ses": "Diyafragmatik hiatusta düzgün, ince bir daralma vardır ve bu daralma kalem ucu şeklindedir.",
+       "ekran": "Diyafragmatik hiatusta düzgün, ince bir daralma vardır ve bu daralma kalem ucu şeklindedir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kalem ucu",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "530677ae4f1e"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Diyafragmatik hiatusda düzgün ince daralma (kalem ucu şeklinde)"
+        ]
+       },
+       "id": "k3-02-c0040"
+      },
+      {
+       "ses": "Peristaltizmin yerini aralıklı, düzensiz kasılmalar alır.",
+       "ekran": "Peristaltizmin yerini aralıklı, düzensiz kasılmalar alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": []
+       },
+       "id": "k3-02-c0041"
+      },
+      {
+       "ses": "Direkt incelemelerde mideye küçük kontrast geçişleri görülebilir.",
+       "ekran": "Direkt incelemelerde mideye küçük kontrast geçişleri görülebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Direk incelemelerde mideye küçük kontrast geçişleri gözlenebilir."
+        ]
+       },
+       "id": "k3-02-c0042"
+      },
+      {
+       "ses": "İleri derecede genişlemiş özofagus kalbin yanında kitle oluşturabilir; buna parakardiyak kitle denir.",
+       "ekran": "İleri derecede genişlemiş özofagus kalbin yanında kitle oluşturabilir; buna parakardiyak kitle denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "parakardiyak kitle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "İleri derecedeki genişleme parakardiyak kitle oluşturabilir."
+        ]
+       },
+       "id": "k3-02-c0043"
+      },
+      {
+       "ses": "Akalazyada mide hava cebi küçüktür.",
+       "ekran": "Akalazyada mide hava cebi küçüktür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "mide hava cebi küçüktür",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Mide hava cebi küçüktür."
+        ]
+       },
+       "id": "k3-02-c0044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b11",
+   "baslik": "Akalazya morfolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p011",
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Akalazya ile normal özofagusu karşılaştıran çizimde solda alt sfinkter daralmış, üstündeki yemek borusu genişlemiştir.",
+       "ekran": "Akalazya ile normal özofagusu karşılaştıran çizimde solda alt sfinkter daralmış, üstündeki yemek borusu genişlemiştir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [],
+        "sekil": "Akalazya ve normal özofagus karşılaştırma çizimi"
+       },
+       "id": "k3-02-c0045"
+      },
+      {
+       "ses": "Sağdaki normal çizimde alt sfinkter normal genişliktedir ve yemek borusu mideye düzgünce açılır.",
+       "ekran": "Sağdaki normal çizimde alt sfinkter normal genişliktedir ve yemek borusu mideye düzgünce açılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [],
+        "sekil": "Akalazya ve normal özofagus karşılaştırma çizimi"
+       },
+       "id": "k3-02-c0046"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b12",
+   "baslik": "Akalazya radyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p012",
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Akalazya şemasında genişlemiş yemek borusu, mideye açıldığı kapak düzeyinde sivri bir uçla daralır.",
+       "ekran": "Akalazya şemasında genişlemiş yemek borusu, mideye açıldığı kapak düzeyinde sivri bir uçla daralır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [],
+        "sekil": "Akalazya şeması: genişlemiş yemek borusu, kapak düzeyinde sivri daralma ve mide"
+       },
+       "id": "k3-02-c0047"
+      },
+      {
+       "ses": "Akalazyanın baryumlu grafisinde okla gösterilen bu sivri daralma kalem ucu görünümüdür.",
+       "ekran": "Akalazyanın baryumlu grafisinde okla gösterilen bu sivri daralma kalem ucu görünümüdür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kalem ucu görünümü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Akalazya"
+        ],
+        "sekil": "Akalazyada baryumlu grafi: distal özofagusta okla gösterilen sivri daralma (kalem ucu görünümü)"
+       },
+       "id": "k3-02-c0048"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p013",
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Akalazya ve normal özofagusu karşılaştıran baryumlu grafide akalazyalı özofagus geniştir ve kontrastla doludur.",
+       "ekran": "Akalazya ve normal özofagusu karşılaştıran baryumlu grafide akalazyalı özofagus geniştir ve kontrastla doludur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [],
+        "sekil": "Akalazya ve normal baryumlu grafi, mavi ok"
+       },
+       "id": "k3-02-c0049"
+      },
+      {
+       "ses": "Mavi ok distal ucun sivrilerek daraldığı yeri gösterir; normal özofagus ise dar ve düzgün kalibrelidir.",
+       "ekran": "Mavi ok distal ucun sivrilerek daraldığı yeri gösterir; normal özofagus ise dar ve düzgün kalibrelidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [],
+        "sekil": "Akalazya ve normal baryumlu grafi, mavi ok"
+       },
+       "id": "k3-02-c0050"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b13",
+   "baslik": "Akalazya kliniği",
+   "paragraflar": [
+    {
+     "id": "k3-02-p014",
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Akalazya kadın ve erkekte eşit sıklıkta görülür ve genellikle otuz ile elli yaş arasında ortaya çıkar.",
+       "ekran": "Akalazya kadın ve erkekte eşit sıklıkta görülür ve genellikle 30 ile 50 yaş arasında ortaya çıkar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0051"
+      },
+      {
+       "ses": "Akalazyada semptomların ortalama süresi iki yıldır.",
+       "ekran": "Akalazyada semptomların ortalama süresi iki yıldır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Akalazyada semptomların ortalama süresi",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-1790877035878-771026",
+        "k1-2018-2019-q017"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0052"
+      },
+      {
+       "ses": "Disfaji, yani yutma güçlüğü, başlangıçta aralıklı, sonra süreklidir.",
+       "ekran": "Disfaji, yani yutma güçlüğü, başlangıçta aralıklı, sonra süreklidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Disfaji",
+         "tur": "terim"
+        },
+        {
+         "metin": "Disfaji, yani yutma güçlüğü",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-k3-gas-009"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0053"
+      },
+      {
+       "ses": "Hastaların yüzde altmış ile doksanında sindirilmemiş gıdaların geri gelmesi, yani rejürjitasyon görülür.",
+       "ekran": "Hastaların yüzde 60 ile 90'ında sindirilmemiş gıdaların geri gelmesi, yani rejürjitasyon görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "rejürjitasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0054"
+      },
+      {
+       "ses": "Göğüs ağrısı hastaların yaklaşık yüzde otuzunda görülür ve yanma hissi eşlik edebilir.",
+       "ekran": "Göğüs ağrısı hastaların yaklaşık yüzde 30'unda görülür ve yanma hissi eşlik edebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0055"
+      },
+      {
+       "ses": "Kilo kaybı ileri olgularda ortaya çıkar; pulmoner semptomlar da tabloya eklenebilir.",
+       "ekran": "Kilo kaybı ileri olgularda ortaya çıkar; pulmoner semptomlar da tabloya eklenebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [],
+        "sekil": "Akalazya klinik bulgular listesi"
+       },
+       "id": "k3-02-c0056"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b14",
+   "baslik": "Akalazya tanısı",
+   "paragraflar": [
+    {
+     "id": "k3-02-p015",
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Akalazyada klinik belirtiler hastalığın süresine ve yaşa bağlıdır.",
+       "ekran": "Akalazyada klinik belirtiler hastalığın süresine ve yaşa bağlıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [],
+        "sekil": "Akalazya klinik belirtiler ve tanı slaytı"
+       },
+       "id": "k3-02-c0057"
+      },
+      {
+       "ses": "Öksürük, boğulma atakları, tekrarlayan akciğer enfeksiyonları, disfaji, takılma hissi ve retrosternal ağrı görülür.",
+       "ekran": "Öksürük, boğulma atakları, tekrarlayan akciğer enfeksiyonları, disfaji, takılma hissi ve retrosternal ağrı görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [],
+        "sekil": "Akalazya klinik belirtiler ve tanı slaytı"
+       },
+       "id": "k3-02-c0058"
+      },
+      {
+       "ses": "Tanıda baryumlu grafi alt özofageal sfinkter üstünde genişleme ve gaga görünümü gösterir.",
+       "ekran": "Tanıda baryumlu grafi alt özofageal sfinkter üstünde genişleme ve gaga görünümü gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gaga görünümü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [],
+        "sekil": "Akalazya klinik belirtiler ve tanı slaytı"
+       },
+       "id": "k3-02-c0059"
+      },
+      {
+       "ses": "Manometri en duyarlı yöntemdir; peristaltizm yokluğunu, artmış özofagus içi basıncı ve sfinkterin tam gevşeyememesini gösterir.",
+       "ekran": "Manometri en duyarlı yöntemdir; peristaltizm yokluğunu, artmış özofagus içi basıncı ve sfinkterin tam gevşeyememesini gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Manometri en duyarlı yöntemdir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [],
+        "sekil": "Akalazya klinik belirtiler ve tanı slaytı"
+       },
+       "id": "k3-02-c0060"
+      },
+      {
+       "ses": "Akalazyada altta yatan neden ve birlikte olabilecek durumlar da araştırılmalıdır.",
+       "ekran": "Akalazyada altta yatan neden ve birlikte olabilecek durumlar da araştırılmalıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [],
+        "sekil": "Akalazya klinik belirtiler ve tanı slaytı"
+       },
+       "id": "k3-02-c0061"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b15",
+   "baslik": "Akalazya manometrisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p016",
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Akalazya manometrisinde dört bulgu vardır.",
+       "ekran": "Akalazya manometrisinde dört bulgu vardır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [],
+        "sekil": "Manometri bulguları ve basınç eğrileri"
+       },
+       "id": "k3-02-c0062"
+      },
+      {
+       "ses": "Birincisi alt özofageal sfinkter basıncının artması, ikincisi aperistalsis yani peristaltizmin yokluğudur.",
+       "ekran": "Birincisi alt özofageal sfinkter basıncının artması, ikincisi aperistalsis yani peristaltizmin yokluğudur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aperistalsis",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [],
+        "sekil": "Manometri bulguları ve basınç eğrileri"
+       },
+       "id": "k3-02-c0063"
+      },
+      {
+       "ses": "Üçüncüsü yutmalara karşı sfinkterin tam olmayan gevşemesi, dördüncüsü özofagus içi basıncın göreceli artışıdır.",
+       "ekran": "Üçüncüsü yutmalara karşı sfinkterin tam olmayan gevşemesi, dördüncüsü özofagus içi basıncın göreceli artışıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tam olmayan gevşemesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [],
+        "sekil": "Manometri bulguları ve basınç eğrileri"
+       },
+       "id": "k3-02-c0064"
+      },
+      {
+       "ses": "Şekildeki basınç eğrilerinde akalazyada peristaltik dalga ya yoktur ya da dalgalar eş zamanlı oluşur.",
+       "ekran": "Şekildeki basınç eğrilerinde akalazyada peristaltik dalga ya yoktur ya da dalgalar eş zamanlı oluşur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [],
+        "sekil": "Manometri bulguları ve basınç eğrileri"
+       },
+       "id": "k3-02-c0065"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b16",
+   "baslik": "Özofagus manometrisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p017",
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Yüksek rezolüsyonlu manometri, özofagus boyunca basıncı zaman içinde renkli bir harita olarak gösterir.",
+       "ekran": "Yüksek rezolüsyonlu manometri, özofagus boyunca basıncı zaman içinde renkli bir harita olarak gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Yüksek rezolüsyonlu manometri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [],
+        "sekil": "Yüksek rezolüsyonlu manometri renkli basınç haritası"
+       },
+       "id": "k3-02-c0066"
+      },
+      {
+       "ses": "Normal yutmada basınç dalgası üst sfinkterden distal özofagusa doğru eğik bir şerit halinde ilerler.",
+       "ekran": "Normal yutmada basınç dalgası üst sfinkterden distal özofagusa doğru eğik bir şerit halinde ilerler.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [],
+        "sekil": "Yüksek rezolüsyonlu manometri renkli basınç haritası"
+       },
+       "id": "k3-02-c0067"
+      },
+      {
+       "ses": "Şeridin alt ucunda özofagogastrik bileşke ve krural diyafram kasılması görülür.",
+       "ekran": "Şeridin alt ucunda özofagogastrik bileşke ve krural diyafram kasılması görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [],
+        "sekil": "Yüksek rezolüsyonlu manometri renkli basınç haritası"
+       },
+       "id": "k3-02-c0068"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b17",
+   "baslik": "Akalazya komplikasyonları",
+   "paragraflar": [
+    {
+     "id": "k3-02-p018",
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Akalazyanın beş komplikasyonu vardır: özofajit, aspirasyon, pulmoner enfeksiyonlar, gece öksürüğü ve karsinom gelişimi.",
+       "ekran": "Akalazyanın beş komplikasyonu vardır: özofajit, aspirasyon, pulmoner enfeksiyonlar, gece öksürüğü ve karsinom gelişimi.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "karsinom gelişimi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [],
+        "sekil": "Akalazya komplikasyonları listesi"
+       },
+       "id": "k3-02-c0069"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b18",
+   "baslik": "Diffüz özofageal spazm",
+   "paragraflar": [
+    {
+     "id": "k3-02-p019",
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Diffüz özofageal spazm, organik lezyon olmaksızın ağrı ve disfaji ataklarında anormal, peristaltik olmayan dalgaların görüldüğü hastalıktır.",
+       "ekran": "Diffüz özofageal spazm, organik lezyon olmaksızın ağrı ve disfaji ataklarında anormal, peristaltik olmayan dalgaların görüldüğü hastalıktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Diffüz özofageal spazm",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Organik lezyon olmaksızın ağrı ve disfaji ataklarında anormal non-"
+        ]
+       },
+       "id": "k3-02-c0070"
+      },
+      {
+       "ses": "Diffüz özofageal spazmdaki ağrı spazmolitik tedaviyle hemen kaybolur.",
+       "ekran": "Diffüz özofageal spazmdaki ağrı spazmolitik tedaviyle hemen kaybolur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "spazmolitik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Ağrı spazmolitik tedavi ile hemen kaybolur."
+        ]
+       },
+       "id": "k3-02-c0071"
+      },
+      {
+       "ses": "Spazmolitik, kas spazmını çözen ilaç demektir.",
+       "ekran": "Spazmolitik, kas spazmını çözen ilaç demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": []
+       },
+       "id": "k3-02-c0072"
+      },
+      {
+       "ses": "Özofagus incelemelerinde distal üçte iki bölümde baryumu özofagusa doğru iten kasılmış segmentler görülür.",
+       "ekran": "Özofagus incelemelerinde distal üçte iki bölümde baryumu özofagusa doğru iten kasılmış segmentler görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Özofagus incelemelerinde 2/3 distalde, baryumu özofagusa doğru iten"
+        ]
+       },
+       "id": "k3-02-c0073"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b19",
+   "baslik": "Diffüz özofageal spazm kliniği",
+   "paragraflar": [
+    {
+     "id": "k3-02-p020",
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Diffüz özofageal spazm genellikle orta yaşta, anjinayı taklit eden epizodik göğüs ağrısı ve bazen disfajiyle seyreder.",
+       "ekran": "Diffüz özofageal spazm genellikle orta yaşta, anjinayı taklit eden epizodik göğüs ağrısı ve bazen disfajiyle seyreder.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "anjinayı taklit eden",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Genellikle orta yaş grubunda anjinayı taklit eden epizodik göğüs ağrısı ve bazen de"
+        ]
+       },
+       "id": "k3-02-c0074"
+      },
+      {
+       "ses": "Diffüz özofageal spazmın manometrisinde özofagus gövdesinde yüksek amplitüdlü, uzun süreli ve tersiyer kasılmalar görülür.",
+       "ekran": "Diffüz özofageal spazmın manometrisinde özofagus gövdesinde yüksek amplitüdlü, uzun süreli ve tersiyer kasılmalar görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yüksek amplitüdlü",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-f-187"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Manometri ile inceleme yapıldığında özefagus gövdesinde yüksek aplitüdlü, uzun"
+        ]
+       },
+       "id": "k3-02-c0075"
+      },
+      {
+       "ses": "Diffüz özofageal spazmda endoskopi genellikle normaldir.",
+       "ekran": "Diffüz özofageal spazmda endoskopi genellikle normaldir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Diffüz özofageal spazmda endoskopi",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "cl-p11-dahiliye-p017-5"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Endoskopisi genellikle normaldir."
+        ]
+       },
+       "id": "k3-02-c0076"
+      },
+      {
+       "ses": "Baryumlu özofagus grafisinde tirbişon görünümü tipiktir; kalem ucu ise akalazyaya aittir.",
+       "ekran": "Baryumlu özofagus grafisinde tirbişon görünümü tipiktir; kalem ucu ise akalazyaya aittir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tirbişon görünümü",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-f-187",
+        "d3-b-016"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Baryumlu özefagus grafisinde tirbişon görünümü tipiktir."
+        ]
+       },
+       "id": "k3-02-c0077"
+      },
+      {
+       "ses": "Bu iki görünümü karıştıran ifadeler, yani spazmda kalem ucu ve akalazyada tirbişon, çıkmış sınavda yanlış öncül olarak soruldu.",
+       "ekran": "Bu iki görünümü karıştıran ifadeler, yani spazmda kalem ucu ve akalazyada tirbişon, çıkmış sınavda yanlış öncül olarak soruldu.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yanlış öncül",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-b-016"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Baryumlu özefagus grafisinde tirbişon görünümü tipiktir."
+        ]
+       },
+       "id": "k3-02-c0078"
+      },
+      {
+       "ses": "Diffüz özofageal spazmın en sık birlikte görüldüğü sistemik hastalık amiyotrofik lateral sklerozdur ve bu bilgi çıkmış sınavda soruldu.",
+       "ekran": "Diffüz özofageal spazmın en sık birlikte görüldüğü sistemik hastalık amiyotrofik lateral sklerozdur ve bu bilgi çıkmış sınavda soruldu.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "amiyotrofik lateral sklerozdur",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-1790877035915-498943",
+        "k1-2018-2019-q024"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Amyotrofik lateral skleroz en sık birliktelik gösterdiği sistemik hastalıktır."
+        ]
+       },
+       "id": "k3-02-c0079"
+      },
+      {
+       "ses": "Diffüz özofageal spazm ayrıca hiatus hernisiyle sık birliktelik gösterir.",
+       "ekran": "Diffüz özofageal spazm ayrıca hiatus hernisiyle sık birliktelik gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hiatus hernisiyle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Ayrıca hiatus hernileri ile de sıklıkla birliktelik gösterir."
+        ]
+       },
+       "id": "k3-02-c0080"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b20",
+   "baslik": "Diffüz özofageal spazm radyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p021",
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Diffüz özofageal spazmın radyolojisinde özofagusta hafif veya orta derecede genişleme vardır.",
+       "ekran": "Diffüz özofageal spazmın radyolojisinde özofagusta hafif veya orta derecede genişleme vardır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Özofagusda hafif ve orta derecede genişleme"
+        ]
+       },
+       "id": "k3-02-c0081"
+      },
+      {
+       "ses": "Peristaltik dalgalar azalır ve özellikle alt uçta düzensiz tersiyer kasılmalar görülür.",
+       "ekran": "Peristaltik dalgalar azalır ve özellikle alt uçta düzensiz tersiyer kasılmalar görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Peristaltik dalgalarda azalma"
+        ]
+       },
+       "id": "k3-02-c0082"
+      },
+      {
+       "ses": "İleri formlarda kasılmış bölgeler arasında cepleşmeler ve psödodivertiküler görünüm oluşur; buna tirbişon özofagus denir.",
+       "ekran": "İleri formlarda kasılmış bölgeler arasında cepleşmeler ve psödodivertiküler görünüm oluşur; buna tirbişon özofagus denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tirbişon özofagus",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "İleri formlarında kontrakte bölgelerin arasında cepleşmeler ve psödodivertiküler"
+        ]
+       },
+       "id": "k3-02-c0083"
+      },
+      {
+       "ses": "Psödodivertikül, gerçek divertikül olmayan, kasılmalar arasında kalan cep görünümüdür.",
+       "ekran": "Psödodivertikül, gerçek divertikül olmayan, kasılmalar arasında kalan cep görünümüdür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "İleri formlarında kontrakte bölgelerin arasında cepleşmeler ve psödodivertiküler"
+        ]
+       },
+       "id": "k3-02-c0084"
+      },
+      {
+       "ses": "Diffüz özofageal spazmda alt özofageal sfinkter de yeterince gevşemeyebilir.",
+       "ekran": "Diffüz özofageal spazmda alt özofageal sfinkter de yeterince gevşemeyebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Alt özofageal sfinkter yeterince gevşemeyebilir."
+        ]
+       },
+       "id": "k3-02-c0085"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p022",
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Diffüz özofageal spazm grafisinde baryumla dolu özofagus, art arda kasılmış ve cepleşmiş segmentlerle kıvrımlı bir görüntü verir.",
+       "ekran": "Diffüz özofageal spazm grafisinde baryumla dolu özofagus, art arda kasılmış ve cepleşmiş segmentlerle kıvrımlı bir görüntü verir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Diffüz özofageal spazm"
+        ],
+        "sekil": "Diffüz özofageal spazmda iki baryumlu grafi: segment segment kasılmış, kıvrımlı özofagus (tirbişon)"
+       },
+       "id": "k3-02-c0086"
+      },
+      {
+       "ses": "Şarap açacağının burgusuna benzeyen bu görüntüye tirbişon özofagus denir.",
+       "ekran": "Şarap açacağının burgusuna benzeyen bu görüntüye tirbişon özofagus denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tirbişon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Diffüz özofageal spazm"
+        ]
+       },
+       "id": "k3-02-c0087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b21",
+   "baslik": "Sekonder özofageal dismotilite nedenleri",
+   "paragraflar": [
+    {
+     "id": "k3-02-p023",
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Sekonder özofageal dismotilite, başka bir hastalığa ya da girişime bağlı gelişen motilite bozukluğudur ve dört grup nedeni vardır.",
+       "ekran": "Sekonder özofageal dismotilite, başka bir hastalığa ya da girişime bağlı gelişen motilite bozukluğudur ve dört grup nedeni vardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sekonder özofageal dismotilite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Sekonder Özofageal Dismotilite"
+        ]
+       },
+       "id": "k3-02-c0088"
+      },
+      {
+       "ses": "Birinci neden bilateral trunkal vagotomidir.",
+       "ekran": "Birinci neden bilateral trunkal vagotomidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Bilateral trunkal vagotomi"
+        ]
+       },
+       "id": "k3-02-c0089"
+      },
+      {
+       "ses": "İkinci grup metabolik bozukluklardır: diyabet ve kronik alkolizm, özellikle periferik nöropati gelişmişse.",
+       "ekran": "İkinci grup metabolik bozukluklardır: diyabet ve kronik alkolizm, özellikle periferik nöropati gelişmişse.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "periferik nöropati",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Metabolik bozukluklar (Diyabet, kronik alkolizm. Özellikle periferik nöropati"
+        ]
+       },
+       "id": "k3-02-c0090"
+      },
+      {
+       "ses": "Üçüncü grup nöromusküler bozukluklardır: Parkinson hastalığı, multipl skleroz, amiyotrofik lateral skleroz ve miyastenia gravis.",
+       "ekran": "Üçüncü grup nöromusküler bozukluklardır: Parkinson hastalığı, multipl skleroz, amiyotrofik lateral skleroz ve miyastenia gravis.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Parkinson hastalığı, multipl skleroz, amiyotrofik lateral skleroz, miastenia gravis"
+        ]
+       },
+       "id": "k3-02-c0091"
+      },
+      {
+       "ses": "Damar içi anestetikler, antikolinerjikler ve atropin gibi ilaçlar da bu grupta yer alır.",
+       "ekran": "Damar içi anestetikler, antikolinerjikler ve atropin gibi ilaçlar da bu grupta yer alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "İlaçlar (iv. Anestetikler, antikolinerjikler, atropin)"
+        ]
+       },
+       "id": "k3-02-c0092"
+      },
+      {
+       "ses": "Dördüncü neden sklerodermadır.",
+       "ekran": "Dördüncü neden sklerodermadır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sklerodermadır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": []
+       },
+       "id": "k3-02-c0093"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b22",
+   "baslik": "Gastrik dilatasyon nedenleri",
+   "paragraflar": [
+    {
+     "id": "k3-02-p024",
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Konu şimdi özofagustan mideye geçiyor: gastrik dilatasyon, yani midenin genişlemesi, mide çıkışındaki obstrüksiyonla ortaya çıkabilir.",
+       "ekran": "Konu şimdi özofagustan mideye geçiyor: gastrik dilatasyon, yani midenin genişlemesi, mide çıkışındaki obstrüksiyonla ortaya çıkabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gastrik dilatasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Mide çıkışında obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0094"
+      },
+      {
+       "ses": "Mide çıkış obstrüksiyonunun nedenleri ülser, gastrik karsinomlar, polip gibi benign tümörler ve bezoardır.",
+       "ekran": "Mide çıkış obstrüksiyonunun nedenleri ülser, gastrik karsinomlar, polip gibi benign tümörler ve bezoardır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Mide çıkışında obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0095"
+      },
+      {
+       "ses": "Akut inflamatuar hastalıklara bağlı spazm ve kronik inflamatuar hastalıklara bağlı striktür de mide çıkışını daraltabilir.",
+       "ekran": "Akut inflamatuar hastalıklara bağlı spazm ve kronik inflamatuar hastalıklara bağlı striktür de mide çıkışını daraltabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Akut inflamatuar hastalıklara bağlı",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-k3-pat-021"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Kronik inflamatuar hastalıklara bağlı striktür"
+        ]
+       },
+       "id": "k3-02-c0096"
+      },
+      {
+       "ses": "Gastrik volvulus, hipertrofik pilor stenozu ve web ya da anüler pankreas gibi konjenital lezyonlar da nedenler arasındadır.",
+       "ekran": "Gastrik volvulus, hipertrofik pilor stenozu ve web ya da anüler pankreas gibi konjenital lezyonlar da nedenler arasındadır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Gastrik volvulus, hipertrofik pilor",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "b06a122dad42"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Konjenital lezyonlar (web, annuler pankreas) nedeniyle ortaya çıkabilir."
+        ]
+       },
+       "id": "k3-02-c0097"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b23",
+   "baslik": "Bezoar",
+   "paragraflar": [
+    {
+     "id": "k3-02-p025",
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Bezoar, kıl ve saç gibi hayvansal ya da bitkisel maddelerin yutularak sindirim kanalında kitle oluşturmasıdır.",
+       "ekran": "Bezoar, kıl ve saç gibi hayvansal ya da bitkisel maddelerin yutularak sindirim kanalında kitle oluşturmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bezoar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "Bezoar • Hayvansal veya bitkisel maddelerin (kıl, saç gibi) yutularak, gastrointestinal"
+        ],
+        "sekil": "Bezoar: direkt grafide midede yıldızla işaretli kitle ve koronal BT'de mide içini dolduran, okla gösterilen bezoar"
+       },
+       "id": "k3-02-c0098"
+      },
+      {
+       "ses": "Bezoar sıklıkla midede oluşur; nadiren ince bağırsağa geçerek obstrüksiyon ve bazen perforasyon yapar.",
+       "ekran": "Bezoar sıklıkla midede oluşur; nadiren ince bağırsağa geçerek obstrüksiyon ve bazen perforasyon yapar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "sistem'de kitle oluşturmasıdır. Sıklıkla midede oluşan bezoarlar nadiren ince barsağa"
+        ]
+       },
+       "id": "k3-02-c0099"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p026",
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Bezoar fotoğrafında çıkarılmış, saç ve kıl yumağından oluşan koyu renkli, uzun bir kitle görülür.",
+       "ekran": "Bezoar fotoğrafında çıkarılmış, saç ve kıl yumağından oluşan koyu renkli, uzun bir kitle görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [],
+        "sekil": "Bezoar fotoğrafı"
+       },
+       "id": "k3-02-c0100"
+      },
+      {
+       "ses": "Bu yumak, mide çıkışını tıkayarak gastrik dilatasyona yol açan bezoarın tipik bir örneğidir.",
+       "ekran": "Bu yumak, mide çıkışını tıkayarak gastrik dilatasyona yol açan bezoarın tipik bir örneğidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [],
+        "sekil": "Bezoar fotoğrafı"
+       },
+       "id": "k3-02-c0101"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b24",
+   "baslik": "Hipertrofik pilor stenozu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p027",
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Hipertrofik pilor stenozu, doğumsal ya da kazanılmış gastrik çıkış obstrüksiyonlarının en sık nedenidir.",
+       "ekran": "Hipertrofik pilor stenozu, doğumsal ya da kazanılmış gastrik çıkış obstrüksiyonlarının en sık nedenidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "en sık nedenidir",
+         "tur": "terim"
+        },
+        {
+         "metin": "Hipertrofik pilor stenozu, doğumsal",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-q-combinepdf__28_-72"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Doğumsal ya da kazanılmış gastrik çıkış obstrüksiyonlarının en sık nedenidir."
+        ]
+       },
+       "id": "k3-02-c0102"
+      },
+      {
+       "ses": "Hipertrofik pilor stenozu beş yüz canlı doğumda bir görülür ve belirtiler bebek bir haftalık ile üç aylık arasındayken başlayabilir.",
+       "ekran": "Hipertrofik pilor stenozu 500 canlı doğumda bir görülür ve belirtiler bebek bir haftalık ile üç aylık arasındayken başlayabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Bebek 1 hafta ile 3 aylık arasında iken semptomlar başlayabilir"
+        ]
+       },
+       "id": "k3-02-c0103"
+      },
+      {
+       "ses": "Olguların yüzde seksen ile seksen beşi erkektir ve hastalık prematürelerde daha sık görülür.",
+       "ekran": "Olguların yüzde 80 ile 85'i erkektir ve hastalık prematürelerde daha sık görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "erkektir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Prematürelerde daha sık"
+        ]
+       },
+       "id": "k3-02-c0104"
+      },
+      {
+       "ses": "Hastalık pilordaki sirküler kasların hipertrofisiyle karakterizedir; nedeni bilinmez ve daha sık kazanılmış bir patolojidir.",
+       "ekran": "Hastalık pilordaki sirküler kasların hipertrofisiyle karakterizedir; nedeni bilinmez ve daha sık kazanılmış bir patolojidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sirküler kasların hipertrofisiyle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Pilordaki sirküler kasların hipertrofisi ile karakterize"
+        ]
+       },
+       "id": "k3-02-c0105"
+      },
+      {
+       "ses": "Klinikte projektil yani fışkırır tarzda kusma ve epigastriumda anormal peristaltizm görülür.",
+       "ekran": "Klinikte projektil yani fışkırır tarzda kusma ve epigastriumda anormal peristaltizm görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "projektil",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Projektil kusma, epigastriumda anormal peristaltizm"
+        ]
+       },
+       "id": "k3-02-c0106"
+      },
+      {
+       "ses": "Muayenede olive bulgusu vardır; bu, epigastriumda karaciğer kenarının altında iki santimetrelik zeytin gibi bir kitlenin ele gelmesidir.",
+       "ekran": "Muayenede olive bulgusu vardır; bu, epigastriumda karaciğer kenarının altında 2 santimetrelik zeytin gibi bir kitlenin ele gelmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "olive bulgusu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Olive bulgusu"
+        ]
+       },
+       "id": "k3-02-c0107"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b25",
+   "baslik": "Hipertrofik pilor stenozu ultrasonu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p028",
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Hipertrofik pilor stenozunun tanısında tipik kusma öyküsü ilk ipucudur.",
+       "ekran": "Hipertrofik pilor stenozunun tanısında tipik kusma öyküsü ilk ipucudur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": []
+       },
+       "id": "k3-02-c0108"
+      },
+      {
+       "ses": "Zeytin benzeri kitlenin elle bulunabilmesi için bebeğin sakin olması gerekir.",
+       "ekran": "Zeytin benzeri kitlenin elle bulunabilmesi için bebeğin sakin olması gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": []
+       },
+       "id": "k3-02-c0109"
+      },
+      {
+       "ses": "Ultrasonda pilor duvar kalınlığı dört milimetreden fazladır; normali iki milimetredir.",
+       "ekran": "Ultrasonda pilor duvar kalınlığı 4 milimetreden fazladır; normali 2 milimetredir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "pilor duvar kalınlığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Pilor duvar kalınlığı artar"
+        ],
+        "sekil": "Hipertrofik pilor stenozunda ultrason: pilor duvar kalınlığı ve kanal uzunluğu ölçümleri (a, b, c) ile pilor, duodenal bulbus, antrum"
+       },
+       "id": "k3-02-c0110"
+      },
+      {
+       "ses": "Pilor kanal uzunluğu on dört milimetreden fazladır; normali on milimetreden azdır.",
+       "ekran": "Pilor kanal uzunluğu 14 milimetreden fazladır; normali 10 milimetreden azdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Pilor kanal uzunluğu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Pilor kanal uzunluğu artar"
+        ]
+       },
+       "id": "k3-02-c0111"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b26",
+   "baslik": "Hipertrofik pilor stenozu tanısı",
+   "paragraflar": [
+    {
+     "id": "k3-02-p029",
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Hipertrofik pilor stenozunun ultrasonunda kalınlaşmış hipoekoik kas görülür.",
+       "ekran": "Hipertrofik pilor stenozunun ultrasonunda kalınlaşmış hipoekoik kas görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hipoekoik",
+         "tur": "terim"
+        },
+        {
+         "metin": "Hipertrofik pilor stenozunun ultrasonunda",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-1790877036959-576404",
+        "past-1790877036937-212753"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Ultrasonda kalınlaşmış hipoekoik kas görülür."
+        ]
+       },
+       "id": "k3-02-c0112"
+      },
+      {
+       "ses": "Hipoekoik, ultrasonda çevresine göre daha koyu görünen doku demektir.",
+       "ekran": "Hipoekoik, ultrasonda çevresine göre daha koyu görünen doku demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Ultrasonda kalınlaşmış hipoekoik kas görülür."
+        ]
+       },
+       "id": "k3-02-c0113"
+      },
+      {
+       "ses": "Ultrasonda simit bulgusu da tanıyı destekler.",
+       "ekran": "Ultrasonda simit bulgusu da tanıyı destekler.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "simit bulgusu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Simit bulgusu"
+        ]
+       },
+       "id": "k3-02-c0114"
+      },
+      {
+       "ses": "Ayrıca kasın uzunluğu, kalınlığı ve kanalın uzunluğu ölçülerek tanı konur.",
+       "ekran": "Ayrıca kasın uzunluğu, kalınlığı ve kanalın uzunluğu ölçülerek tanı konur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Ayrıca ultrason ile kasın uzunluğu, kalınlığı, kanalın uzunluğu ölçülerek de tanı"
+        ]
+       },
+       "id": "k3-02-c0115"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b27",
+   "baslik": "Hipertrofik pilor stenozu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p030",
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "İnfantil hipertrofik pilor stenozu çiziminde pilor bölgesindeki kalınlaşmış kas dokusu mide çıkışını daraltır.",
+       "ekran": "İnfantil hipertrofik pilor stenozu çiziminde pilor bölgesindeki kalınlaşmış kas dokusu mide çıkışını daraltır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [],
+        "sekil": "İnfantil hipertrofik pilor stenozu çizimi ve kontrastlı grafi"
+       },
+       "id": "k3-02-c0116"
+      },
+      {
+       "ses": "Yanındaki kontrastlı grafide mide genişlemiş ve kontrastla doludur; oklar kontrastla dolu iki bölümün alt sınırını gösterir.",
+       "ekran": "Yanındaki kontrastlı grafide mide genişlemiş ve kontrastla doludur; oklar kontrastla dolu iki bölümün alt sınırını gösterir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [],
+        "sekil": "İnfantil hipertrofik pilor stenozu çizimi ve kontrastlı grafi"
+       },
+       "id": "k3-02-c0117"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b28",
+   "baslik": "Gastrik dilatasyon diğer nedenleri",
+   "paragraflar": [
+    {
+     "id": "k3-02-p031",
+     "sayfa": 31,
+     "cumleler": [
+      {
+       "ses": "Gastrik dilatasyonun obstrüksiyon dışı nedenleri fonksiyonel bozukluk, ameliyat sonrası ve travma sonrası durumlar ile immobilizasyondur.",
+       "ekran": "Gastrik dilatasyonun obstrüksiyon dışı nedenleri fonksiyonel bozukluk, ameliyat sonrası ve travma sonrası durumlar ile immobilizasyondur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Gastrik Dilatasyon Diğer Nedenler"
+        ]
+       },
+       "id": "k3-02-c0118"
+      },
+      {
+       "ses": "Pankreatit ve peritonit gibi inflamatuar hastalıklar, renal kolik gibi ağrılı durumlar ve nöromusküler hastalıklar da mideyi genişletebilir.",
+       "ekran": "Pankreatit ve peritonit gibi inflamatuar hastalıklar, renal kolik gibi ağrılı durumlar ve nöromusküler hastalıklar da mideyi genişletebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "İnflamatuar hastalıklar (pankreatit, peritonit …)"
+        ]
+       },
+       "id": "k3-02-c0119"
+      },
+      {
+       "ses": "Skleroderma ve otonom nöropatiye bağlı diyabet de bu listededir.",
+       "ekran": "Skleroderma ve otonom nöropatiye bağlı diyabet de bu listededir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Skleroderma",
+         "Diyabet (otonom nöropati)"
+        ]
+       },
+       "id": "k3-02-c0120"
+      },
+      {
+       "ses": "İlaçlar, vagotomi sonrası durum, elektrolit dengesizliği, koma, kurşun zehirlenmesi, porfiri, aerofaji ve idiyopatik nedenler listeyi tamamlar.",
+       "ekran": "İlaçlar, vagotomi sonrası durum, elektrolit dengesizliği, koma, kurşun zehirlenmesi, porfiri, aerofaji ve idiyopatik nedenler listeyi tamamlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aerofaji",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Kurşun zehirlenmesi"
+        ]
+       },
+       "id": "k3-02-c0121"
+      },
+      {
+       "ses": "Aerofaji, aşırı hava yutulması demektir.",
+       "ekran": "Aerofaji, aşırı hava yutulması demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": []
+       },
+       "id": "k3-02-c0122"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b29",
+   "baslik": "İnce bağırsak dilatasyonu sınıflaması",
+   "paragraflar": [
+    {
+     "id": "k3-02-p032",
+     "sayfa": 32,
+     "cumleler": [
+      {
+       "ses": "İnce bağırsak dilatasyonu, vasküler hasar olmayan ve vasküler hasar olan mekanik obstrüksiyon olarak iki gruba ayrılır.",
+       "ekran": "İnce bağırsak dilatasyonu, vasküler hasar olmayan ve vasküler hasar olan mekanik obstrüksiyon olarak iki gruba ayrılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İnce bağırsak dilatasyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Vasküler hasar olmadan mekanik obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0123"
+      },
+      {
+       "ses": "Vasküler hasar olmadan mekanik obstrüksiyonun ilk sıradaki nedenleri adhezyon yani yapışıklıklar ve bantlardır.",
+       "ekran": "Vasküler hasar olmadan mekanik obstrüksiyonun ilk sıradaki nedenleri adhezyon yani yapışıklıklar ve bantlardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "adhezyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Vasküler hasar olmadan mekanik obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0124"
+      },
+      {
+       "ses": "Neoplazm, striktür, hematom, parazit ve yabancı cisim de lümeni tıkayabilir.",
+       "ekran": "Neoplazm, striktür, hematom, parazit ve yabancı cisim de lümeni tıkayabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Neoplazm",
+         "Striktür",
+         "Hematom",
+         "Parazit",
+         "Yabancı cisim"
+        ]
+       },
+       "id": "k3-02-c0125"
+      },
+      {
+       "ses": "Safra taşı ileusu, apendiks çevresinde apse ve eksternal ya da internal herniler diğer nedenlerdir.",
+       "ekran": "Safra taşı ileusu, apendiks çevresinde apse ve eksternal ya da internal herniler diğer nedenlerdir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Safra taşı ileusu",
+         "Periapendiks bölgesinde abse",
+         "Herniler (eksternal, internal)"
+        ]
+       },
+       "id": "k3-02-c0126"
+      },
+      {
+       "ses": "Konjenital stenoz ve atreziler, mekonyum ileusu, Meckel divertikülü ve kolon obstrüksiyonu da bu listededir.",
+       "ekran": "Konjenital stenoz ve atreziler, mekonyum ileusu, Meckel divertikülü ve kolon obstrüksiyonu da bu listededir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Konjenital stenoz ve atreziler",
+         "Mekonium ileus",
+         "Meckel divertikülü",
+         "Kolonik obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0127"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b30",
+   "baslik": "İnce bağırsak obstrüksiyonu görüntülemesi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p033",
+     "sayfa": 33,
+     "cumleler": [
+      {
+       "ses": "İnce bağırsak obstrüksiyonunun tomografi görüntüsünde iki buçuk santimetreden geniş dilate bağırsak ansları ve hava sıvı seviyeleri görülür.",
+       "ekran": "İnce bağırsak obstrüksiyonunun tomografi görüntüsünde 2,5 santimetreden geniş dilate bağırsak ansları ve hava sıvı seviyeleri görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hava sıvı seviyeleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [],
+        "sekil": "İnce bağırsak obstrüksiyonu tomografi kesiti"
+       },
+       "id": "k3-02-c0128"
+      },
+      {
+       "ses": "Bağırsak duvarında ödeme bağlı kontrast tutulumu da izlenir.",
+       "ekran": "Bağırsak duvarında ödeme bağlı kontrast tutulumu da izlenir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [],
+        "sekil": "İnce bağırsak obstrüksiyonu tomografi kesiti"
+       },
+       "id": "k3-02-c0129"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b31",
+   "baslik": "Vasküler hasarlı mekanik obstrüksiyon",
+   "paragraflar": [
+    {
+     "id": "k3-02-p034",
+     "sayfa": 34,
+     "cumleler": [
+      {
+       "ses": "Vasküler hasarlı mekanik obstrüksiyonun üç nedeni vardır: strangülasyon, invajinasyon ve volvulus.",
+       "ekran": "Vasküler hasarlı mekanik obstrüksiyonun üç nedeni vardır: strangülasyon, invajinasyon ve volvulus.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Vasküler hasarlı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Vasküler hasarlı mekanik obstrüksiyon"
+        ]
+       },
+       "id": "k3-02-c0130"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b32",
+   "baslik": "Obstrüksiyon tipleri",
+   "paragraflar": [
+    {
+     "id": "k3-02-p035",
+     "sayfa": 35,
+     "cumleler": [
+      {
+       "ses": "Basit tıkanma, bağırsakta kan dolaşımının bozulmadığı obstrüksiyondur.",
+       "ekran": "Basit tıkanma, bağırsakta kan dolaşımının bozulmadığı obstrüksiyondur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Basit tıkanma",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [],
+        "sekil": "Basit tıkanma, strangülasyon, parsiyel obstrüksiyon tanımları"
+       },
+       "id": "k3-02-c0131"
+      },
+      {
+       "ses": "Strangülasyon ise obstrüksiyonla birlikte bağırsak duvarında arteryel ya da venöz dolaşımın kesilmesi sonucu nekroz veya iskemi oluşmasıdır.",
+       "ekran": "Strangülasyon ise obstrüksiyonla birlikte bağırsak duvarında arteryel ya da venöz dolaşımın kesilmesi sonucu nekroz veya iskemi oluşmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Strangülasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [],
+        "sekil": "Basit tıkanma, strangülasyon, parsiyel obstrüksiyon tanımları"
+       },
+       "id": "k3-02-c0132"
+      },
+      {
+       "ses": "Parsiyel obstrüksiyonda bir miktar gaz ya da bağırsak içeriği tıkanıklığa rağmen geçmeye devam eder.",
+       "ekran": "Parsiyel obstrüksiyonda bir miktar gaz ya da bağırsak içeriği tıkanıklığa rağmen geçmeye devam eder.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Parsiyel obstrüksiyonda",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [],
+        "sekil": "Basit tıkanma, strangülasyon, parsiyel obstrüksiyon tanımları"
+       },
+       "id": "k3-02-c0133"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b33",
+   "baslik": "Strangülasyon",
+   "paragraflar": [
+    {
+     "id": "k3-02-p036",
+     "sayfa": 36,
+     "cumleler": [
+      {
+       "ses": "Strangülasyon, bağırsağın boğularak kansız kalması ve nekroze olmasıdır.",
+       "ekran": "Strangülasyon, bağırsağın boğularak kansız kalması ve nekroze olmasıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Strongülasyon (boğularak kansız kalma ve nekroz)"
+        ]
+       },
+       "id": "k3-02-c0134"
+      },
+      {
+       "ses": "Strangülasyon çizimlerinde ortadaki şekil, dar boyunlu fıtık kesesi içinde sıkışan bağırsağı gösterir.",
+       "ekran": "Strangülasyon çizimlerinde ortadaki şekil, dar boyunlu fıtık kesesi içinde sıkışan bağırsağı gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dar boyunlu fıtık kesesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [],
+        "sekil": "Strangülasyon çizimleri: boğulan bağırsak ansı, ortada dar boyunlu fıtık kesesi içinde sıkışan bağırsak, sağda sıkışmış fıtık"
+       },
+       "id": "k3-02-c0135"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b34",
+   "baslik": "Volvulus",
+   "paragraflar": [
+    {
+     "id": "k3-02-p037",
+     "sayfa": 37,
+     "cumleler": [
+      {
+       "ses": "Volvulus, bağırsağın kendi etrafında dönmesidir.",
+       "ekran": "Volvulus, bağırsağın kendi etrafında dönmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Volvulus",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Bağırsak dönmesi (volvulus)"
+        ]
+       },
+       "id": "k3-02-c0136"
+      },
+      {
+       "ses": "Volvulus çiziminde dönen bağırsak segmenti büküldükten sonra önündeki bölüm balon gibi genişler.",
+       "ekran": "Volvulus çiziminde dönen bağırsak segmenti büküldükten sonra önündeki bölüm balon gibi genişler.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Bağırsak dönmesi (volvulus)"
+        ],
+        "sekil": "Volvulus çizimi: soldaki bağırsak kendi etrafında dönüyor (oklar), sağda bükülen segmentin önündeki bölüm balon gibi genişlemiş"
+       },
+       "id": "k3-02-c0137"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p038",
+     "sayfa": 38,
+     "cumleler": [
+      {
+       "ses": "İkinci volvulus çiziminde normal bağırsağın altında burgu gibi kıvrılmış bir segment ve onun altında şişmiş bağırsak ansları görülür.",
+       "ekran": "İkinci volvulus çiziminde normal bağırsağın altında burgu gibi kıvrılmış bir segment ve onun altında şişmiş bağırsak ansları görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [],
+        "sekil": "Volvulus çizimi"
+       },
+       "id": "k3-02-c0138"
+      },
+      {
+       "ses": "Volvulusta bağırsağın bir bölümü kıvrılarak kendi kan akımını keser; bu yüzden volvulus vasküler hasarlı obstrüksiyondur.",
+       "ekran": "Volvulusta bağırsağın bir bölümü kıvrılarak kendi kan akımını keser; bu yüzden volvulus vasküler hasarlı obstrüksiyondur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kan akımını keser",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [],
+        "sekil": "Volvulus çizimi"
+       },
+       "id": "k3-02-c0139"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b35",
+   "baslik": "İnvaginasyon",
+   "paragraflar": [
+    {
+     "id": "k3-02-p039",
+     "sayfa": 39,
+     "cumleler": [
+      {
+       "ses": "İnvajinasyon, bağırsakların iç içe geçmesidir ve bağırsak düğümlenmesi olarak da adlandırılır.",
+       "ekran": "İnvajinasyon, bağırsakların iç içe geçmesidir ve bağırsak düğümlenmesi olarak da adlandırılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İnvajinasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "İnvaginasyon veya bağırsak düğümlenmesi, farklı nedenlerle bağırsakların iç-içe geçmesi"
+        ]
+       },
+       "id": "k3-02-c0140"
+      },
+      {
+       "ses": "İnvajinasyonda daha yukarıdaki bağırsak kısmı daha aşağıdaki bağırsağın içine girer.",
+       "ekran": "İnvajinasyonda daha yukarıdaki bağırsak kısmı daha aşağıdaki bağırsağın içine girer.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "daha aşağıdaki bağırsağın içine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "durumudur. Daha yukarıdaki bağırsak kısmı daha aşağıdaki bağırsak içine geçmesi ile oluşur."
+        ]
+       },
+       "id": "k3-02-c0141"
+      },
+      {
+       "ses": "İnvajinasyon çizimlerinde ince bağırsağın, ince ve kalın bağırsağın birleştiği yerde kalın bağırsak içine girdiği gösterilir.",
+       "ekran": "İnvajinasyon çizimlerinde ince bağırsağın, ince ve kalın bağırsağın birleştiği yerde kalın bağırsak içine girdiği gösterilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "İnvaginasyon veya bağırsak düğümlenmesi, farklı nedenlerle bağırsakların iç-içe geçmesi"
+        ],
+        "sekil": "İnvajinasyon çizimleri: ince bağırsağın çekum düzeyinde kalın bağırsak içine girmesi; apendiks ve çekum işaretli"
+       },
+       "id": "k3-02-c0142"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b36",
+   "baslik": "İleus",
+   "paragraflar": [
+    {
+     "id": "k3-02-p040",
+     "sayfa": 40,
+     "cumleler": [
+      {
+       "ses": "İleus, bağırsak lümeninin içten veya dıştan kısmi ya da tam olarak engellenmesiyle oluşan mekanik bağırsak tıkanmasıdır.",
+       "ekran": "İleus, bağırsak lümeninin içten veya dıştan kısmi ya da tam olarak engellenmesiyle oluşan mekanik bağırsak tıkanmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İleus",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "İleus nedir? Bağırsak lümeninin içten veya dıştan kısmi ya da tam olarak"
+        ]
+       },
+       "id": "k3-02-c0143"
+      },
+      {
+       "ses": "İleus, genel cerrahi acillerine başvuran hastaların yüzde on ile yirmisini oluşturur.",
+       "ekran": "İleus, genel cerrahi acillerine başvuran hastaların yüzde 10 ile 20'sini oluşturur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Genel cerrahi kliniklerinin aciline başvuran hastaların %10-20'sini"
+        ]
+       },
+       "id": "k3-02-c0144"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b37",
+   "baslik": "İnce bağırsak tıkanıklığı radyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p041",
+     "sayfa": 41,
+     "cumleler": [
+      {
+       "ses": "İnce bağırsak tıkanıklığında ayakta ya da oturur pozisyonda çekilen düz radyografide üç bulgu aranır.",
+       "ekran": "İnce bağırsak tıkanıklığında ayakta ya da oturur pozisyonda çekilen düz radyografide üç bulgu aranır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [],
+        "sekil": "İnce bağırsak tıkanıklığı radyografi bulguları"
+       },
+       "id": "k3-02-c0145"
+      },
+      {
+       "ses": "Birincisi çapı üç santimetreyi aşan genişlemiş bağırsaklar, ikincisi hava sıvı seviyeleridir.",
+       "ekran": "Birincisi çapı 3 santimetreyi aşan genişlemiş bağırsaklar, ikincisi hava sıvı seviyeleridir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hava sıvı seviyeleridir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [],
+        "sekil": "İnce bağırsak tıkanıklığı radyografi bulguları"
+       },
+       "id": "k3-02-c0146"
+      },
+      {
+       "ses": "Üçüncüsü kolon gazının azalması ya da yokluğudur.",
+       "ekran": "Üçüncüsü kolon gazının azalması ya da yokluğudur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kolon gazının azalması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [],
+        "sekil": "İnce bağırsak tıkanıklığı radyografi bulguları"
+       },
+       "id": "k3-02-c0147"
+      },
+      {
+       "ses": "Düz radyografinin duyarlılığı yüzde yetmiş ile seksendir.",
+       "ekran": "Düz radyografinin duyarlılığı yüzde 70 ile 80'dir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [],
+        "sekil": "İnce bağırsak tıkanıklığı radyografi bulguları"
+       },
+       "id": "k3-02-c0148"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b38",
+   "baslik": "İleus radyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p042",
+     "sayfa": 42,
+     "cumleler": [
+      {
+       "ses": "İleusta ayakta çekilen direkt karın grafisinde genişlemiş bağırsak ansları içinde çok sayıda hava sıvı seviyesi görülür.",
+       "ekran": "İleusta ayakta çekilen direkt karın grafisinde genişlemiş bağırsak ansları içinde çok sayıda hava sıvı seviyesi görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hava sıvı seviyesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "İLEUS: Direk grafide hava sıvı seviyeleri"
+        ],
+        "sekil": "İleusta ayakta direkt karın grafisi: genişlemiş bağırsak ansları ve çok sayıda hava-sıvı seviyesi"
+       },
+       "id": "k3-02-c0149"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b39",
+   "baslik": "Adinamik ileus",
+   "paragraflar": [
+    {
+     "id": "k3-02-p043",
+     "sayfa": 43,
+     "cumleler": [
+      {
+       "ses": "Adinamik ileus, ileusun en sık görülen şeklidir ve karın ameliyatlarının birçoğundan sonra gelişir.",
+       "ekran": "Adinamik ileus, ileusun en sık görülen şeklidir ve karın ameliyatlarının birçoğundan sonra gelişir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Adinamik ileus",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [],
+        "sekil": "Adinamik ileus slaytı"
+       },
+       "id": "k3-02-c0150"
+      },
+      {
+       "ses": "Normalde ameliyat sonrası ince bağırsaklar aktivitesini sürdürür, gastrik ve kolonik ileus ise üç ile dört gün devam eder.",
+       "ekran": "Normalde ameliyat sonrası ince bağırsaklar aktivitesini sürdürür, gastrik ve kolonik ileus ise 3 ile 4 gün devam eder.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Normalde ameliyat sonrası ince",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-k3-gas-017"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [],
+        "sekil": "Adinamik ileus slaytı"
+       },
+       "id": "k3-02-c0151"
+      },
+      {
+       "ses": "Adinamik ileus bundan uzun sürerse olası nedenler araştırılmalıdır.",
+       "ekran": "Adinamik ileus bundan uzun sürerse olası nedenler araştırılmalıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [],
+        "sekil": "Adinamik ileus slaytı"
+       },
+       "id": "k3-02-c0152"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b40",
+   "baslik": "Adinamik ileus nedenleri",
+   "paragraflar": [
+    {
+     "id": "k3-02-p044",
+     "sayfa": 44,
+     "cumleler": [
+      {
+       "ses": "Adinamik ileusun metabolik nedenleri narkotikler gibi ilaçlar, hipokalemi, hiponatremi ve hipomagnezemidir.",
+       "ekran": "Adinamik ileusun metabolik nedenleri narkotikler gibi ilaçlar, hipokalemi, hiponatremi ve hipomagnezemidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hipokalemi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [],
+        "sekil": "Adinamik ileus nedenleri: metabolik ve mekanik"
+       },
+       "id": "k3-02-c0153"
+      },
+      {
+       "ses": "Adinamik ileusun mekanik nedenleri ise anastomozda ve mezenterde hematom ile anastomoz kaçağıdır.",
+       "ekran": "Adinamik ileusun mekanik nedenleri ise anastomozda ve mezenterde hematom ile anastomoz kaçağıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [],
+        "sekil": "Adinamik ileus nedenleri: metabolik ve mekanik"
+       },
+       "id": "k3-02-c0154"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p045",
+     "sayfa": 45,
+     "cumleler": [
+      {
+       "ses": "Adinamik ileusa pankreatit ve peritonit gibi intraperitoneal ve retroperitoneal enflamasyonlar ya da karın içi herhangi bir enfeksiyon da yol açar.",
+       "ekran": "Adinamik ileusa pankreatit ve peritonit gibi intraperitoneal ve retroperitoneal enflamasyonlar ya da karın içi herhangi bir enfeksiyon da yol açar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [],
+        "sekil": "Adinamik ileus nedenleri: enflamasyon ve diğer"
+       },
+       "id": "k3-02-c0155"
+      },
+      {
+       "ses": "Retroperitoneal hematom, spinal kırıklar, kaburga kırıkları ve pelvik kırıklar diğer nedenlerdir.",
+       "ekran": "Retroperitoneal hematom, spinal kırıklar, kaburga kırıkları ve pelvik kırıklar diğer nedenlerdir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [],
+        "sekil": "Adinamik ileus nedenleri: enflamasyon ve diğer"
+       },
+       "id": "k3-02-c0156"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b41",
+   "baslik": "Mekanik ve adinamik ileus ayrımı",
+   "paragraflar": [
+    {
+     "id": "k3-02-p046",
+     "sayfa": 46,
+     "cumleler": [
+      {
+       "ses": "Mekanik ince bağırsak tıkanıklığı ile adinamik ileus, ansların dağılımıyla birbirinden ayrılır.",
+       "ekran": "Mekanik ince bağırsak tıkanıklığı ile adinamik ileus, ansların dağılımıyla birbirinden ayrılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [],
+        "sekil": "Mekanik tıkanıklık ve adinamik ileus farkı"
+       },
+       "id": "k3-02-c0157"
+      },
+      {
+       "ses": "Mekanik ince bağırsak tıkanıklığında tıkanıklığın proksimalinde dilate anslar ve hava sıvı seviyeleri, distalinde ise kollabe anslar vardır.",
+       "ekran": "Mekanik ince bağırsak tıkanıklığında tıkanıklığın proksimalinde dilate anslar ve hava sıvı seviyeleri, distalinde ise kollabe anslar vardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "distalinde ise kollabe",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [],
+        "sekil": "Mekanik tıkanıklık ve adinamik ileus farkı"
+       },
+       "id": "k3-02-c0158"
+      },
+      {
+       "ses": "Kollabe, içi boşalmış ve sönmüş bağırsak ansı demektir.",
+       "ekran": "Kollabe, içi boşalmış ve sönmüş bağırsak ansı demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [],
+        "sekil": "Mekanik tıkanıklık ve adinamik ileus farkı"
+       },
+       "id": "k3-02-c0159"
+      },
+      {
+       "ses": "Adinamik ileusta ise bağırsak distansiyonu olur, fakat proksimal ile distal arasında fark yoktur.",
+       "ekran": "Adinamik ileusta ise bağırsak distansiyonu olur, fakat proksimal ile distal arasında fark yoktur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "fark yoktur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [],
+        "sekil": "Mekanik tıkanıklık ve adinamik ileus farkı"
+       },
+       "id": "k3-02-c0160"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b42",
+   "baslik": "Kalın bağırsak dilatasyonu sınıflaması",
+   "paragraflar": [
+    {
+     "id": "k3-02-p047",
+     "sayfa": 47,
+     "cumleler": [
+      {
+       "ses": "Konu şimdi kalın bağırsağa geçiyor: kalın bağırsak dilatasyonu obstrüktif ve non-obstrüktif olarak ikiye ayrılır.",
+       "ekran": "Konu şimdi kalın bağırsağa geçiyor: kalın bağırsak dilatasyonu obstrüktif ve non-obstrüktif olarak ikiye ayrılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "obstrüktif ve non-obstrüktif",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Kalınbarsak dilatasyonu"
+        ]
+       },
+       "id": "k3-02-c0161"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b43",
+   "baslik": "Obstrüktif kalın bağırsak dilatasyonu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p048",
+     "sayfa": 48,
+     "cumleler": [
+      {
+       "ses": "Obstrüktif kalın bağırsak dilatasyonunun nedenleri fekal impaksiyon, divertikülit, tümörler, periapendiküler ve pelvik apselerdir.",
+       "ekran": "Obstrüktif kalın bağırsak dilatasyonunun nedenleri fekal impaksiyon, divertikülit, tümörler, periapendiküler ve pelvik apselerdir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "Obstrüktif kalın barsak dilatasyonu"
+        ]
+       },
+       "id": "k3-02-c0162"
+      },
+      {
+       "ses": "Pankreatit, lenfogranüloma venereum, volvulus, herniler ve striktürler de kalın bağırsağı tıkayabilir.",
+       "ekran": "Pankreatit, lenfogranüloma venereum, volvulus, herniler ve striktürler de kalın bağırsağı tıkayabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "Lenfogranüloma venerum"
+        ]
+       },
+       "id": "k3-02-c0163"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b44",
+   "baslik": "Non-obstrüktif kalın bağırsak dilatasyonu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p049",
+     "sayfa": 49,
+     "cumleler": [
+      {
+       "ses": "Non-obstrüktif kalın bağırsak dilatasyonu lokalize ya da jeneralize adinamik ileusla oluşabilir; lokalize olana sentinel lup denir.",
+       "ekran": "Non-obstrüktif kalın bağırsak dilatasyonu lokalize ya da jeneralize adinamik ileusla oluşabilir; lokalize olana sentinel lup denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sentinel lup",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Adinamik ileus lokalize (sentinal lup)"
+        ]
+       },
+       "id": "k3-02-c0164"
+      },
+      {
+       "ses": "Peritonit ve ülseratif kolit, iskemik kolit gibi kolitlere bağlı toksik megakolon da bu gruptadır.",
+       "ekran": "Peritonit ve ülseratif kolit, iskemik kolit gibi kolitlere bağlı toksik megakolon da bu gruptadır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "toksik megakolon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Toksik megakolon ( ülseratif kolit, iskemik kolit, diğer kolitler)"
+        ]
+       },
+       "id": "k3-02-c0165"
+      },
+      {
+       "ses": "Hirschsprung hastalığı, skleroderma, amiloidoz, müsküler distrofi ve hipotiroidi listeyi tamamlar.",
+       "ekran": "Hirschsprung hastalığı, skleroderma, amiloidoz, müsküler distrofi ve hipotiroidi listeyi tamamlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Hirschsprung hastalığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Hirschuprung hastalığı"
+        ]
+       },
+       "id": "k3-02-c0166"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b45",
+   "baslik": "Hirschsprung hastalığı",
+   "paragraflar": [
+    {
+     "id": "k3-02-p050",
+     "sayfa": 50,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığı çiziminde normal kolonda sinirler kolon, rektum ve anüsün birlikte çalışıp dışkıyı ilerletmesini sağlar.",
+       "ekran": "Hirschsprung hastalığı çiziminde normal kolonda sinirler kolon, rektum ve anüsün birlikte çalışıp dışkıyı ilerletmesini sağlar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "Hirschsprung’s Hastalığı"
+        ],
+        "sekil": "Hirschsprung çizimi: solda sinirleri olan normal kolon, sağda sinirsiz segment, gerisinde genişlemiş kolon ve sönük rektum"
+       },
+       "id": "k3-02-c0167"
+      },
+      {
+       "ses": "Hirschsprung hastalığında kolonun bir bölümünde sinir yoktur; dışkı bu bölümün gerisinde birikir, rektum sönük, üstündeki kolon geniştir.",
+       "ekran": "Hirschsprung hastalığında kolonun bir bölümünde sinir yoktur; dışkı bu bölümün gerisinde birikir, rektum sönük, üstündeki kolon geniştir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sinir yoktur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "Hirschsprung’s Hastalığı"
+        ]
+       },
+       "id": "k3-02-c0168"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p051",
+     "sayfa": 51,
+     "cumleler": [
+      {
+       "ses": "Türkçe karşılaştırma çiziminde Hirschsprung hastalığı olan kısım rektum ve anüse uzanan dar segmenttir; genişlemiş kalın bağırsak bunun hemen üstündedir.",
+       "ekran": "Türkçe karşılaştırma çiziminde Hirschsprung hastalığı olan kısım rektum ve anüse uzanan dar segmenttir; genişlemiş kalın bağırsak bunun hemen üstündedir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 51,
+        "satir": [],
+        "sekil": "Normal kolon ve Hirschsprung hastalığı çizimi"
+       },
+       "id": "k3-02-c0169"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b46",
+   "baslik": "Hirschsprung radyolojisi ve kliniği",
+   "paragraflar": [
+    {
+     "id": "k3-02-p052",
+     "sayfa": 52,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının kontrast lavman grafisinde rektum dardır, üstündeki kolon ise kontrastla dolu ve geniştir.",
+       "ekran": "Hirschsprung hastalığının kontrast lavman grafisinde rektum dardır, üstündeki kolon ise kontrastla dolu ve geniştir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [],
+        "sekil": "Hirschsprung kontrast lavman grafisi, mavi ok"
+       },
+       "id": "k3-02-c0170"
+      },
+      {
+       "ses": "Mavi ok dar segmentle genişlemiş kolonun birleştiği yeri gösterir.",
+       "ekran": "Mavi ok dar segmentle genişlemiş kolonun birleştiği yeri gösterir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [],
+        "sekil": "Hirschsprung kontrast lavman grafisi, mavi ok"
+       },
+       "id": "k3-02-c0171"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p053",
+     "sayfa": 53,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının A ve B panellerinde de genişlemiş kolonun altında dar bir distal segment vardır; sarı ok bu daralma noktasını işaret eder.",
+       "ekran": "Hirschsprung hastalığının A ve B panellerinde de genişlemiş kolonun altında dar bir distal segment vardır; sarı ok bu daralma noktasını işaret eder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 53,
+        "satir": [],
+        "sekil": "Hirschsprung A ve B grafileri, sarı ok"
+       },
+       "id": "k3-02-c0172"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p054",
+     "sayfa": 54,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının üçüncü grafisinde genişlemiş kolonun altındaki düzensiz, dar segment oklarla gösterilir.",
+       "ekran": "Hirschsprung hastalığının üçüncü grafisinde genişlemiş kolonun altındaki düzensiz, dar segment oklarla gösterilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [],
+        "sekil": "Hirschsprung grafisi, beyaz oklar"
+       },
+       "id": "k3-02-c0173"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b47",
+   "baslik": "Hirschsprung kliniği",
+   "paragraflar": [
+    {
+     "id": "k3-02-p055",
+     "sayfa": 55,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının klinik fotoğrafında çocukta belirgin karın şişliği, yani abdominal distansiyon görülür.",
+       "ekran": "Hirschsprung hastalığının klinik fotoğrafında çocukta belirgin karın şişliği, yani abdominal distansiyon görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "abdominal distansiyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 55,
+        "satir": [],
+        "sekil": "Karın şişliği olan çocuk fotoğrafı"
+       },
+       "id": "k3-02-c0174"
+      },
+      {
+       "ses": "Karın şişliği, aganglionik segmentin gerisinde biriken dışkıyla genişleyen kolonun klinik karşılığıdır.",
+       "ekran": "Karın şişliği, aganglionik segmentin gerisinde biriken dışkıyla genişleyen kolonun klinik karşılığıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 55,
+        "satir": [],
+        "sekil": "Karın şişliği olan çocuk fotoğrafı"
+       },
+       "id": "k3-02-c0175"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b48",
+   "baslik": "Hirschsprung tarihçesi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p056",
+     "sayfa": 56,
+     "cumleler": [
+      {
+       "ses": "Hastalığa adını veren Harald Hirschsprung, bin sekiz yüz otuz ile bin dokuz yüz on altı yılları arasında Kopenhag'da yaşamış bir hekimdir.",
+       "ekran": "Hastalığa adını veren Harald Hirschsprung, 1830 ile 1916 yılları arasında Kopenhag'da yaşamış bir hekimdir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [],
+        "sekil": "Harald Hirschsprung fotoğrafı ve 1905 bildirisi"
+       },
+       "id": "k3-02-c0176"
+      },
+      {
+       "ses": "Harald Hirschsprung bin dokuz yüz beşte otuz yılda tedavi ettiği yüz yedi olguyu bildirmiştir.",
+       "ekran": "Harald Hirschsprung 1905'te otuz yılda tedavi ettiği 107 olguyu bildirmiştir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [],
+        "sekil": "Harald Hirschsprung fotoğrafı ve 1905 bildirisi"
+       },
+       "id": "k3-02-c0177"
+      },
+      {
+       "ses": "Altı aydan küçük ve ilk yirmi dört saatte tedavi edilen bebeklerde genel sağkalım yüzde yetmiştir.",
+       "ekran": "Altı aydan küçük ve ilk 24 saatte tedavi edilen bebeklerde genel sağkalım yüzde 70'tir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [],
+        "sekil": "Harald Hirschsprung fotoğrafı ve 1905 bildirisi"
+       },
+       "id": "k3-02-c0178"
+      },
+      {
+       "ses": "O dönemde cerrahi girişim sonrası ölüm oranı sıklıkla yüzde yetmiş beş olduğu için bu sonuç dikkat çekicidir.",
+       "ekran": "O dönemde cerrahi girişim sonrası ölüm oranı sıklıkla yüzde 75 olduğu için bu sonuç dikkat çekicidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [],
+        "sekil": "Harald Hirschsprung fotoğrafı ve 1905 bildirisi"
+       },
+       "id": "k3-02-c0179"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b49",
+   "baslik": "Hirschsprung hastalığı tanımı",
+   "paragraflar": [
+    {
+     "id": "k3-02-p057",
+     "sayfa": 57,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının ameliyat fotoğrafında cerrahın elinde aşırı genişlemiş kolon görülür; yanındaki çizimde şişmiş kolon ve büzüşmüş rektum işaretlenmiştir.",
+       "ekran": "Hirschsprung hastalığının ameliyat fotoğrafında cerrahın elinde aşırı genişlemiş kolon görülür; yanındaki çizimde şişmiş kolon ve büzüşmüş rektum işaretlenmiştir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [],
+        "sekil": "Ameliyatta çıkarılmış genişlemiş kolon ve şema"
+       },
+       "id": "k3-02-c0180"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p058",
+     "sayfa": 58,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığı, kolonun distal kısmında, en çok rektosigmoid bölgede ve rektumda parasempatik pleksus ganglionlarının konjenital yokluğuyla gelişir.",
+       "ekran": "Hirschsprung hastalığı, kolonun distal kısmında, en çok rektosigmoid bölgede ve rektumda parasempatik pleksus ganglionlarının konjenital yokluğuyla gelişir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konjenital yokluğuyla",
+         "tur": "terim"
+        },
+        {
+         "metin": "Hirschsprung hastalığı, kolonun distal",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-k3-ped-008",
+        "ct-h00663"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [],
+        "sekil": "Hirschsprung tanım slaytı"
+       },
+       "id": "k3-02-c0181"
+      },
+      {
+       "ses": "Sonuçta kronik, parsiyel ve fonksiyonel bir intestinal obstrüksiyon ortaya çıkar.",
+       "ekran": "Sonuçta kronik, parsiyel ve fonksiyonel bir intestinal obstrüksiyon ortaya çıkar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "fonksiyonel",
+         "tur": "terim"
+        },
+        {
+         "metin": "Sonuçta kronik, parsiyel ve",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "5e6341555814"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [],
+        "sekil": "Hirschsprung tanım slaytı"
+       },
+       "id": "k3-02-c0182"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b50",
+   "baslik": "Hirschsprung patogenezi ve tutulum",
+   "paragraflar": [
+    {
+     "id": "k3-02-p059",
+     "sayfa": 59,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığında bağırsak duvarındaki myenterik pleksusta ganglion hücreleri yoktur.",
+       "ekran": "Hirschsprung hastalığında bağırsak duvarındaki myenterik pleksusta ganglion hücreleri yoktur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ganglion hücreleri yoktur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [],
+        "sekil": "Hirschsprung ganglion yokluğu ve tutulum oranları"
+       },
+       "id": "k3-02-c0183"
+      },
+      {
+       "ses": "Parasempatik uyarı olmadığından etkilenen bölümde peristaltizm yoktur ve internal anal sfinkter sürekli kasılıdır.",
+       "ekran": "Parasempatik uyarı olmadığından etkilenen bölümde peristaltizm yoktur ve internal anal sfinkter sürekli kasılıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "internal anal sfinkter sürekli kasılıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [],
+        "sekil": "Hirschsprung ganglion yokluğu ve tutulum oranları"
+       },
+       "id": "k3-02-c0184"
+      },
+      {
+       "ses": "Hirschsprung hastalığında hep ya da hiç kuralı geçerlidir.",
+       "ekran": "Hirschsprung hastalığında hep ya da hiç kuralı geçerlidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hep ya da hiç",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [],
+        "sekil": "Hirschsprung ganglion yokluğu ve tutulum oranları"
+       },
+       "id": "k3-02-c0185"
+      },
+      {
+       "ses": "Olguların yüzde yetmiş beş ile seksen rektosigmoid, yüzde onu uzun kolon, yüzde onu total kolonik, yüzde beşi jejunoileal tutulumdur.",
+       "ekran": "Olguların yüzde 75 ile 80'i rektosigmoid, yüzde 10'u uzun kolon, yüzde 10'u total kolonik, yüzde 5'i jejunoileal tutulumdur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "rektosigmoid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [],
+        "sekil": "Hirschsprung ganglion yokluğu ve tutulum oranları"
+       },
+       "id": "k3-02-c0186"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p060",
+     "sayfa": 60,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığının patogenezinde submukozal Meissner ve myenterik Auerbach pleksuslarındaki intramural ganglion hücreleri yoktur.",
+       "ekran": "Hirschsprung hastalığının patogenezinde submukozal Meissner ve myenterik Auerbach pleksuslarındaki intramural ganglion hücreleri yoktur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Meissner",
+         "tur": "terim"
+        },
+        {
+         "metin": "Auerbach",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [],
+        "sekil": "Hirschsprung patogenez slaytı ve kolon çizimleri"
+       },
+       "id": "k3-02-c0187"
+      },
+      {
+       "ses": "Etkilenen bölgede relaksasyon ve peristaltizm olmaz.",
+       "ekran": "Etkilenen bölgede relaksasyon ve peristaltizm olmaz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [],
+        "sekil": "Hirschsprung patogenez slaytı ve kolon çizimleri"
+       },
+       "id": "k3-02-c0188"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b51",
+   "baslik": "Hirschsprung patogenezi: pleksuslar",
+   "paragraflar": [
+    {
+     "id": "k3-02-p061",
+     "sayfa": 61,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığı konjenital aganglionik megakolon olarak da adlandırılır ve sıklığı beş binde birdir.",
+       "ekran": "Hirschsprung hastalığı konjenital aganglionik megakolon olarak da adlandırılır ve sıklığı 5000'de birdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konjenital aganglionik megakolon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 61,
+        "satir": [],
+        "sekil": "Hirschsprung hastalığı epidemiyolojisi"
+       },
+       "id": "k3-02-c0189"
+      },
+      {
+       "ses": "Yenidoğan dönemindeki bağırsak obstrüksiyonlarının yüzde yirmi ile yirmi beşinden Hirschsprung hastalığı sorumludur.",
+       "ekran": "Yenidoğan dönemindeki bağırsak obstrüksiyonlarının yüzde 20 ile 25'inden Hirschsprung hastalığı sorumludur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 61,
+        "satir": [],
+        "sekil": "Hirschsprung hastalığı epidemiyolojisi"
+       },
+       "id": "k3-02-c0190"
+      },
+      {
+       "ses": "Erkek kız oranı dörde birdir.",
+       "ekran": "Erkek kız oranı dörde birdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dörde bir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 61,
+        "satir": [],
+        "sekil": "Hirschsprung hastalığı epidemiyolojisi"
+       },
+       "id": "k3-02-c0191"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b52",
+   "baslik": "Hirschsprung epidemiyolojisi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p062",
+     "sayfa": 62,
+     "cumleler": [
+      {
+       "ses": "Hirschsprung hastalığında kesin tanıyı rektal biyopsi koydurur.",
+       "ekran": "Hirschsprung hastalığında kesin tanıyı rektal biyopsi koydurur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "rektal biyopsi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 62,
+        "satir": [],
+        "sekil": "Rektal biyopsi slaytı"
+       },
+       "id": "k3-02-c0192"
+      },
+      {
+       "ses": "Biyopsi dentat çizginin iki santimetre proksimalinden alınmalı ve tam tabaka, yeterli materyal içermelidir.",
+       "ekran": "Biyopsi dentat çizginin 2 santimetre proksimalinden alınmalı ve tam tabaka, yeterli materyal içermelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "2 santimetre proksimalinden",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 62,
+        "satir": [],
+        "sekil": "Rektal biyopsi slaytı"
+       },
+       "id": "k3-02-c0193"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b53",
+   "baslik": "Rektal biyopsi",
+   "paragraflar": [
+    {
+     "id": "k3-02-p063",
+     "sayfa": 63,
+     "cumleler": [
+      {
+       "ses": "Normal kolon ile Hirschsprung hastalığını karşılaştıran şekilde normal kolon boyunca enterik nöron ve glia içeren ganglionlar dağılmıştır.",
+       "ekran": "Normal kolon ile Hirschsprung hastalığını karşılaştıran şekilde normal kolon boyunca enterik nöron ve glia içeren ganglionlar dağılmıştır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 63,
+        "satir": [],
+        "sekil": "Normal kolon ve Hirschsprung enterik sinir şeması, klinik bulgular"
+       },
+       "id": "k3-02-c0194"
+      },
+      {
+       "ses": "Hirschsprung hastalığında distal bölümde enterik sinir sistemi yoktur; bunun üstünde sinir yoğunluğu düşük bir geçiş bölgesi bulunur.",
+       "ekran": "Hirschsprung hastalığında distal bölümde enterik sinir sistemi yoktur; bunun üstünde sinir yoğunluğu düşük bir geçiş bölgesi bulunur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "geçiş bölgesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 63,
+        "satir": [],
+        "sekil": "Normal kolon ve Hirschsprung enterik sinir şeması, klinik bulgular"
+       },
+       "id": "k3-02-c0195"
+      },
+      {
+       "ses": "Şeklin alt bölümünde safralı kusma, mekonyumun geç çıkması, ağır kabızlık, karın şişliği, enterokolit, beslenme bozukluğu, perforasyon riski ve erken ölüm sıralanır.",
+       "ekran": "Şeklin alt bölümünde safralı kusma, mekonyumun geç çıkması, ağır kabızlık, karın şişliği, enterokolit, beslenme bozukluğu, perforasyon riski ve erken ölüm sıralanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enterokolit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 63,
+        "satir": [],
+        "sekil": "Normal kolon ve Hirschsprung enterik sinir şeması, klinik bulgular"
+       },
+       "id": "k3-02-c0196"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b54",
+   "baslik": "Hirschsprung şeması ve klinik",
+   "paragraflar": [
+    {
+     "id": "k3-02-p064",
+     "sayfa": 64,
+     "cumleler": [
+      {
+       "ses": "Mekonyum plak sendromu ve yenidoğanın küçük sol kolon sendromu, fonksiyonel kolon obstrüksiyonu nedenleridir.",
+       "ekran": "Mekonyum plak sendromu ve yenidoğanın küçük sol kolon sendromu, fonksiyonel kolon obstrüksiyonu nedenleridir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Mekonyum plak sendromu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu klinik slaytı"
+       },
+       "id": "k3-02-c0197"
+      },
+      {
+       "ses": "Mekonyum plak sendromunun temelinde yenidoğanın kolon matürasyonundaki yetersizlik vardır.",
+       "ekran": "Mekonyum plak sendromunun temelinde yenidoğanın kolon matürasyonundaki yetersizlik vardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kolon matürasyonundaki yetersizlik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu klinik slaytı"
+       },
+       "id": "k3-02-c0198"
+      },
+      {
+       "ses": "Klinikte mekonyum çıkaramama, abdominal distansiyon ve kusma görülür.",
+       "ekran": "Klinikte mekonyum çıkaramama, abdominal distansiyon ve kusma görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu klinik slaytı"
+       },
+       "id": "k3-02-c0199"
+      },
+      {
+       "ses": "Mekonyum plak sendromu çoğunlukla miadında normal doğan yenidoğanlarda görülür.",
+       "ekran": "Mekonyum plak sendromu çoğunlukla miadında normal doğan yenidoğanlarda görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu klinik slaytı"
+       },
+       "id": "k3-02-c0200"
+      },
+      {
+       "ses": "Buna karşın slayt prematüriteyi de predispozan faktörler arasında sayar; maternal ilaç kullanımı, preeklampsi ve maternal diyabet öyküsü de bu listededir.",
+       "ekran": "Buna karşın slayt prematüriteyi de predispozan faktörler arasında sayar; maternal ilaç kullanımı, preeklampsi ve maternal diyabet öyküsü de bu listededir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "maternal diyabet",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu klinik slaytı"
+       },
+       "id": "k3-02-c0201"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p065",
+     "sayfa": 65,
+     "cumleler": [
+      {
+       "ses": "Mekonyum plak sendromunda direkt grafide ince ve kalın bağırsaklarda distansiyon şeklinde distal obstrüksiyon bulguları vardır.",
+       "ekran": "Mekonyum plak sendromunda direkt grafide ince ve kalın bağırsaklarda distansiyon şeklinde distal obstrüksiyon bulguları vardır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0202"
+      },
+      {
+       "ses": "Kolon grafisinde sağ ve transvers kolon geniş, sigmoid ve sol kolon küçüktür.",
+       "ekran": "Kolon grafisinde sağ ve transvers kolon geniş, sigmoid ve sol kolon küçüktür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sol kolon küçüktür",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0203"
+      },
+      {
+       "ses": "Mekonyum plakları genişlemiş kolonda çok sayıda dolma defekti olarak izlenir.",
+       "ekran": "Mekonyum plakları genişlemiş kolonda çok sayıda dolma defekti olarak izlenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dolma defekti",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0204"
+      },
+      {
+       "ses": "Dolma defekti, kontrastın dolduramadığı alan demektir.",
+       "ekran": "Dolma defekti, kontrastın dolduramadığı alan demektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0205"
+      },
+      {
+       "ses": "Hiperosmolar kontrast madde hem tanı koydurur hem de tedavi edicidir.",
+       "ekran": "Hiperosmolar kontrast madde hem tanı koydurur hem de tedavi edicidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Hiperosmolar kontrast madde",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0206"
+      },
+      {
+       "ses": "Klinik tablo birkaç günde düzelmezse Hirschsprung hastalığını dışlamak için biyopsi yapılmalıdır.",
+       "ekran": "Klinik tablo birkaç günde düzelmezse Hirschsprung hastalığını dışlamak için biyopsi yapılmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "biyopsi yapılmalıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 65,
+        "satir": [],
+        "sekil": "Mekonyum plak sendromu radyoloji slaytı"
+       },
+       "id": "k3-02-c0207"
+      }
+     ]
+    },
+    {
+     "id": "k3-02-p066",
+     "sayfa": 66,
+     "cumleler": [
+      {
+       "ses": "Mekonyum plak sendromu, diyabetik annelerin ve eklampsi nedeniyle magnezyum sülfat alan annelerin bebeklerinde sık görülür.",
+       "ekran": "Mekonyum plak sendromu, diyabetik annelerin ve eklampsi nedeniyle magnezyum sülfat alan annelerin bebeklerinde sık görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "magnezyum sülfat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 66,
+        "satir": [],
+        "sekil": "Meconium Plug Syndrome slaytı ve baryumlu lavman"
+       },
+       "id": "k3-02-c0208"
+      },
+      {
+       "ses": "Mekonyum kolonun kalıbını oluşturur, kolon ise normal kalibrededir.",
+       "ekran": "Mekonyum kolonun kalıbını oluşturur, kolon ise normal kalibrededir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 66,
+        "satir": [],
+        "sekil": "Meconium Plug Syndrome slaytı ve baryumlu lavman"
+       },
+       "id": "k3-02-c0209"
+      },
+      {
+       "ses": "Bebek yaşamın ilk yirmi dört saatinde karın şişliği, kusma ve mekonyum çıkaramamayla gelir.",
+       "ekran": "Bebek yaşamın ilk 24 saatinde karın şişliği, kusma ve mekonyum çıkaramamayla gelir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 66,
+        "satir": [],
+        "sekil": "Meconium Plug Syndrome slaytı ve baryumlu lavman"
+       },
+       "id": "k3-02-c0210"
+      },
+      {
+       "ses": "Ayırıcı tanıda Hirschsprung hastalığı vardır ve tedavi suda çözünen lavmanlarladır.",
+       "ekran": "Ayırıcı tanıda Hirschsprung hastalığı vardır ve tedavi suda çözünen lavmanlarladır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "suda çözünen lavmanlarladır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 66,
+        "satir": [],
+        "sekil": "Meconium Plug Syndrome slaytı ve baryumlu lavman"
+       },
+       "id": "k3-02-c0211"
+      },
+      {
+       "ses": "Baryumlu lavman görüntüsünde kolon içinde mekonyumun oluşturduğu kalıp şeklinde dolma defekti izlenir.",
+       "ekran": "Baryumlu lavman görüntüsünde kolon içinde mekonyumun oluşturduğu kalıp şeklinde dolma defekti izlenir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 66,
+        "satir": [],
+        "sekil": "Meconium Plug Syndrome slaytı ve baryumlu lavman"
+       },
+       "id": "k3-02-c0212"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-02-b55",
+   "baslik": "Mekonyum plak sendromu",
+   "paragraflar": [
+    {
+     "id": "k3-02-p067",
+     "sayfa": 67,
+     "cumleler": [
+      {
+       "ses": "Mekonyum plak sendromunun kontrast lavman görüntülerinde okla gösterilen küçük sol kolon ve kolon içindeki mekonyum plakları görülür.",
+       "ekran": "Mekonyum plak sendromunun kontrast lavman görüntülerinde okla gösterilen küçük sol kolon ve kolon içindeki mekonyum plakları görülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "küçük sol kolon",
+         "tur": "terim"
+        },
+        {
+         "metin": "Mekonyum plak sendromunun kontrast",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-k3-gas-019"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 67,
+        "satir": [],
+        "sekil": "Kontrast lavman: küçük sol kolon ve mekonyum plakları"
+       },
+       "id": "k3-02-c0213"
+      },
+      {
+       "ses": "gastrointestinal sistem motilite bozukluklarını toparlarsak, özofagusta akalazya kalem ucu, diffüz özofageal spazm ise tirbişon görünümüyle ayrılır.",
+       "ekran": "GİS motilite bozukluklarını toparlarsak, özofagusta akalazya kalem ucu, diffüz özofageal spazm ise tirbişon görünümüyle ayrılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 67,
+        "satir": []
+       },
+       "id": "k3-02-c0214"
+      },
+      {
+       "ses": "Midede çıkış obstrüksiyonu bebeklerde en sık hipertrofik pilor stenozuyla, ince bağırsak tıkanıklığı ise mekanik ve adinamik ileus ayrımıyla değerlendirilir.",
+       "ekran": "Midede çıkış obstrüksiyonu bebeklerde en sık hipertrofik pilor stenozuyla, ince bağırsak tıkanıklığı ise mekanik ve adinamik ileus ayrımıyla değerlendirilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Midede çıkış obstrüksiyonu bebeklerde",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [
+        "past-1790877039298-392332"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 67,
+        "satir": []
+       },
+       "id": "k3-02-c0215"
+      },
+      {
+       "ses": "Kalın bağırsakta Hirschsprung hastalığı ganglion yokluğuna bağlı fonksiyonel obstrüksiyon yapar ve mekonyum plak sendromundan biyopsiyle ayrılır.",
+       "ekran": "Kalın bağırsakta Hirschsprung hastalığı ganglion yokluğuna bağlı fonksiyonel obstrüksiyon yapar ve mekonyum plak sendromundan biyopsiyle ayrılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 67,
+        "satir": []
+       },
+       "id": "k3-02-c0216"
+      },
+      {
+       "ses": "Her bölümde radyolojik bulgu, altta yatan hareket bozukluğunun görünür izidir.",
+       "ekran": "Her bölümde radyolojik bulgu, altta yatan hareket bozukluğunun görünür izidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 67,
+        "satir": []
+       },
+       "id": "k3-02-c0217"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "donem": "2025-2026"
+}

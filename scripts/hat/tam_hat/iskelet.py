@@ -46,7 +46,7 @@ ASAMALAR = ("anlatim", "ornek_soru", "cikmis_analiz", "degerlendirme")
 
 
 def _did(key: str) -> str:
-    m = re.match(r"k(\d)-(\d{2})", key)
+    m = re.match(r"(?:y\d\d-)?k(\d)-(\d{2})", key)  # arşiv (y25-) anahtarı V1 ile aynı ders_id alır (k3_metin.py)
     return f"k{m.group(1)}-{m.group(2)}" if m else key
 
 
@@ -80,7 +80,7 @@ def isk_ornek(key: str, pk: dict | None) -> dict:
           for i, b in enumerate(sorted(pk.get("bilgi_paketleri", []), key=lambda b: (min(b.get("s") or [0]), str(b.get("id")))))]
     return {"_iskelet": "örnek soru: kazanım `no` ve sırasını DEĞİŞTİRME; `metin`i yaz, `sorular`a soru ekle (id boş → iskelet.py "
                         "numarala --tur ornek_soru). Alt çizgili (_s/_bp/_baslik) alanlar bağlamdır, kalabilir.",
-            "id": DOLDUR, "kurul": int(key[1]) if re.match(r"k\d", key) else DOLDUR, "ders": pk.get("brans") or DOLDUR,
+            "id": DOLDUR, "kurul": int(_did(key)[1]) if re.match(r"k\d-", _did(key)) else DOLDUR, "ders": pk.get("brans") or DOLDUR,
             "konu": pk.get("konu") or DOLDUR, "ogretim_uyesi": pk.get("ogretim_uyesi") or DOLDUR, "kazanimlar": kz}
 
 

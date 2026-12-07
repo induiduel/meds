@@ -308,3 +308,9 @@
 - **Kök neden:** `ses_metin` birim tablosunda "mg/gün" ve "mmol/L" bileşik birimleri yok; eğik çizgi genel kuralla ayırıcıya çevriliyor. k2-63 sesli anlatımında sayılar elle yazıyla yazıldığı için etkilenmedi; çözücüde ses alanları elle düzeltildi.
 - **Çözüm:** Bu derste veride düzeltildi (doz aralığı seste "X ile Y miligram"). Kod düzeltmesi bekliyor: başka bir oturum `ses_metin.py`'yi düzenliyor (H699), aynı dosyaya eşzamanlı dokunulmadı.
 - **Kural:** Bileşik birimler (mg/gün, mg/kg, mmol/L, mL/dk) `ses_metin` birim tablosuna tek okunuşla girer ("miligram bölü gün" ya da "günde … miligram"); eklenince `sinama_okunus.py`'ye örnek konur.
+
+### H775 — Çözücü sesinde öncül "IV" "i ve" okundu; "Iki" noktasız, cümle sonunda çift nokta; çıkmış kök sınırı (2026-12-06, y3c01)
+- **Belirti:** Öncüllü sorularda "…Üç, … i ve. …", "bir ve i ve", "Yalnız i ve"; okunuş kapısı yakalamadı. Ayrıca d3-b-010 çıkmış kökü 137 kelime → "kök çok uzun".
+- **Kök neden:** Roma rakamı IV kısaltma (intravenöz) okunuşuna çevrildi; öncül bağlamı ayırt edilmiyor. Çıkmış sınırı 120 öncüllü uzun köklere yetmiyordu (H626).
+- **Çözüm:** y3c01 `ses` alanlarında öncül bağlamında IV → "dört", "Iki" → "İki", ".." → "."; sınır kullanıcı kararıyla 150 (`cozucu_dogrula.py`).
+- **Kural:** Öncül numaraları seste sözcükle yazılır ("Bir, İki, Üç, Dört"); "i ve" yalnız damar içi (IV) anlamında kalır. Açık iş: okunus_denet öncül IV'ü yakalamalı.

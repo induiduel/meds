@@ -1,6 +1,6 @@
 # Aşama kuralları — capa_cizim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 37 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 39 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### Canlı ders PDF işareti (2026-10-20)
 - **Kurallar (kullanıcı):** slayt maddesi ancak içeriğinin ≥%80'i okunan cümlede geçiyorsa zeminle işaretlenir; konuşulan
@@ -127,4 +127,12 @@
 
 ### H713 — Çizim kapısı şekil kapsamasını "0/0" gösterdi, gerçekte 6/6 (2026-11-27, k2-63)
 - **Kural:** Metinsiz (görüntü) sayfası olan derste çapa `sekil` alanı doldurulur. Kapı "0/0" verirken sayfalarda görüntü varsa bu sonuç kanıt sayılmaz, çizim elle sayılır. Kapı düzeltmesi önerisi: görüntü sayfası olup `sekil` alanı boşsa UYARI.
+
+### H777 — Arşiv çizim/ara soru hattı Kurul 3'te üç yerden kırıldı (2026-12-06, y25-k3-0x-v2)
+- **Kural:** Bir dönüşüm/eşleme bir yolda düzeltildiğinde aynı veriyi işleyen kardeş yollar (`cizim_uret` ↔ `arsiv_yayinla`) aranır; kurul numarası yoldan sabit yazılmaz, anahtardan türetilir.
+
+
+### H778 — Taranmış resim kutusu altındaki metni örtünce lazer görsel yerine sözcüğe düştü (2026-12-06, y25-k3-01-v2 s.47)
+- **Kural:** K1'de önce resim kutusunun sözcük örtüşmesine bakılır; elle `resim` yalnız gerçek şekil cümlesine ve `el: true` işaretiyle verilir (kapsam şişirme yasağı, kural 17).
+
 

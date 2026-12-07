@@ -1,0 +1,586 @@
+{
+ "surum": 2,
+ "key": "y25-k3-02-gis-motilite-bozukluklari-v2",
+ "kod": "y3c02",
+ "kurul": 3,
+ "brans": "Dahiliye",
+ "konu": "Gastrointestinal Sistem Motilite Bozuklukları",
+ "ogretim_uyesi": "Uzm. Dr. Murat Ayberk Aytemiz",
+ "profil": "İç Hastalıkları",
+ "sesKlasor": {
+  "brans": "k3dersanaliz",
+  "kod": "y3c02"
+ },
+ "analiz": [
+  {
+   "id": "anlatim",
+   "baslik": "Bu derste ne anlatılacak",
+   "giris": "",
+   "maddeler": [
+    {
+     "metin": "Özofagus anatomisi: fizyolojik darlıklar"
+    },
+    {
+     "metin": "Özofagus tabakaları ve innervasyonu"
+    },
+    {
+     "metin": "Özofagus işlevi: yutma ve peristaltizm"
+    },
+    {
+     "metin": "Özofagus işlevi: reflünün engellenmesi"
+    },
+    {
+     "metin": "Özofagus ve mide epitelini Z hattı ayırır"
+    },
+    {
+     "metin": "Normal özofageal motilitede peristaltik kontraksiyonlar"
+    },
+    {
+     "metin": "Özofagusun iki ucundaki sfinkterik mekanizmalar"
+    },
+    {
+     "metin": "Özofageal motilite bozukluklarının mekanizmaları"
+    },
+    {
+     "metin": "Akalazyanın radyolojik bulguları"
+    },
+    {
+     "metin": "Akalazya klinik bulguları"
+    },
+    {
+     "metin": "Akalazya tanısı: baryumlu grafi ve manometri"
+    },
+    {
+     "metin": "Akalazya komplikasyonları"
+    },
+    {
+     "metin": "Diffüz özofageal spazm tanımı"
+    },
+    {
+     "metin": "Diffüz özofageal spazm kliniği, manometrisi ve birliktelikleri"
+    },
+    {
+     "metin": "Diffüz özofageal spazmın radyolojik bulguları"
+    },
+    {
+     "metin": "Sekonder özofageal dismotilite nedenleri"
+    },
+    {
+     "metin": "Gastrik dilatasyon: mide çıkışında obstrüksiyon nedenleri"
+    },
+    {
+     "metin": "Bezoar tanımı ve komplikasyonları"
+    },
+    {
+     "metin": "Hipertrofik pilor stenozu: epidemiyoloji ve klinik"
+    },
+    {
+     "metin": "Hipertrofik pilor stenozu tanısı ve ultrason"
+    },
+    {
+     "metin": "Gastrik dilatasyonun diğer nedenleri"
+    },
+    {
+     "metin": "İnce bağırsak dilatasyonu: vasküler hasarsız mekanik obstrüksiyon"
+    },
+    {
+     "metin": "Vasküler hasarlı mekanik obstrüksiyon ve strangülasyon"
+    },
+    {
+     "metin": "Volvulus: bağırsak dönmesi"
+    },
+    {
+     "metin": "İnvaginasyon: bağırsakların iç içe geçmesi"
+    },
+    {
+     "metin": "İleus tanımı: bağırsak lümeninin engellenmesi ve radyolojisi"
+    },
+    {
+     "metin": "Adinamik ileus ve nedenleri"
+    },
+    {
+     "metin": "Adinamik ileus ile mekanik tıkanıklık farkı"
+    },
+    {
+     "metin": "Kalın bağırsak dilatasyonu: obstrüktif nedenler"
+    },
+    {
+     "metin": "Non-obstrüktif kalın bağırsak dilatasyonu nedenleri"
+    },
+    {
+     "metin": "Hirschsprung hastalığı görüntüleri"
+    },
+    {
+     "metin": "Hirschsprung hastalığı tanımı"
+    },
+    {
+     "metin": "Hirschsprung hastalığı patogenezi ve tutulum yeri"
+    },
+    {
+     "metin": "Hirschsprung hastalığı epidemiyolojisi"
+    },
+    {
+     "metin": "Hirschsprung tanısında rektal biyopsi"
+    },
+    {
+     "metin": "Mekonyum plak sendromu ve küçük sol kolon sendromu"
+    }
+   ],
+   "klip": "a-anlatim",
+   "ses": [
+    "Bu derste ne anlatılacak.",
+    "Özofagus anatomisi: fizyolojik darlıklar.",
+    "Özofagus tabakaları ve innervasyonu.",
+    "Özofagus işlevi: yutma ve peristaltizm.",
+    "Özofagus işlevi: reflünün engellenmesi.",
+    "Özofagus ve mide epitelini Z hattı ayırır.",
+    "Normal özofageal motilitede peristaltik kontraksiyonlar.",
+    "Özofagusun iki ucundaki sfinkterik mekanizmalar.",
+    "Özofageal motilite bozukluklarının mekanizmaları.",
+    "Akalazyanın radyolojik bulguları.",
+    "Akalazya klinik bulguları.",
+    "Akalazya tanısı: baryumlu grafi ve manometri.",
+    "Akalazya komplikasyonları.",
+    "Diffüz özofageal spazm tanımı.",
+    "Diffüz özofageal spazm kliniği, manometrisi ve birliktelikleri.",
+    "Diffüz özofageal spazmın radyolojik bulguları.",
+    "Sekonder özofageal dismotilite nedenleri.",
+    "Gastrik dilatasyon: mide çıkışında obstrüksiyon nedenleri.",
+    "Bezoar tanımı ve komplikasyonları.",
+    "Hipertrofik pilor stenozu: epidemiyoloji ve klinik.",
+    "Hipertrofik pilor stenozu tanısı ve ultrason.",
+    "Gastrik dilatasyonun diğer nedenleri.",
+    "İnce bağırsak dilatasyonu: vasküler hasarsız mekanik obstrüksiyon.",
+    "Vasküler hasarlı mekanik obstrüksiyon ve strangülasyon.",
+    "Volvulus: bağırsak dönmesi.",
+    "İnvaginasyon: bağırsakların iç içe geçmesi.",
+    "İleus tanımı: bağırsak lümeninin engellenmesi ve radyolojisi.",
+    "Adinamik ileus ve nedenleri.",
+    "Adinamik ileus ile mekanik tıkanıklık farkı.",
+    "Kalın bağırsak dilatasyonu: obstrüktif nedenler.",
+    "Non-obstrüktif kalın bağırsak dilatasyonu nedenleri.",
+    "Hirschsprung hastalığı görüntüleri.",
+    "Hirschsprung hastalığı tanımı.",
+    "Hirschsprung hastalığı patogenezi ve tutulum yeri.",
+    "Hirschsprung hastalığı epidemiyolojisi.",
+    "Hirschsprung tanısında rektal biyopsi.",
+    "Mekonyum plak sendromu ve küçük sol kolon sendromu."
+   ],
+   "v": "9c4c25a0c7"
+  },
+  {
+   "id": "kazanim",
+   "baslik": "Dersin sonunda bilmen gerekenler",
+   "giris": "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+   "maddeler": [
+    {
+     "baslik": "Özofagus anatomisi: fizyolojik darlıklar",
+     "metin": "Özofagus anatomisinde üç fizyolojik darlık vardır: krikofaringeal (C6), bronkoaortik (T4) ve diyafragmatik (T11) darlık.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "baslik": "Özofagus tabakaları ve innervasyonu",
+     "metin": "Özofagus tabakaları dıştan içe adventisya, dışta longitudinal ve içte sirküler kas tabakası, submukoza ve çok katlı yassı epitelli mukozadır.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "baslik": "Özofagus işlevi: yutma ve peristaltizm",
+     "metin": "Özofagus işlevi besinleri farinksten mideye iletmektir; yutma istemli faz, farink fazı ve özofagus fazı olarak üç bölümdür.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "baslik": "Özofagus işlevi: reflünün engellenmesi",
+     "metin": "Özofagusun diğer işlevi mide içeriğinin yukarı geçişini engellemektir; bunu tonik kasılı alt gastroözofageal sfinkter sağlar.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "baslik": "Özofagus ve mide epitelini Z hattı ayırır",
+     "metin": "Özofagus çok katlı skuamöz, mide tek katlı kolumnar epitelle örtülüdür ve kardiyoözofagial bileşkede Z hattı ile kesin olarak ayrılır.",
+     "s": [
+      6
+     ]
+    },
+    {
+     "baslik": "Normal özofageal motilitede peristaltik kontraksiyonlar",
+     "metin": "Normal özofageal motilitede peristaltik kontraksiyonlar iki tiptir: primer peristaltik hareketler yutmayla başlayıp kardiaya ulaşır.",
+     "s": [
+      7
+     ]
+    },
+    {
+     "baslik": "Özofagusun iki ucundaki sfinkterik mekanizmalar",
+     "metin": "Özofagusun iki ucunda sfinkterik mekanizma vardır: üst özofageal sfinkter (krikofaringeus) özofageal reflüyü engeller.",
+     "s": [
+      8
+     ]
+    },
+    {
+     "baslik": "Özofageal motilite bozukluklarının mekanizmaları",
+     "metin": "Özofageal motilite bozukluklarında peristaltik hareketler zayıflar, kaybolur ya da non-progresif tersiyer kontraksiyonlarla yer değiştirir.",
+     "s": [
+      9
+     ]
+    },
+    {
+     "baslik": "Akalazyanın radyolojik bulguları",
+     "metin": "Akalazyanın radyolojik bulguları: özofagusta orta-ileri dilatasyon ve diyafragmatik hiatusta düzgün ince daralma (kalem ucu görünümü).",
+     "s": [
+      10,
+      11,
+      12,
+      13
+     ]
+    },
+    {
+     "baslik": "Akalazya klinik bulguları",
+     "metin": "Akalazya klinik bulguları 30-50 yaşta, kadın ve erkekte eşit görülür; semptomların ortalama süresi 2 yıldır.",
+     "s": [
+      14
+     ]
+    },
+    {
+     "baslik": "Akalazya tanısı: baryumlu grafi ve manometri",
+     "metin": "Akalazya tanısında baryumlu grafide AÖS üstünde dilatasyon (gaga görünümü) görülür; manometri en duyarlı yöntemdir.",
+     "s": [
+      15,
+      16,
+      17
+     ]
+    },
+    {
+     "baslik": "Akalazya komplikasyonları",
+     "metin": "Akalazya komplikasyonları özofajit, aspirasyon, pulmoner enfeksiyonlar, gece öksürüğü ve karsinom gelişimidir.",
+     "s": [
+      18
+     ]
+    },
+    {
+     "baslik": "Diffüz özofageal spazm tanımı",
+     "metin": "Diffüz özofageal spazm, organik lezyon olmaksızın ağrı ve disfaji ataklarında anormal non-peristaltik dalgalar görülen tablodur.",
+     "s": [
+      19
+     ]
+    },
+    {
+     "baslik": "Diffüz özofageal spazm kliniği, manometrisi ve birliktelikleri",
+     "metin": "Diffüz özofageal spazm kliniği orta yaşta anjinayı taklit eden epizodik göğüs ağrısı ve bazen disfajidir.",
+     "s": [
+      20
+     ]
+    },
+    {
+     "baslik": "Diffüz özofageal spazmın radyolojik bulguları",
+     "metin": "Diffüz özofageal spazmın radyolojik bulguları: özofagusta hafif-orta genişleme ve peristaltik dalgalarda azalma.",
+     "s": [
+      21,
+      22
+     ]
+    },
+    {
+     "baslik": "Sekonder özofageal dismotilite nedenleri",
+     "metin": "Sekonder özofageal dismotilite nedenleri bilateral trunkal vagotomi ve diyabet, kronik alkolizm gibi metabolik bozukluklardır (özellikle periferik nöropati varsa).",
+     "s": [
+      23
+     ]
+    },
+    {
+     "baslik": "Gastrik dilatasyon: mide çıkışında obstrüksiyon nedenleri",
+     "metin": "Gastrik dilatasyon yapan mide çıkışında obstrüksiyon nedenleri ülser, gastrik karsinom, benign tümörler (polip) ve bezoardır.",
+     "s": [
+      24
+     ]
+    },
+    {
+     "baslik": "Bezoar tanımı ve komplikasyonları",
+     "metin": "Bezoar tanımı: hayvansal veya bitkisel maddelerin (kıl, saç gibi) yutularak gastrointestinal sistemde kitle oluşturmasıdır.",
+     "s": [
+      25,
+      26
+     ]
+    },
+    {
+     "baslik": "Hipertrofik pilor stenozu: epidemiyoloji ve klinik",
+     "metin": "Hipertrofik pilor stenozu doğumsal ya da kazanılmış gastrik çıkış obstrüksiyonlarının en sık nedenidir; 1/500 canlı doğumda görülür.",
+     "s": [
+      27
+     ]
+    },
+    {
+     "baslik": "Hipertrofik pilor stenozu tanısı ve ultrason",
+     "metin": "Hipertrofik pilor stenozu tanısında ultrasonda kalınlaşmış hipoekoik kas ve simit bulgusu görülür.",
+     "s": [
+      28,
+      29,
+      30
+     ]
+    },
+    {
+     "baslik": "Gastrik dilatasyonun diğer nedenleri",
+     "metin": "Gastrik dilatasyonun diğer nedenleri fonksiyonel bozukluk, postoperatif, posttravmatik durum, immobilizasyon, inflamatuar hastalıklar ve ağrıdır.",
+     "s": [
+      31
+     ]
+    },
+    {
+     "baslik": "İnce bağırsak dilatasyonu: vasküler hasarsız mekanik obstrüksiyon",
+     "metin": "Vasküler hasarsız mekanik obstrüksiyon ile ince bağırsak dilatasyonu adhezyon ve bantlar, neoplazm, striktür, hematom, parazit ve yabancı cisimle olur.",
+     "s": [
+      32,
+      33
+     ]
+    },
+    {
+     "baslik": "Vasküler hasarlı mekanik obstrüksiyon ve strangülasyon",
+     "metin": "Vasküler hasarlı mekanik obstrüksiyon nedenleri strangülasyon, invaginasyon ve volvulustur.",
+     "s": [
+      34,
+      35,
+      36
+     ]
+    },
+    {
+     "baslik": "Volvulus: bağırsak dönmesi",
+     "metin": "Volvulus bağırsak dönmesidir; dönen kesimin kanlanması kesilir.",
+     "s": [
+      37,
+      38
+     ]
+    },
+    {
+     "baslik": "İnvaginasyon: bağırsakların iç içe geçmesi",
+     "metin": "İnvaginasyon bağırsakların iç içe geçmesidir; yukarıdaki bağırsak kısmı aşağıdakinin içine geçer.",
+     "s": [
+      39
+     ]
+    },
+    {
+     "baslik": "İleus tanımı: bağırsak lümeninin engellenmesi ve radyolojisi",
+     "metin": "İleus, bağırsak lümeninin içten veya dıştan kısmi ya da tam engele uğramasıyla oluşan mekanik tıkanmadır; cerrahi acil başvurularının %10-20'sidir.",
+     "s": [
+      40,
+      41,
+      42
+     ]
+    },
+    {
+     "baslik": "Adinamik ileus ve nedenleri",
+     "metin": "Adinamik ileus ileusun en sık şeklidir ve karın ameliyatlarının çoğundan sonra gelişir; gastrik ve kolonik ileus 3-4 gün sürer.",
+     "s": [
+      43,
+      44,
+      45
+     ]
+    },
+    {
+     "baslik": "Adinamik ileus ile mekanik tıkanıklık farkı",
+     "metin": "Adinamik ileus ile mekanik ince bağırsak tıkanıklığı farkı: tıkanıklıkta proksimalde dilate ansa ve hava-sıvı seviyeleri, distalde kollabe ansa vardır.",
+     "s": [
+      46
+     ]
+    },
+    {
+     "baslik": "Kalın bağırsak dilatasyonu: obstrüktif nedenler",
+     "metin": "Kalın bağırsak dilatasyonu obstrüktif ve non-obstrüktif olarak ikiye ayrılır.",
+     "s": [
+      47,
+      48
+     ]
+    },
+    {
+     "baslik": "Non-obstrüktif kalın bağırsak dilatasyonu nedenleri",
+     "metin": "Non-obstrüktif kalın bağırsak dilatasyonu nedenleri lokalize (sentinel lup) ve jeneralize adinamik ileus ile peritonittir.",
+     "s": [
+      49
+     ]
+    },
+    {
+     "baslik": "Hirschsprung hastalığı görüntüleri",
+     "metin": "Hirschsprung hastalığı görüntülerinde distal aganglionik kesim dar, proksimal kolon genişlemiştir.",
+     "s": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    },
+    {
+     "baslik": "Hirschsprung hastalığı tanımı",
+     "metin": "Hirschsprung hastalığı tanımı: kolonun distalinde, en çok rektosigmoid ve rektumda parasempatik pleksus ganglionlarının konjenital yokluğuyla gelişen kronik, parsiyel, fonksiyonel intestinal obstrüksiyondur.",
+     "s": [
+      58
+     ]
+    },
+    {
+     "baslik": "Hirschsprung hastalığı patogenezi ve tutulum yeri",
+     "metin": "Hirschsprung hastalığı patogenezinde Meissner (submukozal) ve Auerbach (myenterik) pleksuslarındaki ganglion hücreleri yoktur; etkilenen bölgede relaksasyon ve peristalsis olmaz.",
+     "s": [
+      59,
+      60,
+      63
+     ]
+    },
+    {
+     "baslik": "Hirschsprung hastalığı epidemiyolojisi",
+     "metin": "Hirschsprung hastalığı (konjenital aganglionik megakolon) epidemiyolojisi: sıklığı 1/5000, erkek:kız oranı 4:1'dir.",
+     "s": [
+      61
+     ]
+    },
+    {
+     "baslik": "Hirschsprung tanısında rektal biyopsi",
+     "metin": "Hirschsprung tanısında rektal biyopsi kesin tanı koydurur.",
+     "s": [
+      62
+     ]
+    },
+    {
+     "baslik": "Mekonyum plak sendromu ve küçük sol kolon sendromu",
+     "metin": "Mekonyum plak sendromu ve yenidoğanın küçük sol kolon sendromu, kolon matürasyon yetersizliğine bağlı fonksiyonel kolon obstrüksiyonlarıdır.",
+     "s": [
+      64,
+      65,
+      66,
+      67
+     ]
+    }
+   ],
+   "klip": "a-kazanim",
+   "ses": [
+    "Dersin sonunda bilmen gerekenler.",
+    "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+    "Özofagus anatomisi: fizyolojik darlıklar: Özofagus anatomisinde üç fizyolojik darlık vardır: krikofaringeal (C6), bronkoaortik (T4) ve diyafragmatik (T11) darlık.",
+    "Özofagus tabakaları ve innervasyonu: Özofagus tabakaları dıştan içe adventisya, dışta longitudinal ve içte sirküler kas tabakası, submukoza ve çok katlı yassı epitelli mukozadır.",
+    "Özofagus işlevi: yutma ve peristaltizm: Özofagus işlevi besinleri farinksten mideye iletmektir; yutma istemli faz, farink fazı ve özofagus fazı olarak üç bölümdür.",
+    "Özofagus işlevi: reflünün engellenmesi: Özofagusun diğer işlevi mide içeriğinin yukarı geçişini engellemektir; bunu tonik kasılı alt gastroözofageal sfinkter sağlar.",
+    "Özofagus ve mide epitelini Z hattı ayırır: Özofagus çok katlı skuamöz, mide tek katlı kolumnar epitelle örtülüdür ve kardiyoözofagial bileşkede Z hattı ile kesin olarak ayrılır.",
+    "Normal özofageal motilitede peristaltik kontraksiyonlar: Normal özofageal motilitede peristaltik kontraksiyonlar iki tiptir: primer peristaltik hareketler yutmayla başlayıp kardiaya ulaşır.",
+    "Özofagusun iki ucundaki sfinkterik mekanizmalar: Özofagusun iki ucunda sfinkterik mekanizma vardır: üst özofageal sfinkter (krikofaringeus) özofageal reflüyü engeller.",
+    "Özofageal motilite bozukluklarının mekanizmaları: Özofageal motilite bozukluklarında peristaltik hareketler zayıflar, kaybolur ya da non-progresif tersiyer kontraksiyonlarla yer değiştirir.",
+    "Akalazyanın radyolojik bulguları: Akalazyanın radyolojik bulguları: özofagusta orta-ileri dilatasyon ve diyafragmatik hiatusta düzgün ince daralma (kalem ucu görünümü).",
+    "Akalazya klinik bulguları: Akalazya klinik bulguları 30-50 yaşta, kadın ve erkekte eşit görülür; semptomların ortalama süresi 2 yıldır.",
+    "Akalazya tanısı: baryumlu grafi ve manometri: Akalazya tanısında baryumlu grafide AÖS üstünde dilatasyon (gaga görünümü) görülür; manometri en duyarlı yöntemdir.",
+    "Akalazya komplikasyonları: Akalazya komplikasyonları özofajit, aspirasyon, pulmoner enfeksiyonlar, gece öksürüğü ve karsinom gelişimidir.",
+    "Diffüz özofageal spazm tanımı: Diffüz özofageal spazm, organik lezyon olmaksızın ağrı ve disfaji ataklarında anormal non-peristaltik dalgalar görülen tablodur.",
+    "Diffüz özofageal spazm kliniği, manometrisi ve birliktelikleri: Diffüz özofageal spazm kliniği orta yaşta anjinayı taklit eden epizodik göğüs ağrısı ve bazen disfajidir.",
+    "Diffüz özofageal spazmın radyolojik bulguları: Diffüz özofageal spazmın radyolojik bulguları: özofagusta hafif-orta genişleme ve peristaltik dalgalarda azalma.",
+    "Sekonder özofageal dismotilite nedenleri: Sekonder özofageal dismotilite nedenleri bilateral trunkal vagotomi ve diyabet, kronik alkolizm gibi metabolik bozukluklardır (özellikle periferik nöropati varsa).",
+    "Gastrik dilatasyon: mide çıkışında obstrüksiyon nedenleri: Gastrik dilatasyon yapan mide çıkışında obstrüksiyon nedenleri ülser, gastrik karsinom, benign tümörler (polip) ve bezoardır.",
+    "Bezoar tanımı ve komplikasyonları: Bezoar tanımı: hayvansal veya bitkisel maddelerin (kıl, saç gibi) yutularak gastrointestinal sistemde kitle oluşturmasıdır.",
+    "Hipertrofik pilor stenozu: epidemiyoloji ve klinik: Hipertrofik pilor stenozu doğumsal ya da kazanılmış gastrik çıkış obstrüksiyonlarının en sık nedenidir; 1/500 canlı doğumda görülür.",
+    "Hipertrofik pilor stenozu tanısı ve ultrason: Hipertrofik pilor stenozu tanısında ultrasonda kalınlaşmış hipoekoik kas ve simit bulgusu görülür.",
+    "Gastrik dilatasyonun diğer nedenleri: Gastrik dilatasyonun diğer nedenleri fonksiyonel bozukluk, postoperatif, posttravmatik durum, immobilizasyon, inflamatuar hastalıklar ve ağrıdır.",
+    "İnce bağırsak dilatasyonu: vasküler hasarsız mekanik obstrüksiyon: Vasküler hasarsız mekanik obstrüksiyon ile ince bağırsak dilatasyonu adhezyon ve bantlar, neoplazm, striktür, hematom, parazit ve yabancı cisimle olur.",
+    "Vasküler hasarlı mekanik obstrüksiyon ve strangülasyon: Vasküler hasarlı mekanik obstrüksiyon nedenleri strangülasyon, invaginasyon ve volvulustur.",
+    "Volvulus: bağırsak dönmesi: Volvulus bağırsak dönmesidir; dönen kesimin kanlanması kesilir.",
+    "İnvaginasyon: bağırsakların iç içe geçmesi: İnvaginasyon bağırsakların iç içe geçmesidir; yukarıdaki bağırsak kısmı aşağıdakinin içine geçer.",
+    "İleus tanımı: bağırsak lümeninin engellenmesi ve radyolojisi: İleus, bağırsak lümeninin içten veya dıştan kısmi ya da tam engele uğramasıyla oluşan mekanik tıkanmadır; cerrahi acil başvurularının %10-20'sidir.",
+    "Adinamik ileus ve nedenleri: Adinamik ileus ileusun en sık şeklidir ve karın ameliyatlarının çoğundan sonra gelişir; gastrik ve kolonik ileus 3-4 gün sürer.",
+    "Adinamik ileus ile mekanik tıkanıklık farkı: Adinamik ileus ile mekanik ince bağırsak tıkanıklığı farkı: tıkanıklıkta proksimalde dilate ansa ve hava-sıvı seviyeleri, distalde kollabe ansa vardır.",
+    "Kalın bağırsak dilatasyonu: obstrüktif nedenler: Kalın bağırsak dilatasyonu obstrüktif ve non-obstrüktif olarak ikiye ayrılır.",
+    "Non-obstrüktif kalın bağırsak dilatasyonu nedenleri: Non-obstrüktif kalın bağırsak dilatasyonu nedenleri lokalize (sentinel lup) ve jeneralize adinamik ileus ile peritonittir.",
+    "Hirschsprung hastalığı görüntüleri: Hirschsprung hastalığı görüntülerinde distal aganglionik kesim dar, proksimal kolon genişlemiştir.",
+    "Hirschsprung hastalığı tanımı: Hirschsprung hastalığı tanımı: kolonun distalinde, en çok rektosigmoid ve rektumda parasempatik pleksus ganglionlarının konjenital yokluğuyla gelişen kronik, parsiyel, fonksiyonel intestinal obstrüksiyondur.",
+    "Hirschsprung hastalığı patogenezi ve tutulum yeri: Hirschsprung hastalığı patogenezinde Meissner (submukozal) ve Auerbach (myenterik) pleksuslarındaki ganglion hücreleri yoktur; etkilenen bölgede relaksasyon ve peristalsis olmaz.",
+    "Hirschsprung hastalığı epidemiyolojisi: Hirschsprung hastalığı (konjenital aganglionik megakolon) epidemiyolojisi: sıklığı 1/5000, erkek:kız oranı 4:1'dir.",
+    "Hirschsprung tanısında rektal biyopsi: Hirschsprung tanısında rektal biyopsi kesin tanı koydurur.",
+    "Mekonyum plak sendromu ve küçük sol kolon sendromu: Mekonyum plak sendromu ve yenidoğanın küçük sol kolon sendromu, kolon matürasyon yetersizliğine bağlı fonksiyonel kolon obstrüksiyonlarıdır."
+   ],
+   "v": "16a0d47b7c"
+  },
+  {
+   "id": "cikmis",
+   "baslik": "Çıkmış sorularda ne soruldu",
+   "giris": "Bu dersin konusuyla doğrulanmış bir çıkmış soru eşlemesi henüz yok.",
+   "maddeler": [],
+   "klip": "a-cikmis",
+   "ses": [
+    "Çıkmış sorularda ne soruldu.",
+    "Bu dersin konusuyla doğrulanmış bir çıkmış soru eşlemesi henüz yok."
+   ],
+   "v": "5f4ddcdb61"
+  },
+  {
+   "id": "uslup",
+   "baslik": "Hoca nasıl soru sorar",
+   "giris": "Bu konuda çıkmış soru az; profil yalnız genel bir eğilim gösterir.",
+   "guven": "dusuk",
+   "maddeler": [
+    {
+     "baslik": "Soru kökü",
+     "metin": "Sorular çoğunlukla doğrudan bilgi sorusu (%25) ve olumsuz kök (hangisi değildir) (%21) biçimindedir."
+    },
+    {
+     "baslik": "Sorulan bilgi",
+     "metin": "En çok tanım ve kavram (%37) ve tanı ve ayırıcı tanı (%21) sorulur."
+    },
+    {
+     "baslik": "Tanım ve kavram",
+     "metin": "Temel kavram/tanım sonraki bilgilerin dayanağıdır; terimin sınırı ölçülür."
+    },
+    {
+     "baslik": "Tanı ve ayırıcı tanı",
+     "metin": "Doğru tanı/tetkik seçimi hekimin ilk kararıdır; benzer tabloları ayırt eden TEK bulgu sorulur."
+    },
+    {
+     "baslik": "Düzey",
+     "metin": "Soruların düzeyi hatırlama (%47) ve anlama ve ilişki kurma (%37) ağırlıklıdır."
+    },
+    {
+     "baslik": "Çeldiriciler",
+     "metin": "Yanlış şıklar genellikle aynı türden başka bir kavram ya da yer değiştirilmiş eşleştirme olarak kurulur."
+    },
+    {
+     "baslik": "Zorluk",
+     "metin": "Bu konunun sorularının zorluğu kolay-orta, tekrar eden."
+    }
+   ],
+   "klip": "a-uslup",
+   "ses": [
+    "Hoca nasıl soru sorar.",
+    "Bu konuda çıkmış soru az; profil yalnız genel bir eğilim gösterir.",
+    "Soru kökü: Sorular çoğunlukla doğrudan bilgi sorusu (%25) ve olumsuz kök (hangisi değildir) (%21) biçimindedir.",
+    "Sorulan bilgi: En çok tanım ve kavram (%37) ve tanı ve ayırıcı tanı (%21) sorulur.",
+    "Tanım ve kavram: Temel kavram/tanım sonraki bilgilerin dayanağıdır; terimin sınırı ölçülür.",
+    "Tanı ve ayırıcı tanı: Doğru tanı/tetkik seçimi hekimin ilk kararıdır; benzer tabloları ayırt eden TEK bulgu sorulur.",
+    "Düzey: Soruların düzeyi hatırlama (%47) ve anlama ve ilişki kurma (%37) ağırlıklıdır.",
+    "Çeldiriciler: Yanlış şıklar genellikle aynı türden başka bir kavram ya da yer değiştirilmiş eşleştirme olarak kurulur.",
+    "Zorluk: Bu konunun sorularının zorluğu kolay-orta, tekrar eden."
+   ],
+   "v": "02be877a24"
+  },
+  {
+   "id": "odak",
+   "baslik": "Nelere odaklanmalısın",
+   "giris": "",
+   "maddeler": [
+    {
+     "baslik": "Çalışma yolu",
+     "metin": "Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+    }
+   ],
+   "klip": "a-odak",
+   "ses": [
+    "Nelere odaklanmalısın.",
+    "Çalışma yolu: Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+   ],
+   "v": "bec0f826ca"
+  }
+ ],
+ "ozet": null,
+ "ozetEksik": [
+  "önem listesi",
+  "sesli örnek soru çözücü"
+ ]
+}

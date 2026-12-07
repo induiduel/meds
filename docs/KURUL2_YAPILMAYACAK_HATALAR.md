@@ -569,5 +569,15 @@
 - **H771** · Telefonda 40 dk'lık tek MP3 başlamadı; çalışan kardeş yol (küçük klipler) kanıtıyla bölüm kliplerine geçildi; SW yakalayan yola büyük Range akışı konmaz → hatalar/on_yuz_oynatici_ders.md
 - **H767** · Ek modül ses metninde gen/enzim adı rakamla yazılınca kapı düştü; gen adı okunuşuyla yazılır (LRRK2 → el er er ka iki) → hatalar/on_yuz_ses.md
 - **H770** · dagit.sh "PDF'i kayıtsız sesli ders" ile durdu (ilk Kurul 2 blok özeti): statik PDF kapısı sunucunun özet PDF yolunu (`ozetPdf`, `data/son_prova/pdf`) bilmiyordu → kapı OZET_DECK_RE'yi sunucudan okur, PDF'i worktree + asıl kopyada arar → hatalar/dagitim_sunucu.md
+- **H772** · Arşiv kimliği → hatalar/betik_altyapi.md
+- **H773** · Kod çakışması → hatalar/soru_cozucu.md
+- **H774** · Şekil kayması → hatalar/ders_metni_anlatim.md
+- **H775** · IV okunuşu → hatalar/ses.md
+- **H776** · İLEUS kısaltması → hatalar/ders_metni_terim_kisaltma.md
+- **H777** · Arşiv çizim → hatalar/betik_altyapi.md
+- **H778** · Lazer kayması → hatalar/betik_altyapi.md
+- **H779** · K2 adayları → hatalar/betik_altyapi.md
+- **H781** · K2 yolları → hatalar/betik_altyapi.md
+- **H782** · Yerel EMA → hatalar/betik_altyapi.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

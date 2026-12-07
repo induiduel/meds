@@ -1,0 +1,324 @@
+{
+ "surum": 1,
+ "dogrulama": "Tohum: y25-k3-01-...-v2.json içindeki 8 doğrulanmış soru bu yılın (2026-27) slaytlarına yeniden eşlendi; ikinci geçişte ham belgeler (combinepdf (28).pdf 2020-21 K3 çıktıları, 2021-2022 Çıkmış.pdf, KURUL 3 2023.pdf, 22 final / 22-23 Büt, 25-26 dönem 3 kurul 3.pdf) taranarak 5 soru daha (55ae94b67752, 4fd3fbd6aa88, 7ecf91db0cac, f007fef530c0, past-1790877036925-975612) kök, şıklar ve cevap yönünden doğrulandı. Basılı anahtar yoktur; cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Kopya (H94), yeniden yazılmış kök/şık (H107/H450), başka kurul/dönem soruları eşlenmedi. Öğrenci notu ve hoca sesi yok; çıkmış eşlemesi tek önem kaynağıdır (kural 29).",
+ "q": [
+  {
+   "id": "4c84b13f2fa9",
+   "kok": "Tifo ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+   "cevap": "Sadece kirli su kaynakları ile bulaş söz konusudur.",
+   "yil": "2020-2021",
+   "s": 37,
+   "seviye": "dogrudan",
+   "kanit": "Kaynak yalnızca insandır: kontamine su ve gıda, taşıyıcılar",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 539, soru 30 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s37 tifoda kaynağı yalnızca insan olarak verir ve bulaşın kontamine su ve gıda ile taşıyıcılar yoluyla olduğunu, yalnız kirli suyla sınırlı olmadığını yazar; s35 S. Typhi'nin insana özgü olduğunu söyler. 'Sadece kirli su kaynakları ile bulaş' bu yüzden yanlıştır.",
+   "p": 36,
+   "c": 7
+  },
+  {
+   "id": "10f8299ee800",
+   "kok": "İshal sınıflandırması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "Çölyak hastalığı, ülseratif kolit ve Crohn hastalığı akut ishallere örnektir.",
+   "yil": "2020-2021",
+   "s": 57,
+   "seviye": "dogrudan",
+   "kanit": "Çölyak hastalığı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 619, soru 9 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s57 akut ishali 14 günden kısa ve çoğunlukla enfeksiyöz, persistan ishali 14–30 gün, kronik ishali 4 haftadan uzun olarak tanımlar; çölyak hastalığı ve inflamatuvar bağırsak hastalığını KRONİK ishal nedenleri arasında sayar. Bunları akut ishale örnek veren şık yanlıştır.",
+   "p": 56,
+   "c": 4
+  },
+  {
+   "id": "aa0f761744c3",
+   "kok": "Şigella ishalleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "Bulaştırıcılık oranı çok düşüktür ve insanlar için ciddi bir tehdit oluşturmaz",
+   "yil": "2020-2021",
+   "s": 26,
+   "seviye": "dogrudan",
+   "kanit": "10–100 bakteri hastalık yapmaya yeter",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 632, soru 49 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s26 Shigella'nın enfeksiyöz dozunu 10–100 bakteri olarak verir ve düşük inokulum nedeniyle insandan insana bulaş ile kapalı toplulukta hızlı salgın olduğunu yazar; s7 de aynı değeri verir. 'Bulaştırıcılık oranı çok düşüktür' bu yüzden yanlıştır.",
+   "p": 25,
+   "c": 5
+  },
+  {
+   "id": "c741d4ee42a8",
+   "kok": "İshal tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "Vibrio cholerae kalın bağırsak tipi ishale neden olur.",
+   "yil": "2020-2021",
+   "s": 9,
+   "seviye": "dogrudan",
+   "kanit": "V. cholerae, ETEC, Giardia",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 665, soru 18 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s9 tablosu V. cholerae, ETEC ve Giardia'yı İNCE barsak tipi ishalin örnek etkenleri olarak verir; kalın barsak tipinin örnekleri Shigella, Salmonella ve Campylobacter'dir. V. cholerae'nın kalın bağırsak tipi ishal yaptığını söyleyen şık yanlıştır.",
+   "p": 8,
+   "c": 7
+  },
+  {
+   "id": "q-22_final_230619_145249-13",
+   "kok": "Gastroenteritler ile ilgili aşağıdaki ifadelerden hangisi/hangileri doğrudur? I. Akut ishal 10-14 güne kadar (2 hafta), kronik ishal 1 aydan (4 hafta) fazla süren ishaldir. II. Salmonella, Shigella, Campylobacter ve enterohemorajik E. coli bağırsak duvarına invazyon yaparak ishale neden olur. III. Salmonella çiğ ya da az pişmiş kümes hayvanı, yumurta, et, deniz ürünü ve pastörize edilmemiş sütle bulaşabilir. IV. Salmonella typhi Peyer plaklarında çoğalarak RES'e geçer, bakteriyemi yapar; hepatosplenomegali, AST/ALT artışı izlenir, Gruber-Widal pozitiftir.",
+   "cevap": "I, II, III ve IV",
+   "yil": "2021-2022",
+   "yil_notu": "Ham belge '22 final_230619_145249.pdf' (Dönem 3 final, başlıkta yıl yazmıyor); banka bu kaydı 2022-2023, ikizini (past-q-1_Kurul-2022-13) 2021-2022 etiketliyor; aynı belgenin Kolera sorusu (d3-f-034) 2021-2022 etiketli. Yıl belgeyle kesinleşmedi.",
+   "s": 39,
+   "seviye": "dogrudan",
+   "kanit": "Peyer plaklarında çoğalır",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22 final_230619_145249.pdf SAYFA 3, soru 13",
+   "anahtar_notu": "Basılı anahtar yok; soru bankasındaki cevap (I, II, III ve IV) EHEC'i invaziv sayan ve akut ishali 10–14 gün veren öncülü doğru kabul eder. Bu yılın slaytı STEC'i Shiga toksinli sitotoksin grubunda (s4, s20), akut ishali 14 günden kısa (s57) verir ve Widal'in tek başına tanı koydurmadığını söyler (s40). Çözücüde Dikkat notuyla belirtildi.",
+   "dogrulandi": true,
+   "neden": "Dört öncülün dördü de bu yılın slaytlarında geçer: I s57 (akut ishal 14 günden kısa, kronik 4 haftadan uzun) ve s9; II s4 (invazyon: Shigella, Campylobacter, Salmonella; kanlı ishal grubunda STEC) ve s20/s26; III s36 (az pişmiş kümes hayvanı, yumurta, et, deniz ürünleri, pastörize edilmemiş süt); IV s39 (Peyer plaklarında çoğalma, ikincil bakteriyemi, hepatosplenomegali). Doğru yanıt I, II, III ve IV.",
+   "cevap_slayt_celiskisi": "Basılı anahtar yok. Öncül IV'teki 'Gruber-Widal pozitiftir' ifadesi bu yılın s40 slaytıyla tam örtüşmez: slayt Widal testinin tek başına tanı koydurmadığını söyler (pozitiflik yadsınmaz ama tanı testi değildir). Öncül I'deki '10-14 gün' da s57'de '14 günden kısa' olarak geçer. Cevap anahtarı slaytla çelişmez ama sınırda; yönetici gözden geçirmeli.",
+   "p": 38,
+   "c": 3
+  },
+  {
+   "id": "d3-b-010",
+   "kok": "Gastroenteritler ile ilgili aşağıdaki ifadelerden hangisi/hangileri doğrudur? I. Akut ishal 10-14 gün, kronik ishal 1 aydan fazla; ince bağırsak tipinde dışkılama az ve dışkı bol, kalın bağırsak tipinde dışkılama fazla ve dışkı az. II. Salmonella typhi antibiyotik ishallerine neden olan tipik etkendir. III. Salmonella, Şigella, Campylobacter, EHEC bağırsak duvarına invazyon yapar; dışkıda kan ve mukus görülebilir. IV. Şigella Peyer plaklarında çoğalarak RES'e geçer; Gruber-Widal pozitiftir.",
+   "cevap": "Yalnız I ve III",
+   "yil": "2022-2023",
+   "s": 9,
+   "seviye": "dogrudan",
+   "kanit": "Dışkı hacmi Bol miktarda Az miktarda",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22-23D3Butunleme_101817.pdf SAYFA 3 ('2022-2023 DÖNEM 3 BÜTÜNLEME SORULARI', dahiliye, Gastroenteritler sorusu)",
+   "anahtar_notu": "Basılı anahtar yok; soru bankasındaki cevap (I ve III) EHEC'i invaziv sayan ve akut ishali 10–14 gün veren öncülleri doğru kabul eder. Bu yılın slaytı STEC'i Shiga toksinli sitotoksin grubunda (s4, s20), akut ishali 14 günden kısa (s57) verir. Çözücüde Dikkat notuyla belirtildi.",
+   "dogrulandi": true,
+   "neden": "I s9 (ince barsak tipinde dışkı hacmi bol, sayı az; kalın barsak tipinde hacim az, sayı fazla) ve s57 (akut/kronik süre) ile örtüşür; III s4 ve s26/s27 (invazyon, kanlı mukuslu dışkı) ile örtüşür. II yanlıştır: antibiyotikle ilişkili ishalin tipik etkeni s43/s45'e göre C. difficile'dir. IV yanlıştır: Peyer plağı ve sistemik yayılım s39'a göre S. Typhi'ye aittir, Shigella'ya değil. Doğru yanıt yalnız I ve III.",
+   "p": 8,
+   "c": 8
+  },
+  {
+   "id": "d3-b-015",
+   "kok": "Gastroenteritler ile ilgili aşağıdaki ifadelerden hangisi/hangileri doğrudur? I. Mide asiditesi, bağırsak motilitesi, mikroflora, musinler ve özgül bağışıklık ishale karşı koruyucudur. II. Dizanteri tipi ishalde tenesmus, kramp tarzı karın ağrısı ve kanlı mukuslu dışkı olur. III. Salmonella ishali çiğ/az pişmiş kümes hayvanı, yumurta, et, deniz ürünü ve pastörize edilmemiş sütle bulaşır; 12-36 saat sonra ateş, baş ağrısı, kusma, ishal başlar; bezelye çorbası şeklinde ishal tipiktir. IV. Sekretuar ishaller açlıkla düzelir; ozmotik ishaller açlıkta düzelmez.",
+   "cevap": "Yalnız I, II ve III",
+   "yil": "2022-2023",
+   "s": 36,
+   "seviye": "ilgili",
+   "kanit": "Az pişmiş kümes hayvanı, yumurta, et ve deniz ürünleri ile pastörize edilmemiş süt",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22-23D3Butunleme_101817.pdf SAYFA 4 ('2022-2023 DÖNEM 3 BÜTÜNLEME SORULARI', dahiliye, Gastroenteritler sorusu); aynı soru kurul 3/KURUL 3 2023.pdf soru 15'te de geçer",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "I s8 (mide asidi, peristaltizm, mikrobiyota, mukozal bariyer) ve III'ün kaynak ile 12–36 saat bölümü s36 ile örtüşür; II s9 (dizanteri tipinde şiddetli kramp, tenesmus, kan ve mukus) ile örtüşür. Bu yılın slaytlarında 'bezelye çorbası' ifadesi ve sekretuvar/ozmotik ishalin açlıkla ilişkisi (öncül IV) YOKTUR; bu yüzden seviye 'ilgili'dir. Doğru yanıt yalnız I, II ve III.",
+   "yil_notu": "Aynı soru kurul 3/KURUL 3 2023.pdf soru 15'te de geçer.",
+   "p": 35,
+   "c": 0
+  },
+  {
+   "id": "d3-k3-gas-025",
+   "kok": "Aşağıdakilerden hangisi doku invazyonundan ziyade doğrudan toksin ile etki yapar?",
+   "cevap": "Clostridium botulinum",
+   "yil": "2022-2023",
+   "s": 4,
+   "seviye": "dogrudan",
+   "kanit": "S. aureus, B. cereus (emetik), C. botulinum",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 3/KURUL 3 2023.pdf SAYFA 4, soru 25 ('2022-2023 DÖNEM 3 KURUL 3 SINAV SORULARI', Dahiliye)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi. Bankadaki şıklar ham belgedeki adların açılmış biçimi (Shigella → Shigella sonnei, Salmonella → Salmonella enteritidis, İnvaziv E.coli → EIEC); anlam aynı. Bankadaki şıklar ham belgedeki adların açılmış biçimidir (Shigella → Shigella sonnei, Salmonella → Salmonella enteritidis, İnvaziv E.coli → EIEC); anlam aynı.",
+   "dogrulandi": true,
+   "neden": "Slayt s4 'önceden oluşmuş toksin' satırında C. botulinum'u toksin grubuna, 'invazyon' satırında Shigella, Campylobacter, Salmonella ve Yersinia'yı mukoza invazyonu grubuna koyar; s50 botulinum toksininin asetilkolin salınımını engellediğini yazar. Doku invazyonundan çok doğrudan toksinle etki eden Clostridium botulinum'dur.",
+   "p": 3,
+   "c": 3
+  },
+  {
+   "id": "55ae94b67752",
+   "kok": "Ateş olmaksızın, 72-120 saat içinde kanlı ishalle ortaya çıkan besin zehirlenmesi etkeni aşağıdakilerden hangisidir?",
+   "cevap": "Şigatoksin üreten Escherichia coli (STEC)",
+   "yil": "2020-2021",
+   "s": 22,
+   "seviye": "dogrudan",
+   "kanit": "Ateş genellikle yok veya hafif: iskemik koliti taklit eder",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 624, soru 26 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı; aynı soru SAYFA 679'da da)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi. Banka kökü ham metne göre kozmetik biçimde yeniden sıralanmış, şıklar kısaltmalardan açılmıştır (C.jejuni → Campylobacter jejuni vb.); anlam, şık sırası ve doğru şık aynı.",
+   "dogrulandi": true,
+   "neden": "Slayt s22 STEC enfeksiyonunda kuluçkayı 3–4 gün, ateşi genellikle yok veya hafif, ishali önce sulu sonra kanlı olarak verir; s20 ve s9 STEC'te ateşin çoğu kez olmadığını yazar. Ateşsiz ve 72–120 saatte kanlı ishal yapan besin zehirlenmesi etkeni STEC'tir.",
+   "p": 21,
+   "c": 2
+  },
+  {
+   "id": "4fd3fbd6aa88",
+   "kok": "Entamoeba histolytica ishalleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "Sadece bağırsakta lokalize enfeksiyona neden olur ve ekstraintestinal tutulum yoktur",
+   "yil": "2020-2021",
+   "s": 53,
+   "seviye": "dogrudan",
+   "kanit": "Bağırsaktan portal dolaşımla karaciğere",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 555, soru 64 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı; aynı soru SAYFA 631'de de)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s53 amipli karaciğer absesini bağırsaktan portal dolaşımla karaciğere yayılımla oluşan ekstraintestinal tutulum olarak verir; s52 komplikasyonları fulminan kolit, ameboma ve karaciğer absesi sayar. 'Sadece bağırsakta lokalize, ekstraintestinal tutulum yoktur' bu yüzden yanlıştır; diğer şıklar s52'deki kist ile bulaş ve kanlı mukuslu ishal bilgisiyle uyumludur.",
+   "p": 52,
+   "c": 3
+  },
+  {
+   "id": "7ecf91db0cac",
+   "kok": "Amipli dizanteri olarak da bilinen kanlı ve mukuslu ishale neden olan gastrointestinal sistem paraziti aşağıdakilerden hangisidir?",
+   "cevap": "Entamoeba histolytica",
+   "yil": "2020-2021",
+   "s": 52,
+   "seviye": "dogrudan",
+   "kanit": "Entamoeba histolytica; kist ve trofozoit formları",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 674 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı, 'GIS parazitleri' konusu)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi. Ham kök 'Amipli dizanteri de denilen kanlı mukuslu ishale neden olan GİS paraziti'; bankada 'olarak da bilinen … gastrointestinal sistem' biçiminde kozmetik açılım var; şıklar aynı (ham 'Entemoeba' yazım hatası düzeltilmiş), doğru şık aynı.",
+   "dogrulandi": true,
+   "neden": "Slayt s52 amipli dizanterinin etkeninin Entamoeba histolytica olduğunu ve haftalar süren kanlı mukuslu ishal yaptığını yazar; diğer şıklar (Enterobius, Giardia, Taenia, Ancylostoma) bu tabloyu yapmaz.",
+   "p": 51,
+   "c": 1
+  },
+  {
+   "id": "f007fef530c0",
+   "kok": "Daha çok bayat konservelerden bulaşan ve ekzotoksini kraniyal sinir felçleri ile ileri aşamalarda diyafragma felci yapabilen besin zehirlenmesi etkeni hangisidir?",
+   "cevap": "Clostridium botulinum",
+   "yil": "2020-2021",
+   "s": 50,
+   "seviye": "dogrudan",
+   "kanit": "Şişkin veya bozulmuş",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 703 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı, 'GASTROENTERİTLER VE BAKTERİYEL İSHALLER' konusu)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi. Ham kökte 'besin zehirlenmesi hangisidir', 'kranial'; bankada 'etkeni', 'kraniyal' (kozmetik); şıklar ve doğru şık aynı.",
+   "dogrulandi": true,
+   "neden": "Slayt s50 botulizm kaynağını ev yapımı konserve, turşu ve sucuk, şişkin veya bozulmuş konserveleri uyarıcı olarak verir; bulanık ve çift görme, pitoz, disfaji ve inen tarzda simetrik güçsüzlük (solunum kası tutulumu ölümcüldür) ve asetilkolin salınımının engellenmesi s50'de yazılıdır. Etken Clostridium botulinum'dur.",
+   "p": 49,
+   "c": 1
+  },
+  {
+   "id": "past-1790877036925-975612",
+   "kok": "Salmonella enfeksiyonları ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "S. Typhi ve S. Paratyphi insanda en çok enfeksiyon yapan iki serovardır",
+   "yil": "2021-2022",
+   "s": 37,
+   "seviye": "ilgili",
+   "kanit": "S. Typhi, S. Paratyphi A/B/C",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 3/2021-2022 Çıkmış.pdf SAYFA 12, soru 3 ('2021-2022 DÖNEM 3 KURUL 3 SINAVI')",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s37 non-tifoidal serotipleri S. Enteritidis ve S. Typhimurium, tifo (enterik ateş) etkenlerini S. Typhi ve S. Paratyphi A/B/C olarak ayırır; s35 hayvan rezervuarını anlatır, s37 NTS gastroenteritinin kendini sınırladığını (3–7 gün) yazar. 'S. Typhi ve S. Paratyphi insanda en çok enfeksiyon yapan iki serovardır' ifadesi slayttaki NTS ağırlığıyla çeliştiği için yanlış şıktır; slayt bu ifadeyi sayısal olarak vermediğinden seviye 'ilgili'dir.",
+   "yil_notu": "Ham belge '2021-2022 Çıkmış.pdf' içinde '2021-2022 DÖNEM 3 KURUL 3 SINAVI' başlığı altında; banka kaydı yılı 2020-2021 yazıyor (yılı belirsiz derleme belgesi). Ham belgede şıklar yalnız A–D'dir; bankadaki E şıkkı (Non-tifoidal …) ham belgede basılı değildir, yönetici karar versin.",
+   "p": 36,
+   "c": 0
+  }
+ ],
+ "elenen": [
+  {
+   "id": "56e5ac0ed050",
+   "neden": "Enterik ateş sorusu (combinepdf s545, 2020-2021 K3 soru 43) ham belgede var ama asıl kaydın E şıkkı yeniden yazılmış ('Lökositoz ve nötrofili…'; ham: 'Hafif bir klinik tablodur antibiyotik tedavisine gerek yoktur') (H450)."
+  },
+  {
+   "id": "f454b996e5c4",
+   "neden": "Aynı enterik ateş sorusunun ham belgeyle örtüşen sürümü ama tekrar arşivinde 'kopya' (sunulmayan kimlik, H94); 6f2e78a17f8d de aynı durumda. Ana oturum kararı: asıl kaydın E şıkkı ham metne döndürülürse eşlenebilir."
+  },
+  {
+   "id": "6f2e78a17f8d",
+   "neden": "Tekrar arşivinde kopya (H94)."
+  },
+  {
+   "id": "92c9fe85ecc7",
+   "neden": "c741d4ee42a8'in tekrar arşivindeki kopyası (H94)."
+  },
+  {
+   "id": "past-q-1_Kurul-2022-13",
+   "neden": "q-22_final_230619_145249-13 ile aynı ham soru (belirsiz kopya); tek kimlik eşlendi."
+  },
+  {
+   "id": "f11edc4414bc",
+   "neden": "Ham belgede (combinepdf s540, soru 32) kök 'doku invazyonu yoluyla besin zehirlenmesi yapan etkenlerden değildir'; bankada 'dizanteri yapan' olarak yeniden yazılmış (H107)."
+  },
+  {
+   "id": "9668aa89dd9d",
+   "neden": "Ham belgede (combinepdf s588) soru 'Enterohemorajik E.coli ile ilgili hangisi yanlıştır'; bankadaki kök ve şıklar tamamen farklı (H107)."
+  },
+  {
+   "id": "85fc23940d0f",
+   "neden": "Ham belgede (combinepdf s673, soru 32) var ama A ve E şıkları yeniden yazılmış (H450)."
+  },
+  {
+   "id": "23cadfb8146d",
+   "neden": "Ham belgede (combinepdf s608) tek doğru seçmeli kolera patogenezi sorusu; bankada öncüllü biçime çevrilmiş (H107); ayrıca ATP-bağımlı klor kanalı bilgisi slaytta yok."
+  },
+  {
+   "id": "55ae94b67752",
+   "neden": "Konu Nutrisyonel İntoksikasyonlar; 72-120 saat/STEC bilgisi bu dersin slaytında yok."
+  },
+  {
+   "id": "d3-k3-gas-015",
+   "neden": "Ham (KURUL 3 2023.pdf soru 15) öncülleri yeniden yazılmış (H107); aynı ham soru d3-b-015 ile eşlendi."
+  },
+  {
+   "id": "d3-k3-gas-017",
+   "neden": "Ham (KURUL 3 2023.pdf soru 17) öncül II ve IV yeniden yazılmış (H107)."
+  },
+  {
+   "id": "d3-k3-gas-024",
+   "neden": "Ham (KURUL 3 2023.pdf soru 24) öncülleri anlamca değiştirilmiş (III ve IV farklı) (H107)."
+  },
+  {
+   "id": "d3-k3-enf-001",
+   "neden": "Ham (KURUL 3 2023.pdf Enfeksiyon soru 1) şıkları yeniden yazılmış (H450); ayrıca 'günde 10-15/20-30 kez' bilgisi slaytta yok."
+  },
+  {
+   "id": "q-22_final_230619_145249-32",
+   "neden": "22 final soru 32 (Kolera) ham belgede C ve E şıkları aynı basılmış; bankadaki E şıkkı sonradan tamamlanmış, ham metinden sapıyor (H450). d3-f-034 ve past-q-2021-2022_C__km_s_-32 aynı soru."
+  },
+  {
+   "id": "d3-f-034",
+   "neden": "q-22_final_230619_145249-32 ile aynı (E şıkkı ham belgeden sapıyor)."
+  },
+  {
+   "id": "past-q-2021-2022_C__km_s_-32",
+   "neden": "q-22_final_230619_145249-32 ile aynı (E şıkkı ham belgeden sapıyor)."
+  },
+  {
+   "id": "d3-k3-enf-005",
+   "neden": "Ham (25-26 dönem 3 kurul 3.pdf) öncülleri farklı (ham: 'Enterotoksin A…', 'kanlı mukuslu', 'asemptomatik', 'kolera graviste hafif dehidratasyon'; cevap 1 ve 3); bankada öncül II/IV ve cevap değiştirilmiş (H107)."
+  },
+  {
+   "id": "d3-k3-gas-034",
+   "neden": "25-26 dönem 3 kurul 3.pdf metninde bulunamadı (H83)."
+  },
+  {
+   "id": "d3-k3-enf-008",
+   "neden": "25-26 dönem 3 kurul 3.pdf metninde bulunamadı (H83)."
+  },
+  {
+   "id": "q-2021final_230619_142600-3-r10",
+   "neden": "-rNN türetilmiş kayıt, çıkmış sayılmaz (H96)."
+  },
+  {
+   "id": "d3k2-2023-2024-k3-h35",
+   "neden": "Kolera gravis bulguları (yüksek ateş vb.) bu yılın slaytında yok; hatırlama kaydı."
+  },
+  {
+   "id": "cl-p11-dahiliye-p003-21",
+   "neden": "Botulizm sorusu (KURUL 3 2023.pdf soru 21 ile aynı) — doğru şık (periferik sinirler kranial sinirlerden önce etkilenmez) slaytta yok; derleme kaynağı, yıl belirsiz."
+  },
+  {
+   "id": "E0 aday listesi (40 soru)",
+   "neden": "Vektör adaylarının tamamı Kurul 2 nöropsikiyatri/nöroloji/farmakoloji soruları; derse ait değil (H79)."
+  },
+  {
+   "id": "cl-/ct- kayıtları (kitap/başka kaynak)",
+   "neden": "Ham sınav belgelerinde yeri gösterilemeyen kitap/yardımcı soru kayıtları eşlenmedi (H83)."
+  },
+  {
+   "id": "2025-26 hatırlama soruları",
+   "neden": "Bankada karşılığı olmayan hatırlama maddeleri (bankada_yok_ham_belgede_var) eşlenemez; ayrıca 'sonradan tamamlandı' şıkları güvenilmez (H133)."
+  }
+ ],
+ "bankada_yok_ham_belgede_var": [
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "soru": "Kolera korunma önlemleri dahilinde hangisinin yapılması önerilmez? (endemik bölgeye seyahat edene aşı, temaslıya antibiyotik profilaksisi, diş fırçalama/su güvenliği, 1/10 çamaşır suyuyla yüzey temizliği, sürveyans)",
+   "not": "Hatırlama; cevap işaretli değil. Bankaya ekleme kararı ana oturumun."
+  },
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "soru": "Kolera öncüllü: 1. Enterotoksin A ile cAMP artışı 2. Kanlı mukuslu ishal 3. Asemptomatik kişiler bulaştırabilir 4. Kolera graviste hafif dehidratasyon — cevap 1 ve 3",
+   "not": "Bankadaki d3-k3-enf-005 bu sorunun yeniden yazılmış sürümü; ham sürüm bankada yok."
+  }
+ ],
+ "metinHash": "f9e7e2206109292e9a81b2f99de0bf9b5f70190b"
+}

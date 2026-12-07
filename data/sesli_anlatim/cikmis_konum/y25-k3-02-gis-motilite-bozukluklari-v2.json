@@ -1,0 +1,111 @@
+{
+ "surum": 1,
+ "dogrulama": "cikmis_aday.json (35 aday, tamamı nöroloji/psikiyatri/FTR — konu dışı, elendi) yerine bankada 'GİS Motilite Bozuklukları' konulu ve akalazya/DÖS/kalem ucu/tirbişon/pilor/Hirschsprung terimleriyle iki geçişte taranan sorular ham belgelerle (pdftotext, sayfa görüntüsü) karşılaştırıldı. 4 soru doğrudan doğrulandı.",
+ "q": [
+  {
+   "id": "530677ae4f1e",
+   "kok": "Akalazya ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+   "cevap": "Alt özofagus sfinkterinin beklenenden fazla gevşemesinden dolayı oluşan bir hastalıktır.",
+   "yil": "2020-2021",
+   "s": 10,
+   "seviye": "dogrudan",
+   "kanit": "Diyafragmatik hiatusda düzgün ince daralma (kalem ucu şeklinde)",
+   "kaynak": "meds_database/meds_sorular/combinepdf (28).pdf SAYFA 650, soru 92 (sinav.karabuk.edu.tr Dönem 3 Kurul 3 çıktısı, işaretli cevap 1)",
+   "dogrulandi": true,
+   "neden": "Slayt s10 akalazyada diyafragmatik hiatusta kalem ucu daralma ve dilatasyonu yazar; s9 beklenenden fazla gevşemenin GÖR'e, gevşeme olmamasının ise akalazya tablosuna yol açtığını söyler. Yanlış ifade akalazyayı fazla gevşemeye bağlayan şıktır."
+  },
+  {
+   "id": "d3-f-187",
+   "kok": "GİS motilite bozuklukları ile ilgili I. akalazya (kalem ucu), II. DÖS (manometri, tirbişon), III. hipertrofik pilor stenozu, IV. Hirschsprung ifadelerinden hangileri doğrudur?",
+   "cevap": "I, II, III ve IV",
+   "yil": "2021-2022",
+   "yil_notu": "Belge '22 final' adlı tek final; yıl dosya adından (kesinlik: olası).",
+   "s": 20,
+   "seviye": "dogrudan",
+   "kanit": "Manometri ile inceleme yapıldığında özefagus gövdesinde yüksek aplitüdlü, uzun",
+   "kaynak": "meds_database/meds_sorular/22 final_230619_145249.pdf SAYFA 4, soru 19",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi (dört öncül s10, s20, s27, s58-s61 ile birebir uyumlu)",
+   "dogrulandi": true,
+   "ikiz": [
+    "q-22_20final_230619_145249_pdf_pdf-19",
+    "q-22_final_230619_145249-19"
+   ],
+   "neden": "Dört öncülün her biri slaytta geçer: kalem ucu (s10), DÖS manometrisi ve tirbişon (s20), HPS erkek/prematüre/sirküler kas/projektil kusma/olive (s27), Hirschsprung aganglionik megakolon ve Meissner-Auerbach yokluğu (s60-s61)."
+  },
+  {
+   "id": "d3-b-016",
+   "kok": "GİS motilite bozuklukları ile ilgili doğru olmayan ifade hangisidir? (I. DÖS'te kalem ucu, II. Hirschsprung ganglion yokluğu, III. akalazyada tirbişon, IV. HPS ultrason ve olive)",
+   "cevap": "Yalnız I ve III",
+   "yil": "2022-2023",
+   "s": 20,
+   "seviye": "dogrudan",
+   "kanit": "Baryumlu özefagus grafisinde tirbişon görünümü tipiktir.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22-23D3Butunleme_101817.pdf SAYFA 4 (GIS motilite sorusu)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s10 kalem ucu daralmayı akalazyaya, s20 tirbişon görünümünü diffüz özofageal spazma bağlar; I ve III bu iki bulguyu yer değiştirdiği için yanlıştır. II (s60) ve IV (s28, s27) slaytla uyumludur."
+  },
+  {
+   "id": "past-1790877035915-498943",
+   "kok": "Aşağıdakilerden hangisi diffüz özofageal spazmın (DÖS) en sık birlikte görüldüğü sistemik hastalıktır?",
+   "cevap": "Amiyotrofik lateral skleroz",
+   "yil": "2018-2019",
+   "s": 20,
+   "seviye": "dogrudan",
+   "kanit": "Amyotrofik lateral skleroz en sık birliktelik gösterdiği sistemik hastalıktır.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 21, soru 88 (DÖNEM III KURUL I SINAVI)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "ikiz": [
+    "k1-2018-2019-q024"
+   ],
+   "neden": "Slayt s20 amyotrofik lateral sklerozu DÖS'ün en sık birliktelik gösterdiği sistemik hastalık olarak yazar."
+  }
+ ],
+ "elenen": [
+  {
+   "id": "cikmis_aday.json (35 aday)",
+   "neden": "Tamamı nöroloji/psikiyatri/FTR/patoloji konulu; bu dersle ilgisiz."
+  },
+  {
+   "id": "k1-2018-2019-q024",
+   "neden": "Aynı 2018-2019 Kurul 1 sınavının derleme kopyası (past-1790877035915-498943 ile ikiz); ham derleme PDF'i bulunamadı."
+  },
+  {
+   "id": "cl-p11-dahiliye-p017-5",
+   "neden": "Kaynak 'dahiliye tüm çıkmış.pdf' diskte bulunamadı; ham belgede yeri gösterilemedi (H83)."
+  },
+  {
+   "id": "cl-p11-dahiliye-p001-9",
+   "neden": "Ham belge bulunamadı; içerik (kanser-motilite ayrımı anamnezi) slaytta yok."
+  },
+  {
+   "id": "d3-k3-gas-009",
+   "neden": "Kaynak JSON derlemesi, ham sınav belgesi yok; içerik slaytta yok."
+  },
+  {
+   "id": "d3-k3-gas-019",
+   "neden": "Kaynak JSON derlemesi, ham sınav belgesi gösterilemedi (H83)."
+  },
+  {
+   "id": "k1-2018-2019-q017/q018/q020/q022, past-1790877035878-771026, past-1790877035885-811002, past-1790877035894-538679, past-1790877035911-506679",
+   "neden": "Kabızlık süresi/ileri tetkik, akalazya semptomları ve miyenterik pleksus kaybı — bu yılın slaytında karşılığı yok (dahiliye motilite dersi)."
+  },
+  {
+   "id": "16a035f837fd, a40ad01dd6b4, 96a7b76c6e12, cl-p11-dahiliye-p010-84",
+   "neden": "Kabızlık/konstipasyon soruları; slaytta karşılığı yok."
+  },
+  {
+   "id": "q-patoloji_final-19",
+   "neden": "Kalın bağırsak volvulusunun en sık yeri (sigmoid) slaytta yazmıyor."
+  },
+  {
+   "id": "past-1790877479183-370550",
+   "neden": "VIP hormonu; slaytta karşılığı yok."
+  },
+  {
+   "id": "q-22_final_230619_145249-19, q-22_20final_230619_145249_pdf_pdf-19",
+   "neden": "d3-f-187'nin aynı sınavdan ikiz kopyaları; yalnız biri eşlendi."
+  }
+ ]
+}

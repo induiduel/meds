@@ -1,0 +1,1216 @@
+{
+ "surum": 2,
+ "key": "k3-02",
+ "kod": "3i02",
+ "kurul": 3,
+ "brans": "Dahiliye",
+ "konu": "Gastroenteritler",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Betül Danapınar",
+ "profil": "İç Hastalıkları",
+ "sesKlasor": {
+  "brans": "k3dersanaliz",
+  "kod": "3i02"
+ },
+ "analiz": [
+  {
+   "id": "anlatim",
+   "baslik": "Bu derste ne anlatılacak",
+   "giris": "Akut gastroenterit ve ishalin tanımı, ishal mekanizmaları, viral, bakteriyel ve paraziter etkenler, sulu ve inflamatuvar ishal ayrımı, dehidratasyon değerlendirmesi, rehidratasyon, seçici antibiyotik kullanımı, antimotilite ajanlarının kaçınılacak durumları, C. difficile ve komplikasyonlar ele alınır.",
+   "maddeler": [
+    {
+     "metin": "Akut gastroenteritlere giriş"
+    },
+    {
+     "metin": "Öğrenim hedefleri"
+    },
+    {
+     "metin": "Akut gastroenterit"
+    },
+    {
+     "metin": "Sekretuvar ishal"
+    },
+    {
+     "metin": "Fekal–oral bulaş"
+    },
+    {
+     "metin": "Norovirüs"
+    },
+    {
+     "metin": "Campylobacter"
+    },
+    {
+     "metin": "S. aureus besin zehirlenmesi"
+    },
+    {
+     "metin": "Giardia duodenalis"
+    },
+    {
+     "metin": "Sulu ishal"
+    },
+    {
+     "metin": "Anamnez: zaman"
+    },
+    {
+     "metin": "Hafif–orta dehidratasyon"
+    },
+    {
+     "metin": "Hemodinamik alarm"
+    },
+    {
+     "metin": "Hafif sulu ishalde tetkik"
+    },
+    {
+     "metin": "Oral rehidratasyon"
+    },
+    {
+     "metin": "SGLT1"
+    },
+    {
+     "metin": "Komplike olmayan sulu ishal"
+    },
+    {
+     "metin": "Antiemetik"
+    },
+    {
+     "metin": "C. difficile testi ne zaman"
+    },
+    {
+     "metin": "Akut böbrek hasarı"
+    },
+    {
+     "metin": "Olgu 1 başvuru"
+    },
+    {
+     "metin": "Olgu 2 başvuru"
+    },
+    {
+     "metin": "Hijyen"
+    },
+    {
+     "metin": "Akılda kalanlar 1"
+    }
+   ],
+   "klip": "a-anlatim",
+   "ses": [
+    "Bu derste ne anlatılacak.",
+    "Akut gastroenterit ve ishalin tanımı, ishal mekanizmaları, viral, bakteriyel ve paraziter etkenler, sulu ve inflamatuvar ishal ayrımı, dehidratasyon değerlendirmesi, rehidratasyon, seçici antibiyotik kullanımı, antimotilite ajanlarının kaçınılacak durumları, C. difficile ve komplikasyonlar ele alınır.",
+    "Akut gastroenteritlere giriş.",
+    "Öğrenim hedefleri.",
+    "Akut gastroenterit.",
+    "Sekretuvar ishal.",
+    "Fekal–oral bulaş.",
+    "Norovirüs.",
+    "Campylobacter.",
+    "S. aureus besin zehirlenmesi.",
+    "Giardia duodenalis.",
+    "Sulu ishal.",
+    "Anamnez: zaman.",
+    "Hafif–orta dehidratasyon.",
+    "Hemodinamik alarm.",
+    "Hafif sulu ishalde tetkik.",
+    "Oral rehidratasyon.",
+    "SGLT1.",
+    "Komplike olmayan sulu ishal.",
+    "Antiemetik.",
+    "C. difficile testi ne zaman.",
+    "Akut böbrek hasarı.",
+    "Olgu 1 başvuru.",
+    "Olgu 2 başvuru.",
+    "Hijyen.",
+    "Akılda kalanlar 1."
+   ],
+   "v": "2aeceecc0d"
+  },
+  {
+   "id": "kazanim",
+   "baslik": "Dersin sonunda bilmen gerekenler",
+   "giris": "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+   "maddeler": [
+    {
+     "baslik": "Akut gastroenterit dersinin öğrenim hedefleri",
+     "metin": "Akut gastroenterit dersinin öğrenim hedefleri tanımlama, ayırt etme, değerlendirme ve tedavi etmedir.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "baslik": "Akut gastroenterit ve ishal tanımı",
+     "metin": "Akut gastroenterit genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur; ishal tanımı günde 3 ya da daha fazla sulu dışkıdır.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "baslik": "Sekretuvar, ozmotik, inflamatuvar ishal mekanizmaları",
+     "metin": "Sekretuvar, ozmotik, inflamatuvar ishal ve emilim bozukluğu bağırsakta sıvı dengesini bozan dört temel mekanizmadır.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "baslik": "Fekal–oral bulaş ve risk faktörleri",
+     "metin": "Fekal–oral bulaş kontamine su, gıda, eller ve yüzeylerle olur; risk faktörleri gıda öyküsü, konak ve sağlık hizmetidir.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "baslik": "Norovirüs, rotavirüs ve adenovirüs: viral etkenler",
+     "metin": "Norovirüs, rotavirüs ve enterik adenovirüs başlıca viral etkenlerdir ve üçünde de yaklaşım destek tedavisidir.",
+     "s": [
+      6
+     ]
+    },
+    {
+     "baslik": "Campylobacter, Shigella, Salmonella, STEC, ETEC, kolera",
+     "metin": "Campylobacter, Shigella, non-tifoidal Salmonella, STEC, ETEC ve V. cholerae başlıca bakteriyel etkenlerdir.",
+     "s": [
+      7
+     ]
+    },
+    {
+     "baslik": "Gıda kaynaklı toksin tabloları ve başlangıç süreleri",
+     "metin": "Gıda kaynaklı toksin tablolarında başlangıç süreleri kısadır: S. aureus 30 dakika–8 saat, emetik B. cereus 0,5–6 saat.",
+     "s": [
+      8
+     ]
+    },
+    {
+     "baslik": "Paraziter etkenler: Giardia, Entamoeba, Cryptosporidium",
+     "metin": "Paraziter etkenler Giardia duodenalis, Entamoeba histolytica ve Cryptosporidium'dur; tanıda antijen veya PCR kullanılır.",
+     "s": [
+      9
+     ]
+    },
+    {
+     "baslik": "Sulu ishal ile inflamatuvar ishal ayrımı",
+     "metin": "Sulu ishal ile inflamatuvar ishal ayrımı dışkı, ateş ve ağrı özelliklerine dayanır.",
+     "s": [
+      10
+     ]
+    },
+    {
+     "baslik": "Anamnezde zaman, dışkı, maruziyet ve konak",
+     "metin": "Anamnezde zaman, dışkı, maruziyet ve konak özellikleri sorgulanır.",
+     "s": [
+      11
+     ]
+    },
+    {
+     "baslik": "Dehidratasyonun hafif-orta ve ağır bulguları",
+     "metin": "Dehidratasyonun hafif-orta ve ağır bulguları genel durum, nabız/TA, mukoza, idrar ve perfüzyonla ayrılır.",
+     "s": [
+      12
+     ]
+    },
+    {
+     "baslik": "Alarm bulguları ve kanlı dışkının ayırıcı tanısı",
+     "metin": "Alarm bulguları hemodinamik bozulma ve akut batın bulgularıdır; kanlı dışkının ayırıcı tanısı geniştir.",
+     "s": [
+      13
+     ]
+    },
+    {
+     "baslik": "Klinik duruma göre tetkik seçimi",
+     "metin": "Tetkik seçimi klinik duruma göre yapılır; hafif, kısa süreli sulu ishalde genellikle tetkik gerekmez.",
+     "s": [
+      14
+     ]
+    },
+    {
+     "baslik": "Rehidratasyon: ORS ve intravenöz sıvı",
+     "metin": "Rehidratasyon tedavinin temelidir: hafif–orta dehidratasyonda ORS, şok veya ağır dehidratasyonda intravenöz sıvı verilir.",
+     "s": [
+      15
+     ]
+    },
+    {
+     "baslik": "ORS etkisi: SGLT1 ile sodyum-glukoz emilimi",
+     "metin": "ORS etkisi SGLT1 aracılı sodyum-glukoz birlikte emilimine dayanır; emilimi su takip eder.",
+     "s": [
+      16
+     ]
+    },
+    {
+     "baslik": "Antibiyotik endikasyonları ve STEC'te kaçınma",
+     "metin": "Antibiyotik endikasyonları seçicidir; komplike olmayan sulu ishalde verilmez, STEC'te kaçınılır.",
+     "s": [
+      17
+     ]
+    },
+    {
+     "baslik": "Semptomatik tedavi: antiemetik, loperamid, probiyotik",
+     "metin": "Semptomatik tedavi antiemetik, loperamid ve probiyotiği kapsar; antimotilite ajanının kaçınılacak durumları vardır.",
+     "s": [
+      18
+     ]
+    },
+    {
+     "baslik": "C. difficile enfeksiyonunda test, tedavi, korunma",
+     "metin": "C. difficile enfeksiyonunda test endikasyonu, tanı, tedavi ve korunma ilkeleri ayrı ayrı bilinmelidir.",
+     "s": [
+      19
+     ]
+    },
+    {
+     "baslik": "Akut gastroenterit komplikasyonları",
+     "metin": "Akut gastroenterit komplikasyonları akut böbrek hasarı, hipokalemi/asidoz, HÜS, reaktif artrit ve sepsistir.",
+     "s": [
+      20
+     ]
+    },
+    {
+     "baslik": "Olgu 1: sulu ishal ve viral gastroenterit",
+     "metin": "Olgu 1 sulu ishal örneğidir: genç hastada toplu yakınma viral gastroenteriti düşündürür.",
+     "s": [
+      21
+     ]
+    },
+    {
+     "baslik": "Olgu 2: kanlı ishal, STEC ve hemolitik üremik sendrom",
+     "metin": "Olgu 2 kanlı ishal örneğidir: az pişmiş et sonrası ateşsiz kanlı ishal STEC ve hemolitik üremik sendromu düşündürür.",
+     "s": [
+      22
+     ]
+    },
+    {
+     "baslik": "Korunma, hijyen ve tekrar başvuru",
+     "metin": "Korunma hijyen ve gıda güvenliğine dayanır; taburculukta evde izlem ve tekrar başvuru nedenleri anlatılır.",
+     "s": [
+      23
+     ]
+    },
+    {
+     "baslik": "Akılda kalması gerekenler: dehidratasyon, ayrım, destek, antibiyotik",
+     "metin": "Akılda kalması gerekenler dört maddedir: dehidratasyon, sulu-inflamatuvar ayrım, destek tedavisi ve seçici antibiyotik.",
+     "s": [
+      24
+     ]
+    },
+    {
+     "baslik": "Dersin kaynakları: IDSA ve ACG kılavuzları",
+     "metin": "Dersin kaynakları IDSA 2017 enfeksiyöz ishal, ACG 2016 akut ishal ve IDSA/SHEA 2021 C. difficile kılavuzlarıdır.",
+     "s": [
+      25
+     ]
+    }
+   ],
+   "klip": "a-kazanim",
+   "ses": [
+    "Dersin sonunda bilmen gerekenler.",
+    "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+    "Akut gastroenterit dersinin öğrenim hedefleri: Akut gastroenterit dersinin öğrenim hedefleri tanımlama, ayırt etme, değerlendirme ve tedavi etmedir.",
+    "Akut gastroenterit ve ishal tanımı: Akut gastroenterit genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur; ishal tanımı günde 3 ya da daha fazla sulu dışkıdır.",
+    "Sekretuvar, ozmotik, inflamatuvar ishal mekanizmaları: Sekretuvar, ozmotik, inflamatuvar ishal ve emilim bozukluğu bağırsakta sıvı dengesini bozan dört temel mekanizmadır.",
+    "Fekal–oral bulaş ve risk faktörleri: Fekal–oral bulaş kontamine su, gıda, eller ve yüzeylerle olur; risk faktörleri gıda öyküsü, konak ve sağlık hizmetidir.",
+    "Norovirüs, rotavirüs ve adenovirüs: viral etkenler: Norovirüs, rotavirüs ve enterik adenovirüs başlıca viral etkenlerdir ve üçünde de yaklaşım destek tedavisidir.",
+    "Campylobacter, Shigella, Salmonella, STEC, ETEC, kolera: Campylobacter, Shigella, non-tifoidal Salmonella, STEC, ETEC ve V. cholerae başlıca bakteriyel etkenlerdir.",
+    "Gıda kaynaklı toksin tabloları ve başlangıç süreleri: Gıda kaynaklı toksin tablolarında başlangıç süreleri kısadır: S. aureus 30 dakika–8 saat, emetik B. cereus 0,5–6 saat.",
+    "Paraziter etkenler: Giardia, Entamoeba, Cryptosporidium: Paraziter etkenler Giardia duodenalis, Entamoeba histolytica ve Cryptosporidium'dur; tanıda antijen veya PCR kullanılır.",
+    "Sulu ishal ile inflamatuvar ishal ayrımı: Sulu ishal ile inflamatuvar ishal ayrımı dışkı, ateş ve ağrı özelliklerine dayanır.",
+    "Anamnezde zaman, dışkı, maruziyet ve konak: Anamnezde zaman, dışkı, maruziyet ve konak özellikleri sorgulanır.",
+    "Dehidratasyonun hafif-orta ve ağır bulguları: Dehidratasyonun hafif-orta ve ağır bulguları genel durum, nabız/TA, mukoza, idrar ve perfüzyonla ayrılır.",
+    "Alarm bulguları ve kanlı dışkının ayırıcı tanısı: Alarm bulguları hemodinamik bozulma ve akut batın bulgularıdır; kanlı dışkının ayırıcı tanısı geniştir.",
+    "Klinik duruma göre tetkik seçimi: Tetkik seçimi klinik duruma göre yapılır; hafif, kısa süreli sulu ishalde genellikle tetkik gerekmez.",
+    "Rehidratasyon: ORS ve intravenöz sıvı: Rehidratasyon tedavinin temelidir: hafif–orta dehidratasyonda ORS, şok veya ağır dehidratasyonda intravenöz sıvı verilir.",
+    "ORS etkisi: SGLT1 ile sodyum-glukoz emilimi: ORS etkisi SGLT1 aracılı sodyum-glukoz birlikte emilimine dayanır; emilimi su takip eder.",
+    "Antibiyotik endikasyonları ve STEC'te kaçınma: Antibiyotik endikasyonları seçicidir; komplike olmayan sulu ishalde verilmez, STEC'te kaçınılır.",
+    "Semptomatik tedavi: antiemetik, loperamid, probiyotik: Semptomatik tedavi antiemetik, loperamid ve probiyotiği kapsar; antimotilite ajanının kaçınılacak durumları vardır.",
+    "C. difficile enfeksiyonunda test, tedavi, korunma: C. difficile enfeksiyonunda test endikasyonu, tanı, tedavi ve korunma ilkeleri ayrı ayrı bilinmelidir.",
+    "Akut gastroenterit komplikasyonları: Akut gastroenterit komplikasyonları akut böbrek hasarı, hipokalemi/asidoz, HÜS, reaktif artrit ve sepsistir.",
+    "Olgu 1: sulu ishal ve viral gastroenterit: Olgu 1 sulu ishal örneğidir: genç hastada toplu yakınma viral gastroenteriti düşündürür.",
+    "Olgu 2: kanlı ishal, STEC ve hemolitik üremik sendrom: Olgu 2 kanlı ishal örneğidir: az pişmiş et sonrası ateşsiz kanlı ishal STEC ve hemolitik üremik sendromu düşündürür.",
+    "Korunma, hijyen ve tekrar başvuru: Korunma hijyen ve gıda güvenliğine dayanır; taburculukta evde izlem ve tekrar başvuru nedenleri anlatılır.",
+    "Akılda kalması gerekenler: dehidratasyon, ayrım, destek, antibiyotik: Akılda kalması gerekenler dört maddedir: dehidratasyon, sulu-inflamatuvar ayrım, destek tedavisi ve seçici antibiyotik.",
+    "Dersin kaynakları: IDSA ve ACG kılavuzları: Dersin kaynakları IDSA 2017 enfeksiyöz ishal, ACG 2016 akut ishal ve IDSA/SHEA 2021 C. difficile kılavuzlarıdır."
+   ],
+   "v": "7b4c9206d3"
+  },
+  {
+   "id": "onemli",
+   "baslik": "En önemli yerler",
+   "giris": "Bu konudan 2025-2026 sınavında ORS ile rehidratasyon ve pirinçli gıdadan sonra B. cereus soruldu; ishalin süre sınıflaması, sekretuvar ishal özellikleri ve ishal tipleri 2020-2021 ile 2022-2023 sınavlarında yinelendi. Slaytın son bölümündeki dört madde (dehidratasyon, sulu ve inflamatuvar ayrım, destek tedavisi, seçici antibiyotik) dersin sınav iskeletidir.",
+   "maddeler": [
+    {
+     "baslik": "Hafif–orta dehidratasyonda ilk tercih ORS",
+     "metin": "Hafif–orta dehidratasyonda ilk tercih oral rehidratasyon solüsyonu (ORS)dur; küçük ve sık yudumlarla verilir.",
+     "neden": "2025-2026 sınavında hafif–orta dehidratasyonda temel ve ilk basamak yaklaşım olarak soruldu; tedavi bölümünün başlığı da rehidratasyondur.",
+     "s": [
+      15
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "B. cereus emetik tip ve toksin tabloları",
+     "metin": "Bacillus cereus emetik tipi 0,5–6 saatte başlar; kusma yapar ve pirinçli gıdalarla ilişkilidir.",
+     "neden": "2025-2026 sınavında pirinçli yemek sonrası kısa sürede başlayan kusma tablosunda etken soruldu; başlangıç süreleri klasik ayırt edici bilgidir.",
+     "s": [
+      8
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "STEC şüphesinde antibiyotikten kaçınma ve HÜS",
+     "metin": "STEC şüphesinde veya doğrulanmış STEC'te antibiyotikten kaçınılır; çünkü hemolitik üremik sendrom (HÜS) riski vardır.",
+     "neden": "Slaytın özet bölümündeki dördüncü madde ve ikinci olgu tartışması bu kuralı vurgular; antibiyotik verilen ve verilmeyen etkenleri ayırmak klasik karar sorusudur.",
+     "s": [
+      17,
+      24
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Sulu ishal ile inflamatuvar ishal ayrımı",
+     "metin": "Sulu ishalde dışkı bol, sulu ve genellikle kansızdır, ateş yoktur veya hafiftir; inflamatuvar ishalde kan veya mukus, daha sık ateş ve tenesmus bulunur.",
+     "neden": "Slaytın özet bölümündeki ikinci madde bu ayrımdır; ishal tiplerini soran 2020-2021 sınavı kolera ve Shigella eşleşmesini sınadı.",
+     "s": [
+      10
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Önce dehidratasyon ve hemodinami değerlendirilir",
+     "metin": "Önce dehidratasyon ve hemodinami değerlendirilir; tek bir bulgu yerine klinik bütünlüğe bakılır.",
+     "neden": "Slaytın özet bölümünde ilk sırada yer alır; hafif–orta ve ağır dehidratasyonu ayırmak tedavi yolunu (ORS ya da intravenöz sıvı) belirler.",
+     "s": [
+      12,
+      24
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Loperamid ve antimotilite ajanlarının kaçınılacak durumları",
+     "metin": "Loperamid immünkompetan erişkinde ateşsiz, kansız sulu ishalde kısa süre düşünülebilir; kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez.",
+     "neden": "Semptomatik tedavide kaçınılacak durum olarak ayrıca belirtilir ve ikinci olguda loperamidden kaçınma yinelenir; tek izinli durum klasik tuzaktır.",
+     "s": [
+      18
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Antibiyotik endikasyonları",
+     "metin": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez; ağır dizanteri veya sepsiste örnekler alınır ve ampirik tedavi değerlendirilir.",
+     "neden": "Slaytın özet bölümündeki son madde antibiyotiğin seçici kullanılmasını vurgular; hangi etkende verilip hangisinde verilmeyeceği klasik karar sorusudur.",
+     "s": [
+      17
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri",
+     "metin": "Shigella insandan insana bulaşır; ateş, tenesmus ve dizanteri yapar.",
+     "neden": "Shigella ishalinin özellikleri 2020-2021 sınavında sorulmuştur; insandan insana bulaş ve dizanteri bilgisi klasik soru kökenidir.",
+     "s": [
+      7,
+      10
+     ],
+     "cikmis": true
+    }
+   ],
+   "klip": "a-onemli",
+   "ses": [
+    "En önemli yerler.",
+    "Bu konudan 2025-2026 sınavında ORS ile rehidratasyon ve pirinçli gıdadan sonra B. cereus soruldu; ishalin süre sınıflaması, sekretuvar ishal özellikleri ve ishal tipleri 2020-2021 ile 2022-2023 sınavlarında yinelendi. Slaytın son bölümündeki dört madde (dehidratasyon, sulu ve inflamatuvar ayrım, destek tedavisi, seçici antibiyotik) dersin sınav iskeletidir.",
+    "Hafif–orta dehidratasyonda ilk tercih ORS: Hafif–orta dehidratasyonda ilk tercih oral rehidratasyon solüsyonu (ORS)dur; küçük ve sık yudumlarla verilir.",
+    "B. cereus emetik tip ve toksin tabloları: Bacillus cereus emetik tipi 0,5–6 saatte başlar; kusma yapar ve pirinçli gıdalarla ilişkilidir.",
+    "STEC şüphesinde antibiyotikten kaçınma ve HÜS: STEC şüphesinde veya doğrulanmış STEC'te antibiyotikten kaçınılır; çünkü hemolitik üremik sendrom (HÜS) riski vardır.",
+    "Sulu ishal ile inflamatuvar ishal ayrımı: Sulu ishalde dışkı bol, sulu ve genellikle kansızdır, ateş yoktur veya hafiftir; inflamatuvar ishalde kan veya mukus, daha sık ateş ve tenesmus bulunur.",
+    "Önce dehidratasyon ve hemodinami değerlendirilir: Önce dehidratasyon ve hemodinami değerlendirilir; tek bir bulgu yerine klinik bütünlüğe bakılır.",
+    "Loperamid ve antimotilite ajanlarının kaçınılacak durumları: Loperamid immünkompetan erişkinde ateşsiz, kansız sulu ishalde kısa süre düşünülebilir; kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez.",
+    "Antibiyotik endikasyonları: Komplike olmayan sulu ishalde rutin antibiyotik verilmez; ağır dizanteri veya sepsiste örnekler alınır ve ampirik tedavi değerlendirilir.",
+    "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri: Shigella insandan insana bulaşır; ateş, tenesmus ve dizanteri yapar."
+   ],
+   "v": "53e5da3ccf"
+  },
+  {
+   "id": "cikmis",
+   "baslik": "Çıkmış sorularda ne soruldu",
+   "giris": "Bu derste çıkmış sorular iki yönde toplanır. Süre, sulu ve inflamatuvar ayrımı gibi ishal sınıflaması ile bakteriyel etkenlerin klinik özellikleri sık sorulur. Tedavide ise hafif ve orta dehidratasyonda oral rehidrasyon ilk basamaktır. Bu yılın slaytında olmayan ayrıntılar (persistan ve kronik ishal süreleri, Salmonella Typhi, Clostridium botulinum, ozmolalite) sorulduğunda bunlar açıkça belirtilir ve yalnız slayttaki bilgi esas alınır.",
+   "maddeler": [
+    {
+     "baslik": "2025-2026",
+     "metin": "Herhangi bir etiyolojiye bağlı akut sulu gastroenterit tablosuyla başvuran, hafif veya orta derecede dehidrate bir hastada mortaliteyi ve hastane yatışını önleyen temel ve ilk basamak klinik yaklaşım hangisidir?",
+     "cevap": "Oral rehidrasyon solüsyonu (ORS) ile sıvı ve elektrolit replasmanı",
+     "s": [
+      15
+     ],
+     "aciklama": [
+      "Soru, herhangi bir nedene bağlı akut sulu gastroenteritte hafif veya orta dehidratasyonu olan hastada ilk basamak yaklaşımı bilip bilmediğinizi ölçer.",
+      "Bu yılın slaydı tedavinin temelini rehidratasyon olarak verir ve hafif ile orta dehidratasyonda ilk tercihin oral rehidrasyon solüsyonu, yani ORS olduğunu söyler; solüsyon küçük ve sık yudumlarla verilir.",
+      "Slayt ayrıca ORS'nin yalnız su içmekten farkını anlatır: sodyum ile glukoz ince bağırsakta birlikte emilir, suyu da peşlerinden sürükler ve böylece elektrolit kaybı da karşılanır.",
+      "En güçlü çeldirici antibiyotiktir; oysa slayta göre rutin antibiyotik ilk yaklaşım değildir, viral tabloda hiç kullanılmaz. Aç bırakma da yanlıştır, çünkü slayt tolere edildikçe normal beslenmeye erken dönülmesini ister."
+     ],
+     "ornek": "Kusması olan, ateşsiz ve hafif dehidrate bir hastada ilk önerilecek şey antibiyotik değil, küçük yudumlarla ORS'dir.",
+     "tuzak": "Gastroenterit denince hemen antibiyotik ya da aç bırakma seçmek; ilk basamak her zaman sıvı ve elektrolit replasmanıdır."
+    },
+    {
+     "baslik": "2025-2026",
+     "metin": "Bir restoranda önceden pişirilip ılık ortamda bekletilmiş risotto veya pirinç pilavı yedikten 1 ila 5 saat sonra aniden başlayan şiddetli bulantı ve kusma atakları ile acile başvuran, ateşi ve ishali olmayan hastada sorumlu olan, ısıya dirençli emetik enterotoksin oluşturan bakteri hangisidir?",
+     "cevap": "Bacillus cereus",
+     "s": [
+      8
+     ],
+     "aciklama": [
+      "Soru, gıda kaynaklı toksin tablolarında başlangıç süresi ve baskın belirtiyle etkeni eşleştirmeyi ölçer.",
+      "Bu yılın slaydında Bacillus cereus emetik tipi 0,5 ile 6 saat içinde başlar, kusma yapar ve pirinçli gıdalarla ilişkilidir; sorudaki bekletilmiş pirinç pilavı sonrası 1 ila 5 saatte başlayan kusma tam bu tabloya uyar.",
+      "Ateşin ve ishalin olmaması da toksin aracılı tabloyu destekler; slayta göre kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür.",
+      "En güçlü çeldirici Clostridium perfringens'tir, çünkü o da gıda kaynaklıdır; ancak slayta göre 6 ile 24 saatte başlar ve kramp ile sulu ishal yapar, kusma baskın değildir. Staphylococcus aureus da kusma yapar fakat pirinçle değil, 30 dakika ile 8 saatlik toksin tablosu olarak anılır."
+     ],
+     "ornek": "Okul yemeğinde ısıtılıp bekletilmiş pilav yiyen çocuklarda 2 saat sonra bulantı ve kusma başlarsa akla gelen etken Bacillus cereus'tur.",
+     "tuzak": "Toksin yapan her gıda etkenini aynı sanmak; pirinç ile kusma baskın erken başlangıç B. cereus emetik tipini, kramp ve sulu ishalli geç başlangıç C. perfringens'i gösterir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "Gastroenterolojide ishal semptomunun klinik süresine göre yapılan sınıflamasında: I. Akut ishal, 14 güne kadar (2 hafta) süren ishal tablosudur. II. Persistan ishal, akut başlayıp 14 günden uzun süren ve 4 haftaya kadar devam eden ishaldir. III. Kronik ishal, 4 haftadan (30 gün) daha uzun süren ishal tablosudur. IV. Akut ishallerin en sık nedeni viral ve bakteriyel enfeksiyonlar iken kronik ishal çölyak hastalığı ve inflamatuvar bağırsak hastalıklarında (ülseratif kolit, Crohn) görülür. Buna göre yukarıdaki ifadelerden hangileri doğrudur?",
+     "cevap": "I, II, III ve IV (hepsi)",
+     "s": [
+      3
+     ],
+     "aciklama": [
+      "Soru, ishalin süreye göre sınıflamasını ve akut ile kronik ishalin başlıca nedenlerini birlikte sorar.",
+      "Bu yılın slaydı akut ishali 14 günden kısa süren ishal olarak tanımlar ve daha uzun süren tabloların yeniden değerlendirildiğini söyler; yani ilk öncülün 14 güne kadar akut ishal ifadesi slayttaki tanımla uyumludur.",
+      "Slayt ayrıca akut gastroenteritin enfeksiyona bağlı olduğunu ve viral ile bakteriyel etkenlerin başta geldiğini anlatır. Persistan ishalin 14 günden 4 haftaya uzanan süresi ile kronik ishalin 4 haftadan uzun süresi ve çölyak ile iltihabi bağırsak hastalıkları bu yılın slaytında yer almaz; bu kısımlar için slayt dışı bilgi eklenmez.",
+      "Sorudaki her ifade doğru olduğu için hepsi seçeneği doğrudur; güçlü çeldirici, birkaçının eksik olduğunu düşünüp tek tek ayıklamaktır."
+     ],
+     "ornek": "Üç gündür sulu ishali olan bir hasta, slayttaki tanıma göre 14 günden kısa süren akut ishal grubundadır.",
+     "tuzak": "Akut ishal süresini 14 güne değil 1 aya bağlamak ya da akut ve kalıcı nedenleri karıştırmak."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "İshal sınıflandırması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "cevap": "Çölyak hastalığı, ülseratif kolit ve Crohn hastalığı akut ishallere örnektir.",
+     "s": [
+      3
+     ],
+     "aciklama": [
+      "Soru, ishalin süre sınıflamasında akut ile kronik nedenleri birbirinden ayırabilmeyi ölçer ve yanlış olanı sorar.",
+      "Bu yılın slaydında akut ishal 14 günden kısa süren, genellikle enfeksiyona bağlı tablodur; viral, bakteriyel ve paraziter etkenler akut gastroenteritin başlıca nedenleridir.",
+      "Çölyak hastalığı, ülseratif kolit ve Crohn hastalığı bu slaytta akut ishal nedeni olarak geçmez; bu yüzden onları akut ishale örnek göstermek yanlış ifadedir. Kronik ishal nedenleri bu yılın slaytında ayrıca anlatılmadığından başka bir ayrıntı eklenmez.",
+      "Çeldiriciler akut ishalin süresi ve enfeksiyöz doğası hakkındaki doğru ifadelerdir; yanlış şıkkı seçerken olumsuz kök cümlesine dikkat etmek gerekir."
+     ],
+     "ornek": "Salmonella veya norovirüs ile gelişen ani başlangıçlı sulu ishal akut ishal örneğidir, Crohn hastalığı değildir.",
+     "tuzak": "Kronik seyirli bağırsak hastalıklarını akut ishal listesine koymak ve olumsuz kökü gözden kaçırmak."
+    },
+    {
+     "baslik": "2021-2022",
+     "metin": "Gastroenteritler ile ilgili aşağıdaki ifadeler verilmiştir: I. Akut ishal 10-14 güne kadar (2 hafta) olan ishaldir, kronik ishal 1 aydan (4 hafta) fazla süren ishaldir. II. Salmonella, Shigella, Campylobacter türleri ve enterohemorajik E. coli barsak duvarına invazyon yaparak ishale neden olan bakterilerdendir. III. Salmonella çiğ ya da az pişmiş kümes hayvanları, yumurta, et, deniz ürünleri ve pastörize edilmemiş sütlerle bulaşabilir. IV. Salmonella Typhi barsakta Peyer plaklarında çoğalarak retiküloendotelyal sisteme geçer ve bakteriyemiye neden olabilir; hepatosplenomegali, AST ve ALT artışı izlenir, Gruber-Widal testi pozitiftir. Yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+     "cevap": "I, II, III ve IV",
+     "s": [
+      3
+     ],
+     "aciklama": [
+      "Soru, akut ishal süresi, invaziv bakteriler ve Salmonella kaynakları üzerine dört öncüllü bir değerlendirmedir.",
+      "Bu yılın slaydı akut ishali 14 günden kısa olarak verir; ayrıca az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünlerini riskli gıdalar sayar ve non-tifoidal Salmonella'nın yumurta ve kümes hayvanıyla bulaştığını, ateş ve ishal yaptığını söyler. Böylece birinci ve üçüncü öncüller slayttan desteklenir.",
+      "İkinci öncül için slayt Shigella, Campylobacter ve Shiga toksini üreten E. coli'yi kanlı ishal yapan etkenler arasında sayar. Salmonella Typhi ve kronik ishal süresi ayrıntıları bu yılın slaytında yer almaz; bu iki konuda slayt dışı bilgi eklenmez.",
+      "Hepsi doğru olduğu için doğru yanıt hepsidir; güçlü çeldirici, uzun ve ayrıntılı dördüncü öncülü yanlış sanıp seçeneği daraltmaktır."
+     ],
+     "ornek": "Az pişmiş tavuk ve çiğ yumurta yiyen kişide ateş ve ishal gelişirse Salmonella akla gelir.",
+     "tuzak": "Uzun öncüllerde slaytta olmayan ayrıntı görünce ifadeyi yanlış saymak; soruda kendi metni belirleyicidir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "I. Akut ishal 10-14 güne kadar (2 hafta) süren ishaldir, kronik ishal ise 1 aydan (4 hafta) fazla süren ishaldir. İnce bağırsak tipi ishalde dışkılama sayısı nispeten az, dışkı sulu ve miktarı fazladır; kalın bağırsak tipi ishalde ise dışkılama sayısı fazla, dışkı miktarı daha azdır. II. Salmonella Typhi, antibiyotik ishallerine neden olan tipik etkendir. Penisilin, sefalosporin, klindamisin gibi geniş spektrumlu antibiyotik tedavisi alanlarda antibiyotiğe bağlı ishaller görülebilir; antibiyotik ishali ilacın başlanmasından itibaren ve bitiminden sonraki iki ay içinde meydana gelebilir ve psödomembranöz kolit görülebilir. III. Salmonella, Shigella, Campylobacter türleri ve enterohemorajik E. coli bağırsak duvarına invazyon yaparak ishale neden olan bakterilerdendir; invazyon sonrası dışkıda kan ve mukus görülebilir. IV. Shigella bağırsakta Peyer plaklarında çoğalarak retiküloendotelyal sisteme geçer ve bakteriyemiye neden olabilir; hepatosplenomegali, AST ve ALT artışı izlenir, Gruber-Widal testi pozitiftir. Gastroenteritler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "cevap": "I ve III",
+     "s": [
+      10
+     ],
+     "aciklama": [
+      "Soru, ishalin sınıflaması, antibiyotik ilişkili ishalin etkeni ve invaziv bakterilerde dışkı bulgusunu sorar.",
+      "Bu yılın slaydında inflamatuvar ishalde dışkıda kan veya mukus olabilir; ateş daha sık, ağrı belirgindir ve tenesmus vardır. Örnek etkenler Shigella, Campylobacter ve Shiga toksini üreten E. coli'dir. Bu nedenle invazyondan sonra kan ve mukus görülebileceğini söyleyen üçüncü öncül doğrudur.",
+      "Birinci öncül, akut ishalin kısa süreli ve kronik ishalin uzun süreli olduğunu ve ince ile kalın bağırsak dışkı özelliklerini anlatır; bu soruda doğru kabul edilir, ancak ince ve kalın bağırsak dışkı ayrımı bu yılın slaytında ayrıca verilmez.",
+      "İkinci öncül yanlıştır, çünkü slayta göre yakın zamanda antibiyotik kullanımı ve hastane yatışı Clostridioides difficile riskini düşündürür; Salmonella Typhi bu bağlamda anılmaz. Dördüncü öncül de Shigella'ya Typhi tablosu yükler ve bu bilgi slaytta yoktur."
+     ],
+     "ornek": "Kanlı ve mukuslu dışkı, tenesmus ve ateşle gelen hastada Shigella gibi invaziv bir etken düşünülür.",
+     "tuzak": "Antibiyotik sonrası ishali Salmonella'ya bağlamak; slayta göre bu bağlamda C. difficile akla gelir."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "İshal tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "cevap": "Vibrio cholerae kalın bağırsak tipi ishale neden olur.",
+     "s": [
+      10
+     ],
+     "aciklama": [
+      "Soru, sulu ve inflamatuvar ishal tiplerini etkenlerle eşleştirmeyi ölçer ve yanlış olanı sorar.",
+      "Bu yılın slaydında sulu ishalde dışkı bol ve suludur, genellikle kansızdır, ateş yoktur ya da hafiftir ve ağrı kramp tarzındadır; örnekleri norovirüs, ETEC (enterotoksijenik E. coli) ve koleradır.",
+      "Vibrio cholerae bu yüzden sulu ve sekretuvar ishal grubundadır; bol sulu ishal ve ağır dehidratasyon yapar. Kalın bağırsak tipi ve inflamatuvar ishal ise kan, mukus ve tenesmusla seyreden Shigella, Campylobacter ve STEC örnekleriyle anlatılır.",
+      "Bu nedenle kolerayı kalın bağırsak tipine koyan şık yanlıştır. Güçlü çeldirici Shigella'dır: kanlı dışkı ve tenesmus yaptığı için doğru biçimde inflamatuvar gruba girer."
+     ],
+     "ornek": "Pirinç suyu benzeri bol sulu ve kansız ishalle ağır dehidrate gelen hastada kolera ve sekretuvar ishal düşünülür.",
+     "tuzak": "Ağır ishal yapan her etkeni kanlı veya kalın bağırsak tipi saymak; kolera bol sulu ama kansızdır."
+    },
+    {
+     "baslik": "2021-2022",
+     "metin": "Aşağıdakilerden hangisi sekretuvar diyare özelliklerinden değildir?",
+     "cevap": "Osmolalitesi düşüktür.",
+     "s": [
+      4
+     ],
+     "aciklama": [
+      "Soru, sekretuvar ishalin özelliklerini bilip bilmediğinizi olumsuz kökle ölçer.",
+      "Bu yılın slaydına göre sekretuvar ishalde bağırsakta su ve elektrolit sekresyonu artar; klinik örnekleri kolera ve ETEC'tir. Slayt bu tip sulu ishalde dışkının bol, sulu ve genellikle kansız olduğunu, ateşin yok ya da hafif olduğunu ekler.",
+      "Slayt, ozmotik ishali ayrıca anlatır: emilemeyen maddeler lümende su tutar, örneği geçici laktoz intoleransıdır. Ozmolalite değerleri ve açlıkla düzelme farkı bu yılın slaytında yer almaz, bu nedenle bu ayrıntı için slayt dışı bilgi eklenmez; soru bu yüzden ilgili düzeyde eşlenmiştir.",
+      "Doğru yanıt olan düşük ozmolalite şıkkı, olumsuz kökte aranan özelliktir; çeldiriciler ise sekretuvar ishalin sulu, bol ve kansız oluşu gibi slaytla uyumlu özellikleridir. Asıl tuzak, sekretuvar ile ozmotik mekanizmayı birbirine karıştırmaktır."
+     ],
+     "ornek": "ETEC'e bağlı gezgin ishali, su ve elektrolit sekresyonunun arttığı sekretuvar ishal örneğidir.",
+     "tuzak": "Sekretuvar ve ozmotik ishalin özelliklerini yer değiştirmek; ikisinin örnekleri slaytta ayrı verilmiştir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "I. Mide asiditesi, bağırsak motilitesi, bağırsak mikroflorası, musinler ve konağın özgül bağışıklık sistemi (humoral ve hücresel immünite) ishallere karşı koruyucu faktörlerdir. II. Dizanteri tipi ishalde acil dışkılama ihtiyacı (tenesmus), kramp tarzında karın ağrısı ve kanlı mukuslu dışkı meydana gelir. III. Salmonella ishalleri çiğ ya da az pişmiş kümes hayvanları, yumurta, et, deniz ürünleri ve pastörize edilmemiş sütlerle bulaşabilir; enfekte olduktan 12-36 saat sonra ateş, baş ağrısı, kusma ve ishal şeklinde ortaya çıkar, bezelye çorbası şeklinde ishal tipiktir. IV. Sekretuvar ishaller açlıkla düzelir, bu nedenle geceleri dışkılama ihtiyacı olmaz; ozmotik ishaller ise açlıkta düzelmez ve geceleri de aynı sıklıkta dışkılama devam eder. Gastroenteritler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+     "cevap": "I, II ve III",
+     "s": [
+      5
+     ],
+     "aciklama": [
+      "Soru, konak savunması, dizanteri bulguları, Salmonella bulaşı ve sekretuvar ile ozmotik ishal farkını birlikte sorar.",
+      "Bu yılın slaydı mide asidinin azalmasını konak risk faktörü olarak sayar; yani mide asidi ishale karşı koruyucudur ve birinci öncül doğrudur. İkinci öncül de doğrudur, çünkü slayt inflamatuvar ishalde kan veya mukus, belirgin ağrı ve tenesmus bulunduğunu söyler.",
+      "Üçüncü öncül slayt ile uyumludur: az pişmiş et, yumurta, süt ve deniz ürünleri riskli gıdalardır ve non-tifoidal Salmonella yumurta ve kümes hayvanıyla bulaşıp ateş ve ishal yapar. Bezelye çorbası dışkı ve 12 ile 36 saatlik süre bu yılın slaytında yer almaz.",
+      "Dördüncü öncül elenmelidir. Slayt sekretuvar ve ozmotik ishali yalnız mekanizma ve örnekle anlatır: sekretuvar ishalde su ve elektrolit sekresyonu artar, ozmotik ishalde emilemeyen maddeler lümende su tutar. Açlıkla düzelme ve gece dışkılama farkı bu yılın slaytında yer almaz; bu nedenle öncülün içeriği slayttan desteklenmez. Sorunun doğru yanıtı yalnız birinci, ikinci ve üçüncü öncüllerdir; dördüncü öncül bu yanıtın dışında kaldığı için yanlış sayılmıştır ve elenmesinin dayanağı sorunun kendi cevap anahtarıdır."
+     ],
+     "ornek": "Mide asidini baskılayan ilaç kullanan yaşlı hastada enfeksiyöz ishal riskinin artması beklenir.",
+     "tuzak": "Dördüncü öncülü slayttaki bilgiyle doğrulanmış sanıp seçmek; slaytta açlık farkı yoktur ve doğru yanıt yalnız birinci, ikinci ve üçüncü öncüllerdir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "Aşağıdakilerden hangisi doku invazyonundan ziyade doğrudan toksin ile etki yapar?",
+     "cevap": "Clostridium botulinum",
+     "s": [
+      8
+     ],
+     "aciklama": [
+      "Soru, doku invazyonu yapan etkenler ile doğrudan toksin etkisi yapan etkenleri ayırmayı ölçer.",
+      "Bu yılın slaydı toksin tablolarını Staphylococcus aureus, Bacillus cereus ve Clostridium perfringens ile verir ve kısa inkübasyon ile aynı yemeği yiyenlerde benzer yakınmaların toksin aracılı tabloyu düşündürdüğünü söyler. Shigella ve Campylobacter ise mukozal hasar yapan inflamatuvar etkenlerdir.",
+      "Clostridium botulinum bu yılın slaytında yer almaz; cevap, sorunun kendi mantığına göre belirlenir ve bu nedenle eşleme ilgili düzeydedir. Slayt dışı bilgi eklenmez; yalnız toksinle etki eden grubun invazyonla etki eden gruptan ayrıldığı ilke hatırlanır.",
+      "Güçlü çeldiriciler Shigella ve Campylobacter gibi invaziv etkenlerdir; bunlar slayta göre mukozayı hasarlar, doğrudan toksinle etki eden grupta değildir."
+     ],
+     "ornek": "Aynı yemeği yiyen birkaç kişide saatler içinde başlayan benzer kusma tablosu toksin aracılı gıda zehirlenmesini düşündürür.",
+     "tuzak": "Ateş ve kanlı ishalli invaziv etkenleri, gıdadaki hazır toksinle oluşan tablolarla karıştırmak."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "Bakteriyel enteritler ve klinik özellikleri ile ilgili: I. Salmonella enterica, antibiyotik ilişkili psödomembranöz kolitin en tipik etkenidir. II. Shigella dysenteriae kolon mukozasını invaze eder ve Shiga toksininin de katkısıyla kramp, tenesmus ve kanlı-mukuslu dışkılamaya yol açar. III. İnce bağırsak tipi ishallerde dışkı hacmi az ve dışkılama sıktır; kalın bağırsak tipi ishallerde ise dışkı bol hacimli ve kansızdır. IV. Clostridium botulinum toksini sinir-kas kavşağında asetilkolin salınımını bloke ederek diplopi, disfaji ve solunum felcine yol açar. Yukarıdaki ifadelerden hangileri doğrudur?",
+     "cevap": "II ve IV",
+     "s": [
+      5
+     ],
+     "aciklama": [
+      "Soru, bakteriyel enteritlerde etken ile klinik tablo eşleşmesini dört öncülle sorar.",
+      "Bu yılın slaydı yakın zamanda antibiyotik kullanımı veya hastane yatışını Clostridioides difficile riski olarak verir; bu yüzden antibiyotik ilişkili kolitin en tipik etkenini Salmonella enterica yapan birinci öncül yanlıştır.",
+      "İkinci öncül doğrudur: slayt Shigella'nın ateş, tenesmus ve dizanteri yaptığını ve insandan insana bulaştığını söyler; inflamatuvar ishalde kan ve mukus bulunur. Kramp, tenesmus ve kanlı mukuslu dışkı bu tabloyla uyumludur.",
+      "Üçüncü öncül yanlıştır, çünkü kanlı ve mukuslu dışkı inflamatuvar ishale aittir, bol hacimli kansız dışkı ise sulu ishale. Dördüncü öncül Clostridium botulinum toksinini anlatır; bu etken bu yılın slaytında yer almaz ve cevap anahtarı bu öncülü doğru kabul eder, bu yüzden doğru yanıt ikinci ve dördüncü öncüllerdir."
+     ],
+     "ornek": "Antibiyotik kullanımından sonra su gibi ishali başlayan hastada ilk düşünülecek etken C. difficile'dir.",
+     "tuzak": "Antibiyotik ilişkili kolitte Salmonella demek; slayt bu bağlamı C. difficile ile verir."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "Şigella ishalleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "cevap": "Bulaştırıcılık oranı çok düşüktür ve insanlar için ciddi bir tehdit oluşturmaz",
+     "s": [
+      7
+     ],
+     "aciklama": [
+      "Soru, Shigella ishallerinin bulaştırıcılığı ve klinik önemini bilip bilmediğinizi olumsuz kökle ölçer.",
+      "Bu yılın slaydında Shigella insandan insana bulaşır ve ateş, tenesmus ve dizanteri yapar; yani yayılma kolaydır. Bu yüzden bulaştırıcılığının çok düşük olduğunu ve ciddi tehdit oluşturmadığını söyleyen şık yanlıştır.",
+      "Slayt ayrıca bulaşın fekal oral yolla kontamine su, gıda, eller ve yüzeyler aracılığıyla olduğunu belirtir. Düşük bakteri sayısıyla bulaşma ayrıntısı bu yılın slaytında yer almaz; bu nedenle eşleme ilgili düzeydedir ve slayt dışı bilgi eklenmez.",
+      "Çeldiriciler Shigella'nın kanlı mukuslu ishal, ateş ve tenesmusla seyrettiğini söyleyen doğru ifadelerdir; olumsuz kökte doğruları geçip yanlış olanı seçmek gerekir."
+     ],
+     "ornek": "Ortak yaşam alanında bir kişiden diğerine hızla yayılan kanlı ishal ve tenesmus tablosu Shigella'yı düşündürür.",
+     "tuzak": "Bulaştırıcılığı düşük sanmak; Shigella insandan insana kolay yayılan inflamatuvar bir etkendir."
+    }
+   ],
+   "klip": "a-cikmis",
+   "ses": [
+    "Çıkmış sorularda ne soruldu.",
+    "Bu derste çıkmış sorular iki yönde toplanır. Süre, sulu ve inflamatuvar ayrımı gibi ishal sınıflaması ile bakteriyel etkenlerin klinik özellikleri sık sorulur. Tedavide ise hafif ve orta dehidratasyonda oral rehidrasyon ilk basamaktır. Bu yılın slaytında olmayan ayrıntılar (persistan ve kronik ishal süreleri, Salmonella Typhi, Clostridium botulinum, ozmolalite) sorulduğunda bunlar açıkça belirtilir ve yalnız slayttaki bilgi esas alınır.",
+    "2025-2026: Herhangi bir etiyolojiye bağlı akut sulu gastroenterit tablosuyla başvuran, hafif veya orta derecede dehidrate bir hastada mortaliteyi ve hastane yatışını önleyen temel ve ilk basamak klinik yaklaşım hangisidir?",
+    "Cevap: Oral rehidrasyon solüsyonu (ORS) ile sıvı ve elektrolit replasmanı.",
+    "Soru, herhangi bir nedene bağlı akut sulu gastroenteritte hafif veya orta dehidratasyonu olan hastada ilk basamak yaklaşımı bilip bilmediğinizi ölçer.",
+    "Bu yılın slaydı tedavinin temelini rehidratasyon olarak verir ve hafif ile orta dehidratasyonda ilk tercihin oral rehidrasyon solüsyonu, yani ORS olduğunu söyler; solüsyon küçük ve sık yudumlarla verilir.",
+    "Slayt ayrıca ORS'nin yalnız su içmekten farkını anlatır: sodyum ile glukoz ince bağırsakta birlikte emilir, suyu da peşlerinden sürükler ve böylece elektrolit kaybı da karşılanır.",
+    "En güçlü çeldirici antibiyotiktir; oysa slayta göre rutin antibiyotik ilk yaklaşım değildir, viral tabloda hiç kullanılmaz. Aç bırakma da yanlıştır, çünkü slayt tolere edildikçe normal beslenmeye erken dönülmesini ister.",
+    "Örnek: Kusması olan, ateşsiz ve hafif dehidrate bir hastada ilk önerilecek şey antibiyotik değil, küçük yudumlarla ORS'dir.",
+    "Tuzak: Gastroenterit denince hemen antibiyotik ya da aç bırakma seçmek; ilk basamak her zaman sıvı ve elektrolit replasmanıdır.",
+    "2025-2026: Bir restoranda önceden pişirilip ılık ortamda bekletilmiş risotto veya pirinç pilavı yedikten 1 ila 5 saat sonra aniden başlayan şiddetli bulantı ve kusma atakları ile acile başvuran, ateşi ve ishali olmayan hastada sorumlu olan, ısıya dirençli emetik enterotoksin oluşturan bakteri hangisidir?",
+    "Cevap: Bacillus cereus.",
+    "Soru, gıda kaynaklı toksin tablolarında başlangıç süresi ve baskın belirtiyle etkeni eşleştirmeyi ölçer.",
+    "Bu yılın slaydında Bacillus cereus emetik tipi 0,5 ile 6 saat içinde başlar, kusma yapar ve pirinçli gıdalarla ilişkilidir; sorudaki bekletilmiş pirinç pilavı sonrası 1 ila 5 saatte başlayan kusma tam bu tabloya uyar.",
+    "Ateşin ve ishalin olmaması da toksin aracılı tabloyu destekler; slayta göre kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür.",
+    "En güçlü çeldirici Clostridium perfringens'tir, çünkü o da gıda kaynaklıdır; ancak slayta göre 6 ile 24 saatte başlar ve kramp ile sulu ishal yapar, kusma baskın değildir. Staphylococcus aureus da kusma yapar fakat pirinçle değil, 30 dakika ile 8 saatlik toksin tablosu olarak anılır.",
+    "Örnek: Okul yemeğinde ısıtılıp bekletilmiş pilav yiyen çocuklarda 2 saat sonra bulantı ve kusma başlarsa akla gelen etken Bacillus cereus'tur.",
+    "Tuzak: Toksin yapan her gıda etkenini aynı sanmak; pirinç ile kusma baskın erken başlangıç B. cereus emetik tipini, kramp ve sulu ishalli geç başlangıç C. perfringens'i gösterir.",
+    "2022-2023: Gastroenterolojide ishal semptomunun klinik süresine göre yapılan sınıflamasında: I. Akut ishal, 14 güne kadar (2 hafta) süren ishal tablosudur. II. Persistan ishal, akut başlayıp 14 günden uzun süren ve 4 haftaya kadar devam eden ishaldir. III. Kronik ishal, 4 haftadan (30 gün) daha uzun süren ishal tablosudur. IV. Akut ishallerin en sık nedeni viral ve bakteriyel enfeksiyonlar iken kronik ishal çölyak hastalığı ve inflamatuvar bağırsak hastalıklarında (ülseratif kolit, Crohn) görülür. Buna göre yukarıdaki ifadelerden hangileri doğrudur?",
+    "Cevap: I, II, III ve IV (hepsi).",
+    "Soru, ishalin süreye göre sınıflamasını ve akut ile kronik ishalin başlıca nedenlerini birlikte sorar.",
+    "Bu yılın slaydı akut ishali 14 günden kısa süren ishal olarak tanımlar ve daha uzun süren tabloların yeniden değerlendirildiğini söyler; yani ilk öncülün 14 güne kadar akut ishal ifadesi slayttaki tanımla uyumludur.",
+    "Slayt ayrıca akut gastroenteritin enfeksiyona bağlı olduğunu ve viral ile bakteriyel etkenlerin başta geldiğini anlatır. Persistan ishalin 14 günden 4 haftaya uzanan süresi ile kronik ishalin 4 haftadan uzun süresi ve çölyak ile iltihabi bağırsak hastalıkları bu yılın slaytında yer almaz; bu kısımlar için slayt dışı bilgi eklenmez.",
+    "Sorudaki her ifade doğru olduğu için hepsi seçeneği doğrudur; güçlü çeldirici, birkaçının eksik olduğunu düşünüp tek tek ayıklamaktır.",
+    "Örnek: Üç gündür sulu ishali olan bir hasta, slayttaki tanıma göre 14 günden kısa süren akut ishal grubundadır.",
+    "Tuzak: Akut ishal süresini 14 güne değil 1 aya bağlamak ya da akut ve kalıcı nedenleri karıştırmak.",
+    "2020-2021: İshal sınıflandırması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "Cevap: Çölyak hastalığı, ülseratif kolit ve Crohn hastalığı akut ishallere örnektir.",
+    "Soru, ishalin süre sınıflamasında akut ile kronik nedenleri birbirinden ayırabilmeyi ölçer ve yanlış olanı sorar.",
+    "Bu yılın slaydında akut ishal 14 günden kısa süren, genellikle enfeksiyona bağlı tablodur; viral, bakteriyel ve paraziter etkenler akut gastroenteritin başlıca nedenleridir.",
+    "Çölyak hastalığı, ülseratif kolit ve Crohn hastalığı bu slaytta akut ishal nedeni olarak geçmez; bu yüzden onları akut ishale örnek göstermek yanlış ifadedir. Kronik ishal nedenleri bu yılın slaytında ayrıca anlatılmadığından başka bir ayrıntı eklenmez.",
+    "Çeldiriciler akut ishalin süresi ve enfeksiyöz doğası hakkındaki doğru ifadelerdir; yanlış şıkkı seçerken olumsuz kök cümlesine dikkat etmek gerekir.",
+    "Örnek: Salmonella veya norovirüs ile gelişen ani başlangıçlı sulu ishal akut ishal örneğidir, Crohn hastalığı değildir.",
+    "Tuzak: Kronik seyirli bağırsak hastalıklarını akut ishal listesine koymak ve olumsuz kökü gözden kaçırmak.",
+    "2021-2022: Gastroenteritler ile ilgili aşağıdaki ifadeler verilmiştir: I. Akut ishal 10-14 güne kadar (2 hafta) olan ishaldir, kronik ishal 1 aydan (4 hafta) fazla süren ishaldir. II. Salmonella, Shigella, Campylobacter türleri ve enterohemorajik E. coli barsak duvarına invazyon yaparak ishale neden olan bakterilerdendir. III. Salmonella çiğ ya da az pişmiş kümes hayvanları, yumurta, et, deniz ürünleri ve pastörize edilmemiş sütlerle bulaşabilir. IV. Salmonella Typhi barsakta Peyer plaklarında çoğalarak retiküloendotelyal sisteme geçer ve bakteriyemiye neden olabilir; hepatosplenomegali, AST ve ALT artışı izlenir, Gruber-Widal testi pozitiftir. Yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+    "Cevap: I, II, III ve IV.",
+    "Soru, akut ishal süresi, invaziv bakteriler ve Salmonella kaynakları üzerine dört öncüllü bir değerlendirmedir.",
+    "Bu yılın slaydı akut ishali 14 günden kısa olarak verir; ayrıca az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünlerini riskli gıdalar sayar ve non-tifoidal Salmonella'nın yumurta ve kümes hayvanıyla bulaştığını, ateş ve ishal yaptığını söyler. Böylece birinci ve üçüncü öncüller slayttan desteklenir.",
+    "İkinci öncül için slayt Shigella, Campylobacter ve Shiga toksini üreten E. coli'yi kanlı ishal yapan etkenler arasında sayar. Salmonella Typhi ve kronik ishal süresi ayrıntıları bu yılın slaytında yer almaz; bu iki konuda slayt dışı bilgi eklenmez.",
+    "Hepsi doğru olduğu için doğru yanıt hepsidir; güçlü çeldirici, uzun ve ayrıntılı dördüncü öncülü yanlış sanıp seçeneği daraltmaktır.",
+    "Örnek: Az pişmiş tavuk ve çiğ yumurta yiyen kişide ateş ve ishal gelişirse Salmonella akla gelir.",
+    "Tuzak: Uzun öncüllerde slaytta olmayan ayrıntı görünce ifadeyi yanlış saymak; soruda kendi metni belirleyicidir.",
+    "2022-2023: I. Akut ishal 10-14 güne kadar (2 hafta) süren ishaldir, kronik ishal ise 1 aydan (4 hafta) fazla süren ishaldir. İnce bağırsak tipi ishalde dışkılama sayısı nispeten az, dışkı sulu ve miktarı fazladır; kalın bağırsak tipi ishalde ise dışkılama sayısı fazla, dışkı miktarı daha azdır. II. Salmonella Typhi, antibiyotik ishallerine neden olan tipik etkendir. Penisilin, sefalosporin, klindamisin gibi geniş spektrumlu antibiyotik tedavisi alanlarda antibiyotiğe bağlı ishaller görülebilir; antibiyotik ishali ilacın başlanmasından itibaren ve bitiminden sonraki iki ay içinde meydana gelebilir ve psödomembranöz kolit görülebilir. III. Salmonella, Shigella, Campylobacter türleri ve enterohemorajik E. coli bağırsak duvarına invazyon yaparak ishale neden olan bakterilerdendir; invazyon sonrası dışkıda kan ve mukus görülebilir. IV. Shigella bağırsakta Peyer plaklarında çoğalarak retiküloendotelyal sisteme geçer ve bakteriyemiye neden olabilir; hepatosplenomegali, AST ve ALT artışı izlenir, Gruber-Widal testi pozitiftir. Gastroenteritler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "Cevap: I ve III.",
+    "Soru, ishalin sınıflaması, antibiyotik ilişkili ishalin etkeni ve invaziv bakterilerde dışkı bulgusunu sorar.",
+    "Bu yılın slaydında inflamatuvar ishalde dışkıda kan veya mukus olabilir; ateş daha sık, ağrı belirgindir ve tenesmus vardır. Örnek etkenler Shigella, Campylobacter ve Shiga toksini üreten E. coli'dir. Bu nedenle invazyondan sonra kan ve mukus görülebileceğini söyleyen üçüncü öncül doğrudur.",
+    "Birinci öncül, akut ishalin kısa süreli ve kronik ishalin uzun süreli olduğunu ve ince ile kalın bağırsak dışkı özelliklerini anlatır; bu soruda doğru kabul edilir, ancak ince ve kalın bağırsak dışkı ayrımı bu yılın slaytında ayrıca verilmez.",
+    "İkinci öncül yanlıştır, çünkü slayta göre yakın zamanda antibiyotik kullanımı ve hastane yatışı Clostridioides difficile riskini düşündürür; Salmonella Typhi bu bağlamda anılmaz. Dördüncü öncül de Shigella'ya Typhi tablosu yükler ve bu bilgi slaytta yoktur.",
+    "Örnek: Kanlı ve mukuslu dışkı, tenesmus ve ateşle gelen hastada Shigella gibi invaziv bir etken düşünülür.",
+    "Tuzak: Antibiyotik sonrası ishali Salmonella'ya bağlamak; slayta göre bu bağlamda C. difficile akla gelir.",
+    "2020-2021: İshal tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "Cevap: Vibrio cholerae kalın bağırsak tipi ishale neden olur.",
+    "Soru, sulu ve inflamatuvar ishal tiplerini etkenlerle eşleştirmeyi ölçer ve yanlış olanı sorar.",
+    "Bu yılın slaydında sulu ishalde dışkı bol ve suludur, genellikle kansızdır, ateş yoktur ya da hafiftir ve ağrı kramp tarzındadır; örnekleri norovirüs, ETEC (enterotoksijenik E. coli) ve koleradır.",
+    "Vibrio cholerae bu yüzden sulu ve sekretuvar ishal grubundadır; bol sulu ishal ve ağır dehidratasyon yapar. Kalın bağırsak tipi ve inflamatuvar ishal ise kan, mukus ve tenesmusla seyreden Shigella, Campylobacter ve STEC örnekleriyle anlatılır.",
+    "Bu nedenle kolerayı kalın bağırsak tipine koyan şık yanlıştır. Güçlü çeldirici Shigella'dır: kanlı dışkı ve tenesmus yaptığı için doğru biçimde inflamatuvar gruba girer.",
+    "Örnek: Pirinç suyu benzeri bol sulu ve kansız ishalle ağır dehidrate gelen hastada kolera ve sekretuvar ishal düşünülür.",
+    "Tuzak: Ağır ishal yapan her etkeni kanlı veya kalın bağırsak tipi saymak; kolera bol sulu ama kansızdır.",
+    "2021-2022: Aşağıdakilerden hangisi sekretuvar diyare özelliklerinden değildir?",
+    "Cevap: Osmolalitesi düşüktür.",
+    "Soru, sekretuvar ishalin özelliklerini bilip bilmediğinizi olumsuz kökle ölçer.",
+    "Bu yılın slaydına göre sekretuvar ishalde bağırsakta su ve elektrolit sekresyonu artar; klinik örnekleri kolera ve ETEC'tir. Slayt bu tip sulu ishalde dışkının bol, sulu ve genellikle kansız olduğunu, ateşin yok ya da hafif olduğunu ekler.",
+    "Slayt, ozmotik ishali ayrıca anlatır: emilemeyen maddeler lümende su tutar, örneği geçici laktoz intoleransıdır. Ozmolalite değerleri ve açlıkla düzelme farkı bu yılın slaytında yer almaz, bu nedenle bu ayrıntı için slayt dışı bilgi eklenmez; soru bu yüzden ilgili düzeyde eşlenmiştir.",
+    "Doğru yanıt olan düşük ozmolalite şıkkı, olumsuz kökte aranan özelliktir; çeldiriciler ise sekretuvar ishalin sulu, bol ve kansız oluşu gibi slaytla uyumlu özellikleridir. Asıl tuzak, sekretuvar ile ozmotik mekanizmayı birbirine karıştırmaktır.",
+    "Örnek: ETEC'e bağlı gezgin ishali, su ve elektrolit sekresyonunun arttığı sekretuvar ishal örneğidir.",
+    "Tuzak: Sekretuvar ve ozmotik ishalin özelliklerini yer değiştirmek; ikisinin örnekleri slaytta ayrı verilmiştir.",
+    "2022-2023: I. Mide asiditesi, bağırsak motilitesi, bağırsak mikroflorası, musinler ve konağın özgül bağışıklık sistemi (humoral ve hücresel immünite) ishallere karşı koruyucu faktörlerdir. II. Dizanteri tipi ishalde acil dışkılama ihtiyacı (tenesmus), kramp tarzında karın ağrısı ve kanlı mukuslu dışkı meydana gelir. III. Salmonella ishalleri çiğ ya da az pişmiş kümes hayvanları, yumurta, et, deniz ürünleri ve pastörize edilmemiş sütlerle bulaşabilir; enfekte olduktan 12-36 saat sonra ateş, baş ağrısı, kusma ve ishal şeklinde ortaya çıkar, bezelye çorbası şeklinde ishal tipiktir. IV. Sekretuvar ishaller açlıkla düzelir, bu nedenle geceleri dışkılama ihtiyacı olmaz; ozmotik ishaller ise açlıkta düzelmez ve geceleri de aynı sıklıkta dışkılama devam eder. Gastroenteritler ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+    "Cevap: I, II ve III.",
+    "Soru, konak savunması, dizanteri bulguları, Salmonella bulaşı ve sekretuvar ile ozmotik ishal farkını birlikte sorar.",
+    "Bu yılın slaydı mide asidinin azalmasını konak risk faktörü olarak sayar; yani mide asidi ishale karşı koruyucudur ve birinci öncül doğrudur. İkinci öncül de doğrudur, çünkü slayt inflamatuvar ishalde kan veya mukus, belirgin ağrı ve tenesmus bulunduğunu söyler.",
+    "Üçüncü öncül slayt ile uyumludur: az pişmiş et, yumurta, süt ve deniz ürünleri riskli gıdalardır ve non-tifoidal Salmonella yumurta ve kümes hayvanıyla bulaşıp ateş ve ishal yapar. Bezelye çorbası dışkı ve 12 ile 36 saatlik süre bu yılın slaytında yer almaz.",
+    "Dördüncü öncül elenmelidir. Slayt sekretuvar ve ozmotik ishali yalnız mekanizma ve örnekle anlatır: sekretuvar ishalde su ve elektrolit sekresyonu artar, ozmotik ishalde emilemeyen maddeler lümende su tutar. Açlıkla düzelme ve gece dışkılama farkı bu yılın slaytında yer almaz; bu nedenle öncülün içeriği slayttan desteklenmez. Sorunun doğru yanıtı yalnız birinci, ikinci ve üçüncü öncüllerdir; dördüncü öncül bu yanıtın dışında kaldığı için yanlış sayılmıştır ve elenmesinin dayanağı sorunun kendi cevap anahtarıdır.",
+    "Örnek: Mide asidini baskılayan ilaç kullanan yaşlı hastada enfeksiyöz ishal riskinin artması beklenir.",
+    "Tuzak: Dördüncü öncülü slayttaki bilgiyle doğrulanmış sanıp seçmek; slaytta açlık farkı yoktur ve doğru yanıt yalnız birinci, ikinci ve üçüncü öncüllerdir.",
+    "2022-2023: Aşağıdakilerden hangisi doku invazyonundan ziyade doğrudan toksin ile etki yapar?",
+    "Cevap: Clostridium botulinum.",
+    "Soru, doku invazyonu yapan etkenler ile doğrudan toksin etkisi yapan etkenleri ayırmayı ölçer.",
+    "Bu yılın slaydı toksin tablolarını Staphylococcus aureus, Bacillus cereus ve Clostridium perfringens ile verir ve kısa inkübasyon ile aynı yemeği yiyenlerde benzer yakınmaların toksin aracılı tabloyu düşündürdüğünü söyler. Shigella ve Campylobacter ise mukozal hasar yapan inflamatuvar etkenlerdir.",
+    "Clostridium botulinum bu yılın slaytında yer almaz; cevap, sorunun kendi mantığına göre belirlenir ve bu nedenle eşleme ilgili düzeydedir. Slayt dışı bilgi eklenmez; yalnız toksinle etki eden grubun invazyonla etki eden gruptan ayrıldığı ilke hatırlanır.",
+    "Güçlü çeldiriciler Shigella ve Campylobacter gibi invaziv etkenlerdir; bunlar slayta göre mukozayı hasarlar, doğrudan toksinle etki eden grupta değildir.",
+    "Örnek: Aynı yemeği yiyen birkaç kişide saatler içinde başlayan benzer kusma tablosu toksin aracılı gıda zehirlenmesini düşündürür.",
+    "Tuzak: Ateş ve kanlı ishalli invaziv etkenleri, gıdadaki hazır toksinle oluşan tablolarla karıştırmak.",
+    "2022-2023: Bakteriyel enteritler ve klinik özellikleri ile ilgili: I. Salmonella enterica, antibiyotik ilişkili psödomembranöz kolitin en tipik etkenidir. II. Shigella dysenteriae kolon mukozasını invaze eder ve Shiga toksininin de katkısıyla kramp, tenesmus ve kanlı-mukuslu dışkılamaya yol açar. III. İnce bağırsak tipi ishallerde dışkı hacmi az ve dışkılama sıktır; kalın bağırsak tipi ishallerde ise dışkı bol hacimli ve kansızdır. IV. Clostridium botulinum toksini sinir-kas kavşağında asetilkolin salınımını bloke ederek diplopi, disfaji ve solunum felcine yol açar. Yukarıdaki ifadelerden hangileri doğrudur?",
+    "Cevap: II ve IV.",
+    "Soru, bakteriyel enteritlerde etken ile klinik tablo eşleşmesini dört öncülle sorar.",
+    "Bu yılın slaydı yakın zamanda antibiyotik kullanımı veya hastane yatışını Clostridioides difficile riski olarak verir; bu yüzden antibiyotik ilişkili kolitin en tipik etkenini Salmonella enterica yapan birinci öncül yanlıştır.",
+    "İkinci öncül doğrudur: slayt Shigella'nın ateş, tenesmus ve dizanteri yaptığını ve insandan insana bulaştığını söyler; inflamatuvar ishalde kan ve mukus bulunur. Kramp, tenesmus ve kanlı mukuslu dışkı bu tabloyla uyumludur.",
+    "Üçüncü öncül yanlıştır, çünkü kanlı ve mukuslu dışkı inflamatuvar ishale aittir, bol hacimli kansız dışkı ise sulu ishale. Dördüncü öncül Clostridium botulinum toksinini anlatır; bu etken bu yılın slaytında yer almaz ve cevap anahtarı bu öncülü doğru kabul eder, bu yüzden doğru yanıt ikinci ve dördüncü öncüllerdir.",
+    "Örnek: Antibiyotik kullanımından sonra su gibi ishali başlayan hastada ilk düşünülecek etken C. difficile'dir.",
+    "Tuzak: Antibiyotik ilişkili kolitte Salmonella demek; slayt bu bağlamı C. difficile ile verir.",
+    "2020-2021: Şigella ishalleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "Cevap: Bulaştırıcılık oranı çok düşüktür ve insanlar için ciddi bir tehdit oluşturmaz.",
+    "Soru, Shigella ishallerinin bulaştırıcılığı ve klinik önemini bilip bilmediğinizi olumsuz kökle ölçer.",
+    "Bu yılın slaydında Shigella insandan insana bulaşır ve ateş, tenesmus ve dizanteri yapar; yani yayılma kolaydır. Bu yüzden bulaştırıcılığının çok düşük olduğunu ve ciddi tehdit oluşturmadığını söyleyen şık yanlıştır.",
+    "Slayt ayrıca bulaşın fekal oral yolla kontamine su, gıda, eller ve yüzeyler aracılığıyla olduğunu belirtir. Düşük bakteri sayısıyla bulaşma ayrıntısı bu yılın slaytında yer almaz; bu nedenle eşleme ilgili düzeydedir ve slayt dışı bilgi eklenmez.",
+    "Çeldiriciler Shigella'nın kanlı mukuslu ishal, ateş ve tenesmusla seyrettiğini söyleyen doğru ifadelerdir; olumsuz kökte doğruları geçip yanlış olanı seçmek gerekir.",
+    "Örnek: Ortak yaşam alanında bir kişiden diğerine hızla yayılan kanlı ishal ve tenesmus tablosu Shigella'yı düşündürür.",
+    "Tuzak: Bulaştırıcılığı düşük sanmak; Shigella insandan insana kolay yayılan inflamatuvar bir etkendir."
+   ],
+   "v": "cb00b90900"
+  },
+  {
+   "id": "uslup",
+   "baslik": "Hoca nasıl soru sorar",
+   "guven": "dusuk",
+   "giris": "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 12 çıkmış sorusundan sayılanlar var.",
+   "maddeler": [
+    {
+     "baslik": "Soru kökü",
+     "metin": "Bu dersten doğrulanmış 12 çıkmış soru var; 5 tanesi öncüllü, 5 tanesi olumsuz köklüdür."
+    },
+    {
+     "baslik": "Sorulan sayfalar",
+     "metin": "Çıkmış sorular şu ders sayfalarına denk gelir: 3, 4, 5, 7, 8, 10, 15."
+    }
+   ],
+   "klip": "a-uslup",
+   "ses": [
+    "Hoca nasıl soru sorar.",
+    "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 12 çıkmış sorusundan sayılanlar var.",
+    "Soru kökü: Bu dersten doğrulanmış 12 çıkmış soru var; 5 tanesi öncüllü, 5 tanesi olumsuz köklüdür.",
+    "Sorulan sayfalar: Çıkmış sorular şu ders sayfalarına denk gelir: 3, 4, 5, 7, 8, 10, 15."
+   ],
+   "v": "3014387df1"
+  },
+  {
+   "id": "odak",
+   "baslik": "Nelere odaklanmalısın",
+   "giris": "",
+   "maddeler": [
+    {
+     "baslik": "Rehidratasyon: ORS ve intravenöz sıvı",
+     "metin": "Sık yapılan hata: Gastroenterit denince hemen antibiyotik ya da aç bırakma seçmek; ilk basamak her zaman sıvı ve elektrolit replasmanıdır."
+    },
+    {
+     "baslik": "Gıda kaynaklı toksin tabloları ve başlangıç süreleri",
+     "metin": "Sık yapılan hata: Toksin yapan her gıda etkenini aynı sanmak; pirinç ile kusma baskın erken başlangıç B. cereus emetik tipini, kramp ve sulu ishalli geç başlangıç C. perfringens'i gösterir. Ayrıca: Ateş ve kanlı ishalli invaziv etkenleri, gıdadaki hazır toksinle oluşan tablolarla karıştırmak."
+    },
+    {
+     "baslik": "Akut gastroenterit ve ishal tanımı",
+     "metin": "Sık yapılan hata: Akut ishal süresini 14 güne değil 1 aya bağlamak ya da akut ve kalıcı nedenleri karıştırmak. Ayrıca: Kronik seyirli bağırsak hastalıklarını akut ishal listesine koymak ve olumsuz kökü gözden kaçırmak."
+    },
+    {
+     "baslik": "Sulu ishal ile inflamatuvar ishal ayrımı",
+     "metin": "Sık yapılan hata: Antibiyotik sonrası ishali Salmonella'ya bağlamak; slayta göre bu bağlamda C. difficile akla gelir. Ayrıca: Ağır ishal yapan her etkeni kanlı veya kalın bağırsak tipi saymak; kolera bol sulu ama kansızdır."
+    },
+    {
+     "baslik": "Sekretuvar, ozmotik, inflamatuvar ishal mekanizmaları",
+     "metin": "Sık yapılan hata: Sekretuvar ve ozmotik ishalin özelliklerini yer değiştirmek; ikisinin örnekleri slaytta ayrı verilmiştir."
+    },
+    {
+     "baslik": "Fekal–oral bulaş ve risk faktörleri",
+     "metin": "Sık yapılan hata: Dördüncü öncülü slayttaki bilgiyle doğrulanmış sanıp seçmek; slaytta açlık farkı yoktur ve doğru yanıt yalnız birinci, ikinci ve üçüncü öncüllerdir. Ayrıca: Antibiyotik ilişkili kolitte Salmonella demek; slayt bu bağlamı C. difficile ile verir."
+    },
+    {
+     "baslik": "Hafif–orta dehidratasyonda ilk tercih ORS",
+     "metin": "2025-2026 sınavında hafif–orta dehidratasyonda temel ve ilk basamak yaklaşım olarak soruldu; tedavi bölümünün başlığı da rehidratasyondur."
+    },
+    {
+     "baslik": "B. cereus emetik tip ve toksin tabloları",
+     "metin": "2025-2026 sınavında pirinçli yemek sonrası kısa sürede başlayan kusma tablosunda etken soruldu; başlangıç süreleri klasik ayırt edici bilgidir."
+    },
+    {
+     "baslik": "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri",
+     "metin": "Shigella ishalinin özellikleri 2020-2021 sınavında sorulmuştur; insandan insana bulaş ve dizanteri bilgisi klasik soru kökenidir."
+    },
+    {
+     "baslik": "Çalışma yolu",
+     "metin": "Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+    }
+   ],
+   "klip": "a-odak",
+   "ses": [
+    "Nelere odaklanmalısın.",
+    "Rehidratasyon: ORS ve intravenöz sıvı: Sık yapılan hata: Gastroenterit denince hemen antibiyotik ya da aç bırakma seçmek; ilk basamak her zaman sıvı ve elektrolit replasmanıdır.",
+    "Gıda kaynaklı toksin tabloları ve başlangıç süreleri: Sık yapılan hata: Toksin yapan her gıda etkenini aynı sanmak; pirinç ile kusma baskın erken başlangıç B. cereus emetik tipini, kramp ve sulu ishalli geç başlangıç C. perfringens'i gösterir. Ayrıca: Ateş ve kanlı ishalli invaziv etkenleri, gıdadaki hazır toksinle oluşan tablolarla karıştırmak.",
+    "Akut gastroenterit ve ishal tanımı: Sık yapılan hata: Akut ishal süresini 14 güne değil 1 aya bağlamak ya da akut ve kalıcı nedenleri karıştırmak. Ayrıca: Kronik seyirli bağırsak hastalıklarını akut ishal listesine koymak ve olumsuz kökü gözden kaçırmak.",
+    "Sulu ishal ile inflamatuvar ishal ayrımı: Sık yapılan hata: Antibiyotik sonrası ishali Salmonella'ya bağlamak; slayta göre bu bağlamda C. difficile akla gelir. Ayrıca: Ağır ishal yapan her etkeni kanlı veya kalın bağırsak tipi saymak; kolera bol sulu ama kansızdır.",
+    "Sekretuvar, ozmotik, inflamatuvar ishal mekanizmaları: Sık yapılan hata: Sekretuvar ve ozmotik ishalin özelliklerini yer değiştirmek; ikisinin örnekleri slaytta ayrı verilmiştir.",
+    "Fekal–oral bulaş ve risk faktörleri: Sık yapılan hata: Dördüncü öncülü slayttaki bilgiyle doğrulanmış sanıp seçmek; slaytta açlık farkı yoktur ve doğru yanıt yalnız birinci, ikinci ve üçüncü öncüllerdir. Ayrıca: Antibiyotik ilişkili kolitte Salmonella demek; slayt bu bağlamı C. difficile ile verir.",
+    "Hafif–orta dehidratasyonda ilk tercih ORS: 2025-2026 sınavında hafif–orta dehidratasyonda temel ve ilk basamak yaklaşım olarak soruldu; tedavi bölümünün başlığı da rehidratasyondur.",
+    "B. cereus emetik tip ve toksin tabloları: 2025-2026 sınavında pirinçli yemek sonrası kısa sürede başlayan kusma tablosunda etken soruldu; başlangıç süreleri klasik ayırt edici bilgidir.",
+    "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri: Shigella ishalinin özellikleri 2020-2021 sınavında sorulmuştur; insandan insana bulaş ve dizanteri bilgisi klasik soru kökenidir.",
+    "Çalışma yolu: Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+   ],
+   "v": "802ad50cf5"
+  }
+ ],
+ "ozet": [
+  {
+   "id": "giris",
+   "baslik": "Dersin özü",
+   "giris": "Akut gastroenterit ve ishalin tanımı, ishal mekanizmaları, viral, bakteriyel ve paraziter etkenler, sulu ve inflamatuvar ishal ayrımı, dehidratasyon değerlendirmesi, rehidratasyon, seçici antibiyotik kullanımı, antimotilite ajanlarının kaçınılacak durumları, C. difficile ve komplikasyonlar ele alınır.",
+   "maddeler": [],
+   "klip": "o-giris",
+   "ses": [
+    "Dersin özü.",
+    "Akut gastroenterit ve ishalin tanımı, ishal mekanizmaları, viral, bakteriyel ve paraziter etkenler, sulu ve inflamatuvar ishal ayrımı, dehidratasyon değerlendirmesi, rehidratasyon, seçici antibiyotik kullanımı, antimotilite ajanlarının kaçınılacak durumları, C. difficile ve komplikasyonlar ele alınır."
+   ],
+   "v": "bb24934136"
+  },
+  {
+   "id": "3i02-07",
+   "baslik": "Akut gastroenterit ve ishalin tanımı",
+   "giris": "Akut gastroenterit genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur; akut ishal 14 günden kısa sürer.",
+   "s": [
+    3
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur."
+    },
+    {
+     "metin": "Günde 3 veya daha fazla sulu ya da gevşek dışkılama, ya da kişinin normalinden belirgin artıştır."
+    },
+    {
+     "metin": "14 günden kısa süren ishaldir; daha uzun süren tablolar yeniden değerlendirilir."
+    },
+    {
+     "metin": "Sıvı ve elektrolit kaybıdır; özellikle yaşlı ve komorbid hastalarda önemlidir."
+    },
+    {
+     "metin": "Parazitler özellikle uzayan ishalde akla gelmelidir."
+    }
+   ],
+   "klip": "o-3i02-07",
+   "ses": [
+    "Akut gastroenterit ve ishalin tanımı.",
+    "Akut gastroenterit genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur; akut ishal 14 günden kısa sürer.",
+    "Genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosudur.",
+    "Günde 3 veya daha fazla sulu ya da gevşek dışkılama, ya da kişinin normalinden belirgin artıştır.",
+    "14 günden kısa süren ishaldir; daha uzun süren tablolar yeniden değerlendirilir.",
+    "Sıvı ve elektrolit kaybıdır; özellikle yaşlı ve komorbid hastalarda önemlidir.",
+    "Parazitler özellikle uzayan ishalde akla gelmelidir."
+   ],
+   "v": "f8b780cc7f"
+  },
+  {
+   "id": "3i02-08",
+   "baslik": "İshal mekanizmaları: sekretuvar, ozmotik, inflamatuvar, emilim bozukluğu",
+   "giris": "İshal sekretuvar, ozmotik, inflamatuvar ve emilim bozukluğu mekanizmalarıyla gelişir; bir enfeksiyonda birden fazlası birlikte bulunabilir.",
+   "s": [
+    4
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Su ve elektrolit sekresyonu artar; klinik örnekleri kolera ve ETEC'tir."
+    },
+    {
+     "metin": "Emilemeyen maddeler lümende su tutar; örneği geçici laktoz intoleransıdır."
+    },
+    {
+     "metin": "Mukozal hasar ve inflamasyon vardır; örnekleri Shigella ve Campylobacter'dir."
+    },
+    {
+     "metin": "Enterosit hasarı emilimi azaltır; örneği viral gastroenterittir."
+    },
+    {
+     "metin": "Bir enfeksiyonda birden fazla mekanizma birlikte bulunabilir."
+    }
+   ],
+   "klip": "o-3i02-08",
+   "ses": [
+    "İshal mekanizmaları: sekretuvar, ozmotik, inflamatuvar, emilim bozukluğu.",
+    "İshal sekretuvar, ozmotik, inflamatuvar ve emilim bozukluğu mekanizmalarıyla gelişir; bir enfeksiyonda birden fazlası birlikte bulunabilir.",
+    "Su ve elektrolit sekresyonu artar; klinik örnekleri kolera ve ETEC'tir.",
+    "Emilemeyen maddeler lümende su tutar; örneği geçici laktoz intoleransıdır.",
+    "Mukozal hasar ve inflamasyon vardır; örnekleri Shigella ve Campylobacter'dir.",
+    "Enterosit hasarı emilimi azaltır; örneği viral gastroenterittir.",
+    "Bir enfeksiyonda birden fazla mekanizma birlikte bulunabilir."
+   ],
+   "v": "a7d12993b5"
+  },
+  {
+   "id": "3i02-10",
+   "baslik": "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri",
+   "giris": "Shigella insandan insana bulaşır; ateş, tenesmus ve dizanteri yapar.",
+   "s": [
+    7,
+    10
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Shigella insandan insana bulaşır."
+    },
+    {
+     "metin": "Ateş, tenesmus ve dizanteri yapar; inflamatuvar ishal grubundadır ve belirgin ağrı eşlik eder."
+    },
+    {
+     "metin": "Campylobacter az pişmiş kümes hayvanıyla bulaşır ve ateş ile kanlı ishal yapar; Entamoeba histolytica kanlı ishal ve karın ağrısı yapan bir parazittir."
+    },
+    {
+     "metin": "Ağır dizanteride örnekler alınır; Shigella'da duyarlılık ve yerel direnç verilerine göre seçici antibiyotik verilir."
+    },
+    {
+     "metin": "Kanlı ishal, ateş ve şiddetli ağrıda dışkı kültürü veya moleküler panel istenir."
+    }
+   ],
+   "klip": "o-3i02-10",
+   "ses": [
+    "Shigella: insandan insana bulaş, ateş, tenesmus, dizanteri.",
+    "Shigella insandan insana bulaşır; ateş, tenesmus ve dizanteri yapar.",
+    "Shigella insandan insana bulaşır.",
+    "Ateş, tenesmus ve dizanteri yapar; inflamatuvar ishal grubundadır ve belirgin ağrı eşlik eder.",
+    "Campylobacter az pişmiş kümes hayvanıyla bulaşır ve ateş ile kanlı ishal yapar; Entamoeba histolytica kanlı ishal ve karın ağrısı yapan bir parazittir.",
+    "Ağır dizanteride örnekler alınır; Shigella'da duyarlılık ve yerel direnç verilerine göre seçici antibiyotik verilir.",
+    "Kanlı ishal, ateş ve şiddetli ağrıda dışkı kültürü veya moleküler panel istenir."
+   ],
+   "v": "a2ad434db9"
+  },
+  {
+   "id": "3i02-02",
+   "baslik": "B. cereus emetik tip ve toksin tabloları",
+   "giris": "Bacillus cereus emetik tipi 0,5–6 saatte başlar; kusma yapar ve pirinçli gıdalarla ilişkilidir.",
+   "s": [
+    8
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "0,5–6 saatte başlar, kusma yapar ve pirinçli gıdalarla ilişkilidir; pirinç yemeğinden sonra ateşsiz, ishalsiz ve kusma baskın tablo bu etkeni düşündürür."
+    },
+    {
+     "metin": "30 dakika–8 saatte başlar ve kusma baskındır."
+    },
+    {
+     "metin": "6–24 saatte başlar; kramp ve sulu ishal yapar."
+    },
+    {
+     "metin": "6–15 saatte başlar; sulu ishal ve kramp yapar."
+    },
+    {
+     "metin": "Kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür; başlangıç süresi ve baskın belirti etkeni ayırır."
+    },
+    {
+     "metin": "Non-tifoidal Salmonella ateş ve ishal yapar ve yumurta ile kümes hayvanına bağlıdır; emetik tablonun kısa süresiyle uyuşmaz."
+    }
+   ],
+   "klip": "o-3i02-02",
+   "ses": [
+    "B. cereus emetik tip ve toksin tabloları.",
+    "Bacillus cereus emetik tipi 0,5–6 saatte başlar; kusma yapar ve pirinçli gıdalarla ilişkilidir.",
+    "0,5–6 saatte başlar, kusma yapar ve pirinçli gıdalarla ilişkilidir; pirinç yemeğinden sonra ateşsiz, ishalsiz ve kusma baskın tablo bu etkeni düşündürür.",
+    "30 dakika–8 saatte başlar ve kusma baskındır.",
+    "6–24 saatte başlar; kramp ve sulu ishal yapar.",
+    "6–15 saatte başlar; sulu ishal ve kramp yapar.",
+    "Kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür; başlangıç süresi ve baskın belirti etkeni ayırır.",
+    "Non-tifoidal Salmonella ateş ve ishal yapar ve yumurta ile kümes hayvanına bağlıdır; emetik tablonun kısa süresiyle uyuşmaz."
+   ],
+   "v": "f7726e23e8"
+  },
+  {
+   "id": "3i02-03",
+   "baslik": "Sulu ishal ile inflamatuvar ishal ayrımı",
+   "giris": "Sulu ishalde dışkı bol, sulu ve genellikle kansızdır, ateş yoktur veya hafiftir; inflamatuvar ishalde kan veya mukus, daha sık ateş ve tenesmus bulunur.",
+   "s": [
+    10
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Dışkı bol ve suludur, genellikle kansızdır; ateş yoktur veya hafiftir; ağrı kramp tarzındadır. Norovirüs, ETEC ve kolera örnektir."
+    },
+    {
+     "metin": "Dışkıda kan ve/veya mukus olabilir; ateş daha sıktır; belirgin ağrı ve tenesmus vardır. Shigella, Campylobacter ve STEC örnektir."
+    },
+    {
+     "metin": "V. cholerae kontamine suyla bulaşır ve bol sulu ishal ile ağır dehidratasyon yapar; yani sulu ishal grubundadır."
+    },
+    {
+     "metin": "Shigella ateş, tenesmus ve dizanteri yapar; Entamoeba histolytica kanlı ishal ve karın ağrısı yapar."
+    },
+    {
+     "metin": "Bu ayrım olasılıkları yönlendirir; tek başına etkeni kesinleştirmez."
+    }
+   ],
+   "klip": "o-3i02-03",
+   "ses": [
+    "Sulu ishal ile inflamatuvar ishal ayrımı.",
+    "Sulu ishalde dışkı bol, sulu ve genellikle kansızdır, ateş yoktur veya hafiftir; inflamatuvar ishalde kan veya mukus, daha sık ateş ve tenesmus bulunur.",
+    "Dışkı bol ve suludur, genellikle kansızdır; ateş yoktur veya hafiftir; ağrı kramp tarzındadır. Norovirüs, ETEC ve kolera örnektir.",
+    "Dışkıda kan ve/veya mukus olabilir; ateş daha sıktır; belirgin ağrı ve tenesmus vardır. Shigella, Campylobacter ve STEC örnektir.",
+    "V. cholerae kontamine suyla bulaşır ve bol sulu ishal ile ağır dehidratasyon yapar; yani sulu ishal grubundadır.",
+    "Shigella ateş, tenesmus ve dizanteri yapar; Entamoeba histolytica kanlı ishal ve karın ağrısı yapar.",
+    "Bu ayrım olasılıkları yönlendirir; tek başına etkeni kesinleştirmez."
+   ],
+   "v": "8a109390fd"
+  },
+  {
+   "id": "3i02-05",
+   "baslik": "Önce dehidratasyon ve hemodinami değerlendirilir",
+   "giris": "Önce dehidratasyon ve hemodinami değerlendirilir; tek bir bulgu yerine klinik bütünlüğe bakılır.",
+   "s": [
+    12,
+    24
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Susama, halsizlik, taşikardi, ortostaz, kuru mukoza ve azalmış idrar görülür; perfüzyon genellikle korunur."
+    },
+    {
+     "metin": "Letarji, konfüzyon, belirgin taşikardi, hipotansiyon, çok kuru mukoza ve oligüri/anüri görülür; ekstremiteler soğuktur ve kapiller dolum uzamıştır."
+    },
+    {
+     "metin": "Tek bir bulgu yerine hemodinami ve klinik bütünlük birlikte değerlendirilir."
+    },
+    {
+     "metin": "Hafif–orta dehidratasyonda ORS, şok veya ağır dehidratasyonda intravenöz izotonik kristalloid verilir."
+    },
+    {
+     "metin": "Akut gastroenteritte asıl tehlike sıvı ve elektrolit kaybıdır; özellikle yaşlı ve komorbid hastalarda önemlidir."
+    }
+   ],
+   "klip": "o-3i02-05",
+   "ses": [
+    "Önce dehidratasyon ve hemodinami değerlendirilir.",
+    "Önce dehidratasyon ve hemodinami değerlendirilir; tek bir bulgu yerine klinik bütünlüğe bakılır.",
+    "Susama, halsizlik, taşikardi, ortostaz, kuru mukoza ve azalmış idrar görülür; perfüzyon genellikle korunur.",
+    "Letarji, konfüzyon, belirgin taşikardi, hipotansiyon, çok kuru mukoza ve oligüri/anüri görülür; ekstremiteler soğuktur ve kapiller dolum uzamıştır.",
+    "Tek bir bulgu yerine hemodinami ve klinik bütünlük birlikte değerlendirilir.",
+    "Hafif–orta dehidratasyonda ORS, şok veya ağır dehidratasyonda intravenöz izotonik kristalloid verilir.",
+    "Akut gastroenteritte asıl tehlike sıvı ve elektrolit kaybıdır; özellikle yaşlı ve komorbid hastalarda önemlidir."
+   ],
+   "v": "66fbd27f34"
+  },
+  {
+   "id": "3i02-01",
+   "baslik": "Hafif–orta dehidratasyonda ilk tercih ORS",
+   "giris": "Hafif–orta dehidratasyonda ilk tercih oral rehidratasyon solüsyonu (ORS)dur; küçük ve sık yudumlarla verilir.",
+   "s": [
+    15
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Hafif–orta dehidratasyonda ORS ilk tercihtir ve küçük, sık yudumlarla verilir."
+    },
+    {
+     "metin": "Şok, ağır dehidratasyon ya da oral alımın yetersiz kaldığı durumda izotonik kristalloid kullanılır."
+    },
+    {
+     "metin": "Nabız, tansiyon, idrar çıkışı, elektrolitler ve böbrek fonksiyonları izlenir."
+    },
+    {
+     "metin": "Tolere edilen normal beslenmeye erken dönülür; aşırı şekerli içeceklerden kaçınılır."
+    },
+    {
+     "metin": "Kalp veya böbrek yetmezliğinde sıvı tedavisi bireyselleştirilir."
+    },
+    {
+     "metin": "Tedavinin dayanağı ORS ile sıvı ve elektrolit replasmanıdır; rutin antibiyotik, loperamid ve probiyotik temel tedavi yerine geçmez."
+    }
+   ],
+   "klip": "o-3i02-01",
+   "ses": [
+    "Hafif–orta dehidratasyonda ilk tercih ORS.",
+    "Hafif–orta dehidratasyonda ilk tercih oral rehidratasyon solüsyonu (ORS)dur; küçük ve sık yudumlarla verilir.",
+    "Hafif–orta dehidratasyonda ORS ilk tercihtir ve küçük, sık yudumlarla verilir.",
+    "Şok, ağır dehidratasyon ya da oral alımın yetersiz kaldığı durumda izotonik kristalloid kullanılır.",
+    "Nabız, tansiyon, idrar çıkışı, elektrolitler ve böbrek fonksiyonları izlenir.",
+    "Tolere edilen normal beslenmeye erken dönülür; aşırı şekerli içeceklerden kaçınılır.",
+    "Kalp veya böbrek yetmezliğinde sıvı tedavisi bireyselleştirilir.",
+    "Tedavinin dayanağı ORS ile sıvı ve elektrolit replasmanıdır; rutin antibiyotik, loperamid ve probiyotik temel tedavi yerine geçmez."
+   ],
+   "v": "3c8f872e74"
+  },
+  {
+   "id": "3i02-04",
+   "baslik": "STEC şüphesinde antibiyotikten kaçınma ve HÜS",
+   "giris": "STEC şüphesinde veya doğrulanmış STEC'te antibiyotikten kaçınılır; çünkü hemolitik üremik sendrom (HÜS) riski vardır.",
+   "s": [
+    17,
+    24
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "STEC az pişmiş etle bulaşır, kanlı ishal yapar ve HÜS riski taşır."
+    },
+    {
+     "metin": "STEC şüphesinde veya doğrulanmış STEC'te HÜS riski nedeniyle antibiyotikten kaçınılır."
+    },
+    {
+     "metin": "Loperamid gibi antimotilite ajanları da verilmez."
+    },
+    {
+     "metin": "Kanlı ishalde dışkı kültürü veya moleküler panel ile birlikte Shiga toksini istenir."
+    },
+    {
+     "metin": "Hemogram, trombosit ve kreatinin ile klinik izlem yapılır."
+    },
+    {
+     "metin": "STEC sonrası mikroanjiyopatik hemoliz, trombositopeni ve akut böbrek hasarı gelişir."
+    }
+   ],
+   "klip": "o-3i02-04",
+   "ses": [
+    "STEC şüphesinde antibiyotikten kaçınma ve HÜS.",
+    "STEC şüphesinde veya doğrulanmış STEC'te antibiyotikten kaçınılır; çünkü hemolitik üremik sendrom (HÜS) riski vardır.",
+    "STEC az pişmiş etle bulaşır, kanlı ishal yapar ve HÜS riski taşır.",
+    "STEC şüphesinde veya doğrulanmış STEC'te HÜS riski nedeniyle antibiyotikten kaçınılır.",
+    "Loperamid gibi antimotilite ajanları da verilmez.",
+    "Kanlı ishalde dışkı kültürü veya moleküler panel ile birlikte Shiga toksini istenir.",
+    "Hemogram, trombosit ve kreatinin ile klinik izlem yapılır.",
+    "STEC sonrası mikroanjiyopatik hemoliz, trombositopeni ve akut böbrek hasarı gelişir."
+   ],
+   "v": "a5915cbcab"
+  },
+  {
+   "id": "3i02-09",
+   "baslik": "Antibiyotik endikasyonları",
+   "giris": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez; ağır dizanteri veya sepsiste örnekler alınır ve ampirik tedavi değerlendirilir.",
+   "s": [
+    17
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Komplike olmayan sulu ishalde rutin antibiyotik yoktur; viral gastroenteritte de kullanılmaz."
+    },
+    {
+     "metin": "Ağır dizanteri veya sepsiste örnekler alınır; klinik ve risklere göre ampirik tedavi değerlendirilir."
+    },
+    {
+     "metin": "Shigella ve ağır Campylobacter'de duyarlılık ve yerel direnç verilerine göre tedavi verilir."
+    },
+    {
+     "metin": "Ağır hastalık veya invazyon riski varsa tedavi edilir."
+    },
+    {
+     "metin": "Ağır kolerada rehidratasyona ek uygun antibiyotik verilir."
+    },
+    {
+     "metin": "Şüphe veya doğrulama durumunda HÜS riski nedeniyle antibiyotikten kaçınılır."
+    }
+   ],
+   "klip": "o-3i02-09",
+   "ses": [
+    "Antibiyotik endikasyonları.",
+    "Komplike olmayan sulu ishalde rutin antibiyotik verilmez; ağır dizanteri veya sepsiste örnekler alınır ve ampirik tedavi değerlendirilir.",
+    "Komplike olmayan sulu ishalde rutin antibiyotik yoktur; viral gastroenteritte de kullanılmaz.",
+    "Ağır dizanteri veya sepsiste örnekler alınır; klinik ve risklere göre ampirik tedavi değerlendirilir.",
+    "Shigella ve ağır Campylobacter'de duyarlılık ve yerel direnç verilerine göre tedavi verilir.",
+    "Ağır hastalık veya invazyon riski varsa tedavi edilir.",
+    "Ağır kolerada rehidratasyona ek uygun antibiyotik verilir.",
+    "Şüphe veya doğrulama durumunda HÜS riski nedeniyle antibiyotikten kaçınılır."
+   ],
+   "v": "a42651d858"
+  },
+  {
+   "id": "3i02-06",
+   "baslik": "Loperamid ve antimotilite ajanlarının kaçınılacak durumları",
+   "giris": "Loperamid immünkompetan erişkinde ateşsiz, kansız sulu ishalde kısa süre düşünülebilir; kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez.",
+   "s": [
+    18
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Loperamid yalnızca immünkompetan erişkinde, ateşsiz ve kansız sulu ishalde kısa süre düşünülebilir."
+    },
+    {
+     "metin": "Kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez."
+    },
+    {
+     "metin": "Seçilmiş hastada oral rehidratasyonu kolaylaştırabilir."
+    },
+    {
+     "metin": "Rutin kullanımı zorunlu değildir; kanıt ürüne ve hasta grubuna göre değişir."
+    },
+    {
+     "metin": "Kanlı veya ateşli ishalde hareketi baskılamak, invaziv enfeksiyon ve STEC gibi tablolarda tehlikeli olabilir; bu yüzden önce ishalin tipi belirlenir."
+    }
+   ],
+   "klip": "o-3i02-06",
+   "ses": [
+    "Loperamid ve antimotilite ajanlarının kaçınılacak durumları.",
+    "Loperamid immünkompetan erişkinde ateşsiz, kansız sulu ishalde kısa süre düşünülebilir; kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez.",
+    "Loperamid yalnızca immünkompetan erişkinde, ateşsiz ve kansız sulu ishalde kısa süre düşünülebilir.",
+    "Kanlı ishal, ateşli inflamatuvar ishal, STEC veya C. difficile şüphesinde antimotilite ajanı verilmez.",
+    "Seçilmiş hastada oral rehidratasyonu kolaylaştırabilir.",
+    "Rutin kullanımı zorunlu değildir; kanıt ürüne ve hasta grubuna göre değişir.",
+    "Kanlı veya ateşli ishalde hareketi baskılamak, invaziv enfeksiyon ve STEC gibi tablolarda tehlikeli olabilir; bu yüzden önce ishalin tipi belirlenir."
+   ],
+   "v": "a6485ff976"
+  }
+ ]
+}

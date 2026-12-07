@@ -1,0 +1,2304 @@
+{
+ "id": "k3-01-bakteriyel-ishaller",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Bakteriyel İshaller",
+ "ogretim_uyesi": "Uzm. Dr. Ceren Çevik",
+ "kazanimlar": [
+  {
+   "no": 3,
+   "metin": "Bakteriyel ishalin önceden oluşmuş toksin, enterotoksin, sitotoksin ve invazyon mekanizmalarını klinik özellikleriyle ayırt eder (s. 4).",
+   "_s": [
+    4
+   ],
+   "_bp": "bp3",
+   "_baslik": "Bakteriyel ishal üç mekanizmayla oluşur: önceden oluşmuş toksin, enterotoksin, sitotoksin, invazyon",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Gıdada önceden oluşmuş toksin nedeniyle saatler içinde kusmanın baskın olduğu, ateşin görülmediği gıda zehirlenmesinin etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella sonnei",
+      "B": "Campylobacter jejuni",
+      "C": "Yersinia enterocolitica",
+      "D": "Staphylococcus aureus",
+      "E": "Salmonella Enteritidis"
+     },
+     "dogru": "D",
+     "aciklama": "Önceden oluşmuş toksinde toksin gıdada hazır olduğundan belirtiler saatler içinde, kusma baskın olarak başlar. Staphylococcus aureus bu grubun tipik etkenidir.",
+     "sik_aciklamalari": {
+      "A": "Shigella sonnei kolon mukozasını invaze eden Gram negatif bir basildir. Kuluçkası günler sürer ve ateş, kramp, kanlı mukuslu ishal yapar; bu yüzden saatler içinde başlayan kusma baskın tabloyla uyuşmaz.",
+      "B": "Campylobacter jejuni az pişmiş kümes hayvanı etiyle bulaşan invaziv bir etkendir. Kuluçka 2–5 gündür ve tablo ateş, şiddetli karın ağrısı ve sıklıkla kanlı ishalle seyreder; önceden oluşmuş toksin söz konusu değildir.",
+      "C": "Yersinia enterocolitica az pişmiş domuz eti ve pastörize edilmemiş sütle bulaşır, soğukta bile üreyebilir. Kuluçkası günler sürer ve ateş, ishal, karın ağrısı yapar; saatlik kusma baskın tablo bu etkene uymaz.",
+      "D": "Staphylococcus aureus gıdada ısıya dayanıklı enterotoksin üretir; toksin hazır alındığı için kuluçka 30 dakika ile 8 saat arasında kalır. Kusma baskındır, ateş yoktur ve elle hazırlanan krema, salata ve et ürünleri tipik kaynaktır.",
+      "E": "Salmonella Enteritidis yumurta ve kümes hayvanıyla bulaşan non-tifoidal bir serotiptir. Kuluçkası 6–72 saattir ve ateş, kramp, sulu ishal yapar; toksin gıdada hazır olmadığından kusma baskın bir tablo oluşturmaz."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "id": "k3-01-bakteriyel-ishaller-q01"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi invaziv ishal etkenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Shigella flexneri",
+      "B": "Campylobacter jejuni",
+      "C": "Vibrio cholerae",
+      "D": "Salmonella Enteritidis",
+      "E": "Yersinia enterocolitica"
+     },
+     "dogru": "C",
+     "aciklama": "İnvaziv ishalde bakteri mukozaya girer; ateş, dizanteri ve lökositli dışkı görülür. Vibrio cholerae mukozayı invaze etmeyip enterotoksinle çalıştığı için bu gruba girmez.",
+     "sik_aciklamalari": {
+      "A": "Shigella flexneri kolon mukozasını invaze ederek ödem, ülser ve abse oluşturur. Ateş, dizanteri ve lökositli dışkıyla seyreder; invaziv ishal etkenleri arasında en tipik örneklerden biridir.",
+      "B": "Campylobacter jejuni mukozayı invaze eder; ateş ve kırgınlıkla başlayan tabloda şiddetli karın ağrısı ve sıklıkla kanlı ishal görülür. İnvaziv gruptadır ve sağ alt kadran ağrısıyla apandisiti taklit edebilir.",
+      "C": "Vibrio cholerae mukozaya girmez; kolera toksiniyle enterositte cAMP'yi artırarak bol sulu ishal yapar. Mukoza sağlam kaldığı için ateş, kan ve dışkıda lökosit beklenmez; bu nedenle enterotoksin grubundadır.",
+      "D": "Salmonella Enteritidis bağırsak mukozasını invaze eden non-tifoidal bir serotiptir. Ateş, kramp ve sulu, bazen kanlı ishal yapar; invaziv ishal etkenleri arasındadır ve çoğu olguda 3–7 günde kendini sınırlar.",
+      "E": "Yersinia enterocolitica ince bağırsak ve mezenterik lenf düğümlerinde iltihap yapan invaziv bir etkendir. Ateş, ishal ve karın ağrısına yol açar; terminal ileit ile mezenterik lenfadenit psödoapandisit tablosu oluşturur."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q02"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Nörotoksin/emetik, enterotoksin ve sitotoksin gruplarını ve toksinlerin hücre içi etkilerini ayırt eder (s. 5).",
+   "_s": [
+    5
+   ],
+   "_bp": "bp5",
+   "_baslik": "Enterik bakteriyel toksinler: nörotoksin/emetik, enterotoksin ve sitotoksin",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kolera toksini gibi enterositte cAMP düzeyini artırarak sekresyona yol açan toksin aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "ETEC-LT",
+      "B": "ETEC-ST",
+      "C": "Shiga toksini",
+      "D": "Clostridioides difficile toksin B",
+      "E": "Bacillus cereus emetik toksini (sereülid)"
+     },
+     "dogru": "A",
+     "aciklama": "ETEC-LT, kolera toksini benzeri etkiyle hücre içi cAMP'yi artırır. ETEC-ST ise cGMP'yi artırarak aynı sonuca, yani klor sekresyonuna ulaşır.",
+     "sik_aciklamalari": {
+      "A": "ETEC-LT, kolera toksinine benzer biçimde enterosit içinde cAMP düzeyini yükseltir. Sonuç klor sekresyonunun artması ve NaCl emiliminin azalmasıdır; mukoza sağlam kalır ve tablo ateşsiz sulu ishaldir.",
+      "B": "ETEC-ST, hücre içinde cGMP düzeyini artıran ikinci enterotoksindir. Sonuçta yine klor sekresyonu artar ve sulu ishal gelişir; ancak habercisi cAMP değil cGMP olduğundan kolera toksiniyle aynı yolu kullanmaz.",
+      "C": "Shiga toksini ribozomu durdurarak epitel hücresini öldüren bir sitotoksindir ve Shigella dysenteriae tip 1 ile STEC tarafından üretilir. Sekresyonu artıran bir enterotoksin değildir; kanlı ishal ve hemolitik üremik sendrom riskiyle ilişkilidir.",
+      "D": "Clostridioides difficile toksin A ve B üretir; bunlar kolon epitelini yıkıp iltihaba yol açan sitotoksinlerdir. cAMP artışıyla sulu ishal yapan enterotoksin gibi çalışmazlar; antibiyotik ve hastane öyküsü olan hastada psödomembranöz kolit yaparlar.",
+      "E": "Sereülid, Bacillus cereus emetik toksinidir ve ısıya dayanıklı olduğu için ısıtma onu zararsız hale getirmez. Kusmayı başlatır, kuluçka 0,5–6 saattir; cAMP artışına dayalı sekretuvar bir mekanizma kullanmaz."
+     },
+     "s": 5,
+     "kazanim": 5,
+     "id": "k3-01-bakteriyel-ishaller-q03"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Enterik bakteriyel toksinlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Clostridium botulinum toksini asetilkolin salınımını engeller",
+      "B": "C. perfringens enterotoksini hücreyi öldürmeden cAMP'yi artırır",
+      "C": "ETEC-ST hücre içi cGMP düzeyini artırır",
+      "D": "Enterotoksinler klor sekresyonunu artırır ve NaCl emilimini azaltır",
+      "E": "Isıya dayanıklı emetik toksinler ısıtmayla zararsız hale gelmez"
+     },
+     "dogru": "B",
+     "aciklama": "C. perfringens enterotoksini slayttaki sınıflamada hücreyi öldüren sitotoksin sütunundadır; hücre ölmeden cAMP'yi artıran toksinler kolera toksini ve ETEC-LT'dir.",
+     "sik_aciklamalari": {
+      "A": "Clostridium botulinum nörotoksini sinir ucunda asetilkolin salınımını engeller ve simetrik inen kas güçsüzlüğü yapar. Toksinin işlevi bu biçimde tanımlanır, ifade doğrudur.",
+      "B": "Clostridium perfringens enterotoksini slayttaki sınıflamada Shiga toksini ve Clostridioides difficile toksinleriyle birlikte hücreyi öldüren sitotoksinler arasındadır. Kolera toksini ve ETEC-LT hücreyi öldürmeden cAMP'yi artırır; ifade bu iki grubu karıştırdığı için yanlıştır.",
+      "C": "ETEC-ST bağırsak epitelinde cGMP'yi yükselten ısıya dayanıklı enterotoksindir. Artan cGMP klor sekresyonunu çoğaltır ve ateşsiz sulu ishal yapar; ifade doğrudur.",
+      "D": "Enterotoksinlerin ortak sonucu hücre içi habercilerin artışıyla klor sekresyonunun çoğalması ve NaCl emiliminin azalmasıdır. Su lümene çekilir, hücre ölmez ve bol sulu ishal gelişir; ifade doğrudur.",
+      "E": "Staphylococcus aureus enterotoksini ve Bacillus cereus emetik toksini ısıya dayanıklıdır. Yemek ısıtılsa bile toksin etkisini korur, bu yüzden ısıtma koruma sağlamaz; ifade doğrudur."
+     },
+     "s": 5,
+     "kazanim": 5,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q04"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "İnkübasyon süresine göre (≤6–8 saat, 6–24 saat, 1–5 gün, 1–4 hafta) olası etkeni düşünür (s. 6).",
+   "_s": [
+    6
+   ],
+   "_bp": "bp7",
+   "_baslik": "İnkübasyon süresi etkeni düşündürür: ≤6–8 saat, 6–24 saat, 1–5 gün, 1–4 hafta",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Kuluçka süresi 6–30 gün olan, ateşin ön planda olduğu ve ishalin olmayabildiği sistemik enfeksiyon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Bacillus cereus emetik gastroenteriti",
+      "B": "Tifo (enterik ateş)",
+      "C": "Clostridium perfringens gastroenteriti",
+      "D": "Shigelloz",
+      "E": "Kolera"
+     },
+     "dogru": "B",
+     "aciklama": "İnkübasyonu 1–4 hafta olan tablo sistemik enfeksiyondur; Salmonella Typhi ve Paratyphi ile gelişen tifoda kuluçka 6–30 gündür ve ateş ön plandadır.",
+     "sik_aciklamalari": {
+      "A": "Bacillus cereus emetik gastroenteriti önceden oluşmuş toksinle gelişir ve belirtiler 0,5–6 saatte başlar. Kusma baskındır; haftalarca süren bir kuluçka ve sistemik ateşli tablo bu enfeksiyona özgü değildir.",
+      "B": "Tifoda Salmonella Typhi ince bağırsaktan geçip kana yayılır ve sistemik hastalık yapar. Kuluçka 6–30 gündür, ateş ön plandadır, ishal olmayabilir ve kabızlık sıktır.",
+      "C": "Clostridium perfringens bağırsakta toksin üretir ve 6–24 saatte kramp ile sulu ishal yapar. Kusma ve ateş nadirdir, tablo 24 saatte düzelir; haftalara varan kuluçka ve uzamış ateş görülmez.",
+      "D": "Shigellozda kuluçka günlerle sınırlıdır; ateş, kramp ve kanlı mukuslu ishal birlikte görülür. Kolon mukozasını invaze eden bu enfeksiyon sistemik ve ishalsiz seyreden uzun kuluçkalı bir tablo oluşturmaz.",
+      "E": "Kolerada kuluçka birkaç saat ile 5 gün arasındadır ve ağrısız, pirinç suyu görünümünde bol sulu ishal ön plandadır. Ateş yoktur ya da hafiftir; sistemik, ishalsiz ve haftalar süren kuluçkalı tablo değildir."
+     },
+     "s": 6,
+     "kazanim": 7,
+     "id": "k3-01-bakteriyel-ishaller-q05"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Bakteriyel ishallerde kuluçka süreleri ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Önceden oluşmuş toksin tablolarında belirtiler birkaç saat içinde başlar\nII. Clostridium perfringens ishali 6–24 saatte kramp ve sulu ishal yapar\nIII. Salmonella, Shigella ve Campylobacter ishalleri çoğunlukla 1–5 gün içinde ortaya çıkar\nIV. Salmonella Typhi enfeksiyonunda kuluçka 6 saatten kısadır",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "C",
+     "aciklama": "Toksin tabloları saatler, bağırsakta toksin üretimi 6–24 saat, bağırsakta çoğalma 1–5 gün, sistemik enfeksiyon (tifo) ise 1–4 hafta içinde başlar.",
+     "sik_aciklamalari": {
+      "A": "Yalnız birinci ifade seçilirse önceden oluşmuş toksin tablosu doğru değerlendirilmiş olur. Ancak Clostridium perfringens ishalinin 6–24 saatlik kuluçkası ile invaziv etkenlerin 1–5 günlük kuluçkası da doğru olduğundan seçenek eksik kalır.",
+      "B": "Birinci ve ikinci ifade doğrudur: toksin tabloları saatler içinde, perfringens ishali ise 6–24 saatte kramp ve sulu ishal yapar. Salmonella, Shigella ve Campylobacter'in 1–5 günlük kuluçkası da doğru olduğundan bu kombinasyon eksiktir.",
+      "C": "Birinci, ikinci ve üçüncü ifadeler kuluçka basamaklarını doğru sıralar: saatler, 6–24 saat ve 1–5 gün. Dördüncü ifade ise tifo kuluçkasını yanlış verir; gerçek süre 6–30 gündür ve sistemik tablo geç ortaya çıkar.",
+      "D": "İkinci ve üçüncü ifade doğrudur ancak dördüncü ifade hatalıdır; Salmonella Typhi kuluçkası 6–30 gündür, 6 saatten kısa değildir. Birinci ifade de doğru olduğundan bu kombinasyon hem eksik hem yanlış öğe içerir.",
+      "E": "Dört ifadenin tamamı doğru kabul edilirse tifo kuluçkasının 6 saatten kısa olduğu sonucuna varılır. Oysa tifo, kuluçkası 1–4 hafta olan sistemik enfeksiyondur ve 6–30 günde belirti verir."
+     },
+     "s": 6,
+     "kazanim": 7,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q06"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Etkenlerin hastalık için gereken inokulum dozlarını bulaş yolu ve kaynağıyla ilişkilendirir (s. 7).",
+   "_s": [
+    7
+   ],
+   "_bp": "bp8",
+   "_baslik": "İnokulum dozu bulaş yolunu belirler: Shigella 10–100, STEC <100, NTS ~10⁵, V. cholerae ~10⁸",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tek doğal kaynağı insan olan ve yalnızca 10–100 bakteriyle hastalık yapabilen etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "STEC",
+      "B": "Non-tifoidal Salmonella",
+      "C": "Shigella",
+      "D": "Vibrio cholerae",
+      "E": "Campylobacter jejuni"
+     },
+     "dogru": "C",
+     "aciklama": "Shigella 10–100 bakteriyle hastalık yapar, tek kaynağı insandır ve fekal–oral yolla kolayca bulaşır; kapalı toplulukta hızlı salgın bunun sonucudur.",
+     "sik_aciklamalari": {
+      "A": "STEC kanlı ishal yapan bir patotiptir ve gereken inokulum 100'ün altındadır. Kaynağı az pişmiş et ve çiğ süttür, ateş çoğu kez görülmez; sorudaki iki özelliği birlikte taşımadığından seçenek yanlıştır.",
+      "B": "Non-tifoidal Salmonella'nın hastalık yapması için yaklaşık 10⁵ bakteri gerekir ve kaynağı hayvanlardır. Yumurta, kümes hayvanı ve et ürünleriyle gıda yoluyla bulaşır; düşük doz ve insana özgü kaynak özelliği yoktur.",
+      "C": "Shigella'nın tek kaynağı insandır ve 10–100 bakteri hastalık için yeter. Bu düşük inokulum insandan insana kolay bulaşı ve kapalı toplulukta hızlı salgını açıklar; en etkili önlem el hijyenidir.",
+      "D": "Vibrio cholerae için gereken inokulum yaklaşık 10⁸'dir ve kaynak kontamine sudur. Yüksek doz gerektirdiğinden insandan insana doğrudan bulaş nadirdir; düşük doz ve insan kaynağı özellikleri bu etkene uymaz.",
+      "E": "Campylobacter jejuni'nin başlıca kaynağı az pişmiş kümes hayvanı eti, pastörize edilmemiş süt ve kontamine sudur. Kaynağı insan değil hayvandır; sorudaki tek kaynağın insan olması ölçütüyle uyuşmaz."
+     },
+     "s": 7,
+     "kazanim": 8,
+     "id": "k3-01-bakteriyel-ishaller-q07"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Hastalık oluşturması için gereken inokulum dozu yaklaşık 10⁸ olan etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella",
+      "B": "STEC",
+      "C": "Campylobacter jejuni",
+      "D": "Non-tifoidal Salmonella",
+      "E": "Vibrio cholerae"
+     },
+     "dogru": "E",
+     "aciklama": "Vibrio cholerae için gereken inokulum yaklaşık 10⁸, non-tifoidal Salmonella için yaklaşık 10⁵'tir; Shigella ve STEC ise 100'ün altındaki bakteriyle hastalık yapar.",
+     "sik_aciklamalari": {
+      "A": "Shigella 10–100 bakteriyle hastalık yapar; yani gereken doz kolerayla kıyaslanamayacak kadar düşüktür. Bu özellik insandan insana kolay bulaşın nedenidir ve aranan 10⁸ düzeyine uymaz.",
+      "B": "STEC (O157:H7) için gereken inokulum 100'ün altındadır; az pişmiş et ve çiğ süt yoluyla çok az bakteriyle hastalık yapar. Bu nedenle 10⁸ gibi yüksek bir dozla ilişkilendirilemez.",
+      "C": "Campylobacter jejuni de az sayıda bakteriyle hastalık yapabilen bir invaziv etkendir ve az pişmiş kümes hayvanıyla bulaşır. Gereken doz kolera için gereken dozdan çok daha düşüktür.",
+      "D": "Non-tifoidal Salmonella için gereken inokulum yaklaşık 10⁵'tir ve gıdayla bulaşır. Kolerayla karıştırılabilir, ancak ikisi arasında bin kat fark vardır; 10⁸ düzeyi kolera için geçerlidir.",
+      "E": "Vibrio cholerae için gereken inokulum yaklaşık 10⁸'dir ve kaynak kontamine sudur. Yüksek doz gerektirmesi ve mide asidinin azaldığı durumlarda risk artması bu etkenin belirgin özelliğidir."
+     },
+     "s": 7,
+     "kazanim": 8,
+     "id": "k3-01-bakteriyel-ishaller-q08"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Mide asidinin azalmasının (PPI, aklorhidri) gereken inokulumu düşürdüğünü ve loperamidin invaziv ishalde zararlı olduğunu açıklar (s. 8).",
+   "_s": [
+    8
+   ],
+   "_bp": "bp10",
+   "_baslik": "PPI kullanan hastada daha düşük inokulumla enfeksiyon olur",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Proton pompa inhibitörü kullanan hastada bakteriyel ishal riskinin artmasının temel nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Peristaltizmin hızlanarak mikroorganizmaları sürüklemesi",
+      "B": "Kolon mikrobiyotasının kolonizasyon direncinin artması",
+      "C": "Mide asidinin azalması ve hastalık için gereken inokulumun düşmesi",
+      "D": "Sekretuvar IgA düzeyinin yükselmesi",
+      "E": "Sıkı bağlantıların güçlenmesi"
+     },
+     "dogru": "C",
+     "aciklama": "Mide asidi pH 4'ün altında patojenlerin çoğunu öldürür; PPI ve aklorhidri bu bariyeri zayıflatır ve daha düşük inokulumla enfeksiyon oluşur.",
+     "sik_aciklamalari": {
+      "A": "Peristaltizm mikroorganizmaların mukozaya tutunmasını engelleyen bir savunma mekanizmasıdır. Hızlanması riski azaltır; PPI'nın bu mekanizmayla ilgisi yoktur, risk artışı asit bariyerindeki kayıptan kaynaklanır.",
+      "B": "Mikrobiyota kolonizasyon direnci sağlayarak patojenleri baskılar; bu direncin artması koruyucudur. Risk artışı mikrobiyotanın güçlenmesinden değil, mide asidinin düşmesinden gelir. Bu nedenle mikrobiyotası sağlam kişide enfeksiyon eşiği yükselir.",
+      "C": "Mide asidi pH 4'ün altında patojenlerin çoğunu öldüren ilk bariyerdir. PPI bunu zayıflattığı için bakteri yüksek sayıda öldürülmeden bağırsağa ulaşır ve daha düşük inokulumla enfeksiyon gelişir.",
+      "D": "Sekretuvar IgA mukozal bariyerin bir parçasıdır ve patojenlerin tutunmasını engeller. Düzeyinin yükselmesi riski azaltır; PPI kullanan hastadaki artışı açıklamaz. Bu yüzden seçenek PPI kullanımındaki artmış riskin nedeni olamaz.",
+      "E": "Sıkı bağlantılar mukozal bariyerin yapısal öğesidir ve güçlenmeleri geçirgenliği azaltır. Bu da koruyucu bir etkidir; PPI kullanımında riski artıran mekanizma mide asidinin azalmasıdır."
+     },
+     "s": 8,
+     "kazanim": 9,
+     "id": "k3-01-bakteriyel-ishaller-q09"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Konağın savunma mekanizmalarını (mide asidi, peristaltizm, mikrobiyota, mukozal bariyer) ve riski artıran konak faktörlerini açıklar (s. 8).",
+   "_s": [
+    8
+   ],
+   "_bp": "bp9",
+   "_baslik": "Konağın savunma mekanizmaları: mide asidi, motilite, mikrobiyota, mukozal bariyer",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Konağın savunma mekanizmalarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Mide asidi pH 4'ün altında patojenlerin çoğunu öldürür",
+      "B": "Peristaltizm mikroorganizmaların mukozaya tutunmasını engeller",
+      "C": "Mikrobiyota kolonizasyon direnci sağlar",
+      "D": "Antimotilite ilaçlar peristaltizmi hızlandırarak savunmayı güçlendirir",
+      "E": "Mukozal bariyer musin, sıkı bağlantılar, sekretuvar IgA ve defensinlerden oluşur"
+     },
+     "dogru": "D",
+     "aciklama": "Antimotilite ilaçlar peristaltizmi azaltır ve tutunmayı engelleyen savunmayı bozar; bu yüzden invaziv ishalde loperamid zararlıdır.",
+     "sik_aciklamalari": {
+      "A": "Mide asidi pH 4'ün altında patojenlerin çoğunu öldürür. PPI ve aklorhidri bu bariyeri azaltır; ifade doğrudur. Asidin azalması düşük inokulumla bile enfeksiyon gelişmesine zemin hazırlar.",
+      "B": "Peristaltizm, bağırsak içeriğini ilerleterek mikroorganizmaların mukozaya tutunmasını önler. İşlevi doğru verilmiştir; antimotilite ilaçlar bu savunmayı bozar. Hareketin yavaşlaması etkenin epitelde kalma süresini uzatır.",
+      "C": "Normal mikrobiyota kolonizasyon direnci sağlayarak patojenlerin yerleşmesini baskılar. Antibiyotik bu dengeyi bozarak Clostridioides difficile'ye zemin hazırlar; ifade doğrudur. Bu savunma kaybolunca düşük sayıda mikroorganizma bile yerleşebilir.",
+      "D": "Antimotilite ilaçlar bağırsak hareketini yavaşlatır, hızlandırmaz. Peristaltizm azalınca mikroorganizma mukozaya daha kolay tutunur ve savunma zayıflar; bu nedenle ifade yanlıştır, loperamid invaziv ishalde zararlıdır.",
+      "E": "Mukozal bariyer musin tabakası, sıkı bağlantılar, sekretuvar IgA ve defensinlerden oluşur. Bu öğeler patojenin epitele ulaşmasını zorlaştırır; ifade doğrudur. Bariyerin bozulması enfeksiyon için gereken inokulumu düşürür."
+     },
+     "s": 8,
+     "kazanim": 10,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q10"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Konağın savunma mekanizmaları ve ishal riski ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Antibiyotikler kolon mikrobiyotasını bozarak Clostridioides difficile enfeksiyonuna zemin hazırlar\nII. Antimotilite ilaçlar mikroorganizmaların tutunmasını engelleyen peristaltizmi azaltır\nIII. Mide asidinin azalması hastalık için gereken inokulumu düşürür\nIV. Çinko ve A vitamini eksikliği ishal riskini azaltır",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I, II ve III",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "Antibiyotik mikrobiyotayı, antimotilite ilaç peristaltizmi, PPI ve aklorhidri mide asidini baskılayarak savunmayı bozar; çinko ve A vitamini eksikliği ise riski artırır.",
+     "sik_aciklamalari": {
+      "A": "Yalnız birinci ifade seçilirse mikrobiyotanın bozulması doğru değerlendirilir. Fakat antimotilite ilaçların peristaltizmi azaltması ve mide asidinin azalmasının inokulumu düşürmesi de doğrudur; seçenek eksik kalır.",
+      "B": "Birinci ve ikinci ifadeler doğrudur: antibiyotik mikrobiyotayı, antimotilite ilaç peristaltizmi bozar. Üçüncü ifade de doğru olduğundan mide asidi bariyerini dışarıda bırakan bu kombinasyon eksiktir.",
+      "C": "İkinci ve üçüncü ifadeler doğrudur; peristaltizmin azalması ve mide asidinin düşmesi savunmayı bozar. Birinci ifade de doğrudur, çünkü antibiyotik mikrobiyotayı bozarak Clostridioides difficile'ye yol açar; bu seçenek eksiktir.",
+      "D": "Mikrobiyotanın antibiyotikle bozulması, peristaltizmin antimotilite ilaçla azalması ve mide asidinin düşmesiyle inokulumun azalması savunmayı zayıflatan doğru ifadelerdir. Dördüncü ifade yanlıştır; çinko ve A vitamini eksikliği riski artırır.",
+      "E": "Dördüncü ifade eksikliğin riski azalttığını söyler; oysa çinko ve A vitamini eksikliği, süt çocuğu ve ileri yaş, malnütrisyon ve immünsüpresyonla birlikte ishal riskini artıran konak faktörleridir. Bu yüzden dört ifadenin hepsi doğru değildir."
+     },
+     "s": 8,
+     "kazanim": 10,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q11"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "İnce barsak, kalın barsak ve dizanteri tipi ishali hacim, sıklık, ağrı, dışkı içeriği ve ateşe göre ayırt eder (s. 9).",
+   "_s": [
+    9
+   ],
+   "_bp": "bp11",
+   "_baslik": "İnce barsak tipi, kalın barsak tipi ve dizanteri tipi ishalin ayrımı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "İshal tipleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "İnce barsak tipinde dışkı hacmi bol, dışkılama sayısı azdır",
+      "B": "Kalın barsak tipinde dışkılama sık olup alt kadran ağrısı ve tenesmus eşlik eder",
+      "C": "Dizanteri tipinde dışkı az hacimli olup kan ve mukus içerir",
+      "D": "Ateş ince barsak tipinde sık, dizanteri tipinde ise yok ya da hafiftir",
+      "E": "Giardia ve ETEC ince barsak tipi ishala örnektir"
+     },
+     "dogru": "D",
+     "aciklama": "Ateş ince barsak tipinde yok ya da hafif, kalın barsak ve dizanteri tipinde ise sıktır; ifade bu ilişkiyi tersine çevirmektedir.",
+     "sik_aciklamalari": {
+      "A": "İnce barsak tipinde dışkı hacmi bol, dışkılama sayısı azdır ve dışkı sulu ve kansızdır. Ağrı paraumbilikal kramp biçimindedir; ifade doğrudur.",
+      "B": "Kalın barsak tipinde dışkı hacmi azdır, dışkılama sık olur, ağrı alt kadranlarda hissedilir ve tenesmus vardır. Dışkıda mukus olabilir; ifade doğrudur.",
+      "C": "Dizanteri tipinde dışkı az hacimli ve çok sıktır; kan ve mukus içerir ve şiddetli kramp ile tenesmus eşlik eder. Shigella, Entamoeba histolytica ve STEC örnek etkenlerdir; ifade doğrudur.",
+      "D": "İnce barsak tipinde mukoza sağlam olduğundan ateş yok ya da hafiftir; kalın barsak ve dizanteri tiplerinde ise ateş sıktır. İfade bu ilişkiyi tersine çevirdiği için yanlıştır.",
+      "E": "Vibrio cholerae, ETEC ve Giardia ince barsak tipi ishalin örnek etkenleridir. Bu tipte mukoza sağlam kalır ve dışkı sulu, kansızdır; ifade doğrudur."
+     },
+     "s": 9,
+     "kazanim": 11,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q12"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "İshal tiplerinin örnek etkenlerini sayar ve tip ayrımının olasılıkları daralttığını, etkeni kesinleştirmediğini bilir (s. 9).",
+   "_s": [
+    9
+   ],
+   "_bp": "bp12",
+   "_baslik": "Kalın barsak tipinin örnek etkenleri Shigella, Salmonella ve",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Dizanteri tipi ishalin örnek etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Vibrio cholerae",
+      "B": "ETEC",
+      "C": "Giardia",
+      "D": "Clostridium perfringens",
+      "E": "Entamoeba histolytica"
+     },
+     "dogru": "E",
+     "aciklama": "Dizanteri tipi ishalin örnek etkenleri Shigella, Entamoeba histolytica ve STEC'tir; dışkıda kan ve mukus bulunur.",
+     "sik_aciklamalari": {
+      "A": "Vibrio cholerae enterotoksinle ince barsak tipi, pirinç suyu görünümünde bol sulu ishal yapar. Mukoza sağlam kalır, dışkıda kan ve mukus yoktur; dizanteri tipine girmez.",
+      "B": "ETEC enterotoksinleriyle ateşsiz sulu ishal yapar ve seyahat ishalinin en sık etkenidir. Mukozayı invaze etmediğinden dışkıda kan beklenmez; ince barsak tipine örnektir.",
+      "C": "Giardia ince barsak tipi ishalin örnek etkenidir; uzayan sulu ishal ve paraumbilikal kramp yapar. Dışkıda kan ve mukus aramak bu tablo için gerekmez; dizanteri tipine girmez.",
+      "D": "Clostridium perfringens 6–24 saatte kramp ve sulu ishal yapan, toksin aracılı bir gıda zehirlenmesi etkenidir. Kusma ve ateş nadirdir; dışkıda kanlı mukuslu dizanteri tablosu oluşturmaz.",
+      "E": "Entamoeba histolytica kolon mukozasını invaze ederek kanlı mukuslu ishal yapar ve dizanteri tipinin örnek etkenlerindendir. Tablo sinsi başlar ve haftalar sürebilir; dışkı cerahatsizdir."
+     },
+     "s": 9,
+     "kazanim": 12,
+     "id": "k3-01-bakteriyel-ishaller-q13"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İshal tiplerinin ayrımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kanlı ishal yapan STEC enfeksiyonunda ateş her zaman vardır",
+      "B": "Kalın barsak tipinde dışkı hacmi bol, dışkılama sayısı azdır",
+      "C": "İshal tipi ayrımı olasılıkları daraltır ama etkeni kesinleştirmez",
+      "D": "İnce barsak tipinde tenesmus ve alt kadran ağrısı belirgindir",
+      "E": "Dizanteri tipinde dışkı sulu ve kansızdır"
+     },
+     "dogru": "C",
+     "aciklama": "İshal tipi ayrımı olasılıkları daraltır, etkeni kesinleştirmez; örneğin STEC kanlı ishal yapar ama ateş çoğu kez yoktur.",
+     "sik_aciklamalari": {
+      "A": "STEC kanlı ishal yapar fakat ateş genellikle yoktur ya da hafiftir; tablo iskemik koliti taklit eder. Ateşin her zaman bulunduğunu söylemek bu etkenin temel özelliğini göz ardı eder.",
+      "B": "Kalın barsak tipinde dışkı hacmi azdır ve dışkılama sıktır; bol hacim ince barsak tipine özgüdür. İfade iki tipin özelliklerini birbirine karıştırmaktadır.",
+      "C": "Klinik ishal tipi etken için ipucu verir ama tek başına tanı koydurmaz. Etken için dışkı kültürü, toksin ya da moleküler testler gerekir; ifade bu sınırı doğru çizer.",
+      "D": "İnce barsak tipinde ağrı paraumbilikal ve kramp tarzındadır; tenesmus ve alt kadran ağrısı kalın barsak ve dizanteri tiplerinin özelliğidir. İfade tipleri karıştırır.",
+      "E": "Dizanteri tipinde dışkı kan ve mukus içerir ve çok sık, az hacimlidir. Sulu ve kansız dışkı ince barsak tipine özgüdür; ifade bu iki tipi birbirine karıştırmaktadır."
+     },
+     "s": 9,
+     "kazanim": 12,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q14"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Dışkı lökosit/laktoferrin, kültür, Shiga toksini, moleküler panel, C. difficile ve parazit testlerinin ne gösterdiğini ayırt eder (s. 10).",
+   "_s": [
+    10
+   ],
+   "_bp": "bp13",
+   "_baslik": "Dışkıda lökosit ve laktoferrin inflamatuvar ishal lehine bulgudur; duyarlılığı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "STEC enfeksiyonunu ve hemolitik üremik sendrom riskini göstermek için ayrıca istenmesi gereken dışkı testi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dışkıda lökosit ve laktoferrin",
+      "B": "Clostridioides difficile NAAT ve toksin EIA",
+      "C": "Shiga toksini/STEC testi",
+      "D": "Dışkıda karanlık alan mikroskopisi",
+      "E": "Parazit antijen incelemesi"
+     },
+     "dogru": "C",
+     "aciklama": "Shiga toksini/STEC testi STEC enfeksiyonunu ve HÜS riskini gösterir; ayrıca istenmezse rutin dışkı kültüründe atlanır.",
+     "sik_aciklamalari": {
+      "A": "Dışkıda lökosit ve laktoferrin inflamatuvar ishal lehine bulgudur. Duyarlılığı düşüktür ve etkeni söylemez; STEC'i özel olarak göstermez. Pozitifliği tabloyu inflamatuvar gruba sokar, ancak ayrıntılı etken araştırması gerekir.",
+      "B": "Clostridioides difficile NAAT ve toksin EIA, antibiyotik ve hastane öyküsü olan hastada şekilsiz dışkıda toksijenik suşu gösterir. STEC için bir bilgi vermez.",
+      "C": "Shiga toksini/STEC testi, kanlı ishalli hastada STEC'i ve dolayısıyla hemolitik üremik sendrom riskini gösterir. Rutin dışkı kültürü bu patotipi ayırt etmediği için ayrıca istenmesi gerekir.",
+      "D": "Karanlık alan mikroskopisinde sinek uçuşu benzeri hareket Vibrio cholerae için kullanılan hızlı bir inceleme yöntemidir. STEC tanısına katkısı yoktur. Yöntem kolera şüphesinde başvurulan bir incelemedir ve kanlı ishalde STEC'i ayırt etmez.",
+      "E": "Parazit antijen incelemesi Giardia, Entamoeba histolytica ve Cryptosporidium'u gösterir ve uzayan ishalde düşünülür. Bakteriyel bir toksin üreticisi olan STEC'i saptamaz."
+     },
+     "s": 10,
+     "kazanim": 13,
+     "id": "k3-01-bakteriyel-ishaller-q15"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Tek bir dışkı örneğinde çok sayıda etkeni hızlı gösteren, ancak pahalı olan ve kolonizasyonu da saptayabildiği için klinikle birlikte yorumlanması gereken test aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dışkı kültürü",
+      "B": "Dışkıda lökosit incelemesi",
+      "C": "Kan kültürü",
+      "D": "Parazit antijen incelemesi",
+      "E": "Moleküler panel (PCR)"
+     },
+     "dogru": "E",
+     "aciklama": "Moleküler panel tek örnekte çok sayıda etkeni hızlı gösterir; pahalıdır ve kolonizasyonu da saptadığı için klinikle yorumlanır.",
+     "sik_aciklamalari": {
+      "A": "Dışkı kültürü Salmonella, Shigella ve Campylobacter'i gösterir fakat yavaştır. STEC ve Yersinia için özel istem gerekir; tek örnekte çok sayıda etkeni hızlıca göstermez.",
+      "B": "Dışkıda lökosit incelemesi inflamatuvar ishal lehine bir bulgudur. Duyarlılığı düşüktür ve etkeni belirtmez; etken saptayan bir test sayılmaz. Bu yüzden etken tanısı için kültür veya moleküler testle birlikte değerlendirilir.",
+      "C": "Kan kültürü bakteriyemi ve enterik ateşi gösterir; ateşli, septik ya da riskli konakta istenir. Dışkı örneğinde birden çok etkeni birlikte saptayan bir yöntem değildir.",
+      "D": "Parazit antijen incelemesi Giardia, Entamoeba histolytica ve Cryptosporidium'u gösterir. Uzayan ishalde ve riskli temasta düşünülür; bakteriyel etkenleri kapsamaz. Bu nedenle bakteriyel etken arayan bir yaklaşımda ilk sırada yer almaz.",
+      "E": "Moleküler panel (PCR) tek örnekte pek çok bakteriyel, paraziter etkeni aynı anda ve hızlı gösterir. Pahalıdır ve kolonizasyonu da saptayabilir; bu yüzden sonuç klinik tabloyla birlikte değerlendirilir."
+     },
+     "s": 10,
+     "kazanim": 13,
+     "id": "k3-01-bakteriyel-ishaller-q16"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Vibrio cholerae'nin mikrobiyolojik özelliklerini, serogruplarını ve bulaş yolunu açıklar (s. 12).",
+   "_s": [
+    12
+   ],
+   "_bp": "bp15",
+   "_baslik": "Kolera etkeni Gram negatif, virgül şeklinde, tek polar flagellalı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Gram negatif, virgül şeklinde, tek polar flagellalı, çok hareketli ve alkali pH'ya dayanıklı olan basil aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Campylobacter jejuni",
+      "B": "Shigella flexneri",
+      "C": "Vibrio cholerae",
+      "D": "Listeria monocytogenes",
+      "E": "Yersinia enterocolitica"
+     },
+     "dogru": "C",
+     "aciklama": "Vibrio cholerae virgül şeklinde, tek polar flagellalı ve çok hareketli bir basildir; alkali pH'ya dayanıklıdır ve TCBS besiyerinde üretilir.",
+     "sik_aciklamalari": {
+      "A": "Campylobacter jejuni Gram negatif, kıvrık ve martı kanadı görünümünde mikroaerofilik bir basildir. Üretimi özel besiyeri ister; virgül biçimi, tek polar flagella ve alkali dayanıklılık tarifiyle örtüşmez.",
+      "B": "Shigella Enterobacteriaceae ailesinden Gram negatif, hareketsiz, sporsuz ve kapsülsüz bir basildir. Hareketsizliği ile Salmonella'dan ayrılır; çok hareketli ve flagellalı olan kolera etkeninden bu yönüyle farklıdır.",
+      "C": "Vibrio cholerae Gram negatif, virgül şeklinde, tek polar flagellalı ve çok hareketli bir basildir. Alkali pH'ya dayanıklıdır ve üretildiği besiyeri TCBS'dir; sorudaki tüm özellikleri birlikte taşıyan tek etkendir.",
+      "D": "Listeria Gram pozitif, hareketli ve hücre içi yerleşen bir basildir; buzdolabı ısısında da üreyebilir. Gram pozitif olması, Gram negatif virgül şeklindeki kolera etkeninden ayıran temel özelliktir.",
+      "E": "Yersinia enterocolitica az pişmiş domuz eti ve pastörize edilmemiş sütle bulaşan, 4 °C'de üreyebilen bir etkendir. Mezenterik lenfadenit ve terminal ileit yaparak psödoapandisit tablosuna yol açar; virgül şekli ile tanımlanmaz."
+     },
+     "s": 12,
+     "kazanim": 15,
+     "id": "k3-01-bakteriyel-ishaller-q17"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kolera ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Salgın yapan serogruplar O1 ve O139'dur\nII. O1 serogrubunun Klasik ve El Tor biyotipleri vardır\nIII. Kontamine su ve çiğ deniz ürünleriyle bulaşır\nIV. Doğrudan temasla insandan insana bulaş sık görülür",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I ve III",
+      "C": "II ve IV",
+      "D": "I, II ve III",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "Kolera salgın serogruplarına, biyotiplerine ve su-gıda bulaşına dayanır. O1 ve O139 kolera salgınlarının etkenidir. O1 serogrubu Klasik ve El Tor biyotiplerine ayrılır. bulaş kontamine su ve çiğ deniz ürünleriyle olur. Dördüncü ifade yanlıştır: bulaş su ve gıda yoluyladır, doğrudan temasla insandan insana yayılım sık değildir.",
+     "sik_aciklamalari": {
+      "A": "Birinci ifade doğrudur: O1 ve O139 kolera salgınlarının etkenidir. Üçüncü ifade de doğru olduğundan seçenek eksik kalır: bulaş kontamine su ve çiğ deniz ürünleriyle olur.",
+      "B": "Birinci ifade doğrudur: O1 ve O139 kolera salgınlarının etkenidir. İkinci ifade de doğru olduğundan seçenek eksik kalır: O1 serogrubu Klasik ve El Tor biyotiplerine ayrılır.",
+      "C": "Dördüncü ifade yanlıştır: bulaş su ve gıda yoluyladır, doğrudan temasla insandan insana yayılım sık değildir. İkinci ifade doğrudur: O1 serogrubu Klasik ve El Tor biyotiplerine ayrılır. Birinci ifade de doğru olduğundan seçenek eksik kalır: O1 ve O139 kolera salgınlarının etkenidir.",
+      "D": "Birinci ifade doğrudur: O1 ve O139 kolera salgınlarının etkenidir. Öteki doğru ifadeler de bu kümededir: O1 serogrubu Klasik ve El Tor biyotiplerine ayrılır; bulaş kontamine su ve çiğ deniz ürünleriyle olur. Dördüncü ifade yanlıştır: bulaş su ve gıda yoluyladır, doğrudan temasla insandan insana yayılım sık değildir.",
+      "E": "Dördüncü ifade yanlıştır: bulaş su ve gıda yoluyladır, doğrudan temasla insandan insana yayılım sık değildir. Birinci ifade doğrudur: O1 ve O139 kolera salgınlarının etkenidir."
+     },
+     "s": 12,
+     "kazanim": 15,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q18"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Kolera toksininin GM1 bağlanması, Gs aktivasyonu ve cAMP artışıyla ishal yapmasını ve ORS'nin neden çalıştığını açıklar (s. 13).",
+   "_s": [
+    13
+   ],
+   "_bp": "bp16",
+   "_baslik": "Kolera toksini hücrede adenilat siklazı kalıcı açar; ORS bu yüzden çalışır",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Kolera toksininin etkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "A alt ünitesi Gs proteinini kalıcı aktive eder; cAMP yükselir ve klor sekresyonu artar",
+      "B": "Ribozomu durdurarak enterosit ölümüne ve kanlı ishale yol açar",
+      "C": "Asetilkolin salınımını engelleyerek inen tarzda simetrik paralizi yapar",
+      "D": "Kolon mukozasını invaze ederek ateş ve dizanteri tablosu oluşturur",
+      "E": "Hücre içi cGMP'yi artırarak ince bağırsağa tutunmayı sağlar"
+     },
+     "dogru": "A",
+     "aciklama": "Kolera toksininin B alt ünitesi GM1 reseptörüne bağlanır; A alt ünitesi Gs proteinini kalıcı aktive ederek cAMP'yi yükseltir, klor sekresyonu artar ve su lümene çekilir.",
+     "sik_aciklamalari": {
+      "A": "Kolera toksininin A alt ünitesi hücreye girer ve Gs proteinini kalıcı aktive eder. Adenilat siklaz durmaz, cAMP yükselir, klor sekresyonu artar ve sodyum emilimi azalır; su lümene çekilir, mukoza sağlam kalır.",
+      "B": "Ribozomu durdurup hücreyi öldürmek Shiga toksininin etkisidir ve sitotoksin grubundadır. Kolera toksini hücreyi öldürmeden sekresyonu artırdığı için ifade yanlış toksine aittir.",
+      "C": "Asetilkolin salınımını engelleyen toksin Clostridium botulinum nörotoksinidir ve simetrik inen kas güçsüzlüğü yapar. Kolera toksini sinir ucunda değil enterositte çalışır.",
+      "D": "Mukozayı invaze edip dizanteri oluşturmak Shigella gibi invaziv etkenlerin özelliğidir. Kolerada mukoza sağlam kalır; dışkıda kan, mukus ve lökosit bulunmaz, ateş yoktur ya da hafiftir.",
+      "E": "cGMP artışı ETEC-ST'nin etkisidir; tutunma ise ETEC kolonizasyon faktörlerinin işidir. Kolera toksininin habercisi cAMP'dir, bu nedenle ifade iki ayrı mekanizmayı karıştırır."
+     },
+     "s": 13,
+     "kazanim": 16,
+     "id": "k3-01-bakteriyel-ishaller-q19"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kolerada oral rehidratasyon çözeltisinin çoğu hastada yeterli olmasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Toksinin oral rehidratasyon çözeltisine bağlanarak etkisizleşmesi",
+      "B": "SGLT1 aracılı sodyum–glukoz emiliminin korunması ve suyun bu taşıyıcıyı izlemesi",
+      "C": "Klor kanallarının glukozla kapanması",
+      "D": "Adenilat siklazın sodyumla baskılanması",
+      "E": "Mukozanın invaze olması sayesinde emilimin artması"
+     },
+     "dogru": "B",
+     "aciklama": "Kolerada SGLT1 aracılı Na–glukoz emilimi korunur ve suyun emilimi bu taşıyıcıyı izler; bu yüzden oral yol çoğu hastada yeterlidir.",
+     "sik_aciklamalari": {
+      "A": "Toksin hücre içinde Gs proteinini kalıcı aktive ettiği için etkisini sürdürür ve ORS'ye bağlanıp etkisizleşmez. ORS'nin yararı toksini nötralize etmekten değil, korunan emilim yolunu kullanmaktan gelir.",
+      "B": "Kolerada SGLT1 aracılı Na–glukoz emilimi korunur ve suyun emilimi bu taşıyıcıyı izler. Bu sayede ORS ile kaybedilen sıvı oral yoldan karşılanır; oral yol çoğu hastada yeterlidir.",
+      "C": "Kolerada klor sekresyonu cAMP artışı nedeniyle sürer ve glukoz bunu kapatmaz. ORS'nin yararı sekresyonu durdurmak değil, korunan Na–glukoz emilimiyle kaybı karşılamaktır.",
+      "D": "Adenilat siklaz kolera toksini nedeniyle kalıcı açık kalır ve sodyum bu enzimi baskılamaz. ORS enzimi durdurmaz; emilim yolunun sağlam kalması sayesinde etkilidir.",
+      "E": "Kolerada mukoza invaze olmaz, sağlam kalır. Emilimin korunması da enterositlerdeki SGLT1 taşıyıcısının işlevini sürdürmesinden kaynaklanır; seçenek mekanizmayı yanlış verir. Asıl mekanizma toksinle artan sekresyondur ve doku invazyonu söz konusu değildir."
+     },
+     "s": 13,
+     "kazanim": 16,
+     "id": "k3-01-bakteriyel-ishaller-q20"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Kolera klinik tablosunu (pirinç suyu dışkı, kusma, hipokalemi, şok) tanımlar (s. 14).",
+   "_s": [
+    14
+   ],
+   "_bp": "bp17",
+   "_baslik": "Kolera klinik tablosu: ağrısız pirinç suyu görünümünde bol sulu ishal",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Savaş nedeniyle temiz su ve kanalizasyon sistemi çöken bir bölgede yaşayan 28 yaşındaki erkek hasta, ani başlayan ağrısız ve bol sulu ishal ile acile başvuruyor. Dışkısı pirinç suyu görünümünde ve balık kokuludur; kan ve mukus saptanmıyor. En olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella dysenteriae",
+      "B": "STEC",
+      "C": "Salmonella Typhi",
+      "D": "Vibrio cholerae",
+      "E": "Entamoeba histolytica"
+     },
+     "dogru": "D",
+     "aciklama": "Ağrısız, ani başlayan, pirinç suyu görünümünde balık kokulu ve kansız bol sulu ishal koleranın tipik klinik tablosudur; etken Vibrio cholerae'dir.",
+     "sik_aciklamalari": {
+      "A": "Shigella dysenteriae kanlı mukuslu dizanteri, tenesmus, kramp ve ateşle seyreder. Kansız, ağrısız ve pirinç suyu görünümündeki dışkı bu invaziv etkenle uyuşmaz.",
+      "B": "STEC şiddetli kramp ve önce sulu, sonra kanlı ishal yapar; ateş yoktur ya da hafiftir. Dışkının kansız ve ağrısız olması bu tabloyla çelişir; asıl önemi hemolitik üremik sendrom riskidir.",
+      "C": "Salmonella Typhi sistemik enfeksiyon yapar; ateş ön plandadır, ishal olmayabilir ve kabızlık sıktır. Ani başlayan bol sulu ishal ve pirinç suyu dışkı tifo için tipik değildir.",
+      "D": "Ağrısız, ani başlangıçlı, pirinç suyu görünümünde ve kansız bol sulu ishal kolera için tipiktir. Etken Vibrio cholerae'dir; temiz su ve kanalizasyon yetersizliği riski artıran ortamdır.",
+      "E": "Entamoeba histolytica sinsi başlayan, haftalar süren kanlı mukuslu ishal yapar. Dışkı cerahatsizdir ve kan içerir; kansız ve ani başlangıçlı bol sulu tablo amipli dizanteriye uymaz."
+     },
+     "s": 14,
+     "kazanim": 17,
+     "id": "k3-01-bakteriyel-ishaller-q21"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kolerada aşağıdakilerden hangisi beklenmez?",
+     "secenekler": {
+      "A": "Dışkıda kan ve belirgin lökosit görülmesi",
+      "B": "Pirinç suyu görünümünde, balık kokulu dışkı",
+      "C": "Sık kusma",
+      "D": "Hipokaleminin yol açtığı kas krampları",
+      "E": "Günde 10–20 litreye ulaşabilen sıvı kaybı"
+     },
+     "dogru": "A",
+     "aciklama": "Kolerada mukoza sağlam kaldığı için dışkıda kan ve lökosit bulunmaz; ateş yok ya da hafiftir ve karın ağrısı belirgin değildir.",
+     "sik_aciklamalari": {
+      "A": "Kolerada mukoza sağlam kaldığından dışkıda kan ve lökosit görülmez; ateş yok ya da hafiftir. Kanlı ve lökositli dışkı invaziv etkenleri düşündürür, bu nedenle bu bulgu kolera için beklenmez.",
+      "B": "Pirinç suyu görünümünde, balık kokulu, kansız ve mukussuz dışkı kolerayı tanımlayan temel bulgudur. Beklenen bir özelliktir ve dışkı hacmi günde 10–20 litreye ulaşabilir.",
+      "C": "Kolerada kusma sık görülür ve oral alımı zorlaştırarak dehidratasyonu hızlandırır. Beklenen bir bulgudur; oral yol çoğu hastada yeterli olsa da kusma tabloyu zorlaştırır.",
+      "D": "Hipokalemiye bağlı kas krampları, susuzluk, idrar çıkışının durması ve hızlı kilo kaybı sıvı kaybının işaretleridir. Kolerada beklenen bulgulardır ve potasyum izlemini gerektirir.",
+      "E": "Kolerada günlük sıvı kaybı 10–20 litreye ulaşabilir. Ağır seyirde hipovolemik şok, metabolik asidoz ve akut böbrek hasarı gelişir; beklenen bir bulgudur."
+     },
+     "s": 14,
+     "kazanim": 17,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q22"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Kolerada antibiyotik endikasyonunu ve ilk seçenekleri (doksisiklin, azitromisin) belirtir (s. 15).",
+   "_s": [
+    15
+   ],
+   "_bp": "bp19",
+   "_baslik": "Antibiyotik orta–ağır olguda eklenir; ishal süresini ve dışkı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Erişkinde kolerada tek doz verilen ilk seçenek antibiyotik aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Doksisiklin",
+      "B": "Azitromisin",
+      "C": "Siprofloksasin",
+      "D": "Metronidazol",
+      "E": "Oral vankomisin"
+     },
+     "dogru": "A",
+     "aciklama": "Erişkinde kolerada ilk seçenek tek doz doksisiklin 300 mg'dır; azitromisin 1 g alternatiftir ve çocuk ile gebede sık tercih edilir.",
+     "sik_aciklamalari": {
+      "A": "Erişkin kolerada ilk seçenek tek doz doksisiklin 300 mg'dır. Antibiyotik orta–ağır olguda sıvı tedavisine eklenir ve ishal süresini ile dışkı hacmini azaltır.",
+      "B": "Azitromisin 1 g tek doz kolerada alternatif seçenektir; çocuk ve gebede sık tercih edilir. Erişkin için ilk seçenek doksisiklin olduğundan ilk basamak olarak verilmez.",
+      "C": "Siprofloksasin direnç durumuna göre kullanılan bir seçenektir ve yerel verilere bakılarak seçilir. Tek doz erişkin ilk seçeneği değildir; önce doksisiklin düşünülür.",
+      "D": "Metronidazol amipli dizanteri ve karaciğer absesi tedavisinin temel ilacıdır; Clostridioides difficile'de de alternatif ajandır. Kolera etkeni Vibrio cholerae için standart seçenek değildir.",
+      "E": "Oral vankomisin Clostridioides difficile ilk atağında kullanılan bir ilaçtır. Kolera tedavisinde yeri yoktur; erişkinde tek doz doksisiklin tercih edilir. Bu ilaç başka bir etkenin tedavisine aittir ve seçeneği eler."
+     },
+     "s": 15,
+     "kazanim": 19,
+     "id": "k3-01-bakteriyel-ishaller-q23"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kolera tedavisiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Antibiyotik, sıvı tedavisinin yerini tutar ve tedavinin ilk basamağıdır\nII. Hafif–orta dehidratasyonda kaybı karşılayacak hacimde ORS verilir\nIII. Kaybedilen hacim sürekli yerine konur; potasyum ve asidoz izlenir\nIV. Orta–ağır olguda eklenen antibiyotik ishal süresini ve dışkı hacmini azaltır",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "II ve III",
+      "C": "I, III ve IV",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "Kolera tedavisi sıvı yerine koymaya dayanır ve antibiyotik eklenti olarak kullanılır. ORS hafif–orta dehidratasyonda kaybı karşılar. sıvı kaybı sürekli yerine konur ve potasyumla asidoz izlenir. antibiyotik orta–ağır olguda ishal süresini ve dışkı hacmini azaltır. Birinci ifade yanlıştır: antibiyotik sıvı tedavisinin yerini almaz, yalnızca ona eklenir.",
+     "sik_aciklamalari": {
+      "A": "Birinci ifade yanlıştır: antibiyotik sıvı tedavisinin yerini almaz, yalnızca ona eklenir. İkinci ifade doğrudur: ORS hafif–orta dehidratasyonda kaybı karşılar. Üçüncü ifade de doğru olduğundan seçenek eksik kalır: sıvı kaybı sürekli yerine konur ve potasyumla asidoz izlenir.",
+      "B": "İkinci ifade doğrudur: ORS hafif–orta dehidratasyonda kaybı karşılar. Dördüncü ifade de doğru olduğundan seçenek eksik kalır: antibiyotik orta–ağır olguda ishal süresini ve dışkı hacmini azaltır.",
+      "C": "Birinci ifade yanlıştır: antibiyotik sıvı tedavisinin yerini almaz, yalnızca ona eklenir. Üçüncü ifade doğrudur: sıvı kaybı sürekli yerine konur ve potasyumla asidoz izlenir. İkinci ifade de doğru olduğundan seçenek eksik kalır: ORS hafif–orta dehidratasyonda kaybı karşılar.",
+      "D": "İkinci ifade doğrudur: ORS hafif–orta dehidratasyonda kaybı karşılar. Öteki doğru ifadeler de bu kümededir: sıvı kaybı sürekli yerine konur ve potasyumla asidoz izlenir; antibiyotik orta–ağır olguda ishal süresini ve dışkı hacmini azaltır. Birinci ifade yanlıştır: antibiyotik sıvı tedavisinin yerini almaz, yalnızca ona eklenir.",
+      "E": "Birinci ifade yanlıştır: antibiyotik sıvı tedavisinin yerini almaz, yalnızca ona eklenir. İkinci ifade doğrudur: ORS hafif–orta dehidratasyonda kaybı karşılar."
+     },
+     "s": 15,
+     "kazanim": 19,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q24"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "ETEC, STEC, EIEC, EPEC ve EAEC patotiplerini klinik tablolarıyla ayırt eder (s. 20).",
+   "_s": [
+    20
+   ],
+   "_bp": "bp24",
+   "_baslik": "ETEC LT ve ST enterotoksinleriyle sulu ishal yapar, ateş",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kolon mukozasını invaze ederek ateş ve dizanteri yapan, Shigella'yı taklit eden Escherichia coli patotipi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "ETEC",
+      "B": "EPEC",
+      "C": "EAEC",
+      "D": "STEC",
+      "E": "EIEC"
+     },
+     "dogru": "E",
+     "aciklama": "EIEC kolon mukozasını invaze eder; Shigella benzeri ateş ve dizanteri yapar ve kontamine gıdayla bulaşır.",
+     "sik_aciklamalari": {
+      "A": "ETEC kolonizasyon faktörleriyle ince bağırsağa tutunur ve LT ile ST enterotoksinleriyle ateşsiz sulu ishal yapar. Mukoza sağlam kalır; seyahat ishalinin en sık etkenidir ve dizanteri oluşturmaz.",
+      "B": "EPEC yapışma ve silme lezyonuyla mikrovillusları siler ve süt çocuğunda uzayan sulu ishal yapar. Mukozayı invaze edip ateşli dizanteri oluşturan bir patotip değildir.",
+      "C": "EAEC agregatif yapışma ve biyofilm oluşturarak uzayan ishal yapar; çocuk, HIV ve seyahatle ilişkilidir. Mukoza invazyonu ve dizanteri bu patotipin özelliği değildir.",
+      "D": "STEC Shiga toksiniyle kolon epitelini ve damar endotelini hedefler ve kanlı ishal yapar. Ateşin çoğu kez görülmemesi onu ayırt eder; toksinle etki ettiğinden Shigella gibi invaziv patotip değildir.",
+      "E": "EIEC mukoza invazyonu yapar ve Shigella'ya benzer biçimde ateş ve dizanteriyle seyreder. Kontamine gıdayla bulaşır; kolon mukozasını invaze etmesi onu enterotoksinli patotiplerden ayırır."
+     },
+     "s": 20,
+     "kazanim": 24,
+     "id": "k3-01-bakteriyel-ishaller-q25"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "E. coli patotiplerinin tutunma, toksin ve hedef doku mekanizmalarını açıklar (s. 21).",
+   "_s": [
+    21
+   ],
+   "_bp": "bp25",
+   "_baslik": "E. coli nasıl hastalık yapar: yapışma, toksinler ve hedef doku",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Escherichia coli patotiplerinin hastalık oluşturma mekanizmalarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Shiga toksini ribozomu aktive ederek klor sekresyonunu artırır",
+      "B": "ETEC kolonizasyon faktörleriyle ince bağırsağa tutunur",
+      "C": "EPEC ve STEC yapışma ve silme lezyonu yaparak mikrovillusları siler",
+      "D": "ETEC-LT cAMP'yi, ETEC-ST ise cGMP'yi artırır",
+      "E": "EAEC agregatif yapışma ve biyofilm oluşturur"
+     },
+     "dogru": "A",
+     "aciklama": "Shiga toksini ribozomu durdurur ve hücreyi öldürür; sekresyonu artıran enterotoksin gibi çalışmaz.",
+     "sik_aciklamalari": {
+      "A": "Shiga toksini ribozomu durdurur ve hücreyi öldüren bir sitotoksindir; sekresyonu artıran enterotoksin gibi çalışmaz. İfade toksinin hem hedefini hem sonucunu yanlış verir.",
+      "B": "ETEC kolonizasyon faktörleriyle ince bağırsağa tutunur. Hedef doku ince bağırsaktır; mukoza sağlam kalırken toksinler sulu ishal yapar. Bu nedenle ETEC için ifade doğrudur.",
+      "C": "EPEC ve STEC yapışma ve silme (A/E) lezyonu oluşturur ve mikrovillusları siler. Bu lezyon emici yüzeyi bozar; ifade doğrudur.",
+      "D": "ETEC-LT kolera toksinine benzer biçimde cAMP'yi, ETEC-ST ise cGMP'yi artırır. İki toksin farklı habercilerle aynı sonuca, klor sekresyonuna ulaşır; ifade doğrudur.",
+      "E": "EAEC bağırsak mukozasına agregatif biçimde yapışır ve biyofilm oluşturur. Uzayan ishal yapar ve çocuk, HIV ve seyahatle ilişkilidir; ifade doğrudur."
+     },
+     "s": 21,
+     "kazanim": 25,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q26"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Shiga toksininin Stx2 tipini taşıyan suşlarda daha yüksek olan komplikasyon riski aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Guillain–Barré sendromu",
+      "B": "Hemolitik üremik sendrom",
+      "C": "Reaktif artrit",
+      "D": "Eritema nodozum",
+      "E": "Toksik megakolon"
+     },
+     "dogru": "B",
+     "aciklama": "Stx2 taşıyan suşlarda hemolitik üremik sendrom riski daha yüksektir; Shiga toksini böbrek glomerülü ve beyin damarlarına da bağlanır.",
+     "sik_aciklamalari": {
+      "A": "Guillain–Barré sendromunu en sık tetikleyen enfeksiyon Campylobacter'dir. Shiga toksini ile ilişkili değildir; Stx2 taşıyan suşlarda öne çıkan komplikasyon HÜS'tür.",
+      "B": "Stx2 taşıyan suşlarda hemolitik üremik sendrom riski daha yüksektir. Shiga toksini böbrek glomerülü ve beyin damarlarına da bağlanır; mikroanjiyopatik hemolitik anemi, trombositopeni ve akut böbrek hasarı gelişir.",
+      "C": "Reaktif artrit Shigella, Salmonella, Campylobacter ve Yersinia sonrasında görülen, HLA-B27 ile ilişkili bir komplikasyondur. Stx2 taşıyan STEC suşlarında özellikle artan risk bu değildir.",
+      "D": "Eritema nodozum Yersinia enfeksiyonuyla ilişkili bir deri bulgusudur. Shiga toksininin damar endotelindeki etkisinden doğan komplikasyon değildir. Yersinia'da görülen bu bulgu toksin kaynaklı damar hasarıyla ilişkili değildir.",
+      "E": "Toksik megakolon dehidratasyon, sepsis ve perforasyonla birlikte sayılan erken komplikasyonlardandır; Shigelloz ve fulminan Clostridioides difficile'de görülür. Stx2'nin damar endoteli etkisinden doğan komplikasyon HÜS'tür."
+     },
+     "s": 21,
+     "kazanim": 25,
+     "id": "k3-01-bakteriyel-ishaller-q27"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "STEC enfeksiyonunun kuluçka, klinik ve seyrini tanımlar (s. 22).",
+   "_s": [
+    22
+   ],
+   "_bp": "bp27",
+   "_baslik": "STEC enfeksiyonu ve hemolitik üremik sendrom (HÜS)",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "STEC enfeksiyonunda aşağıdakilerden hangisi beklenmez?",
+     "secenekler": {
+      "A": "Başlangıçtan itibaren yüksek ateş",
+      "B": "Kuluçka süresinin 3–4 gün olması",
+      "C": "Şiddetli kramp ve önce sulu, sonra kanlı ishal",
+      "D": "Tablonun iskemik koliti taklit etmesi",
+      "E": "Olguların çoğunda 5–7 günde kendiliğinden düzelme"
+     },
+     "dogru": "A",
+     "aciklama": "STEC'te ateş genellikle yoktur ya da hafiftir; kanlı ishal ateşsiz seyrettiği için tablo iskemik koliti taklit eder.",
+     "sik_aciklamalari": {
+      "A": "STEC enfeksiyonunda ateş genellikle yoktur ya da hafiftir. Başlangıçtan itibaren yüksek ateş invaziv etkenleri düşündürür, bu yüzden bu bulgu STEC için beklenmez.",
+      "B": "STEC'te kuluçka 3–4 gündür; bu süre bağırsakta çoğalan etkenlerin 1–5 günlük aralığıyla uyumludur. Beklenen bir özelliktir. Seçenek tablo ile uyumlu olduğundan yanlış ifade sayılmaz.",
+      "C": "STEC şiddetli kramp ve önce sulu, sonra kanlı ishalle seyreder. Bu seyir kolon epitelinin Shiga toksiniyle hasarlanmasının sonucudur; beklenen bir bulgudur.",
+      "D": "Ateşin olmaması ve kanlı ishal nedeniyle tablo iskemik koliti taklit eder. Bu yüzden ayırıcı tanıda akılda tutulur; beklenen bir özelliktir.",
+      "E": "STEC olgularının çoğu 5–7 günde kendini sınırlar. Asıl tehlike olguların yaklaşık yüzde 5–10'unda gelişen hemolitik üremik sendromdur; kendiliğinden düzelme beklenen seyirdir."
+     },
+     "s": 22,
+     "kazanim": 27,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q28"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "HÜS'ün sıklığını, bulgularını, risk gruplarını ve tanı yaklaşımını açıklar (s. 22).",
+   "_s": [
+    22
+   ],
+   "_bp": "bp28",
+   "_baslik": "HÜS riski çocuk ve yaşlıda daha yüksektir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hemolitik üremik sendrom, STEC olgularının yaklaşık yüzde kaçında gelişir?",
+     "secenekler": {
+      "A": "%0,5",
+      "B": "%5–10",
+      "C": "%25",
+      "D": "%50",
+      "E": "%80"
+     },
+     "dogru": "B",
+     "aciklama": "HÜS, STEC olgularının yaklaşık %5–10'unda ve ishalin 5.–10. günlerinde gelişir; mikroanjiyopatik hemolitik anemi, trombositopeni ve akut böbrek hasarıyla kendini gösterir.",
+     "sik_aciklamalari": {
+      "A": "Yüzde 0,5, slayttaki yaklaşık %5–10 oranının çok altındadır; HÜS bu kadar nadir değildir. Gerçek oran %5–10'dur.",
+      "B": "HÜS, STEC olgularının yaklaşık %5–10'unda ve ishalin 5.–10. günlerinde gelişir. Mikroanjiyopatik hemolitik anemi, trombositopeni ve akut böbrek hasarıyla kendini gösterir.",
+      "C": "Yüzde 25 oranı HÜS sıklığını olduğundan çok yüksek gösterir. STEC olgularının çoğu 5–7 günde kendini sınırlar ve yalnızca küçük bir bölümünde HÜS gelişir.",
+      "D": "Yüzde 50, STEC olgularının yarısında HÜS geliştiği anlamına gelir; bu gerçek sıklığın çok üzerindedir. Çoğu olgu komplikasyonsuz düzelir ve yalnızca %5–10'unda HÜS görülür.",
+      "E": "Yüzde 80 oranı STEC olgularının büyük bölümünde HÜS geliştiğini ima eder. Oysa çoğu olgu 5–7 günde kendiliğinden düzelir; HÜS yaklaşık %5–10'unda ortaya çıkar."
+     },
+     "s": 22,
+     "kazanim": 28,
+     "id": "k3-01-bakteriyel-ishaller-q29"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Hemolitik üremik sendrom ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Mikroanjiyopatik hemolitik anemi, trombositopeni ve akut böbrek hasarıyla kendini gösterir\nII. Riski çocuk ve yaşlıda daha yüksektir\nIII. STEC olgularında antibiyotik ve antimotilite ilaçlar riski artırır\nIV. Tedavide plazma değişimi ve kompleman blokajının yararı kanıtlanmıştır",
+     "secenekler": {
+      "A": "I ve III",
+      "B": "I, II ve III",
+      "C": "II ve IV",
+      "D": "I, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "B",
+     "aciklama": "HÜS mikroanjiyopatik hemolitik anemi, trombositopeni ve akut böbrek hasarıyla gelir; çocuk ve yaşlıda riski yüksektir ve antibiyotik ile antimotilite ilaçlar riski artırır. Plazma değişimi ile kompleman blokajının yeri gösterilmiş değildir.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve üçüncü ifade doğrudur: HÜS mikroanjiyopatik hemolitik anemi, trombositopeni ve böbrek hasarıyla gelir; antibiyotik ve antimotilite ilaçlar riski artırır. İkinci ifade de doğru olduğundan bu seçenek eksiktir.",
+      "B": "Bu üç ifade HÜS'ün klinik üçlüsünü, yüksek riskli yaş gruplarını ve antibiyotik ile antimotilite ilaçların riski artırdığını doğru verir. Dördüncü ifade yanlıştır; tedavi temelde destekleyicidir.",
+      "C": "İkinci ifade doğrudur ancak dördüncü ifade hatalıdır; plazma değişimi ve kompleman blokajının yararı gösterilmiş değildir. Birinci ve üçüncü ifadeler de doğru olduğundan seçenek hem eksik hem yanlıştır.",
+      "D": "Birinci ve üçüncü ifadeler doğrudur fakat dördüncü ifade yanlıştır; HÜS tedavisi destekleyicidir ve plazma değişimi ile kompleman blokajının yeri gösterilmemiştir. İkinci ifade de eksik kalmıştır.",
+      "E": "Dört ifadenin tamamı doğru kabul edilirse plazma değişimi ve kompleman blokajı kanıtlanmış tedavi sayılmış olur. Oysa bu uygulamaların yeri gösterilmiş değildir; tedavi sıvı yönetimi ve gerekirse diyalizle destekleyicidir."
+     },
+     "s": 22,
+     "kazanim": 28,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q30"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "STEC izleminde HÜS için erken uyarı bulgularını ve HÜS yönetimini açıklar (s. 23).",
+   "_s": [
+    23
+   ],
+   "_bp": "bp29",
+   "_baslik": "STEC izlemi, HÜS yönetimi ve korunma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "STEC enfeksiyonu tanısı almış bir hastanın izleminde hemolitik üremik sendrom için erken uyarı olan bulgu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Ateşin yükselmesi",
+      "B": "Dışkıda lökosit görülmesi",
+      "C": "Dışkıda mukus artması",
+      "D": "İdrar çıkışında azalma",
+      "E": "Karın ağrısının artması"
+     },
+     "dogru": "D",
+     "aciklama": "İdrar çıkışında azalma HÜS için erken uyarıdır; izlemde hemogram, periferik yayma, trombosit, kreatinin ve idrar çıkışına bakılır.",
+     "sik_aciklamalari": {
+      "A": "STEC'te ateş genellikle yoktur ya da hafiftir; yükselmesi HÜS'ün erken uyarısı değildir. İzlemde asıl göstergeler idrar çıkışı, kreatinin, trombosit sayısı ve hemolizdir.",
+      "B": "Dışkıda lökosit inflamatuvar ishal lehine bir bulgudur ve duyarlılığı düşüktür. HÜS'ü önceden haber vermez; izlemde idrar çıkışı, kreatinin ve trombosit sayısı izlenir.",
+      "C": "Dışkıda mukus kalın barsak ve dizanteri tiplerinde görülen bir bulgudur. HÜS'ün erken uyarısı değildir; izlemde idrar çıkışı, trombosit, kreatinin ve hemoliz bulguları değerlendirilir.",
+      "D": "İdrar çıkışında azalma HÜS için erken uyarıdır ve oligoanüri gelişimini haber verir. İzlemde hemogram, periferik yayma, trombosit, kreatinin ve idrar çıkışı birlikte değerlendirilir; LDH ve haptoglobulin hemolizi gösterir.",
+      "E": "Karın ağrısı STEC'te şiddetli kramp olarak baştan vardır ve ishal tablosunun parçasıdır. HÜS'ün erken uyarısı idrar çıkışındaki azalmadır; ağrının artışı bu komplikasyonu göstermez."
+     },
+     "s": 23,
+     "kazanim": 29,
+     "id": "k3-01-bakteriyel-ishaller-q31"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Hemolitik üremik sendrom yönetimiyle ilgili aşağıdakilerden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Tedavi temelde destekleyicidir",
+      "B": "Plazma değişimi ve kompleman blokajı rutin tedavidir",
+      "C": "İlk günlerde izotonik sıvı ile hacim genişletmesi oligoanüri riskini azaltır",
+      "D": "Sıvı yükü, hiperkalemi veya üremi varsa diyaliz yapılır",
+      "E": "İyileşen hastalarda uzun dönemde hipertansiyon ve proteinüri açısından izlem önerilir"
+     },
+     "dogru": "B",
+     "aciklama": "HÜS tedavisi temelde destekleyicidir; plazma değişimi ve kompleman blokajının yeri gösterilmiş değildir.",
+     "sik_aciklamalari": {
+      "A": "HÜS tedavisi temelde destekleyicidir: hacim, elektrolit ve böbrek işlevi yakından yönetilir. İfade doğrudur. Özgül bir antidot yoktur; yönetim organ işlevlerini korumaya dayanır.",
+      "B": "HÜS tedavisi destekleyicidir ve hacim, elektrolit ile böbrek işlevi yönetimine dayanır. Plazma değişimi ve kompleman blokajı rutin tedavi olarak gösterilmediğinden seçenek yanlıştır.",
+      "C": "İlk günlerde izotonik sıvı ile hacim genişletmesi oligoanüri riskini azaltır. Bu nedenle STEC'te dikkatli sıvı desteği uygulanır; ifade doğrudur.",
+      "D": "Sıvı yükü, hiperkalemi veya üremi gelişirse diyaliz yapılır. Bu durumlar böbrek yetmezliğinin yaşamı tehdit eden sonuçlarıdır; ifade doğrudur. Diyaliz böbrek işlevi geri dönene kadar köprü görevi görür.",
+      "E": "İyileşen hastalarda bile uzun dönemde hipertansiyon ve proteinüri gelişebildiğinden izlem önerilir. Böbrek hasarının kalıcı olabileceğini yansıtır; ifade doğrudur. Bu nedenle iyileşme sonrasında da düzenli kontrol gerekir."
+     },
+     "s": 23,
+     "kazanim": 29,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q32"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "metin": "Seyahat ishalinin etkenlerini, tedavisini ve korunmasını açıklar (s. 24).",
+   "_s": [
+    24
+   ],
+   "_bp": "bp31",
+   "_baslik": "Seyahat ishali: etkenler, tedavi ve korunma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Seyahat ishalinin en sık etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "ETEC",
+      "B": "EAEC",
+      "C": "Campylobacter jejuni",
+      "D": "Shigella",
+      "E": "Giardia"
+     },
+     "dogru": "A",
+     "aciklama": "Seyahat ishalinin en sık etkeni ETEC'tir; ardından EAEC gelir.",
+     "sik_aciklamalari": {
+      "A": "ETEC seyahat ishalinin en sık etkenidir. LT ve ST enterotoksinleriyle ateşsiz sulu ishal yapar; çocukta sulu ishalin de tipik nedenlerindendir.",
+      "B": "EAEC seyahat ishalinde ETEC'in ardından gelir ve agregatif yapışma ile biyofilm oluşturarak uzayan ishal yapar. En sık etken ETEC olduğundan ilk sırayı almaz.",
+      "C": "Campylobacter jejuni seyahat ishalinde görülebilen etkenlerdendir ve ateş ile kanlı ishal yapabilir. Sıklık sıralamasında ETEC ve EAEC'in gerisindedir. Bu nedenle etken olabilir ancak en sık değildir.",
+      "D": "Shigella da seyahat ishali etkenleri arasındadır ve dizanteri tablosu yapar. Sıklığı ETEC'in belirgin biçimde altındadır; en sık etken olarak kabul edilmez.",
+      "E": "Giardia seyahat dönüşü uzayan ishalde akla gelen bir parazittir. Seyahat ishalinin en sık nedeni bakteriyel bir enterotoksin üreticisi olan ETEC'tir, Giardia değildir."
+     },
+     "s": 24,
+     "kazanim": 31,
+     "id": "k3-01-bakteriyel-ishaller-q33"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Seyahat ishaliyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir\nII. Korunmada rutin antibiyotik profilaksisi önerilir\nIII. En sık etken ETEC, ardından EAEC gelir\nIV. Florokinolon direnci özellikle Güney Asya'da yüksektir",
+     "secenekler": {
+      "A": "II",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "I, III ve IV",
+      "E": "II, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "Seyahat ishalinde etken sırası, tedavi basamağı ve korunma yaklaşımı birlikte değerlendirilir. hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir. en sık etken ETEC, onu EAEC izler. florokinolon direnci özellikle Güney Asya'da yüksektir. İkinci ifade yanlıştır: rutin antibiyotik profilaksisi önerilmez.",
+     "sik_aciklamalari": {
+      "A": "İkinci ifade yanlıştır: rutin antibiyotik profilaksisi önerilmez. Birinci ifade de doğru olduğundan seçenek eksik kalır: hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir.",
+      "B": "İkinci ifade yanlıştır: rutin antibiyotik profilaksisi önerilmez. Birinci ifade doğrudur: hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir. Üçüncü ifade de doğru olduğundan seçenek eksik kalır: en sık etken ETEC, onu EAEC izler.",
+      "C": "Birinci ifade doğrudur: hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir. Dördüncü ifade de doğru olduğundan seçenek eksik kalır: florokinolon direnci özellikle Güney Asya'da yüksektir.",
+      "D": "Birinci ifade doğrudur: hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir. Öteki doğru ifadeler de bu kümededir: en sık etken ETEC, onu EAEC izler; florokinolon direnci özellikle Güney Asya'da yüksektir. İkinci ifade yanlıştır: rutin antibiyotik profilaksisi önerilmez.",
+      "E": "İkinci ifade yanlıştır: rutin antibiyotik profilaksisi önerilmez. Üçüncü ifade doğrudur: en sık etken ETEC, onu EAEC izler. Birinci ifade de doğru olduğundan seçenek eksik kalır: hafif olguda sıvı ve elektrolit desteği yeterlidir, loperamid eklenebilir."
+     },
+     "s": 24,
+     "kazanim": 31,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q34"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "metin": "Shigella'nın mikrobiyolojik özelliklerini, türlerini ve bulaşını açıklar (s. 26).",
+   "_s": [
+    26
+   ],
+   "_bp": "bp33",
+   "_baslik": "Shigella Enterobacteriaceae ailesinden Gram negatif basildir; hareketsiz, sporsuz ve",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Shigella ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Hareketsiz, sporsuz ve kapsülsüz Gram negatif bir basildir",
+      "B": "Tek kaynağı insandır ve fekal–oral yolla bulaşır",
+      "C": "Kolon mukozasını invaze ederek ödem, ülser ve abse oluşturur",
+      "D": "10–100 bakteri hastalık yapmaya yeter",
+      "E": "Hareketli olması nedeniyle Salmonella'dan ayrılır"
+     },
+     "dogru": "E",
+     "aciklama": "Shigella hareketsizdir ve Salmonella'dan bu özelliğiyle ayrılır; hareketli olduğunu söylemek ayırt edici özelliği tersine çevirir.",
+     "sik_aciklamalari": {
+      "A": "Shigella Enterobacteriaceae ailesinden Gram negatif, hareketsiz, sporsuz ve kapsülsüz bir basildir. Dört türü Shigella sonnei, flexneri, boydii ve dysenteriae'dir; ifade doğrudur.",
+      "B": "Shigella'nın tek kaynağı insandır ve fekal–oral yolla bulaşır. Hayvan rezervuarı bulunmadığı için el hijyeni ve sanitasyon önlemleri öne çıkar; ifade doğrudur.",
+      "C": "Shigella kolon mukozasını invaze eder; ödem, ülser ve abse oluşur. Bu nedenle dizanteri, tenesmus ve lökositli dışkı görülür; ifade doğrudur.",
+      "D": "10–100 bakteri Shigella hastalığı yapmaya yeter. Düşük inokulum insandan insana bulaşı ve kapalı toplulukta hızlı salgını açıklar; ifade doğrudur.",
+      "E": "Shigella hareketsizdir ve Salmonella'dan hareketsizliğiyle ayrılır. Hareketli olduğunu söyleyen ifade bu ayırt edici özelliği tersine çevirdiği için yanlıştır. Shigella bu nedenle hareket özelliğiyle Salmonella'dan ayrılır."
+     },
+     "s": 26,
+     "kazanim": 33,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q35"
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "metin": "Shigella dysenteriae tip 1'in Shiga toksini ve HÜS riskini, düşük inokulumun yol açtığı salgını ve el hijyeninin önemini açıklar (s. 26).",
+   "_s": [
+    26
+   ],
+   "_bp": "bp34",
+   "_baslik": "S. dysenteriae tip 1 Shiga toksini üretir ve",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Shiga toksini üreten ve hemolitik üremik sendrom riski taşıyan Shigella türü aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella sonnei",
+      "B": "Shigella flexneri",
+      "C": "Shigella boydii",
+      "D": "Salmonella Typhimurium",
+      "E": "Shigella dysenteriae tip 1"
+     },
+     "dogru": "E",
+     "aciklama": "Shigella dysenteriae tip 1 Shiga toksini üretir ve HÜS riski taşır; Shigella invazyon ile toksini birlikte kullanan bir etkendir.",
+     "sik_aciklamalari": {
+      "A": "Shigella sonnei ishal yapan dört Shigella türünden biridir ve kolon mukozasını invaze eder. Shiga toksini üreten tür dysenteriae tip 1 olduğundan HÜS tabloları sonnei için tipik değildir.",
+      "B": "Shigella flexneri kolon mukozasını invaze eden ve dizanteri yapan bir türdür. Shiga toksini üreticisi olarak anılan tür flexneri değil, dysenteriae tip 1'dir.",
+      "C": "Shigella boydii dört Shigella türünden biridir ve invaziv ishal yapar. Shiga toksini ve HÜS riski dysenteriae tip 1 ile ilişkilidir; boydii bu özelliğiyle bilinmez.",
+      "D": "Salmonella Typhimurium konağa uyumsuz, hayvan kaynaklı bir non-tifoidal serotiptir ve gastroenterit yapar. Shiga toksini üretmez; bu toksin Shigella dysenteriae tip 1 ve STEC'e özgüdür.",
+      "E": "Shigella dysenteriae tip 1 Shiga toksini üretir ve HÜS riski taşır. Toksin ribozomu durdurarak hücreyi öldürür; invazyon ve toksinin birlikte kullanıldığı örnek bir etkendir."
+     },
+     "s": 26,
+     "kazanim": 34,
+     "id": "k3-01-bakteriyel-ishaller-q36"
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "metin": "Shigellozun klinik tablosunu, seyrini, komplikasyonlarını ve tanısını tanımlar (s. 27).",
+   "_s": [
+    27
+   ],
+   "_bp": "bp35",
+   "_baslik": "Shigellozda ateş, kramp tarzında karın ağrısı ve önce sulu",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Dört yaşındaki çocuk, kreşte benzer yakınmaları olan başka çocukların da bulunduğu bir salgın sırasında ateş, kramp tarzında karın ağrısı, önce sulu sonra kanlı mukuslu ishal ve belirgin tenesmus ile acile başvuruyor. En olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella",
+      "B": "Vibrio cholerae",
+      "C": "ETEC",
+      "D": "Clostridium perfringens",
+      "E": "Staphylococcus aureus"
+     },
+     "dogru": "A",
+     "aciklama": "Ateş, kramp, önce sulu sonra kanlı mukuslu ishal ve tenesmus shigellozun tipik tablosudur; düşük inokulum kapalı toplulukta hızlı salgın yapar.",
+     "sik_aciklamalari": {
+      "A": "Ateş, kramp tarzında karın ağrısı, önce sulu sonra kanlı mukuslu ishal ve belirgin tenesmus shigellozun tipik tablosudur. Düşük inokulum nedeniyle kapalı toplulukta, örneğin kreşte, hızlı salgın yapar.",
+      "B": "Vibrio cholerae ağrısız, pirinç suyu görünümünde ve kansız bol sulu ishal yapar. Ateş ve tenesmus belirgin değildir; kanlı mukuslu ishal bu etkene uymaz.",
+      "C": "ETEC enterotoksinleriyle ateşsiz sulu ishal yapar ve seyahat ishalinde sık görülür. Mukoza sağlam kaldığı için kanlı mukuslu ishal ve tenesmus beklenmez.",
+      "D": "Clostridium perfringens toplu yemekten 6–24 saat sonra kramp ve sulu ishal yapar; kusma ve ateş nadirdir. Tablo 24 saatte düzelir ve kanlı mukuslu ishal ile tenesmus oluşturmaz.",
+      "E": "Staphylococcus aureus önceden oluşmuş toksinle saatler içinde kusma baskın, ateşsiz bir tablo yapar. Günler süren ateşli kanlı mukuslu ishal ve tenesmus bu etkenin özelliği değildir."
+     },
+     "s": 27,
+     "kazanim": 35,
+     "id": "k3-01-bakteriyel-ishaller-q37"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Shigelloz ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Tanı Widal testi ile konur ve antibiyogram gereksizdir",
+      "B": "Tanı dışkı kültürü veya moleküler panelle konur; izolat varsa antibiyogram istenir",
+      "C": "Sağlıklı erişkinde çoğunlukla 5–7 günde kendiliğinden düzelir",
+      "D": "Bulaştırıcılık 1–2 hafta sürebilir",
+      "E": "Komplikasyonlar arasında dehidratasyon, çocukta nöbet, reaktif artrit ve toksik megakolon bulunur"
+     },
+     "dogru": "A",
+     "aciklama": "Shigelloz tanısı dışkı kültürü veya moleküler panelle konur; Widal testi tifoda kullanılır ve izolat varsa antibiyogram mutlaka istenir.",
+     "sik_aciklamalari": {
+      "A": "Shigelloz tanısı dışkı kültürü ya da moleküler panelle konur; Widal testi tifoda gündeme gelen bir testtir. İzolat varsa antibiyogram mutlaka istenir, çünkü yaygın ilaç dirençli suşlar artmaktadır.",
+      "B": "Shigelloz tanısı dışkı kültürü veya moleküler panelle konur. İzolat varsa antibiyogram istenir; dirençli suşlar arttığından antibiyogram olmadan seçim yapılmaz; ifade doğrudur.",
+      "C": "Sağlıklı erişkinde shigelloz çoğunlukla 5–7 günde kendiliğinden düzelir. Bu nedenle hafif olguda antibiyotik zorunlu değildir; ifade doğrudur. Hastalığın doğal seyri kısa olduğundan destek tedavi yeterli olur.",
+      "D": "Shigelloz geçirenlerde bulaştırıcılık 1–2 hafta sürebilir. Düşük inokulum nedeniyle bu dönemde el hijyeni ve gıda işçisi ile sağlık çalışanında iş kısıtlaması önem kazanır; ifade doğrudur.",
+      "E": "Shigelloz komplikasyonları dehidratasyon, çocukta nöbet, reaktif artrit, toksik megakolon ve Shigella dysenteriae tip 1 ile gelişen HÜS'tür. Bu liste ifadeyi doğrular."
+     },
+     "s": 27,
+     "kazanim": 35,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q38"
+    }
+   ]
+  },
+  {
+   "no": 36,
+   "metin": "Shigellozda antibiyotik verilecek hastaları ve ilaç seçeneklerini sayar (s. 28).",
+   "_s": [
+    28
+   ],
+   "_bp": "bp36",
+   "_baslik": "Shigella tedavisi: kime antibiyotik, hangi seçenekler",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Shigellozda aşağıdaki durumlardan hangisi antibiyotik endikasyonu değildir?",
+     "secenekler": {
+      "A": "Ağır dizanteri",
+      "B": "Sistemik bulgu varlığı",
+      "C": "İmmünsüpresyon veya HIV enfeksiyonu",
+      "D": "Gıda işçisi, sağlık çalışanı veya bakım kurumu mensubu olup bulaşın kesilmesi gereken kişi",
+      "E": "Hafif seyirli, sağlıklı bir erişkin olgu"
+     },
+     "dogru": "E",
+     "aciklama": "Shigellozda hafif olguda antibiyotik zorunlu değildir ve çoğu hasta tedavisiz iyileşir; antibiyotik ağır, sistemik, immünsüprese ve bulaşı kesilmesi gereken hastada verilir.",
+     "sik_aciklamalari": {
+      "A": "Ağır dizanteri shigellozda antibiyotik endikasyonudur. Siprofloksasin veya azitromisin ön plandadır; ağır olguda seftriakson, duyarlıysa ampisilin ya da kotrimoksazol kullanılır. Bu endikasyon hastalığın şiddetine dayanır.",
+      "B": "Sistemik bulgular shigellozda antibiyotik gerektirir. İzolatın antibiyogramı mutlaka istenir ve tedavi süresi genellikle 3–5 gündür. Sistemik tutulum yayılımı gösterdiği için tedavi gerekçesidir.",
+      "C": "İmmünsüpresyon ve HIV varlığında seyir ağırlaşabileceğinden shigellozda antibiyotik verilir. Antibiyotik ateş ve ishal süresini yaklaşık 2 gün kısaltır; bu grup endikasyon kapsamındadır.",
+      "D": "Gıda işçisi, sağlık çalışanı ve bakım kurumu mensubunda antibiyotik asıl olarak bulaşı kesmek için verilir. Düşük inokulum nedeniyle bu kişiler salgın kaynağı olabilir; bu durum endikasyondur.",
+      "E": "Hafif seyirli sağlıklı erişkinde shigelloz çoğunlukla tedavisiz iyileşir. Antibiyotik şiddetli, sistemik veya seçilmiş hastalarda verildiğinden bu olgu endikasyon oluşturan bir durum sayılmaz."
+     },
+     "s": 28,
+     "kazanim": 36,
+     "id": "k3-01-bakteriyel-ishaller-q39"
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "metin": "Campylobacter jejuni'nin mikrobiyolojisini, kaynağını, klinik tablosunu ve komplikasyonlarını açıklar (s. 30).",
+   "_s": [
+    30
+   ],
+   "_bp": "bp38",
+   "_baslik": "Campylobacter jejuni: etken, klinik ve sonrası",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Martı kanadı görünümünde, mikroaerofilik Gram negatif basil olan ve Guillain–Barré sendromunu en sık tetikleyen enfeksiyon etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Campylobacter jejuni",
+      "B": "Yersinia enterocolitica",
+      "C": "Listeria monocytogenes",
+      "D": "Shigella flexneri",
+      "E": "Salmonella Enteritidis"
+     },
+     "dogru": "A",
+     "aciklama": "Campylobacter jejuni martı kanadı görünümünde, mikroaerofilik bir basildir ve Guillain–Barré sendromunu en sık tetikleyen enfeksiyondur.",
+     "sik_aciklamalari": {
+      "A": "Campylobacter jejuni martı kanadı görünümünde, mikroaerofilik Gram negatif bir basildir ve üretimi özel besiyeri ister. Guillain–Barré sendromunu en sık tetikleyen enfeksiyondur; reaktif artrit de görülebilir.",
+      "B": "Yersinia enterocolitica reaktif artrit ve eritema nodozum yapabilen invaziv bir etkendir. Martı kanadı görünümü ve Guillain–Barré sendromunu en sık tetikleme özelliği Campylobacter'e aittir.",
+      "C": "Listeria Gram pozitif, hareketli ve hücre içi yerleşen bir basildir. Gram negatif martı kanadı morfolojisi taşımaz; invaziv hastalığında bakteriyemi, menenjit ve rombensefalit görülür.",
+      "D": "Shigella hareketsiz Gram negatif bir basildir ve düşük inokulumla dizanteri yapar. Komplikasyonları reaktif artrit, toksik megakolon ve HÜS'tür; Guillain–Barré sendromunu en sık tetikleyen enfeksiyon değildir.",
+      "E": "Salmonella Enteritidis yumurta ve kümes hayvanıyla bulaşan non-tifoidal bir serotiptir. Bakteriyemi, endovasküler enfeksiyon ve reaktif artrit yapabilir; martı kanadı morfolojisi ve Guillain–Barré ilişkisi Campylobacter'e özgüdür."
+     },
+     "s": 30,
+     "kazanim": 38,
+     "id": "k3-01-bakteriyel-ishaller-q40"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Barbekü sonrasında az pişmiş tavuk yiyen 24 yaşındaki erkek hasta, üç gün sonra ateş, kırgınlık, şiddetli karın ağrısı ve kanlı ishal ile başvuruyor. Sağ alt kadran ağrısı nedeniyle apandisit düşünülüyor. En olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yersinia enterocolitica",
+      "B": "Vibrio cholerae",
+      "C": "Clostridium perfringens",
+      "D": "Campylobacter jejuni",
+      "E": "Staphylococcus aureus"
+     },
+     "dogru": "D",
+     "aciklama": "Az pişmiş kümes hayvanı Campylobacter'in en sık kaynağıdır; kuluçka 2–5 gündür ve sağ alt kadran ağrısı apandisiti taklit edebilir.",
+     "sik_aciklamalari": {
+      "A": "Yersinia enterocolitica da apandisiti taklit eden psödoapandisit tablosu yapar; ancak kaynağı az pişmiş domuz eti, pastörize edilmemiş süt ve kontamine sudur. Tavuk öyküsü ve kanlı ishal Campylobacter'i daha çok düşündürür.",
+      "B": "Vibrio cholerae ağrısız, pirinç suyu görünümünde ve kansız bol sulu ishal yapar. Ateş, şiddetli karın ağrısı ve kanlı ishal tablosuyla örtüşmez.",
+      "C": "Clostridium perfringens 6–24 saatte kramp ve sulu ishal yapar; kusma ve ateş nadirdir ve tablo 24 saatte düzelir. Üç gün sonra başlayan ateşli kanlı ishal bu etkene uymaz.",
+      "D": "Az pişmiş kümes hayvanı Campylobacter'in en sık kaynağıdır; kuluçka 2–5 gündür ve ateş, kırgınlıkla başlayan tabloda şiddetli karın ağrısı ve sıklıkla kanlı ishal görülür. Sağ alt kadran ağrısı apandisiti taklit edebilir.",
+      "E": "Staphylococcus aureus önceden oluşmuş toksinle saatler içinde kusma baskın, ateşsiz bir tablo yapar. Üç gün sonra başlayan ateşli kanlı ishal bu mekanizmayla açıklanamaz."
+     },
+     "s": 30,
+     "kazanim": 38,
+     "id": "k3-01-bakteriyel-ishaller-q41"
+    }
+   ]
+  },
+  {
+   "no": 40,
+   "metin": "Yersinia enterocolitica'nın bulaşını, psödoapandisit tablosunu, komplikasyonlarını ve tedavisini açıklar (s. 31).",
+   "_s": [
+    31
+   ],
+   "_bp": "bp40",
+   "_baslik": "Yersinia enterocolitica: bulaş, psödoapandisit ve tedavi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Az pişmiş domuz eti ve pastörize edilmemiş sütle bulaşan, 4 °C'de üreyebilen, mezenterik lenfadenit ve terminal ileit yaparak psödoapandisit tablosuna yol açan etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Listeria monocytogenes",
+      "B": "Campylobacter jejuni",
+      "C": "Shigella sonnei",
+      "D": "Salmonella Typhi",
+      "E": "Yersinia enterocolitica"
+     },
+     "dogru": "E",
+     "aciklama": "Yersinia enterocolitica soğukta üreyebilir ve mezenterik lenfadenit ile terminal ileit yaparak psödoapandisit tablosu oluşturur.",
+     "sik_aciklamalari": {
+      "A": "Listeria de buzdolabı ısısında üreyebilir ancak Gram pozitif, hücre içi bir basildir. Pastörize edilmemiş süt ve peynirle bulaşır; psödoapandisit değil, gebede fetal kayıp ve menenjit öne çıkar.",
+      "B": "Campylobacter jejuni apandisiti taklit edebilir fakat kaynağı az pişmiş kümes hayvanı etidir. Domuz eti ve soğukta üreme özelliği Yersinia'ya aittir.",
+      "C": "Shigella sonnei yalnızca insandan fekal–oral yolla bulaşır ve soğukta üreme ile bilinmez. Dizanteri, tenesmus ve ateş yapar; domuz eti kaynaklı psödoapandisit tablosu bu etkene özgü değildir.",
+      "D": "Salmonella Typhi yalnız insanda bulunan sistemik bir etkendir; kaynağı kontamine su, gıda ve taşıyıcılardır. Uzamış ateş ve rölatif bradikardi yapar; psödoapandisit tablosuyla bilinmez.",
+      "E": "Yersinia enterocolitica soğukta üreyebilir; ateş, ishal ve karın ağrısına yol açar. Mezenterik lenfadenit ve terminal ileit psödoapandisit tablosu yapar ve gereksiz ameliyata neden olabilir; sonrasında reaktif artrit ve eritema nodozum görülür."
+     },
+     "s": 31,
+     "kazanim": 40,
+     "id": "k3-01-bakteriyel-ishaller-q42"
+    }
+   ]
+  },
+  {
+   "no": 41,
+   "metin": "Listeria'nın özelliklerini, riskli grupları, invaziv hastalığı ve tedavisini açıklar (s. 32).",
+   "_s": [
+    32
+   ],
+   "_bp": "bp41",
+   "_baslik": "Listeria Gram pozitif, hareketli, hücre içi yerleşen bir basildir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Gram pozitif, hareketli, hücre içi yerleşen, buzdolabı ısısında üreyebilen ve gebede fetal kayıp ile neonatal enfeksiyon riski taşıyan etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yersinia enterocolitica",
+      "B": "Campylobacter jejuni",
+      "C": "Listeria monocytogenes",
+      "D": "Bacillus cereus",
+      "E": "Clostridium botulinum"
+     },
+     "dogru": "C",
+     "aciklama": "Listeria Gram pozitif, hareketli ve hücre içi yerleşen bir basildir; buzdolabı ısısında üreyebilir ve gebelikte fetal kayıp ile neonatal enfeksiyon riski taşır.",
+     "sik_aciklamalari": {
+      "A": "Yersinia enterocolitica Gram negatiftir ve soğukta üreyebilir. Psödoapandisit ve reaktif artrit yapar; hücre içi yerleşen, gebede fetal kayıp riski taşıyan etken Listeria'dır.",
+      "B": "Campylobacter jejuni Gram negatif, mikroaerofilik bir basildir ve üretimi özel besiyeri ister. Guillain–Barré sendromuyla ilişkilidir; hücre içi yerleşim ve gebelikte fetal kayıp riski Listeria'ya özgüdür.",
+      "C": "Listeria Gram pozitif, hareketli ve hücre içi yerleşen bir basildir ve buzdolabı ısısında üreyebilir. Pastörize edilmemiş süt, peynir ve hazır şarküteri ürünleriyle bulaşır; gebede grip benzeri tablo, fetal kayıp ve neonatal enfeksiyon yapar.",
+      "D": "Bacillus cereus önceden oluşmuş emetik toksinle ya da bağırsakta toksin üretimiyle ishal yapan gıda kaynaklı bir etkendir. Bekletilmiş pirinç ve makarna tipiktir; hücre içi yerleşen bir etken değildir.",
+      "E": "Clostridium botulinum asetilkolin salınımını engelleyen nörotoksin üretir ve inen tarzda kas güçsüzlüğü yapar. Ev yapımı konserveyle bulaşır; hücre içi yerleşen ve gebede fetal kayıp yapan bir etken değildir."
+     },
+     "s": 32,
+     "kazanim": 41,
+     "id": "k3-01-bakteriyel-ishaller-q43"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Listeria ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Pastörize edilmemiş süt ve peynir, hazır şarküteri ürünleri ve çiğ sebzeyle bulaşır",
+      "B": "Sefalosporinler etkilidir ve menenjit tedavisinde ilk seçenektir",
+      "C": "Sağlıklı kişide ateşli gastroenterit yapar ve genellikle kendini sınırlar",
+      "D": "İnvaziv hastalık bakteriyemi, menenjit ve rombensefalit olarak ortaya çıkar",
+      "E": "Seçkin tedavi ampisilindir; ağır olguda gentamisin eklenir"
+     },
+     "dogru": "B",
+     "aciklama": "Sefalosporinler Listeria'ya etkisizdir; seçkin tedavi ampisilindir ve menenjit ampirik tedavisinde yaşlı ve immünsüprese hastaya ampisilin eklenir.",
+     "sik_aciklamalari": {
+      "A": "Listeria pastörize edilmemiş süt ve peynir, hazır şarküteri ürünleri ve çiğ sebzeyle bulaşır. Riskli grup gebe, yenidoğan, 65 yaş üzeri ve immünsüprese kişilerdir; ifade doğrudur.",
+      "B": "Sefalosporinler Listeria'ya etkisizdir; seçkin tedavi ampisilindir. Bu yüzden menenjit ampirik tedavisinde yaşlı ve immünsüprese hastaya ampisilin eklenir; ifade yanlıştır.",
+      "C": "Sağlıklı kişide Listeria ateşli gastroenterit yapar ve genellikle kendini sınırlar. Rutin dışkı kültüründe üretilemediği için tanı klinik şüpheye dayanır; ifade doğrudur.",
+      "D": "İnvaziv Listeria hastalığı bakteriyemi, menenjit ve rombensefalit olarak ortaya çıkar. Gebelikte grip benzeri tablo, fetal kayıp ve neonatal enfeksiyon riski vardır; ifade doğrudur.",
+      "E": "Listeria'da seçkin tedavi ampisilindir; ağır olguda gentamisin eklenir. Penisilin alerjisinde kotrimoksazol verilir; ifade doğrudur. Bu rejim Listeria tedavisinin dayanağıdır."
+     },
+     "s": 32,
+     "kazanim": 41,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q44"
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "metin": "Salmonella rezervuarını ve konağa uyumlu serotipleri sayar (s. 35).",
+   "_s": [
+    35
+   ],
+   "_bp": "bp43",
+   "_baslik": "Salmonella nereden gelir: rezervuar ve konağa uyum",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Salmonella türlerinin rezervuarı ve konağa uyumuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Salmonella Typhi'nin başlıca kaynağı kümes hayvanı ve yumurtadır",
+      "B": "Salmonella rezervuarı hayvanlardır: memeliler, kuşlar ve sürüngenler",
+      "C": "Salmonella Typhi insana özgüdür",
+      "D": "Konağa uyumlu serotip insanda Salmonella Typhi, sığırda Salmonella Dublin'dir",
+      "E": "Salmonella Typhimurium konağa uyumsuz bir serotiptir"
+     },
+     "dogru": "A",
+     "aciklama": "Salmonella Typhi insana özgüdür ve kaynağı yalnızca insandır; kümes hayvanı ve yumurta non-tifoidal serotiplerin kaynağıdır.",
+     "sik_aciklamalari": {
+      "A": "Salmonella Typhi insana özgüdür; kaynağı yalnızca insandır ve taşıyıcılar bulaşı sağlar. Kümes hayvanı ve yumurta non-tifoidal serotiplerin kaynağıdır, bu yüzden ifade yanlıştır.",
+      "B": "Salmonella rezervuarı hayvanlardır: memeliler, kuşlar ve sürüngenler. Bu nedenle yumurta, kümes hayvanı, et ve süt gibi hayvansal gıdalar kaynak olur; ifade doğrudur.",
+      "C": "Salmonella Typhi insana özgüdür; kaynak insandır ve kontamine su, gıda ve taşıyıcılarla bulaşır. Diğer serotipler hayvan kaynaklıdır; bu ayrım tifoyu non-tifoidal tablodan ayırır, ifade doğrudur.",
+      "D": "Konağa uyumlu serotipler insanda Salmonella Typhi, sığırda Salmonella Dublin, kümes hayvanında Salmonella Pullorum ve domuzda Salmonella Choleraesuis'tir. İfade bu eşleşmeyi doğru verir.",
+      "E": "Salmonella Typhimurium slaytta konağa uyumsuz serotip olarak gösterilir. Konağa uyumlu serotipler insanda Typhi, sığırda Dublin, kümes hayvanında Pullorum ve domuzda Choleraesuis'tir; ifade doğrudur."
+     },
+     "s": 35,
+     "kazanim": 43,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q45"
+    }
+   ]
+  },
+  {
+   "no": 44,
+   "metin": "Salmonella ile bulaşan gıdaları ve belirtilerin başlama süresini bilir (s. 36).",
+   "_s": [
+    36
+   ],
+   "_bp": "bp44",
+   "_baslik": "Salmonella az pişmiş kümes hayvanı, yumurta, et ve deniz",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Salmonella enfeksiyonunda belirtiler maruziyetten kaç saat sonra başlar?",
+     "secenekler": {
+      "A": "1–2 saat",
+      "B": "3–6 saat",
+      "C": "12–36 saat",
+      "D": "4–5 gün",
+      "E": "2–3 hafta"
+     },
+     "dogru": "C",
+     "aciklama": "Salmonella belirtileri maruziyetten 12–36 saat sonra başlar: baş ağrısı, kusma, ishal ve ateş görülür.",
+     "sik_aciklamalari": {
+      "A": "Bir ile iki saat içinde başlayan tablo önceden oluşmuş toksinle gelişen gıda zehirlenmesine uyar. Staphylococcus aureus ve Bacillus cereus emetik tabloları kusma baskın olarak erken başlar; Salmonella'da belirtiler daha geç ortaya çıkar.",
+      "B": "Üç ile altı saat önceden oluşmuş toksin tablolarının süresidir ve kusma baskındır. Salmonella'da kuluçka bundan uzundur; belirtiler 12–36 saatte başlar.",
+      "C": "Salmonella belirtileri maruziyetten 12–36 saat sonra başlar: baş ağrısı, kusma, ishal ve ateş görülür. Non-tifoidal serotiplerde kuluçka genel olarak 6–72 saat aralığında kalır.",
+      "D": "Dört beş günlük kuluçka Campylobacter, Shigella ve STEC gibi bağırsakta çoğalan etkenlerin üst aralığına yakındır. Salmonella gastroenteritinde belirtiler çok daha erken, 12–36 saatte başlar.",
+      "E": "İki üç haftalık kuluçka tifo gibi sistemik enfeksiyonlara özgüdür; Salmonella Typhi için 6–30 gün sayılır. Gastroenterit yapan Salmonella'da belirtiler saatler içinde başlar."
+     },
+     "s": 36,
+     "kazanim": 44,
+     "id": "k3-01-bakteriyel-ishaller-q46"
+    }
+   ]
+  },
+  {
+   "no": 45,
+   "metin": "Non-tifoidal Salmonella gastroenteriti ile tifoyu kaynak, kuluçka ve seyir yönünden karşılaştırır (s. 37).",
+   "_s": [
+    37
+   ],
+   "_bp": "bp45",
+   "_baslik": "Salmonella: non-tifoidal gastroenterit ile tifo (enterik ateş) karşılaştırması",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Non-tifoidal Salmonella enfeksiyonu için aşağıdakilerden hangisi söylenemez?",
+     "secenekler": {
+      "A": "Etkenleri Salmonella Enteritidis ve Salmonella Typhimurium'dur",
+      "B": "Kaynağı hayvanlardır: yumurta, kümes hayvanı, et, süt ve sürüngenler",
+      "C": "Kuluçka 6–72 saattir",
+      "D": "Kaynağı yalnızca insandır ve sistemik hastalık yapar",
+      "E": "3–7 günde kendini sınırlar ve tedavi destekleyicidir"
+     },
+     "dogru": "D",
+     "aciklama": "Kaynağı yalnızca insan olan ve sistemik hastalık yapan Salmonella enfeksiyonu tifodur; non-tifoidal serotiplerin kaynağı hayvanlardır.",
+     "sik_aciklamalari": {
+      "A": "Non-tifoidal Salmonella serotipleri Salmonella Enteritidis ve Salmonella Typhimurium'dur. Gastroenterite yol açarlar ve tifodan ayrılırlar; ifade doğrudur. Sistemik tifo etkenleri bu gruba girmez.",
+      "B": "Non-tifoidal Salmonella'nın kaynağı hayvanlardır: yumurta, kümes hayvanı, et, süt ve sürüngenler. Kaynağın hayvan olması tifodan ayıran özelliktir; ifade söylenebilir.",
+      "C": "Non-tifoidal Salmonella'da kuluçka 6–72 saattir. Ateş, kramp ve sulu ishal görülür, bazen kanlı olur; ifade doğrudur. Kısa kuluçka tabloyu hızlı başlatır.",
+      "D": "Kaynağı yalnızca insan olan ve sistemik hastalık yapan Salmonella enfeksiyonu tifodur. Non-tifoidal serotiplerin kaynağı hayvanlardır ve genellikle gastroenterit yaparlar; bu yüzden ifade söylenemez.",
+      "E": "Non-tifoidal Salmonella gastroenteriti 3–7 günde kendini sınırlar ve tedavi destekleyicidir. Sağlıklı erişkinde antibiyotik taşıyıcılığı uzatabildiği için verilmez; ifade doğrudur."
+     },
+     "s": 37,
+     "kazanim": 45,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q47"
+    }
+   ]
+  },
+  {
+   "no": 46,
+   "metin": "Tifonun kuluçka, klinik özelliklerini ve antibiyotik zorunluluğunu açıklar (s. 37).",
+   "_s": [
+    37
+   ],
+   "_bp": "bp46",
+   "_baslik": "Tifoda kuluçka 6–30 gündür; ateş ön plandadır, ishal",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tifo ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Etkenleri Salmonella Typhi ve Salmonella Paratyphi A, B, C'dir",
+      "B": "Kaynak yalnızca insandır; taşıyıcılar bulaşı sağlar",
+      "C": "Kuluçka 6–30 gündür ve kabızlık sık görülür",
+      "D": "Gastroenteritten farklı olarak antibiyotik tedavisi zorunludur",
+      "E": "Bulaş yalnızca kirli su kaynaklarıyla olur; gıda ve taşıyıcıların rolü yoktur"
+     },
+     "dogru": "E",
+     "aciklama": "Tifoda kaynak yalnızca insandır ve bulaş kontamine su ile gıdanın yanında taşıyıcılar aracılığıyla da olur; yalnız kirli suya bağlamak eksiktir.",
+     "sik_aciklamalari": {
+      "A": "Tifo (enterik ateş) etkenleri Salmonella Typhi ve Salmonella Paratyphi A, B, C'dir. Sistemik enfeksiyona yol açarlar; ifade doğrudur. Bu etkenler non-tifoidal serotiplerden ayrılır.",
+      "B": "Tifoda kaynak yalnızca insandır: kontamine su ve gıda ile taşıyıcılar bulaşı sağlar. Kronik taşıyıcılık safra kesesine yerleşir; ifade doğrudur. Bu nedenle insan dışı rezervuar aranmaz.",
+      "C": "Tifoda kuluçka 6–30 gündür; ateş ön plandadır, ishal olmayabilir ve kabızlık sıktır. Sistemik hastalık olduğundan ishal tablosu belirleyici değildir; ifade doğrudur.",
+      "D": "Tifoda antibiyotik tedavisi zorunludur ve tedavisiz mortalite yüksektir. Gastroenteritte ise gereksiz antibiyotik taşıyıcılığı uzatabilir; ifade doğrudur. Bu fark tedavi kararını belirler.",
+      "E": "Tifoda kaynak yalnızca insandır ve bulaş kontamine su ile gıdanın yanında taşıyıcılar aracılığıyla da olur. Bulaşı yalnız kirli suya bağlamak bu zinciri eksik anlatır, bu nedenle ifade yanlıştır."
+     },
+     "s": 37,
+     "kazanim": 46,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q48"
+    }
+   ]
+  },
+  {
+   "no": 47,
+   "metin": "Non-tifoidal Salmonella gastroenteritinde antibiyotik verilecek hastaları ve seçenekleri sayar (s. 38).",
+   "_s": [
+    38
+   ],
+   "_bp": "bp47",
+   "_baslik": "Non-tifoidal Salmonella gastroenteriti: kime antibiyotik verilir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Non-tifoidal Salmonella gastroenteritinde antibiyotik düşünülmesi gereken durumlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. 50 yaş üzerinde ya da aterosklerotik damar hastalığı varlığında antibiyotik düşünülür\nII. Protez eklem bulunan hastada antibiyotik düşünülür\nIII. Hafif ishali olan sağlıklı erişkinde antibiyotik rutin olarak verilir\nIV. Üç aylıktan küçük bebekte ve immünsüpresyonda antibiyotik düşünülür",
+     "secenekler": {
+      "A": "I, II ve III",
+      "B": "II ve III",
+      "C": "I, II ve IV",
+      "D": "I, III ve IV",
+      "E": "Yalnız IV"
+     },
+     "dogru": "C",
+     "aciklama": "Non-tifoidal Salmonella'da 50 yaş üzeri, damar hastalığı, protez eklem, bebek ve immünsüpresyonda antibiyotik düşünülür; sağlıklı erişkinde hafif olguda destek tedavisi yeterlidir.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve ikinci ifade doğrudur ancak üçüncü ifade yanlıştır; hafif ishalli sağlıklı erişkinde antibiyotik rutin verilmez, çünkü taşıyıcılığı uzatabilir. Dördüncü ifade de doğru olduğundan bu kombinasyon hatalıdır.",
+      "B": "İkinci ifade doğrudur: protez eklemde antibiyotik düşünülür. Üçüncü ifade yanlıştır ve birinci ile dördüncü doğru ifadeler dışarıda kalmıştır; bu nedenle seçenek hem yanlış öğe içerir hem eksiktir.",
+      "C": "50 yaş üzeri ya da aterosklerotik damar hastalığı, protez eklem, üç aylıktan küçük bebek ve immünsüpresyon antibiyotik düşünülen risk gruplarıdır. Hafif ishalli sağlıklı erişkinde destek tedavisi ve rehidratasyon yeterlidir; üçüncü ifade bu yüzden yanlıştır.",
+      "D": "Birinci ve dördüncü ifadeler doğrudur ancak üçüncü ifade yanlıştır; antibiyotik taşıyıcılığı uzatabileceğinden sağlıklı erişkinde hafif olguda verilmez. İkinci ifade de doğru olduğundan seçenek eksiktir.",
+      "E": "Dördüncü ifade doğrudur; üç aylıktan küçük bebek ve immünsüpresyon antibiyotik gerektiren gruplardandır. Ancak 50 yaş üzeri, aterosklerotik damar hastalığı ve protez eklem de aynı gruptadır, bu yüzden tek ifadeyle sınırlı kalmak eksiktir."
+     },
+     "s": 38,
+     "kazanim": 47,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q49"
+    }
+   ]
+  },
+  {
+   "no": 48,
+   "metin": "Tifonun patogenezini ve haftalara göre klinik evrelerini açıklar (s. 39).",
+   "_s": [
+    39
+   ],
+   "_bp": "bp48",
+   "_baslik": "Tifoda S. Typhi mide asidi bariyerini aşar, ince bağırsak",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tifonun patogenezi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kolon epitelini invaze eder, yüzeyel ülserler oluşturur ve kana geçmez",
+      "B": "Shiga toksiniyle endotel hasarı yapar ve HÜS'e yol açar",
+      "C": "Bağırsak lümeninde toksin üretir ve epitele zarar vermeden sulu ishal yapar",
+      "D": "Önceden oluşmuş toksinle sinir ucunda asetilkolin salınımını engeller",
+      "E": "Salmonella Typhi mide asidi bariyerini aşar, ince bağırsak mukozasını geçer ve Peyer plaklarında çoğalır"
+     },
+     "dogru": "E",
+     "aciklama": "Salmonella Typhi mide asidi bariyerini aşar, Peyer plaklarında çoğalır, makrofajlar içinde kana taşınır ve karaciğer, dalak, kemik iliği ile safra kesesine yerleşir.",
+     "sik_aciklamalari": {
+      "A": "Kolon epitelini invaze edip yüzeyel ülser oluşturan, kana geçmeyen tablo Shigella gibi invaziv etkenlerin özelliğidir. Salmonella Typhi ise ince bağırsağı geçerek kana yayılır ve sistemik hastalık yapar.",
+      "B": "Shiga toksiniyle endotel hasarı ve HÜS, STEC ile ilişkili bir mekanizmadır. Tifoda hastalık Salmonella Typhi'nin sistemik invazyonuyla gelişir ve toksinle açıklanmaz.",
+      "C": "Lümende toksin üretip epitele zarar vermeden sulu ishal yapmak kolera ve ETEC gibi enterotoksin etkenlerinin mekanizmasıdır. Tifoda bakteri mukozayı geçerek sistemik yayılır.",
+      "D": "Önceden oluşmuş toksinle asetilkolin salınımının engellenmesi botulizmin mekanizmasıdır. Tifoda toksin değil, makrofaj içinde yayılan canlı bakteri ve ikincil bakteriyemi sorumludur.",
+      "E": "Salmonella Typhi mide asidi bariyerini aşar, ince bağırsak mukozasını geçer ve Peyer plaklarında çoğalır. Sonra makrofajlar içinde lenfatiklere ve kana taşınır; karaciğer, dalak, kemik iliği ve safra kesesine yerleşerek ikincil bakteriyemi yapar."
+     },
+     "s": 39,
+     "kazanim": 48,
+     "id": "k3-01-bakteriyel-ishaller-q50"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Rölatif bradikardi, rose spot, hepatosplenomegali ve yüksek ateşin birlikte görüldüğü tifo dönemi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "1. hafta",
+      "B": "2. hafta",
+      "C": "3. hafta",
+      "D": "4. hafta",
+      "E": "Kuluçka dönemi"
+     },
+     "dogru": "B",
+     "aciklama": "Tifonun 2. haftasında yüksek ateş, rölatif bradikardi, rose spot, hepatosplenomegali ve karın ağrısı görülür.",
+     "sik_aciklamalari": {
+      "A": "Birinci haftada basamak tarzında yükselen ateş, baş ağrısı ve halsizlik vardır; kan kültürü pozitifliği en yüksektir. Rölatif bradikardi, rose spot ve hepatosplenomegali ikinci haftanın bulgularıdır.",
+      "B": "Tifonun 2. haftasında yüksek ateş, rölatif bradikardi, rose spot (gövdede soluk makül), hepatosplenomegali ve karın ağrısı görülür. Bu bulgu kümesi hastalığın tipik evresini oluşturur.",
+      "C": "Üçüncü hafta komplikasyon dönemidir: bağırsak kanaması, perforasyon, peritonit ve tifo hali (apati, konfüzyon) görülür. Rose spot ve rölatif bradikardiyle tanımlanan tipik evre ikinci haftadır.",
+      "D": "Dördüncü hafta iyileşme dönemidir; ateş yavaş düşer ve nüks ile taşıyıcılık riski sürer. Rölatif bradikardi ve rose spot bu evrenin değil, ikinci haftanın bulgularıdır.",
+      "E": "Tifoda kuluçka dönemi 6–30 gündür ve bu sürede belirti görülmez. Rölatif bradikardi, rose spot ve hepatosplenomegali hastalığın ikinci haftasında ortaya çıkar."
+     },
+     "s": 39,
+     "kazanim": 48,
+     "id": "k3-01-bakteriyel-ishaller-q51"
+    }
+   ]
+  },
+  {
+   "no": 49,
+   "metin": "Tifoda laboratuvar bulgularını, tanı testlerini ve Widal testinin sınırını açıklar (s. 40).",
+   "_s": [
+    40
+   ],
+   "_bp": "bp49",
+   "_baslik": "Tifoda lökopeni, anemi, trombositopeni, rölatif lenfositoz, eozinopeni, ALT/AST ve",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tifoda tanı ve laboratuvar bulgularıyla ilgili aşağıdakilerden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Lökopeni, trombositopeni, anemi, rölatif lenfositoz ve eozinopeni görülür",
+      "B": "Kan kültürü ilk 1–2 haftada en yüksek verimi verir",
+      "C": "Kemik iliği kültürü en duyarlı yöntemdir",
+      "D": "Dışkı ve idrar kültürü 2. haftadan sonra yapılır",
+      "E": "Widal testi tek başına tanı koydurur"
+     },
+     "dogru": "E",
+     "aciklama": "Widal testi tek başına tanı koydurmaz; tifoda tanının temeli kan kültürüdür ve kemik iliği kültürü en duyarlı yöntemdir.",
+     "sik_aciklamalari": {
+      "A": "Tifoda lökopeni, anemi, trombositopeni, rölatif lenfositoz ve eozinopeni ile birlikte ALT/AST ve CRP yüksekliği görülür. Bu tablo sistemik hastalığın laboratuvar yansımasıdır; ifade doğrudur.",
+      "B": "Tifoda kan kültürü ilk 1–2 haftada en yüksek verimi verir. Bu dönemde bakteriyemi belirgindir; ifade doğrudur. Kültür pozitifliği sonraki haftalarda azalır.",
+      "C": "Kemik iliği kültürü tifoda en duyarlı yöntemdir ve yöntemler arasında en yüksek tanı verimine sahiptir. İfade doğrudur. Verim sıralamasında diğer örneklerin önündedir.",
+      "D": "Tifoda dışkı ve idrar kültürü 2. haftadan sonra yapılır; ilk haftalarda kan kültürü öne çıkar. Bu örnekler hastalığın geç evresinde pozitifleşir ve ifade doğrudur.",
+      "E": "Widal testi tek başına tanı koydurmaz; tifoda tanının temeli kan kültürüdür. Seyahat dönüşü ateşli hastada Widal pozitifliğine güvenmek yanıltıcı olacağından seçenek doğru değildir."
+     },
+     "s": 40,
+     "kazanim": 49,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q52"
+    }
+   ]
+  },
+  {
+   "no": 50,
+   "metin": "Tifo tedavi süresini, ampirik antibiyotik seçeneklerini ve kronik taşıyıcılığı açıklar (s. 40).",
+   "_s": [
+    40
+   ],
+   "_bp": "bp50",
+   "_baslik": "Tifo tedavi süresi genellikle 7–14 gündür; ağır veya",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tifoda kronik taşıyıcılığın yerleştiği organ aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dalak",
+      "B": "Kemik iliği",
+      "C": "Safra kesesi",
+      "D": "Karaciğer",
+      "E": "Peyer plakları"
+     },
+     "dogru": "C",
+     "aciklama": "Tifoda kronik taşıyıcılık safra kesesinde yerleşir; safra taşı olanlarda daha sık görülür ve uzun süreli tedavi gerektirir.",
+     "sik_aciklamalari": {
+      "A": "Salmonella Typhi makrofajlarla dalağa da yerleşir ve ikincil bakteriyemi yapar. Hepatosplenomegali ikinci haftada görülür; kronik taşıyıcılığın yerleştiği organ ise safra kesesidir.",
+      "B": "Kemik iliği tifoda bakterinin yerleştiği organlardandır ve kemik iliği kültürü en duyarlı tanı yöntemidir. Kronik taşıyıcılık ise safra kesesinde yerleşir; kemik iliği akut evreyi yansıtır.",
+      "C": "Kronik taşıyıcılık safra kesesinde yerleşir ve safra taşı olanlarda daha sık görülür. Uzun süreli tedavi gerektirir; bu kişiler dışkıyla bakteri çıkararak bulaşı sürdürür.",
+      "D": "Karaciğer, Salmonella Typhi'nin lenfatik ve kan yoluyla yerleştiği organlardandır ve ALT/AST yüksekliği görülür. Kronik taşıyıcılığın odağı ise safra kesesidir.",
+      "E": "Peyer plakları ince bağırsakta bakterinin çoğaldığı ilk yerdir ve sistemik yayılım buradan başlar. Kronik taşıyıcılık ise safra kesesinde sürer. Bu yüzden ilk çoğalma yeri ile taşıyıcılık yeri birbirinden ayrı tutulur."
+     },
+     "s": 40,
+     "kazanim": 50,
+     "id": "k3-01-bakteriyel-ishaller-q53"
+    }
+   ]
+  },
+  {
+   "no": 52,
+   "metin": "Clostridioides difficile patogenezini ve risk faktörlerini açıklar (s. 43).",
+   "_s": [
+    43
+   ],
+   "_bp": "bp52",
+   "_baslik": "C. difficile patogenezi ve risk faktörleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Clostridioides difficile enfeksiyonu riskini en çok artıran antibiyotik aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Klindamisin",
+      "B": "Fidaksomisin",
+      "C": "Oral vankomisin",
+      "D": "Doksisiklin",
+      "E": "Metronidazol"
+     },
+     "dogru": "A",
+     "aciklama": "En riskli antibiyotikler klindamisin, geniş spektrumlu sefalosporinler, florokinolonlar ve geniş spektrumlu penisilinlerdir; koruyucu kolon florasını baskılarlar.",
+     "sik_aciklamalari": {
+      "A": "Klindamisin, geniş spektrumlu sefalosporinler, florokinolonlar ve geniş spektrumlu penisilinlerle birlikte en riskli antibiyotikler arasındadır. Koruyucu kolon florasını baskılar ve Clostridioides difficile sporunun çoğalmasına zemin hazırlar.",
+      "B": "Fidaksomisin Clostridioides difficile ilk atağında kullanılan, tedavi edici bir ilaçtır (2×200 mg, 10 gün). Hastalığı tetikleyen bir antibiyotik değil çözümün parçasıdır; riskli ajanlar sorulduğunda dışarıda kalır.",
+      "C": "Oral vankomisin Clostridioides difficile tedavisinde ilk seçeneklerden biridir (4×125 mg, 10 gün). Hastalığa zemin hazırlayan değil, hastalığı tedavi eden bir ilaçtır.",
+      "D": "Doksisiklin kolerada tek doz ilk seçenek olarak kullanılan bir antibiyotiktir. Clostridioides difficile riskini en çok artıran gruplar klindamisin, sefalosporinler, florokinolonlar ve geniş spektrumlu penisilinlerdir.",
+      "E": "Metronidazol amipli dizanteri tedavisinin temelidir; Clostridioides difficile'de ise yalnızca hafif olguda ve diğer ilaçlar yoksa kullanılır. Hastalığı tetikleyen riskli antibiyotik olarak öne çıkmaz."
+     },
+     "s": 43,
+     "kazanim": 52,
+     "id": "k3-01-bakteriyel-ishaller-q54"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Clostridioides difficile enfeksiyonuyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Antibiyotik koruyucu kolon florasını baskılar\nII. Fekal–oral yolla alınan spor kolonda vejetatif forma dönüşerek çoğalır\nIII. Toksin A ve B kolon epitelini yıkar ve iltihabı başlatır\nIV. Alkollü el antiseptiği sporları etkisizleştirir",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "II ve III",
+      "C": "I ve III",
+      "D": "I, II ve IV",
+      "E": "I, II ve III"
+     },
+     "dogru": "E",
+     "aciklama": "Clostridioides difficile patogenezi üç basamaktır: antibiyotik florayı baskılar, spor kolonda vejetatif forma dönüp çoğalır, toksin A ve B epiteli yıkar; alkollü antiseptik sporları etkisizleştirmez.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve ikinci ifade doğrudur: antibiyotik koruyucu florayı baskılar ve spor kolonda vejetatif forma dönerek çoğalır. Üçüncü ifade de doğru olduğundan toksin A ve B'nin epiteli yıkmasını dışarıda bırakan bu seçenek eksiktir.",
+      "B": "İkinci ve üçüncü ifade doğrudur; spor kolonda çoğalır ve toksinler epiteli yıkar. Birinci ifade de doğrudur, çünkü patogenez antibiyotikle florasının baskılanmasıyla başlar; seçenek bu basamağı atlar.",
+      "C": "Birinci ve üçüncü ifade doğrudur ancak sporun fekal–oral yolla alınıp kolonda vejetatif forma dönmesini anlatan ikinci ifade de doğrudur. Patogenez üç basamaktır ve seçenek ortadaki basamağı dışarıda bırakır.",
+      "D": "Dördüncü ifade yanlıştır; alkollü antiseptik sporları etkisizleştirmez, bu yüzden sabun ve su ile mekanik yıkama yapılır. Üçüncü ifade de doğru olduğundan seçenek hem hatalı öğe içerir hem eksiktir.",
+      "E": "Patogenez üç basamaktır: antibiyotik koruyucu florayı baskılar, spor kolonda vejetatif forma dönüp çoğalır ve toksin A ile B epiteli yıkarak iltihabı başlatır. Alkollü antiseptik sporları etkisizleştirmez, dördüncü ifade bu nedenle yanlıştır."
+     },
+     "s": 43,
+     "kazanim": 52,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q55"
+    }
+   ]
+  },
+  {
+   "no": 53,
+   "metin": "Clostridioides difficile enfeksiyonunun klinik, laboratuvar ve fulminan formunu tanımlar (s. 44).",
+   "_s": [
+    44
+   ],
+   "_bp": "bp53",
+   "_baslik": "C. difficile enfeksiyonunda 24 saatte 3 veya daha fazla",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Endoskopide sarı plaklar şeklinde görülen ve antibiyotik sırasında ya da sonrasında gelişen kolit aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Nekrotizan enterokolit",
+      "B": "Psödomembranöz kolit",
+      "C": "İskemik kolit",
+      "D": "Mikroskopik kolit",
+      "E": "Radyasyon koliti"
+     },
+     "dogru": "B",
+     "aciklama": "Psödomembranöz kolitte endoskopide sarı plaklar görülür; Clostridioides difficile toksinleri antibiyotik sırasında ya da kesildikten haftalar sonra bu tabloya yol açabilir.",
+     "sik_aciklamalari": {
+      "A": "Nekrotizan enterokolit (tip C) Clostridium perfringens beta toksiniyle jejunumda nekroz yapar; şiddetli karın ağrısı, kanlı ishal ve şok görülür. Sarı plaklı endoskopik tabloyla tanımlanmaz.",
+      "B": "Psödomembranöz kolitte endoskopide sarı plaklar görülür ve Clostridioides difficile toksin A ile B'nin kolon epitelini yıkmasıyla gelişir. Hastalık antibiyotik sırasında ya da kesildikten haftalar sonra başlayabilir.",
+      "C": "İskemik kolit yaşlı ve damar hastalığı olan hastada kanlı ishal yapan, enfeksiyon dışı bir nedendir. Sarı plaklar ise antibiyotikle ilişkili psödomembranöz kolite özgüdür.",
+      "D": "Mikroskopik kolit kronik ishal nedenleri arasında sayılan bir hastalıktır. Sarı plaklarla tanımlanan antibiyotik ilişkili tablo psödomembranöz kolittir. Bu nedenle sarı plak tarif eden olguda bu tanı düşünülmez.",
+      "E": "Radyasyon koliti kanlı ishalin enfeksiyon dışı nedenlerinden biridir ve ışın tedavisi öyküsüyle ilişkilidir. Antibiyotik sonrası sarı plaklı kolit tablosu psödomembranöz kolittir."
+     },
+     "s": 44,
+     "kazanim": 53,
+     "id": "k3-01-bakteriyel-ishaller-q56"
+    }
+   ]
+  },
+  {
+   "no": 54,
+   "metin": "Clostridioides difficile test algoritmasını ve kolonizasyon–hastalık ayrımını yorumlar (s. 44).",
+   "_s": [
+    44
+   ],
+   "_bp": "bp54",
+   "_baslik": "NAAT pozitif ve toksin negatifse kolonizasyon olabilir; tedavi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Clostridioides difficile tanısındaki testlerle ilgili aşağıdakilerden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Test yalnızca şekilsiz dışkıda yapılır",
+      "B": "NAAT ve toksin EIA birlikte algoritma ile yorumlanır",
+      "C": "Tedavi sonrasında iyileşmeyi göstermek için kontrol testi yapılır",
+      "D": "NAAT pozitif ve toksin negatifse kolonizasyon olabilir",
+      "E": "Asemptomatik kişiyi test etmek gereksiz tedaviye yol açar"
+     },
+     "dogru": "C",
+     "aciklama": "Clostridioides difficile'de tedavi sonrası kontrol testi yapılmaz; NAAT kolonizasyonu da gösterebildiğinden iyileşme klinik olarak değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "Clostridioides difficile için yalnızca şekilsiz dışkıda test yapılır. Şekilli dışkıyı test etmek gereksiz tedaviye yol açar; ifade doğrudur. Şekilli dışkıda pozitiflik taşıyıcılığı yansıtabilir.",
+      "B": "NAAT ve toksin EIA birlikte, bir algoritma içinde yorumlanır. NAAT toksijenik suşu, toksin ise aktif hastalığı göstermeye yardım eder; ifade doğrudur.",
+      "C": "Clostridioides difficile'de tedavi sonrası kontrol testi yapılmaz, çünkü NAAT kolonizasyonu da saptayabilir. İyileşme klinik olarak izlenir; ifade bu yüzden doğru değildir.",
+      "D": "NAAT pozitif ve toksin negatifse kolonizasyon olabilir. Bu durumda klinik tablo belirleyicidir; ifade doğrudur. Bu durumda test sonucu tek başına tedavi gerekçesi olmaz.",
+      "E": "Asemptomatik kişiyi test etmek taşıyıcıyı hasta saymaya ve gereksiz tedaviye yol açar. Bu yüzden taşıyıcı test edilmez; ifade doğrudur. Taşıyıcılıkta test sonucu klinik anlam taşımaz."
+     },
+     "s": 44,
+     "kazanim": 54,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q57"
+    }
+   ]
+  },
+  {
+   "no": 55,
+   "metin": "Clostridioides difficile ilk atak, nüks ve fulminan hastalık tedavisini açıklar (s. 45).",
+   "_s": [
+    45
+   ],
+   "_bp": "bp55",
+   "_baslik": "C. difficile ilk atağında fidaksomisin 2×200 mg 10 gün",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Clostridioides difficile tedavisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Fulminan olguda yalnız oral metronidazol yeterlidir",
+      "B": "İlk atakta fidaksomisin 2×200 mg 10 gün verilir",
+      "C": "İlk atakta oral vankomisin 4×125 mg 10 gün verilir",
+      "D": "Metronidazol yalnızca hafif olguda ve diğer iki ilaç yoksa kullanılır",
+      "E": "İkinci ve sonraki nükste fekal mikrobiyota transplantasyonu yapılır"
+     },
+     "dogru": "A",
+     "aciklama": "Fulminan hastalıkta yüksek doz oral vankomisin ile IV metronidazol birlikte verilir; ileus varsa vankomisin lavmanı ve cerrahi konsültasyon eklenir.",
+     "sik_aciklamalari": {
+      "A": "Fulminan hastalıkta yüksek doz oral vankomisin ile IV metronidazol birlikte verilir; ileus varsa vankomisin lavmanı ve cerrahi konsültasyon eklenir. Yalnız oral metronidazol bu tabloda yetersizdir, bu nedenle ifade yanlıştır.",
+      "B": "İlk atakta fidaksomisin 2×200 mg 10 gün verilir. Fidaksomisin oral vankomisinle birlikte slayttaki ilk atak tedavisinin ilk seçenek ilaçlarındandır; ifade doğrudur.",
+      "C": "İlk atakta oral vankomisin 4×125 mg 10 gün verilir. Oral vankomisin fidaksomisinle birlikte ilk atakta ilk seçenek ilaçtır; ifade doğrudur.",
+      "D": "Fidaksomisin ve oral vankomisin yoksa metronidazol 3×500 mg oral 10–14 gün verilir. Yalnızca hafif olguda ve alternatif yoksa kullanılır; ifade doğrudur.",
+      "E": "İkinci ve sonraki nükste fekal mikrobiyota transplantasyonu yapılır. Slayt bu basamakta, nüks riski yüksek hastada bezlotoksumab eklenebileceğini de belirtir; ifade doğrudur."
+     },
+     "s": 45,
+     "kazanim": 55,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q58"
+    }
+   ]
+  },
+  {
+   "no": 57,
+   "metin": "Gıda kaynaklı toksin tablolarını (Staphylococcus aureus, Bacillus cereus, Clostridium perfringens) inkübasyon ve kaynakla ayırt eder (s. 48).",
+   "_s": [
+    48
+   ],
+   "_bp": "bp57",
+   "_baslik": "S. aureus: inkübasyon 30 dk–8 saat, kusma baskın, ateş",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bekletilmiş pirinç ve makarna ile ilişkili, 0,5–6 saat içinde başlayan ve kusmanın baskın olduğu tablonun etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Clostridium perfringens",
+      "B": "Bacillus cereus",
+      "C": "Vibrio parahaemolyticus",
+      "D": "Shigella",
+      "E": "Yersinia enterocolitica"
+     },
+     "dogru": "B",
+     "aciklama": "Bacillus cereus emetik tipi 0,5–6 saatlik inkübasyonla kusma baskın tablo yapar; bekletilmiş pirinç ve makarna tipik kaynaktır.",
+     "sik_aciklamalari": {
+      "A": "Clostridium perfringens 6–24 saat inkübasyonlu kramp ve sulu ishal yapar; kusma nadirdir. Oda ısısında bekletilmiş toplu yemek, et ve soslarla ilişkilidir; pirinçle özdeşleşmiş kusma baskın tablo bu değildir.",
+      "B": "Bacillus cereus emetik tipi 0,5–6 saatlik inkübasyonla kusma baskın tablo yapar; bekletilmiş pirinç ve makarna tipik kaynaktır. Isıya dayanıklı sereülid toksini yemek ısıtılsa bile etkisini korur.",
+      "C": "Vibrio parahaemolyticus çiğ ya da az pişmiş deniz ürünleriyle, özellikle kabuklularla bulaşır. Kuluçka 24 saatin altındadır ve sulu ishal, kramp, bulantı yapar; pirinç ve makarnayla ilişkili değildir.",
+      "D": "Shigella günler süren kuluçkadan sonra ateşli, kanlı mukuslu ishal yapar ve kaynağı insandır. Saatler içinde başlayan kusma baskın pirinç kaynaklı tabloyu açıklamaz.",
+      "E": "Yersinia enterocolitica domuz eti ve pastörize edilmemiş sütle bulaşır ve günler sonra ateş, ishal ile karın ağrısı yapar. Saatler içinde başlayan kusma baskın pirinç kaynaklı tablo bu etkene uymaz."
+     },
+     "s": 48,
+     "kazanim": 57,
+     "id": "k3-01-bakteriyel-ishaller-q59"
+    }
+   ]
+  },
+  {
+   "no": 58,
+   "metin": "Clostridium perfringens gastroenteritini, nekrotizan enterokolitini ve korunmasını açıklar (s. 49).",
+   "_s": [
+    49
+   ],
+   "_bp": "bp58",
+   "_baslik": "C. perfringens toplu yemeklerde sık görülür; et ve soslar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Okul yemekhanesinde oda ısısında bekletilen et ve sosu yiyen 35 yaşındaki bir öğretmen, yemekten yaklaşık 10 saat sonra kramp tarzında karın ağrısı ve sulu ishal ile acile başvuruyor. Aynı yemeği yiyen yirmi kişide benzer yakınmalar var; kusma ve ateş yok, tablo 24 saat içinde düzeliyor. En olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Staphylococcus aureus",
+      "B": "Bacillus cereus emetik tip",
+      "C": "Shigella",
+      "D": "Clostridium perfringens",
+      "E": "Clostridium botulinum"
+     },
+     "dogru": "D",
+     "aciklama": "Oda ısısında bekletilmiş toplu yemek, 6–24 saat kuluçka, kramp ve sulu ishal, nadir kusma ve ateş ile 24 saatte düzelme Clostridium perfringens gastroenteritinin tablosudur.",
+     "sik_aciklamalari": {
+      "A": "Staphylococcus aureus önceden oluşmuş toksinle 30 dakika ile 8 saat arasında kusma baskın tablo yapar. On saat sonra başlayan, kusmasız kramp ve sulu ishal bu etkene uymaz.",
+      "B": "Bacillus cereus emetik tipi 0,5–6 saatte kusma baskın tablo yapar ve bekletilmiş pirinç ile makarnayla ilişkilidir. Kusmanın olmadığı ve 10 saat sonra başlayan sulu ishalli tablo emetik tipe uymaz.",
+      "C": "Shigella günler süren kuluçkadan sonra ateş, kanlı mukuslu ishal ve tenesmusla seyreder. Kusma ve ateşin olmadığı, 24 saatte düzelen sulu tablo shigellozla örtüşmez.",
+      "D": "Oda ısısında bekletilmiş toplu yemek, 6–24 saat kuluçka, kramp ve sulu ishal, nadir kusma ve ateş ile 24 saatte düzelme Clostridium perfringens gastroenteritinin tipik tablosudur. Sporlar pişirmeye dayanır ve yavaş soğumada çoğalır.",
+      "E": "Clostridium botulinum 12–36 saat kuluçkayla bulanık görme, pitoz ve inen kas güçsüzlüğü yapar. Toplu yemekten sonra kramp ve sulu ishalle seyreden tablo ise başka etkenlere aittir, botulizme değil."
+     },
+     "s": 49,
+     "kazanim": 58,
+     "id": "k3-01-bakteriyel-ishaller-q60"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Clostridium perfringens ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Sporlar pişirmeye dayanır ve yavaş soğumada çoğalır",
+      "B": "Korunmanın anahtarı iyi pişirmedir; soğutma ve saklamanın önemi yoktur",
+      "C": "Bağırsakta enterotoksin üretilir",
+      "D": "6–24 saatte kramp ve sulu ishal yapar; kusma ve ateş nadirdir",
+      "E": "Nekrotizan enterokolit (tip C) beta toksin aracılıdır ve jejunumda nekroz yapar"
+     },
+     "dogru": "B",
+     "aciklama": "Clostridium perfringens'ten korunmanın anahtarı pişirme değil, hızlı soğutma ve uygun saklamadır; çünkü sporlar pişirmeye dayanır.",
+     "sik_aciklamalari": {
+      "A": "Sporlar pişirmeye dayanır ve yavaş soğumada çoğalır. Oda ısısında bekletilen et ve soslar toplu yemeklerde bu yüzden riskli olur; ifade doğrudur.",
+      "B": "Clostridium perfringens'ten korunmanın anahtarı pişirme değil, hızlı soğutma ve uygun saklamadır; çünkü sporlar pişirmeye dayanır. Soğutma ve saklamanın önemsiz olduğunu söyleyen ifade bu nedenle yanlıştır.",
+      "C": "Clostridium perfringens bağırsakta enterotoksin üretir ve bu toksin sitotoksin grubundadır. Önceden oluşmuş toksinden farklı olarak belirtiler 6–24 saatte ortaya çıkar; ifade doğrudur.",
+      "D": "Clostridium perfringens gastroenteriti 6–24 saatte kramp ve sulu ishal yapar; kusma ve ateş nadirdir. 24 saatte düzelir ve tedavi destekleyicidir; ifade doğrudur.",
+      "E": "Nekrotizan enterokolit (tip C) beta toksin aracılıdır ve jejunumda nekroz yapar. Protein yetersizliği ve ani yüksek proteinli beslenme sonrası gelişir; şiddetli karın ağrısı, kanlı ishal ve şok görülür; ifade doğrudur."
+     },
+     "s": 49,
+     "kazanim": 58,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q61"
+    }
+   ]
+  },
+  {
+   "no": 60,
+   "metin": "Botulizmin mekanizmasını, kaynağını ve klinik tablosunu tanımlar (s. 50).",
+   "_s": [
+    50
+   ],
+   "_bp": "bp60",
+   "_baslik": "Botulizmde nörotoksin asetilkolin salınımını engeller",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bulanık görme, çift görme, pitoz, ağız kuruluğu ve disfaji ile başlayıp simetrik, inen tarzda kas güçsüzlüğüne ilerleyen, ateşsiz ve bilinci açık hastada ev yapımı konserve öyküsü bulunan tablonun etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Clostridium perfringens",
+      "B": "Clostridium botulinum",
+      "C": "Clostridioides difficile",
+      "D": "Campylobacter jejuni",
+      "E": "Staphylococcus aureus"
+     },
+     "dogru": "B",
+     "aciklama": "Clostridium botulinum nörotoksini asetilkolin salınımını engeller; kraniyal sinir bulgularıyla başlayan simetrik inen kas güçsüzlüğü yapar, bilinç açıktır ve ateş yoktur.",
+     "sik_aciklamalari": {
+      "A": "Clostridium perfringens kramp ve sulu ishal yapan bir enterotoksin etkenidir. Kraniyal sinir bulguları ve inen kas güçsüzlüğü bu etkene özgü değildir.",
+      "B": "Clostridium botulinum nörotoksini asetilkolin salınımını engeller; bulanık görme, çift görme, pitoz, ağız kuruluğu ve disfaji ile başlayan simetrik, inen tarzda kas güçsüzlüğü yapar. Bilinç açıktır, ateş yoktur ve solunum kası tutulumu ölümcüldür.",
+      "C": "Clostridioides difficile antibiyotik ve hastane öyküsü olan hastada toksin A ve B ile kolit yapar. Nörolojik bulgu ve inen kas güçsüzlüğü oluşturmaz.",
+      "D": "Campylobacter jejuni Guillain–Barré sendromunu tetikleyebilir ve bu tablo ishalden haftalar sonra gelişen güçsüzlükle görülür. Ev yapımı konserve öyküsü ve kraniyal sinir bulgularıyla başlayan akut tablo botulizmi gösterir.",
+      "E": "Staphylococcus aureus önceden oluşmuş enterotoksinle saatler içinde kusma baskın, ateşsiz bir tablo yapar. Nörotoksin etkisiyle simetrik inen kas güçsüzlüğü bu etkene özgü değildir."
+     },
+     "s": 50,
+     "kazanim": 60,
+     "id": "k3-01-bakteriyel-ishaller-q62"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Botulizmle ilgili aşağıdakilerden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Nörotoksin asetilkolin salınımını engeller",
+      "B": "Kaynağı ev yapımı konserve, turşu, sucuk ve salamdır",
+      "C": "Kuluçka genellikle 12–36 saattir",
+      "D": "Toksin ısıya duyarlıdır; 85 °C'de en az 5 dakika kaynatma toksini etkisizleştirir",
+      "E": "Spor ısıya duyarlıdır ve kaynatmayla yok olur"
+     },
+     "dogru": "E",
+     "aciklama": "Botulinum toksini ısıya duyarlıdır ancak spor dayanıklıdır; kaynatma toksini etkisizleştirir, sporu yok etmez.",
+     "sik_aciklamalari": {
+      "A": "Botulinum nörotoksini asetilkolin salınımını engeller. Sinir ucunda iletim bozulur ve simetrik inen kas güçsüzlüğü gelişir; ifade doğrudur. Bu blokaj botulizmin temel mekanizmasıdır.",
+      "B": "Botulizm kaynağı ev yapımı konserve, turşu, sucuk ve salamdır. Şişkin veya bozulmuş konserveler uyarıcıdır; ifade doğrudur. Bu besinler anaerop ortam sağladığı için risklidir.",
+      "C": "Botulizmde kuluçka genellikle 12–36 saattir. Tabloyu belirleyen ishal değil nörolojik bulgulardır; ifade doğrudur. Bu süre toksinin önceden oluşmuş olmasıyla ilişkilidir.",
+      "D": "Botulinum toksini ısıya duyarlıdır; 85 °C'de en az 5 dakika, ev konservesi için 10 dakika kaynatılması toksini etkisizleştirir. Spor ise dayanıklıdır; ifade doğrudur.",
+      "E": "Botulizmde toksin ısıya duyarlıdır ama spor dayanıklıdır. Bu nedenle kaynatma sporu yok etmez; ifade doğru değildir. Duyarlı olan sporun kendisi değil toksindir."
+     },
+     "s": 50,
+     "kazanim": 60,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q63"
+    }
+   ]
+  },
+  {
+   "no": 61,
+   "metin": "Botulizmde klinik tanıyı, antitoksin ve destek tedavisini açıklar (s. 50).",
+   "_s": [
+    50
+   ],
+   "_bp": "bp61",
+   "_baslik": "Botulizmde tanı klinik ve öyküye dayanır, bekleme tedaviyi",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Botulizmde antitoksinin mümkün olan en erken dönemde verilmesinin nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Antitoksin bağırsaktaki sporları öldürür",
+      "B": "Antitoksin asetilkolin salınımını doğrudan geri getirir",
+      "C": "Geç verilirse yara botulizminde antibiyotik etkisini kaybeder",
+      "D": "Antitoksin yalnızca dolaşımdaki serbest toksini bağlar; sinir ucuna bağlanmış toksine etkisizdir",
+      "E": "Toksin ısıya duyarlıdır ve zamanla kendiliğinden etkisizleşir"
+     },
+     "dogru": "D",
+     "aciklama": "Antitoksin yalnızca dolaşımdaki serbest toksini bağlar ve sinir ucuna bağlanmış toksine etkisizdir; bu yüzden tanı klinik ve öyküye dayanır, bekleme tedaviyi geciktirmez.",
+     "sik_aciklamalari": {
+      "A": "Antitoksin sporu öldürmez; yalnızca dolaşımdaki serbest toksini bağlayan bir üründür. Spor dayanıklıdır ve antitoksinin erken verilme gerekçesi bu değildir. Antitoksin yalnızca sinir ucuna bağlanmamış toksine etki eder.",
+      "B": "Antitoksin serbest toksini bağlayarak ilerlemeyi önler, ancak asetilkolin salınımını doğrudan geri getirmez. Sinir ucuna bağlanmış toksine etkisizdir; erken verilme gerekçesi serbest toksinin yakalanmasıdır.",
+      "C": "Yara botulizminde cerrahi temizlik ve antibiyotik ek olarak gerekir; antibiyotiğin etkisi geç verilince kaybolmaz. Antitoksinin erken verilme nedeni serbest toksinin sinir ucuna bağlanmadan yakalanmasıdır.",
+      "D": "Antitoksin yalnızca dolaşımdaki serbest toksini bağlar; sinir ucuna bağlanmış toksine etkisizdir. Bu nedenle tanı klinik ve öyküye dayanır, bekleme tedaviyi geciktirmez ve antitoksin erken verilir.",
+      "E": "Botulinum toksini ısıya duyarlıdır ancak vücutta kendiliğinden etkisizleşmesi beklenmez; bu yüzden antitoksin ve yoğun bakım desteği gerekir. Erken verme gerekçesi serbest toksinin sinir ucuna bağlanmadan yakalanmasıdır."
+     },
+     "s": 50,
+     "kazanim": 61,
+     "id": "k3-01-bakteriyel-ishaller-q64"
+    }
+   ]
+  },
+  {
+   "no": 62,
+   "metin": "Amipli dizanterinin etkenini, klinik tablosunu, tanısını ve tedavisini açıklar (s. 52).",
+   "_s": [
+    52
+   ],
+   "_bp": "bp62",
+   "_baslik": "Amipli dizanteri: bakteriyel dizanteriyi taklit eder",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Entamoeba histolytica enfeksiyonunda metronidazol tedavisinden sonra kist eradikasyonu için verilen ilaç grubu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Oral vankomisin",
+      "B": "Fidaksomisin",
+      "C": "Lüminal ajan (paromomisin)",
+      "D": "Azitromisin",
+      "E": "Doksisiklin"
+     },
+     "dogru": "C",
+     "aciklama": "Amip tedavisi metronidazoldür; ardından lüminal ajan (paromomisin) ile kist eradikasyonu yapılır, aksi halde hasta kist çıkarmaya devam eder ve nüks görülür.",
+     "sik_aciklamalari": {
+      "A": "Oral vankomisin Clostridioides difficile ilk atağında kullanılan, bağırsakta kalarak etki eden bir ilaçtır. Amipte kist eradikasyonu için paromomisin gibi lüminal ajan kullanılır.",
+      "B": "Fidaksomisin Clostridioides difficile için verilen bir ilaçtır. Entamoeba histolytica kistlerini temizlemek için kullanılan ilaç değildir; bu iş lüminal ajanla yapılır.",
+      "C": "Amip tedavisi metronidazoldür; ardından lüminal ajan (paromomisin) ile kist eradikasyonu yapılır. Lüminal ajan verilmezse hasta kist çıkarmaya devam eder ve nüks görülür.",
+      "D": "Azitromisin kolerada alternatif, shigelloz ve seyahat ishalinde kullanılan bir antibiyotiktir. Amipli dizanteride metronidazolün ardından kist eradikasyonu için lüminal ajan gerekir.",
+      "E": "Doksisiklin kolerada ilk seçenek tek doz antibiyotiktir ve Vibrio vulnificus tedavisinde yer alır. Amip kistlerini temizlemek için kullanılmaz; lüminal ajan gerekir."
+     },
+     "s": 52,
+     "kazanim": 62,
+     "id": "k3-01-bakteriyel-ishaller-q65"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Entamoeba histolytica ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Kist ve trofozoit formları vardır",
+      "B": "Dışkıda mikroskopi tek başına Entamoeba dispar'dan ayırt eder",
+      "C": "Kontamine su ve gıdayla kist alınır; kistler dış ortama dayanıklıdır",
+      "D": "Kuluçka günlerden aylara uzayabilir",
+      "E": "Dışkı cerahatsizdir ve ateş bakteriyel dizanteriye göre daha seyrektir"
+     },
+     "dogru": "B",
+     "aciklama": "Mikroskopi tek başına Entamoeba histolytica'yı Entamoeba dispar'dan ayırt etmez; tür ayrımı için dışkıda antijen veya PCR gerekir.",
+     "sik_aciklamalari": {
+      "A": "Entamoeba histolytica kist ve trofozoit formları olan bir protozoondur. Kist bulaştırıcı formdur; ifade doğrudur. Bu yaşam döngüsü tanıda dışkıda kist ve trofozoit aranmasının temelidir.",
+      "B": "Mikroskopi tek başına Entamoeba histolytica'yı Entamoeba dispar'dan ayırt etmez; tür ayrımı için dışkıda antijen veya PCR gerekir. İfade bu nedenle yanlıştır.",
+      "C": "Kontamine su ve gıdayla kist alınır; kistler dış ortama dayanıklıdır ve portörler kist çıkarır. Bu özellik bulaşın sürmesini sağlar; ifade doğrudur.",
+      "D": "Amipte kuluçka günlerden aylara uzayabilir ve hastalık sinsi başlar. Bu seyir bakteriyel dizanteriden ayrımda yardımcıdır; ifade doğrudur. Bu özellik tanıyı geciktirebilir.",
+      "E": "Amipli dizanteride dışkı cerahatsizdir, yani bol eritrosit ve az lökosit içerir; ateş bakteriyel dizanteriye göre daha seyrektir. Dışkı kültürü negatiftir; ifade doğrudur."
+     },
+     "s": 52,
+     "kazanim": 62,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q66"
+    }
+   ]
+  },
+  {
+   "no": 64,
+   "metin": "Amipli karaciğer absesini ve amipli ile bakteriyel dizanteri ayrımını açıklar (s. 53).",
+   "_s": [
+    53
+   ],
+   "_bp": "bp64",
+   "_baslik": "Amipli karaciğer absesi ve bakteriyel dizanteriden ayrım",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Genellikle tek ve sağ lobda yerleşen, sağ üst kadran ağrısı, ateş ve kilo kaybı yapan, hastaların çoğunda eş zamanlı ishalin bulunmadığı komplikasyon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Ameboma",
+      "B": "Fulminan kolit",
+      "C": "Toksik megakolon",
+      "D": "Psödomembranöz kolit",
+      "E": "Amipli karaciğer absesi"
+     },
+     "dogru": "E",
+     "aciklama": "Amipli karaciğer absesi bağırsaktan portal dolaşımla karaciğere yayılımla oluşur; genellikle tek ve sağ lobdadır ve çoğu hastada eş zamanlı ishal yoktur.",
+     "sik_aciklamalari": {
+      "A": "Ameboma amipin komplikasyonlarındandır ve bağırsakta yerleşir. Karaciğerde sağ lobda yerleşen, sağ üst kadran ağrısı yapan tablo ise amipli karaciğer absesidir.",
+      "B": "Fulminan kolit amipin ağır kolon komplikasyonudur ve kolonda yaygın inflamasyon yapar. Sağ üst kadran ağrısı ve tek sağ lob lezyonuyla giden tablo karaciğer absesidir.",
+      "C": "Toksik megakolon dehidratasyon, sepsis ve perforasyonla birlikte sayılan erken komplikasyonlardandır ve kolon dilatasyonuyla ilişkilidir. Sağ lobda yerleşen bir karaciğer lezyonu yapmaz.",
+      "D": "Psödomembranöz kolit Clostridioides difficile toksinlerinin kolonda sarı plaklar oluşturduğu, antibiyotikle ilişkili bir kolittir. Karaciğerde lezyon oluşturmaz; sağ üst kadran ağrısı ve tek sağ lob lezyonu amipli abseyi gösterir.",
+      "E": "Amipli karaciğer absesi bağırsaktan portal dolaşımla karaciğere yayılımla oluşur; genellikle tek ve sağ lobdadır. Sağ üst kadran ağrısı, ateş ve kilo kaybı yapar, çoğu hastada eş zamanlı ishal yoktur ve US ya da BT ile saptanır."
+     },
+     "s": 53,
+     "kazanim": 64,
+     "id": "k3-01-bakteriyel-ishaller-q67"
+    }
+   ]
+  },
+  {
+   "no": 66,
+   "metin": "Kanlı ishalin enfeksiyöz ve enfeksiyon dışı nedenlerini ayırt eder (s. 54).",
+   "_s": [
+    54
+   ],
+   "_bp": "bp66",
+   "_baslik": "Kanlı ishalin ayırıcı tanısı: enfeksiyöz ve enfeksiyon dışı nedenler",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi kanlı ishalin enfeksiyon dışı nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "İnflamatuvar bağırsak hastalığı",
+      "B": "İskemik kolit",
+      "C": "Divertiküler kanama",
+      "D": "Entamoeba histolytica enfeksiyonu",
+      "E": "Radyasyon koliti"
+     },
+     "dogru": "D",
+     "aciklama": "Kanlı ishalin enfeksiyöz nedenleri arasında Shigella, Campylobacter, STEC, Salmonella, Yersinia, Entamoeba histolytica ve Clostridioides difficile vardır; enfeksiyon dışı nedenler başka hastalıklardır.",
+     "sik_aciklamalari": {
+      "A": "İnflamatuvar bağırsak hastalığı kanlı ishalin enfeksiyon dışı bir nedenidir. Uzayan seyir, kilo kaybı ve gece ishali organik hastalığı düşündürür. Dışkı kültürü negatif kaldığında akla gelmelidir.",
+      "B": "İskemik kolit yaşlı ve damar hastalığı olan hastada görülen, enfeksiyon dışı bir kanlı ishal nedenidir. STEC gibi ateşsiz kanlı ishal yapan enfeksiyonları taklit edebilir.",
+      "C": "Divertiküler kanama enfeksiyon dışı kanlı ishal nedenleri arasında sayılır. Yaş ve seyir süresi gibi ipuçları ayırıcı tanıda yol göstericidir. Bu seçenek enfeksiyöz bir etken değildir.",
+      "D": "Entamoeba histolytica kanlı ishalin enfeksiyöz nedenlerindendir; Shigella, Campylobacter, STEC, Salmonella, Yersinia ve Clostridioides difficile ile birlikte sayılır. Bu nedenle enfeksiyon dışı nedenler arasında değildir.",
+      "E": "Radyasyon koliti enfeksiyon dışı nedenlerden biridir. Maruziyet öyküsü ve seyir süresi, enfeksiyöz nedenlerden ayırmaya yardım eder. Bu seçenek enfeksiyöz bir etkeni anlatmaz."
+     },
+     "s": 54,
+     "kazanim": 66,
+     "id": "k3-01-bakteriyel-ishaller-q68"
+    }
+   ]
+  },
+  {
+   "no": 69,
+   "metin": "Erken ve geç komplikasyonları ilişkili etkenlerle eşleştirir (s. 56).",
+   "_s": [
+    56
+   ],
+   "_bp": "bp69",
+   "_baslik": "Erken komplikasyonlar dehidratasyon ve hipovolemik şok, akut böbrek hasarı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bakteriyel ishal sonrası komplikasyonlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Hemolitik üremik sendrom STEC'e bağlıdır\nII. Guillain–Barré sendromu Campylobacter'e bağlıdır\nIII. Reaktif artrit Shigella, Salmonella, Campylobacter ve Yersinia sonrası görülür\nIV. Eritema nodozum Shigella ile ilişkilidir",
+     "secenekler": {
+      "A": "I, II ve III",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "A",
+     "aciklama": "HÜS STEC'e, Guillain–Barré sendromu Campylobacter'e bağlıdır; reaktif artrit dört etkenden sonra görülür ve HLA-B27 ile ilişkilidir; eritema nodozum ise Yersinia ile ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Hemolitik üremik sendrom STEC'e, Guillain–Barré sendromu Campylobacter'e bağlıdır; reaktif artrit Shigella, Salmonella, Campylobacter ve Yersinia sonrası görülür ve HLA-B27 ile ilişkilidir. Eritema nodozum ise Yersinia ile ilişkilidir, bu yüzden dördüncü ifade yanlıştır.",
+      "B": "Birinci ve ikinci ifade doğrudur: HÜS STEC'e, Guillain–Barré sendromu Campylobacter'e bağlıdır. Reaktif artritin dört etkenden sonra görüldüğünü söyleyen üçüncü ifade de doğru olduğundan seçenek eksiktir.",
+      "C": "İkinci ve üçüncü ifade doğrudur ancak HÜS'ün STEC'e bağlı olduğunu söyleyen birinci ifade de doğrudur. Seçenek bu doğru ifadeyi dışarıda bıraktığı için eksiktir.",
+      "D": "Birinci ve üçüncü ifade doğrudur fakat dördüncü ifade yanlıştır; eritema nodozum Yersinia ile ilişkilidir, Shigella ile değil. İkinci ifade de doğru olduğundan seçenek hem hatalı hem eksiktir.",
+      "E": "Dört ifadenin tamamı doğru sayılırsa eritema nodozum Shigella'ya bağlanmış olur. Oysa eritema nodozum Yersinia ile ilişkili bir deri bulgusudur; ilk üç ifade doğrudur."
+     },
+     "s": 56,
+     "kazanim": 69,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q69"
+    }
+   ]
+  },
+  {
+   "no": 70,
+   "metin": "Akut, persistan ve kronik ishali süreye göre sınıflar ve nedenlerini sayar (s. 57).",
+   "_s": [
+    57
+   ],
+   "_bp": "bp70",
+   "_baslik": "Akut ishal 14 günden kısadır; çoğunlukla enfeksiyöz olup çoğu",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "İshal sınıflandırması ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Akut ishal 14 günden kısadır ve çoğu kendini sınırlar",
+      "B": "Çölyak hastalığı ve mikroskopik kolit akut ishallerin başlıca nedenleridir",
+      "C": "Persistan ishal 14–30 gündür",
+      "D": "Kronik ishal 4 haftadan uzundur",
+      "E": "Persistan ishalde parazitler ve postenfeksiyöz laktoz intoleransı düşünülür"
+     },
+     "dogru": "B",
+     "aciklama": "Çölyak hastalığı ve mikroskopik kolit kronik ishal nedenleridir; akut ishal çoğunlukla enfeksiyöz olup 14 günden kısadır.",
+     "sik_aciklamalari": {
+      "A": "Akut ishal 14 günden kısadır; çoğunlukla enfeksiyöz olup çoğu kendini sınırlar. İfade doğrudur. Süreye göre sınıflama nedenleri ayırmada ilk basamaktır.",
+      "B": "Çölyak hastalığı ve mikroskopik kolit kronik ishal nedenleridir; akut ishal çoğunlukla enfeksiyözdür ve 14 günden kısadır. İfade kronik nedenleri akut ishale yerleştirdiği için yanlıştır.",
+      "C": "Persistan ishal 14–30 gün sürer. Akut ve kronik ishal arasındaki bu dönemde nedenler ayrıca araştırılır; ifade doğrudur. Bu süre akut ve kronik tanımının arasında kalır.",
+      "D": "Kronik ishal 4 haftadan uzundur. Nedenleri arasında inflamatuvar bağırsak hastalığı, çölyak hastalığı, mikroskopik kolit, pankreas ekzokrin yetersizliği ve kolorektal kanser vardır; ifade doğrudur.",
+      "E": "Persistan ishalde Giardia, Cryptosporidium ve Entamoeba histolytica gibi parazitler, postenfeksiyöz laktoz intoleransı, inatçı bakteriyel enfeksiyon ve Clostridioides difficile düşünülür. İmmünsüpresyon sorgulanır; ifade doğrudur."
+     },
+     "s": 57,
+     "kazanim": 70,
+     "uslup": "hoca",
+     "id": "k3-01-bakteriyel-ishaller-q70"
+    }
+   ]
+  },
+  {
+   "no": 72,
+   "metin": "Korunma, aşılama ve bildirim ilkelerini açıklar (s. 59).",
+   "_s": [
+    59
+   ],
+   "_bp": "bp72",
+   "_baslik": "Korunmada güvenli içme suyu ve sanitasyon, sabun ve suyla",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Endemik ülkelerde tifoya karşı tercih edilen aşı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Vi polisakkarit aşı",
+      "B": "Oral Ty21a aşısı",
+      "C": "Oral kolera aşısı",
+      "D": "Konjuge tifo aşısı (TCV)",
+      "E": "Rotavirüs aşısı"
+     },
+     "dogru": "D",
+     "aciklama": "Tifo aşıları Vi polisakkarit ve oral Ty21a'dır; endemik ülkelerde konjuge tifo aşısı (TCV) tercih edilir.",
+     "sik_aciklamalari": {
+      "A": "Vi polisakkarit aşı kullanılan tifo aşılarından biridir. Endemik ülkelerde ise konjuge aşı (TCV) tercih edildiğinden ilk tercih sayılmaz. Seçenekte ilk tercih olarak sunulması bu yüzden yanlıştır.",
+      "B": "Oral Ty21a ağızdan verilen bir tifo aşısıdır ve kullanılan aşılar arasında yer alır. Endemik ülkelerde tercih edilen aşı konjuge tifo aşısıdır.",
+      "C": "Oral kolera aşıları salgın kontrolünde ve riskli bölgelerde kullanılır. Tifodan değil Vibrio cholerae'den korumaya yöneliktir. Bu yüzden tifo korumasında yeri yoktur.",
+      "D": "Endemik ülkelerde konjuge tifo aşısı (TCV) tercih edilir. Tifo aşıları arasında Vi polisakkarit ve oral Ty21a da bulunur, ancak endemik bölgede tercih konjuge aşıdır.",
+      "E": "Rotavirüs aşısı süt çocuğunda ishali azaltır. Tifodan korumaz; tifo için Vi polisakkarit, oral Ty21a ve konjuge aşılar kullanılır. Etken virüstür, bakteriyel tifoyu kapsamaz."
+     },
+     "s": 59,
+     "kazanim": 72,
+     "id": "k3-01-bakteriyel-ishaller-q71"
+    }
+   ]
+  },
+  {
+   "no": 73,
+   "metin": "Ateşsiz kanlı ishalli olguda STEC yaklaşımını uygular (s. 60).",
+   "_s": [
+    60
+   ],
+   "_bp": "bp73",
+   "_baslik": "Olgu 1: ateşsiz kanlı ishal ve STEC",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Şenlikte hamburger yiyen 21 yaşındaki üniversite öğrencisi, üç gün sonra şiddetli kramp ve önce sulu, sonra kanlı ishal ile başvuruyor. Ateşi yok; dışkıda çok sayıda eritrosit görülüyor. En uygun yaklaşım aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dışkıda Shiga toksini araştırılması, sıvı tedavisi ve hemogram ile kreatinin izlemi",
+      "B": "Siprofloksasin ve loperamid ile semptomatik tedavi başlanması",
+      "C": "Seftriakson ve loperamid ile ampirik tedavi başlanması",
+      "D": "Oral vankomisin ile Clostridioides difficile tedavisi başlanması",
+      "E": "Tek doz doksisiklin ile kolera tedavisi verilmesi"
+     },
+     "dogru": "A",
+     "aciklama": "Şenlikte hamburger yiyen genç erişkinde ateşsiz kanlı ishal STEC'i düşündürür; Shiga toksini araştırılır, HÜS izlenir, antibiyotik ve loperamid verilmez ve destek tedavisi uygulanır.",
+     "sik_aciklamalari": {
+      "A": "Şenlikte hamburger yiyen genç erişkinde şiddetli kramp ve ateşsiz kanlı ishal STEC'i düşündürür; az pişmiş kıyma öyküsü tipiktir. Dışkıda Shiga toksini araştırılır, hemogram, trombosit ve kreatininle HÜS izlenir ve destek tedavisi uygulanır.",
+      "B": "Antibiyotik ve loperamid STEC'te verilmez; antibiyotik ve antimotilite ilaçlar toksin salınımını ve maruziyetini artırarak HÜS riskini yükseltir. Her iki ilaç da bu hastada zararlı olacağından seçim yanlıştır.",
+      "C": "Seftriakson ve loperamid birlikte STEC şüphesinde uygun değildir; antibiyotik HÜS riskini artırır ve antimotilite ilaç da verilmez. Tedavi destekleyicidir. Bu nedenle seçenek yanlış yaklaşımı gösterir.",
+      "D": "Oral vankomisin Clostridioides difficile ilk atağında kullanılan bir ilaçtır. Antibiyotik öyküsü olmayan, şenlik sonrası ateşsiz kanlı ishali olan bu hastada endikasyonu yoktur; yaklaşım destek tedavisidir.",
+      "E": "Doksisiklin kolerada tek doz ilk seçenek antibiyotiktir. STEC şüphesinde antibiyotik verilmediğinden bu hastada doksisiklin endikasyonu yoktur ve HÜS riskini artırabilir."
+     },
+     "s": 60,
+     "kazanim": 73,
+     "id": "k3-01-bakteriyel-ishaller-q72"
+    }
+   ]
+  },
+  {
+   "no": 74,
+   "metin": "Hastanede antibiyotik sonrası gelişen ishalde Clostridioides difficile yaklaşımını uygular (s. 61).",
+   "_s": [
+    61
+   ],
+   "_bp": "bp74",
+   "_baslik": "Olgu 2: hastanede gelişen ishal ve C. difficile",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Pnömoni nedeniyle beş gündür seftriakson alan 78 yaşındaki hastada, son iki günde günde beş altı kez sulu ishal, ateş ve karın krampı gelişiyor. Lökosit sayısı 22.000/µL, albümin düşüktür. Uygun ilk yaklaşım aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Loperamid ile ishalin durdurulması",
+      "B": "Dışkıda Shiga toksini araştırılması",
+      "C": "Karanlık alan mikroskopisi yapılması",
+      "D": "Şekilsiz dışkıda NAAT ve toksin testi istenmesi",
+      "E": "Widal testi istenmesi"
+     },
+     "dogru": "D",
+     "aciklama": "Hastanede antibiyotik alan yaşlı hastada sulu ishal, lökositoz ve hipoalbüminemi Clostridioides difficile'yi düşündürür; şekilsiz dışkıda NAAT ve toksin testi istenir.",
+     "sik_aciklamalari": {
+      "A": "Slayt C. difficile'de antimotilite ilaçlardan kaçınılmasını söyler; bu yüzden loperamid uygun değildir. Bunun yerine mümkünse sorumlu antibiyotik kesilir ve etkene yönelik tedavi başlanır.",
+      "B": "Dışkıda Shiga toksini ateşsiz kanlı ishalde STEC için istenir. Bu hastada antibiyotik sonrası gelişen sulu ishal, lökositoz ve hipoalbüminemi vardır; Clostridioides difficile akla gelir.",
+      "C": "Karanlık alan mikroskopisi sinek uçuşu benzeri hareket gösteren Vibrio cholerae için hızlı bir incelemedir. Hastanede antibiyotik sonrası gelişen ishal bu etkeni düşündürmez.",
+      "D": "Hastanede seftriakson alan yaşlı hastada sulu ishal, lökositoz ve hipoalbüminemi Clostridioides difficile'yi düşündürür. Şekilsiz dışkıda NAAT ve toksin testi istenir; mümkünse sorumlu antibiyotik kesilir ve fidaksomisin ya da oral vankomisin başlanır.",
+      "E": "Widal testi tifoda kullanılan bir testtir ve tek başına tanı koydurmaz. Antibiyotik sonrası gelişen sulu ishal, lökositoz ve hipoalbüminemi tifo değil, Clostridioides difficile için test gerektirir."
+     },
+     "s": 61,
+     "kazanim": 74,
+     "id": "k3-01-bakteriyel-ishaller-q73"
+    }
+   ]
+  },
+  {
+   "no": 75,
+   "metin": "Seyahat dönüşü ateşli hastada tifo yaklaşımını uygular (s. 62).",
+   "_s": [
+    62
+   ],
+   "_bp": "bp75",
+   "_baslik": "Olgu 3: seyahat dönüşü ateş ve tifo",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hindistan'dan dönen 32 yaşındaki erkek hasta, bir haftadır giderek yükselen ateş ve kabızlık yakınmalarıyla başvuruyor. Ateşi 39,5 °C iken nabzı dakikada 68, gövdesinde soluk makül lezyonlar ve lökopeni saptanıyor. Tanıyı koydurmak için ilk planlanması gereken test aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yalnız Widal testi",
+      "B": "Dışkıda Shiga toksini",
+      "C": "Dışkıda lökosit incelemesi",
+      "D": "Kan kültürü",
+      "E": "Clostridioides difficile NAAT"
+     },
+     "dogru": "D",
+     "aciklama": "Seyahat dönüşü giderek yükselen ateş, kabızlık, rölatif bradikardi, rose spot ve lökopeni tifoyu düşündürür; tanının temeli kan kültürüdür.",
+     "sik_aciklamalari": {
+      "A": "Widal testi tek başına tanı koydurmaz ve sonucu yanıltıcı olabilir. Tifoda tanının temeli kan kültürüdür; bu yüzden yalnız Widal ile yetinmek yeterli bir yaklaşım sayılmaz.",
+      "B": "Dışkıda Shiga toksini, kanlı ishalli hastada STEC enfeksiyonu ve HÜS riski için istenir. Bu olguda ishal yok, kabızlık vardır; sistemik enfeksiyon bulguları kan kültürünü gerektirir.",
+      "C": "Dışkıda lökosit inflamatuvar ishal lehine bir bulgudur ve duyarlılığı düşüktür. Bu olguda ishal yok, sistemik tifo tablosu vardır; etken tanısı için kan kültürü gerekir.",
+      "D": "Seyahat dönüşü giderek yükselen ateş, kabızlık, rölatif bradikardi, rose spot ve lökopeni tifoyu düşündürür. Tanı kan kültürüyle konur; ilk 1–2 haftada verimi en yüksektir ve ampirik tedavi seftriakson ya da azitromisinle başlanır.",
+      "E": "Clostridioides difficile NAAT, şekilsiz dışkısı olan ve antibiyotik ya da hastane öyküsü bulunan hastada istenir. Seyahat dönüşü ateş ve kabızlıkla gelen bu hastada endikasyonu yoktur."
+     },
+     "s": 62,
+     "kazanim": 75,
+     "id": "k3-01-bakteriyel-ishaller-q74"
+    }
+   ]
+  }
+ ],
+ "soru_sayisi": 74
+}

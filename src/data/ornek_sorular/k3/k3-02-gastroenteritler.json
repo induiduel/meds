@@ -1,0 +1,1702 @@
+{
+ "id": "k3-02-gastroenteritler",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Gastroenteritler",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Betül Danapınar",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "Akut gastroenteritte tedavinin temel ilkelerini (rehidratasyon, seçici antibiyotik) ve değerlendirmenin amaçlarını açıklar (s. 2).",
+   "_s": [
+    2
+   ],
+   "_bp": "bp1",
+   "_baslik": "Akut gastroenterit dersinin öğrenim hedefleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Akut gastroenteritli hastanın tedavisinde temel ilkeler aşağıdakilerden hangisinde doğru verilmiştir?",
+     "secenekler": {
+      "A": "Rutin antibiyotik ve antimotilite ajanı",
+      "B": "Rehidratasyon ve seçici antibiyotik kullanımı",
+      "C": "Yoğun bakım izlemi ve kortikosteroid",
+      "D": "Tüm hastalarda dışkı kültürü ve ampirik kinolon",
+      "E": "Oral alımın kesilmesi ve zorunlu probiyotik"
+     },
+     "dogru": "B",
+     "aciklama": "Tedavinin temeli rehidratasyondur; antibiyotik yalnız seçilmiş durumlarda eklenir.",
+     "sik_aciklamalari": {
+      "A": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez. Antimotilite ajanı da kanlı veya ateşli ishalde sakıncalı olduğundan bu ikili hastaların çoğu için uygun bir yaklaşım sayılmaz.",
+      "B": "Rehidratasyon sıvı ve elektrolit kaybını karşılayan tedavinin temelidir. Antibiyotik yalnız ağır dizanteri, sepsis veya belirli etkenlerde seçici kullanıldığı için bu ikili temel ilkeleri doğru özetler.",
+      "C": "Çoğu akut gastroenterit destek tedavisiyle düzelir ve yoğun bakım gerektirmez. Kortikosteroidin bu tabloda bir yeri yoktur; izlem hemodinamiye ve dehidratasyon düzeyine göre yapılır.",
+      "D": "Hafif ve kısa süreli sulu ishalde genellikle tetkik gerekmez. Kültür kanlı ishal, ateş ve şiddetli ağrı gibi seçilmiş durumlarda istenir ve ampirik antibiyotik her hastaya verilmez.",
+      "E": "Tolere edilen normal beslenmeye erken dönülür; oral alım kesilmez. Probiyotiğin rutin kullanımı zorunlu değildir ve kanıt ürüne ve hasta grubuna göre değişir."
+     },
+     "s": 2,
+     "kazanim": 1,
+     "id": "k3-02-gastroenteritler-q01"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Akut gastroenterit değerlendirmesinde amaçlar arasında aşağıdakilerden hangisi yer almaz?",
+     "secenekler": {
+      "A": "Dehidratasyon ve alarm bulgularını tanımak",
+      "B": "Tetkik gereksinimini belirlemek",
+      "C": "Viral, bakteriyel ve paraziter etkenlerin klinik özelliklerini ayırt etmek",
+      "D": "Her hastada etkeni kültürle kanıtlayıp antibiyotik başlamak",
+      "E": "Rehidratasyon ve seçici antibiyotik ilkelerini uygulamak"
+     },
+     "dogru": "D",
+     "aciklama": "Hedef etkeni kanıtlamak değil; dehidratasyon, alarm bulguları ve tetkik gereksinimini belirleyip uygun tedaviyi seçmektir.",
+     "sik_aciklamalari": {
+      "A": "Dehidratasyon ve alarm bulguları değerlendirmenin ilk basamağıdır. Hemodinamik bozulmayı erken yakalar ve sıvı tedavisinin yolunu belirler; bu nedenle amaçlar arasındadır.",
+      "B": "Hafif tabloda tetkik gerekmez, kanlı ishal veya dehidratasyonda gerekir. Bu ayrımı yapmak değerlendirmenin hedeflerinden biridir. Bu nedenle tetkik kararı klinik tabloya göre verilir ve hasta bu yönde değerlendirilir.",
+      "C": "Klinik özellikler olasılıkları daraltır ve tetkik ile tedaviyi yönlendirir. Etken gruplarını karşılaştırmak bu nedenle amaçlar arasındadır. Etken gruplarının ayrımı ancak bu klinik bilgiler ışığında yapılabilir ve tedaviyi şekillendirir.",
+      "D": "Hafif sulu ishalde tetkik gerekmez ve rutin antibiyotik verilmez. Her hastada kültür ve antibiyotik hedeflenmediği için bu seçenek değerlendirmenin amaçlarından biri değildir.",
+      "E": "Rehidratasyon tedavinin temelidir, antibiyotik ise seçici kullanılır. Bu ilkeleri uygulamak değerlendirmenin sonunda hedeflenen tedavi yaklaşımıdır. Antibiyotik kararı ise ayrıca klinik duruma ve seçici kullanım ilkesine bağlı olarak verilir."
+     },
+     "s": 2,
+     "kazanim": 1,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q02"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Akut gastroenterit ve ishalin tanımını, akut ishal süresini ve sıvı-elektrolit kaybı riskini bilir (s. 3).",
+   "_s": [
+    3
+   ],
+   "_bp": "bp2",
+   "_baslik": "Akut gastroenterit ve ishal tanımı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi akut gastroenteritin tanımına en uygundur?",
+     "secenekler": {
+      "A": "Aylardır süren, kilo kaybıyla giden emilim bozukluğu",
+      "B": "Dışkıda kanın tek başına belirleyici olduğu akut batın",
+      "C": "Enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma ve/veya karın ağrısı tablosu",
+      "D": "Yalnız toksin alımına bağlı gelişen kusma tablosu",
+      "E": "Antibiyotik sonrası gelişen kolonizasyon durumu"
+     },
+     "dogru": "C",
+     "aciklama": "Akut gastroenterit ani başlayan, çoğunlukla enfeksiyöz ishal, bulantı, kusma ve karın ağrısı tablosudur.",
+     "sik_aciklamalari": {
+      "A": "Aylarca süren tablo akut değil kronik ishal grubundadır. Akut gastroenterit kısa sürelidir ve genellikle 14 günden kısa sürer. Akut gastroenteritte süre kısa olduğu için bu tabloyla karıştırılmamalıdır ve ayırt edilmelidir.",
+      "B": "Dışkıda kan inflamatuvar ishalde görülebilir ancak tanımı belirleyen özellik değildir. Kansız sulu ishal de akut gastroenteritin içindedir. Ani başlangıç ve enfeksiyöz köken akut tablonun asıl belirleyici özellikleridir ve ayırt ettirir.",
+      "C": "Tanım ani başlangıcı, çoğunlukla enfeksiyon kökenini ve ishal, bulantı, kusma, karın ağrısı kümesini içerir. Viral, bakteriyel ve paraziter etkenlerin hepsini kapsayan geniş bir tablodur.",
+      "D": "Toksin kaynaklı tablolar akut gastroenteritin bir alt grubudur ve kusma baskın olabilir. Tanım bununla sınırlı değildir; ishal ve karın ağrısı da tanıma dahildir.",
+      "E": "Antibiyotik sonrası ishal Clostridioides difficile gibi özel bir nedendir. Akut gastroenteritin genel tanımı bu tek duruma dayanmaz. Akut gastroenterit geniş bir kavramdır ve çok sayıda etkeni içine alır; tek bir duruma indirgenemez."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "id": "k3-02-gastroenteritler-q03"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İshal tanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Günde 3 veya daha fazla sulu dışkılama ya da normalden belirgin artış",
+      "B": "Günde tek sulu dışkılama ishal için yeterlidir.",
+      "C": "İshal için dışkıda kan bulunması zorunludur.",
+      "D": "İshal için günde en az 10 dışkılama gerekir.",
+      "E": "Haftada 3 gevşek dışkılama ishaldir."
+     },
+     "dogru": "A",
+     "aciklama": "İshal günde en az üç sulu/gevşek dışkılama ya da normalden belirgin artıştır.",
+     "sik_aciklamalari": {
+      "A": "Tanım hem günlük üç ve üzeri sulu veya gevşek dışkılamayı hem de kişinin kendi düzenine göre belirgin artışı kapsar. İkinci ölçüt dışkılama sıklığı düşük kişilerde de ishali yakalar.",
+      "B": "Tek sulu dışkılama ishal ölçütünü karşılamaz. Tanım için en az üç sulu veya gevşek dışkılama ya da normalden belirgin artış gerekir.",
+      "C": "Kan inflamatuvar ishalin ayırt edici bulgusudur. Sulu ishal genellikle kansızdır ve yine ishal sayılır. Hasta bu bulguyu taşımasa da ishal tanısı sulu veya gevşek dışkılama sayısına göre konabilir.",
+      "D": "Tanıma bu kadar yüksek bir alt sınır konmamıştır. Üç ve üzeri sulu veya gevşek dışkılama yeterlidir. Daha düşük sıklıktaki sulu dışkılamalar da tanıyı karşıladığı için bu sınır yanıltıcıdır.",
+      "E": "İshal günlük sıklık üzerinden tanımlanır. Haftalık üç gevşek dışkılama ishal ölçütünü karşılamaz. Zaman ölçütü gün bazlıdır; sıklık ve kıvam birlikte değerlendirilerek ishal tanısı konur."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "id": "k3-02-gastroenteritler-q04"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Akut gastroenterit ve ishal ile ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Akut ishal 14 günden kısa süren ishaldir. II. Akut gastroenteritin temel riski sıvı ve elektrolit kaybıdır. III. Sıvı-elektrolit kaybı özellikle yaşlı ve komorbid hastalarda önemlidir. IV. Akut ishal en az 4 hafta sürer.",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I, II ve III",
+      "D": "II, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "C",
+     "aciklama": "Akut ishal 14 günden kısa sürer; asıl risk sıvı ve elektrolit kaybıdır ve yaşlı ile komorbid hastada daha önemlidir.",
+     "sik_aciklamalari": {
+      "A": "Akut ishalin 14 günden kısa sürmesi doğrudur ancak tek doğru ifade değildir. Sıvı-elektrolit kaybı riski ile yaşlı ve komorbid hasta vurgusu da doğru öncüllerdir.",
+      "B": "Süre ve sıvı-elektrolit kaybı öncülleri doğrudur. Bu seçenek, kaybın yaşlı ve komorbid hastada daha önemli olduğunu belirten üçüncü doğru öncülü dışarıda bırakır.",
+      "C": "Birinci öncül akut ishali 14 günden kısa olarak tanımlar, ikincisi temel riski sıvı-elektrolit kaybı olarak verir, üçüncüsü bu riskin yaşlı ve komorbid hastada önemini belirtir. Üçü de doğrudur.",
+      "D": "İkinci ve üçüncü öncül doğrudur ancak dördüncü öncül yanlıştır. Dört hafta ve üzeri süren ishal kronik ishaldir; ayrıca doğru olan birinci öncül de eksik bırakılmıştır.",
+      "E": "Dördüncü öncül tüm seçeneği geçersiz kılar. Akut ishal 14 günden kısa sürer; en az dört hafta süren tablo kronik ishal sınıfındadır."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q05"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "İshalin sekretuvar, ozmotik, inflamatuvar ve emilim bozukluğu mekanizmalarını klinik örnekleriyle eşleştirir (s. 4).",
+   "_s": [
+    4
+   ],
+   "_bp": "bp3",
+   "_baslik": "Sekretuvar, ozmotik, inflamatuvar ishal mekanizmaları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kolera ve ETEC enfeksiyonlarında ishal hangi mekanizmayla gelişir?",
+     "secenekler": {
+      "A": "Ozmotik ishal",
+      "B": "Sekretuvar ishal",
+      "C": "İnflamatuvar ishal",
+      "D": "Emilim bozukluğu",
+      "E": "Motilite artışına bağlı ishal"
+     },
+     "dogru": "B",
+     "aciklama": "Kolera ve ETEC sekretuvar ishalin klinik örnekleridir.",
+     "sik_aciklamalari": {
+      "A": "Ozmotik ishalde emilemeyen maddeler lümende su tutar ve geçici laktoz intoleransı örnektir. Kolera ve ETEC'te asıl olay sekresyon artışıdır. Ozmotik ishal emilemeyen maddeye bağlıdır ve enfeksiyöz sekretuvar tablolarla karıştırılmamalıdır.",
+      "B": "Sekretuvar ishalde su ve elektrolit sekresyonu artar ve dışkı bol sulu olur. Kolera ve ETEC bu mekanizmanın klinik örnekleridir. Enterotoksin etkisi bağırsak lümenine su ve elektrolit salınımını artırdığı için ishal bol sulu olur.",
+      "C": "İnflamatuvar ishalde mukozal hasar ve inflamasyon vardır; Shigella ve Campylobacter örnektir. Kolera ve ETEC bu gruba girmez. Bu iki etken inflamasyon yapmadığı için bu mekanizma yerine sekretuvar ishal sınıfında anılır.",
+      "D": "Emilim bozukluğunda enterosit hasarı emilimi azaltır ve viral gastroenterit örnektir. Kolera ve ETEC'te hasar değil sekresyon artışı vardır. Bu tabloda altta yatan olay enterotoksin aracılı sekresyon artışıdır; enterosit yıkımı değildir.",
+      "E": "Motilite artışı ishalin dört temel mekanizması olarak anlatılmaz. Dört mekanizma sekretuvar, ozmotik, inflamatuvar ve emilim bozukluğudur; bu nedenle seçenek geçersizdir."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "id": "k3-02-gastroenteritler-q06"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İshal mekanizmaları ve klinik örnekleri eşleştirmesinden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Ozmotik: geçici laktoz intoleransı",
+      "B": "Sekretuvar: kolera",
+      "C": "İnflamatuvar: Shigella",
+      "D": "Emilim bozukluğu: ETEC",
+      "E": "Emilim bozukluğu: viral gastroenterit"
+     },
+     "dogru": "D",
+     "aciklama": "ETEC sekretuvar ishal yapar; emilim bozukluğunun örneği viral gastroenteritdir.",
+     "sik_aciklamalari": {
+      "A": "Laktoz emilemediğinde lümende kalan şeker suyu tutar ve ozmotik ishal gelişir. Geçici laktoz intoleransı bu mekanizmanın klasik örneği olduğu için bu eşleştirme doğrudur.",
+      "B": "Kolerada toksin etkisiyle bağırsak epitelinden su ve elektrolit sekresyonu artar ve dışkı bol sulu olur. Bu nedenle kolera sekretuvar ishalin klasik örneğidir.",
+      "C": "Shigella mukozal hasar ve inflamasyonla ishal yapar; ateş, tenesmus ve dizanteriyle seyreder. Bu nedenle inflamatuvar ishalin tipik örneğidir ve eşleştirme doğrudur.",
+      "D": "ETEC enterotoksinle sekresyonu artırır ve sekretuvar ishal yapar. Enterosit hasarıyla emilimin azaldığı klinik örnek viral gastroenteritdir; bu yüzden ETEC'in emilim bozukluğuyla eşleştirilmesi yanlıştır.",
+      "E": "Viral etkenler enterositleri hasara uğratarak emilimi azaltır. Hasarın kaynağı toksin değil mukozal enterositlerdir; viral gastroenterit emilim bozukluğunun klinik örneği olduğundan eşleştirme doğrudur."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q07"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İshal mekanizmalarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Sekretuvar ishalde su ve elektrolit sekresyonu artar. II. Ozmotik ishalde emilemeyen maddeler lümende su tutar. III. Bir enfeksiyonda birden fazla mekanizma birlikte bulunabilir. IV. Emilim bozukluğunda enterosit hasarı emilimi artırır.",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "II ve III",
+      "C": "I, II ve III",
+      "D": "I, III ve IV",
+      "E": "Yalnız IV"
+     },
+     "dogru": "C",
+     "aciklama": "Enterosit hasarı emilimi azaltır; ilk üç ifade doğrudur.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve ikinci öncül doğrudur: sekretuvar ishalde sekresyon artar, ozmotik ishalde emilemeyen madde su tutar. Mekanizmaların bir arada bulunabildiğini söyleyen üçüncü öncül de doğru olduğundan seçenek eksiktir.",
+      "B": "İkinci ve üçüncü öncül doğrudur: emilemeyen madde lümende su tutar ve mekanizmalar bir enfeksiyonda birlikte bulunabilir. Sekresyon artışını anlatan birinci öncül de doğru olduğundan seçenek eksiktir.",
+      "C": "Sekretuvar ishalde sekresyon artar, ozmotik ishalde emilemeyen madde su tutar ve mekanizmalar aynı enfeksiyonda birlikte bulunabilir; ilk üç öncül doğrudur. Dördüncü öncül yanlıştır, çünkü enterosit hasarı emilimi azaltır.",
+      "D": "Dördüncü öncül yanlıştır, çünkü enterosit hasarı emilimi artırmaz, azaltır. Ayrıca ozmotik ishalde emilemeyen maddenin su tutmasını anlatan ikinci öncül doğru olduğu halde seçenekte yer almamıştır.",
+      "E": "Yalnız dördüncü öncül seçilmiştir, oysa o öncül yanlıştır: enterosit hasarı emilimi azaltır. Birinci, ikinci ve üçüncü öncül ise doğru bilgi içerir ve seçenekte yer almamıştır."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q08"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Fekal–oral bulaşı, riskli gıdaları ve konak risk faktörlerini sayar (s. 5).",
+   "_s": [
+    5
+   ],
+   "_bp": "bp4",
+   "_baslik": "Fekal–oral bulaş ve risk faktörleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Akut gastroenteritlerin başlıca bulaş yolu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Vektör aracılı kan yoluyla bulaş",
+      "B": "Transplasental bulaş",
+      "C": "Cinsel temas yoluyla bulaş",
+      "D": "Damlacık yoluyla solunum bulaşı",
+      "E": "Fekal–oral bulaş"
+     },
+     "dogru": "E",
+     "aciklama": "Fekal–oral bulaş kontamine su, gıda, eller ve yüzeyler aracılığıyla olur.",
+     "sik_aciklamalari": {
+      "A": "Akut gastroenteritlerin tipik bulaş yolu vektör ve kan değildir. Etkenler bağırsakta çoğalır ve dışkıyla yayılır. Bu bulaş etkenin ağızdan alınması ve dışkıyla yayılması sürecini anlatan temel kavramdır; diğer yollar ana bulaş değildir.",
+      "B": "Transplasental geçiş akut gastroenterit bulaşı olarak anlatılmaz. Asıl yol su, gıda ve el temasıdır. Etken kan dolaşımı yoluyla değil ağız yoluyla alındığı için bu seçenek ana bulaş yolunu tarif etmez.",
+      "C": "Cinsel temas akut gastroenteritlerin başlıca bulaş yolu olarak anlatılmaz. Etkenler bağırsakta çoğalıp dışkıyla atıldığı ve ağızdan alındığı için asıl yol kontamine ortam ve el temasıdır.",
+      "D": "Damlacık yoluyla bulaş gastroenteritlerin başlıca yolu değildir. Etkenler ağızdan alınıp dışkıyla çıkar. Gastroenterit etkenleri bağırsaktan atılır ve ağızdan alınır; cinsel temas ana yol olarak öğretilmez.",
+      "E": "Etken dışkıyla çıkar ve kontamine su, gıda, eller veya yüzeyler yoluyla ağızdan alınır. Bu yol akut gastroenteritlerin başlıca bulaş yoludur."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "id": "k3-02-gastroenteritler-q09"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi akut gastroenterit için riskli gıdalardan biri değildir?",
+     "secenekler": {
+      "A": "Pastörize edilmemiş süt ve süt ürünleri",
+      "B": "İyi pişirilmemiş kırmızı et ve kıyma",
+      "C": "Çiğ veya az pişmiş yumurta",
+      "D": "Çiğ veya az pişmiş deniz ürünleri",
+      "E": "Güvenli sudan hazırlanmış iyi pişmiş yemek"
+     },
+     "dogru": "E",
+     "aciklama": "Riskli gıdalar az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünleridir.",
+     "sik_aciklamalari": {
+      "A": "Pastörize edilmemiş süt ısıl işlem görmediği için etken taşıyabilir. Bu nedenle riskli gıdalar arasında sayılır ve çiğ olarak tüketilmesinden kaçınılması gerekir.",
+      "B": "Az pişmiş et STEC ve Campylobacter gibi etkenlerin kaynağıdır; bu etkenler kanlı ishal yapabilir. Bu nedenle yeterince pişmemiş kırmızı et ve kıyma riskli gıdadır.",
+      "C": "Yumurta non-tifoidal Salmonella bulaşıyla ilişkili riskli gıdalardandır. Bu nedenle yumurta, listedeki riskli gıdalardandır ve sorunun aradığı istisna olamaz; korunmada dikkat edilir.",
+      "D": "Deniz ürünleri riskli gıda listesinde yer alır. Çiğ veya yetersiz pişmiş tüketimde etken taşıyabilir. Bu ürünler de riskli gıdalar listesindedir; bu nedenle aranan istisna değildir ve çiğ tüketimden kaçınılır.",
+      "E": "Güvenli suyla hazırlanıp iyi pişirilen yemek riskli sayılmaz ve bulaş zincirini kesen koşulları taşır. Korunmada güvenli su ve gıda tüketimi ile etlerin iyi pişirilmesi önerilir."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q10"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Mide asidinin azalması, ileri yaş ve immünsüpresyon akut gastroenterit açısından nasıl değerlendirilir?",
+     "secenekler": {
+      "A": "Konak risk faktörleridir ve enfeksiyon riskini artırır.",
+      "B": "Koruyucu faktörlerdir ve riski azaltır.",
+      "C": "Yalnız çocukluk çağının risk faktörleridir.",
+      "D": "Maruziyet öyküsünün parçasıdır ve konakla ilgisi yoktur.",
+      "E": "Yalnız viral etkenlere yatkınlık oluşturur."
+     },
+     "dogru": "A",
+     "aciklama": "İleri yaş, immünsüpresyon, mide asidinin azalması ve komorbidite konak risk faktörleridir.",
+     "sik_aciklamalari": {
+      "A": "Bu özellikler konağın savunmasını zayıflatır. Enfeksiyon ve ağır seyir riskini artırdığı için konak risk faktörleri olarak sayılır. Bu nedenle özellikle yaşlı ve bağışıklığı baskılanmış hastalar daha dikkatle değerlendirilir ve izlenir.",
+      "B": "Mide asidi bariyer görevi görür; azalması riski artırır. İleri yaş ve immünsüpresyon da koruyucu değil risk faktörüdür. Yani asit azaldığında etkenler bağırsağa daha kolay ulaşır ve enfeksiyon riski yükselir.",
+      "C": "Konak risk faktörleri çocukluk çağıyla sınırlı değildir. İleri yaş da riski artıran konak özelliğidir. Konakta yaş ilerledikçe risk artar; özellikle ileri yaş grubunda ağır seyir sıktır.",
+      "D": "Bu özellikler maruziyetle değil konağın kendi durumuyla ilgilidir. Konak risk faktörleri başlığında değerlendirilirler. Bu özellikler hastanın savunmasıyla ilgilidir; dışarıdan alınan gıda veya su öyküsüyle ilgili değildir.",
+      "E": "Konak risk faktörleri belirli bir etkene özgü değildir. Mide asidi azaldığında veya bağışıklık zayıfladığında viral, bakteriyel ve paraziter etkenlerin hepsi kolayca enfeksiyon yapabilir."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "id": "k3-02-gastroenteritler-q11"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Pnömoni nedeniyle bir haftadır antibiyotik kullanan 68 yaşındaki hasta ishal yakınmasıyla başvuruyor. Bu hastada öncelikle aşağıdaki etkenlerden hangisi düşünülmelidir?",
+     "secenekler": {
+      "A": "Vibrio cholerae",
+      "B": "Clostridioides difficile",
+      "C": "Norovirüs",
+      "D": "Giardia duodenalis",
+      "E": "ETEC"
+     },
+     "dogru": "B",
+     "aciklama": "Antibiyotik veya hastane yatışı Clostridioides difficile riskini düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Vibrio cholerae kontamine suyla bulaşır ve bol sulu, kansız ishal ile ağır dehidratasyon yapar. Antibiyotik kullanımı veya hastane yatışı öyküsüyle ilişkili bir etken değildir.",
+      "B": "Antibiyotik kullanımı ve hastane yatışı Clostridioides difficile riskini artırır. Şekilsiz dışkı varsa uygun toksin veya NAAT algoritmasıyla test yapılır; bu hasta tam bu tabloya uyar.",
+      "C": "Norovirüs toplu yaşam alanlarında salgın yapan viral bir etkendir. Bu hastadaki antibiyotik kullanımı ve sağlık hizmeti öyküsü onu işaret etmez.",
+      "D": "Giardia su maruziyetiyle ilişkilidir ve şişkinlik ile yağlı dışkı yapar; uzayan ishalde akla gelir. Antibiyotik veya hastane öyküsüyle bağlantılı değildir.",
+      "E": "ETEC seyahatle ilişkili sulu ishal yapar ve enterotoksinle etki eder. Hastadaki öykü seyahat değil antibiyotik kullanımıdır; bu nedenle ETEC öncelikli değildir."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "id": "k3-02-gastroenteritler-q12"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Norovirüs, rotavirüs ve enterik adenovirüsün klinik özelliklerini ve destek tedavisi yaklaşımını bilir (s. 6).",
+   "_s": [
+    6
+   ],
+   "_bp": "bp5",
+   "_baslik": "Norovirüs, rotavirüs ve adenovirüs: viral etkenler",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Toplu yaşam alanlarında salgınlara yol açan, ani kusma ve sulu ishal yapan en olası viral etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Enterik adenovirüs",
+      "B": "Norovirüs",
+      "C": "Rotavirüs",
+      "D": "Giardia",
+      "E": "Cryptosporidium"
+     },
+     "dogru": "B",
+     "aciklama": "Norovirüs ani kusma ve sulu ishalle toplu yaşam alanlarında salgın yapar.",
+     "sik_aciklamalari": {
+      "A": "Enterik adenovirüs özellikle çocuklarda sulu ishal yapan viral bir etkendir. Toplu yaşam alanı salgınlarıyla ve ani kusmayla öne çıkan etken değildir.",
+      "B": "Norovirüs ani kusma ve sulu ishal yapar ve toplu yaşam alanlarında salgınlara neden olur. Tedavide destek yaklaşımı yeterlidir ve rutin antibiyotik verilmez.",
+      "C": "Rotavirüs çocuklarda sık görülen, erişkinlerde de ortaya çıkabilen viral bir etkendir. Salgın ve ani kusma tablosuyla tanımlanan etken norovirüstür. Tablo çocuklarda sulu ishalle seyreder ve yaklaşım destek tedavisidir.",
+      "D": "Giardia viral değil paraziter bir etkendir ve su maruziyetiyle ilişkilidir. Şişkinlik ve yağlı dışkı yapar, ani kusmalı salgın tablosu vermez.",
+      "E": "Cryptosporidium paraziter bir etkendir ve sulu ishal yapar. İmmünsüpresyonda ağır seyreder; toplu yaşam alanı salgınlarının viral etkeni değildir. Tanıda antijen, PCR veya özel boyama kullanılır ve bu etken viral değildir."
+     },
+     "s": 6,
+     "kazanim": 5,
+     "id": "k3-02-gastroenteritler-q13"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Viral gastroenterit ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Norovirüs, rotavirüs ve enterik adenovirüs başlıca viral etkenlerdir.",
+      "B": "Yaklaşım destek tedavisidir.",
+      "C": "Tedavide rutin olarak antibiyotik kullanılır.",
+      "D": "Rotavirüs çocuklarda sık görülür, erişkinlerde de olabilir.",
+      "E": "Enterik adenovirüs özellikle çocuklarda sulu ishal yapar."
+     },
+     "dogru": "C",
+     "aciklama": "Viral gastroenteritte rutin antibiyotik kullanılmaz.",
+     "sik_aciklamalari": {
+      "A": "Bu üç virüs akut viral gastroenteritin başlıca etkenleridir. Her biri sulu ishal tablosuna yol açar; ifade doğrudur. Bu virüsler çoğunlukla sulu ishale yol açar ve etkene özgü ilaç gerektirmeden destek tedavisiyle düzelirler.",
+      "B": "Viral gastroenteritte etkene özgü bir ilaç gerekmez; kaybedilen sıvıyı karşılayan rehidratasyon ve beslenme önerileri yeterlidir. Bu nedenle destek tedavisi ifadesi doğrudur.",
+      "C": "Virüslere antibiyotik etki etmez ve viral gastroenteritte rutin kullanılmaz. Rehidratasyon temel tedavidir; ifade bu nedenle yanlıştır. Rutin antibiyotik kullanımı gereksiz olup yan etki riskini artırır ve tedaviye katkı sağlamaz.",
+      "D": "Rotavirüs çocuklarda sık görülen bir etkendir ancak erişkinlerde de gastroenterite neden olabilir. İfade yaş dağılımını doğru verdiği için doğrudur. Bu nedenle erişkin hastada da rotavirüs akılda tutulur.",
+      "E": "Enterik adenovirüs çocuklarda sulu ishalle seyreden viral etkenlerdendir. Klinik tablo bu yaş grubunda öne çıktığı için ifade doğrudur. Bu virüs çocukluk çağında sulu ishal yapan başlıca viral etkenlerden biri olarak bilinir ve ifade yanlış değildir."
+     },
+     "s": 6,
+     "kazanim": 5,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q14"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Campylobacter, Shigella, Salmonella, STEC, ETEC ve kolera etkenlerini bulaş kaynağı ve klinik tablosuyla ayırt eder (s. 7).",
+   "_s": [
+    7
+   ],
+   "_bp": "bp6",
+   "_baslik": "Campylobacter, Shigella, Salmonella, STEC, ETEC, kolera",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Az pişmiş kümes hayvanıyla bulaşan, ateş ve kanlı ishal yapan en olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Campylobacter",
+      "B": "V. cholerae",
+      "C": "ETEC",
+      "D": "Giardia",
+      "E": "Norovirüs"
+     },
+     "dogru": "A",
+     "aciklama": "Campylobacter kümes hayvanıyla bulaşır ve ateşle kanlı ishal yapar.",
+     "sik_aciklamalari": {
+      "A": "Campylobacter az pişmiş kümes hayvanıyla bulaşır ve ateş ile kanlı ishal yapar. Enfeksiyondan sonra reaktif artrit ve Guillain–Barré sendromu gelişebilir.",
+      "B": "Vibrio cholerae kontamine suyla bulaşır ve bol sulu ishal ile ağır dehidratasyon yapar. Kümes hayvanı kaynağı ve kanlı ishal onun özelliği değildir.",
+      "C": "ETEC seyahatle ilişkili sulu ishal yapar ve enterotoksinle etki gösterir. Kanlı ishal ve kümes hayvanı kaynağı bu etkenle ilişkilendirilmez. Seyahat öyküsüyle ilişkilendirilmeyen bu etken ayrıca kümes hayvanı kaynağıyla da bağdaşmaz.",
+      "D": "Giardia paraziter bir etkendir; şişkinlik ve yağlı dışkı yapar ve su maruziyetiyle ilişkilidir. Tanısı dışkı antijeni veya PCR ile konur, kümes hayvanı ve kanlı ishalle ilgisi yoktur.",
+      "E": "Norovirüs ani kusma ve sulu ishal yapan viral bir etkendir ve toplu yaşam alanında salgın yapar. Kümes hayvanıyla bulaşmaz ve kanlı ishal yapmaz."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-02-gastroenteritler-q15"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Shigella enfeksiyonu ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Kanlı mukuslu dışkılamayla dizanteri yapar.",
+      "B": "Ateşle seyreden bir tablo yapar.",
+      "C": "Rektal tutulumla tenesmus yapar.",
+      "D": "İnsandan insana bulaşarak yayılır.",
+      "E": "Bol sulu ishalle ağır dehidratasyon yapar."
+     },
+     "dogru": "E",
+     "aciklama": "Bol sulu ishalle ağır dehidratasyon yapan etken Shigella değil Vibrio cholerae'dir.",
+     "sik_aciklamalari": {
+      "A": "Kanlı mukuslu dışkılama olan dizanteri Shigella'nın tipik tablosudur ve inflamatuvar ishali yansıtır. Bu bilgi etkenin tanımına uyduğundan ifade doğrudur.",
+      "B": "Shigella invaziv bir etkendir ve ateşle seyreder. Ateş, sulu ishalden farklı olarak mukozal invazyonu düşündürür ve tabloyu inflamatuvar sınıfa yerleştirir.",
+      "C": "Rektal tutulum nedeniyle Shigella'da tenesmus görülür. Belirgin ağrı ile birlikte bu bulgu inflamatuvar ishalin ayırt edici özelliklerindendir ve ifade doğrudur.",
+      "D": "Shigella insandan insana bulaşır; bu özellik hastalığın yakın temasla toplumda kolayca yayılmasını sağlar. Bu bilgi etkenin tanımlayıcı özelliğidir ve doğrudur.",
+      "E": "Bol sulu ishalle ağır dehidratasyon yapan etken Vibrio cholerae'dir ve kontamine suyla bulaşır. Shigella ise ateş, tenesmus ve dizanteri yapar; ifade bu nedenle yanlıştır."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-02-gastroenteritler-q16",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki etken–bulaş kaynağı eşleştirmelerinden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Campylobacter: kontamine su",
+      "B": "V. cholerae: az pişmiş kümes hayvanı",
+      "C": "ETEC: az pişmiş et",
+      "D": "STEC: az pişmiş et",
+      "E": "Non-tifoidal Salmonella: yalnız seyahat"
+     },
+     "dogru": "D",
+     "aciklama": "STEC az pişmiş etle bulaşır ve HÜS riski taşır.",
+     "sik_aciklamalari": {
+      "A": "Campylobacter az pişmiş kümes hayvanıyla bulaşır. Kontamine suyla bulaşıp bol sulu ishal yapan etken Vibrio cholerae'dir. Kümes hayvanı kaynaklı bulaşı olan etken ise Campylobacter'dir ve su kaynaklı bulaş Vibrio cholerae ile ilişkilidir.",
+      "B": "Vibrio cholerae kontamine suyla bulaşır ve bol sulu ishal yapar. Kümes hayvanıyla bulaşan etken ise Campylobacter'dir; eşleştirme yanlıştır. Bu etkenin bulaşında içme suyunun güvenliği belirleyicidir ve ağır dehidratasyona yol açabilir.",
+      "C": "ETEC seyahatle ilişkili sulu ishal yapar. Az pişmiş etle bulaşan ve kanlı ishal yapan etken STEC'tir. Bu eşleştirme yanlış olduğundan seçenek elenir; seyahat ETEC'in kaynağıdır ve et STEC'in kaynağıdır.",
+      "D": "STEC az pişmiş etle bulaşır, kanlı ishal yapar ve HÜS riski taşır. Eşleştirme doğrudur. Bu etken kanlı ishal yapar ve antibiyotik kullanımından kaçınılmasını gerektirir; ayırt edici kaynak az pişmiş ettir.",
+      "E": "Non-tifoidal Salmonella yumurta ve kümes hayvanıyla bulaşır; ateş ve ishal yapar. Seyahatle ilişkili sulu ishal ETEC'in özelliğidir. Bu eşleştirme yanlıştır; Salmonella'nın kaynağı yumurta ve kümes hayvanıdır ve riskli konakta bakteriyemi yapabilir."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-02-gastroenteritler-q17"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Seyahat sonrası başlayan bol sulu ishalde enterotoksinle etki eden en olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Shigella",
+      "B": "STEC",
+      "C": "Campylobacter",
+      "D": "ETEC",
+      "E": "Entamoeba histolytica"
+     },
+     "dogru": "D",
+     "aciklama": "ETEC seyahatle ilişkili sulu ishal yapar ve enterotoksinle etki eder.",
+     "sik_aciklamalari": {
+      "A": "Shigella invazyonla ateş, tenesmus ve dizanteri yapar. Sulu ve toksin aracılı seyirle değil inflamatuvar tabloyla uyumludur. Bu etken sulu ishale değil inflamatuvar tabloya yol açtığı için enterotoksinle etki eden etken olarak seçilemez.",
+      "B": "STEC az pişmiş etle bulaşır ve kanlı ishal yapar; HÜS riski taşır. Bol sulu ve seyahatle ilişkili tablo yapmadığı için enterotoksinle etki eden etken değildir.",
+      "C": "Campylobacter ateş ve kanlı ishal yapan, kümes hayvanıyla bulaşan bir etkendir. Enterotoksinle sulu ishal yapmaz. Bu etken seyahat öyküsüyle ilişkilendirilmez; tablo kanlı ishal, ateş ve inflamatuvar bulgulardır.",
+      "D": "ETEC seyahatle ilişkili sulu ishal yapar ve etkisini enterotoksinle gösterir. Sekretuvar ishalin klinik örneklerinden biridir. Seyahat öyküsü ve bol sulu dışkı bu etkeni işaret eder; tedavide rehidratasyon temeldir.",
+      "E": "Entamoeba histolytica paraziter bir etkendir ve kanlı ishal ile karın ağrısı yapar. Tanısı tür özgül antijen veya PCR iledir. Bu parazit toksinle değil doku invazyonuyla etki eder ve seyahatle bol sulu ishal tablosuna uymaz."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-02-gastroenteritler-q18"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Bakteriyel gastroenteritlerle ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Campylobacter sonrasında reaktif artrit ve Guillain–Barré sendromu gelişebilir. II. STEC enfeksiyonu HÜS riski taşır. III. Non-tifoidal Salmonella riskli konakta bakteriyemi yapabilir. IV. V. cholerae ağır dehidratasyon yapmaz.",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I, II ve III",
+      "C": "II ve IV",
+      "D": "I, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "B",
+     "aciklama": "Kolera ağır dehidratasyon yapar; ilk üç öncül doğrudur.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve ikinci öncül doğrudur. Non-tifoidal Salmonella'nın riskli konakta bakteriyemi yapabildiğini bildiren üçüncü öncül de doğru olduğu için seçenek eksiktir.",
+      "B": "Campylobacter sonrası reaktif artrit ve Guillain–Barré, STEC'te HÜS riski ve riskli konakta Salmonella bakteriyemisi doğru öncüllerdir. Kolera ağır dehidratasyon yaptığı için dördüncü öncül yanlıştır.",
+      "C": "İkinci öncül doğrudur ancak dördüncü öncül yanlıştır; kolera bol sulu ishal ve ağır dehidratasyon yapar. Birinci ve üçüncü doğru öncüller de eksik kalmıştır.",
+      "D": "Dördüncü öncül yanlıştır, çünkü kolera bol sulu ishalle ağır dehidratasyon yapar. Ayrıca STEC ve HÜS ilişkisini anlatan ikinci doğru öncül seçenekte yer almamıştır.",
+      "E": "Dördüncü öncül yanlıştır: Vibrio cholerae kontamine suyla bulaşır, bol sulu ishal ve ağır dehidratasyon yapar. Bu nedenle dörtlünün tümü doğru olamaz."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q19"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki etkenlerden hangisi dizanteri (kanlı mukuslu dışkılama) yapan etkenlerden değildir?",
+     "secenekler": {
+      "A": "Shigella",
+      "B": "Campylobacter",
+      "C": "STEC",
+      "D": "Entamoeba histolytica",
+      "E": "V. cholerae"
+     },
+     "dogru": "E",
+     "aciklama": "Vibrio cholerae bol sulu ishal yapar; kanlı mukuslu dışkılama yapmaz.",
+     "sik_aciklamalari": {
+      "A": "Shigella ateş, tenesmus ve dizanteri yapar ve kanlı ishal grubundadır. Bu nedenle dizanteri yapan etkenlerdendir. Bu etken inflamasyonla ilgili ishalde yer alır ve ateşle kanlı ishal yapar; ifade doğrudur.",
+      "B": "Campylobacter az pişmiş kümes hayvanıyla bulaşır ve ateşle kanlı ishal yapar. Sulu değil kanlı mukuslu tablo oluşturduğu için dizanteri yapan etkenlerdendir.",
+      "C": "STEC az pişmiş etle bulaşır ve kanlı ishal yapar. HÜS riski taşıdığı için antibiyotikten kaçınılır; dizanteri yapan etkenlerdendir. Dizanteri yapan bu etken kanlı ishal yaptığından aranan seçenek değildir.",
+      "D": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapan paraziter bir etkendir. Tanısı tür özgül antijen veya PCR ile konur ve dizanteri yapan etkenler arasındadır.",
+      "E": "Vibrio cholerae kontamine suyla bulaşır ve bol sulu ishalle ağır dehidratasyon yapar. Sekretuvar tablodadır; kanlı mukuslu dışkılama tipik değildir. Yani Vibrio cholerae dizanteri yapan etkenlerden değildir ve bu nedenle sorunun yanıtı bu seçenektir."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q20"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Gıda kaynaklı toksin tablolarını başlangıç sürelerine göre ayırt eder (s. 8).",
+   "_s": [
+    8
+   ],
+   "_bp": "bp7",
+   "_baslik": "Gıda kaynaklı toksin tabloları ve başlangıç süreleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bir restoranda bekletilmiş pirinç pilavı yedikten yaklaşık 2 saat sonra yoğun bulantı ve kusma gelişen hastada en olası etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "C. perfringens",
+      "B": "B. cereus emetik tip",
+      "C": "Campylobacter",
+      "D": "Entamoeba histolytica",
+      "E": "Rotavirüs"
+     },
+     "dogru": "B",
+     "aciklama": "Bacillus cereus emetik tip 0,5–6 saatte başlar ve pirinçli gıdalarla ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Clostridium perfringens 6–24 saatte başlar ve kramp ile sulu ishal yapar. Kısa sürede başlayan ve kusmanın baskın olduğu tabloyla uyuşmaz.",
+      "B": "Bacillus cereus emetik tip 0,5–6 saatte başlar, kusma yapar ve pirinçli gıdalarla ilişkilidir. Kısa inkübasyon ve kusma baskınlığı bu etkeni işaret eder.",
+      "C": "Campylobacter az pişmiş kümes hayvanıyla bulaşır ve ateş ile kanlı ishal yapar. Pirinçli gıdadan saatler sonra başlayan kusmalı toksin tablosunu açıklamaz.",
+      "D": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapan paraziter bir etkendir. Saatlerle ölçülen kısa inkübasyonlu bir toksin tablosu oluşturmaz ve tanısı antijen veya PCR iledir.",
+      "E": "Rotavirüs çocuklarda sık görülen ve erişkinde de görülebilen viral bir etkendir. Pirinçli gıdayla ilişkili, saatler içinde başlayan kusma tablosuna yol açmaz."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q21"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Gıda kaynaklı toksin tablolarının başlangıç süreleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "S. aureus tablosu 30 dakika–8 saatte başlar ve kusma baskındır.",
+      "B": "S. aureus tablosu 6–24 saatte başlar.",
+      "C": "C. perfringens tablosu 30 dakikada başlar ve kusma baskındır.",
+      "D": "B. cereus emetik tip 6–15 saatte başlar.",
+      "E": "B. cereus diyareik tip 0,5–6 saatte başlar."
+     },
+     "dogru": "A",
+     "aciklama": "Staphylococcus aureus toksin tablosu 30 dakika–8 saatte başlar ve kusma baskındır.",
+     "sik_aciklamalari": {
+      "A": "Staphylococcus aureus toksin tablosu çok kısa sürede başlar ve kusma baskındır. Başlangıç süresi 30 dakika ile 8 saat arasındadır; ifade doğrudur.",
+      "B": "6–24 saatlik başlangıç Clostridium perfringens'e aittir. Staphylococcus aureus daha erken, 30 dakika ile 8 saat arasında başlar ve kusma baskındır.",
+      "C": "Clostridium perfringens 6–24 saatte başlar ve kramp ile sulu ishal yapar. Kusmanın baskın olduğu erken tablo ise Staphylococcus aureus ve emetik Bacillus cereus'a aittir.",
+      "D": "Bacillus cereus emetik tip 0,5–6 saatte başlar ve kusma yapar. 6–15 saatlik süre diyareik tipe aittir; iki tipi birbirinden başlangıç süresi ayırır.",
+      "E": "Bacillus cereus diyareik tip 6–15 saatte başlar ve sulu ishal ile kramp yapar. Başlangıcı 0,5–6 saat olan tip ise emetik tiptir ve kusmayla seyreder."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "id": "k3-02-gastroenteritler-q22"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Başlangıcı 6–24 saat arasında olan, kramp ve sulu ishalle seyreden gıda kaynaklı tablonun en olası etkeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "S. aureus",
+      "B": "B. cereus emetik tip",
+      "C": "C. perfringens",
+      "D": "V. cholerae",
+      "E": "Shigella"
+     },
+     "dogru": "C",
+     "aciklama": "Clostridium perfringens tablosu 6–24 saatte başlar; kramp ve sulu ishal yapar.",
+     "sik_aciklamalari": {
+      "A": "Staphylococcus aureus tablosu 30 dakika–8 saatte başlar ve kusma baskındır. Kramp ve sulu ishalle öne çıkmaz, süresi de daha kısadır.",
+      "B": "Bacillus cereus emetik tip 0,5–6 saatte başlar ve kusma yapar. Pirinçli gıdalarla ilişkilidir ve süre bakımından daha erkendir. Pirinçli gıdalarla ilişkili bu etken kusma yapan erken tabloya yol açar, bu yüzden uzun inkübasyonlu tabloyla örtüşmez.",
+      "C": "Clostridium perfringens tablosu 6–24 saatte başlar ve kramp ile sulu ishal yapar. Süre ve klinik tablo sorudaki özellikleri eksiksiz karşılar.",
+      "D": "Vibrio cholerae kontamine suyla bulaşır ve bol sulu ishal yapar. Gıda kaynaklı toksin tabloları arasında anılan etkenlerden değildir. Su kaynaklı bulaşı olan etkendir; gıda kaynaklı toksin tablosu olarak sınıflanmaz.",
+      "E": "Shigella insandan insana bulaşan invaziv bir etkendir ve ateş, tenesmus ile dizanteri yapar. Gıdadaki önceden oluşmuş toksinle birkaç saatte başlayan bir tablo oluşturmaz."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "id": "k3-02-gastroenteritler-q23"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aynı yemeği yiyen birkaç kişide kısa inkübasyonla benzer yakınmalar gelişmesi hangi tabloyu düşündürür?",
+     "secenekler": {
+      "A": "Toksin aracılı gıda kaynaklı tablo",
+      "B": "Haftalarca süren kronik ishal tablosu",
+      "C": "Reaktif artrit",
+      "D": "Hemolitik üremik sendrom",
+      "E": "Kronik emilim bozukluğu"
+     },
+     "dogru": "A",
+     "aciklama": "Kısa inkübasyon ve ortak yemek toksin aracılı tabloyu düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Kısa inkübasyon ve ortak yemek öyküsü, gıdada önceden oluşmuş toksinin alındığını düşündürür. Staphylococcus aureus ve Bacillus cereus bu grubun örnekleridir.",
+      "B": "Kronik ishal haftalarca sürer ve bağırsak fonksiyonlarını uzun süre etkiler. Ortak yemekten kısa süre sonra başlayan tabloyu açıklamaz; süre farkı onu toksin aracılı tablodan ayırır.",
+      "C": "Reaktif artrit bazı bakteriyel enteritlerden haftalar sonra eklem yakınması olarak ortaya çıkan bir komplikasyondur. Ortak yemek sonrası kısa sürede gelişen tabloyu açıklamaz.",
+      "D": "Hemolitik üremik sendrom STEC sonrası gelişen ve böbrek ile kanı etkileyen bir komplikasyondur. Ortak yemek sonrası kısa inkübasyonlu toksin tablosunun adı değildir.",
+      "E": "Kronik emilim bozukluğu uzun süreli bir sorundur. Aynı yemeği yiyenlerde kısa sürede ortaya çıkan yakınmalara yol açmaz. Bu tablo ortak yemek sonrası ani başlamaz; bu nedenle seçenek geçersizdir ve doğru yanıt toksin aracılı tablodur."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "id": "k3-02-gastroenteritler-q24"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Giardia, Entamoeba histolytica ve Cryptosporidium'un klinik özelliklerini ve tanı yöntemlerini bilir (s. 9).",
+   "_s": [
+    9
+   ],
+   "_bp": "bp8",
+   "_baslik": "Paraziter etkenler: Giardia, Entamoeba, Cryptosporidium",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Şişkinlik ve yağlı dışkı yapan, su maruziyetiyle ilişkili en olası paraziter etken aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Entamoeba histolytica",
+      "B": "Giardia duodenalis",
+      "C": "Cryptosporidium",
+      "D": "Campylobacter",
+      "E": "Rotavirüs"
+     },
+     "dogru": "B",
+     "aciklama": "Giardia şişkinlik ve yağlı dışkı yapar, su maruziyetiyle ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapar. Yağlı dışkı ve şişkinlik tablosu onun tipik özelliği değildir. Bu etken kanlı ishal yapar ve su kaynaklı şişkinlik tablosu oluşturmaz; ayırt edici bulgu yağlı dışkıdır.",
+      "B": "Giardia duodenalis şişkinlik ve yağlı dışkı yapar ve su maruziyetiyle ilişkilidir. Tanısı dışkı antijeni veya PCR ile konur ve özellikle uzayan ishalde akla gelir.",
+      "C": "Cryptosporidium sulu ishal yapar ve bağışıklığı baskılanmış hastada ağır seyreder. Yağlı dışkı ve şişkinlik onu tanımlayan bulgular değildir. Tanısında antijen, PCR veya özel boyama kullanılır ve ayırt edici ipucu yağlı dışkı değil bağışıklık durumudur.",
+      "D": "Campylobacter bakteriyel bir etkendir ve ateşle kanlı ishal yapar. Paraziter ve yağlı dışkılı tabloyla uyuşmaz. Bu etken ayrıca kümes hayvanıyla bulaşır; su maruziyeti ve yağlı dışkı tablosunu açıklamaz.",
+      "E": "Rotavirüs viral bir etkendir ve çocuklarda sulu ishal yapar. Paraziter etken değildir ve yağlı dışkı oluşturmaz. Rotavirüs ile oluşan tabloda yağlı dışkı ve şişkinlik beklenmez; tedavisi destekleyicidir."
+     },
+     "s": 9,
+     "kazanim": 8,
+     "id": "k3-02-gastroenteritler-q25"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Paraziter etkenler ve tanı yöntemleri eşleştirmesi aşağıdakilerden hangisinde doğru verilmiştir?",
+     "secenekler": {
+      "A": "Entamoeba histolytica: tür özgül antijen veya PCR",
+      "B": "Giardia tanısı için dışkıda Shiga toksini aranması",
+      "C": "Cryptosporidium: kan kültürü",
+      "D": "Entamoeba: C. difficile toksini",
+      "E": "Giardia: elektrolit ve kan gazı"
+     },
+     "dogru": "A",
+     "aciklama": "Entamoeba histolytica tanısı tür özgül antijen veya PCR iledir.",
+     "sik_aciklamalari": {
+      "A": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapar. Tanısı tür özgül antijen veya PCR iledir; eşleştirme doğrudur. Bu eşleştirme tanı yöntemi bakımından doğrudur ve diğer seçeneklerdeki eşleştirmeler yanlış tetkiklerle kurulmuştur.",
+      "B": "Giardia tanısı dışkı antijeni veya PCR ile konur. Shiga toksini ise STEC şüphesinde istenen bir tetkiktir; bu nedenle eşleştirme yanlıştır.",
+      "C": "Cryptosporidium tanısı antijen, PCR veya özel boyama iledir. Kan kültürü sepsis veya bakteriyemi şüphesinde alınır. Kan kültürü başka bir klinik durumda istenen tetkiktir; eşleştirme yanlıştır ve Cryptosporidium tanısına katkı sağlamaz.",
+      "D": "Clostridioides difficile toksini antibiyotik veya hastane öyküsünde aranır. Entamoeba histolytica için tür özgül antijen veya PCR kullanıldığından eşleştirme yanlıştır. Her etkenin tanı testi kendi klinik sorusuna göre seçilir.",
+      "E": "Elektrolit ve kan gazı dehidratasyonda bakılan tetkiklerdir. Giardia tanısı ise dışkı antijeni veya PCR iledir. Bu tetkikler Giardia tanısını koydurmaz; eşleştirme tanı yöntemi bakımından yanlıştır."
+     },
+     "s": 9,
+     "kazanim": 8,
+     "id": "k3-02-gastroenteritler-q26"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Paraziter etkenlerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Cryptosporidium sulu ishal yapar.",
+      "B": "Cryptosporidium immünsüpresyonda ağır seyreder.",
+      "C": "Giardia şişkinlik ve yağlı dışkı yapar.",
+      "D": "Entamoeba histolytica kanlı ishal yapar.",
+      "E": "Parazitler özellikle ani başlayan kısa süreli ishalde akla gelmelidir."
+     },
+     "dogru": "E",
+     "aciklama": "Parazitler özellikle uzayan ishalde akla gelmelidir.",
+     "sik_aciklamalari": {
+      "A": "Cryptosporidium sulu ishal yapan paraziter bir etkendir. İfade bilgiyi doğru verir. Bu klinik bulgu ile ilgili bilgi doğru olduğundan seçenek aranan yanlış ifade değildir ve tablo bağışıklığı baskılanmış hastada ağırlaşır.",
+      "B": "Cryptosporidium enfeksiyonu bağışıklığı baskılanmış konakta ağır seyreder. İfade bu nedenle doğrudur. Bu nedenle bağışıklığı zayıf hastada bu parazit özellikle önemlidir ve ağır dehidratasyona yol açabilir.",
+      "C": "Giardia duodenalis su maruziyetiyle ilişkilidir ve şişkinlik ile yağlı dışkı yapar. Bu klinik bilgi doğru olduğundan yanlış ifade bu seçenek değildir.",
+      "D": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapan paraziter bir etkendir. Bu klinik bilgi de doğru olduğundan yanlış ifade bu seçenek değildir.",
+      "E": "Parazitler özellikle uzayan ishalde ve riskli su temasında akla gelmelidir. Ani başlayan kısa süreli ishalde ilk sırada düşünülecek etkenler değildir; ifade bu nedenle yanlıştır."
+     },
+     "s": 9,
+     "kazanim": 8,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q27"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Sulu ishal ile inflamatuvar ishalı dışkı, ateş ve ağrı özelliklerine göre ayırt eder (s. 10).",
+   "_s": [
+    10
+   ],
+   "_bp": "bp9",
+   "_baslik": "Sulu ishal ile inflamatuvar ishal ayrımı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi sulu ishalin özelliklerinden değildir?",
+     "secenekler": {
+      "A": "Dışkı bol ve suludur.",
+      "B": "Dışkı genellikle kansızdır.",
+      "C": "Ağrı kramp tarzındadır.",
+      "D": "Ateş yoktur veya hafiftir.",
+      "E": "Belirgin tenesmus bulunur."
+     },
+     "dogru": "E",
+     "aciklama": "Belirgin tenesmus inflamatuvar ishalin özelliğidir.",
+     "sik_aciklamalari": {
+      "A": "Bol ve sulu dışkı sulu ishalin tanımlayıcı özelliğidir. Bu bulgu tabloyu, kan ve mukus içeren inflamatuvar ishalden ayırmanın ilk basamağıdır.",
+      "B": "Sulu ishalde dışkı genellikle kansızdır; kan ve mukus inflamatuvar ishalde görülür. Kansız dışkı mukozal invazyon olmadığını düşündürür ve norovirüs, ETEC ve kolera ile uyumludur.",
+      "C": "Sulu ishalde ağrı kramp tarzındadır; belirgin ağrı inflamatuvar ishale özgüdür. Kramp tarzı ağrı bu nedenle sulu ishalin beklenen ve olağan özelliğidir.",
+      "D": "Sulu ishalde ateş yoktur veya hafiftir; belirgin ateş inflamatuvar ishalde daha sıktır. Ateşsizlik bu nedenle sulu ishalin beklenen ve olağan özelliğidir.",
+      "E": "Belirgin tenesmus rektal tutulumu gösterir ve inflamatuvar ishalde bulunur. Sulu ishalde ağrı kramp tarzındadır; bu nedenle tenesmus sulu ishalin özelliği değildir."
+     },
+     "s": 10,
+     "kazanim": 9,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q28"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kanlı mukuslu dışkı, ateş ve tenesmusla seyreden ishalde en olası etkenler aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Norovirüs, ETEC ve kolera",
+      "B": "Yalnız viral etkenler",
+      "C": "Shigella, Campylobacter ve STEC",
+      "D": "Yalnız toksin aracılı etkenler",
+      "E": "Yalnız parazitler"
+     },
+     "dogru": "C",
+     "aciklama": "İnflamatuvar ishale Shigella, Campylobacter ve STEC örnektir.",
+     "sik_aciklamalari": {
+      "A": "Norovirüs, ETEC ve kolera sulu ishale örnektir. Kanlı mukuslu dışkı, ateş ve tenesmus ise inflamatuvar tipe işaret ettiği için bu etkenlerle uyuşmaz.",
+      "B": "Viral etkenler çoğunlukla sulu ishal yapar. Kan, ateş ve tenesmus inflamatuvar tipe işaret eder. Kanlı mukuslu dışkı ve tenesmus bu virüslerin tablosu olarak anlatılmaz; bu nedenle seçenek geçersizdir.",
+      "C": "Bu etkenler inflamatuvar ishale örnektir. Dışkıda kan veya mukus, daha sık ateş, belirgin ağrı ve tenesmus ile seyrederler. Bu tablo ayrıca tetkik olarak dışkı kültürü veya moleküler panel gerektirir ve ayırt edici klinik ipucudur.",
+      "D": "Toksin aracılı tablolar kısa inkübasyonla başlar ve çoğunlukla kusma veya sulu ishal yapar. İnflamatuvar tabloyu açıklamazlar. Bu etkenlerin klinik tablosu kısa inkübasyon ve kusmaya dayanır; inflamatuvar ishal örneği olarak sunulmaz.",
+      "E": "Parazitlerin bir kısmı kanlı ishal yapsa da inflamatuvar ishalin klasik örnekleri bakteriyeldir. Tek başına parazit demek eksik kalır. Kanlı ishal yapan Entamoeba gibi bir parazit olsa da klasik inflamatuvar örnekler Shigella, Campylobacter ve STEC'tir."
+     },
+     "s": 10,
+     "kazanim": 9,
+     "id": "k3-02-gastroenteritler-q29"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Sulu–inflamatuvar ishal ayrımı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Ayrım olasılıkları yönlendirir ancak tek başına etkeni kesinleştirmez.",
+      "B": "Ayrım etkeni kesin olarak belirler.",
+      "C": "Sulu ishale en tipik örnek Shigella'dır.",
+      "D": "İnflamatuvar ishale örnek olarak kolera verilir.",
+      "E": "Ayrım tanısal yaklaşımı değiştirmez."
+     },
+     "dogru": "A",
+     "aciklama": "Sulu–inflamatuvar ayrımı olasılıkları yönlendirir, etkeni tek başına kesinleştirmez.",
+     "sik_aciklamalari": {
+      "A": "Dışkı, ateş ve ağrı özellikleri olasılıkları daraltır ve tetkik ile tedaviyi yönlendirir. Aynı tabloya birden çok etken yol açabileceği için etken kesinleşmez.",
+      "B": "Aynı klinik tabloya birden çok etken yol açabilir. Bu nedenle sulu–inflamatuvar ayrımı olasılıkları yönlendirir ama etkeni tek başına kesinleştirmez. Tanı için dışkı kültürü veya moleküler panel gibi ek tetkikler gerekebilir.",
+      "C": "Shigella inflamatuvar ishale örnektir. Sulu ishalin örnekleri ise norovirüs, ETEC ve kolera olduğundan ifade yanlıştır. Bu nedenle etken örnekleri iki gruba doğru yerleştirmek ayrımın temelidir ve karışıklık sorulur.",
+      "D": "Kolera su ve elektrolit sekresyonu artışıyla sulu ishal yapar. İnflamatuvar ishalin örnekleri Shigella, Campylobacter ve STEC olduğundan ifade yanlıştır. Etkenlerin hangi gruba girdiğini bilmek klinik tabloya göre olasılıkları yönlendirmeyi sağlar.",
+      "E": "Sulu ve inflamatuvar ayrımı tanısal yaklaşımı yönlendirir. Bu ayrım yok sayılırsa tetkik ve tedavi seçimi isabetsiz kalır. Ayrımın amacı, hangi hastada kültür veya Shiga toksini gibi ek tetkik gerektiğini belirlemektir."
+     },
+     "s": 10,
+     "kazanim": 9,
+     "id": "k3-02-gastroenteritler-q30"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Anamnezde zaman, dışkı, maruziyet ve konak özelliklerini sorgular (s. 11).",
+   "_s": [
+    11
+   ],
+   "_bp": "bp10",
+   "_baslik": "Anamnezde zaman, dışkı, maruziyet ve konak",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Akut ishalli hastanın öyküsünde seyahat, şüpheli gıda, hasta teması ve ortak yemek sorgulanması hangi başlığa girer?",
+     "secenekler": {
+      "A": "Maruziyet",
+      "B": "Zaman",
+      "C": "Dışkı özellikleri",
+      "D": "Konak",
+      "E": "Tedavi yanıtı"
+     },
+     "dogru": "A",
+     "aciklama": "Seyahat, şüpheli gıda, hasta teması ve ortak yemek öyküsü maruziyet başlığındadır.",
+     "sik_aciklamalari": {
+      "A": "Seyahat, şüpheli gıda, hasta teması ve ortak yemek öyküsü maruziyet sorgusunun parçalarıdır. Etkenin kaynağını ve bulaş zincirini ortaya koyarak olası etkenleri daraltmayı sağlar.",
+      "B": "Zaman sorgusu başlangıç, süre, dışkılama sıklığı, kusma ve ateşi kapsar. Seyahat ve ortak yemek öyküsü bu başlıkta değil maruziyet başlığında sorulur.",
+      "C": "Dışkı özellikleri kan, mukus ve hacmi, ayrıca tenesmus ve karın ağrısını içerir. Seyahat ve yemek öyküsü bunların dışında kalan maruziyet bilgisidir.",
+      "D": "Konak sorgusu ilaçlar, antibiyotik, hastane yatışı, immünsüpresyon, oral alım ve idrar miktarını kapsar. Maruziyet bilgisi konağın kendi durumundan farklıdır. Bu başlıkta hastanın kendi risk durumu değil, dışarıdan gelen kaynak sorgulanır.",
+      "E": "Tedavi yanıtı başlangıç anamnezinin başlıklarından biri değildir. İlk değerlendirmede zaman, dışkı, maruziyet ve konak özellikleri sorgulanır; seyahat ve ortak yemek öyküsü bunlardan maruziyete girer."
+     },
+     "s": 11,
+     "kazanim": 10,
+     "id": "k3-02-gastroenteritler-q31"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Akut ishalli hastanın anamnezinde aşağıdakilerden hangisi konak özelliklerine girer?",
+     "secenekler": {
+      "A": "Başlangıç zamanı, süre ve dışkılama sıklığı",
+      "B": "Dışkıda kan, mukus ve hacim özellikleri",
+      "C": "Seyahat, şüpheli gıda ve ortak yemek öyküsü",
+      "D": "Tenesmus ve karın ağrısı özellikleri",
+      "E": "Antibiyotik, hastane yatışı, immünsüpresyon ve oral alım öyküsü"
+     },
+     "dogru": "E",
+     "aciklama": "İlaçlar, antibiyotik, hastane yatışı, immünsüpresyon, oral alım ve idrar miktarı konak özellikleridir.",
+     "sik_aciklamalari": {
+      "A": "Başlangıç zamanı ve dışkılama sıklığı zaman başlığında sorgulanır. Hastanın kendi risk durumunu değil hastalığın seyrini tarif eder. Bu bilgi hastalığın gidişatını tarif eder; konağın savunmasına dair bilgi vermez ve ayrı başlıkta toplanır.",
+      "B": "Dışkıda kan, mukus ve hacim dışkı özelliklerine girer. Bu bulgular sulu ve inflamatuvar ayrımına yardım eder ve konak bilgisi değildir.",
+      "C": "Seyahat ve ortak yemek öyküsü maruziyet başlığındadır. Etkenin kaynağına ilişkin ipucu verir, konak özelliği değildir. Bu öykü hastanın dışarıdan aldığı etkeni gösterir ve konak bilgisi sayılmaz; ayrı başlıkta toplanır.",
+      "D": "Tenesmus ve karın ağrısı dışkı ve ağrı özelliklerine dahildir. Rektal tutulumu ve inflamatuvar tabloyu düşündürür, konakla ilgili değildir. Bunlar ishalin klinik özellikleridir; konağın savunma durumu hakkında bilgi vermez ve ayrı sorgulanır.",
+      "E": "Bu bilgiler konağın risk durumunu ve sıvı dengesini gösterir. Clostridioides difficile riskini ve dehidratasyonun ağırlığını yorumlamayı sağlar. Bu başlık hastanın risk durumunu özetler ve tedavi planına yön verir."
+     },
+     "s": 11,
+     "kazanim": 10,
+     "id": "k3-02-gastroenteritler-q32"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Hafif–orta ve ağır dehidratasyon bulgularını ayırt eder (s. 12).",
+   "_s": [
+    12
+   ],
+   "_bp": "bp11",
+   "_baslik": "Dehidratasyonun hafif-orta ve ağır bulguları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki bulgulardan hangisi hafif–orta dehidratasyonu ağır dehidratasyondan ayırmaya en çok yardımcı olur?",
+     "secenekler": {
+      "A": "Susama ve halsizlik",
+      "B": "Kuru mukoza ve ortostaz",
+      "C": "Letarji, konfüzyon, hipotansiyon ve oligüri/anüri",
+      "D": "Taşikardi ve azalmış idrar",
+      "E": "Perfüzyonun korunması"
+     },
+     "dogru": "C",
+     "aciklama": "Letarji, konfüzyon, hipotansiyon ve oligüri/anüri ağır dehidratasyonu gösterir.",
+     "sik_aciklamalari": {
+      "A": "Susama ve halsizlik hafif–orta dehidratasyonda görülür. Ağır tabloda da bulunabildiğinden tek başına ayırt etmeye yetmez. Hastalığın ağırlığını göstermede önemlidir ancak ağır tabloyu ayırmaya tek başına yetmez; bu yüzden seçilmez.",
+      "B": "Kuru mukoza ve ortostaz hafif–orta dehidratasyonun tipik bulgularıdır. Ağır tabloda mukoza çok kurur ancak bu bulgu ayrımı tek başına yapmaz.",
+      "C": "Letarji, konfüzyon, belirgin taşikardi, hipotansiyon ve oligüri/anüri ağır dehidratasyona özgüdür. Ekstremitelerin soğuk, kapiller dolumun uzamış olması da perfüzyon bozukluğunu gösterir.",
+      "D": "Taşikardi ve azalmış idrar hafif–orta dehidratasyonda da bulunur ve ağır tabloda yalnızca belirginleşir. Bu nedenle tek başına ağırlığı ayırt etmeye yetmez.",
+      "E": "Perfüzyonun genellikle korunması hafif–orta dehidratasyonun özelliğidir. Perfüzyon bozulduğunda tablo ağır dehidratasyona geçmiştir; bu bulgu ağırı değil hafif–ortayı tarif eder. Perfüzyon durumu ağırlığı belirleyen en önemli klinik göstergelerden biridir."
+     },
+     "s": 12,
+     "kazanim": 11,
+     "id": "k3-02-gastroenteritler-q33"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Ağır dehidratasyonda aşağıdaki bulgulardan hangisi beklenmez?",
+     "secenekler": {
+      "A": "Soğuk ekstremiteler",
+      "B": "Kapiller dolum uzaması",
+      "C": "Letarji ve konfüzyon",
+      "D": "Perfüzyonun genellikle korunması",
+      "E": "Oligüri veya anüri"
+     },
+     "dogru": "D",
+     "aciklama": "Perfüzyonun korunması hafif–orta dehidratasyona aittir; ağır tabloda bozulur.",
+     "sik_aciklamalari": {
+      "A": "Ağır dehidratasyonda perfüzyon bozulduğu için ekstremiteler soğur. Soğuk ekstremite bu tabloda sık görülen, beklenen bir bulgudur ve dolaşımın zayıfladığını gösterir.",
+      "B": "Ağır dehidratasyonda kapiller dolum uzar ve periferik perfüzyon bozukluğunu gösterir. Bu nedenle uzamış dolum süresi ağır tabloda beklenen bir bulgudur.",
+      "C": "Letarji ve konfüzyon ağır dehidratasyonda bilinç düzeyinin bozulduğunu gösterir. Bu nedenle bilinç değişikliği ağır tabloda görülen, beklenen bir bulgudur ve ciddiyet göstergesidir.",
+      "D": "Perfüzyonun genellikle korunması hafif–orta dehidratasyonun özelliğidir. Ağır dehidratasyonda perfüzyon bozulduğu için bu bulgu beklenmez. Bu nedenle bu seçenek ağır dehidratasyonda beklenen bir bulgu olmaz; asıl hafif–orta tabloyu tarif eder.",
+      "E": "Ağır dehidratasyonda hipovolemi arttıkça böbrek perfüzyonu düşer ve oligüri veya anüri gelişir. Bu nedenle idrar çıkışının azalması ağır tabloda görülür."
+     },
+     "s": 12,
+     "kazanim": 11,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q34"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Alarm bulgularını ve kanlı dışkının ayırıcı tanısını sayar (s. 13).",
+   "_s": [
+    13
+   ],
+   "_bp": "bp12",
+   "_baslik": "Alarm bulguları ve kanlı dışkının ayırıcı tanısı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Akut ishalde aşağıdakilerden hangisi alarm bulgusu değildir?",
+     "secenekler": {
+      "A": "Hipotansiyon ve hemodinamik bozulma",
+      "B": "Bilinç düzeyinde değişiklik",
+      "C": "Belirgin oligüri veya anüri",
+      "D": "Sepsis bulgularının varlığı",
+      "E": "Hafif ağız kuruluğu, normal tansiyon"
+     },
+     "dogru": "E",
+     "aciklama": "Hipotansiyon, bilinç değişikliği, oligüri veya sepsis bulguları alarm bulgusudur.",
+     "sik_aciklamalari": {
+      "A": "Hipotansiyon hemodinamik bozulmayı gösteren alarm bulgusudur. Hızlı sıvı tedavisini gerektirebileceği için alarm bulgusu sayılır. Bu bulgu varlığında ayakta izlemek yetmez ve acil sıvı tedavisi ile yakın izlem gerekebilir.",
+      "B": "Bilinç değişikliği ağır dehidratasyon veya sepsisi düşündürür ve hastanın yakından izlenmesini gerektirir. Bu nedenle ayaktan izlemeyi sınırlayan alarm bulgularından biridir.",
+      "C": "Oligüri renal hipoperfüzyonu ve ağır sıvı kaybını gösterir. Bu nedenle böbrek perfüzyonunu tehdit eden ve hızlı rehidratasyon gerektiren bir alarm bulgusudur.",
+      "D": "Sepsis bulguları invaziv enfeksiyonu işaret eden alarm bulgularıdır. Acil değerlendirme gerektirir. Bu bulgularla başvuran hastada örneklerin alınması ve hızlı tedavi gerekebilir; hasta ayaktan izlenmez.",
+      "E": "Hafif ağız kuruluğu ve normal tansiyon hafif dehidratasyonla uyumludur. Hemodinami korunduğu için alarm bulgusu sayılmaz. Bu bulgularla başvuran hastada oral rehidratasyon çoğu zaman yeterlidir ve alarm bulgusu aranmaz."
+     },
+     "s": 13,
+     "kazanim": 12,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q35"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İshali olan hastada defans, rebound ve orantısız şiddetli karın ağrısı varsa öncelikle hangi durum düşünülmelidir?",
+     "secenekler": {
+      "A": "Viral gastroenterit tablosunun olağan seyri",
+      "B": "Akut batın veya mezenter iskemi",
+      "C": "Geçici laktoz intoleransı",
+      "D": "Giardia enfeksiyonu",
+      "E": "Hafif dehidratasyon"
+     },
+     "dogru": "B",
+     "aciklama": "Defans, rebound ve orantısız şiddetli ağrı akut batın veya mezenter iskemiyi düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Viral gastroenterit çoğunlukla kramp tarzı ağrıyla seyreder ve defans veya rebound gibi peritoneal irritasyon bulguları beklenmez. Bu bulgular varsa cerrahi ve vasküler nedenler dışlanmalıdır.",
+      "B": "Defans, rebound ve orantısız şiddetli ağrı akut batın veya mezenter iskemiyi düşündürür. Bu bulgular gastroenterit tablosunun üstünde acil değerlendirme gerektirir.",
+      "C": "Geçici laktoz intoleransı ozmotik ishal yapar ve peritoneal irritasyon bulgusu oluşturmaz. Karın muayenesindeki defans ve rebound bu mekanizmayla açıklanamaz; başka bir neden aranmalıdır.",
+      "D": "Giardia şişkinlik ve yağlı dışkı yapan sinsi bir paraziter tablodur. Karın muayenesinde peritoneal irritasyon bulgusu vermez ve akut batın tablosu oluşturmaz.",
+      "E": "Hafif dehidratasyon susama ve halsizlik gibi bulgular verir. Dehidratasyon tek başına defans ve rebound gibi peritoneal irritasyon bulgularına yol açmaz."
+     },
+     "s": 13,
+     "kazanim": 12,
+     "id": "k3-02-gastroenteritler-q36"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Kanlı dışkıyla başvuran hastanın ayırıcı tanısında aşağıdakilerden hangisi düşünülmez?",
+     "secenekler": {
+      "A": "İnvaziv enfeksiyon",
+      "B": "STEC",
+      "C": "İskemik kolit",
+      "D": "İnflamatuvar bağırsak hastalığı",
+      "E": "Geçici laktoz intoleransı"
+     },
+     "dogru": "E",
+     "aciklama": "Kanlı dışkıda laktoz intoleransı düşünülmez; invaziv enfeksiyon, STEC, iskemik kolit ve IBH düşünülür.",
+     "sik_aciklamalari": {
+      "A": "İnvaziv enfeksiyon mukozal hasarla kan ve mukus içeren dışkıya yol açar. Shigella, Campylobacter ve STEC bu gruptadır; kanlı dışkının ayırıcı tanısına girer.",
+      "B": "STEC az pişmiş etle bulaşır, kanlı ishal yapar ve HÜS riski taşır. Bu nedenle kanlı dışkıda ayırıcı tanıya girer ve antibiyotikten kaçınılır.",
+      "C": "İskemik kolit damar kaynaklı bir tablodur ve ağrıyla birlikte kanlı dışkıyla başvurabilir. Bu nedenle kanlı dışkının ayırıcı tanısında yer alır.",
+      "D": "İnflamatuvar bağırsak hastalığı kronik inflamasyonla kanlı dışkıya yol açabilir. Ülseratif kolit ve Crohn hastalığı bu gruptadır ve uzayan kanlı ishalde düşünülür.",
+      "E": "Geçici laktoz intoleransı emilemeyen laktozun lümende su tutmasıyla ozmotik ishal yapar ve kanlı dışkıyla seyretmez. Bu nedenle kanlı dışkının ayırıcı tanısında düşünülmez."
+     },
+     "s": 13,
+     "kazanim": 12,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q37"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Klinik duruma göre tetkik seçimini açıklar (s. 14).",
+   "_s": [
+    14
+   ],
+   "_bp": "bp13",
+   "_baslik": "Klinik duruma göre tetkik seçimi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hafif ve kısa süreli sulu ishali olan hastada tetkik yaklaşımı nasıldır?",
+     "secenekler": {
+      "A": "Genellikle tetkik gerekmez",
+      "B": "Mutlaka dışkı kültürü alınır",
+      "C": "Kan kültürü istenir",
+      "D": "C. difficile testi yapılır",
+      "E": "Parazit PCR'ı istenir"
+     },
+     "dogru": "A",
+     "aciklama": "Hafif, kısa süreli sulu ishalde genellikle tetkik gerekmez.",
+     "sik_aciklamalari": {
+      "A": "Hafif ve kısa süreli sulu ishal destek tedavisiyle düzelir. Tetkik yapılmaması gereksiz masrafı önler ve hastanın evde izlenmesine olanak tanır.",
+      "B": "Dışkı kültürü kanlı ishal, ateş ve şiddetli ağrıda istenir. Bu özelliklerin olmadığı hafif sulu ishalde rutin alınmaz. Kültür bu hastada tedaviyi değiştirmeyeceği için gereksiz maliyet yaratır.",
+      "C": "Kan kültürü sepsis veya bakteriyemi şüphesinde alınır. Hafif sulu ishalde böyle bir şüphe olmadığı için rutin istenmez. Hasta hemodinamik olarak stabil ve ateşsizse kan kültürüne gerek yoktur.",
+      "D": "Clostridioides difficile testi antibiyotik veya hastane öyküsü bulunan, uygun klinik tablodaki hastada yapılır. Böyle bir öykü olmayan hafif sulu ishalde tetkik gerekmez.",
+      "E": "Parazit incelemesi uzayan ishalde veya riskli su temasında yapılır. Kısa süreli hafif tabloda rutin değildir. Bu tetkikin hafif sulu ishalde yeri yoktur; tetkik gerekmediği için bu seçenek elenir ve seçilmez."
+     },
+     "s": 14,
+     "kazanim": 13,
+     "id": "k3-02-gastroenteritler-q38"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kanlı ishal, ateş ve şiddetli karın ağrısı olan hastada hangi tetkikler istenir?",
+     "secenekler": {
+      "A": "Yalnız parazit incelemesi",
+      "B": "Yalnız elektrolit ve kan gazı",
+      "C": "Hiçbir tetkik istenmez",
+      "D": "Dışkı kültürü ve Shiga toksini",
+      "E": "Yalnız C. difficile toksini"
+     },
+     "dogru": "D",
+     "aciklama": "Kanlı ishal, ateş ve şiddetli ağrıda dışkı kültürü/moleküler panel ve Shiga toksini istenir.",
+     "sik_aciklamalari": {
+      "A": "Parazit incelemesi uzayan ishal veya riskli su temasında yapılır. Bu klinikte tek başına yeterli olmaz. Başka bir etken araştırması gerektiren bu klinik tabloda parazit taraması tek başına eksik kalır; ayrıca geç kalınmamalıdır.",
+      "B": "Elektrolit ve kan gazı dehidratasyonun ve metabolik bozukluğun düzeyini gösterir. Ancak kanlı ishalde etken araştırmasının yerini tutmaz; bu nedenle tek başına yetersizdir.",
+      "C": "Bu klinik seçilmiş tetkik gerektiren durumdur. Hafif sulu ishaldeki gibi tetkiksiz izlenmez. Tetkik istemeden hasta izlenmez; etken araştırması ve izlem birlikte yürütülür ve STEC açısından bu tablo özellikle önemlidir.",
+      "D": "Dışkı kültürü veya moleküler panel invaziv etkenleri, Shiga toksini ise STEC'i gösterir. Bu klinikte etken araştırması gerekir. Bu tetkikler birlikte istenerek hem invaziv bakteriyel etkenler hem de STEC araştırılmış olur; tedavi kararı bu sonuçlara göre şekillenir.",
+      "E": "Clostridioides difficile toksini antibiyotik veya hastane öyküsü olan hastada araştırılır. Bu klinikte invaziv etken ve STEC araştırılması gerektiğinden tek başına yetersizdir."
+     },
+     "s": 14,
+     "kazanim": 13,
+     "id": "k3-02-gastroenteritler-q39"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Hangi hastada elektrolit, üre, kreatinin ve gerektiğinde kan gazı bakılır?",
+     "secenekler": {
+      "A": "Hafif, kısa süreli sulu ishali olan genç hasta",
+      "B": "Dehidratasyonu veya komorbiditesi olan hasta",
+      "C": "Kanlı dışkısı olmayan her hasta",
+      "D": "Yalnız çocuklar",
+      "E": "Tüm viral gastroenteritli hastalar"
+     },
+     "dogru": "B",
+     "aciklama": "Dehidratasyon veya komorbiditede elektrolit, üre, kreatinin ve gerektiğinde kan gazı bakılır.",
+     "sik_aciklamalari": {
+      "A": "Hafif ve kısa süreli sulu ishalde genellikle tetkik gerekmez. Biyokimya bakmak bu hastada rutin değildir. Tetkik istemek bu hasta grubunda gereksiz yük oluşturur; izlem yalnız destek tedavisiyle sürdürülür.",
+      "B": "Dehidratasyon veya komorbiditesi olan hastada sıvı-elektrolit kaybını ve böbrek fonksiyonlarını değerlendirmek için elektrolit, üre ve kreatinin bakılır. Kan gazı yalnız gerektiğinde eklenir.",
+      "C": "Kanlı dışkının olmaması biyokimya endikasyonu oluşturmaz. Karar hastanın hemodinamik durumuna ve komorbiditesine göre verilir. Sulu ve kansız bir ishal de ağır dehidratasyon yapabileceğinden kararı belirleyen kanın varlığı değildir.",
+      "D": "Endikasyon yaşa değil dehidratasyon ve komorbiditeye bağlıdır. Yaşlı ve komorbid erişkinlerde de bu tetkikler istenir. Yaşlı ve komorbid erişkinde de benzer değerlendirme yapılır; bu nedenle yaşla sınırlama yanlıştır.",
+      "E": "Viral gastroenteritli hastaların çoğu destek tedavisiyle izlenir. Biyokimya dehidratasyon veya komorbidite varsa istenir. Tüm hastalarda biyokimya istemek gereksiz yük oluşturur; endikasyon klinik duruma göre belirlenir."
+     },
+     "s": 14,
+     "kazanim": 13,
+     "id": "k3-02-gastroenteritler-q40"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Rehidratasyonda ORS ve intravenöz sıvı kullanım koşullarını belirtir (s. 15).",
+   "_s": [
+    15
+   ],
+   "_bp": "bp14",
+   "_baslik": "Rehidratasyon: ORS ve intravenöz sıvı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Herhangi bir etiyolojiye bağlı akut sulu gastroenteriti olan, hafif veya orta derecede dehidrate bir hastada ilk tercih edilecek sıvı ve elektrolit replasmanı yöntemi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "İntravenöz izotonik kristalloid",
+      "B": "Antimotilite ajan",
+      "C": "Oral rehidratasyon solüsyonu",
+      "D": "Probiyotik",
+      "E": "Antibiyotik"
+     },
+     "dogru": "C",
+     "aciklama": "Hafif–orta dehidratasyonda ilk tercih ORS'dir.",
+     "sik_aciklamalari": {
+      "A": "İzotonik kristalloid şok, ağır dehidratasyon veya oral alım yetersizliğinde verilir. Hafif–orta dehidratasyonda ilk tercih değildir. Oral yolun yetersiz kaldığı daha ağır bir durumda tercih edilen bu yöntem ilk basamak olmadığı için seçilmez.",
+      "B": "Antimotilite ajan sıvı kaybını karşılamaz. Semptomatik bir tedavidir ve seçilmiş durumlarda kısa süre düşünülür. Bu ilaç yalnız belirtiyi hafifletmeye yönelik kullanılır ve kaybedilen sıvıyı yerine koymaz; bu nedenle ilk tercih değildir.",
+      "C": "Oral rehidratasyon solüsyonu hafif–orta dehidratasyonda ilk tercihtir. Küçük ve sık yudumlarla verilir ve sıvı ile elektrolit kaybını karşılar. Tabloda bu yöntemin çoğunlukla yeterli olması ve hastanın kolaylıkla tolere etmesi önemli bir avantajdır.",
+      "D": "Probiyotiğin rutin kullanımı zorunlu değildir. Rehidratasyonun yerini tutmaz. Ek olarak kullanılabilen bu ürün sıvı kaybını karşılayamayacağından ilk tercih olamaz; bu yüzden seçenek geçersizdir.",
+      "E": "Antibiyotik rehidratasyon sağlamaz ve komplike olmayan sulu ishalde rutin verilmez. Seçici kullanılır. Çoğu akut gastroenterit antibiyotik gerektirmeden iyileştiği için ilk tercih rehidratasyondur."
+     },
+     "s": 15,
+     "kazanim": 14,
+     "id": "k3-02-gastroenteritler-q41"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "İntravenöz izotonik kristalloid hangi durumda tercih edilir?",
+     "secenekler": {
+      "A": "Hafif ve kısa süreli sulu ishal",
+      "B": "Hafif–orta derecede dehidratasyon",
+      "C": "Yalnız kanlı ishal bulunması",
+      "D": "Yalnızca viral gastroenterit varlığı",
+      "E": "Şok, ağır dehidratasyon veya oral alım yetersizliği"
+     },
+     "dogru": "E",
+     "aciklama": "Şok, ağır dehidratasyon veya oral alım yetersizliğinde izotonik kristalloid verilir.",
+     "sik_aciklamalari": {
+      "A": "Hafif sulu ishalde çoğu zaman tetkik bile gerekmez. İntravenöz sıvı endikasyonu yoktur. Bu nedenle bu durumda izotonik kristalloid gerekmez; oral yolla sıvı kaybı karşılanabilir.",
+      "B": "Hafif–orta dehidratasyonda ilk tercih ORS'dir. İntravenöz sıvı gerekmez. ORS ağızdan alınabildiği ve emilim işlevi korunduğu için bu hastalarda yeterli olur.",
+      "C": "Kanlı ishal tek başına intravenöz sıvı endikasyonu değildir. Kanlı ishalde sıvı kaybı her zaman ağır olmadığından endikasyonu dehidratasyon düzeyi belirler.",
+      "D": "Viral gastroenteritin çoğunda ORS yeterlidir. Tek başına intravenöz sıvı endikasyonu oluşturmaz. Viral etkenlerde de kayıp çoğu zaman hafif–orta düzeydedir; ağır kayıp veya şok yoksa intravenöz sıvı gerekmez.",
+      "E": "Bu durumlarda oral yol yetersiz kalır. İzotonik kristalloid hızlı sıvı replasmanı sağlar ve tedavi sırasında nabız, tansiyon ve idrar çıkışı izlenir."
+     },
+     "s": 15,
+     "kazanim": 14,
+     "id": "k3-02-gastroenteritler-q42"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "ORS etkisinin SGLT1 aracılı sodyum-glukoz emilimine dayandığını açıklar (s. 16).",
+   "_s": [
+    16
+   ],
+   "_bp": "bp15",
+   "_baslik": "ORS etkisi: SGLT1 ile sodyum-glukoz emilimi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "ORS'nin etkisi hangi mekanizmaya dayanır?",
+     "secenekler": {
+      "A": "SGLT1 aracılı sodyum ve glukozun birlikte emilimi",
+      "B": "Bağırsak motilitesinin baskılanması",
+      "C": "Klor kanallarının aktivasyonu",
+      "D": "Mukozal inflamasyonun azaltılması",
+      "E": "Bağırsaktaki toksinin doğrudan bağlanıp etkisiz hale getirilmesi"
+     },
+     "dogru": "A",
+     "aciklama": "ORS SGLT1 aracılı sodyum-glukoz birlikte emilimine dayanır; emilimi su takip eder.",
+     "sik_aciklamalari": {
+      "A": "SGLT1 ile ince bağırsakta sodyum ve glukoz birlikte emilir. Sodyum ve glukoz emilimini su takip eder; böylece ORS sıvı kaybını karşılar.",
+      "B": "Motilite baskılanması loperamid gibi antimotilite ajanların etkisidir. ORS bu yolla değil, sodyum ve glukozun birlikte emilimini sağlayarak ve suyu emilime dahil ederek etki eder.",
+      "C": "Klor kanallarının aktivasyonu sekresyonu artırır ve ishali ağırlaştıran bir olaydır. ORS ise emilimi destekleyen taşıma yoluyla sıvı kaybını telafi eder.",
+      "D": "ORS mukozal inflamasyonu azaltmaz. Etkisi iltihabı baskılamaya değil, ince bağırsakta sodyum-glukoz birlikte emilimini artırmaya dayanır; böylece kaybedilen sıvı ve elektrolit yerine konur.",
+      "E": "ORS bir toksin bağlayıcı değildir ve toksinin etkisini ortadan kaldırmaz. Etkisi sodyum ve glukozun birlikte taşınmasının korunmasına ve suyun bu emilimi izlemesine dayanır."
+     },
+     "s": 16,
+     "kazanim": 15,
+     "id": "k3-02-gastroenteritler-q43"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kolera gibi sekretuvar ishallerde ORS'nin etkili olmasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Toksini nötralize etmesi",
+      "B": "Sekresyonu durdurması",
+      "C": "Antibiyotik etkisi taşıması",
+      "D": "Sodyum-glukoz birlikte taşıma mekanizmasının korunması",
+      "E": "Mukozayı onarması"
+     },
+     "dogru": "D",
+     "aciklama": "Sekretuvar ishalde sodyum-glukoz taşıma mekanizması korunduğu için ORS etkilidir.",
+     "sik_aciklamalari": {
+      "A": "ORS toksini nötralize etmez. Sıvı ve elektrolit kaybını karşılayarak etki eder. Toksin etkisi ORS ile ortadan kalkmaz; ORS yalnızca kaybedilen sıvı ve elektrolitleri yerine koyar.",
+      "B": "ORS sekresyonu durdurmaz. Emilimin korunan yolundan kaybı telafi eder. Sekresyon devam ederken bile emilim mekanizması korunduğu için ORS sıvıyı yine de yerine koyar ve etkili olur.",
+      "C": "ORS antibiyotik değildir ve etkene karşı etki göstermez. Etkisi sodyum-glukoz birlikte taşıma mekanizmasıyla sıvı ve elektrolit kaybını karşılamasına dayanır. Bu nedenle kolera gibi sekretuvar ishallerde etkili olmasının sebebi antibiyotik etkisi değildir.",
+      "D": "Kolera dahil birçok sekretuvar ishalde sodyum-glukoz birlikte taşıma mekanizması korunur ve ORS bu yoldan etki eder. Sodyum ve glukoz emildikçe su da emilimi izler; böylece kaybedilen sıvı yerine konur.",
+      "E": "ORS mukozayı onarmaz. Taşıma mekanizması sayesinde sıvı ve elektrolit sağlar. Mukozal onarım ORS'nin hedefi değildir; sodyum ve glukoz birlikte emilir ve suyu çeker."
+     },
+     "s": 16,
+     "kazanim": 15,
+     "id": "k3-02-gastroenteritler-q44"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Antibiyotik endikasyonlarını ve STEC'te antibiyotikten kaçınmayı açıklar (s. 17).",
+   "_s": [
+    17
+   ],
+   "_bp": "bp16",
+   "_baslik": "Antibiyotik endikasyonları ve STEC'te kaçınma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Komplike olmayan sulu ishalde antibiyotik kullanımı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Tüm hastalara antibiyotik verilir.",
+      "B": "Rutin antibiyotik verilmez.",
+      "C": "Kinolon ile başlanır.",
+      "D": "Önce kültür sonucu beklenir ve ardından antibiyotik verilir.",
+      "E": "Probiyotikle birlikte antibiyotik verilir."
+     },
+     "dogru": "B",
+     "aciklama": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez.",
+     "sik_aciklamalari": {
+      "A": "Komplike olmayan sulu ishalde tüm hastalara antibiyotik vermek seçici kullanım ilkesine aykırıdır. Gereksiz antibiyotik yan etki ve direnç riskini artırır.",
+      "B": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez. Hastaların çoğunda rehidratasyon ve destek tedavisi iyileşme için yeterlidir. Seçici antibiyotik kullanımı, endikasyonu olan hasta grupları için ayrılmıştır.",
+      "C": "Kinolonla başlamak rutin yaklaşım değildir. Sulu ishalde antibiyotik gerekmez. Destek tedavi çoğu zaman yeterli olduğu için gereksiz antibiyotik yan etki ve direnç sorunu oluşturabilir.",
+      "D": "Komplike olmayan sulu ishalde kültür beklemek ve antibiyotik vermek gerekmez. Antibiyotik kanlı ishal veya ağır tabloda gündeme gelir. Çoğu hasta destek tedavisiyle iyileşir.",
+      "E": "Probiyotik bazı ürünlerde kullanılsa da kanıtı ürüne ve hasta grubuna göre değişir. Probiyotik ile antibiyotik kombinasyonu bu tabloda standart bir yaklaşım olmadığı için seçenek yanlıştır; tedavinin temeli rehidratasyondur."
+     },
+     "s": 17,
+     "kazanim": 16,
+     "id": "k3-02-gastroenteritler-q45"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki durumların hangisinde antibiyotik verilmesi doğru değildir?",
+     "secenekler": {
+      "A": "STEC şüphesi",
+      "B": "Shigella enfeksiyonu",
+      "C": "Ağır Campylobacter enfeksiyonu",
+      "D": "Ağır kolera",
+      "E": "Ağır dizanteri veya sepsis"
+     },
+     "dogru": "A",
+     "aciklama": "STEC şüphesinde HÜS riski nedeniyle antibiyotikten kaçınılır.",
+     "sik_aciklamalari": {
+      "A": "STEC şüphesinde veya doğrulanmış STEC'te HÜS riski nedeniyle antibiyotikten kaçınılır. Bu nedenle bu durum doğru yanıttır. Bu durumda antibiyotik hemolitik üremik sendrom riskini artırabileceği için verilmez ve destek tedavisi yapılır.",
+      "B": "Shigella'da duyarlılık ve yerel direnç verilerine göre seçici antibiyotik verilir. Bu hastalıkta antibiyotik seçimi direnç verilerine dayanır ve seçenek kaçınılan durum değildir.",
+      "C": "Ağır Campylobacter enfeksiyonunda duyarlılık verilerine göre seçici antibiyotik düşünülür. Bu etkende tedavi gündemde olduğundan seçenek, antibiyotiğin kaçınıldığı durumlardan biri değildir.",
+      "D": "Ağır kolerada rehidratasyona ek olarak uygun antibiyotik verilir. Antibiyotik burada sıvı tedavisinin yerini tutmaz, onu tamamlar ve kaçınılan durumlar arasında değildir.",
+      "E": "Ağır dizanteri veya sepsiste örnekler alınır ve ampirik tedavi değerlendirilir. Kaçınılan durum değildir. Bu durumda antibiyotik değerlendirilir; tedavi kaçınılan değil gündemde olan bir seçenektir."
+     },
+     "s": 17,
+     "kazanim": 16,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q46"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Non-tifoidal Salmonella enfeksiyonunda antibiyotik hangi durumda verilir?",
+     "secenekler": {
+      "A": "Her hastada rutin olarak",
+      "B": "Hiçbir koşulda hiçbir hastada",
+      "C": "Ağır hastalık veya invazyon riskinde",
+      "D": "Yalnız hafif sulu ishal varsa",
+      "E": "Yalnız çocuk hastalarda"
+     },
+     "dogru": "C",
+     "aciklama": "Non-tifoidal Salmonella ağır hastalık veya invazyon riskinde tedavi edilir.",
+     "sik_aciklamalari": {
+      "A": "Non-tifoidal Salmonella hafif seyirli hastalarda çoğunlukla destek tedavisiyle düzelir. Antibiyotik her hastada rutin verilmez, yalnız ağır hastalık veya invazyon riskinde seçilir.",
+      "B": "Antibiyotiği tümüyle yasaklamak doğru değildir. Ağır hastalık veya invazyon riski varsa non-tifoidal Salmonella'da antibiyotik tedavisi gerekir ve hasta seçici olarak tedavi edilir.",
+      "C": "Non-tifoidal Salmonella ancak ağır hastalık veya invazyon riski varsa tedavi edilir. Riskli konakta bakteriyemi yapabildiği için bu durumda antibiyotik düşünülür.",
+      "D": "Hafif sulu ishalde rutin antibiyotik verilmez ve endikasyon klinik ağırlığa bağlıdır. Bu hafif tabloda destek tedavisi yeterlidir ve hasta ayaktan izlenebilir.",
+      "E": "Antibiyotik endikasyonu klinik ağırlığa ve invazyon riskine bağlıdır; erişkinde de ağır tabloda tedavi edilir. Yaş belirleyici bir ölçüt olmadığından endikasyonu yalnız çocuklarla sınırlamak doğru değildir."
+     },
+     "s": 17,
+     "kazanim": 16,
+     "id": "k3-02-gastroenteritler-q47"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Antiemetik, loperamid ve probiyotiğin yerini ve antimotilite ajanın kaçınılacağı durumları belirtir (s. 18).",
+   "_s": [
+    18
+   ],
+   "_bp": "bp17",
+   "_baslik": "Semptomatik tedavi: antiemetik, loperamid, probiyotik",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Loperamid hangi durumda kullanılabilir?",
+     "secenekler": {
+      "A": "Ateşsiz ve kansız sulu ishalde, kısa süreli",
+      "B": "Kanlı ishal tablosunda",
+      "C": "Ateşle seyreden inflamatuvar ishal tablosu bulunan hastada",
+      "D": "STEC enfeksiyonu şüphesinde",
+      "E": "C. difficile şüphesi varlığında"
+     },
+     "dogru": "A",
+     "aciklama": "Loperamid ateşsiz ve kansız sulu ishalde kısa süre düşünülebilir.",
+     "sik_aciklamalari": {
+      "A": "Bu koşulda loperamid kısa süre düşünülebilir. Semptomatik bir tedavidir ve rehidratasyonun yerini tutmaz. Bu ilaç seçilmiş hastada ateşsiz ve kansız ishalde kısa süre düşünülür; endikasyon özenle seçilir.",
+      "B": "Kanlı ishalde invaziv etken veya STEC olasılığı vardır. Antimotilite ajan etkenin bağırsakta kalmasına yol açabileceğinden loperamid verilmez. Bu nedenle kanlı ishalde destek tedavisiyle yetinilir ve loperamid kullanılmaz.",
+      "C": "Ateşli inflamatuvar ishalde mukozal hasar ve invazyon vardır. Antimotilite ajan komplikasyon riskini artırabileceğinden loperamid verilmez. Bu nedenle ateşli ishalde destek tedavisi ve etken araştırması öne çıkar.",
+      "D": "STEC enfeksiyonu şüphesinde antimotilite ajanı verilmez, çünkü bu etken kanlı ishal yapar ve hemolitik üremik sendrom riski taşır. Bu nedenle loperamid kullanımı bu durumda uygun değildir.",
+      "E": "Clostridioides difficile şüphesinde antimotilite ajanı verilmez, çünkü toksin bağırsakta kalarak tabloyu ağırlaştırabilir. Tedavi etkene yönelik olarak fidaksomisin veya oral vankomisinle yapılır."
+     },
+     "s": 18,
+     "kazanim": 17,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q48"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Semptomatik tedaviyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Antiemetik seçilmiş hastada oral rehidratasyonu kolaylaştırabilir.",
+      "B": "Probiyotiğin rutin kullanımı zorunlu değildir.",
+      "C": "Tolere edilen normal beslenmeye erken dönülür.",
+      "D": "Aşırı şekerli içecekler rehidratasyon için tercih edilmelidir.",
+      "E": "Loperamid kanlı ishalde verilmez."
+     },
+     "dogru": "D",
+     "aciklama": "Aşırı şekerli içeceklerden kaçınılır.",
+     "sik_aciklamalari": {
+      "A": "Kusma oral alımı engellediğinde antiemetik oral rehidratasyonu mümkün kılar. Böylece rehidratasyon başarısı artar ve intravenöz sıvı gereksinimi azalabilir; ifade doğrudur.",
+      "B": "Probiyotiğin kanıtı ürüne ve hasta grubuna göre değiştiği için rutin kullanımı zorunlu değildir. Bu nedenle her hastaya probiyotik başlamak gerekmez.",
+      "C": "Tolere edilen normal beslenmeye erken dönülmesi bağırsak mukozasının iyileşmesine yardımcı olur. Bu nedenle hastaya açlık önerilmez ve erken beslenme teşvik edilir.",
+      "D": "Aşırı şekerli içeceklerden kaçınılır. Osmolaritesi yüksek içecekler ishali artırabileceği için ifade yanlıştır. Yüksek şeker içeriği ozmotik yük oluşturabilir ve ishali artırabilir; bu nedenle öneri yanlıştır.",
+      "E": "Kanlı ishalde antimotilite ajanı verilmez, çünkü invaziv etken veya STEC olasılığı vardır. Bu ifade doğrudur; soruda aranan yanlış ifade başka bir seçenektir."
+     },
+     "s": 18,
+     "kazanim": 17,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q49"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Clostridioides difficile enfeksiyonunda test endikasyonunu, tanıyı, tedaviyi ve korunmayı bilir (s. 19).",
+   "_s": [
+    19
+   ],
+   "_bp": "bp18",
+   "_baslik": "C. difficile enfeksiyonunda test, tedavi, korunma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "İshal yakınmasıyla başvuran aşağıdaki hastalardan hangisinde C. difficile enfeksiyonu düşünülür?",
+     "secenekler": {
+      "A": "Yalnız seyahat öyküsü olan sulu ishalli hasta",
+      "B": "Yeni başlayan şekilsiz dışkılama ve antibiyotik öyküsü olan hasta",
+      "C": "Yalnız kusması olan ve ishali bulunmayan hasta",
+      "D": "Yalnız kanlı dışkılaması olan hasta",
+      "E": "Belirtisi olmayan asemptomatik hasta"
+     },
+     "dogru": "B",
+     "aciklama": "Açıklanamayan şekilsiz dışkı ve antibiyotik veya sağlık hizmeti öyküsü Clostridioides difficile'yi düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Seyahat öyküsü ETEC gibi etkenleri düşündürür. Clostridioides difficile için antibiyotik veya sağlık hizmeti öyküsü gerekir. Bu nedenle bu hastada sağlık hizmeti öyküsü aranmadan test yapılmaz.",
+      "B": "Yeni başlayan, açıklanamayan, 24 saatte 3 ya da daha fazla şekilsiz dışkı ve antibiyotik veya sağlık hizmeti öyküsü Clostridioides difficile'yi düşündürür. Bu durumda uygun toksin/NAAT algoritması uygulanır.",
+      "C": "Yalnız kusma toksin tablolarında veya viral etkenlerde görülür. Clostridioides difficile için şekilsiz dışkı ve risk öyküsü gerekir. Bu nedenle bu tabloda ishal bulunmayan hastada test düşünülmez.",
+      "D": "Kanlı dışkı invaziv enfeksiyon veya STEC'i düşündürür. Clostridioides difficile için ölçüt antibiyotik veya sağlık hizmeti öyküsü ile şekilsiz dışkıdır. Bu nedenle kanlı dışkı tek başına bu enfeksiyonu düşündüren bir bulgu değildir.",
+      "E": "Asemptomatik kişi test edilmez; Clostridioides difficile yalnız belirtisi olan hastada düşünülür. Belirtisiz hastada test yapılması, taşıyıcılığın gereksiz tedavisine yol açabilir."
+     },
+     "s": 19,
+     "kazanim": 18,
+     "id": "k3-02-gastroenteritler-q50"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "C. difficile enfeksiyonunun tedavisinde aşağıdakilerden hangisi kullanılır?",
+     "secenekler": {
+      "A": "Loperamid",
+      "B": "Yalnız ORS",
+      "C": "Fidaksomisin veya oral vankomisin",
+      "D": "Yalnızca probiyotik kullanımı ve beslenme",
+      "E": "Antimotilite ajan"
+     },
+     "dogru": "C",
+     "aciklama": "Clostridioides difficile tedavisinde fidaksomisin veya oral vankomisin kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Loperamid antimotilite ajandır ve Clostridioides difficile şüphesinde verilmez. Enfeksiyonun tedavisi değildir. Antimotilite ajan bu hastalıkta tabloyu kötüleştirebileceği için verilmez; etkene yönelik antibiyotik gerekir.",
+      "B": "ORS rehidratasyon sağlar ancak etkene yönelik tedavi değildir. Clostridioides difficile enfeksiyonunda ayrıca antibiyotik tedavisi gerekir. Fidaksomisin veya oral vankomisin gibi etkene yönelik ilaçlar bunun yerine kullanılır.",
+      "C": "Fidaksomisin ve oral vankomisin Clostridioides difficile'ye etkili antibiyotiklerdir. Hangisinin seçileceği hastalığın şiddetine göre belirlenir. Bu iki ilaç hastalığın tedavisinde ilk akla gelen seçeneklerdir.",
+      "D": "Probiyotik etkene yönelik tedavinin yerini tutmaz ve rutin kullanımı zorunlu değildir. Hastalığın tedavisi fidaksomisin veya oral vankomisin gibi antibiyotiklerle yapılır.",
+      "E": "Antimotilite ajan Clostridioides difficile şüphesinde verilmez, çünkü toksinin bağırsakta kalmasına yol açabilir. Tedavi antibiyotikle yapılır. Aksi halde toksinin bağırsakta kalması tabloyu ağırlaştırabilir."
+     },
+     "s": 19,
+     "kazanim": 18,
+     "id": "k3-02-gastroenteritler-q51"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "C. difficile ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Tanıda şekilsiz dışkıda toksin/NAAT algoritması kullanılır.",
+      "B": "Korunmada temas önlemleri uygulanır.",
+      "C": "Korunmada sabun ve suyla el hijyeni önerilir.",
+      "D": "Çevre temizliğinde sporosidal ajanlar kullanılır.",
+      "E": "Asemptomatik kişiler de rutin olarak test edilir."
+     },
+     "dogru": "E",
+     "aciklama": "Asemptomatik kişi test edilmez.",
+     "sik_aciklamalari": {
+      "A": "Tanıda yalnız şekilsiz dışkıda uygun toksin veya NAAT algoritması kullanılır. Böylece belirtisi olmayan taşıyıcıda gereksiz test yapılmaz ve tanı klinik tabloyla birlikte konur.",
+      "B": "Temas önlemleri hastane ortamında Clostridioides difficile bulaşını sınırlamak için uygulanır. Hastanın odası ve bakımı için ayrı önlemler alınması yayılımı azaltır.",
+      "C": "Alkollü el antiseptiği sporlara etki etmediğinden Clostridioides difficile'de sabun ve suyla el hijyeni önerilir. Bu nedenle el hijyeninde sabunla yıkama esastır.",
+      "D": "Sporlar çevrede uzun süre canlı kaldığı için sporosidal çevre temizliği gerekir. Hastane ortamında yüzeyler bu nedenle sporosidal ajanlarla temizlenerek bulaş zinciri kırılır.",
+      "E": "Clostridioides difficile tanısında asemptomatik kişi test edilmez; belirtisiz kişide test gereksiz tedaviye yol açabilir. İfade bu nedenle yanlıştır. Doğru uygulama yalnızca belirtisi olan ve şekilsiz dışkılayan hastanın test edilmesidir."
+     },
+     "s": 19,
+     "kazanim": 18,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q52"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Akut gastroenterit komplikasyonlarını ve gelişme mekanizmalarını sayar (s. 20).",
+   "_s": [
+    20
+   ],
+   "_bp": "bp19",
+   "_baslik": "Akut gastroenterit komplikasyonları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Akut gastroenteritte akut böbrek hasarı hangi mekanizmayla gelişir?",
+     "secenekler": {
+      "A": "Doğrudan viral nefrit",
+      "B": "Hipovolemi ve renal hipoperfüzyon",
+      "C": "Reaktif artrit",
+      "D": "Toksin aracılı hepatit",
+      "E": "Doğrudan glomerüler immün yanıt"
+     },
+     "dogru": "B",
+     "aciklama": "Akut böbrek hasarı hipovolemi ve renal hipoperfüzyonla gelişir.",
+     "sik_aciklamalari": {
+      "A": "Akut böbrek hasarının nedeni doğrudan viral nefrit değil, sıvı kaybına bağlı hipovolemidir. Bu nedenle mekanizma yanlış tanımlanmıştır. Asıl neden hipovolemi ve renal hipoperfüzyondur ve nefrit bulgusu aranmaz.",
+      "B": "Sıvı kaybı hipovolemiye ve renal hipoperfüzyona yol açar. Akut böbrek hasarı bu yolla gelişir. Böbrek hipoperfüzyonu düzeltildiğinde hasar geri dönebilir; bu nedenle erken rehidratasyon önemlidir.",
+      "C": "Reaktif artrit bazı bakteriyel enteritlerden sonra gelişen eklem tutulumudur. Böbrek hasarını açıklamaz. Eklem tutulumu böbrek hasarının açıklaması değildir ve zaman olarak geç gelişir.",
+      "D": "Toksin aracılı hepatit akut gastroenteritin komplikasyonları olarak anlatılmaz. Akut böbrek hasarı hipovolemi ve renal hipoperfüzyonla gelişir; karaciğer tutulumu bu mekanizmayı açıklamaz.",
+      "E": "Bu mekanizma gastroenterit komplikasyonu olarak anılmaz. Hipovolemi ve renal hipoperfüzyon açıklayıcıdır. Böyle bir mekanizma bu tabloda anlatılmaz; asıl neden hipovolemidir ve seçenek yanlıştır."
+     },
+     "s": 20,
+     "kazanim": 19,
+     "id": "k3-02-gastroenteritler-q53"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Akut ishalde hipokalemi ve asidozun nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dışkıyla potasyum ve bikarbonat kaybı",
+      "B": "İdrarla sodyum ve su kaybının artması",
+      "C": "Karaciğer yetmezliği",
+      "D": "Artmış gıda alımı",
+      "E": "Hemoliz"
+     },
+     "dogru": "A",
+     "aciklama": "Hipokalemi ve asidoz dışkıyla potasyum ve bikarbonat kaybından kaynaklanır.",
+     "sik_aciklamalari": {
+      "A": "Dışkıyla potasyum kaybı hipokalemiye, bikarbonat kaybı asidoza yol açar. Bu nedenle bu iki komplikasyon ishalde birlikte görülebilir. Dışkıyla kayıp sıvıyla birlikte potasyum ve bikarbonatın da yitirilmesine yol açar; asidoz bu nedenle gelişir.",
+      "B": "Kayıp idrarla değil dışkıyla olur ve potasyum ile bikarbonatı kapsar. İdrarla sodyum kaybı bu komplikasyonları açıklamaz. Bu nedenle komplikasyonların açıklaması dışkıyla potasyum ve bikarbonat yitimidir.",
+      "C": "Karaciğer yetmezliği hipokalemi ve asidozun nedeni değildir. Bu iki komplikasyon sıvıyla birlikte dışkıyla potasyum ve bikarbonat yitirilmesinden gelişir ve ishalin ağır seyrinde belirginleşir.",
+      "D": "Artmış gıda alımı bu tabloya yol açmaz. Oral alım çoğu zaman azalmıştır. Hastanın alımı çoğunlukla azalır; bu nedenle komplikasyonun nedeni dışkıyla kaybın artmasıdır.",
+      "E": "Hemoliz HÜS tablosunun parçasıdır ve STEC sonrası mikroanjiyopatik hemoliz olarak görülür. Hipokalemi ve asidozu açıklamaz; bunlar dışkıyla potasyum ve bikarbonat kaybından gelişir."
+     },
+     "s": 20,
+     "kazanim": 19,
+     "id": "k3-02-gastroenteritler-q54"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Akut gastroenterit komplikasyonlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur? I. HÜS STEC sonrası mikroanjiyopatik hemoliz, trombositopeni ve akut böbrek hasarıyla seyreder. II. Reaktif artrit bazı bakteriyel enteritlerden sonra gelişir. III. Sepsis invaziv enfeksiyon ve riskli konakta görülür. IV. Hipokalemi dışkıyla bikarbonat kaybından kaynaklanır.",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I, II ve III",
+      "C": "II, III ve IV",
+      "D": "I ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "B",
+     "aciklama": "Hipokalemi potasyum kaybından kaynaklanır; ilk üç ifade doğrudur.",
+     "sik_aciklamalari": {
+      "A": "Birinci ve ikinci ifade doğrudur. Sepsisin invaziv enfeksiyon ve riskli konakta görüldüğünü belirten üçüncü ifade de doğru olduğundan seçenek eksiktir.",
+      "B": "Hemolitik üremik sendrom, reaktif artrit ve sepsis ifadeleri doğrudur. Dördüncü ifade yanlıştır: hipokalemi potasyum kaybından, asidoz ise bikarbonat kaybından kaynaklanır.",
+      "C": "Dördüncü ifade yanlıştır, çünkü hipokalemi bikarbonat değil potasyum kaybından kaynaklanır. Ayrıca birinci ifade de doğru olduğundan seçenek eksik kalmış ve geçersiz olmuştur.",
+      "D": "Dördüncü ifade yanlıştır, çünkü hipokalemi dışkıyla potasyum kaybından gelişir. Ayrıca birinci ve ikinci ifade doğru olduğu halde seçenekte yer almamıştır.",
+      "E": "Dördüncü ifade yanlıştır: hipokalemi potasyum kaybı sonucu, asidoz ise bikarbonat kaybı sonucu gelişir. Bu nedenle dört ifadenin tümü doğru olamaz."
+     },
+     "s": 20,
+     "kazanim": 19,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q55"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Sulu ishal ve viral gastroenterit olgusunda yaklaşımı uygular (s. 21).",
+   "_s": [
+    21
+   ],
+   "_bp": "bp20",
+   "_baslik": "Olgu 1: sulu ishal ve viral gastroenterit",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "24 yaşında, 1 gündür sulu ishal ve kusması olan bir hastanın arkadaşlarında da benzer yakınma vardır. Ateşi yok, tansiyonu normal, hafif ağız kuruluğu mevcut ve dışkısında kan yok. Bu hastada en olası tanı ve uygun yaklaşım aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Viral gastroenterit; oral rehidratasyon ve alarm bulguları eğitimi",
+      "B": "STEC enfeksiyonu; antibiyotik ve loperamid başlanır",
+      "C": "Shigella dizanterisi; ampirik antibiyotik başlanır",
+      "D": "C. difficile enfeksiyonu; oral vankomisin başlanır",
+      "E": "Mezenter iskemi; acil cerrahi değerlendirme istenir"
+     },
+     "dogru": "A",
+     "aciklama": "Ateşsiz sulu ishal, kusma, çevrede benzer yakınma ve hafif dehidratasyon viral gastroenteriti düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Çevrede benzer yakınma, ateşsiz sulu ishal ve kusma viral gastroenterit tablosudur. Hafif dehidratasyonda oral rehidratasyon, beslenme ve alarm bulguları eğitimi yeterlidir.",
+      "B": "STEC kanlı ishal yapar ve az pişmiş etle bulaşır; bu hastada kanlı dışkı yoktur. STEC'te ayrıca antibiyotik ve loperamid verilmez.",
+      "C": "Shigella ateş, tenesmus ve dizanteri yapar. Bu hastada ateş ve kanlı dışkı olmadığı için tablo inflamatuvar değil sulu ishaldir. Bu nedenle ampirik antibiyotik gerekmez.",
+      "D": "Clostridioides difficile antibiyotik veya sağlık hizmeti öyküsü gerektirir. Bu hastada böyle bir öykü tanımlanmamıştır ve tablo toplu viral yakınmayla uyumludur.",
+      "E": "Mezenter iskemi defans, rebound ve orantısız şiddetli ağrıyla gelir. Bu hastada karın muayenesi alarm bulgusu içermez ve hemodinami normaldir. Bu nedenle acil cerrahi değerlendirme gerekmez."
+     },
+     "s": 21,
+     "kazanim": 20,
+     "id": "k3-02-gastroenteritler-q56"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Kanlı ishal, STEC ve HÜS olgusunda tanı ve tedavi yaklaşımını uygular (s. 22).",
+   "_s": [
+    22
+   ],
+   "_bp": "bp21",
+   "_baslik": "Olgu 2: kanlı ishal, STEC ve hemolitik üremik sendrom",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "32 yaşında bir hasta az pişmiş et yedikten sonra kanlı ishal ve şiddetli kramp ile başvuruyor; ateşi yok. Bu hastada aşağıdakilerden hangisi öncelikle düşünülmelidir?",
+     "secenekler": {
+      "A": "Norovirüs gastroenteriti",
+      "B": "STEC ve hemolitik üremik sendrom",
+      "C": "Giardiazis",
+      "D": "B. cereus emetik tip toksin tablosu",
+      "E": "ETEC enfeksiyonu"
+     },
+     "dogru": "B",
+     "aciklama": "Az pişmiş et sonrası ateşsiz kanlı ishal STEC ve HÜS riskini düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Norovirüs ani kusma ve sulu ishal yapan viral bir etkendir ve toplu yaşam alanlarında salgın yapar. Az pişmiş et öyküsü ve kanlı ishal bu tabloyu açıklamaz.",
+      "B": "STEC az pişmiş etle bulaşır, kanlı ishal yapar ve hemolitik üremik sendrom riski taşır. Bu hastada dışkıda Shiga toksini araştırılır ve hemogram, trombosit ile kreatinin izlenir.",
+      "C": "Giardia şişkinlik ve yağlı dışkı yapan paraziter bir etkendir ve su maruziyetiyle ilişkilidir. Az pişmiş et sonrası gelişen kanlı ishal tablosunu açıklamaz.",
+      "D": "Bacillus cereus emetik tip pirinçli gıdalarla ilişkilidir ve 0,5–6 saatte başlayarak kusma yapar. Az pişmiş et sonrası ateşsiz kanlı ishali açıklamaz.",
+      "E": "ETEC seyahatle ilişkili sulu ishal yapan ve enterotoksinle etki eden bir etkendir. Kanlı ishal ve şiddetli kramp tablosuyla uyuşmaz; az pişmiş etle bulaşan etken STEC'tir."
+     },
+     "s": 22,
+     "kazanim": 21,
+     "id": "k3-02-gastroenteritler-q57"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Az pişmiş et sonrası ateşsiz kanlı ishal ve şiddetli kramp ile gelen 32 yaşındaki hastanın yaklaşımıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Dışkıda Shiga toksini araştırılır.",
+      "B": "Hemogram, trombosit ve kreatinin değerlendirilir.",
+      "C": "Klinik izlem yapılır.",
+      "D": "Ampirik antibiyotik ve loperamid başlanır.",
+      "E": "Sıvı durumu ve dehidratasyon değerlendirilir."
+     },
+     "dogru": "D",
+     "aciklama": "STEC şüphesinde antibiyotik ve loperamidden kaçınılır.",
+     "sik_aciklamalari": {
+      "A": "STEC kanlı ishal yapar ve hemolitik üremik sendrom riski taşıdığı için dışkıda Shiga toksini araştırılması doğru bir adımdır. Bu nedenle ifade doğrudur.",
+      "B": "Hemogram, trombosit ve kreatinin, hemolitik üremik sendromun mikroanjiyopatik hemoliz, trombositopeni ve böbrek hasarı bulgularını izler. İfade bu açıdan doğru bir yaklaşımı anlatır.",
+      "C": "STEC enfeksiyonunda hemolitik üremik sendrom ilerleyen günlerde gelişebilir. Bu yüzden klinik izlem, hastanın komplikasyon açısından yakından takibini sağlayan doğru bir yaklaşımdır.",
+      "D": "STEC şüphesinde antibiyotik hemolitik üremik sendrom riski nedeniyle verilmez. Antimotilite ajanı da kanlı ishalde kullanılmaz; ampirik antibiyotik ve loperamid başlanması bu nedenle yanlış bir yaklaşımdır.",
+      "E": "Her ishalde olduğu gibi bu hastada da önce dehidratasyon ve hemodinami değerlendirilir. Sıvı durumu tedavi planının ilk basamağıdır; bu yaklaşım doğrudur."
+     },
+     "s": 22,
+     "kazanim": 21,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q58"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Korunma, hijyen ve tekrar başvuru nedenlerini bilir (s. 23).",
+   "_s": [
+    23
+   ],
+   "_bp": "bp22",
+   "_baslik": "Korunma, hijyen ve tekrar başvuru",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi akut gastroenteritten korunmada önerilen yöntemlerden değildir?",
+     "secenekler": {
+      "A": "Sabun ve suyla el yıkama",
+      "B": "Güvenli su tüketimi",
+      "C": "Etlerin iyi pişirilmesi",
+      "D": "Çiğ ve pişmiş gıdaların ayrı tutulması",
+      "E": "Rutin antibiyotik profilaksisi"
+     },
+     "dogru": "E",
+     "aciklama": "Korunma hijyen ve gıda güvenliğine dayanır; antibiyotik profilaksisi önerilmez.",
+     "sik_aciklamalari": {
+      "A": "Sabun ve suyla el yıkama fekal–oral bulaş zincirini keser ve korunmada temel öneridir. Bu nedenle önerilen yöntemlerdendir ve aranan seçenek değildir.",
+      "B": "Güvenli su tüketimi kontamine suyla bulaşan kolera gibi enfeksiyonlardan korur ve fekal–oral zinciri keser. Bu nedenle korunmada önerilen yöntemler arasındadır.",
+      "C": "Etlerin iyi pişirilmesi az pişmiş etle bulaşan STEC ve Campylobacter enfeksiyonlarını önler ve riskli gıdayı güvenli hale getirir. Bu yüzden korunma önerisidir.",
+      "D": "Çiğ ve pişmiş gıdaların ayrı tutulması çapraz bulaşı önler ve gıda güvenliğinin parçasıdır. Bu uygulama korunmada önerilir ve soruda aranan istisna değildir.",
+      "E": "Korunma hijyen ve gıda güvenliğine dayanır ve antibiyotik profilaksisi önerilmez. Gereksiz antibiyotik kullanımı yan etki ve direnç riski doğurur; bu nedenle önerilen yöntemlerden değildir."
+     },
+     "s": 23,
+     "kazanim": 22,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q59"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Akut gastroenterit nedeniyle taburcu edilen hastaya aşağıdakilerden hangisi tekrar başvuru nedeni değildir?",
+     "secenekler": {
+      "A": "Dışkıda kan görülmesi",
+      "B": "Yüksek ateş gelişmesi",
+      "C": "Yeterli sıvı alımı ve normal idrar",
+      "D": "Şiddetli karın ağrısı olması",
+      "E": "Az idrar çıkarma veya sıvı alamama"
+     },
+     "dogru": "C",
+     "aciklama": "Sıvı alımı yeterli ve idrar normalse tekrar başvuru gerekmez.",
+     "sik_aciklamalari": {
+      "A": "Dışkıda kan görülmesi invaziv enfeksiyon veya STEC'i düşündürür ve yeniden değerlendirme gerektirir. Hasta taburculuk sonrasında bunu fark ederse hemen tekrar başvurmalıdır.",
+      "B": "Yüksek ateş invaziv enfeksiyon veya komplikasyonu düşündürür ve yeniden değerlendirme gerektirir. Hasta taburculuk sonrasında yeniden yüksek ateş geliştirirse tekrar başvurmalıdır.",
+      "C": "Yeterli sıvı alımı ve normal idrar miktarı iyileşmeyi ve dehidratasyonun düzeldiğini gösterir. Bu nedenle tekrar başvuru nedeni değildir ve evde izlem sürdürülür.",
+      "D": "Şiddetli karın ağrısı akut batın veya komplikasyonu düşündürür ve acil değerlendirme gerektirir. Hasta taburculuk sonrasında bunu yeniden yaşarsa tekrar başvurmalıdır.",
+      "E": "Az idrar çıkarma ve sıvı alamama dehidratasyonun kötüleştiğini gösterir ve rehidratasyon ihtiyacını işaret eder. Taburculuk sonrası görülürse tekrar başvuru nedenidir."
+     },
+     "s": 23,
+     "kazanim": 22,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q60"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Akut gastroenteritte akılda tutulacak temel ilkeleri özetler (s. 24).",
+   "_s": [
+    24
+   ],
+   "_bp": "bp23",
+   "_baslik": "Akılda kalması gerekenler: dehidratasyon, ayrım, destek, antibiyotik",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Akut gastroenteritte akılda tutulması gereken ilkelerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Önce dehidratasyon ve hemodinami değerlendirilir.",
+      "B": "Sulu ve inflamatuvar ishal ayrımı tanısal yaklaşımı yönlendirir.",
+      "C": "Çoğu akut gastroenteritte destek tedavisi yeterlidir.",
+      "D": "Antibiyotik seçici kullanılmalıdır.",
+      "E": "STEC şüphesinde ampirik antibiyotik başlanmalıdır."
+     },
+     "dogru": "E",
+     "aciklama": "STEC şüphesinde antibiyotikten kaçınılır.",
+     "sik_aciklamalari": {
+      "A": "Önce dehidratasyon ve hemodinami değerlendirilir; bu, tedavi planının ilk basamağıdır ve hastanın izlem düzeyini belirler. Bu ifade akılda tutulacak ilkelerden biridir.",
+      "B": "Sulu ve inflamatuvar ishal ayrımı olası etkenleri daraltır ve tetkik kararını yönlendirir; tek başına etkeni kesinleştirmez. Bu ifade de ilkeleri doğru özetler.",
+      "C": "Çoğu akut gastroenteritte rehidratasyon ve beslenme gibi destek tedavisi yeterlidir. Etkene özgü ilaç gerekmez ve bu ilke doğru bir özettir.",
+      "D": "Antibiyotik yalnız ağır dizanteri, sepsis veya belirli etkenler gibi seçilmiş durumlarda verilir. Rutin kullanım gereksiz olup yan etki riskini artırır.",
+      "E": "STEC şüphesinde antibiyotikten kaçınılır, çünkü hemolitik üremik sendrom riski vardır. Bu nedenle ampirik antibiyotik başlanması gerektiğini söyleyen ifade yanlıştır ve aranan seçenektir."
+     },
+     "s": 24,
+     "kazanim": 23,
+     "uslup": "hoca",
+     "id": "k3-02-gastroenteritler-q61"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "Konunun dayandığı güncel kılavuzları tanır (s. 25).",
+   "_s": [
+    25
+   ],
+   "_bp": "bp24",
+   "_baslik": "Dersin kaynakları: IDSA ve ACG kılavuzları",
+   "sorular": []
+  }
+ ],
+ "sira": 302,
+ "tarih": "2026-12-06",
+ "soru_sayisi": 61
+}

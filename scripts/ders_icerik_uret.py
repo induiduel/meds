@@ -76,7 +76,7 @@ def uret(key):
     out['onemli'] = []
     # önce ders defteri koduyla (H608: program başlığı ≠ önem listesi başlığı), sonra başlıkla
     dkod = next((x.get('kod') for f in glob.glob(os.path.join(R, 'src/data/dersler/k*.json')) for x in J(f).get('dersler', []) if x.get('id') == kod), None)
-    for ix in glob.glob(os.path.join(R, 'src/data/k2*_onem/index.json')):
+    for ix in glob.glob(os.path.join(R, 'src/data/k[0-9]*_onem/index.json')):  # H781: Kurul 3+ önem klasörü (k3dahiliye_onem) de
         for d in J(ix)['dersler']:
             if (dkod and (d['kod'] == dkod or d['kod'].startswith(dkod + '-'))) or nz(d['baslik']) == nz(deck.get('title') or out['baslik']):
                 m = J(os.path.join(os.path.dirname(ix), d['kod'] + '.json'))['maddeler']

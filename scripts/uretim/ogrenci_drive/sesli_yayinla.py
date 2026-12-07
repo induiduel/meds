@@ -50,6 +50,8 @@ def main() -> int:
     # V1 kaydında Drive kimliği olmayabilir (ör. k2-07 farmakoloji): boşsa dosya kaydına yazılmaz
     ap.add_argument("--file-id", default="")
     ap.add_argument("--api", default="http://127.0.0.1:3310")
+    # --yerel (2026-12-06, k3-02): yalnız yerel sunucuya ekler (Oracle'a scp yok; yayın dagit.sh ile sonra). Varsayılan davranış aynı.
+    ap.add_argument("--yerel", action="store_true")
     a = ap.parse_args()
     V, k = Path(a.v2), a.key
     v2 = json.loads((V / "konusma_v2.json").read_text(encoding="utf-8"))
@@ -59,6 +61,8 @@ def main() -> int:
         p = yerel / alt / f"{k}.json"
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(veri, ensure_ascii=False, indent=1 if alt == "v2" else None), encoding="utf-8")
+        if a.yerel:
+            continue
         subprocess.run(["scp", "-q", str(p), f"{ORACLE}:/tmp/{alt}_{k}.json"], check=True)
         subprocess.run(["ssh", ORACLE, f"sudo cp /tmp/{alt}_{k}.json {ORACLE_KOK}/{alt}/{k}.json"], check=True)
     metin = (V / "konusma_metni.md").read_text(encoding="utf-8")

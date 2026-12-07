@@ -324,3 +324,39 @@
 - **Kök neden:** `ders-ekle` yalnız Oracle'a yazıyor, yerel `dersler.json` güncellenmiyor. `cumle_zaman.py` hatta otomatik çağrılmıyor; `kelime_zaman` ve `pdf_isaret`ten önce elle koşulması gerekiyor. `isaret` ve `cumle_zaman` dosyalarını `dagit.sh` taşımıyor (H688).
 - **Çözüm:** EMA bittikten sonra `bash deploy/oracle/sesli_cek.sh` (Oracle→yerel) koşuldu. Sonra sırayla `cumle_zaman.py`, `kelime_zaman.py` + `oracle_gonder()`, `pdf_isaret.py`, terim/kısaltma çalıştırıldı; `cumle_zaman` ve `isaret` scp ile Oracle'a kopyalandı.
 - **Kural:** Yeni sesli derste sıra şudur: EMA biter → `sesli_cek.sh` → `cumle_zaman` → `kelime_zaman` (+`oracle_gonder`) → `pdf_isaret` → terim/kısaltma → `cumle_zaman` + `isaret` scp → `takip_kapisi --api 3310`.
+
+### H772 — Arşiv (y25-) anahtarında tam hat iskeleti ve ders analizi yanlış ders kimliği/kurulu kullandı (2026-12-06, y25-k3-0x-v2)
+- **Belirti:** `anlatim_kapi` "ders_id biçimi: 'y25-k3-03-…-v2'" HATA'sı; `ders_analizi/uret.py` "ders kayıt defterinde yok".
+- **Kök neden:** `iskelet._did` deseni `^k\d-\d{2}` idi; `y25-` önekinde eşleşmeyip tam anahtarı kimlik öneki yaptı. `uret.kayit_bul` kurulu `key[1]`'den aldı (y25-k3 → "2") ve arşiv künyesini bu yılın defterinde aradı.
+- **Çözüm:** `_did` `(?:y\d\d-)?k…` (arşiv hattı `k3_metin.py` ile aynı: ders_id `k3-03`, V1 ile aynı kimlikler); `uret._arsiv_kayit`: künye `meds_database_<yy>_<yy+1>/kurulN_eslesme.json`'dan, kod `y<N>cNN`.
+- **Kural:** Anahtardan kurul/ders kimliği türeten her betik `y\d\d-` arşiv önekini tanır; arşiv künyesi yalnız arşiv eşleme defterinden okunur.
+
+### H777 — Arşiv çizim/ara soru hattı Kurul 3'te üç yerden kırıldı (2026-12-06, y25-k3-0x-v2)
+- **Belirti:** `arsiv_yayinla` her resme özgü çizimi "resim kimliği geçersiz (R0)" diye reddetti; `hoca_ara_soru/kur.py` `y25-` anahtarını tanımadı (--kok yok); `sekil_cizim.birlestir` Kurul 3 medspak'ına çizim yazmadan geçti.
+- **Kök neden:** (1) sayfa görüntüsü resimleri R0'dan etiketler, doğrulayıcı R1'den sayar; +1 dönüşümü `cizim_uret.py`'de (2026-11-02) vardı, arşiv yolunda yoktu. (2) `kur.py` yalnız `k<N>-` anahtarı için yazılmıştı. (3) `birlestir` medspak yolunu `kurul2` sabitiyle kuruyor.
+- **Çözüm:** (1) aynı +1 dönüşümü `arsiv_yayinla.py`'ye; (2) `kur.py` `y\d\d-` anahtarı, otomatik hizalama kökü, `--kok`, arşiv kod ailesi `3y<no>` (canlı `3a<no>` ile çakışmaz); (3) AÇIK — Kurul 3 medspak çizim tablosu `birlestir` SQL'iyle elle dolduruldu, betikteki `kurul2` sabiti düzeltilmeli.
+- **Kural:** Bir dönüşüm/eşleme bir yolda düzeltildiğinde aynı veriyi işleyen kardeş yollar (`cizim_uret` ↔ `arsiv_yayinla`) aranır; kurul numarası yoldan sabit yazılmaz, anahtardan türetilir.
+
+### H778 — Taranmış resim kutusu altındaki metni örtünce lazer görsel yerine sözcüğe düştü (2026-12-06, y25-k3-01-v2 s.47)
+- **Belirti:** `cizim_kapisi` K1: şekil çapalı iki cümlede lazer görsel yerine sözcükleri gösterdi.
+- **Kök neden:** s.47'deki taranmış görselin kutusu altındaki yazılı metni de kapsıyor; işaretçi kutuda ≥8 sözcük görünce onu resim saymıyor ve sözcüğe düşüyor.
+- **Çözüm:** iki çapaya `sekil_capa_uygula.py` ile açık `resim: 0` (`el: true`), yalnız o iki işaret `pdf_isaret.sekil_isareti` ile yeniden hesaplandı; takip kapısı 0 HATA.
+- **Kural:** K1'de önce resim kutusunun sözcük örtüşmesine bakılır; elle `resim` yalnız gerçek şekil cümlesine ve `el: true` işaretiyle verilir (kapsam şişirme yasağı, kural 17).
+
+### H779 — Kurul 3 dersinde E0 çıkmış adayı Kurul 2 sorularıydı; tam hat anlatım kapısı 65 sayfalık derste 6000 kelime tavanı uyguladı (2026-12-06, k3-01)
+- **Belirti:** y25-k3 arşiv turunda `cikmis_aday.json` 40 adayın hepsi Kurul 2 nöropsikiyatri sorusuydu; k3-01'de `anlatim_kapi` 6416 kelimelik metne "kelime > 6000" HATA verdi.
+- **Kök neden:** (1) `hazirlik.py --kurul` varsayılanı sabit `2` idi ve `kosucu.py` runbook'u `--kurul` geçirmiyor → benzer-soru araması `committeeId=donem3-kurul2` ile süzüldü. (2) H618 sayfa ölçekli tavanı (`max(6000, sayfa×140)`) yalnız arşiv betiklerinde (`k3_metin`, `arsiv_yayinla`) `MEDS_METIN_MAX_W` ile veriliyordu; tam hat `anlatim_kapi.py` vermiyordu.
+- **Çözüm:** `hazirlik.py` kurulu verilmezse anahtardan türetir (`(?:y\d\d-)?k(\d+)-`); `anlatim_kapi.py` ortamda değer yoksa `MD.MAX_W = max(MAX_W, sayfa×140)`. Geriye uyumlu (açık `--kurul`/ortam değeri önceliklidir).
+- **Kural:** Kurul numarası hiçbir betikte sabit varsayılan olmaz, anahtardan türetilir; sayfa ölçekli eşik bir yolda uygulanıyorsa kardeş kapılar da aynı tek kaynaktan uygular (betik_tamamla/yayın kapısında metin_denetle koşulurken `MEDS_METIN_MAX_W=9100` verilmeli — 65 sayfa).
+
+### H781 — Kurul 3 ilk yeni derste (k3-02) Kurul 2'ye sabitlenmiş yollar: önem paketi boş, yeni branş klasörü yok, kısaltma 0 (2026-12-06)
+- **Belirti:** `ders_icerik_uret.py k3-02` önem listesini 0 getirdi (dogrula "boş" HATA); `birlestir.py k3ic --kod 3i02` `src/data/k3ic_onem/index.json` yok diye çöktü; `kisaltma_sozlugu.py otomatik` STEC/ETEC/HÜS geçen derste "0 kısaltma" dedi; `cikmis_konum.py` "soru 0" diyip çipleri bağlamadı.
+- **Kök neden:** (1) `ders_icerik_uret.py` önem dizinini `src/data/k2*_onem` globuyla arıyordu (doğrulayıcı zaten `k[0-9]*`). (2) `birlestir.py --kod` yalnız var olan branşın index.json'ını günceller; yeni branş (k3ic) için iskelet index yazan adım yok. (3) Kısaltma otomatiği yalnız `BILINEN` + `kisaltma_elle/<key>.json` okur; `src/data/kisaltma_sozluk.json`'a eklenen açılımı görmez. (4) `cikmis_konum.py` yalnız `donem3-kurul1` çıkmışlarını tarar (bilinen açık iş).
+- **Çözüm:** (1) glob `k[0-9]*_onem` (geriye uyumlu). (2) `k3ic_onem/index.json` ve `k3ic_cozucu/index.json` boş iskeletle elle kuruldu. (3) `data/sesli_anlatim/kisaltma_elle/k3-02-gastroenteritler.json` yazıldı → 30 kısaltma. (4) p/c, v2 cümlelerinin `cikmis` bağından canlı ders cümlelerine elle eşlendi, `metinHash` eklendi; 12 çip yerelde 200.
+- **Kural:** Yeni kurulun ilk dersinde `grep -rn "k2\*\|'k2p-\|donem3-kurul1"` ile hat betikleri taranır; yeni branşta birleştirmeden önce iki index iskeleti kurulur; kısaltmalar ders başına `kisaltma_elle`'ye yazılır.
+
+### H782 — Yerel ders-ekle Oracle'sız yapılamıyordu; yerel EMA işi işçiye ulaşmadı; kelime zamanı CPU'ya düştü (2026-12-06, k3-02)
+- **Belirti:** `sesli_yayinla.py` her çağrıda Oracle'a scp/ssh yapıyordu (yayın izni olmayan oturumda kullanılamaz); yerel 3000'e eklenen dersin EMA işi beklemede kaldı; `kelime_zaman.py --gpu` "libcublas.so.12 bulunamadı, bu oturum CPU" deyip 12 dk CPU'da çalıştı.
+- **Kök neden:** (1) betikte yerel kip yoktu. (2) `meds-ema` işçisi Oracle kuyruğunu (`MEDS_EMA_SUNUCU`) dinler ve tek örnek kilidi tutar; ikinci işçi "başka bir EMA işçisi çalışıyor" diye çıkar. (3) `.venv-hizala` CUDA 12 cuBLAS kitaplığını içermiyor (faster_whisper GPU yolu yüklenemiyor); betik sessizce CPU'ya düşüyor.
+- **Çözüm:** (1) `sesli_yayinla.py --yerel` (Oracle kopyası atlanır; varsayılan davranış aynı). (2) H532 yordamı: `meds-ema` durduruldu, `MEDS_EMA_SUNUCU=http://127.0.0.1:3000` ile GPU başlatıcısından tek seferlik işçi koşuldu (EMA cuda'da), iş bitince durdurulup birim yeniden başlatıldı. (3) açık iş: `.venv-hizala`'ya `nvidia-cublas-cu12` eklenmesi ya da `LD_LIBRARY_PATH`; kelime zamanı sonucu doğru (takip 0 HATA), yalnız süre uzun.
+- **Kural:** Yayın izni olmayan oturumda ders-ekle `--yerel --api http://127.0.0.1:3000`; yerel EMA işi için işçi yerel sunucuya yönlendirilir ve sonra `meds-ema` geri açılır.

@@ -143,3 +143,9 @@
 - **Kök neden:** (1) terim sözlüğü sözcüğü bağlam bakmadan genel sözlükteki ilk anlamla eşler; (2) `birlestir.py` yalnız `onayli.json` kodlarına `cikti_tam` yazar, `onayli` denetçiden sonra yazıldığı için çözücü sesi denetçiden ÖNCE üretilemez (zincir sırası: denetçi → onayli → birlestir → ses); (3) `duzeltme_katman.py` eski metni `git HEAD`'den okur, yeni (commitsiz) derste boş döner → çapa/çizim taşınamaz; (4) anlatım/çözücü yazarı öğrenci notu ve çıkmış kaynaklı bilgiyi slayt bilgisinden ayırmadı, şık açıklamasında kendi bildiği tanımı ekledi.
 - **Kalıcı çözüm:** yanlış anlamlı terimler elle silindi, `ders_icerik_uret/adim` yeniden; anlatımda öğrenci notu açıkça "öğrenci notunda" diye atfedildi (3 cümle), 3 paragraf `klip_tasi.py --eski` + `sesli_yayinla.py` + `duzeltme_katman.py` (git_head yerine eski metin/çapa yedeği) ile yeniden seslendirildi; çözücü/örnek soru/önem/analiz PDF'e indirgendi, ipuçları cevap vermez hâle getirildi; 3 tur denetim GEÇER.
 - **Önleme:** `terim_sozlugu otomatik` çıktısı yeni derste elle gözden geçirilir (bağlam kapısı yapılacak); öğrenci notu/çıkmış kaynaklı bilgi anlatımda ve açıklamada atıfsız slayt bilgisi gibi yazılmaz; şık açıklamasına PDF'te olmayan gerekçe eklenmez; yeni derste düzeltme zinciri için `duzeltme_katman.py`'ye `--eski-metin/--eski-capa` seçeneği eklenmeli (yapılacak).
+
+### H776 — Kısaltma kapısı "İLEUS:" başlığını kısaltma saydı (2026-12-06, y25-k3-02-v2)
+- **Belirti:** `degerlendirme_dogrula` s42 "İLEUS:" için sözlükte olmayan kısaltma HATA'sı.
+- **Kök neden:** Büyük harfli tek kelimelik başlık kısaltma sezgisine takıldı; STOP listesinde yoktu.
+- **Çözüm:** `kisaltma_sozlugu.py` STOP'a "ILEUS/İLEUS" eklendi (kanıt kaydırılmadı, H543).
+- **Kural:** Büyük harf başlık kelimesi kısaltma sayılırsa STOP'a eklenir; sözlüğe sahte açılım yazılmaz.

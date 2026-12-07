@@ -1,0 +1,764 @@
+{
+ "surum": 2,
+ "key": "y25-k3-01-gastroenteritler-ve-bakteriyel-ishaller-v2",
+ "kod": "y3c01",
+ "kurul": 3,
+ "brans": "Dahiliye",
+ "konu": "Gastroenteritler ve Bakteriyel İshaller",
+ "ogretim_uyesi": "Dr. Ceren Çevik",
+ "profil": "İç Hastalıkları",
+ "sesKlasor": {
+  "brans": "k3dersanaliz",
+  "kod": "y3c01"
+ },
+ "analiz": [
+  {
+   "id": "anlatim",
+   "baslik": "Bu derste ne anlatılacak",
+   "giris": "",
+   "maddeler": [
+    {
+     "metin": "Akut gastroenterit çocuk ölümlerinin önemli nedenidir"
+    },
+    {
+     "metin": "Bağırsakta sıvı dengesi ve sodyum emilimi"
+    },
+    {
+     "metin": "İshal ve akut gastroenterit tanımı"
+    },
+    {
+     "metin": "Çocukta ve erişkinde normal dışkı ve ishal"
+    },
+    {
+     "metin": "İshallerin süresine göre sınıflaması"
+    },
+    {
+     "metin": "Konağın ishalden koruyucu etmenleri"
+    },
+    {
+     "metin": "AGE nedenleri: infeksiyon dışı ve infeksiyöz"
+    },
+    {
+     "metin": "İnfeksiyöz ishalde etiyoloji ve epidemiyoloji"
+    },
+    {
+     "metin": "AGE'de risk faktörleri"
+    },
+    {
+     "metin": "Patogeneze göre ishal: sekretuvar ishaller"
+    },
+    {
+     "metin": "Ozmotik ishaller"
+    },
+    {
+     "metin": "Peristaltizm bozuklukları ve emilim yüzeyinin azalması"
+    },
+    {
+     "metin": "Bağırsak mukozasının invazyonu ve AGE patogenezi"
+    },
+    {
+     "metin": "İshallerin klinik özellikleri: ince, kalın bağırsak ve dizanteri tipi"
+    },
+    {
+     "metin": "İnflamatuvar ve inflamatuvar olmayan ishal; enterik toksinler"
+    },
+    {
+     "metin": "Vibrio cholerae mikrobiyolojisi"
+    },
+    {
+     "metin": "Koleranın epidemiyolojisi ve bulaşı"
+    },
+    {
+     "metin": "Koleranın kliniği ve kolera toksini"
+    },
+    {
+     "metin": "Koleranın tanı ve tedavisi"
+    },
+    {
+     "metin": "Shigella mikrobiyolojisi ve Shiga toksini"
+    },
+    {
+     "metin": "Sigelloz (basilli dizanteri) ve bulaşı"
+    },
+    {
+     "metin": "Shigella kliniği, tanısı ve tedavisi"
+    },
+    {
+     "metin": "Tifo tanımı, kliniği ve komplikasyonu"
+    },
+    {
+     "metin": "Salmonella infeksiyonları ve kaynakları"
+    },
+    {
+     "metin": "Salmonella patogenezi"
+    },
+    {
+     "metin": "Enterik ateş tanısı ve klinik bulguları"
+    },
+    {
+     "metin": "Salmonella gastroenteriti ve tifo seyri"
+    },
+    {
+     "metin": "Enterik ateş tedavisi"
+    },
+    {
+     "metin": "Clostridium difficile ve antibiyotiğe bağlı ishal"
+    },
+    {
+     "metin": "C. difficile özellikleri ve risk faktörleri"
+    },
+    {
+     "metin": "C. difficile ishali ve psödomembranöz kolit"
+    },
+    {
+     "metin": "C. difficile enfeksiyonunun tedavisi"
+    },
+    {
+     "metin": "Bakteriyel enterokolit: C. difficile ve C. perfringens"
+    },
+    {
+     "metin": "Botulizm etkeni ve bulaşı"
+    },
+    {
+     "metin": "Botulizmin belirtileri ve tanısı"
+    },
+    {
+     "metin": "Botulizmin tedavisi"
+    },
+    {
+     "metin": "Entamoeba histolytica ve bulaşma"
+    },
+    {
+     "metin": "Amipli dizanteri (amebiyazis) kaynağı ve yayılımı"
+    },
+    {
+     "metin": "Amipli dizanteri kliniği, tanısı ve tedavisi"
+    },
+    {
+     "metin": "İshalli hastaya yaklaşım ve temel amaçlar"
+    },
+    {
+     "metin": "AGE öyküsü, karın ağrısı, kusma ve dışkı özelliği"
+    },
+    {
+     "metin": "AGE'de muayene, laboratuvar ve dehidratasyonun değerlendirilmesi"
+    },
+    {
+     "metin": "AGE tedavisi ve araştırılması gereken çocuklar"
+    },
+    {
+     "metin": "İshalli çocuğun beslenmesi"
+    },
+    {
+     "metin": "AGE'de ilaç tedavisi ve antibiyotik gerektiren durumlar"
+    },
+    {
+     "metin": "AGE komplikasyonları ve korunma"
+    }
+   ],
+   "klip": "a-anlatim",
+   "ses": [
+    "Bu derste ne anlatılacak.",
+    "Akut gastroenterit çocuk ölümlerinin önemli nedenidir.",
+    "Bağırsakta sıvı dengesi ve sodyum emilimi.",
+    "İshal ve akut gastroenterit tanımı.",
+    "Çocukta ve erişkinde normal dışkı ve ishal.",
+    "İshallerin süresine göre sınıflaması.",
+    "Konağın ishalden koruyucu etmenleri.",
+    "AGE nedenleri: infeksiyon dışı ve infeksiyöz.",
+    "İnfeksiyöz ishalde etiyoloji ve epidemiyoloji.",
+    "AGE'de risk faktörleri.",
+    "Patogeneze göre ishal: sekretuvar ishaller.",
+    "Ozmotik ishaller.",
+    "Peristaltizm bozuklukları ve emilim yüzeyinin azalması.",
+    "Bağırsak mukozasının invazyonu ve AGE patogenezi.",
+    "İshallerin klinik özellikleri: ince, kalın bağırsak ve dizanteri tipi.",
+    "İnflamatuvar ve inflamatuvar olmayan ishal; enterik toksinler.",
+    "Vibrio cholerae mikrobiyolojisi.",
+    "Koleranın epidemiyolojisi ve bulaşı.",
+    "Koleranın kliniği ve kolera toksini.",
+    "Koleranın tanı ve tedavisi.",
+    "Shigella mikrobiyolojisi ve Shiga toksini.",
+    "Sigelloz (basilli dizanteri) ve bulaşı.",
+    "Shigella kliniği, tanısı ve tedavisi.",
+    "Tifo tanımı, kliniği ve komplikasyonu.",
+    "Salmonella infeksiyonları ve kaynakları.",
+    "Salmonella patogenezi.",
+    "Enterik ateş tanısı ve klinik bulguları.",
+    "Salmonella gastroenteriti ve tifo seyri.",
+    "Enterik ateş tedavisi.",
+    "Clostridium difficile ve antibiyotiğe bağlı ishal.",
+    "C. difficile özellikleri ve risk faktörleri.",
+    "C. difficile ishali ve psödomembranöz kolit.",
+    "C. difficile enfeksiyonunun tedavisi.",
+    "Bakteriyel enterokolit: C. difficile ve C. perfringens.",
+    "Botulizm etkeni ve bulaşı.",
+    "Botulizmin belirtileri ve tanısı.",
+    "Botulizmin tedavisi.",
+    "Entamoeba histolytica ve bulaşma.",
+    "Amipli dizanteri (amebiyazis) kaynağı ve yayılımı.",
+    "Amipli dizanteri kliniği, tanısı ve tedavisi.",
+    "İshalli hastaya yaklaşım ve temel amaçlar.",
+    "AGE öyküsü, karın ağrısı, kusma ve dışkı özelliği.",
+    "AGE'de muayene, laboratuvar ve dehidratasyonun değerlendirilmesi.",
+    "AGE tedavisi ve araştırılması gereken çocuklar.",
+    "İshalli çocuğun beslenmesi.",
+    "AGE'de ilaç tedavisi ve antibiyotik gerektiren durumlar.",
+    "AGE komplikasyonları ve korunma."
+   ],
+   "v": "437bfdd6df"
+  },
+  {
+   "id": "kazanim",
+   "baslik": "Dersin sonunda bilmen gerekenler",
+   "giris": "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+   "maddeler": [
+    {
+     "baslik": "Akut gastroenterit çocuk ölümlerinin önemli nedenidir",
+     "metin": "Akut gastroenterit dünyada çocuk ölümlerinin %18'inin nedenidir; her yıl 1,8 milyon çocuk ishalden ölür.",
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "baslik": "Bağırsakta sıvı dengesi ve sodyum emilimi",
+     "metin": "Bağırsakta sıvı dengesi: günde 9 L sıvı ince bağırsağa ulaşır, yalnız 1 L kolona geçer ve dışkıyla 100-200 ml atılır; çocukta dışkı 5-10 g/kg/gün.",
+     "s": [
+      3,
+      4
+     ]
+    },
+    {
+     "baslik": "İshal ve akut gastroenterit tanımı",
+     "metin": "İshal, dışkılama sayısı ve miktarının artıp dışkı yoğunluğunun azalmasıdır; akut gastroenterit ise GİS'in bakteri, virüs, parazit ya da mantarla infeksiyonudur.",
+     "s": [
+      5,
+      6
+     ]
+    },
+    {
+     "baslik": "Çocukta ve erişkinde normal dışkı ve ishal",
+     "metin": "Çocukta normal dışkı 5-10 g/kg/gün; anne sütü alan bebek 1-12 kez (pH 5), mama alan 1-7 kez (pH 7) dışkılar.",
+     "s": [
+      7,
+      8
+     ]
+    },
+    {
+     "baslik": "İshallerin süresine göre sınıflaması",
+     "metin": "İshallerin süresine göre sınıflaması: akut ishal 10-14 güne (2 hafta) kadar, persistan ishal 14 günden sonra devam eden, kronik ishal 1 aydan (4 hafta) uzun süren ishaldir.",
+     "s": [
+      9,
+      10,
+      11,
+      12
+     ]
+    },
+    {
+     "baslik": "Konağın ishalden koruyucu etmenleri",
+     "metin": "Konağın ishalden koruyucu etmenleri: yaş, genotip, hijyen, bağırsak reseptörleri, öykü, besin alım öyküsü, mide asidi, motilite, mikroflora, musinler ve özgül bağışıklık.",
+     "s": [
+      13
+     ]
+    },
+    {
+     "baslik": "AGE nedenleri: infeksiyon dışı ve infeksiyöz",
+     "metin": "AGE nedenleri infeksiyon dışı (beslenme, intoksikasyon, malabsorpsiyon, endokrinopati, neoplazi, antibiyotik, stres) ve infeksiyöz olarak ikiye ayrılır.",
+     "s": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "baslik": "İnfeksiyöz ishalde etiyoloji ve epidemiyoloji",
+     "metin": "İnfeksiyöz ishalde etiyoloji: etkenler çoğunlukla dışkıyla kontamine yiyecek-içecekle ağızdan alınır.",
+     "s": [
+      17,
+      18
+     ]
+    },
+    {
+     "baslik": "AGE'de risk faktörleri",
+     "metin": "AGE'de en önemli risk faktörleri çevresel faktörlerdir; ayrıca küçük yaş, immün yetersizlik, malnütrisyon, anne sütü almamak ve A vitamini/çinko eksikliği.",
+     "s": [
+      19
+     ]
+    },
+    {
+     "baslik": "Patogeneze göre ishal: sekretuvar ishaller",
+     "metin": "Patogeneze göre ishal beş gruptur; sekretuvar ishallerde su-elektrolit salınımı anormal artmıştır.",
+     "s": [
+      20,
+      21,
+      22
+     ]
+    },
+    {
+     "baslik": "Ozmotik ishaller",
+     "metin": "Ozmotik ishaller emilemeyen solütlerle gelişir; dışkı ozmolaritesi yüksek, sulu ve lökositsizdir, aç kalınca düzelir.",
+     "s": [
+      23,
+      24
+     ]
+    },
+    {
+     "baslik": "Peristaltizm bozuklukları ve emilim yüzeyinin azalması",
+     "metin": "Peristaltizm bozuklukları hipomotilite ve hipermotiliteyi kapsar; hipermotilite tirotoksikoz, irritabl kolon ve dumping sendromunda görülür.",
+     "s": [
+      25,
+      26
+     ]
+    },
+    {
+     "baslik": "Bağırsak mukozasının invazyonu ve AGE patogenezi",
+     "metin": "Bağırsak mukozasının invazyonunda dışkı kanlı-müküslü ve lökositlidir; etkenler Salmonella, Shigella, Yersinia, Campylobacter, E. histolytica.",
+     "s": [
+      27,
+      28
+     ]
+    },
+    {
+     "baslik": "İshallerin klinik özellikleri: ince, kalın bağırsak ve dizanteri tipi",
+     "metin": "İshallerin klinik tipleri: ince bağırsak tipinde dışkı bol ve sayı az (V. cholerae, ETEC, Giardia); kalın bağırsak tipinde dışkı az, sayı fazla ve tenezm var (Shigella, Salmonella, Campylobacter, E. histolytica).",
+     "s": [
+      29
+     ]
+    },
+    {
+     "baslik": "İnflamatuvar ve inflamatuvar olmayan ishal; enterik toksinler",
+     "metin": "İnflamatuvar olmayan ishalde enterotoksin, villus hasarı ya da yapışma; inflamatuvar ishalde istila ile bağırsağa sıvı, protein ve hücre sızar.",
+     "s": [
+      30,
+      31
+     ]
+    },
+    {
+     "baslik": "Vibrio cholerae mikrobiyolojisi",
+     "metin": "Vibrio cholerae gram negatif, virgül şeklinde kıvrık, hareketli, fakültatif anaerop bir çomaktır.",
+     "s": [
+      32,
+      33,
+      34
+     ]
+    },
+    {
+     "baslik": "Koleranın epidemiyolojisi ve bulaşı",
+     "metin": "Koleranın epidemiyolojisi: su ve kişisel hijyenin yetersiz olduğu kalabalık, afetten etkilenen topluluklarda kolay yayılır.",
+     "s": [
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "baslik": "Koleranın kliniği ve kolera toksini",
+     "metin": "Koleranın kliniği çoğu olguda hafiftir; tipik olarak bol, sık, pirinç suyu görünümünde dışkılama, susuzluk ve kas krampları görülür.",
+     "s": [
+      38,
+      39,
+      41,
+      42,
+      43
+     ]
+    },
+    {
+     "baslik": "Koleranın tanı ve tedavisi",
+     "metin": "Koleranın tanı ve tedavisinde ilk bilgi: tanı dışkı kültürüyle konur, basit ve hızlı test yoktur.",
+     "s": [
+      40,
+      44,
+      45,
+      46,
+      47
+     ]
+    },
+    {
+     "baslik": "Shigella mikrobiyolojisi ve Shiga toksini",
+     "metin": "Shigella mikrobiyolojisi: gram negatif, hareketsiz, sporsuz, kapsülsüz, yüksek bulaştırıcılıkta bir basildir.",
+     "s": [
+      48,
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "baslik": "Sigelloz (basilli dizanteri) ve bulaşı",
+     "metin": "Sigelloz basilli dizanteri olarak bilinir; tek kaynak insan, fekal-oral bulaşır ve kanlı-müküslü dışkı yapar.",
+     "s": [
+      52,
+      53,
+      54,
+      55
+     ]
+    },
+    {
+     "baslik": "Shigella kliniği, tanısı ve tedavisi",
+     "metin": "Shigella kliniği 1-2 gün sonra ateş, kramp tarzı ağrı ve genellikle kanlı ishalle başlar; çoğu hasta 7 günde iyileşir.",
+     "s": [
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    },
+    {
+     "baslik": "Tifo tanımı, kliniği ve komplikasyonu",
+     "metin": "Tifo tanımı: Salmonella typhi ile oluşan, yalnız insanlara özgü akut sistemik bir infeksiyondur; kliniği ve komplikasyonu aşağıdadır.",
+     "s": [
+      61,
+      62,
+      63
+     ]
+    },
+    {
+     "baslik": "Salmonella infeksiyonları ve kaynakları",
+     "metin": "Salmonella infeksiyonları: 2000'den fazla serotip; S. typhi yalnız insanda enterik ateş yapar.",
+     "s": [
+      64,
+      65,
+      66,
+      67,
+      68
+     ]
+    },
+    {
+     "baslik": "Salmonella patogenezi",
+     "metin": "Salmonella patogenezi: gıdayla alınır, mide asidini aşarsa ince bağırsağa geçer ve mukozaya invaze olur.",
+     "s": [
+      69,
+      70
+     ]
+    },
+    {
+     "baslik": "Enterik ateş tanısı ve klinik bulguları",
+     "metin": "Enterik ateş tanısı: ilk 2 hafta kan kültürü, 2. haftadan sonra gaita kültürü pozitiftir; anemi, lökopeni, rölatif lenfositoz, ALT/AST artışı görülür.",
+     "s": [
+      71,
+      72,
+      75,
+      76
+     ]
+    },
+    {
+     "baslik": "Salmonella gastroenteriti ve tifo seyri",
+     "metin": "Salmonella gastroenteriti en sık tablodur; S. enteritidis ve S. typhimurium ile 2-48 saatlik kuluçkadan sonra başlar, 3-7 günde kendini sınırlar.",
+     "s": [
+      73,
+      74
+     ]
+    },
+    {
+     "baslik": "Enterik ateş tedavisi",
+     "metin": "Enterik ateş tedavisi 10-14 gündür; siprofloksasin, seftriakson, azitromisin, duyarlıysa ampisilin ya da TMP-SMZ kullanılır.",
+     "s": [
+      77
+     ]
+    },
+    {
+     "baslik": "Clostridium difficile ve antibiyotiğe bağlı ishal",
+     "metin": "Clostridium difficile antibiyotiğe bağlı ishalin etkenidir; antibiyotik başlangıcından bitimden 2 ay sonrasına kadar %5-30 olguda gelişir.",
+     "s": [
+      78,
+      79,
+      80,
+      81
+     ]
+    },
+    {
+     "baslik": "C. difficile özellikleri ve risk faktörleri",
+     "metin": "C. difficile özellikleri: gram pozitif, spor oluşturan anaerobik basildir ve antibiyotik ilişkili ishalin %15-30'undan sorumludur.",
+     "s": [
+      82,
+      83,
+      84
+     ]
+    },
+    {
+     "baslik": "C. difficile ishali ve psödomembranöz kolit",
+     "metin": "C. difficile ishali hafif-orta ishal ve karın ağrısı yapar; en önemli laboratuvar bulguları lökositoz ve hipoalbüminemidir.",
+     "s": [
+      85,
+      86
+     ]
+    },
+    {
+     "baslik": "C. difficile enfeksiyonunun tedavisi",
+     "metin": "C. difficile enfeksiyonunun tedavisinde en önemli adım sorumlu antibiyotiğin kesilmesidir; antiperistaltik ajanlardan kaçınılır.",
+     "s": [
+      87,
+      88,
+      89
+     ]
+    },
+    {
+     "baslik": "Bakteriyel enterokolit: C. difficile ve C. perfringens",
+     "metin": "Bakteriyel enterokolitte C. difficile sistemik antibiyotik sonrası psödomembranöz enterokolit yapar.",
+     "s": [
+      90,
+      91
+     ]
+    },
+    {
+     "baslik": "Botulizm etkeni ve bulaşı",
+     "metin": "Botulizm etkeni C. botulinum toksinidir; bakteri anaerop, gram pozitif, sporlu ve sporu ısıya dirençlidir.",
+     "s": [
+      92,
+      93,
+      94,
+      95
+     ]
+    },
+    {
+     "baslik": "Botulizmin belirtileri ve tanısı",
+     "metin": "Botulizmin belirtileri: güçsüzlük, göz kapağında düşme, çift görme, yutma güçlüğü, solunum sıkıntısı ve felç; kabızlık sıktır.",
+     "s": [
+      96,
+      97,
+      98,
+      99
+     ]
+    },
+    {
+     "baslik": "Botulizmin tedavisi",
+     "metin": "Botulizmin tedavisinde solunum desteği hayat kurtarıcıdır ve polivalan antitoksin uygulanır.",
+     "s": [
+      100,
+      101
+     ]
+    },
+    {
+     "baslik": "Entamoeba histolytica ve bulaşma",
+     "metin": "Entamoeba histolytica anaerobik parazit protozoadır; kistler dış ortama dayanıklıdır.",
+     "s": [
+      102,
+      103,
+      104,
+      105
+     ]
+    },
+    {
+     "baslik": "Amipli dizanteri (amebiyazis) kaynağı ve yayılımı",
+     "metin": "Amipli dizanteri E. histolytica'nın yaptığı bulaşıcı kolittir; en önemli kaynağı portörlerdir.",
+     "s": [
+      106,
+      107,
+      108
+     ]
+    },
+    {
+     "baslik": "Amipli dizanteri kliniği, tanısı ve tedavisi",
+     "metin": "Amipli dizanteri kliniği: kuluçka 6-10 gün, dışkı kanlı-mukuslu, cerahatsiz, parlak kırmızı ve jöle görünümlüdür.",
+     "s": [
+      109,
+      110,
+      111,
+      112
+     ]
+    },
+    {
+     "baslik": "İshalli hastaya yaklaşım ve temel amaçlar",
+     "metin": "İshalli hastaya yaklaşım: ilk amaç dehidratasyon derecesini saptayıp 3-4 saatte düzeltmektir.",
+     "s": [
+      113,
+      114
+     ]
+    },
+    {
+     "baslik": "AGE öyküsü, karın ağrısı, kusma ve dışkı özelliği",
+     "metin": "AGE öyküsünde süre, kusma-ishal sayısı, dışkının kanlı-mukuslu olup olmadığı, beslenme öyküsü, ateş ve havale sorgulanır.",
+     "s": [
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    {
+     "baslik": "AGE'de muayene, laboratuvar ve dehidratasyonun değerlendirilmesi",
+     "metin": "AGE'de muayene ve laboratuvar: dehidratasyon değerlendirilir; kan sayımı, elektrolit, üre-kreatinin ve dışkı incelemeleri (3 yaş altında rotavirüs) yapılır.",
+     "s": [
+      119,
+      120
+     ]
+    },
+    {
+     "baslik": "AGE tedavisi ve araştırılması gereken çocuklar",
+     "metin": "AGE tedavisinde en önemli konu sıvı-elektrolit kaybıdır; tedavi sıvı-elektrolit, beslenme ve medikal tedavi basamaklarından oluşur ve bazı çocuklar ayrıca araştırılmalıdır.",
+     "s": [
+      121,
+      122,
+      123
+     ]
+    },
+    {
+     "baslik": "İshalli çocuğun beslenmesi",
+     "metin": "İshalli çocuğun beslenmesi sürdürülür; her ishalli dışkıdan sonra 2 yaş altına 50-100 mL, üstüne 100-200 mL ek sıvı ya da 10 ml/kg ORS verilir.",
+     "s": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    {
+     "baslik": "AGE'de ilaç tedavisi ve antibiyotik gerektiren durumlar",
+     "metin": "AGE'de ilaç tedavisi: genellikle antibiyotik kullanılmaz; motilite azaltıcılar enfeksiyöz ishalde kullanılmaz, viral AGE'de antiviral verilmez.",
+     "s": [
+      128,
+      129,
+      130,
+      131
+     ]
+    },
+    {
+     "baslik": "AGE komplikasyonları ve korunma",
+     "metin": "AGE komplikasyonları ve korunma: en ağır komplikasyon dehidratasyondur; elektrolit bozukluğu, metabolik asidoz, malnütrisyon, bağırsak dışında HÜS, reaktif artrit, konvülziyon ve eritema nodozum görülür.",
+     "s": [
+      132,
+      133,
+      134
+     ]
+    }
+   ],
+   "klip": "a-kazanim",
+   "ses": [
+    "Dersin sonunda bilmen gerekenler.",
+    "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+    "Akut gastroenterit çocuk ölümlerinin önemli nedenidir: Akut gastroenterit dünyada çocuk ölümlerinin %18'inin nedenidir; her yıl 1,8 milyon çocuk ishalden ölür.",
+    "Bağırsakta sıvı dengesi ve sodyum emilimi: Bağırsakta sıvı dengesi: günde 9 L sıvı ince bağırsağa ulaşır, yalnız 1 L kolona geçer ve dışkıyla 100-200 ml atılır; çocukta dışkı 5-10 g/kg/gün.",
+    "İshal ve akut gastroenterit tanımı: İshal, dışkılama sayısı ve miktarının artıp dışkı yoğunluğunun azalmasıdır; akut gastroenterit ise GİS'in bakteri, virüs, parazit ya da mantarla infeksiyonudur.",
+    "Çocukta ve erişkinde normal dışkı ve ishal: Çocukta normal dışkı 5-10 g/kg/gün; anne sütü alan bebek 1-12 kez (pH 5), mama alan 1-7 kez (pH 7) dışkılar.",
+    "İshallerin süresine göre sınıflaması: İshallerin süresine göre sınıflaması: akut ishal 10-14 güne (2 hafta) kadar, persistan ishal 14 günden sonra devam eden, kronik ishal 1 aydan (4 hafta) uzun süren ishaldir.",
+    "Konağın ishalden koruyucu etmenleri: Konağın ishalden koruyucu etmenleri: yaş, genotip, hijyen, bağırsak reseptörleri, öykü, besin alım öyküsü, mide asidi, motilite, mikroflora, musinler ve özgül bağışıklık.",
+    "AGE nedenleri: infeksiyon dışı ve infeksiyöz: AGE nedenleri infeksiyon dışı (beslenme, intoksikasyon, malabsorpsiyon, endokrinopati, neoplazi, antibiyotik, stres) ve infeksiyöz olarak ikiye ayrılır.",
+    "İnfeksiyöz ishalde etiyoloji ve epidemiyoloji: İnfeksiyöz ishalde etiyoloji: etkenler çoğunlukla dışkıyla kontamine yiyecek-içecekle ağızdan alınır.",
+    "AGE'de risk faktörleri: AGE'de en önemli risk faktörleri çevresel faktörlerdir; ayrıca küçük yaş, immün yetersizlik, malnütrisyon, anne sütü almamak ve A vitamini/çinko eksikliği.",
+    "Patogeneze göre ishal: sekretuvar ishaller: Patogeneze göre ishal beş gruptur; sekretuvar ishallerde su-elektrolit salınımı anormal artmıştır.",
+    "Ozmotik ishaller: Ozmotik ishaller emilemeyen solütlerle gelişir; dışkı ozmolaritesi yüksek, sulu ve lökositsizdir, aç kalınca düzelir.",
+    "Peristaltizm bozuklukları ve emilim yüzeyinin azalması: Peristaltizm bozuklukları hipomotilite ve hipermotiliteyi kapsar; hipermotilite tirotoksikoz, irritabl kolon ve dumping sendromunda görülür.",
+    "Bağırsak mukozasının invazyonu ve AGE patogenezi: Bağırsak mukozasının invazyonunda dışkı kanlı-müküslü ve lökositlidir; etkenler Salmonella, Shigella, Yersinia, Campylobacter, E. histolytica.",
+    "İshallerin klinik özellikleri: ince, kalın bağırsak ve dizanteri tipi: İshallerin klinik tipleri: ince bağırsak tipinde dışkı bol ve sayı az (V. cholerae, ETEC, Giardia); kalın bağırsak tipinde dışkı az, sayı fazla ve tenezm var (Shigella, Salmonella, Campylobacter, E. histolytica).",
+    "İnflamatuvar ve inflamatuvar olmayan ishal; enterik toksinler: İnflamatuvar olmayan ishalde enterotoksin, villus hasarı ya da yapışma; inflamatuvar ishalde istila ile bağırsağa sıvı, protein ve hücre sızar.",
+    "Vibrio cholerae mikrobiyolojisi: Vibrio cholerae gram negatif, virgül şeklinde kıvrık, hareketli, fakültatif anaerop bir çomaktır.",
+    "Koleranın epidemiyolojisi ve bulaşı: Koleranın epidemiyolojisi: su ve kişisel hijyenin yetersiz olduğu kalabalık, afetten etkilenen topluluklarda kolay yayılır.",
+    "Koleranın kliniği ve kolera toksini: Koleranın kliniği çoğu olguda hafiftir; tipik olarak bol, sık, pirinç suyu görünümünde dışkılama, susuzluk ve kas krampları görülür.",
+    "Koleranın tanı ve tedavisi: Koleranın tanı ve tedavisinde ilk bilgi: tanı dışkı kültürüyle konur, basit ve hızlı test yoktur.",
+    "Shigella mikrobiyolojisi ve Shiga toksini: Shigella mikrobiyolojisi: gram negatif, hareketsiz, sporsuz, kapsülsüz, yüksek bulaştırıcılıkta bir basildir.",
+    "Sigelloz (basilli dizanteri) ve bulaşı: Sigelloz basilli dizanteri olarak bilinir; tek kaynak insan, fekal-oral bulaşır ve kanlı-müküslü dışkı yapar.",
+    "Shigella kliniği, tanısı ve tedavisi: Shigella kliniği 1-2 gün sonra ateş, kramp tarzı ağrı ve genellikle kanlı ishalle başlar; çoğu hasta 7 günde iyileşir.",
+    "Tifo tanımı, kliniği ve komplikasyonu: Tifo tanımı: Salmonella typhi ile oluşan, yalnız insanlara özgü akut sistemik bir infeksiyondur; kliniği ve komplikasyonu aşağıdadır.",
+    "Salmonella infeksiyonları ve kaynakları: Salmonella infeksiyonları: 2000'den fazla serotip; S. typhi yalnız insanda enterik ateş yapar.",
+    "Salmonella patogenezi: Salmonella patogenezi: gıdayla alınır, mide asidini aşarsa ince bağırsağa geçer ve mukozaya invaze olur.",
+    "Enterik ateş tanısı ve klinik bulguları: Enterik ateş tanısı: ilk 2 hafta kan kültürü, 2. haftadan sonra gaita kültürü pozitiftir; anemi, lökopeni, rölatif lenfositoz, ALT/AST artışı görülür.",
+    "Salmonella gastroenteriti ve tifo seyri: Salmonella gastroenteriti en sık tablodur; S. enteritidis ve S. typhimurium ile 2-48 saatlik kuluçkadan sonra başlar, 3-7 günde kendini sınırlar.",
+    "Enterik ateş tedavisi: Enterik ateş tedavisi 10-14 gündür; siprofloksasin, seftriakson, azitromisin, duyarlıysa ampisilin ya da TMP-SMZ kullanılır.",
+    "Clostridium difficile ve antibiyotiğe bağlı ishal: Clostridium difficile antibiyotiğe bağlı ishalin etkenidir; antibiyotik başlangıcından bitimden 2 ay sonrasına kadar %5-30 olguda gelişir.",
+    "C. difficile özellikleri ve risk faktörleri: C. difficile özellikleri: gram pozitif, spor oluşturan anaerobik basildir ve antibiyotik ilişkili ishalin %15-30'undan sorumludur.",
+    "C. difficile ishali ve psödomembranöz kolit: C. difficile ishali hafif-orta ishal ve karın ağrısı yapar; en önemli laboratuvar bulguları lökositoz ve hipoalbüminemidir.",
+    "C. difficile enfeksiyonunun tedavisi: C. difficile enfeksiyonunun tedavisinde en önemli adım sorumlu antibiyotiğin kesilmesidir; antiperistaltik ajanlardan kaçınılır.",
+    "Bakteriyel enterokolit: C. difficile ve C. perfringens: Bakteriyel enterokolitte C. difficile sistemik antibiyotik sonrası psödomembranöz enterokolit yapar.",
+    "Botulizm etkeni ve bulaşı: Botulizm etkeni C. botulinum toksinidir; bakteri anaerop, gram pozitif, sporlu ve sporu ısıya dirençlidir.",
+    "Botulizmin belirtileri ve tanısı: Botulizmin belirtileri: güçsüzlük, göz kapağında düşme, çift görme, yutma güçlüğü, solunum sıkıntısı ve felç; kabızlık sıktır.",
+    "Botulizmin tedavisi: Botulizmin tedavisinde solunum desteği hayat kurtarıcıdır ve polivalan antitoksin uygulanır.",
+    "Entamoeba histolytica ve bulaşma: Entamoeba histolytica anaerobik parazit protozoadır; kistler dış ortama dayanıklıdır.",
+    "Amipli dizanteri (amebiyazis) kaynağı ve yayılımı: Amipli dizanteri E. histolytica'nın yaptığı bulaşıcı kolittir; en önemli kaynağı portörlerdir.",
+    "Amipli dizanteri kliniği, tanısı ve tedavisi: Amipli dizanteri kliniği: kuluçka 6-10 gün, dışkı kanlı-mukuslu, cerahatsiz, parlak kırmızı ve jöle görünümlüdür.",
+    "İshalli hastaya yaklaşım ve temel amaçlar: İshalli hastaya yaklaşım: ilk amaç dehidratasyon derecesini saptayıp 3-4 saatte düzeltmektir.",
+    "AGE öyküsü, karın ağrısı, kusma ve dışkı özelliği: AGE öyküsünde süre, kusma-ishal sayısı, dışkının kanlı-mukuslu olup olmadığı, beslenme öyküsü, ateş ve havale sorgulanır.",
+    "AGE'de muayene, laboratuvar ve dehidratasyonun değerlendirilmesi: AGE'de muayene ve laboratuvar: dehidratasyon değerlendirilir; kan sayımı, elektrolit, üre-kreatinin ve dışkı incelemeleri (3 yaş altında rotavirüs) yapılır.",
+    "AGE tedavisi ve araştırılması gereken çocuklar: AGE tedavisinde en önemli konu sıvı-elektrolit kaybıdır; tedavi sıvı-elektrolit, beslenme ve medikal tedavi basamaklarından oluşur ve bazı çocuklar ayrıca araştırılmalıdır.",
+    "İshalli çocuğun beslenmesi: İshalli çocuğun beslenmesi sürdürülür; her ishalli dışkıdan sonra 2 yaş altına 50-100 mL, üstüne 100-200 mL ek sıvı ya da 10 ml/kg ORS verilir.",
+    "AGE'de ilaç tedavisi ve antibiyotik gerektiren durumlar: AGE'de ilaç tedavisi: genellikle antibiyotik kullanılmaz; motilite azaltıcılar enfeksiyöz ishalde kullanılmaz, viral AGE'de antiviral verilmez.",
+    "AGE komplikasyonları ve korunma: AGE komplikasyonları ve korunma: en ağır komplikasyon dehidratasyondur; elektrolit bozukluğu, metabolik asidoz, malnütrisyon, bağırsak dışında HÜS, reaktif artrit, konvülziyon ve eritema nodozum görülür."
+   ],
+   "v": "94c67fce3a"
+  },
+  {
+   "id": "cikmis",
+   "baslik": "Çıkmış sorularda ne soruldu",
+   "giris": "Bu dersin konusuyla doğrulanmış bir çıkmış soru eşlemesi henüz yok.",
+   "maddeler": [],
+   "klip": "a-cikmis",
+   "ses": [
+    "Çıkmış sorularda ne soruldu.",
+    "Bu dersin konusuyla doğrulanmış bir çıkmış soru eşlemesi henüz yok."
+   ],
+   "v": "5f4ddcdb61"
+  },
+  {
+   "id": "uslup",
+   "baslik": "Hoca nasıl soru sorar",
+   "giris": "Bu konuda çıkmış soru az; profil yalnız genel bir eğilim gösterir.",
+   "guven": "dusuk",
+   "maddeler": [
+    {
+     "baslik": "Soru kökü",
+     "metin": "Sorular çoğunlukla doğrudan bilgi sorusu (%25) ve olumsuz kök (hangisi değildir) (%21) biçimindedir."
+    },
+    {
+     "baslik": "Sorulan bilgi",
+     "metin": "En çok neden ve risk etkeni (%64) ve tanım ve kavram (%18) sorulur."
+    },
+    {
+     "baslik": "Neden ve risk etkeni",
+     "metin": "Neden ve risk faktörü önleme/tanıyı yönlendirir."
+    },
+    {
+     "baslik": "Tanım ve kavram",
+     "metin": "Temel kavram/tanım sonraki bilgilerin dayanağıdır; terimin sınırı ölçülür."
+    },
+    {
+     "baslik": "Düzey",
+     "metin": "Soruların düzeyi anlama ve ilişki kurma (%82) ve hatırlama (%18) ağırlıklıdır."
+    },
+    {
+     "baslik": "Çeldiriciler",
+     "metin": "Yanlış şıklar genellikle yer değiştirilmiş eşleştirme ya da aynı türden başka bir kavram olarak kurulur."
+    },
+    {
+     "baslik": "Zorluk",
+     "metin": "Bu konunun sorularının zorluğu orta-zor, tekrar eden."
+    }
+   ],
+   "klip": "a-uslup",
+   "ses": [
+    "Hoca nasıl soru sorar.",
+    "Bu konuda çıkmış soru az; profil yalnız genel bir eğilim gösterir.",
+    "Soru kökü: Sorular çoğunlukla doğrudan bilgi sorusu (%25) ve olumsuz kök (hangisi değildir) (%21) biçimindedir.",
+    "Sorulan bilgi: En çok neden ve risk etkeni (%64) ve tanım ve kavram (%18) sorulur.",
+    "Neden ve risk etkeni: Neden ve risk faktörü önleme/tanıyı yönlendirir.",
+    "Tanım ve kavram: Temel kavram/tanım sonraki bilgilerin dayanağıdır; terimin sınırı ölçülür.",
+    "Düzey: Soruların düzeyi anlama ve ilişki kurma (%82) ve hatırlama (%18) ağırlıklıdır.",
+    "Çeldiriciler: Yanlış şıklar genellikle yer değiştirilmiş eşleştirme ya da aynı türden başka bir kavram olarak kurulur.",
+    "Zorluk: Bu konunun sorularının zorluğu orta-zor, tekrar eden."
+   ],
+   "v": "cf04a4a5a4"
+  },
+  {
+   "id": "odak",
+   "baslik": "Nelere odaklanmalısın",
+   "giris": "",
+   "maddeler": [
+    {
+     "baslik": "Çalışma yolu",
+     "metin": "Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+    }
+   ],
+   "klip": "a-odak",
+   "ses": [
+    "Nelere odaklanmalısın.",
+    "Çalışma yolu: Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+   ],
+   "v": "bec0f826ca"
+  }
+ ],
+ "ozet": null,
+ "ozetEksik": [
+  "önem listesi",
+  "sesli örnek soru çözücü"
+ ]
+}

@@ -197,7 +197,26 @@ def dosya(klasor: Path, key: str, uzanti: str) -> Path | None:
     return adaylar[0] if adaylar else None
 
 
+def _arsiv_kayit(key: str) -> tuple[dict, dict]:
+    """Arşiv (y25-kN-NN-…[-vN]) dersi: künye bu yılın defterinde DEĞİL, meds_database_25_26/kurulN_eslesme.json'da.
+    Kod y<N>cNN: bu yılın kN-NN kodlarıyla (ses klasörü dahil) çakışmasın — spot_cozucu y25kN ile aynı düzen."""
+    m = re.match(r"y(\d\d)-k(\d)-(\d{2})", key)
+    yil, kurul, no = m.group(1), int(m.group(2)), m.group(3)
+    taban = re.sub(r"-v\d+$", "", key)
+    es = json.loads((KOK / f"meds_database_{yil}_{int(yil) + 1}" / f"kurul{kurul}_eslesme.json").read_text(encoding="utf-8"))
+    e = es.get(taban)
+    if not e:
+        raise SystemExit(f"{key}: arşiv eşleme defterinde yok")
+    branslar = json.loads((MEDS / "src/data/dersler/branslar.json").read_text(encoding="utf-8"))["branslar"]
+    b = next((x for x in branslar if x["ad"] == e.get("brans")), None)
+    if not b:
+        raise SystemExit(f"{key}: branş {e.get('brans')!r} branslar.json'da yok")
+    return {"id": key, "kod": f"y{kurul}c{no}", "kurul": kurul, "konu": e.get("baslik"), "ogretim_uyesi": e.get("hoca")}, b
+
+
 def kayit_bul(key: str) -> tuple[dict, dict]:
+    if re.match(r"y\d\d-k\d-\d{2}", key):
+        return _arsiv_kayit(key)
     kurul = int(key[1])
     # ders anahtarı (key) "k2-62-kraniyal-sinir-muayenesi" biçimindedir; kayıt defterindeki id yalnız "k2-62" (H570).
     dersler = json.loads((MEDS / f"src/data/dersler/k{kurul}.json").read_text(encoding="utf-8"))["dersler"]

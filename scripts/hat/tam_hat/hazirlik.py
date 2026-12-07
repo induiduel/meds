@@ -131,11 +131,15 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("klasor", type=Path)
     ap.add_argument("--ders", required=True)
-    ap.add_argument("--kurul", type=int, default=2)
+    ap.add_argument("--kurul", type=int, default=None,
+                    help="verilmezse ders anahtarından türetilir (k3-01 → 3; H779: sabit 2 Kurul 3'e Kurul 2 çıkmışı getiriyordu)")
     ap.add_argument("--mod", choices=("tam", "tasarruf"), default="tam",
                     help="hat kipi (scripts/hat/tam_hat/mod.py); <klasör>/mod.json'a yazılır, sonraki aşamalar oradan okur")
     ap.add_argument("--cpu-is", type=int, default=2, help="eşzamanlı CPU işi (varsayılan 2; RAM 15 GB)")
     a = ap.parse_args()
+    if a.kurul is None:  # H779: kurul anahtardan; sabit varsayılan yok
+        _m = re.match(r"(?:y\d\d-)?k(\d+)-", a.ders)
+        a.kurul = int(_m.group(1)) if _m else 2
     k = a.klasor.resolve()
     pdf = k / "orijinal.pdf"
     if not pdf.exists():  # H623: Drive adıyla indirilmiş tek PDF varsa orijinal.pdf adına bağlanır (sonraki aşamalar bu adı bekler)

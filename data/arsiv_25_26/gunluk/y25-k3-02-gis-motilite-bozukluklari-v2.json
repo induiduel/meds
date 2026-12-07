@@ -1,0 +1,29 @@
+{
+  "key": "y25-k3-02-gis-motilite-bozukluklari-v2",
+  "donem": "2025-2026",
+  "kurul": 3,
+  "brans": "İç Hastalıkları",
+  "baslik": "Gastrointestinal Sistem Motilite Bozuklukları",
+  "kayitlar": [
+    {
+      "surum": 1,
+      "tarih": "2026-12-06 20:04",
+      "neden": "2025-2026 Kurul 3 arşiv dersi (ses + PDF metin takibi; Öğren destesi ve çizim kullanıcı kararıyla üretilmedi)",
+      "hatali_bilgiler": [
+        "Öğren destesi, canlı çizim, ara resim ve ara soru üretilmedi — kullanıcı kararı 2026-11-17."
+      ],
+      "degisiklikler": [
+        "GIS MOTİLİTE BOZUKLUKLARI.pdf (67 sayfa) kaynağından 67 paragraf / 217 cümlelik sesli anlatım.",
+        "EMA Lightning GPU sesi, cümle/kelime zamanlaması, PDF işareti (takip kapısı T1–T5 0 HATA), terim/kısaltma, çıkmış chip ve .medspak üretildi."
+      ],
+      "metrikler": {
+        "sureDk": 20.9,
+        "sayfaSayisi": 67,
+        "bolumSayisi": 55,
+        "paragrafSayisi": 67,
+        "cumleSayisi": 217,
+        "cikmisEslesme": 23
+      }
+    }
+  ]
+}

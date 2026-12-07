@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 41 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 43 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -160,4 +160,11 @@
 
 ### H765 — Kurul 2'de çıkmışların yarısının sesli çözümü yoktu: elenen ve hiç atanmamış çıkmışlar çözücüye girmiyordu (2026-12-03, kullanıcı bildirdi)
 - **Kural:** Kurul 2'de çıkmış ELENMEZ: ders dışıysa başka K2 dersi/ders notu/yerleşik bilgiyle çözülür ve `kaynak_notu` yazılır; yalnız aynı sorunun kopyası (`tekrar:`), çözülemeyecek kadar bozuk kök ya da iki doğru şık dışarıda kalır ve raporlanır. `pastQuestions.json`'a K2 çıkmışı eklenince aday dosyaları yeniden taranır (atanmamış çıkmış sayısı 0 olmalı). Önem örneği değiştiren her iş aynı dersin `cozucu_ders_dogrula.py`'sini de 0 HATA geçirir. Commit'te yol listesi tırnaklı glob (`'src/data/k2*_cozucu'`) ile kurulmaz — eşleşmeyip veriyi sessizce dışarıda bıraktı (ilk commit yalnız `k2cikmisara` taşıdı); açık dizin adları kullanılır ve `git show --stat HEAD` ile beklenen dizinler doğrulanır.
+
+
+### H773 — Arşiv dersinin önem/çözücü kodu bu yılın ders koduyla çakıştı; örnek soru kapısı yanlış branşla koşulunca hoca profili denetlenmedi (2026-12-06)
+- **Kural:** Arşiv dersinde kod/klasör brifte verilir (`y25kN`, `yNcNN`), bu yılın `kNxx/<kod>` ad alanına yazılmaz; `--ders` arşiv eşleme defterindeki branştır.
+
+### H775 — Çözücü sesinde öncül "IV" "i ve" okundu; "Iki" noktasız, cümle sonunda çift nokta; çıkmış kök sınırı (2026-12-06, y3c01)
+- **Kural:** Öncül numaraları seste sözcükle yazılır ("Bir, İki, Üç, Dört"); "i ve" yalnız damar içi (IV) anlamında kalır. Açık iş: okunus_denet öncül IV'ü yakalamalı.
 

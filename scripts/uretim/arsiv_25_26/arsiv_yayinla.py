@@ -643,6 +643,12 @@ def cizim_dogrula_ve_yerlestir(taslak: Path, key: str, pdf_yol: Path, pars: list
 
         onceki = " ".join(C[x] for x in sira[:sira.index(cid) + 1])
         kutu_denetim = resim_kutulari[s] or ([[0.02, 0.02, 0.98, 0.98]] if len(satir_onbellek[s] or []) <= 10 else [])
+        # Döküm görüntüsündeki R etiketi Sayfa.resimler'in 0 tabanlı dizinidir (cizim_uret.dok_uret); doğrulayıcı 1 tabanlı
+        # sırayla arar → çevir (2026-12-06: sekil_cizim birlestir'de her "R0" komutu "resim kimliği geçersiz" diye düşüyordu;
+        # aynı çeviri cizim_uret'te 2026-11-02'den beri var, bu yolda eksikti).
+        m_r = re.fullmatch(r"R(\d+)", str(k.get("resim") or ""))
+        if m_r:
+            k = {**k, "resim": f"R{int(m_r.group(1)) + 1}"}
         neden = CD.denetle(k, len(C[cid].split()), kutu_denetim, raster[s], onceki)
         p_idx, c_idx = cid[1:].split(".C")
         mevcut = out.setdefault(p_idx, {}).setdefault(c_idx, [])
