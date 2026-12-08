@@ -1,0 +1,1339 @@
+{
+ "surum": 2,
+ "key": "k3-03",
+ "kod": "3i03",
+ "kurul": 3,
+ "brans": "Dahiliye",
+ "konu": "GİS Motilite Bozuklukları",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Abdulvahap Coşkun",
+ "profil": "İç Hastalıkları",
+ "sesKlasor": {
+  "brans": "k3dersanaliz",
+  "kod": "3i03"
+ },
+ "analiz": [
+  {
+   "id": "anlatim",
+   "baslik": "Bu derste ne anlatılacak",
+   "giris": "Ders enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleks fizyolojisini, yutma ve disfajiye yaklaşımı, Chicago v4.0 manometri sınıflamasını, akalazya ile diğer özofagus motor bozukluklarını anlatır. İkinci bölümde gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, Ogilvie sendromu ve irritabl bağırsak sendromu (Roma V) işlenir.",
+   "maddeler": [
+    {
+     "metin": "Dersin konusu"
+    },
+    {
+     "metin": "Ders kapsamı"
+    },
+    {
+     "metin": "Olgu 1: disfaji"
+    },
+    {
+     "metin": "Enterik sinir sistemi"
+    },
+    {
+     "metin": "Migratuvar motor kompleks"
+    },
+    {
+     "metin": "Yutma fizyolojisi"
+    },
+    {
+     "metin": "Disfajiye yaklaşım"
+    },
+    {
+     "metin": "Yüksek çözünürlüklü manometri"
+    },
+    {
+     "metin": "Chicago sınıflaması"
+    },
+    {
+     "metin": "Akalazya: patofizyoloji ve etiyoloji"
+    },
+    {
+     "metin": "Akalazya: klinik bulgular"
+    },
+    {
+     "metin": "Akalazya: tanısal değerlendirme"
+    },
+    {
+     "metin": "Akalazya tipleri"
+    },
+    {
+     "metin": "Akalazya: tedavi yöntemleri"
+    },
+    {
+     "metin": "Akalazya: tedavi seçimi"
+    },
+    {
+     "metin": "Spastik özofagus bozuklukları"
+    },
+    {
+     "metin": "Özofagus hipomotilitesi"
+    },
+    {
+     "metin": "Özofagus motilite bozuklukları: karşılaştırma"
+    },
+    {
+     "metin": "Ara değerlendirme: disfaji"
+    },
+    {
+     "metin": "Mide, ince bağırsak ve kolon"
+    },
+    {
+     "metin": "Olgu 2: diyabet ve mide boşalması"
+    },
+    {
+     "metin": "Mide motilitesi"
+    },
+    {
+     "metin": "Gastroparezi: tanım ve etiyoloji"
+    },
+    {
+     "metin": "Gastroparezi: tanı"
+    },
+    {
+     "metin": "Gastroparezi: tedavi"
+    },
+    {
+     "metin": "Kronik intestinal psödo-obstrüksiyon"
+    },
+    {
+     "metin": "Defekasyon fizyolojisi"
+    },
+    {
+     "metin": "Kronik kabızlık: Roma V ölçütleri"
+    },
+    {
+     "metin": "Kronik kabızlık: sekonder nedenler"
+    },
+    {
+     "metin": "Kronik kabızlık: tanısal yaklaşım"
+    },
+    {
+     "metin": "Dissinergik defekasyon: testler"
+    },
+    {
+     "metin": "Kronik idiyopatik kabızlık: tedavi"
+    },
+    {
+     "metin": "Akut kolonik psödo-obstrüksiyon (Ogilvie)"
+    },
+    {
+     "metin": "İrritabl bağırsak sendromu: Roma V"
+    },
+    {
+     "metin": "Olguların çözümü"
+    },
+    {
+     "metin": "Değerlendirme soruları"
+    },
+    {
+     "metin": "Özet"
+    }
+   ],
+   "klip": "a-anlatim",
+   "ses": [
+    "Bu derste ne anlatılacak.",
+    "Ders enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleks fizyolojisini, yutma ve disfajiye yaklaşımı, Chicago v4.0 manometri sınıflamasını, akalazya ile diğer özofagus motor bozukluklarını anlatır. İkinci bölümde gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, Ogilvie sendromu ve irritabl bağırsak sendromu (Roma V) işlenir.",
+    "Dersin konusu.",
+    "Ders kapsamı.",
+    "Olgu 1: disfaji.",
+    "Enterik sinir sistemi.",
+    "Migratuvar motor kompleks.",
+    "Yutma fizyolojisi.",
+    "Disfajiye yaklaşım.",
+    "Yüksek çözünürlüklü manometri.",
+    "Chicago sınıflaması.",
+    "Akalazya: patofizyoloji ve etiyoloji.",
+    "Akalazya: klinik bulgular.",
+    "Akalazya: tanısal değerlendirme.",
+    "Akalazya tipleri.",
+    "Akalazya: tedavi yöntemleri.",
+    "Akalazya: tedavi seçimi.",
+    "Spastik özofagus bozuklukları.",
+    "Özofagus hipomotilitesi.",
+    "Özofagus motilite bozuklukları: karşılaştırma.",
+    "Ara değerlendirme: disfaji.",
+    "Mide, ince bağırsak ve kolon.",
+    "Olgu 2: diyabet ve mide boşalması.",
+    "Mide motilitesi.",
+    "Gastroparezi: tanım ve etiyoloji.",
+    "Gastroparezi: tanı.",
+    "Gastroparezi: tedavi.",
+    "Kronik intestinal psödo-obstrüksiyon.",
+    "Defekasyon fizyolojisi.",
+    "Kronik kabızlık: Roma V ölçütleri.",
+    "Kronik kabızlık: sekonder nedenler.",
+    "Kronik kabızlık: tanısal yaklaşım.",
+    "Dissinergik defekasyon: testler.",
+    "Kronik idiyopatik kabızlık: tedavi.",
+    "Akut kolonik psödo-obstrüksiyon (Ogilvie).",
+    "İrritabl bağırsak sendromu: Roma V.",
+    "Olguların çözümü.",
+    "Değerlendirme soruları.",
+    "Özet."
+   ],
+   "v": "c7fa762fa4"
+  },
+  {
+   "id": "kazanim",
+   "baslik": "Dersin sonunda bilmen gerekenler",
+   "giris": "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+   "maddeler": [
+    {
+     "baslik": "Dersin birinci bölümü: enterik sinir sistemi ve motilite fizyolojisi",
+     "metin": "Dersin birinci bölümü enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleksi (MMC) içeren motilite fizyolojisiyle başlar.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "baslik": "Olgu 1: disfaji ile başvuran genç kadın",
+     "metin": "Olgu 1'de 34 yaşında kadın 2 yıldır katı gıdalara, son 6 aydır sıvılara da disfaji yaşamaktadır.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "baslik": "Enterik sinir sistemi: pleksuslar, mediyatörler ve Cajal hücreleri",
+     "metin": "Enterik sinir sisteminin uyarıcı mediyatörleri asetilkolin ve substans P'dir.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "baslik": "Migratuvar motor kompleks (MMC) fazları ve motilin",
+     "metin": "Migratuvar motor kompleks (MMC) açlıkta mide ve ince bağırsakta yaklaşık 90–120 dakikalık siklus gösterir.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "baslik": "Yutma fizyolojisi: orofaringeal faz ve alt özofagus sfinkteri",
+     "metin": "Yutmanın orofaringeal fazı istemli başlar ve refleks olarak koordine edilir; üst özofagus sfinkteri (ÜÖS) gevşer.",
+     "s": [
+      6
+     ]
+    },
+    {
+     "baslik": "Disfajiye yaklaşım: orofaringeal ve özofageal disfaji",
+     "metin": "Orofaringeal disfajide yutmayı başlatmada güçlük, öksürük, nazal regürjitasyon ve aspirasyon riski görülür.",
+     "s": [
+      7
+     ]
+    },
+    {
+     "baslik": "HRM ölçütleri: integrated relaxation pressure (IRP), DCI ve DL eşikleri",
+     "metin": "IRP (integrated relaxation pressure) EGJ gevşeme basıncıdır; supin eşik cihaz bazlı 15 veya 22 mmHg'dir.",
+     "s": [
+      8
+     ]
+    },
+    {
+     "baslik": "Chicago v4.0 sınıflaması: EGJ çıkış ve peristaltizm bozuklukları",
+     "metin": "Chicago v4.0'a göre akalazyada IRP yüksektir ve normal peristaltizm yoktur.",
+     "s": [
+      9
+     ]
+    },
+    {
+     "baslik": "Akalazya patofizyolojisi ve etiyolojisi: inhibitör nöron kaybı",
+     "metin": "Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur ve NO/VIP azalır.",
+     "s": [
+      10
+     ]
+    },
+    {
+     "baslik": "Akalazya klinik bulguları ve Eckardt skoru",
+     "metin": "Eckardt skoru disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybını değerlendirir; 0–12 arasındadır.",
+     "s": [
+      11
+     ]
+    },
+    {
+     "baslik": "Akalazya tanısal değerlendirme: baryum, endoskopi, TBE ve HRM",
+     "metin": "Akalazyada baryumlu özofagografide dilatasyon, distal kuş gagası görünümü ve hava–sıvı seviyesi görülür.",
+     "s": [
+      12
+     ]
+    },
+    {
+     "baslik": "Akalazya tipleri: yüksek IRP ve peristaltizm bozukluğu (Chicago v4.0)",
+     "metin": "Tip I akalazyada IRP yüksektir, peristaltizm %100 başarısızdır ve panözofageal basınçlanma yoktur.",
+     "s": [
+      13
+     ]
+    },
+    {
+     "baslik": "Akalazya tedavi yöntemleri: dilatasyon, Heller miyotomi, POEM, botulinum",
+     "metin": "POEM (peroral endoskopik miyotomi) >%90 başarı sağlar ve 2. yılda %92 başarı bildirilir (dilatasyonda %54).",
+     "s": [
+      14
+     ]
+    },
+    {
+     "baslik": "Akalazya tedavi seçimi, POEM sonrası izlem ve kanser riski",
+     "metin": "Tip I ve II akalazyada pnömatik dilatasyon, laparoskopik Heller miyotomi veya POEM hasta ve merkez özelliklerine göre seçilir.",
+     "s": [
+      15
+     ]
+    },
+    {
+     "baslik": "Spastik özofagus motilite bozuklukları: distal özofageal spazm ve hiperkontraktil özofagus",
+     "metin": "Distal özofageal spazmda IRP normaldir, yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+     "s": [
+      16
+     ]
+    },
+    {
+     "baslik": "Özofagus hipomotilitesi: ineffektif motilite, kontraktilite yokluğu ve sistemik skleroz",
+     "metin": "İneffektif özofageal motilite >%70 etkisiz veya ≥%50 başarısız yutma ile tanımlanır.",
+     "s": [
+      17
+     ]
+    },
+    {
+     "baslik": "Manometri, ipucu ve tedavi karşılaştırması: akalazya, DÖS, hiperkontraktil özofagus, İEM",
+     "metin": "Akalazyada manometri IRP yüksek ve peristaltizm yoktur (tip I–III); ipucu kuş gagası ve hava–sıvı seviyesidir; tedavi dilatasyon, Heller, POEM, uygun değilse botoksdur.",
+     "s": [
+      18
+     ]
+    },
+    {
+     "baslik": "Ara değerlendirme: ileri yaşta ilerleyici disfaji ve psödoakalazya",
+     "metin": "Ara değerlendirme olgusunda 68 yaşında erkekte 4 ayda ilerleyen katı ve sıvı disfajisi ile 11 kg kilo kaybı vardır.",
+     "s": [
+      19
+     ]
+    },
+    {
+     "baslik": "Mide, ince bağırsak ve kolon motilite bozuklukları: konu listesi",
+     "metin": "İkinci bölümün konuları gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, akut kolonik psödo-obstrüksiyon ve irritabl bağırsak sendromudur.",
+     "s": [
+      20
+     ]
+    },
+    {
+     "baslik": "Olgu 2: diyabetik hastada mide boşalması bozukluğu",
+     "metin": "Olgu 2'de 45 yaşında kadın 20 yıllık tip 1 diyabetlidir.",
+     "s": [
+      21
+     ]
+    },
+    {
+     "baslik": "Mide motilitesi: fundus, antrum, pilor ve gecikmiş boşalma",
+     "metin": "Antral hipomotilite veya artmış pilor direnci gecikmiş boşalmaya katkıda bulunabilir.",
+     "s": [
+      22
+     ]
+    },
+    {
+     "baslik": "Gastroparezi: mekanik obstrüksiyon olmaksızın gecikmiş gastrik boşalma ve etiyoloji",
+     "metin": "Gastroparezi, semptomlarla birlikte mekanik obstrüksiyon olmaksızın objektif gecikmiş gastrik boşalmadır.",
+     "s": [
+      23
+     ]
+    },
+    {
+     "baslik": "Gastroparezi tanısı: obstrüksiyon dışlama ve 4 saatlik sintigrafi",
+     "metin": "Gastroparezi tanısında önce endoskopi veya görüntülemeyle mekanik obstrüksiyon dışlanır.",
+     "s": [
+      24
+     ]
+    },
+    {
+     "baslik": "Gastroparezi tedavisi: diyet, metoklopramid, eritromisin ve dirençli olgu",
+     "metin": "Dirençli hastada beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır; rutin ilk tedavi değildir.",
+     "s": [
+      25
+     ]
+    },
+    {
+     "baslik": "Kronik intestinal psödo-obstrüksiyon tanımı, nedenleri ve yönetimi",
+     "metin": "Kronik intestinal psödo-obstrüksiyon, mekanik engel olmaksızın obstrüksiyon bulguları ve bağırsak dilatasyonu ile seyreder.",
+     "s": [
+      26
+     ]
+    },
+    {
+     "baslik": "Defekasyon fizyolojisi: RAIR, ıkınma, dissinergi ve Hirschsprung",
+     "metin": "Dissinergik defekasyon paradoksal kasılma veya yetersiz gevşeme ya da yetersiz itici kuvvetle ortaya çıkar.",
+     "s": [
+      27
+     ]
+    },
+    {
+     "baslik": "Kronik kabızlık Roma V ölçütleri ve fizyolojik tipleri",
+     "metin": "Roma V'e göre kronik kabızlıkta en az iki bulgu aranır: dışkılamaların >%25'inde ıkınma, Bristol 1–2, tam boşalamama, anorektal tıkanma hissi, elle yardım veya haftada <3 spontan dışkılama.",
+     "s": [
+      28
+     ]
+    },
+    {
+     "baslik": "Kronik kabızlık sekonder nedenleri ve alarm bulguları",
+     "metin": "Kabızlıkta alarm bulguları kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsüdür.",
+     "s": [
+      29
+     ]
+    },
+    {
+     "baslik": "Kronik kabızlık tanısal yaklaşım: ilk değerlendirme, anorektal test ve kolon transit testi",
+     "metin": "Kronik kabızlığın değerlendirmesi öykü, ilaç incelemesi ve dijital rektal muayeneyle başlar.",
+     "s": [
+      30
+     ]
+    },
+    {
+     "baslik": "Dissinergik defekasyon testleri ve biofeedback",
+     "metin": "Testler klinikle birlikte yorumlanır; biofeedback temel tedavidir.",
+     "s": [
+      31
+     ]
+    },
+    {
+     "baslik": "Kronik idiyopatik kabızlık tedavisi: güçlü ve koşullu öneriler",
+     "metin": "Kronik idiyopatik kabızlıkta güçlü öneri PEG, kısa süreli veya kurtarma amaçlı bisakodil ya da sodyum pikosülfattır (AGA–ACG 2023).",
+     "s": [
+      32
+     ]
+    },
+    {
+     "baslik": "Akut kolonik psödo-obstrüksiyon (Ogilvie): tanı ve basamaklı tedavi",
+     "metin": "Akut kolonik psödo-obstrüksiyon (Ogilvie), ağır yatan veya cerrahi sonrası hastalarda mekanik engel olmadan kolon dilatasyonudur.",
+     "s": [
+      33
+     ]
+    },
+    {
+     "baslik": "İrritabl bağırsak sendromu (İBS) Roma V ölçütleri ve alt tipleri",
+     "metin": "İBS Roma V ölçütünde tekrarlayan fakat sürekli olmayan karın ağrısı veya rahatsızlığı, son 3 ayda ortalama ≥3 gün/ay bulunur.",
+     "s": [
+      34
+     ]
+    },
+    {
+     "baslik": "Olguların çözümü: akalazya tip II ve diyabetik gastroparezi",
+     "metin": "Olgu 2'de diyabetik gastroparezi olasıdır; obstrüksiyon yoktur ve standart 4 saatlik testle objektif gecikme gösterilmelidir.",
+     "s": [
+      35
+     ]
+    },
+    {
+     "baslik": "Değerlendirme soruları: distal özofageal spazm, 4 saatlik sintigrafi ve neostigmin",
+     "metin": "Değerlendirme sorusu 1: normal IRP, ≥%20 prematüre kasılma, DCI ≥450 ve kardiyak olmayan göğüs ağrısında tanı distal özofageal spazmdır (yanıt B).",
+     "s": [
+      36
+     ]
+    },
+    {
+     "baslik": "Özet: disfajiye yaklaşımda mekanik nedenleri dışlama ve motor bozukluk sınıflandırma",
+     "metin": "Disfajiye yaklaşımda mekanik nedenler dışlanır ve HRM ile motor bozukluk sınıflandırılır.",
+     "s": [
+      37
+     ]
+    }
+   ],
+   "klip": "a-kazanim",
+   "ses": [
+    "Dersin sonunda bilmen gerekenler.",
+    "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+    "Dersin birinci bölümü: enterik sinir sistemi ve motilite fizyolojisi: Dersin birinci bölümü enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleksi (MMC) içeren motilite fizyolojisiyle başlar.",
+    "Olgu 1: disfaji ile başvuran genç kadın: Olgu 1'de 34 yaşında kadın 2 yıldır katı gıdalara, son 6 aydır sıvılara da disfaji yaşamaktadır.",
+    "Enterik sinir sistemi: pleksuslar, mediyatörler ve Cajal hücreleri: Enterik sinir sisteminin uyarıcı mediyatörleri asetilkolin ve substans P'dir.",
+    "Migratuvar motor kompleks (MMC) fazları ve motilin: Migratuvar motor kompleks (MMC) açlıkta mide ve ince bağırsakta yaklaşık 90–120 dakikalık siklus gösterir.",
+    "Yutma fizyolojisi: orofaringeal faz ve alt özofagus sfinkteri: Yutmanın orofaringeal fazı istemli başlar ve refleks olarak koordine edilir; üst özofagus sfinkteri (ÜÖS) gevşer.",
+    "Disfajiye yaklaşım: orofaringeal ve özofageal disfaji: Orofaringeal disfajide yutmayı başlatmada güçlük, öksürük, nazal regürjitasyon ve aspirasyon riski görülür.",
+    "HRM ölçütleri: integrated relaxation pressure (IRP), DCI ve DL eşikleri: IRP (integrated relaxation pressure) EGJ gevşeme basıncıdır; supin eşik cihaz bazlı 15 veya 22 mmHg'dir.",
+    "Chicago v4.0 sınıflaması: EGJ çıkış ve peristaltizm bozuklukları: Chicago v4.0'a göre akalazyada IRP yüksektir ve normal peristaltizm yoktur.",
+    "Akalazya patofizyolojisi ve etiyolojisi: inhibitör nöron kaybı: Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur ve NO/VIP azalır.",
+    "Akalazya klinik bulguları ve Eckardt skoru: Eckardt skoru disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybını değerlendirir; 0–12 arasındadır.",
+    "Akalazya tanısal değerlendirme: baryum, endoskopi, TBE ve HRM: Akalazyada baryumlu özofagografide dilatasyon, distal kuş gagası görünümü ve hava–sıvı seviyesi görülür.",
+    "Akalazya tipleri: yüksek IRP ve peristaltizm bozukluğu (Chicago v4.0): Tip I akalazyada IRP yüksektir, peristaltizm %100 başarısızdır ve panözofageal basınçlanma yoktur.",
+    "Akalazya tedavi yöntemleri: dilatasyon, Heller miyotomi, POEM, botulinum: POEM (peroral endoskopik miyotomi) >%90 başarı sağlar ve 2. yılda %92 başarı bildirilir (dilatasyonda %54).",
+    "Akalazya tedavi seçimi, POEM sonrası izlem ve kanser riski: Tip I ve II akalazyada pnömatik dilatasyon, laparoskopik Heller miyotomi veya POEM hasta ve merkez özelliklerine göre seçilir.",
+    "Spastik özofagus motilite bozuklukları: distal özofageal spazm ve hiperkontraktil özofagus: Distal özofageal spazmda IRP normaldir, yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+    "Özofagus hipomotilitesi: ineffektif motilite, kontraktilite yokluğu ve sistemik skleroz: İneffektif özofageal motilite >%70 etkisiz veya ≥%50 başarısız yutma ile tanımlanır.",
+    "Manometri, ipucu ve tedavi karşılaştırması: akalazya, DÖS, hiperkontraktil özofagus, İEM: Akalazyada manometri IRP yüksek ve peristaltizm yoktur (tip I–III); ipucu kuş gagası ve hava–sıvı seviyesidir; tedavi dilatasyon, Heller, POEM, uygun değilse botoksdur.",
+    "Ara değerlendirme: ileri yaşta ilerleyici disfaji ve psödoakalazya: Ara değerlendirme olgusunda 68 yaşında erkekte 4 ayda ilerleyen katı ve sıvı disfajisi ile 11 kg kilo kaybı vardır.",
+    "Mide, ince bağırsak ve kolon motilite bozuklukları: konu listesi: İkinci bölümün konuları gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, akut kolonik psödo-obstrüksiyon ve irritabl bağırsak sendromudur.",
+    "Olgu 2: diyabetik hastada mide boşalması bozukluğu: Olgu 2'de 45 yaşında kadın 20 yıllık tip 1 diyabetlidir.",
+    "Mide motilitesi: fundus, antrum, pilor ve gecikmiş boşalma: Antral hipomotilite veya artmış pilor direnci gecikmiş boşalmaya katkıda bulunabilir.",
+    "Gastroparezi: mekanik obstrüksiyon olmaksızın gecikmiş gastrik boşalma ve etiyoloji: Gastroparezi, semptomlarla birlikte mekanik obstrüksiyon olmaksızın objektif gecikmiş gastrik boşalmadır.",
+    "Gastroparezi tanısı: obstrüksiyon dışlama ve 4 saatlik sintigrafi: Gastroparezi tanısında önce endoskopi veya görüntülemeyle mekanik obstrüksiyon dışlanır.",
+    "Gastroparezi tedavisi: diyet, metoklopramid, eritromisin ve dirençli olgu: Dirençli hastada beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır; rutin ilk tedavi değildir.",
+    "Kronik intestinal psödo-obstrüksiyon tanımı, nedenleri ve yönetimi: Kronik intestinal psödo-obstrüksiyon, mekanik engel olmaksızın obstrüksiyon bulguları ve bağırsak dilatasyonu ile seyreder.",
+    "Defekasyon fizyolojisi: RAIR, ıkınma, dissinergi ve Hirschsprung: Dissinergik defekasyon paradoksal kasılma veya yetersiz gevşeme ya da yetersiz itici kuvvetle ortaya çıkar.",
+    "Kronik kabızlık Roma V ölçütleri ve fizyolojik tipleri: Roma V'e göre kronik kabızlıkta en az iki bulgu aranır: dışkılamaların >%25'inde ıkınma, Bristol 1–2, tam boşalamama, anorektal tıkanma hissi, elle yardım veya haftada <3 spontan dışkılama.",
+    "Kronik kabızlık sekonder nedenleri ve alarm bulguları: Kabızlıkta alarm bulguları kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsüdür.",
+    "Kronik kabızlık tanısal yaklaşım: ilk değerlendirme, anorektal test ve kolon transit testi: Kronik kabızlığın değerlendirmesi öykü, ilaç incelemesi ve dijital rektal muayeneyle başlar.",
+    "Dissinergik defekasyon testleri ve biofeedback: Testler klinikle birlikte yorumlanır; biofeedback temel tedavidir.",
+    "Kronik idiyopatik kabızlık tedavisi: güçlü ve koşullu öneriler: Kronik idiyopatik kabızlıkta güçlü öneri PEG, kısa süreli veya kurtarma amaçlı bisakodil ya da sodyum pikosülfattır (AGA–ACG 2023).",
+    "Akut kolonik psödo-obstrüksiyon (Ogilvie): tanı ve basamaklı tedavi: Akut kolonik psödo-obstrüksiyon (Ogilvie), ağır yatan veya cerrahi sonrası hastalarda mekanik engel olmadan kolon dilatasyonudur.",
+    "İrritabl bağırsak sendromu (İBS) Roma V ölçütleri ve alt tipleri: İBS Roma V ölçütünde tekrarlayan fakat sürekli olmayan karın ağrısı veya rahatsızlığı, son 3 ayda ortalama ≥3 gün/ay bulunur.",
+    "Olguların çözümü: akalazya tip II ve diyabetik gastroparezi: Olgu 2'de diyabetik gastroparezi olasıdır; obstrüksiyon yoktur ve standart 4 saatlik testle objektif gecikme gösterilmelidir.",
+    "Değerlendirme soruları: distal özofageal spazm, 4 saatlik sintigrafi ve neostigmin: Değerlendirme sorusu 1: normal IRP, ≥%20 prematüre kasılma, DCI ≥450 ve kardiyak olmayan göğüs ağrısında tanı distal özofageal spazmdır (yanıt B).",
+    "Özet: disfajiye yaklaşımda mekanik nedenleri dışlama ve motor bozukluk sınıflandırma: Disfajiye yaklaşımda mekanik nedenler dışlanır ve HRM ile motor bozukluk sınıflandırılır."
+   ],
+   "v": "6e8665b225"
+  },
+  {
+   "id": "onemli",
+   "baslik": "En önemli yerler",
+   "giris": "Bu konudan sınavlarda akalazyanın patofizyolojisi, tipik semptomları ve baryum bulguları, distal özofageal spazm, kabızlıkta alarm bulguları ile kronik kabızlık süresi ve mekanik-motor disfaji ayrımı doğrulanmış çıkmış sorularda yer aldı; akalazya bunların içinde birden çok sınavda soruldu. Öğrenci sentezi ayrıca 4 saatlik sintigrafi, metoklopramid ve eritromisin ile Ogilvie'de neostigmin bilgilerini çıkmış hatırlatıcısı olarak işaretliyor.",
+   "maddeler": [
+    {
+     "baslik": "Akalazyada inhibitör nöron kaybı",
+     "metin": "Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur, NO/VIP azalır ve alt özofagus sfinkteri gevşeyemez.",
+     "neden": "Akalazyayı doğrudan soran birden çok çıkmış sorunun (2018-2019, 2020-2021, 2022-2023) ortak dayanağıdır; öğrenci sentezinde de çıkmış kanıtlı birim olarak işaretlenmiştir.",
+     "s": [
+      10
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Akalazyanın klinik bulguları",
+     "metin": "Akalazyada katı ve sıvıya disfaji, regürjitasyon, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybı görülür.",
+     "neden": "2018-2019 sınavında akalazyanın tipik semptomlarından biri olmayan bulgu soruldu; öğrenci sentezi de bu birimi çıkmış kanıtlı olarak işaretliyor.",
+     "s": [
+      11
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Mekanik ve motor disfaji ayrımı",
+     "metin": "İlerleyici katı disfajisi mekanik darlığı düşündürür; katı ve sıvıya disfaji motor bozukluğu düşündürür ancak tek başına ayırıcı değildir.",
+     "neden": "Özofagus kanseri ile motilite bozukluğunu ayırt etmede en önemli anamnez bilgisi çıkmış sınavda soruldu; öğrenci sentezi sorunun cevabını katılarla başlayan progresif disfaji olarak belirtiyor.",
+     "s": [
+      7
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Akalazya alt tipleri (Chicago v4.0)",
+     "metin": "Akalazyanın üç tipinde IRP yüksektir; tip I panözofageal basınçlanmasızdır, tip II'de basınçlanma vardır, tip III'te prematüre kasılma bulunur.",
+     "neden": "Alt tip tedavi seçimini belirlediği için dersin özetinde ayrıca vurgulanır; öğrenci sentezi tip III akalazya ile distal özofageal spazmın karıştırılmasını bu derste kurulan başlıca tuzak olarak gösteriyor.",
+     "s": [
+      9
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Distal özofageal spazm",
+     "metin": "Distal özofageal spazmda IRP normaldir ve yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+     "neden": "Diffüz özofageal spazm ile ilgili yanlış ifadeyi bulma sorusu çıkmış sınavda yer aldı; slayt değerlendirme sorusu 1 de bu tanıyı sorar.",
+     "s": [
+      16
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Kabızlıkta alarm bulguları",
+     "metin": "Kabızlıkta kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü alarm bulgusudur; kolonoskopi yapılır.",
+     "neden": "2018-2019 sınavında kabızlıkta ileri tetkik gerektirmeyen bulgu soruldu; öğrenci sentezine göre rektal fissür tek başına alarm sayılmaz.",
+     "s": [
+      29
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Gastroparezi tanı testi",
+     "metin": "Gastroparezi tanısında mekanik obstrüksiyon dışlandıktan sonra 4 saatlik katı öğün sintigrafisi tercih edilir; 4. saatte >%10 retansiyon gecikme lehinedir.",
+     "neden": "Slayt değerlendirme sorusu 2 gastroparezide referans testi sorar; öğrenci sentezi gastroparezide 4 saatlik sintigrafiyi Kurul 3 çıkmış hatırlatıcısına dahil ediyor.",
+     "s": [
+      24
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Ogilvie sendromunda basamaklı tedavi",
+     "metin": "Ogilvie'de komplike olmayan olguda (çekum ≤12 cm) konservatif tedavi yapılır; 48–72 saatte yanıtsızlıkta 2 mg IV neostigmin verilir.",
+     "neden": "Slayt değerlendirme sorusu 3 çekum 13 cm olgusunda neostigmini sorar; öğrenci sentezi Ogilvie ile neostigmin bağlantısını Kurul 3 çıkmış hatırlatıcısına dahil ediyor.",
+     "s": [
+      33
+     ],
+     "cikmis": false
+    }
+   ],
+   "klip": "a-onemli",
+   "ses": [
+    "En önemli yerler.",
+    "Bu konudan sınavlarda akalazyanın patofizyolojisi, tipik semptomları ve baryum bulguları, distal özofageal spazm, kabızlıkta alarm bulguları ile kronik kabızlık süresi ve mekanik-motor disfaji ayrımı doğrulanmış çıkmış sorularda yer aldı; akalazya bunların içinde birden çok sınavda soruldu. Öğrenci sentezi ayrıca 4 saatlik sintigrafi, metoklopramid ve eritromisin ile Ogilvie'de neostigmin bilgilerini çıkmış hatırlatıcısı olarak işaretliyor.",
+    "Akalazyada inhibitör nöron kaybı: Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur, NO/VIP azalır ve alt özofagus sfinkteri gevşeyemez.",
+    "Akalazyanın klinik bulguları: Akalazyada katı ve sıvıya disfaji, regürjitasyon, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybı görülür.",
+    "Mekanik ve motor disfaji ayrımı: İlerleyici katı disfajisi mekanik darlığı düşündürür; katı ve sıvıya disfaji motor bozukluğu düşündürür ancak tek başına ayırıcı değildir.",
+    "Akalazya alt tipleri (Chicago v4.0): Akalazyanın üç tipinde IRP yüksektir; tip I panözofageal basınçlanmasızdır, tip II'de basınçlanma vardır, tip III'te prematüre kasılma bulunur.",
+    "Distal özofageal spazm: Distal özofageal spazmda IRP normaldir ve yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+    "Kabızlıkta alarm bulguları: Kabızlıkta kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü alarm bulgusudur; kolonoskopi yapılır.",
+    "Gastroparezi tanı testi: Gastroparezi tanısında mekanik obstrüksiyon dışlandıktan sonra 4 saatlik katı öğün sintigrafisi tercih edilir; 4. saatte >%10 retansiyon gecikme lehinedir.",
+    "Ogilvie sendromunda basamaklı tedavi: Ogilvie'de komplike olmayan olguda (çekum ≤12 cm) konservatif tedavi yapılır; 48–72 saatte yanıtsızlıkta 2 mg IV neostigmin verilir."
+   ],
+   "v": "113d7f172b"
+  },
+  {
+   "id": "cikmis",
+   "baslik": "Çıkmış sorularda ne soruldu",
+   "giris": "Bu derste çıkmış sorular üç yönde toplanır. Akalazyanın patofizyolojisi, belirtileri ve tanı yöntemleri ile spastik özofagus bozukluklarının görüntüleme ve manometri bulguları en çok yer tutan başlıklardır. Kronik kabızlıkta tanı süresi ve ileri tetkik gerektiren alarm bulguları ikinci yöndür; eritromisinin motilin üzerinden prokinetik etkisi ise üçüncü yöndür. Bu yılın slaytında olmayan ayrıntılar (hipertrofik pilor stenozu, eritromisin estolat yan etkisi, diyaliz ve idrarla atılım, rektal fissür, ses kısıklığı) sorulduğunda bunlar açıkça belirtilir ve açıklama yalnız slayttaki bilgiye dayanır.",
+   "maddeler": [
+    {
+     "baslik": "2018-2019",
+     "metin": "Aşağıdakilerden hangisi akalazya hastasındaki tipik semptomlardan biri değildir?",
+     "cevap": "Ses kısıklığı",
+     "s": [
+      11
+     ],
+     "aciklama": [
+      "Soru, akalazyanın tipik belirtilerini tanıyıp tanımadığınızı ve olmayanı ayırabildiğinizi ölçer.",
+      "Slayt akalazyada katı ve sıvıya disfaji, sindirilmemiş gıda regürjitasyonu, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybını sayar; ses kısıklığı bu listede yoktur.",
+      "Bu nedenle ses kısıklığı tipik belirti olmayan seçenek olarak doğru cevaptır; slayt bu belirtiyi akalazyaya bağlamaz.",
+      "En güçlü çeldirici retrosternal ağrıdır, çünkü göğüs ağrısı akalazyada görülebilir ve tip III'te belirginleşebilir; kilo kaybı da slayta göre akalazyada beklenir."
+     ],
+     "ornek": "Bir hastada katı ve sıvı yutma güçlüğü, yemekten sonra sindirilmemiş gıda gelmesi ve gece öksürüğü varsa bu belirtiler akalazyayla uyumludur; ses kısıklığı bu tabloyu açıklayan bir belirti değildir.",
+     "tuzak": "Göğüs ağrısını akalazyadan uzak sanıp seçmek; oysa göğüs ağrısı akalazyada görülebilir ve tip III'te belirgindir."
+    },
+    {
+     "baslik": "2018-2019",
+     "metin": "Akalazya için aşağıdakilerden hangisi doğrudur?",
+     "cevap": "Hepsi",
+     "s": [
+      10
+     ],
+     "aciklama": [
+      "Soru, akalazyanın patofizyolojisi ile tanı yöntemlerini birlikte bilip bilmediğinizi ölçer ve tek tek doğru olan dört ifadeyi birleştirmenizi ister.",
+      "Slayt akalazyada miyenterik pleksusta inhibitör nöron kaybı olduğunu, Chicago v4.0'a göre IRP'nin (integre gevşeme basıncı) yüksek ve normal peristaltizmin yok olduğunu söyler; bu A ve D seçeneklerini doğrular.",
+      "Tanıda baryumlu özofagografi veya endoskopi yapılır ve tanıyı HRM, yani yüksek çözünürlüklü manometri koydurur; bu da B ve C seçeneklerini doğrular.",
+      "Her ifade tek başına doğru olduğu için tek bir şıkkı seçmek eksik kalır; en güçlü çeldirici D seçeneğidir, çünkü doğru görünür ama diğer üç doğru bilgiyi dışarıda bırakır."
+     ],
+     "ornek": "Hastada yüksek IRP, aperistaltizm, baryumda dilate özofagus ve endoskopide dirençli bileşke varsa dört bilgi birlikte akalazyayı gösterir.",
+     "tuzak": "İlk doğru görünen şıkta durmak; hepsi doğru olduğunda yalnız birini işaretlemek soruyu kaçırtır."
+    },
+    {
+     "baslik": "2018-2019",
+     "metin": "Kabızlık nedeniyle başvuran bir hastada aşağıdakilerden hangisi meydana geldiğinde ileri tetkik gerekli değildir?",
+     "cevap": "Rektal fissür varlığı",
+     "s": [
+      29
+     ],
+     "aciklama": [
+      "Soru, kabızlıkta ileri tetkik gerektiren alarm bulgularını ayırt edip edemediğinizi ölçer; olumsuz kökle sorulduğu için gerekmeyeni bulmanız istenir.",
+      "Slayt alarm bulgularını kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya ilerleyici değişiklik ve aile öyküsü olarak sıralar; alarm veya yaşa uygun tarama gereği varsa kolonoskopi yapılır.",
+      "Gizli kan pozitifliği kanamaya, anemi demir eksikliğine, kilo kaybı ve bağırsak alışkanlıklarında bozulma da alarm bulgularına karşılık gelir; rektal fissür ise slayttaki alarm listesinde yer almaz.",
+      "En güçlü çeldirici anemidir, çünkü kabızlıkta anemi ciddi bir neden düşündürür ve kolonoskopi gerektirir; bu yüzden yanlış cevap olamaz."
+     ],
+     "ornek": "Kabızlık yakınmasıyla gelen bir hastada gizli kan pozitifliği ve kilo kaybı ileri tetkik, yani kolonoskopi gerektirir; yalnız rektal fissür varlığı bu listede alarm bulgusu olarak geçmez.",
+     "tuzak": "Olumsuz kökü gözden kaçırıp alarm bulgusunu seçmek; soru ileri tetkik gerekmeyen durumu sorar."
+    },
+    {
+     "baslik": "2018-2019",
+     "metin": "Bir hastaya kronik kabızlık (konstipasyon) tanısı konabilmesi için semptomların en az ne kadar süre devam etmesi gerekir?",
+     "cevap": "3 ay",
+     "s": [
+      28
+     ],
+     "aciklama": [
+      "Soru, kronik kabızlık tanısının süre ölçütünü bilip bilmediğinizi ölçer.",
+      "Slayt Roma V ölçütlerine göre kronik kabızlık ölçütlerinin son 3 ayda karşılanması ve yakınmanın başlangıcının en az 6 ay önce olması gerektiğini söyler; bu nedenle doğru cevap 3 aydır.",
+      "En güçlü çeldirici 6 aydır, çünkü başlangıç süresi olarak 6 ay slaytta da geçer; ancak soru bu bilginin değil, ölçütlerin karşılanması gereken son dönemin süresini sorar.",
+      "Gün ve hafta cinsinden verilen seçenekler geçici kabızlığı anlatır ve Roma V ölçütünün öngördüğü süreden kısadır."
+     ],
+     "ornek": "Altı ay önce başlayan ve son üç aydır ölçütleri karşılayan bir hastada kronik kabızlık tanısı konabilir.",
+     "tuzak": "Başlangıç süresi olan 6 ayı ölçütlerin karşılanma süresi olan 3 ayla karıştırmak."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "Akalazya ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+     "cevap": "Alt özofagus sfinkterinin beklenenden fazla gevşemesinden dolayı oluşan bir hastalıktır.",
+     "s": [
+      10
+     ],
+     "aciklama": [
+      "Soru, akalazyanın temel mekanizmasını doğru anlayıp anlamadığınızı ve yanlış ifadeyi ayırabildiğinizi ölçer.",
+      "Slayt akalazyada alt özofagus sfinkterinin (AÖS) gevşemesinin bozulduğunu ve normal peristaltizmin kaybolduğunu, bunun da özofagus retansiyonuna ve dilatasyonuna yol açtığını anlatır.",
+      "Bu nedenle sfinkterin beklenenden fazla gevşediğini söyleyen ifade mekanizmayı tersine çevirir ve yanlış olan seçenektir.",
+      "En güçlü çeldirici sfinkter basıncında artış ve yetersiz gevşeme ifadesidir; slayt yüksek IRP'yi akalazyanın tanımlayıcı bulgusu olarak verdiği için bu ifade doğrudur."
+     ],
+     "ornek": "Akalazyada yutulan lokma sfinkterden geçemeyip özofagusta birikir, çünkü sfinkter gevşemez; fazla gevşeseydi reflü beklenirdi.",
+     "tuzak": "Akalazyayı sfinkterin aşırı gevşemesi sanmak; sorun gevşeme yetersizliği ve peristaltizm kaybıdır."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "Diffüz özofageal spazm ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+     "cevap": "Özofagus kontraksiyonları normaldir",
+     "s": [
+      16
+     ],
+     "aciklama": [
+      "Soru, distal özofageal spazmın manometrik özelliğini bilip bilmediğinizi ve yanlış ifadeyi ayırabildiğinizi ölçer.",
+      "Slayt distal özofageal spazmı normal IRP ile birlikte yutmaların en az yüzde yirmisinde prematür kasılma, yani 4,5 saniyeden kısa distal latans ve 450 veya üzerinde DCI olarak tanımlar.",
+      "Bu nedenle özofagus kontraksiyonlarının normal olduğunu söyleyen ifade yanlıştır ve doğru cevaptır; spazmda kasılmalar normal değil, erken ve anormal biçimdedir.",
+      "En güçlü çeldirici baryumda tirbuşon görünümü ifadesidir; slayt bu görünümün spastik bozukluğu destekleyebileceğini söyler, tanının ise manometri ve klinik uyumla konduğunu vurgular. Soru kökündeki bazı seçeneklerde geçen birliktelik bilgileri bu yılın slaytında yer almaz."
+     ],
+     "ornek": "Göğüs ağrısı ve disfajisi olan hastada baryumda tirbuşon görünümü ve manometride prematür kasılmalar spazmı düşündürür.",
+     "tuzak": "Spazmı kasılma yokluğu gibi düşünmek; spazmda kasılmalar vardır ama erkendir ve normal değildir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "Özofagus kanseri ile motilite bozukluğunu ayırt etmede hangi anamnez bilgisi daha önemlidir?",
+     "cevap": "Katılarla başlayan progresif disfaji",
+     "s": [
+      7
+     ],
+     "aciklama": [
+      "Soru, disfajide mekanik darlıkla motor bozukluğu ayıran anamnez ipucunu bilip bilmediğinizi ölçer.",
+      "Slayt ilerleyici katı disfajisini mekanik darlık olasılığıyla ilişkilendirir ve halka, eozinofilik özofajit, tümör ve peptik darlığı bu gruba koyar; bu nedenle katılarla başlayıp ilerleyen disfaji kansere işaret eder.",
+      "Katı ve sıvıya birlikte disfaji ise motor bozukluğu düşündürür; ancak slayt bunun tek başına ayırıcı olmadığını belirtir, bu yüzden bu seçenek en güçlü çeldirici olsa da en doğru ayırıcı bilgi değildir.",
+      "Kilo kaybı ise slayta göre bir alarm bulgusudur ve hem kanserde hem akalazyada görülebildiği için bu iki durumu tek başına ayırmaz."
+     ],
+     "ornek": "Yıllardır sıvı ve katıyı birlikte yutmakta zorlanan hasta motor bozukluğu düşündürür; birkaç ayda yalnız katıdan başlayıp ilerleyen disfaji ise tümörü düşündürür.",
+     "tuzak": "Katı ve sıvıya birlikte disfajiyi kesin motor bozukluk saymak; slayt bunun tek başına ayırıcı olmadığını söyler."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "Akalazya ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "cevap": "Kronik gastroözofageal reflü hastalığının bir komplikasyonudur ve özofagusun skuamöz mukozasında intestinal metaplazi ile karakterizedir",
+     "s": [
+      10
+     ],
+     "aciklama": [
+      "Soru, akalazyanın etiyolojisi ve klinik özelliklerini bilip bilmediğinizi ve yanlış ifadeyi bulabildiğinizi ölçer.",
+      "Slayt akalazyanın çoğunlukla idiyopatik olduğunu söyler; reflü komplikasyonu olarak gelişen intestinal metaplazi ise slayta göre özofagus hipomotilitesinin komplikasyonu olan Barrett özofagusunu anlatır.",
+      "Bu nedenle akalazyayı kronik reflünün komplikasyonu ve intestinal metaplazi ile karakterize bir hastalık olarak tanımlayan ifade yanlıştır ve doğru cevaptır.",
+      "En güçlü çeldirici Chagas hastalığı ifadesidir; slayt sekonder akalazyanın nedeninin Chagas hastalığı, yani Trypanosoma cruzi olduğunu belirtir ve bu nedenle ifade doğrudur. Kuş gagası görünümü de slayttaki baryum bulgusuyla uyumludur."
+     ],
+     "ornek": "Chagas bölgesinden gelen ve baryumda kuş gagası görünümü olan hastada sekonder akalazya düşünülür; Barrett özofagusu ise reflünün sonucudur.",
+     "tuzak": "Barrett özofagusunu akalazyanın tanımı sanmak; Barrett reflüye bağlı komplikasyondur, akalazya ise gevşeme bozukluğudur."
+    },
+    {
+     "baslik": "2021-2022",
+     "metin": "I. Akalazya, alt özofagus sfinkterinin gevşeyememesinden dolayı oluşan bir hastalıktır; baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma görülür (kalem ucu, kuş gagası şeklinde). II. Diffüz özofageal spazmda manometri ile inceleme yapıldığında özofagus gövdesinde yüksek amplitüdlü, uzun süreli ve tersiyer kontraksiyonlar görülür; baryumlu özofagus grafisinde tirbişon görünümü tipiktir. III. Hipertrofik pilor stenozu erkeklerde ve prematürelerde daha sıktır, pilordaki sirküler kasların hipertrofisi ile karakterizedir; projektil kusma, epigastriumda anormal peristaltizm ve muayenede zeytin (olive) bulgusu karakteristiktir. IV. Hirschsprung hastalığı konjenital aganglionik megakolon olarak da adlandırılır ve bağırsak duvarındaki Meissner ile Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir. GİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+     "cevap": "I, II, III ve IV",
+     "s": [
+      12
+     ],
+     "aciklama": [
+      "Soru, öncülleri tek tek değerlendirmeniz gereken bir birleşik sorudur ve GİS motilite bozukluklarının tipik bulgularını eşleştirmenizi ister.",
+      "Birinci öncül akalazyanın gevşeme bozukluğunu ve baryumdaki kuş gagası görünümünü anlatır; ikinci öncül distal özofageal spazmdaki tirbuşon görünümünü anlatır; dördüncü öncül Hirschsprung hastalığındaki konjenital aganglionozu anlatır ve bunlar slayttaki bilgilerle uyumludur.",
+      "Üçüncü öncül hipertrofik pilor stenozunu anlatır; bu bilgi bu yılın slaytında yer almaz, ancak cevap anahtarında doğru kabul edilmiştir ve dört öncülün hepsi doğru olduğu için cevap I, II, III ve IV'tür.",
+      "En güçlü çeldirici I, II ve III seçeneğidir; dördüncü öncülde Hirschsprung hastalığı yer aldığı ve slayt distal aganglionozu açıkça verdiği için bu seçenek eksik kalır."
+     ],
+     "ornek": "Akalazya kuş gagası, spazm tirbuşon, Hirschsprung aganglionoz ile ilişkilendirilir; bu eşleşmelerin hepsi doğruysa dört öncülün tamamı seçilir.",
+     "tuzak": "Yalnız tanıdık görünen öncülleri seçip son öncülü atlamak; öncüllerin her birini ayrı değerlendirmek gerekir."
+    },
+    {
+     "baslik": "2022-2023",
+     "metin": "I. Diffüz özofageal spazmlı hastanın baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma (kalem ucu şeklinde, kuş gagası) tipiktir. II. Hirschsprung hastalığı, bağırsak duvarındaki Meissner ve Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir. III. Akalazyalı hastanın baryumlu özofagus grafisinde tirbişon görünümü tipiktir. IV. Hipertrofik pilor stenozunda ultrasonda pilor kası kalınlaşmış ve pilor kanal uzunluğu artmış olarak görülür; fizik muayenede epigastriumda zeytin (olive) bulgusu tipiktir. GİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangileri doğru değildir?",
+     "cevap": "I ve III",
+     "s": [
+      16
+     ],
+     "aciklama": [
+      "Soru, doğru olmayan öncülleri bulmanızı ister ve akalazya ile distal özofageal spazmın baryum görünümlerini ters eşleştirip eşleştirmediğinizi sınar.",
+      "Birinci öncül kuş gagası görünümünü spazma bağlar; oysa slayta göre kuş gagası akalazyanın baryum bulgusudur, spazmda ise tirbuşon görünümü destekleyicidir. Üçüncü öncül tirbuşonu akalazyaya bağlar ve bu da yer değiştirmiş bir ifadedir.",
+      "Bu nedenle birinci ve üçüncü öncül yanlıştır ve doğru cevap I ve III'tür; ikinci öncüldeki Hirschsprung hastalığının konjenital aganglionozu slayttaki bilgiyle uyumludur ve doğrudur. Dördüncü öncüldeki pilor stenozu bilgisi bu yılın slaytında yer almaz.",
+      "En güçlü çeldirici II ve IV seçeneğidir; bu seçenek doğru olan öncülleri toplar, ancak soru doğru olmayanları sorduğu için yanlıştır."
+     ],
+     "ornek": "Baryumda kuş gagası gören hekim akalazyayı, tirbuşon gören hekim spazmı düşünür; iki görünümü yer değiştirmek ifadeyi yanlış yapar.",
+     "tuzak": "Soru kökündeki doğru değildir ifadesini atlayıp doğru öncülleri işaretlemek; ayrıca kuş gagası ile tirbuşonu birbirine karıştırmak."
+    },
+    {
+     "baslik": "2018-2019",
+     "metin": "Eritromisin ile ilgili aşağıdaki ifadeler veriliyor: I. Eritromisin estolatın en önemli yan etkisi kolestatik hepatittir. II. Eritromisin diyaliz ile çok kolay uzaklaştırılabilir. III. GİS'te motilin reseptörlerini aktive ederek mide boşalmasını hızlandırdığından diyabetik gastroparezide fayda sağlar. IV. Eritromisin %90-97 oranında idrarla atılır. Bu ifadelerden hangileri doğrudur?",
+     "cevap": "I ve III",
+     "s": [
+      5
+     ],
+     "aciklama": [
+      "Soru, eritromisinin gastrointestinal motilitedeki yerini ve ilacın genel özelliklerini birleştirmenizi ister.",
+      "Slayt motilinin gastrik Faz III aktivitesiyle ilişkili olduğunu ve eritromisinin motilin reseptör agonisti olarak prokinetik etki gösterdiğini söyler; üçüncü öncül bu bilgiyle uyumludur.",
+      "Birinci öncül eritromisin estolatın kolestatik hepatit yan etkisini anlatır; bu ayrıntı bu yılın slaytında yer almaz, ancak cevap anahtarında doğru kabul edilmiştir. İkinci ve dördüncü öncül diyaliz ile idrarla atılıma ilişkindir, slaytla ilgisi yoktur ve cevap anahtarında yanlıştır.",
+      "Bu nedenle doğru cevap I ve III'tür; en güçlü çeldirici I, II ve III seçeneğidir ve diyalizle uzaklaştırma ifadesini de doğru saydığı için yanlıştır."
+     ],
+     "ornek": "Mide boşalması gecikmiş hastada motilin reseptörünü uyaran bir ilaçla mide boşalması hızlandırılabilir; bu ilaç eritromisindir.",
+     "tuzak": "Eritromisini yalnız antibiyotik olarak düşünüp prokinetik etkisini unutmak; ilaç motilin reseptörünü uyarır."
+    }
+   ],
+   "klip": "a-cikmis",
+   "ses": [
+    "Çıkmış sorularda ne soruldu.",
+    "Bu derste çıkmış sorular üç yönde toplanır. Akalazyanın patofizyolojisi, belirtileri ve tanı yöntemleri ile spastik özofagus bozukluklarının görüntüleme ve manometri bulguları en çok yer tutan başlıklardır. Kronik kabızlıkta tanı süresi ve ileri tetkik gerektiren alarm bulguları ikinci yöndür; eritromisinin motilin üzerinden prokinetik etkisi ise üçüncü yöndür. Bu yılın slaytında olmayan ayrıntılar (hipertrofik pilor stenozu, eritromisin estolat yan etkisi, diyaliz ve idrarla atılım, rektal fissür, ses kısıklığı) sorulduğunda bunlar açıkça belirtilir ve açıklama yalnız slayttaki bilgiye dayanır.",
+    "2018-2019: Aşağıdakilerden hangisi akalazya hastasındaki tipik semptomlardan biri değildir?",
+    "Cevap: Ses kısıklığı.",
+    "Soru, akalazyanın tipik belirtilerini tanıyıp tanımadığınızı ve olmayanı ayırabildiğinizi ölçer.",
+    "Slayt akalazyada katı ve sıvıya disfaji, sindirilmemiş gıda regürjitasyonu, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybını sayar; ses kısıklığı bu listede yoktur.",
+    "Bu nedenle ses kısıklığı tipik belirti olmayan seçenek olarak doğru cevaptır; slayt bu belirtiyi akalazyaya bağlamaz.",
+    "En güçlü çeldirici retrosternal ağrıdır, çünkü göğüs ağrısı akalazyada görülebilir ve tip III'te belirginleşebilir; kilo kaybı da slayta göre akalazyada beklenir.",
+    "Örnek: Bir hastada katı ve sıvı yutma güçlüğü, yemekten sonra sindirilmemiş gıda gelmesi ve gece öksürüğü varsa bu belirtiler akalazyayla uyumludur; ses kısıklığı bu tabloyu açıklayan bir belirti değildir.",
+    "Tuzak: Göğüs ağrısını akalazyadan uzak sanıp seçmek; oysa göğüs ağrısı akalazyada görülebilir ve tip III'te belirgindir.",
+    "2018-2019: Akalazya için aşağıdakilerden hangisi doğrudur?",
+    "Cevap: Hepsi.",
+    "Soru, akalazyanın patofizyolojisi ile tanı yöntemlerini birlikte bilip bilmediğinizi ölçer ve tek tek doğru olan dört ifadeyi birleştirmenizi ister.",
+    "Slayt akalazyada miyenterik pleksusta inhibitör nöron kaybı olduğunu, Chicago v4.0'a göre IRP'nin (integre gevşeme basıncı) yüksek ve normal peristaltizmin yok olduğunu söyler; bu A ve D seçeneklerini doğrular.",
+    "Tanıda baryumlu özofagografi veya endoskopi yapılır ve tanıyı HRM, yani yüksek çözünürlüklü manometri koydurur; bu da B ve C seçeneklerini doğrular.",
+    "Her ifade tek başına doğru olduğu için tek bir şıkkı seçmek eksik kalır; en güçlü çeldirici D seçeneğidir, çünkü doğru görünür ama diğer üç doğru bilgiyi dışarıda bırakır.",
+    "Örnek: Hastada yüksek IRP, aperistaltizm, baryumda dilate özofagus ve endoskopide dirençli bileşke varsa dört bilgi birlikte akalazyayı gösterir.",
+    "Tuzak: İlk doğru görünen şıkta durmak; hepsi doğru olduğunda yalnız birini işaretlemek soruyu kaçırtır.",
+    "2018-2019: Kabızlık nedeniyle başvuran bir hastada aşağıdakilerden hangisi meydana geldiğinde ileri tetkik gerekli değildir?",
+    "Cevap: Rektal fissür varlığı.",
+    "Soru, kabızlıkta ileri tetkik gerektiren alarm bulgularını ayırt edip edemediğinizi ölçer; olumsuz kökle sorulduğu için gerekmeyeni bulmanız istenir.",
+    "Slayt alarm bulgularını kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya ilerleyici değişiklik ve aile öyküsü olarak sıralar; alarm veya yaşa uygun tarama gereği varsa kolonoskopi yapılır.",
+    "Gizli kan pozitifliği kanamaya, anemi demir eksikliğine, kilo kaybı ve bağırsak alışkanlıklarında bozulma da alarm bulgularına karşılık gelir; rektal fissür ise slayttaki alarm listesinde yer almaz.",
+    "En güçlü çeldirici anemidir, çünkü kabızlıkta anemi ciddi bir neden düşündürür ve kolonoskopi gerektirir; bu yüzden yanlış cevap olamaz.",
+    "Örnek: Kabızlık yakınmasıyla gelen bir hastada gizli kan pozitifliği ve kilo kaybı ileri tetkik, yani kolonoskopi gerektirir; yalnız rektal fissür varlığı bu listede alarm bulgusu olarak geçmez.",
+    "Tuzak: Olumsuz kökü gözden kaçırıp alarm bulgusunu seçmek; soru ileri tetkik gerekmeyen durumu sorar.",
+    "2018-2019: Bir hastaya kronik kabızlık (konstipasyon) tanısı konabilmesi için semptomların en az ne kadar süre devam etmesi gerekir?",
+    "Cevap: 3 ay.",
+    "Soru, kronik kabızlık tanısının süre ölçütünü bilip bilmediğinizi ölçer.",
+    "Slayt Roma V ölçütlerine göre kronik kabızlık ölçütlerinin son 3 ayda karşılanması ve yakınmanın başlangıcının en az 6 ay önce olması gerektiğini söyler; bu nedenle doğru cevap 3 aydır.",
+    "En güçlü çeldirici 6 aydır, çünkü başlangıç süresi olarak 6 ay slaytta da geçer; ancak soru bu bilginin değil, ölçütlerin karşılanması gereken son dönemin süresini sorar.",
+    "Gün ve hafta cinsinden verilen seçenekler geçici kabızlığı anlatır ve Roma V ölçütünün öngördüğü süreden kısadır.",
+    "Örnek: Altı ay önce başlayan ve son üç aydır ölçütleri karşılayan bir hastada kronik kabızlık tanısı konabilir.",
+    "Tuzak: Başlangıç süresi olan 6 ayı ölçütlerin karşılanma süresi olan 3 ayla karıştırmak.",
+    "2020-2021: Akalazya ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+    "Cevap: Alt özofagus sfinkterinin beklenenden fazla gevşemesinden dolayı oluşan bir hastalıktır.",
+    "Soru, akalazyanın temel mekanizmasını doğru anlayıp anlamadığınızı ve yanlış ifadeyi ayırabildiğinizi ölçer.",
+    "Slayt akalazyada alt özofagus sfinkterinin (AÖS) gevşemesinin bozulduğunu ve normal peristaltizmin kaybolduğunu, bunun da özofagus retansiyonuna ve dilatasyonuna yol açtığını anlatır.",
+    "Bu nedenle sfinkterin beklenenden fazla gevşediğini söyleyen ifade mekanizmayı tersine çevirir ve yanlış olan seçenektir.",
+    "En güçlü çeldirici sfinkter basıncında artış ve yetersiz gevşeme ifadesidir; slayt yüksek IRP'yi akalazyanın tanımlayıcı bulgusu olarak verdiği için bu ifade doğrudur.",
+    "Örnek: Akalazyada yutulan lokma sfinkterden geçemeyip özofagusta birikir, çünkü sfinkter gevşemez; fazla gevşeseydi reflü beklenirdi.",
+    "Tuzak: Akalazyayı sfinkterin aşırı gevşemesi sanmak; sorun gevşeme yetersizliği ve peristaltizm kaybıdır.",
+    "2020-2021: Diffüz özofageal spazm ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+    "Cevap: Özofagus kontraksiyonları normaldir.",
+    "Soru, distal özofageal spazmın manometrik özelliğini bilip bilmediğinizi ve yanlış ifadeyi ayırabildiğinizi ölçer.",
+    "Slayt distal özofageal spazmı normal IRP ile birlikte yutmaların en az yüzde yirmisinde prematür kasılma, yani 4,5 saniyeden kısa distal latans ve 450 veya üzerinde DCI olarak tanımlar.",
+    "Bu nedenle özofagus kontraksiyonlarının normal olduğunu söyleyen ifade yanlıştır ve doğru cevaptır; spazmda kasılmalar normal değil, erken ve anormal biçimdedir.",
+    "En güçlü çeldirici baryumda tirbuşon görünümü ifadesidir; slayt bu görünümün spastik bozukluğu destekleyebileceğini söyler, tanının ise manometri ve klinik uyumla konduğunu vurgular. Soru kökündeki bazı seçeneklerde geçen birliktelik bilgileri bu yılın slaytında yer almaz.",
+    "Örnek: Göğüs ağrısı ve disfajisi olan hastada baryumda tirbuşon görünümü ve manometride prematür kasılmalar spazmı düşündürür.",
+    "Tuzak: Spazmı kasılma yokluğu gibi düşünmek; spazmda kasılmalar vardır ama erkendir ve normal değildir.",
+    "2022-2023: Özofagus kanseri ile motilite bozukluğunu ayırt etmede hangi anamnez bilgisi daha önemlidir?",
+    "Cevap: Katılarla başlayan progresif disfaji.",
+    "Soru, disfajide mekanik darlıkla motor bozukluğu ayıran anamnez ipucunu bilip bilmediğinizi ölçer.",
+    "Slayt ilerleyici katı disfajisini mekanik darlık olasılığıyla ilişkilendirir ve halka, eozinofilik özofajit, tümör ve peptik darlığı bu gruba koyar; bu nedenle katılarla başlayıp ilerleyen disfaji kansere işaret eder.",
+    "Katı ve sıvıya birlikte disfaji ise motor bozukluğu düşündürür; ancak slayt bunun tek başına ayırıcı olmadığını belirtir, bu yüzden bu seçenek en güçlü çeldirici olsa da en doğru ayırıcı bilgi değildir.",
+    "Kilo kaybı ise slayta göre bir alarm bulgusudur ve hem kanserde hem akalazyada görülebildiği için bu iki durumu tek başına ayırmaz.",
+    "Örnek: Yıllardır sıvı ve katıyı birlikte yutmakta zorlanan hasta motor bozukluğu düşündürür; birkaç ayda yalnız katıdan başlayıp ilerleyen disfaji ise tümörü düşündürür.",
+    "Tuzak: Katı ve sıvıya birlikte disfajiyi kesin motor bozukluk saymak; slayt bunun tek başına ayırıcı olmadığını söyler.",
+    "2022-2023: Akalazya ile ilgili aşağıdakilerden hangisi yanlıştır?",
+    "Cevap: Kronik gastroözofageal reflü hastalığının bir komplikasyonudur ve özofagusun skuamöz mukozasında intestinal metaplazi ile karakterizedir.",
+    "Soru, akalazyanın etiyolojisi ve klinik özelliklerini bilip bilmediğinizi ve yanlış ifadeyi bulabildiğinizi ölçer.",
+    "Slayt akalazyanın çoğunlukla idiyopatik olduğunu söyler; reflü komplikasyonu olarak gelişen intestinal metaplazi ise slayta göre özofagus hipomotilitesinin komplikasyonu olan Barrett özofagusunu anlatır.",
+    "Bu nedenle akalazyayı kronik reflünün komplikasyonu ve intestinal metaplazi ile karakterize bir hastalık olarak tanımlayan ifade yanlıştır ve doğru cevaptır.",
+    "En güçlü çeldirici Chagas hastalığı ifadesidir; slayt sekonder akalazyanın nedeninin Chagas hastalığı, yani Trypanosoma cruzi olduğunu belirtir ve bu nedenle ifade doğrudur. Kuş gagası görünümü de slayttaki baryum bulgusuyla uyumludur.",
+    "Örnek: Chagas bölgesinden gelen ve baryumda kuş gagası görünümü olan hastada sekonder akalazya düşünülür; Barrett özofagusu ise reflünün sonucudur.",
+    "Tuzak: Barrett özofagusunu akalazyanın tanımı sanmak; Barrett reflüye bağlı komplikasyondur, akalazya ise gevşeme bozukluğudur.",
+    "2021-2022: I. Akalazya, alt özofagus sfinkterinin gevşeyememesinden dolayı oluşan bir hastalıktır; baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma görülür (kalem ucu, kuş gagası şeklinde). II. Diffüz özofageal spazmda manometri ile inceleme yapıldığında özofagus gövdesinde yüksek amplitüdlü, uzun süreli ve tersiyer kontraksiyonlar görülür; baryumlu özofagus grafisinde tirbişon görünümü tipiktir. III. Hipertrofik pilor stenozu erkeklerde ve prematürelerde daha sıktır, pilordaki sirküler kasların hipertrofisi ile karakterizedir; projektil kusma, epigastriumda anormal peristaltizm ve muayenede zeytin (olive) bulgusu karakteristiktir. IV. Hirschsprung hastalığı konjenital aganglionik megakolon olarak da adlandırılır ve bağırsak duvarındaki Meissner ile Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir. GİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+    "Cevap: I, II, III ve IV.",
+    "Soru, öncülleri tek tek değerlendirmeniz gereken bir birleşik sorudur ve GİS motilite bozukluklarının tipik bulgularını eşleştirmenizi ister.",
+    "Birinci öncül akalazyanın gevşeme bozukluğunu ve baryumdaki kuş gagası görünümünü anlatır; ikinci öncül distal özofageal spazmdaki tirbuşon görünümünü anlatır; dördüncü öncül Hirschsprung hastalığındaki konjenital aganglionozu anlatır ve bunlar slayttaki bilgilerle uyumludur.",
+    "Üçüncü öncül hipertrofik pilor stenozunu anlatır; bu bilgi bu yılın slaytında yer almaz, ancak cevap anahtarında doğru kabul edilmiştir ve dört öncülün hepsi doğru olduğu için cevap I, II, III ve IV'tür.",
+    "En güçlü çeldirici I, II ve III seçeneğidir; dördüncü öncülde Hirschsprung hastalığı yer aldığı ve slayt distal aganglionozu açıkça verdiği için bu seçenek eksik kalır.",
+    "Örnek: Akalazya kuş gagası, spazm tirbuşon, Hirschsprung aganglionoz ile ilişkilendirilir; bu eşleşmelerin hepsi doğruysa dört öncülün tamamı seçilir.",
+    "Tuzak: Yalnız tanıdık görünen öncülleri seçip son öncülü atlamak; öncüllerin her birini ayrı değerlendirmek gerekir.",
+    "2022-2023: I. Diffüz özofageal spazmlı hastanın baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma (kalem ucu şeklinde, kuş gagası) tipiktir. II. Hirschsprung hastalığı, bağırsak duvarındaki Meissner ve Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir. III. Akalazyalı hastanın baryumlu özofagus grafisinde tirbişon görünümü tipiktir. IV. Hipertrofik pilor stenozunda ultrasonda pilor kası kalınlaşmış ve pilor kanal uzunluğu artmış olarak görülür; fizik muayenede epigastriumda zeytin (olive) bulgusu tipiktir. GİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangileri doğru değildir?",
+    "Cevap: I ve III.",
+    "Soru, doğru olmayan öncülleri bulmanızı ister ve akalazya ile distal özofageal spazmın baryum görünümlerini ters eşleştirip eşleştirmediğinizi sınar.",
+    "Birinci öncül kuş gagası görünümünü spazma bağlar; oysa slayta göre kuş gagası akalazyanın baryum bulgusudur, spazmda ise tirbuşon görünümü destekleyicidir. Üçüncü öncül tirbuşonu akalazyaya bağlar ve bu da yer değiştirmiş bir ifadedir.",
+    "Bu nedenle birinci ve üçüncü öncül yanlıştır ve doğru cevap I ve III'tür; ikinci öncüldeki Hirschsprung hastalığının konjenital aganglionozu slayttaki bilgiyle uyumludur ve doğrudur. Dördüncü öncüldeki pilor stenozu bilgisi bu yılın slaytında yer almaz.",
+    "En güçlü çeldirici II ve IV seçeneğidir; bu seçenek doğru olan öncülleri toplar, ancak soru doğru olmayanları sorduğu için yanlıştır.",
+    "Örnek: Baryumda kuş gagası gören hekim akalazyayı, tirbuşon gören hekim spazmı düşünür; iki görünümü yer değiştirmek ifadeyi yanlış yapar.",
+    "Tuzak: Soru kökündeki doğru değildir ifadesini atlayıp doğru öncülleri işaretlemek; ayrıca kuş gagası ile tirbuşonu birbirine karıştırmak.",
+    "2018-2019: Eritromisin ile ilgili aşağıdaki ifadeler veriliyor: I. Eritromisin estolatın en önemli yan etkisi kolestatik hepatittir. II. Eritromisin diyaliz ile çok kolay uzaklaştırılabilir. III. GİS'te motilin reseptörlerini aktive ederek mide boşalmasını hızlandırdığından diyabetik gastroparezide fayda sağlar. IV. Eritromisin %90-97 oranında idrarla atılır. Bu ifadelerden hangileri doğrudur?",
+    "Cevap: I ve III.",
+    "Soru, eritromisinin gastrointestinal motilitedeki yerini ve ilacın genel özelliklerini birleştirmenizi ister.",
+    "Slayt motilinin gastrik Faz III aktivitesiyle ilişkili olduğunu ve eritromisinin motilin reseptör agonisti olarak prokinetik etki gösterdiğini söyler; üçüncü öncül bu bilgiyle uyumludur.",
+    "Birinci öncül eritromisin estolatın kolestatik hepatit yan etkisini anlatır; bu ayrıntı bu yılın slaytında yer almaz, ancak cevap anahtarında doğru kabul edilmiştir. İkinci ve dördüncü öncül diyaliz ile idrarla atılıma ilişkindir, slaytla ilgisi yoktur ve cevap anahtarında yanlıştır.",
+    "Bu nedenle doğru cevap I ve III'tür; en güçlü çeldirici I, II ve III seçeneğidir ve diyalizle uzaklaştırma ifadesini de doğru saydığı için yanlıştır.",
+    "Örnek: Mide boşalması gecikmiş hastada motilin reseptörünü uyaran bir ilaçla mide boşalması hızlandırılabilir; bu ilaç eritromisindir.",
+    "Tuzak: Eritromisini yalnız antibiyotik olarak düşünüp prokinetik etkisini unutmak; ilaç motilin reseptörünü uyarır."
+   ],
+   "v": "a1fcfa6049"
+  },
+  {
+   "id": "uslup",
+   "baslik": "Hoca nasıl soru sorar",
+   "guven": "dusuk",
+   "giris": "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 11 çıkmış sorusundan sayılanlar var.",
+   "maddeler": [
+    {
+     "baslik": "Soru kökü",
+     "metin": "Bu dersten doğrulanmış 11 çıkmış soru var; 3 tanesi öncüllü, 6 tanesi olumsuz köklüdür."
+    },
+    {
+     "baslik": "Sorulan sayfalar",
+     "metin": "Çıkmış sorular şu ders sayfalarına denk gelir: 5, 7, 10, 11, 12, 16, 28, 29."
+    }
+   ],
+   "klip": "a-uslup",
+   "ses": [
+    "Hoca nasıl soru sorar.",
+    "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 11 çıkmış sorusundan sayılanlar var.",
+    "Soru kökü: Bu dersten doğrulanmış 11 çıkmış soru var; 3 tanesi öncüllü, 6 tanesi olumsuz köklüdür.",
+    "Sorulan sayfalar: Çıkmış sorular şu ders sayfalarına denk gelir: 5, 7, 10, 11, 12, 16, 28, 29."
+   ],
+   "v": "efa2c01a78"
+  },
+  {
+   "id": "odak",
+   "baslik": "Nelere odaklanmalısın",
+   "giris": "",
+   "maddeler": [
+    {
+     "baslik": "Akalazya klinik bulguları ve Eckardt skoru",
+     "metin": "Sık yapılan hata: Göğüs ağrısını akalazyadan uzak sanıp seçmek; oysa göğüs ağrısı akalazyada görülebilir ve tip III'te belirgindir."
+    },
+    {
+     "baslik": "Akalazya patofizyolojisi ve etiyolojisi: inhibitör nöron kaybı",
+     "metin": "Sık yapılan hata: İlk doğru görünen şıkta durmak; hepsi doğru olduğunda yalnız birini işaretlemek soruyu kaçırtır. Ayrıca: Akalazyayı sfinkterin aşırı gevşemesi sanmak; sorun gevşeme yetersizliği ve peristaltizm kaybıdır."
+    },
+    {
+     "baslik": "Kronik kabızlık sekonder nedenleri ve alarm bulguları",
+     "metin": "Sık yapılan hata: Olumsuz kökü gözden kaçırıp alarm bulgusunu seçmek; soru ileri tetkik gerekmeyen durumu sorar."
+    },
+    {
+     "baslik": "Kronik kabızlık Roma V ölçütleri ve fizyolojik tipleri",
+     "metin": "Sık yapılan hata: Başlangıç süresi olan 6 ayı ölçütlerin karşılanma süresi olan 3 ayla karıştırmak."
+    },
+    {
+     "baslik": "Spastik özofagus motilite bozuklukları: distal özofageal spazm ve hiperkontraktil özofagus",
+     "metin": "Sık yapılan hata: Spazmı kasılma yokluğu gibi düşünmek; spazmda kasılmalar vardır ama erkendir ve normal değildir. Ayrıca: Soru kökündeki doğru değildir ifadesini atlayıp doğru öncülleri işaretlemek; ayrıca kuş gagası ile tirbuşonu birbirine karıştırmak."
+    },
+    {
+     "baslik": "Disfajiye yaklaşım: orofaringeal ve özofageal disfaji",
+     "metin": "Sık yapılan hata: Katı ve sıvıya birlikte disfajiyi kesin motor bozukluk saymak; slayt bunun tek başına ayırıcı olmadığını söyler."
+    },
+    {
+     "baslik": "Akalazyada inhibitör nöron kaybı",
+     "metin": "Akalazyayı doğrudan soran birden çok çıkmış sorunun (2018-2019, 2020-2021, 2022-2023) ortak dayanağıdır; öğrenci sentezinde de çıkmış kanıtlı birim olarak işaretlenmiştir."
+    },
+    {
+     "baslik": "Akalazyanın klinik bulguları",
+     "metin": "2018-2019 sınavında akalazyanın tipik semptomlarından biri olmayan bulgu soruldu; öğrenci sentezi de bu birimi çıkmış kanıtlı olarak işaretliyor."
+    },
+    {
+     "baslik": "Mekanik ve motor disfaji ayrımı",
+     "metin": "Özofagus kanseri ile motilite bozukluğunu ayırt etmede en önemli anamnez bilgisi çıkmış sınavda soruldu; öğrenci sentezi sorunun cevabını katılarla başlayan progresif disfaji olarak belirtiyor."
+    },
+    {
+     "baslik": "Distal özofageal spazm",
+     "metin": "Diffüz özofageal spazm ile ilgili yanlış ifadeyi bulma sorusu çıkmış sınavda yer aldı; slayt değerlendirme sorusu 1 de bu tanıyı sorar."
+    },
+    {
+     "baslik": "Çalışma yolu",
+     "metin": "Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+    }
+   ],
+   "klip": "a-odak",
+   "ses": [
+    "Nelere odaklanmalısın.",
+    "Akalazya klinik bulguları ve Eckardt skoru: Sık yapılan hata: Göğüs ağrısını akalazyadan uzak sanıp seçmek; oysa göğüs ağrısı akalazyada görülebilir ve tip III'te belirgindir.",
+    "Akalazya patofizyolojisi ve etiyolojisi: inhibitör nöron kaybı: Sık yapılan hata: İlk doğru görünen şıkta durmak; hepsi doğru olduğunda yalnız birini işaretlemek soruyu kaçırtır. Ayrıca: Akalazyayı sfinkterin aşırı gevşemesi sanmak; sorun gevşeme yetersizliği ve peristaltizm kaybıdır.",
+    "Kronik kabızlık sekonder nedenleri ve alarm bulguları: Sık yapılan hata: Olumsuz kökü gözden kaçırıp alarm bulgusunu seçmek; soru ileri tetkik gerekmeyen durumu sorar.",
+    "Kronik kabızlık Roma V ölçütleri ve fizyolojik tipleri: Sık yapılan hata: Başlangıç süresi olan 6 ayı ölçütlerin karşılanma süresi olan 3 ayla karıştırmak.",
+    "Spastik özofagus motilite bozuklukları: distal özofageal spazm ve hiperkontraktil özofagus: Sık yapılan hata: Spazmı kasılma yokluğu gibi düşünmek; spazmda kasılmalar vardır ama erkendir ve normal değildir. Ayrıca: Soru kökündeki doğru değildir ifadesini atlayıp doğru öncülleri işaretlemek; ayrıca kuş gagası ile tirbuşonu birbirine karıştırmak.",
+    "Disfajiye yaklaşım: orofaringeal ve özofageal disfaji: Sık yapılan hata: Katı ve sıvıya birlikte disfajiyi kesin motor bozukluk saymak; slayt bunun tek başına ayırıcı olmadığını söyler.",
+    "Akalazyada inhibitör nöron kaybı: Akalazyayı doğrudan soran birden çok çıkmış sorunun (2018-2019, 2020-2021, 2022-2023) ortak dayanağıdır; öğrenci sentezinde de çıkmış kanıtlı birim olarak işaretlenmiştir.",
+    "Akalazyanın klinik bulguları: 2018-2019 sınavında akalazyanın tipik semptomlarından biri olmayan bulgu soruldu; öğrenci sentezi de bu birimi çıkmış kanıtlı olarak işaretliyor.",
+    "Mekanik ve motor disfaji ayrımı: Özofagus kanseri ile motilite bozukluğunu ayırt etmede en önemli anamnez bilgisi çıkmış sınavda soruldu; öğrenci sentezi sorunun cevabını katılarla başlayan progresif disfaji olarak belirtiyor.",
+    "Distal özofageal spazm: Diffüz özofageal spazm ile ilgili yanlış ifadeyi bulma sorusu çıkmış sınavda yer aldı; slayt değerlendirme sorusu 1 de bu tanıyı sorar.",
+    "Çalışma yolu: Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+   ],
+   "v": "3466d2ab6b"
+  }
+ ],
+ "ozet": [
+  {
+   "id": "giris",
+   "baslik": "Dersin özü",
+   "giris": "Ders enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleks fizyolojisini, yutma ve disfajiye yaklaşımı, Chicago v4.0 manometri sınıflamasını, akalazya ile diğer özofagus motor bozukluklarını anlatır. İkinci bölümde gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, Ogilvie sendromu ve irritabl bağırsak sendromu (Roma V) işlenir.",
+   "maddeler": [],
+   "klip": "o-giris",
+   "ses": [
+    "Dersin özü.",
+    "Ders enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleks fizyolojisini, yutma ve disfajiye yaklaşımı, Chicago v4.0 manometri sınıflamasını, akalazya ile diğer özofagus motor bozukluklarını anlatır. İkinci bölümde gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ve dissinergik defekasyon, Ogilvie sendromu ve irritabl bağırsak sendromu (Roma V) işlenir."
+   ],
+   "v": "695e43dbe2"
+  },
+  {
+   "id": "3i03-03",
+   "baslik": "Mekanik ve motor disfaji ayrımı",
+   "giris": "İlerleyici katı disfajisi mekanik darlığı düşündürür; katı ve sıvıya disfaji motor bozukluğu düşündürür ancak tek başına ayırıcı değildir.",
+   "s": [
+    7
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Disfaji önce katı gıdayla başlar ve lümen daraldıkça ilerler; halka, eozinofilik özofajit (EoE), tümör ve peptik darlık bu gruptadır."
+    },
+    {
+     "metin": "Hem katıya hem sıvıya birlikte disfaji motor bozukluğu düşündürür; ancak bu bulgu tek başına ayırıcı değildir, mekanik nedeni dışlatmaz."
+    },
+    {
+     "metin": "Özofageal disfajide genellikle endoskopi (gerektiğinde biyopsi) yapılır. Yapısal neden yoksa yüksek çözünürlüklü manometri (HRM), seçilmiş olguda baryum veya FLIP kullanılır."
+    },
+    {
+     "metin": "Hızlı ilerleme, kilo kaybı, anemi ve kanama."
+    },
+    {
+     "metin": "Yutmayı başlatmada güçlük, öksürük ve nazal regürjitasyon orofaringeal disfajiyi gösterir."
+    }
+   ],
+   "klip": "o-3i03-03",
+   "ses": [
+    "Mekanik ve motor disfaji ayrımı.",
+    "İlerleyici katı disfajisi mekanik darlığı düşündürür; katı ve sıvıya disfaji motor bozukluğu düşündürür ancak tek başına ayırıcı değildir.",
+    "Disfaji önce katı gıdayla başlar ve lümen daraldıkça ilerler; halka, eozinofilik özofajit (EoE), tümör ve peptik darlık bu gruptadır.",
+    "Hem katıya hem sıvıya birlikte disfaji motor bozukluğu düşündürür; ancak bu bulgu tek başına ayırıcı değildir, mekanik nedeni dışlatmaz.",
+    "Özofageal disfajide genellikle endoskopi (gerektiğinde biyopsi) yapılır. Yapısal neden yoksa yüksek çözünürlüklü manometri (HRM), seçilmiş olguda baryum veya FLIP kullanılır.",
+    "Hızlı ilerleme, kilo kaybı, anemi ve kanama.",
+    "Yutmayı başlatmada güçlük, öksürük ve nazal regürjitasyon orofaringeal disfajiyi gösterir."
+   ],
+   "v": "396ae6555b"
+  },
+  {
+   "id": "3i03-04",
+   "baslik": "Akalazya alt tipleri (Chicago v4.0)",
+   "giris": "Akalazyanın üç tipinde IRP yüksektir; tip I panözofageal basınçlanmasızdır, tip II'de basınçlanma vardır, tip III'te prematüre kasılma bulunur.",
+   "s": [
+    9
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Akalazyanın her üç tipinde de integre gevşeme basıncı (IRP) yüksektir ve normal peristaltizm yoktur."
+    },
+    {
+     "metin": "Peristaltizm %100 başarısızdır ve panözofageal basınçlanma yoktur."
+    },
+    {
+     "metin": "Peristaltizm %100 başarısızdır; yutmaların ≥%20'sinde panözofageal basınçlanma vardır. Olgu 1'in bulguları (yüksek IRP, %100 başarısız peristaltizm, ≥%20 panözofageal basınçlanma) tip II akalazyadır."
+    },
+    {
+     "metin": "Yutmaların ≥%20'sinde prematüre kasılma vardır ve normal peristaltizm yoktur."
+    },
+    {
+     "metin": "Prematüre kasılma tek başına tip III demek değildir; IRP normalse distal özofageal spazm, yüksekse tip III akalazya düşünülür."
+    }
+   ],
+   "klip": "o-3i03-04",
+   "ses": [
+    "Akalazya alt tipleri (Chicago v4.0).",
+    "Akalazyanın üç tipinde IRP yüksektir; tip I panözofageal basınçlanmasızdır, tip II'de basınçlanma vardır, tip III'te prematüre kasılma bulunur.",
+    "Akalazyanın her üç tipinde de integre gevşeme basıncı (IRP) yüksektir ve normal peristaltizm yoktur.",
+    "Peristaltizm %100 başarısızdır ve panözofageal basınçlanma yoktur.",
+    "Peristaltizm %100 başarısızdır; yutmaların ≥%20'sinde panözofageal basınçlanma vardır. Olgu 1'in bulguları (yüksek IRP, %100 başarısız peristaltizm, ≥%20 panözofageal basınçlanma) tip II akalazyadır.",
+    "Yutmaların ≥%20'sinde prematüre kasılma vardır ve normal peristaltizm yoktur.",
+    "Prematüre kasılma tek başına tip III demek değildir; IRP normalse distal özofageal spazm, yüksekse tip III akalazya düşünülür."
+   ],
+   "v": "41fd3532a2"
+  },
+  {
+   "id": "3i03-01",
+   "baslik": "Akalazyada inhibitör nöron kaybı",
+   "giris": "Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur, NO/VIP azalır ve alt özofagus sfinkteri gevşeyemez.",
+   "s": [
+    10
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Akalazyada miyenterik (Auerbach) pleksustaki inhibitör nöronlar kaybolur; bu nöronların mediyatörleri nitrik oksit (NO) ve vazoaktif intestinal peptiddir (VIP), dolayısıyla ikisi de azalır."
+    },
+    {
+     "metin": "Alt özofagus sfinkteri (AÖS) yutma sırasında gevşeyemez ve normal peristaltizm kaybolur; lokma geçmez, özofagusta retansiyon ve dilatasyon gelişir."
+    },
+    {
+     "metin": "Çoğunlukla idiyopatiktir; genetik, immün ve enfeksiyöz mekanizmalar araştırılır. Sekonder akalazyanın nedeni Chagas hastalığıdır (Trypanosoma cruzi)."
+    },
+    {
+     "metin": "Hastalık sfinkterin beklenenden fazla gevşemesiyle oluşmaz; sorun gevşeyememedir. Akalazya reflü hastalığının komplikasyonu da değildir; intestinal metaplazi (Barrett) hipomotilitenin komplikasyonları arasında sayılır."
+    },
+    {
+     "metin": "Psödoakalazya EGJ/kardia malignitesi veya diğer nedenlere bağlıdır."
+    }
+   ],
+   "klip": "o-3i03-01",
+   "ses": [
+    "Akalazyada inhibitör nöron kaybı.",
+    "Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur, NO/VIP azalır ve alt özofagus sfinkteri gevşeyemez.",
+    "Akalazyada miyenterik (Auerbach) pleksustaki inhibitör nöronlar kaybolur; bu nöronların mediyatörleri nitrik oksit (NO) ve vazoaktif intestinal peptiddir (VIP), dolayısıyla ikisi de azalır.",
+    "Alt özofagus sfinkteri (AÖS) yutma sırasında gevşeyemez ve normal peristaltizm kaybolur; lokma geçmez, özofagusta retansiyon ve dilatasyon gelişir.",
+    "Çoğunlukla idiyopatiktir; genetik, immün ve enfeksiyöz mekanizmalar araştırılır. Sekonder akalazyanın nedeni Chagas hastalığıdır (Trypanosoma cruzi).",
+    "Hastalık sfinkterin beklenenden fazla gevşemesiyle oluşmaz; sorun gevşeyememedir. Akalazya reflü hastalığının komplikasyonu da değildir; intestinal metaplazi (Barrett) hipomotilitenin komplikasyonları arasında sayılır.",
+    "Psödoakalazya EGJ/kardia malignitesi veya diğer nedenlere bağlıdır."
+   ],
+   "v": "3155d5bbae"
+  },
+  {
+   "id": "3i03-02",
+   "baslik": "Akalazyanın klinik bulguları",
+   "giris": "Akalazyada katı ve sıvıya disfaji, regürjitasyon, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybı görülür.",
+   "s": [
+    11
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Katı ve sıvı gıdalara karşı birlikte görülür; hastalık katıyla başlayıp sıvıya ilerleyebilir."
+    },
+    {
+     "metin": "Sindirilmemiş gıda geri gelir; gece öksürüğü ve aspirasyon bunun sonucudur."
+    },
+    {
+     "metin": "Göğüs ağrısı olabilir ve tip III'te belirgindir. Kilo kaybı vardır; kayıp hızlıysa psödoakalazya (malignite) düşünülür."
+    },
+    {
+     "metin": "Olabilir. PPİ tedavisine yanıt vermeyen reflü benzeri tablo akalazyayı akla getirmelidir; olgudaki üç aylık PPİ yanıtsızlığı bu uyarıya karşılık gelir."
+    },
+    {
+     "metin": "Ses kısıklığı akalazyanın tipik yakınmaları arasında sayılmaz; disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybı sayılır."
+    }
+   ],
+   "klip": "o-3i03-02",
+   "ses": [
+    "Akalazyanın klinik bulguları.",
+    "Akalazyada katı ve sıvıya disfaji, regürjitasyon, gece öksürüğü, aspirasyon, göğüs ağrısı ve kilo kaybı görülür.",
+    "Katı ve sıvı gıdalara karşı birlikte görülür; hastalık katıyla başlayıp sıvıya ilerleyebilir.",
+    "Sindirilmemiş gıda geri gelir; gece öksürüğü ve aspirasyon bunun sonucudur.",
+    "Göğüs ağrısı olabilir ve tip III'te belirgindir. Kilo kaybı vardır; kayıp hızlıysa psödoakalazya (malignite) düşünülür.",
+    "Olabilir. PPİ tedavisine yanıt vermeyen reflü benzeri tablo akalazyayı akla getirmelidir; olgudaki üç aylık PPİ yanıtsızlığı bu uyarıya karşılık gelir.",
+    "Ses kısıklığı akalazyanın tipik yakınmaları arasında sayılmaz; disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybı sayılır."
+   ],
+   "v": "fb3a16e558"
+  },
+  {
+   "id": "3i03-05",
+   "baslik": "Distal özofageal spazm",
+   "giris": "Distal özofageal spazmda IRP normaldir ve yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+   "s": [
+    16
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "IRP normaldir; yutmaların ≥%20'sinde kasılma prematürdür (distal latans DL <4,5 sn ve DCI ≥450). Özofagus kasılmaları bu nedenle normal değildir."
+    },
+    {
+     "metin": "Kardiyak olmayan göğüs ağrısı ve disfaji; göğüs ağrısı olan her hastada önce kardiyak neden dışlanır."
+    },
+    {
+     "metin": "Tirbuşon görünümü spastik bozukluğu destekleyebilir; kuş gagası görünümü akalazyaya aittir."
+    },
+    {
+     "metin": "HRM ve klinik uyumla konur; mekanik engel dışlanmalıdır."
+    },
+    {
+     "metin": "GÖRH varsa PPİ, seçilmiş olguda düz kas gevşetici veya nöromodülatör; dirençli olguda uzman değerlendirmesi."
+    },
+    {
+     "metin": "IRP yüksekse tip III akalazya, ≥%20 yutmada DCI >8000 ise hiperkontraktil özofagus düşünülür."
+    }
+   ],
+   "klip": "o-3i03-05",
+   "ses": [
+    "Distal özofageal spazm.",
+    "Distal özofageal spazmda IRP normaldir ve yutmaların ≥%20'si prematüredir (DL <4,5 sn, DCI ≥450).",
+    "IRP normaldir; yutmaların ≥%20'sinde kasılma prematürdür (distal latans DL <4,5 sn ve DCI ≥450). Özofagus kasılmaları bu nedenle normal değildir.",
+    "Kardiyak olmayan göğüs ağrısı ve disfaji; göğüs ağrısı olan her hastada önce kardiyak neden dışlanır.",
+    "Tirbuşon görünümü spastik bozukluğu destekleyebilir; kuş gagası görünümü akalazyaya aittir.",
+    "HRM ve klinik uyumla konur; mekanik engel dışlanmalıdır.",
+    "GÖRH varsa PPİ, seçilmiş olguda düz kas gevşetici veya nöromodülatör; dirençli olguda uzman değerlendirmesi.",
+    "IRP yüksekse tip III akalazya, ≥%20 yutmada DCI >8000 ise hiperkontraktil özofagus düşünülür."
+   ],
+   "v": "3e1328e084"
+  },
+  {
+   "id": "3i03-07",
+   "baslik": "Gastroparezi tanı testi",
+   "giris": "Gastroparezi tanısında mekanik obstrüksiyon dışlandıktan sonra 4 saatlik katı öğün sintigrafisi tercih edilir; 4. saatte >%10 retansiyon gecikme lehinedir.",
+   "s": [
+    24
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Önce endoskopi veya görüntülemeyle mekanik obstrüksiyon dışlanır; çünkü gastroparezi mekanik engel olmadan gecikmiş boşalmadır."
+    },
+    {
+     "metin": "Standart katı öğünle 4 saatlik gastrik boşalma sintigrafisi tercih edilen testtir (AGA 2025). Standart protokolde 4. saatte >%10 retansiyon gecikme lehinedir."
+    },
+    {
+     "metin": "Glisemi kontrol edilir; testi etkileyen ilaçlara yarı ömür ve güvenlik dikkate alınarak ara verilir. Çoğunda 48 saat yeterli olabilir, uzun etkili GLP-1 ajanlarında farklıdır."
+    },
+    {
+     "metin": "Doğrulanmış ¹³C nefes testi."
+    },
+    {
+     "metin": "Tip 1 diyabetli, erken doyma ve yemek sonrası dolgunluğu olan, endoskopide yiyecek retansiyonu fakat obstrüksiyonu olmayan hastada doğrulayıcı test bu sintigrafidir."
+    }
+   ],
+   "klip": "o-3i03-07",
+   "ses": [
+    "Gastroparezi tanı testi.",
+    "Gastroparezi tanısında mekanik obstrüksiyon dışlandıktan sonra 4 saatlik katı öğün sintigrafisi tercih edilir; 4. saatte >%10 retansiyon gecikme lehinedir.",
+    "Önce endoskopi veya görüntülemeyle mekanik obstrüksiyon dışlanır; çünkü gastroparezi mekanik engel olmadan gecikmiş boşalmadır.",
+    "Standart katı öğünle 4 saatlik gastrik boşalma sintigrafisi tercih edilen testtir (AGA 2025). Standart protokolde 4. saatte >%10 retansiyon gecikme lehinedir.",
+    "Glisemi kontrol edilir; testi etkileyen ilaçlara yarı ömür ve güvenlik dikkate alınarak ara verilir. Çoğunda 48 saat yeterli olabilir, uzun etkili GLP-1 ajanlarında farklıdır.",
+    "Doğrulanmış ¹³C nefes testi.",
+    "Tip 1 diyabetli, erken doyma ve yemek sonrası dolgunluğu olan, endoskopide yiyecek retansiyonu fakat obstrüksiyonu olmayan hastada doğrulayıcı test bu sintigrafidir."
+   ],
+   "v": "76a8d49ab9"
+  },
+  {
+   "id": "3i03-09",
+   "baslik": "Gastroparezide ilk basamak tedavi",
+   "giris": "Gastroparezide ilk basamak küçük partiküllü, düşük yağlı ve küçük sık öğünler ile glisemi kontrolüdür; ilaç olarak metoklopramid veya kısa süreli eritromisin kullanılır.",
+   "s": [
+    25
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Küçük partiküllü, düşük yağlı, küçük ve sık öğünler."
+    },
+    {
+     "metin": "Diyabetik hastada glisemi kontrolü tedavinin parçasıdır; olguda HbA1c %9,1'dir."
+    },
+    {
+     "metin": "Opioid, GLP-1 reseptör agonisti ve antikolinerjik gibi motiliteyi yavaşlatan ilaçlar gözden geçirilir."
+    },
+    {
+     "metin": "İlk basamakta metoklopramid veya kısa süreli eritromisin kullanılır (AGA 2025; koşullu öneri)."
+    },
+    {
+     "metin": "Eritromisin motilin reseptör agonisti olarak prokinetik etki gösterir; motilin özellikle gastrik faz III aktivitesiyle ilişkilidir."
+    },
+    {
+     "metin": "Dirençli hastada beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır; rutin ilk tedavi değildir."
+    }
+   ],
+   "klip": "o-3i03-09",
+   "ses": [
+    "Gastroparezide ilk basamak tedavi.",
+    "Gastroparezide ilk basamak küçük partiküllü, düşük yağlı ve küçük sık öğünler ile glisemi kontrolüdür; ilaç olarak metoklopramid veya kısa süreli eritromisin kullanılır.",
+    "Küçük partiküllü, düşük yağlı, küçük ve sık öğünler.",
+    "Diyabetik hastada glisemi kontrolü tedavinin parçasıdır; olguda HbA1c %9,1'dir.",
+    "Opioid, GLP-1 reseptör agonisti ve antikolinerjik gibi motiliteyi yavaşlatan ilaçlar gözden geçirilir.",
+    "İlk basamakta metoklopramid veya kısa süreli eritromisin kullanılır (AGA 2025; koşullu öneri).",
+    "Eritromisin motilin reseptör agonisti olarak prokinetik etki gösterir; motilin özellikle gastrik faz III aktivitesiyle ilişkilidir.",
+    "Dirençli hastada beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır; rutin ilk tedavi değildir."
+   ],
+   "v": "104e516018"
+  },
+  {
+   "id": "3i03-10",
+   "baslik": "Prokinetik ve antiemetik güvenlik tuzağı",
+   "giris": "Metoklopramidin yan etkisi ekstrapiramidal bulgular ve tardif diskinezidir; domperidonda QT riski vardır ve antiemetikler mide boşalmasını hızlandırmaz.",
+   "s": [
+    25
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Ekstrapiramidal yan etkiler ve tardif diskinezi yapabilir; kullanım süresi yerel ürün bilgisine göre sınırlanır. Yine de gastroparezide ilk basamak seçeneklerden biridir."
+    },
+    {
+     "metin": "QT riski taşır ve rutin ilk basamak değildir."
+    },
+    {
+     "metin": "Rutin ilk basamak değildir."
+    },
+    {
+     "metin": "Bulantıyı azaltabilir ancak mide boşalmasını hızlandırmaz; bu nedenle gecikmiş boşalmayı düzelten prokinetiklerin yerine geçmez."
+    },
+    {
+     "metin": "Kısa süreli kullanılır; etkisini motilin reseptörleri üzerinden gösterir."
+    },
+    {
+     "metin": "Beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır."
+    }
+   ],
+   "klip": "o-3i03-10",
+   "ses": [
+    "Prokinetik ve antiemetik güvenlik tuzağı.",
+    "Metoklopramidin yan etkisi ekstrapiramidal bulgular ve tardif diskinezidir; domperidonda QT riski vardır ve antiemetikler mide boşalmasını hızlandırmaz.",
+    "Ekstrapiramidal yan etkiler ve tardif diskinezi yapabilir; kullanım süresi yerel ürün bilgisine göre sınırlanır. Yine de gastroparezide ilk basamak seçeneklerden biridir.",
+    "QT riski taşır ve rutin ilk basamak değildir.",
+    "Rutin ilk basamak değildir.",
+    "Bulantıyı azaltabilir ancak mide boşalmasını hızlandırmaz; bu nedenle gecikmiş boşalmayı düzelten prokinetiklerin yerine geçmez.",
+    "Kısa süreli kullanılır; etkisini motilin reseptörleri üzerinden gösterir.",
+    "Beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır."
+   ],
+   "v": "2919996c6e"
+  },
+  {
+   "id": "3i03-06",
+   "baslik": "Kabızlıkta alarm bulguları",
+   "giris": "Kabızlıkta kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü alarm bulgusudur; kolonoskopi yapılır.",
+   "s": [
+    29
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü."
+    },
+    {
+     "metin": "Alarm bulgusu ya da yaşa uygun tarama gereği varsa kolonoskopi yapılır."
+    },
+    {
+     "metin": "Dışkılamaların >%25'inde ıkınma, Bristol 1–2, tam boşalamama hissi ve haftada <3 spontan dışkılama Roma V ölçütleridir; tek başlarına ileri tetkik gerektirmez."
+    },
+    {
+     "metin": "Listede yer almaz; öğrenci sentezine göre tek başına alarm sayılmaz ve çıkmış soruda ileri tetkik gerektirmeyen bulgu olarak sorulmuştur."
+    },
+    {
+     "metin": "Kabızlıkta sekonder nedenler (ilaç, metabolik, nörolojik, yapısal) ve defekasyon bozukluğu birlikte değerlendirilir."
+    }
+   ],
+   "klip": "o-3i03-06",
+   "ses": [
+    "Kabızlıkta alarm bulguları.",
+    "Kabızlıkta kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü alarm bulgusudur; kolonoskopi yapılır.",
+    "Kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı, yeni veya progresif değişiklik ve aile öyküsü.",
+    "Alarm bulgusu ya da yaşa uygun tarama gereği varsa kolonoskopi yapılır.",
+    "Dışkılamaların >%25'inde ıkınma, Bristol 1–2, tam boşalamama hissi ve haftada <3 spontan dışkılama Roma V ölçütleridir; tek başlarına ileri tetkik gerektirmez.",
+    "Listede yer almaz; öğrenci sentezine göre tek başına alarm sayılmaz ve çıkmış soruda ileri tetkik gerektirmeyen bulgu olarak sorulmuştur.",
+    "Kabızlıkta sekonder nedenler (ilaç, metabolik, nörolojik, yapısal) ve defekasyon bozukluğu birlikte değerlendirilir."
+   ],
+   "v": "e62f754f57"
+  },
+  {
+   "id": "3i03-08",
+   "baslik": "Ogilvie sendromunda basamaklı tedavi",
+   "giris": "Ogilvie'de komplike olmayan olguda (çekum ≤12 cm) konservatif tedavi yapılır; 48–72 saatte yanıtsızlıkta 2 mg IV neostigmin verilir.",
+   "s": [
+    33
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Ağır yatan veya cerrahi sonrası hastalarda mekanik engel olmadan kolon dilatasyonudur."
+    },
+    {
+     "metin": "BT ile mekanik obstrüksiyon, iskemi ve perforasyon dışlanır."
+    },
+    {
+     "metin": "Çekum ≤12 cm, peritonit ve iskemi yoksa konservatif tedavi ve seri değerlendirme yapılır. Tedavide sıvı-elektrolit, suçlu ilaçların bırakılması, mobilizasyon ve uygun dekompresyon yer alır."
+    },
+    {
+     "metin": "48–72 saatte yanıtsız veya perforasyon riski yüksek olguda, uygun hastada 2 mg IV neostigmin 3–5 dakikada verilir; kardiyak monitör ve atropin hazır bulundurulur."
+    },
+    {
+     "metin": "Kontrendikasyon veya başarısızlıkta endoskopik dekompresyon; iskemi, perforasyon veya peritonitte cerrahi."
+    },
+    {
+     "metin": "Çekum 13 cm, peritonit ve iskemi yok, konservatif tedavi başarısızsa sonraki adım monitörize IV neostigmindir."
+    }
+   ],
+   "klip": "o-3i03-08",
+   "ses": [
+    "Ogilvie sendromunda basamaklı tedavi.",
+    "Ogilvie'de komplike olmayan olguda (çekum ≤12 cm) konservatif tedavi yapılır; 48–72 saatte yanıtsızlıkta 2 mg IV neostigmin verilir.",
+    "Ağır yatan veya cerrahi sonrası hastalarda mekanik engel olmadan kolon dilatasyonudur.",
+    "BT ile mekanik obstrüksiyon, iskemi ve perforasyon dışlanır.",
+    "Çekum ≤12 cm, peritonit ve iskemi yoksa konservatif tedavi ve seri değerlendirme yapılır. Tedavide sıvı-elektrolit, suçlu ilaçların bırakılması, mobilizasyon ve uygun dekompresyon yer alır.",
+    "48–72 saatte yanıtsız veya perforasyon riski yüksek olguda, uygun hastada 2 mg IV neostigmin 3–5 dakikada verilir; kardiyak monitör ve atropin hazır bulundurulur.",
+    "Kontrendikasyon veya başarısızlıkta endoskopik dekompresyon; iskemi, perforasyon veya peritonitte cerrahi.",
+    "Çekum 13 cm, peritonit ve iskemi yok, konservatif tedavi başarısızsa sonraki adım monitörize IV neostigmindir."
+   ],
+   "v": "cd8d7eabf5"
+  }
+ ]
+}

@@ -369,3 +369,9 @@
 - **Kök neden:** `ders_pdf_kapisi.py --statik` kataloğu yalnız `SANAL_DESTELER` ve `deckPdfSources.json`'dan kuruyordu. Sunucunun üçüncü yolunu (`lecturePdfLocator.ts::ozetPdf`: `OZET_DECK_RE` → `data/son_prova/pdf/<key>.pdf`) bilmiyordu. Kurul 1 blok özetleri `k2-` önekinin dışında kaldığı için açık görünmemişti. Ayrıca PDF git dışı olduğu için dagit worktree'sinde bulunmaz.
 - **Çözüm:** Kapı `OZET_DECK_RE`'yi sunucu kaynağından okur. Eşleşen destede PDF'i hem `--kok` (worktree) altında hem `git --git-common-dir` ile bulunan asıl kopyada arar; boş ya da eksikse yine HATA verir (sınandı).
 - **Önleme:** Sunucuya yeni bir PDF çözüm yolu eklendiğinde statik kapıya da aynı kural eklenir; kapı sunucunun regex'ini kopyalamaz, kaynaktan okur.
+
+### H790 — Dağıtımdan sonra yeni K3 dersleri canlı listede yoktu (2026-12-08, k3-01/k3-02)
+- **Belirti:** `dagit.sh` başarılı, arşiv v2 dersleri canlıda, ama `k3-01-bakteriyel-ishaller` ve `k3-02-gastroenteritler` `/api/canli-ders` listesinde yok.
+- **Kök neden:** dersler `sesli_yayinla.py --yerel` ile yalnız yerel sunucuya eklendi. Oracle `data/sesli_anlatim/dersler.json` canlı katmandır, `dagit.sh` onu git'ten ezmez; ses/ses_dusuk/çözücü sesleri de git dışı.
+- **Çözüm:** ders dosyaları (`data/sesli_anlatim/*/<key>*`, ses, ses_dusuk, `data/k3*_cozucu`) rsync ile taşındı, Oracle `dersler.json`'a iki kayıt eklendi; liste, günlük ve ses 200.
+- **Kural:** `--yerel` ile eklenen ders, dağıtımdan sonra Oracle'a `sesli_yayinla.py` (yerelsiz) ya da aynı dosya taşıma + kayıtla eklenir ve `/api/canli-ders` listesinde doğrulanır.

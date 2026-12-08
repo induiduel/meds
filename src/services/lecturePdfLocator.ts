@@ -448,6 +448,18 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/İç Hastalıkları/2)Bakteriyel İshaller.pdf', name: '2)Bakteriyel İshaller.pdf', pages: 65, fileId: '1jzbKpT0CkSq_t-57zF6iXppAzZvVXQPj' } as SourceFile],
   },
+  // 2026-12-08 Ailesel Akdeniz Ateşi (k3-04): deste yok, okul PDF'i sanal desteyle bağlı.
+  'k3p-k3-04-ailesel-akdeniz-atesi': {
+    title: 'Ailesel Akdeniz Ateşi',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/3)Ailesel Akdeniz Ateşi.pdf', name: '3)Ailesel Akdeniz Ateşi.pdf', pages: 33, fileId: '11auGjn-IImphMyMJZIy8esqoebRDXHBf' } as SourceFile],
+  },
+  // 2026-12-08 GİS Motilite Bozuklukları (k3-03): deste yok, okul PDF'i sanal desteyle bağlı.
+  'k3p-k3-03-gis-motilite-bozukluklari': {
+    title: 'GİS Motilite Bozuklukları',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/4)GIS Motilite Bozuklukları.pdf', name: '4)GIS Motilite Bozuklukları.pdf', pages: 38, fileId: '1j7cYQ4_9oUbo_6d0CLJNUtcJMylu5SaA' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],

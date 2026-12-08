@@ -360,3 +360,16 @@
 - **Kök neden:** (1) betikte yerel kip yoktu. (2) `meds-ema` işçisi Oracle kuyruğunu (`MEDS_EMA_SUNUCU`) dinler ve tek örnek kilidi tutar; ikinci işçi "başka bir EMA işçisi çalışıyor" diye çıkar. (3) `.venv-hizala` CUDA 12 cuBLAS kitaplığını içermiyor (faster_whisper GPU yolu yüklenemiyor); betik sessizce CPU'ya düşüyor.
 - **Çözüm:** (1) `sesli_yayinla.py --yerel` (Oracle kopyası atlanır; varsayılan davranış aynı). (2) H532 yordamı: `meds-ema` durduruldu, `MEDS_EMA_SUNUCU=http://127.0.0.1:3000` ile GPU başlatıcısından tek seferlik işçi koşuldu (EMA cuda'da), iş bitince durdurulup birim yeniden başlatıldı. (3) açık iş: `.venv-hizala`'ya `nvidia-cublas-cu12` eklenmesi ya da `LD_LIBRARY_PATH`; kelime zamanı sonucu doğru (takip 0 HATA), yalnız süre uzun.
 - **Kural:** Yayın izni olmayan oturumda ders-ekle `--yerel --api http://127.0.0.1:3000`; yerel EMA işi için işçi yerel sunucuya yönlendirilir ve sonra `meds-ema` geri açılır.
+
+### H791 — `birlestir.py --kod 3i03` paralel dersin (3i04) yarım çözücüsü yüzünden durdu; `baglam.py` uzun anahtarla paketi bulamadı (2026-12-08, k3-03)
+- **Belirti:** `birlestir.py k3dahiliye --kod 3i03` "3i04: cozucu_dogrula HATA — birleştirilmez" ile çıktı; `baglam.py --ders k3-03-gis-motilite-bozukluklari` "değerlendirme paketi yok" dedi, `degerlendirme_dogrula.py` uzun anahtarı kabul etmedi.
+- **Kök neden:** (1) `--kod` yalnız yazma adımını süzüyordu; doğrulama döngüsü branşın bütün `girdi/` kodlarını geziyor, herhangi birindeki HATA `sys.exit` ile seçili dersi de durduruyordu. (2) `ders_bilgi/` dizini kısa kimlikle (`k3-03`) kurulur; koşucu runbook'u bu iki betiğe uzun anahtarı basıyor.
+- **Çözüm:** (1) `--kod` verilince `G` döngüden önce seçili kodlarla süzülür. (2) İki betik kısa kimlikle (`--ders k3-03`, `degerlendirme_dogrula.py k3-03`) koşuldu; runbook düzeltmesi AÇIK.
+- **Kural:** Seçici bayrak hem doğrulamayı hem yazmayı süzer; paralel derslerin yarım dosyası başka dersi durdurmaz. `ders_bilgi`/baglam kısa kimlik alır.
+
+### H792 — K3 yeni ders: kelime zamanı GPU'da cuBLAS yok, MODUL_ANAHTARLAR eksik, şekil cümlesi resme gitmiyordu (2026-12-08, k3-04)
+- **Belirti:** `kelime_zaman.py --gpu` cuBLAS/imageio_ffmpeg yokluğuyla düştü (H782 açık parça); k3-02 yazımla yazılmış metne rağmen `MODUL_ANAHTARLAR`'da yoktu; k3-04 şekil cümleleri (s9/s12/s27) yazı altyazısına çapalandı, çizim yoktu; denetçi iki şekil cümlesinin görseli yanlış tarif ettiğini buldu.
+- **Kök neden:** (1) sistem python'unda ffmpeg yok, `.venv-hizala` NVIDIA kitaplıklarını LD yolunda görmüyor. (2) H469 kuralı yeni kurul dersine uygulanmadı. (3) `pdf_isaret` şekil cümlesini sözcük örtüşmesiyle altyazı satırına bağlıyor; `anlatim_kapi` şekil tarifini denetlemiyor.
+- **Çözüm:** `LD_LIBRARY_PATH=<meds-xtts venv>/nvidia/{cublas,cudnn,cuda_runtime,cuda_nvrtc}/lib .venv-hizala/bin/python kelime_zaman.py --gpu`; k3-02 ve k3-04 listeye eklendi; çapaya elle `resim`+`sekil`+`el:true`, `cizim_uret` hazır partiyle 10 kontur/eğri (bulanık lekelerde `boya`), `cizim_kapisi` 0 HATA; iki şekil cümlesi görsele göre yeniden yazıldı.
+- **Kural:** Yeni K3+ dersinde `MODUL_ANAHTARLAR` ve kelime zamanı GPU LD yolu ilk adımda; şekil anlatan her cümle görsele bakılarak yazılır ve resim çapası+çizim alır. `ders_bilgi`/`baglam` kısa ders kimliği (`k3-04`) ile koşulur.
+

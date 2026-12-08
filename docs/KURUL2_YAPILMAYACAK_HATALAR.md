@@ -579,5 +579,9 @@
 - **H779** · K2 adayları → hatalar/betik_altyapi.md
 - **H781** · K2 yolları → hatalar/betik_altyapi.md
 - **H782** · Yerel EMA → hatalar/betik_altyapi.md
+- **H790** · K3 dersi canlı listede yok → hatalar/dagitim_sunucu.md
+- **H791** · birlestir --kod paralel ders → hatalar/betik_altyapi.md
+- **H792** · K3 GPU zaman, şekil çapası → hatalar/betik_altyapi.md
+- **H793** · 3i04 şık açıklaması dolgu son cümleleri (H555 tekrarı) → hatalar/soru_cozucu.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

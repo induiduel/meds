@@ -1,0 +1,238 @@
+{
+ "surum": 1,
+ "dogrulama": "Tohum: arşivdeki (y25-k3-02 / y3c02) doğrulanmış 4 soru bu yılın (2026-27) slaytlarına yeniden eşlendi; ikinci geçişte ham belgeler (Dönem III Kurul I 18 Ekim 2018 sınavı kurul 1/18.pdf, combinepdf (28).pdf 2020-21 K3 çıktıları, KURUL 3 2023.pdf, İSKENDERUN ... 230709.pdf, 22 final, 22-23 Büt, 2021 final, 25-26 dönem 3 kurul 3.pdf) akalazya, DÖS, kabızlık, disfaji, gastroparezi, Ogilvie, İBS, Hirschsprung, eritromisin/metoklopramid terimleriyle pdftotext ile iki geçişte taranarak soru soru karşılaştırıldı. cikmis_aday.json'daki 40 adayın çoğu başka derslere aittir (primer biliyer kolanjit, H. pylori, gastrit, pankreatit, patoloji, pediatri); yalnız ham belgede yeri gösterilebilen ve bu yılın slaytıyla örtüşenler alındı. Kök/şıkları yeniden yazılmış kayıtlar (d3-k3-gas-009, -019, d3-k3-pat-022, 16a035f837fd: ham sayfada şıklar farklı) eşlenmedi (H107/H450). Basılı anahtar yoktur; cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Öğrenci notu ve hoca sesi yok; çıkmış eşlemesi tek önem kaynağıdır (kural 29). 'ilgili' seviye vurgulanmaz.",
+ "q": [
+  {
+   "id": "k1-2018-2019-q020",
+   "kok": "Aşağıdakilerden hangisi akalazya hastasındaki tipik semptomlardan biri değildir?",
+   "cevap": "Ses kısıklığı",
+   "yil": "2018-2019",
+   "s": 11,
+   "seviye": "dogrudan",
+   "kanit": "Katı ve sıvıya disfaji; regürjitasyon.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 21, soru 84 (Karabük Üniversitesi Tıp Fakültesi, Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s11 akalazyanın klinik bulgularını disfaji (katı ve sıvı), regürjitasyon, gece öksürüğü/aspirasyon, göğüs ağrısı, kilo kaybı ve pirozis olarak sayar; ses kısıklığı bu listede yoktur. Tipik olmayan semptom ses kısıklığıdır.",
+   "ikiz": [
+    "past-1790877035894-538679"
+   ],
+   "p": 10,
+   "c": 5,
+   "ikiz_notu": "Sitede gösterilen kopya (/tek 200) çip kimliği yapıldı (H94)."
+  },
+  {
+   "id": "k1-2018-2019-q022",
+   "kok": "Akalazya için aşağıdakilerden hangisi doğrudur?",
+   "cevap": "Hepsi",
+   "yil": "2018-2019",
+   "s": 10,
+   "seviye": "dogrudan",
+   "kanit": "Miyenterik pleksusta inhibitör nöron kaybı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 21, soru 87 (Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Beş şıkkın her biri slaytta geçer: miyenterik pleksusta nöron kaybı (s10), HRM ile tanı ve alt tip belirleme (s12), baryum/endoskopi (s12), yüksek IRP ve normal peristaltizmin yokluğu (s9, s10). Bu nedenle 'Hepsi' doğrudur.",
+   "ikiz": [
+    "past-1790877035911-506679"
+   ],
+   "p": 9,
+   "c": 3,
+   "ikiz_notu": "Sitede gösterilen kopya (/tek 200) çip kimliği yapıldı (H94)."
+  },
+  {
+   "id": "k1-2018-2019-q018",
+   "kok": "Kabızlık nedeniyle başvuran bir hastada aşağıdakilerden hangisi meydana geldiğinde ileri tetkik gerekli değildir?",
+   "cevap": "Rektal fissür varlığı",
+   "yil": "2018-2019",
+   "s": 29,
+   "seviye": "dogrudan",
+   "kanit": "Alarm: kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 20, soru 82 (Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s29 kabızlıkta alarm bulgularını kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı ve yeni/progresif değişiklik olarak sayar; gaitada gizli kan, anemi, bağırsak alışkanlığı değişikliği ve kilo kaybı alarmdır, rektal fissür alarm listesinde yoktur.",
+   "ikiz": [
+    "past-1790877035885-811002"
+   ],
+   "p": 28,
+   "c": 5,
+   "ikiz_notu": "Sitede gösterilen kopya (/tek 200) çip kimliği yapıldı (H94)."
+  },
+  {
+   "id": "k1-2018-2019-q017",
+   "kok": "Bir hastaya kronik kabızlık (konstipasyon) tanısı konabilmesi için semptomların en az ne kadar süre devam etmesi gerekir?",
+   "cevap": "3 ay",
+   "yil": "2018-2019",
+   "s": 28,
+   "seviye": "ilgili",
+   "kanit": "Son 3 ayda ölçütler; başlangıç ≥6 ay önce.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 20, soru 81 (Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s28 Roma V'e göre kronik kabızlık ölçütlerinin son 3 ayda karşılanmasını ve başlangıcın en az 6 ay önce olmasını ister; sorunun anahtarı (3 ay) bu ölçütle uyumludur ancak slayt 6 ay başlangıç koşulunu da verdiğinden eşleme 'ilgili' düzeyindedir.",
+   "ikiz": [
+    "past-1790877035878-771026"
+   ],
+   "p": 27,
+   "c": 6,
+   "ikiz_notu": "Sitede gösterilen kopya (/tek 200) çip kimliği yapıldı (H94)."
+  },
+  {
+   "id": "530677ae4f1e",
+   "kok": "Akalazya ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+   "cevap": "Alt özofagus sfinkterinin beklenenden fazla gevşemesinden dolayı oluşan bir hastalıktır.",
+   "yil": "2020-2021",
+   "s": 10,
+   "seviye": "dogrudan",
+   "kanit": "AÖS gevşemesinde bozukluk",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 650, soru 92 (sinav.karabuk.edu.tr öğrenci çıktısı, 2020-2021 Dönem 3 Kurul 3, işaretli cevap 1)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s10 akalazyada AÖS gevşemesinin bozulduğunu ve normal peristaltizmin kaybolduğunu yazar; s12 baryumlu özofagografide dilatasyon ve kuş gagası görünümünü, s9 yüksek IRP'yi verir. Akalazyada sfinkter gevşemesi yetersizdir; sfinkterin beklenenden fazla gevşemesi akalazya tanımına aykırıdır ve yanlış ifade budur.",
+   "p": 9,
+   "c": 2
+  },
+  {
+   "id": "cl-p11-dahiliye-p017-5",
+   "kok": "Diffüz özofageal spazm ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+   "cevap": "Özofagus kontraksiyonları normaldir",
+   "yil": "2020-2021",
+   "yil_notu": "Bankada 'Yılı belirsiz' (klinik derleme); aynı soru ham belgede 15.02.2021 tarihli Dönem 3 Kurul 3 çıktısında (530677ae4f1e ile aynı çıktı dizisi) yer alır; yıl o belgeden alındı (kesinlik: olası).",
+   "s": 16,
+   "seviye": "dogrudan",
+   "kanit": "Distal özofageal spazm: normal IRP, ≥%20 prematüre",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 531, soru 17 (sinav.karabuk.edu.tr öğrenci çıktısı, 15.02.2021; kök ve beş şık banka kaydıyla birebir aynı)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi (şık metinleri ham belgeyle birebir)",
+   "dogrulandi": true,
+   "neden": "Slayt s16 distal özofageal spazmı normal IRP ve ≥%20 prematüre kasılma, destekleyici tirbuşon görünümü ve göğüs ağrısıyla tanımlar; özofagus kontraksiyonlarının normal olduğunu söyleyen şık spazmın tanımına aykırıdır ve yanlıştır.",
+   "p": 15,
+   "c": 2
+  },
+  {
+   "id": "cl-p11-dahiliye-p001-9",
+   "kok": "Özofagus kanseri ile motilite bozukluğunu ayırt etmede hangi anamnez bilgisi daha önemlidir?",
+   "cevap": "Katılarla başlayan progresif disfaji",
+   "yil": "2022-2023",
+   "yil_notu": "Bankada 'Yılı belirsiz' (klinik derleme); aynı soru ham belgede '2022-2023 DÖNEM 3 KURUL 3 SINAV SORULARI' başlıklı sınavda 9. soru olarak yer alır; yıl o belgeden alındı.",
+   "s": 7,
+   "seviye": "dogrudan",
+   "kanit": "İlerleyici katı disfajisi: mekanik darlık olasılığı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 3/KURUL 3 2023.pdf SAYFA 1, soru 9 (2022-2023 Dönem 3 Kurul 3 sınavı; kök ve şıklar banka kaydıyla birebir aynı)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s7 ilerleyici katı disfajisini mekanik darlık (halka, EoE, tümör, peptik darlık) olasılığına, katı ve sıvıya birlikte disfajiyi motor bozukluk olasılığına bağlar. Katılarla başlayan progresif disfaji kanserin (mekanik obstrüksiyonun) ayırıcı anamnez bilgisidir; kilo kaybı iki grupta da görülebilir.",
+   "p": 6,
+   "c": 5
+  },
+  {
+   "id": "past-1790877044024-938442",
+   "kok": "Akalazya ile ilgili aşağıdakilerden hangisi yanlıştır?",
+   "cevap": "Kronik gastroözofageal reflü hastalığının bir komplikasyonudur ve özofagusun skuamöz mukozasında intestinal metaplazi ile karakterizedir",
+   "yil": "2022-2023",
+   "yil_notu": "Belge adındaki tarih 230709 (09.07.2023); yıl dosya adından (kesinlik: olası).",
+   "s": 10,
+   "seviye": "dogrudan",
+   "kanit": "Sekonder: Chagas hastalığı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 5/İSKENDERUN TİMüdürlüğüne0 (1)_230709_230251.pdf SAYFA 45, soru 134 (şıklar 45–46. sayfada)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s10 akalazyada miyenterik pleksusta inhibitör nöron kaybını, normal peristaltizm ve AÖS gevşemesinin bozulmasını, sekonder nedeni Chagas hastalığı (Trypanosoma cruzi) olarak verir; s12 kuş gagası görünümünü verir. 'Kronik GÖRH'nin komplikasyonudur ve intestinal metaplazi ile karakterizedir' ifadesi Barrett özofagusuna aittir, akalazyaya değil; yanlış şık budur.",
+   "p": 9,
+   "c": 8
+  },
+  {
+   "id": "d3-f-187",
+   "kok": "I. Akalazya, alt özofagus sfinkterinin gevşeyememesinden dolayı oluşan bir hastalıktır; baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma görülür (kalem ucu, kuş gagası şeklinde).\nII. Diffüz özofageal spazmda manometri ile inceleme yapıldığında özofagus gövdesinde yüksek amplitüdlü, uzun süreli ve tersiyer kontraksiyonlar görülür; baryumlu özofagus grafisinde tirbişon görünümü tipiktir.\nIII. Hipertrofik pilor stenozu erkeklerde ve prematürelerde daha sıktır, pilordaki sirküler kasların hipertrofisi ile karakterizedir; projektil kusma, epigastriumda anormal peristaltizm ve muayenede zeytin (olive) bulgusu karakteristiktir.\nIV. Hirschsprung hastalığı konjenital aganglionik megakolon olarak da adlandırılır ve bağırsak duvarındaki Meissner ile Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir.\n\nGİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+   "cevap": "I, II, III ve IV",
+   "yil": "2021-2022",
+   "yil_notu": "Belge '22 final' adlı tek final; yıl dosya adından (kesinlik: olası).",
+   "s": 12,
+   "seviye": "ilgili",
+   "kanit": "Baryumlu özofagografi: dilatasyon, distal kuş gagası",
+   "kaynak": "meds_database/meds_sorular/22 final_230619_145249.pdf SAYFA 4, soru 19",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Dört öncülden akalazyada kuş gagası görünümü (s12) ve distal özofageal spazmda tirbuşon görünümü (s16) bu yılın slaytında geçer; Hirschsprung'da distal aganglionoz s27'de, hipertrofik pilor stenozu ise bu yılın slaytında yoktur. Bu yüzden eşleme 'ilgili' düzeyindedir ve vurgulanmaz.",
+   "ikiz": [
+    "q-22_final_230619_145249-19",
+    "q-22_20final_230619_145249_pdf_pdf-19"
+   ],
+   "p": 11,
+   "c": 0
+  },
+  {
+   "id": "d3-b-016",
+   "kok": "I. Diffüz özofageal spazmlı hastanın baryumlu özofagus grafisinde diyafragmatik hiatusta düzgün ince daralma (kalem ucu şeklinde, kuş gagası) tipiktir.\nII. Hirschsprung hastalığı, bağırsak duvarındaki Meissner ve Auerbach ganglion hücrelerinin konjenital yokluğu neticesinde meydana gelir.\nIII. Akalazyalı hastanın baryumlu özofagus grafisinde tirbişon görünümü tipiktir.\nIV. Hipertrofik pilor stenozunda ultrasonda pilor kası kalınlaşmış ve pilor kanal uzunluğu artmış olarak görülür; fizik muayenede epigastriumda zeytin (olive) bulgusu tipiktir.\n\nGİS motilite bozuklukları ile ilgili yukarıdaki ifadelerden hangileri doğru değildir?",
+   "cevap": "I ve III",
+   "yil": "2022-2023",
+   "s": 16,
+   "seviye": "ilgili",
+   "kanit": "Baryumda tirbuşon görünümü destekleyici olabilir",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22-23D3Butunleme_101817.pdf SAYFA 4 (GİS motilite sorusu; numarasız dizgi)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Sorudaki iki çift bulgu slaytla çözülür: kuş gagası akalazyaya (s12), tirbuşon distal özofageal spazma (s16) aittir; öncüllerde bu iki bulgu yer değiştirmiştir. Hirschsprung ve pilor stenozu öncülleri bu yılın slaytında yeterli değildir, bu nedenle eşleme 'ilgili' düzeyindedir.",
+   "p": 15,
+   "c": 6
+  },
+  {
+   "id": "k1-2018-2019-q054",
+   "kok": "Eritromisin ile ilgili aşağıdaki ifadeler veriliyor:\nI. Eritromisin estolatın en önemli yan etkisi kolestatik hepatittir.\nII. Eritromisin diyaliz ile çok kolay uzaklaştırılabilir.\nIII. GİS'te motilin reseptörlerini aktive ederek mide boşalmasını hızlandırdığından diyabetik gastroparezide fayda sağlar.\nIV. Eritromisin %90-97 oranında idrarla atılır.\nBu ifadelerden hangileri doğrudur?",
+   "cevap": "I ve III",
+   "yil": "2018-2019",
+   "s": 5,
+   "seviye": "ilgili",
+   "kanit": "Eritromisin motilin reseptör agonisti olarak prokinetik etki gösterir.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 17, soru 68 (Dönem III Kurul I sınavı, 18 Ekim 2018; İç Hastalıkları dışı, farmakoloji kökü)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "III. öncül (eritromisin motilin reseptörlerini aktive ederek mide boşalmasını hızlandırır, diyabetik gastroparezide fayda sağlar) slayt s5 ve s25 ile uyumludur; I. öncül (estolatın kolestatik hepatiti) farmakoloji dersine aittir. Bu nedenle eşleme 'ilgili' düzeyindedir.",
+   "ikiz": [
+    "past-q-3_Kurul_C__km_s__Birles_tr_-68"
+   ],
+   "p": 4,
+   "c": 5,
+   "ikiz_notu": "Sitede gösterilen kopya (/tek 200) çip kimliği yapıldı (H94)."
+  }
+ ],
+ "elenen": [
+  {
+   "id": "past-1790877035915-498943 (ikiz k1-2018-2019-q024)",
+   "neden": "DÖS'ün en sık birlikte görüldüğü sistemik hastalık (ALS): bu yılın slaytında yok (arşivdeki eşleme bu yıl taşınmadı)."
+  },
+  {
+   "id": "past-1790877035422-832150 (ikiz k1-2018-2019-q061), 514cf37fc05f, f3add9619b76, ct-h00663",
+   "neden": "Hirschsprung yanlış-bul kökleri: şıklar (cinsiyet, nöral krest göçü, proksimal kolon) bu yılın slaytında yok; slayt yalnız distal aganglionoz, RAIR yokluğu ve rektal biyopsiyi verir. Ham belgede soru numarası da belirsiz (patoloji bölümü kendi içinde numaralanmış)."
+  },
+  {
+   "id": "16a035f837fd",
+   "neden": "Kabızlık nedenleri sayılmaz: banka şıkları (D hiperkalsemi, E hipotiroidi) ham sayfadaki şıklardan (D hiperkalemi, E hipertiroidi) farklı; yeniden yazılmış kayıt, eşlenmedi (H450)."
+  },
+  {
+   "id": "d3-k3-gas-009, d3-k3-gas-019, d3-k3-pat-022, d3-k3-far-014, d3-k3-pat-024",
+   "neden": "Kaynak JSON derlemesi (Gastroenteroloji/Patoloji/Farmakoloji_Kurul3_Cikmis_Sorular.json); ham sınav belgesinde yeri gösterilemedi veya yeniden yazılmış sürüm (H83/H107)."
+  },
+  {
+   "id": "k1-2018-2019-q023, q019, 5fa2d488d456, 148f9a86e81e, 47a8e677c65f, 5e6341555814, 87d4d45a2f91, past-1790877039298-392332 ve diğer cikmis_aday kayıtları",
+   "neden": "Başka ders/kurul konuları (biliyer, pankreas, H. pylori, GÖRH/Barrett, özofagus kanseri, pediatrik konjenital GİS) ya da bu yılın slaytında karşılığı yok."
+  }
+ ],
+ "bankada_yok_ham_belgede_var": [
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "sayfa": 7,
+   "soru": "Akalazya tanısı ve tedavisi (botulinum enjeksiyonu) — hatırlama listesinde 'tanı ve tedavi iki ayrı soruydu'",
+   "slayt": "s12, s14, s15",
+   "not": "Hatırlama; kök/şık/cevap yok. Bankaya ekleme kararı ana oturumun."
+  },
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "sayfa": 3,
+   "soru": "Metoklopramid yan etkisi nedir? (ekstrapiramidal) — farmakoloji bölümü hatırlama",
+   "slayt": "s25",
+   "not": "Hatırlama; şıklar yok. Bankaya ekleme kararı ana oturumun."
+  }
+ ],
+ "metinHash": "d715485360129624365d549213734cec0d30c978"
+}

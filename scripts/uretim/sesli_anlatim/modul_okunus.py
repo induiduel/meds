@@ -22,6 +22,7 @@ MODUL_ANAHTARLAR |= {"k2-26-norolojik-hastaliklar", "k2-27-aile-hekimliginde-per
 MODUL_ANAHTARLAR |= {"k2-28-sik-gorulen-norolojik-hastaliklar-ve-rehabilitasyo"}  # 2026-11-10 8. parti (H469)
 MODUL_ANAHTARLAR |= {"k2-29-santral-sinir-sistemi-enfeksiyonlari", "k2-30-norodejeneratif-hastaliklar", "k2-31-medulla-spinalis-hastaliklari"}  # 2026-11-12 9. parti (H469)
 MODUL_ANAHTARLAR |= {"k2-22-psikosomatik-bozukluklar", "k2-23-cinsel-kimlik-bozukluklari", "k2-24-epilepsi", "k2-58-alkoller"}  # 2026-11-09 6. parti, metin yazımla (H469)
+MODUL_ANAHTARLAR |= {"k3-04-ailesel-akdeniz-atesi", "k3-02-gastroenteritler"}  # 2026-12-08 Kurul 3, metin yazımla (H469)
 SON_PROVA = re.compile(r"^k\d+-\d+-(son-prova|blok-ozet)-")  # Son Prova partları da modül yazımıyla (BRCA1, IL-6) yazılır
 
 
@@ -60,6 +61,8 @@ KELIME.update({"IL": "interlökin", "IVIG": "ii vee ii gee", "KIR": "kaa ii ree"
 KELIME.update({"MERRF": "merf", "MELAS": "melas", "NARP": "narp", "MIDD": "mid", "NEMO": "nemo", "BOR": "bor"})  # 2026-11-10 k2-26
 KELIME.update({"WONCA": "vonka", "Td": "tee dee", "Tdap": "tee dap", "HEADSSS": "hedz", "PAP": "pap"})  # 2026-11-10 k2-27
 KELIME.update({"ASIA": "asya", "PEG": "peg"})  # 2026-11-10 k2-28
+KELIME.update({"TRAPS": "traps", "CAPS": "kaps", "PFAPA": "pefapa", "EULAR": "eular", "PReS": "pres", "PRINTO": "printo",
+               "DMARD": "dimard", "IgA": "immünoglobulin aa"})  # 2026-12-08 k3-04
 KELIME.update({"BOS": "bos", "IRIS": "iris", "ADEM": "adem"})  # 2026-11-12 k2-29
 KELIME.update({"REM": "rem", "NREM": "en rem", "COVID": "kovid", "EMDR": "ee mee dee ree"})  # 2026-11-10 H538 (5. parti)
 KELIME.update({"GABA": "gaba", "GABAA": "gaba aa", "GABAB": "gaba bee", "AMPA": "ampa", "DOPA": "dopa", "VMAT": "vi mat",

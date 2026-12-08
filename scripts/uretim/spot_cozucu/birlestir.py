@@ -69,6 +69,10 @@ def main():
     if (W / 'onayli.json').exists():
         onayli = set(json.load(open(W / 'onayli.json')))
         G = [g for g in G if g['kod'] in onayli]
+    # --kod: seçilmeyen dersler doğrulanmaz/işlenmez — paralel üretimdeki yarım ders (ör. 3i04) seçili dersin
+    # birleştirmesini durdurmasın (H783). yaz_secili zaten yalnız seçilileri yazar.
+    if secili is not None:
+        G = [g for g in G if g['kod'] in secili]
     onem_d, cozucu_d, hatali = [], [], []
     for g in G:
         kod = g['kod']

@@ -1,0 +1,2413 @@
+{
+  "id": "k3-03-gis-motilite-bozukluklari",
+  "kurul": 3,
+  "ders": "İç Hastalıkları",
+  "konu": "GİS Motilite Bozuklukları",
+  "ogretim_uyesi": "Dr. Öğr. Üyesi Abdulvahap Coşkun",
+  "kazanimlar": [
+    {
+      "no": 1,
+      "metin": "Motilite fizyolojisi başlığında enterik sinir sistemi, Cajal hücreleri ve migratuvar motor kompleksin yerini açıklar (s. 2).",
+      "_s": [
+        2
+      ],
+      "_bp": "bp1",
+      "_baslik": "Dersin birinci bölümü: enterik sinir sistemi ve motilite fizyolojisi",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Motilite fizyolojisi bölümünde enterik sinir sistemiyle birlikte ele alınan yapılar hangi seçenekte doğru verilmiştir?",
+          "secenekler": {
+            "A": "Eckardt skoru ve zamanlı baryum özofagogramı",
+            "B": "Roma V ölçütleri ve biofeedback",
+            "C": "Cajal hücreleri ve migratuvar motor kompleks (MMC)",
+            "D": "Pnömatik dilatasyon ve Heller miyotomi",
+            "E": "Neostigmin ve metoklopramid"
+          },
+          "dogru": "C",
+          "aciklama": "Dersin ilk bölümü enterik sinir sistemi, Cajal hücreleri ve MMC ile motilite fizyolojisini kurar.",
+          "sik_aciklamalari": {
+            "A": "Eckardt skoru semptomlara dayalı bir klinik puanlamadır, zamanlı baryum özofagogramı ise bir görüntüleme yöntemidir. İkisi de fizyolojik düzenleyici yapı değil, hastalık değerlendirmesinde kullanılan araçlardır.",
+            "B": "Roma V ölçütleri kabızlık ve irritabl bağırsak sendromunu tanımlayan tanı çerçevesidir; biofeedback ise defekasyon bozukluğunda uygulanan bir tedavidir. İkisi de fizyolojik düzenleyici yapı sayılmaz.",
+            "C": "Cajal interstisyel hücreleri yavaş dalga üretir; MMC ise açlıkta mide ve ince bağırsakta döngüsel kasılma örüntüsüdür. Enterik sinir sistemiyle birlikte bu ikili motilite fizyolojisinin temelini oluşturur.",
+            "D": "Pnömatik dilatasyon ve Heller miyotomi akalazyada alt özofagus sfinkterinin çıkış direncini azaltan tedavi yöntemleridir. Motilite fizyolojisinin yapı taşı değil, bozukluğun tedavisi oldukları için bu soruda seçilmez.",
+            "E": "Neostigmin ve metoklopramid motiliteyi artırmak için kullanılan ilaçlardır ve tedavi basamaklarında yer alır. Fizyolojik düzenleyici yapı olmadıkları için motilite fizyolojisinin bileşeni sayılmazlar."
+          },
+          "s": 2,
+          "kazanim": 1,
+          "id": "k3-03-gis-motilite-bozukluklari-q01"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "metin": "Disfajili olguda ilk ayrımın mekanik engel ile motilite bozukluğu arasında yapılması gerektiğini söyler (s. 3).",
+      "_s": [
+        3
+      ],
+      "_bp": "bp2",
+      "_baslik": "Olgu 1: disfaji ile başvuran genç kadın",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "34 yaşında kadın hasta 2 yıldır katı, son 6 aydır sıvı gıdalara yutma güçlüğü, sindirilmemiş gıda regürjitasyonu ve gece öksürüğüyle başvuruyor; 7 kg kilo kaybı var ve üç aylık proton pompa inhibitörü tedavisinden yarar görmemiş. Bu hastada ilk yanıtlanması gereken temel soru hangisidir?",
+          "secenekler": {
+            "A": "Yutma güçlüğünün mekanik bir engele mi, motilite bozukluğuna mı bağlı olduğu",
+            "B": "Proton pompa inhibitörünün dozunun iki katına çıkarılıp çıkarılmayacağı",
+            "C": "Gece öksürüğünün öncelikle bronşiyal astıma mı bağlı olduğu",
+            "D": "Kilo kaybının yalnızca iştahsızlığa bağlı olup olmadığı",
+            "E": "Regürjitasyonun kusmadan ayrılıp ayrılamayacağı"
+          },
+          "dogru": "A",
+          "aciklama": "Olguda temel tartışma disfajinin mekanik mi yoksa motilite bozukluğu mu olduğunun ayrılmasıdır.",
+          "sik_aciklamalari": {
+            "A": "Disfajiye yaklaşımın ilk adımı nedenin yapısal (mekanik) mi yoksa motor mu olduğunu ayırmaktır. Sonraki tetkik ve tedavi seçimi bu ayrıma göre belirlendiği için ilk yanıtlanacak soru budur.",
+            "B": "Üç aylık proton pompa inhibitörüne yanıtsızlık asit kaynaklı bir sorunun yeterli açıklama olmadığını gösterir. Dozu artırmak, ilerleyici disfaji ve kilo kaybının nedenini aramadan atılan bir adımdır.",
+            "C": "Gece öksürüğü burada sindirilmemiş gıda regürjitasyonuyla birlikte ve yutma güçlüğü öyküsüyle gelir. Bu bileşim solunum hastalığından çok özofagus kaynaklı bir sürece işaret eder.",
+            "D": "Hastanın yutma güçlüğü ve regürjitasyonu bellidir; kilo kaybı bu tablonun bir sonucu olarak değerlendirilir. Nedeni iştahsızlığa bağlamak asıl soruyu, yani disfajinin kaynağını geri plana atar.",
+            "E": "Sindirilmemiş gıda regürjitasyonu, besinin mideye ulaşmadan geri gelmesini gösteren bir ipucudur. Regürjitasyon ile kusmanın adlandırılması, disfajinin mekanik ya da motor kaynaklı olduğunu belirlemez."
+          },
+          "s": 3,
+          "kazanim": 2,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q02"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "metin": "Enterik sinir sisteminin pleksuslarını, uyarıcı ve inhibitör mediyatörlerini ve Cajal hücrelerinin işlevini ayırt eder (s. 4).",
+      "_s": [
+        4
+      ],
+      "_bp": "bp3",
+      "_baslik": "Enterik sinir sistemi: pleksuslar, mediyatörler ve Cajal hücreleri",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Enterik sinir sisteminde motiliteyi düzenleyen pleksus aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Submukozal (Meissner) pleksus",
+            "B": "Cajal interstisyel hücre ağı",
+            "C": "Parasempatik dorsal vagal çekirdek",
+            "D": "Miyenterik (Auerbach) pleksus",
+            "E": "Sempatik prevertebral ganglion"
+          },
+          "dogru": "D",
+          "aciklama": "Miyenterik (Auerbach) pleksus motiliteyi, submukozal (Meissner) pleksus sekresyonu düzenler.",
+          "sik_aciklamalari": {
+            "A": "Submukozal (Meissner) pleksus mukoza altında yer alır ve sekresyon ile mukozal işlevi düzenler. Motiliteyi düzenleyen pleksus miyenterik olduğundan bu seçenek yanlıştır; sekretuvar işleve odaklanır.",
+            "B": "Cajal hücreleri düz kas içinde yavaş dalga üreten ve ileten pacemaker hücrelerdir; kasılmanın ritmini belirlerler. Motiliteyi düzenleyen sinir ağı pleksuslardır, bu nedenle Cajal hücre ağı ifadesi pleksus tanımı olarak yanlış kalır.",
+            "C": "Merkezi sinir sisteminde bulunan bir çekirdektir ve enterik sinir sistemini modüle eder. Enterik sistemin kendi içinde yer alan bir pleksus değildir.",
+            "D": "Düz kas tabakaları arasında yer alan ve motiliteyi düzenleyen sinir ağıdır. Kasılma ve gevşeme koordinasyonu bu pleksusun işlevidir; akalazyada inhibitör nöron kaybı da burada gerçekleşir.",
+            "E": "Sempatik sistemin enterik sinir sistemini modüle eden ganglionlarındandır. Bağırsak duvarındaki intrinsik bir pleksus olmadığı için motiliteyi doğrudan düzenleyen enterik ağ sayılmaz."
+          },
+          "s": 4,
+          "kazanim": 3,
+          "id": "k3-03-gis-motilite-bozukluklari-q03"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Enterik sinir sistemi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Asetilkolin ve substans P uyarıcı mediyatörlerdir",
+            "B": "Nitrik oksit ve vazoaktif intestinal peptit uyarıcı mediyatörlerdir",
+            "C": "Cajal interstisyel hücreleri yavaş dalga üretir ve iletir",
+            "D": "Miyenterik pleksus motiliteyi düzenler",
+            "E": "Parasempatik ve sempatik sinir sistemi enterik sistemi modüle eder"
+          },
+          "dogru": "B",
+          "aciklama": "NO ve VIP inhibitör mediyatörlerdir; uyarıcılar asetilkolin ve substans P'dir.",
+          "sik_aciklamalari": {
+            "A": "Bu iki madde enterik sinir sisteminde düz kası uyaran mediyatörlerdir. İfade doğru olduğu için yanlışı arayan bu soruda doğru bir önermedir.",
+            "B": "Nitrik oksit (NO) ve vazoaktif intestinal peptit (VIP) inhibitör mediyatörlerdir; düz kası gevşetirler. Uyarıcı mediyatörler asetilkolin ve substans P'dir, bu yüzden ifade yanlıştır.",
+            "C": "Cajal hücreleri bağırsak düz kasının ritim üreticisi gibi çalışır. Yavaş dalga bu hücrelerden kaynaklanır ve düz kasa iletilir; ifade doğrudur.",
+            "D": "Miyenterik (Auerbach) pleksus kas tabakaları arasında yer alır ve motilite kontrolünü sağlayan sinir ağıdır. Bu bilgi doğru olduğu için yanlış ifadeyi arayan bu soruda elenir.",
+            "E": "Enterik sinir sistemi kendi başına çalışabilir, ancak otonom sinir sistemi tarafından modüle edilir. İfade doğrudur ve yanlış seçenek olarak aranan öncül değildir."
+          },
+          "s": 4,
+          "kazanim": 3,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q04"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "metin": "Migratuvar motor kompleksin fazlarını, motilin ilişkisini ve eritromisinin prokinetik etkisini açıklar (s. 5).",
+      "_s": [
+        5
+      ],
+      "_bp": "bp4",
+      "_baslik": "Migratuvar motor kompleks (MMC) fazları ve motilin",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Migratuvar motor kompleks (MMC) ile ilgili aşağıdakilerden hangisi doğru değildir?",
+          "secenekler": {
+            "A": "Açlıkta mide ve ince bağırsakta yaklaşık 90–120 dakikalık siklus gösterir",
+            "B": "Faz II düzensiz kasılmaların görüldüğü evredir",
+            "C": "Faz III düzenli ve güçlü kasılmalarla seyreder",
+            "D": "Motilin özellikle gastrik Faz III aktivitesiyle ilişkilidir",
+            "E": "Faz I düzenli ve güçlü kasılmaların görüldüğü evredir"
+          },
+          "dogru": "E",
+          "aciklama": "Faz I motor sessizliktir; düzenli güçlü kasılma Faz III'tür.",
+          "sik_aciklamalari": {
+            "A": "MMC açlık döneminin döngüsel motor örüntüsüdür ve yaklaşık 90–120 dakikada bir tekrarlar. Süre doğru verildiği için bu ifade yanlış değildir ve elenir.",
+            "B": "Faz II düzensiz kasılmaların görüldüğü evredir ve gerçekten bu özelliği taşır. Motor sessizlik Faz I'e, düzenli ve güçlü kasılmalar Faz III'e aittir; bu ifade doğru olduğu için yanlışı arayan soruda elenir.",
+            "C": "Faz III mide ve ince bağırsağı temizleyen güçlü, düzenli kasılma evresidir. Tanım doğrudur ve yanlış ifadeyi aradığımız bu soruda elenir.",
+            "D": "Motilin gastrik Faz III aktivitesiyle ilişkili hormondur ve eritromisin onun reseptörünü uyararak prokinetik etki gösterir. İfade doğru olduğu için doğru değildir arayan soruda elenir.",
+            "E": "Faz I motor sessizlik evresidir ve kasılma görülmez. Düzenli ve güçlü kasılmalar Faz III'e aittir, bu nedenle ifade yanlıştır."
+          },
+          "s": 5,
+          "kazanim": 4,
+          "id": "k3-03-gis-motilite-bozukluklari-q05"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Eritromisinin gastroparezide prokinetik etki göstermesi aşağıdakilerden hangisinin uyarılmasına bağlıdır?",
+          "secenekler": {
+            "A": "Nitrik oksit sentazın",
+            "B": "Asetilkolin esterazın",
+            "C": "Dopamin D2 reseptörlerinin",
+            "D": "Motilin reseptörlerinin",
+            "E": "Cajal hücrelerinin yavaş dalga hızının"
+          },
+          "dogru": "D",
+          "aciklama": "Eritromisin motilin reseptör agonisti olarak gastrik Faz III aktivitesini artırır.",
+          "sik_aciklamalari": {
+            "A": "Nitrik oksit düz kası gevşeten inhibitör bir mediyatördür ve alt özofagus sfinkteri gevşemesinde rol alır. Eritromisinin prokinetik etkisi bu yoldan değil, motilin reseptörü üzerinden gerçekleşir.",
+            "B": "Asetilkolin esterazın baskılanması asetilkolini artırır ve neostigmin gibi ilaçların etki mekanizmasıdır. Eritromisin enzimi değil, motilin reseptörünü hedeflediği için bu seçenek yanlıştır.",
+            "C": "Dopamin D2 reseptörlerinin baskılanması bulantıyı azaltan ve bazı prokinetik ilaçların kullandığı bir yoldur. Eritromisin ise D2 yerine motilin reseptörüne etki ettiği için bu seçenek elenir.",
+            "D": "Eritromisin motilin reseptör agonisti olarak çalışır. Motilin özellikle gastrik Faz III aktivitesiyle ilişkili olduğundan mide boşalmasını hızlandırır ve prokinetik etki doğar.",
+            "E": "Cajal hücreleri düz kas ritmini kendileri üretir ve ilaçla hızlandırılmaları bu bilgi kapsamında anlatılmaz. Eritromisinin bilinen etkisi motilin reseptörü agonistliğidir."
+          },
+          "s": 5,
+          "kazanim": 4,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q06"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "metin": "Yutma fizyolojisini, alt özofagus sfinkterinin inhibitör nöronlarla gevşemesini ve özofagogastrik bileşkeyi tanımlar (s. 6).",
+      "_s": [
+        6
+      ],
+      "_bp": "bp5",
+      "_baslik": "Yutma fizyolojisi: orofaringeal faz ve alt özofagus sfinkteri",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Yutma sırasında alt özofagus sfinkterinin (AÖS) gevşemesini sağlayan mekanizma aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Vagal kontrol altındaki enterik inhibitör nöronlar (NO/VIP)",
+            "B": "Asetilkolin ve substans P salınımı",
+            "C": "Üst özofagus sfinkterinin kasılması",
+            "D": "Yalnızca özofageal peristaltizmin hızı",
+            "E": "Cajal hücrelerinin yavaş dalga üretmesi"
+          },
+          "dogru": "A",
+          "aciklama": "AÖS gevşemesi, vagal kontrol altındaki NO/VIP salgılayan inhibitör enterik nöronlarla gerçekleşir.",
+          "sik_aciklamalari": {
+            "A": "AÖS gevşemesi vagal kontrol altındaki enterik inhibitör nöronların nitrik oksit ve VIP salgılamasıyla olur. Lokma geçişi bu gevşemeyle mümkün olur; bu nöronların kaybı akalazyanın nedenidir.",
+            "B": "Bunlar uyarıcı mediyatörlerdir ve düz kası kasar. AÖS gevşemesi ise inhibitör mediyatörlerle sağlanır, bu yüzden bu mekanizma gevşemeden sorumlu değildir.",
+            "C": "Üst özofagus sfinkteri orofaringeal fazda lokmanın geçişi için gevşer ve yutmanın ilk basamağında rol alır. Alt özofagus sfinkterinin gevşemesini sağlayan mekanizma bu değildir.",
+            "D": "Özofageal peristaltizm lokmayı distale taşıyan kasılma dalgasıdır ve AÖS gevşemesini tek başına belirlemez. Sfinkter gevşemesi enterik inhibitör nöronlarla ayrı olarak sağlanır, bu nedenle seçenek eksiktir.",
+            "E": "Cajal interstisyel hücreleri yavaş dalga üreten ve ileten hücrelerdir; düz kasa ritim kazandırır. AÖS gevşemesinin doğrudan mekanizması ise vagal kontrol altındaki inhibitör enterik nöronlardır."
+          },
+          "s": 6,
+          "kazanim": 5,
+          "id": "k3-03-gis-motilite-bozukluklari-q07"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Özofagogastrik bileşke (EGJ) aşağıdakilerin hangisinden oluşur?",
+          "secenekler": {
+            "A": "Üst özofagus sfinkteri ve kriko-faringeal kas",
+            "B": "Pilor sfinkteri ve duodenum",
+            "C": "Alt özofagus sfinkteri ve diyafram kruraları",
+            "D": "İç ve dış anal sfinkter",
+            "E": "Miyenterik pleksus ve submukozal pleksus"
+          },
+          "dogru": "C",
+          "aciklama": "EGJ alt özofagus sfinkteri ile diyafram kruralarından oluşur.",
+          "sik_aciklamalari": {
+            "A": "Üst özofagus sfinkteri ve kriko-faringeal kas farinks ile özofagus arasındaki üst geçişi oluşturur ve orofaringeal fazda görev alır. Özofagus ile mide arasındaki bileşkeyi tanımlamaz.",
+            "B": "Pilor sfinkteri ve duodenum mide çıkışında kontrollü boşalmayı sağlar. Mide boşalmasını düzenledikleri için özofagus ile mide arasındaki bileşkenin parçası sayılmazlar.",
+            "C": "EGJ, alt özofagus sfinkteri ile diyafram kruralarının birlikte oluşturduğu antireflü bariyerdir. Manometrik değerlendirmede bileşke gevşeme basıncı (IRP) bu bölgede ölçülür ve akalazyada yükselir.",
+            "D": "İç ve dış anal sfinkter anorektal bölgede dışkılamayı kontrol eden yapılardır. Sindirim kanalının diğer ucunda bulundukları için özofagogastrik bileşkenin bir parçası olamazlar.",
+            "E": "Miyenterik ve submukozal pleksuslar enterik sinir sisteminin sinir ağlarıdır; motilite ve sekresyonu düzenlerler. Yapısal bir sfinkter oluşturmadıkları için EGJ'nin bileşeni değildir."
+          },
+          "s": 6,
+          "kazanim": 5,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q08"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "metin": "Orofaringeal ve özofageal disfajiyi ayırır ve ilk tetkik adımını belirler (s. 7).",
+      "_s": [
+        7
+      ],
+      "_bp": "bp6",
+      "_baslik": "Disfajiye yaklaşım: orofaringeal ve özofageal disfaji",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi orofaringeal disfajinin tipik özelliklerinden biri değildir?",
+          "secenekler": {
+            "A": "Yutmayı başlatmada güçlük",
+            "B": "Öksürük",
+            "C": "Nazal regürjitasyon",
+            "D": "Aspirasyon riski",
+            "E": "İlerleyen katı gıda disfajisi"
+          },
+          "dogru": "E",
+          "aciklama": "Orofaringeal disfaji yutmayı başlatma güçlüğü, öksürük, nazal regürjitasyon ve aspirasyon riskiyle seyreder.",
+          "sik_aciklamalari": {
+            "A": "Yutmayı başlatmada güçlük orofaringeal fazın bozulmasını yansıtır ve lokmanın farinkse itilememesiyle ortaya çıkar. Orofaringeal disfajinin tipik özelliği olduğu için yanlış seçenek değildir.",
+            "B": "Yutma sırasında gelişen öksürük lokmanın hava yoluna kaçtığını, yani aspirasyonu düşündürür. Orofaringeal disfajide görüldüğü için tipik özellik sayılır ve bu soruda elenir.",
+            "C": "Besinin burna kaçması yumuşak damak ve faringeal koordinasyon bozukluğunu yansıtan, orofaringeal disfajiye özgü bir ipucudur. Tipik özellik olduğu için aranan seçenek değildir.",
+            "D": "Lokmanın hava yoluna kaçma riski orofaringeal disfajinin en önemli klinik sonucudur ve videofloroskopi veya FEES ile gösterilir. Tipik özellik olduğu için elenir.",
+            "E": "İlerleyici katı disfajisi mekanik darlığı ve özofageal nedenleri düşündürür. Orofaringeal disfaji ise yutmayı başlatmada güçlük, öksürük, nazal regürjitasyon ve aspirasyon riskiyle ayrılır."
+          },
+          "s": 7,
+          "kazanim": 6,
+          "id": "k3-03-gis-motilite-bozukluklari-q09"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "62 yaşında erkek hasta katı gıdalarla başlayıp ilerleyen yutma güçlüğüyle başvuruyor. İlk düşünülmesi gereken neden grubu hangisidir?",
+          "secenekler": {
+            "A": "Primer motor bozukluk",
+            "B": "Mekanik darlık",
+            "C": "Orofaringeal nörolojik bozukluk",
+            "D": "Zenker divertikülü",
+            "E": "Psikojenik yutma bozukluğu"
+          },
+          "dogru": "B",
+          "aciklama": "İlerleyici katı disfajisi mekanik darlığı (halka, EoE, tümör, peptik darlık) düşündürür.",
+          "sik_aciklamalari": {
+            "A": "Hem katı hem sıvıya disfaji motor bozukluğu düşündürür, ancak tek başına ayırıcı değildir. Katılarla başlayıp ilerleyen tabloda öncelik mekanik nedenindir.",
+            "B": "İlerleyici katı disfajisi mekanik darlığı düşündürür; halka, eozinofilik özofajit, tümör ve peptik darlık bu gruptadır. Bu nedenle ilk adım genellikle endoskopidir.",
+            "C": "Nörolojik hastalıklar orofaringeal disfajiye neden olur ve yutmayı başlatma güçlüğü, öksürük ile seyreder. İlerleyici katı disfajisi bu grubun tipik tablosu değildir.",
+            "D": "Zenker divertikülü farinks-özofagus bileşkesinde bulunan bir divertikülüdür ve orofaringeal disfajinin nedenlerinden biridir. Katılarla başlayıp ilerleyen disfajide ilk akla gelen grup mekanik darlıktır.",
+            "E": "Psikojenik yutma bozukluğu organik nedenler dışlandıktan sonra düşünülen bir tanıdır. İlerleyici katı disfajisinin ayırıcı tanısında ilk basamakta yer almaz ve atfedilmesi tanıyı geciktirir."
+          },
+          "s": 7,
+          "kazanim": 6,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q10"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "55 yaşında kadın hasta özofageal yutma güçlüğü ile başvuruyor ve alarm bulgusu yok. Yapısal neden dışlanmadan önce yapılacak ilk işlem hangisidir?",
+          "secenekler": {
+            "A": "Endoskopi ve gerektiğinde biyopsi",
+            "B": "Doğrudan yüksek çözünürlüklü manometri",
+            "C": "Videofloroskopi",
+            "D": "Zamanlı baryum özofagogramı",
+            "E": "Botulinum toksini enjeksiyonu"
+          },
+          "dogru": "A",
+          "aciklama": "Özofageal disfajide ilk adım endoskopi ve gerektiğinde biyopsidir; yapısal neden yoksa HRM yapılır.",
+          "sik_aciklamalari": {
+            "A": "Özofageal disfajide ilk adım genellikle endoskopi ve gerektiğinde biyopsidir. Yapısal neden bulunmazsa yüksek çözünürlüklü manometri (HRM), seçilmiş olguda baryum veya FLIP kullanılır.",
+            "B": "Yüksek çözünürlüklü manometri yapısal neden dışlandıktan sonra motor bozukluğu sınıflamak için kullanılan bir testtir. Endoskopiden önce istenirse tümör veya darlık atlanabilir; bu yüzden ilk adım değildir.",
+            "C": "Videofloroskopi yutma sürecini görüntüleyen bir incelemedir ve orofaringeal disfajide tercih edilir. Özofageal disfajide ilk adım olarak önerilen test değildir; önce endoskopi yapılır.",
+            "D": "Zamanlı baryum özofagogramı özofagusta baryum sütununun boşalmasını görüntüleyen tamamlayıcı bir testtir ve seçilmiş olgularda kullanılır. Özofageal disfajinin ilk basamağı ise endoskopidir.",
+            "E": "Botulinum toksini akalazya gibi kesin tanılı durumlarda, definitif tedaviye uygun olmayan hastada kullanılan bir tedavidir. Tanı konmadan uygulanacak bir işlem değildir."
+          },
+          "s": 7,
+          "kazanim": 6,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q11"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "metin": "HRM ölçütlerini (IRP, DCI, DL) ve protokolünü açıklar (s. 8).",
+      "_s": [
+        8
+      ],
+      "_bp": "bp7",
+      "_baslik": "HRM ölçütleri: integrated relaxation pressure (IRP), DCI ve DL eşikleri",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Yüksek çözünürlüklü manometri (HRM) parametreleriyle ilgili aşağıdakilerden hangisi doğru değildir?",
+          "secenekler": {
+            "A": "DCI normal aralığı 450–8000 mmHg·s·cm'dir",
+            "B": "DL 4,5 saniyenin altında ve DCI 450 ve üzerindeyse kasılma prematür sayılır",
+            "C": "IRP supin eşiği cihaz bazlı olarak 15 veya 22 mmHg'dir",
+            "D": "Protokol 10 supin ve en az 5 dik yutmadan oluşur",
+            "E": "IRP distal özofagus kasılmasının gücünü gösterir"
+          },
+          "dogru": "E",
+          "aciklama": "IRP EGJ gevşeme basıncını gösterir; kasılma gücünü DCI gösterir.",
+          "sik_aciklamalari": {
+            "A": "DCI distal kasılmanın gücünü yansıtır; 100'ün altı başarısız, 8000'in üzeri hiperkontraktil kabul edilir. Normal aralık doğru verildiği için bu ifade yanlış değildir ve elenir.",
+            "B": "Distal latency gevşeme ile kasılma arasındaki gecikmeyi gösterir. Prematüre kasılma tanımı budur ve distal özofageal spazmın temelini oluşturur; ifade doğru olduğu için seçenek elenir.",
+            "C": "IRP eşiği kullanılan manometri kateterine göre değişir ve iki değer kabul edilir. Bu ifade doğru bir bilgi olduğu için doğru değildir arayan bu soruda elenir.",
+            "D": "Standart HRM protokolü 10 supin ve en az 5 dik yutmadan oluşur; provokatif testler eklenebilir. Bu ifade doğru olduğu için aranan yanlış seçenek değildir.",
+            "E": "IRP özofagogastrik bileşkenin gevşeme basıncını gösterir. Distal özofagus kasılma gücünü ölçen parametre DCI'dır; IRP için kasılma gücünü gösterir demek yanlıştır ve soruda aranan seçenektir."
+          },
+          "s": 8,
+          "kazanim": 7,
+          "id": "k3-03-gis-motilite-bozukluklari-q12"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "HRM'de distal kontraktil integral (DCI) ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "8000'in üzerindeki değer başarısız yutma kabul edilir",
+            "B": "Normal aralık 15–22 mmHg'dir",
+            "C": "100'ün altındaki değer başarısız yutma kabul edilir",
+            "D": "DCI değeri EGJ gevşemesini doğrudan gösterir",
+            "E": "Değer 4,5 saniyenin altındaysa kasılma prematür sayılır"
+          },
+          "dogru": "C",
+          "aciklama": "DCI <100 başarısız, 450–8000 normal, >8000 hiperkontraktil kabul edilir.",
+          "sik_aciklamalari": {
+            "A": "8000'in üzerindeki DCI aşırı güçlü kasılmayı gösterir ve hiperkontraktil kabul edilir. Başarısız yutmayı tanımlayan eşik ise 100'ün altındaki değerdir, bu nedenle seçenek yanlıştır.",
+            "B": "15–22 mmHg aralığı cihaza bağlı IRP eşiğini ifade eder. DCI'nın normal aralığı 450–8000 mmHg·s·cm olduğu için bu seçenek ölçümleri karıştırmaktadır.",
+            "C": "DCI normal aralığı 450–8000 mmHg·s·cm'dir; 100'ün altı başarısız, 8000'in üzeri hiperkontraktil sayılır. Bu eşikler peristaltik kasılmanın gücünü sınıflamak için kullanılır.",
+            "D": "EGJ gevşemesini gösteren parametre IRP'dir. DCI ise distal özofagus gövdesinin kasılma gücünü yansıtır; bu nedenle gevşemeyi doğrudan gösterdiği söylenemez.",
+            "E": "4,5 saniye distal latency (DL) için verilen eşiktir. Prematüre kasılma tanımı DL'nin 4,5 saniyenin altında ve DCI'nın 450 ve üzerinde olmasıdır."
+          },
+          "s": 8,
+          "kazanim": 7,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q13"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "I. DL değeri 4,5 saniyenin altındaysa ve DCI 450 ve üzerindeyse kasılma prematür sayılır.\nII. HRM protokolü 10 supin ve en az 5 dik yutmadan oluşur.\nIII. IRP, distal özofagus kasılmasının gücünü gösterir.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız III",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "C",
+          "aciklama": "I ve II doğrudur; IRP EGJ gevşeme basıncını gösterir, kasılma gücünü DCI gösterir.",
+          "sik_aciklamalari": {
+            "A": "Prematüre kasılma tanımı DL'nin 4,5 saniyenin altında olması ve DCI'nın 450 ve üzerinde olmasıdır. Yalnız bu ifade doğru, diğerleri eksik veya yanlıştır.",
+            "B": "IRP tanımı hatalıdır; IRP bileşke gevşeme basıncını gösterir ve kasılma gücünü DCI ölçer. Bu seçenek yanlış bir ifadeyi doğru kabul ettiği için elenir.",
+            "C": "Prematüre kasılma tanımı doğrudur. HRM protokolü ise 10 supin ve en az 5 dik yutmayla yapılır; bu ifadede de doğrudur. Böylece iki ifade birlikte doğru olur.",
+            "D": "Protokol ifadesi doğrudur ancak IRP tanımı yanlıştır. IRP distal özofagus kasılma gücünü değil, EGJ gevşeme basıncını gösterir; ayrıca ilk ifade de doğru olduğu için seçenek eksiktir.",
+            "E": "Üçüncü ifade yanlıştır, çünkü IRP kasılma gücünü değil EGJ gevşeme basıncını gösterir. Kasılma gücünü DCI ölçer; bu nedenle üç ifadenin birlikte doğru olduğu söylenemez."
+          },
+          "s": 8,
+          "kazanim": 7,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q14"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "metin": "Chicago v4.0 sınıflamasına göre EGJ çıkış ve peristaltizm bozukluklarını IRP ve yutma yüzdeleriyle ayırt eder (s. 9).",
+      "_s": [
+        9
+      ],
+      "_bp": "bp8",
+      "_baslik": "Chicago v4.0 sınıflaması: EGJ çıkış ve peristaltizm bozuklukları",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Chicago v4.0'a göre IRP yüksek ve normal peristaltizm yok ise aşağıdakilerden hangisi düşünülür?",
+          "secenekler": {
+            "A": "EGJ çıkış obstrüksiyonu",
+            "B": "Akalazya",
+            "C": "Kontraktilite yokluğu",
+            "D": "Distal özofageal spazm",
+            "E": "Hiperkontraktil özofagus"
+          },
+          "dogru": "B",
+          "aciklama": "Akalazyada IRP yüksek, normal peristaltizm yoktur.",
+          "sik_aciklamalari": {
+            "A": "EGJ çıkış obstrüksiyonu yüksek IRP ile korunmuş peristaltizmin birlikte bulunduğu manometrik tanıdır. Bu olguda peristaltizm de bozulmuş olduğundan tablo daha çok akalazyaya uyar ve seçenek elenir.",
+            "B": "Chicago v4.0'a göre akalazyada IRP yüksektir ve normal peristaltizm yoktur. Alt özofagus sfinkterinin gevşemesi bozulduğu için çıkış direnci artar ve özofagus boşalamaz.",
+            "C": "Kontraktilite yokluğu normal IRP ile yutmaların yüzde yüzünün başarısız olduğu bir peristaltizm bozukluğudur. Bu olguda IRP yüksek bulunduğu için tanı akalazyaya kayar ve seçenek yanlış olur.",
+            "D": "Distal özofageal spazm normal IRP ile yutmaların en az yüzde yirmisinde prematür kasılma bulunan bir tanıdır. Bu olguda IRP yüksek olduğundan spazm tanısı konmaz ve seçenek elenir.",
+            "E": "Bu tabloda IRP normaldir ve yutmaların en az yüzde yirmisinde DCI 8000'in üzerindedir. Yüksek IRP ile peristaltizm yokluğu bu tanıya işaret etmez."
+          },
+          "s": 9,
+          "kazanim": 8,
+          "id": "k3-03-gis-motilite-bozukluklari-q15"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi Chicago v4.0'a göre IRP'nin normal olduğu bozukluklardan biri değildir?",
+          "secenekler": {
+            "A": "Kontraktilite yokluğu",
+            "B": "Distal özofageal spazm",
+            "C": "Hiperkontraktil özofagus",
+            "D": "Akalazya",
+            "E": "İneffektif özofageal motilite"
+          },
+          "dogru": "D",
+          "aciklama": "IRP akalazya ve EGJ çıkış obstrüksiyonunda yüksektir; diğer bozukluklarda normaldir.",
+          "sik_aciklamalari": {
+            "A": "Kontraktilite yokluğunda supin ve dik IRP normaldir ve yutmaların tamamı başarısızdır. IRP normal olduğu için bu soruda yanlış seçenek sayılmaz.",
+            "B": "Distal spazmda IRP normaldir ve yutmaların en az yüzde yirmisi prematürdür. IRP normal olan gruptadır, bu yüzden soruda aranan seçenek değildir.",
+            "C": "IRP normaldir ve yutmaların en az yüzde yirmisinde DCI 8000'in üzerindedir. IRP normal olduğu için bu soruda doğru bir gruptur.",
+            "D": "Akalazya özofagogastrik bileşkenin gevşemesinin bozulduğu bir hastalıktır ve IRP yüksektir. IRP'nin normal olduğu bozukluklar arasında yer almadığı için soruda aranan seçenektir.",
+            "E": "İneffektif özofageal motilitede IRP normaldir; yutmaların %70'inden fazlası etkisiz ya da en az %50'si başarısızdır. IRP normal olan bozukluk grubuna girer."
+          },
+          "s": 9,
+          "kazanim": 8,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q16"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Supin yutmaların en az %20'sinde intrabolus basıncı yüksek, IRP yüksek ve peristaltizm korunmuş ise hangi tanı düşünülür?",
+          "secenekler": {
+            "A": "Akalazya tip I",
+            "B": "Distal özofageal spazm",
+            "C": "Kontraktilite yokluğu",
+            "D": "İneffektif özofageal motilite",
+            "E": "EGJ çıkış obstrüksiyonu (EGJOO)"
+          },
+          "dogru": "E",
+          "aciklama": "EGJOO'da IRP yüksek, intrabolus basıncı yüksek ve peristaltizm korunmuştur.",
+          "sik_aciklamalari": {
+            "A": "Tip I akalazyada IRP yüksektir ancak peristaltizm yüzde yüz başarısızdır. Bu tabloda peristaltizm korunmuş olduğu için tip I akalazya tanıyı karşılamaz.",
+            "B": "Distal özofageal spazmda IRP normaldir ve yutmaların en az yüzde yirmisi prematürdür. Bu tabloda IRP yüksek olduğu için spazm tanısına uymaz.",
+            "C": "Kontraktilite yokluğu normal IRP eşliğinde peristaltizmin tümüyle başarısız olduğu bir peristaltizm bozukluğudur. Bu olguda IRP yüksek ve peristaltizm korunmuş bulunduğu için tanı elenir.",
+            "D": "İneffektif özofageal motilite normal IRP ile yutmaların çoğunun etkisiz olduğu zayıf motilite tablosudur. Bu olguda IRP yüksek ve peristaltizm korunmuş olduğundan seçenek yanlış kalır.",
+            "E": "EGJOO'da supin ve dik IRP yüksektir, intrabolus basıncı supin yutmaların en az yüzde yirmisinde artmıştır ve peristaltizm vardır. Tanı için klinik uyum aranır ve mekanik engel dışlanır."
+          },
+          "s": 9,
+          "kazanim": 8,
+          "id": "k3-03-gis-motilite-bozukluklari-q17"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "metin": "Akalazyanın patofizyolojisini, etiyolojisini ve sıklığını açıklar (s. 10).",
+      "_s": [
+        10
+      ],
+      "_bp": "bp9",
+      "_baslik": "Akalazya patofizyolojisi ve etiyolojisi: inhibitör nöron kaybı",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Akalazyanın patofizyolojisinde temel bozukluk aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Submukozal pleksusta sekretuvar nöron artışı",
+            "B": "Miyenterik pleksusta inhibitör nöron kaybı ile NO/VIP azalması",
+            "C": "Cajal hücrelerinin yavaş dalga hızının artması",
+            "D": "Alt özofagus sfinkterinin fazla gevşemesi",
+            "E": "Üst özofagus sfinkterinin gevşememesi"
+          },
+          "dogru": "B",
+          "aciklama": "Akalazyada miyenterik pleksusta inhibitör nöron kaybı olur; NO/VIP azalır.",
+          "sik_aciklamalari": {
+            "A": "Submukozal pleksus mukozal sekresyonu ve mukozanın işlevini düzenleyen sinir ağıdır. Akalazyada kaybolan nöronlar miyenterik pleksustadır; bu yüzden sekretuvar nöron kaybı akalazyanın patofizyolojisini açıklamaz.",
+            "B": "Akalazyada miyenterik pleksusta inhibitör nöronlar kaybolur ve NO ile VIP azalır. Bu yüzden AÖS gevşemesi bozulur ve normal peristaltizm kaybolur.",
+            "C": "Cajal hücreleri yavaş dalga üreten ve ileten hücrelerdir. Akalazyada tanımlanan temel bozukluk inhibitör nöron kaybıdır; yavaş dalga hızının artması patofizyolojinin parçası değildir.",
+            "D": "Alt özofagus sfinkteri yutma sırasında inhibitör nöronların etkisiyle gevşeyerek bolusun mideye geçmesini sağlar. Akalazyada sorun gevşemenin yetersizliğidir; fazla gevşeme ifadesi tablonun tersini anlatır.",
+            "E": "Üst özofagus sfinkteri yutmanın orofaringeal evresinde gevşeyerek lokmanın özofagusa girmesini sağlar. Akalazyada bozulan yapı alt özofagus sfinkteri olduğundan bu ifade yanlış bölgeyi gösterir."
+          },
+          "s": 10,
+          "kazanim": 9,
+          "id": "k3-03-gis-motilite-bozukluklari-q18"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Akalazya ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Miyenterik pleksusta inhibitör nöron kaybı vardır",
+            "B": "Özofagus retansiyonu ve dilatasyonuna yol açar",
+            "C": "Çoğunlukla idiyopatiktir",
+            "D": "Alt özofagus sfinkterinin gereğinden fazla gevşemesiyle oluşur",
+            "E": "Sekonder akalazyanın nedeni Chagas hastalığıdır"
+          },
+          "dogru": "D",
+          "aciklama": "Akalazyada AÖS yeterince gevşeyemez; fazla gevşemesi söz konusu değildir.",
+          "sik_aciklamalari": {
+            "A": "İnhibitör nöron kaybı NO ve VIP azalmasına yol açar ve akalazyanın temel patofizyolojisini oluşturur. İfade doğru olduğu için yanlış ifadeyi arayan soruda elenir.",
+            "B": "Alt özofagus sfinkteri gevşemediği için lokma geçemez ve özofagus retansiyon ile dilatasyona uğrar. İfade doğru bir sonuçtur ve soruda aranan yanlış ifade değildir.",
+            "C": "Akalazyanın çoğu olgusu idiyopatiktir; genetik, immün ve enfeksiyöz mekanizmalar bu olgularda araştırılmaktadır. İfade doğru bilgi verdiği için yanlış ifadeyi arayan soruda seçenek olarak seçilmez.",
+            "D": "Akalazyada alt özofagus sfinkteri yeterince gevşeyemez ve normal peristaltizm kaybolur. Sfinkterin fazla gevşediğini söyleyen ifade bu nedenle yanlıştır ve soruda aranan seçenektir.",
+            "E": "Trypanosoma cruzi'nin neden olduğu Chagas hastalığı miyenterik pleksusu harap ederek sekonder akalazyaya yol açar. İfade doğru olduğu için yanlış seçenek değildir."
+          },
+          "s": 10,
+          "kazanim": 9,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q19"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Akalazyanın bildirilen yıllık insidansı hangi aralıktadır?",
+          "secenekler": {
+            "A": "0,03–1,63/100.000/yıl",
+            "B": "1,8–12,6/100.000/yıl",
+            "C": "10–50/100.000/yıl",
+            "D": "100–200/100.000/yıl",
+            "E": "0,003–0,016/100.000/yıl"
+          },
+          "dogru": "A",
+          "aciklama": "Akalazya insidansı 0,03–1,63/100.000/yıl, prevalansı 1,8–12,6/100.000'dir.",
+          "sik_aciklamalari": {
+            "A": "Akalazyanın bildirilen insidansı 0,03–1,63/100.000/yıl, prevalansı ise 1,8–12,6/100.000'dir. Bu düşük sıklık akalazyanın nadir bir hastalık olduğunu gösterir.",
+            "B": "Bu aralık prevalansa aittir; bildirilen insidans bundan çok daha düşüktür. Prevalans ile insidansın karıştırılması bu soruda sık yapılan bir hatadır.",
+            "C": "Bu değer akalazya için bildirilen insidans aralığının çok üzerindedir. Akalazya yılda yüz binde on kişiden fazlasında görülen bir hastalık değildir.",
+            "D": "Bu sıklık yaygın hastalıklara özgüdür. Akalazyada bildirilen insidans çok daha düşüktür; hastalık nadir olduğu için bu aralık gerçek sıklığı yansıtmaz.",
+            "E": "Bu değer bildirilen insidans aralığının altında kalır ve akalazyanın gerçek sıklığını yansıtmaz. Hastalık nadir olsa da bildirilen alt sınır bu kadar düşük değildir."
+          },
+          "s": 10,
+          "kazanim": 9,
+          "id": "k3-03-gis-motilite-bozukluklari-q20"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "metin": "Akalazyanın klinik bulgularını ve Eckardt skorunu açıklar (s. 11).",
+      "_s": [
+        11
+      ],
+      "_bp": "bp10",
+      "_baslik": "Akalazya klinik bulguları ve Eckardt skoru",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Aşağıdakilerden hangisi akalazya hastasındaki tipik semptomlardan biri değildir?",
+          "secenekler": {
+            "A": "Katı ve sıvıya disfaji",
+            "B": "Regürjitasyon",
+            "C": "Ses kısıklığı",
+            "D": "Göğüs ağrısı",
+            "E": "Kilo kaybı"
+          },
+          "dogru": "C",
+          "aciklama": "Akalazyanın tipik semptomları disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybıdır.",
+          "sik_aciklamalari": {
+            "A": "Akalazyada hem katı hem sıvı gıdalara yutma güçlüğü görülür ve en sık semptomlardan biridir. Tipik semptom olduğu için bu soruda aranan seçenek değildir.",
+            "B": "Gıda özofagusta tutulduğu için sindirilmemiş besinler geri gelir; gece öksürüğü ve aspirasyon da bu durumun sonucudur. Tipik bir semptom olduğundan elenir.",
+            "C": "Akalazyanın tipik bulguları disfaji, regürjitasyon, retrosternal ağrı ve kilo kaybıdır. Ses kısıklığı bu tablonun tipik bir semptomu olmadığı için soruda aranan seçenektir.",
+            "D": "Göğüs ağrısı akalazyada görülebilen bir yakınmadır ve özellikle tip III'te belirgin olabilir. Akalazyanın yakınmaları arasında yer aldığından bu soruda aranan olmayan bulgu değildir.",
+            "E": "Kilo kaybı disfajiye bağlı beslenme güçlüğünün sonucudur ve akalazyada tipik bir bulgudur. Hızlı kilo kaybı varsa psödoakalazya düşünülür; bu nedenle seçenek aranan değildir."
+          },
+          "s": 11,
+          "kazanim": 10,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q21"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "0–12 arasında puanlanan ve disfaji, regürjitasyon, göğüs ağrısı ile kilo kaybını değerlendiren akalazya klinik skoru aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Chicago v4.0 skoru",
+            "B": "Roma V ölçütleri",
+            "C": "Eckardt skoru",
+            "D": "Bristol dışkı skalası",
+            "E": "Zamanlı baryum özofagogramı"
+          },
+          "dogru": "C",
+          "aciklama": "Eckardt skoru disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybını 0–12 arasında puanlar.",
+          "sik_aciklamalari": {
+            "A": "Chicago v4.0 manometri bulgularını IRP, DCI ve DL gibi parametrelerle sınıflayan bir manometrik sınıflamadır. Semptomları puanlayan 0–12 aralıklı Eckardt skorunun yerine geçmez, bu yüzden seçenek yanlıştır.",
+            "B": "Roma V kabızlık ve irritabl bağırsak sendromunun tanı ölçütlerini tanımlar. Akalazya semptomlarını puanlayan bir skor olmadığı için bu seçenek yanlıştır.",
+            "C": "Eckardt skoru dört semptomu değerlendirir ve 0–12 arasında değişir. Tedavi başarısı için ≤3 sık kullanılan eşiktir, ancak tek başına yeterli değildir.",
+            "D": "Bristol dışkı skalası dışkı kıvamını ve biçimini sınıflayan bir ölçektir ve kabızlık değerlendirmesinde kullanılır. Akalazya yakınmalarını puanlamadığı için Eckardt skorunun yerine geçmez.",
+            "E": "Zamanlı baryum özofagogramı özofagustaki baryum sütun yüksekliğini ölçen bir görüntüleme yöntemidir. Semptomları puanlayan bir ölçüt olmadığından Eckardt skorunun yerine geçmez ve seçenek yanlıştır."
+          },
+          "s": 11,
+          "kazanim": 10,
+          "id": "k3-03-gis-motilite-bozukluklari-q22"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Proton pompa inhibitörüne yanıt vermeyen reflü benzeri yakınması ve ilerleyen yutma güçlüğü olan 40 yaşındaki hastada hangi tanı düşünülmelidir?",
+          "secenekler": {
+            "A": "Akalazya",
+            "B": "Eroziv özofajit",
+            "C": "Gastroparezi",
+            "D": "Hiperkontraktil özofagus",
+            "E": "Kronik intestinal psödo-obstrüksiyon"
+          },
+          "dogru": "A",
+          "aciklama": "PPİ'ye yanıtsız reflü benzeri tablo akalazyayı düşündürmelidir.",
+          "sik_aciklamalari": {
+            "A": "Akalazyada pirozis olabilir ve PPİ'ye yanıtsız reflü benzeri tablo akalazyayı düşündürmelidir. Bu hastada ilerleyen disfaji ve regürjitasyon da eşlik ettiği için ilk düşünülecek tanı budur.",
+            "B": "Eroziv özofajit asit baskılamaya yanıt veren bir mukoza hasarıdır. Yanıtsızlık ve ilerleyen disfaji bu tablodan çok motor bir bozukluğu, yani akalazyayı düşündürür.",
+            "C": "Gastroparezi bulantı, kusma ve erken doyma yapan bir mide boşalma bozukluğudur. Özofagusa ait disfaji ve regürjitasyon tablosunu açıklamadığı için seçenek yanlıştır.",
+            "D": "Hiperkontraktil özofagusta ağırlıklı yakınma göğüs ağrısı ve disfajidir ve DCI 8000'in üzerindedir. PPİ'ye yanıtsız reflü benzeri tablonun ilk düşündürdüğü tanı ise akalazyadır.",
+            "E": "Kronik intestinal psödo-obstrüksiyon distansiyon, kusma ve karın ağrısıyla seyreden bağırsak hastalığıdır. Özofagus kaynaklı disfaji ve regürjitasyonu açıklamadığı için uygun değildir."
+          },
+          "s": 11,
+          "kazanim": 10,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q23"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "metin": "Akalazyanın tanısında baryum, endoskopi, zamanlı baryum özofagogramı ve HRM'nin yerini söyler (s. 12).",
+      "_s": [
+        12
+      ],
+      "_bp": "bp11",
+      "_baslik": "Akalazya tanısal değerlendirme: baryum, endoskopi, TBE ve HRM",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi akalazyanın baryumlu özofagografi bulgularından biri değildir?",
+          "secenekler": {
+            "A": "Özofagusta dilatasyon",
+            "B": "Distal özofagusta kuş gagası görünümü",
+            "C": "Hava–sıvı seviyesi",
+            "D": "Normal özofagus çapı ve distal daralma yokluğu",
+            "E": "Baryumun özofagusta bekleyip geç boşalması"
+          },
+          "dogru": "D",
+          "aciklama": "Akalazyada baryumlu grafide dilatasyon, distal kuş gagası ve hava–sıvı seviyesi görülür.",
+          "sik_aciklamalari": {
+            "A": "Lokma geçemediği için özofagus genişler ve dilatasyon akalazyanın baryumlu grafideki temel bulgusudur. Bulgu beklenen olduğu için bu soruda aranan seçenek değildir.",
+            "B": "Alt özofagus sfinkteri gevşemediği için distal uç gaga gibi incelir. Kuş gagası akalazyayı en çok düşündüren radyolojik ipucu olduğu için aranan seçenek değildir.",
+            "C": "Özofagusta tutulan sıvı ile hava arasında bir seviye oluşur ve retansiyonu gösterir. Akalazyada beklenen bir bulgu olduğu için bu soruda elenir.",
+            "D": "Akalazyada baryumlu grafide özofagus genişler ve distalde daralma izlenir. Çapın normal olması ve daralmanın görülmemesi bu hastalığın görüntüsüne uymadığı için aranan seçenektir.",
+            "E": "Sfinkter gevşemesi bozulduğu için baryum distal uçta bekler ve zamanlı baryum çalışmasında bu bekleme ölçülür. Akalazyada beklenen bir bulgu olduğundan seçenek elenir."
+          },
+          "s": 12,
+          "kazanim": 11,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q24"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Akalazyanın tanısal değerlendirmesiyle ilgili aşağıdakilerden hangisi doğru değildir?",
+          "secenekler": {
+            "A": "Baryumlu grafide distal kuş gagası görünümü ve hava–sıvı seviyesi izlenir",
+            "B": "Tanı yalnızca endoskopi ile kesinleşir ve alt tip de bu yolla belirlenir",
+            "C": "Endoskopide özofagusta retansiyon ve dirençli EGJ görülür",
+            "D": "Zamanlı baryum özofagogramı 1, 2 ve 5. dakikada baryum sütununu ölçer",
+            "E": "HRM ile tanı konur ve gerektiğinde FLIP veya zamanlı baryumla desteklenir"
+          },
+          "dogru": "B",
+          "aciklama": "Akalazyada tanı HRM ile konur; endoskopi malignite ve mekanik engeli dışlar.",
+          "sik_aciklamalari": {
+            "A": "Alt özofagus sfinkteri gevşeyemediğinde distal uç gaga gibi daralır, retansiyon ise hava–sıvı seviyesi oluşturur. İfade doğru olduğu için doğru değildir arayan soruda elenir.",
+            "B": "Endoskopi malignite ve mekanik obstrüksiyonu dışlamak içindir. Tanıyı koyan ve alt tipi belirleyen yöntem HRM'dir; bu nedenle tanının yalnızca endoskopiyle kesinleştiği ifadesi yanlıştır.",
+            "C": "Endoskopide özofagusta retansiyon ve dirençli EGJ görülür; bu bulgular akalazyada beklenen görünümdür. İfade doğru olduğu için yanlış seçenek olarak aranmaz.",
+            "D": "Zamanlı baryum özofagogramı baryum sütun yüksekliğini 1, 2 ve 5. dakikada ölçerek boşalmayı nicel gösterir. İfade doğru olduğu için bu soruda elenir.",
+            "E": "Akalazyada tanı HRM ile konur ve alt tip belirlenir; FLIP veya zamanlı baryum destekleyici incelemelerdir. İfade doğru olduğu için aranan yanlış seçenek değildir."
+          },
+          "s": 12,
+          "kazanim": 11,
+          "id": "k3-03-gis-motilite-bozukluklari-q25"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "I. Zamanlı baryum özofagogramı baryum sütun yüksekliğini 1, 2 ve 5. dakikada ölçer.\nII. Tedavi sonrası 5. dakikada 5 cm'den fazla baryum kalıntısı yakın izlem gerektirir.\nIII. Akalazya tanısı yalnızca baryumlu özofagografi ile konur.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "C",
+          "aciklama": "Zamanlı baryum özofagogramı 1., 2. ve 5. dakikada ölçülür; tanı HRM iledir.",
+          "sik_aciklamalari": {
+            "A": "Zamanlı baryum özofagogramının 1, 2 ve 5. dakika ölçümleri doğrudur. Ancak tedavi sonrası 5 cm üzeri kalıntının yakın izlem gerektirdiği ifadesi de doğru olduğundan bu seçenek eksiktir.",
+            "B": "Tedavi sonrası 5. dakikada 5 cm'den fazla kalıntı yakın izlem gerektirir; bu ifade doğrudur. Ölçüm zamanlarını veren ilk ifade de doğru olduğu için seçenek doğru bir ifadeyi dışarıda bırakır.",
+            "C": "Zamanlı baryum özofagogramı birinci, ikinci ve beşinci dakikada baryum sütun yüksekliğini ölçer. Tedavi sonrası beşinci dakikada beş santimetreden fazla kalıntı yakın izlem gerektirdiği için bu iki ifade doğrudur ve seçenek doğru cevaptır.",
+            "D": "Üçüncü ifade yanlıştır, çünkü akalazyada tanı yalnız baryumla konmaz ve HRM gerekir. Ayrıca ölçüm zamanlarını veren doğru ilk ifade de bu seçenekte dışarıda kalmıştır.",
+            "E": "Üçüncü ifade yanlıştır. Akalazyada tanı HRM ile konur ve alt tip belirlenir; baryum ve FLIP yalnızca destekleyici olduğu için üç ifade birlikte doğru değildir."
+          },
+          "s": 12,
+          "kazanim": 11,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q26"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "metin": "Chicago v4.0'a göre akalazya tiplerini birbirinden ayırır (s. 13).",
+      "_s": [
+        13
+      ],
+      "_bp": "bp12",
+      "_baslik": "Akalazya tipleri: yüksek IRP ve peristaltizm bozukluğu (Chicago v4.0)",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "IRP yüksek, yutmaların %100'ü başarısız ve yutmaların en az %20'sinde panözofageal basınçlanma saptanan hastada tanı hangisidir?",
+          "secenekler": {
+            "A": "Tip I akalazya",
+            "B": "Tip III akalazya",
+            "C": "EGJ çıkış obstrüksiyonu",
+            "D": "Kontraktilite yokluğu",
+            "E": "Tip II akalazya"
+          },
+          "dogru": "E",
+          "aciklama": "Tip II akalazya: yüksek IRP, %100 başarısız peristaltizm ve ≥%20 panözofageal basınçlanma.",
+          "sik_aciklamalari": {
+            "A": "Tip I akalazyada IRP yüksek ve peristaltizm başarısızdır; ancak panözofageal basınçlanma yoktur. Bu hastada basınçlanma bulunduğu için tip I tanısı elenir.",
+            "B": "Tip III akalazyada yutmaların en az yüzde yirmisinde prematüre kasılma vardır. Panözofageal basınçlanma bu tipin ayırt edici bulgusu olmadığı için seçenek yanlıştır.",
+            "C": "EGJ çıkış obstrüksiyonu yüksek IRP ile korunmuş peristaltizmin birlikte bulunduğu tanıdır. Bu hastada yutmaların tamamı başarısız olduğundan peristaltizm korunmuş değildir ve seçenek elenir.",
+            "D": "Kontraktilite yokluğu peristaltizmin tümüyle başarısız olduğu, IRP'nin ise normal kaldığı tanıdır. Bu hastada IRP yüksek bulunduğu için tanı uygun değildir ve seçenek yanlış olur.",
+            "E": "Tip II'de IRP yüksektir, peristaltizm yüzde yüz başarısızdır ve yutmaların en az yüzde yirmisinde panözofageal basınçlanma vardır. Bu özellik tip II'yi tip I'den ayırır."
+          },
+          "s": 13,
+          "kazanim": 12,
+          "id": "k3-03-gis-motilite-bozukluklari-q27"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Akalazya tipleri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Tip II'de peristaltizm %100 başarısızdır",
+            "B": "Tip III'te yutmaların en az %20'sinde prematüre kasılma vardır",
+            "C": "Her üç tipte de IRP yüksektir",
+            "D": "Tip I'de yutmaların en az %20'sinde panözofageal basınçlanma vardır",
+            "E": "Tip III'te normal peristaltizm yoktur"
+          },
+          "dogru": "D",
+          "aciklama": "Panözofageal basınçlanma tip II'ye özgüdür; tip I'de yoktur.",
+          "sik_aciklamalari": {
+            "A": "Tip II akalazyada yutmaların tamamı başarısızdır ve yutmaların en az yüzde yirmisinde panözofageal basınçlanma görülür. Bu ifade tipin tanımını doğru verdiği için yanlış ifadeyi arayan soruda elenir.",
+            "B": "Tip III akalazyayı ayıran özellik, yutmaların en az yüzde yirmisinde prematür kasılmaların bulunmasıdır. İfade tanıma uygun doğru bilgi verdiği için yanlış seçenek değildir.",
+            "C": "Akalazyanın ortak özelliği EGJ gevşemesinin bozulması, yani IRP yüksekliğidir ve bu üç tipte de geçerlidir. İfade doğru olduğu için seçenek elenir.",
+            "D": "Tip I akalazyada panözofageal basınçlanma bulunmaz; bu bulgu tip II'yi tanımlar. Tip I'de yalnızca tam başarısız peristaltizm vardır, bu nedenle ifade yanlıştır ve aranan seçenektir.",
+            "E": "Akalazyanın üç tipinde de normal peristaltizm bulunmaz ve bu ortak bir özelliktir. İfade doğru bilgi verdiği için yanlış seçenek olarak aranmaz."
+          },
+          "s": 13,
+          "kazanim": 12,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q28"
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "metin": "Akalazya tedavi yöntemlerinin başarı oranlarını ve komplikasyonlarını karşılaştırır (s. 14).",
+      "_s": [
+        14
+      ],
+      "_bp": "bp13",
+      "_baslik": "Akalazya tedavi yöntemleri: dilatasyon, Heller miyotomi, POEM, botulinum",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Akalazyada 2. yıl başarı oranları karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "POEM %92, pnömatik dilatasyon %54",
+            "B": "POEM %54, pnömatik dilatasyon %92",
+            "C": "POEM %74, pnömatik dilatasyon %90",
+            "D": "POEM %41, pnömatik dilatasyon %7",
+            "E": "POEM %89, pnömatik dilatasyon %79"
+          },
+          "dogru": "A",
+          "aciklama": "POEM 2. yılda %92, pnömatik dilatasyon %54 başarı sağlar.",
+          "sik_aciklamalari": {
+            "A": "POEM 2. yılda yaklaşık %92 başarı sağlarken pnömatik dilatasyonda bu oran %54'tür. POEM uzun dönem başarıda üstündür ve soruda doğru karşılaştırma budur.",
+            "B": "Bu seçenekte değerler ters verilmiştir. Yüksek başarı oranı POEM'e, düşük oran ise pnömatik dilatasyona aittir; bu nedenle karşılaştırma yanlıştır.",
+            "C": "Yüzde 74, 86 ve 90 pnömatik dilatasyonda balon çapına göre bildirilen iyi–mükemmel yanıt oranlarıdır. İki yöntemin 2. yıl karşılaştırma değeri olmadığı için seçenek yanlıştır.",
+            "D": "Yüzde 41 ve yüzde 7 değerleri POEM ile pnömatik dilatasyon sonrasında görülen reflü özofajiti sıklıklarıdır. Bunlar başarı oranı olmadığından iki yöntemin başarı karşılaştırmasını doğru yansıtmaz.",
+            "E": "Yüzde 89 laparoskopik Heller miyotominin ortalama düzelme oranıdır; yüzde 79 ise botulinumun birinci aydaki yanıt oranıdır. Bu değerler POEM ile pnömatik dilatasyonun ikinci yıl başarısını karşılaştırmadığı için seçenek yanlıştır."
+          },
+          "s": 14,
+          "kazanim": 13,
+          "id": "k3-03-gis-motilite-bozukluklari-q29"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "POEM sonrası görülme sıklığı pnömatik dilatasyona göre belirgin yüksek olan komplikasyon hangisidir?",
+          "secenekler": {
+            "A": "Özofagus perforasyonu",
+            "B": "Botulinuma bağlı yanıt kaybı",
+            "C": "Reflü özofajiti",
+            "D": "Fundoplikasyona bağlı disfaji",
+            "E": "Tekrar dilatasyon gereksinimi"
+          },
+          "dogru": "C",
+          "aciklama": "POEM sonrası reflü özofajiti %41'dir (dilatasyonda %7).",
+          "sik_aciklamalari": {
+            "A": "Perforasyon riski pnömatik dilatasyon için yaklaşık %1,9 olarak bildirilir ve tekrar gerekebilir. POEM'e özgü sık görülen bir komplikasyon olmadığı için bu seçenek yanlıştır.",
+            "B": "Botulinum toksininde yanıt birinci ayda yüzde 79 iken on ikinci ayda yüzde 41'e düşer. Bu yanıt kaybı toksine özgü bir sorundur ve POEM sonrası komplikasyon olarak anlatılmadığı için seçenek yanlıştır.",
+            "C": "POEM sonrası reflü özofajiti %41, dilatasyon sonrası ise %7'dir. Bu belirgin fark nedeniyle POEM sonrası izlem yapılır ve gerektiğinde PPİ verilir.",
+            "D": "Fundoplikasyon laparoskopik Heller miyotomiyle birlikte yapılır ve reflüyü azaltır. POEM'e ait bir ek işlem ya da komplikasyon olmadığı için seçenek elenir.",
+            "E": "Tekrar dilatasyon gereksinimi pnömatik dilatasyonun etkisinin kalıcılığıyla ilgili bir sorundur. POEM'e özgü bir sorun olmadığından seçenek POEM sonrası komplikasyonu karşılamaz."
+          },
+          "s": 14,
+          "kazanim": 13,
+          "id": "k3-03-gis-motilite-bozukluklari-q30"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Akalazya tedavisi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Laparoskopik Heller miyotomi Dor veya Toupet fundoplikasyonu ile birlikte yapılır",
+            "B": "Botulinum toksini definitif tedaviye uygun olmayanlarda kullanılır",
+            "C": "Nifedipin ve izosorbid dinitrat en az etkili seçenektir",
+            "D": "Tedavinin amacı EGJ çıkış direncini azaltmaktır",
+            "E": "Tedavi yöntemleri özofagustaki inhibitör nöron kaybını geri döndürür"
+          },
+          "dogru": "E",
+          "aciklama": "Tedaviler EGJ çıkış direncini azaltır; nöron kaybını düzeltmez.",
+          "sik_aciklamalari": {
+            "A": "Laparoskopik Heller miyotomi Dor veya Toupet fundoplikasyonu ile birlikte yapılır ve ortalama %89 düzelme sağlar. Fundoplikasyon miyotomi sonrası reflüyü azalttığı için ifade doğrudur ve elenir.",
+            "B": "Botulinum toksininde yanıt birinci ayda yüzde 79 iken on ikinci ayda yüzde 41 olur ve etkisi kalıcı değildir. Bu nedenle definitif tedaviye uygun olmayan hastalarda tercih edilir; ifade doğru olduğu için seçenek elenir.",
+            "C": "Nifedipin ve izosorbid dinitrat kısa süreli ve tutarsız etki gösterir ve en az etkili seçenektir. İfade doğru bir bilgi verdiği için yanlış ifadeyi arayan soruda seçilmez.",
+            "D": "Dilatasyon, miyotomi ve POEM alt özofagus sfinkterinin çıkış direncini azaltmak amacıyla uygulanır. İfade doğru olduğu için bu soruda yanlış seçenek değildir.",
+            "E": "Akalazya tedavisinin hedefi alt özofagus sfinkterinin çıkış direncini azaltmaktır. Hiçbir yöntem inhibitör nöron kaybını geri döndürmediği için nöron kaybını düzelttikleri söylemi yanlıştır ve soruda aranan seçenektir."
+          },
+          "s": 14,
+          "kazanim": 13,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q31"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Akalazyada pnömatik dilatasyonda perforasyon riski yaklaşık yüzde kaçtır?",
+          "secenekler": {
+            "A": "%19",
+            "B": "%1,9",
+            "C": "%41",
+            "D": "%54",
+            "E": "%89"
+          },
+          "dogru": "B",
+          "aciklama": "Pnömatik dilatasyonda perforasyon riski yaklaşık %1,9'dur.",
+          "sik_aciklamalari": {
+            "A": "Bu değer gerçek perforasyon riskinin yaklaşık on katıdır. Pnömatik dilatasyon bu sıklıkta perforasyon yapsaydı rutin bir akalazya tedavisi olarak kullanılamazdı.",
+            "B": "Pnömatik dilatasyonda perforasyon riski yaklaşık %1,9 olarak bildirilir ve tekrar gerekebilir. Balon çapı arttıkça yanıt oranı da yükselir, ancak risk bu düzeyde kalır.",
+            "C": "Yüzde 41 POEM sonrası reflü özofajiti sıklığıdır. Bu oran bir reflü komplikasyonunu gösterir, pnömatik dilatasyonun perforasyon riskini göstermez; bu nedenle seçenek yanlıştır.",
+            "D": "Yüzde 54 pnömatik dilatasyonun 2. yıldaki başarı oranıdır. Bir başarı yüzdesidir ve komplikasyon riskini göstermediği için perforasyon sıklığını soran bu soruyu yanıtlamaz.",
+            "E": "Yüzde 89 laparoskopik Heller miyotominin ortalama düzelme oranıdır. Bu bir başarı yüzdesidir; pnömatik dilatasyonun perforasyon sıklığıyla ilgisi olmadığı için seçenek yanlıştır."
+          },
+          "s": 14,
+          "kazanim": 13,
+          "id": "k3-03-gis-motilite-bozukluklari-q32"
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "metin": "Akalazya tipine göre tedavi seçimini, botulinum kullanımını, POEM sonrası izlemi ve kanser riskini açıklar (s. 15).",
+      "_s": [
+        15
+      ],
+      "_bp": "bp14",
+      "_baslik": "Akalazya tedavi seçimi, POEM sonrası izlem ve kanser riski",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Manometrisinde yutmaların en az %20'sinde prematüre kasılma saptanan ve yüksek IRP'si olan akalazya hastasında tedavi tercihi hangisidir?",
+          "secenekler": {
+            "A": "Uzun miyotomi sağlayan POEM veya uygun cerrahi miyotomi",
+            "B": "Yalnızca pnömatik dilatasyon uygulanması",
+            "C": "Yalnızca kalsiyum kanal blokeri verilmesi",
+            "D": "Yalnızca proton pompa inhibitörü verilmesi",
+            "E": "Tedavisiz endoskopik sürveyans izlemi"
+          },
+          "dogru": "A",
+          "aciklama": "Tip III akalazyada uzun miyotomi sağlayan POEM veya cerrahi miyotomi tercih edilir.",
+          "sik_aciklamalari": {
+            "A": "Tip III akalazyada uzun miyotomi sağlayan POEM ya da cerrahi miyotomi dilatasyona göre tercih edilir. Spastik segment bu yöntemlerle geniş açılır.",
+            "B": "Pnömatik dilatasyon tip I ve II akalazyada seçenekler arasında yer alır. Tip III'te uzun miyotomi sağlayan POEM veya cerrahi miyotomi dilatasyona göre tercih edildiği için tek başına dilatasyon uygun değildir.",
+            "C": "Kalsiyum kanal blokerleri gibi ilaçlar seçilmiş olgularda kullanılır ve etkinlikleri sınırlıdır. Tip III akalazyada definitif tedavinin yerine geçmedikleri için yanlıştır.",
+            "D": "Proton pompa inhibitörü POEM sonrası reflüde veya GÖRH varlığında verilir ve asidi baskılar. Akalazyanın çıkış direncini düzeltmediği için tek başına tedavi olamaz.",
+            "E": "Akalazyada rutin endoskopik sürveyans ACG tarafından önerilmez. Semptomatik hastada tedavisiz izlem ise hastalığın direncini gidermediği için uygun bir seçenek değildir."
+          },
+          "s": 15,
+          "kazanim": 14,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q33"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "I. Definitif tedaviye uygun olmayan akalazya hastasında botulinum toksini kullanılır.\nII. Akalazyada özofagus kanseri riski artar ve ACG rutin endoskopik sürveyans önerir.\nIII. POEM sonrası reflü riski vardır; izlem yapılır ve gerektiğinde PPİ verilir.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "I ve III",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "C",
+          "aciklama": "Rutin endoskopik sürveyans ACG tarafından önerilmez; I ve III doğrudur.",
+          "sik_aciklamalari": {
+            "A": "Botulinum toksininin definitif tedaviye uygun olmayanlarda kullanıldığı ifadesi doğrudur. Ancak POEM sonrası reflüye ilişkin üçüncü ifade de doğru olduğundan bu seçenek eksik kalır.",
+            "B": "Akalazyada kanser riski artar ancak ACG rutin endoskopik sürveyans önermez; bu nedenle ikinci ifade yanlıştır. İlk ifade doğru olsa da seçenek yanlış bir ifadeyi içerir.",
+            "C": "Botulinum toksini definitif tedaviye uygun olmayan hastalarda kullanılır ve POEM sonrası reflü izlenip gerektiğinde PPİ verilir. İkinci ifade rutin sürveyans önerisi nedeniyle yanlış olduğundan doğru yanıt yalnız birinci ve üçüncü ifadeleri içerir.",
+            "D": "İkinci ifade rutin sürveyans önerisi nedeniyle yanlıştır. Üçüncü ifade doğru olsa da doğru olan birinci ifade bu seçenekte dışarıda bırakılmıştır.",
+            "E": "İkinci ifadedeki rutin sürveyans önerisi doğru değildir, çünkü ACG (Amerikan Gastroenteroloji Koleji) akalazya hastalarında rutin endoskopik sürveyansı önermez. Bu nedenle üç ifadenin birlikte doğru olduğu söylenemez."
+          },
+          "s": 15,
+          "kazanim": 14,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q34"
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "metin": "Distal özofageal spazm ve hiperkontraktil özofagusu ölçütleriyle tanımlar ve göğüs ağrısında yaklaşımı söyler (s. 16).",
+      "_s": [
+        16
+      ],
+      "_bp": "bp15",
+      "_baslik": "Spastik özofagus motilite bozuklukları: distal özofageal spazm ve hiperkontraktil özofagus",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Distal özofageal spazm ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Yutmaların en az %20'si prematürdür",
+            "B": "Baryumda tirbuşon görünümü destekleyici olabilir",
+            "C": "Göğüs ağrısında kardiyak neden dışlanır",
+            "D": "GÖRH varsa PPİ kullanılır",
+            "E": "IRP yüksektir ve peristaltizm yoktur"
+          },
+          "dogru": "E",
+          "aciklama": "Distal özofageal spazmda IRP normaldir; yüksek IRP akalazyaya aittir.",
+          "sik_aciklamalari": {
+            "A": "Prematüre kasılma, DL'nin 4,5 saniyenin altında ve DCI'nın 450 ve üzerinde olmasıyla tanımlanır. İfade distal özofageal spazmın temel ölçütünü verdiği için doğrudur ve elenir.",
+            "B": "Tirbuşon görünümü spastik bozukluğu destekleyen radyolojik bir ipucudur; tanı yine HRM ve klinik uyumla konur. İfade doğru olduğu için yanlış seçenek değildir.",
+            "C": "Göğüs ağrısı kalp kaynaklı olabileceğinden yaklaşımda önce kardiyak neden dışlanır. Bu yaklaşım doğru olduğu için yanlış ifadeyi arayan soruda seçilmez.",
+            "D": "Tedavide GÖRH varlığında PPİ verilir ve seçilmiş olguda düz kas gevşetici veya nöromodülatör eklenir. İfade doğru olduğu için bu soruda elenir.",
+            "E": "Distal spazmda IRP normaldir ve yutmaların en az yüzde yirmisi prematürdür. Yüksek IRP ile peristaltizm yokluğu akalazyayı tanımladığı için bu ifade yanlıştır ve soruda aranan seçenektir."
+          },
+          "s": 16,
+          "kazanim": 15,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q35"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Supin yutmaların en az %20'sinde DCI değeri 8000 mmHg·s·cm'nin üzerinde olan özofagus motilite bozukluğu hangisidir?",
+          "secenekler": {
+            "A": "Distal özofageal spazm",
+            "B": "Kontraktilite yokluğu",
+            "C": "Hiperkontraktil özofagus",
+            "D": "İneffektif özofageal motilite",
+            "E": "Tip III akalazya"
+          },
+          "dogru": "C",
+          "aciklama": "Hiperkontraktil özofagusta ≥%20 yutmada DCI >8000'dir; jackhammer alt tiptir.",
+          "sik_aciklamalari": {
+            "A": "Distal spazmda ölçüt prematüre kasılmadır, yani DL 4,5 saniyenin altı ve DCI 450 ve üzeridir. DCI'nın aşırı yüksekliği tanımlayıcı değildir.",
+            "B": "Kontraktilite yokluğu yutmaların yüzde yüzünün başarısız olduğu ve kasılmanın görülmediği bir tanıdır. DCI bu tabloda yüksek değil düşüktür; DCI değeri 8000'in üzerinde olan hiperkontraktil özofagusu tanımlamadığı için seçenek yanlıştır.",
+            "C": "Hiperkontraktil özofagusta supin yutmaların en az %20'sinde DCI 8000'in üzerindedir; jackhammer bir alt tipidir. Göğüs ağrısı ve disfaji tipik yakınmalardır.",
+            "D": "İneffektif özofageal motilitede yutmaların çoğu etkisiz veya başarısızdır. Burada güçlü değil zayıf kasılma söz konusu olduğu için hiperkontraktil tabloyu tanımlamaz.",
+            "E": "Tip III akalazyada IRP yüksektir ve yutmaların en az yüzde yirmisinde prematüre kasılma vardır. Tanımı DCI'nın 8000 üzerinde olmasına dayanmadığı için seçenek yanlıştır."
+          },
+          "s": 16,
+          "kazanim": 15,
+          "id": "k3-03-gis-motilite-bozukluklari-q36"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kardiyak nedenleri dışlanmış göğüs ağrısı olan hastanın HRM'sinde IRP normal, yutmaların %30'unda DL 3,8 saniye ve DCI 1200 mmHg·s·cm saptanıyor. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Tip II akalazya",
+            "B": "Distal özofageal spazm",
+            "C": "Kontraktilite yokluğu",
+            "D": "Hiperkontraktil özofagus",
+            "E": "İneffektif özofageal motilite"
+          },
+          "dogru": "B",
+          "aciklama": "Normal IRP ile ≥%20 prematüre kasılma distal özofageal spazmdır.",
+          "sik_aciklamalari": {
+            "A": "Tip II akalazyada IRP yüksektir ve peristaltizm %100 başarısızdır. Bu hastada IRP normal ve kasılmalar prematüre olduğu için tip II tanısı uygun değildir.",
+            "B": "IRP normal olup yutmaların en az %20'si prematürdür (DL 4,5 saniyenin altı, DCI 450 ve üzeri). Bu tablo distal özofageal spazmı tanımlar.",
+            "C": "Kontraktilite yokluğu kasılmanın görülmediği ve yutmaların tamamının başarısız olduğu bir peristaltizm bozukluğudur. Bu hastada prematür ve güçlü kasılmalar bulunduğundan tanı uymaz ve seçenek elenir.",
+            "D": "Hiperkontraktil özofagus tanısı için yutmaların en az yüzde yirmisinde DCI'nın 8000'in üzerinde olması gerekir. Bu hastada DCI 1200 olduğu için tanıya uymaz.",
+            "E": "İneffektif özofageal motilitede yutmaların çoğu etkisiz ya da başarısız olmalıdır. Bu hastada kasılmalar zayıf değil prematüre ve güçlü olduğundan tanı elenir."
+          },
+          "s": 16,
+          "kazanim": 15,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q37"
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "metin": "İneffektif motilite ve kontraktilite yokluğunu tanımlar; sistemik skleroz ve komplikasyonlarını açıklar (s. 17).",
+      "_s": [
+        17
+      ],
+      "_bp": "bp16",
+      "_baslik": "Özofagus hipomotilitesi: ineffektif motilite, kontraktilite yokluğu ve sistemik skleroz",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "İneffektif özofageal motilite hangi ölçütle tanımlanır?",
+          "secenekler": {
+            "A": "Yutmaların %100'ü başarısız ve IRP yüksek",
+            "B": "Yutmaların %100'ü başarısız ve IRP normal",
+            "C": "Yutmaların en az %20'sinde DCI 8000'in üzerinde",
+            "D": "Yutmaların %70'inden fazlası etkisiz veya en az %50'si başarısız",
+            "E": "Yutmaların en az %20'sinde prematüre kasılma"
+          },
+          "dogru": "D",
+          "aciklama": "İneffektif özofageal motilite: >%70 etkisiz veya ≥%50 başarısız yutma.",
+          "sik_aciklamalari": {
+            "A": "Yüzde yüz başarısız yutma ile yüksek IRP birlikteliği akalazya tiplerini tanımlar. İneffektif motilitede IRP normal olduğu için bu ölçüt akalazyaya aittir.",
+            "B": "Bu tanım kontraktilite yokluğuna aittir ve yutmaların tamamı başarısızdır. İneffektif motilitede ise yutmaların bir bölümü kısmen etkilidir, bu yüzden seçenek yanlıştır.",
+            "C": "Yutmaların en az yüzde yirmisinde DCI'nın 8000'in üzerinde olması hiperkontraktil özofagusun ölçütüdür. İneffektif motilite ise zayıf kasılmayla tanımlanır.",
+            "D": "İneffektif özofageal motilite yutmaların %70'inden fazlasının etkisiz veya en az %50'sinin başarısız olmasıyla tanımlanır. IRP normaldir ve kasılma zayıftır.",
+            "E": "Yutmaların en az yüzde yirmisinde prematüre kasılma distal özofageal spazmın ölçütüdür. İneffektif motilitede kasılmalar prematüre değil zayıf olduğu için seçenek yanlıştır."
+          },
+          "s": 17,
+          "kazanim": 16,
+          "id": "k3-03-gis-motilite-bozukluklari-q38"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi özofagus hipomotilitesinin komplikasyonlarından biri değildir?",
+          "secenekler": {
+            "A": "Eroziv özofajit",
+            "B": "Peptik darlık",
+            "C": "Barrett özofagusu",
+            "D": "Sistemik sklerozda AÖS hipotansiyonuna bağlı reflü",
+            "E": "Hiperkontraktil özofagus"
+          },
+          "dogru": "E",
+          "aciklama": "Hipomotilite komplikasyonları eroziv özofajit, peptik darlık ve Barrett özofagusudur.",
+          "sik_aciklamalari": {
+            "A": "Zayıf peristaltizm ve alt özofagus sfinkteri hipotansiyonu reflüye yol açar ve eroziv özofajit gelişir. Hipomotilitenin komplikasyonu olduğu için bu soruda aranan seçenek değildir.",
+            "B": "Peptik darlık süregelen reflüyle mukozada hasar ve fibrozis gelişmesi sonucu oluşan bir daralmadır. Hipomotilitenin komplikasyonlarından biri olduğu için aranan seçenek değildir.",
+            "C": "Barrett özofagusu kronik reflüye bağlı olarak özofagus mukozasının değiştiği bir komplikasyondur. Hipomotilitenin komplikasyonları arasında yer aldığından bu soruda aranan seçenek değildir.",
+            "D": "Sistemik sklerozda distal düz kas atrofisi ve fibrozis gelişir, alt özofagus sfinkteri hipotansiyonuna bağlı reflü görülür. Hipomotilitenin klinik sonucu olduğu için seçenek elenir.",
+            "E": "Hiperkontraktil özofagus güçlü kasılmalarla giden ayrı bir motilite bozukluğudur. Hipomotilitenin sonucunda gelişen bir komplikasyon olmadığı için bu soruda aranan seçenektir."
+          },
+          "s": 17,
+          "kazanim": 16,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q39"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "metin": "Akalazya, EGJ çıkış obstrüksiyonu, spazm, hiperkontraktil özofagus ve hipomotiliteyi manometri, ipucu ve tedaviyle karşılaştırır (s. 18).",
+      "_s": [
+        18
+      ],
+      "_bp": "bp17",
+      "_baslik": "Manometri, ipucu ve tedavi karşılaştırması: akalazya, DÖS, hiperkontraktil özofagus, İEM",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "IRP yüksek ve peristaltizm korunmuş olan ve doğrulama için zamanlı baryum ya da FLIP kullanılan, mekanik neden ve ilaç etkisinin araştırıldığı tablo hangisidir?",
+          "secenekler": {
+            "A": "Tip I akalazya",
+            "B": "EGJ çıkış obstrüksiyonu",
+            "C": "Distal özofageal spazm",
+            "D": "Hiperkontraktil özofagus",
+            "E": "İneffektif motilite"
+          },
+          "dogru": "B",
+          "aciklama": "EGJOO'da IRP yüksek ve peristaltizm vardır; zamanlı baryum veya FLIP ile doğrulanır.",
+          "sik_aciklamalari": {
+            "A": "Tip I akalazya yutmaların tamamının başarısız olduğu klasik akalazya tipidir; tipik bulgu kuş gagası görünümü ile hava–sıvı seviyesidir. Bu olguda peristaltizm korunmuş olduğu için tip I seçeneği yanlıştır.",
+            "B": "EGJOO'da IRP yüksek, peristaltizm vardır. Doğrulama zamanlı baryum veya FLIP ile yapılır ve mekanik neden ile ilaç etkisi araştırılır.",
+            "C": "Distal özofageal spazmda IRP normaldir; ipucu tirbuşon görünümü ve göğüs ağrısıdır. Tedavisinde PPİ ve düz kas gevşetici kullanılır ve bu tablo EGJ çıkış sorunu değildir.",
+            "D": "Hiperkontraktil özofagusta IRP normaldir ve DCI 8000'in üzerindedir. Tedavisi semptomatiktir ve doğrulaması zamanlı baryum ya da FLIP ile yapılan tablo değildir.",
+            "E": "İneffektif motilitede peristaltizm zayıf veya başarısızdır; ipucu skleroderma ve reflüdür. Tedavi asit baskılama olduğu için yüksek IRP'li tabloyu tanımlamaz."
+          },
+          "s": 18,
+          "kazanim": 17,
+          "id": "k3-03-gis-motilite-bozukluklari-q40"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "I. Akalazyada ipucu kuş gagası görünümü ve hava–sıvı seviyesidir.\nII. Distal özofageal spazmda ipucu skleroderma ve reflüdür.\nIII. İneffektif motilitede tedavi asit baskılama ve yaşam tarzı değişikliğidir.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "II ve III"
+          },
+          "dogru": "D",
+          "aciklama": "Skleroderma ve reflü ipucu ineffektif motiliteye aittir; distal spazmın ipucu tirbuşon ve göğüs ağrısıdır.",
+          "sik_aciklamalari": {
+            "A": "İlk ifade doğrudur, çünkü akalazyada ipucu kuş gagası görünümü ve hava–sıvı seviyesidir. Üçüncü ifade de doğru olduğu için bu seçenek eksik kalır.",
+            "B": "İkinci ifade yanlıştır, çünkü skleroderma ve reflü ipucu ineffektif motiliteye aittir. Distal özofageal spazmın ipucu ise tirbuşon görünümü ve göğüs ağrısıdır.",
+            "C": "İkinci ifade yanlıştır. Distal spazmda ipucu skleroderma değil tirbuşon ve göğüs ağrısıdır; bu nedenle iki ifadenin birlikte doğru olduğu söylenemez.",
+            "D": "Kuş gagası ve hava–sıvı seviyesi akalazya ipucudur; hipomotilitede tedavi asit baskılama ve yaşam tarzı değişikliğidir. Bu iki ifade doğrudur ve ikinci ifade yanlış olduğundan seçenek geçerlidir.",
+            "E": "İkinci ifade yanlış olduğu için bu seçenek elenir. Ayrıca doğru olan birinci ifade seçenekte dışarıda bırakıldığı için seçenek eksik ve hatalıdır."
+          },
+          "s": 18,
+          "kazanim": 17,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q41"
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "metin": "İleri yaşta hızlı ilerleyen disfajide psödoakalazyayı düşünür ve sonraki adımı belirler (s. 19).",
+      "_s": [
+        19
+      ],
+      "_bp": "bp18",
+      "_baslik": "Ara değerlendirme: ileri yaşta ilerleyici disfaji ve psödoakalazya",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "68 yaşında erkek hasta 4 aydır ilerleyen katı ve sıvı gıdalara yutma güçlüğü ve 11 kg kilo kaybı ile başvuruyor. Bu hastada bir sonraki adım aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Doğrudan pnömatik dilatasyon",
+            "B": "Laparoskopik Heller miyotomi",
+            "C": "Proton pompa inhibitörü başlamak",
+            "D": "Üst gastrointestinal sistem endoskopisi",
+            "E": "Botulinum toksini enjeksiyonu"
+          },
+          "dogru": "D",
+          "aciklama": "İleri yaş ve hızlı kilo kaybı psödoakalazyayı düşündürür; sonraki adım üst GİS endoskopisidir.",
+          "sik_aciklamalari": {
+            "A": "Pnömatik dilatasyon akalazya tanısı kesinleşmiş hastalarda alt özofagus sfinkterini hedefleyen bir tedavidir. Bu hastada önce malignitenin dışlanması gerektiğinden doğrudan dilatasyon uygun değildir ve seçenek yanlıştır.",
+            "B": "Laparoskopik Heller miyotomi tanısı kesinleşmiş akalazyada yapılan cerrahi bir tedavidir. Kısa sürede büyük kilo kaybı olan hastada kanser dışlanmadan cerrahi planlanamaz.",
+            "C": "Proton pompa inhibitörü asit baskılar ve reflü tedavisinde kullanılır. Bu hastada semptomları açıklamadığı ve alarm bulgusu varken tedavi denemesi tanıyı geciktireceği için uygun değildir.",
+            "D": "İleri yaş, hızlı kilo kaybı ve kısa sürede ilerleyen disfaji psödoakalazyayı düşündürür. Malignite endoskopi ve gerektiğinde BT veya EUS ile dışlanmalıdır.",
+            "E": "Botulinum toksini tanısı konmuş ve definitif tedaviye uygun olmayan akalazya hastasında kullanılır. Henüz tanı konmamış bu hastada ilk adım olmadığı için seçenek yanlıştır."
+          },
+          "s": 19,
+          "kazanim": 18,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q42"
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "metin": "Mide, ince bağırsak ve kolon motilite bozukluklarının konu listesini sayar (s. 20).",
+      "_s": [
+        20
+      ],
+      "_bp": "bp19",
+      "_baslik": "Mide, ince bağırsak ve kolon motilite bozuklukları: konu listesi",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Mide, ince bağırsak ve kolon motilite bozuklukları içinde kronik kabızlık ve dissinergik defekasyon da işlenir; aşağıdakilerden hangisi bunlardan biri değildir?",
+          "secenekler": {
+            "A": "Akalazya",
+            "B": "Gastroparezi",
+            "C": "Kronik intestinal psödo-obstrüksiyon",
+            "D": "Akut kolonik psödo-obstrüksiyon",
+            "E": "İrritabl bağırsak sendromu"
+          },
+          "dogru": "A",
+          "aciklama": "Akalazya özofagus bozukluğudur; mide, ince bağırsak ve kolon bölümünde yer almaz.",
+          "sik_aciklamalari": {
+            "A": "Akalazya özofagusun gevşeme bozukluğudur ve dersin ilk bölümünde işlenir. Mide, ince bağırsak ve kolon grubunda yer almadığı için aranan seçenektir.",
+            "B": "Gastroparezi midenin gecikmiş boşalmasıyla giden bir motilite bozukluğudur. Mide grubunun konusu olduğu için konu listesinde yer alır ve aranan seçenek değildir.",
+            "C": "Kronik intestinal psödo-obstrüksiyon mekanik engel olmadan bağırsak obstrüksiyonu bulguları veren bir bozukluktur. İnce bağırsak grubunda yer aldığı için listede bulunur.",
+            "D": "Akut kolonik psödo-obstrüksiyon Ogilvie sendromu olarak bilinir ve kolon dilatasyonuyla seyreder. Kolon grubunun konusu olduğu için listede yer alır.",
+            "E": "İrritabl bağırsak sendromu Roma V ölçütleriyle tanımlanır ve bölümün son konusudur. Mide, ince bağırsak ve kolon konu listesinde yer aldığı için aranan seçenek değildir."
+          },
+          "s": 20,
+          "kazanim": 19,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q43"
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "metin": "Diyabetik hastada mide boşalması bozukluğunu ön tanı olarak ortaya koyar (s. 21).",
+      "_s": [
+        21
+      ],
+      "_bp": "bp20",
+      "_baslik": "Olgu 2: diyabetik hastada mide boşalması bozukluğu",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "20 yıllık tip 1 diyabeti olan 45 yaşında kadın hasta altı aydır erken doyma, yemek sonrası dolgunluk, bulantı ve saatler önce yediği besinlerin kusulması ile başvuruyor. HbA1c %9,1, periferik nöropatisi var; endoskopide yiyecek retansiyonu görülüyor ve mekanik obstrüksiyon saptanmıyor. En olası ön tanı hangisidir?",
+          "secenekler": {
+            "A": "Peptik ülsere bağlı pilor darlığı",
+            "B": "Akalazya",
+            "C": "Diyabetik gastroparezi",
+            "D": "Kronik kabızlık",
+            "E": "Ogilvie sendromu"
+          },
+          "dogru": "C",
+          "aciklama": "Uzun süreli kötü kontrollü diyabet ve mide retansiyonu, mekanik engel olmaması gastroparezi lehinedir.",
+          "sik_aciklamalari": {
+            "A": "Peptik ülsere bağlı pilor darlığı mekanik bir obstrüksiyondur ve mide çıkışını engeller. Endoskopide mekanik engel saptanmadığı için bu hastanın tablosuna uymaz.",
+            "B": "Akalazya disfaji ve regürjitasyon yapar; yakınmalar özofagusa aittir. Bu hastada erken doyma ve saatler sonra kusma midenin boşalma sorununu gösterir.",
+            "C": "Uzun süreli kötü kontrollü diyabet, nöropati, erken doyma ve saatler önce yenen besinin kusulması mide boşalma gecikmesini gösterir. Mekanik obstrüksiyonun olmaması tabloyu gastroparezi yönünde kesinleştirir.",
+            "D": "Kronik kabızlık dışkılama sıklığı ve zorluğuyla tanımlanan bir yakınmadır. Hastanın erken doyma ve saatler sonra kusmasıyla giden üst gastrointestinal yakınmalarını açıklamaz.",
+            "E": "Ogilvie sendromu ağır yatan veya cerrahi sonrası hastalarda gelişen akut kolon dilatasyonudur. Bu hastanın altı aydır süren üst gastrointestinal tablosuyla uyuşmadığı için elenir."
+          },
+          "s": 21,
+          "kazanim": 20,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q44"
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "metin": "Fundus, antrum, pilor ve duodenumun mide motilitesindeki görevlerini açıklar (s. 22).",
+      "_s": [
+        22
+      ],
+      "_bp": "bp21",
+      "_baslik": "Mide motilitesi: fundus, antrum, pilor ve gecikmiş boşalma",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Mide motilitesinde akomodasyon ve depolamadan sorumlu bölüm hangisidir?",
+          "secenekler": {
+            "A": "Antrum",
+            "B": "Pilor",
+            "C": "Fundus",
+            "D": "Duodenum",
+            "E": "Özofagogastrik bileşke"
+          },
+          "dogru": "C",
+          "aciklama": "Fundus akomodasyon ve depolamadan, antrum öğütme ve retropulsiyondan sorumludur.",
+          "sik_aciklamalari": {
+            "A": "Antrum besini öğütür ve retropulsiyon yapar. Depolama ve akomodasyon işlevi ise fundusa aittir; bu nedenle antrum soruda sorulan bölüm değildir.",
+            "B": "Pilor midenin çıkışında duodenumla birlikte kontrollü boşalmayı sağlayan yapıdır. Besini depolayan bölüm olmadığı için akomodasyondan sorumlu değildir ve seçenek yanlıştır.",
+            "C": "Fundus yemek sırasında gevşeyerek besini depolayan ve mide hacmini ayarlayan bölümdür. Akomodasyon bozulursa erken doyma ve dolgunluk yakınması ortaya çıkar.",
+            "D": "Duodenum pilorla birlikte mide boşalmasının hızını kontrol eden bölümdür. Besini depolama ve akomodasyon işlevi bu bölümde bulunmadığı için akomodasyondan sorumlu yapı olarak gösterilmesi yanlıştır.",
+            "E": "Özofagogastrik bileşke özofagus ile mide arasındaki bariyerdir ve reflüyü önler. Mide içinde depolama işlevi görmediği için akomodasyondan sorumlu değildir ve seçenek yanlıştır."
+          },
+          "s": 22,
+          "kazanim": 21,
+          "id": "k3-03-gis-motilite-bozukluklari-q45"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Yemek sonrası erken doyma ve dolgunluk yakınmasıyla başvuran hastada hangi mide işlevinin bozukluğu düşünülür?",
+          "secenekler": {
+            "A": "Fundus akomodasyonu",
+            "B": "Antrumun öğütme işlevi",
+            "C": "Pilorun gevşemesi",
+            "D": "Duodenumun yavaş dalga ritmi",
+            "E": "Alt özofagus sfinkterinin gevşemesi"
+          },
+          "dogru": "A",
+          "aciklama": "Akomodasyon bozukluğu erken doyma ve dolgunluk yapar.",
+          "sik_aciklamalari": {
+            "A": "Yemekle birlikte fundus gevşeyerek besini depolar ve mide hacmini ayarlar. Bu akomodasyon bozulursa küçük bir yemekle bile erken doyma ve dolgunluk gelişir.",
+            "B": "Antral hipomotilite öğütmeyi ve mide boşalmasını yavaşlatarak gecikmiş boşalmaya katkıda bulunur. Erken doyma yakınmasından çok boşalma gecikmesini açıkladığı için seçenek eksiktir.",
+            "C": "Artmış pilor direnci mide boşalmasını geciktirir ve gecikmiş boşalmaya katkıda bulunur. Erken doyma ise depolama işlevinin bozulmasıyla ilgilidir, bu nedenle seçenek yanlıştır.",
+            "D": "Duodenum pilorla birlikte kontrollü boşalmaya katılır ve boşalma hızını ayarlar. Erken doyma yakınmasının ana nedeni olarak sunulmadığı için seçenek elenir.",
+            "E": "Alt özofagus sfinkteri yutma sırasında gevşeyerek lokmanın mideye geçişini sağlar. Mide içi doygunluk ve dolgunluk bu mekanizmayla açıklanmadığı için seçenek yanlıştır."
+          },
+          "s": 22,
+          "kazanim": 21,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q46"
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "metin": "Gastroparezinin tanımını, belirtilerini, nedenlerini ve ilaç etkenlerini sayar (s. 23).",
+      "_s": [
+        23
+      ],
+      "_bp": "bp22",
+      "_baslik": "Gastroparezi: mekanik obstrüksiyon olmaksızın gecikmiş gastrik boşalma ve etiyoloji",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Gastroparezinin tanımıyla ilgili aşağıdakilerden hangisi doğru değildir?",
+          "secenekler": {
+            "A": "Semptomlarla birlikte bulunan gecikmiş gastrik boşalmadır",
+            "B": "Mekanik obstrüksiyon yoktur",
+            "C": "Gecikmiş gastrik boşalma objektif olarak gösterilmiş olmalıdır",
+            "D": "Mekanik bir pilor darlığına bağlı gecikmiş boşalma da gastroparezi sayılır",
+            "E": "Bulantı, kusma, erken doyma ve postprandiyal dolgunluk yapar"
+          },
+          "dogru": "D",
+          "aciklama": "Mekanik darlığa bağlı gecikmiş boşalma gastroparezi tanımına girmez.",
+          "sik_aciklamalari": {
+            "A": "Gastroparezi tanımı yakınmaların varlığını şart koşar ve gecikmiş boşalma semptomlarla birlikte bulunur. Bulantı, kusma ve erken doyma gibi yakınmalar tanımın bir parçası olduğu için ifade doğrudur.",
+            "B": "Endoskopi veya görüntülemeyle mekanik engelin dışlanması gastroparezi tanısının ilk koşuludur. İfade doğru bir koşulu verdiği için doğru değildir diye soran soruda elenir.",
+            "C": "Yalnız semptom ya da endoskopik retansiyon tanı koydurmaz; gecikmiş boşalma standart testle objektif olarak gösterilmelidir. İfade doğru olduğu için seçenek elenir.",
+            "D": "Gastroparezide mekanik obstrüksiyon bulunmaz; mekanik darlığa bağlı gecikmiş boşalma ayrı bir tablodur ve dışlanması gerekir. Bu nedenle gastroparezi sayıldığını söyleyen ifade yanlıştır.",
+            "E": "Bulantı, kusma, erken doyma ve postprandiyal dolgunluk gecikmiş mide boşalmasının klasik klinik görünümüdür ve üst karın ağrısı da eşlik edebilir. İfade doğru olduğu için seçenek elenir."
+          },
+          "s": 23,
+          "kazanim": 22,
+          "id": "k3-03-gis-motilite-bozukluklari-q47"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Gastroparezi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Bulantı, kusma ve erken doyma yapar",
+            "B": "Tanı için yalnızca semptomların ve endoskopik retansiyonun varlığı yeterlidir",
+            "C": "Nedenleri idiyopatik, diyabetik ve cerrahi sonrası olabilir",
+            "D": "Parkinson hastalığı ve sistemik skleroz nedenler arasındadır",
+            "E": "Postprandiyal dolgunluk ve üst karın ağrısı görülebilir"
+          },
+          "dogru": "B",
+          "aciklama": "Yalnız semptom veya endoskopik retansiyon tanı koydurmaz; objektif gecikme gerekir.",
+          "sik_aciklamalari": {
+            "A": "Bulantı, kusma ve erken doyma gecikmiş mide boşalmasının klasik semptomlarıdır. İfade doğru bir bilgi verdiği için yanlış ifadeyi arayan soruda seçilmez.",
+            "B": "Gastroparezi fonksiyonel dispepsi ile örtüşebilir; yalnız semptom veya endoskopik retansiyon tanı koydurmaz. Tanı için objektif gecikmiş boşalma gösterilmelidir ve bu yüzden ifade yanlıştır.",
+            "C": "Gastroparezinin başlıca nedenleri idiyopatik, diyabetik ve cerrahi sonrası gruplardır. İfade doğru bilgi verdiği için yanlış seçeneği arayan soruda bu seçenek elenir.",
+            "D": "Parkinson hastalığı ve sistemik skleroz gastroparezinin diğer nedenleri arasında sayılır. İfade doğru bilgi verdiği için yanlış seçeneği arayan soruda bu seçenek elenir.",
+            "E": "Mide boşalmasının gecikmesi yemek sonrası dolgunluğa ve üst karın ağrısına yol açar. İfade doğru bir bilgidir ve aranan yanlış seçenek değildir."
+          },
+          "s": 23,
+          "kazanim": 22,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q48"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Gastroparezi yapabilen ilaçlar hangi seçenekte doğru verilmiştir?",
+          "secenekler": {
+            "A": "Eritromisin, metoklopramid ve neostigmin",
+            "B": "Proton pompa inhibitörleri, laktuloz ve psyllium",
+            "C": "Polietilen glikol, bisakodil ve linaklotid",
+            "D": "Botulinum toksini, nifedipin ve izosorbid dinitrat",
+            "E": "Opioidler, GLP-1 reseptör agonistleri ve antikolinerjikler"
+          },
+          "dogru": "E",
+          "aciklama": "Gastroparezi yapan ilaçlar: opioidler, GLP-1 reseptör agonistleri ve antikolinerjikler.",
+          "sik_aciklamalari": {
+            "A": "Eritromisin, metoklopramid ve neostigmin motiliteyi artıran ilaçlardır; eritromisin motilin reseptörünü uyarır. Gastroparezi yapmazlar, tedavisinde ya da psödo-obstrüksiyonda kullanılırlar; bu yüzden neden olarak yanlıştır.",
+            "B": "Proton pompa inhibitörleri asit baskılar, laktuloz ve psyllium ise kabızlık tedavisinde kullanılır. Mide boşalmasını yavaşlatan gruplar arasında sayılmadıkları için seçenek yanlıştır.",
+            "C": "Polietilen glikol, bisakodil ve linaklotid kabızlık tedavisinde kullanılan ilaçlardır. Gastroparezinin nedeni olarak anlatılmadıkları için seçenek yanlıştır ve nedenler listesine girmez.",
+            "D": "Botulinum toksini, nifedipin ve izosorbid dinitrat akalazya tedavisinde kullanılan ajanlardır. Mide boşalmasını geciktiren bir ilaç grubu oluşturmadığı için seçenek yanlıştır.",
+            "E": "Opioidler, GLP-1 reseptör agonistleri ve antikolinerjikler mide boşalmasını yavaşlatan ilaç gruplarıdır. Gastroparezi ayırıcı tanısında ilaç öyküsü bu nedenle sorgulanır."
+          },
+          "s": 23,
+          "kazanim": 22,
+          "id": "k3-03-gis-motilite-bozukluklari-q49"
+        }
+      ]
+    },
+    {
+      "no": 23,
+      "metin": "Gastroparezi tanısında obstrüksiyonun dışlanmasını ve 4 saatlik sintigrafiyi açıklar (s. 24).",
+      "_s": [
+        24
+      ],
+      "_bp": "bp23",
+      "_baslik": "Gastroparezi tanısı: obstrüksiyon dışlama ve 4 saatlik sintigrafi",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Bulantı, kusma ve erken doyma yakınmasıyla başvuran hastada endoskopiyle mekanik obstrüksiyon dışlandı. Gastroparezi tanısı için tercih edilen test hangisidir?",
+          "secenekler": {
+            "A": "Yüksek çözünürlüklü özofagus manometrisi",
+            "B": "Anorektal manometri ve balon atma testi",
+            "C": "Zamanlı baryum özofagogramı",
+            "D": "4 saatlik gastrik boşalma sintigrafisi",
+            "E": "Kolon transit işaretleyici testi"
+          },
+          "dogru": "D",
+          "aciklama": "Gastroparezide tercih edilen test standart katı öğünle 4 saatlik sintigrafidir.",
+          "sik_aciklamalari": {
+            "A": "Yüksek çözünürlüklü özofagus manometrisi özofagus motor bozukluklarını sınıflamak için kullanılır. Mide boşalmasını ölçmediği için gastroparezi tanısında tercih edilen test değildir.",
+            "B": "Anorektal manometri ve balon atma testi defekasyon bozukluğunu değerlendirmek için kullanılır. Mide boşalmasıyla ilgisi olmadığı için gastroparezi tanısında yeri yoktur.",
+            "C": "Zamanlı baryum özofagogramı özofagustaki baryum sütununun boşalmasını ölçen bir yöntemdir. Mide boşalmasını göstermediği için gastroparezi tanısında kullanılmaz ve seçenek yanlıştır.",
+            "D": "Standart katı öğünle yapılan 4 saatlik gastrik boşalma sintigrafisi AGA 2025'e göre tercih edilen testtir. Dördüncü saatte %10'dan fazla retansiyon gecikmiş boşalma lehinedir.",
+            "E": "Kolon transit işaretleyici testi kolondaki işaretleyicilerin geçişini ölçen bir testtir. Mide boşalmasındaki gecikmeyi göstermediği için gastroparezi tanısında kullanılmaz ve seçenek yanlıştır."
+          },
+          "s": 24,
+          "kazanim": 23,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q50"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "I. Standart protokolde 4. saatte %10'dan fazla retansiyon gecikmiş boşalma lehinedir.\nII. Testten önce glisemi kontrolü yapılır.\nIII. Testi etkileyen ilaçlara hiçbir koşulda ara verilmez.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "C",
+          "aciklama": "4. saatte >%10 retansiyon gecikmedir; test öncesi glisemi kontrol edilir ve ilaçlara ara verilir.",
+          "sik_aciklamalari": {
+            "A": "Dördüncü saatte %10'dan fazla retansiyon gecikme lehinedir ve bu ifade doğrudur. Glisemi kontrolüne ilişkin ikinci ifade de doğru olduğu için bu seçenek eksik kalır.",
+            "B": "Testten önce glisemi kontrolü yapılır ve ifade doğrudur. Retansiyon ölçütünü veren birinci ifade de doğru olduğu için seçenek doğru bir ifadeyi dışarıda bırakır.",
+            "C": "Dört saatte %10'dan fazla retansiyon gecikme lehindedir ve testten önce glisemi kontrol edilir. Testi etkileyen ilaçlara ise ara verilir; iki ifade birlikte doğrudur.",
+            "D": "Testi etkileyen ilaçlara hiçbir koşulda ara verilmediğini söyleyen üçüncü ifade yanlıştır. Ayrıca retansiyon ölçütünü veren doğru ifade de bu seçenekte dışarıda kalmıştır.",
+            "E": "Üçüncü ifade yanlıştır, çünkü testi etkileyen ilaçlara yarı ömür ve güvenlik dikkate alınarak ara verilir. Bu nedenle üç ifadenin birlikte doğru olduğu söylenemez."
+          },
+          "s": 24,
+          "kazanim": 23,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q51"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Gastroparezi tanısında 4 saatlik sintigrafiye alternatif olarak doğrulanmış test aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "¹³C nefes testi",
+            "B": "Anorektal balon atma testi",
+            "C": "Zamanlı baryum özofagogramı",
+            "D": "Kolon transit işaretleyici testi",
+            "E": "Üst GİS endoskopisi"
+          },
+          "dogru": "A",
+          "aciklama": "¹³C nefes testi alternatif doğrulanmış mide boşalma testidir.",
+          "sik_aciklamalari": {
+            "A": "¹³C nefes testi mide boşalmasını nefes örneğiyle dolaylı ölçen doğrulanmış alternatif testtir. Sintigrafinin yapılamadığı durumlarda gecikmiş boşalmayı göstermek için kullanılır.",
+            "B": "Anorektal balon atma testi dissinergik defekasyonu değerlendirmek için kullanılan bir testtir. Mide boşalmasını ölçmediği için sintigrafiye alternatif sayılmaz ve seçenek yanlıştır.",
+            "C": "Zamanlı baryum özofagogramı baryum sütun yüksekliğini özofagusta ölçen bir yöntemdir. Mide boşalmasını göstermediği için gastroparezide alternatif test sayılmaz ve seçenek yanlıştır.",
+            "D": "Kolon transit işaretleyici testi kolondaki geçişi ölçer ve 5. günde %20'den fazla retansiyon anormal olabilir. Mide boşalmasının testi olmadığı için seçenek yanlıştır.",
+            "E": "Üst gastrointestinal endoskopi mide ve duodenumu görüntüleyerek mekanik obstrüksiyonu dışlamak için yapılır. Gecikmiş boşalmayı objektif olarak ölçmediği için sintigrafinin alternatifi değildir."
+          },
+          "s": 24,
+          "kazanim": 23,
+          "id": "k3-03-gis-motilite-bozukluklari-q52"
+        }
+      ]
+    },
+    {
+      "no": 24,
+      "metin": "Gastroparezide diyet, ilaç ve dirençli olgu tedavisini açıklar (s. 25).",
+      "_s": [
+        25
+      ],
+      "_bp": "bp24",
+      "_baslik": "Gastroparezi tedavisi: diyet, metoklopramid, eritromisin ve dirençli olgu",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Gastroparezinin ilk basamak tedavisi aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Uzman merkezde gastrik elektrik stimülasyonu",
+            "B": "Uzman merkezde G-POEM uygulaması",
+            "C": "Küçük, sık ve düşük yağlı öğünlerle beslenme ile glisemi kontrolü",
+            "D": "Yalnızca antiemetik ilaç tedavisi",
+            "E": "Rutin domperidon veya prukaloprid başlanması"
+          },
+          "dogru": "C",
+          "aciklama": "İlk basamak diyet düzenlemesi ve glisemi kontrolüdür.",
+          "sik_aciklamalari": {
+            "A": "Gastrik elektrik stimülasyonu dirençli gastroparezide uzman merkezde uygulanan bir yöntemdir. Rutin ilk tedavi olmadığı için ilk basamak tedavi sayılmaz ve seçenek yanlıştır.",
+            "B": "G-POEM dirençli gastroparezide uzman merkezlerde kullanılan bir girişimdir. Tedavi basamaklarında ilk sırada yer almadığı için ilk basamak tedavi olarak seçilmez ve seçenek yanlıştır.",
+            "C": "Diyet düzenlemesi ve glisemi kontrolü ilk basamaktır. Küçük ve düşük yağlı öğünler mide boşalmasını kolaylaştırır; motiliteyi yavaşlatan ilaçlar da gözden geçirilir.",
+            "D": "Antiemetik ilaçlar bulantıyı azaltan ancak mide boşalmasını hızlandırmayan ilaçlardır. Tek başına temel tedavi sayılmadığı için ilk basamak tedavi olarak seçilmez ve seçenek yanlıştır.",
+            "E": "Domperidon ve prukaloprid prokinetik ilaçlardır ancak rutin olarak ilk basamakta başlanmazlar. Domperidonun QT uzaması riski de bulunduğundan ilk tedavi olarak uygun değildir ve seçenek yanlıştır."
+          },
+          "s": 25,
+          "kazanim": 24,
+          "id": "k3-03-gis-motilite-bozukluklari-q53"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Metoklopramidin başlıca yan etkileri aşağıdakilerden hangisinde doğru verilmiştir?",
+          "secenekler": {
+            "A": "QT uzaması",
+            "B": "Bakteriyel aşırı çoğalma",
+            "C": "Perforasyon",
+            "D": "Reflü özofajiti",
+            "E": "Ekstrapiramidal bulgular ve tardif diskinezi"
+          },
+          "dogru": "E",
+          "aciklama": "Metoklopramidin yan etkisi ekstrapiramidal bulgular ve tardif diskinezidir.",
+          "sik_aciklamalari": {
+            "A": "QT uzaması riski domperidon için belirtilen yan etkidir ve bu ilacın rutin ilk basamak olmamasının nedenidir. Metoklopramidin tipik yan etkisi olmadığı için seçenek yanlıştır.",
+            "B": "Bakteriyel aşırı çoğalma, derste migratuvar motor kompleks bozukluğunun ince bağırsakta yatkınlık yarattığı durum olarak anlatılır. Bir ilaç yan etkisi değil motilite bozukluğunun sonucu olduğu için seçenek yanlıştır.",
+            "C": "Perforasyon pnömatik dilatasyonun yaklaşık yüzde 1,9 sıklıkta bildirilen komplikasyonudur. Bir prokinetik ilacın yan etkisi olarak anlatılmadığı için seçenek yanlıştır.",
+            "D": "Reflü özofajiti POEM sonrası görülen bir komplikasyondur ve sıklığı yüzde 41'dir. Metoklopramidin yan etkisi olarak anlatılmadığı için seçenek yanlıştır.",
+            "E": "Metoklopramid ilk basamakta kullanılabilir ancak ekstrapiramidal bulgular ve tardif diskinezi yapabilir. Bu nedenle kullanım süresi yerel ürün bilgisine göre sınırlanır."
+          },
+          "s": 25,
+          "kazanim": 24,
+          "id": "k3-03-gis-motilite-bozukluklari-q54"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Gastroparezi tedavisi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "İlk basamakta metoklopramid veya kısa süreli eritromisin kullanılabilir",
+            "B": "Antiemetikler mide boşalmasını hızlandırır",
+            "C": "Domperidonda QT riski vardır",
+            "D": "Dirençli hastada G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır",
+            "E": "Motiliteyi yavaşlatan ilaçlar gözden geçirilir"
+          },
+          "dogru": "B",
+          "aciklama": "Antiemetikler bulantıyı azaltır, mide boşalmasını hızlandırmaz.",
+          "sik_aciklamalari": {
+            "A": "AGA 2025 ilk basamakta metoklopramid veya kısa süreli eritromisini koşullu öneri olarak yer verir. İfade doğru olduğu için yanlışı arayan soruda elenir.",
+            "B": "Antiemetik ilaçlar bulantıyı azaltabilir ancak mide boşalmasını hızlandırmazlar. Boşalmayı hızlandırdıklarını söyleyen ifade bu nedenle yanlış bilgi içerir ve soruda aranan seçenektir.",
+            "C": "Domperidon QT uzaması riski taşıyan bir prokinetiktir ve prukaloprid ile birlikte ilk basamakta rutin başlanmaz. İfade doğru bilgi verdiği için aranan yanlış seçenek olmaz.",
+            "D": "Dirençli hastada G-POEM veya gastrik elektrik stimülasyonu uzman merkezde uygulanır ve bunlar rutin ilk tedavi değildir. İfade doğru olduğu için elenir.",
+            "E": "Opioid ve antikolinerjik gibi motiliteyi yavaşlatan ilaçların gözden geçirilmesi tedavinin parçasıdır. İfade doğru olduğu için bu soruda aranan seçenek değildir."
+          },
+          "s": 25,
+          "kazanim": 24,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q55"
+        }
+      ]
+    },
+    {
+      "no": 25,
+      "metin": "Kronik intestinal psödo-obstrüksiyonu tanımlar; nedenlerini ve yönetimini açıklar (s. 26).",
+      "_s": [
+        26
+      ],
+      "_bp": "bp25",
+      "_baslik": "Kronik intestinal psödo-obstrüksiyon tanımı, nedenleri ve yönetimi",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Karın distansiyonu, kusma ve karın ağrısıyla başvuran hastada görüntülemede bağırsak dilatasyonu var ve mekanik engel saptanmıyor. En olası tanı hangisidir?",
+          "secenekler": {
+            "A": "Kronik intestinal psödo-obstrüksiyon",
+            "B": "Gastroparezi",
+            "C": "Akalazya",
+            "D": "Hirschsprung hastalığı",
+            "E": "İrritabl bağırsak sendromu"
+          },
+          "dogru": "A",
+          "aciklama": "Kronik intestinal psödo-obstrüksiyon: mekanik engel olmadan obstrüksiyon bulguları ve dilatasyon.",
+          "sik_aciklamalari": {
+            "A": "Bu tabloda distansiyon, kusma, karın ağrısı ve beslenme bozukluğu görülür; mekanik engel yoktur. Mekanizmalar nöropatik, miyopatik ve interstisyel hücrelerle ilişkilidir.",
+            "B": "Gastroparezi midenin gecikmiş boşalmasını tanımlar ve ana özelliği bağırsak dilatasyonu değildir. Tablo daha yaygın bir bağırsak sorunu olduğu için seçenek yanlıştır.",
+            "C": "Akalazya özofagusun gevşeme bozukluğudur ve disfaji ile regürjitasyona yol açar. Bağırsak dilatasyonuyla ilişkili olmadığı için bu olgudaki tabloyu açıklamaz ve seçenek yanlıştır.",
+            "D": "Hirschsprung hastalığında distal aganglionoz ve RAIR yokluğu vardır; kesin tanı rektal biyopsidir. Kronik intestinal psödo-obstrüksiyondan bu yönüyle ayrılır ve seçenek yanlıştır.",
+            "E": "İrritabl bağırsak sendromu karın ağrısı ile dışkılama değişikliğiyle tanımlanır. Bağırsak dilatasyonu ve obstrüksiyon bulguları tanımın parçası olmadığı için seçenek yanlıştır."
+          },
+          "s": 26,
+          "kazanim": 25,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q56"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kronik intestinal psödo-obstrüksiyon ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Mekanizmalar nöropatik, miyopatik ve interstisyel hücrelerle ilişkilidir",
+            "B": "Sistemik skleroz ve amiloidoz sekonder nedenlerdendir",
+            "C": "Önce BT ile mekanik engel dışlanır",
+            "D": "İnce bağırsakta bakteriyel aşırı çoğalma (SIBO) değerlendirilir",
+            "E": "Tanı için mekanik bir obstrüksiyonun gösterilmesi gerekir"
+          },
+          "dogru": "E",
+          "aciklama": "Kronik intestinal psödo-obstrüksiyonda mekanik engel yoktur; BT ile dışlanır.",
+          "sik_aciklamalari": {
+            "A": "Bağırsak sinirlerinin, düz kasın veya Cajal hücrelerinin hasarı psödo-obstrüksiyona yol açan nöropatik, miyopatik ve interstisyel mekanizmaları oluşturur. İfade doğru olduğu için yanlış seçenek değildir.",
+            "B": "Sistemik skleroz ve amiloidoz bağırsak kasını ve sinirini etkileyerek kronik intestinal psödo-obstrüksiyonun sekonder nedenleri arasında yer alır. İfade doğru olduğu için bu soruda elenir.",
+            "C": "Yönetimin ilk adımı BT ile mekanik engeli dışlamak ve elektrolit ile beslenme sorunlarını düzeltmektir. İfade doğru bir yaklaşımı anlattığı için yanlış seçenek değildir.",
+            "D": "İnce bağırsakta bakteriyel aşırı çoğalma (SIBO) bu hastalarda ek yakınma yapar ve değerlendirilmesi yönetimin parçasıdır. İfade doğru olduğu için seçenek elenir.",
+            "E": "Kronik intestinal psödo-obstrüksiyon mekanik engel olmaksızın obstrüksiyon bulguları verir. BT ile mekanik engel dışlanır, gösterilmesi gerekmez; bu nedenle ifade yanlıştır ve soruda aranan seçenektir."
+          },
+          "s": 26,
+          "kazanim": 25,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q57"
+        }
+      ]
+    },
+    {
+      "no": 26,
+      "metin": "Defekasyon fizyolojisini, RAIR'ı, dissinergiyi ve Hirschsprung hastalığını açıklar (s. 27).",
+      "_s": [
+        27
+      ],
+      "_bp": "bp26",
+      "_baslik": "Defekasyon fizyolojisi: RAIR, ıkınma, dissinergi ve Hirschsprung",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Rektum dolduğunda iç anal sfinkterin refleks olarak gevşemesine ne ad verilir?",
+          "secenekler": {
+            "A": "Gastrokolik refleks",
+            "B": "Dissinergi",
+            "C": "RAIR (rektoanal inhibitör refleks)",
+            "D": "Peristaltik refleks",
+            "E": "Balon atma refleksi"
+          },
+          "dogru": "C",
+          "aciklama": "Rektum dolduğunda iç anal sfinkterin refleks gevşemesi RAIR'dır.",
+          "sik_aciklamalari": {
+            "A": "Gastrokolik refleks yemekle birlikte kolon motilitesinin artmasını anlatan refleks adıdır. Anal sfinkterin gevşemesini tanımlamadığı için bu seçenek rektum dolduğunda gelişen refleksi karşılamaz.",
+            "B": "Dissinergi defekasyonda paradoksal kasılma veya yetersiz gevşemedir ve bir bozukluğu anlatır. Rektum dolduğunda gelişen normal refleksin adı olmadığı için seçenek yanlıştır.",
+            "C": "Rektum dolduğunda iç anal sfinkter refleks olarak gevşer ve bu rektoanal inhibitör refleks (RAIR) olarak adlandırılır. Hirschsprung hastalığında bu refleks bulunmaz.",
+            "D": "Peristaltik refleks bağırsak boyunca lokmayı ilerleten kasılma dalgasını anlatır. Anal sfinkter gevşemesini ifade etmediği için rektum dolduğunda gelişen refleksi karşılamaz ve seçenek yanlıştır.",
+            "E": "Balon atma testi dissinergik defekasyonu değerlendiren bir testin adıdır. Rektum dolduğunda gelişen fizyolojik refleksin adı olmadığı için iç anal sfinkter gevşemesini karşılamaz ve seçenek yanlıştır."
+          },
+          "s": 27,
+          "kazanim": 26,
+          "id": "k3-03-gis-motilite-bozukluklari-q58"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Normal defekasyonda ıkınma sırasında aşağıdakilerden hangisi gerçekleşir?",
+          "secenekler": {
+            "A": "Rektal basınç artar; puborektalis kasılır",
+            "B": "Rektal basınç artar; puborektalis ve dış anal sfinkter gevşer",
+            "C": "Rektal basınç azalır; anal basınç artar",
+            "D": "İç anal sfinkter kasılarak RAIR başlatılır",
+            "E": "Dış anal sfinkter paradoksal olarak kasılır"
+          },
+          "dogru": "B",
+          "aciklama": "Normal ıkınmada rektal basınç artar; puborektalis ve dış anal sfinkter gevşer.",
+          "sik_aciklamalari": {
+            "A": "Puborektalis kasının kasılması çıkışı kapatır. Rektal basınç artarken çıkış yolunun kasılması dissinergik defekasyonun paradoksal kasılma tablosudur ve normal fizyoloji değildir.",
+            "B": "Normal ıkınmada rektal basınç artarken puborektalis ve dış anal sfinkter gevşer ve dışkı atılır. Dissinergide bu koordinasyon bozulduğu için bu normal fizyoloji dissinerjik tabloyu tanımlamaz.",
+            "C": "Normal ıkınmada rektal basınç artar ve anal basınç azalır, böylece dışkı atılır. Bu seçenek fizyolojiyi tam tersine çevirdiği için dissinergi tablosunu anlatmaz ve yanlıştır.",
+            "D": "RAIR rektum dolduğunda iç anal sfinkterin gevşemesiyle ortaya çıkar. Seçenek bu gevşemeyi kasılma olarak verdiği için yön bakımından yanlıştır ve elenir.",
+            "E": "Dış anal sfinkterin ıkınma sırasında paradoksal kasılması dissinergik defekasyonu tanımlar. Bu bir patolojidir, normal ıkınma fizyolojisi olmadığı için seçenek yanlıştır."
+          },
+          "s": 27,
+          "kazanim": 26,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q59"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Distal aganglionoz ve RAIR yokluğu ile giden, kesin tanısı rektal biyopsi ile konan hastalık hangisidir?",
+          "secenekler": {
+            "A": "Dissinergik defekasyon",
+            "B": "Kronik idiyopatik kabızlık",
+            "C": "İrritabl bağırsak sendromu",
+            "D": "Hirschsprung hastalığı",
+            "E": "Akut kolonik psödo-obstrüksiyon"
+          },
+          "dogru": "D",
+          "aciklama": "Hirschsprung hastalığında distal aganglionoz ve RAIR yokluğu vardır; kesin tanı rektal biyopsidir.",
+          "sik_aciklamalari": {
+            "A": "Dissinergik defekasyonda ganglion hücreleri normaldir; sorun paradoksal kasılma, yetersiz gevşeme veya yetersiz itici kuvvettir. Anorektal manometri ve balon atma testiyle değerlendirilir.",
+            "B": "Kronik idiyopatik kabızlık yapısal ve sekonder nedenler dışlandıktan sonra konan bir tanıdır. Aganglionozla tanımlanan bir hastalık olmadığı için seçenek yanlıştır.",
+            "C": "İrritabl bağırsak sendromu karın ağrısı ve dışkılama değişikliğiyle tanımlanan bir bağırsak–beyin etkileşimi bozukluğudur. Ganglion hücre yokluğu bu hastalığın parçası olmadığı için seçenek yanlıştır.",
+            "D": "Hirschsprung hastalığında distal aganglionoz vardır ve RAIR görülmez. Kesin tanı rektal biyopsi ile konur; bu nedenle seçenek soruyu doğru karşılar.",
+            "E": "Ogilvie sendromunda kolon mekanik engel olmadan genişler ve ağır yatan hastalarda görülür. Aganglionoz ve RAIR yokluğu bu tablonun parçası olmadığı için seçenek yanlıştır."
+          },
+          "s": 27,
+          "kazanim": 26,
+          "id": "k3-03-gis-motilite-bozukluklari-q60"
+        }
+      ]
+    },
+    {
+      "no": 27,
+      "metin": "Roma V kronik kabızlık ölçütlerini ve fizyolojik tiplerini sayar (s. 28).",
+      "_s": [
+        28
+      ],
+      "_bp": "bp27",
+      "_baslik": "Kronik kabızlık Roma V ölçütleri ve fizyolojik tipleri",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Roma V'e göre kronik kabızlık ölçütleri hangi sürede karşılanmalı ve yakınmanın başlangıcı ne zaman olmalıdır?",
+          "secenekler": {
+            "A": "Son 1 ayda karşılanmalı; başlangıç 3 ay önce olmalı",
+            "B": "Son 6 ayda karşılanmalı; başlangıç 1 yıl önce olmalı",
+            "C": "Son 3 haftada karşılanmalı; başlangıç 3 ay önce olmalı",
+            "D": "Son 3 ayda karşılanmalı; başlangıç 1 ay önce olmalı",
+            "E": "Son 3 ayda karşılanmalı; başlangıç en az 6 ay önce olmalı"
+          },
+          "dogru": "E",
+          "aciklama": "Roma V: ölçütler son 3 ayda karşılanır; başlangıç ≥6 ay önce olmalıdır.",
+          "sik_aciklamalari": {
+            "A": "Bu süreler Roma V'in öngördüğünden kısadır ve geçici kabızlık dönemlerini kronik tablodan ayıramaz. Ölçüt son 3 ayda karşılanmayı ve başlangıcın en az 6 ay önce olmasını ister.",
+            "B": "Bu süreler gereğinden uzundur. Roma V ölçütleri son 3 ayda karşılanmayı ve başlangıcın en az 6 ay önce olmasını ister, bir yıllık süre aranmaz.",
+            "C": "Yakınmanın yalnız üç hafta sürmesi kronik kabızlık tanısı için yetersizdir. Ölçüt bu kadar kısa süreyi kabul etmez ve son 3 ayı ister.",
+            "D": "Başlangıç süresi çok kısa verilmiştir. Roma V başlangıcın en az 6 ay önce olmasını ister ve bu seçenekte kronik tabloyu geçici tablodan ayıran koşul eksiktir.",
+            "E": "Ölçütler son 3 ayda karşılanır ve başlangıç en az 6 ay önce olmalıdır. Böylece geçici bir kabızlık dönemi kronik tablodan ayrılır."
+          },
+          "s": 28,
+          "kazanim": 27,
+          "id": "k3-03-gis-motilite-bozukluklari-q61"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi Roma V'e göre kronik kabızlık ölçütlerinden biri değildir?",
+          "secenekler": {
+            "A": "Dışkılamaların %25'inden fazlasında ıkınma",
+            "B": "Haftada üç veya daha fazla spontan dışkılama",
+            "C": "Bristol 1–2 dışkı formu",
+            "D": "Tam boşalamama hissi",
+            "E": "Dışkılamayı kolaylaştırmak için elle yardım"
+          },
+          "dogru": "B",
+          "aciklama": "Roma V ölçütü haftada <3 spontan dışkılamadır; en az iki bulgu aranır.",
+          "sik_aciklamalari": {
+            "A": "Dışkılamaların %25'inden fazlasında ıkınma ölçütlerden biridir ve en az iki bulgudan biri olarak sayılır. Ölçüt olduğu için aranan seçenek değildir.",
+            "B": "Roma V ölçütü haftada üçten az spontan dışkılamadır. Haftada üç veya daha fazla dışkılama kabızlığı değil normal sıklığı gösterdiği için bu seçenek ölçüt değildir.",
+            "C": "Bristol 1–2 sert ve topak dışkı formudur ve kronik kabızlık ölçütlerindendir. Ölçüt olduğu için bu soruda aranan seçenek değildir.",
+            "D": "Boşalmanın yetersiz kaldığı hissi Roma V ölçütlerinden biridir. Kronik kabızlık tanımının bir parçası olduğundan ölçüt olmayanı arayan soruda bu seçenek aranan değildir.",
+            "E": "Dışkılamayı kolaylaştırmak için parmakla veya elle yardım gereksinimi Roma V ölçütlerinden biridir. Kronik kabızlık tanımında yer aldığı için seçenek elenir."
+          },
+          "s": 28,
+          "kazanim": 27,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q62"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kronik kabızlığın fizyolojik tipleri aşağıdakilerden hangisinde doğru verilmiştir?",
+          "secenekler": {
+            "A": "Akut, subakut ve kronik seyirli tipler",
+            "B": "Spastik, hipotonik ve atonik kolon tipleri",
+            "C": "İBS-K, İBS-D ve İBS-M alt tipleri",
+            "D": "Normal transit, yavaş transit ve defekasyon bozukluğu",
+            "E": "Yapısal, metabolik ve nörolojik tipler"
+          },
+          "dogru": "D",
+          "aciklama": "Fizyolojik tipler: normal transit, yavaş transit, defekasyon bozukluğu.",
+          "sik_aciklamalari": {
+            "A": "Akut, subakut ve kronik ayrımı yakınmanın süresine göredir ve fizyolojik tip sınıflaması değildir. Roma V'te fizyolojik tipler transit ve defekasyon özelliğine göre ayrılır.",
+            "B": "Spastik, hipotonik ve atonik terimleri Roma V'in fizyolojik sınıflamasında kullanılmaz. Fizyolojik tipler transit hızına ve defekasyon mekanizmasına dayandığı için seçenek yanlıştır.",
+            "C": "İBS-K, İBS-D ve İBS-M irritabl bağırsak sendromunun alt tipleridir. Kronik kabızlığın fizyolojik tipleri olmadıkları için seçenek yanlıştır.",
+            "D": "Roma V kronik kabızlığı normal transit, yavaş transit ve defekasyon bozukluğu olarak üç fizyolojik tipe ayırır. Bu tipler tanısal yaklaşımı ve tedaviyi belirlemeye yardım eder.",
+            "E": "Yapısal, metabolik ve nörolojik gruplar kabızlığın sekonder neden kategorileridir. Fizyolojik tip sınıflamasının parçası olmadıkları için fizyolojik tipleri soran bu soruda seçenek yanlıştır."
+          },
+          "s": 28,
+          "kazanim": 27,
+          "id": "k3-03-gis-motilite-bozukluklari-q63"
+        }
+      ]
+    },
+    {
+      "no": 28,
+      "metin": "Kabızlığın sekonder nedenlerini ve alarm bulgularını sayar (s. 29).",
+      "_s": [
+        29
+      ],
+      "_bp": "bp28",
+      "_baslik": "Kronik kabızlık sekonder nedenleri ve alarm bulguları",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi kabızlıkta alarm bulgularından biri değildir?",
+          "secenekler": {
+            "A": "Bristol 1–2 dışkı formu",
+            "B": "Rektal kanama",
+            "C": "Demir eksikliği anemisi",
+            "D": "Açıklanamayan kilo kaybı",
+            "E": "Bağırsak alışkanlığında yeni veya progresif değişiklik"
+          },
+          "dogru": "A",
+          "aciklama": "Bristol 1–2 tanı ölçütüdür; alarm bulguları kanama, anemi, kilo kaybı ve yeni/progresif değişikliktir.",
+          "sik_aciklamalari": {
+            "A": "Bristol 1–2 sert, topak dışkı formudur ve kronik kabızlığın Roma V tanı ölçütlerinden biridir. Kolon malignitesini düşündüren bir alarm bulgusu olarak sayılmaz.",
+            "B": "Kanama kabızlıkta en önemli alarm bulgularından biridir. Varlığında kolonoskopi ile organik neden araştırıldığı için seçenek alarm bulgusudur ve soruda aranmaz.",
+            "C": "Demir eksikliği anemisi gizli kan kaybını düşündürür ve kabızlıkta alarm bulgusudur. Yaşa uygun tarama gereği varsa da kolonoskopi yapıldığı için aranan seçenek değildir.",
+            "D": "Açıklanamayan kilo kaybı malignite şüphesini artıran bir bulgudur. Kabızlıkta ileri tetkik gerektiren alarm bulgularından olduğu için yanlış değil, doğru bir ifadedir ve seçenek elenir.",
+            "E": "Bağırsak alışkanlığında yakın zamanda başlayan ve ilerleyen değişiklik organik bir neden olasılığını artırır. Alarm bulgusu kabul edildiği için bu soruda aranan seçenek değildir."
+          },
+          "s": 29,
+          "kazanim": 28,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q64"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdaki ilaçlardan hangisi kabızlık nedenleri arasında sayılır?",
+          "secenekler": {
+            "A": "Polietilen glikol",
+            "B": "Metoklopramid",
+            "C": "Verapamil",
+            "D": "Laktuloz",
+            "E": "Senna"
+          },
+          "dogru": "C",
+          "aciklama": "Kabızlık yapan ilaçlar: opioidler, antikolinerjikler, verapamil, demir, kalsiyum, bazı antidepresanlar.",
+          "sik_aciklamalari": {
+            "A": "Polietilen glikol kronik idiyopatik kabızlık tedavisinde güçlü önerilen bir osmotik laksatiftir. Kabızlığı tedavi ettiği için kabızlığa neden olan ilaç sayılmaz.",
+            "B": "Metoklopramid prokinetik bir ajandır ve gastroparezi tedavisinde kullanılır. Kabızlığa yol açan ilaçlar arasında vurgulanmadığı için kabızlık nedeni olarak seçenek yanlıştır.",
+            "C": "Verapamil kabızlığa yol açan ilaçlar arasında özellikle vurgulanan bir kalsiyum kanal blokeridir. Opioidler, antikolinerjikler, demir, kalsiyum ve bazı antidepresanlar da bu gruptadır; bu yüzden seçenek doğrudur.",
+            "D": "Laktuloz kabızlık tedavisinde koşullu önerilen osmotik bir laksatiftir. Tedavi edici bir ilaç olduğu için kabızlığa yol açan ilaç grubunda yer almaz.",
+            "E": "Senna uyarıcı bir laksatiftir ve kabızlık tedavisinde koşullu önerilir. Kabızlığı tedavi ettiği için kabızlığa yol açan ilaç sayılmaz ve seçenek yanlıştır."
+          },
+          "s": 29,
+          "kazanim": 28,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q65"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Kabızlığın nörolojik nedenleri aşağıdakilerden hangisinde doğru verilmiştir?",
+          "secenekler": {
+            "A": "Hipotiroidi, hiperkalsemi ve hipokalemi",
+            "B": "Kolorektal kanser ve darlık",
+            "C": "Parkinson hastalığı, multipl skleroz ve spinal hasar",
+            "D": "Hirschsprung hastalığı ve diyabet",
+            "E": "Opioidler, verapamil ve demir"
+          },
+          "dogru": "C",
+          "aciklama": "Nörolojik nedenler: Parkinson hastalığı, multipl skleroz, spinal hasar.",
+          "sik_aciklamalari": {
+            "A": "Hipotiroidi, hiperkalsemi ve hipokalemi kabızlığın metabolik ve endokrin nedenleridir. Nörolojik hastalık grubunu oluşturmadıkları için nörolojik nedenleri soran bu soruda seçenek yanlıştır.",
+            "B": "Kolorektal kanser ve darlık kabızlığın yapısal nedenleri olarak sınıflanır. Nörolojik hastalık grubunda yer almadıkları için nörolojik nedenleri soran bu soruda seçenek yanlıştır.",
+            "C": "Parkinson hastalığı, multipl skleroz ve spinal hasar bağırsak ve defekasyon sinir kontrolünü bozarak kabızlığa yol açan nörolojik nedenlerdir. Seçenek bu grubu doğru verir.",
+            "D": "Hirschsprung hastalığı konjenital nedenlerden, diyabet ise metabolik nedenlerden biridir. İkisi de nörolojik neden grubunu oluşturmadığı için bu soruda seçenek yanlıştır.",
+            "E": "Opioidler, verapamil ve demir kabızlığa yol açan ilaçlardır. İlaç kaynaklı nedenler olduğu için nörolojik hastalık grubuna girmezler ve seçenek yanlıştır."
+          },
+          "s": 29,
+          "kazanim": 28,
+          "id": "k3-03-gis-motilite-bozukluklari-q66"
+        }
+      ]
+    },
+    {
+      "no": 29,
+      "metin": "Kronik kabızlıkta tanısal yaklaşımı ve kolon transit testini açıklar (s. 30).",
+      "_s": [
+        30
+      ],
+      "_bp": "bp29",
+      "_baslik": "Kronik kabızlık tanısal yaklaşım: ilk değerlendirme, anorektal test ve kolon transit testi",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Kronik kabızlık nedeniyle başvuran hastada lif ve laksatif denemesine yanıt alınamıyor. Sonraki adım hangisidir?",
+          "secenekler": {
+            "A": "Anorektal manometri ve balon atma testi",
+            "B": "Doğrudan kolon transit testi",
+            "C": "Doğrudan cerrahi",
+            "D": "Ogilvie sendromu için neostigmin",
+            "E": "Yalnızca dijital rektal muayenenin tekrarı"
+          },
+          "dogru": "A",
+          "aciklama": "Yanıtsızlıkta anorektal manometri ve balon atma testi yapılır.",
+          "sik_aciklamalari": {
+            "A": "Yanıtsızlıkta anorektal bozukluğu araştırmak için anorektal manometri ve balon atma testi yapılır; gerekirse defekografi eklenir. Dissinergi saptanırsa biofeedback uygulanır; bu nedenle seçenek doğrudur.",
+            "B": "Kolon transit testi anorektal bozukluk yoksa veya tedaviye rağmen yakınma sürerse yapılır. Önce anorektal değerlendirme gerektiği için doğrudan transit testi ilk adım değildir.",
+            "C": "Kronik kabızlıkta lif ve laksatife yanıtsızlıkta cerrahi ilk adım değildir. Önce fizyolojik tipin anorektal ve transit testleriyle belirlenmesi gerektiği için seçenek yanlıştır.",
+            "D": "Neostigmin akut kolonik psödo-obstrüksiyonda (Ogilvie sendromu) kullanılan bir ilaçtır. Kronik kabızlıkta yanıtsızlık yönetiminde yeri olmadığı için bu soruda seçenek yanlıştır.",
+            "E": "Dijital rektal muayene ilk değerlendirmenin parçasıdır. Yanıtsızlıkta tek başına yeni bilgi vermediği için tekrarlanması tanısal ilerleme sağlamaz ve seçenek yanlıştır."
+          },
+          "s": 30,
+          "kazanim": 29,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q67"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Kolon transit testi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Anorektal bozukluk yoksa veya tedaviye rağmen yakınma sürerse yapılır",
+            "B": "Marker protokolünde 5. günde %20'den fazla retansiyon anormal olabilir",
+            "C": "Yavaş transit değerlendirmesinde kullanılır",
+            "D": "Distal kümelenme tek başına çıkış bozukluğu tanısı koydurur",
+            "E": "Sonuç klinikle birlikte yorumlanır"
+          },
+          "dogru": "D",
+          "aciklama": "Distal kümelenme tek başına çıkış bozukluğu tanısı koydurmaz.",
+          "sik_aciklamalari": {
+            "A": "Kolon transit testi anorektal değerlendirmeden sonra ya da tedaviye rağmen yakınma sürdüğünde istenir. İfade doğru olduğu için yanlışı arayan soruda elenir.",
+            "B": "Marker protokolünde 5. günde %20'den fazla retansiyon anormal olabilir ve yavaş transit lehine yorumlanır. İfade doğru olduğu için seçenek elenir.",
+            "C": "Kolon transit testi kolondaki geçiş hızını gösterir ve yavaş transit tipinin belirlenmesine yardım eder. İfade doğru olduğu için yanlış seçenek değildir.",
+            "D": "Marker protokolünde distal kümelenme tek başına çıkış bozukluğu tanısı koydurmaz. Bu nedenle koydurduğunu söyleyen ifade yanlıştır ve soruda aranan seçenektir.",
+            "E": "Kabızlık testlerinin sonuçları klinik tabloyla birlikte değerlendirilir. İfade doğru bir ilkeyi anlattığı için yanlış ifadeyi arayan bu soruda aranan seçenek değildir."
+          },
+          "s": 30,
+          "kazanim": 29,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q68"
+        }
+      ]
+    },
+    {
+      "no": 30,
+      "metin": "Dissinergik defekasyonun manometrik özelliklerini ve biofeedback tedavisini açıklar (s. 31).",
+      "_s": [
+        31
+      ],
+      "_bp": "bp30",
+      "_baslik": "Dissinergik defekasyon testleri ve biofeedback",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Dissinergik defekasyonda ıkınma sırasındaki manometrik bulgu aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Rektal basınç artar ve anal basınç azalır",
+            "B": "Anal gevşeme yetersiz veya paradoksaldır ya da itici basınç düşüktür",
+            "C": "İç anal sfinkter refleks gevşemesi yoktur",
+            "D": "Rektal basınç hiç ölçülemez",
+            "E": "Anal sfinkter ıkınmada tamamen gevşer ve dışkı hemen atılır"
+          },
+          "dogru": "B",
+          "aciklama": "Dissinergide anal gevşeme yetersiz/paradoksal ya da itici basınç düşüktür.",
+          "sik_aciklamalari": {
+            "A": "Normal ıkınmada rektal basınç artar ve anal basınç azalır. Dissinergide bu uyum bozulduğu için seçenek dissinergi bulgusunu değil normal fizyolojiyi anlatır.",
+            "B": "Dissinergide ıkınma sırasında anal gevşeme yetersiz veya paradoksaldır ya da rektal itici basınç düşüktür. Bu bozuk boşalma biofeedback ile tedavi edilir.",
+            "C": "İç anal sfinkter refleks gevşemesinin yokluğu Hirschsprung hastalığını düşündürür. Dissinergik defekasyonun manometrik tanımı olmadığı için bu bulgu soruyu karşılamaz ve seçenek yanlıştır.",
+            "D": "Manometride rektal basınç ölçülebilir. Dissinergide değişen, itici basınç ile anal gevşeme arasındaki ilişkidir; bu nedenle basıncın hiç ölçülemediğini söylemek yanlıştır.",
+            "E": "Anal sfinkterin tam gevşeyip dışkının hemen atılması normal defekasyon tablosudur. Dissinergide tam gevşeme ve sorunsuz atım olmadığı için seçenek yanlıştır."
+          },
+          "s": 31,
+          "kazanim": 30,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q69"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Dissinergik defekasyon tanısı konan 35 yaşındaki hastada temel tedavi hangisidir?",
+          "secenekler": {
+            "A": "Sodyum pikosülfat",
+            "B": "Linaklotid",
+            "C": "Pnömatik dilatasyon",
+            "D": "Cerrahi miyotomi",
+            "E": "Biofeedback"
+          },
+          "dogru": "E",
+          "aciklama": "Dissinergik defekasyonun temel tedavisi biofeedback uygulamasıdır.",
+          "sik_aciklamalari": {
+            "A": "Sodyum pikosülfat kısa süreli veya kurtarma amaçlı kullanılan bir uyarıcı laksatiftir. Dissinergik defekasyonun koordinasyon bozukluğunu düzeltmediği için temel tedavi değildir.",
+            "B": "Linaklotid reçetesiz tedavilere yanıtsızlıkta kullanılan bir ilaçtır. Defekasyon bozukluğunda sorun kas koordinasyonudur ve bu ilaç onu düzeltmediği için temel tedavi değildir.",
+            "C": "Pnömatik dilatasyon akalazyada alt özofagus sfinkterini hedefleyen bir tedavidir. Dissinergik defekasyonla ilgisi olmadığı için bu hastalığın tedavisi olarak seçenek yanlıştır.",
+            "D": "Cerrahi miyotomi akalazyada alt özofagus sfinkter kasını kesen bir girişimdir. Dissinergik defekasyonda temel tedavi olmadığı için bu hastalıkta seçenek yanlıştır.",
+            "E": "Defekasyon bozukluğunda biofeedback önerilir ve temel tedavidir. Hasta ıkınma sırasında anal kasları gevşetmeyi ve itici gücü koordine etmeyi öğrendiği için seçenek doğrudur."
+          },
+          "s": 31,
+          "kazanim": 30,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q70"
+        }
+      ]
+    },
+    {
+      "no": 31,
+      "metin": "Kronik idiyopatik kabızlıkta güçlü ve koşullu tedavi önerilerini ayırt eder (s. 32).",
+      "_s": [
+        32
+      ],
+      "_bp": "bp31",
+      "_baslik": "Kronik idiyopatik kabızlık tedavisi: güçlü ve koşullu öneriler",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Kronik idiyopatik kabızlıkta AGA–ACG 2023'e göre güçlü öneri olarak yer alan laksatif hangisidir?",
+          "secenekler": {
+            "A": "Laktuloz",
+            "B": "Senna",
+            "C": "Lubiproston",
+            "D": "Polietilen glikol (PEG)",
+            "E": "Magnezyum oksit"
+          },
+          "dogru": "D",
+          "aciklama": "Güçlü öneri: PEG, kısa süreli/kurtarma bisakodil veya sodyum pikosülfat.",
+          "sik_aciklamalari": {
+            "A": "Laktuloz osmotik bir laksatiftir ve kronik idiyopatik kabızlıkta koşullu öneri düzeyindedir. Güçlü öneri grubunda yer almadığı için güçlü önerileri soran bu soruda seçenek yanlıştır.",
+            "B": "Senna uyarıcı bir laksatiftir ve kabızlık tedavisinde koşullu önerilir. Güçlü öneri grubunda bulunmadığı için güçlü önerileri soran bu soruda seçenek yanlıştır.",
+            "C": "Lubiproston koşullu öneri grubunda yer alan bir ilaçtır. Güçlü öneriler PEG ile kısa süreli veya kurtarma amaçlı uyarıcı laksatiflerdir; bu nedenle seçenek yanlıştır.",
+            "D": "PEG kronik idiyopatik kabızlıkta güçlü önerilen osmotik laksatiftir. Kısa süreli veya kurtarma amaçlı bisakodil ve sodyum pikosülfat da güçlü öneriler arasındadır.",
+            "E": "Magnezyum oksit osmotik bir laksatiftir; koşullu önerilir ve böbrek yetmezliğinde kaçınılır. Güçlü öneri grubunda olmadığı için güçlü önerileri soran bu soruda seçenek yanlıştır."
+          },
+          "s": 32,
+          "kazanim": 31,
+          "id": "k3-03-gis-motilite-bozukluklari-q71"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kronik idiyopatik kabızlıkta magnezyum oksit ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Koşullu önerilir ve böbrek yetmezliğinde kaçınılır",
+            "B": "Güçlü önerilir ve her hastada kullanılır",
+            "C": "Reçetesiz tedaviye yanıtsızlıkta güçlü önerilir",
+            "D": "Opioid ilişkili kabızlıkta ilk seçenektir",
+            "E": "Defekasyon bozukluğunda biofeedback yerine kullanılır"
+          },
+          "dogru": "A",
+          "aciklama": "Magnezyum oksit koşullu önerilir; böbrek yetmezliğinde kaçınılır.",
+          "sik_aciklamalari": {
+            "A": "Magnezyum oksit osmotik bir laksatiftir ve koşullu öneri düzeyindedir. Böbrek yetmezliğinde magnezyum birikebileceği için bu hastalarda kaçınılır; bu nedenle ifade doğrudur.",
+            "B": "Güçlü öneriler PEG ile kısa süreli uyarıcı laksatiflerdir. Magnezyum oksit koşullu önerilir ve böbrek yetmezliğinde kullanılmadığı için her hastada kullanıldığı söylenemez.",
+            "C": "Reçetesiz tedavilere yanıtsızlıkta güçlü önerilen ilaçlar linaklotid, plekanatid ve prukaloprid'dir. Magnezyum oksit bu gruptan olmadığı için ifade yanlıştır ve soruda aranan seçenektir.",
+            "D": "Opioid ilişkili kabızlık farklı bir yaklaşım gerektiren ayrı bir tablodur. Magnezyum oksitin bu amaçla ilk seçenek olduğu söylenmediği için ifade yanlıştır.",
+            "E": "Defekasyon bozukluğunda biofeedback önerilir ve tedavinin temelidir. Laksatif bir ilaç olan magnezyum oksit biofeedback'in yerini almadığı için ifade yanlıştır."
+          },
+          "s": 32,
+          "kazanim": 31,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q72"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "I. Polietilen glikol güçlü öneri düzeyindedir.\nII. Lubiproston güçlü öneri düzeyindedir.\nIII. Defekasyon bozukluğunda biofeedback önerilir.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "D",
+          "aciklama": "Lubiproston koşullu önerilir; PEG güçlü, biofeedback defekasyon bozukluğunda önerilir.",
+          "sik_aciklamalari": {
+            "A": "Polietilen glikolün güçlü öneri olduğu ifadesi doğrudur. Defekasyon bozukluğunda biofeedback önerildiğini söyleyen üçüncü ifade de doğru olduğu için bu seçenek eksiktir.",
+            "B": "Lubiproston koşullu öneri grubunda yer alır ve güçlü öneri sayılmaz. İkinci ifade yanlış olduğu için yalnızca bu ifadeyi doğru kabul eden seçenek yanlıştır.",
+            "C": "İkinci ifade yanlıştır, çünkü lubiproston güçlü değil koşullu öneri grubundadır. Ayrıca doğru olan biofeedback ifadesi de bu seçenekte dışarıda kaldığı için seçenek yanlıştır.",
+            "D": "Polietilen glikol güçlü öneridir ve defekasyon bozukluğunda biofeedback önerilir. İkinci ifade lubiproston koşullu öneri olduğu için yanlıştır, bu nedenle seçenek geçerlidir.",
+            "E": "Lubiprostonun güçlü öneri olduğunu söyleyen ikinci ifade yanlıştır, çünkü ilaç koşullu öneri grubundadır. Bu nedenle üç ifadenin birlikte doğru olması söz konusu değildir."
+          },
+          "s": 32,
+          "kazanim": 31,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q73"
+        }
+      ]
+    },
+    {
+      "no": 32,
+      "metin": "Akut kolonik psödo-obstrüksiyonda tanıyı ve basamaklı tedaviyi açıklar (s. 33).",
+      "_s": [
+        33
+      ],
+      "_bp": "bp32",
+      "_baslik": "Akut kolonik psödo-obstrüksiyon (Ogilvie): tanı ve basamaklı tedavi",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Cerrahi sonrası yatan 72 yaşında hastada mekanik engel olmadan kolon dilatasyonu gelişiyor. Tanı ve ilk inceleme hangisidir?",
+          "secenekler": {
+            "A": "Hirschsprung hastalığı; rektal biyopsi ile aganglionoz araştırma",
+            "B": "Kronik intestinal psödo-obstrüksiyon; anorektal manometri ile değerlendirme",
+            "C": "Akut kolonik psödo-obstrüksiyon (Ogilvie); BT ile obstrüksiyon, iskemi, perforasyon dışlama",
+            "D": "İrritabl bağırsak sendromu; kolon transit testi ile değerlendirme",
+            "E": "Dissinergik defekasyon; balon atma testi ile değerlendirme"
+          },
+          "dogru": "C",
+          "aciklama": "Ogilvie: mekanik engel olmadan akut kolon dilatasyonu; BT ile obstrüksiyon, iskemi ve perforasyon dışlanır.",
+          "sik_aciklamalari": {
+            "A": "Hirschsprung hastalığı distal aganglionozla giden konjenital bir hastalıktır ve rektal biyopsiyle tanınır. Ağır yatan hastada gelişen akut kolon dilatasyonunu açıklamadığı için seçenek yanlıştır.",
+            "B": "Kronik intestinal psödo-obstrüksiyon süregen bir tablodur ve kronik gidişle ilerler. Ogilvie ise akut ve genellikle cerrahi sonrası gelişen bir dilatasyon olduğu için seçenek yanlıştır.",
+            "C": "Ogilvie sendromu ağır yatan veya cerrahi sonrası hastalarda mekanik engel olmadan gelişen kolon dilatasyonudur. BT ile mekanik obstrüksiyon, iskemi ve perforasyon dışlanır.",
+            "D": "İrritabl bağırsak sendromunda kolon dilatasyonu görülmez ve tanı Roma V ölçütleriyle konur. Cerrahi sonrası gelişen akut dilatasyonu açıklamadığı için seçenek yanlıştır.",
+            "E": "Dissinergik defekasyon boşaltım koordinasyonunun bozulduğu bir tablodur ve anorektal testlerle değerlendirilir. Akut kolon dilatasyonuyla seyretmediği için bu olgudaki tabloyu açıklamaz ve seçenek yanlıştır."
+          },
+          "s": 33,
+          "kazanim": 32,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q74"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Çekum çapı 11 cm olan ve peritonit veya iskemi bulgusu olmayan 70 yaşında akut kolonik psödo-obstrüksiyon hastasında uygun yaklaşım hangisidir?",
+          "secenekler": {
+            "A": "Hemen cerrahi",
+            "B": "Hemen endoskopik dekompresyon",
+            "C": "Hemen intravenöz neostigmin",
+            "D": "Hemen kolektomi",
+            "E": "Konservatif tedavi ve seri değerlendirme"
+          },
+          "dogru": "E",
+          "aciklama": "Çekum ≤12 cm ve peritonit/iskemi yoksa konservatif tedavi uygulanır.",
+          "sik_aciklamalari": {
+            "A": "Cerrahi iskemi, perforasyon veya peritonit varlığında gereken bir girişimdir. Komplike olmayan olguda ilk seçenek olmadığı için bu hasta için seçenek uygun değildir.",
+            "B": "Endoskopik dekompresyon neostigmin için kontrendikasyon varsa ya da tedavi başarısız olursa yapılır. Komplike olmayan olguda ilk adım olmadığı için seçenek yanlıştır.",
+            "C": "Neostigmin 48–72 saatte yanıtsız veya perforasyon riski yüksek olguda verilir. Çekumu 11 cm olan hastada önce konservatif tedavi uygulandığı için seçenek yanlıştır.",
+            "D": "Kolektomi mekanik engel veya iskemi varlığında gündeme gelen cerrahi bir girişimdir. Bu hasta komplike olmayan gruptan olduğu için ilk adım olarak seçilmez ve seçenek yanlıştır.",
+            "E": "Komplike olmayan olguda (çekum ≤12 cm, peritonit veya iskemi yok) konservatif tedavi uygulanır. Sıvı-elektrolit düzeltilir, suçlu ilaçlar bırakılır ve mobilizasyon yapılır."
+          },
+          "s": 33,
+          "kazanim": 32,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q75"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Akut kolonik psödo-obstrüksiyonda neostigmin ile ilgili aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "48–72 saatte yanıtsız olgularda uygun hastada verilir",
+            "B": "Rutin ilk basamak tedavidir ve izlem gerektirmez",
+            "C": "2 mg intravenöz olarak 3–5 dakikada verilir",
+            "D": "Kardiyak monitör ve atropin hazır bulundurulur",
+            "E": "Kontrendikasyon veya başarısızlıkta endoskopik dekompresyon yapılır"
+          },
+          "dogru": "B",
+          "aciklama": "Neostigmin rutin ilk basamak değildir; monitörize, atropin hazırken verilir.",
+          "sik_aciklamalari": {
+            "A": "Neostigmin 48–72 saatte konservatif tedaviye yanıt vermeyen olgularda uygun hastada gündeme gelir. İfade doğru olduğu için yanlışı arayan soruda elenir.",
+            "B": "Neostigmin rutin ilk basamak tedavi değildir; 48–72 saatte yanıtsız veya perforasyon riski yüksek olguda verilir ve kardiyak monitör ile atropin hazır bulundurulur. İfade bu nedenle yanlıştır.",
+            "C": "Neostigmin 2 mg intravenöz olarak 3–5 dakikada verilir. Doz ve veriliş süresi doğru verildiği için bu ifade yanlış değildir.",
+            "D": "Neostigmin bradikardi yapabileceğinden kardiyak monitör ve atropin hazır bulundurulur. İfade doğru bir güvenlik önlemini anlattığı için yanlış ifadeyi arayan soruda elenir.",
+            "E": "Neostigmin kullanılamazsa ya da başarısız olursa endoskopik dekompresyon yapılır. İfade doğru bilgi verdiği için yanlış ifadeyi arayan bu soruda aranan seçenek değildir."
+          },
+          "s": 33,
+          "kazanim": 32,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q76"
+        }
+      ]
+    },
+    {
+      "no": 33,
+      "metin": "İrritabl bağırsak sendromunun Roma V ölçütlerini ve alt tiplerini sayar (s. 34).",
+      "_s": [
+        34
+      ],
+      "_bp": "bp33",
+      "_baslik": "İrritabl bağırsak sendromu (İBS) Roma V ölçütleri ve alt tipleri",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "İBS Roma V ölçütlerinde karın ağrısı veya rahatsızlığı hangi sıklıkta aranır?",
+          "secenekler": {
+            "A": "Son 3 ayda ortalama en az ayda 3 gün",
+            "B": "Haftada en az 1 gün, Roma IV ölçütü olarak",
+            "C": "Son 3 ayda her gün, sürekli ağrı olarak",
+            "D": "Yılda en az 3 gün ve 6 ay süreyle",
+            "E": "Yalnızca menstrüasyon sırasında ortaya çıkan ağrı"
+          },
+          "dogru": "A",
+          "aciklama": "İBS Roma V: son 3 ayda ortalama ≥3 gün/ay ağrı veya rahatsızlık; başlangıç ≥6 ay önce.",
+          "sik_aciklamalari": {
+            "A": "Roma V tekrarlayan fakat sürekli olmayan karın ağrısı veya rahatsızlığı son 3 ayda ortalama ≥3 gün/ay olarak tanımlar. Semptom başlangıcı en az 6 ay önce olmalıdır.",
+            "B": "Haftada en az bir gün ağrı Roma IV ölçütüdür. Roma V ise ağrı veya rahatsızlığın son 3 ayda ortalama ayda en az 3 gün bulunmasını ister, bu nedenle seçenek yanlıştır.",
+            "C": "Roma V ölçütünde ağrı veya rahatsızlık tekrarlayıcı fakat sürekli olmayan bir örüntüdür. Her gün süren sürekli ağrı bu ölçüte uymadığı için seçenek yanlıştır.",
+            "D": "Yılda yalnız birkaç gün yaşanan ağrı kronik bir tanı için yetersizdir. Ölçüt son 3 ayda ortalama ayda en az 3 gün olduğu için seçenek yanlıştır.",
+            "E": "Destekleyici ölçüt, ağrı veya rahatsızlığın yalnızca menstrüasyonla ilişkili olmamasıdır. Yalnız bu dönemle sınırlı ağrı bu ölçütü karşılamadığı için seçenek yanlıştır."
+          },
+          "s": 34,
+          "kazanim": 33,
+          "id": "k3-03-gis-motilite-bozukluklari-q77"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "I. Karın ağrısının dışkılamayla ilişkili olması\nII. Dışkı sıklığında değişiklik\nIII. Dışkı formunda değişiklik\nİBS Roma V ölçütünde bu bulgulardan en az kaç tanesi aranır?",
+          "secenekler": {
+            "A": "Yalnız biri",
+            "B": "Üçünün de bulunması",
+            "C": "Bulgu aranmaz",
+            "D": "Yalnızca dışkı formundaki değişiklik",
+            "E": "En az ikisi"
+          },
+          "dogru": "E",
+          "aciklama": "İBS Roma V'te üç bulgudan en az ikisi aranır.",
+          "sik_aciklamalari": {
+            "A": "Roma V ölçütü üç bulgudan en az ikisinin bulunmasını ister. Tek bir bulgu İBS tanısı için yeterli olmadığından seçenek yanlıştır.",
+            "B": "Üç bulgunun birden bulunması zorunlu değildir. Roma V en az iki bulguyu yeterli saydığı için seçenek gereğinden katıdır ve yanlıştır.",
+            "C": "Dışkılamayla ilişkili bulgular İBS ölçütünün ayrılmaz parçasıdır ve tanıda aranır. Hiçbir bulgu aranmadan İBS tanısı konamayacağı için bu seçenek yanlıştır.",
+            "D": "Dışkı formundaki değişiklik İBS bulgularından biridir ancak tek başına yeterli değildir. Bulgulardan en az ikisinin birlikte bulunması gerektiği için seçenek yanlıştır.",
+            "E": "Roma V ölçütü dışkılamayla ilişki, dışkı sıklığında değişiklik ve dışkı formunda değişiklik bulgularından en az ikisinin bulunmasını ister. Tek bulgu tanıyı koydurmaz."
+          },
+          "s": 34,
+          "kazanim": 33,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q78"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Aşağıdakilerden hangisi irritabl bağırsak sendromunun alt tiplerinden biri değildir?",
+          "secenekler": {
+            "A": "İBS-K",
+            "B": "İBS-D",
+            "C": "İBS-O",
+            "D": "İBS-M",
+            "E": "İBS-U"
+          },
+          "dogru": "C",
+          "aciklama": "İBS alt tipleri İBS-K, İBS-D, İBS-M ve İBS-U'dur.",
+          "sik_aciklamalari": {
+            "A": "İBS-K kabızlığın baskın olduğu alt tiptir ve dört alt tipten biridir. Sınıflamada yer aldığı için bu soruda aranan seçenek değildir.",
+            "B": "İBS-D ishalin baskın olduğu alt tiptir ve Roma V alt tipleri arasında bulunur. Sınıflamada yer aldığı için aranan seçenek değildir.",
+            "C": "İBS-O Roma V alt tipleri içinde bulunmayan bir adlandırmadır. Alt tipler dışkı örüntüsüne göre K, D, M ve U harfleriyle adlandırıldığı için seçenek alt tip değildir ve aranan cevaptır.",
+            "D": "İBS-M kabızlık ve ishal dönemlerinin birlikte görüldüğü karışık alt tiptir. Sınıflamada yer aldığı için bu soruda aranan seçenek değildir.",
+            "E": "İBS-U diğer alt tiplerin ölçütlerine uymayan, sınıflanamayan gruptur. Roma V alt tiplerinden biri olduğu için alt tip olmayanı arayan bu soruda aranan seçenek değildir."
+          },
+          "s": 34,
+          "kazanim": 33,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q79"
+        }
+      ]
+    },
+    {
+      "no": 34,
+      "metin": "Akalazya tip II ve diyabetik gastroparezi olgularının çözümünü açıklar (s. 35).",
+      "_s": [
+        35
+      ],
+      "_bp": "bp34",
+      "_baslik": "Olguların çözümü: akalazya tip II ve diyabetik gastroparezi",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Katıdan sıvıya ilerleyen disfaji ve kilo kaybı olan hastada endoskopi ile yapısal lezyon dışlandıktan sonra HRM'de yüksek IRP, %100 başarısız peristaltizm ve yutmaların en az %20'sinde panözofageal basınçlanma saptanıyor. Tanı hangisidir?",
+          "secenekler": {
+            "A": "Tip I akalazya",
+            "B": "Tip II akalazya",
+            "C": "Tip III akalazya",
+            "D": "EGJ çıkış obstrüksiyonu",
+            "E": "Kontraktilite yokluğu"
+          },
+          "dogru": "B",
+          "aciklama": "Yüksek IRP, %100 başarısız peristaltizm ve ≥%20 panözofageal basınçlanma tip II akalazyadır.",
+          "sik_aciklamalari": {
+            "A": "Tip I akalazyada IRP yüksek ve peristaltizm başarısızdır; ancak panözofageal basınçlanma yoktur. Bu hastada basınçlanma saptandığı için tip I tanısı elenir.",
+            "B": "Yüksek IRP, yüzde yüz başarısız peristaltizm ve en az yüzde yirmi panözofageal basınçlanma tip II akalazyayı tanımlar. TBE ve HRM bu değerlendirmede kullanılır.",
+            "C": "Tip III akalazyada yutmaların en az yüzde yirmisinde prematüre kasılma bulunur. Bu hastada panözofageal basınçlanma bulunduğu için tip III tanımına uymaz.",
+            "D": "EGJ çıkış obstrüksiyonu yüksek IRP ile korunmuş peristaltizmin birlikte bulunduğu tanıdır. Bu hastada peristaltizm tamamen başarısız olduğu için tanıya uymaz ve seçenek elenir.",
+            "E": "Kontraktilite yokluğu peristaltizmin tamamen başarısız olduğu, IRP'nin ise normal kaldığı tanıdır. Bu hastada IRP yüksek olduğu için tanı elenir."
+          },
+          "s": 35,
+          "kazanim": 34,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q80"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Diyabetik gastroparezi düşünülen ve mekanik obstrüksiyon saptanmayan 45 yaşındaki hastada yaklaşım hangisidir?",
+          "secenekler": {
+            "A": "Doğrudan G-POEM uygulaması",
+            "B": "Yalnızca antiemetik ilaç tedavisi başlanması",
+            "C": "Pnömatik dilatasyon uygulanması",
+            "D": "Glisemi ve diyet düzenlemesi; uygun hastada metoklopramid",
+            "E": "Rutin olarak domperidon başlanması"
+          },
+          "dogru": "D",
+          "aciklama": "Gastroparezide glisemi, diyet ve ilaç düzenlemesi; uygun hastada metoklopramid veya kısa süreli eritromisin.",
+          "sik_aciklamalari": {
+            "A": "G-POEM dirençli gastroparezide uzman merkezde uygulanan bir girişimdir. Bu hastada ilk adım olmadığı için doğrudan uygulanması uygun değildir ve seçenek yanlıştır.",
+            "B": "Antiemetik ilaçlar bulantıyı azaltan ancak mide boşalmasını hızlandırmayan ilaçlardır. Tek başına yeterli olmadığı için gastroparezi olgusunda ilk adım değildir ve seçenek yanlıştır.",
+            "C": "Pnömatik dilatasyon akalazya tedavisinde alt özofagus sfinkterini hedefleyen bir yöntemdir. Gastroparezide yeri olmadığı için bu olguda uygulanması yanlıştır ve seçenek elenir.",
+            "D": "Glisemi ve diyet düzenlemesi ilk basamaktır; uygun hastada metoklopramid verilir. Önce standart 4 saatlik testle objektif gecikme gösterildiği için bu yaklaşım olgu çözümüyle uyumludur.",
+            "E": "Domperidon ilk basamakta rutin kullanılan bir ilaç değildir ve QT uzaması riski taşır. Olgu çözümünde tercih edilmediği için seçenek yanlıştır."
+          },
+          "s": 35,
+          "kazanim": 34,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q81"
+        }
+      ]
+    },
+    {
+      "no": 35,
+      "metin": "Distal özofageal spazm, gastroparezi ve Ogilvie sendromuna ait değerlendirme sorularının çözümünü yapar (s. 36).",
+      "_s": [
+        36
+      ],
+      "_bp": "bp35",
+      "_baslik": "Değerlendirme soruları: distal özofageal spazm, 4 saatlik sintigrafi ve neostigmin",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Çekum çapı 13 cm olan, peritonit veya iskemi bulgusu bulunmayan akut kolonik psödo-obstrüksiyon hastasında konservatif tedavi başarısız oldu ve kontrendikasyon yok. Bir sonraki adım hangisidir?",
+          "secenekler": {
+            "A": "Hemen cerrahi",
+            "B": "Yalnızca beklemek",
+            "C": "Pnömatik dilatasyon",
+            "D": "Anorektal manometri",
+            "E": "Monitörize intravenöz neostigmin"
+          },
+          "dogru": "E",
+          "aciklama": "Konservatif tedavi başarısız ve kontrendikasyon yoksa sonraki adım monitörize IV neostigmindir.",
+          "sik_aciklamalari": {
+            "A": "Cerrahi iskemi, perforasyon veya peritonit varlığında gereken bir girişimdir. Bu hastada bu bulguların bulunmadığı belirtildiği için cerrahi ilk adım değildir ve seçenek yanlıştır.",
+            "B": "Konservatif tedavi zaten başarısız olmuştur. Çekum çapı 12 cm'nin üzerinde olduğu için yalnız izlemle yetinilmez ve daha etkin bir adım gerekir.",
+            "C": "Pnömatik dilatasyon akalazya tedavisinde alt özofagus sfinkterini hedefleyen bir yöntemdir. Kolon psödo-obstrüksiyonunda yeri olmadığı için bu olguda seçenek yanlıştır.",
+            "D": "Anorektal manometri defekasyon bozukluğunu değerlendiren bir testtir. Akut kolon dilatasyonunda ilk işlem olmadığı için bu olguda seçilmesi yanlıştır ve seçenek elenir.",
+            "E": "Konservatif tedaviye yanıtsız ve kontrendikasyonu olmayan hastada neostigmin 2 mg IV olarak 3–5 dakikada, kardiyak monitör ve atropin hazırken verilir. Bu nedenle seçenek doğrudur."
+          },
+          "s": 36,
+          "kazanim": 35,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q82"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kardiyak nedenleri dışlanmış göğüs ağrısı olan hastada distal özofageal spazm tanısını destekleyen manometrik bulgu birlikteliği hangisidir?",
+          "secenekler": {
+            "A": "Yüksek IRP ve %100 başarısız peristaltizm",
+            "B": "Normal IRP, yutmaların en az %20'sinde prematüre kasılma ve DCI ≥450",
+            "C": "Normal IRP ve %100 başarısız peristaltizm",
+            "D": "Yutmaların en az %20'sinde DCI >8000",
+            "E": "Yutmaların %70'inden fazlası etkisiz"
+          },
+          "dogru": "B",
+          "aciklama": "Distal spazm: normal IRP, ≥%20 prematüre kasılma, DCI ≥450.",
+          "sik_aciklamalari": {
+            "A": "Yüksek IRP ve yüzde yüz başarısız peristaltizm birlikteliği akalazyayı tanımlar. Distal özofageal spazmda IRP normal olduğu için bu hastaya spazm tanısı konmaz ve seçenek yanlıştır.",
+            "B": "Distal spazmda IRP normaldir ve en az yüzde yirmi prematüre kasılma bulunur. Prematüre tanımı DL <4,5 sn ve DCI ≥450'dir.",
+            "C": "Normal IRP ile yüzde yüz başarısız peristaltizm kontraktilite yokluğunu tanımlar. Distal spazmda kasılmalar başarısız değil prematür olduğu için seçenek yanlıştır.",
+            "D": "Yutmaların en az yüzde yirmisinde DCI'nın 8000'in üzerinde olması hiperkontraktil özofagusu tanımlar. Spazm tanısı prematüre kasılmaya dayandığı için seçenek yanlıştır.",
+            "E": "Yutmaların yüzde 70'inden fazlasının etkisiz olması ineffektif özofageal motiliteyi tanımlar. Distal spazmda zayıf değil prematür kasılma bulunduğu için seçenek yanlıştır."
+          },
+          "s": 36,
+          "kazanim": 35,
+          "id": "k3-03-gis-motilite-bozukluklari-q83"
+        }
+      ]
+    },
+    {
+      "no": 36,
+      "metin": "Disfaji, gastroparezi, kabızlık, Ogilvie ve İBS yaklaşımlarının özetini açıklar (s. 37).",
+      "_s": [
+        37
+      ],
+      "_bp": "bp36",
+      "_baslik": "Özet: disfajiye yaklaşımda mekanik nedenleri dışlama ve motor bozukluk sınıflandırma",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi GİS motilite bozukluklarının yönetimiyle ilgili yanlıştır?",
+          "secenekler": {
+            "A": "Disfajiye yaklaşımda mekanik nedenler dışlanır ve HRM ile motor bozukluk sınıflandırılır",
+            "B": "Akalazyada alt tip tedavi seçiminde önemlidir",
+            "C": "Gastroparezide obstrüksiyon yokluğu ve objektif 4 saatlik boşalma testi gerekir",
+            "D": "İrritabl bağırsak sendromu yalnızca bir motilite bozukluğudur",
+            "E": "Ogilvie sendromunda çekum çapı ve klinik risk yakın izlenir"
+          },
+          "dogru": "D",
+          "aciklama": "İBS yalnız bir motilite bozukluğu değil, bağırsak–beyin etkileşimi bozukluğudur.",
+          "sik_aciklamalari": {
+            "A": "Disfajiye yaklaşımda önce mekanik nedenler dışlanır, sonra HRM ile motor bozukluk sınıflandırılır. İfade doğru olduğu için yanlış ifadeyi arayan soruda elenir.",
+            "B": "Akalazyada alt tip tedavi seçiminde önemlidir; örneğin tip III'te uzun miyotomi sağlayan yöntemler tercih edilir. İfade doğru olduğu için seçenek elenir.",
+            "C": "Gastroparezi tanısı için mekanik obstrüksiyonun olmaması ve gecikmiş boşalmanın 4 saatlik testle gösterilmesi gerekir. İfade doğru olduğu için seçenek elenir.",
+            "D": "İrritabl bağırsak sendromu yalnız bir motilite bozukluğu değil, bağırsak–beyin etkileşimi bozukluğudur. Yalnızca motilite bozukluğu olduğunu söyleyen ifade bu nedenle yanlıştır.",
+            "E": "Ogilvie sendromunda çekum çapı perforasyon riskinin göstergesidir ve klinik risk yakın izlenir. İfade doğru olduğu için bu soruda yanlış seçenek değildir."
+          },
+          "s": 37,
+          "kazanim": 36,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q84"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "I. Kabızlıkta sekonder nedenler, alarm bulguları ve defekasyon bozukluğu değerlendirilir.\nII. Gastroparezide yalnız semptomlar tanı koydurur.\nIII. Akalazyada alt tip tedavi seçiminde önemlidir.\nBu ifadelerden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "Yalnız II",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "D",
+          "aciklama": "Gastroparezide yalnız semptom yetmez; obstrüksiyon dışlanır ve 4 saatlik test yapılır.",
+          "sik_aciklamalari": {
+            "A": "Kabızlık değerlendirmesine ilişkin ilk ifade doğrudur. Akalazyada alt tipin tedavi seçimindeki önemini söyleyen üçüncü ifade de doğru olduğu için bu seçenek eksik kalır.",
+            "B": "Gastroparezide yalnız semptomlar tanı koydurmaz; mekanik engel dışlandıktan sonra gecikmiş boşalmanın objektif olarak gösterilmesi gerekir. İkinci ifade yanlış olduğu için seçenek yanlıştır.",
+            "C": "İkinci ifade yanlıştır, çünkü gastroparezi tanısı için mekanik obstrüksiyonun dışlanması ve objektif 4 saatlik testin yapılması gerekir. Doğru olan üçüncü ifade de bu seçenekte dışarıda kalmıştır.",
+            "D": "Kabızlık değerlendirmesinde sekonder nedenler, alarm bulguları ve defekasyon bozukluğu aranır; akalazyada alt tip tedaviyi belirler. İkinci ifade yanlış olduğu için bu seçenek geçerlidir.",
+            "E": "İkinci ifade yanlıştır, çünkü gastroparezi tanısı yalnız semptomla konmaz ve objektif test ister. Bu nedenle üç ifadenin birlikte doğru olduğu söylenemez ve seçenek yanlıştır."
+          },
+          "s": 37,
+          "kazanim": 36,
+          "uslup": "hoca",
+          "id": "k3-03-gis-motilite-bozukluklari-q85"
+        }
+      ]
+    }
+  ],
+  "soru_sayisi": 85
+}

@@ -1,6 +1,6 @@
 # Aşama kuralları — yayin
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 60 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 61 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H6 — Birleştirici ders/dosya siliyor
 - **Kural:** birleştirici yalnız ekler/günceller; reddedilen ders eski hâliyle kalır.
@@ -249,6 +249,11 @@
 ### H770 — İlk Kurul 2 blok özetinde dagit.sh PDF kapısında durdu (2026-12-03, k2-90-blok-ozet-psikiyatri)
 - **Önleme:** Sunucuya yeni bir PDF çözüm yolu eklendiğinde statik kapıya da aynı kural eklenir; kapı sunucunun regex'ini kopyalamaz, kaynaktan okur.
 
+
 ### H782 — Yerel ders-ekle Oracle'sız yapılamıyordu; yerel EMA işi işçiye ulaşmadı; kelime zamanı CPU'ya düştü (2026-12-06, k3-02)
 - **Kural:** Yayın izni olmayan oturumda ders-ekle `--yerel --api http://127.0.0.1:3000`; yerel EMA işi için işçi yerel sunucuya yönlendirilir ve sonra `meds-ema` geri açılır.
+
+
+### H790 — Dağıtımdan sonra yeni K3 dersleri canlı listede yoktu (2026-12-08, k3-01/k3-02)
+- **Kural:** `--yerel` ile eklenen ders, dağıtımdan sonra Oracle'a `sesli_yayinla.py` (yerelsiz) ya da aynı dosya taşıma + kayıtla eklenir ve `/api/canli-ders` listesinde doğrulanır.
 

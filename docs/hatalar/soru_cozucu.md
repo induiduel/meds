@@ -249,3 +249,9 @@
 - **Kök neden:** Arşiv için ad alanı tanımlı değildi; brif kodu ajana bıraktı. `ornek_soru_kapi --ders` profil eşlemesini serbest metinden yapıyor, yanlış branşta profil denetimi sessizce atlanıyor.
 - **Çözüm:** Arşiv ad alanı `spot_cozucu/y25kN/<alt>/yNcNN` (dosyalar taşındı, içerik referansları değişti); üç ders `--ders "İç Hastalıkları"` ile yeniden koşulup profile uyduruldu (0 HATA).
 - **Kural:** Arşiv dersinde kod/klasör brifte verilir (`y25kN`, `yNcNN`), bu yılın `kNxx/<kod>` ad alanına yazılmaz; `--ders` arşiv eşleme defterindeki branştır.
+
+### H793 — k3-04 (3i04) şık açıklamalarında uzunluk dolgusu: 20 kelime eşiğine taşıyan tekrar/kaynaksız üçüncü cümleler (2026-12-08)
+- **Belirti:** "Profilaksinin kesilmemesi amiloidoz riskini düşük tutar.", "NSAİİ çoğu atakta yeterli ağrı kontrolü sağlar." gibi önceki cümleyi yineleyen ya da slaytta karşılığı olmayan son cümleler (107 şık, no 3–70).
+- **Kök neden:** Yazar 2 cümlelik açıklama 18–20 kelime eşiğinin altında kalınca bilgi eklemek yerine kalıp üçüncü cümle ekledi; kapı yalnız kelime sayısını ölçtüğü için dolgu geçti (H555'in tekrarı). Ayrıca örnek soru q22 jenerik kökü önem örneğiyle eşleştiği için çözücüden düşmüş, dolgusu hiç denetlenmemiş.
+- **Çözüm:** Dolgu cümleleri silindi, eşik için slayttan bilgi taşıyan cümle yazıldı; örnek soru dosyası birebir eşitlendi, birleştirme + 109 klip GPU'da yeniden; kapılar 0 HATA.
+- **Kural:** Eşik altı açıklamaya son cümle eklerken cümle o şıkka yeni ve slayt kaynaklı bilgi katmalı; önceki cümleyi başka sözcüklerle yinelemek, "sık karıştırılır/yakın izlenir" gibi kaynaksız genellemeler YASAK.
