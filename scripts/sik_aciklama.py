@@ -24,8 +24,14 @@ OLUMSUZ = re.compile(r"\b(değil\w*|yapmaz|geçmez|almaz|yoktur|olmaz|etmez|sağ
 _KISALTMA = re.compile(r'\b(s|sf|bkz|vb|vs|Dr|Prof|örn|yak|Tab|Şek|md|mad|no|bk|Doç|Uzm)\.(?=\s)')
 
 
+# T\u00fcr ad\u0131 k\u0131saltmas\u0131 ("S. aureus", "E. coli", "S. mansoni") da c\u00fcmle sonu de\u011fildir: 2026-12-09 k3-05/06/31'de \u015f\u0131k a\u00e7\u0131klamalar\u0131
+# bu y\u00fczden 4 c\u00fcmle say\u0131l\u0131p kap\u0131dan kald\u0131, ajanlar k\u0131saltmay\u0131 a\u00e7mak i\u00e7in tur harcad\u0131 (H794). E\u015fik de\u011fi\u015fmedi.
+_TUR_ADI = re.compile(r'\b([A-Z\u00c7\u011e\u0130\u00d6\u015e\u00dc])\.(?=\s+[a-z\u00e7\u011f\u0131\u00f6\u015f\u00fc]{3,})')
+
+
 def cumleler(m):
     m = _KISALTMA.sub(lambda x: x.group(1) + '\u2024', m.replace('**', '').strip())
+    m = _TUR_ADI.sub(lambda x: x.group(1) + '\u2024', m)
     return [c.replace('\u2024', '.') for c in re.split(r'(?<=[.!?])\s+', m) if c.strip()]
 
 

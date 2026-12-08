@@ -1,0 +1,1976 @@
+{
+ "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar",
+ "kurul": 3,
+ "ders": "Tıbbi Farmakoloji",
+ "konu": "Sülfonamidler, Trimetoprim ve Kinolonlar",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Namık Bilici",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "Sülfonamidlerin PABA ile yarışarak folik asit sentezini inhibe etme mekanizmasını ve bakteriyostatik etkisini açıklar. (s. 3)",
+   "_s": [
+    3
+   ],
+   "_bp": "bp1",
+   "_baslik": "Sülfonamidlerin etki mekanizması ve folik asit yolağı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Sülfonamidlerin antibakteriyel etkisi hangi maddenin yerine geçerek folik asit sentezini inhibe etmesine dayanır?",
+     "secenekler": {
+      "A": "Para-aminobenzoik asit",
+      "B": "Dihidrofolik asit",
+      "C": "Pteridin",
+      "D": "Timidin",
+      "E": "Tetrahidrofolik asit"
+     },
+     "dogru": "A",
+     "aciklama": "Sülfonamidler PABA analoğu antimetabolitlerdir; PABA'nın yerine geçerek folik asit sentezini durdurur.",
+     "sik_aciklamalari": {
+      "A": "Para-aminobenzoik asit (PABA), bakterinin folik asit sentezinde kullandığı başlangıç maddesidir. Sülfonamidler PABA türevi yapıda oldukları için onun yerine geçer ve sentezi inhibe eder; doğru cevap budur.",
+      "B": "Dihidrofolik asit yolakta trimetoprimin etki ettiği dihidrofolat redüktaz enziminin substratıdır. Sülfonamidler daha önceki basamakta PABA ile yarıştığı için bu madde onların taklit ettiği yapı değildir.",
+      "C": "Pteridin, PABA ile birleşerek dihidropteroik asidi oluşturan yapı taşıdır. Sülfonamid pteridinle değil, onunla birleşen PABA ile yapısal benzerlik gösterir ve onun yerine geçer.",
+      "D": "Timidin, tetrahidrofolik asit sayesinde sentezlenen DNA yapı taşıdır. Folat yolağının ürünü olduğu için sülfonamidin taklit ettiği başlangıç maddesi değil, blokajın sonunda eksilen maddedir.",
+      "E": "Tetrahidrofolik asit folat yolağının son ürünüdür ve timidin, pürin gibi yapıların sentezinde kullanılır. Sülfonamid bunun yerine geçmez; bu ürünün oluşumunu trimetoprim son basamakta engeller."
+     },
+     "s": 3,
+     "kazanim": 1,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q01",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Bakterilerin sülfonamidlere duyarlı, memeli hücrelerinin ise etkilenmeyen olmasının temel nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sülfonamidlerin bakteriyel ribozoma bağlanması",
+      "B": "Bakterilerin hücre duvarında peptidoglikan bulunması",
+      "C": "Memeli hücrelerinde dihidrofolat redüktaz bulunmaması",
+      "D": "Bakterilerin folik asidi dışarıdan alamayıp PABA'dan kendilerinin sentezlemesi",
+      "E": "Memeli hücrelerinin PABA'yı daha hızlı sentezlemesi"
+     },
+     "dogru": "D",
+     "aciklama": "Bakteriler folik asidi dışarıdan alamaz, PABA'dan sentezlemek zorundadır; sülfonamidin seçiciliği buradan gelir.",
+     "sik_aciklamalari": {
+      "A": "Ribozom protein sentezinin yapıldığı organeldir. Sülfonamidler ribozoma bağlanmaz, folik asit sentezinde PABA'nın yerine geçen antimetabolit olarak çalışır; bu yüzden bu mekanizma yanlıştır.",
+      "B": "Peptidoglikan bakteri hücre duvarının yapısal bileşenidir ve beta-laktamların hedefidir. Sülfonamidler hücre duvarına değil folat sentezine etki ettiği için bu özellik onların seçiciliğini açıklamaz.",
+      "C": "Dihidrofolat redüktaz, dihidrofolik asidi tetrahidrofolik aside çeviren ve trimetoprimin hedeflediği enzimdir. Sülfonamidin hedefi bu enzim değil, PABA kullanan önceki basamak olduğu için seçicilik bununla açıklanmaz.",
+      "D": "Bakteriler folik asidi memeliler gibi hazır alamaz ve PABA'dan kendileri üretmek zorundadır. Sülfonamid bu sentezi PABA ile yarışarak engellediği için yalnız bakteriyi etkiler; doğru cevap budur.",
+      "E": "PABA, bakterinin folik asit üretiminde kullandığı başlangıç maddesidir. Memeliler folik asidi dışarıdan aldığı için PABA'dan sentez yolunu kullanmaz; seçicilik PABA hızıyla değil bu farkla ilgilidir."
+     },
+     "s": 3,
+     "kazanim": 1,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q02"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Folat yolağında sülfonamid ve trimetoprimin bloke ettiği basamakları ve enzimleri ayırt eder. (s. 4)",
+   "_s": [
+    4
+   ],
+   "_bp": "bp2",
+   "_baslik": "Folat yolağı şeması: sülfonamid ve trimetoprim blokajı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Folik asit yolağında trimetoprimin inhibe ettiği basamak aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dihidrofolik asitten tetrahidrofolik asit oluşumu",
+      "B": "Tetrahidrofolik asitten timidin oluşumu",
+      "C": "PABA ve pteridinden dihidropteroik asit oluşumu",
+      "D": "Dihidropteroik asitten dihidrofolik asit oluşumu",
+      "E": "PABA'nın bakteri içine alınması"
+     },
+     "dogru": "A",
+     "aciklama": "Trimetoprim dihidrofolat redüktazı inhibe ederek dihidrofolik asidin tetrahidrofolik aside dönüşümünü bloke eder.",
+     "sik_aciklamalari": {
+      "A": "Dihidrofolik asidin tetrahidrofolik aside indirgenmesini dihidrofolat redüktaz yapar. Trimetoprim bu enzimi inhibe ederek yolağın son basamağını keser; doğru cevap budur.",
+      "B": "Timidin, tetrahidrofolik asidin katkısıyla sentezlenen DNA yapı taşıdır. Bu basamak yolağın ürününü kullanan sonraki aşamadır; trimetoprim doğrudan burada değil, tetrahidrofolat oluşumunda etki eder.",
+      "C": "PABA ile pteridinin birleşip dihidropteroik asit oluşturması yolağın ilk basamağıdır. Bu adımı dihidropteroat sentetaz yürütür ve onu bloke eden ilaç sülfonamidlerdir, trimetoprim değil.",
+      "D": "Dihidropteroik asidin dihidrofolik aside dönüşümü iki ilacın hedefleri arasında kalan ara basamaktır. Şemada ne sülfonamidin ne de trimetoprimin bloke ettiği adım olarak gösterilmez.",
+      "E": "PABA'nın bakteriye girişi sentezin hammaddesini sağlar. Trimetoprim taşınmayı değil, dihidrofolat redüktaz enzimini hedefler; bu nedenle PABA alımı onun etki noktası sayılmaz."
+     },
+     "s": 4,
+     "kazanim": 2,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q03"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Folat yolağında sülfonamidlerin bloke ettiği ürün aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dihidrofolat redüktaz",
+      "B": "Timidin",
+      "C": "Dihidropteroik asit",
+      "D": "Tetrahidrofolik asit",
+      "E": "Pürin"
+     },
+     "dogru": "C",
+     "aciklama": "Sülfonamidler PABA ve pteridinden dihidropteroik asit oluşumunu engeller.",
+     "sik_aciklamalari": {
+      "A": "Dihidrofolat redüktaz, dihidrofolik asidi indirgeyen enzimdir ve trimetoprimin hedefidir. Bir ürün değil enzimdir; sülfonamid bu enzimi değil, önceki birleşme basamağını engeller.",
+      "B": "Timidin, tetrahidrofolik asit sayesinde üretilen DNA yapı taşıdır. Sülfonamid kullanımında dolaylı olarak azalır; ancak sülfonamidin doğrudan engellediği basamağın ürünü değildir.",
+      "C": "Dihidropteroik asit, PABA ile pteridinin birleşmesiyle oluşan ilk ara üründür. Sülfonamidler bu birleşmeyi bloke ettiği için doğrudan engellenen ürün budur; doğru cevap.",
+      "D": "Tetrahidrofolik asit yolağın aktif son ürünüdür. Oluşumu son basamakta dihidrofolat redüktazla olur ve bu basamağı bloke eden ilaç trimetoprimdir, sülfonamid değildir.",
+      "E": "Pürinler, tetrahidrofolik asidin katkısıyla sentezlenen nükleik asit bazlarıdır ve timidinle birlikte yolağın son ürünlerindendir. Sülfonamid bu ürünlerin yapımını ancak dolaylı olarak azaltır; doğrudan engellediği şey ilk basamaktaki dihidropteroik asit oluşumudur."
+     },
+     "s": 4,
+     "kazanim": 2,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q04"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Oral sülfonamidleri etki süresine göre sınıflar ve sülfonamid spektrumundaki özel etkenleri sayar. (s. 5)",
+   "_s": [
+    5
+   ],
+   "_bp": "bp3",
+   "_baslik": "Oral sülfonamid sınıflaması ve antimikrobiyal etkinlik",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Uzun etkili sülfonamidlere örnek olan ve yarılanma ömrü 7-9 gün olan ilaç aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sülfametoksazol",
+      "B": "Sülfadiazin",
+      "C": "Mafenid",
+      "D": "Sülfasalazin",
+      "E": "Sulfadoksin"
+     },
+     "dogru": "E",
+     "aciklama": "Oral sülfonamidlerden uzun etkili örnek sulfadoksindir; yarılanma ömrü 7-9 gündür.",
+     "sik_aciklamalari": {
+      "A": "Sülfametoksazol, sınıflandırma tablosunda orta etki süreli sülfonamidler arasında yer alır ve yarı ömrü yaklaşık 10 saattir. Saatlerle ölçülen yarı ömrü onu 7-9 günlük uzun etkili örnekten ayırır.",
+      "B": "Sülfadiazin, sınıflandırma tablosunda orta etki süreli grupta yer alan ve yarı ömrü yaklaşık 15 saat olan sülfonamiddir. Yarılanma ömrü günler sürmez; uzun etkili grubun örneği olarak verilen ilaç değildir.",
+      "C": "Mafenid, topikal olarak kullanılan bir sülfonamiddir. Sistemik etki süresine göre yapılan oral sınıflamaya girmez; bu yüzden uzun etkili oral örnek değildir.",
+      "D": "Sülfasalazin, sülfapiridin ile salisilat türevinden oluşan ve kalın bağırsak iltihabında kullanılan ön ilaçtır. Etki süresi sınıflamasında uzun etkili sistemik örnek olarak yer almaz.",
+      "E": "Sulfadoksin, etki süresine göre yapılan sınıflamada uzun etkili sülfonamid örneğidir. Yarılanma ömrünün 7-9 gün olması onu bu grupta öne çıkarır; doğru cevap budur."
+     },
+     "s": 5,
+     "kazanim": 3,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q05"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamidlerin antimikrobiyal etkinliği ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Plasmodium ve Toxoplasma türlerine etkisizdirler",
+      "B": "İdrardaki yüksek düzeyleriyle bakterisid olabilirler",
+      "C": "Her konsantrasyonda bakterisid etki gösterirler",
+      "D": "Actinomyces türleri doğal olarak dirençlidir",
+      "E": "Yaygın kullanıma rağmen direnç gelişmemiştir"
+     },
+     "dogru": "B",
+     "aciklama": "Sülfonamidler normalde bakteriyostatiktir; idrarda çok yüksek konsantrasyonda bakterisid olabilir.",
+     "sik_aciklamalari": {
+      "A": "Plasmodium sıtma, Toxoplasma toksoplazmoz etkenidir. Sülfonamidler birçok bakterinin yanı sıra bu iki protozoona da etkili sayıldığı için etkisizlik ifadesi yanlıştır.",
+      "B": "Sülfonamidlerin idrardaki serbest düzeyi plazmanın 10-20 katına ulaşır. Bu çok yüksek konsantrasyon idrarda bakterisid etkiye izin verir; doğru ifade budur.",
+      "C": "Bakterisid etki, mikroorganizmanın öldürülmesi demektir. Sülfonamidler genel olarak bakteriyostatiktir ve yalnız çok yüksek konsantrasyonda öldürücü olabilir; her konsantrasyonda bakterisid değildir.",
+      "D": "Actinomyces, dallanan yapılı anaerop bir bakteri cinsidir. Sülfonamidlerin etkili olduğu özel etkenler arasında sayıldığı için doğal dirençli olduğu iddiası yanlıştır.",
+      "E": "Direnç, ilacın bakteriye etkisini yitirmesidir. Gıda ve ilaç olarak yaygın kullanım sülfonamidlere direnci artırmış ve spektrumu zayıflatmıştır; direnç gelişmediği ifadesi yanlıştır."
+     },
+     "s": 5,
+     "kazanim": 3,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q06",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Ko-trimoksazolün bileşimini ve 5:1 oranını bilir. (s. 6)",
+   "_s": [
+    6
+   ],
+   "_bp": "bp4",
+   "_baslik": "Ko-trimoksazol: sülfametoksazol ve trimetoprim 5:1",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Ko-trimoksazol preparatlarında sülfametoksazol:trimetoprim oranı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "5:1",
+      "B": "10:1",
+      "C": "1:5",
+      "D": "2:1",
+      "E": "1:1"
+     },
+     "dogru": "A",
+     "aciklama": "Ko-trimoksazol sülfametoksazol ile trimetoprimin 5:1 kombinasyonudur; tablette 400 mg + 80 mg bulunur.",
+     "sik_aciklamalari": {
+      "A": "Beşe bir oranı, standart tablette 400 mg sülfametoksazole 80 mg trimetoprim düşmesiyle elde edilir. Ko-trimoksazolün tanımlayıcı oranı budur; doğru cevap.",
+      "B": "Ona bir oranı, sülfametoksazolün trimetoprimin on katı olması demektir. Tablette 400 mg sülfametoksazole 80 mg trimetoprim düştüğü için oran beşe birdir, ona bir değildir.",
+      "C": "Bire beş oranı, bileşenlerin yer değiştirmiş hâlidir ve trimetoprimin baskın olduğunu ima eder. Preparatta sülfametoksazol miktarı trimetoprimin beş katı olduğu için bu oran ters kurulmuştur.",
+      "D": "İkiye bir oranı, sülfametoksazolün yalnız iki katı olduğunu gösterir. Gerçek miktarlar 400 mg ve 80 mg olduğundan oran ikiye bir değil beşe birdir.",
+      "E": "Bire bir oranı, iki etken maddenin eşit miktarda bulunması demektir. Tablette 400 mg'a karşı 80 mg bulunduğu için eşit karışım söz konusu değildir."
+     },
+     "s": 6,
+     "kazanim": 4,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q07",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Sülfonamidlerin emilim, proteine bağlanma, dağılım ve karaciğer metabolizmasını açıklar. (s. 7)",
+   "_s": [
+    7
+   ],
+   "_bp": "bp5",
+   "_baslik": "Sülfonamid farmakokinetiği: emilim, dağılım, metabolizma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamidlerin karaciğerde metabolize olduğu başlıca yollar aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Glutatyon konjugasyonu ve redüksiyon",
+      "B": "Oksidasyon ve hidroliz",
+      "C": "Deaminasyon ve dekarboksilasyon",
+      "D": "Asetilasyon ve glukuronidasyon",
+      "E": "Metilasyon ve sülfatlanma"
+     },
+     "dogru": "D",
+     "aciklama": "Sülfonamidler karaciğerde asetilasyon ve glukuronidasyonla metabolize edilir.",
+     "sik_aciklamalari": {
+      "A": "Glutatyon konjugasyonu reaktif ara ürünleri bağlayan bir faz II yoludur, redüksiyon ise indirgenme tepkimesidir. Sülfonamidler karaciğerde bu iki yolla değil, asetil grubu ekleyen ve glukuronik asit bağlayan tepkimelerle metabolize edilir.",
+      "B": "Oksidasyon ve hidroliz, birçok ilacın faz I metabolizmasında görülen tepkimelerdir. Sülfonamidler için tanımlanan karaciğer yolları asetilasyon ve glukuronidasyon olduğundan bu ikili yanlıştır.",
+      "C": "Deaminasyon amin grubunun, dekarboksilasyon karboksil grubunun ayrılmasıdır. Bunlar daha çok endojen amin ve amino asit yıkımında görülür; sülfonamid metabolizmasının ana yolları değildir.",
+      "D": "Asetilasyon ilaca asetil grubu ekler, glukuronidasyon ise glukuronik asit bağlayarak suda çözünürlüğü artırır. Sülfonamidlerin karaciğerdeki metabolizması bu iki yolla olur; doğru cevap budur.",
+      "E": "Metilasyon metil grubu, sülfatlanma sülfat grubu ekleyen konjugasyon tepkimeleridir. Sülfonamidlerin karaciğerdeki metabolizması için tanımlanan yollar bunlar değil asetilasyon ve glukuronidasyon olduğundan bu ikili doğru değildir."
+     },
+     "s": 7,
+     "kazanim": 5,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q08"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamidlerin farmakokinetiği ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Sülfametoksazol ve sulfadiazinin İV formları vardır",
+      "B": "Trimetoprimin oral formu iyi absorbe edilir",
+      "C": "Sulfadoksin %90'a kadar proteine bağlanır",
+      "D": "SSS, BOS, fetus ve plasentaya geçemezler",
+      "E": "Proteine bağlanmaları %20-90 arasında değişir"
+     },
+     "dogru": "D",
+     "aciklama": "Sülfonamidler SSS, BOS, fetus ve plasentaya iyi dağılır; geçemedikleri ifadesi yanlıştır.",
+     "sik_aciklamalari": {
+      "A": "İntravenöz form ağızdan alınamayan hastada sistemik tedavi sağlar. Sülfonamidlerin çoğu oral olsa da trimetoprim, sülfametoksazol ve sulfadiazinin İV formu vardır; ifade doğrudur.",
+      "B": "Trimetoprim folat yolağında dihidrofolat redüktazı inhibe eden ve pirimidinler grubunda yer alan ilaçtır. Primetamin gibi oral formu iyi absorbe edilir ve biyoyararlanımı yüksektir; bu nedenle ifade doğrudur.",
+      "C": "Sulfadoksin yarılanma ömrü 7-9 gün olan uzun etkili bir sülfonamiddir. Proteine bağlanması %90'a kadar çıkar ve bu yüksek bağlanma uzun etki süresiyle uyumludur; bu nedenle ifade doğrudur.",
+      "D": "Sülfonamidler geniş dağılımlı ilaçlardır ve SSS, BOS, fetus ile plasentaya iyi geçer. Geçemedikleri ifadesi bu bilgiyle çeliştiği için sorudaki yanlış ifade budur.",
+      "E": "Proteine bağlanma oranı ilacın kanda serbest ve etkin kalan kısmını belirler. Sülfonamidlerde bu oran ilaca göre %20 ile %90 arasında değişir; sulfadiazinde %50'nin altında kalır, bu yüzden ifade doğrudur."
+     },
+     "s": 7,
+     "kazanim": 5,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q09",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Sülfadiazinin BOS geçişini, idrar alkalileştirmenin önemini ve topikal sülfonamidlerin kullanımını bilir. (s. 8)",
+   "_s": [
+    8
+   ],
+   "_bp": "bp6",
+   "_baslik": "Sülfonamid farmakokinetiği ve topikal sülfonamidler",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "BOS'a en iyi geçen sülfonamid aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Mafenid",
+      "B": "Sülfasalazin",
+      "C": "Sulfadoksin",
+      "D": "Sodyum sulfasetamid",
+      "E": "Sülfadiazin"
+     },
+     "dogru": "E",
+     "aciklama": "Sülfonamidler içinde BOS'a en iyi geçen sülfadiazindir.",
+     "sik_aciklamalari": {
+      "A": "Mafenid, deriye topikal olarak uygulanan bir sülfonamiddir ve gümüş sülfadiazin gibi yerel tedavide kullanılır. Sistemik dolaşım ve BOS düzeyi hedeflenmediği için BOS'a en iyi geçen sülfonamid olarak bilinen sülfadiazinin yerini tutmaz.",
+      "B": "Sülfasalazin, bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrılan ön ilaçtır. Kalın bağırsak iltihabında yerel etki için kullanılır; BOS'a geçişiyle öne çıkan ilaç değildir.",
+      "C": "Sulfadoksin, yarılanma ömrü 7-9 gün olan uzun etkili sülfonamiddir. Proteine %90'a kadar bağlanır ve BOS'a en iyi geçen sülfonamid olarak tanımlanmaz.",
+      "D": "Sodyum sulfasetamid, konjonktivit ve trahomda solüsyon ve pomad olarak kullanılan topikal sülfonamiddir. Göze uygulanır; sistemik BOS geçişi için kullanılan ilaç değildir.",
+      "E": "Sülfadiazin, İV formu da olan ve proteine görece düşük bağlanan bir sülfonamiddir. BOS'a en iyi geçen sülfonamid olarak bilindiği için doğru cevap budur."
+     },
+     "s": 8,
+     "kazanim": 6,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q10"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamid kullanan hastada kristalüri riskini azaltmak ve ilacın atılımını artırmak için yapılabilecek uygulama aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Probenesid eklenmesi",
+      "B": "İdrarın asitleştirilmesi",
+      "C": "Dozun tek seferde verilmesi",
+      "D": "İdrarın bazik yapılması",
+      "E": "Sıvı alımının kısıtlanması"
+     },
+     "dogru": "D",
+     "aciklama": "İdrarın bazik yapılması sülfonamid atılımını artırır ve idrarda çökmeyi önler.",
+     "sik_aciklamalari": {
+      "A": "Probenesid tübüler sekresyonu yavaşlatarak bazı ilaçların serum düzeyini artıran bir ajandır. Atılımı azalttığı için sülfonamid atılımını artırma ve çökmeyi önleme amacına hizmet etmez.",
+      "B": "İdrarın asitleştirilmesi idrar pH'sını düşürmek demektir. Sülfonamidlerin çökmesini önleyen ve atılımını artıran yaklaşım idrarı bazik yapmak olduğundan, asitleştirme bunun tersidir ve kristalüri riskini azaltmaz.",
+      "C": "Dozun tek seferde verilmesi idrara aynı anda yüksek miktarda ilaç geçmesine yol açar. Bu yaklaşım çökme riskini azaltmaz; tanımlanan koruyucu yöntem idrarın bazik yapılmasıdır.",
+      "D": "İdrarın alkalileştirilmesi sülfonamidlerin idrarda çözünür kalmasını sağlar. Böylece atılım artar ve çökmeye meyilli sülfonamidlerin kristal oluşturması önlenir; doğru cevap budur.",
+      "E": "Sıvı kısıtlaması idrar hacmini azaltarak ilacın idrardaki yoğunluğunu yükseltir. Çökmeye meyilli sülfonamidlerde yoğunluğun artması kristal oluşumunu kolaylaştırır; bu yüzden kristalüriyi önlemek için uygun bir yaklaşım değildir."
+     },
+     "s": 8,
+     "kazanim": 6,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q11"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Yanık yarası tedavisinde kullanılan ve görece daha az toksik olan topikal sülfonamid aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Gümüş sülfadiazin",
+      "B": "Sodyum sulfasetamid",
+      "C": "Sülfametoksazol",
+      "D": "Sülfasalazin",
+      "E": "Sulfadoksin"
+     },
+     "dogru": "A",
+     "aciklama": "Gümüş sülfadiazin yanık yarasında kullanılan, görece az toksik topikal sülfonamiddir.",
+     "sik_aciklamalari": {
+      "A": "Gümüş sülfadiazin, sülfadiazinin gümüşle oluşturduğu topikal türevidir ve yanık yarasına uygulanır. Görece daha az toksik olması onu yanık tedavisinde tercih edilen topikal sülfonamid yapar; doğru cevap budur.",
+      "B": "Sodyum sulfasetamid de topikal bir sülfonamiddir, ancak göze solüsyon ve pomad olarak uygulanır. Kullanım alanı konjonktivit ve trahomdur, yanık yarası değildir.",
+      "C": "Sülfametoksazol, trimetoprimle 5:1 oranında birleşerek ko-trimoksazolü oluşturan sistemik sülfonamiddir. Ağızdan ya da damar yoluyla verilir; yanık yarasına uygulanmak üzere tanımlanmış bir topikal türev değildir.",
+      "D": "Sülfasalazin bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrışan, kalın bağırsak iltihabında kullanılan ön ilaçtır. Ağızdan alınarak bağırsakta etki eder; yanık yarasına sürülen topikal bir ajan değildir.",
+      "E": "Sulfadoksin uzun etkili oral bir sülfonamiddir ve yarılanma ömrü 7-9 gündür. Sistemik kullanılan bu ilaç yanık yarasına uygulanan topikal türev değildir."
+     },
+     "s": 8,
+     "kazanim": 6,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q12"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Sülfasalazinin bileşenlerini, bağırsakta ayrışmasını ve kullanım alanını açıklar. (s. 9)",
+   "_s": [
+    9
+   ],
+   "_bp": "bp7",
+   "_baslik": "Sülfasalazin: sülfapiridin ve 5-aminosalisilik asit",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sülfasalazin bağırsakta hangi iki bileşene ayrılarak etki gösterir?",
+     "secenekler": {
+      "A": "Sülfanilamid ve prontosil",
+      "B": "Sülfapiridin ve 5-aminosalisilik asit",
+      "C": "Sülfadiazin ve gümüş",
+      "D": "Sülfapiridin ve asetilsalisilik asit",
+      "E": "Sülfametoksazol ve trimetoprim"
+     },
+     "dogru": "B",
+     "aciklama": "Sülfasalazin bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrılır; hem antienflamatuvar hem antibakteriyel etki yapar.",
+     "sik_aciklamalari": {
+      "A": "Prontosil, 1932'de Domagk'ın kullandığı ilk sülfonamid, sülfanilamid ise PABA türevi temel yapıdır. Tarihsel öncüllerdir; sülfasalazinin parçalanma ürünleri değildir.",
+      "B": "Sülfapiridin antibakteriyel sülfonamid bileşeni, 5-aminosalisilik asit ise antienflamatuvar salisilat bileşenidir. Sülfasalazin bağırsakta bu ikisine ayrılarak çift etki gösterir; doğru cevap budur.",
+      "C": "Sülfadiazin ve gümüş, yanık yarasında kullanılan topikal gümüş sülfadiazinin yapısını oluşturur. Bu türev deriye uygulanır ve bağırsakta ayrışmaz; sülfasalazinin bileşenleri ise sülfapiridin ile 5-aminosalisilik asittir.",
+      "D": "Sülfapiridin doğru bileşendir, ancak eşi asetilsalisilik asit değil 5-aminosalisilik asittir. Bileşenlerden birinin yer değiştirmesiyle kurulan bu ikili bu yüzden yanlıştır.",
+      "E": "Sülfametoksazol ve trimetoprim, 5:1 oranında ko-trimoksazolü oluşturan iki ayrı ilaçtır. Birlikte verilen kombinasyondur; tek bir ön ilacın bağırsakta ayrıştığı bileşenler değildir."
+     },
+     "s": 9,
+     "kazanim": 7,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q13",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Sülfasalazinin başlıca kullanıldığı hastalık grubu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Konjonktivit ve trahom",
+      "B": "İdrar yolu taşları",
+      "C": "Kalın bağırsağın iltihabi hastalıkları",
+      "D": "Yanık yarası",
+      "E": "Menenjit"
+     },
+     "dogru": "C",
+     "aciklama": "Sülfasalazin kalın bağırsak iltihabında kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Konjonktivit ve trahom göz yüzeyinin enfeksiyonlarıdır. Bunlarda göze solüsyon ya da pomad olarak uygulanan sodyum sulfasetamid kullanılır; ağızdan alınıp bağırsakta etki eden sülfasalazin bu amaçla verilmez.",
+      "B": "İdrar yolu taşları idrarda kristal birikimiyle oluşur. Sülfonamidler idrarda çökerek bu sorunu artırabildiği için idrarın bazik yapılması önerilir; sülfasalazinin taş tedavisinde bir kullanımı bulunmaz.",
+      "C": "Kalın bağırsak iltihabında sülfasalazin bağırsakta ayrışarak yerel antienflamatuvar 5-aminosalisilik asit ve antibakteriyel sülfapiridin sağlar. Kullanım alanı budur; doğru cevap.",
+      "D": "Yanık yarası, deride geniş doku hasarı ve enfeksiyon riskiyle seyreden bir durumdur. Bu tabloda deriye sürülen ve görece az toksik olan gümüş sülfadiazin kullanılır; sülfasalazin bağırsakta etki eden bir ön ilaçtır.",
+      "E": "Menenjit beyin zarlarının enfeksiyonudur ve BOS'a iyi geçen ilaç gerektirir. BOS'a en iyi geçen sülfonamid sülfadiazindir; sülfasalazin bu amaçla kullanılmaz."
+     },
+     "s": 9,
+     "kazanim": 7,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q14"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Sülfonamid direnç mekanizmalarını ve yan etkilerini sayar. (s. 10)",
+   "_s": [
+    10
+   ],
+   "_bp": "bp8",
+   "_baslik": "Sülfonamid direnci ve yan etkileri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamidlere karşı en sık direnç mekanizması aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Farklı bir dihidropteroat sentetaz sentezlenmesi",
+      "B": "Hücre duvarı yapısının değişmesi",
+      "C": "Ribozomal hedefin metilasyonu",
+      "D": "Beta-laktamaz enzimi üretilmesi",
+      "E": "Dihidrofolat redüktaz yapımının durması"
+     },
+     "dogru": "A",
+     "aciklama": "Sülfonamid direnci genellikle kromozomal mutasyonla farklı bir dihidropteroat sentetaz enziminin sentezlenmesiyle olur.",
+     "sik_aciklamalari": {
+      "A": "Dihidropteroat sentetaz sülfonamidin PABA ile yarıştığı hedef enzimdir. Mutasyonla bu enzimin farklı bir biçimi üretilince ilaç bağlanamaz ve direnç gelişir; doğru cevap budur.",
+      "B": "Hücre duvarı değişikliği, duvar sentezini hedefleyen ilaçlara karşı direnç yoludur. Sülfonamidin hedefi folat yolağındaki enzim olduğu için bu değişiklik onun direncini açıklamaz.",
+      "C": "Ribozomal hedef metilasyonu, ribozoma bağlanan antibiyotiklerin bağlanmasını bozan bir mekanizmadır. Sülfonamidler ribozoma değil folat sentezine etki ettiğinden bu mekanizma geçerli değildir.",
+      "D": "Beta-laktamaz, beta-laktam halkasını parçalayarak bu halkayı taşıyan ilaçları etkisizleştiren enzimdir. Sülfonamidler bu halkayı taşımaz; onlara direnç, hedef enzim olan dihidropteroat sentetazın farklı bir biçiminin üretilmesiyle gelişir.",
+      "E": "Dihidrofolat redüktaz trimetoprimin hedef enzimidir. Bu enzimin yapımı durursa bakteri tetrahidrofolat üretemez; bu durum direnç değil, sülfonamid direncinin mekanizması da değildir."
+     },
+     "s": 10,
+     "kazanim": 8,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q15"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sülfonamid kullanan hastada aşağıdaki yan etkilerden hangisinin riski idrarın bazik yapılmasıyla azaltılabilir?",
+     "secenekler": {
+      "A": "Karaciğer enzim yüksekliği",
+      "B": "Pansitopeni",
+      "C": "Deri döküntüsü",
+      "D": "Kristalüri",
+      "E": "Aplastik anemi"
+     },
+     "dogru": "D",
+     "aciklama": "Kristalüri sülfonamidin idrarda çökmesiyle oluşur; idrarın bazik yapılması çökmeyi önler.",
+     "sik_aciklamalari": {
+      "A": "Karaciğer enzim yüksekliği sülfonamidlerin karaciğer hücrelerini etkilediğini gösteren laboratuvar bulgusudur. İlacın idrarda çökmesiyle ilgili olmadığından idrarın bazik yapılması bu yan etkiyi önlemez.",
+      "B": "Pansitopeni kanın üç hücre dizisinin birlikte azalmasıdır ve sülfonamidlerin kemik iliği yan etkileri arasında sayılır. İdrarda kristal oluşumuyla ilişkili olmadığından bazik idrar bu riski değiştirmez.",
+      "C": "Deri döküntüsü sülfonamidlerle sık görülen aşırı duyarlılık bulgusudur ve ağır olgularda Stevens-Johnson sendromuna ilerleyebilir. İdrarda çökmeyle ilgisi olmadığından idrar pH'sının değiştirilmesi bu riski azaltmaz.",
+      "D": "Kristalüri, sülfonamidin idrarda çökerek kristal oluşturmasıdır. İdrarın bazik yapılması sülfonamid atılımını artırır ve çökmeye meyilli sülfonamidlerin çökelmesini önler; doğru cevap budur.",
+      "E": "Aplastik anemi kemik iliğinin kan hücresi dizilerini üretememesidir ve sülfonamidlerin hematolojik yan etkileri arasındadır. İliği etkileyen bu tablo idrar pH'sıyla ilişkili olmadığı için bazik idrarla önlenmez."
+     },
+     "s": 10,
+     "kazanim": 8,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q16",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Yüksek doz trimetoprim-sülfametoksazol kullanımında ciddi dermatolojik reaksiyon riskinin özellikle arttığı hasta grubu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yanık hastaları",
+      "B": "İdrar yolu enfeksiyonu olan kadınlar",
+      "C": "AIDS ve Pneumocystis pnömonisi olanlar",
+      "D": "Gebe kadınlar",
+      "E": "Kalın bağırsak iltihabı olan hastalar"
+     },
+     "dogru": "C",
+     "aciklama": "AIDS'li ve Pneumocystis carinii pnömonili hastalarda yüksek doz TMP-SMX ciddi deri reaksiyonlarına yol açabilir.",
+     "sik_aciklamalari": {
+      "A": "Yanık hastalarında topikal gümüş sülfadiazin kullanılır. Bu grup yüksek doz sistemik TMP-SMX'e bağlı ağır deri reaksiyonu riskiyle tanımlanan hasta grubu değildir.",
+      "B": "İdrar yolu enfeksiyonunda sülfonamidlerin idrardaki yüksek düzeyinden yararlanılır. Bu hastalar yüksek doz TMP-SMX ile ciddi deri reaksiyonunun özellikle arttığı grup olarak tanımlanmaz.",
+      "C": "AIDS ve Pneumocystis carinii pnömonisi olan hastalara yüksek doz TMP-SMX verilir. Bu grupta ciddi dermatolojik reaksiyonlar özellikle sık bildirilir; doğru cevap budur.",
+      "D": "Gebelikte trimetoprim-sülfametoksazol, riskin dışlanamadığı C kategorisinde değerlendirilir. Bu kategori gebelikteki kullanımı yönlendirir; yüksek doza bağlı ciddi deri reaksiyonlarının özellikle arttığı hasta grubu ise AIDS ve Pneumocystis carinii pnömonisi olanlardır.",
+      "E": "Kalın bağırsak iltihabında bağırsakta ayrışan sülfasalazin kullanılır. Bu hastalar yüksek doz trimetoprim-sülfametoksazol alan grup değildir; ciddi dermatolojik reaksiyonun özellikle arttığı grup AIDS ve Pneumocystis carinii pnömonisi olan hastalardır."
+     },
+     "s": 10,
+     "kazanim": 8,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q17"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Trimetoprim-sülfametoksazol tablet ve fort tablet içeriğini bilir. (s. 11)",
+   "_s": [
+    11
+   ],
+   "_bp": "bp9",
+   "_baslik": "Trimetoprim-sülfametoksazol ticari preparatları",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Trimetoprim-sülfametoksazol fort tabletin içeriği aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "800 mg sülfametoksazol / 160 mg trimetoprim",
+      "B": "800 mg sülfametoksazol / 80 mg trimetoprim",
+      "C": "160 mg sülfametoksazol / 800 mg trimetoprim",
+      "D": "400 mg sülfametoksazol / 80 mg trimetoprim",
+      "E": "400 mg sülfametoksazol / 160 mg trimetoprim"
+     },
+     "dogru": "A",
+     "aciklama": "Fort tablette 800 mg sülfametoksazol ve 160 mg trimetoprim bulunur; oran yine 5:1'dir.",
+     "sik_aciklamalari": {
+      "A": "Fort tablet standart tabletin iki katı içerikli formudur. 800 mg sülfametoksazol ve 160 mg trimetoprim içerir ve 5:1 oranını korur; doğru cevap budur.",
+      "B": "Sekiz yüz miligram sülfametoksazole 80 mg trimetoprim eşlenmesi oranı ona bire çıkarır. Fort tablette trimetoprim 160 mg olduğundan bu karışım doğru değildir.",
+      "C": "Bu seçenekte doğru miktarlar yer değiştirmiştir ve trimetoprim baskın gösterilmiştir. Preparatlarda sülfametoksazol her zaman trimetoprimin beş katıdır, bu yüzden ters kurulmuştur.",
+      "D": "Dört yüz miligram sülfametoksazol ve 80 mg trimetoprim standart ko-trimoksazol tabletinin içeriğidir. Fort tablet bunun iki katı dozu taşıdığından bu seçenek standart formu tarif eder.",
+      "E": "Dört yüz miligram sülfametoksazol ve 160 mg trimetoprim oranı yaklaşık ikiye bir yapar. Ko-trimoksazolün tüm formlarında korunan beşe bir oranıyla uyuşmadığı için yanlıştır."
+     },
+     "s": 11,
+     "kazanim": 9,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q18"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Sülfametoksazol ve trimetoprimin ardışık enzim blokajıyla sinerjik etkisini açıklar. (s. 12)",
+   "_s": [
+    12
+   ],
+   "_bp": "bp10",
+   "_baslik": "Sülfametoksazol ve trimetoprim farmakodinamisi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sülfametoksazol ve trimetoprimin birlikte kullanılmasının farmakodinamik temeli aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Trimetoprimin sülfametoksazol atılımını azaltması",
+      "B": "İki ilacın da aynı enzime bağlanması",
+      "C": "Tetrahidrofolat yapımında iki ardışık enzimin bloke edilmesi",
+      "D": "Hücre duvarı ve protein sentezinin birlikte engellenmesi",
+      "E": "İki ilacın DNA girazı birlikte inhibe etmesi"
+     },
+     "dogru": "C",
+     "aciklama": "Sülfametoksazol dihidropteroat sentetazı, trimetoprim DHFR'yi inhibe eder; iki ardışık basamak bloke olur ve sinerji doğar.",
+     "sik_aciklamalari": {
+      "A": "Atılımı azaltma farmakokinetik bir etkileşimdir ve ilacın vücutta kalma süresini değiştirir. Kombinasyonun temeli farmakodinamik olup aynı yolakta ardışık enzim blokajına dayanır.",
+      "B": "Aynı enzime bağlanma iki ilacın tek hedef için yarışması anlamına gelir. Bu iki ilacın hedefleri farklı enzimlerdir; sinerji tek hedeften değil ardışık blokajdan doğar.",
+      "C": "Sülfametoksazol dihidropteroat sentetazı, trimetoprim dihidrofolat redüktazı inhibe eder. Aynı yolağın iki ardışık basamağı kesildiği için sinerjistik etki ortaya çıkar; doğru cevap budur.",
+      "D": "Hücre duvarı sentezi beta-laktamların, protein sentezi ribozoma bağlanan ilaçların hedefidir. Bu kombinasyon folat yolağına etki eder; bu iki sürece etkisi tanımlanmaz.",
+      "E": "DNA giraz, kinolonların hedeflediği bakteriyel topoizomerazdır. Sülfametoksazol ve trimetoprim bu enzime değil folat yolağındaki enzimlere etki ettiği için bu açıklama yanlıştır."
+     },
+     "s": 12,
+     "kazanim": 10,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q19"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Sülfametoksazol ve trimetoprimin etki mekanizması ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Sülfametoksazol dihidropteroat sentetazın kompetitif inhibitörüdür.\nII. Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşümlü inhibe eder.\nIII. Trimetoprim PABA ile yapısal benzerlik göstererek etki eder.\nIV. İki ilaç arasında in vitro sinerjistik etki görülür.",
+     "secenekler": {
+      "A": "Yalnız IV",
+      "B": "II ve III",
+      "C": "I ve III",
+      "D": "I, II ve IV",
+      "E": "I, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "PABA ile yarışan sülfametoksazoldür; trimetoprim DHFR'yi geri dönüşümlü inhibe eder ve ikisi sinerjiktir.",
+     "sik_aciklamalari": {
+      "A": "Dördüncü öncül tek başına iki ilacın sinerjisini anlatır ve doğrudur. Ancak birinci ve ikinci öncüller de doğru olduğu için yalnız dördüncü öncülün seçilmesi eksik bir cevaptır.",
+      "B": "İkinci öncül trimetoprimin DHFR inhibisyonunu doğru anlatır, üçüncü öncül ise yanlıştır. Bu ikili doğru olan birinci ve dördüncü öncülü dışarıda bırakıp yanlış olanı içerdiği için kabul edilmez.",
+      "C": "Birinci ve üçüncü öncül birlikte seçilirse PABA benzerliği trimetoprime atfedilmiş olur. PABA ile yarışan ilaç sülfametoksazoldür; ayrıca doğru olan ikinci ve dördüncü öncüller dışarıda kalır.",
+      "D": "Birinci, ikinci ve dördüncü öncüller sülfametoksazolün hedefini, trimetoprimin DHFR inhibisyonunu ve in vitro sinerjiyi doğru anlatır. Üçüncü öncül PABA benzerliğini yanlış ilaca bağladığı için dışarıda kalır; doğru cevap budur.",
+      "E": "Birinci ve dördüncü öncül doğrudur, ancak bu seçenek yanlış olan üçüncü öncülü de içerir. Trimetoprim PABA'yı taklit etmez, dihidrofolat redüktazı hedefler; ikinci öncül de dışarıda kalmıştır."
+     },
+     "s": 12,
+     "kazanim": 10,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q20",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Trimetoprim-sülfametoksazol direnç mekanizmalarını ve yerel direnç bilgisinin önemini bilir. (s. 13)",
+   "_s": [
+    13
+   ],
+   "_bp": "bp11",
+   "_baslik": "Trimetoprim-sülfametoksazol direnç mekanizmaları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Trimetoprim-sülfametoksazol direnci ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Ciddi enfeksiyonlarda yerel direnç bilgisinin önemi yoktur",
+      "B": "Direnç prevalansı tüm coğrafyalarda aynıdır",
+      "C": "Kombinasyona direnç hiç gelişmez",
+      "D": "İn vitro çalışmalar kombinasyonda direncin daha yavaş gelişebileceğini göstermiştir",
+      "E": "Trimetoprime direnç yalnız kromozomal mutasyonla gelişir"
+     },
+     "dogru": "D",
+     "aciklama": "Kombinasyonda direnç daha yavaş gelişebilir; trimetoprim direnci plazmid bağımlıdır ve direnç bölgeye göre değişir.",
+     "sik_aciklamalari": {
+      "A": "Yerel direnç bilgisi, o bölgede hangi bakterinin ilaca dirençli olduğunu gösterir. Direnç bölgeye göre değiştiği için ciddi enfeksiyonda bu bilgi tedavi seçimine yön verir; ifade yanlıştır.",
+      "B": "Direnç prevalansı, bir bölgedeki dirençli suşların sıklığıdır. Coğrafyaya ve zamana göre farklılık gösterdiği bilindiği için her yerde aynı olduğu ifadesi yanlıştır.",
+      "C": "Kombinasyon direncin gelişimini yavaşlatabilir ama tamamen engellemez. Bakteriyel mutasyon ve plazmid aracılı direnç mümkün olduğundan hiç direnç gelişmediği iddiası yanlıştır.",
+      "D": "İn vitro çalışmalarda iki ilacın birlikte kullanılması direncin daha yavaş gelişmesiyle ilişkilendirilmiştir. Ardışık iki blokaj bakterinin tek mutasyonla kaçışını zorlaştırır; doğru ifade budur.",
+      "E": "Kromozomal mutasyon direncin olası yollarından biridir. Trimetoprim direncinde plazmid bağımlı mutasyon da tanımlandığı için yalnız kromozomal yol olduğu ifadesi yanlıştır."
+     },
+     "s": 13,
+     "kazanim": 11,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q21",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Trimetoprim-sülfametoksazolün Gram pozitif ve Gram negatif spektrumunu sayar. (s. 14)",
+   "_s": [
+    14
+   ],
+   "_bp": "bp12",
+   "_baslik": "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki bakterilerden hangisi trimetoprim-sülfametoksazol spektrumunda yer alan Gram pozitif bir etkendir?",
+     "secenekler": {
+      "A": "Bordetella pertussis",
+      "B": "Haemophilus influenzae",
+      "C": "Listeria monocytogenes",
+      "D": "Brucella melitensis",
+      "E": "Stenotrophomonas maltophilia"
+     },
+     "dogru": "C",
+     "aciklama": "TMP-SMX'in Gram pozitif spektrumunda Strep. pyogenes, Strep. pneumoniae, Staph. aureus, Listeria ve Nocardia bulunur.",
+     "sik_aciklamalari": {
+      "A": "Bordetella pertussis boğmaca etkenidir ve TMP-SMX spektrumunda bulunur. Ancak Gram negatif bir bakteri olduğu için sorunun istediği Gram pozitif etken değildir.",
+      "B": "Haemophilus influenzae solunum yolu enfeksiyonlarının önemli etkenidir ve kombinasyona duyarlıdır. Gram negatif bir bakteri olduğundan sorunun aradığı Gram pozitif örnek değildir.",
+      "C": "Listeria monocytogenes, TMP-SMX spektrumunda yer alan Gram pozitif bir bakteridir. Spektrumun Gram pozitif kısmında stafilokok, streptokok ve Nocardia ile birlikte sayılır; doğru cevap budur.",
+      "D": "Brucella melitensis bruselloz etkenidir ve TMP-SMX spektrumunda yer alır. Gram negatif bir kokobasil olduğu için Gram pozitif etken soran bu soruya uymaz.",
+      "E": "Stenotrophomonas maltophilia, trimetoprim-sülfametoksazol spektrumunda yer alan ve hastane enfeksiyonlarında görülebilen bir bakteridir. Spektrumda Klebsiella ve Salmonella ile birlikte Gram negatif grupta sayıldığından Gram pozitif bir etken soran bu soruya uymaz."
+     },
+     "s": 14,
+     "kazanim": 12,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q22"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Trimetoprim-sülfametoksazole duyarlı ve doğal dirençli bakterileri ayırt eder. (s. 15)",
+   "_s": [
+    15
+   ],
+   "_bp": "bp13",
+   "_baslik": "Trimetoprim-sülfametoksazol duyarlı ve dirençli bakteriler",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Trimetoprim-sülfametoksazole doğal olarak dirençli olan Gram negatif aerob aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Moraxella catarrhalis",
+      "B": "Yersinia türleri",
+      "C": "Pseudomonas aeruginosa",
+      "D": "Klebsiella oxytoca",
+      "E": "Salmonella türleri"
+     },
+     "dogru": "C",
+     "aciklama": "TMP-SMX'e doğal dirençli Gram negatif aeroblar Pseudomonas aeruginosa ve Shigella'dır.",
+     "sik_aciklamalari": {
+      "A": "Moraxella catarrhalis, solunum yolu enfeksiyonlarına yol açabilen Gram negatif bir kokustur. Trimetoprim-sülfametoksazole duyarlı Gram negatif aeroblar arasında sayılır; doğal dirençli olan Gram negatifler ise Pseudomonas aeruginosa ve Shigella'dır.",
+      "B": "Yersinia, bağırsak enfeksiyonlarına neden olabilen Gram negatif bir cinstir. Kombinasyona duyarlı Gram negatif aeroblar arasında Moraxella ve Salmonella ile birlikte sayılır; bu yüzden doğal dirençli bir etken değildir.",
+      "C": "Pseudomonas aeruginosa, fırsatçı enfeksiyonlarla bilinen Gram negatif aerob bir basildir. TMP-SMX'e doğal olarak dirençli bakteriler arasında sayılır; doğru cevap budur.",
+      "D": "Klebsiella oxytoca, Enterobacteriaceae ailesinden Gram negatif bir basildir. Trimetoprim-sülfametoksazole duyarlı Gram negatif aeroblar arasında yer alır; doğal direnç ise Pseudomonas aeruginosa ve Shigella için tanımlanır.",
+      "E": "Salmonella, tifo ve gastroenterit etkeni olan Gram negatif bir basildir. Trimetoprim-sülfametoksazole duyarlı Gram negatif aeroblar arasında sayıldığından doğal dirençli Pseudomonas aeruginosa ile aynı grupta değerlendirilmez."
+     },
+     "s": 15,
+     "kazanim": 13,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q23",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Trimetoprim-sülfametoksazol tedavisinde tolerans sorunu olabilen bakteriler arasında aşağıdakilerden hangisi yer alır?",
+     "secenekler": {
+      "A": "Haemophilus influenzae",
+      "B": "Moraxella catarrhalis",
+      "C": "Staphylococcus saprophyticus",
+      "D": "Streptococcus pyogenes",
+      "E": "Enterococcus faecalis"
+     },
+     "dogru": "E",
+     "aciklama": "Tolerans sorunu olabilenler arasında Enterococcus, Nocardia, Staph. epidermidis, Strep. pneumoniae, E. coli, K. pneumoniae ve Proteus bulunur.",
+     "sik_aciklamalari": {
+      "A": "Haemophilus influenzae, solunum yolu ve otit etkeni olan Gram negatif bir bakteridir. Trimetoprim-sülfametoksazole duyarlı Gram negatif aeroblar arasında yer alır; tolerans sorunu tanımlanan bakteriler ise enterokoklar, Nocardia ve Proteus gibi etkenlerdir.",
+      "B": "Moraxella catarrhalis, solunum yolu enfeksiyonlarına neden olan Gram negatif bir kokustur. Kombinasyona duyarlı Gram negatif aeroblar arasında sayıldığı için tolerans grubunda değildir.",
+      "C": "Staphylococcus saprophyticus, idrar yolu enfeksiyonu yapabilen koagülaz negatif bir stafilokoktur. Kombinasyona duyarlı Gram pozitif aeroblar arasında yer aldığından tolerans grubunda değildir.",
+      "D": "Streptococcus pyogenes, farenjit ve deri enfeksiyonlarının etkeni olan A grubu streptokoktur. Trimetoprim-sülfametoksazole duyarlı Gram pozitif aeroblar arasında Staph. aureus ile birlikte sayılır; tolerans sorunu bu etken için tanımlanmaz.",
+      "E": "Enterococcus faecalis, bağırsak florasında bulunan Gram pozitif bir koktur. TMP-SMX'e karşı tolerans sorunu olabilen bakteriler arasında sayıldığı için doğru cevap budur."
+     },
+     "s": 15,
+     "kazanim": 13,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q24"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Trimetoprim-sülfametoksazolün emilimini ve trimetoprimin zayıf baz olarak doku dağılımını açıklar. (s. 16)",
+   "_s": [
+    16
+   ],
+   "_bp": "bp14",
+   "_baslik": "Trimetoprim-sülfametoksazol emilimi ve trimetoprim dağılımı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Plazma düzeyinin üzerinde doku düzeylerine ulaşan, pKa değeri 7.4 olan zayıf baz karakterli ilaç aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sülfadiazin",
+      "B": "Trimetoprim",
+      "C": "Sülfametoksazol",
+      "D": "Sulfadoksin",
+      "E": "Sülfasalazin"
+     },
+     "dogru": "B",
+     "aciklama": "Trimetoprim pKa'sı 7.4 olan lipofilik zayıf bazdır; doku düzeyi özellikle böbrek ve akciğerde plazmadan yüksektir.",
+     "sik_aciklamalari": {
+      "A": "Sülfadiazin, BOS'a en iyi geçen sülfonamid olarak bilinir. Sülfonamid yapısındadır ve pKa'sı 7.4 olan zayıf baz olarak tanımlanan ilaç değildir.",
+      "B": "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır ve lipofiliktir. Bu özellikleri sayesinde böbrek, akciğer, prostat sıvısı ve safrada plazmanın üzerinde düzeylere ulaşır; doğru cevap budur.",
+      "C": "Sülfametoksazol, trimetoprimle birlikte ko-trimoksazolü oluşturan sülfonamid bileşenidir. Dağılım özelliklerinde pKa'sı 7.4 olan zayıf baz ve dokuda plazmadan yüksek düzeye ulaşan ilaç olarak trimetoprim tanımlanır; bu nedenle sülfametoksazol yanlış seçenektir.",
+      "D": "Sulfadoksin, yarılanma ömrü 7-9 gün olan uzun etkili sülfonamiddir. Proteine %90'a kadar bağlanır ve doku düzeyi plazmayı aşan zayıf baz olarak tanımlanmaz.",
+      "E": "Sülfasalazin, bağırsakta ayrışarak yerel etki gösteren ön ilaçtır. Kalın bağırsak iltihabında kullanılır; dokularda plazmanın üzerinde düzey sağlayan zayıf baz değildir."
+     },
+     "s": 16,
+     "kazanim": 14,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q25",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Trimetoprim-sülfametoksazolün emilimi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Oral emilimi zayıftır ve parenteral uygulama gerekir",
+      "B": "Etkin kan düzeyi yalnız 2-3 saat sürer",
+      "C": "Serum pik konsantrasyonuna 12-24 saatte ulaşılır",
+      "D": "Kararlı durum konsantrasyonuna ilk dozdan sonra ulaşılır",
+      "E": "Besinler emilimi geciktirmez"
+     },
+     "dogru": "E",
+     "aciklama": "Oral uygulamada iki ilaç hızlı ve tama yakın emilir, besinler emilimi geciktirmez; pik 1-4 saattir.",
+     "sik_aciklamalari": {
+      "A": "Parenteral uygulama ilacı damar yoluyla vermek demektir. Trimetoprim ve sülfametoksazol ağızdan hızlı ve tama yakın emildiği için oral emilimin zayıf olduğu ifadesi yanlıştır.",
+      "B": "Etkin kan düzeyi ilacın tedavi edici konsantrasyonda kaldığı süredir. Bu kombinasyonda etkin düzey 24 saat sürdüğü için yalnız 2-3 saat ifadesi yanlıştır.",
+      "C": "Pik konsantrasyon, ilacın serumdaki en yüksek düzeyidir. Bu kombinasyonda pik 1-4 saatte görüldüğü için 12-24 saat ifadesi yanlıştır.",
+      "D": "Kararlı durum, alınan ve atılan ilaç miktarının dengelendiği düzeydir. Erişkinlerde buna ilk dozdan 2-3 gün sonra ulaşılır; ilk dozla hemen sağlanmaz.",
+      "E": "Besinlerle birlikte alındığında trimetoprim ve sülfametoksazolün emilimi gecikmez. Oral uygulamadan sonra iki ilaç hızlı ve tama yakın emilir, serum piki 1-4 saatte oluşur; bu nedenle ifade doğrudur."
+     },
+     "s": 16,
+     "kazanim": 14,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q26"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Trimetoprimin fetal geçişini, proteine bağlanmasını, böbrek yetmezliğindeki yarı ömrünü ve gebelik kategorisini bilir. (s. 17)",
+   "_s": [
+    17
+   ],
+   "_bp": "bp15",
+   "_baslik": "Trimetoprim fetal geçiş, proteine bağlanma ve gebelik",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Trimetoprim ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Kreatinin klirensi 10 ml/dk altında yarılanma ömrü iki katına çıkar",
+      "B": "Trimetoprim-sülfametoksazolün gebelik kategorisi C'dir",
+      "C": "Böbrek işlevi normalken yarı ömrü 8,6-17 saattir",
+      "D": "Yaklaşık %50'si proteine bağlanır",
+      "E": "Fetal dokulara geçmez"
+     },
+     "dogru": "E",
+     "aciklama": "Trimetoprim amniyon sıvısına ve fetal dokulara maternal seruma yakın düzeyde geçer.",
+     "sik_aciklamalari": {
+      "A": "Kreatinin klirensi böbrek işlevinin göstergesidir ve trimetoprim atılımını doğrudan etkiler. Klirens 10 ml/dk altına düştüğünde trimetoprimin normalde 8,6-17 saat olan yarılanma ömrü iki katına çıkar; ifade doğrudur.",
+      "B": "Gebelik kategorisi C, riskin dışlanamadığı ve yarar-risk değerlendirmesi gereken grubu ifade eder. Trimetoprim-sülfametoksazol bu kategoride yer alır; ifade doğrudur.",
+      "C": "Yarı ömür, ilacın plazma düzeyinin yarıya inmesi için geçen süredir. Böbrek işlevi normal olan kişide trimetoprim için 8,6-17 saattir; ifade doğrudur.",
+      "D": "Proteine bağlanma ilacın kanda serbest ve etkin kalan kısmını belirler. Trimetoprimin yaklaşık %50'si proteine bağlanır; serbest kalan kısmı amniyon sıvısına ve fetal dokulara da geçebilir, bu yüzden ifade doğrudur.",
+      "E": "Trimetoprim amniyon sıvısına ve fetal dokulara maternal serum düzeyine yakın konsantrasyonda geçer. Geçmediği ifadesi bu bilgiyle çeliştiği için yanlış olan budur."
+     },
+     "s": 17,
+     "kazanim": 15,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q27",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Trimetoprim ve sülfametoksazolün eliminasyonunu ve asit-baz özelliklerini karşılaştırır. (s. 18)",
+   "_s": [
+    18
+   ],
+   "_bp": "bp16",
+   "_baslik": "Trimetoprim ve sülfametoksazol eliminasyonu",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sülfametoksazol ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yarı ömrü 7-9 gündür",
+      "B": "pKa'sı 7.4 olan zayıf bir bazdır",
+      "C": "pKa'sı 6.0 olan zayıf bir asittir",
+      "D": "%50'si 24 saatte böbrekten değişmeden atılır",
+      "E": "Proteine bağlanmayan bir ilaçtır"
+     },
+     "dogru": "C",
+     "aciklama": "Sülfametoksazol pKa'sı 6.0 olan zayıf asittir, yaklaşık %66'sı proteine bağlanır, yarı ömrü 9-11 saattir.",
+     "sik_aciklamalari": {
+      "A": "Yedi ile dokuz günlük yarılanma ömrü uzun etkili sulfadoksine aittir. Sülfametoksazolün yarı ömrü 9-11 saat olduğundan bu ifade yanlıştır.",
+      "B": "pKa'sı 7.4 olan zayıf baz tanımı trimetoprime aittir. Sülfametoksazol bu tanıma değil zayıf asit grubuna uyar; iki ilacın özellikleri yer değiştirmiştir.",
+      "C": "Sülfametoksazol pKa'sı 6.0 olan zayıf asit karakterli bir sülfonamiddir. Trimetoprimin zayıf baz olmasıyla karşıtlık oluşturan bu özellik doğru ifadedir.",
+      "D": "Yirmi dört saat içinde yarısının böbrekten değişmeden atılması trimetoprim için tanımlanan bir özelliktir. Sülfametoksazole atfedilmesi iki ilacın atılım verilerini karıştırır; sülfametoksazol için öne çıkan bilgi zayıf asit yapısı ve 9-11 saatlik yarı ömrüdür.",
+      "E": "Proteine bağlanma ilacın plazma proteinlerine tutunmasıdır ve serbest ilaç miktarını belirler. Sülfametoksazolün yaklaşık %66'sı proteine bağlandığı için hiç bağlanmadığı ifadesi yanlıştır."
+     },
+     "s": 18,
+     "kazanim": 16,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q28"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Böbrek işlevi azalmış hastada trimetoprim-sülfametoksazol kullanımı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Asetile metabolitin yarı ömrü uzar",
+      "B": "Sülfametoksazolün yarı ömrü kısalır",
+      "C": "Aktif sülfametoksazolün yarı ömrü belirgin uzar",
+      "D": "Trimetoprim tamamen karaciğerden atılır",
+      "E": "Trimetoprimin yarı ömrü böbrek yetmezliğinden etkilenmez"
+     },
+     "dogru": "A",
+     "aciklama": "Böbrek işlevi azalınca aktif sülfametoksazolün yarı ömrü değişmez, ancak klirens 25 ml/dk altında asetile metabolitin yarı ömrü uzar.",
+     "sik_aciklamalari": {
+      "A": "Asetile majör metabolit sülfametoksazolün karaciğerde asetilasyonla oluşan ürünüdür. Kreatinin klirensi 25 ml/dk altına inince bu metabolitin yarı ömrü uzar; doğru ifade budur.",
+      "B": "Yarı ömrün kısalması ilacın daha hızlı temizlendiği anlamına gelir. Böbrek işlevi azalınca atılım yavaşlar; sülfametoksazol için yarı ömrün kısaldığı ifadesi yanlıştır.",
+      "C": "Aktif sülfametoksazol ilacın değişmemiş, etkin formudur. Böbrek işlevinin azalması bu formun 9-11 saatlik yarı ömrünü değiştirmez; uzama yalnız klirens 25 ml/dk altına inince asetile majör metabolitte görülür.",
+      "D": "Trimetoprimin %50'si 24 saat içinde böbreklerden değişmeden atılır. Tamamen karaciğerden atıldığı ifadesi bu renal atılım bilgisiyle çelişir; böbrek yetmezliğinde yarı ömrünün uzaması da renal yolun önemini gösterir.",
+      "E": "Trimetoprim büyük ölçüde böbrekten değişmeden atılır. Kreatinin klirensi 10 ml/dk altında yarı ömrü iki katına çıktığı için böbrek yetmezliğinden etkilenmediği ifadesi yanlıştır."
+     },
+     "s": 18,
+     "kazanim": 16,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q29"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Florokinolonların DNA giraz inhibisyonu mekanizmasını, kökenini ve çocuklarda kullanılmama nedenini açıklar. (s. 19)",
+   "_s": [
+    19
+   ],
+   "_bp": "bp17",
+   "_baslik": "Florokinolonlar: DNA jiraz inhibitörleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Florokinolonların temel etki mekanizması aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dihidrofolat redüktaz inhibisyonu",
+      "B": "Hücre duvarı sentezinin inhibisyonu",
+      "C": "Dihidropteroat sentetaz inhibisyonu",
+      "D": "Folik asit alımının engellenmesi",
+      "E": "Bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonu"
+     },
+     "dogru": "E",
+     "aciklama": "Florokinolonlar DNA giraz (topoizomeraz II ve IV) inhibitörleridir; DNA replikasyonunu bozar.",
+     "sik_aciklamalari": {
+      "A": "Dihidrofolat redüktaz, dihidrofolik asidi tetrahidrofolik aside çeviren folat yolağı enzimidir. Trimetoprimin geri dönüşümlü olarak inhibe ettiği hedeftir; florokinolonlar ise folat yolağına değil DNA giraza etki eder.",
+      "B": "Hücre duvarı sentezi bakterinin dış koruyucu yapısını oluşturan süreçtir. Florokinolonlar bu yapıya etki etmez; topoizomeraz II ve IV olan DNA girazı inhibe ederek DNA replikasyonunu bozar.",
+      "C": "Dihidropteroat sentetaz, PABA ile pteridini birleştiren folat yolağı enzimidir. Bu enzimin kompetitif inhibitörleri sülfonamidlerdir; florokinolonların hedefi ise DNA replikasyonunda görev alan DNA girazdır.",
+      "D": "Folik asit alımı bakterinin dışarıdan folat kullanması anlamına gelir. Bakteriler folatı zaten dışarıdan alamaz; kinolonların mekanizması bununla ilgili değil, DNA giraz inhibisyonudur.",
+      "E": "DNA giraz, bakteri DNA'sının replikasyon sırasında açılıp kıvrılmasını düzenleyen topoizomeraz enzimidir. Florokinolonlar bu enzimi inhibe ederek DNA replikasyonunu bozar; doğru cevap budur."
+     },
+     "s": 19,
+     "kazanim": 17,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q30",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların büyüme çağındaki çocuklarda (18 yaş altı) kullanılmamasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Kristalüriye yol açmaları",
+      "B": "Oral emilimlerinin çocuklarda olmaması",
+      "C": "Kemik ve kıkırdak gelişimini bozmaları",
+      "D": "BOS'a geçememeleri",
+      "E": "Folat eksikliği yapmaları"
+     },
+     "dogru": "C",
+     "aciklama": "Kinolonlar insanda kemik gelişimini bozduklarından 18 yaş altında kullanılmazlar.",
+     "sik_aciklamalari": {
+      "A": "Kristalüri, idrarda ilacın çökerek kristal oluşturmasıdır ve sülfonamidlerle ilişkilidir. Bu sorun idrarın bazik yapılmasıyla önlenir; kinolonların çocuklarda kullanılmamasının gerekçesi ise kemik gelişimini bozmalarıdır.",
+      "B": "Oral emilim ilacın sindirim kanalından kana geçmesidir. Kinolonların çocuklarda kullanılmama gerekçesi emilimle değil, insanda kemik gelişimini bozmalarıyla açıklanır; ifade yanlıştır.",
+      "C": "Kinolonlar insanda kemik gelişimini bozan sentetik antibakteriyellerdir. Bu nedenle 18 yaş altında, yani büyüme çağındaki çocuklarda kullanılmazlar; doğru cevap budur.",
+      "D": "BOS geçişi ilacın beyin omurilik sıvısına ulaşmasıdır. Kinolonların 18 yaş altında kullanılmama gerekçesi olarak BOS geçişi değil, kemik gelişimini bozmaları verilir; ifade yanlıştır.",
+      "E": "Folat eksikliği, folat yolağını bloke eden sülfonamid ve trimetoprimle ilişkili bir sorundur. Kinolonlar DNA giraza etki eder; çocuklardaki kısıtlamanın nedeni bu değildir."
+     },
+     "s": 19,
+     "kazanim": 17,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q31",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Kinolonların kemoterapötik ajan olarak adlandırılmasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sentetik olarak üretilmeleri",
+      "B": "Bakterilerden izole edilmeleri",
+      "C": "Yalnız tümör hücrelerine etki etmeleri",
+      "D": "Bitkisel kökenli olmaları",
+      "E": "Mantarlardan elde edilmeleri"
+     },
+     "dogru": "A",
+     "aciklama": "Kinolonlar sentetiktir; bu yüzden antibiyotik değil kemoterapötik ajandır.",
+     "sik_aciklamalari": {
+      "A": "Kinolonlar kimyasal sentezle elde edilen antibakteriyel ilaçlardır ve nalidiksik asidin florin eklenmiş türevleridir. Canlı bir organizmadan elde edilmeyen bu sentetik köken onları antibiyotik değil kemoterapötik ajan olarak tanımlatır; doğru cevap budur.",
+      "B": "Bakterilerden izole edilme, mikroorganizma kaynaklı doğal antibiyotiklerin özelliğidir. Kinolonlar ise nalidiksik asidin florin eklenmiş sentetik türevleridir; bu nedenle bakteri kökeni onlara uymaz.",
+      "C": "Tümör hücrelerine etki kanser tedavisinin kapsamına girer. Kinolonlar DNA giraz inhibitörü antibakteriyel ilaçlardır; kemoterapötik adını tümör etkisinden değil, kimyasal yolla elde edilmelerinden alırlar.",
+      "D": "Bitkisel köken, ilacın bitkiden elde edildiğini anlatır. Kinolonlar 1962'de klorokin sentezi sırasında keşfedilen nalidiksik asit türevi sentetik moleküllerdir; bitkisel değildir.",
+      "E": "Mantarlardan elde edilme doğal antibiyotiklerin kaynağını tanımlar. Kinolonlar ise 1962'de klorokin sentezi sırasında keşfedilen nalidiksik asitten kimyasal yolla türetilmiştir; bu yüzden açıklama yanlıştır."
+     },
+     "s": 19,
+     "kazanim": 17,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q32"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Yalnız oral ve hem İV hem oral formu olan kinolonları ayırt eder. (s. 20)",
+   "_s": [
+    20
+   ],
+   "_bp": "bp18",
+   "_baslik": "Kinolonların İV ve oral formları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki kinolonlardan hangisinin yalnız oral formu bulunur?",
+     "secenekler": {
+      "A": "Ofloksasin",
+      "B": "Siprofloksasin",
+      "C": "Norfloksasin",
+      "D": "Levofloksasin",
+      "E": "Moksifloksasin"
+     },
+     "dogru": "C",
+     "aciklama": "Norfloksasin, lomefloksasin, enoksasin, sparfloksasin ve gemifloksasin yalnız oral formdadır.",
+     "sik_aciklamalari": {
+      "A": "Ofloksasin, ilaç listesinde hem İV hem oral formu gösterilen bir kinolondur. Hem İV hem oral formu olduğu için yalnız oral kullanılan kinolonlardan biri değildir.",
+      "B": "Siprofloksasin hem İV hem oral formu bulunan bir florokinolondur. Moksifloksasin, ofloksasin ve levofloksasinle aynı grupta yer aldığı için yalnız oral kinolonlardan biri değildir.",
+      "C": "Norfloksasin, ilaç listesinde İV formu olmadan yalnız oral formda gösterilen kinolondur. Lomefloksasin, enoksasin, sparfloksasin ve gemifloksasinle aynı gruptadır; doğru cevap budur.",
+      "D": "Levofloksasin, siprofloksasin ve ofloksasin gibi hem İV hem oral formu olan bir kinolondur. Yalnız oral formdaki norfloksasin, lomefloksasin ve enoksasin grubuna girmediği için cevap olamaz.",
+      "E": "Moksifloksasin bir florokinolondur ve hem İV hem oral formu vardır. Bu özelliğiyle siprofloksasin ve levofloksasinle aynı gruptadır; yalnız oral formda bulunan norfloksasinden bu yönüyle ayrılır."
+     },
+     "s": 20,
+     "kazanim": 18,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q33"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Kinolonları kuşaklara göre sınıflar. (s. 21)",
+   "_s": [
+    21
+   ],
+   "_bp": "bp19",
+   "_baslik": "Kinolonların kuşaklara göre sınıflandırılması",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi birinci kuşak kinolonlardandır?",
+     "secenekler": {
+      "A": "Moksifloksasin",
+      "B": "Siprofloksasin",
+      "C": "Nalidiksik asit",
+      "D": "Norfloksasin",
+      "E": "Levofloksasin"
+     },
+     "dogru": "C",
+     "aciklama": "I. kuşakta nalidiksik asit, oksolinik asit, sinoksasin, piromidik ve pipemidik asit, flumekin bulunur.",
+     "sik_aciklamalari": {
+      "A": "Moksifloksasin dördüncü kuşak kinolonlar arasında yer alır. Bu kuşak Strep. pneumoniae ve anaeroblara etkili ajanları içerir; nalidiksik asidin bulunduğu birinci kuşakla bir ilgisi yoktur.",
+      "B": "Siprofloksasin florin içeren ikinci kuşak bir kinolondur. Pseudomonas aeruginosa'ya etkili olmasıyla bilinir; nalidiksik asit ve oksolinik asidin yer aldığı birinci kuşakta sınıflanmaz.",
+      "C": "Nalidiksik asit, 1962'de tesadüfen keşfedilen ilk kinolondur. Birinci kuşak kinolonların temel örneğidir ve diğer kinolonlar ondan türetilmiştir; doğru cevap budur.",
+      "D": "Norfloksasin ikinci kuşak bir florokinolondur ve yalnız oral formu vardır. Siprofloksasin ve ofloksasinle aynı kuşaktadır; nalidiksik asit gibi birinci kuşak kinolonlardan ayrıdır.",
+      "E": "Levofloksasin, hem İV hem oral formu olan ve birinci kuşaktan sonra geliştirilen bir florokinolondur. Nalidiksik asit, oksolinik asit ve sinoksasinin oluşturduğu birinci kuşağın üyesi değildir."
+     },
+     "s": 21,
+     "kazanim": 19,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q34",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi dördüncü kuşak kinolonlardan biridir?",
+     "secenekler": {
+      "A": "Ofloksasin",
+      "B": "Pipemidik asit",
+      "C": "Norfloksasin",
+      "D": "Moksifloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "D",
+     "aciklama": "IV. kuşakta trovafloksasin, moksifloksasin, gemifloksasin, klinofloksasin, sitafloksasin ve garenoksasin yer alır.",
+     "sik_aciklamalari": {
+      "A": "Ofloksasin ikinci kuşakta siprofloksasin ve norfloksasinle birlikte sınıflanan bir florokinolondur. Hem İV hem oral formu vardır; moksifloksasinin bulunduğu dördüncü kuşağa ait değildir.",
+      "B": "Pipemidik asit, nalidiksik asitle birlikte birinci kuşakta yer alan eski bir kinolondur. Bugün terapötik değeri olmayan kuşaktan olduğu için dördüncü kuşak örneği değildir.",
+      "C": "Norfloksasin ikinci kuşak bir kinolondur ve yalnız oral formda bulunur. Dördüncü kuşak ise moksifloksasin, gemifloksasin ve trovafloksasin gibi ajanlardan oluştuğu için norfloksasin bu kuşağa girmez.",
+      "D": "Moksifloksasin, dördüncü kuşak kinolonlar arasında yer alan bir ajandır. Bu kuşak Strep. pneumoniae ve anaeroblara etkili ajanları içerir; doğru cevap budur.",
+      "E": "Siprofloksasin ikinci kuşak kinolonlar arasında yer alır ve Pseudomonas aeruginosa'ya etkisiyle öne çıkar. Dördüncü kuşaktaki moksifloksasin ve gemifloksasinden farklı bir kuşakta sınıflanır."
+     },
+     "s": 21,
+     "kazanim": 19,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q35"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Yeni sınıf kinolonların C-6 florinsiz yapısını ve örneklerini bilir. (s. 22)",
+   "_s": [
+    22
+   ],
+   "_bp": "bp20",
+   "_baslik": "Yeni kinolonlar: C-6 florinsiz moleküller",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Yeni sınıf kinolonları eski florokinolonlardan ayıran yapısal özellik aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "C-6 pozisyonuna ikinci bir florin eklenmesi",
+      "B": "C-6 pozisyonunda florin grubunun bulunmaması",
+      "C": "Beta-laktam halkası içermeleri",
+      "D": "PABA benzeri yapıda olmaları",
+      "E": "Sülfonamid grubu taşımaları"
+     },
+     "dogru": "B",
+     "aciklama": "Yeni sınıf kinolonlarda C-6 pozisyonunda florin yoktur ve Gram negatif ile pozitiflere etkinlik artırılmıştır.",
+     "sik_aciklamalari": {
+      "A": "İkinci florin eklenmesi bu yeni sınıfın özelliği olarak tanımlanmaz. Yeni kinolonları ayıran nokta C-6'da florinin bulunmaması olduğu için bu seçenek ters yöndedir.",
+      "B": "Yeni sınıf kinolonlar C-6 pozisyonunda florin taşımayan moleküllerdir. Bu değişiklikle Gram negatif ve pozitiflere etkinlik artırılmıştır; doğru cevap budur.",
+      "C": "Beta-laktam halkası penisilin ve sefalosporinlerin hücre duvarına etki eden yapısıdır. Kinolonlar bu halkayı taşımaz; yeni sınıfı tanımlayan özellik değildir.",
+      "D": "PABA benzeri yapı, sülfonamidlerin PABA ile yarışan antimetabolit özelliğini açıklar. Kinolonlar ise nalidiksik asit türevi DNA giraz inhibitörleridir ve yeni sınıfı tanımlayan özellik C-6'da florin bulunmamasıdır.",
+      "E": "Sülfonamid grubu, PABA'yı taklit eden folat yolağı inhibitörlerinin yapısıdır. Kinolonlar nalidiksik asit türevidir ve bu grubu içermez; yeni sınıfı eski florokinolonlardan C-6 pozisyonundaki fark ayırır."
+     },
+     "s": 22,
+     "kazanim": 20,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q36"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Üzerinde çalışılan yeni sınıf (C-6 florinsiz) kinolonlar arasında aşağıdakilerden hangisi yer alır?",
+     "secenekler": {
+      "A": "Nalidiksik asit",
+      "B": "Ofloksasin",
+      "C": "Siprofloksasin",
+      "D": "Norfloksasin",
+      "E": "Nadifloksasin"
+     },
+     "dogru": "E",
+     "aciklama": "Üzerinde çalışılan yeni kinolonlar nadifloksasin, pazufloksasin ve sitafloksasindir.",
+     "sik_aciklamalari": {
+      "A": "Nalidiksik asit 1962'de keşfedilen ilk kinolondur ve birinci kuşakta yer alır. Yeni C-6 florinsiz sınıfın değil, bütün kinolonların türetildiği eski molekülün örneğidir.",
+      "B": "Ofloksasin ikinci kuşak bir florokinolondur ve hem İV hem oral formu vardır. Yeni sınıf olarak çalışılan florinsiz moleküllerden biri değildir.",
+      "C": "Siprofloksasin ikinci kuşak, hem İV hem oral formu olan bir florokinolondur. Uzun süredir kullanılan bu ilaç, nadifloksasin ve pazufloksasinin oluşturduğu yeni C-6 florinsiz sınıfa ait değildir.",
+      "D": "Norfloksasin ikinci kuşak, yalnız oral formu olan bir florokinolondur. Kullanımda olan eski sınıftandır; üzerinde çalışılan nadifloksasin, pazufloksasin ve sitafloksasin grubuna girmez.",
+      "E": "Nadifloksasin, C-6 pozisyonunda florin içermeyen ve üzerinde çalışılan yeni kinolonlardandır. Pazufloksasin ve sitafloksasinle birlikte bu grupta sayılır; doğru cevap budur."
+     },
+     "s": 22,
+     "kazanim": 20,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q37"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Kinolonların konsantrasyona bağlı etki ve postantibiyotik etki gibi genel özelliklerini açıklar. (s. 23)",
+   "_s": [
+    23
+   ],
+   "_bp": "bp21",
+   "_baslik": "Kinolonların genel özellikleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların genel özellikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Konsantrasyona bağlı etkili ve postantibiyotik etkili ilaçlardır",
+      "B": "Yeni nesil kinolonlar anaeroplara etkisizdir",
+      "C": "Zamana bağlı etkili ilaçlardır",
+      "D": "Doku konsantrasyonları serumdan düşüktür",
+      "E": "Proteine yüksek oranda bağlanırlar"
+     },
+     "dogru": "A",
+     "aciklama": "Kinolonlar uzun yarılanma süreli, konsantrasyona bağlı ve postantibiyotik etkili ilaçlardır.",
+     "sik_aciklamalari": {
+      "A": "Konsantrasyona bağlı etki, bakteri öldürmenin ilacın tepe düzeyiyle arttığını anlatır. Kinolonlar bu özelliği postantibiyotik etkiyle birlikte taşır; doğru ifade budur.",
+      "B": "Anaeroplar oksijensiz ortamda yaşayan bakterilerdir. Yeni nesil kinolonlar Gram negatiflere ek olarak Gram pozitif ve anaerop enfeksiyonlarda da etkilidir; ifade yanlıştır.",
+      "C": "Zamana bağlı etki, öldürmenin ilacın eşik üzerinde kalma süresine bağlı olmasıdır. Kinolonlar için tanımlanan özellik bu değil, konsantrasyona bağlı etkidir.",
+      "D": "Doku konsantrasyonu ilacın hedef organdaki düzeyidir. Kinolonlar iyi emilir, proteine düşük bağlanır ve doku düzeyleri serumdan yüksektir; bu yüzden düşük olduğu ifadesi yanlıştır.",
+      "E": "Proteine bağlanma ilacın plazmada bağlı kalan kısmını belirler ve serbest ilaç miktarını azaltır. Kinolonlar proteinlere düşük oranda bağlanan ilaçlardır; yüksek oranda bağlanma ifadesi bu nedenle yanlıştır."
+     },
+     "s": 23,
+     "kazanim": 21,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q38",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Kinolonların spektrumunu ve klinik kullanım alanlarını sayar. (s. 24)",
+   "_s": [
+    24
+   ],
+   "_bp": "bp22",
+   "_baslik": "Kinolonların spektrumu ve klinik kullanımı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların spektrumu ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Ofloksasin klamidyalara etkisizdir",
+      "B": "Kinolonlar Brucella'ya etkisizdir",
+      "C": "Kinolonlar Legionella'ya etki etmez",
+      "D": "Kinolonlar Gram pozitiflere hiç etki etmez",
+      "E": "Siprofloksasin Pseudomonas aeruginosa'ya etkilidir"
+     },
+     "dogru": "E",
+     "aciklama": "Gram negatif spektrumda siprofloksasin ile P. aeruginosa bulunur; ofloksasin klamidyalara etkilidir.",
+     "sik_aciklamalari": {
+      "A": "Klamidyalar hücre içinde yaşayan zorunlu parazit bakterilerdir. Kinolonların Gram pozitif ve hücre içi spektrumunda ofloksasin klamidyalara etkili ajan olarak verildiğinden etkisizlik ifadesi yanlıştır.",
+      "B": "Brucella bruselloz etkeni olan hücre içi bir bakteridir. Kinolonların Gram negatif spektrumunda yer aldığı ve brusellozda kullanıldığı için etkisiz oldukları ifadesi yanlıştır.",
+      "C": "Legionella, hücre içine yerleşerek pnömoni yapan bir bakteridir. Kinolonların Gram negatif spektrumunda Brucella ve Salmonella ile birlikte sayıldığı için etki etmedikleri ifadesi yanlıştır.",
+      "D": "Gram pozitif bakteriler kalın peptidoglikan duvarlı bakterilerdir. Kinolon spektrumunda Staph. aureus kısmen ve streptokoklar yer aldığından hiç etki etmedikleri ifadesi yanlıştır.",
+      "E": "Pseudomonas aeruginosa birçok ilaca dirençli, fırsatçı Gram negatif bir basildir. Kinolonlar içinde siprofloksasin bu bakteriye etkilidir ve Psödomonas enfeksiyonları kinolonların kullanım alanları arasındadır; doğru ifade budur."
+     },
+     "s": 24,
+     "kazanim": 22,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q39"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların yeni jenerasyon üyelerinin özellikle kullanıldığı enfeksiyonlar aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "secenekler": {
+      "A": "Yanık yarası enfeksiyonları",
+      "B": "Yalnız sistit ve basit idrar yolu enfeksiyonları",
+      "C": "Konjonktivit ve trahom",
+      "D": "Anaerob ve penisilin dirençli pnömokok enfeksiyonları",
+      "E": "Toxoplasma ve Plasmodium enfeksiyonları"
+     },
+     "dogru": "D",
+     "aciklama": "Yeni jenerasyon kinolonlar anaerob enfeksiyonlarda ve penisilin dirençli pnömokok enfeksiyonlarında kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Yanık yarası enfeksiyonlarında deriye sürülen gümüş sülfadiazin ve mafenid gibi topikal sülfonamidler kullanılır. Bu yerel tedavi alanı, Gram pozitif ve anaerop etkinliği artırılmış yeni jenerasyon kinolonların sistemik kullanım alanından farklıdır.",
+      "B": "Sistit ve basit idrar yolu enfeksiyonları kinolonların klasik kullanım alanlarındandır. Ancak yeni jenerasyonun öne çıktığı alan bu değildir; yeni ajanlar Gram pozitif ve anaerop etkinlikleriyle ayrılır.",
+      "C": "Konjonktivit ve trahom göz yüzeyinin enfeksiyonlarıdır ve topikal sodyum sulfasetamid ile tedavi edilir. Yeni jenerasyon kinolonların öne çıkan kullanım alanı bu göz enfeksiyonları değildir.",
+      "D": "Anaerob enfeksiyonlar oksijensiz ortamda üreyen bakterilerle, penisilin dirençli pnömokok enfeksiyonları ise dirençli Strep. pneumoniae ile oluşur. Yeni jenerasyon kinolonlar Gram pozitif ve anaerop etkinliği artırıldığı için bu iki grupta kullanılır; doğru cevap budur.",
+      "E": "Toxoplasma ve Plasmodium protozoon etkenlerdir ve sülfonamidlerin etki ettiği özel mikroorganizmalar arasında sayılır. Yeni jenerasyon kinolonların özellikle kullanıldığı enfeksiyonlar olarak tanımlanmazlar."
+     },
+     "s": 24,
+     "kazanim": 22,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q40"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Kinolon kuşaklarının endikasyonlarını ve siprofloksasinin yerini bilir. (s. 25)",
+   "_s": [
+    25
+   ],
+   "_bp": "bp23",
+   "_baslik": "Kinolon kuşaklarının endikasyonları",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "İkinci kuşak kinolonlar içinde en geniş endikasyon alanına sahip ajan aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Enoksasin",
+      "B": "Lomefloksasin",
+      "C": "Pefloksasin",
+      "D": "Norfloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "E",
+     "aciklama": "İkinci kuşaktan siprofloksasin en geniş endikasyon alanına sahip ajandır.",
+     "sik_aciklamalari": {
+      "A": "Enoksasin, sınıflandırmada norfloksasin ve siprofloksasinle birlikte ikinci kuşakta yer alan bir kinolondur. En geniş endikasyon alanı enoksasine değil siprofloksasine atfedilir.",
+      "B": "Lomefloksasin, yalnız oral formu olan ikinci kuşak bir kinolondur. En geniş endikasyonlu ajan olarak anılmaz; bu özellik ikinci kuşaktan siprofloksasine aittir.",
+      "C": "Pefloksasin, sınıflandırmada norfloksasin ve enoksasinle birlikte ikinci kuşakta yer alan bir kinolondur. Ancak en geniş endikasyon alanı ona atfedilmez; bu ajan siprofloksasindir.",
+      "D": "Norfloksasin, yalnız oral formu olan ikinci kuşak bir kinolondur. Siprofloksasin gibi Pseudomonas etkinliğiyle anılmaz ve en geniş endikasyonlu ajan olarak tanımlanmaz.",
+      "E": "Siprofloksasin, İV ve oral formu olan ve Pseudomonas'a etkili ikinci kuşak kinolondur. En geniş endikasyon alanına sahip ajan olarak tanımlanır; doğru cevap budur."
+     },
+     "s": 25,
+     "kazanim": 23,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q41"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Birinci kuşak kinolonlar için aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Penisilin dirençli pnömokokta kullanılır",
+      "B": "Bugün için terapötik değerleri yoktur",
+      "C": "Pseudomonas enfeksiyonlarında ilk seçenektir",
+      "D": "Anaerob enfeksiyonlarda tercih edilir",
+      "E": "Kemik-eklem enfeksiyonlarında tercih edilir"
+     },
+     "dogru": "B",
+     "aciklama": "Birinci kuşak kinolonların bugün terapötik değeri yoktur.",
+     "sik_aciklamalari": {
+      "A": "Penisilin dirençli pnömokok enfeksiyonunda yeni jenerasyon kinolonlar kullanılır. Birinci kuşak kinolonlar bu amaçla etkili değildir; bugün için terapötik değerleri bulunmadığından tercih edilmezler.",
+      "B": "Birinci kuşak kinolonlar nalidiksik asit ve oksolinik asit gibi eski moleküllerdir. Bugün için terapötik değerleri olmadığı kabul edilir ve yerini siprofloksasin gibi ikinci kuşak ajanlar almıştır; doğru ifade budur.",
+      "C": "Pseudomonas aeruginosa'ya etkili kinolon olarak siprofloksasin tanımlanır. İkinci kuşak bu ajan yerine birinci kuşak kinolonların bu amaçla kullanımı yoktur.",
+      "D": "Anaerob enfeksiyonlarda yeni jenerasyon kinolonlar kullanılır. Birinci kuşak kinolonlar anaeroplara etkili ajanlar olarak tanımlanmaz ve bugün için terapötik değerleri bulunmaz.",
+      "E": "Kemik-eklem enfeksiyonları ikinci kuşak kinolonların endikasyonları arasında sayılır. Birinci kuşak kinolonların bugün için terapötik değeri olmadığından bu enfeksiyonlarda tercih edilmezler; görevi siprofloksasin gibi ajanlar üstlenir."
+     },
+     "s": 25,
+     "kazanim": 23,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q42"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "Kinolonların oral emilimini, biyoyararlanımını ve emilimi bozan etkenleri açıklar. (s. 26)",
+   "_s": [
+    26
+   ],
+   "_bp": "bp24",
+   "_baslik": "Kinolon farmakokinetiği: emilim ve biyoyararlanım",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Oral biyoyararlanımı en düşük olan kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Norfloksasin",
+      "B": "Levofloksasin",
+      "C": "Siprofloksasin",
+      "D": "Ofloksasin",
+      "E": "Moksifloksasin"
+     },
+     "dogru": "A",
+     "aciklama": "Norfloksasinin oral biyoyararlanımı %30-50 ile en düşüktür.",
+     "sik_aciklamalari": {
+      "A": "Norfloksasin yalnız oral formu olan ikinci kuşak bir kinolondur. Oral biyoyararlanımı %30-50 ile kinolonlar içinde en düşük olandır; doğru cevap budur.",
+      "B": "Levofloksasin, sınıflandırmada üçüncü kuşakta yer alan bir kinolondur. Oral biyoyararlanımı %60-95 aralığındadır ve en yüksek değerlerdendir; bu yüzden en düşük biyoyararlanımlı ajan değildir.",
+      "C": "Siprofloksasin en geniş endikasyonlu ikinci kuşak kinolondur. Oral biyoyararlanımı %50-70 ile norfloksasinin %30-50'lik değerinden yüksek olduğu için en düşük biyoyararlanımlı ajan değildir.",
+      "D": "Ofloksasin ikinci kuşak bir kinolondur ve biyoyararlanımı %60-95'tir. Bu yüksek değer onu en düşük biyoyararlanımlı kinolon olmaktan uzaklaştırır.",
+      "E": "Moksifloksasin dördüncü kuşak, hem İV hem oral formu olan bir kinolondur. Kinolonların oral biyoyararlanımı genel olarak %50-100 arasındadır; en düşük değer moksifloksasine değil norfloksasine aittir."
+     },
+     "s": 26,
+     "kazanim": 24,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q43",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların oral emilimi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "İki ve üç değerlikli katyonlar ile antasitler emilimi bozar",
+      "B": "Alt GİS'ten emilirler",
+      "C": "Hidrofilik büyük moleküllerdir",
+      "D": "Maksimum serum konsantrasyonuna 8-10 saatte ulaşılır",
+      "E": "Gıda alımı emilimi belirgin azaltır"
+     },
+     "dogru": "A",
+     "aciklama": "İki ve üç değerlikli katyonlar ile antasitler kinolon emilimini bozar; gıda emilimi azaltmaz, tmax'ı uzatır.",
+     "sik_aciklamalari": {
+      "A": "İki ve üç değerlikli katyonlar kalsiyum, magnezyum, alüminyum ve demir gibi iyonlardır. Antasitlerle birlikte bu iyonlar oral kinolon emilimini bozar; doğru ifade budur.",
+      "B": "Alt GİS kalın bağırsak bölümünü anlatır. Kinolonlar küçük lipofilik moleküller olarak üst GİS'ten iyi emilir; alt GİS ifadesi yanlıştır.",
+      "C": "Hidrofilik büyük molekül, zarlardan güç geçen bir yapıyı anlatır. Kinolonlar küçük ve lipofilik moleküllerdir ve bu yüzden üst GİS'ten iyi emilir; ifade yanlıştır.",
+      "D": "Maksimum serum konsantrasyonu ilacın kandaki tepe düzeyidir. Kinolonlarda bu düzeye 1-3 saatte ulaşılır ve en yüksek değer levofloksasinde görülür; 8-10 saat ifadesi yanlıştır.",
+      "E": "Gıda alımı ilacın midede yemekle birlikte bulunmasıdır. Kinolonlarda gıda emilimi azaltmaz, yalnız tmax süresini uzatır; emilimi bozanlar iki ve üç değerlikli katyonlardır, bu yüzden ifade yanlıştır."
+     },
+     "s": 26,
+     "kazanim": 24,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q44"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "Kinolonların proteine bağlanmasını, dağılım hacmini ve hücre içi patojenlere etkisini açıklar. (s. 27)",
+   "_s": [
+    27
+   ],
+   "_bp": "bp25",
+   "_baslik": "Kinolon farmakokinetiği: dağılım ve doku düzeyi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların Mycoplasma, Chlamydia, Brucella ve Legionella gibi etkenlere etkili olmasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Proteine yüksek oranda bağlanmaları",
+      "B": "Hücre içine iyi girmeleri",
+      "C": "Hücre duvarı sentezini bozmaları",
+      "D": "Yalnız idrarda yüksek düzeye ulaşmaları",
+      "E": "Dağılım hacimlerinin düşük olması"
+     },
+     "dogru": "B",
+     "aciklama": "Kinolonlar hücre içine iyi girdikleri için hücre içi patojenlere etkilidir.",
+     "sik_aciklamalari": {
+      "A": "Proteine bağlanma ilacın serbest kısmını azaltır. Kinolonlar proteinlere %20-60 gibi düşük oranda bağlandığından yüksek bağlanma ifadesi hem yanlış hem de bu etkinliği açıklamaz.",
+      "B": "Mycoplasma, Chlamydia, Brucella ve Legionella hücre içinde yaşayan patojenlerdir. Kinolonlar hücre içine iyi girdiği için bu etkenlere ulaşır ve etkili olur; doğru cevap budur.",
+      "C": "Hücre duvarı sentezini bozmak beta-laktamların mekanizmasıdır. Hücre içi patojenlerin bir kısmında bu hedef zayıftır ve kinolonlar bu yolla etki etmez.",
+      "D": "İdrarda yüksek düzey idrar yolu enfeksiyonu tedavisini açıklar. Hücre içi patojenlere etkinlik idrar düzeyiyle değil, ilacın hücre içine girmesiyle ilgilidir.",
+      "E": "Dağılım hacmi ilacın dokulara ne kadar yayıldığını gösterir. Kinolonların dağılım hacmi yüksektir; düşük olduğu ifadesi yanlıştır ve hücre içi etkinliği açıklamaz."
+     },
+     "s": 27,
+     "kazanim": 25,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q45"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Kinolonlar içinde sanal dağılım hacmi en düşük olan ajan aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Pefloksasin",
+      "B": "Grepafloksasin",
+      "C": "Sparfloksasin",
+      "D": "Moksifloksasin",
+      "E": "Ofloksasin"
+     },
+     "dogru": "E",
+     "aciklama": "Sanal dağılım hacmi en düşük ofloksasinde, en yüksek grepafloksasin ve sparfloksasinde (2-4 L/kg) bulunur.",
+     "sik_aciklamalari": {
+      "A": "Pefloksasin ikinci kuşak bir kinolondur. Dağılım hacmi açısından öne çıkan ajan değildir; sanal dağılım hacmi en düşük kinolon ofloksasin, en yüksekler ise grepafloksasin ve sparfloksasindir.",
+      "B": "Grepafloksasin üçüncü kuşakta yer alan bir kinolondur. Sanal dağılım hacmi sparfloksasinle birlikte 2-4 L/kg ile en yüksek olandır, bu yüzden en düşük değerli ajan değildir.",
+      "C": "Sparfloksasin yalnız oral formu olan üçüncü kuşak bir kinolondur. Dağılım hacmi 2-4 L/kg ile en yüksekler arasındadır; en düşük değildir.",
+      "D": "Moksifloksasin dördüncü kuşak, hem İV hem oral formu olan bir kinolondur. Sanal dağılım hacmi en düşük ajan olarak ofloksasin tanımlandığından moksifloksasin bu sorunun karşılığı olamaz.",
+      "E": "Ofloksasin hem İV hem oral formu olan ikinci kuşak bir kinolondur. Kinolonlar içinde sanal dağılım hacmi en düşük olan ajan olarak tanımlanır; doğru cevap budur."
+     },
+     "s": 27,
+     "kazanim": 25,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q46"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "Kinolonların BOS, göz ve idrar konsantrasyonlarını ve postantibiyotik etkisini bilir. (s. 28)",
+   "_s": [
+    28
+   ],
+   "_bp": "bp26",
+   "_baslik": "Kinolon farmakokinetiği: BOS, göz ve postantibiyotik etki",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonlar içinde böbrek ve idrar konsantrasyonu yüksek olmayan ajan aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Levofloksasin",
+      "B": "Moksifloksasin",
+      "C": "Ofloksasin",
+      "D": "Norfloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "B",
+     "aciklama": "Moksifloksasin dışındaki kinolonların böbrek ve idrar konsantrasyonları yüksektir.",
+     "sik_aciklamalari": {
+      "A": "Levofloksasin, idrar ve böbrek düzeyi yüksek olan üçüncü kuşak bir kinolondur. Kinolonların genelinde olduğu gibi idrar konsantrasyonu yüksektir; bu özellik yalnız moksifloksasinde görülmez.",
+      "B": "Moksifloksasin dördüncü kuşak bir kinolondur. Kinolonların genelinden farklı olarak böbrek ve idrar konsantrasyonu yüksek değildir; bu yüzden sorunun aradığı ajan budur.",
+      "C": "Ofloksasin, BOS'a iyi geçen ikinci kuşak bir kinolondur. Moksifloksasin dışındaki kinolonlar gibi böbrek ve idrar konsantrasyonu yüksektir; bu yüzden aranan ajan değildir.",
+      "D": "Norfloksasin, yalnız oral formu olan ikinci kuşak bir kinolondur. Böbrek ve idrar konsantrasyonu yüksek kinolonlardandır; bu özelliği moksifloksasinden ayrılmasını sağlar.",
+      "E": "Siprofloksasin geniş endikasyonlu ikinci kuşak bir kinolondur. Moksifloksasin dışındaki kinolonlar gibi böbrek ve idrar konsantrasyonu yüksektir ve vitreus ile lense de ulaşır."
+     },
+     "s": 28,
+     "kazanim": 26,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q47",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların BOS ve göz dokusuna geçişi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "BOS konsantrasyonları plazmanın %40-50'si kadardır",
+      "B": "BOS düzeyleri plazmanın 200-400 katıdır",
+      "C": "Siprofloksasin vitreus ve lense ulaşamaz",
+      "D": "BOS'a en iyi geçen kinolon norfloksasindir",
+      "E": "BOS'a hiç geçmezler"
+     },
+     "dogru": "A",
+     "aciklama": "Kinolonların BOS düzeyi plazmanın %40-50'sidir; pefloksasin ve ofloksasin iyi geçer, siprofloksasin vitreus ve lense ulaşır.",
+     "sik_aciklamalari": {
+      "A": "Kinolonların BOS düzeyi plazmanın yaklaşık %40-50'sine ulaşır. Pefloksasin ve ofloksasin bu açıdan iyi geçen ajanlardır; doğru ifade budur.",
+      "B": "Plazmanın 200-400 katı düzey, BOS için tanımlanan bir değer değildir. Kinolonların BOS konsantrasyonu plazmanın %40-50'si kadar olduğundan ifade yanlıştır.",
+      "C": "Vitreus göz küresinin jel kısmı, lens ise ışığı kıran saydam yapıdır. Siprofloksasinin bu iki yapıya ulaştığı gösterildiği için ulaşamadığı ifadesi yanlıştır.",
+      "D": "Norfloksasin idrar düzeyi çok yüksek olan, oral biyoyararlanımı düşük kinolondur. BOS'a iyi geçen kinolonlar olarak pefloksasin ve ofloksasin tanımlanır.",
+      "E": "BOS, beyin ve omuriliği saran sıvıdır. Kinolonlar plazmanın %40-50'si kadar BOS düzeyine ulaştığı için hiç geçmedikleri ifadesi yanlıştır."
+     },
+     "s": 28,
+     "kazanim": 26,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q48"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların postantibiyotik etkisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız idrarda görülür",
+      "B": "Konsantrasyon bağımlıdır, 2-6 saat sürer",
+      "C": "Süresi 2-3 gündür",
+      "D": "Kinolonlarda görülmez",
+      "E": "Zamana bağlıdır, 2-6 saat sürer"
+     },
+     "dogru": "B",
+     "aciklama": "Kinolonlar aminoglikozidler gibi konsantrasyon bağımlı 2-6 saatlik postantibiyotik etki gösterir.",
+     "sik_aciklamalari": {
+      "A": "İdrar, kinolonların plazmadan yüksek düzeylere ulaştığı bir ortamdır. Postantibiyotik etki ise ilaç kesildikten sonra bakteri üzerinde süren baskılamadır ve idrara özgü bir özellik olarak tanımlanmaz.",
+      "B": "Postantibiyotik etki, ilaç düzeyi düştükten sonra bakteri üremesinin baskılanmaya devam etmesidir. Kinolonlarda bu etki aminoglikozidlerdeki gibi konsantrasyon bağımlıdır ve 2-6 saat sürer; doğru ifade budur.",
+      "C": "Postantibiyotik etki süresi, ilaç düzeyi düştükten sonra üremenin baskılandığı zamandır. Kinolonlarda bu süre 2-6 saat olarak verildiği için günlerle ifade edilmesi yanlıştır.",
+      "D": "Postantibiyotik etki, kinolonların uzun yarılanma süresi ve konsantrasyona bağlı etkisiyle birlikte sayılan temel özelliklerindendir. Bu nedenle kinolonlarda görülmediği ifadesi yanlıştır.",
+      "E": "Zamana bağlı etki, öldürmenin ilacın eşik üzerinde kalma süresine bağlı olmasıdır. Süre doğru verilmiş olsa da kinolonların postantibiyotik etkisi konsantrasyon bağımlı olduğundan bu ifade yanlıştır."
+     },
+     "s": 28,
+     "kazanim": 26,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q49"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "Kinolon farmakokinetik tablosundaki biyoyararlanım ve renal atılım farklarını yorumlar. (s. 29)",
+   "_s": [
+    29
+   ],
+   "_bp": "bp27",
+   "_baslik": "Kinolon farmakokinetik tablosu",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Kinolon farmakokinetik tablosuna göre renal atılımı en düşük olan ajan aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Norfloksasin",
+      "B": "Moksifloksasin",
+      "C": "Ofloksasin",
+      "D": "Levofloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "B",
+     "aciklama": "Tabloda moksifloksasinin renal atılımı %22 ile düşük, levofloksasininki %77 ile en yüksektir.",
+     "sik_aciklamalari": {
+      "A": "Norfloksasin tabloda biyoyararlanımı %50 olan kinolondur. Renal atılımı %27'dir; moksifloksasinin %22'lik değerinden yüksek olduğu için en düşük değildir.",
+      "B": "Moksifloksasin dördüncü kuşak bir kinolondur ve yarı ömrü 11-12 saattir. Renal atılımı %22 ile tablodaki en düşük değerdir; doğru cevap budur.",
+      "C": "Ofloksasin, tabloda böbrek yoluyla belirgin atılan kinolonlar arasındadır. Böbrek ve idrar konsantrasyonu yüksek olan bu ajan, %22 renal atılımlı moksifloksasinden belirgin farklıdır.",
+      "D": "Levofloksasin tabloda biyoyararlanımı %99 olan kinolondur. Renal atılımı %77 ile en yüksek olduğu için en düşük renal atılımlı ajan değildir.",
+      "E": "Siprofloksasin, böbrek ve idrar konsantrasyonu yüksek olan ikinci kuşak bir kinolondur. Renal atılımı belirgin olduğu için tablodaki en düşük renal atılım değeri moksifloksasine aittir, siprofloksasine değil."
+     },
+     "s": 29,
+     "kazanim": 27,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q50"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "Kinolonların renal atılımını, probenesid etkileşimini ve idrar yolu enfeksiyonunda tercih edilenleri bilir. (s. 30)",
+   "_s": [
+    30
+   ],
+   "_bp": "bp28",
+   "_baslik": "Kinolon ekskresyonu ve idrar düzeyi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "İdrar düzeyi plazmanın 200-400 katına çıktığı için idrar yolu enfeksiyonunda tercih edilen kinolonlar aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "secenekler": {
+      "A": "Nalidiksik asit, oksolinik asit, sinoksasin",
+      "B": "Grepafloksasin, trovafloksasin, temafloksasin",
+      "C": "Moksifloksasin, pefloksasin, sparfloksasin",
+      "D": "Moksifloksasin, gemifloksasin, garenoksasin",
+      "E": "Norfloksasin, ofloksasin, levofloksasin"
+     },
+     "dogru": "E",
+     "aciklama": "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar.",
+     "sik_aciklamalari": {
+      "A": "Nalidiksik asit, oksolinik asit ve sinoksasin birinci kuşak kinolonlardır. Bugün terapötik değerleri olmadığından idrar yolu enfeksiyonunda tercih edilen grup değildir.",
+      "B": "Grepafloksasin, trovafloksasin ve temafloksasin yan etkilerinin çokluğu nedeniyle kullanımdan kaldırılmış kinolonlardır. Bugün tedavide yer almadıklarından idrar yolu enfeksiyonunda tercih edilen grup olamazlar.",
+      "C": "Moksifloksasin böbrek ve idrar konsantrasyonu yüksek olmayan, renal atılımı %22 olan kinolondur. Bu grupta yer alması nedeniyle seçenek idrar düzeyi plazmanın 200-400 katına çıkan ajanları tarif etmez.",
+      "D": "Moksifloksasin, gemifloksasin ve garenoksasin dördüncü kuşak kinolonlardır. Moksifloksasinin renal atılımı düşük ve idrar düzeyi yüksek olmadığından bu grup idrar yolu enfeksiyonu için öne çıkarılmaz.",
+      "E": "Norfloksasin, ofloksasin ve levofloksasin idrarda plazmanın 200-400 katı düzeye ulaşan kinolonlardır. Bu yüksek idrar düzeyi onları idrar yolu enfeksiyonunda tercih edilir kılar; doğru cevap budur."
+     },
+     "s": 30,
+     "kazanim": 28,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q51"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Siprofloksasin ve norfloksasinin renal atılımını yavaşlatarak serum düzeylerini artıran ilaç aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sülfadiazin",
+      "B": "Primetamin",
+      "C": "Probenesid",
+      "D": "Sülfasalazin",
+      "E": "Trimetoprim"
+     },
+     "dogru": "C",
+     "aciklama": "Probenesid siprofloksasin ve norfloksasinin renal atılımını yavaşlatır, serum düzeylerini artırır.",
+     "sik_aciklamalari": {
+      "A": "Sülfadiazin BOS'a en iyi geçen sülfonamiddir ve İV formu da bulunur. Kinolonlarla birlikte verildiğinde onların böbrekten atılımını yavaşlatan ilaç olarak tanımlanmaz.",
+      "B": "Primetamin pirimidinler grubunda trimetoprimle birlikte sayılan, oral formu iyi emilen bir ilaçtır. Kinolonların renal atılımını yavaşlatarak serum düzeyini artırdığına dair bir etkisi tanımlanmaz.",
+      "C": "Probenesid böbrek tübüllerinden ilaç salgılanmasını yavaşlatan bir ajandır. Siprofloksasin ve norfloksasinin renal atılımını azaltarak serum düzeylerini yükseltir; doğru cevap budur.",
+      "D": "Sülfasalazin bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrışan, kalın bağırsak iltihabında kullanılan ön ilaçtır. Kinolonların böbrekten atılımını değiştiren bir ilaç olarak tanımlanmaz.",
+      "E": "Trimetoprim bakteriyel dihidrofolat redüktazı inhibe eden antibakteriyeldir ve kendisi de büyük ölçüde böbrekten atılır. Kinolonların renal atılımını yavaşlatan bir etkisi tanımlanmaz."
+     },
+     "s": 30,
+     "kazanim": 28,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q52",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "Kinolonların hepatik metabolizmasını ve siprofloksasin ile moksifloksasinin safra yoluyla ilişkisini açıklar. (s. 31)",
+   "_s": [
+    31
+   ],
+   "_bp": "bp29",
+   "_baslik": "Kinolon hepatik metabolizması ve safra atılımı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Safra konsantrasyonu çok yüksek olduğu için safra yolu enfeksiyonlarında tercih edilen kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Ofloksasin",
+      "B": "Norfloksasin",
+      "C": "Lomefloksasin",
+      "D": "Levofloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "E",
+     "aciklama": "Siprofloksasin ilk geçiş etkisine uğrar ve safra konsantrasyonu çok yüksektir; safra yolu enfeksiyonlarında tercih edilir.",
+     "sik_aciklamalari": {
+      "A": "Ofloksasin BOS'a iyi geçen ve idrar düzeyi plazmanın 200-400 katına çıkan kinolondur. İdrar yolu enfeksiyonunda tercih edilir; safrada çok yüksek düzeye ulaşan ve ilk geçiş etkisine uğrayan ajan siprofloksasindir.",
+      "B": "Norfloksasin idrar düzeyi çok yüksek olan, oral biyoyararlanımı düşük kinolondur. İdrar yolu enfeksiyonunda tercih edilir; safra yolu için öne çıkan ajan değildir.",
+      "C": "Lomefloksasin yalnız oral formu olan ikinci kuşak bir kinolondur ve böbrekten belirgin atılır. Safrada çok yüksek düzeye ulaşan, ilk geçiş etkisine uğrayan kinolon olarak tanımlanmadığından safra yolu enfeksiyonunda öne çıkarılmaz.",
+      "D": "Levofloksasin renal atılımı %77 ile en yüksek olan kinolondur ve idrar düzeyi plazmanın 200-400 katına çıkar. Bu özellik onu idrar yolu enfeksiyonunda öne çıkarır; safra yolu enfeksiyonunda tercih edilen ajan ise siprofloksasindir.",
+      "E": "Siprofloksasin ilk geçiş etkisine uğrayan ve safrada çok yüksek düzeye ulaşan kinolondur. Bu özellik onu safra yolu enfeksiyonlarında tercih edilir kılar; doğru cevap budur."
+     },
+     "s": 31,
+     "kazanim": 29,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q53",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Hepatik metabolizması en yüksek (%85) olan ve metaboliti de aktif olan kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Norfloksasin",
+      "B": "Pefloksasin",
+      "C": "Siprofloksasin",
+      "D": "Levofloksasin",
+      "E": "Ofloksasin"
+     },
+     "dogru": "B",
+     "aciklama": "Pefloksasinin hepatik metabolizması %85 ile en yüksektir ve metaboliti de aktiftir.",
+     "sik_aciklamalari": {
+      "A": "Norfloksasin idrarda plazmanın 200-400 katı düzeye ulaşan kinolondur. Renal atılımı belirgin olduğundan karaciğerde en çok metabolize olan ajan değildir.",
+      "B": "Pefloksasin ikinci kuşak bir kinolondur ve %85 ile en yüksek hepatik metabolizmaya sahiptir. Oluşan metabolitin de aktif olması onu ayırır; doğru cevap budur.",
+      "C": "Siprofloksasin ilk geçiş etkisine uğrar ve safra düzeyi yüksektir. Ancak hepatik metabolizması %85 olan ve metaboliti aktif olan ajan pefloksasindir.",
+      "D": "Levofloksasin renal atılımı %77 ile en yüksek olan kinolondur. Büyük ölçüde böbrekten atıldığı için hepatik metabolizması en yüksek ajan değildir.",
+      "E": "Ofloksasin, böbrek ve idrar konsantrasyonu yüksek, tabloda renal atılımı %73 olan bir kinolondur. Büyük ölçüde böbrekten atıldığı için hepatik metabolizması en yüksek değildir."
+     },
+     "s": 31,
+     "kazanim": 29,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q54"
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "metin": "Böbrek ve karaciğer yetmezliğinde kinolon doz ayarını uygular. (s. 32)",
+   "_s": [
+    32
+   ],
+   "_bp": "bp30",
+   "_baslik": "Kinolonlarda böbrek ve karaciğer yetmezliğinde doz ayarı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Renal yetmezlikte doz ayarı gerektirmeyen kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Levofloksasin",
+      "B": "Moksifloksasin",
+      "C": "Ofloksasin",
+      "D": "Norfloksasin",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "B",
+     "aciklama": "Moksifloksasin ana olarak hepatik ve biliyer yolla atıldığı için renal yetmezlikte doz ayarı gerektirmez.",
+     "sik_aciklamalari": {
+      "A": "Levofloksasin renal atılımı %77 ile en yüksek olan kinolondur ve büyük ölçüde böbrekten atılır. Bu nedenle kreatinin klirensi 50 mL/dk altına düşünce dozunun yarıya indirilmesi ya da aralığın uzatılması gerekir.",
+      "B": "Moksifloksasinin ana eliminasyon yolu hepatik metabolizma ve biliyer atılımdır. Renal atılımı düşük olduğu için böbrek yetmezliğinde doz ayarı gerekmez; doğru cevap budur.",
+      "C": "Ofloksasin idrar düzeyi plazmanın 200-400 katına çıkan ve büyük ölçüde böbrekten atılan bir kinolondur. Levofloksasin gibi kreatinin klirensi 50 mL/dk altına indiğinde doz ayarı gerektirir.",
+      "D": "Norfloksasin idrar düzeyi çok yüksek olan ve probenesidle renal atılımı yavaşlayan bir kinolondur. Siprofloksasin gibi kreatinin klirensi 30 mL/dk altına indiğinde dozun ayarlanması gerekir.",
+      "E": "Siprofloksasin böbrekten atılan ve safrada da yüksek düzeye ulaşan bir kinolondur. Böbrek yoluyla atılımı belirgin olduğundan kreatinin klirensi 30 mL/dk altına indiğinde dozunun ayarlanması gerekir."
+     },
+     "s": 32,
+     "kazanim": 30,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q55",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Kreatinin klirensi 40 mL/dk olan hastada aşağıdaki kinolonlardan hangisinin dozunun ayarlanması gerekir?",
+     "secenekler": {
+      "A": "Norfloksasin",
+      "B": "Levofloksasin",
+      "C": "Moksifloksasin",
+      "D": "Hiçbir kinolonda doz ayarı gerekmez",
+      "E": "Siprofloksasin"
+     },
+     "dogru": "B",
+     "aciklama": "Levofloksasin ve ofloksasinde eşik 50 mL/dk, siprofloksasin ve norfloksasinde 30 mL/dk'dır; 40 mL/dk'da yalnız levofloksasin ayarlanır.",
+     "sik_aciklamalari": {
+      "A": "Norfloksasin de siprofloksasin gibi kreatinin klirensi 30 mL/dk altında ayarlanır. Kırk mL/dk klirensli hastada eşik henüz aşılmadığından doz değişmez.",
+      "B": "Levofloksasin ve ofloksasinde doz ayarı kreatinin klirensi 50 mL/dk altına düştüğünde yapılır. Klirensi 40 mL/dk olan hasta bu eşiğin altında kaldığı için doğru cevap budur.",
+      "C": "Moksifloksasin, ana eliminasyon yolu hepatik metabolizma ve biliyer atılım olan kinolondur. Renal yetmezlikte doz ayarı gerektirmediği için kreatinin klirensi 40 mL/dk olan bu hastada dozu değiştirilmez.",
+      "D": "Bu seçenek hiçbir kinolonda ayar gerekmediğini söyler. Levofloksasin ve ofloksasinde eşik 50 mL/dk olduğundan 40 mL/dk klirensli hastada ayar gerekir; ifade yanlıştır.",
+      "E": "Siprofloksasinde doz ayarı eşiği kreatinin klirensi 30 mL/dk'dır. Kırk mL/dk klirens bu eşiğin üstünde olduğundan bu hastada ayar gerekmez."
+     },
+     "s": 32,
+     "kazanim": 30,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q56"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "metin": "Kinolonların deri, GİS, SSS, böbrek, kıkırdak ve tendon yan etkilerini sayar. (s. 33)",
+   "_s": [
+    33
+   ],
+   "_bp": "bp31",
+   "_baslik": "Kinolonların yan etkileri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonlar içinde fotosensitivite özellikle hangi ajanlarla görülür?",
+     "secenekler": {
+      "A": "Siprofloksasin ve norfloksasin",
+      "B": "Moksifloksasin ve gemifloksasin",
+      "C": "Lomefloksasin ve sparfloksasin",
+      "D": "Nalidiksik asit ve oksolinik asit",
+      "E": "Levofloksasin ve ofloksasin"
+     },
+     "dogru": "C",
+     "aciklama": "Fotosensitivite özellikle lomefloksasin ve sparfloksasinle görülür.",
+     "sik_aciklamalari": {
+      "A": "Siprofloksasin ve norfloksasin ikinci kuşak, idrar düzeyi yüksek ve probenesidle atılımı yavaşlayan kinolonlardır. Güneş ışığıyla deri reaksiyonu yapan fotosensitivite özellikle bu ikiliyle değil, lomefloksasin ve sparfloksasinle ilişkilendirilir.",
+      "B": "Moksifloksasin dördüncü kuşak, renal atılımı düşük bir kinolondur; gemifloksasin de yalnız oral formu olan dördüncü kuşak ajandır. Kinolonlarda fotosensitivite özellikle lomefloksasin ve sparfloksasinle görüldüğü için bu ikili doğru eşleşme değildir.",
+      "C": "Fotosensitivite, güneş ışığıyla deride aşırı duyarlılık reaksiyonu gelişmesidir. Kinolonlar içinde bu yan etki özellikle lomefloksasin ve sparfloksasinle görülür; doğru cevap budur.",
+      "D": "Nalidiksik asit ve oksolinik asit birinci kuşak kinolonlardır. Bugün terapötik değerleri olmayan bu ajanlar fotosensitivite için öne çıkarılan ikili değildir.",
+      "E": "Levofloksasin ve ofloksasin renal atılımı yüksek, idrar yolu enfeksiyonunda tercih edilen kinolonlardır. Fotosensitiviteyle öne çıkan ikili ise lomefloksasin ve sparfloksasindir."
+     },
+     "s": 33,
+     "kazanim": 31,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q57",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Karaciğer yetmezliği nedeniyle kullanımdan geri çekilen kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Moksifloksasin",
+      "B": "Grepafloksasin",
+      "C": "Siprofloksasin",
+      "D": "Trovafloksasin",
+      "E": "Levofloksasin"
+     },
+     "dogru": "D",
+     "aciklama": "Trovafloksasin karaciğer yetmezliği, grepafloksasin kardiyovasküler yan etkiler nedeniyle piyasadan çekilmiştir.",
+     "sik_aciklamalari": {
+      "A": "Moksifloksasin dördüncü kuşak bir kinolondur ve renal yetmezlikte doz ayarı gerektirmez. Child-Pugh A karaciğer yetmezliğinde bile dozu değişmez; karaciğer yetmezliği nedeniyle geri çekilen ajan trovafloksasindir.",
+      "B": "Grepafloksasin de kullanımdan kaldırılmış bir kinolondur. Ancak ruhsat iptalinin nedeni karaciğer yetmezliği değil, 7 ölüme yol açan kardiyovasküler yan etkileridir; bu yüzden trovafloksasinle karıştırılmamalıdır.",
+      "C": "Siprofloksasin en geniş endikasyonlu ve hâlâ kullanılan ikinci kuşak kinolondur. Sirozlu hastada bile dozu değişmediğinden karaciğer yetmezliği nedeniyle geri çekilen kinolonlarla aynı grupta değildir.",
+      "D": "Trovafloksasin dördüncü kuşakta yer alan bir kinolondur. Ağır karaciğer yetmezliğine yol açması nedeniyle kullanımdan geri çekilmiştir; grepafloksasinin kardiyak nedenle çekilmesinden bu yönüyle ayrılır ve doğru cevap budur.",
+      "E": "Levofloksasin renal atılımı yüksek, idrar yolu enfeksiyonunda tercih edilen bir kinolondur. Karaciğer yetmezliği nedeniyle geri çekilmemiştir; bu nedenle trovafloksasinin yerini tutmaz."
+     },
+     "s": 33,
+     "kazanim": 31,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q58"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların yan etkileri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Aşil tendiniti ve tendon rüptürü bildirilmiştir",
+      "B": "Lenfosit infiltrasyonu ve eozinofilüri ile akut interstisyel nefrit yapabilir",
+      "C": "GİS yan etkileri %1'in altında görülür",
+      "D": "Teofilin veya NSAİİ kullananlarda nadiren nöbet görülür",
+      "E": "Hayvan deneylerinde kartilaj erozyonu gösterilmiştir"
+     },
+     "dogru": "C",
+     "aciklama": "Kinolonlarda bulantı, kusma, ishal gibi GİS yan etkileri %10'un üzerinde görülür.",
+     "sik_aciklamalari": {
+      "A": "Aşil tendiniti tendonun iltihabı, rüptür ise tendonun kopmasıdır. Hollanda'daki olgu çalışmasında kinolon kullanan 46.000 hastanın 704'ünde tendinit, 38'inde rüptür saptanmıştır; bu yüzden ifade doğrudur.",
+      "B": "Akut interstisyel nefrit böbrek interstisyumunun iltihabıdır ve böbrek işlevini bozabilir. Kinolonlar lenfosit infiltrasyonu ve idrarda eozinofil görülmesiyle giden bu tabloyu yapabildiği için ifade doğrudur.",
+      "C": "Bulantı, kusma, karın ağrısı ve ishal gibi GİS yan etkileri kinolonlarda %10'un üzerinde görülür. Yüzde birin altında olduğu ifadesi bu sıklıkla çeliştiği için yanlış olan budur.",
+      "D": "Nöbet, beyinde anormal elektriksel boşalmayla oluşan tablodur. Teofilin birikimi olan veya NSAİİ kullanan hastalarda kinolonlarla nadiren görülür ve kinolonların SSS yan etkileri arasında sayılır; ifade doğrudur.",
+      "E": "Kartilaj erozyonu eklem kıkırdağının aşınmasıdır ve artropatiyle birlikte görülebilir. Hayvan deneylerinde gösterilen bu bulgu kinolonların 18 yaş altında kullanılmamasının dayanağıdır; ifade doğrudur."
+     },
+     "s": 33,
+     "kazanim": 31,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q59",
+     "uslup": "hoca"
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "metin": "Kinolonların QT uzaması, glukoz bozukluğu ve gebelikte kullanımına ilişkin özellikleri bilir. (s. 34)",
+   "_s": [
+    34
+   ],
+   "_bp": "bp32",
+   "_baslik": "Kinolonların hematolojik, kardiyak yan etkileri ve gebelik",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "QT uzaması ve ventriküler aritmi yapabilen kinolonlar aşağıdakilerden hangisinde birlikte verilmiştir?",
+     "secenekler": {
+      "A": "Nalidiksik asit, pipemidik asit",
+      "B": "Norfloksasin, ofloksasin",
+      "C": "Ofloksasin, levofloksasin",
+      "D": "Sparfloksasin, moksifloksasin",
+      "E": "Siprofloksasin, norfloksasin"
+     },
+     "dogru": "D",
+     "aciklama": "Sparfloksasin, moksifloksasin ve nadiren grepafloksasin QT uzaması ve ventriküler aritmi yapar.",
+     "sik_aciklamalari": {
+      "A": "Nalidiksik asit ve pipemidik asit birinci kuşak kinolonlardır ve bugün için terapötik değerleri yoktur. QT uzaması ve ventriküler aritmi ise sparfloksasin ve moksifloksasin gibi sonraki kuşak ajanlarla tanımlanır.",
+      "B": "Norfloksasin ve ofloksasin idrar düzeyi plazmanın 200-400 katına çıkan, idrar yolu enfeksiyonunda tercih edilen kinolonlardır. QT uzaması ve ventriküler aritmi bu ikiliyle değil, sparfloksasin ve moksifloksasinle ilişkilendirilir.",
+      "C": "Ofloksasin ve levofloksasin renal atılımı yüksek kinolonlardır; levofloksasin ayrıca hipoglisemi riskiyle anılır. Kardiyak ritim bozukluğu yapan ikili olarak tanımlanmadıkları için QT uzaması sorusuna uymazlar.",
+      "D": "Sparfloksasin ve moksifloksasin QT aralığını uzatarak ventriküler aritmiye yol açabilen kinolonlardır. Nadiren grepafloksasin de bu gruba eklenir; doğru cevap budur.",
+      "E": "Siprofloksasin ve norfloksasin, probenesidle böbrekten atılımı yavaşlayan ikinci kuşak kinolonlardır. QT uzaması ve ventriküler aritmi için tanımlanan ajanlar sparfloksasin, moksifloksasin ve nadiren grepafloksasindir."
+     },
+     "s": 34,
+     "kazanim": 32,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q60",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların gebelik ve emzirme döneminde kullanımı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "FDA'ya göre C kategorisindedir; anne sütüne geçer",
+      "B": "Gebelikte kesinlikle hiçbir koşulda kullanılmaz",
+      "C": "Fetusta kıkırdak gelişimini olumlu etkiler",
+      "D": "FDA'ya göre A kategorisindedir",
+      "E": "Anne sütüne geçmezler"
+     },
+     "dogru": "A",
+     "aciklama": "Kinolonlar gebelikte FDA'ya göre C kategorisindedir, yarar riskten büyükse kullanılır; anne sütüne geçer.",
+     "sik_aciklamalari": {
+      "A": "Gebelik kategorisi C, yararın riskten büyük olduğu durumda kullanılabilen grubu anlatır. Kinolonlar bu kategoridedir ve anne sütüne geçer; doğru ifade budur.",
+      "B": "Kesin kontrendikasyon bir ilacın hiçbir durumda kullanılmaması anlamına gelir. Kinolonlar gebelikte FDA'ya göre C kategorisindedir ve yarar riskten büyükse kullanılabilir; bu nedenle ifade yanlıştır.",
+      "C": "Kıkırdak gelişimi büyüme çağındaki eklem dokusunun oluşumudur. Kinolonlar hayvan deneylerinde kartilaj erozyonu ve artropati yaptığı, kemik gelişimini bozduğu için olumlu etkiledikleri ifadesi yanlıştır.",
+      "D": "Gebelik kategorisi A, kontrollü çalışmalarda fetusa risk gösterilmemiş ilaçları kapsar. Kinolonlar FDA'ya göre C kategorisinde yer aldığı ve yalnız yarar riskten büyükse kullanıldığı için ifade yanlıştır.",
+      "E": "Anne sütüne geçiş, ilacın emzirilen bebeğe süt yoluyla ulaşması demektir. Kinolonların anne sütüne geçtiği bilindiği için emzirme döneminde de dikkat gerekir ve geçmedikleri ifadesi yanlıştır."
+     },
+     "s": 34,
+     "kazanim": 32,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q61"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Hipoglisemi ve ardından hiperglisemi yapabilen kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Pefloksasin",
+      "B": "Lomefloksasin",
+      "C": "Gatifloksasin",
+      "D": "Norfloksasin",
+      "E": "Ofloksasin"
+     },
+     "dogru": "C",
+     "aciklama": "Gatifloksasin hipoglisemi ve ardından hiperglisemi yapabilir; levofloksasinde de hipoglisemi riski vardır.",
+     "sik_aciklamalari": {
+      "A": "Pefloksasin hepatik metabolizması %85 ile en yüksek olan ve metaboliti de aktif olan kinolondur. Bu metabolik özelliğiyle bilinir; hipoglisemi ardından hiperglisemi yapan kinolon olarak tanımlanmaz.",
+      "B": "Lomefloksasin fotosensitiviteyle bilinen, yalnız oral formu olan ikinci kuşak kinolondur. Deri yan etkisiyle öne çıkar; kan şekerini önce düşürüp sonra yükselten yan etki ona ait değildir.",
+      "C": "Gatifloksasin üçüncü kuşakta yer alan bir kinolondur. Kan şekerini önce düşürüp ardından yükseltebilen glukoz düzensizliği yan etkisiyle bilinir ve levofloksasinle birlikte hipoglisemi riski taşır; doğru cevap budur.",
+      "D": "Norfloksasin idrar düzeyi çok yüksek, oral biyoyararlanımı %30-50 ile düşük olan bir kinolondur. İdrar yolu enfeksiyonunda tercih edilir; glukoz düzensizliği yapan kinolon olarak tanımlanmaz.",
+      "E": "Ofloksasin BOS'a iyi geçen ve idrar düzeyi yüksek ikinci kuşak bir kinolondur. Kan şekeri dalgalanmasıyla değil, dağılım hacminin en düşük olmasıyla öne çıkar; hipoglisemi-hiperglisemi yan etkisi gatifloksasine aittir."
+     },
+     "s": 34,
+     "kazanim": 32,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q62"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "metin": "Kinolonların emilim düzeyindeki ve CYP450 aracılı ilaç etkileşimlerini açıklar. (s. 35)",
+   "_s": [
+    35
+   ],
+   "_bp": "bp33",
+   "_baslik": "Kinolonlarda ilaç etkileşimleri: emilim ve CYP450",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi oral kinolonların emilimini bozmaz?",
+     "secenekler": {
+      "A": "Sükralfat",
+      "B": "Demir preparatı",
+      "C": "Probenesid",
+      "D": "Magnezyum içeren antasit",
+      "E": "Proton pompa inhibitörü"
+     },
+     "dogru": "C",
+     "aciklama": "Sükralfat, Al/Mg/Zn/Fe/Ca içeren antasitler, mineral destekleri, H2 blokerleri ve PPI kinolon emilimini bozar; probenesid renal atılımı etkiler.",
+     "sik_aciklamalari": {
+      "A": "Sükralfat alüminyum içeren ve mide mukozasını koruyan bir ilaçtır. Oral kinolonla birlikte alındığında içerdiği alüminyum emilimi bozar; bu yüzden emilimi bozmayan ilaç arayan soruya uymaz.",
+      "B": "Demir preparatı demir eksikliği tedavisinde kullanılan bir mineral destektir. İçerdiği iki değerlikli demir oral kinolonla birleşerek emilimi bozduğundan emilimi etkilemeyen ilaç olarak seçilemez.",
+      "C": "Probenesid böbrekte tübüler sekresyonu yavaşlatan bir ajandır. Kinolonların emilimini değil renal atılımını etkiler ve serum düzeyini artırır; sorunun cevabı budur.",
+      "D": "Magnezyum içeren antasitler mide asidini nötralize eden ve iki değerlikli katyon taşıyan ilaçlardır. Bu katyonlar oral kinolon emilimini bozduğundan emilimi etkilemeyen ilaç arayan soruya uymaz.",
+      "E": "Proton pompa inhibitörü mide asit salgısını baskılayan bir ilaçtır. H2 blokerleriyle birlikte oral kinolon emilimini bozan ilaçlar arasında sayıldığından emilimi etkilemeyen ilaç olarak seçilemez."
+     },
+     "s": 35,
+     "kazanim": 33,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q63",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Teofilin klirensini en fazla azaltan kinolon aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Pefloksasin",
+      "B": "Levofloksasin",
+      "C": "Enoksasin",
+      "D": "Ofloksasin",
+      "E": "Norfloksasin"
+     },
+     "dogru": "C",
+     "aciklama": "Teofilin klirensini en çok enoksasin (>%100) azaltır; siprofloksasin %20-90, levofloksasin %20'den az azaltır.",
+     "sik_aciklamalari": {
+      "A": "Pefloksasin hepatik metabolizması en yüksek olan kinolondur ve teofilin klirensini %20-30 azaltır. Bu orta düzey etki, klirensi %100'ün üzerinde azaltan enoksasinin etkisinden belirgin olarak düşüktür.",
+      "B": "Levofloksasin teofilin klirensini %20'den az azaltan kinolondur. Etkisi en zayıf olanlar arasında yer aldığı için en fazla azaltan ajan değildir.",
+      "C": "Enoksasin ikinci kuşak bir kinolondur ve teofilin klirensini %100'ün üzerinde azaltır. Bu oran kinolonlar arasında en yüksek olduğu için doğru cevap budur.",
+      "D": "Ofloksasin BOS'a iyi geçen ve idrar düzeyi yüksek bir kinolondur. Teofilin klirensini en çok azaltan kinolon enoksasin olduğundan, metilksantin etkileşimi açısından ofloksasin en güçlü ajan sayılmaz.",
+      "E": "Norfloksasin teofilin klirensini %20-30 oranında azaltan ikinci kuşak bir kinolondur. Bu orta düzey etki, %100'ün üzerinde azaltma yapan enoksasinden belirgin olarak düşük kaldığı için en güçlü ajan değildir."
+     },
+     "s": 35,
+     "kazanim": 33,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q64"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kinolonların teofilin ve kafein eliminasyonunu uzatmasından sorumlu enzim aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "N-asetiltransferaz",
+      "B": "Dihidrofolat redüktaz",
+      "C": "DNA giraz",
+      "D": "CYP450 3A4",
+      "E": "CYP450 1A2"
+     },
+     "dogru": "E",
+     "aciklama": "Kinolonlar CYP450 1A2 üzerinden teofilin ve kafein gibi metilksantinlerin eliminasyonunu uzatır.",
+     "sik_aciklamalari": {
+      "A": "N-asetiltransferaz asetil grubu ekleyen bir enzimdir ve sülfonamidlerin karaciğerdeki asetilasyonunda rol alır. Kinolonların teofilin ve kafein eliminasyonunu uzatan etkileşimi bu enzim üzerinden değil, CYP450 1A2 üzerinden olur.",
+      "B": "Dihidrofolat redüktaz, trimetoprimin hedeflediği bakteriyel folat yolağı enzimidir ve tetrahidrofolat üretir. Teofilin ve kafein gibi metilksantinlerin karaciğerde yıkımıyla bir ilgisi bulunmaz.",
+      "C": "DNA giraz kinolonların antibakteriyel hedefi olan bakteriyel topoizomerazdır. Teofilin eliminasyonunu uzatan etkileşim bu enzim üzerinden değil, karaciğer enzimi üzerinden olur.",
+      "D": "CYP450 3A4 birçok ilacı metabolize eden başka bir sitokrom izoenzimidir. Kinolonların metilksantin etkileşimi için tanımlanan enzim bu değil, 1A2'dir.",
+      "E": "CYP450 1A2, karaciğerde teofilin ve kafein gibi metilksantinleri yıkan sitokrom enzimidir. Kinolonlar bu enzimi etkileyerek metilksantinlerin eliminasyonunu uzatır ve teofilin düzeyinin izlenmesini gerektirir; doğru cevap budur."
+     },
+     "s": 35,
+     "kazanim": 33,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q65"
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "metin": "Kinolonların teofilin, NSAİİ, varfarin ve QT uzatan ilaçlarla etkileşimlerini bilir. (s. 36)",
+   "_s": [
+    36
+   ],
+   "_bp": "bp34",
+   "_baslik": "Kinolonlarda ilaç etkileşimleri: teofilin, NSAİİ, varfarin, QT",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kinolon tedavisi başlanacak bir hastada aşağıdaki durumlardan hangisinde NSAİİ ile birlikte kullanım kesinlikle kaçınılmalıdır?",
+     "secenekler": {
+      "A": "Hipertansiyon öyküsü",
+      "B": "Kolelitiazis öyküsü",
+      "C": "Peptik ülser öyküsü",
+      "D": "Gut öyküsü",
+      "E": "Konvülziyon öyküsü"
+     },
+     "dogru": "E",
+     "aciklama": "Kinolonlar GABA reseptörlerini bloke eder, NSAİİ'ler SSS uyarısını tetikler; konvülziyon öyküsünde birlikte kullanılmaz.",
+     "sik_aciklamalari": {
+      "A": "Hipertansiyon kan basıncının sürekli yüksek olmasıdır. Kinolon ve NSAİİ birlikteliğinde tanımlanan tehlike, GABA blokajına bağlı SSS uyarısı ve nöbettir; hipertansiyon öyküsü bu kısıtlamanın gerekçesi değildir.",
+      "B": "Kolelitiazis safra kesesi taşı hastalığıdır. Kinolon-NSAİİ etkileşimi SSS uyarısı ve nöbetle ilgili olduğu için safra taşı öyküsü bu kısıtlamanın nedeni değildir.",
+      "C": "Peptik ülser mide ya da duodenum mukozasındaki yaradır. Kinolon ve NSAİİ birlikteliği için tanımlanan özel risk, GABA reseptör blokajına bağlı nöbettir; ülser öyküsü bu kontrendikasyonun dayanağı değildir.",
+      "D": "Gut ürik asit kristallerinin eklemde birikmesiyle oluşan iltihaptır. Kinolon ve NSAİİ birlikteliğinin kısıtlanma nedeni SSS uyarısı ve konvülziyon riski olduğundan gut öyküsü bu sorunun karşılığı değildir.",
+      "E": "Konvülziyon beyinde kontrolsüz elektriksel boşalmayla gelişen nöbettir. Kinolonlar GABA reseptörlerini bloke eder ve NSAİİ bu uyarıyı artırır; bu yüzden birlikte kullanılmaz, doğru cevap budur."
+     },
+     "s": 36,
+     "kazanim": 34,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q66",
+     "uslup": "hoca"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Siprofloksasin başlanan ve varfarin kullanan hastada izlenmesi gereken parametre aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "İdrar pH'sı",
+      "B": "Kan glukozu",
+      "C": "Protrombin zamanı",
+      "D": "Serum kreatin kinaz",
+      "E": "Serum teofilin düzeyi"
+     },
+     "dogru": "C",
+     "aciklama": "Enoksasin ve siprofloksasin varfarin metabolizmasını yavaşlatır; protrombin zamanı izlenmelidir.",
+     "sik_aciklamalari": {
+      "A": "İdrar pH'sı, sülfonamidlerin idrarda çökmesini önlemek için bazik yapılmasında önem taşır. Siprofloksasinin varfarin metabolizmasını yavaşlatmasıyla oluşan kanama riskini göstermediği için bu hastada izlenecek parametre değildir.",
+      "B": "Kan glukozu, gatifloksasin ve levofloksasinin hipoglisemi riski nedeniyle önem taşır. Siprofloksasin-varfarin etkileşiminde artan pıhtılaşma süresi ise glukozla değil, protrombin zamanıyla izlenir.",
+      "C": "Protrombin zamanı varfarinin antikoagülan etkisini gösteren pıhtılaşma testidir. Siprofloksasin ve enoksasin varfarin metabolizmasını yavaşlatarak onun etkisini artırdığından bu hastada izlenmesi gereken parametre budur.",
+      "D": "Serum kreatin kinaz kas hasarının göstergesi olan bir enzimdir. Siprofloksasinin varfarin metabolizmasını yavaşlatmasıyla oluşan pıhtılaşma bozukluğunu ve kanama riskini göstermediği için bu durumda izlenmez.",
+      "E": "Serum teofilin düzeyi teofilin kullanan hastada kinolon başlandığında izlenir. Bu hasta varfarin kullandığı için asıl izlenecek değer pıhtılaşmayı gösteren testtir."
+     },
+     "s": 36,
+     "kazanim": 34,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q67"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Kinolonlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Florokinolonlar potasyum kanallarını kapatarak QT uzamasına neden olur.\nII. Kinolonlar sotalol ve kinidin gibi QT uzatan ilaçlarla birlikte verilmez.\nIII. Kinolon alan hastada teofilin dozu genellikle artırılır.\nIV. Fenbufen ile enoksasin birlikteliği nöbete yol açmıştır.",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "II ve III",
+      "C": "I, II ve IV",
+      "D": "III ve IV",
+      "E": "I ve III"
+     },
+     "dogru": "C",
+     "aciklama": "Kinolonlar K kanallarını kapatarak QT'yi uzatır ve QT uzatanlarla verilmez; teofilin dozu azaltılır; fenbufen-enoksasin nöbet yapmıştır.",
+     "sik_aciklamalari": {
+      "A": "Birinci öncül potasyum kanalı aracılı QT uzamasını doğru anlatır. Ancak ikinci ve dördüncü öncüller de doğru olduğu için yalnız birinci öncülün seçilmesi eksik bir cevaptır.",
+      "B": "İkinci öncül QT uzatan ilaçlarla kullanım yasağını doğru anlatır. Ancak yanlış olan üçüncü öncülü içerdiği ve birinci ile dördüncü öncülü dışarıda bıraktığı için kabul edilmez.",
+      "C": "Birinci, ikinci ve dördüncü öncül QT mekanizmasını, QT uzatanlarla birlikte kullanım yasağını ve fenbufen-enoksasin nöbetini doğru anlatır. Teofilin dozu artırılmaz, azaltılır; doğru cevap budur.",
+      "D": "Dördüncü öncül fenbufen-enoksasin nöbetini doğru anlatır. Bu seçenek yanlış olan teofilin artırma öncülünü içerdiği ve doğru birinci-ikinci öncülleri dışarıda bıraktığı için yanlıştır.",
+      "E": "Birinci öncül doğrudur, ancak üçüncü öncül teofilin dozunun artırıldığını söyler. Kinolonlar teofilin eliminasyonunu uzattığından doz genellikle azaltılır; bu ikili yanlıştır."
+     },
+     "s": 36,
+     "kazanim": 34,
+     "id": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-q68",
+     "uslup": "hoca"
+    }
+   ]
+  }
+ ],
+ "sira": 305,
+ "tarih": "2026-12-09",
+ "soru_sayisi": 68
+}

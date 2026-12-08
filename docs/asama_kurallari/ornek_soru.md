@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 43 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 45 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -165,6 +165,11 @@
 ### H773 — Arşiv dersinin önem/çözücü kodu bu yılın ders koduyla çakıştı; örnek soru kapısı yanlış branşla koşulunca hoca profili denetlenmedi (2026-12-06)
 - **Kural:** Arşiv dersinde kod/klasör brifte verilir (`y25kN`, `yNcNN`), bu yılın `kNxx/<kod>` ad alanına yazılmaz; `--ders` arşiv eşleme defterindeki branştır.
 
+
 ### H775 — Çözücü sesinde öncül "IV" "i ve" okundu; "Iki" noktasız, cümle sonunda çift nokta; çıkmış kök sınırı (2026-12-06, y3c01)
 - **Kural:** Öncül numaraları seste sözcükle yazılır ("Bir, İki, Üç, Dört"); "i ve" yalnız damar içi (IV) anlamında kalır. Açık iş: okunus_denet öncül IV'ü yakalamalı.
 
+### H793 — k3-04 (3i04) şık açıklamalarında uzunluk dolgusu: 20 kelime eşiğine taşıyan tekrar/kaynaksız üçüncü cümleler (2026-12-08)
+- **Kural:** Eşik altı açıklamaya son cümle eklerken cümle o şıkka yeni ve slayt kaynaklı bilgi katmalı; önceki cümleyi başka sözcüklerle yinelemek, "sık karıştırılır/yakın izlenir" gibi kaynaksız genellemeler YASAK.
+
+- H794 — K3 farmakoloji tam hattı (k3-05/06/31): ölçümle görülen tekrar eden hata ve ek turlar (2026-12-09) — betik denetler: `olcum.py`

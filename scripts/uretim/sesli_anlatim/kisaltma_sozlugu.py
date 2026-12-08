@@ -64,6 +64,7 @@ STOP = {
     "TIP", "FAK", "UNV", "SAY", "SIRA", "TABLO", "SEKIL", "KAYNAK", "SLYAT", "SLAY", "TR", "EN", "VK",
     "COO", "NHCO",  # kimyasal bağ formülü (-COO- ester, -NHCO- amid; k2-48), kısaltma değil
     "ANCAK",  # slaytta büyük harfle "ANCAK:" (k2-47 s.32), bağlaç
+    "FAKAT",  # slaytta büyük harfle "FAKAT kreatinin klirensi…" (k3-05 s.18), bağlaç
     "ILEUS", "İLEUS",  # büyük harfli tıbbi sözcük başlığı ("İLEUS: Direk grafide…", y25-k3-02 s.42), kısaltma değil
     "HI", "BJ", "ON", "OFF",  # kaynakça yazar baş harfleri; ON/OFF hücreleri (k2-06 s.43) İngilizce sözcük (HI Kaplan, BJ Sadock — k2-11 s.43), kısaltma değil
 }

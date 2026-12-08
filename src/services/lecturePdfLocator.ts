@@ -460,6 +460,22 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/İç Hastalıkları/4)GIS Motilite Bozuklukları.pdf', name: '4)GIS Motilite Bozuklukları.pdf', pages: 38, fileId: '1j7cYQ4_9oUbo_6d0CLJNUtcJMylu5SaA' } as SourceFile],
   },
+  // 2026-12-09 Kurul 3 Tıbbi Farmakoloji (k3-05/06/31): deste yok, okul PDF'i sanal desteyle bağlı.
+  'k3p-k3-05-sulfonamidler-trimetoprim-ve-kinolonlar': {
+    title: 'Sülfonamidler, Trimetoprim ve Kinolonlar',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/1)Sülfonamidler, Trimetoprim ve Kinolonlar.pdf', name: '1)Sülfonamidler, Trimetoprim ve Kinolonlar.pdf', pages: 37, fileId: '1SxJTlzVs6oCgQ_sCAh1s33fOWuEEdQOL' } as SourceFile],
+  },
+  'k3p-k3-06-antihelmintik-ilaclar': {
+    title: 'Antihelmintik İlaçlar',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/2)Antelmentik ilaçlar.pdf', name: '2)Antelmentik ilaçlar.pdf', pages: 40, fileId: '1-F7prQ83kAOrNbzHLhupVyxodTgj3aGQ' } as SourceFile],
+  },
+  'k3p-k3-31-antimikrobik-ajanlarin-klinik-kullanimi': {
+    title: 'Antimikrobik Ajanların Klinik Kullanımı',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/3)Antimikrobik Ajanların Klinik Kullanımı.pdf', name: '3)Antimikrobik Ajanların Klinik Kullanımı.pdf', pages: 58, fileId: '1F6vjuNs6m9GHroSdUK1rzfjHPNHQZ8BN' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],

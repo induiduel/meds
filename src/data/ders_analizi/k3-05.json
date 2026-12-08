@@ -1,0 +1,1060 @@
+{
+ "surum": 2,
+ "key": "k3-05",
+ "kod": "3f01",
+ "kurul": 3,
+ "brans": "Farmakoloji",
+ "konu": "Sülfonamidler, Trimetoprim ve Kinolonlar",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Namık Bilici",
+ "profil": "Tıbbi Farmakoloji",
+ "sesKlasor": {
+  "brans": "k3dersanaliz",
+  "kod": "3f01"
+ },
+ "analiz": [
+  {
+   "id": "anlatim",
+   "baslik": "Bu derste ne anlatılacak",
+   "giris": "Sülfonamidler ve trimetoprim bakterinin folik asit sentez yolağını iki ardışık basamakta inhibe eder; birlikte 5:1 oranlı ko-trimoksazol olarak bakterisid etki gösterirler. Kinolonlar DNA giraz inhibitörü sentetik ajanlardır; ders kuşakları, farmakokinetiği, doz ayarını, yan etkilerini ve ilaç etkileşimlerini kapsar.",
+   "maddeler": [
+    {
+     "metin": "Giriş"
+    },
+    {
+     "metin": "Prontosil 1932"
+    },
+    {
+     "metin": "PABA→dihidropteroik asit→dihidrofolik asit→tetrahidrofolik asit"
+    },
+    {
+     "metin": "Kısa, orta, uzun etkili"
+    },
+    {
+     "metin": "Sülfametoksazol:trimetoprim 5:1"
+    },
+    {
+     "metin": "Oral form iyi emilir"
+    },
+    {
+     "metin": "Sülfadiazin"
+    },
+    {
+     "metin": "Salisilik asit + sülfapiridin"
+    },
+    {
+     "metin": "Toplum kökenli ve nozokomiyal"
+    },
+    {
+     "metin": "Bactrim, Septrin, Kemoprim"
+    },
+    {
+     "metin": "Dihidropteroat sentetazın kompetitif inhibitörü"
+    },
+    {
+     "metin": "Direnç daha yavaş gelişir"
+    },
+    {
+     "metin": "Listeria, Nocardia, S. aureus"
+    },
+    {
+     "metin": "S. aureus, S. saprophyticus, S. pyogenes"
+    },
+    {
+     "metin": "Hızlı ve tama yakın"
+    },
+    {
+     "metin": "Amniyon sıvısı ve fetal doku"
+    },
+    {
+     "metin": "%50 değişmeden idrarla"
+    },
+    {
+     "metin": "DNA jiraz inhibitörleri"
+    },
+    {
+     "metin": "Norfloksasin, lomefloksasin, enoksasin"
+    },
+    {
+     "metin": "I–V. kuşak"
+    },
+    {
+     "metin": "C-6'da florin yok"
+    },
+    {
+     "metin": "Geniş spektrum"
+    },
+    {
+     "metin": "Enterobacteriaceae, gonore, P. aeruginosa"
+    },
+    {
+     "metin": "Terapötik değer yok"
+    },
+    {
+     "metin": "Küçük ve lipofilik"
+    },
+    {
+     "metin": "%20-60"
+    },
+    {
+     "metin": "Böbrek/idrar düzeyi düşük"
+    },
+    {
+     "metin": "Biyoyararlanım ve renal atılım"
+    },
+    {
+     "metin": "Renal: filtrasyon ve sekresyon"
+    },
+    {
+     "metin": "CYP450"
+    },
+    {
+     "metin": "Doz ayarı gerekmez"
+    },
+    {
+     "metin": "Lomefloksasin, sparfloksasin"
+    },
+    {
+     "metin": "Sparfloksasin, moksifloksasin"
+    },
+    {
+     "metin": "Antasit, sükralfat, mineral"
+    },
+    {
+     "metin": "Serum düzeyi izlenir, doz azaltılır"
+    }
+   ],
+   "klip": "a-anlatim",
+   "ses": [
+    "Bu derste ne anlatılacak.",
+    "Sülfonamidler ve trimetoprim bakterinin folik asit sentez yolağını iki ardışık basamakta inhibe eder; birlikte 5:1 oranlı ko-trimoksazol olarak bakterisid etki gösterirler. Kinolonlar DNA giraz inhibitörü sentetik ajanlardır; ders kuşakları, farmakokinetiği, doz ayarını, yan etkilerini ve ilaç etkileşimlerini kapsar.",
+    "Giriş.",
+    "Prontosil 1932.",
+    "PABA→dihidropteroik asit→dihidrofolik asit→tetrahidrofolik asit.",
+    "Kısa, orta, uzun etkili.",
+    "Sülfametoksazol:trimetoprim 5:1.",
+    "Oral form iyi emilir.",
+    "Sülfadiazin.",
+    "Salisilik asit + sülfapiridin.",
+    "Toplum kökenli ve nozokomiyal.",
+    "Bactrim, Septrin, Kemoprim.",
+    "Dihidropteroat sentetazın kompetitif inhibitörü.",
+    "Direnç daha yavaş gelişir.",
+    "Listeria, Nocardia, S. aureus.",
+    "S. aureus, S. saprophyticus, S. pyogenes.",
+    "Hızlı ve tama yakın.",
+    "Amniyon sıvısı ve fetal doku.",
+    "%50 değişmeden idrarla.",
+    "DNA jiraz inhibitörleri.",
+    "Norfloksasin, lomefloksasin, enoksasin.",
+    "I–V. kuşak.",
+    "C-6'da florin yok.",
+    "Geniş spektrum.",
+    "Enterobacteriaceae, gonore, P. aeruginosa.",
+    "Terapötik değer yok.",
+    "Küçük ve lipofilik.",
+    "%20-60.",
+    "Böbrek/idrar düzeyi düşük.",
+    "Biyoyararlanım ve renal atılım.",
+    "Renal: filtrasyon ve sekresyon.",
+    "CYP450.",
+    "Doz ayarı gerekmez.",
+    "Lomefloksasin, sparfloksasin.",
+    "Sparfloksasin, moksifloksasin.",
+    "Antasit, sükralfat, mineral.",
+    "Serum düzeyi izlenir, doz azaltılır."
+   ],
+   "v": "25da7e9327"
+  },
+  {
+   "id": "kazanim",
+   "baslik": "Dersin sonunda bilmen gerekenler",
+   "giris": "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+   "maddeler": [
+    {
+     "baslik": "Sülfonamidlerin etki mekanizması ve folik asit yolağı",
+     "metin": "Sülfonamidlerin etki mekanizması bakterinin folik asit yolağında PABA ile yarışmaya dayanır.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "baslik": "Folat yolağı şeması: sülfonamid ve trimetoprim blokajı",
+     "metin": "Şemada sülfonamidler PABA + pteridinden dihidropteroik asit oluşumunu, trimetoprim dihidrofolik asitten tetrahidrofolik asit oluşumunu (dihidrofolat redüktaz) bloke eder; tetrahidrofolik asit timidin, pürin ve metiyonin sentezine gider.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "baslik": "Oral sülfonamid sınıflaması ve antimikrobiyal etkinlik",
+     "metin": "Oral sülfonamidler etki sürelerine göre kısa etkili, orta etki süreli ve uzun etkili olarak sınıflandırılır.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "baslik": "Ko-trimoksazol: sülfametoksazol ve trimetoprim 5:1",
+     "metin": "Ko-trimoksazol sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur; tablette 400 mg sülfametoksazol + 80 mg trimetoprim bulunur.",
+     "s": [
+      6
+     ]
+    },
+    {
+     "baslik": "Sülfonamid farmakokinetiği: emilim, dağılım, metabolizma",
+     "metin": "Sülfonamid farmakokinetiğinde emilim iyi, dağılım geniştir; metabolizma karaciğerde asetilasyon ve glukuronidasyonladır.",
+     "s": [
+      7
+     ]
+    },
+    {
+     "baslik": "Sülfonamid farmakokinetiği ve topikal sülfonamidler",
+     "metin": "Sülfonamid farmakokinetiğinde BOS geçişi ve idrar pH'sı önemlidir; bazı sülfonamidler topikal kullanılır.",
+     "s": [
+      8
+     ]
+    },
+    {
+     "baslik": "Sülfasalazin: sülfapiridin ve 5-aminosalisilik asit",
+     "metin": "Sülfasalazin bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrılan bir ön ilaçtır.",
+     "s": [
+      9
+     ]
+    },
+    {
+     "baslik": "Sülfonamid direnci ve yan etkileri",
+     "metin": "Hem toplum kökenli hem nozokomiyal enfeksiyonlarda sülfonamid direnci çok yaygındır.",
+     "s": [
+      10
+     ]
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol ticari preparatları",
+     "metin": "Trimetoprim-sülfametoksazol preparatları Bactrim, Kemoprim, Metoprim, Septrin, Trimoks gibi ticari adlarla tablet, fort tablet, süspansiyon ve ampul formunda bulunur.",
+     "s": [
+      11
+     ]
+    },
+    {
+     "baslik": "Sülfametoksazol ve trimetoprim farmakodinamisi",
+     "metin": "Sülfametoksazol ve trimetoprimin farmakodinamisi aynı folat yolağının iki ardışık enzimini bloke etmektir.",
+     "s": [
+      12
+     ]
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol direnç mekanizmaları",
+     "metin": "Trimetoprim-sülfametoksazol direnç mekanizmaları bakteriyel mutasyon ve plazmid aracılı dirençtir.",
+     "s": [
+      13
+     ]
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu",
+     "metin": "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu Gram pozitif ve Gram negatif birçok bakteriyi kapsar.",
+     "s": [
+      14
+     ]
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol duyarlı ve dirençli bakteriler",
+     "metin": "Trimetoprim/sülfametoksazole duyarlı Gram pozitif aeroblar Staph. aureus, Staph. saprophyticus ve Strep. pyogenes'tir.",
+     "s": [
+      15
+     ]
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol emilimi ve trimetoprim dağılımı",
+     "metin": "Oral uygulamadan sonra trimetoprim ve sülfametoksazol hızlı ve tama yakın emilir; besinler emilimi geciktirmez.",
+     "s": [
+      16
+     ]
+    },
+    {
+     "baslik": "Trimetoprim fetal geçiş, proteine bağlanma ve gebelik",
+     "metin": "Trimetoprim amniyon sıvısına ve fetal dokulara maternal serum düzeyine yakın konsantrasyonda geçer.",
+     "s": [
+      17
+     ]
+    },
+    {
+     "baslik": "Trimetoprim ve sülfametoksazol eliminasyonu",
+     "metin": "Trimetoprim ve sülfametoksazol eliminasyonu böbrek yoluyladır; iki ilacın asit-baz yapısı farklıdır.",
+     "s": [
+      18
+     ]
+    },
+    {
+     "baslik": "Florokinolonlar: DNA jiraz inhibitörleri",
+     "metin": "Florokinolonlar DNA jiraz inhibitörleridir.",
+     "s": [
+      19
+     ]
+    },
+    {
+     "baslik": "Kinolonların İV ve oral formları",
+     "metin": "Kinolonların bir kısmının İV ve oral formları vardır, bir kısmı yalnız oral kullanılır.",
+     "s": [
+      20
+     ]
+    },
+    {
+     "baslik": "Kinolonların kuşaklara göre sınıflandırılması",
+     "metin": "Kinolonlar I'den V'e kadar kuşaklara ayrılır.",
+     "s": [
+      21
+     ]
+    },
+    {
+     "baslik": "Yeni kinolonlar: C-6 florinsiz moleküller",
+     "metin": "Yeni sınıf kinolonlarda C-6 pozisyonunda florin grubu yoktur ve Gram negatif ile pozitiflere etkinlik artırılmıştır.",
+     "s": [
+      22
+     ]
+    },
+    {
+     "baslik": "Kinolonların genel özellikleri",
+     "metin": "Kinolonların genel özellikleri geniş spektrum, iyi oral emilim ve konsantrasyona bağlı etkidir.",
+     "s": [
+      23
+     ]
+    },
+    {
+     "baslik": "Kinolonların spektrumu ve klinik kullanımı",
+     "metin": "Kinolonların spektrumu Gram negatif, Gram pozitif ve hücre içi patojenleri kapsar; klinik kullanımı geniştir.",
+     "s": [
+      24
+     ]
+    },
+    {
+     "baslik": "Kinolon kuşaklarının endikasyonları",
+     "metin": "Birinci kuşak kinolonların bugün terapötik değeri yoktur.",
+     "s": [
+      25
+     ]
+    },
+    {
+     "baslik": "Kinolon farmakokinetiği: emilim ve biyoyararlanım",
+     "metin": "Kinolonlar küçük ve lipofilik moleküllerdir; üst GİS'ten iyi emilir.",
+     "s": [
+      26
+     ]
+    },
+    {
+     "baslik": "Kinolon farmakokinetiği: dağılım ve doku düzeyi",
+     "metin": "Kinolonlar proteinlere düşük oranda (%20-60) geri dönüşümlü bağlanır; dağılım hacimleri yüksektir.",
+     "s": [
+      27
+     ]
+    },
+    {
+     "baslik": "Kinolon farmakokinetiği: BOS, göz ve postantibiyotik etki",
+     "metin": "Kinolon farmakokinetiğinde BOS ve göz dokusuna geçiş ile postantibiyotik etki öne çıkar.",
+     "s": [
+      28
+     ]
+    },
+    {
+     "baslik": "Kinolon farmakokinetik tablosu",
+     "metin": "Kinolon farmakokinetik tablosu doz, biyoyararlanım, yarı ömür ve renal atılımı karşılaştırır.",
+     "s": [
+      29
+     ]
+    },
+    {
+     "baslik": "Kinolon ekskresyonu ve idrar düzeyi",
+     "metin": "Kinolon ekskresyonu başlıca renaldir; bazı kinolonların idrar düzeyi çok yüksektir.",
+     "s": [
+      30
+     ]
+    },
+    {
+     "baslik": "Kinolon hepatik metabolizması ve safra atılımı",
+     "metin": "Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olur.",
+     "s": [
+      31
+     ]
+    },
+    {
+     "baslik": "Kinolonlarda böbrek ve karaciğer yetmezliğinde doz ayarı",
+     "metin": "Renal yetmezlikte moksifloksasin için doz ayarı gerekmez.",
+     "s": [
+      32
+     ]
+    },
+    {
+     "baslik": "Kinolonların yan etkileri",
+     "metin": "Kinolonların yan etkileri deri, GİS, SSS, böbrek, kıkırdak ve tendon yan etkilerini kapsar.",
+     "s": [
+      33
+     ]
+    },
+    {
+     "baslik": "Kinolonların hematolojik, kardiyak yan etkileri ve gebelik",
+     "metin": "Kinolonların hematolojik ve kardiyak yan etkileri ile gebelikte kullanımı ayrıca değerlendirilir.",
+     "s": [
+      34
+     ]
+    },
+    {
+     "baslik": "Kinolonlarda ilaç etkileşimleri: emilim ve CYP450",
+     "metin": "Sükralfat, Al/Mg/Zn/Fe/Ca içeren antasitler, mineral destekleri, H2 blokerleri ve PPI ile oral kinolon emilimi bozulur.",
+     "s": [
+      35
+     ]
+    },
+    {
+     "baslik": "Kinolonlarda ilaç etkileşimleri: teofilin, NSAİİ, varfarin, QT",
+     "metin": "Kinolon alan hastada teofilin kullanılıyorsa serum teofilin düzeyi izlenir ve genellikle doz azaltılır.",
+     "s": [
+      36
+     ]
+    }
+   ],
+   "klip": "a-kazanim",
+   "ses": [
+    "Dersin sonunda bilmen gerekenler.",
+    "Bu ders bittiğinde aşağıdaki başlıkları açıklayabilmelisin.",
+    "Sülfonamidlerin etki mekanizması ve folik asit yolağı: Sülfonamidlerin etki mekanizması bakterinin folik asit yolağında PABA ile yarışmaya dayanır.",
+    "Folat yolağı şeması: sülfonamid ve trimetoprim blokajı: Şemada sülfonamidler PABA + pteridinden dihidropteroik asit oluşumunu, trimetoprim dihidrofolik asitten tetrahidrofolik asit oluşumunu (dihidrofolat redüktaz) bloke eder; tetrahidrofolik asit timidin, pürin ve metiyonin sentezine gider.",
+    "Oral sülfonamid sınıflaması ve antimikrobiyal etkinlik: Oral sülfonamidler etki sürelerine göre kısa etkili, orta etki süreli ve uzun etkili olarak sınıflandırılır.",
+    "Ko-trimoksazol: sülfametoksazol ve trimetoprim 5:1: Ko-trimoksazol sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur; tablette 400 mg sülfametoksazol + 80 mg trimetoprim bulunur.",
+    "Sülfonamid farmakokinetiği: emilim, dağılım, metabolizma: Sülfonamid farmakokinetiğinde emilim iyi, dağılım geniştir; metabolizma karaciğerde asetilasyon ve glukuronidasyonladır.",
+    "Sülfonamid farmakokinetiği ve topikal sülfonamidler: Sülfonamid farmakokinetiğinde BOS geçişi ve idrar pH'sı önemlidir; bazı sülfonamidler topikal kullanılır.",
+    "Sülfasalazin: sülfapiridin ve 5-aminosalisilik asit: Sülfasalazin bağırsakta sülfapiridin ve 5-aminosalisilik aside ayrılan bir ön ilaçtır.",
+    "Sülfonamid direnci ve yan etkileri: Hem toplum kökenli hem nozokomiyal enfeksiyonlarda sülfonamid direnci çok yaygındır.",
+    "Trimetoprim-sülfametoksazol ticari preparatları: Trimetoprim-sülfametoksazol preparatları Bactrim, Kemoprim, Metoprim, Septrin, Trimoks gibi ticari adlarla tablet, fort tablet, süspansiyon ve ampul formunda bulunur.",
+    "Sülfametoksazol ve trimetoprim farmakodinamisi: Sülfametoksazol ve trimetoprimin farmakodinamisi aynı folat yolağının iki ardışık enzimini bloke etmektir.",
+    "Trimetoprim-sülfametoksazol direnç mekanizmaları: Trimetoprim-sülfametoksazol direnç mekanizmaları bakteriyel mutasyon ve plazmid aracılı dirençtir.",
+    "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu: Trimetoprim-sülfametoksazol antimikrobiyal spektrumu Gram pozitif ve Gram negatif birçok bakteriyi kapsar.",
+    "Trimetoprim-sülfametoksazol duyarlı ve dirençli bakteriler: Trimetoprim/sülfametoksazole duyarlı Gram pozitif aeroblar Staph. aureus, Staph. saprophyticus ve Strep. pyogenes'tir.",
+    "Trimetoprim-sülfametoksazol emilimi ve trimetoprim dağılımı: Oral uygulamadan sonra trimetoprim ve sülfametoksazol hızlı ve tama yakın emilir; besinler emilimi geciktirmez.",
+    "Trimetoprim fetal geçiş, proteine bağlanma ve gebelik: Trimetoprim amniyon sıvısına ve fetal dokulara maternal serum düzeyine yakın konsantrasyonda geçer.",
+    "Trimetoprim ve sülfametoksazol eliminasyonu: Trimetoprim ve sülfametoksazol eliminasyonu böbrek yoluyladır; iki ilacın asit-baz yapısı farklıdır.",
+    "Florokinolonlar: DNA jiraz inhibitörleri: Florokinolonlar DNA jiraz inhibitörleridir.",
+    "Kinolonların İV ve oral formları: Kinolonların bir kısmının İV ve oral formları vardır, bir kısmı yalnız oral kullanılır.",
+    "Kinolonların kuşaklara göre sınıflandırılması: Kinolonlar I'den V'e kadar kuşaklara ayrılır.",
+    "Yeni kinolonlar: C-6 florinsiz moleküller: Yeni sınıf kinolonlarda C-6 pozisyonunda florin grubu yoktur ve Gram negatif ile pozitiflere etkinlik artırılmıştır.",
+    "Kinolonların genel özellikleri: Kinolonların genel özellikleri geniş spektrum, iyi oral emilim ve konsantrasyona bağlı etkidir.",
+    "Kinolonların spektrumu ve klinik kullanımı: Kinolonların spektrumu Gram negatif, Gram pozitif ve hücre içi patojenleri kapsar; klinik kullanımı geniştir.",
+    "Kinolon kuşaklarının endikasyonları: Birinci kuşak kinolonların bugün terapötik değeri yoktur.",
+    "Kinolon farmakokinetiği: emilim ve biyoyararlanım: Kinolonlar küçük ve lipofilik moleküllerdir; üst GİS'ten iyi emilir.",
+    "Kinolon farmakokinetiği: dağılım ve doku düzeyi: Kinolonlar proteinlere düşük oranda (%20-60) geri dönüşümlü bağlanır; dağılım hacimleri yüksektir.",
+    "Kinolon farmakokinetiği: BOS, göz ve postantibiyotik etki: Kinolon farmakokinetiğinde BOS ve göz dokusuna geçiş ile postantibiyotik etki öne çıkar.",
+    "Kinolon farmakokinetik tablosu: Kinolon farmakokinetik tablosu doz, biyoyararlanım, yarı ömür ve renal atılımı karşılaştırır.",
+    "Kinolon ekskresyonu ve idrar düzeyi: Kinolon ekskresyonu başlıca renaldir; bazı kinolonların idrar düzeyi çok yüksektir.",
+    "Kinolon hepatik metabolizması ve safra atılımı: Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olur.",
+    "Kinolonlarda böbrek ve karaciğer yetmezliğinde doz ayarı: Renal yetmezlikte moksifloksasin için doz ayarı gerekmez.",
+    "Kinolonların yan etkileri: Kinolonların yan etkileri deri, GİS, SSS, böbrek, kıkırdak ve tendon yan etkilerini kapsar.",
+    "Kinolonların hematolojik, kardiyak yan etkileri ve gebelik: Kinolonların hematolojik ve kardiyak yan etkileri ile gebelikte kullanımı ayrıca değerlendirilir.",
+    "Kinolonlarda ilaç etkileşimleri: emilim ve CYP450: Sükralfat, Al/Mg/Zn/Fe/Ca içeren antasitler, mineral destekleri, H2 blokerleri ve PPI ile oral kinolon emilimi bozulur.",
+    "Kinolonlarda ilaç etkileşimleri: teofilin, NSAİİ, varfarin, QT: Kinolon alan hastada teofilin kullanılıyorsa serum teofilin düzeyi izlenir ve genellikle doz azaltılır."
+   ],
+   "v": "b020539bfb"
+  },
+  {
+   "id": "onemli",
+   "baslik": "En önemli yerler",
+   "giris": "Bu dersten 2020-21 sınavında iki soru geldi: ko-trimoksazolün 5:1 oranı ve trimetoprimin zayıf baz karakteri. Slaytta ayrıca böbrek yetmezliğinde kinolon seçimi, idrar yolu ve safra yolu enfeksiyonunda tercih edilen kinolon soru olarak sorulmuş, QT uzaması kural olarak vurgulanmıştır.",
+   "maddeler": [
+    {
+     "baslik": "Ko-trimoksazolde 5:1 oranı",
+     "metin": "Ko-trimoksazol, sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur ve genellikle bakterisid etki gösterir.",
+     "neden": "2020-21 sınavında sülfametoksazol:trimetoprim karışım oranı doğrudan soruldu.",
+     "s": [
+      5,
+      14
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Sülfonamidlerin hedef enzimi",
+     "metin": "Sülfonamidler PABA analoğu olup dihidropteroat sentetaz için PABA ile yarışır ve folik asit sentezini inhibe eder.",
+     "neden": "Folat yolağındaki hedef enzim, kombinasyon sorularının temelidir; sülfametoksazolün kompetitif inhibitör olduğu ayrıca vurgulanır.",
+     "s": [
+      3,
+      12
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Trimetoprim ve ardışık blokaj",
+     "metin": "Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşümlü inhibe eder; sülfonamidle birlikte ardışık inhibisyonla bakterisid etki yapar.",
+     "neden": "Kombinasyonun neden bakterisid olduğu ve iki ilacın hangi basamakta etki ettiği mekanizma sorularının çekirdeğidir.",
+     "s": [
+      3,
+      12
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Trimetoprim: zayıf baz, yüksek doku düzeyi",
+     "metin": "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; lipofiliktir ve doku düzeyi plazmadan yüksektir.",
+     "neden": "2020-21 sınavında trimetoprimin zayıf baz karakteri ve doku düzeyi soruldu.",
+     "s": [
+      16
+     ],
+     "cikmis": true
+    },
+    {
+     "baslik": "Kinolonlar 18 yaş altında kullanılmaz",
+     "metin": "Kinolonlar kemik gelişimini bozduğu ve kıkırdak hasarı yaptığı için 18 yaş altında kullanılmaz.",
+     "neden": "Kinolon seçiminde yaş kısıtlaması klasik çeldiricidir; slaytta iki ayrı yerde (mekanizma ve yan etki) tekrar edilir.",
+     "s": [
+      19,
+      33
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Kinolonlar DNA giraz inhibitörüdür",
+     "metin": "Kinolonlar bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozan sentetik antibakteriyellerdir.",
+     "neden": "Kinolonların etki yeri ve sentetik kökeni slaytta büyük harfle vurgulanır; mekanizma sorularında folat inhibitörleriyle karıştırılır.",
+     "s": [
+      19
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "Böbrek yetmezliğinde kinolon doz ayarı",
+     "metin": "Renal yetmezlikte moksifloksasin için doz ayarı gerekmez; levofloksasin ve ofloksasinde 50, siprofloksasin ve norfloksasinde 30 mL/dk altında ayar yapılır.",
+     "neden": "Slaytta 'kreatinin klirensi 50 mL/dk altındaki hastaya hangi kinolon' sorusu ayrıca soru olarak sorulmuştur.",
+     "s": [
+      28,
+      32
+     ],
+     "cikmis": false
+    },
+    {
+     "baslik": "İdrar yolu enfeksiyonunda kinolon seçimi",
+     "metin": "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda tercih edilir.",
+     "neden": "Slaytta 'idrar yolu enfeksiyonunda hangi kinolonu tercih edersiniz' sorusu ayrıca soru olarak yer alır.",
+     "s": [
+      28,
+      30
+     ],
+     "cikmis": false
+    }
+   ],
+   "klip": "a-onemli",
+   "ses": [
+    "En önemli yerler.",
+    "Bu dersten 2020-21 sınavında iki soru geldi: ko-trimoksazolün 5:1 oranı ve trimetoprimin zayıf baz karakteri. Slaytta ayrıca böbrek yetmezliğinde kinolon seçimi, idrar yolu ve safra yolu enfeksiyonunda tercih edilen kinolon soru olarak sorulmuş, QT uzaması kural olarak vurgulanmıştır.",
+    "Ko-trimoksazolde 5:1 oranı: Ko-trimoksazol, sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur ve genellikle bakterisid etki gösterir.",
+    "Sülfonamidlerin hedef enzimi: Sülfonamidler PABA analoğu olup dihidropteroat sentetaz için PABA ile yarışır ve folik asit sentezini inhibe eder.",
+    "Trimetoprim ve ardışık blokaj: Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşümlü inhibe eder; sülfonamidle birlikte ardışık inhibisyonla bakterisid etki yapar.",
+    "Trimetoprim: zayıf baz, yüksek doku düzeyi: Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; lipofiliktir ve doku düzeyi plazmadan yüksektir.",
+    "Kinolonlar 18 yaş altında kullanılmaz: Kinolonlar kemik gelişimini bozduğu ve kıkırdak hasarı yaptığı için 18 yaş altında kullanılmaz.",
+    "Kinolonlar DNA giraz inhibitörüdür: Kinolonlar bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozan sentetik antibakteriyellerdir.",
+    "Böbrek yetmezliğinde kinolon doz ayarı: Renal yetmezlikte moksifloksasin için doz ayarı gerekmez; levofloksasin ve ofloksasinde 50, siprofloksasin ve norfloksasinde 30 mL/dk altında ayar yapılır.",
+    "İdrar yolu enfeksiyonunda kinolon seçimi: Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda tercih edilir."
+   ],
+   "v": "5c7d8c1b3b"
+  },
+  {
+   "id": "cikmis",
+   "baslik": "Çıkmış sorularda ne soruldu",
+   "giris": "Bu analiz, sülfametoksazol-trimetoprim kombinasyonunun karışım oranını ve trimetoprimin farmakokinetik özelliklerini ölçen iki çıkmış soruyu slayt bilgisiyle açıklar.",
+   "maddeler": [
+    {
+     "baslik": "2020-2021",
+     "metin": "Sülfametoksazol-trimetoprim kombinasyon preparatlarında etken maddelerin (sülfametoksazol:trimetoprim) karışım oranı aşağıdakilerden hangisidir?",
+     "cevap": "5'e 1 oranında",
+     "s": [
+      14
+     ],
+     "aciklama": [
+      "Soru, sülfametoksazol-trimetoprim (TMP-SMX) kombinasyon preparatındaki etken madde oranını bilip bilmediğinizi ölçer.",
+      "Doğru cevap 5'e 1'dir; slaytta spektrum bilgisi, sülfametoksazol ile trimetoprimin 5'e 1 oranındaki kombinasyonu için verilmiştir.",
+      "Oran ters okunursa ya da 1'e 1 gibi eşit bir karışım sanılırsa seçenek yanlış olur, çünkü preparatta sülfametoksazol miktarı trimetoprimin beş katıdır.",
+      "Bu oran, slayttaki spektrum listesinin (Strep. pyogenes, E. coli, Listeria, Nocardia vb.) hangi preparat için geçerli olduğunu da belirler."
+     ],
+     "ornek": "Bir TMP-SMX tabletinde 400 mg sülfametoksazol varsa, aynı tablette beklenen trimetoprim miktarı kaç mg'dır (5'e 1 oranına göre)?",
+     "tuzak": "Oranı ters çevirip trimetoprimi çoğunluktaki bileşen sanmak."
+    },
+    {
+     "baslik": "2020-2021",
+     "metin": "Aşağıdaki ilaçlardan hangisi plazmadaki düzeylerine yakın doku düzeylerine ulaşan zayıf baz karakterli bir bileşiktir ve bu ilacı kullanan folat eksikliği olan kişilerde folik asit desteği ile anemi önlenebilir?",
+     "cevap": "Trimetoprim",
+     "s": [
+      16
+     ],
+     "aciklama": [
+      "Soru, trimetoprimin farmakokinetik kimliğini ölçer: zayıf baz karakteri ve dokulara iyi dağılımı.",
+      "Doğru cevap trimetoprimdir; slayta göre pKa'sı 7,4 olan zayıf bir bazdır ve lipofilik olduğu için doku düzeyleri plazmadan yüksektir, özellikle böbrek ve akciğerde.",
+      "Aynı slayta göre konsantrasyonu safra, prostat sıvısı, tükürük, balgam ve vajinal sekresyonda da plazmanın üzerindedir.",
+      "Sülfametoksazol bu tanımda doğru cevap değildir, çünkü zayıf baz ve lipofilik doku dağılımı özellikleri slaytta trimetoprime aittir.",
+      "Dolayısıyla kombinasyonun iki bileşeni birbirine karıştırıldığında soru yanlış cevaplanır."
+     ],
+     "ornek": "Prostat sıvısı ve balgamda plazmadan yüksek konsantrasyona ulaşan, pKa'sı 7,4 olan lipofilik zayıf baz hangisidir?",
+     "tuzak": "Kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole atfetmek."
+    }
+   ],
+   "klip": "a-cikmis",
+   "ses": [
+    "Çıkmış sorularda ne soruldu.",
+    "Bu analiz, sülfametoksazol-trimetoprim kombinasyonunun karışım oranını ve trimetoprimin farmakokinetik özelliklerini ölçen iki çıkmış soruyu slayt bilgisiyle açıklar.",
+    "2020-2021: Sülfametoksazol-trimetoprim kombinasyon preparatlarında etken maddelerin (sülfametoksazol:trimetoprim) karışım oranı aşağıdakilerden hangisidir?",
+    "Cevap: 5'e 1 oranında.",
+    "Soru, sülfametoksazol-trimetoprim (TMP-SMX) kombinasyon preparatındaki etken madde oranını bilip bilmediğinizi ölçer.",
+    "Doğru cevap 5'e 1'dir; slaytta spektrum bilgisi, sülfametoksazol ile trimetoprimin 5'e 1 oranındaki kombinasyonu için verilmiştir.",
+    "Oran ters okunursa ya da 1'e 1 gibi eşit bir karışım sanılırsa seçenek yanlış olur, çünkü preparatta sülfametoksazol miktarı trimetoprimin beş katıdır.",
+    "Bu oran, slayttaki spektrum listesinin (Strep. pyogenes, E. coli, Listeria, Nocardia vb.) hangi preparat için geçerli olduğunu da belirler.",
+    "Örnek: Bir TMP-SMX tabletinde 400 mg sülfametoksazol varsa, aynı tablette beklenen trimetoprim miktarı kaç mg'dır (5'e 1 oranına göre)?",
+    "Tuzak: Oranı ters çevirip trimetoprimi çoğunluktaki bileşen sanmak.",
+    "2020-2021: Aşağıdaki ilaçlardan hangisi plazmadaki düzeylerine yakın doku düzeylerine ulaşan zayıf baz karakterli bir bileşiktir ve bu ilacı kullanan folat eksikliği olan kişilerde folik asit desteği ile anemi önlenebilir?",
+    "Cevap: Trimetoprim.",
+    "Soru, trimetoprimin farmakokinetik kimliğini ölçer: zayıf baz karakteri ve dokulara iyi dağılımı.",
+    "Doğru cevap trimetoprimdir; slayta göre pKa'sı 7,4 olan zayıf bir bazdır ve lipofilik olduğu için doku düzeyleri plazmadan yüksektir, özellikle böbrek ve akciğerde.",
+    "Aynı slayta göre konsantrasyonu safra, prostat sıvısı, tükürük, balgam ve vajinal sekresyonda da plazmanın üzerindedir.",
+    "Sülfametoksazol bu tanımda doğru cevap değildir, çünkü zayıf baz ve lipofilik doku dağılımı özellikleri slaytta trimetoprime aittir.",
+    "Dolayısıyla kombinasyonun iki bileşeni birbirine karıştırıldığında soru yanlış cevaplanır.",
+    "Örnek: Prostat sıvısı ve balgamda plazmadan yüksek konsantrasyona ulaşan, pKa'sı 7,4 olan lipofilik zayıf baz hangisidir?",
+    "Tuzak: Kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole atfetmek."
+   ],
+   "v": "36b020896f"
+  },
+  {
+   "id": "uslup",
+   "baslik": "Hoca nasıl soru sorar",
+   "guven": "dusuk",
+   "giris": "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 2 çıkmış sorusundan sayılanlar var.",
+   "maddeler": [
+    {
+     "baslik": "Soru kökü",
+     "metin": "Bu dersten doğrulanmış 2 çıkmış soru var; 0 tanesi öncüllü, 0 tanesi olumsuz köklüdür."
+    },
+    {
+     "baslik": "Sorulan sayfalar",
+     "metin": "Çıkmış sorular şu ders sayfalarına denk gelir: 14, 16."
+    }
+   ],
+   "klip": "a-uslup",
+   "ses": [
+    "Hoca nasıl soru sorar.",
+    "Hocanın soru üslubu profili bu konuda güvenilir değil; aşağıda yalnız bu dersin doğrulanmış 2 çıkmış sorusundan sayılanlar var.",
+    "Soru kökü: Bu dersten doğrulanmış 2 çıkmış soru var; 0 tanesi öncüllü, 0 tanesi olumsuz köklüdür.",
+    "Sorulan sayfalar: Çıkmış sorular şu ders sayfalarına denk gelir: 14, 16."
+   ],
+   "v": "4efc27fd0e"
+  },
+  {
+   "id": "odak",
+   "baslik": "Nelere odaklanmalısın",
+   "giris": "",
+   "maddeler": [
+    {
+     "baslik": "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu",
+     "metin": "Sık yapılan hata: Oranı ters çevirip trimetoprimi çoğunluktaki bileşen sanmak."
+    },
+    {
+     "baslik": "Trimetoprim-sülfametoksazol emilimi ve trimetoprim dağılımı",
+     "metin": "Sık yapılan hata: Kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole atfetmek."
+    },
+    {
+     "baslik": "Ko-trimoksazolde 5:1 oranı",
+     "metin": "2020-21 sınavında sülfametoksazol:trimetoprim karışım oranı doğrudan soruldu."
+    },
+    {
+     "baslik": "Trimetoprim: zayıf baz, yüksek doku düzeyi",
+     "metin": "2020-21 sınavında trimetoprimin zayıf baz karakteri ve doku düzeyi soruldu."
+    },
+    {
+     "baslik": "Çalışma yolu",
+     "metin": "Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+    }
+   ],
+   "klip": "a-odak",
+   "ses": [
+    "Nelere odaklanmalısın.",
+    "Trimetoprim-sülfametoksazol antimikrobiyal spektrumu: Sık yapılan hata: Oranı ters çevirip trimetoprimi çoğunluktaki bileşen sanmak.",
+    "Trimetoprim-sülfametoksazol emilimi ve trimetoprim dağılımı: Sık yapılan hata: Kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole atfetmek.",
+    "Ko-trimoksazolde 5:1 oranı: 2020-21 sınavında sülfametoksazol:trimetoprim karışım oranı doğrudan soruldu.",
+    "Trimetoprim: zayıf baz, yüksek doku düzeyi: 2020-21 sınavında trimetoprimin zayıf baz karakteri ve doku düzeyi soruldu.",
+    "Çalışma yolu: Okurken yukarıdaki başlıklarda çıkmış soruların sorduğu bilgiyi ayrı not et; tanımı ve sayıları kendi cümlenle tekrar et."
+   ],
+   "v": "abdbb2c692"
+  }
+ ],
+ "ozet": [
+  {
+   "id": "giris",
+   "baslik": "Dersin özü",
+   "giris": "Sülfonamidler ve trimetoprim bakterinin folik asit sentez yolağını iki ardışık basamakta inhibe eder; birlikte 5:1 oranlı ko-trimoksazol olarak bakterisid etki gösterirler. Kinolonlar DNA giraz inhibitörü sentetik ajanlardır; ders kuşakları, farmakokinetiği, doz ayarını, yan etkilerini ve ilaç etkileşimlerini kapsar.",
+   "maddeler": [],
+   "klip": "o-giris",
+   "ses": [
+    "Dersin özü.",
+    "Sülfonamidler ve trimetoprim bakterinin folik asit sentez yolağını iki ardışık basamakta inhibe eder; birlikte 5:1 oranlı ko-trimoksazol olarak bakterisid etki gösterirler. Kinolonlar DNA giraz inhibitörü sentetik ajanlardır; ders kuşakları, farmakokinetiği, doz ayarını, yan etkilerini ve ilaç etkileşimlerini kapsar."
+   ],
+   "v": "ac52331c05"
+  },
+  {
+   "id": "3f01-02",
+   "baslik": "Sülfonamidlerin hedef enzimi",
+   "giris": "Sülfonamidler PABA analoğu olup dihidropteroat sentetaz için PABA ile yarışır ve folik asit sentezini inhibe eder.",
+   "s": [
+    3,
+    12
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Sülfonamidler ilk kez 1932'de prontosil ile kullanılmıştır; anilin boya kökenli, PABA türevi bileşiklerdir."
+    },
+    {
+     "metin": "Bakteriler folik asidi memeliler gibi dışarıdan alamaz; PABA'dan kendileri sentezlemek zorundadır."
+    },
+    {
+     "metin": "Sülfonamidler PABA analoğudur (antimetabolit); dihidropteroat sentetaz enzimi için PABA ile yarışır, folik asit sentezini inhibe eder."
+    },
+    {
+     "metin": "Dihidropteroat sentetazın kompetitif inhibitörüdür."
+    },
+    {
+     "metin": "Tek başına bakteriyostatiktir; çok yüksek konsantrasyonda, örneğin idrarda, bakterisid olabilir."
+    }
+   ],
+   "klip": "o-3f01-02",
+   "ses": [
+    "Sülfonamidlerin hedef enzimi.",
+    "Sülfonamidler PABA analoğu olup dihidropteroat sentetaz için PABA ile yarışır ve folik asit sentezini inhibe eder.",
+    "Sülfonamidler ilk kez 1932'de prontosil ile kullanılmıştır; anilin boya kökenli, PABA türevi bileşiklerdir.",
+    "Bakteriler folik asidi memeliler gibi dışarıdan alamaz; PABA'dan kendileri sentezlemek zorundadır.",
+    "Sülfonamidler PABA analoğudur (antimetabolit); dihidropteroat sentetaz enzimi için PABA ile yarışır, folik asit sentezini inhibe eder.",
+    "Dihidropteroat sentetazın kompetitif inhibitörüdür.",
+    "Tek başına bakteriyostatiktir; çok yüksek konsantrasyonda, örneğin idrarda, bakterisid olabilir."
+   ],
+   "v": "dd105a843f"
+  },
+  {
+   "id": "3f01-03",
+   "baslik": "Trimetoprim ve ardışık blokaj",
+   "giris": "Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşümlü inhibe eder; sülfonamidle birlikte ardışık inhibisyonla bakterisid etki yapar.",
+   "s": [
+    3,
+    12
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Folat yolağında dihidrofolik asitten tetrahidrofolik asit oluşumunu sağlayan dihidrofolat redüktazı (DHFR) geri dönüşümlü inhibe eder."
+    },
+    {
+     "metin": "Aynı yolağın daha önceki basamağında dihidropteroat sentetazı inhibe eder."
+    },
+    {
+     "metin": "İki ilaç birlikte tetrahidrofolat üretimini bloke eder; bu, pürin biyosentezinde iki ardışık adımın blokajıdır."
+    },
+    {
+     "metin": "Tek başına bakteriyostatik olan sülfonamid, trimetoprimle birlikte bakterisid etki kazanır."
+    },
+    {
+     "metin": "İki ajan arasında in vitro sinerjistik ve potansiyalizan etki görülür; direncin kombinasyonda daha yavaş gelişebileceği gösterilmiştir."
+    }
+   ],
+   "klip": "o-3f01-03",
+   "ses": [
+    "Trimetoprim ve ardışık blokaj.",
+    "Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşümlü inhibe eder; sülfonamidle birlikte ardışık inhibisyonla bakterisid etki yapar.",
+    "Folat yolağında dihidrofolik asitten tetrahidrofolik asit oluşumunu sağlayan dihidrofolat redüktazı (DHFR) geri dönüşümlü inhibe eder.",
+    "Aynı yolağın daha önceki basamağında dihidropteroat sentetazı inhibe eder.",
+    "İki ilaç birlikte tetrahidrofolat üretimini bloke eder; bu, pürin biyosentezinde iki ardışık adımın blokajıdır.",
+    "Tek başına bakteriyostatik olan sülfonamid, trimetoprimle birlikte bakterisid etki kazanır.",
+    "İki ajan arasında in vitro sinerjistik ve potansiyalizan etki görülür; direncin kombinasyonda daha yavaş gelişebileceği gösterilmiştir."
+   ],
+   "v": "e3caeeecd2"
+  },
+  {
+   "id": "3f01-01",
+   "baslik": "Ko-trimoksazolde 5:1 oranı",
+   "giris": "Ko-trimoksazol, sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur ve genellikle bakterisid etki gösterir.",
+   "s": [
+    5,
+    14
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Ko-trimoksazol sülfametoksazol ve trimetoprimden oluşan sabit kombinasyondur; sülfametoksazol:trimetoprim oranı 5:1'dir."
+    },
+    {
+     "metin": "Standart tablette 400 mg/80 mg, fort tablette 800 mg/160 mg bulunur; süspansiyon ve İV ampul formları da vardır."
+    },
+    {
+     "metin": "Sülfonamidler tek başına bakteriyostatiktir; kombinasyon folat yolağında ardışık inhibisyon yaptığı için genellikle bakterisid etki gösterir."
+    },
+    {
+     "metin": "Slayttaki antimikrobiyal spektrum tablosu bu 5:1 oranlı kombinasyon için verilmiştir."
+    }
+   ],
+   "klip": "o-3f01-01",
+   "ses": [
+    "Ko-trimoksazolde 5:1 oranı.",
+    "Ko-trimoksazol, sülfametoksazol ile trimetoprimin 5:1 oranındaki kombinasyonudur ve genellikle bakterisid etki gösterir.",
+    "Ko-trimoksazol sülfametoksazol ve trimetoprimden oluşan sabit kombinasyondur; sülfametoksazol:trimetoprim oranı 5:1'dir.",
+    "Standart tablette 400 mg/80 mg, fort tablette 800 mg/160 mg bulunur; süspansiyon ve İV ampul formları da vardır.",
+    "Sülfonamidler tek başına bakteriyostatiktir; kombinasyon folat yolağında ardışık inhibisyon yaptığı için genellikle bakterisid etki gösterir.",
+    "Slayttaki antimikrobiyal spektrum tablosu bu 5:1 oranlı kombinasyon için verilmiştir."
+   ],
+   "v": "7b97333acc"
+  },
+  {
+   "id": "3f01-04",
+   "baslik": "Trimetoprim: zayıf baz, yüksek doku düzeyi",
+   "giris": "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; lipofiliktir ve doku düzeyi plazmadan yüksektir.",
+   "s": [
+    16
+   ],
+   "cikmis": true,
+   "maddeler": [
+    {
+     "metin": "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; sülfametoksazol ise pKa'sı 6.0 olan zayıf bir asittir."
+    },
+    {
+     "metin": "Trimetoprim lipofiliktir; doku düzeyi plazmadan yüksektir, özellikle böbrek ve akciğerde."
+    },
+    {
+     "metin": "Safra, prostat sıvısı, tükürük, balgam ve vajinal sekresyondaki konsantrasyonu plazmanın üzerindedir."
+    },
+    {
+     "metin": "Amniyon sıvısına ve fetal dokulara maternal serum düzeyine yakın konsantrasyonda geçer."
+    },
+    {
+     "metin": "Plazmada %50'si proteine bağlıdır; %50'si 24 saatte böbrekten değişmeden atılır."
+    },
+    {
+     "metin": "Siprofloksasin, norfloksasin ve ofloksasin kinolondur; sülfasetamid topikal sülfonamiddir."
+    }
+   ],
+   "klip": "o-3f01-04",
+   "ses": [
+    "Trimetoprim: zayıf baz, yüksek doku düzeyi.",
+    "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; lipofiliktir ve doku düzeyi plazmadan yüksektir.",
+    "Trimetoprim pKa'sı 7.4 olan zayıf bir bazdır; sülfametoksazol ise pKa'sı 6.0 olan zayıf bir asittir.",
+    "Trimetoprim lipofiliktir; doku düzeyi plazmadan yüksektir, özellikle böbrek ve akciğerde.",
+    "Safra, prostat sıvısı, tükürük, balgam ve vajinal sekresyondaki konsantrasyonu plazmanın üzerindedir.",
+    "Amniyon sıvısına ve fetal dokulara maternal serum düzeyine yakın konsantrasyonda geçer.",
+    "Plazmada %50'si proteine bağlıdır; %50'si 24 saatte böbrekten değişmeden atılır.",
+    "Siprofloksasin, norfloksasin ve ofloksasin kinolondur; sülfasetamid topikal sülfonamiddir."
+   ],
+   "v": "c03274cb36"
+  },
+  {
+   "id": "3f01-05",
+   "baslik": "Kinolonlar 18 yaş altında kullanılmaz",
+   "giris": "Kinolonlar kemik gelişimini bozduğu ve kıkırdak hasarı yaptığı için 18 yaş altında kullanılmaz.",
+   "s": [
+    19,
+    33
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Kinolonlar insanda kemik gelişimini bozduğu için 18 yaş altında kullanılmaz."
+    },
+    {
+     "metin": "18 yaş altı çocuklarda kıkırdak hasarı yapar; hayvan deneylerinde kartilaj erozyonu ve artropati gösterilmiştir."
+    },
+    {
+     "metin": "Hollanda'daki bir olgu çalışmasında kinolon kullanan 46.000 hastanın 704'ünde Aşil tendiniti, 38'inde Aşil tendon rüptürü saptanmıştır."
+    },
+    {
+     "metin": "Kinolonların gebelikte kullanımı FDA'ya göre C kategorisindedir, yarar riskten büyükse kullanılır; anne sütüne geçer."
+    }
+   ],
+   "klip": "o-3f01-05",
+   "ses": [
+    "Kinolonlar 18 yaş altında kullanılmaz.",
+    "Kinolonlar kemik gelişimini bozduğu ve kıkırdak hasarı yaptığı için 18 yaş altında kullanılmaz.",
+    "Kinolonlar insanda kemik gelişimini bozduğu için 18 yaş altında kullanılmaz.",
+    "18 yaş altı çocuklarda kıkırdak hasarı yapar; hayvan deneylerinde kartilaj erozyonu ve artropati gösterilmiştir.",
+    "Hollanda'daki bir olgu çalışmasında kinolon kullanan 46.000 hastanın 704'ünde Aşil tendiniti, 38'inde Aşil tendon rüptürü saptanmıştır.",
+    "Kinolonların gebelikte kullanımı FDA'ya göre C kategorisindedir, yarar riskten büyükse kullanılır; anne sütüne geçer."
+   ],
+   "v": "efcd579d4b"
+  },
+  {
+   "id": "3f01-06",
+   "baslik": "Kinolonlar DNA giraz inhibitörüdür",
+   "giris": "Kinolonlar bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozan sentetik antibakteriyellerdir.",
+   "s": [
+    19
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Florokinolonlar DNA jiraz inhibitörleridir; bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozar."
+    },
+    {
+     "metin": "Kinolonların öyküsü 1962'de klorokin sentezi sırasında tesadüfen keşfedilen nalidiksik asitle başlamıştır."
+    },
+    {
+     "metin": "Kinolonlar nalidiksik asidin florin eklenmiş sentetik türevleridir."
+    },
+    {
+     "metin": "Kimyasal yolla elde edildikleri için antibiyotik değil, kemoterapötik ajandır."
+    },
+    {
+     "metin": "Yeni sınıf moleküllerde C-6 pozisyonunda florin grubu yoktur; Gram negatif ve pozitiflere etkinlikleri artırılmıştır."
+    }
+   ],
+   "klip": "o-3f01-06",
+   "ses": [
+    "Kinolonlar DNA giraz inhibitörüdür.",
+    "Kinolonlar bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozan sentetik antibakteriyellerdir.",
+    "Florokinolonlar DNA jiraz inhibitörleridir; bakteriyel DNA giraz (topoizomeraz II ve IV) inhibisyonuyla DNA replikasyonunu bozar.",
+    "Kinolonların öyküsü 1962'de klorokin sentezi sırasında tesadüfen keşfedilen nalidiksik asitle başlamıştır.",
+    "Kinolonlar nalidiksik asidin florin eklenmiş sentetik türevleridir.",
+    "Kimyasal yolla elde edildikleri için antibiyotik değil, kemoterapötik ajandır.",
+    "Yeni sınıf moleküllerde C-6 pozisyonunda florin grubu yoktur; Gram negatif ve pozitiflere etkinlikleri artırılmıştır."
+   ],
+   "v": "ebe7ff4b02"
+  },
+  {
+   "id": "3f01-07",
+   "baslik": "Böbrek yetmezliğinde kinolon doz ayarı",
+   "giris": "Renal yetmezlikte moksifloksasin için doz ayarı gerekmez; levofloksasin ve ofloksasinde 50, siprofloksasin ve norfloksasinde 30 mL/dk altında ayar yapılır.",
+   "s": [
+    28,
+    32
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Ana eliminasyon yolu hepatik metabolizma ve biliyer atılımdır; renal yetmezlikte doz ayarı gerekmez, böbrek ve idrar düzeyi düşüktür."
+    },
+    {
+     "metin": "Levofloksasin ve ofloksasin dozu ayarlanır."
+    },
+    {
+     "metin": "Siprofloksasin ve norfloksasin dozu ayarlanır."
+    },
+    {
+     "metin": "Ya doz yarıya indirilir ya da doz aralığı iki katına çıkarılır."
+    },
+    {
+     "metin": "Yalnız karaciğer yetmezliği olan hastada doz ayarı gerekmez; sirozda norfloksasin, siprofloksasin, ofloksasin ve Child-Pugh A'da moksifloksasin dozu değişmez."
+    },
+    {
+     "metin": "Norfloksasin, siprofloksasin ve ofloksasin hemodiyalizle kısmen atılır."
+    }
+   ],
+   "klip": "o-3f01-07",
+   "ses": [
+    "Böbrek yetmezliğinde kinolon doz ayarı.",
+    "Renal yetmezlikte moksifloksasin için doz ayarı gerekmez; levofloksasin ve ofloksasinde 50, siprofloksasin ve norfloksasinde 30 mL/dk altında ayar yapılır.",
+    "Ana eliminasyon yolu hepatik metabolizma ve biliyer atılımdır; renal yetmezlikte doz ayarı gerekmez, böbrek ve idrar düzeyi düşüktür.",
+    "Levofloksasin ve ofloksasin dozu ayarlanır.",
+    "Siprofloksasin ve norfloksasin dozu ayarlanır.",
+    "Ya doz yarıya indirilir ya da doz aralığı iki katına çıkarılır.",
+    "Yalnız karaciğer yetmezliği olan hastada doz ayarı gerekmez; sirozda norfloksasin, siprofloksasin, ofloksasin ve Child-Pugh A'da moksifloksasin dozu değişmez.",
+    "Norfloksasin, siprofloksasin ve ofloksasin hemodiyalizle kısmen atılır."
+   ],
+   "v": "a07bf6d3cf"
+  },
+  {
+   "id": "3f01-08",
+   "baslik": "İdrar yolu enfeksiyonunda kinolon seçimi",
+   "giris": "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda tercih edilir.",
+   "s": [
+    28,
+    30
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Kinolonların başlıca atılımı renaldir; glomerüler filtrasyon ve/veya tübüler sekresyonla olur."
+    },
+    {
+     "metin": "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda bunlar tercih edilir."
+    },
+    {
+     "metin": "Moksifloksasin dışındaki kinolonların böbrek ve idrar konsantrasyonları yüksektir; moksifloksasin başlıca karaciğer ve safra yoluyla atılır."
+    },
+    {
+     "metin": "Asidik ilaçların tübüler sekresyonunu inhibe eder; siprofloksasin ve norfloksasinin renal atılımını yavaşlatarak serum düzeylerini artırır."
+    }
+   ],
+   "klip": "o-3f01-08",
+   "ses": [
+    "İdrar yolu enfeksiyonunda kinolon seçimi.",
+    "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda tercih edilir.",
+    "Kinolonların başlıca atılımı renaldir; glomerüler filtrasyon ve/veya tübüler sekresyonla olur.",
+    "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın 200-400 katına çıkar; idrar yolu enfeksiyonunda bunlar tercih edilir.",
+    "Moksifloksasin dışındaki kinolonların böbrek ve idrar konsantrasyonları yüksektir; moksifloksasin başlıca karaciğer ve safra yoluyla atılır.",
+    "Asidik ilaçların tübüler sekresyonunu inhibe eder; siprofloksasin ve norfloksasinin renal atılımını yavaşlatarak serum düzeylerini artırır."
+   ],
+   "v": "00b5e2747c"
+  },
+  {
+   "id": "3f01-09",
+   "baslik": "Siprofloksasin ve safra yolu",
+   "giris": "Siprofloksasin ilk geçiş etkisine uğrar ve safra konsantrasyonu çok yüksektir; safra yolu enfeksiyonlarında tercih edilir.",
+   "s": [
+    31
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olur."
+    },
+    {
+     "metin": "Hepatik metabolizması en yüksek kinolondur (%85); metaboliti de aktiftir."
+    },
+    {
+     "metin": "İlk geçiş etkisine uğrar; siprofloksasin ve enoksasinin çoğu değişmeden safrayla atılır, bu yüzden safra konsantrasyonu çok yüksektir ve safra yolu enfeksiyonlarında tercih edilir."
+    },
+    {
+     "metin": "Ana eliminasyon yolu hepatik metabolizma ve biliyer atılımdır."
+    },
+    {
+     "metin": "Diğer kinolonların atılımı hepato-renaldir."
+    }
+   ],
+   "klip": "o-3f01-09",
+   "ses": [
+    "Siprofloksasin ve safra yolu.",
+    "Siprofloksasin ilk geçiş etkisine uğrar ve safra konsantrasyonu çok yüksektir; safra yolu enfeksiyonlarında tercih edilir.",
+    "Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olur.",
+    "Hepatik metabolizması en yüksek kinolondur (%85); metaboliti de aktiftir.",
+    "İlk geçiş etkisine uğrar; siprofloksasin ve enoksasinin çoğu değişmeden safrayla atılır, bu yüzden safra konsantrasyonu çok yüksektir ve safra yolu enfeksiyonlarında tercih edilir.",
+    "Ana eliminasyon yolu hepatik metabolizma ve biliyer atılımdır.",
+    "Diğer kinolonların atılımı hepato-renaldir."
+   ],
+   "v": "0e861a8ad5"
+  },
+  {
+   "id": "3f01-10",
+   "baslik": "Kinolon-teofilin etkileşimi",
+   "giris": "Kinolonlar CYP450 1A2 üzerinden teofilin ve kafeinin eliminasyonunu uzatır; teofilin klirensini en çok enoksasin azaltır.",
+   "s": [
+    35,
+    36
+   ],
+   "cikmis": false,
+   "maddeler": [
+    {
+     "metin": "Kinolonlar CYP450 1A2 üzerinden metilksantinlerin (kafein, teofilin, teobromin, aminofilin) eliminasyonunu uzatır."
+    },
+    {
+     "metin": "Teofilin klirensini enoksasin %100'ün üzerinde, siprofloksasin %20-90, norfloksasin ve pefloksasin %20-30, levofloksasin %20'den az azaltır."
+    },
+    {
+     "metin": "Kinolon alan hastada teofilin kullanılıyorsa serum teofilin düzeyi izlenir; gerekirse (genellikle) teofilin dozu azaltılır."
+    },
+    {
+     "metin": "Teofilin birikimi olan hastalarda kinolonla nadiren nöbet görülür; teofilin kinolonların GABA reseptörü blokajını uzatır."
+    }
+   ],
+   "klip": "o-3f01-10",
+   "ses": [
+    "Kinolon-teofilin etkileşimi.",
+    "Kinolonlar CYP450 1A2 üzerinden teofilin ve kafeinin eliminasyonunu uzatır; teofilin klirensini en çok enoksasin azaltır.",
+    "Kinolonlar CYP450 1A2 üzerinden metilksantinlerin (kafein, teofilin, teobromin, aminofilin) eliminasyonunu uzatır.",
+    "Teofilin klirensini enoksasin %100'ün üzerinde, siprofloksasin %20-90, norfloksasin ve pefloksasin %20-30, levofloksasin %20'den az azaltır.",
+    "Kinolon alan hastada teofilin kullanılıyorsa serum teofilin düzeyi izlenir; gerekirse (genellikle) teofilin dozu azaltılır.",
+    "Teofilin birikimi olan hastalarda kinolonla nadiren nöbet görülür; teofilin kinolonların GABA reseptörü blokajını uzatır."
+   ],
+   "v": "eccd11a584"
+  }
+ ]
+}

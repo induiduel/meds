@@ -156,7 +156,9 @@ def main():
                                  'sayfa': [min(sayfalar), max(sayfalar)]}))
     json.dump(numara, open(nump, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # ---- yaz (önce tümü hazır; sonra klasörler yenilenir)
-    if secili is not None:
+    # Yeni branşın ilk dersinde index.json henüz yok: seçili yazım çöküyordu (H794, k3farmakoloji) → tam yazıma düş
+    # (yeni branşta çalışma klasörü zaten yalnız bu dersleri içerir).
+    if secili is not None and (OD / 'index.json').exists() and (CD / 'index.json').exists():
         return yaz_secili(brans, secili, onem_d, cozucu_d, OD, CD)
     if OD.exists(): shutil.rmtree(OD)
     OD.mkdir(parents=True)

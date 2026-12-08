@@ -93,6 +93,29 @@ def main():
                 t = m[s:e].strip()
                 if len(t) > 3: cs.append((p["i"], ci, t))
                 s = e
+        eski = json.loads((CIKTI / f"{key}.json").read_text()) if (CIKTI / f"{key}.json").exists() else {}
+        if not qs and eski.get("q"):
+            # Kurul 2+ (H794, 2026-12-09): doğrulanmış çıkmışlar değerlendirme aşamasında bu dosyanın `q` listesine elle yazılır;
+            # betik yalnız Kurul 1 örnek sorularını okuduğundan "soru 0 — atlandı" diyordu → p/c ve metinHash hiç yazılmıyordu.
+            # Burada mevcut doğrulanmış liste yayınlı metne yeniden konumlanır (diğer alanlar korunur).
+            qs = [{k: v for k, v in q.items() if k not in ("p", "c", "skor")} for q in eski["q"]]
+        # Kesin yol (H794): anlatım cümlesi çıkmış kimliğini taşıyorsa (H66 bağlantısı) konum oradan alınır — gömme benzerliği
+        # k3-05/06 sınamasında 6 çıkmıştan 2'sini yanlış paragrafa koydu. Paragraf sırası = yayınlı `i`, cümle sırası = v2 dizini.
+        v2 = KOK.parent / "meds_temp" / "ogrenci_ders" / "-".join(key.split("-")[:2]) / "anlatim" / "v2" / "konusma_v2.json"
+        bag = {}
+        if v2.exists():
+            vp = [pp for b in json.loads(v2.read_text())["bolumler"] for pp in b["paragraflar"]]
+            if len(vp) == len(pars):
+                for pi, pp in enumerate(vp):
+                    for ci, c in enumerate(pp["cumleler"]):
+                        for qid in c.get("cikmis") or []:
+                            bag.setdefault(qid, (pars[pi]["i"], ci))
+        if qs and bag and all(q["id"] in bag for q in qs):
+            q_out = sorted(({**q, "p": bag[q["id"]][0], "c": bag[q["id"]][1]} for q in qs), key=lambda x: (x["p"], x["c"]))
+            h = hashlib.sha1("\n".join(p["metin"] for p in pars).encode()).hexdigest()
+            (CIKTI / f"{key}.json").write_text(json.dumps({**eski, "surum": 1, "metinHash": h, "q": q_out}, ensure_ascii=False, separators=(",", ":")))
+            print(f"{key}: soru {len(qs)}, cümle bağından {len(q_out)}", flush=True)
+            continue
         if not qs or not cs:
             print(f"{key}: soru {len(qs)}, cümle {len(cs)} — atlandı"); continue
         sim = embed([f"{q['kok']} {q['cevap']}".strip() for q in qs]) @ embed([c[2] for c in cs]).T
@@ -110,7 +133,7 @@ def main():
             q_out.append({**q, "kok": q["kok"][:220], "p": cs[ci][0], "c": cs[ci][1], "skor": round(v, 3)})
         q_out.sort(key=lambda x: (x["p"], x["c"]))
         h = hashlib.sha1("\n".join(p["metin"] for p in pars).encode()).hexdigest()
-        (CIKTI / f"{key}.json").write_text(json.dumps({"surum": 1, "metinHash": h, "q": q_out}, ensure_ascii=False, separators=(",", ":")))
+        (CIKTI / f"{key}.json").write_text(json.dumps({**eski, "surum": 1, "metinHash": h, "q": q_out}, ensure_ascii=False, separators=(",", ":")))
         print(f"{key}: soru {len(qs)}, eşlenen {len(q_out)}", flush=True)
 
 

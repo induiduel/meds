@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 44 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 45 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -157,4 +157,10 @@
 
 ### H782 — Yerel ders-ekle Oracle'sız yapılamıyordu; yerel EMA işi işçiye ulaşmadı; kelime zamanı CPU'ya düştü (2026-12-06, k3-02)
 - **Kural:** Yayın izni olmayan oturumda ders-ekle `--yerel --api http://127.0.0.1:3000`; yerel EMA işi için işçi yerel sunucuya yönlendirilir ve sonra `meds-ema` geri açılır.
+
+
+### H792 — K3 yeni ders: kelime zamanı GPU'da cuBLAS yok, MODUL_ANAHTARLAR eksik, şekil cümlesi resme gitmiyordu (2026-12-08, k3-04)
+- **Kural:** Yeni K3+ dersinde `MODUL_ANAHTARLAR` ve kelime zamanı GPU LD yolu ilk adımda; şekil anlatan her cümle görsele bakılarak yazılır ve resim çapası+çizim alır. `ders_bilgi`/`baglam` kısa ders kimliği (`k3-04`) ile koşulur.
+
+
 

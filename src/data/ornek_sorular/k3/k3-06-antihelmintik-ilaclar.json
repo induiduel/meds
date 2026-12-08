@@ -1,0 +1,1712 @@
+{
+  "id": "k3-06-antihelmintik-ilaclar",
+  "kurul": 3,
+  "ders": "Tıbbi Farmakoloji",
+  "konu": "Antihelmintik İlaçlar",
+  "ogretim_uyesi": "Dr. Öğr. Üyesi Namık Bilici",
+  "kazanimlar": [
+    {
+      "no": 1,
+      "metin": "Antelmintik ilaçların nematod, sestod ve trematod kontrolündeki yerini ve tarihsel gelişimini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Antelmintik ilaçların kullanım amacı aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Leishmania türlerinin eradikasyonu",
+            "B": "Sarcoptes scabiei akarının yok edilmesi",
+            "C": "Nematod, sestod ve trematodların kontrolü",
+            "D": "Bakteriyel bağırsak enfeksiyonlarının tedavisi",
+            "E": "Mantar kaynaklı deri enfeksiyonlarının tedavisi"
+          },
+          "dogru": "C",
+          "aciklama": "Antelmintikler nematod, sestod ve trematodları kontrol eden ilaçlardır.",
+          "sik_aciklamalari": {
+            "A": "Leishmania kala-azar gibi viseral ve kutanöz tablolara yol açan bir protozoondur. Tedavisinde miltefosin, amfoterisin B ve pentamidin gibi ilaçlar kullanılır; solucan kontrolü amacı taşıyan antelmintik tanımının hedefi olan solucanlardan biri değildir. Protozoon olduğu için solucan ilacı tanımının dışında kalır.",
+            "B": "Sarcoptes scabiei uyuza yol açan, deride yaşayan bir ektoparazit akarıdır. Permetrin ve ivermektin gibi ilaçlarla tedavi edilir; antelmintik tanımının hedefi olan iç solucan gruplarından biri değildir. Ektoparazit olduğundan iç solucanlara yönelik tanımla örtüşmez.",
+            "C": "Antelmintik ilaçlar nematod, sestod ve trematod gruplarındaki solucanları kontrol etmek için kullanılır. Tanımın bu üç solucan grubunu birlikte kapsaması, ilaç grubunun asıl amacını doğru biçimde verir. Bu üç grup iç solucanları kapsar ve dersteki tüm ilaçlar bu amaca hizmet eder.",
+            "D": "Bakteriyel bağırsak enfeksiyonları antibiyotiklerle tedavi edilen, mikroorganizma kaynaklı tablolardır. Antelmintikler solucanlara yöneliktir; örneğin ivermektin makrolide benzese de antibakteriyel etki göstermez. Bakteriler antelmintiklerin hedef aldığı canlı grubu değildir.",
+            "E": "Mantar enfeksiyonları klotrimazol gibi antifungal ilaçlarla tedavi edilir. Bu ilaçlar mantar hücresini hedef alır ve solucan kontrolü amacıyla kullanılan antelmintik grubuna girmez. Klotrimazolün antelmintik sayılmaması da bu ayrımı gösterir."
+          },
+          "s": 3,
+          "kazanim": 1,
+          "id": "k3-06-antihelmintik-ilaclar-q01"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdaki maddelerden hangisi 1960'ların başında kullanıma giren benzimidazol grubu antelmintiktir?",
+          "secenekler": {
+            "A": "Tiyabendazol",
+            "B": "Levamizol",
+            "C": "Karbon tetraklorür",
+            "D": "Arekolin",
+            "E": "Fenotiyazin"
+          },
+          "dogru": "A",
+          "aciklama": "1960'ların başında benzimidazol grubundan tiyabendazol, sonunda levamizol kullanıma girmiştir.",
+          "sik_aciklamalari": {
+            "A": "Tiyabendazol benzimidazol grubundan bir antelmintiktir ve 1960'ların başında kullanıma girmiştir. Kökte sorulan hem dönem hem de benzimidazol yapısı bu ilaçla örtüşür. Ayrıca diğer benzimidazollerden daha toksik olduğu bilinir.",
+            "B": "Levamizol 1960'ların sonunda kullanıma giren bir antelmintiktir. Dönemi yakın olduğu için karıştırılır; ancak benzimidazol grubunun 1960'ların başındaki temsilcisi değildir. Aynı on yılın sonuna ait olması nedeniyle dönem bilgisi ayırt edicidir.",
+            "C": "Karbon tetraklorür 1920'li yıllardan itibaren parazit kontrolünde kullanılmış, toksisitesi çok yüksek eski bir maddedir. Benzimidazol yapısı taşımaz ve dönemi de kökteki tarihle uyuşmaz. Bakır sülfat ve arsenik bileşiklerinden sonra gelen bir ara dönem maddesidir.",
+            "D": "Arekolin Areca catechu'nun toksik bileşenidir ve tuzları 1930'larda antelmintik olarak kullanılmıştır. Oral submukoz fibroz ve genotoksisite yapar; benzimidazol grubuna girmez. Bu nedenle 1930'ların antelmintikleri arasında yer alır.",
+            "E": "Fenotiyazin türevleri 1930'larda piperazinle birlikte kullanıma giren eski antelmintiklerdir. Dönemi kökteki 1960'larla örtüşmez ve benzimidazol yapısı taşımaz. Piperazin ve arekolin tuzlarıyla aynı kuşaktan bir maddedir."
+          },
+          "s": 3,
+          "kazanim": 1,
+          "id": "k3-06-antihelmintik-ilaclar-q02"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Areca catechu'nun birincil toksik bileşeni olan arekolinin ana toksik etkileri arasında aşağıdakilerden hangisi yer alır?",
+          "secenekler": {
+            "A": "Korneal opasite",
+            "B": "Stevens-Johnson sendromu",
+            "C": "Pansitopeni",
+            "D": "Turuncu idrar",
+            "E": "Oral submukoz fibroz"
+          },
+          "dogru": "E",
+          "aciklama": "Arekolinin ana toksik etkileri oral submukoz fibroz, oral skuamöz hücreli karsinom ve genotoksisitedir.",
+          "sik_aciklamalari": {
+            "A": "Korneal opasite saydam korneanın bulanıklaşmasıdır ve bazı hastalarda ivermektinle görülebilir. Arekolinin toksik etkileri ağız mukozası ve genetik materyal üzerinedir, göz lezyonu sayılmaz. Göz lezyonu olarak ivermektin kullanan bazı hastalarda dikkat ister.",
+            "B": "Stevens-Johnson sendromu ağır deri ve mukoza reaksiyonudur; tiyabendazolün ciddi yan etkileri arasında sayılır. Arekolin için tanımlanan toksik etkiler fibroz, karsinom ve genotoksisitedir. Bu tablo tiyabendazolün daha toksik olduğunu gösteren etkilerden biridir.",
+            "C": "Pansitopeni kanın tüm hücre serilerinde azalmadır ve albendazolün yan etkileri arasında yer alır. Arekolinin ana toksik etkileri ağız mukozasında fibroz ve kanser gelişimiyle ilgilidir. Albendazol kullanımında hafif GİS yakınmaları ve ateşle birlikte görülebilir.",
+            "D": "Turuncu idrar oksamnikin kullanımında görülebilen zararsız bir renk değişikliğidir. Arekolinin toksik profili ağız lezyonları ve genotoksisiteden oluşur, idrar rengini etkilemez. SSS belirtileri baskın olan bu ilacın zararsız bulgularından biridir.",
+            "E": "Oral submukoz fibroz ağız mukozası altında bağ dokusu artışıyla giden bir lezyondur. Arekolinin ana toksik etkileri oral submukoz fibroz, oral skuamöz hücreli karsinom ve genotoksisitedir. Bu lezyon kronik maruziyetle gelişen, arekoline özgü bir toksik etkidir."
+          },
+          "s": 3,
+          "kazanim": 1,
+          "id": "k3-06-antihelmintik-ilaclar-q03"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "metin": "İç parazitlerin konakçıya etkilerini ve parazit–konakçı ilişkisini belirleyen etkenleri sayar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Aşağıdakilerden hangisi iç parazitlerin konakçıya yönelik etkileri arasında sayılmaz?",
+          "secenekler": {
+            "A": "Besinsel ortaklık",
+            "B": "Ovisidal etki",
+            "C": "Doku hasarı",
+            "D": "Mekanik tıkanıklık",
+            "E": "Allerjik reaksiyonlar"
+          },
+          "dogru": "B",
+          "aciklama": "İç parazit etkileri: besinsel ortaklık, doku hasarı, sistemik infeksiyon, allerjik reaksiyon ve mekanik tıkanıklık.",
+          "sik_aciklamalari": {
+            "A": "Besinsel ortaklık parazitin konakçının besinlerini paylaşmasıdır. İç parazitlerin konakçıya etkileri arasında ilk sayılan maddedir. Parazit konakçının besinine ortak olarak beslenme durumunu bozabilir.",
+            "B": "Ovisidal etki yumurtaları öldürme özelliğidir; örneğin albendazol ovisidal etkilidir. Bu bir ilaç özelliğidir, parazitin konakçıya verdiği bir zarar değildir. Konakçıya verilen zararı değil, ilacın parazit evresine etkisini tanımlar.",
+            "C": "Doku hasarı parazitin yerleştiği organda yapısal bozulma oluşturmasıdır. Kist hidatiğin karaciğer ve akciğerdeki etkisi buna örnektir ve iç parazit etkileri arasında yer alır. Parazitin konakçıda yapısal zarar oluşturduğu temel yollardan biridir.",
+            "D": "Mekanik tıkanıklık solucan kitlesinin lümeni kapatmasıdır; çocuklarda yuvarlak solucan intestinal obstrüksiyonu buna örnektir. İç parazitlerin konakçıya etkileri arasında sayılır. Piperazin bu tabloda da kullanılan bir ilaçtır.",
+            "E": "Allerjik reaksiyonlar parazit antijenlerine karşı gelişen bağışıklık yanıtlarıdır. İç parazitlerin konakçıya yönelik etkileri arasında açıkça sayılır. Ölen parazitlere bağlı reaksiyonlar da bu mekanizmanın klinik örneğidir."
+          },
+          "s": 4,
+          "kazanim": 2,
+          "id": "k3-06-antihelmintik-ilaclar-q04"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Parazit–konakçı ilişkisini belirleyen etkenlerle ilgili;\nI. Parazit yükü\nII. Konakçı direnci\nIII. Hijyen ve coğrafya\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "I, II ve III",
+            "E": "Yalnız III"
+          },
+          "dogru": "D",
+          "aciklama": "Parazit–konakçı ilişkisini parazit yükü, türü, konakçı direnci, beslenme, hijyen ve coğrafya belirler.",
+          "sik_aciklamalari": {
+            "A": "Parazit yükü ilişkiyi belirleyen etkenlerden biridir. Ancak konakçı direnci ile hijyen ve coğrafya da aynı listede yer aldığından tek öncül seçimi eksik kalır. Tek öncülün doğru olması diğer etkenlerin önemini ortadan kaldırmaz.",
+            "B": "Parazit yükü ve konakçı direnci ilişkiyi belirleyen etkenler arasındadır. Hijyen ve coğrafya da bu listede sayıldığı için üçüncü öncülü dışarıda bırakan seçim eksiktir. Çevresel etkenler ilişkinin sonucunu belirleyen ayrı bir halkadır.",
+            "C": "Konakçı direnci ile hijyen ve coğrafya ilişkiyi belirleyen etkenlerdendir. Parazit yükü de listenin ilk maddesi olduğundan onu dışarıda bırakan bu bileşim eksiktir. Yükün yoğunluğu ilişkinin klinik sonucunu doğrudan etkiler.",
+            "D": "Parazit yükü, konakçı direnci, hijyen ve coğrafya parazit–konakçı ilişkisini belirleyen etkenlerin hepsidir. Bu nedenle üç öncülün birlikte seçilmesi listeyle tam örtüşür. Liste ayrıca parazit türü ve beslenme koşullarını da içerir.",
+            "E": "Hijyen ve coğrafya ilişkiyi etkileyen çevresel etkenlerdir. Parazit yükü ve konakçı direnci de belirleyici olduğundan yalnız bu öncülün seçilmesi eksik kalır. Konakçıya bağlı etkenler de ilişkiyi belirleyen etkenler arasında yer alır."
+          },
+          "s": 5,
+          "kazanim": 2,
+          "id": "k3-06-antihelmintik-ilaclar-q05",
+          "uslup": "hoca"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "metin": "Antelmintiklerin enerji metabolizması, sinir sistemi ve üreme sistemi üzerinden etki şekillerini ayırt eder.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Parazitin enerji metabolizmasına etkiyen antelmintiklerin inhibe ettiği hedefler arasında aşağıdakilerden hangisi yer almaz?",
+          "secenekler": {
+            "A": "Mikrotübüller",
+            "B": "Glikoliz",
+            "C": "Oksidatif fosforilasyon",
+            "D": "Glutamat kapılı klorür kanalı",
+            "E": "Mitokondriyal tepkimeler"
+          },
+          "dogru": "D",
+          "aciklama": "Enerji metabolizması hedefleri mikrotübül, glikoliz, oksidatif fosforilasyon ve mitokondriyal tepkimelerdir.",
+          "sik_aciklamalari": {
+            "A": "Mikrotübüller hücre iskeletini oluşturan yapılardır; benzimidazoller paraziter mikrotübül sentezini bozar. Enerji metabolizmasına etkiyen ilaçların hedefleri arasında yer alır. Albendazol ve mebendazol bu hedef üzerinden etki eder.",
+            "B": "Glikoliz glukozdan enerji üreten temel metabolik yoldur. Enerji metabolizmasına etkiyen antelmintiklerin inhibe ettiği yollardan biri olarak sayılır. Parazitin enerji üretiminin başlangıç basamağı bu yoldur.",
+            "C": "Oksidatif fosforilasyon mitokondride ATP üretiminin ana basamağıdır. Parazitin enerji metabolizmasını hedefleyen ilaçlar bu süreci de inhibe edebilir. Bu süreç bozulduğunda parazitin ATP üretimi düşer.",
+            "D": "Glutamat kapılı klorür kanalı ivermektinin bağlandığı, sinir ve kas hücresinde hiperpolarizasyon yapan yapıdır. Bu sinir sistemine yönelik bir hedeftir, enerji metabolizmasına değil sinir sistemine yönelik bir hedeftir. Bu kanal üzerinden oluşan hiperpolarizasyon parazitin felcine yol açar.",
+            "E": "Mitokondriyal tepkimeler hücrenin enerji üretim zincirinin parçasıdır. Enerji metabolizmasına etkiyen antelmintiklerin inhibe ettiği hedefler arasında sayılır. Bu tepkimeler oksidatif fosforilasyonla birlikte enerji zincirini oluşturur."
+          },
+          "s": 6,
+          "kazanim": 3,
+          "id": "k3-06-antihelmintik-ilaclar-q06"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Antelmintik ilaçların etki şekilleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Yalnız parazitin sinir sistemine etki ederler",
+            "B": "Parazitin enerji metabolizması, sinir ya da üreme sistemine etki ederler",
+            "C": "Yalnız konakçının bağışıklık yanıtını uyarırlar",
+            "D": "Parazitin hücre duvarı sentezini inhibe ederler",
+            "E": "Yalnız parazitin yumurtalarını öldürürler"
+          },
+          "dogru": "B",
+          "aciklama": "Antelmintikler parazitin enerji metabolizması, sinir sistemi ya da üreme sistemine etki eder.",
+          "sik_aciklamalari": {
+            "A": "Sinir sistemine etki antelmintik etki şekillerinden biridir; piperazin ve ivermektin buna örnektir. Ancak enerji metabolizması ve üreme sistemi hedefleri de olduğundan bu ifade eksiktir. Organik fosforlu ilaçlar da bu sinir sistemi grubuna girer.",
+            "B": "Antelmintikler parazitin enerji metabolizmasına, sinir sistemine ya da üreme sistemine etki ederek sonuç oluşturur. Bu üçlü sınıflama ilaç grubunun etki şekillerini tam olarak özetler. Her ilaç bu üç hedeften birine yönelik olarak sınıflandırılır.",
+            "C": "Bağışıklık yanıtı parazitin elimine edilmesine katkı verir; dietilkarbamazinde mikrofilaryalar immün sistemce temizlenir. Yine de antelmintiklerin etki şekli doğrudan parazitin sistemlerine yöneliktir. Bağışıklık yanıtı ilacın etkisinin sonucudur, birincil hedefi değildir.",
+            "D": "Hücre duvarı sentezi inhibisyonu bakterilere yönelik antibiyotiklerin kullandığı etki şeklidir. Antelmintiklerin etkisi ise parazitin enerji metabolizması, sinir ve üreme sistemleri üzerinden gelişir. Solucanlarda bakteri tipi hücre duvarı hedeflenmediğinden bu ifade yanlıştır.",
+            "E": "Yumurta öldürücü etki bazı ilaçlarda bulunur; albendazol ovisidaldir. Ancak praziquantel ve metrifonat yumurtaya etkisizdir, bu yüzden etki şekli yumurtayla sınırlanamaz. Yumurtaya etkisiz ilaçların varlığı bu ifadeyi geçersiz kılar."
+          },
+          "s": 6,
+          "kazanim": 3,
+          "id": "k3-06-antihelmintik-ilaclar-q07"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "metin": "Parazit sinir sistemine etkiyen ilaç gruplarını (nikotinik agonist, AChE inhibitörü, GABA/glutamat agonisti) eşleştirir.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi parazitin sinir sistemine etkiyen nikotinik agonist antelmintik gruplarından biridir?",
+          "secenekler": {
+            "A": "Benzimidazoller",
+            "B": "Organik fosforlu bileşikler",
+            "C": "Avermektinler",
+            "D": "Piperazin türevleri",
+            "E": "Tetrahidropirimidinler"
+          },
+          "dogru": "E",
+          "aciklama": "Nikotinik agonistler imidazoller, tetrahidropirimidinler ve kuaterner amonyum tuzlarıdır.",
+          "sik_aciklamalari": {
+            "A": "Benzimidazoller albendazol, mebendazol ve tiyabendazolü içeren gruptur ve paraziter mikrotübül sentezini bozar. Etkileri enerji metabolizması üzerinden olur, nikotinik agonist değildir. Tiyabendazol de 1960'ların başında kullanıma giren bu grubun üyesidir.",
+            "B": "Organik fosforlu antelmintikler asetilkolinesteraz etkinliğini engeller. Asetilkolin yıkımını önleyerek etki ederler; doğrudan nikotinik agonist grubunda sayılmazlar. Asetilkolin birikimi felce yol açsa da grup adı farklıdır.",
+            "C": "Avermektinler glutamat üzerinden hiperpolarizasyon yapan inhibitör transmitter agonistleridir. Felci uyarı yerine inhibisyonla oluşturdukları için nikotinik agonist grubuna girmezler. İvermektin bu grubun klinikte en çok kullanılan üyesidir.",
+            "D": "Piperazin GABA reseptörüne bağlanarak hiperpolarizasyon yapan bir inhibitör transmitter agonistidir. Etkisi nikotinik reseptör uyarısıyla değil, GABA üzerinden oluşur. Felçli solucan bu ilaçla peristaltizmle canlı atılır.",
+            "E": "Tetrahidropirimidinler parazitin nikotinik reseptörlerini uyaran antelmintik gruplarındandır. Nikotinik agonistler imidazoller, tetrahidropirimidinler ve kuaterner amonyum tuzları olarak sayılır. Bu gruptaki ilaçlar parazitte kas uyarısı ve felç oluşturur."
+          },
+          "s": 7,
+          "kazanim": 4,
+          "id": "k3-06-antihelmintik-ilaclar-q08",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "İnhibitör transmitter agonisti olarak hiperpolarizasyon yapan antelmintiklerle ilgili;\nI. Piperazin GABA üzerinden etki eder.\nII. Avermektin glutamat üzerinden etki eder.\nIII. Praziquantel hiperpolarizasyon yapar.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "I ve II",
+            "B": "Yalnız I",
+            "C": "Yalnız II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "A",
+          "aciklama": "Piperazin GABA, avermektin glutamat üzerinden hiperpolarizasyon yapar; praziquantel depolarizasyon yapar.",
+          "sik_aciklamalari": {
+            "A": "Piperazin GABA, avermektin glutamat üzerinden hiperpolarizasyon yapan inhibitör transmitter agonistleridir. Praziquantel ise hücre zarında depolarizasyon yaptığından üçüncü öncül yanlıştır. Bu iki ilaç inhibitör kanal açarak gevşek felç oluşturur.",
+            "B": "Piperazinin GABA üzerinden etki ettiği doğrudur. Ancak avermektinin glutamat üzerinden hiperpolarizasyon yapması da doğru olduğundan tek öncül seçimi eksiktir. İkinci öncülün doğruluğu sınıflamanın temel parçasıdır.",
+            "C": "Avermektinin glutamat üzerinden etki ettiği doğrudur. Piperazinin GABA üzerinden hiperpolarizasyonu da doğru olduğu için bu seçim eksik kalır. Birinci öncül de aynı sınıflamanın eşit derecede doğru parçasıdır.",
+            "D": "Avermektin için verilen bilgi doğrudur. Praziquantel ise parazit hücre zarında depolarizasyon yapar; hiperpolarizasyon iddiası yanlış olduğundan bu bileşim hatalıdır. Depolarizasyon ile hiperpolarizasyonun karıştırılması klasik bir tuzaktır.",
+            "E": "Piperazin ve avermektin öncülleri doğrudur. Praziquantel hiperpolarizasyon değil depolarizasyon yaptığı için üçünü birden doğru sayan seçim hatalıdır. Mekanizmaları zıt olan ilaçları aynı gruba koymak hatalıdır."
+          },
+          "s": 7,
+          "kazanim": 4,
+          "id": "k3-06-antihelmintik-ilaclar-q09",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Organik fosforlu antelmintiklerin parazit sinir sistemindeki etkisi aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "GABA reseptör agonizmi",
+            "B": "Glutamat kapılı klorür kanalına bağlanma",
+            "C": "Asetilkolinesteraz inhibisyonu",
+            "D": "Hücre zarında Ca++ geçirgenliği artışı",
+            "E": "Mikrotübül sentezinin inhibisyonu"
+          },
+          "dogru": "C",
+          "aciklama": "Organik fosforlu antelmintikler AChE etkinliğini engeller.",
+          "sik_aciklamalari": {
+            "A": "GABA reseptör agonizmi piperazinin etki şeklidir ve sinir uçlarında hiperpolarizasyon yapar. Organik fosforlu bileşikler ise enzim inhibisyonuyla etki eder. Bu etki felci inhibitör yoldan oluşturur.",
+            "B": "Glutamat kapılı klorür kanalına bağlanma avermektin grubunun, örneğin ivermektinin mekanizmasıdır. Organik fosforlu bileşiklerin hedefi kolinesteraz enzimidir. Avermektinler bu yolla hiperpolarizasyon yapar.",
+            "C": "Asetilkolinesteraz asetilkolini yıkan enzimdir. Organik fosforlu antelmintikler bu enzimin etkinliğini engelleyerek parazitte aşırı kolinerjik uyarı ve felç oluşturur. Metrifonat bu mekanizmayla etki eden organofosfat bir antelmintiktir.",
+            "D": "Ca++ geçirgenliğini artırma praziquantelin mekanizmasıdır ve zarda depolarizasyon yapar. Organik fosforlu antelmintikler ise asetilkolin yıkımını engeller. Bu etki şistozom ve sestodlarda spastik felce yol açar.",
+            "E": "Mikrotübül sentezi inhibisyonu benzimidazollerin enerji metabolizmasına yönelik etkisidir. Organik fosforlu antelmintikler sinir sisteminde kolinesteraz üzerinden etki eder. Bu hedef sinir sisteminden çok enerji metabolizmasıyla ilgilidir."
+          },
+          "s": 7,
+          "kazanim": 4,
+          "id": "k3-06-antihelmintik-ilaclar-q10"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "metin": "Piperazinin GABA agonizmiyle solucanı felç etme mekanizmasını, kullanımını ve yan etkilerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Doğrudan ve selektif bağlandığı GABA reseptörleri üzerinden sinir uçlarında hiperpolarizasyon yaparak solucanı felç eden antelmintik hangisidir?",
+          "secenekler": {
+            "A": "Albendazol",
+            "B": "Metrifonat",
+            "C": "Piperazin",
+            "D": "Niklozamid",
+            "E": "Praziquantel"
+          },
+          "dogru": "C",
+          "aciklama": "Piperazin selektif GABA reseptör agonistidir; hiperpolarizasyonla solucanı felç eder.",
+          "sik_aciklamalari": {
+            "A": "Albendazol karbamat yapılı benzimidazol grubu bir antelmintiktir. Paraziter mikrotübül sentezini bozarak etki eder; GABA reseptörü üzerinden hiperpolarizasyon yapmaz. Kist hidatik ve nörosistiserkoz tedavisinde başlıca ilaçtır.",
+            "B": "Metrifonat organofosfat yapıda bir kolinesteraz inhibitörüdür ve Schistosoma haematobium tedavisinde kullanılır. Felci GABA agonizmiyle değil, asetilkolin yıkımını engelleyerek oluşturur. Yalnız Schistosoma haematobium için kullanılması da ayırt edici özelliğidir.",
+            "C": "Piperazin GABA reseptörlerine doğrudan ve selektif bağlanan bir agonisttir. Sinir uçlarında hiperpolarizasyon yaparak solucanı felç eder; felçli solucan peristaltizmle canlı olarak atılır. Askariazis ve enterobiaziste alternatif tedavi olarak kullanılır.",
+            "D": "Niklozamid tenya enfeksiyonlarında kullanılan ve solucanlarda ATPaz aktivitesini uyaran bir ilaçtır. GABA reseptörüne bağlanma mekanizması taşımaz. GİS emilimi az olduğu için lümendeki tenyalarda etkilidir.",
+            "E": "Praziquantel parazit hücre zarının Ca++ geçirgenliğini artırarak depolarizasyon yapar. Hiperpolarizasyon değil depolarizasyonla etki ettiği için GABA agonistiyle karışmamalıdır. Bu ilaç tüm şistozomlarda ve sestodlarda kullanılır."
+          },
+          "s": 9,
+          "kazanim": 5,
+          "id": "k3-06-antihelmintik-ilaclar-q11",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Piperazinle tedavi edilen askariyaziste felç olan solucanın vücuttan uzaklaştırılma biçimi aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Normal peristaltizmle canlı olarak atılır",
+            "B": "Bağırsak duvarında kalsifiye olur",
+            "C": "İmmün sistemce dokuda elimine edilir",
+            "D": "Bağırsakta sindirilerek emilir",
+            "E": "Safra yoluyla karaciğere taşınır"
+          },
+          "dogru": "A",
+          "aciklama": "Felçli solucan lümenden çıkıp normal peristaltizmle canlı atılır.",
+          "sik_aciklamalari": {
+            "A": "Piperazin solucanı öldürmeden hiperpolarizasyonla felç eder. Felçli solucan bağırsak lümeninden çıkar ve normal peristaltizmle canlı olarak vücuttan atılır. Bu nedenle tedavi sonrası canlı solucan dışkıda görülebilir.",
+            "B": "Kalsifikasyon doku içinde ölen parazitlerin zamanla kireçlenmesidir. Piperazinle felç olan solucan lümende kalır ve dışkıyla canlı atılır; doku içinde kireçlenmez. Lümendeki solucan için böyle bir doku süreci söz konusu değildir.",
+            "C": "İmmün eliminasyon dietilkarbamazinin mikrofilaryaları hareketsiz bırakmasından sonra görülen süreçtir. Piperazinde felçli solucan lümende kalır ve peristaltizmle uzaklaşır. Bu süreç doku içindeki filaryal parazitlerde görülür.",
+            "D": "Sindirim solucanın besin gibi parçalanması anlamına gelir. Piperazin solucanı öldürmeyip felç ettiğinden solucan sindirilmeden canlı olarak dışkıyla atılır. Canlı atılım piperazinin etkisinin öldürücü değil felç edici olduğunu gösterir.",
+            "E": "Safra yolu karaciğer atılımının ilacı ya da maddeyi bağırsağa taşıdığı yoldur. Piperazinle felç olan solucan bağırsak lümeninden peristaltizmle dışarı atılır. Bu yol parazitin değil ilacın metabolizmasıyla ilgilidir."
+          },
+          "s": 9,
+          "kazanim": 5,
+          "id": "k3-06-antihelmintik-ilaclar-q12"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Piperazinle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "İlk olarak ürik asit çözücüsü olarak kullanılmıştır",
+            "B": "Gastrointestinal emilimi hızlıdır",
+            "C": "Doz aşımında nöbetlere yol açabilir",
+            "D": "Çocuklarda yuvarlak solucan obstrüksiyonunda kullanılır",
+            "E": "Askariyazisde ilk seçenek ilaçtır"
+          },
+          "dogru": "E",
+          "aciklama": "Piperazin askariazis ve enterobiaziste alternatif tedavidir.",
+          "sik_aciklamalari": {
+            "A": "Piperazin 1953'te ürik asit çözücüsü olarak kullanıma girmiş, antelmintik etkisi sonra keşfedilmiştir. Bu bilgi doğrudur. Antelmintik etkisi bu kullanımdan sonra fark edilmiştir.",
+            "B": "Piperazinin gastrointestinal emilimi hızlıdır ve yaklaşık %25'i karaciğerde metabolize edilir. İfade piperazinin farmakokinetiğiyle uyumludur. Yaklaşık dörtte biri karaciğerde metabolize edilir.",
+            "C": "Piperazin doz aşımında kas yorgunluğu, nöbetler ve nefes almada zorluk görülür. Bu nedenle ifade doğrudur. Kas yorgunluğu ve nefes almada zorluk da bu tabloya eşlik eder.",
+            "D": "Piperazin çocuklarda yaygın görülen yuvarlak solucan intestinal obstrüksiyonunun tedavisinde de kullanılır. İfade doğrudur. Bu durum piperazinin klinik kullanım alanlarından biridir.",
+            "E": "Piperazin yuvarlak kurt ve kıl kurdunda kullanılan bir GABA agonistidir. Askariazis ve enterobiaziste alternatif tedavi olarak geçer; ilk seçenek olduğu ifadesi yanlıştır. Doz 75 mg/kg günde bir kez, 2 gün olarak uygulanır."
+          },
+          "s": 10,
+          "kazanim": 5,
+          "id": "k3-06-antihelmintik-ilaclar-q13"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "metin": "Albendazolün benzimidazol yapısını, farmakokinetiğini ve kist hidatik/nörosistiserkozdaki yerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Albendazolün kimyasal yapı ve grup özelliği aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Sentetik piperazin türevi",
+            "B": "Karbamat yapılı benzimidazol",
+            "C": "Organofosfat bileşik",
+            "D": "Makrolide benzer laktonik yapı",
+            "E": "Tetrasiklin türevi"
+          },
+          "dogru": "B",
+          "aciklama": "Albendazol karbamat yapılı benzimidazoldür.",
+          "sik_aciklamalari": {
+            "A": "Sentetik piperazin türevi dietilkarbamazindir ve sitrat tuzu olarak kullanılır. Filaryal enfeksiyonlarda etkili olan bu ilaç albendazolün yapısal grubu değildir. Mikrofilaryaları hareketsiz bırakarak immün eliminasyona hazırlar.",
+            "B": "Albendazol karbamat yapısında, benzimidazol grubundan geniş spektrumlu bir antelmintiktir. Benzimidazol grubu mebendazol ve tiyabendazolü de içerir. Mikrotübül sentezini bozarak etki eder ve ovisidaldir.",
+            "C": "Organofosfat yapı metrifonatın özelliğidir ve kolinesteraz inhibisyonu yapar. Albendazol ise mikrotübül sentezini bozan benzimidazoldür. Organofosfatlar kolinesteraz inhibisyonuyla paraziti felç eder.",
+            "D": "Makrolide benzeyen yapı ivermektinin özelliğidir ve buna rağmen ilacın antibakteriyel etkisi yoktur. İvermektin Streptomyces avermitilis kaynaklı avermektinden türer. Albendazolün yapısı ise karbamat taşıyan benzimidazoldür.",
+            "E": "Tetrasiklin türevi doksisiklindir ve Wolbachia'ya etkisiyle mikrofilarisidal olarak kullanılır. Albendazol bu antibiyotik grubuyla yapısal ilişki taşımaz. Filaryal parazitlerin ortakçı bakterisini hedef alır."
+          },
+          "s": 11,
+          "kazanim": 6,
+          "id": "k3-06-antihelmintik-ilaclar-q14"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Albendazol için aşağıdakilerden hangisini söylemek mümkün değildir?",
+          "secenekler": {
+            "A": "Hepatik ilk geçişle aktif sülfoksit metabolitine dönüşür",
+            "B": "Doku penetrasyonu beyin ve omurilik dahil iyidir",
+            "C": "Atılımı renal yolladır",
+            "D": "Emilimi çok iyidir ve besinlerden etkilenmez",
+            "E": "Kist hidatik tedavisinde oral kullanılır"
+          },
+          "dogru": "D",
+          "aciklama": "Albendazolün emilimi düzensizdir, yağlı besinlerle artar.",
+          "sik_aciklamalari": {
+            "A": "Albendazol karaciğerde ilk geçiş etkisine uğrar ve aktif sülfoksit metabolitine dönüşür. Bu farmakokinetik özellik doğrudur. Asıl etkili molekül bu sülfoksit metabolitidir.",
+            "B": "Albendazolün safra, beyin ve omurilik dahil doku penetrasyonu iyidir. Bu özellik nörosistiserkozda kullanılmasını açıklar. Bu nedenle beyin yerleşimli parazitlerde de etkilidir.",
+            "C": "Albendazol ve aktif sülfoksit metabolitinin atılımı böbrek yoluyla olur. Bu bilgi albendazolün farmakokinetik özellikleriyle uyumlu, doğru bir ifadedir. İlacın plazma yarı ömrü de yaklaşık 10 saattir.",
+            "D": "Albendazol düzensiz emilen bir benzimidazoldür. Emilimi yağlı besinlerle artar; bu nedenle emilimin çok iyi ve besinden bağımsız olduğu söylenemez. Bu özellik doku içi parazitlerde yağlı besinle verilmesinin nedenidir.",
+            "E": "Albendazol kist hidatik ve sistiserkozis tedavisinde oral yoldan kullanılır. Echinococcus granulosus kistlerinde başlıca medikal seçenektir. Karaciğer, akciğer ve periton kistlerinde kullanılır."
+          },
+          "s": 11,
+          "kazanim": 6,
+          "id": "k3-06-antihelmintik-ilaclar-q15",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "400 mg albendazol alımından sonra plazma piki ve yarı ömür değerleri aşağıdakilerden hangisinde doğru verilmiştir?",
+          "secenekler": {
+            "A": "3 saat – 16 saat",
+            "B": "1 saat – 4 saat",
+            "C": "3 saat – 4 saat",
+            "D": "3 saat – 10 saat",
+            "E": "10 saat – 3 saat"
+          },
+          "dogru": "D",
+          "aciklama": "400 mg albendazolle pik 3 saatte, yarı ömür 10 saattir.",
+          "sik_aciklamalari": {
+            "A": "3 saatlik pik albendazole uyar; ancak 16 saatlik yarı ömür ivermektine aittir. Bileşik şıkta yarı ömür yer değiştirmiştir. Kinetik değerlerin farklı ilaçlar arasında karışması yaygın bir tuzaktır.",
+            "B": "4 saatlik yarı ömür mebendazolün değeridir; mebendazolün oral emilimi %10'un altındadır. Albendazolün pik ve yarı ömür değerleri farklıdır. Bu ilaçta kısa yarı ömür düşük emilimle birlikte anılır.",
+            "C": "3 saatte doruğa ulaşma praziquantel ve albendazol için geçerlidir. Ancak 4 saatlik yarı ömür mebendazole ait olduğundan bu eşleşme hatalıdır. Bileşik şıkta yalnız bir değerin doğru olması yeterli değildir.",
+            "D": "400 mg albendazolle plazma piki 3 saatte görülür, yarı ömrü 10 saattir. Bu değerler sülfoksit metabolitine dönüşen ilacın kinetiğini yansıtır. Bu değerler 400 mg tek dozdan sonra ölçülmüştür.",
+            "E": "Bu şıkta albendazolün değerleri ters sırayla verilmiştir. Pik 3 saatte görülür, yarı ömür ise 10 saattir. Sıralamanın ters çevrilmesi bileşik şıklarda sık kullanılan bir çeldiricidir."
+          },
+          "s": 11,
+          "kazanim": 6,
+          "id": "k3-06-antihelmintik-ilaclar-q16"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "metin": "Albendazolün endikasyonlarını, uygulama koşullarını ve kombinasyonlarını sayar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Albendazolün uygulanma koşuluyla ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Her durumda aç karına",
+            "B": "Lümende aç karına, dokuda yağlı besinle",
+            "C": "Her durumda yağlı besinle",
+            "D": "Dokuda aç karına, lümende yağlı besinle",
+            "E": "Lümende ve dokuda tok karına, yağsız"
+          },
+          "dogru": "B",
+          "aciklama": "Albendazol lümen parazitinde aç karına, doku içi parazitte yağlı besinle verilir.",
+          "sik_aciklamalari": {
+            "A": "Aç karına verme lümende kalan parazitlerde emilimi azaltmak için seçilir. Doku içi parazitlerde yüksek emilim istendiğinden albendazol yağlı besinle verilir. Aç karına uygulama doku içi parazitte yetersiz düzey oluşturur.",
+            "B": "Albendazolün emilimi yağlı besinle artar. Lümendeki parazitte emilim istenmediğinden aç karına, doku içi parazitte sistemik düzey gerektiğinden yağlı besinle verilir. Böylece ilaç hedef parazitin bulunduğu yere göre ayarlanır.",
+            "C": "Yağlı besin albendazolün emilimini artırır ve doku içi parazitlerde tercih edilir. Lümendeki parazitlerde ise aç karına verilir. Lümendeki parazitte ise yüksek emilim gereksizdir.",
+            "D": "Aç karına uygulama emilimi düşük tutar ve bağırsak lümenindeki parazitlere yöneliktir. Doku içi parazitlerde yağlı besinle verilmelidir. Bu şık uygulama koşullarını ters çevirmiştir.",
+            "E": "Yağlı besin sistemik emilimi artırır ve lümendeki parazit için gereksizdir. Bu nedenle lümen parazitlerinde albendazol aç karına verilir. Bu şık da koşulları yer değiştirerek vermiştir."
+          },
+          "s": 12,
+          "kazanim": 7,
+          "id": "k3-06-antihelmintik-ilaclar-q17"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Nörosistiserkoz tedavisinde albendazolle ilgili;\nI. Ölen parazitlerin alerjik etkisini azaltmak için kortikosteroid eklenir.\nII. Praziquantelden daha çok tercih edilir.\nIII. En fazla 21 gün verilir.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "I ve II",
+            "C": "II ve III",
+            "D": "Yalnız III",
+            "E": "I, II ve III"
+          },
+          "dogru": "E",
+          "aciklama": "Nörosistiserkozda albendazol en fazla 21 gün, kortikosteroidle verilir ve praziquantele tercih edilir.",
+          "sik_aciklamalari": {
+            "A": "Kortikosteroid eklenmesi doğrudur. Ancak praziquantelden çok tercih edilmesi ve en fazla 21 gün verilmesi de doğru olduğundan seçim eksiktir. Tek öncül seçimi listenin diğer doğru bilgilerini dışarıda bırakır.",
+            "B": "Kortikosteroid eklenmesi ve praziquantele tercih edilmesi doğrudur. En fazla 21 günlük süre de doğru olduğundan üçüncü öncül dışarıda kalmamalıdır. Süre sınırı tedavi protokolünün ayrılmaz parçasıdır.",
+            "C": "Tercih ve süre bilgileri doğrudur. Ölen parazitlerin alerjik etkisine karşı kortikosteroid eklenmesi de doğru olduğundan bu seçim eksiktir. Kortikosteroid eklenmesi ölen parazitlere bağlı alerjiyi azaltmak içindir.",
+            "D": "21 günlük üst sınır doğrudur. Kortikosteroid eklenmesi ve praziquantele tercih edilmesi de doğru olduğu için tek öncül seçimi eksik kalır. Bu süre sınırı nörosistiserkoz protokolüne özgüdür.",
+            "E": "Nörosistiserkozda albendazol 400 mg × 2, en fazla 21 gün verilir ve praziquantelden çok tercih edilir. Ölen parazitlerin alerjik etkisini azaltmak için kortikosteroid eklenir; üç öncül de doğrudur. Doz 400 mg günde iki kez olarak uygulanır."
+          },
+          "s": 12,
+          "kazanim": 7,
+          "id": "k3-06-antihelmintik-ilaclar-q18",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Albendazolün Echinococcus türlerine etkisi ve kist hidatikteki kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "E. granulosus'a etkisi E. multilocularis'ten fazladır",
+            "B": "E. multilocularis'e etkisi E. granulosus'tan fazladır",
+            "C": "Kist hidatikte tek doz yeterlidir",
+            "D": "Cerrahi eksizyonla birlikte kullanılmaz",
+            "E": "Praziquantelle kombinasyonu önerilmez"
+          },
+          "dogru": "A",
+          "aciklama": "Albendazolün E. granulosus'a etkisi daha fazladır; tedavi 1–6 ay sürer.",
+          "sik_aciklamalari": {
+            "A": "Albendazolün Echinococcus granulosus'a etkisi Echinococcus multilocularis'e göre fazladır. Kist hidatikte en az 1–6 ay yemekle günde iki kez 400 mg verilir. Kist hidatikte praziquantelle kombinasyonu da iyi bir tercihtir.",
+            "B": "Echinococcus multilocularis alveoler ekinokokkoz etkenidir. Albendazolün etkisi bu türde daha zayıftır; daha etkili olduğu tür Echinococcus granulosus'tur. Bu tür tilki ve kemirici döngüsünde alveoler kist yapar.",
+            "C": "Tek doz albendazol çocuklarda askarid ve kancalı kurtlarda kullanılır. Kist hidatikte ise tedavi en az 1–6 ay sürdürülür. Uzun süreli tedavi kistin yavaş yanıtına bağlıdır.",
+            "D": "Cerrahi eksizyon kistin çıkarılmasıdır ve albendazol bu sırada yardımcı ilaçtır. İlacın cerrahiyle birlikte kullanılmadığı ifadesi yanlıştır. Cerrahi eksizyonda yardımcı ilaç olarak kullanılması bu ifadeyi çürütür.",
+            "E": "Praziquantel kist hidatikte proskoleksleri öldüren bir ilaçtır. Albendazol ile praziquantel kombinasyonu kist hidatikte çok iyi bir tercih sayılır. Bu kombinasyon kist hidatikte çok iyi bir tercih sayılır."
+          },
+          "s": 12,
+          "kazanim": 7,
+          "id": "k3-06-antihelmintik-ilaclar-q19"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "metin": "Albendazolün diğer kullanım alanlarını ve yan etkilerini sayar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Lenfatik filariozis kontrol programlarında dietilkarbamazin ve ivermektinden sonra kullanılan üçüncü ilaç hangisidir?",
+          "secenekler": {
+            "A": "Piperazin",
+            "B": "Niklozamid",
+            "C": "Albendazol",
+            "D": "Metrifonat",
+            "E": "Oksamnikin"
+          },
+          "dogru": "C",
+          "aciklama": "Albendazol lenfatik filariozis kontrolünde DEC ve ivermektinden sonra 3. ilaçtır.",
+          "sik_aciklamalari": {
+            "A": "Piperazin yuvarlak kurt ve kıl kurdunda kullanılan bir GABA agonistidir. Lenfatik filariozis kontrol programlarında kullanılan bir ilaç değildir. Felçli solucan peristaltizmle canlı atılır.",
+            "B": "Niklozamid tenya enfeksiyonlarında kullanılan, emilimi az bir ilaçtır. Doku içinde yaşayan filaryal parazitlere yönelik kontrol programlarında yer almaz. Tenya tedavisinde ikinci basamakta yer alır.",
+            "C": "Albendazol geniş spektrumlu bir benzimidazoldür. Lenfatik filariozis kontrol programlarında dietilkarbamazin ve ivermektinden sonra kullanılan üçüncü ilaçtır. Kutanöz ve viseral larva migransta da kullanılır.",
+            "D": "Metrifonat yalnız Schistosoma haematobium için kullanılan organofosfat bir kolinesteraz inhibitörüdür. Filaryal parazitlere yönelik kontrol programlarında yer almaz. Bu ilaç yumurtalara etkisizdir.",
+            "E": "Oksamnikin Schistosoma mansoni tedavisinde praziquantelin alternatifidir. Şistozom türüne özgü bu ilaç lenfatik filariozis programlarında kullanılmaz. Akut şistozomiyazis olan Katayama sendromunda da etkilidir."
+          },
+          "s": 13,
+          "kazanim": 8,
+          "id": "k3-06-antihelmintik-ilaclar-q20"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Albendazolün uzun süreli kullanımında görülebilen hematolojik yan etki aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Korneal opasite",
+            "B": "Turuncu idrar",
+            "C": "Pansitopeni",
+            "D": "Lökositoz",
+            "E": "Stevens-Johnson sendromu"
+          },
+          "dogru": "C",
+          "aciklama": "Albendazol hafif GİS yakınmaları, ateş ve pansitopeni yapabilir.",
+          "sik_aciklamalari": {
+            "A": "Korneal opasite kornea bulanıklığıdır ve ivermektinle bazı hastalarda görülür. Hematolojik değil oküler bir yan etkidir. Bu nedenle ivermektinle göz lezyonları açısından dikkatli olunur.",
+            "B": "Turuncu idrar oksamnikinle görülen bir renk değişikliğidir. Kan hücrelerini etkilemez ve albendazolle ilişkili değildir. SSS belirtileri baskın olan bu ilacın zararsız bir bulgusudur.",
+            "C": "Pansitopeni kanın tüm hücre serilerinin azalmasıdır. Albendazol kısa kullanımda yan etkisizken hafif GİS rahatsızlıkları, ateş ve pansitopeni görülebilir. Üç günlük kısa kullanımda ise ilacın yan etki yapmadığı bilinir.",
+            "D": "Lökositoz dietilkarbamazinle ölen mikrofilaryaların protein reaksiyonunda görülür. Kan hücresinde artış anlamına gelir; albendazolün hücre azalmasıyla giden etkisinin tersidir. Ateş, halsizlik ve papüler döküntüyle birlikte görülür.",
+            "E": "Stevens-Johnson sendromu ağır deri reaksiyonudur ve tiyabendazolün toksik etkileri arasında sayılır. Hematolojik bir yan etki değildir. Ayrıca nöropsikiyatrik sorunlar ve karaciğer yetmezliği de yapabilir."
+          },
+          "s": 13,
+          "kazanim": 8,
+          "id": "k3-06-antihelmintik-ilaclar-q21"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "metin": "E. granulosus ve E. multilocularis yaşam döngülerinde kesin ve ara konakları ayırt eder.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Kistik ekinokokkozun etkeni olan Echinococcus granulosus'un kesin konağı aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Köpek",
+            "B": "Koyun",
+            "C": "Tilki",
+            "D": "Kemirici",
+            "E": "İnsan"
+          },
+          "dogru": "A",
+          "aciklama": "E. granulosus'ta kesin konak köpek, ara konak koyundur.",
+          "sik_aciklamalari": {
+            "A": "Köpek Echinococcus granulosus'un kesin konağıdır ve erişkin parazit bağırsağında yaşar. Ara konak koyundur; hidatik kist en sık karaciğer ve akciğerde gelişir. İnsan bu döngüde ara konak gibi kist taşır.",
+            "B": "Koyun Echinococcus granulosus'un ara konağıdır ve kist hidatik onun dokularında gelişir. Kesin konak değil, larval evrenin bulunduğu konaktır. Larval evre bu hayvanın karaciğer ve akciğerinde kist oluşturur.",
+            "C": "Tilki Echinococcus multilocularis'in kesin konağıdır ve alveoler ekinokokkoz döngüsünde yer alır. Kistik ekinokokkozun kesin konağı değildir. Bu döngüde ara konak kemiricidir.",
+            "D": "Kemiriciler Echinococcus multilocularis'in ara konaklarıdır. Alveoler hidatik kist bu hayvanlarda gelişir; Echinococcus granulosus döngüsüyle ilgili değildir. Alveoler hidatik kist genellikle bu hayvanların karaciğerinde gelişir.",
+            "E": "İnsan Echinococcus granulosus için tesadüfi ara konaktır ve kist karaciğer ile akciğerde gelişir. Erişkin parazitin yaşadığı kesin konak değildir. Bu döngüde erişkin parazit köpeğin bağırsağında yaşar."
+          },
+          "s": 12,
+          "kazanim": 9,
+          "id": "k3-06-antihelmintik-ilaclar-q22"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "metin": "Leishmaniasis tedavisinde miltefosin ve diğer ilaçların yerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Leishmaniasisin viseral, kutanöz ve mukozal formlarında kullanılan bilinen tek oral ajan aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Amfoterisin B deoksikolat",
+            "B": "Pentamidin izetionat",
+            "C": "Ketokonazol",
+            "D": "Dietilkarbamazin",
+            "E": "Miltefosin"
+          },
+          "dogru": "E",
+          "aciklama": "Miltefosin leishmaniasisin tüm formlarında kullanılan bilinen tek oral ajandır.",
+          "sik_aciklamalari": {
+            "A": "Amfoterisin B deoksikolat leishmaniasis tedavisinde kullanılan ilaçlardan biridir. Oral değil parenteral uygulanan bir ajan olarak tek oral ilaç tanımına uymaz. Kutanöz formda azol antifungaller de seçenekler arasındadır.",
+            "B": "Pentamidin izetionat leishmaniasiste kullanılan diğer ilaçlardandır. Bilinen tek oral ajan özelliği miltefosine aittir. Leishmaniasiste kullanılan ilaçlardan biri olsa da oral değildir.",
+            "C": "Ketokonazol bir azol antifungaldir ve leishmaniasisin yalnız kutanöz formunda kullanılır. Viseral ve mukozal formları kapsamadığı için kökteki tanıma uymaz. İtrakonazol ve flukonazolle aynı grupta yer alır.",
+            "D": "Dietilkarbamazin bir piperazin türevidir ve filaryal enfeksiyonlarda kullanılır. Leishmania bir protozoon olduğundan bu ilacın endikasyonu değildir. Tropikal eozinofili ve loiyazis tedavisinde kullanılır.",
+            "E": "Miltefosin lipide bağımlı hücre sinyal yollarını ve apoptozu etkileyerek Leishmania'ya etkili olur. Leishmaniasisin üç formunda kullanılan bilinen tek oral ajandır. Yalnız 12 yaş ve üzerinde endikedir."
+          },
+          "s": 16,
+          "kazanim": 10,
+          "id": "k3-06-antihelmintik-ilaclar-q23",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Miltefosinle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Yalnız parenteral uygulanır",
+            "B": "Yalnız 12 yaş ve üzerinde endikedir",
+            "C": "Yalnız kutanöz formda kullanılır",
+            "D": "Mikrotübül sentezini bozarak etki eder",
+            "E": "Kala-azar dışındaki formlarda etkisizdir"
+          },
+          "dogru": "B",
+          "aciklama": "Miltefosin oral/topikal uygulanır ve yalnız 12 yaş üzerinde endikedir.",
+          "sik_aciklamalari": {
+            "A": "Parenteral uygulama amfoterisin B gibi ilaçların özelliğidir. Miltefosin oral veya topikal uygulanabilen tek oral ajandır. Miltefosinin oral kullanımı onu diğer seçeneklerden ayırır.",
+            "B": "Miltefosin topikal veya oral uygulanabilen bir antileishmanial ajandır. Kullanımı yalnız 12 yaş ve üzerindeki hastalarla sınırlıdır. Lipide bağımlı hücre sinyal yollarını bozarak etki eder.",
+            "C": "Yalnız kutanöz formda kullanım ketokonazol, itrakonazol ve flukonazol için geçerlidir. Miltefosin viseral, kutanöz ve mukozal formların hepsinde kullanılır. Miltefosinin kullanım alanı bu formla sınırlı değildir.",
+            "D": "Mikrotübül sentezini bozmak benzimidazollerin mekanizmasıdır. Miltefosin apoptoz ve lipide bağımlı hücre sinyal yolları üzerinden etki eder. Benzimidazoller albendazol ve mebendazolü içerir.",
+            "E": "Kala-azar şiddetli viseral leishmaniasistir. Miltefosin bu formun yanında kutanöz ve mukozal formlarda da kullanılır. Kala-azar tedavi edilmezse tipik olarak ölümcüldür."
+          },
+          "s": 16,
+          "kazanim": 10,
+          "id": "k3-06-antihelmintik-ilaclar-q24"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "CDC'nin birinci basamak olarak önerdiği, birincil amebik meningoensefalit gibi serbest yaşayan amip enfeksiyonlarında da kullanılan ilaç hangisidir?",
+          "secenekler": {
+            "A": "Pentamidin izetionat",
+            "B": "İtrakonazol",
+            "C": "İvermektin",
+            "D": "Miltefosin",
+            "E": "Niklozamid"
+          },
+          "dogru": "D",
+          "aciklama": "CDC miltefosini serbest yaşayan amip enfeksiyonlarında birinci basamak önermiştir.",
+          "sik_aciklamalari": {
+            "A": "Pentamidin izetionat leishmaniasis tedavisinde kullanılan ilaçlardandır. Serbest yaşayan amiplerde birinci basamak öneri bu ilaç için verilmemiştir. Amfoterisin B deoksikolat ile birlikte leishmaniasiste anılır.",
+            "B": "İtrakonazol bir azol antifungaldir ve leishmaniasisin kutanöz formunda kullanılır. Amebik meningoensefalitte birinci basamak ilaç değildir. Ketokonazol ve flukonazolle aynı grupta değerlendirilir.",
+            "C": "İvermektin glutamat kapılı klorür kanallarına bağlanan geniş spektrumlu bir antiparaziterdir. Kan-beyin bariyerini geçemez ve amip enfeksiyonlarında önerilmez. Doku penetrasyonu iyi olsa da beyin dokusuna ulaşamaz.",
+            "D": "Miltefosin leishmaniasiste kullanılan oral bir ajandır. CDC bu ilacı birincil amebik meningoensefalit gibi serbest yaşayan amip enfeksiyonlarında birinci basamak önermiştir. Leishmaniasisin tüm formlarında da kullanılabilmesi geniş etkisini gösterir.",
+            "E": "Niklozamid tenya enfeksiyonlarında ATPaz aktivitesini uyaran bir ilaçtır. GİS emilimi az olduğu için beyin enfeksiyonunda kullanılmaz. Başarısı Taenia saginata ve Taenia solium'da yüzde doksanın üzerindedir."
+          },
+          "s": 16,
+          "kazanim": 10,
+          "id": "k3-06-antihelmintik-ilaclar-q25"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "metin": "Bithional ve dietilkarbamazinin endikasyon ve yapısal özelliklerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Fasciola hepatica tedavisinde triklabendazolün yerini alan ve pulmoner paragonimiyazisde de kullanılan ilaç hangisidir?",
+          "secenekler": {
+            "A": "Praziquantel",
+            "B": "Oksamnikin",
+            "C": "Metrifonat",
+            "D": "Bithional",
+            "E": "Niklozamid"
+          },
+          "dogru": "D",
+          "aciklama": "Bithional F. hepatica tedavisinde triklabendazolün yerini almıştır.",
+          "sik_aciklamalari": {
+            "A": "Praziquantel şistozomlar ve sestodlarda etkili bir ilaçtır. Fasiolaziste etkili olmadığı için Fasciola hepatica tedavisinde tercih edilmez. Teniyazis ve difillobotriyazisde etkisi tam ve mükemmeldir.",
+            "B": "Oksamnikin Schistosoma mansoni tedavisinde praziquantelin alternatifidir. Fasciola hepatica ve paragonimiyazis endikasyonu yoktur. Katayama sendromunda da etkili olan bir şistozom ilacıdır.",
+            "C": "Metrifonat organofosfat yapılı bir kolinesteraz inhibitörüdür ve yalnız Schistosoma haematobium için kullanılır. Karaciğer kelebeğinde kullanılmaz. Yumurtalara etkisiz olduğundan yumurta atılımı sürebilir.",
+            "D": "Bithional fasiolaziste triklabendazolün yerini almış ve pulmoner paragonimiyazisde kullanılan bir ilaçtır. 30 mg/kg gün aşırı 15 doz verilir. Yan etkileri hafif ve geçicidir, 8 yaş altında dikkat ister.",
+            "E": "Niklozamid tenya enfeksiyonlarında ikinci basamak ilaçtır. Emilimi az olduğundan doku içi trematodlarda etkili değildir. Aç karına 2 g tek doz çiğnenerek alınır."
+          },
+          "s": 18,
+          "kazanim": 11,
+          "id": "k3-06-antihelmintik-ilaclar-q26"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Sitrat tuzu kullanılan sentetik bir piperazin türevi olan antelmintik aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Pirantel pamoat",
+            "B": "Dietilkarbamazin",
+            "C": "Albendazol",
+            "D": "Bithional",
+            "E": "İvermektin"
+          },
+          "dogru": "B",
+          "aciklama": "Dietilkarbamazin sitrat tuzlu sentetik piperazin türevidir.",
+          "sik_aciklamalari": {
+            "A": "Pirantel pamoat asetilkolin salınımı ve kolinesteraz inhibisyonuyla paraziti felç eden bir ilaçtır. Piperazin türevi değildir ve pamoat tuzu kullanılır. Kıl kurdu ve Ascaris enfeksiyonlarında kullanılır.",
+            "B": "Dietilkarbamazin sitrat tuzu kullanılan sentetik bir piperazin türevidir. Mikrofilaryaları dokudan ayırıp yüzey yapısını bozarak hareketsiz bırakır. Tok alınır ve plazma yarı ömrü idrar pH'sına bağlıdır.",
+            "C": "Albendazol karbamat yapılı, geniş spektrumlu bir benzimidazol antelmintiktir. Paraziter mikrotübül sentezini bozarak etki eder ve kist hidatik ile nörosistiserkozda başlıca ilaçtır. Sitrat tuzlu sentetik piperazin türevi tanımına uymaz.",
+            "D": "Bithional Fasciola hepatica tedavisinde triklabendazolün yerini almış bir ilaçtır. Pulmoner paragonimiyazisde de gün aşırı 15 doz olarak kullanılır. Sentetik piperazin türevi olarak tanımlanmadığı için kökteki yapıya uymaz.",
+            "E": "İvermektin Streptomyces avermitilis kaynaklı avermektinden türeyen bir ajandır. Piperazin türevi değil, makrolide benzer yapıda bir ilaçtır. Glutamat kapılı klorür kanallarına bağlanarak etki eder."
+          },
+          "s": 18,
+          "kazanim": 11,
+          "id": "k3-06-antihelmintik-ilaclar-q27"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Dietilkarbamazinin mikrofilaryalar üzerindeki etki mekanizması aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Glutamat kapılı klorür kanallarına bağlanır",
+            "B": "Hücre zarının Ca++ geçirgenliğini artırır",
+            "C": "Solucanda ATPaz aktivitesini uyarır",
+            "D": "Kolinesteraz enzimini inhibe eder",
+            "E": "Yüzey yapısını bozarak hareketsiz bırakır, immün sistem elimine eder"
+          },
+          "dogru": "E",
+          "aciklama": "DEC mikrofilaryaların yüzey yapısını bozar, immün sistem elimine eder.",
+          "sik_aciklamalari": {
+            "A": "Glutamat kapılı klorür kanallarına bağlanma ivermektinin mekanizmasıdır. Dietilkarbamazin parazit yüzeyini bozarak bağışıklık eliminasyonunu kolaylaştırır. Bu etki hiperpolarizasyon ve felçle sonuçlanır.",
+            "B": "Ca++ geçirgenliğini artırma praziquantelin mekanizmasıdır ve zarda depolarizasyon yapar. Dietilkarbamazinin etkisi immün eliminasyona dayanır. Bu etki şistozomlarda spastik felce yol açar.",
+            "C": "ATPaz aktivitesini uyarma niklozamidin tenyalarda ölüm oluşturduğu mekanizmadır. Niklozamid tenya enfeksiyonlarında ikinci basamak bir ilaçtır. Dietilkarbamazin ise enzim uyarısı yerine mikrofilarya yüzey yapısını bozarak etki eder.",
+            "D": "Kolinesteraz inhibisyonu metrifonat gibi organofosfatların etkisidir. Dietilkarbamazin enzim inhibisyonu yerine yüzey yapısını bozar. Bu ilaçlar yalnız Schistosoma haematobium gibi dar alanda kullanılır.",
+            "E": "Dietilkarbamazin mikrofilaryaları dokudan ayırır ve yüzey yapılarını bozarak hareketsiz bırakır. Bu mikrofilaryalar daha sonra immün sistem tarafından elimine edilir. Bu nedenle ölen parazitlere bağlı alerjik reaksiyonlar sık görülür."
+          },
+          "s": 18,
+          "kazanim": 11,
+          "id": "k3-06-antihelmintik-ilaclar-q28"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "metin": "Dietilkarbamazinin filaryal endikasyonlarını, alerjik reaksiyon yönetimini ve doksisiklinin yerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Dietilkarbamazin tedavisinde alerjik reaksiyon yönetimiyle ilgili;\nI. Düşük dozla başlanır.\nII. Gerekirse antihistaminik eklenir.\nIII. Şiddetli reaksiyonda ilaç kesilip kortikosteroide geçilir.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "I, II ve III",
+            "B": "Yalnız I",
+            "C": "I ve II",
+            "D": "I ve III",
+            "E": "Yalnız III"
+          },
+          "dogru": "A",
+          "aciklama": "DEC'te düşük doz + antihistaminik; şiddetli reaksiyonda kesilip kortikosteroid.",
+          "sik_aciklamalari": {
+            "A": "Dietilkarbamazinde alerjiyi önlemek için düşük dozla başlanır, gerekirse antihistaminik eklenir. Şiddetli reaksiyonda ilaç kesilip kortikosteroide geçilir; üç öncül de doğrudur. Bu basamaklar ölen parazit proteinlerine karşı reaksiyonu sınırlamayı amaçlar.",
+            "B": "Düşük dozla başlama doğrudur. Antihistaminik eklenmesi ve şiddetli reaksiyonda kortikosteroide geçilmesi de doğru olduğu için seçim eksiktir. Tek öncül seçimi yönetimin diğer basamaklarını dışarıda bırakır.",
+            "C": "Düşük doz ve antihistaminik doğru önlemlerdir. Şiddetli reaksiyonda kortikosteroide geçiş de yönetimin parçası olduğundan bu seçim eksik kalır. Kortikosteroide geçiş en ağır tabloda başvurulan basamaktır.",
+            "D": "Düşük doz ve kortikosteroide geçiş doğrudur. Gerektiğinde antihistaminik eklenmesi de önerildiğinden ikinci öncülü dışlayan seçim eksiktir. Antihistaminik hafif reaksiyonlarda kullanılan ara basamaktır.",
+            "E": "Şiddetli reaksiyonda kortikosteroide geçiş doğrudur. Düşük doz başlangıç ve antihistaminik de yönetimin parçası olduğundan tek öncül eksik kalır. Yönetim kademeli olduğundan tüm basamaklar birlikte değerlendirilir."
+          },
+          "s": 19,
+          "kazanim": 12,
+          "id": "k3-06-antihelmintik-ilaclar-q29",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Wolbachia'ya etkisiyle W. bancrofti ve onkoserkiyaziste mikrofilarisidal olarak kullanılan tetrasiklin türevi hangisidir?",
+          "secenekler": {
+            "A": "İvermektin",
+            "B": "Dietilkarbamazin",
+            "C": "Doksisiklin",
+            "D": "Albendazol",
+            "E": "Miltefosin"
+          },
+          "dogru": "C",
+          "aciklama": "Doksisiklin Wolbachia'ya etkili mikrofilarisidal tetrasiklindir.",
+          "sik_aciklamalari": {
+            "A": "İvermektin onkoserkiyaziste eşsiz bir ilaçtır ama tetrasiklin türevi değildir. Makrolide benzer yapısına rağmen antibakteriyel etkisi yoktur. Onkoserkiyazisin hem tedavisinde hem kontrolünde eşsizdir.",
+            "B": "Dietilkarbamazin Wuchereria bancrofti ve Loa loa'da kullanılan sentetik bir piperazin türevidir. Antibiyotik değildir ve Wolbachia'ya yönelik etki taşımaz. Tropikal eozinofilide 2 mg/kg × 3 dozunda kullanılır.",
+            "C": "Doksisiklin bir tetrasiklin türevidir ve mikrofilarisidal olarak kullanılır. Wuchereria bancrofti, onkoserkiyazis ve Wolbachia'ya etkilidir. Bu etki filaryal parazitin ortakçı bakterisini hedeflemesine dayanır.",
+            "D": "Albendazol lenfatik filariozis programlarında üçüncü ilaç olarak kullanılan bir benzimidazoldür. Tetrasiklin yapısında değildir. Dietilkarbamazin ve ivermektinden sonra kullanılan üçüncü ilaçtır.",
+            "E": "Miltefosin leishmaniasisin viseral, kutanöz ve mukozal formlarında kullanılan tek oral ajandır. Topikal veya oral uygulanabilir ve 12 yaş üzerinde endikedir. Filaryal enfeksiyonlarda ya da Wolbachia'ya karşı kullanılmaz."
+          },
+          "s": 20,
+          "kazanim": 12,
+          "id": "k3-06-antihelmintik-ilaclar-q30"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Günümüzde filaryal enfeksiyonlarda dietilkarbamazinden daha yaygın kullanılmasının nedeni çok daha az yan etkisi olan ilaç hangisidir?",
+          "secenekler": {
+            "A": "Bithional",
+            "B": "Piperazin",
+            "C": "İvermektin",
+            "D": "Tiyabendazol",
+            "E": "Metrifonat"
+          },
+          "dogru": "C",
+          "aciklama": "İvermektin daha az yan etkisiyle DEC'ten daha yaygın kullanılır.",
+          "sik_aciklamalari": {
+            "A": "Bithional Fasciola hepatica ve paragonimiyazisde kullanılır. Filaryal enfeksiyonlarda dietilkarbamazinin yerini alan ilaç değildir. Gün aşırı 15 doz uygulanan bir ilaçtır.",
+            "B": "Piperazin askariazis ve enterobiaziste alternatif bir GABA agonistidir. Doku içi filaryal parazitlerde kullanılmaz. Doz aşımında nöbetler ve nefes almada zorluk görülebilir.",
+            "C": "İvermektin glutamat kapılı klorür kanallarına bağlanan geniş spektrumlu bir antiparaziterdir. Çok daha az yan etkisi nedeniyle günümüzde dietilkarbamazinden daha yaygın ve güvenli kullanılır. Bu güvenlik üstünlüğü kullanımının yaygınlaşmasını sağlamıştır.",
+            "D": "Tiyabendazol ivermektin ve diğer benzimidazollerden daha toksik bir benzimidazoldür. Daha az yan etkili seçenek olarak tanımlanamaz. Stevens-Johnson sendromu ve karaciğer yetmezliği yapabilir.",
+            "E": "Metrifonat yalnız Schistosoma haematobium için kullanılan bir organofosfattır. Filaryal enfeksiyonlarda dietilkarbamazinin alternatifi değildir. Yumurtalara etkisiz olduğu için yumurta atılımı sürebilir."
+          },
+          "s": 20,
+          "kazanim": 12,
+          "id": "k3-06-antihelmintik-ilaclar-q31"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Mikrofilarya yükü çok fazla olan hastada dietilkarbamazin öncesinde uygulanan yaklaşım aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Aferezle yükün indirilmesi",
+            "B": "Kortikosteroidle tedaviye başlanması",
+            "C": "Praziquantel eklenmesi",
+            "D": "İlacın tek yüksek dozla verilmesi",
+            "E": "Niklozamidle bağırsak temizliği"
+          },
+          "dogru": "A",
+          "aciklama": "Mikrofilarya yükü çok fazlaysa önce aferezle indirilir.",
+          "sik_aciklamalari": {
+            "A": "Aferez kandan istenen bileşenin ayrılarak uzaklaştırılmasıdır. Mikrofilarya yükü çok fazlaysa dietilkarbamazin öncesi aferezle yük indirilir. Bu işlem ölen mikrofilaryalara bağlı ağır reaksiyon riskini azaltır.",
+            "B": "Kortikosteroide geçiş şiddetli alerjik reaksiyon geliştikten sonra yapılan yaklaşımdır. Yüksek yükü tedavi öncesi azaltmak için kullanılan yöntem değildir. Bu basamak tedaviye başladıktan sonraki ağır reaksiyon içindir.",
+            "C": "Praziquantel şistozom ve sestodlarda etkili bir ilaçtır. Mikrofilarya yükünü azaltmak için dietilkarbamazin öncesi kullanılmaz. Sıçanlarda abortif olduğu için gebelikte de kullanılmaz.",
+            "D": "Yüksek dozla başlamak ölen parazitlere bağlı alerjiyi artırır. Dietilkarbamazinde tersine düşük dozla başlanması önerilir. Ölen parazit yükü arttıkça protein reaksiyonları da ağırlaşır.",
+            "E": "Niklozamid tenya enfeksiyonlarında lümende etkili bir ilaçtır. Kandaki mikrofilarya yükü üzerinde etkisi yoktur. GİS emilimi az olan bu ilaç kandaki parazitlere ulaşmaz."
+          },
+          "s": 19,
+          "kazanim": 12,
+          "id": "k3-06-antihelmintik-ilaclar-q32"
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "metin": "İvermektinin kaynağını, yapısını ve geniş spektrumunu açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "İvermektin için aşağıdakilerden hangisinin söylenmesi mümkün değildir?",
+          "secenekler": {
+            "A": "Yapısal olarak makrolidlere benzer",
+            "B": "Antibakteriyel etkisi yoktur",
+            "C": "Ektoparazitlere de etkilidir",
+            "D": "Strongiloidiyazisde etkilidir",
+            "E": "Tamamen sentetik bir antiparaziterdir"
+          },
+          "dogru": "E",
+          "aciklama": "Avermektin B Streptomyces avermitilis fermentatıdır; ivermektin sentetik değildir.",
+          "sik_aciklamalari": {
+            "A": "İvermektin yapısal olarak makrolid antibiyotiklere benzer. Bu benzerliğe rağmen antibakteriyel etkisi yoktur; ifade doğrudur. Makrolid benzerliği antibiyotik etkisi anlamına gelmez.",
+            "B": "İvermektin makrolide benzese de bakterilere etkili değildir. Antiparaziter etkisi nematod ve eklem bacaklılara yöneliktir. Bu özellik ilacın yalnız parazitlere seçici olduğunu gösterir.",
+            "C": "İvermektin nematod gibi endoparazitlerin yanında insekt ve akar gibi ektoparazitlere de etkilidir. Bu nedenle uyuz ve bitlenmede kullanılır. Bu geniş spektrum ilacı ektoparazitozlarda da kullanışlı kılar.",
+            "D": "İvermektin filaryazis, strongiloidiyazis ve kutanöz larva migransta etkilidir. Geniş spektrumu bu endikasyonları kapsar. Strongiloidozis dozu 200 mcg/kg olarak verilir.",
+            "E": "İvermektin topraktaki Streptomyces avermitilis'in fermentatı olan avermektin B'den elde edilir. Doğal kaynaklı bu maddeden türediği için tamamen sentetik olduğu söylenemez. Bu nedenle yarı sentetik bir ajan olarak tanımlanır."
+          },
+          "s": 21,
+          "kazanim": 13,
+          "id": "k3-06-antihelmintik-ilaclar-q33",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Avermektin B hangi mikroorganizmanın fermentatıdır?",
+          "secenekler": {
+            "A": "Wolbachia",
+            "B": "Streptomyces avermitilis",
+            "C": "Areca catechu",
+            "D": "Leishmania donovani",
+            "E": "Sarcoptes scabiei"
+          },
+          "dogru": "B",
+          "aciklama": "Avermektin B Streptomyces avermitilis fermentatıdır.",
+          "sik_aciklamalari": {
+            "A": "Wolbachia filaryal parazitlerle birlikte yaşayan bir bakteridir. Doksisiklinin mikrofilarisidal etkisi bu bakteriye yöneldiği için önem taşır. Avermektin üretiminde rolü yoktur; avermektin Streptomyces avermitilis fermentatıdır.",
+            "B": "Streptomyces avermitilis toprakta yaşayan bir aktinomiçestir. Avermektin B bu organizmanın fermentatıdır ve ivermektin bu kaynaktan türetilir. Bu doğal kaynak ivermektinin tamamen sentetik olmadığını gösterir.",
+            "C": "Areca catechu toksik bileşeni arekolin olan bir bitkidir. Arekolin tuzları 1930'larda antelmintik olarak kullanılmıştır; avermektin kaynağı değildir. Arekolin oral submukoz fibroz ve karsinom yapar.",
+            "D": "Leishmania viseral leishmaniasis yapan bir protozoondur. Tedavi edilen etken olup ilaç kaynağı değildir. Kala-azar bu etkenin yaptığı şiddetli viseral formdur.",
+            "E": "Sarcoptes scabiei uyuza yol açan zorunlu insan paraziti akardır. İvermektinin tedavi ettiği etkenlerden biridir; avermektin üretmez. Bulaşması için 15–20 dakika ten teması gerekir."
+          },
+          "s": 21,
+          "kazanim": 13,
+          "id": "k3-06-antihelmintik-ilaclar-q34"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Aşağıdakilerden hangisi ivermektinin etkili olduğu durumlar arasında yer almaz?",
+          "secenekler": {
+            "A": "Demodikozis",
+            "B": "Pediküloz",
+            "C": "Kutanöz larva migrans",
+            "D": "Fasiolazis",
+            "E": "Rozasea"
+          },
+          "dogru": "D",
+          "aciklama": "İvermektin filaryazis, strongiloidiyazis, uyuz, bitlenme, demodikozis, rozasea vb.'de etkilidir.",
+          "sik_aciklamalari": {
+            "A": "Demodikozis Demodex akarlarının yaptığı deri enfeksiyonudur. İvermektin akar gibi ektoparazitlere etkili olduğundan bu tabloda kullanılır. Akarlar ivermektinin etkili olduğu ektoparazitler arasındadır.",
+            "B": "Pediküloz bitlenmedir ve insekt kaynaklı bir ektoparazitozdur. İvermektinin etkili olduğu durumlar arasında sayılır. Bu tablo insekt kaynaklı ektoparazitozlar arasında yer alır.",
+            "C": "Kutanöz larva migrans deride göç eden nematod larvalarının yaptığı tablodur. İvermektin bu durumda etkilidir. Bu durum nematod larvalarına bağlı bir deri tablosudur.",
+            "D": "Fasiolazis Fasciola hepatica'nın yol açtığı trematod enfeksiyonudur. Tedavisinde bithional kullanılır; ivermektinin spektrumu bu trematodu kapsamaz. Bu trematod enfeksiyonunda praziquantel de etkili değildir.",
+            "E": "Rozasea yüzde kızarıklıkla giden kronik bir deri hastalığıdır. İvermektinin etkili olduğu durumlar arasında sayılır. İvermektinin etki alanı bu deri hastalığını da kapsar."
+          },
+          "s": 21,
+          "kazanim": 13,
+          "id": "k3-06-antihelmintik-ilaclar-q35"
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "metin": "İvermektinin farmakokinetiğini ve onkoserkiyazisteki kullanımını açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "İvermektinin insandaki farmakokinetik özellikleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Parenteral yolla da kullanılır",
+            "B": "Büyük kısmı idrarla atılır",
+            "C": "Doku penetrasyonu zayıftır",
+            "D": "Kan-beyin bariyerini geçemez",
+            "E": "Yarı ömrü 4 saattir"
+          },
+          "dogru": "D",
+          "aciklama": "İvermektin yalnız oral kullanılır, KBB'yi geçemez, %98 feçesle atılır, yarı ömrü 16 saattir.",
+          "sik_aciklamalari": {
+            "A": "Parenteral yol damar ya da kas içine uygulamadır. İvermektin insanda yalnız oral yoldan kullanılır. Bu kısıt ilacın klinik kullanımını oral formla sınırlar.",
+            "B": "İvermektin karaciğerde metabolize edilen bir ilaçtır ve idrarla atılımı yalnız %1 düzeyindedir. İlacın %98'i feçesle atılır. Bu nedenle büyük kısmının idrarla atıldığı ifadesi yanlıştır.",
+            "C": "Doku penetrasyonu ilacın dokulara geçme yeteneğidir. İvermektinin dağılım hacmi 50 L olup doku penetrasyonu mükemmeldir. Dağılım hacminin 50 L olması geniş doku dağılımını gösterir.",
+            "D": "İvermektin doku penetrasyonu mükemmel olan ve yalnız oral kullanılan bir ilaçtır. Buna karşın insanlarda kan-beyin bariyerini geçemez. Bu nedenle insanda merkezi sinir sistemi yan etkileri sınırlıdır.",
+            "E": "4 saatlik yarı ömür, oral emilimi %10'un altında olan mebendazolün değeridir. İvermektinin yarı ömrü ise 16 saattir. Bu iki ilacın kinetik değerlerinin karıştırılması sık yapılan bir hatadır."
+          },
+          "s": 22,
+          "kazanim": 14,
+          "id": "k3-06-antihelmintik-ilaclar-q36"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Onkoserkiyazis tedavisinde ivermektinle ilgili;\nI. Yalnız mikrofilaryalara etkilidir.\nII. Tedaviden sonra 3–6 ay mikrofilarya oluşumunu engeller.\nIII. Doz 12 ay arayla tekrarlanır.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "Yalnız I",
+            "B": "I, II ve III",
+            "C": "I ve II",
+            "D": "II ve III",
+            "E": "Yalnız III"
+          },
+          "dogru": "B",
+          "aciklama": "Onkoserkiyaziste ivermektin yalnız mikrofilaryalara etkili, 3–6 ay baskılar, 12 ayda bir tekrarlanır.",
+          "sik_aciklamalari": {
+            "A": "Yalnız mikrofilaryalara etkili olması doğrudur. Mikrofilarya oluşumunu engelleme süresi ve 12 aylık tekrar da doğru olduğundan seçim eksiktir. Tek öncül seçimi diğer doğru bilgileri dışarıda bırakır.",
+            "B": "Onkoserkiyaziste ivermektin yalnız mikrofilaryalara etkilidir ve 3–6 ay mikrofilarya oluşumunu engeller. Doz 12 ay arayla tekrarlanır; üç öncül de doğrudur. Direnç gelişimi de bu ilaçta sınırlıdır.",
+            "C": "Mikrofilaryaya etki ve 3–6 aylık baskılama doğrudur. Dozun 12 ay arayla tekrarlanması da doğru olduğundan üçüncü öncül eksik kalır. Tekrar aralığı kontrol programlarının temelini oluşturur.",
+            "D": "Baskılama süresi ve tekrar aralığı doğrudur. Yalnız mikrofilaryalara etkili olması da doğru bir öncüldür; dışarıda bırakılamaz. Mikrofilaryaya etki tedavinin hedefini tanımlar.",
+            "E": "12 aylık tekrar aralığı doğrudur. Diğer iki öncül de doğru olduğundan tek öncül seçimi eksiktir. Bu bilgiler birlikte ivermektinin kontrol programlarındaki yerini açıklar."
+          },
+          "s": 23,
+          "kazanim": 14,
+          "id": "k3-06-antihelmintik-ilaclar-q37",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Strongiloidozis tedavisinde ivermektinin endike olduğu doz aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "150 mcg/kg",
+            "B": "11 mg/kg",
+            "C": "30 mg/kg",
+            "D": "75 mg/kg",
+            "E": "200 mcg/kg"
+          },
+          "dogru": "E",
+          "aciklama": "Strongiloidozisde ivermektin 200 mcg/kg verilir.",
+          "sik_aciklamalari": {
+            "A": "150 mcg/kg onkoserkiyaziste aç karına verilen tek dozdur. Dermal ve göz mikrofilaryalarını eradike eder; strongiloidozis dozu değildir. Bu dozla dermal ve göz mikrofilaryaları çoğunlukla eradike edilir.",
+            "B": "11 mg/kg pirantel pamoatın aç karına verilen dozudur. İvermektinin mikrogram düzeyindeki dozuyla karıştırılmamalıdır. Kıl kurdunda 15 gün içinde ikinci doz gerekir.",
+            "C": "30 mg/kg bithionalin paragonimiyazis ve fasiolazisde gün aşırı verilen dozudur. İvermektin dozu değildir. Bithional 8 yaş altında dikkatle kullanılmalıdır.",
+            "D": "75 mg/kg piperazinin askariyazisde günde bir kez, 2 gün verilen dozudur. İvermektinin strongiloidozis dozuyla ilgisi yoktur. Bulantı, kusma, ishal ve baş ağrısı yapabilir.",
+            "E": "İvermektin strongiloidozis tedavisinde 200 mcg/kg dozunda endikedir. Bu değer klasik uyuzda kullanılan oral dozla da aynıdır. Klasik uyuzda da aynı doz bir hafta arayla iki kez verilir."
+          },
+          "s": 23,
+          "kazanim": 14,
+          "id": "k3-06-antihelmintik-ilaclar-q38"
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "metin": "İvermektinin glutamat kapılı klorür kanalı mekanizmasını ve kontrendikasyonlarını açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Streptomyces türünden elde edilen, onkoserkiazis tedavisinde kullanılan ve glutamat kapılı klorür kanallarına bağlanan yarı sentetik antelmintik hangisidir?",
+          "secenekler": {
+            "A": "İvermektin",
+            "B": "Praziquantel",
+            "C": "Dietilkarbamazin",
+            "D": "Pirantel pamoat",
+            "E": "Mebendazol"
+          },
+          "dogru": "A",
+          "aciklama": "İvermektin Streptomyces kaynaklı, glutamat kapılı Cl- kanalına bağlanan ajandır.",
+          "sik_aciklamalari": {
+            "A": "İvermektin Streptomyces avermitilis kaynaklı avermektinden elde edilir. Glutamat kapılı klorür kanallarına bağlanır ve onkoserkiyazisin tedavi ve kontrolünde eşsizdir. Ayrıca strongiloidozis, uyuz ve bitlenmede de etkilidir.",
+            "B": "Praziquantel parazit hücre zarının Ca++ geçirgenliğini artırarak etki eder. Doğal kaynaklı değildir ve onkoserkiyazis ilacı olarak tanımlanmaz. Tüm şistozomlarda ve sestodlarda kullanılır.",
+            "C": "Dietilkarbamazin sentetik bir piperazin türevidir. Mikrofilaryaların yüzey yapısını bozarak etki eder, klorür kanalına bağlanmaz. Wuchereria bancrofti ve Loa loa'ya endikedir.",
+            "D": "Pirantel pamoat asetilkolin salınımı ve kolinesteraz inhibisyonuyla paraziti felç eder. Lümende etkili bir ilaç olup filaryal enfeksiyonlarda kullanılmaz. Kıl kurdu ve Ascaris enfeksiyonlarında kullanılır.",
+            "E": "Mebendazol paraziter mikrotübül sentezini inhibe eden, yan etkisi az bir benzimidazoldür. Oral emilimi %10'un altındadır ve iki yaşından büyüklerde kullanılır. Streptomyces kaynaklı değildir ve klorür kanalına bağlanmaz."
+          },
+          "s": 24,
+          "kazanim": 15,
+          "id": "k3-06-antihelmintik-ilaclar-q39",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "İvermektinin omurgasız kas ve sinir hücrelerinde glutamat kapılı klorür kanallarına bağlanmasının sonucu aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Depolarizasyon ve spastik kasılma",
+            "B": "Mikrotübül yıkımı",
+            "C": "Hiperpolarizasyon ve felç",
+            "D": "ATPaz aktivitesinin artışı",
+            "E": "Asetilkolin birikimi"
+          },
+          "dogru": "C",
+          "aciklama": "Klorür geçirgenliği artışı hiperpolarizasyon, felç ve ölüm yapar.",
+          "sik_aciklamalari": {
+            "A": "Depolarizasyon ve spastik kasılma praziquantelin Ca++ geçirgenliğini artırarak parazit zarında yaptığı etkidir. İvermektin ise klorür girişini artırarak bunun tersine hiperpolarizasyon yapar. İki mekanizmanın karıştırılması klasik bir tuzaktır.",
+            "B": "Mikrotübül sentezinin bozulması albendazol ve mebendazol gibi benzimidazollerin enerji metabolizmasına yönelik etkisidir. İvermektin ise iyon kanalı üzerinden sinir ve kas hücresine etki eder. Bu nedenle sonuç mikrotübül yıkımı değildir.",
+            "C": "Klorür geçirgenliğinin artması hücre içini daha negatif yapar. Bu hiperpolarizasyon parazitte felç ve ölüme yol açar. Bu mekanizma omurgasız kas ve sinir hücrelerine seçicidir.",
+            "D": "ATPaz aktivitesini uyarma, tenya enfeksiyonlarında ikinci basamak olan niklozamidin ölüm oluşturma yoludur. İvermektinin klorür kanalı etkisi enzim uyarısı içermez. Kanal açılması doğrudan hücre zarı potansiyelini değiştirir.",
+            "E": "Asetilkolin birikimi kolinesteraz inhibitörü organofosfatların sonucudur. İvermektin klorür kanalını açarak etki eder. Metrifonat bu yolla Schistosoma haematobium'u felç eder."
+          },
+          "s": 24,
+          "kazanim": 15,
+          "id": "k3-06-antihelmintik-ilaclar-q40"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "İvermektin kullanan hastada aşağıdaki ilaçlardan hangisinin kullanımı kontrendikedir?",
+          "secenekler": {
+            "A": "Doksisiklin",
+            "B": "Albendazol",
+            "C": "Valproik asit",
+            "D": "Antihistaminik",
+            "E": "Permetrin"
+          },
+          "dogru": "C",
+          "aciklama": "GABA etkisini artıran valproik asit, benzodiazepin, barbitüratlar ivermektinle kontrendikedir.",
+          "sik_aciklamalari": {
+            "A": "Doksisiklin Wolbachia'ya etkili bir tetrasiklindir ve filaryal enfeksiyonlarda mikrofilarisidal kullanılır. İvermektinle kontrendikasyonu tanımlanmamıştır. Doksisiklin Wuchereria bancrofti ve onkoserkiyaziste de etkilidir.",
+            "B": "Albendazol lenfatik filariozis programlarında ivermektinden sonra kullanılan bir benzimidazoldür. GABA etkisini artırmadığı için kontrendike değildir. Ölen parazitlerin alerjik etkisine karşı kortikosteroidle birlikte verilebilir.",
+            "C": "Valproik asit GABA etkisini artıran bir antiepileptiktir. Benzodiazepin ve barbitüratlarla birlikte ivermektin kullanımı süresince kontrendike sayılır. Bu ilaçlar ivermektinin GABA üzerindeki potansiyalize edici etkisini artırır.",
+            "D": "Antihistaminikler dietilkarbamazin tedavisinde alerjik reaksiyonu önlemek için eklenebilen ilaçlardır. GABA etkisini artırmadıkları için ivermektinle kontrendike gruba girmezler. Kontrendike grup valproik asit, benzodiazepin ve barbitüratlardır.",
+            "E": "Permetrin uyuz tedavisinde kullanılan, yetişkinde boyundan ayak parmaklarına sürülen topikal bir ilaçtır. Kurutlu uyuzda oral ivermektinle kombine edilir. Bu nedenle ivermektinle birlikte kullanımı kontrendike değildir."
+          },
+          "s": 25,
+          "kazanim": 15,
+          "id": "k3-06-antihelmintik-ilaclar-q41",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "İvermektinin gebelik ve çocuklarda kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Gebelikte C kategorisindedir ve kullanılmamalıdır",
+            "B": "Gebelikte güvenle kullanılır",
+            "C": "2 yaş üstünde güvenlik kanıtı yeterlidir",
+            "D": "Gebelikte A kategorisindedir",
+            "E": "Yalnız 12 yaş üstünde endikedir"
+          },
+          "dogru": "A",
+          "aciklama": "İvermektin gebelikte C kategorisi, kullanılmaz; 5 yaş altında güvenlik kanıtı yok.",
+          "sik_aciklamalari": {
+            "A": "İvermektin gebelikte C kategorisinde yer alır ve kullanılmamalıdır. Ayrıca 5 yaş altında güvenlik kanıtı yoktur. Bu kısıtlar uyuz tedavisinde oral ivermektin seçerken de dikkate alınır.",
+            "B": "İvermektin gebelikte C kategorisinde yer alan bir ilaçtır. Gebelikte kullanılmaması önerildiğinden güvenle kullanıldığı ifadesi yanlıştır. Uyuzda da oral ivermektin gebe ve emzirenlerde uygun değildir.",
+            "C": "2 yaş sınırı mebendazol ve niklozamid kullanımında anılır. İvermektinde 5 yaş altında güvenlik kanıtı yoktur. Küçük çocuklarda ivermektin için kanıt eksiktir.",
+            "D": "A kategorisi gebelikte risk göstermemiş ilaçlar için kullanılan bir sınıflamadır. İvermektin ise C kategorisindedir ve gebelikte kullanılmamalıdır. Kategori bilgisinin yer değiştirmesi bu şıkkı yanlış yapar.",
+            "E": "12 yaş sınırı miltefosin için tanımlanmıştır. İvermektinde belirtilen sınır 5 yaş altında güvenlik kanıtı olmamasıdır. Miltefosin leishmaniasiste kullanılan tek oral ajandır."
+          },
+          "s": 25,
+          "kazanim": 15,
+          "id": "k3-06-antihelmintik-ilaclar-q42"
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "metin": "Mebendazolün mikrotübül mekanizmasını, farmakokinetiğini ve kullanımını açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Mebendazolün antelmintik aktivitesi hangi mekanizmaya dayanır?",
+          "secenekler": {
+            "A": "GABA reseptör agonizmi",
+            "B": "Glutamat kapılı klorür kanalı aktivasyonu",
+            "C": "Kolinesteraz inhibisyonu",
+            "D": "Ca++ geçirgenliğinin artırılması",
+            "E": "Paraziter mikrotübül sentezinin inhibisyonu"
+          },
+          "dogru": "E",
+          "aciklama": "Mebendazol paraziter mikrotübül sentezini inhibe eder.",
+          "sik_aciklamalari": {
+            "A": "GABA reseptör agonizmi piperazinin mekanizmasıdır ve sinir uçlarında hiperpolarizasyon yapar. Mebendazol hücre iskeletini hedef alır. Felçli solucan peristaltizmle canlı atılır.",
+            "B": "Glutamat kapılı klorür kanalı ivermektinin bağlandığı ve hiperpolarizasyonla felç oluşturduğu hedeftir. Mebendazolün etkisi iyon kanalı üzerinden değildir. Mebendazol enerji metabolizmasına mikrotübül sentezi üzerinden etki eder.",
+            "C": "Kolinesteraz inhibisyonu metrifonat gibi organofosfatların asetilkolin birikimiyle felç yaptığı mekanizmadır. Mebendazol bu enzimi hedeflemez. Etkisi parazitin enerji metabolizmasında mikrotübül sentezini bozmasına dayanır.",
+            "D": "Ca++ geçirgenliğini artırmak praziquantelin şistozom ve sestodlarda spastik felç oluşturan etki şeklidir. Mebendazol iyon geçirgenliğini değiştirmez. Mebendazolün hedefi parazitin mikrotübül sentezidir.",
+            "E": "Mebendazol benzimidazol grubundan, yan etkisi az bir antelmintiktir. Aktivitesi paraziter mikrotübül sentezinin inhibisyonuna dayanır. Albendazol de aynı benzimidazol mekanizmasını paylaşır."
+          },
+          "s": 26,
+          "kazanim": 16,
+          "id": "k3-06-antihelmintik-ilaclar-q43"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Mebendazolün farmakokinetiğiyle ilgili aşağıdakilerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Oral emilimi %90'ın üzerindedir",
+            "B": "Oral emilimi %10'un altındadır",
+            "C": "Yarı ömrü 16 saattir",
+            "D": "Plazma proteinlerine bağlanmaz",
+            "E": "Yağlı besinle emilimi artırılarak verilir"
+          },
+          "dogru": "B",
+          "aciklama": "Mebendazol oral emilimi <%10, %90 proteine bağlı, yarı ömür 4 saat.",
+          "sik_aciklamalari": {
+            "A": "%90 değeri mebendazolün emilen kısmının proteine bağlanma oranıdır. Oral emilimi ise %10'un altındadır. Bu iki oranın karıştırılması sık yapılan bir hatadır.",
+            "B": "Mebendazolün oral emilimi %10'un altındadır. Emilen kısmın %90'ı plazma proteinlerine bağlanır ve yarı ömrü 4 saattir. Düşük emilim nedeniyle sistemik yan etkileri azdır.",
+            "C": "16 saatlik yarı ömür, büyük kısmı feçesle atılan ivermektine aittir. Mebendazolün yarı ömrü 4 saattir. Albendazolün 10 saatlik yarı ömrüyle birlikte bu değerlerin karıştırılması sık bir tuzaktır.",
+            "D": "Plazma proteinlerine bağlanma ilacın kanda taşınma biçimini belirleyen bir özelliktir. Mebendazolün emilen kısmının %90'ı plazma proteinlerine bağlanır. Bu nedenle bağlanmadığı ifadesi yanlıştır.",
+            "E": "Yağlı besinle emilimi artırma albendazolde doku içi parazitler için uygulanır. Mebendazol tableti çiğnenerek yutulur. Doz 100 mg günde bir, 15 gün boyuncadır."
+          },
+          "s": 26,
+          "kazanim": 16,
+          "id": "k3-06-antihelmintik-ilaclar-q44"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Mebendazolle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Simetidin plazma seviyesini artırır",
+            "B": "Sirozlu hastada dikkatli kullanılır",
+            "C": "Trikuriyazise etkisi çok sınırlı bildirilmiştir",
+            "D": "Hayvanlarda teratojenik etkisi gösterilmemiştir",
+            "E": "Trişinoziste yoğun enfeksiyonda kortikosteroidle kombine edilir"
+          },
+          "dogru": "D",
+          "aciklama": "Mebendazol hayvanlarda teratojendir.",
+          "sik_aciklamalari": {
+            "A": "Simetidin mebendazolün plazma seviyesini artıran bir ilaçtır. Bu etkileşim mebendazol tedavisinde dikkate alınması gereken doğru bir bilgidir. Bu yüzden yanlış ifadeyi arayan soruda doğru cevap olamaz.",
+            "B": "Siroz karaciğerin ilerleyici yapısal hasarıyla giden bir hastalıktır. Sirozlu hastada mebendazol kullanımı dikkat gerektirir. Bu bilgi doğru olduğundan yanlış ifade olarak seçilemez.",
+            "C": "Trikuriyazis Trichuris kaynaklı bir bağırsak nematod enfeksiyonudur. Son çalışmalarda mebendazolün bu enfeksiyona etkisinin çok sınırlı olduğu bildirilmiştir. İfade doğru olduğundan yanlış seçenek değildir.",
+            "D": "Mebendazol kısa süreli tedavide neredeyse yan etkisiz bir benzimidazoldür. Ancak hayvanlarda teratojendir; teratojenik etki gösterilmediği ifadesi yanlıştır. Bulantı, kusma, ishal ve döküntü görülebilir.",
+            "E": "Trişinoziste mebendazolün doku içi parazitlere etkisi sınırlıdır. Yoğun enfeksiyonda kortikosteroidle kombine edilir; ifade doğrudur. Kortikosteroid eklenmesi doku reaksiyonunu sınırlamak içindir."
+          },
+          "s": 28,
+          "kazanim": 16,
+          "id": "k3-06-antihelmintik-ilaclar-q45"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "metin": "Metrifonatın organofosfat yapısını, S. haematobium'daki yerini ve sınırlılıklarını açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Metrifonat (triklorfon) aşağıdaki parazitlerden hangisinin tedavisinde kullanılır?",
+          "secenekler": {
+            "A": "Schistosoma mansoni",
+            "B": "Schistosoma japonicum",
+            "C": "Fasciola hepatica",
+            "D": "Schistosoma haematobium",
+            "E": "Taenia saginata"
+          },
+          "dogru": "D",
+          "aciklama": "Metrifonat yalnız S. haematobium için kullanılır.",
+          "sik_aciklamalari": {
+            "A": "Schistosoma mansoni oksamnikin ve praziquantelle tedavi edilen bir şistozom türüdür. Metrifonat bu türe etkisiz olduğundan kullanılmaz. Bu tür için oksamnikin praziquantelin alternatifidir.",
+            "B": "Schistosoma japonicum praziquantelin öldürdüğü şistozom türlerinden biridir. Metrifonatın bu türe etkisi yoktur. Bu tür praziquantelle öldürülen şistozomlar arasında yer alır.",
+            "C": "Fasciola hepatica karaciğerde yerleşen bir trematoddur ve bithionalle tedavi edilir. Metrifonatın tek endikasyonu ise Schistosoma haematobium enfeksiyonudur. Triklabendazolün yerini almış bir ilaçla tedavi edilir.",
+            "D": "Schistosoma haematobium yumurtaları idrarla atılan bir şistozom türüdür. Metrifonat Schistosoma mansoni ve Schistosoma japonicum'a etkisizdir, yalnız bu tür için kullanılır. Organofosfat yapılı bu ilaç kolinesteraz inhibitörüdür.",
+            "E": "Taenia saginata niklozamidle yüksek başarıyla tedavi edilen bir tenyadır. Metrifonat bir şistozom ilacıdır ve tenyalarda kullanılmaz. Taenia solium ve Diphyllobothrium latum da aynı ilacın etkili olduğu sestodlardır."
+          },
+          "s": 29,
+          "kazanim": 17,
+          "id": "k3-06-antihelmintik-ilaclar-q46",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Metrifonatla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Gebelerde güvenle kullanılır",
+            "B": "Yumurtalara etkisizdir",
+            "C": "GABA agonizmiyle felç yapar",
+            "D": "S. mansoni'de ilk seçenektir",
+            "E": "Tek doz yeterlidir"
+          },
+          "dogru": "B",
+          "aciklama": "Metrifonat yumurtaya etkisizdir; gebelerde kullanılmaz; 14 gün arayla tekrarlanır.",
+          "sik_aciklamalari": {
+            "A": "Metrifonat organofosfat yapılı bir kolinesteraz inhibitörüdür. Gebelerde kullanılamadığı için güvenle kullanıldığı ifadesi yanlıştır. Dozu 10 mg/kg olup 14 gün arayla tekrarlanır.",
+            "B": "Metrifonat organofosfat yapılı bir kolinesteraz inhibitörüdür. Yumurtalara etkisiz olduğundan tüm erişkinler ölse bile yumurtalar idrarla atılmaya devam edebilir. Bu nedenle tedavi sonrası idrarda yumurta görülmesi başarısızlık anlamına gelmez.",
+            "C": "GABA agonizmi piperazinin hiperpolarizasyonla solucanı felç ettiği mekanizmadır. Metrifonat ise kolinesteraz inhibisyonuyla paraziti felç ederek öldürür. Mekanizmaların yer değiştirmesi bu ifadeyi yanlış yapar.",
+            "D": "Schistosoma mansoni metrifonata yanıt vermeyen bir şistozom türüdür. Bu türde oksamnikin praziquantelin alternatifi olarak kullanılır. Metrifonatın tek endikasyonu ise Schistosoma haematobium'dur.",
+            "E": "Metrifonatın dozu 10 mg/kg'dır ve 14 gün arayla tekrarlanır. Tek dozun yeterli olduğu ifadesi yanlıştır. Doz 10 mg/kg olarak uygulanır."
+          },
+          "s": 29,
+          "kazanim": 17,
+          "id": "k3-06-antihelmintik-ilaclar-q47"
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "metin": "Niklozamidin tenya tedavisindeki yerini ve ATPaz üzerinden etkisini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Tenya enfeksiyonlarında ikinci basamak kullanılan, solucanlarda ATPaz aktivitesini uyararak ölüme neden olan ilaç hangisidir?",
+          "secenekler": {
+            "A": "Piperazin",
+            "B": "Metrifonat",
+            "C": "Oksamnikin",
+            "D": "Dietilkarbamazin",
+            "E": "Niklozamid"
+          },
+          "dogru": "E",
+          "aciklama": "Niklozamid ATPaz aktivitesini uyarır; tenyada 2. basamaktır.",
+          "sik_aciklamalari": {
+            "A": "Piperazin GABA reseptör agonisti olarak yuvarlak kurtları felç eder. Tenyalarda ATPaz üzerinden etki eden ilaç değildir. Askariazis ve enterobiaziste alternatif tedavidir.",
+            "B": "Metrifonat organofosfat yapılı bir kolinesteraz inhibitörüdür ve yalnız Schistosoma haematobium'da kullanılır. Yumurtalara etkisiz olması da sınırlılıklarındandır. Tenya tedavisinde ve ATPaz uyarısında yeri yoktur.",
+            "C": "Oksamnikin Schistosoma mansoni tedavisinde praziquantelin alternatifi olan bir ilaçtır. Katayama sendromunda da etkilidir. Tenya endikasyonu ve ATPaz üzerinden etki mekanizması tanımlanmamıştır.",
+            "D": "Dietilkarbamazin mikrofilaryaların yüzey yapısını bozan sentetik bir piperazin türevidir. Filariazis, loiyazis ve tropikal eozinofili tedavisinde kullanılır. Bağırsak lümenindeki tenyalarda kullanılmaz.",
+            "E": "Niklozamid GİS emilimi az olan bir tenya ilacıdır. Solucanlarda ATPaz aktivitesini uyararak ölüme yol açar ve tenyada ikinci basamakta yer alır. Başarısı Taenia saginata, Taenia solium ve Diphyllobothrium latum'da yüzde doksanın üzerindedir."
+          },
+          "s": 30,
+          "kazanim": 18,
+          "id": "k3-06-antihelmintik-ilaclar-q48",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Niklozamidle ilgili;\nI. Sistiserkozis ve kist hastalığında etkisizdir.\nII. Aç karına 2 g tek doz çiğnenerek alınır.\nIII. Gebelikte güvenle kullanılır.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "I ve II",
+            "B": "Yalnız I",
+            "C": "Yalnız II",
+            "D": "II ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "A",
+          "aciklama": "Niklozamid kistte etkisiz, aç karına 2 g çiğnenerek; gebelikte kullanılmaz.",
+          "sik_aciklamalari": {
+            "A": "Niklozamid sistiserkozis ve kist hastalığında etkisizdir ve aç karına 2 g tek doz çiğnenerek alınır. Gebelikte ve 2 yaş altında kullanılmadığından üçüncü öncül yanlıştır. Yan etkileri GİS ile ilişkili, hafif ve geçicidir.",
+            "B": "Sistiserkozis ve kistte etkisizlik doğrudur. Aç karına 2 g tek doz çiğneyerek alınması da doğru olduğundan seçim eksiktir. Tek öncül seçimi diğer doğru bilgiyi dışarıda bırakır.",
+            "C": "Uygulama biçimi doğrudur. Sistiserkozis ve kist hastalığında etkisiz olması da doğru olduğundan tek öncül eksik kalır. Etkisizlik bilgisi ilacın kist hastalığındaki sınırını gösterir.",
+            "D": "Uygulama biçimi doğrudur. Ancak niklozamid gebelikte kullanılmaz; üçüncü öncül yanlış olduğundan bu bileşim hatalıdır. Gebelik ve 2 yaş altı niklozamidin kullanılmadığı durumlardır.",
+            "E": "İlk iki öncül doğrudur. Niklozamid gebelikte kullanılmadığından üç öncülü birden doğru sayan seçim hatalıdır. Bir yanlış öncül tüm bileşimi geçersiz kılar."
+          },
+          "s": 30,
+          "kazanim": 18,
+          "id": "k3-06-antihelmintik-ilaclar-q49"
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "metin": "Oksamnikinin S. mansoni ve Katayama sendromundaki yerini ve yan etkilerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "S. mansoni tedavisinde praziquantelin alternatifi olan ve akut şistozomiyaziste (Katayama sendromu) etkili ilaç hangisidir?",
+          "secenekler": {
+            "A": "Metrifonat",
+            "B": "Niklozamid",
+            "C": "Oksamnikin",
+            "D": "Bithional",
+            "E": "Mebendazol"
+          },
+          "dogru": "C",
+          "aciklama": "Oksamnikin S. mansoni'de praziquantel alternatifi, Katayama'da etkilidir.",
+          "sik_aciklamalari": {
+            "A": "Metrifonat organofosfat yapılı bir kolinesteraz inhibitörüdür ve yalnız Schistosoma haematobium'da kullanılır. Schistosoma mansoni'ye etkisizdir. Bu nedenle praziquantelin bu türdeki alternatifi olamaz.",
+            "B": "Niklozamid tenyalarda kullanılan, emilimi az bir ilaçtır. Şistozom enfeksiyonlarında yeri yoktur. Başarısı Taenia saginata ve Taenia solium'da yüzde doksanın üzerindedir.",
+            "C": "Oksamnikin Schistosoma mansoni'nin serker dışındaki ergin ve olgunlaşmamış formlarına etkilidir. Praziquantelin alternatifidir ve Katayama sendromunda etkilidir. Oral emilimi besinlerle artar ve gebelikte kontrendikedir.",
+            "D": "Bithional Fasciola hepatica ve pulmoner paragonimiyazis tedavisinde kullanılan bir ilaçtır. Yan etkileri hafif ve geçicidir. Schistosoma mansoni ve Katayama sendromu için tanımlanmış bir endikasyonu yoktur.",
+            "E": "Mebendazol mikrotübül sentezini inhibe eden, oral emilimi %10'un altında olan bir benzimidazoldür. Bağırsak nematodlarında kullanılır. Şistozomiyazis tedavisindeki ilaçlar arasında sayılmadığı için bu soruya uymaz."
+          },
+          "s": 31,
+          "kazanim": 19,
+          "id": "k3-06-antihelmintik-ilaclar-q50",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Oksamnikin kullanan hastada görülebilecek yan etkiler arasında aşağıdakilerden hangisi yer alır?",
+          "secenekler": {
+            "A": "Korneal opasite",
+            "B": "Pansitopeni",
+            "C": "Turuncu idrar",
+            "D": "Oral submukoz fibroz",
+            "E": "İrreversibl karaciğer yetmezliği"
+          },
+          "dogru": "C",
+          "aciklama": "Oksamnikinde SSS belirtileri, GİS yakınmaları ve turuncu idrar görülebilir.",
+          "sik_aciklamalari": {
+            "A": "Korneal opasite ivermektinle bazı hastalarda görülebilen bir göz lezyonudur. Bu nedenle ivermektin kullananlarda göz yakınmaları izlenir. Oksamnikin için tanımlanmış yan etkiler arasında bulunmaz.",
+            "B": "Pansitopeni albendazolün yan etkileri arasında sayılır. Oksamnikinde tanımlanan yan etkiler SSS ve GİS belirtileri ile turuncu idrardır. Üç günlük kısa kullanımda yan etki beklenmez.",
+            "C": "Oksamnikinle SSS belirtileri baskındır; bulantı, kusma, ishal, kolik ve hafif ateş görülebilir. Turuncu idrar da bu ilaca özgü yan etkiler arasında sayılır. Bu ilaç epilepside mümkünse kullanılmaz.",
+            "D": "Oral submukoz fibroz Areca catechu bileşeni arekolinin toksik etkisidir. Arekolin ayrıca oral skuamöz hücreli karsinom ve genotoksisite yapar. Oksamnikinin yan etki profiliyle bir ilişkisi yoktur.",
+            "E": "İrreversibl karaciğer yetmezliği tiyabendazolün ciddi toksik etkisidir. Oksamnikinin yan etki profilinde sayılmaz. Stevens-Johnson sendromu da aynı ilacın ağır etkileri arasındadır."
+          },
+          "s": 31,
+          "kazanim": 19,
+          "id": "k3-06-antihelmintik-ilaclar-q51"
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "metin": "Uyuzun etkenini, tanısını ve permetrin, ivermektin, lindan gibi tedavi seçeneklerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "kolay",
+          "soru": "Uyuzun etkeni aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Sarcoptes scabiei var. hominis",
+            "B": "Onchocerca volvulus",
+            "C": "Fasciola hepatica",
+            "D": "Wuchereria bancrofti",
+            "E": "Echinococcus granulosus"
+          },
+          "dogru": "A",
+          "aciklama": "Uyuz Sarcoptes scabiei var. hominis akarının yaptığı ektoparazitozdur.",
+          "sik_aciklamalari": {
+            "A": "Sarcoptes scabiei var. hominis zorunlu insan paraziti olan bir akardır. Uyuz bu akarın yol açtığı ektoparazitozdur ve bulaşma için uzun süreli ten teması gerekir.",
+            "B": "Onchocerca volvulus nehir körlüğüne yol açan filaryal bir nematoddur. İvermektinle tedavi edilir ama uyuz etkeni değildir. Nehir körlüğü olarak da bilinen bu hastalıkta ivermektin eşsizdir.",
+            "C": "Fasciola hepatica karaciğere yerleşen bir trematoddur. Tedavisinde bithional triklabendazolün yerini almıştır. Deride yaşayan bir ektoparazit akar olmadığından uyuz tablosunun etkeni olarak kabul edilemez.",
+            "D": "Wuchereria bancrofti lenfatik filariozis etkeni olan bir nematoddur. Dietilkarbamazin ve doksisiklin bu etkende kullanılır. Deri ektoparazitozu yapmadığından uyuz etkeni değildir.",
+            "E": "Echinococcus granulosus kistik ekinokokkoz etkenidir; kesin konağı köpek, ara konağı koyundur. Hidatik kist en sık karaciğer ve akciğerde gelişir. Uyuzla bir ilişkisi yoktur."
+          },
+          "s": 32,
+          "kazanim": 20,
+          "id": "k3-06-antihelmintik-ilaclar-q52"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Uyuzla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Kaşıntı gündüz belirgin olarak artar",
+            "B": "Kesin tanı serolojik testle konur",
+            "C": "Başarılı tedaviden sonra semptomlar hemen kaybolur",
+            "D": "Nükslerin çoğu ilaç direncine bağlıdır",
+            "E": "Bulaşma için 15–20 dakika doğrudan ten teması gerekir"
+          },
+          "dogru": "E",
+          "aciklama": "Uyuz bulaşı 15–20 dk ten teması; nükslerin çoğu tedavi edilmeyen temaslardan.",
+          "sik_aciklamalari": {
+            "A": "Uyuzun tipik kaşıntısı geceleri artar ve aile üyelerini de etkiler. Gündüz artış ifadesi yanlıştır. Gece artan kaşıntı aile üyelerinde de görülür.",
+            "B": "Uyuzun kesin tanısı akar, yumurta veya dışkı peletinin mikroskobik olarak gösterilmesiyle konur. Ön tanı ise gece artan kaşıntı öyküsüne dayanır. Serolojik test kesin tanı yöntemi olarak tanımlanmamıştır.",
+            "C": "Başarılı uyuz tedavisinden sonra semptomların 2–6 hafta sürmesi yaygındır. Bu süreç tedavi başarısızlığı olarak yorumlanmamalıdır. Semptomların hemen kaybolduğu ifadesi bu nedenle yanlıştır.",
+            "D": "Uyuzda nükslerin çoğu tedavi edilmeyen temaslardan yeniden enfeksiyona bağlıdır. Bu nedenle temaslılar eşzamanlı tedavi edilir. Temaslıların tedavisi nüksleri önlemenin temel yoludur.",
+            "E": "Uyuz zorunlu insan paraziti bir akarın ektoparazitozudur. Akarın bulaşması için 15–20 dakika doğrudan ten teması gerekir. Bu nedenle yakın temaslıların hepsi eşzamanlı tedavi edilir."
+          },
+          "s": 32,
+          "kazanim": 20,
+          "id": "k3-06-antihelmintik-ilaclar-q53"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Kurutlu uyuzda önerilen tedavi aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Yalnız kükürt merhem",
+            "B": "Permetrin ile oral ivermektin kombinasyonu",
+            "C": "Yalnız krotamiton",
+            "D": "İlk sıra lindan losyonu",
+            "E": "Oral albendazol"
+          },
+          "dogru": "B",
+          "aciklama": "Kurutlu uyuzda permetrin + oral ivermektin önerilir.",
+          "sik_aciklamalari": {
+            "A": "Kükürt merhem 2 aylıktan küçük bebekler dahil çocuklarda güvenli bir uyuz ilacıdır. Kurutlu uyuzda önerilen kombinasyon değildir. Küçük bebeklerde tercih edilen güvenli bir seçenektir.",
+            "B": "Kurutlu uyuz yoğun akar yüküyle giden ağır formdur. Bu formda permetrin ile oral ivermektin kombinasyonu önerilir. Klasik uyuzda ise bu ilaçlardan biri tek başına yeterlidir.",
+            "C": "Krotamiton yetişkin uyuzunda FDA onaylı topikal bir ilaçtır ve çocuklarda kullanılmaz. Kurutlu uyuzun yoğun akar yükünde tek başına önerilen tedavi değildir. Önerilen yaklaşım permetrin ve oral ivermektin kombinasyonudur.",
+            "D": "Lindan organoklorür bir ilaçtır ve uyuzda ilk sıra değildir. Yalnız diğer ilaçlar başarısız olduğunda kullanılır. Gebe, emziren ve epilepsili hastalarda kullanılmaz.",
+            "E": "Albendazol bir benzimidazol antelmintiktir ve kutanöz larva migransta kullanılır. Uyuz tedavisinde önerilen ilaçlar arasında değildir. Viseral larva migrans ve trişinoziste de kullanılır."
+          },
+          "s": 33,
+          "kazanim": 20,
+          "id": "k3-06-antihelmintik-ilaclar-q54",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Uyuz tedavisinde lindanla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+          "secenekler": {
+            "A": "Uyuzda ilk sıra ilaçtır",
+            "B": "Epilepsili hastalarda güvenlidir",
+            "C": "Bebeklerde tercih edilir",
+            "D": "İlk sıra ilaç değildir",
+            "E": "Gebelerde güvenle kullanılır"
+          },
+          "dogru": "D",
+          "aciklama": "Lindan uyuzda ilk sıra değildir; yalnız diğer ilaçlar başarısızsa kullanılır.",
+          "sik_aciklamalari": {
+            "A": "Uyuzda en sık kullanılan ilk tedaviler permetrin ve ivermektindir. Lindan ilk sıra ilaç sayılmaz. Permetrin %5 yetişkinde tüm vücuda sürülür.",
+            "B": "Lindan organoklorür yapılı, ilk sırada kullanılmayan bir uyuz ilacıdır. Epilepsi lindanın kullanılmadığı durumlar arasında sayılır. Bu nedenle epilepsili hastada güvenli olduğu ifadesi yanlıştır.",
+            "C": "Bebekler lindanın kullanılmadığı gruplar arasındadır. Bu yaş grubunda 2 aylıktan küçükler dahil güvenli seçenek kükürt merhemdir. Lindanın bebeklerde tercih edildiği ifadesi yanlıştır.",
+            "D": "Lindan organoklorür yapılı bir uyuz ilacıdır. İlk sıra değildir; yalnız diğer ilaçların başarısız olduğu ya da tolere edilmediği hastalarda kullanılır. Ayrıca 50 kg altı ve yaşlı hastalarda da kullanılmaz.",
+            "E": "Gebe ve emziren kadınlar lindanın kullanılmadığı gruplardandır. Lindan ayrıca tahriş veya yaralı ciltte ve 50 kg altındaki hastalarda da kullanılmaz. Gebelikte güvenli olduğu ifadesi yanlıştır."
+          },
+          "s": 34,
+          "kazanim": 20,
+          "id": "k3-06-antihelmintik-ilaclar-q55"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "2 aylıktan küçük bebekler dahil çocuklarda güvenli kabul edilen uyuz tedavisi aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Krotamiton",
+            "B": "Oral ivermektin",
+            "C": "Lindan losyonu",
+            "D": "Kükürt merhem",
+            "E": "Oral albendazol"
+          },
+          "dogru": "D",
+          "aciklama": "Kükürt merhem 2 aylıktan küçük bebekler dahil güvenlidir.",
+          "sik_aciklamalari": {
+            "A": "Krotamiton yetişkin uyuzunda FDA onaylı topikal bir ilaçtır. Çocuklarda kullanılmadığı için küçük bebeklerde güvenli seçenek olarak önerilemez. Bu yaş grubunda kükürt merhem tercih edilir.",
+            "B": "Oral ivermektin klasik uyuzda kullanılabilen bir ilaçtır. Gebe, emziren ve 15 kg altı çocuklarda uygun değildir. Yaklaşık bir hafta arayla iki doz yemekle alınabilir.",
+            "C": "Lindan losyonu %1 konsantrasyonda kullanılan organoklorür bir uyuz ilacıdır. Bebek, çocuk, yaşlı ve yaralı ciltli hastalarda kullanılmaz. Bu nedenle bebeklerde güvenli seçenek değildir.",
+            "D": "Kükürt %5–10 merhem bir topikal uyuz ilacıdır. 2 aylıktan küçük bebekler dahil çocuklarda güvenli kabul edilir. Merhem konsantrasyonu %5–10 arasındadır.",
+            "E": "Albendazol bir benzimidazoldür ve uyuz tedavisinde kullanılmaz. Larva migrans gibi nematod enfeksiyonlarında yeri vardır. Kist hidatik ve nörosistiserkozda başlıca ilaçtır."
+          },
+          "s": 33,
+          "kazanim": 20,
+          "id": "k3-06-antihelmintik-ilaclar-q56"
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "metin": "Praziquantelin farmakokinetiğini, etkileşimlerini ve Ca++ geçirgenliği mekanizmasını açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Antiparaziter praziquantel için aşağıdakilerden hangisi yanlıştır?",
+          "secenekler": {
+            "A": "Hızla ve tama yakın emilir",
+            "B": "İV ardışık üç dozla kitlesel tedavi yapılır",
+            "C": "Yaklaşık %80'i proteine bağlanır",
+            "D": "Atılımının çoğu renaldir",
+            "E": "Tablet yemekten sonra çiğnenmeden alınır"
+          },
+          "dogru": "B",
+          "aciklama": "Praziquantel oral tek dozla kitlesel tedavi sağlar.",
+          "sik_aciklamalari": {
+            "A": "Praziquantel hızla ve tama yakın emilen oral bir antelmintiktir. Plazmada 3 saatte doruk düzeye ulaşır. Bu ifade doğru olduğundan yanlışı arayan soruda cevap olamaz.",
+            "B": "Praziquantel hızla ve tama yakın emilen oral bir ilaçtır. Kitlesel tedavi programları oral tek dozla yapılır; intravenöz üç doz ifadesi yanlıştır. Kitlesel programların temeli oral tek dozun yeterli olmasıdır.",
+            "C": "Praziquantelin yaklaşık %80'i plazma proteinlerine bağlanır. Bu oran ilacın plazmadaki taşınma biçimini belirler. İfade doğru olduğundan yanlış seçenek değildir.",
+            "D": "Praziquantel karaciğerde metabolize edilen bir ilaçtır ve atılımının yaklaşık %70'i böbrek yoluyla olur. Bu nedenle atılımın çoğunun renal olduğu ifadesi doğrudur. Yanlışı arayan soruda cevap olamaz.",
+            "E": "Praziquantel tableti yemekten sonra ve çiğnenmeden alınır. Bu uygulama biçimi ilacın kullanım talimatının parçasıdır. İfade doğru olduğundan yanlış seçenek değildir."
+          },
+          "s": 35,
+          "kazanim": 21,
+          "id": "k3-06-antihelmintik-ilaclar-q57",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Solucan kaslarında spazm ve felç yapan, şistozomlara hızlı Ca++ girişi sağlayan ve sestodlarda da kullanılan ilaç hangisidir?",
+          "secenekler": {
+            "A": "İvermektin",
+            "B": "Piperazin",
+            "C": "Metrifonat",
+            "D": "Albendazol",
+            "E": "Praziquantel"
+          },
+          "dogru": "E",
+          "aciklama": "Praziquantel Ca++ geçirgenliğini artırarak spazm ve felç yapar.",
+          "sik_aciklamalari": {
+            "A": "İvermektin glutamat kapılı klorür kanalını açarak hiperpolarizasyon yapan bir avermektindir. Bu etki spastik değil gevşek felçle sonuçlanır. Ca++ girişi ve spazm oluşturmadığı için kökteki tanıma uymaz.",
+            "B": "Piperazin GABA agonizmiyle hiperpolarizasyon yapıp gevşek felç oluşturan bir antelmintiktir. Felçli solucan peristaltizmle canlı olarak atılır. Ca++ girişi mekanizması taşımadığı için kökle örtüşmez.",
+            "C": "Metrifonat kolinesteraz inhibisyonuyla etki eden organofosfat bir antelmintiktir. Yalnız Schistosoma haematobium'da kullanılır ve yumurtalara etkisizdir. Sestodlarda yeri olmadığı için kökteki ilaç değildir.",
+            "D": "Albendazol mikrotübül sentezini bozan, ovisidal etkili bir benzimidazoldür. Ca++ girişi yaparak spastik felç oluşturmaz. Etkisi iyon kanalı değil enerji metabolizması üzerinden gelişir.",
+            "E": "Praziquantel parazit hücre zarının Ca++ geçirgenliğini artırarak depolarizasyon yapar. Bu etki spazm ve felce yol açar; tüm şistozomlarda ve sestodlarda kullanılır. Teniyazis, Hymenolepis nana ve difillobotriyazisde etkisi tam ve mükemmeldir."
+          },
+          "s": 35,
+          "kazanim": 21,
+          "id": "k3-06-antihelmintik-ilaclar-q58",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Praziquantelin biyoyararlanımını azaltan ilaç aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Karbamazepin",
+            "B": "Simetidin",
+            "C": "Karbonhidrattan zengin besin",
+            "D": "Albendazol",
+            "E": "Doksisiklin"
+          },
+          "dogru": "A",
+          "aciklama": "Fenitoin, karbamazepin, kortikosteroid PZQ'yu azaltır; simetidin ve karbonhidrat artırır.",
+          "sik_aciklamalari": {
+            "A": "Karbamazepin enzim indükleyici bir antiepileptiktir. Fenitoin ve kortikosteroidlerle birlikte praziquantelin biyoyararlanımını azaltır. Fenitoin ve kortikosteroidler de aynı yönde etki eder.",
+            "B": "Simetidin bir H2 reseptör blokeridir ve praziquantel düzeyini azaltmaz, tersine artırır. Aynı artırıcı etkileşim mebendazol için de tanımlanmıştır. Bu nedenle biyoyararlanımı azaltan ilaç değildir.",
+            "C": "Karbonhidrattan zengin besin praziquantel düzeyini artıran etkenlerdendir. Simetidinle birlikte ilacın plazma düzeyini yükselten tarafta yer alır. Bu nedenle biyoyararlanımı azaltan seçenek değildir.",
+            "D": "Albendazol kist hidatikte praziquantelle birlikte kullanılan bir benzimidazoldür. Praziquantel düzeyini azaltan bir etkileşimi tanımlanmamıştır. Kist hidatikte bu ikilinin kombinasyonu iyi bir tercihtir.",
+            "E": "Doksisiklin Wolbachia'ya etkili, mikrofilarisidal kullanılan bir tetrasiklin türevidir. Onkoserkiyazis ve Wuchereria bancrofti'ye etkilidir. Praziquantel düzeyini azaltan bir etkileşimi tanımlanmamıştır."
+          },
+          "s": 35,
+          "kazanim": 21,
+          "id": "k3-06-antihelmintik-ilaclar-q59"
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "metin": "Praziquantelin şistozomiyaz, kist hidatik ve nörosistiserkozdaki kullanımını ve güvenliğini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Kist hidatikte praziquantelin albendazolle birlikte kullanılmasının nedeni aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Germinal membranı aşar ama proskolekslere etkisizdir",
+            "B": "Albendazolün emilimini artırır",
+            "C": "Proskoleksleri öldürür ama germinal membranı aşamaz",
+            "D": "Yumurtalara etkili olduğu için",
+            "E": "Albendazolün yan etkilerini azaltır"
+          },
+          "dogru": "C",
+          "aciklama": "PZQ proskoleksleri öldürür ama germinal membranı aşamaz; albendazolle kullanılır.",
+          "sik_aciklamalari": {
+            "A": "Bu şıkta praziquantelin kist hidatikteki özellikleri ters verilmiştir. İlaç proskoleksleri öldürür ancak germinal membranı aşamaz. Albendazolle kombinasyonun asıl gerekçesi bu membran sınırlılığıdır.",
+            "B": "Albendazolün emilimini artıran etken yağlı besindir; aç karına emilimi düşük kalır. Praziquantelin albendazol emilimini artırdığına ilişkin bir bilgi yoktur. Kombinasyonun gerekçesi emilim değil membran sınırlılığıdır.",
+            "C": "Praziquantel kist hidatikte proskoleksleri öldürür. Germinal membranı aşamadığı için pre ve postoperatif dönemde albendazolle birlikte kullanılır. Cerrahi öncesi ve sonrası bu kombinasyon kullanılır.",
+            "D": "Praziquantel yumurtaya etkili değildir. Kombinasyonun gerekçesi yumurta etkisi değil membran sınırlılığıdır. Bu durum Taenia solium'un bağırsaktaki yumurtalarında dikkat gerektirir.",
+            "E": "Albendazolün yan etkileri kısa kullanımda zaten hafiftir. Praziquantelin bu yan etkileri azalttığına dair bilgi yoktur. Albendazol kısa kullanımda zaten yan etkisizdir."
+          },
+          "s": 36,
+          "kazanim": 22,
+          "id": "k3-06-antihelmintik-ilaclar-q60"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Praziquantelin etkili olmadığı durum aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Teniyazis",
+            "B": "Difillobotriyazis",
+            "C": "Fasiolazis",
+            "D": "S. japonicum enfeksiyonu",
+            "E": "H. nana enfeksiyonu"
+          },
+          "dogru": "C",
+          "aciklama": "Praziquantel fasiolazise etkili değildir.",
+          "sik_aciklamalari": {
+            "A": "Teniyazis tenyaların yaptığı bir sestod bağırsak enfeksiyonudur. Praziquantelin bu enfeksiyondaki etkisi tam ve mükemmeldir. Bu nedenle ilacın etkisiz kaldığı bir durum olarak seçilemez.",
+            "B": "Difillobotriyazis Diphyllobothrium latum'un yaptığı sestod enfeksiyonudur. Praziquantel bu tabloda tam etkilidir; niklozamid de bu etkende yüksek başarı gösterir. Etkisizlik örneği olarak seçilemez.",
+            "C": "Fasiolazis Fasciola hepatica'nın yaptığı bir trematod enfeksiyonudur. Praziquantel fasiolazise etkili değildir; tedavide bithional kullanılır. Bu enfeksiyonda bithional triklabendazolün yerini almıştır.",
+            "D": "Schistosoma japonicum bir şistozom türüdür. Praziquantel Schistosoma japonicum ve Schistosoma mekongi dahil tüm şistozomları öldürür. Schistosoma mekongi de praziquantelin öldürdüğü türler arasındadır.",
+            "E": "Hymenolepis nana bağırsakta yaşayan bir sestoddur. Praziquantelin bu enfeksiyondaki etkisi tam ve mükemmeldir. Bu nedenle ilacın etkisiz kaldığı durumları sayan soruda doğru cevap olamaz."
+          },
+          "s": 36,
+          "kazanim": 22,
+          "id": "k3-06-antihelmintik-ilaclar-q61",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "zor",
+          "soru": "Nörosistiserkozda praziquantel tedavisiyle ilgili;\nI. Tedavi sırasındaki nörolojik semptomlar ölen parazitlerden kaynaklanır.\nII. Kortikosteroidler praziquantel plazma düzeyini yarı yarıya düşürür.\nIII. Oküler sistiserkoziste etkilidir.\nifadelerinden hangileri doğrudur?",
+          "secenekler": {
+            "A": "I ve II",
+            "B": "Yalnız I",
+            "C": "Yalnız II",
+            "D": "I ve III",
+            "E": "I, II ve III"
+          },
+          "dogru": "A",
+          "aciklama": "Nörolojik semptomlar ölen parazitlerden; kortikosteroid PZQ düzeyini yarıya düşürür; oküler sistiserkozda etkisiz.",
+          "sik_aciklamalari": {
+            "A": "Nörolojik semptomlar ilaçtan değil ölen parazitlerden kaynaklanır ve kortikosteroidler praziquantel düzeyini yarıya düşürür. Praziquantel oküler sistiserkoziste etkisiz olduğundan üçüncü öncül yanlıştır. Bu nedenle tedavi sırasında kortikosteroid kullanımı tartışmalıdır.",
+            "B": "Semptomların ölen parazitlerden kaynaklanması doğrudur. Kortikosteroidlerin düzeyi yarıya düşürmesi de doğru olduğundan seçim eksiktir. Tek öncül seçimi diğer doğru bilgiyi dışarıda bırakır.",
+            "C": "Kortikosteroid etkileşimi doğrudur. Semptomların kaynağına ilişkin ilk öncül de doğru olduğu için seçim eksik kalır. Kortikosteroid kombinasyonunun etkisi bu nedenle tartışmalıdır.",
+            "D": "İlk öncül doğrudur. Praziquantel oküler sistiserkoziste etkisiz olduğundan üçüncü öncülü içeren bileşim hatalıdır. Oküler formda etkisizlik bu ilacın sınırlılıklarından biridir.",
+            "E": "İlk iki öncül doğrudur. Oküler sistiserkozda etkisizlik nedeniyle üçünü birden doğru sayan seçim hatalıdır. Bir yanlış öncül tüm bileşimi geçersiz kılar."
+          },
+          "s": 37,
+          "kazanim": 22,
+          "id": "k3-06-antihelmintik-ilaclar-q62"
+        },
+        {
+          "zorluk": "kolay",
+          "soru": "Praziquantelin gebelikte kullanılmamasının nedeni aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Hayvanlarda teratojen olması",
+            "B": "Kan-beyin bariyerini geçememesi",
+            "C": "Turuncu idrar yapması",
+            "D": "Yumurtalara etkisiz olması",
+            "E": "Sıçanlarda abortif olması"
+          },
+          "dogru": "E",
+          "aciklama": "Praziquantel sıçanlarda abortiftir, gebelerde kullanılamaz.",
+          "sik_aciklamalari": {
+            "A": "Hayvanlarda teratojenite mebendazol için tanımlanmış bir güvenlik bulgusudur. Praziquantelde gebelik kısıtlamasının gerekçesi ise sıçanlarda gösterilen abortif etkidir. İki bilginin karıştırılması tipik bir çeldiricidir.",
+            "B": "Kan-beyin bariyerini geçememe ivermektinin özelliğidir. Gebelikteki kullanım kısıtıyla ilgili değildir. İvermektin bu özellik nedeniyle insanda SSS yan etkisi az bir ilaçtır.",
+            "C": "Turuncu idrar Schistosoma mansoni tedavisinde kullanılan oksamnikinle görülen zararsız bir yan etkidir. Oksamnikin ayrıca gebelikte kontrendikedir. Praziquantelin gebelik kısıtının nedeniyle ilgisi yoktur.",
+            "D": "Praziquantelin yumurtalara etkisiz olması parazitolojik bir sınırlılıktır. Bu nedenle Taenia solium'un bağırsakta kalan yumurtalarına dikkat edilir. Gebelikte kullanılmama gerekçesi ise bu değildir.",
+            "E": "Praziquantel sıçanlarda abortif etkili bulunmuş bir antelmintiktir. Bu bulgu nedeniyle gebelerde kullanılamaz. Kökte sorulan gebelik kısıtının gerekçesi tam olarak budur."
+          },
+          "s": 37,
+          "kazanim": 22,
+          "id": "k3-06-antihelmintik-ilaclar-q63"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Katayama sendromunda praziquantelle birlikte kullanımı önerilen ilaç grubu aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Antihistaminikler",
+            "B": "Kortikosteroidler",
+            "C": "Tetrasiklinler",
+            "D": "Benzimidazoller",
+            "E": "Azol antifungaller"
+          },
+          "dogru": "B",
+          "aciklama": "Katayama sendromunda PZQ + kortikosteroid önerilir.",
+          "sik_aciklamalari": {
+            "A": "Antihistaminikler dietilkarbamazin tedavisinde hafif alerjik reaksiyonları önlemek için eklenen ilaçlardır. Katayama sendromunda praziquantele eklenmesi önerilen grup değildir. Bu tabloda önerilen grup kortikosteroidlerdir.",
+            "B": "Kortikosteroidler güçlü antiinflamatuvar ilaçlardır. Akut şistozomiyazis olan Katayama sendromunda praziquantelle birlikte kullanılmaları önerilir. Akut şistozomiyazisteki inflamatuvar yanıtı baskılamak için eklenir.",
+            "C": "Tetrasiklinler antibiyotik grubudur; bu gruptan doksisiklin Wolbachia'ya etkili mikrofilarisidal bir ilaçtır. Akut şistozomiyazis tedavisinde yer almaz. Katayama sendromunda praziquantele eklenen grup kortikosteroidlerdir.",
+            "D": "Benzimidazoller mikrotübül sentezini bozan antelmintiklerdir. Kist hidatikte praziquantelle kombine edilir, Katayama sendromunda değil. Albendazol bu grubun kist hidatikte kullanılan üyesidir.",
+            "E": "Azol antifungaller ketokonazol, itrakonazol ve flukonazolü içeren gruptur. Leishmaniasisin yalnız kutanöz formunda tedavi seçeneği olarak kullanılırlar. Şistozomiyazis ve Katayama sendromu tedavisiyle ilgileri yoktur."
+          },
+          "s": 36,
+          "kazanim": 22,
+          "id": "k3-06-antihelmintik-ilaclar-q64"
+        }
+      ]
+    },
+    {
+      "no": 23,
+      "metin": "Pirantel pamoat ve tiyabendazolün mekanizma, kullanım ve toksisite özelliklerini açıklar.",
+      "sorular": [
+        {
+          "zorluk": "orta",
+          "soru": "Asetilkolin salınımı ve kolinesteraz inhibisyonuyla paraziti felç eden, GİS emilimi düşük olduğundan luminal organizmalara etkili ilaç hangisidir?",
+          "secenekler": {
+            "A": "Piperazin",
+            "B": "İvermektin",
+            "C": "Albendazol",
+            "D": "Pirantel pamoat",
+            "E": "Niklozamid"
+          },
+          "dogru": "D",
+          "aciklama": "Pirantel ACh salınımı + kolinesteraz inhibisyonuyla felç yapar; luminal etkilidir.",
+          "sik_aciklamalari": {
+            "A": "Piperazin GABA agonizmiyle hiperpolarizasyon yapan, askariazis ve enterobiaziste alternatif bir ilaçtır. Gastrointestinal emilimi hızlıdır. Kolinerjik mekanizma taşımadığı için kökteki tanıma uymaz.",
+            "B": "İvermektin glutamat kapılı klorür kanallarına bağlanır. Doku penetrasyonu mükemmeldir, luminal etkiyle sınırlı değildir. Dağılım hacmi 50 L olup yalnız oral kullanılır.",
+            "C": "Albendazol mikrotübül sentezini bozan bir benzimidazoldür. Yağlı besinle emilimi artırılarak doku içi parazitlerde de kullanılır. Kolinerjik mekanizma taşımadığı ve luminal etkiyle sınırlı olmadığı için kökle örtüşmez.",
+            "D": "Pirantel pamoat asetilkolin salınımı ve kolinesteraz inhibisyonuyla paraziti felç eder. GİS emilimi düşük olduğundan bağırsak lümenindeki organizmalarda etkilidir. Dozu aç karına 11 mg/kg'dır.",
+            "E": "Niklozamid emilimi az bir tenya ilacıdır ancak ATPaz aktivitesini uyararak etki eder. Kolinerjik mekanizma taşımaz. Başarısı tenyalarda yüzde doksanın üzerindedir."
+          },
+          "s": 38,
+          "kazanim": 23,
+          "id": "k3-06-antihelmintik-ilaclar-q65",
+          "uslup": "hoca"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "Pirantelin analoğu olan ve trişuriyazis tedavisinde kullanılan ilaç aşağıdakilerden hangisidir?",
+          "secenekler": {
+            "A": "Pirantel pamoat",
+            "B": "Tiyabendazol",
+            "C": "Mebendazol",
+            "D": "Okzantel pamoat",
+            "E": "Dietilkarbamazin"
+          },
+          "dogru": "D",
+          "aciklama": "Pirantelin analoğu okzantel pamoat trişuriyaziste kullanılır.",
+          "sik_aciklamalari": {
+            "A": "Pirantel pamoat kıl kurdu, Ascaris ve Trichostrongylus orientalis enfeksiyonlarında kullanılır. Analoğunun kendisi değil, ana ilaçtır. Kıl kurdunda 15 gün içinde ikinci doz gerekir.",
+            "B": "Tiyabendazol diğer benzimidazollerden daha toksik olan bir benzimidazol türevidir. Nöropsikiyatrik sorunlar ve karaciğer yetmezliği yapabilir. Pirantelle yapısal analog ilişkisi yoktur.",
+            "C": "Mebendazol bir benzimidazoldür ve trikuriyazise etkisinin çok sınırlı olduğu bildirilmiştir. Pirantel analoğu değildir. Doz 100 mg günde bir, 15 gün boyuncadır.",
+            "D": "Okzantel pamoat pirantelin yapısal analoğu olan bir antelmintiktir. Pirantelin etki alanını trişuriyazis tedavisine genişletir. Kökte sorulan analog ve endikasyon bilgisiyle tam örtüşür.",
+            "E": "Dietilkarbamazin sentetik bir piperazin türevidir ve Wuchereria bancrofti ile Loa loa'ya endikedir. Filaryal enfeksiyonlarda kullanılır. Pirantelle yapısal analog ilişkisi yoktur."
+          },
+          "s": 38,
+          "kazanim": 23,
+          "id": "k3-06-antihelmintik-ilaclar-q66"
+        },
+        {
+          "zorluk": "orta",
+          "soru": "İvermektin ve diğer benzimidazollerden daha toksik olan, Stevens-Johnson sendromu ve irreversibl karaciğer yetmezliği yapabilen ilaç hangisidir?",
+          "secenekler": {
+            "A": "Mebendazol",
+            "B": "Tiyabendazol",
+            "C": "Albendazol",
+            "D": "Pirantel pamoat",
+            "E": "Niklozamid"
+          },
+          "dogru": "B",
+          "aciklama": "Tiyabendazol daha toksiktir; SJS ve irreversibl karaciğer yetmezliği yapabilir.",
+          "sik_aciklamalari": {
+            "A": "Mebendazol kısa süreli tedavide neredeyse yan etkisiz bir benzimidazoldür. Bulantı, kusma ve döküntü görülebilir, hayvanlarda ise teratojendir. Diğer benzimidazollerden daha toksik ilaç olarak tanımlanmaz.",
+            "B": "Tiyabendazol %90'ı 48 saatte idrarla atılan bir benzimidazol türevidir. Nöropsikiyatrik sorunlar, irreversibl karaciğer yetmezliği ve Stevens-Johnson sendromu yapabilir. Bu toksisite profili onu diğer benzimidazollerden ayırır.",
+            "C": "Albendazol kısa kullanımda yan etkisizdir; pansitopeni gibi seyrek yan etkiler görülebilir. Stevens-Johnson sendromu onun için tanımlanmamıştır. Kist hidatik ve nörosistiserkozda başlıca ilaçtır.",
+            "D": "Pirantel pamoat GİS emilimi düşük olduğu için luminal organizmalara etkili bir ilaçtır. Kıl kurdu ve Ascaris enfeksiyonlarında kullanılır. Ağır sistemik toksisite profiliyle tanımlanmaz.",
+            "E": "Niklozamid tenya enfeksiyonlarında kullanılan, emilimi az bir ilaçtır. Yan etkileri GİS ile ilişkili, hafif ve geçicidir. Ağır karaciğer toksisitesi ve Stevens-Johnson sendromu tanımlanmamıştır."
+          },
+          "s": 39,
+          "kazanim": 23,
+          "id": "k3-06-antihelmintik-ilaclar-q67",
+          "uslup": "hoca"
+        }
+      ]
+    }
+  ],
+  "tarih": "2026-12-09",
+  "sira": 306,
+  "soru_sayisi": 67
+}

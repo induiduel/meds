@@ -88,6 +88,27 @@ def kaynak_md(ders: str, klasor: Path) -> str:
     return d["_bas"] + "".join(d[k] for k in DILIMLER)
 
 
+def gorsel_dilimi(ders: str) -> str:
+    """Metni olmayan (görüntüden okunmuş, `gorsel: true`) atomlar sayfa sayfa: anlatım bu sayfaları ATLAMAZ (H127/H794)."""
+    pk = KOK.parent / "meds_database_v2" / "ders_bilgi" / ders / "degerlendirme" / "paket.json"
+    if not pk.exists():
+        return ""
+    A = json.loads(pk.read_text(encoding="utf-8")).get("atomik_bilgi_envanteri") or []
+    A = A.get("atomlar", []) if isinstance(A, dict) else A
+    g: dict[int, list[str]] = {}
+    for a in A:
+        if a.get("gorsel") and a.get("s"):
+            g.setdefault(a["s"], []).append(f"  - {a.get('ifade', '')}")
+    if not g:
+        return ""
+    sat = ["\n## Görsel sayfalar (metin katmanı yok — ATLANMAZ, bu atomlarla anlatılır; `slayt.satir` boş, H127/H794)"]
+    for s_ in sorted(g):
+        sat += [f"- s{s_}:"] + g[s_]
+    sat.append("Çıkmış kuralı (H66): yukarıdaki çıkmışın bilgisini taşıyan cümleden hemen sonra o bilgiyi adıyla anan özgün bir "
+               "uyarı cümlesi yaz (\"… çıkmış sınavda sorulmuştur.\"), çıkmış kimliğini o uyarı cümlesinin `cikmis` listesine koy.")
+    return "\n".join(sat) + "\n"
+
+
 def kaynak_dilimleri(ders: str, klasor: Path, yalniz_s: set[int] | None = None) -> dict[str, str]:
     """yalniz_s verilirse atom dilimi (slayt dizini + bilgi paketi + atom) yalnız o slaytlarla sınırlanır."""
     def _al(x) -> bool:
@@ -236,7 +257,9 @@ Not: paketin atom/bilgi_paketleri/çıkmışı TEK kaynak (baglam/kaynak.md). Ke
 # kaynak dilimleri (ortak başlık bir kez). Aşama bunu TEK okumayla alır; ayrıca yalnız doldurulacak iskelet JSON'u okunur.
 #   katman → (kural paketi aşaması | None, şema bölüm başlığı önekleri, dilimler)
 IS: dict[str, tuple[str | None, tuple[str, ...], tuple[str, ...]]] = {
-    "anlatim": ("anlatim", ("anlatım",), ("hoca",)),
+    # 2026-12-09 (H794): anlatım çıkmışı ve görsel sayfaları görmüyordu → H66 sesli uyarısı sonradan eklendi (ses 2. kez),
+    # metinsiz şekil/tablo sayfaları atlandı (ek tur ~90k token). İkisi de dilim olarak verilir.
+    "anlatim": ("anlatim", ("anlatım",), ("hoca", "cikmis", "gorsel")),
     "onem_listesi": ("ornek_soru", ("önem",), ("atom", "hoca_sinav", "cikmis")),
     "ornek_soru": ("ornek_soru", ("örnek sorular", "önem"), ("atom", "cikmis", "uslup")),
     "cikmis_analiz": (None, ("çıkmış analizi",), ("cikmis", "atom_dar")),
@@ -314,6 +337,9 @@ def is_dosyalari(klasor: Path, ders: str, mod: str, dl: dict[str, str]) -> dict[
         if dilim:
             p += ["\n# DERS VERİSİ", dl["_bas"]]
         for d in dilim:
+            if d == "gorsel":
+                p.append(gorsel_dilimi(ders))
+                continue
             if d == "atom_dar":
                 if dar is None:
                     dar = kaynak_dilimleri(ders, klasor, cikmis_slaytlari(ders))["atom"]

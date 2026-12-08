@@ -1,0 +1,6213 @@
+{
+ "surum": 2,
+ "ders_id": "k3-31",
+ "anahtar": "k3-31-antimikrobik-ajanlarin-klinik-kullanimi",
+ "baslik": "Antimikrobik İlaçların Klinik Kullanımı, Önemi ve Önlemleri",
+ "bolumler": [
+  {
+   "id": "k3-31-b01",
+   "baslik": "Giriş",
+   "paragraflar": [
+    {
+     "id": "k3-31-p001",
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "ses": "Bu derste antimikrobik ajanların klinik kullanımını, yani doğru hastaya doğru ilacı doğru yol ve sürede nasıl seçeceğimizi öğreneceğiz.",
+       "ekran": "Bu derste antimikrobik ajanların klinik kullanımını, yani doğru hastaya doğru ilacı doğru yol ve sürede nasıl seçeceğimizi öğreneceğiz.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "antimikrobik ajanların klinik kullanımı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "Antimikrobik Ajanların Klinik Kullanımı"
+        ]
+       },
+       "id": "k3-31-c0001"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b02",
+   "baslik": "Antimikrobiklerin önemi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p002",
+     "sayfa": 2,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik ajanlar hem ciddi enfeksiyonların kontrolünde hem de kemoterapi, immün baskılama ve cerrahiye bağlı enfeksiyöz komplikasyonların önlenmesinde büyük ilerleme sağlamıştır.",
+       "ekran": "Antimikrobik ajanlar hem ciddi enfeksiyonların kontrolünde hem de kemoterapi, immün baskılama ve cerrahiye bağlı enfeksiyöz komplikasyonların önlenmesinde büyük ilerleme sağlamıştır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enfeksiyöz komplikasyonların önlenmesinde",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "Hem ciddi enfeksiyonların kontrolü ve iyileştirilmesinde,"
+        ]
+       },
+       "id": "k3-31-c0002"
+      },
+      {
+       "ses": "Gelişmekte olan birçok ülkede bu ilaçların reçetesiz satılması direnç gelişimini kolaylaştırır ve yaşamı tehdit eden enfeksiyonlarda tedavi seçeneklerini ciddi biçimde daraltır.",
+       "ekran": "Gelişmekte olan birçok ülkede bu ilaçların reçetesiz satılması direnç gelişimini kolaylaştırır ve yaşamı tehdit eden enfeksiyonlarda tedavi seçeneklerini ciddi biçimde daraltır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "reçetesiz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "reçetesiz temin edilebilmesi"
+        ]
+       },
+       "id": "k3-31-c0003"
+      },
+      {
+       "ses": "Bu nedenle klinisyenin ilk görevi, o hasta için antimikrobik tedavinin gerçekten gerekli olup olmadığına karar vermektir.",
+       "ekran": "Bu nedenle klinisyenin ilk görevi, o hasta için antimikrobik tedavinin gerçekten gerekli olup olmadığına karar vermektir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gerçekten gerekli",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "gerekli olup olmadığını belirlemek zorundadır."
+        ]
+       },
+       "id": "k3-31-c0004"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b03",
+   "baslik": "ESKAPE",
+   "paragraflar": [
+    {
+     "id": "k3-31-p003",
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Antimikrobiyal direnç, ciddi enfeksiyonların tedavisini doğrudan tehdit eden önemli bir sorundur.",
+       "ekran": "Antimikrobiyal direnç, ciddi enfeksiyonların tedavisini doğrudan tehdit eden önemli bir sorundur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Antimikrobiyal direnç",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Antimikrobiyal direnç tehdidi ve ciddi enfeksiyonların tedavisi"
+        ]
+       },
+       "id": "k3-31-c0005"
+      },
+      {
+       "ses": "Dirençli bakterilerin başında ESKAPE patojenleri gelir: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa ve Enterobacter türleri.",
+       "ekran": "Dirençli bakterilerin başında ESKAPE patojenleri gelir: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa ve Enterobacter türleri.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ESKAPE patojenleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "özellikle “ESKAPE” patojenleri"
+        ]
+       },
+       "id": "k3-31-c0006"
+      },
+      {
+       "ses": "ESKAPE grubu, ABD Hastalık Kontrol ve Önleme Merkezleri ile Dünya Sağlık Örgütü tarafından çoklu ilaca dirençli, yani MDR patojenler olarak tanımlanmıştır.",
+       "ekran": "ESKAPE grubu, ABD Hastalık Kontrol ve Önleme Merkezleri ile Dünya Sağlık Örgütü tarafından çoklu ilaca dirençli, yani MDR patojenler olarak tanımlanmıştır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "çoklu ilaca dirençli",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "olarak tanımlanmıştır."
+        ]
+       },
+       "id": "k3-31-c0007"
+      },
+      {
+       "ses": "Hastalık Kontrol Merkezlerinin acil sağlık tehdidi saydığı organizmalar ise Candida auris, karbapenem dirençli Enterobacterales ve karbapenem dirençli Acinetobacter'dir.",
+       "ekran": "Hastalık Kontrol Merkezlerinin acil sağlık tehdidi saydığı organizmalar ise Candida auris, karbapenem dirençli Enterobacterales ve karbapenem dirençli Acinetobacter'dir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "acil sağlık tehdidi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "organizmalar arasında Candida auris, karbapenem dirençli"
+        ]
+       },
+       "id": "k3-31-c0008"
+      },
+      {
+       "ses": "Bu acil tehdit listesini Clostridioides difficile ve ilaca dirençli Neisseria gonorrhoeae tamamlar.",
+       "ekran": "Bu acil tehdit listesini Clostridioides difficile ve ilaca dirençli Neisseria gonorrhoeae tamamlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Clostridioides difficile",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "difficile ve ilaca dirençli Neisseria gonorrhoeae yer almaktadır."
+        ]
+       },
+       "id": "k3-31-c0009"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b04",
+   "baslik": "Endikasyon sorusu",
+   "paragraflar": [
+    {
+     "id": "k3-31-p004",
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Tedaviye başlamadan önce hekim kendine beş soru sormalıdır; ilki, klinik bulgulara göre antimikrobik ajanın endike olup olmadığı ya da beklemenin daha mantıklı olup olmadığıdır.",
+       "ekran": "Tedaviye başlamadan önce hekim kendine beş soru sormalıdır; ilki, klinik bulgulara göre antimikrobik ajanın endike olup olmadığı ya da beklemenin daha mantıklı olup olmadığıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "endike",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "1. Klinik bulgulara göre bir antimikrobik ajan endike midir? Yoksa bu"
+        ]
+       },
+       "id": "k3-31-c0010"
+      },
+      {
+       "ses": "İkinci soru, mikrobiyolojik tanı için uygun klinik örneklerin alınıp alınmadığıdır.",
+       "ekran": "İkinci soru, mikrobiyolojik tanı için uygun klinik örneklerin alınıp alınmadığıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "uygun klinik örneklerin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "2. Mikrobiyolojik tanı koymak için uygun klinik örnekler alındı mı?"
+        ]
+       },
+       "id": "k3-31-c0011"
+      },
+      {
+       "ses": "Üçüncü soru, hastanın hastalığına yol açabilecek olası etiyolojik ajanların neler olduğudur.",
+       "ekran": "Üçüncü soru, hastanın hastalığına yol açabilecek olası etiyolojik ajanların neler olduğudur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "etiyolojik ajanların",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "3. Hastanın, hastalığı için olası etiyolojik ajanlar nelerdir?"
+        ]
+       },
+       "id": "k3-31-c0012"
+      },
+      {
+       "ses": "Dördüncü soru, ikincil olguları önlemek için ilk olguyla temas eden kişilerin nasıl korunacağıdır.",
+       "ekran": "Dördüncü soru, ikincil olguları önlemek için ilk olguyla temas eden kişilerin nasıl korunacağıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ikincil olguları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "korumasına yönelik ne gibi tedbirler alınacaktır?"
+        ]
+       },
+       "id": "k3-31-c0013"
+      },
+      {
+       "ses": "Beşinci soru da tedavinin hastaya klinik yarar sağlayacağına dair kanıt bulunup bulunmadığıdır.",
+       "ekran": "Beşinci soru da tedavinin hastaya klinik yarar sağlayacağına dair kanıt bulunup bulunmadığıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "klinik yarar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "klinik kanıt var mıdır?"
+        ]
+       },
+       "id": "k3-31-c0014"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b05",
+   "baslik": "Spektrum daraltma",
+   "paragraflar": [
+    {
+     "id": "k3-31-p005",
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Mikrobiyolojik testlerle özel bir etken bulununca yeni sorular gündeme gelir; ilki, başlangıçtaki ampirik ilacın yerine dar spektrumlu bir ajana geçilip geçilemeyeceğidir.",
+       "ekran": "Mikrobiyolojik testlerle özel bir etken bulununca yeni sorular gündeme gelir; ilki, başlangıçtaki ampirik ilacın yerine dar spektrumlu bir ajana geçilip geçilemeyeceğidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dar spektrumlu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "yerine dar spektrumlu bir ajan kullanılabilir mi?"
+        ]
+       },
+       "id": "k3-31-c0015"
+      },
+      {
+       "ses": "Ardından tek ajanın mı yoksa kombinasyonun mu gerektiği sorulur.",
+       "ekran": "Ardından tek ajanın mı yoksa kombinasyonun mu gerektiği sorulur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kombinasyonun",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "2. Tek bir ajan mı yoksa ilaçların kombinasyonu mu gerekli?"
+        ]
+       },
+       "id": "k3-31-c0016"
+      },
+      {
+       "ses": "Optimal doz, uygulama yolu ve tedavi süresi belirlenir.",
+       "ekran": "Optimal doz, uygulama yolu ve tedavi süresi belirlenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Optimal doz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "3. Optimal doz, uygulama yolu ve tedavinin süresi nedir?"
+        ]
+       },
+       "id": "k3-31-c0017"
+      },
+      {
+       "ses": "Tedaviye yanıt vermeyen hastaları saptamak için duyarlılık testi gibi hangi testlerin yapılacağı planlanır.",
+       "ekran": "Tedaviye yanıt vermeyen hastaları saptamak için duyarlılık testi gibi hangi testlerin yapılacağı planlanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "duyarlılık testi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "testler (ör. duyarlılık testi) yapılacaktır?"
+        ]
+       },
+       "id": "k3-31-c0018"
+      },
+      {
+       "ses": "Son olarak enfeksiyonun kökünü kazımak için hangi ek önlemlerin alınacağı düşünülür.",
+       "ekran": "Son olarak enfeksiyonun kökünü kazımak için hangi ek önlemlerin alınacağı düşünülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ek önlemlerin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "5. Enfeksiyonun kökünü kazımak için hangi ek tedbirler alınacaktır?"
+        ]
+       },
+       "id": "k3-31-c0019"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b06",
+   "baslik": "Apse drenajı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p006",
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Ek önlemlerin ilki cerrahidir; ölü doku ya da yabancı cisim çıkarılmalı, antimikrobik ajanların içine giremediği apse drene edilmelidir.",
+       "ekran": "Ek önlemlerin ilki cerrahidir; ölü doku ya da yabancı cisim çıkarılmalı, antimikrobik ajanların içine giremediği apse drene edilmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "içine giremediği",
+         "tur": "terim"
+        },
+        {
+         "metin": "apse",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "antimikrobik ajanların içine giremediği bir apsenin drenajı için"
+        ]
+       },
+       "id": "k3-31-c0020"
+      },
+      {
+       "ses": "Organ nakli yapılmış hastada immünosupresif tedavinin dozunun azaltılıp azaltılamayacağı da değerlendirilir.",
+       "ekran": "Organ nakli yapılmış hastada immünosupresif tedavinin dozunun azaltılıp azaltılamayacağı da değerlendirilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "immünosupresif tedavinin dozunun",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Organ nakli geçiren bir hastada immunosupresif tedavinin dozajını"
+        ]
+       },
+       "id": "k3-31-c0021"
+      },
+      {
+       "ses": "Bazı enfeksiyonlarda kortikosteroidle hastanın aşırı immün yanıtı azaltılarak mortalite ve morbidite düşürülebilir.",
+       "ekran": "Bazı enfeksiyonlarda kortikosteroidle hastanın aşırı immün yanıtı azaltılarak mortalite ve morbidite düşürülebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kortikosteroidle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "mortalite ve morbiditeyi azaltmak mümkün müdür?"
+        ]
+       },
+       "id": "k3-31-c0022"
+      },
+      {
+       "ses": "Kortikosteroid kullanımına örnek olarak ağır Pneumocystis jiroveci zatürresi ve Streptococcus pneumoniae menenjiti verilir.",
+       "ekran": "Kortikosteroid kullanımına örnek olarak ağır Pneumocystis jiroveci zatürresi ve Streptococcus pneumoniae menenjiti verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Pneumocystis jiroveci",
+         "tur": "terim"
+        },
+        {
+         "metin": "Streptococcus pneumoniae menenjiti",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Pneumocystis jiroveci zatürresinin ya da Streptococcus pneumoniae’dan ileri gelen"
+        ]
+       },
+       "id": "k3-31-c0023"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b07",
+   "baslik": "Ampirik tedavi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p007",
+     "sayfa": 7,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik ajanlar çoğu zaman sorumlu patojen ya da ilaç duyarlılığı bilinmeden önce kullanılır.",
+       "ekran": "Antimikrobik ajanlar çoğu zaman sorumlu patojen ya da ilaç duyarlılığı bilinmeden önce kullanılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bilinmeden önce",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "da belli bir ajana duyarlılık bilinmeden önce kullanılır."
+        ]
+       },
+       "id": "k3-31-c0024"
+      },
+      {
+       "ses": "Bu kullanıma ampirik ya da tahminsel tedavi denir ve belli bir klinik tabloyla edinilmiş deneyime dayanır.",
+       "ekran": "Bu kullanıma ampirik ya da tahminsel tedavi denir ve belli bir klinik tabloyla edinilmiş deneyime dayanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ampirik",
+         "tur": "terim"
+        },
+        {
+         "metin": "tahminsel tedavi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Antimikrobik ajanların bu şekilde kullanımına ampirik (ya da tahminsel)"
+        ]
+       },
+       "id": "k3-31-c0025"
+      },
+      {
+       "ses": "Ampirik tedavinin gerekçesi, erken müdahalenin sonucu iyileştireceği umududur.",
+       "ekran": "Ampirik tedavinin gerekçesi, erken müdahalenin sonucu iyileştireceği umududur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "erken müdahalenin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Ampirik tedavinin olağan haklı yanı, erken müdahalenin sonucu"
+        ]
+       },
+       "id": "k3-31-c0026"
+      },
+      {
+       "ses": "Örneğin nötropenik kanser hastasında ateşin ampirik tedavisi, etken nadiren bulunsa bile mortalite ve morbiditede çok etkileyici yarar sağlar.",
+       "ekran": "Örneğin nötropenik kanser hastasında ateşin ampirik tedavisi, etken nadiren bulunsa bile mortalite ve morbiditede çok etkileyici yarar sağlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "nötropenik kanser hastasında",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Örneğin, nötropenik kanser hastalarında ateşli epizodların ampirik"
+        ]
+       },
+       "id": "k3-31-c0027"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b08",
+   "baslik": "Toplum kökenli zatürre",
+   "paragraflar": [
+    {
+     "id": "k3-31-p008",
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Toplumdan edinilen bazı zatürre epizodlarında olduğu gibi, özel patojeni belirlemek çoğu zaman zordur.",
+       "ekran": "Toplumdan edinilen bazı zatürre epizodlarında olduğu gibi, özel patojeni belirlemek çoğu zaman zordur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "zatürre",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Toplumdan geçen ve özel patojenin belirlenmesi zor olan belli zatürre"
+        ]
+       },
+       "id": "k3-31-c0028"
+      },
+      {
+       "ses": "Böyle tablolarda ampirik tedaviye alınan klinik yanıt, olası patojen için önemli bir ipucu olabilir.",
+       "ekran": "Böyle tablolarda ampirik tedaviye alınan klinik yanıt, olası patojen için önemli bir ipucu olabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "önemli bir ipucu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Bu gibi olgularda ampirik tedaviye klinik bir yanıt, olası patojen için"
+        ]
+       },
+       "id": "k3-31-c0029"
+      },
+      {
+       "ses": "Ampirik tedaviyle belirtiler çoğunlukla azalırken mikrobiyolojik test sonuçları da hazır hale gelir.",
+       "ekran": "Ampirik tedaviyle belirtiler çoğunlukla azalırken mikrobiyolojik test sonuçları da hazır hale gelir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "test sonuçları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "mikrobiyolojik test sonuçları hazır hale gelir."
+        ]
+       },
+       "id": "k3-31-c0030"
+      },
+      {
+       "ses": "Etken belirlenince ampirik tedavi bırakılır ve uygun süreli, hedefe yönelik yani kesin tedaviye geçilir.",
+       "ekran": "Etken belirlenince ampirik tedavi bırakılır ve uygun süreli, hedefe yönelik yani kesin tedaviye geçilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hedefe yönelik",
+         "tur": "terim"
+        },
+        {
+         "metin": "kesin tedaviye",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "uygun süreyle uygulanacak hedefe yönelik (kesin) tedaviye geçilir."
+        ]
+       },
+       "id": "k3-31-c0031"
+      },
+      {
+       "ses": "Klinik verilerin yetersiz kaldığı durumlarda ise seçim klinik deneyime göre yapılır.",
+       "ekran": "Klinik verilerin yetersiz kaldığı durumlarda ise seçim klinik deneyime göre yapılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "klinik deneyime",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "deneyime göre yapılır."
+        ]
+       },
+       "id": "k3-31-c0032"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b09",
+   "baslik": "Klinik tanı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p009",
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Ampirik tedaviye başlamak sistematik bir yaklaşım ister ve bu yaklaşımın ilk adımı enfeksiyonun klinik tanısını formüle etmektir.",
+       "ekran": "Ampirik tedaviye başlamak sistematik bir yaklaşım ister ve bu yaklaşımın ilk adımı enfeksiyonun klinik tanısını formüle etmektir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "klinik tanısını",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "A. Mikrobik enfeksiyonun klinik tanısını formüle etmek"
+        ]
+       },
+       "id": "k3-31-c0033"
+      },
+      {
+       "ses": "Klinik tanı adımında hekim tüm verileri kullanarak zatürre, selülit ya da sinüzit gibi enfeksiyonla uyumlu bir sendromu belirler.",
+       "ekran": "Klinik tanı adımında hekim tüm verileri kullanarak zatürre, selülit ya da sinüzit gibi enfeksiyonla uyumlu bir sendromu belirler.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sendromu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "klinik sendromun (örn. zatürre, selülit, sinüzit) varlığını belirlemelidir."
+        ]
+       },
+       "id": "k3-31-c0034"
+      },
+      {
+       "ses": "İkinci adım laboratuvar muayenesi için örnek almaktır.",
+       "ekran": "İkinci adım laboratuvar muayenesi için örnek almaktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "örnek almaktır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "B. Laboratuvar muayenesi için örnekler alınması"
+        ]
+       },
+       "id": "k3-31-c0035"
+      },
+      {
+       "ses": "Santrifüj edilmemiş idrarda beyaz küre ve bakteriye basitçe bakmak bile çok kısa sürede önemli etiyolojik ipucu verebilir.",
+       "ekran": "Santrifüj edilmemiş idrarda beyaz küre ve bakteriye basitçe bakmak bile çok kısa sürede önemli etiyolojik ipucu verebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Santrifüj edilmemiş idrarda",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "bakteriler için santrifüj edilmemiş idrar numunesinin basitçe"
+        ]
+       },
+       "id": "k3-31-c0036"
+      },
+      {
+       "ses": "Kan, balgam, idrar, beyin omurilik sıvısı ve dışkı kültürleri ile antijen testi, polimeraz zincir reaksiyonu ve seroloji gibi kültürsüz yöntemler etkeni doğrulayabilir.",
+       "ekran": "Kan, balgam, idrar, beyin omurilik sıvısı ve dışkı kültürleri ile antijen testi, polimeraz zincir reaksiyonu ve seroloji gibi kültürsüz yöntemler etkeni doğrulayabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kültürsüz yöntemler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "ve seroloji) de spesifik etiyolojik ajanları doğrulayabilir."
+        ]
+       },
+       "id": "k3-31-c0037"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b10",
+   "baslik": "Mikrobiyolojik tanı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p010",
+     "sayfa": 10,
+     "cumleler": [
+      {
+       "ses": "Üçüncü adım mikrobiyolojik bir tanı formüle etmektir; hikaye, fizik muayene ve idrar ya da balgamın gram boyaması çok özel bilgi sağlayabilir.",
+       "ekran": "Üçüncü adım mikrobiyolojik bir tanı formüle etmektir; hikaye, fizik muayene ve idrar ya da balgamın gram boyaması çok özel bilgi sağlayabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gram boyaması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "C. Mikrobiyolojik bir tanı formüle etmek"
+        ]
+       },
+       "id": "k3-31-c0038"
+      },
+      {
+       "ses": "Örneğin uretriti olan genç bir erkekte uretral yaymada hücre içi gram negatif diplokok görülürse en olası etken Neisseria gonorrhoeae'dır.",
+       "ekran": "Örneğin uretriti olan genç bir erkekte uretral yaymada hücre içi gram negatif diplokok görülürse en olası etken Neisseria gonorrhoeae'dır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hücre içi gram negatif diplokok",
+         "tur": "terim"
+        },
+        {
+         "metin": "Neisseria gonorrhoeae",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "boyamasında hücre-içi gram-negatif diplokoklar görülen genç bir"
+        ]
+       },
+       "id": "k3-31-c0039"
+      },
+      {
+       "ses": "Ancak gonokoksik uretritli hastaların çoğunda gram boyamada görülmeyen eşzamanlı Chlamydia trachomatis enfeksiyonu da bulunur ve bu akılda tutulmalıdır.",
+       "ekran": "Ancak gonokoksik uretritli hastaların çoğunda gram boyamada görülmeyen eşzamanlı Chlamydia trachomatis enfeksiyonu da bulunur ve bu akılda tutulmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Chlamydia trachomatis",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "trachomatis) barındırdığını göz önünde bulundurmalıdır."
+        ]
+       },
+       "id": "k3-31-c0040"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b11",
+   "baslik": "Gereklilik kararı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p011",
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Dördüncü adım ampirik tedavinin gerekliliğini belirlemektir; bu karar kısmen deneyime, kısmen klinik deneme verilerine dayanır.",
+       "ekran": "Dördüncü adım ampirik tedavinin gerekliliğini belirlemektir; bu karar kısmen deneyime, kısmen klinik deneme verilerine dayanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gerekliliğini",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "D. Ampirik tedavinin gerekliliğini belirleyin"
+        ]
+       },
+       "id": "k3-31-c0041"
+      },
+      {
+       "ses": "Patojen saptanana kadar tedavi bekletilirse ciddi morbidite veya mortalite riski doğacaksa ampirik tedavi endikedir.",
+       "ekran": "Patojen saptanana kadar tedavi bekletilirse ciddi morbidite veya mortalite riski doğacaksa ampirik tedavi endikedir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ciddi morbidite veya mortalite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "mevcut olduğu durumlarda ampirik tedavi endikedir."
+        ]
+       },
+       "id": "k3-31-c0042"
+      },
+      {
+       "ses": "Bazı durumlarda ampirik tedavi, o hastadaki üstünlüğünden değil toplum sağlığı açısından gereklidir.",
+       "ekran": "Bazı durumlarda ampirik tedavi, o hastadaki üstünlüğünden değil toplum sağlığı açısından gereklidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "toplum sağlığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "kanıtlanan üstünlüğünden dolayı değil toplum sağlığı açısından"
+        ]
+       },
+       "id": "k3-31-c0043"
+      },
+      {
+       "ses": "Örneğin cinsel yönden aktif genç erkekte uretrit, mikrobiyolojik onay beklenmeden Neisseria gonorrhoeae ve Chlamydia trachomatis yönünden tedavi edilir.",
+       "ekran": "Örneğin cinsel yönden aktif genç erkekte uretrit, mikrobiyolojik onay beklenmeden Neisseria gonorrhoeae ve Chlamydia trachomatis yönünden tedavi edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "genç erkekte uretrit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "Chlamydia trachomatis yönünden tedaviye ihtiyacı vardır."
+        ]
+       },
+       "id": "k3-31-c0044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b12",
+   "baslik": "Geniş spektrum",
+   "paragraflar": [
+    {
+     "id": "k3-31-p012",
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Beşinci adım tedaviyi oluşturmaktır; ampirik seçim mikrobiyolojik ya da klinik tanıya dayanır.",
+       "ekran": "Beşinci adım tedaviyi oluşturmaktır; ampirik seçim mikrobiyolojik ya da klinik tanıya dayanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tedaviyi oluşturmaktır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "E. Tedaviyi oluştur"
+        ]
+       },
+       "id": "k3-31-c0045"
+      },
+      {
+       "ses": "Hiç mikrobiyolojik bilgi yoksa, olası tüm sorumlu patojenler düşünülerek seçilen ilacın spektrumu mutlaka geniş olmalıdır.",
+       "ekran": "Hiç mikrobiyolojik bilgi yoksa, olası tüm sorumlu patojenler düşünülerek seçilen ilacın spektrumu mutlaka geniş olmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "mutlaka geniş",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "ilaçların antimikrobik spektrumu mutlaka geniş olmalıdır."
+        ]
+       },
+       "id": "k3-31-c0046"
+      },
+      {
+       "ses": "İlaç seçimi konak faktörlerine bağlıdır ve ilk konak faktörü AIDS, nötropeni, organ nakli, ağır karaciğer ya da böbrek hastalığı gibi eşlik eden durumlardır.",
+       "ekran": "İlaç seçimi konak faktörlerine bağlıdır ve ilk konak faktörü AIDS, nötropeni, organ nakli, ağır karaciğer ya da böbrek hastalığı gibi eşlik eden durumlardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konak faktörlerine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "faktörlerine bağlıdır:"
+        ]
+       },
+       "id": "k3-31-c0047"
+      },
+      {
+       "ses": "İmmünosupresif ilaç kullanımı da bu ilk konak faktörüne girer.",
+       "ekran": "İmmünosupresif ilaç kullanımı da bu ilk konak faktörüne girer.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İmmünosupresif ilaç",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "immunosupresif ilaçların kullanılması,"
+        ]
+       },
+       "id": "k3-31-c0048"
+      },
+      {
+       "ses": "İkinci konak faktörü hastanın önceki ilaç yan etkileridir.",
+       "ekran": "İkinci konak faktörü hastanın önceki ilaç yan etkileridir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "önceki ilaç yan etkileridir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "(2) Önceki ilaç yan etkileri,"
+        ]
+       },
+       "id": "k3-31-c0049"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b13",
+   "baslik": "Konak faktörleri",
+   "paragraflar": [
+    {
+     "id": "k3-31-p013",
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Üçüncü konak faktörü ilaç eliminasyonu ya da detoksifikasyonunun bozulmasıdır; bu genetik olabilir ama sıklıkla böbrek ya da karaciğer bozukluğundan kaynaklanır.",
+       "ekran": "Üçüncü konak faktörü ilaç eliminasyonu ya da detoksifikasyonunun bozulmasıdır; bu genetik olabilir ama sıklıkla böbrek ya da karaciğer bozukluğundan kaynaklanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "eliminasyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "(3) İlaç eliminasyonu ya da detoksifikasyonunun bozulması (genetik"
+        ]
+       },
+       "id": "k3-31-c0050"
+      },
+      {
+       "ses": "Diğer konak faktörleri hastanın yaşı ve gebelik durumudur.",
+       "ekran": "Diğer konak faktörleri hastanın yaşı ve gebelik durumudur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yaşı",
+         "tur": "terim"
+        },
+        {
+         "metin": "gebelik durumudur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "(4) Hastanın yaşı,"
+        ]
+       },
+       "id": "k3-31-c0051"
+      },
+      {
+       "ses": "Son konak faktörü epidemiyolojik bulaştır; hayvan teması, yakın zamanda hastane yatışı, yolculuk, mesleki maruziyet ya da yeni seks arkadaşı sorgulanır.",
+       "ekran": "Son konak faktörü epidemiyolojik bulaştır; hayvan teması, yakın zamanda hastane yatışı, yolculuk, mesleki maruziyet ya da yeni seks arkadaşı sorgulanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "epidemiyolojik bulaştır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "(6) Epidemiyolojik bulaşma (ör. hasta aile bireyi ya da hayvan ile temas,"
+        ]
+       },
+       "id": "k3-31-c0052"
+      },
+      {
+       "ses": "Farmakolojik faktörler ise emilim, dağılım ve eliminasyon kinetiği ile ilacın enfeksiyon bölgesine ulaşabilme yeteneğidir.",
+       "ekran": "Farmakolojik faktörler ise emilim, dağılım ve eliminasyon kinetiği ile ilacın enfeksiyon bölgesine ulaşabilme yeteneğidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Farmakolojik faktörler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "(2) İlacın enfeksiyon bölgesine dağılma yeteneği,"
+        ]
+       },
+       "id": "k3-31-c0053"
+      },
+      {
+       "ses": "Farmakolojik faktörlere ilacın potansiyel toksisitesi ve diğer ilaçlarla farmakokinetik ya da farmakodinamik etkileşimleri de eklenir.",
+       "ekran": "Farmakolojik faktörlere ilacın potansiyel toksisitesi ve diğer ilaçlarla farmakokinetik ya da farmakodinamik etkileşimleri de eklenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "potansiyel toksisitesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "(4) Diğer ilaçlarla farmakokinetik ya da farmakodinamik etkileşimler."
+        ]
+       },
+       "id": "k3-31-c0054"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b14",
+   "baslik": "Yerel duyarlılık",
+   "paragraflar": [
+    {
+     "id": "k3-31-p014",
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Hastanede ya da toplumda bir organizmanın ilaca duyarlılığı hakkındaki yerel bilgi, ampirik seçimde önemlidir.",
+       "ekran": "Hastanede ya da toplumda bir organizmanın ilaca duyarlılığı hakkındaki yerel bilgi, ampirik seçimde önemlidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yerel bilgi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "duyarlılığı hakkındaki bilgi ampirik tedavinin seçiminde önemlidir."
+        ]
+       },
+       "id": "k3-31-c0055"
+      },
+      {
+       "ses": "Etkinliği ve toksisitesi benzer çok ilaç bulunduğunda tedavinin maliyeti giderek daha çok dikkate alınır.",
+       "ekran": "Etkinliği ve toksisitesi benzer çok ilaç bulunduğunda tedavinin maliyeti giderek daha çok dikkate alınır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "maliyeti",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "karşı giderek artan bir ilgi oluşmaktadır."
+        ]
+       },
+       "id": "k3-31-c0056"
+      },
+      {
+       "ses": "Uzun süreli tedavide damar içi antibiyotikten oral antibiyotiğe geçmek maliyet açısından özellikle etkilidir.",
+       "ekran": "Uzun süreli tedavide damar içi antibiyotikten oral antibiyotiğe geçmek maliyet açısından özellikle etkilidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "oral antibiyotiğe geçmek",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "antibiyotiklere geçme, maliyet bakımından özellikle etkili olabilir."
+        ]
+       },
+       "id": "k3-31-c0057"
+      },
+      {
+       "ses": "Ampirik tedavi için tahmini tanı ve enfeksiyon yerine dayanan kısa rehber ders kitabının tablolarında verilmiştir.",
+       "ekran": "Ampirik tedavi için tahmini tanı ve enfeksiyon yerine dayanan kısa rehber ders kitabının tablolarında verilmiştir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kısa rehber",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "Tablo 51-1 ve 51-2’de ampirik tedavi için, tahmini mikrobik tanı ve enfeksiyon yerine"
+        ]
+       },
+       "id": "k3-31-c0058"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b15",
+   "baslik": "Etkene göre ampirik tablo",
+   "paragraflar": [
+    {
+     "id": "k3-31-p015",
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Bu sayfa, mikrobiyolojik etiyolojiye dayalı ampirik tedaviyi gösteren elli bir tire bir numaralı tablodur.",
+       "ekran": "Bu sayfa, mikrobiyolojik etiyolojiye dayalı ampirik tedaviyi gösteren elli bir tire bir numaralı tablodur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ampirik tedaviyi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0224"
+      },
+      {
+       "ses": "Tablo, şüphelenilen ya da kanıtlanan etkeni, ilk tercih edilecek ilacı ve alternatif ilacı yan yana verir.",
+       "ekran": "Tablo, şüphelenilen ya da kanıtlanan etkeni, ilk tercih edilecek ilacı ve alternatif ilacı yan yana verir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ilk tercih",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0225"
+      },
+      {
+       "ses": "Neisseria meningitidis için ilk tercih penisilin G, Pseudomonas aeruginosa için antipsödomonal penisilin artı ya da eksi aminoglikozid, metisiline dirençli Staphylococcus aureus için vankomisindir.",
+       "ekran": "Neisseria meningitidis için ilk tercih penisilin G, Pseudomonas aeruginosa için antipsödomonal penisilin artı ya da eksi aminoglikozid, metisiline dirençli Staphylococcus aureus için vankomisindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "penisilin G",
+         "tur": "terim"
+        },
+        {
+         "metin": "vankomisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0226"
+      },
+      {
+       "ses": "Anaerobların bölümünde Clostridium difficile ve Bacteroides fragilis için ilk tercih metronidazoldür; Listeria için ampisilin, gerekirse aminoglikozid ile birlikte önerilir.",
+       "ekran": "Anaerobların bölümünde Clostridium difficile ve Bacteroides fragilis için ilk tercih metronidazoldür; Listeria için ampisilin, gerekirse aminoglikozid ile birlikte önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "metronidazol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0227"
+      }
+     ]
+    },
+    {
+     "id": "k3-31-p016",
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Tablonun devamında mikobakteriler ve mantarlar yer alır.",
+       "ekran": "Tablonun devamında mikobakteriler ve mantarlar yer alır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "mikobakteriler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0228"
+      },
+      {
+       "ses": "Mycobacterium tuberculosis için izoniazid, rifampin, etambutol ve pirazinamid birlikte önerilir.",
+       "ekran": "Mycobacterium tuberculosis için izoniazid, rifampin, etambutol ve pirazinamid birlikte önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "izoniazid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0229"
+      },
+      {
+       "ses": "Aspergillus için varikonazol, kriptokok için amfoterisin B artı ya da eksi flusitozin önerilir.",
+       "ekran": "Aspergillus için varikonazol, kriptokok için amfoterisin B artı ya da eksi flusitozin önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "varikonazol",
+         "tur": "terim"
+        },
+        {
+         "metin": "amfoterisin B",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0230"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b16",
+   "baslik": "Enfeksiyon yerine göre ampirik tablo",
+   "paragraflar": [
+    {
+     "id": "k3-31-p017",
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Bu sayfadaki elli bir tire iki numaralı tablo ise ampirik tedaviyi etkene göre değil, enfeksiyonun yerine göre sıralar.",
+       "ekran": "Bu sayfadaki elli bir tire iki numaralı tablo ise ampirik tedaviyi etkene göre değil, enfeksiyonun yerine göre sıralar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enfeksiyonun yerine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0231"
+      },
+      {
+       "ses": "Tabloda her enfeksiyon yeri için genel patojenler, ilk seçilecek ilaç ve alternatif ilaçlar verilir.",
+       "ekran": "Tabloda her enfeksiyon yeri için genel patojenler, ilk seçilecek ilaç ve alternatif ilaçlar verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ilk seçilecek ilaç",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0232"
+      },
+      {
+       "ses": "Akut bakteriyel endokarditte ilk seçenek vankomisin artı gentamisindir.",
+       "ekran": "Akut bakteriyel endokarditte ilk seçenek vankomisin artı gentamisindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "vankomisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0233"
+      },
+      {
+       "ses": "Erişkin menenjitinde ilk seçenek seftriakson ya da sefotaksimdir.",
+       "ekran": "Erişkin menenjitinde ilk seçenek seftriakson ya da sefotaksimdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "seftriakson",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-31-c0234"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b17",
+   "baslik": "Kültür yorumu",
+   "paragraflar": [
+    {
+     "id": "k3-31-p018",
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Etiyolojisi bilinen enfeksiyonlara geçtiğimizde, düzgün alınıp iyi çalışılan kültür örnekleri genellikle güvenilir bilgi verir.",
+       "ekran": "Etiyolojisi bilinen enfeksiyonlara geçtiğimizde, düzgün alınıp iyi çalışılan kültür örnekleri genellikle güvenilir bilgi verir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kültür örnekleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Kültür yapmak için düzgün olarak alınan ve iyi çalışılan örnekler"
+        ]
+       },
+       "id": "k3-31-c0059"
+      },
+      {
+       "ses": "Doğrulayıcı tanı çıkmamasının ilk nedeni örnek hatasıdır; kültürün antimikrobik verildikten sonra alınması ya da örneğin kontamine olması buna örnektir.",
+       "ekran": "Doğrulayıcı tanı çıkmamasının ilk nedeni örnek hatasıdır; kültürün antimikrobik verildikten sonra alınması ya da örneğin kontamine olması buna örnektir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "örnek hatasıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "1. Örnek hatası: ör. kültürlerin antimikrobik ilaçların verilmesinden sonra yapılması"
+        ]
+       },
+       "id": "k3-31-c0060"
+      },
+      {
+       "ses": "İkinci neden, Histoplasma capsulatum, Bartonella ya da Brucella gibi yavaş büyüyen organizmaların kültürlerinin yeterince üremeden atılmasıdır.",
+       "ekran": "İkinci neden, Histoplasma capsulatum, Bartonella ya da Brucella gibi yavaş büyüyen organizmaların kültürlerinin yeterince üremeden atılmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yavaş büyüyen",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "(Histoplasma capsulatum, Bartonella veya Brucella sp.) ortaya çıkarmak için"
+        ]
+       },
+       "id": "k3-31-c0061"
+      },
+      {
+       "ses": "Üçüncü olarak etken bakteri dışı bir mikroorganizma olabilir ve bunun için uygun incelemeler istenmelidir.",
+       "ekran": "Üçüncü olarak etken bakteri dışı bir mikroorganizma olabilir ve bunun için uygun incelemeler istenmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bakteri dışı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "3. Enfeksiyona neden olan etkenin bakteri dışındaki bir"
+        ]
+       },
+       "id": "k3-31-c0062"
+      },
+      {
+       "ses": "Dördüncü neden, özel besiyerleri ya da izolasyon tekniklerinin önemini kavrayamamaktır.",
+       "ekran": "Dördüncü neden, özel besiyerleri ya da izolasyon tekniklerinin önemini kavrayamamaktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "özel besiyerleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "4. Özel vasatlar ya da izolasyon tekniklerinin önemini kavrayamamak"
+        ]
+       },
+       "id": "k3-31-c0063"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b18",
+   "baslik": "Duyarlılık testi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p019",
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Bakterilerin in vitro duyarlılığını belirlemek, özellikle dar spektrumlu ve toksisitesi düşük ilacı seçmede büyük önem taşır.",
+       "ekran": "Bakterilerin in vitro duyarlılığını belirlemek, özellikle dar spektrumlu ve toksisitesi düşük ilacı seçmede büyük önem taşır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dar spektrumlu ve toksisitesi düşük",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "düşük antimikrobiyal ilaçların seçilmesinde büyük önem taşır."
+        ]
+       },
+       "id": "k3-31-c0064"
+      },
+      {
+       "ses": "Duyarlılık testleri, üremeyi durduran minimal inhibitör konsantrasyonu, yani MİK değerini ölçer.",
+       "ekran": "Duyarlılık testleri, üremeyi durduran minimal inhibitör konsantrasyonu, yani MİK değerini ölçer.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "minimal inhibitör konsantrasyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "konsantrasyonunu (minimal inhibitör konsantrasyon, (MİK, MIC)) ya da"
+        ]
+       },
+       "id": "k3-31-c0065"
+      },
+      {
+       "ses": "Organizmayı öldüren konsantrasyon ise minimal bakterisit konsantrasyon, yani MBK olarak adlandırılır.",
+       "ekran": "Organizmayı öldüren konsantrasyon ise minimal bakterisit konsantrasyon, yani MBK olarak adlandırılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "minimal bakterisit konsantrasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "organizmayı öldüren konsantrasyonu (minimal bakterisit konsantrasyon,"
+        ]
+       },
+       "id": "k3-31-c0066"
+      },
+      {
+       "ses": "Enfeksiyonların çoğunda günlük olarak yalnız MİK ölçülür, bakterisit tedavi gereken enfeksiyonlarda ise MBK ölçümü bazen yararlıdır.",
+       "ekran": "Enfeksiyonların çoğunda günlük olarak yalnız MİK ölçülür, bakterisit tedavi gereken enfeksiyonlarda ise MBK ölçümü bazen yararlıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yalnız MİK",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Enfeksiyonların çoğunda sadece MIC günlük olarak ölçülür, buna"
+        ]
+       },
+       "id": "k3-31-c0067"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b19",
+   "baslik": "Beta-laktamaz tayini",
+   "paragraflar": [
+    {
+     "id": "k3-31-p020",
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Özel tayin yöntemlerinden ilki beta laktamaz tayinidir; Haemophilus gibi birçok suşun duyarlılık profili, beta laktamaz üretimi dışında büyük ölçüde benzerdir.",
+       "ekran": "Özel tayin yöntemlerinden ilki beta laktamaz tayinidir; Haemophilus gibi birçok suşun duyarlılık profili, beta laktamaz üretimi dışında büyük ölçüde benzerdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "beta laktamaz tayinidir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "A. Beta-Laktamaz tayini"
+        ]
+       },
+       "id": "k3-31-c0068"
+      },
+      {
+       "ses": "Bu nedenle her olguda kapsamlı duyarlılık testi gerekmeyebilir, beta laktamaz varlığına bakmak yeterli olabilir.",
+       "ekran": "Bu nedenle her olguda kapsamlı duyarlılık testi gerekmeyebilir, beta laktamaz varlığına bakmak yeterli olabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kapsamlı duyarlılık testi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "nedenle, her olguda kapsamlı duyarlılık testlerine gerek"
+        ]
+       },
+       "id": "k3-31-c0069"
+      },
+      {
+       "ses": "Beta laktamaz tayininde nitrosefin diski gibi renk değişimine dayalı testler kullanılır ve enzim aktivitesi varsa renk sarıdan kırmızıya döner.",
+       "ekran": "Beta laktamaz tayininde nitrosefin diski gibi renk değişimine dayalı testler kullanılır ve enzim aktivitesi varsa renk sarıdan kırmızıya döner.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "nitrosefin diski",
+         "tur": "terim"
+        },
+        {
+         "metin": "sarıdan kırmızıya",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "-laktamaz aktivitesi sonucunda sarıdan kırmızıya döner."
+        ]
+       },
+       "id": "k3-31-c0070"
+      },
+      {
+       "ses": "İkinci yöntem olan sinerji çalışmaları, ilaçlar arasındaki sinerjik, aditif, kayıtsız ya da antagonist etkileşimleri ölçen in vitro testlerdir.",
+       "ekran": "İkinci yöntem olan sinerji çalışmaları, ilaçlar arasındaki sinerjik, aditif, kayıtsız ya da antagonist etkileşimleri ölçen in vitro testlerdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sinerji çalışmaları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Sinerji çalışmaları sinerjik, aditif, kayıtsız ya da antagonist ilaç"
+        ]
+       },
+       "id": "k3-31-c0071"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b20",
+   "baslik": "Yanıt izlemi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p021",
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Terapötik yanıt mikrobiyolojik ya da klinik olarak izlenebilir.",
+       "ekran": "Terapötik yanıt mikrobiyolojik ya da klinik olarak izlenebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Terapötik yanıt",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Terapötik yanıt mikrobiyolojik ya da klinik olarak izlenebilir."
+        ]
+       },
+       "id": "k3-31-c0072"
+      },
+      {
+       "ses": "Tedavi sonunda enfeksiyon bölgesinden alınan kültürde patojen üremesi olmaması eradikasyonu gösterir ve olası nüksleri saptamaya yardım eder.",
+       "ekran": "Tedavi sonunda enfeksiyon bölgesinden alınan kültürde patojen üremesi olmaması eradikasyonu gösterir ve olası nüksleri saptamaya yardım eder.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "eradikasyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "kültürlerinde patojen mikroorganizmanın ürememesi, enfeksiyonun"
+        ]
+       },
+       "id": "k3-31-c0073"
+      },
+      {
+       "ses": "İzlem kültürleri süperenfeksiyonu ya da direnç gelişimini saptamada da yararlıdır.",
+       "ekran": "İzlem kültürleri süperenfeksiyonu ya da direnç gelişimini saptamada da yararlıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "süperenfeksiyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "İzlenen kültürler ayrıca süperenfeksiyonların ya da direnç"
+        ]
+       },
+       "id": "k3-31-c0074"
+      },
+      {
+       "ses": "Klinik yanıtta halsizlik, ateş ve lökositoz gibi sistemik belirtilerin hafiflemesi beklenir.",
+       "ekran": "Klinik yanıtta halsizlik, ateş ve lökositoz gibi sistemik belirtilerin hafiflemesi beklenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "lökositoz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Klinik olarak, hastaların sistemik enfeksiyon belirtileri (halsizlik, ateş,"
+        ]
+       },
+       "id": "k3-31-c0075"
+      },
+      {
+       "ses": "Kesin tedavi süresi patojene, enfeksiyon yerine ve konak faktörlerine bağlıdır; bağışıklığı zayıf hastalar genellikle daha uzun tedavi ister.",
+       "ekran": "Kesin tedavi süresi patojene, enfeksiyon yerine ve konak faktörlerine bağlıdır; bağışıklığı zayıf hastalar genellikle daha uzun tedavi ister.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "daha uzun tedavi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "İyileşme için gerekli kesin tedavi süresi patojene, enfeksiyon yerine,"
+        ]
+       },
+       "id": "k3-31-c0076"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b21",
+   "baslik": "Kesin süre",
+   "paragraflar": [
+    {
+     "id": "k3-31-p022",
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Streptokoksik farenjit, sifiliz, gonore, tüberküloz ve streptokoksik menenjit için tedavi süresine ait kesin veriler vardır.",
+       "ekran": "Streptokoksik farenjit, sifiliz, gonore, tüberküloz ve streptokoksik menenjit için tedavi süresine ait kesin veriler vardır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kesin veriler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "bulunmaktadır (ör. streptokoksik farenjit, sifilis, gonore, tüberküloz ve"
+        ]
+       },
+       "id": "k3-31-c0077"
+      },
+      {
+       "ses": "Diğer birçok durumda süre ampirik belirlenir; sinüzit ve idrar yolu enfeksiyonu gibi yineleyen enfeksiyonlar daha uzun tedavi ya da cerrahi gerektirebilir.",
+       "ekran": "Diğer birçok durumda süre ampirik belirlenir; sinüzit ve idrar yolu enfeksiyonu gibi yineleyen enfeksiyonlar daha uzun tedavi ya da cerrahi gerektirebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yineleyen enfeksiyonlar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Yineleyen enfeksiyonlarda (ör. sinüzit, idrar yolu enfeksiyonları) kökünü"
+        ]
+       },
+       "id": "k3-31-c0078"
+      },
+      {
+       "ses": "Hasta duyarlılık testine göre seçilen tedaviye yetersiz yanıt verirse, klinik başarısızlığın nedeni sistematik olarak araştırılır.",
+       "ekran": "Hasta duyarlılık testine göre seçilen tedaviye yetersiz yanıt verirse, klinik başarısızlığın nedeni sistematik olarak araştırılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "klinik başarısızlığın",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "yetersizliğin sebebini belirlemek için sistemik araştırma yapılır."
+        ]
+       },
+       "id": "k3-31-c0079"
+      },
+      {
+       "ses": "Duyarlılık testinde hata ender olsa da orijinal sonuç testi yineleyerek doğrulanmalıdır.",
+       "ekran": "Duyarlılık testinde hata ender olsa da orijinal sonuç testi yineleyerek doğrulanmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "testi yineleyerek",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Duyarlılık testinde hata enderdir, fakat yine de testi yineleyerek"
+        ]
+       },
+       "id": "k3-31-c0080"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b22",
+   "baslik": "Bağışıklık durumu",
+   "paragraflar": [
+    {
+     "id": "k3-31-p023",
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Klinik başarısızlıkta hastanın bağışıklık fonksiyonunun yeterli olup olmadığı ve nasıl en üst düzeye çıkarılacağı gözden geçirilir.",
+       "ekran": "Klinik başarısızlıkta hastanın bağışıklık fonksiyonunun yeterli olup olmadığı ve nasıl en üst düzeye çıkarılacağı gözden geçirilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bağışıklık fonksiyonunun",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Hastanın bağışıklık fonksiyonunun yeterli olup olmadığını, eğer"
+        ]
+       },
+       "id": "k3-31-c0081"
+      },
+      {
+       "ses": "Bağışıklık değerlendirmesinde granülosit sayısının yeterliliği, HIV enfeksiyonu, kötü beslenme ve altta yatan malignite sorgulanır.",
+       "ekran": "Bağışıklık değerlendirmesinde granülosit sayısının yeterliliği, HIV enfeksiyonu, kötü beslenme ve altta yatan malignite sorgulanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "granülosit sayısının",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Örneğin, mevcut granülositlerin sayısı yeterli mi ve HIV enfeksiyonu,"
+        ]
+       },
+       "id": "k3-31-c0082"
+      },
+      {
+       "ses": "Apse ya da yabancı cisim varlığı da başarısızlık nedeni olarak düşünülmelidir.",
+       "ekran": "Apse ya da yabancı cisim varlığı da başarısızlık nedeni olarak düşünülmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yabancı cisim",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Ayrıca, apselerin ya da yabancı cisimlerin bulunması da göz önünde"
+        ]
+       },
+       "id": "k3-31-c0083"
+      },
+      {
+       "ses": "Süperenfeksiyon ya da kazanılmış direnci ayırmak için kültür ve duyarlılık testleri tekrarlanmalıdır.",
+       "ekran": "Süperenfeksiyon ya da kazanılmış direnci ayırmak için kültür ve duyarlılık testleri tekrarlanmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tekrarlanmalıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "belirlemek amacıyla kültür ve duyarlılık testleri tekrarlanmalıdır."
+        ]
+       },
+       "id": "k3-31-c0084"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b23",
+   "baslik": "Farmakodinamik",
+   "paragraflar": [
+    {
+     "id": "k3-31-p024",
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik farmakodinamikte ilaç konsantrasyonu, enfeksiyon yerindeki etki ve toksik etkilerle yakından ilişkilidir.",
+       "ekran": "Antimikrobik farmakodinamikte ilaç konsantrasyonu, enfeksiyon yerindeki etki ve toksik etkilerle yakından ilişkilidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "farmakodinamikte",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "İlaç konsantrasyonu, enfeksiyon yerindeki antimikrobik etki ve"
+        ]
+       },
+       "id": "k3-31-c0085"
+      },
+      {
+       "ses": "Farmakodinamik fonksiyon, bakterisit ve bakteriyostatik aktiviteye göre patojen duyarlılığını, ilaç sinerjisini, antagonizmayı ve antibiyotik sonrası etkiyi kapsar.",
+       "ekran": "Farmakodinamik fonksiyon, bakterisit ve bakteriyostatik aktiviteye göre patojen duyarlılığını, ilaç sinerjisini, antagonizmayı ve antibiyotik sonrası etkiyi kapsar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "antibiyotik sonrası etkiyi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "antibiyotik-sonrası etki (post-antibiyotik etki, PAE)."
+        ]
+       },
+       "id": "k3-31-c0086"
+      },
+      {
+       "ses": "Farmakokinetik bilgiyle birleşen farmakodinamik bilgi, optimal dozaj rejimini seçmemizi sağlar.",
+       "ekran": "Farmakokinetik bilgiyle birleşen farmakodinamik bilgi, optimal dozaj rejimini seçmemizi sağlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "optimal dozaj rejimini",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Farmakokinetik ile birlikte farmakodinamik bilgi optimal antimikrobik"
+        ]
+       },
+       "id": "k3-31-c0087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b24",
+   "baslik": "Bakteriyostatik",
+   "paragraflar": [
+    {
+     "id": "k3-31-p025",
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik ajanlar bakteriyostatik ve bakterisit olarak sınıflandırılır.",
+       "ekran": "Antimikrobik ajanlar bakteriyostatik ve bakterisit olarak sınıflandırılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bakteriyostatik",
+         "tur": "terim"
+        },
+        {
+         "metin": "bakterisit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "Antimikrobik ajanlar bakteriyostatik ve bakterisit olarak"
+        ]
+       },
+       "id": "k3-31-c0088"
+      },
+      {
+       "ses": "Gerçek bakteriyostatik ilaçlarda inhibitör konsantrasyon, bakterisit konsantrasyondan çok daha düşüktür.",
+       "ekran": "Gerçek bakteriyostatik ilaçlarda inhibitör konsantrasyon, bakterisit konsantrasyondan çok daha düşüktür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "çok daha düşüktür",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "bakterisit ilaç konsantrasyonlarından çok daha düşüktür."
+        ]
+       },
+       "id": "k3-31-c0089"
+      },
+      {
+       "ses": "Genel kural olarak hücre duvarına etkili ilaçlar bakterisit, protein sentezini inhibe edenler bakteriyostatiktir.",
+       "ekran": "Genel kural olarak hücre duvarına etkili ilaçlar bakterisit, protein sentezini inhibe edenler bakteriyostatiktir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hücre duvarına etkili",
+         "tur": "terim"
+        },
+        {
+         "metin": "protein sentezini",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "Genel olarak, hücre duvarına etkili ilaçlar bakterisit fakat protein"
+        ]
+       },
+       "id": "k3-31-c0090"
+      },
+      {
+       "ses": "Bu sınıflamanın sınırları vardır, çünkü bakteriyostatik sanılan bazı ajanlar belli mikroorganizmalara karşı bakterisit olabilir.",
+       "ekran": "Bu sınıflamanın sınırları vardır, çünkü bakteriyostatik sanılan bazı ajanlar belli mikroorganizmalara karşı bakterisit olabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sınırları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "olduğu sanılan bazı ajanlar belli mikroorganizmalara karşı bakterisit"
+        ]
+       },
+       "id": "k3-31-c0091"
+      },
+      {
+       "ses": "Tersine, tek başına vankomisin, penisilin ya da ampisilin enterokokları yalnız inhibe eder, öldürmez.",
+       "ekran": "Tersine, tek başına vankomisin, penisilin ya da ampisilin enterokokları yalnız inhibe eder, öldürmez.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enterokokları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "ampisilin enterokokları sadece inhibe eder fakat öldürmez."
+        ]
+       },
+       "id": "k3-31-c0092"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b25",
+   "baslik": "Bağışık konak",
+   "paragraflar": [
+    {
+     "id": "k3-31-p026",
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Bağışıklığı yerinde olan konakta bakteriyostatik ve bakterisit ilaçlar pek çok enfeksiyonda aynı derecede etkilidir.",
+       "ekran": "Bağışıklığı yerinde olan konakta bakteriyostatik ve bakterisit ilaçlar pek çok enfeksiyonda aynı derecede etkilidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aynı derecede etkilidir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Bakteriyostatik ve bakterisit ilaçlar, bağışıklığı yerinde olan"
+        ]
+       },
+       "id": "k3-31-c0093"
+      },
+      {
+       "ses": "Yerel ya da sistemik konak savunması bozuksa bakterisit ajanlar tercih edilmelidir.",
+       "ekran": "Yerel ya da sistemik konak savunması bozuksa bakterisit ajanlar tercih edilmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konak savunması bozuksa",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Yerel ve sistemik konak savunmasının bozuk olduğu durumlarda"
+        ]
+       },
+       "id": "k3-31-c0094"
+      },
+      {
+       "ses": "Endokardit ve diğer damar içi enfeksiyonlar, menenjit ve nötropenik kanser hastasındaki enfeksiyonlar bakterisit ilaç gerektirir.",
+       "ekran": "Endokardit ve diğer damar içi enfeksiyonlar, menenjit ve nötropenik kanser hastasındaki enfeksiyonlar bakterisit ilaç gerektirir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Endokardit",
+         "tur": "terim"
+        },
+        {
+         "metin": "menenjit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Endokarditler ve diğer damar içi enfeksiyonlar, menenjitler ve"
+        ]
+       },
+       "id": "k3-31-c0095"
+      },
+      {
+       "ses": "Bakterisit ilaçlar iki gruba ayrılır: aminoglikozid ve kinolonlar gibi konsantrasyona bağımlı öldürenler ile beta laktamlar ve vankomisin gibi zamana bağımlı öldürenler.",
+       "ekran": "Bakterisit ilaçlar iki gruba ayrılır: aminoglikozid ve kinolonlar gibi konsantrasyona bağımlı öldürenler ile beta laktamlar ve vankomisin gibi zamana bağımlı öldürenler.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konsantrasyona bağımlı",
+         "tur": "terim"
+        },
+        {
+         "metin": "zamana bağımlı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "(1) Konsantrasyona-bağımlı öldürme yapan ilaçlar (ör. aminoglikozidler,"
+        ]
+       },
+       "id": "k3-31-c0096"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b26",
+   "baslik": "Günde tek doz",
+   "paragraflar": [
+    {
+     "id": "k3-31-p027",
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Konsantrasyona bağımlı ilaçlarda öldürmenin hızı ve derecesi, ilaç konsantrasyonu arttıkça artar.",
+       "ekran": "Konsantrasyona bağımlı ilaçlarda öldürmenin hızı ve derecesi, ilaç konsantrasyonu arttıkça artar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konsantrasyonu arttıkça",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Öldürme işi konsantrasyona bağımlı ilaçlarda öldürmenin hızı ve"
+        ]
+       },
+       "id": "k3-31-c0097"
+      },
+      {
+       "ses": "Aminoglikozidlerin günde tek doz verilmesinin etkinliği bu konsantrasyona bağımlı öldürmeden kaynaklanır.",
+       "ekran": "Aminoglikozidlerin günde tek doz verilmesinin etkinliği bu konsantrasyona bağımlı öldürmeden kaynaklanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "günde tek doz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Konsantrasyona bağımlı öldürme, aminoglikozidlerin günde bir"
+        ]
+       },
+       "id": "k3-31-c0098"
+      },
+      {
+       "ses": "Zamana bağımlı ilaçlarda bakterisit etki, serum konsantrasyonu MİK üzerinde kaldığı sürece devam eder.",
+       "ekran": "Zamana bağımlı ilaçlarda bakterisit etki, serum konsantrasyonu MİK üzerinde kaldığı sürece devam eder.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "MİK üzerinde",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "konsantrasyonları MIC’dan yüksek olduğu sürece devam eder."
+        ]
+       },
+       "id": "k3-31-c0099"
+      },
+      {
+       "ses": "Bu yüzden zamana bağımlı öldüren ve antibiyotik sonrası etkisi olmayan ilaçların düzeyi tüm doz aralığı boyunca MİK üzerinde tutulmalıdır.",
+       "ekran": "Bu yüzden zamana bağımlı öldüren ve antibiyotik sonrası etkisi olmayan ilaçların düzeyi tüm doz aralığı boyunca MİK üzerinde tutulmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tüm doz aralığı boyunca",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "ilaçların konsantrasyonları tüm doz aralığı boyunca MIC üzerinde"
+        ]
+       },
+       "id": "k3-31-c0100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b27",
+   "baslik": "Bakterisidal",
+   "paragraflar": [
+    {
+     "id": "k3-31-p028",
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Bakterisidal ve bakteriyostatik ilaç tablosunda bakterisit ilaçlar arasında aminoglikozidler, basitrasin, beta laktamlar, daptomisin, fosfomisin ve glikopeptidler yer alır.",
+       "ekran": "Bakterisidal ve bakteriyostatik ilaç tablosunda bakterisit ilaçlar arasında aminoglikozidler, basitrasin, beta laktamlar, daptomisin, fosfomisin ve glikopeptidler yer alır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bakterisit ilaçlar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Bakterisidal ilaçlar"
+        ]
+       },
+       "id": "k3-31-c0101"
+      },
+      {
+       "ses": "Bakterisit listeyi izoniazid, ketolidler, metronidazol, polimiksinler, pirazinamid, kinolonlar, rifampin ve streptograminler tamamlar.",
+       "ekran": "Bakterisit listeyi izoniazid, ketolidler, metronidazol, polimiksinler, pirazinamid, kinolonlar, rifampin ve streptograminler tamamlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "metronidazol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Metronidazol"
+        ]
+       },
+       "id": "k3-31-c0102"
+      },
+      {
+       "ses": "Bakteriyostatik ilaçlar ise kloramfenikol, klindamisin, etambutol, makrolidler, nitrofurantoin ve novobiosindir.",
+       "ekran": "Bakteriyostatik ilaçlar ise kloramfenikol, klindamisin, etambutol, makrolidler, nitrofurantoin ve novobiosindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bakteriyostatik ilaçlar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Bakteriyostatik ilaçlar"
+        ]
+       },
+       "id": "k3-31-c0103"
+      },
+      {
+       "ses": "Bakteriyostatik listede ayrıca oksazolidinonlar, sülfonamidler, tetrasiklinler, tigesiklin ve trimetoprim bulunur.",
+       "ekran": "Bakteriyostatik listede ayrıca oksazolidinonlar, sülfonamidler, tetrasiklinler, tigesiklin ve trimetoprim bulunur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tetrasiklinler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Oksazolidinonlar"
+        ]
+       },
+       "id": "k3-31-c0104"
+      },
+      {
+       "ses": "Tablonun notu, bu sınıflamanın bazı ilaçlarda mikroorganizmaya ve konsantrasyona göre değişebileceğini hatırlatır.",
+       "ekran": "Tablonun notu, bu sınıflamanın bazı ilaçlarda mikroorganizmaya ve konsantrasyona göre değişebileceğini hatırlatır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "değişebileceğini",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "değişebilir."
+        ]
+       },
+       "id": "k3-31-c0105"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b28",
+   "baslik": "PAE",
+   "paragraflar": [
+    {
+     "id": "k3-31-p029",
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Antimikrobiyal maddeye kısa süreli maruziyetten sonra bakteri üremesinin kalıcı olarak baskılanmasına antibiyotik sonrası etki, yani PAE denir.",
+       "ekran": "Antimikrobiyal maddeye kısa süreli maruziyetten sonra bakteri üremesinin kalıcı olarak baskılanmasına antibiyotik sonrası etki, yani PAE denir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "antibiyotik sonrası etki",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "(postantibiyotik etki, PAE) olarak adlandırılır."
+        ]
+       },
+       "id": "k3-31-c0106"
+      },
+      {
+       "ses": "Antibiyotik sonrası etki tanımı çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "ct-h00756"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "(postantibiyotik etki, PAE) olarak adlandırılır."
+        ]
+       },
+       "id": "k3-31-c0235"
+      },
+      {
+       "ses": "PAE matematiksel olarak T eksi C diye ifade edilir.",
+       "ekran": "PAE matematiksel olarak T eksi C diye ifade edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "T eksi C",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "PAE = T - C"
+        ]
+       },
+       "id": "k3-31-c0107"
+      },
+      {
+       "ses": "T, test kültüründeki canlı bakteri sayısının ilaç uzaklaştırılmadan hemen önceki sayıya göre on kat artması için geçen süredir.",
+       "ekran": "T, test kültüründeki canlı bakteri sayısının ilaç uzaklaştırılmadan hemen önceki sayıya göre on kat artması için geçen süredir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "on kat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Burada T, test (in vitro) kültüründeki canlı bakteri sayısının, ilaç"
+        ]
+       },
+       "id": "k3-31-c0108"
+      },
+      {
+       "ses": "C ise işlem görmemiş kontrol kültüründe bakteri sayısının aynı prosedürden sonra on kat artması için geçen süredir.",
+       "ekran": "C ise işlem görmemiş kontrol kültüründe bakteri sayısının aynı prosedürden sonra on kat artması için geçen süredir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kontrol kültüründe",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "C ise, herhangi bir işleme tabi tutulmamış bir kültürdeki bakteri"
+        ]
+       },
+       "id": "k3-31-c0109"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b29",
+   "baslik": "PAE mekanizması",
+   "paragraflar": [
+    {
+     "id": "k3-31-p030",
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "PAE için öne sürülen ilk mekanizma, geri dönüşümlü ve ölümcül olmayan hücre hasarından sonra toparlanmanın yavaş olmasıdır.",
+       "ekran": "PAE için öne sürülen ilk mekanizma, geri dönüşümlü ve ölümcül olmayan hücre hasarından sonra toparlanmanın yavaş olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "toparlanmanın yavaş",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "(1) Hücre yapılarında meydana gelen geri dönüşümlü ve ölümcül"
+        ]
+       },
+       "id": "k3-31-c0110"
+      },
+      {
+       "ses": "İkinci mekanizma, ilacın bir bağlanma bölgesinde ya da periplazmik aralıkta kalmayı sürdürmesidir.",
+       "ekran": "İkinci mekanizma, ilacın bir bağlanma bölgesinde ya da periplazmik aralıkta kalmayı sürdürmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "periplazmik aralıkta",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "(2) İlacın bir bağlanma bölgesinde veya periplazmik aralıkta varlığını"
+        ]
+       },
+       "id": "k3-31-c0111"
+      },
+      {
+       "ses": "Üçüncü mekanizma, üremenin yeniden başlaması için yeni enzim sentezinin gerekmesidir.",
+       "ekran": "Üçüncü mekanizma, üremenin yeniden başlaması için yeni enzim sentezinin gerekmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yeni enzim sentezinin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "(3) Üremenin yeniden başlayabilmesi için yeni enzimlerin"
+        ]
+       },
+       "id": "k3-31-c0112"
+      },
+      {
+       "ses": "Çoğu antimikrobiyal madde, duyarlı gram pozitif koklara karşı in vitro en az bir buçuk saatlik belirgin PAE gösterir.",
+       "ekran": "Çoğu antimikrobiyal madde, duyarlı gram pozitif koklara karşı in vitro en az bir buçuk saatlik belirgin PAE gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gram pozitif koklara",
+         "tur": "terim"
+        },
+        {
+         "metin": "bir buçuk saatlik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "vitro ortamda belirgin bir PAE (≥1,5 saat) gösterir (Tablo 51–5)."
+        ]
+       },
+       "id": "k3-31-c0113"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b30",
+   "baslik": "Gram-negatif PAE",
+   "paragraflar": [
+    {
+     "id": "k3-31-p031",
+     "sayfa": 31,
+     "cumleler": [
+      {
+       "ses": "Antibiyotik sonrası etki tablosuna göre gram pozitif koklara karşı PAE gösteren ilaç listesi uzundur ve aminoglikozid, karbapenem, sefalosporin, makrolid ile penisilinleri içerir.",
+       "ekran": "Antibiyotik sonrası etki tablosuna göre gram pozitif koklara karşı PAE gösteren ilaç listesi uzundur ve aminoglikozid, karbapenem, sefalosporin, makrolid ile penisilinleri içerir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Antibiyotik sonrası etki tablosuna",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Gram-Pozitif Koklara"
+        ]
+       },
+       "id": "k3-31-c0114"
+      },
+      {
+       "ses": "Gram negatif basillere karşı bir buçuk saatlik PAE gösteren ilaçlar ise yalnız yedi tanedir: aminoglikozidler, karbapenemler, kloramfenikol, kinolonlar, rifampin, tetrasiklinler ve tigesiklin.",
+       "ekran": "Gram negatif basillere karşı bir buçuk saatlik PAE gösteren ilaçlar ise yalnız yedi tanedir: aminoglikozidler, karbapenemler, kloramfenikol, kinolonlar, rifampin, tetrasiklinler ve tigesiklin.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Gram negatif basillere",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Gram-Negatif Basillere"
+        ]
+       },
+       "id": "k3-31-c0115"
+      },
+      {
+       "ses": "Penisilin ve sefalosporinlerin gram negatif basil sütununda yer almadığına, karbapenemlerin ise her iki sütunda bulunduğuna dikkat edilmelidir.",
+       "ekran": "Penisilin ve sefalosporinlerin gram negatif basil sütununda yer almadığına, karbapenemlerin ise her iki sütunda bulunduğuna dikkat edilmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "karbapenemlerin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Karbapenemler"
+        ]
+       },
+       "id": "k3-31-c0116"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b31",
+   "baslik": "İn vivo PAE",
+   "paragraflar": [
+    {
+     "id": "k3-31-p032",
+     "sayfa": 32,
+     "cumleler": [
+      {
+       "ses": "İn vivo PAE, genellikle in vitro gözlenen PAE'den çok daha uzun sürer.",
+       "ekran": "İn vivo PAE, genellikle in vitro gözlenen PAE'den çok daha uzun sürer.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "çok daha uzun",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "İn vivo antibiyotik sonrası etki (PAE), genellikle in vitro koşullarda"
+        ]
+       },
+       "id": "k3-31-c0117"
+      },
+      {
+       "ses": "İn vivo uzamanın nedeni, tedaviden sonra lökositlerin antibakteriyel etkinliğinin artması ve bakterilerin inhibitör altı düzeylere maruz kalmaya devam etmesidir.",
+       "ekran": "İn vivo uzamanın nedeni, tedaviden sonra lökositlerin antibakteriyel etkinliğinin artması ve bakterilerin inhibitör altı düzeylere maruz kalmaya devam etmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "lökositlerin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "antibakteriyel etkinliğinin artması ve bakterilerin inhibitör"
+        ]
+       },
+       "id": "k3-31-c0118"
+      },
+      {
+       "ses": "Günde tek doz rejimlerinin etkinliği kısmen PAE'den kaynaklanır.",
+       "ekran": "Günde tek doz rejimlerinin etkinliği kısmen PAE'den kaynaklanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Günde tek doz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Günde-bir dozaj rejimlerinin etkinliği kısmen PAE’lerden ileri gelir."
+        ]
+       },
+       "id": "k3-31-c0119"
+      },
+      {
+       "ses": "Aminoglikozid ve kinolonların PAE'si konsantrasyona bağımlıdır, bu yüzden günde bir kez verilen yüksek aminoglikozid dozu hem öldürmeyi artırır hem PAE'yi uzatır.",
+       "ekran": "Aminoglikozid ve kinolonların PAE'si konsantrasyona bağımlıdır, bu yüzden günde bir kez verilen yüksek aminoglikozid dozu hem öldürmeyi artırır hem PAE'yi uzatır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "konsantrasyona bağımlıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Aminoglikozidler ve kinolonlar konsantrasyona bağımlı PAE’lere"
+        ]
+       },
+       "id": "k3-31-c0120"
+      },
+      {
+       "ses": "Bu iki etkinin birleşimi, serum aminoglikozid düzeyi MİK altına düştükten sonra da etkinin uzun süre sürmesini sağlar.",
+       "ekran": "Bu iki etkinin birleşimi, serum aminoglikozid düzeyi MİK altına düştükten sonra da etkinin uzun süre sürmesini sağlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "MİK altına",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "MIC altında olan serum aminoglikozid konsantrasyonlarının daha uzun"
+        ]
+       },
+       "id": "k3-31-c0121"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b32",
+   "baslik": "Oral eşdeğerlik",
+   "paragraflar": [
+    {
+     "id": "k3-31-p033",
+     "sayfa": 33,
+     "cumleler": [
+      {
+       "ses": "Farmakokinetik yaklaşımlarda uygulama yolu önemlidir; tetrasiklinler, trimetoprim sülfametoksazol, kinolonlar ve metronidazol oral ve parenteral verildiğinde benzer kinetik gösterir.",
+       "ekran": "Farmakokinetik yaklaşımlarda uygulama yolu önemlidir; tetrasiklinler, trimetoprim sülfametoksazol, kinolonlar ve metronidazol oral ve parenteral verildiğinde benzer kinetik gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "uygulama yolu",
+         "tur": "terim"
+        },
+        {
+         "metin": "benzer kinetik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "benzer farmakokinetik özellikler gösterir (ör. tetrasiklinler, trimetoprim-"
+        ]
+       },
+       "id": "k3-31-c0122"
+      },
+      {
+       "ses": "Oral ve parenteral kinetiği benzer olan bu gruba klindamisin, rifampin, linezolid ve flukonazol de girer.",
+       "ekran": "Oral ve parenteral kinetiği benzer olan bu gruba klindamisin, rifampin, linezolid ve flukonazol de girer.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "linezolid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "flukonazol)."
+        ]
+       },
+       "id": "k3-31-c0123"
+      },
+      {
+       "ses": "Bu ilaçlarla oral tedavi çoğu olguda parenteral kadar etkilidir, daha ucuzdur ve daha az komplikasyona yol açar.",
+       "ekran": "Bu ilaçlarla oral tedavi çoğu olguda parenteral kadar etkilidir, daha ucuzdur ve daha az komplikasyona yol açar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "parenteral kadar etkilidir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Olguların çoğunda bu ilaçlarla yapılan oral tedavi, parenteral tedavi"
+        ]
+       },
+       "id": "k3-31-c0124"
+      },
+      {
+       "ses": "Damar içi yol kritik hastalarda ve bakteriyel menenjit ya da endokardit hastalarında tercih edilir.",
+       "ekran": "Damar içi yol kritik hastalarda ve bakteriyel menenjit ya da endokardit hastalarında tercih edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Damar içi yol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "(2) bakteriyel menenjit ya da endokarditi olan hastalar,"
+        ]
+       },
+       "id": "k3-31-c0125"
+      },
+      {
+       "ses": "Damar içi yolun tercih edildiği durumlar çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "bf37429779bf"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "(2) bakteriyel menenjit ya da endokarditi olan hastalar,"
+        ]
+       },
+       "id": "k3-31-c0236"
+      },
+      {
+       "ses": "Kusma, gastrektomi gibi oral emilimi bozan durumlarda ve oral yoldan az emilen ilaçlarda da damar içi yol seçilir.",
+       "ekran": "Kusma, gastrektomi gibi oral emilimi bozan durumlarda ve oral yoldan az emilen ilaçlarda da damar içi yol seçilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "oral emilimi bozan",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "(4) oral uygulamayı takiben az emilen antimikrobik ilaçları verirken."
+        ]
+       },
+       "id": "k3-31-c0126"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b33",
+   "baslik": "Organ yetmezliği",
+   "paragraflar": [
+    {
+     "id": "k3-31-p034",
+     "sayfa": 34,
+     "cumleler": [
+      {
+       "ses": "Birçok hastalık ve fizyolojik durum antimikrobik ajanların farmakokinetiğini değiştirir.",
+       "ekran": "Birçok hastalık ve fizyolojik durum antimikrobik ajanların farmakokinetiğini değiştirir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "farmakokinetiğini değiştirir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Birçok hastalıklar ve fizyolojik durumlar antimikrobik ajanların"
+        ]
+       },
+       "id": "k3-31-c0127"
+      },
+      {
+       "ses": "Böbrek ya da karaciğer bozukluğu eliminasyonu azaltır ve dozu azaltılmayan ilaç toksik etkiye yol açabilir.",
+       "ekran": "Böbrek ya da karaciğer bozukluğu eliminasyonu azaltır ve dozu azaltılmayan ilaç toksik etkiye yol açabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "eliminasyonu azaltır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Böbrek ya da karaciğer fonksiyonunun bozulması eliminasyonun"
+        ]
+       },
+       "id": "k3-31-c0128"
+      },
+      {
+       "ses": "Antimikrobik ajanların farmakokinetiği yaşlılarda, yenidoğanlarda ve gebelikte de değişir.",
+       "ekran": "Antimikrobik ajanların farmakokinetiği yaşlılarda, yenidoğanlarda ve gebelikte de değişir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gebelikte",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "doğanlarda ve gebelikte de değişir."
+        ]
+       },
+       "id": "k3-31-c0129"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b34",
+   "baslik": "Böbrek yetmezliği",
+   "paragraflar": [
+    {
+     "id": "k3-31-p035",
+     "sayfa": 35,
+     "cumleler": [
+      {
+       "ses": "Organ yetmezliği tablosuna göre böbrek yetmezliğinde aminoglikozidler, karbapenemler, vankomisin, kinolonlar ve trimetoprim sülfametoksazol gibi birçok ilacın dozu ayarlanmalıdır.",
+       "ekran": "Organ yetmezliği tablosuna göre böbrek yetmezliğinde aminoglikozidler, karbapenemler, vankomisin, kinolonlar ve trimetoprim sülfametoksazol gibi birçok ilacın dozu ayarlanmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Organ yetmezliği tablosuna",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Böbrek Yetmezliğinde Doz Ayarlaması Gerekenler"
+        ]
+       },
+       "id": "k3-31-c0130"
+      },
+      {
+       "ses": "Böbrek dozu listesindeki istisnalar seftriakson, nafsilin ve dikloksasilin gibi antistafilokokal penisilinler ve moksifloksasindir.",
+       "ekran": "Böbrek dozu listesindeki istisnalar seftriakson, nafsilin ve dikloksasilin gibi antistafilokokal penisilinler ve moksifloksasindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "seftriakson",
+         "tur": "terim"
+        },
+        {
+         "metin": "moksifloksasindir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "1. Seftriakson hariçtir."
+        ]
+       },
+       "id": "k3-31-c0131"
+      },
+      {
+       "ses": "Böbrek yetmezliğinde kullanımı kontrendike olanlar sidofovir, metenamin, nalidiksik asit, nitrofurantoin, uzun etkili sülfonamidler ve tetrasiklinlerdir.",
+       "ekran": "Böbrek yetmezliğinde kullanımı kontrendike olanlar sidofovir, metenamin, nalidiksik asit, nitrofurantoin, uzun etkili sülfonamidler ve tetrasiklinlerdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kontrendike",
+         "tur": "terim"
+        },
+        {
+         "metin": "nitrofurantoin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Kullanımı Kontrendike"
+        ]
+       },
+       "id": "k3-31-c0132"
+      },
+      {
+       "ses": "Kontrendike tetrasiklinlerin istisnası doksisiklin ve minosiklindir.",
+       "ekran": "Kontrendike tetrasiklinlerin istisnası doksisiklin ve minosiklindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "doksisiklin ve minosiklindir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "4. Doksisiklin ve minosiklin hariçtir."
+        ]
+       },
+       "id": "k3-31-c0133"
+      },
+      {
+       "ses": "Karaciğer yetmezliğinde doz ayarlaması gerekenler arasında kloramfenikol, klindamisin, eritromisin, metronidazol, kaspofungin ve tigesiklin bulunur.",
+       "ekran": "Karaciğer yetmezliğinde doz ayarlaması gerekenler arasında kloramfenikol, klindamisin, eritromisin, metronidazol, kaspofungin ve tigesiklin bulunur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Karaciğer yetmezliğinde",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Ayarlaması"
+        ]
+       },
+       "id": "k3-31-c0134"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b35",
+   "baslik": "BOS geçişi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p036",
+     "sayfa": 36,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik ajanların çoğu vücut doku ve sıvılarına iyi dağılır ama beyin omurilik sıvısı bir istisnadır.",
+       "ekran": "Antimikrobik ajanların çoğu vücut doku ve sıvılarına iyi dağılır ama beyin omurilik sıvısı bir istisnadır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "beyin omurilik sıvısı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Beyin-omurilik sıvısı içine geçme bir istisnadır."
+        ]
+       },
+       "id": "k3-31-c0135"
+      },
+      {
+       "ses": "Çoğu ilaç iltihaplı olmayan meninkslerden belirgin ölçüde geçmez, menenjitte ise beyin omurilik sıvısındaki miktarları artar.",
+       "ekran": "Çoğu ilaç iltihaplı olmayan meninkslerden belirgin ölçüde geçmez, menenjitte ise beyin omurilik sıvısındaki miktarları artar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "iltihaplı olmayan meninkslerden",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Menenjit olduğu zaman birçok antimikrobik ajanın beyin-omurilik"
+        ]
+       },
+       "id": "k3-31-c0136"
+      },
+      {
+       "ses": "Çoğu antimikrobiyal ajanda doz ile sonuç ilişkisi iyi tanımlandığından serum konsantrasyonu takibine gerek yoktur.",
+       "ekran": "Çoğu antimikrobiyal ajanda doz ile sonuç ilişkisi iyi tanımlandığından serum konsantrasyonu takibine gerek yoktur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "serum konsantrasyonu takibine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "takibine gerek duyulmaz."
+        ]
+       },
+       "id": "k3-31-c0137"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b36",
+   "baslik": "İzlem koşulları",
+   "paragraflar": [
+    {
+     "id": "k3-31-p037",
+     "sayfa": 37,
+     "cumleler": [
+      {
+       "ses": "Rutin serum düzeyi izlemi için ilk koşul, ilaç konsantrasyonu ile etkinlik ya da toksisite arasında doğrudan ilişki bulunmasıdır.",
+       "ekran": "Rutin serum düzeyi izlemi için ilk koşul, ilaç konsantrasyonu ile etkinlik ya da toksisite arasında doğrudan ilişki bulunmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "doğrudan ilişki",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "(1) ilaç konsantrasyonları ile etkinlik veya toksisite arasında"
+        ]
+       },
+       "id": "k3-31-c0138"
+      },
+      {
+       "ses": "İkinci koşul, standart dozlarda hastalar arasında serum düzeylerinde önemli değişkenlik olmasıdır.",
+       "ekran": "İkinci koşul, standart dozlarda hastalar arasında serum düzeylerinde önemli değişkenlik olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "değişkenlik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "(2) standart dozlarda hastalar arasında serum konsantrasyonları"
+        ]
+       },
+       "id": "k3-31-c0139"
+      },
+      {
+       "ses": "Üçüncü koşul, terapötik ve toksik serum konsantrasyonları arasındaki farkın küçük olmasıdır.",
+       "ekran": "Üçüncü koşul, terapötik ve toksik serum konsantrasyonları arasındaki farkın küçük olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "farkın küçük",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "(3) terapötik serum konsantrasyonları ile toksik serum"
+        ]
+       },
+       "id": "k3-31-c0140"
+      },
+      {
+       "ses": "Dördüncü koşul, etkinlik ya da toksisitenin geç ortaya çıkması veya zor ölçülmesidir.",
+       "ekran": "Dördüncü koşul, etkinlik ya da toksisitenin geç ortaya çıkması veya zor ölçülmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "geç ortaya çıkması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "(4) ilacın klinik etkinliğinin veya toksisitesinin geç ortaya çıkması ya"
+        ]
+       },
+       "id": "k3-31-c0141"
+      },
+      {
+       "ses": "Beşinci koşul ise güvenilir bir ölçüm yönteminin bulunmasıdır.",
+       "ekran": "Beşinci koşul ise güvenilir bir ölçüm yönteminin bulunmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "güvenilir bir ölçüm",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "(5) güvenilir bir ölçüm yönteminin mevcut olması."
+        ]
+       },
+       "id": "k3-31-c0142"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b37",
+   "baslik": "TDM",
+   "paragraflar": [
+    {
+     "id": "k3-31-p038",
+     "sayfa": 38,
+     "cumleler": [
+      {
+       "ses": "Klinikte azoller, aminoglikozidler ve vankomisin alan hastalarda serum düzeyi rutin olarak izlenir.",
+       "ekran": "Klinikte azoller, aminoglikozidler ve vankomisin alan hastalarda serum düzeyi rutin olarak izlenir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "azoller, aminoglikozidler ve vankomisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Klinik uygulamada; azoller, aminoglikozidler veya vankomisin alan"
+        ]
+       },
+       "id": "k3-31-c0143"
+      },
+      {
+       "ses": "Flusitozinde pik konsantrasyonu yüz mikrogram bölü mililitrenin altında tutacak doz ayarı toksisiteyi azaltır.",
+       "ekran": "Flusitozinde pik konsantrasyonu yüz mikrogram bölü mililitrenin altında tutacak doz ayarı toksisiteyi azaltır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Flusitozinde",
+         "tur": "terim"
+        },
+        {
+         "metin": "yüz mikrogram bölü mililitrenin altında",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Flusitozin tedavisinde, pik konsantrasyonları 100 mcg/mL'nin altında"
+        ]
+       },
+       "id": "k3-31-c0144"
+      },
+      {
+       "ses": "İlaç toksisitesi gelişen hastada çok sayıda antimikrobik bulunduğu için genellikle bir alternatif seçilebilir.",
+       "ekran": "İlaç toksisitesi gelişen hastada çok sayıda antimikrobik bulunduğu için genellikle bir alternatif seçilebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "alternatif",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "toksisitesi geliştiren hastalarda bir alternatif seçmek genellikle"
+        ]
+       },
+       "id": "k3-31-c0145"
+      },
+      {
+       "ses": "Bu yüzden alerji ve diğer yan etkiler hakkında iyi bir öykü almak önemlidir.",
+       "ekran": "Bu yüzden alerji ve diğer yan etkiler hakkında iyi bir öykü almak önemlidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "iyi bir öykü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Alerji ve diğer ilaç yan etkileri hakkında iyi bir hikayesinin alınması"
+        ]
+       },
+       "id": "k3-31-c0146"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b38",
+   "baslik": "Alerji kartı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p039",
+     "sayfa": 39,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik alerjisi belgelenmiş hasta, ilacın adı ve reaksiyonun tarifini içeren bir kart taşımalıdır.",
+       "ekran": "Antimikrobik alerjisi belgelenmiş hasta, ilacın adı ve reaksiyonun tarifini içeren bir kart taşımalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kart taşımalıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Belirlenmiş antimikrobik alerjisi olan bir hasta üzerinde ilacın ismi ve"
+        ]
+       },
+       "id": "k3-31-c0147"
+      },
+      {
+       "ses": "Penisilin ve sefalosporinler arasında çapraz reaktivite yüzde ondan azdır.",
+       "ekran": "Penisilin ve sefalosporinler arasında çapraz reaktivite yüzde ondan azdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "çapraz reaktivite yüzde ondan azdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Penisilin ve sefalosporinler arasında çapraz-reaktivite %10’dan azdır."
+        ]
+       },
+       "id": "k3-31-c0148"
+      },
+      {
+       "ses": "Penisiline bağlı makülopapüler döküntüsü olan hastaya sefalosporin verilebilir, ama ani aşırı duyarlılık öyküsü varsa sefalosporinden kaçınılır.",
+       "ekran": "Penisiline bağlı makülopapüler döküntüsü olan hastaya sefalosporin verilebilir, ama ani aşırı duyarlılık öyküsü varsa sefalosporinden kaçınılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "makülopapüler döküntüsü",
+         "tur": "terim"
+        },
+        {
+         "metin": "ani aşırı duyarlılık",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Penisiline bağlı makülopapüler döküntüsü olan hastalara"
+        ]
+       },
+       "id": "k3-31-c0149"
+      },
+      {
+       "ses": "Aztreonam penisilinlerle çapraz reaksiyon vermez ve penisilin anafilaksisi öyküsü olan hastaya güvenle uygulanabilir.",
+       "ekran": "Aztreonam penisilinlerle çapraz reaksiyon vermez ve penisilin anafilaksisi öyküsü olan hastaya güvenle uygulanabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Aztreonam",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Diğer taraftan, aztreonam penisilinlerle çapraz etkileşmeye girmez"
+        ]
+       },
+       "id": "k3-31-c0150"
+      },
+      {
+       "ses": "Hafif reaksiyonlarda yardımcı ajanlarla ya da doz azaltarak tedavi sürdürülebilir.",
+       "ekran": "Hafif reaksiyonlarda yardımcı ajanlarla ya da doz azaltarak tedavi sürdürülebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Hafif reaksiyonlarda",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Hafif reaksiyonlarda, yardımcı ajanları kullanarak ya da doz"
+        ]
+       },
+       "id": "k3-31-c0151"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b39",
+   "baslik": "Riskli gruplar",
+   "paragraflar": [
+    {
+     "id": "k3-31-p040",
+     "sayfa": 40,
+     "cumleler": [
+      {
+       "ses": "Yenidoğanlar, yaşlılar, böbrek yetmezlikliler ve AIDS hastalarında antimikrobik yan etkilerin sıklığı artmıştır.",
+       "ekran": "Yenidoğanlar, yaşlılar, böbrek yetmezlikliler ve AIDS hastalarında antimikrobik yan etkilerin sıklığı artmıştır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yan etkilerin sıklığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Yenidoğanlar, yaşlı hastalar, böbrek yetersizliği olan hastalar ve"
+        ]
+       },
+       "id": "k3-31-c0152"
+      },
+      {
+       "ses": "Böbrek bozukluğunda ciddi toksisite hızı arttığı için pek çok ilaç kontrendikedir.",
+       "ekran": "Böbrek bozukluğunda ciddi toksisite hızı arttığı için pek çok ilaç kontrendikedir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kontrendikedir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Böbrek bozukluğu olan hastalarda ciddi toksisite hızının artmasından"
+        ]
+       },
+       "id": "k3-31-c0153"
+      },
+      {
+       "ses": "AIDS hastalarında mekanizması tam bilinmese de klindamisin, aminopenisilinler ve sülfonamidlere karşı yüksek oranda toksik reaksiyon gelişir.",
+       "ekran": "AIDS hastalarında mekanizması tam bilinmese de klindamisin, aminopenisilinler ve sülfonamidlere karşı yüksek oranda toksik reaksiyon gelişir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "AIDS hastalarında",
+         "tur": "terim"
+        },
+        {
+         "metin": "sülfonamidlere",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "birlikte, AIDS hastalarında klindamisin, aminopenisilinler ve"
+        ]
+       },
+       "id": "k3-31-c0154"
+      },
+      {
+       "ses": "Döküntü ve ateş içeren bu reaksiyonların çoğu doz azaltma ya da kortikosteroid ve antihistaminiklerle düzelebilir.",
+       "ekran": "Döküntü ve ateş içeren bu reaksiyonların çoğu doz azaltma ya da kortikosteroid ve antihistaminiklerle düzelebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "antihistaminiklerle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "azaltılmasına ya da kortikosteroidler ve antihistaminikler ile"
+        ]
+       },
+       "id": "k3-31-c0155"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b40",
+   "baslik": "Aşırı kombinasyon",
+   "paragraflar": [
+    {
+     "id": "k3-31-p041",
+     "sayfa": 41,
+     "cumleler": [
+      {
+       "ses": "Birçok enfeksiyon tek ajanla tedavi edilir, ama klinikte antimikrobik kombinasyonlar çoğu zaman gereğinden fazla kullanılır.",
+       "ekran": "Birçok enfeksiyon tek ajanla tedavi edilir, ama klinikte antimikrobik kombinasyonlar çoğu zaman gereğinden fazla kullanılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gereğinden fazla",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [
+         "antimikrobik kombinasyonlar çoğunlukla gereğinden fazla kullanılır."
+        ]
+       },
+       "id": "k3-31-c0156"
+      },
+      {
+       "ses": "Gereksiz kombinasyon toksisiteyi ve maliyeti artırır, ayrıca bir ilacın diğerini antagonize etmesiyle etkinliği sıklıkla azaltır.",
+       "ekran": "Gereksiz kombinasyon toksisiteyi ve maliyeti artırır, ayrıca bir ilacın diğerini antagonize etmesiyle etkinliği sıklıkla azaltır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Gereksiz kombinasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [
+         "Gereksiz antimikrobik kombinasyonlar, toksisite ve maliyeti artırır;"
+        ]
+       },
+       "id": "k3-31-c0157"
+      },
+      {
+       "ses": "Kombinasyonun ilk endikasyonu, ağır hastalarda geniş spektrumlu ampirik tedavi sağlamaktır.",
+       "ekran": "Kombinasyonun ilk endikasyonu, ağır hastalarda geniş spektrumlu ampirik tedavi sağlamaktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ağır hastalarda",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 41,
+        "satir": [
+         "1. Ağır hastalarda geniş-spektrumlu ampirik tedavi sağlamak için,"
+        ]
+       },
+       "id": "k3-31-c0158"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b41",
+   "baslik": "Kombinasyon endikasyonu",
+   "paragraflar": [
+    {
+     "id": "k3-31-p042",
+     "sayfa": 42,
+     "cumleler": [
+      {
+       "ses": "Kombinasyonun diğer endikasyonları mikst yani polimikrobiyal enfeksiyonları tedavi etmek ve dirençli suşların ortaya çıkışını azaltmaktır.",
+       "ekran": "Kombinasyonun diğer endikasyonları mikst yani polimikrobiyal enfeksiyonları tedavi etmek ve dirençli suşların ortaya çıkışını azaltmaktır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "polimikrobiyal",
+         "tur": "terim"
+        },
+        {
+         "metin": "dirençli suşların",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "3. Dirençli suşların ortaya çıkmasını azaltmak için,"
+        ]
+       },
+       "id": "k3-31-c0159"
+      },
+      {
+       "ses": "Kombinasyon tedavisinin gerekçeleri çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "bae2358540b7"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "3. Dirençli suşların ortaya çıkmasını azaltmak için,"
+        ]
+       },
+       "id": "k3-31-c0237"
+      },
+      {
+       "ses": "Bileşenlerin dozunu düşürerek doza bağımlı toksisiteyi azaltmak ve güçlü inhibisyonla öldürme sağlamak da kombinasyon nedenidir.",
+       "ekran": "Bileşenlerin dozunu düşürerek doza bağımlı toksisiteyi azaltmak ve güçlü inhibisyonla öldürme sağlamak da kombinasyon nedenidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "doza bağımlı toksisiteyi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "4. İlaç rejiminin bileşenlerinden biri ya da çoğunun azaltılmış"
+        ]
+       },
+       "id": "k3-31-c0160"
+      },
+      {
+       "ses": "İki ya da daha fazla ilacın birlikte etkisi tek başlarına beklenenden önemli ölçüde büyükse sinerji oluşur.",
+       "ekran": "İki ya da daha fazla ilacın birlikte etkisi tek başlarına beklenenden önemli ölçüde büyükse sinerji oluşur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sinerji",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "İki veya daha fazla antimikrobiyal ilacın birlikte kullanıldığında"
+        ]
+       },
+       "id": "k3-31-c0161"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b42",
+   "baslik": "4 kat azalma",
+   "paragraflar": [
+    {
+     "id": "k3-31-p043",
+     "sayfa": 43,
+     "cumleler": [
+      {
+       "ses": "Sinerji, kombinasyonda her ilacın MİK ya da MBK değerinde tek başına kullanıma göre dört kat ya da daha fazla azalmayla tanımlanır.",
+       "ekran": "Sinerji, kombinasyonda her ilacın MİK ya da MBK değerinde tek başına kullanıma göre dört kat ya da daha fazla azalmayla tanımlanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dört kat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [
+         "kullanıldıklarına kıyasla kombinasyon halinde kullanıldıklarında dört"
+        ]
+       },
+       "id": "k3-31-c0162"
+      },
+      {
+       "ses": "Antagonizma ise birlikte verilen ilaçların etkisinin tek başlarına gözlenenden önemli ölçüde az olmasıdır.",
+       "ekran": "Antagonizma ise birlikte verilen ilaçların etkisinin tek başlarına gözlenenden önemli ölçüde az olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Antagonizma",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [
+         "Antagonizm ise, iki veya daha fazla antimikrobiyal ilacın birleşik"
+        ]
+       },
+       "id": "k3-31-c0163"
+      },
+      {
+       "ses": "Sinerjik kombinasyon gereksinimi en açık biçimde enterokoksik endokardit tedavisinde gösterilmiştir.",
+       "ekran": "Sinerjik kombinasyon gereksinimi en açık biçimde enterokoksik endokardit tedavisinde gösterilmiştir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enterokoksik endokardit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [
+         "Enterokoksik endokarditin tedavisinde sinerjik antimikrobik ilaç"
+        ]
+       },
+       "id": "k3-31-c0164"
+      },
+      {
+       "ses": "Enterokoksik endokarditte penisilin ya da ampisilinin gentamisin veya streptomisinle birlikte verilmesi, tek başına penisilin ya da vankomisinden üstündür.",
+       "ekran": "Enterokoksik endokarditte penisilin ya da ampisilinin gentamisin veya streptomisinle birlikte verilmesi, tek başına penisilin ya da vankomisinden üstündür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gentamisin veya streptomisinle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [
+         "Penisilin ya da ampisilinin gentamisin veya streptomisin ile kombine"
+        ]
+       },
+       "id": "k3-31-c0165"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b43",
+   "baslik": "Enterokok sinerjisi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p044",
+     "sayfa": 44,
+     "cumleler": [
+      {
+       "ses": "Penisilin ve vankomisin duyarlı enterokoklara karşı tek başına yalnız bakteriyostatiktir, aminoglikozid eklenince bakterisit etki ortaya çıkar.",
+       "ekran": "Penisilin ve vankomisin duyarlı enterokoklara karşı tek başına yalnız bakteriyostatiktir, aminoglikozid eklenince bakterisit etki ortaya çıkar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aminoglikozid eklenince",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "Fakat bu ajanlar bir aminoglikozid ile kombine edildiği zaman,"
+        ]
+       },
+       "id": "k3-31-c0166"
+      },
+      {
+       "ses": "Viridans streptokok endokarditinde penisiline gentamisin ya da streptomisin eklemek tedavi süresini kısaltır.",
+       "ekran": "Viridans streptokok endokarditinde penisiline gentamisin ya da streptomisin eklemek tedavi süresini kısaltır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tedavi süresini kısaltır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "streptokoksik endokarditli hastalarda tedavi süresinin kısalmasına"
+        ]
+       },
+       "id": "k3-31-c0167"
+      },
+      {
+       "ses": "Sinerjik kombinasyonlar nötropenik ateşli kanser hastalarındaki gram negatif basil enfeksiyonlarında ve Pseudomonas aeruginosa sistemik enfeksiyonlarında da yarar sağlar.",
+       "ekran": "Sinerjik kombinasyonlar nötropenik ateşli kanser hastalarındaki gram negatif basil enfeksiyonlarında ve Pseudomonas aeruginosa sistemik enfeksiyonlarında da yarar sağlar.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Pseudomonas aeruginosa",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "tedavisinde ve Pseudomonas aeruginosa’nın sebep olduğu sistemik"
+        ]
+       },
+       "id": "k3-31-c0168"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b44",
+   "baslik": "TMP-SMX",
+   "paragraflar": [
+    {
+     "id": "k3-31-p045",
+     "sayfa": 45,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim sülfametoksazol kombinasyonu bakteriyel enfeksiyonlarda ve Pneumocystis jiroveci zatürresinde başarıyla kullanılmıştır.",
+       "ekran": "Trimetoprim sülfametoksazol kombinasyonu bakteriyel enfeksiyonlarda ve Pneumocystis jiroveci zatürresinde başarıyla kullanılmıştır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Trimetoprim sülfametoksazol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [
+         "Trimetoprim-sulfametoksazol kombinasyonu bakteriyel enfeksiyonlar"
+        ]
+       },
+       "id": "k3-31-c0169"
+      },
+      {
+       "ses": "Beta laktamaz inhibitörleri, hidrolize olabilen beta laktamların Staphylococcus aureus ve Bacteroides fragilis'e karşı aktivitesini geri kazandırır.",
+       "ekran": "Beta laktamaz inhibitörleri, hidrolize olabilen beta laktamların Staphylococcus aureus ve Bacteroides fragilis'e karşı aktivitesini geri kazandırır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bacteroides fragilis",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [
+         "fragilis gibi organizmalara karşı aktivitesini düzeltir."
+        ]
+       },
+       "id": "k3-31-c0170"
+      },
+      {
+       "ses": "Antimikrobik sinerjinin üç ana mekanizması vardır ve ilki bir metabolik zincirde ardışık basamakların blokajıdır.",
+       "ekran": "Antimikrobik sinerjinin üç ana mekanizması vardır ve ilki bir metabolik zincirde ardışık basamakların blokajıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ardışık basamakların blokajıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [
+         "1. Bir metabolik zincirde ardışıl basamaklarının blokajı: Folik asit"
+        ]
+       },
+       "id": "k3-31-c0171"
+      },
+      {
+       "ses": "Ardışık blokajın örneği, trimetoprim sülfametoksazolün folik asit yolağında iki ardışık basamağı bloke etmesidir.",
+       "ekran": "Ardışık blokajın örneği, trimetoprim sülfametoksazolün folik asit yolağında iki ardışık basamağı bloke etmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "folik asit yolağında",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 45,
+        "satir": [
+         "yolağında iki ardışık basamağın trimetoprim-sulfametoksazol"
+        ]
+       },
+       "id": "k3-31-c0172"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b45",
+   "baslik": "Enzim inhibisyonu",
+   "paragraflar": [
+    {
+     "id": "k3-31-p046",
+     "sayfa": 46,
+     "cumleler": [
+      {
+       "ses": "İkinci sinerji mekanizması enzimatik inaktivasyonun inhibisyonudur, çünkü beta laktamların enzimle yıkımı en temel direnç mekanizmasıdır.",
+       "ekran": "İkinci sinerji mekanizması enzimatik inaktivasyonun inhibisyonudur, çünkü beta laktamların enzimle yıkımı en temel direnç mekanizmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "enzimatik inaktivasyonun inhibisyonudur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "2. Enzimatik inaktivasyonun inhibisyonu:"
+        ]
+       },
+       "id": "k3-31-c0173"
+      },
+      {
+       "ses": "Sulbaktam, tazobaktam ve klavulanik asit gibi beta laktamaz inhibitörleri bu enzimi baskılayarak sinerji oluşturur.",
+       "ekran": "Sulbaktam, tazobaktam ve klavulanik asit gibi beta laktamaz inhibitörleri bu enzimi baskılayarak sinerji oluşturur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sulbaktam, tazobaktam ve klavulanik asit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "tazobaktam, klavulanik asit)"
+        ]
+       },
+       "id": "k3-31-c0174"
+      },
+      {
+       "ses": "Üçüncü mekanizma ilacın hücre içine alınmasının artmasıdır; penisilin gibi hücre duvarına etkili ajanlar aminoglikozidlerin bakteri içine girişini artırır.",
+       "ekran": "Üçüncü mekanizma ilacın hücre içine alınmasının artmasıdır; penisilin gibi hücre duvarına etkili ajanlar aminoglikozidlerin bakteri içine girişini artırır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hücre içine alınmasının",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "3. Antimikrobik ajanın hücre içine alınmasının artması: Penisilinler"
+        ]
+       },
+       "id": "k3-31-c0175"
+      },
+      {
+       "ses": "Enterokokların aminoglikozidlere intrinsik direnci geçirgenlik bariyerine bağlanır.",
+       "ekran": "Enterokokların aminoglikozidlere intrinsik direnci geçirgenlik bariyerine bağlanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "geçirgenlik bariyerine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Geçirgenlik bariyerleri nedeni ile enterokokların aminoglikozidlere"
+        ]
+       },
+       "id": "k3-31-c0176"
+      },
+      {
+       "ses": "Benzer şekilde amfoterisin B'nin mantarların flusitozin alımını artırdığı düşünülür.",
+       "ekran": "Benzer şekilde amfoterisin B'nin mantarların flusitozin alımını artırdığı düşünülür.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "amfoterisin B",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Benzer şekilde, amfoterisin B’nin mantarlar tarafından flusitozin"
+        ]
+       },
+       "id": "k3-31-c0177"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b46",
+   "baslik": "%79 / %21",
+   "paragraflar": [
+    {
+     "id": "k3-31-p047",
+     "sayfa": 47,
+     "cumleler": [
+      {
+       "ses": "Klinik açıdan önemli antimikrobiyal antagonizma örnekleri azdır ve en çarpıcısı pnömokok menenjiti çalışmasıdır.",
+       "ekran": "Klinik açıdan önemli antimikrobiyal antagonizma örnekleri azdır ve en çarpıcısı pnömokok menenjiti çalışmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "pnömokok menenjiti",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Bunun en çarpıcı örneği, pnömokok menenjiti olan hastalar üzerinde"
+        ]
+       },
+       "id": "k3-31-c0178"
+      },
+      {
+       "ses": "Pnömokok menenjiti çalışmasında penisilin ve klortetrasiklin kombinasyonuyla ölüm oranı yüzde yetmiş dokuz, yalnız penisilinle yüzde yirmi bir bulunmuştur.",
+       "ekran": "Pnömokok menenjiti çalışmasında penisilin ve klortetrasiklin kombinasyonuyla ölüm oranı yüzde yetmiş dokuz, yalnız penisilinle yüzde yirmi bir bulunmuştur.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yüzde yetmiş dokuz",
+         "tur": "terim"
+        },
+        {
+         "metin": "yüzde yirmi bir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Penisilin ve klortetrasiklin kombinasyonuyla tedavi edilen hastalarda"
+        ]
+       },
+       "id": "k3-31-c0179"
+      },
+      {
+       "ses": "Antagonistik bir kombinasyon, başka olası yararlı etkileşimlerin gerçekleşmesini engellemez.",
+       "ekran": "Antagonistik bir kombinasyon, başka olası yararlı etkileşimlerin gerçekleşmesini engellemez.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "engellemez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Antagonistik bir antimikrobiyal kombinasyonun kullanılması, diğer"
+        ]
+       },
+       "id": "k3-31-c0180"
+      },
+      {
+       "ses": "Örneğin rifampisin stafilokoklara karşı penisilin ya da vankomisinin etkisini antagonize edebilir, ama bu ilaçlar rifampisine direnç gelişimini önleyebilir.",
+       "ekran": "Örneğin rifampisin stafilokoklara karşı penisilin ya da vankomisinin etkisini antagonize edebilir, ama bu ilaçlar rifampisine direnç gelişimini önleyebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "rifampisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Örneğin rifampisin; stafilokoklara karşı kullanılan penisilinlerin veya"
+        ]
+       },
+       "id": "k3-31-c0181"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b47",
+   "baslik": "Statik-sidal antagonizma",
+   "paragraflar": [
+    {
+     "id": "k3-31-p048",
+     "sayfa": 48,
+     "cumleler": [
+      {
+       "ses": "Antagonizmanın ilk mekanizması statik ajanın öldürücü etkiyi baskılamasıdır; tetrasiklin ve kloramfenikol hücre duvarına etkili bakterisitleri antagonize edebilir.",
+       "ekran": "Antagonizmanın ilk mekanizması statik ajanın öldürücü etkiyi baskılamasıdır; tetrasiklin ve kloramfenikol hücre duvarına etkili bakterisitleri antagonize edebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tetrasiklin ve kloramfenikol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "1. Statik ajanların, öldürücü etkiyi baskılaması: Tetrasiklinler ve"
+        ]
+       },
+       "id": "k3-31-c0182"
+      },
+      {
+       "ses": "Statik ajanın antagonize etmesinin nedeni, hücre duvarı ajanlarının çalışabilmesi için bakterinin aktif olarak büyüyüp bölünmesi gerekmesidir.",
+       "ekran": "Statik ajanın antagonize etmesinin nedeni, hücre duvarı ajanlarının çalışabilmesi için bakterinin aktif olarak büyüyüp bölünmesi gerekmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "aktif olarak büyüyüp bölünmesi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "eden ajanların işlev görebilmesi için bakterilerin aktif olarak"
+        ]
+       },
+       "id": "k3-31-c0183"
+      },
+      {
+       "ses": "İkinci mekanizma enzimatik inaktivasyonun indüklenmesidir; Enterobacter, Pseudomonas aeruginosa, Serratia marcescens ve Citrobacter freundii indüklenebilir beta laktamaza sahiptir.",
+       "ekran": "İkinci mekanizma enzimatik inaktivasyonun indüklenmesidir; Enterobacter, Pseudomonas aeruginosa, Serratia marcescens ve Citrobacter freundii indüklenebilir beta laktamaza sahiptir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "indüklenebilir beta laktamaza",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "2. Enzimatik inaktivasyonun indüklenmesi: Enterobakter türleri,"
+        ]
+       },
+       "id": "k3-31-c0184"
+      },
+      {
+       "ses": "İmipenem, sefoksitin ve ampisilin beta laktamaz üretimini güçlü biçimde indükler.",
+       "ekran": "İmipenem, sefoksitin ve ampisilin beta laktamaz üretimini güçlü biçimde indükler.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İmipenem, sefoksitin ve ampisilin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "İmipenem, sefoksitin ve ampisilin gibi"
+        ]
+       },
+       "id": "k3-31-c0185"
+      },
+      {
+       "ses": "İndükleyici ajan, tek başına etkili ama hidrolize olabilen piperasilin gibi bir beta laktamla verilirse antagonizma ortaya çıkabilir.",
+       "ekran": "İndükleyici ajan, tek başına etkili ama hidrolize olabilen piperasilin gibi bir beta laktamla verilirse antagonizma ortaya çıkabilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "piperasilin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 48,
+        "satir": [
+         "edilebilen piperasilin gibi bir"
+        ]
+       },
+       "id": "k3-31-c0186"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b48",
+   "baslik": "Profilaksi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p049",
+     "sayfa": 49,
+     "cumleler": [
+      {
+       "ses": "Antimikrobik profilaksi cerrahi ve cerrahi olmayan profilaksi olarak ikiye ayrılır.",
+       "ekran": "Antimikrobik profilaksi cerrahi ve cerrahi olmayan profilaksi olarak ikiye ayrılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Antimikrobik profilaksi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Antimikrobik profilaksi cerrahi profilaksi ve cerrahi olmayan"
+        ]
+       },
+       "id": "k3-31-c0187"
+      },
+      {
+       "ses": "Cerrahi yara enfeksiyonları hastaneden kazanılan yani nozokomiyal enfeksiyonların ana kategorilerinden biridir.",
+       "ekran": "Cerrahi yara enfeksiyonları hastaneden kazanılan yani nozokomiyal enfeksiyonların ana kategorilerinden biridir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "nozokomiyal",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Cerrahi yara enfeksiyonları hastaneden kazanılan (nozokomiyal)"
+        ]
+       },
+       "id": "k3-31-c0188"
+      },
+      {
+       "ses": "Yara enfeksiyonunun dört bağımsız risk faktörü karın ameliyatı, iki saatten uzun süren ameliyat, kontamine ya da kirli yara ve en az üç tıbbi tanıdır.",
+       "ekran": "Yara enfeksiyonunun dört bağımsız risk faktörü karın ameliyatı, iki saatten uzun süren ameliyat, kontamine ya da kirli yara ve en az üç tıbbi tanıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dört bağımsız risk faktörü",
+         "tur": "terim"
+        },
+        {
+         "metin": "iki saatten uzun",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Karın ameliyatları, 2 saatten fazla süren ameliyatlar, kontamine veya"
+        ]
+       },
+       "id": "k3-31-c0189"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b49",
+   "baslik": "İki risk faktörü",
+   "paragraflar": [
+    {
+     "id": "k3-31-p050",
+     "sayfa": 50,
+     "cumleler": [
+      {
+       "ses": "Temiz cerrahi geçiren ve en az iki risk faktörü taşıyan hastanın yara enfeksiyonu riski artmıştır ve profilaksi almalıdır.",
+       "ekran": "Temiz cerrahi geçiren ve en az iki risk faktörü taşıyan hastanın yara enfeksiyonu riski artmıştır ve profilaksi almalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "en az iki risk faktörü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "En az iki HKEKÇ risk faktörü olan temiz cerrahi müdahale geçiren"
+        ]
+       },
+       "id": "k3-31-c0190"
+      },
+      {
+       "ses": "Kontamine ya da temiz kontamine ameliyatlar, açık kalp cerrahisi ve enfeksiyonun vahim olabileceği seçilmiş ameliyatlar profilaksi gerektirir.",
+       "ekran": "Kontamine ya da temiz kontamine ameliyatlar, açık kalp cerrahisi ve enfeksiyonun vahim olabileceği seçilmiş ameliyatlar profilaksi gerektirir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "açık kalp cerrahisi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "ameliyatlar, açık kalp cerrahisi, ameliyat sonrası enfeksiyonun vahim"
+        ]
+       },
+       "id": "k3-31-c0191"
+      },
+      {
+       "ses": "Cerrahi profilaksinin ilk ilkesi, antibiyotiğin yara patojenlerine etkili olması ama gereğinden geniş olmamasıdır.",
+       "ekran": "Cerrahi profilaksinin ilk ilkesi, antibiyotiğin yara patojenlerine etkili olması ama gereğinden geniş olmamasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gereğinden geniş olmamasıdır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "gereğinden fazla geniş kapsamlı olmasından kaçınılmalıdır."
+        ]
+       },
+       "id": "k3-31-c0192"
+      },
+      {
+       "ses": "İkinci ilke, antibiyotiğin klinik denemelerde kanıtlanmış etkinliğe sahip olmasıdır.",
+       "ekran": "İkinci ilke, antibiyotiğin klinik denemelerde kanıtlanmış etkinliğe sahip olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kanıtlanmış etkinliğe",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "2. Antibiyotik klinik denemelerde kanıtlanmış etkinliğe sahip"
+        ]
+       },
+       "id": "k3-31-c0193"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b50",
+   "baslik": "İnsizyon anı",
+   "paragraflar": [
+    {
+     "id": "k3-31-p051",
+     "sayfa": 51,
+     "cumleler": [
+      {
+       "ses": "Üçüncü ilke, antibiyotiğin şüpheli patojenin MİK değerinden yüksek düzeye insizyon anında ulaşmış olmasıdır.",
+       "ekran": "Üçüncü ilke, antibiyotiğin şüpheli patojenin MİK değerinden yüksek düzeye insizyon anında ulaşmış olmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "insizyon anında",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 51,
+        "satir": [
+         "konsantrasyonlar oluşturmalı ve bu konsantrasyonlar insizyon yapılma"
+        ]
+       },
+       "id": "k3-31-c0194"
+      },
+      {
+       "ses": "Dördüncü ilke, en etkili ve en az toksik antibiyotiğin mümkün olan en kısa sürede kullanılmasıdır.",
+       "ekran": "Dördüncü ilke, en etkili ve en az toksik antibiyotiğin mümkün olan en kısa sürede kullanılmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "en kısa",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 51,
+        "satir": [
+         "4. En etkili ve en az toksik olan antibiyotiğin mümkün olan en kısa"
+        ]
+       },
+       "id": "k3-31-c0195"
+      },
+      {
+       "ses": "Beşinci ilke, geniş spektrumlu yeni antibiyotiklerin dirençli enfeksiyonların tedavisine ayrılmasıdır.",
+       "ekran": "Beşinci ilke, geniş spektrumlu yeni antibiyotiklerin dirençli enfeksiyonların tedavisine ayrılmasıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dirençli enfeksiyonların tedavisine",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 51,
+        "satir": [
+         "5. Geniş spektrumlu yeni antibiyotikler dirençli enfeksiyonların"
+        ]
+       },
+       "id": "k3-31-c0196"
+      },
+      {
+       "ses": "Altıncı ilke, tüm faktörler eşitse en ucuz ajanın seçilmesidir.",
+       "ekran": "Altıncı ilke, tüm faktörler eşitse en ucuz ajanın seçilmesidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "en ucuz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 51,
+        "satir": [
+         "6. Eğer bütün faktörler eşit ise en ucuz ajan kullanılmalıdır."
+        ]
+       },
+       "id": "k3-31-c0197"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b51",
+   "baslik": "Apendektomi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p052",
+     "sayfa": 52,
+     "cumleler": [
+      {
+       "ses": "Cerrahi profilaksi tablosuna göre kardiyak, torasik, vasküler, nöroşirürjik ve ortopedik implant ameliyatlarında tercih edilen ilaç sefazolindir.",
+       "ekran": "Cerrahi profilaksi tablosuna göre kardiyak, torasik, vasküler, nöroşirürjik ve ortopedik implant ameliyatlarında tercih edilen ilaç sefazolindir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Cerrahi profilaksi tablosuna",
+         "tur": "terim"
+        },
+        {
+         "metin": "sefazolindir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Ortopedik (implant yerleştirilmesi)          Stafilokoklar                    Sefazolin"
+        ]
+       },
+       "id": "k3-31-c0198"
+      },
+      {
+       "ses": "Orofarenkse girilen baş boyun cerrahisinde sefazolin ve metronidazol birlikte verilir.",
+       "ekran": "Orofarenkse girilen baş boyun cerrahisinde sefazolin ve metronidazol birlikte verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sefazolin ve metronidazol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Baş ve boyun (orofarenkse giriş yapılan)                                      Sefazolin + metronidazol"
+        ]
+       },
+       "id": "k3-31-c0199"
+      },
+      {
+       "ses": "Elektif kolorektal cerrahide mekanik bağırsak temizliğiyle birlikte oral eritromisin ve neomisin kullanılır.",
+       "ekran": "Elektif kolorektal cerrahide mekanik bağırsak temizliğiyle birlikte oral eritromisin ve neomisin kullanılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "oral eritromisin ve neomisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Kolorektal cerrahi (elektif)                                                  Oral eritromisin + neomisin¹"
+        ]
+       },
+       "id": "k3-31-c0200"
+      },
+      {
+       "ses": "Perforasyonsuz apendektomide sefoksitin, sefotetan ya da sefazolin ve metronidazol tercih edilir.",
+       "ekran": "Perforasyonsuz apendektomide sefoksitin, sefotetan ya da sefazolin ve metronidazol tercih edilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "apendektomide",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Apendektomi (perforasyon olmayan)"
+        ]
+       },
+       "id": "k3-31-c0201"
+      },
+      {
+       "ses": "Apendektomi profilaksisi çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "k1-2018-2019-q045"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Apendektomi (perforasyon olmayan)"
+        ]
+       },
+       "id": "k3-31-c0238"
+      },
+      {
+       "ses": "Histerektomide sefazolin, sefotetan veya sefoksitin, sezaryende ise sefazolin önerilir.",
+       "ekran": "Histerektomide sefazolin, sefotetan veya sefoksitin, sezaryende ise sefazolin önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Histerektomide",
+         "tur": "terim"
+        },
+        {
+         "metin": "sezaryende",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 52,
+        "satir": [
+         "Sezaryen                                     anaeroblar, enterokoklar, Grup Sefazolin"
+        ]
+       },
+       "id": "k3-31-c0202"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b52",
+   "baslik": "Sefazolin",
+   "paragraflar": [
+    {
+     "id": "k3-31-p053",
+     "sayfa": 53,
+     "cumleler": [
+      {
+       "ses": "Sefazolin baş boyun, mide barsak, safra yolu, jinekolojik ve temiz girişimler için seçilmesi gereken profilaktik ajandır.",
+       "ekran": "Sefazolin baş boyun, mide barsak, safra yolu, jinekolojik ve temiz girişimler için seçilmesi gereken profilaktik ajandır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sefazolin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 53,
+        "satir": [
+         "Sefazolin baş-boyun, mide-barsak, safra yolu, jinekoloji ve temiz"
+        ]
+       },
+       "id": "k3-31-c0203"
+      },
+      {
+       "ses": "Profilaksi seçiminde yerel yara enfeksiyonu örüntüleri göz önünde tutulmalıdır.",
+       "ekran": "Profilaksi seçiminde yerel yara enfeksiyonu örüntüleri göz önünde tutulmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yerel yara enfeksiyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 53,
+        "satir": [
+         "Antimikrobik profilaksiyi seçerken yerel yara enfeksiyonu şekilleri"
+        ]
+       },
+       "id": "k3-31-c0204"
+      },
+      {
+       "ses": "Metisiline dirençli Staphylococcus aureus ya da Staphylococcus epidermidis oranı yüksek hastanelerde sefazolin yerine vankomisin seçilebilir.",
+       "ekran": "Metisiline dirençli Staphylococcus aureus ya da Staphylococcus epidermidis oranı yüksek hastanelerde sefazolin yerine vankomisin seçilebilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "vankomisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 53,
+        "satir": [
+         "seçilmesi gerekli olabilir."
+        ]
+       },
+       "id": "k3-31-c0205"
+      },
+      {
+       "ses": "Antibiyotik kesiden önce ve ameliyat boyunca yeterli düzeyde bulunmalı, parenteral ajan kesiden önceki altmış dakikalık aralıkta verilmelidir.",
+       "ekran": "Antibiyotik kesiden önce ve ameliyat boyunca yeterli düzeyde bulunmalı, parenteral ajan kesiden önceki altmış dakikalık aralıkta verilmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "altmış dakikalık",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 53,
+        "satir": [
+         "Parenteral ajanlar kesi yapılmadan 60 dakika önce başlayan aralık"
+        ]
+       },
+       "id": "k3-31-c0206"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b53",
+   "baslik": "Sezaryen",
+   "paragraflar": [
+    {
+     "id": "k3-31-p054",
+     "sayfa": 54,
+     "cumleler": [
+      {
+       "ses": "Sezaryende antibiyotik, göbek kordonu klemplendikten sonra uygulanır.",
+       "ekran": "Sezaryende antibiyotik, göbek kordonu klemplendikten sonra uygulanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "göbek kordonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Sezaryen kesisinde antibiyotik göbek kordonu klampe edildikten"
+        ]
+       },
+       "id": "k3-31-c0207"
+      },
+      {
+       "ses": "Birçok ajanda işlem iki ila altı saati aşarsa doz tekrarlanmalıdır.",
+       "ekran": "Birçok ajanda işlem iki ila altı saati aşarsa doz tekrarlanmalıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "iki ila altı saati",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Birçok antimikrobiyal ajan için işlemin süresi 2-6 saati aşarsa dozlar"
+        ]
+       },
+       "id": "k3-31-c0208"
+      },
+      {
+       "ses": "Tek doz profilaksi çoğu cerrahi girişimde etkilidir ve toksisiteyle direnç gelişimini azaltır.",
+       "ekran": "Tek doz profilaksi çoğu cerrahi girişimde etkilidir ve toksisiteyle direnç gelişimini azaltır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Tek doz profilaksi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Tek doz profilaksi, çoğu cerrahi girişim için etkilidir; ayrıca"
+        ]
+       },
+       "id": "k3-31-c0209"
+      },
+      {
+       "ses": "Profilaksinin hatalı uygulanması cerrahi yara enfeksiyonu oranını artırır.",
+       "ekran": "Profilaksinin hatalı uygulanması cerrahi yara enfeksiyonu oranını artırır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hatalı uygulanması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "profilaksinin hatalı uygulanması cerrahi yara enfeksiyonu oranlarının"
+        ]
+       },
+       "id": "k3-31-c0210"
+      },
+      {
+       "ses": "Sık hatalar yanlış antibiyotik, ilk dozun çok erken ya da geç verilmesi, uzun ameliyatta dozun tekrarlanmaması, uzun profilaksi ve geniş spektrumun gelişigüzel kullanımıdır.",
+       "ekran": "Sık hatalar yanlış antibiyotik, ilk dozun çok erken ya da geç verilmesi, uzun ameliyatta dozun tekrarlanmaması, uzun profilaksi ve geniş spektrumun gelişigüzel kullanımıdır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sık hatalar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Yanlış antibiyotik seçimi, ilk dozu çok erken ya da çok geç uygulama,"
+        ]
+       },
+       "id": "k3-31-c0211"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b54",
+   "baslik": "Cerrahi dışı profilaksi",
+   "paragraflar": [
+    {
+     "id": "k3-31-p055",
+     "sayfa": 55,
+     "cumleler": [
+      {
+       "ses": "Cerrahi olmayan profilaksi, kolonizasyonu ya da asemptomatik enfeksiyonu önlemek ve patojen yerleştikten sonra hastalık gelişmeden ilaç vermek için uygulanır.",
+       "ekran": "Cerrahi olmayan profilaksi, kolonizasyonu ya da asemptomatik enfeksiyonu önlemek ve patojen yerleştikten sonra hastalık gelişmeden ilaç vermek için uygulanır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Cerrahi olmayan profilaksi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 55,
+        "satir": [
+         "Cerrahi olmayan profilaksi; kolonizasyonu veya asemptomatik"
+        ]
+       },
+       "id": "k3-31-c0212"
+      },
+      {
+       "ses": "Cerrahi olmayan profilaksi, virulan patojene geçici yüksek riskli maruziyeti olanlarda ve bağışıklığı baskılanmış hastalarda endikedir.",
+       "ekran": "Cerrahi olmayan profilaksi, virulan patojene geçici yüksek riskli maruziyeti olanlarda ve bağışıklığı baskılanmış hastalarda endikedir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bağışıklığı baskılanmış",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 55,
+        "satir": [
+         "maruz kalma riski yüksek olan bireylerde ve altta yatan bir hastalık"
+        ]
+       },
+       "id": "k3-31-c0213"
+      },
+      {
+       "ses": "Profilaksi, ilaca duyarlı olduğu öngörülebilen mikroorganizmalara karşı en yüksek etkiyi gösterir.",
+       "ekran": "Profilaksi, ilaca duyarlı olduğu öngörülebilen mikroorganizmalara karşı en yüksek etkiyi gösterir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "duyarlı olduğu öngörülebilen",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 55,
+        "satir": [
+         "Profilaksi, antimikrobiyal ajanlara duyarlı olduğu öngörülebilen"
+        ]
+       },
+       "id": "k3-31-c0214"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b55",
+   "baslik": "Şarbon",
+   "paragraflar": [
+    {
+     "id": "k3-31-p056",
+     "sayfa": 56,
+     "cumleler": [
+      {
+       "ses": "Cerrahi dışı profilaksi tablosuna göre şarbon maruziyetinde siprofloksasin ya da doksisiklin, lösemi ve transplantasyonda Candida için flukonazol, posakonazol ya da ekinokandin verilir.",
+       "ekran": "Cerrahi dışı profilaksi tablosuna göre şarbon maruziyetinde siprofloksasin ya da doksisiklin, lösemi ve transplantasyonda Candida için flukonazol, posakonazol ya da ekinokandin verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Cerrahi dışı profilaksi tablosuna",
+         "tur": "terim"
+        },
+        {
+         "metin": "şarbon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [
+         "Şarbon                               Şüpheli maruziyet                                        Siprofloksasin veya doksisiklin"
+        ]
+       },
+       "id": "k3-31-c0215"
+      },
+      {
+       "ses": "Endokardit profilaksisinde riskli hastanın diş ya da üst solunum yolu girişiminde amoksisilin, sefaleksin ya da klindamisin kullanılır.",
+       "ekran": "Endokardit profilaksisinde riskli hastanın diş ya da üst solunum yolu girişiminde amoksisilin, sefaleksin ya da klindamisin kullanılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Endokardit profilaksisinde",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [
+         "Riskli hastalarda diş, ağız veya üst solunum yolu        Amoksisilin, sefaleksin veya            Etkili olduğu"
+        ]
+       },
+       "id": "k3-31-c0216"
+      },
+      {
+       "ses": "Grup B streptokok kolonizasyonu olan annelerde ampisilin ya da penisilin, Haemophilus influenzae tip B temaslılarında rifampin önerilir.",
+       "ekran": "Grup B streptokok kolonizasyonu olan annelerde ampisilin ya da penisilin, Haemophilus influenzae tip B temaslılarında rifampin önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Grup B streptokok",
+         "tur": "terim"
+        },
+        {
+         "metin": "rifampin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [
+         "Haemophilus influenzae tip B         İndeks olgu, yakın temaslılar ve belirli yüksek riskli"
+        ]
+       },
+       "id": "k3-31-c0217"
+      },
+      {
+       "ses": "İğne batmasıyla kana maruz kalan sağlık çalışanında HIV profilaksisi tenofovir emtrisitabin ile raltegravir ya da dolutegravirdir.",
+       "ekran": "İğne batmasıyla kana maruz kalan sağlık çalışanında HIV profilaksisi tenofovir emtrisitabin ile raltegravir ya da dolutegravirdir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İğne batmasıyla",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [
+         "İğne batması sonrası kana maruz kalan sağlık             Tenofovir/emtrisitabin ve raltegravir"
+        ]
+       },
+       "id": "k3-31-c0218"
+      },
+      {
+       "ses": "Meningokok temaslılarına rifampin, siprofloksasin ya da seftriakson, CD4 sayısı elliden düşük HIV hastasında Mycobacterium avium için azitromisin verilir.",
+       "ekran": "Meningokok temaslılarına rifampin, siprofloksasin ya da seftriakson, CD4 sayısı elliden düşük HIV hastasında Mycobacterium avium için azitromisin verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Meningokok",
+         "tur": "terim"
+        },
+        {
+         "metin": "Mycobacterium avium",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 56,
+        "satir": [
+         "Meningokok enfeksiyonu               Olgunun yakın temaslıları ve asplenisi olanlar                                                   Mükemmel"
+        ]
+       },
+       "id": "k3-31-c0219"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-31-b56",
+   "baslik": "Cerrahi dışı profilaksi (devamı)",
+   "paragraflar": [
+    {
+     "id": "k3-31-p057",
+     "sayfa": 57,
+     "cumleler": [
+      {
+       "ses": "Tablonun devamında boğmaca temaslılarına azitromisin, orak hücre ya da aspleni olan çocuklarda pnömokoksemi için penisilin önerilir.",
+       "ekran": "Tablonun devamında boğmaca temaslılarına azitromisin, orak hücre ya da aspleni olan çocuklarda pnömokoksemi için penisilin önerilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "boğmaca",
+         "tur": "terim"
+        },
+        {
+         "metin": "pnömokoksemi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Boğmaca                                    Olgunun yakın temaslıları                                  Azitromisin                                     Mükemmel"
+        ]
+       },
+       "id": "k3-31-c0220"
+      },
+      {
+       "ses": "Pneumocystis jirovecii pnömonisi profilaksisinde trimetoprim sülfametoksazol, dapson, atovakon ya da pentamidin kullanılır.",
+       "ekran": "Pneumocystis jirovecii pnömonisi profilaksisinde trimetoprim sülfametoksazol, dapson, atovakon ya da pentamidin kullanılır.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Pneumocystis jirovecii pnömonisi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Pneumocystis jirovecii pnömonisi transplantasyon veya yüksek doz sistemik                             Trimetoprim-sülfametoksazol,"
+        ]
+       },
+       "id": "k3-31-c0221"
+      },
+      {
+       "ses": "Dapson öncesinde hemolitik anemi riski nedeniyle glukoz altı fosfat dehidrogenaz düzeyi kontrol edilmelidir.",
+       "ekran": "Dapson öncesinde hemolitik anemi riski nedeniyle glukoz altı fosfat dehidrogenaz düzeyi kontrol edilmelidir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hemolitik anemi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "4. G6PD kontrolü: Hemolitik anemi riski nedeniyle tedaviye başlamadan önce glukoz-6-fosfat dehidrogenaz (G6PD) düzeyi kontrol edilmelidir."
+        ]
+       },
+       "id": "k3-31-c0222"
+      },
+      {
+       "ses": "Romatizmal ateş öyküsünde benzatin penisilin, latent tüberkülozda izoniazid ya da rifampin, tekrarlayan idrar yolu enfeksiyonunda trimetoprim sülfametoksazol veya nitrofurantoin verilir.",
+       "ekran": "Romatizmal ateş öyküsünde benzatin penisilin, latent tüberkülozda izoniazid ya da rifampin, tekrarlayan idrar yolu enfeksiyonunda trimetoprim sülfametoksazol veya nitrofurantoin verilir.",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "benzatin penisilin",
+         "tur": "terim"
+        },
+        {
+         "metin": "izoniazid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Romatizmal ateş                                                                                       Benzatin penisilin                              Mükemmel"
+        ]
+       },
+       "id": "k3-31-c0223"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

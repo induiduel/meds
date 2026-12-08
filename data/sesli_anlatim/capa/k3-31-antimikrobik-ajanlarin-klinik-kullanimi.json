@@ -1,0 +1,2001 @@
+{
+ "mdSha1": "5e77a563467863f214bee6ea29ffe54546a56f02",
+ "p": [
+  [
+   {
+    "ses": "Bu derste antimikrobik ajanların klinik kullanımını, yani doğru hastaya doğru ilacı doğru yol ve sürede nasıl seçeceğimizi öğreneceğiz.",
+    "sayfa": 1,
+    "satir": [
+     "Antimikrobik Ajanların Klinik Kullanımı"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik ajanlar hem ciddi enfeksiyonların kontrolünde hem de kemoterapi, immün baskılama ve cerrahiye bağlı enfeksiyöz komplikasyonların önlenmesinde büyük ilerleme sağlamıştır.",
+    "sayfa": 2,
+    "satir": [
+     "Hem ciddi enfeksiyonların kontrolü ve iyileştirilmesinde,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gelişmekte olan birçok ülkede bu ilaçların reçetesiz satılması direnç gelişimini kolaylaştırır ve yaşamı tehdit eden enfeksiyonlarda tedavi seçeneklerini ciddi biçimde daraltır.",
+    "sayfa": 2,
+    "satir": [
+     "reçetesiz temin edilebilmesi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle klinisyenin ilk görevi, o hasta için antimikrobik tedavinin gerçekten gerekli olup olmadığına karar vermektir.",
+    "sayfa": 2,
+    "satir": [
+     "gerekli olup olmadığını belirlemek zorundadır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobiyal direnç, ciddi enfeksiyonların tedavisini doğrudan tehdit eden önemli bir sorundur.",
+    "sayfa": 3,
+    "satir": [
+     "Antimikrobiyal direnç tehdidi ve ciddi enfeksiyonların tedavisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dirençli bakterilerin başında ESKAPE patojenleri gelir: Enterococcus faecium, Staphylococcus aureus, Klebsiella pneumoniae, Acinetobacter baumannii, Pseudomonas aeruginosa ve Enterobacter türleri.",
+    "sayfa": 3,
+    "satir": [
+     "özellikle “ESKAPE” patojenleri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "ESKAPE grubu, ABD Hastalık Kontrol ve Önleme Merkezleri ile Dünya Sağlık Örgütü tarafından çoklu ilaca dirençli, yani MDR patojenler olarak tanımlanmıştır.",
+    "sayfa": 3,
+    "satir": [
+     "olarak tanımlanmıştır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastalık Kontrol Merkezlerinin acil sağlık tehdidi saydığı organizmalar ise Candida auris, karbapenem dirençli Enterobacterales ve karbapenem dirençli Acinetobacter'dir.",
+    "sayfa": 3,
+    "satir": [
+     "organizmalar arasında Candida auris, karbapenem dirençli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu acil tehdit listesini Clostridioides difficile ve ilaca dirençli Neisseria gonorrhoeae tamamlar.",
+    "sayfa": 3,
+    "satir": [
+     "difficile ve ilaca dirençli Neisseria gonorrhoeae yer almaktadır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tedaviye başlamadan önce hekim kendine beş soru sormalıdır; ilki, klinik bulgulara göre antimikrobik ajanın endike olup olmadığı ya da beklemenin daha mantıklı olup olmadığıdır.",
+    "sayfa": 4,
+    "satir": [
+     "1. Klinik bulgulara göre bir antimikrobik ajan endike midir? Yoksa bu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci soru, mikrobiyolojik tanı için uygun klinik örneklerin alınıp alınmadığıdır.",
+    "sayfa": 4,
+    "satir": [
+     "2. Mikrobiyolojik tanı koymak için uygun klinik örnekler alındı mı?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü soru, hastanın hastalığına yol açabilecek olası etiyolojik ajanların neler olduğudur.",
+    "sayfa": 4,
+    "satir": [
+     "3. Hastanın, hastalığı için olası etiyolojik ajanlar nelerdir?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü soru, ikincil olguları önlemek için ilk olguyla temas eden kişilerin nasıl korunacağıdır.",
+    "sayfa": 4,
+    "satir": [
+     "korumasına yönelik ne gibi tedbirler alınacaktır?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beşinci soru da tedavinin hastaya klinik yarar sağlayacağına dair kanıt bulunup bulunmadığıdır.",
+    "sayfa": 4,
+    "satir": [
+     "klinik kanıt var mıdır?"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Mikrobiyolojik testlerle özel bir etken bulununca yeni sorular gündeme gelir; ilki, başlangıçtaki ampirik ilacın yerine dar spektrumlu bir ajana geçilip geçilemeyeceğidir.",
+    "sayfa": 5,
+    "satir": [
+     "yerine dar spektrumlu bir ajan kullanılabilir mi?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından tek ajanın mı yoksa kombinasyonun mu gerektiği sorulur.",
+    "sayfa": 5,
+    "satir": [
+     "2. Tek bir ajan mı yoksa ilaçların kombinasyonu mu gerekli?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Optimal doz, uygulama yolu ve tedavi süresi belirlenir.",
+    "sayfa": 5,
+    "satir": [
+     "3. Optimal doz, uygulama yolu ve tedavinin süresi nedir?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedaviye yanıt vermeyen hastaları saptamak için duyarlılık testi gibi hangi testlerin yapılacağı planlanır.",
+    "sayfa": 5,
+    "satir": [
+     "testler (ör. duyarlılık testi) yapılacaktır?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Son olarak enfeksiyonun kökünü kazımak için hangi ek önlemlerin alınacağı düşünülür.",
+    "sayfa": 5,
+    "satir": [
+     "5. Enfeksiyonun kökünü kazımak için hangi ek tedbirler alınacaktır?"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ek önlemlerin ilki cerrahidir; ölü doku ya da yabancı cisim çıkarılmalı, antimikrobik ajanların içine giremediği apse drene edilmelidir.",
+    "sayfa": 6,
+    "satir": [
+     "antimikrobik ajanların içine giremediği bir apsenin drenajı için"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Organ nakli yapılmış hastada immünosupresif tedavinin dozunun azaltılıp azaltılamayacağı da değerlendirilir.",
+    "sayfa": 6,
+    "satir": [
+     "Organ nakli geçiren bir hastada immunosupresif tedavinin dozajını"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bazı enfeksiyonlarda kortikosteroidle hastanın aşırı immün yanıtı azaltılarak mortalite ve morbidite düşürülebilir.",
+    "sayfa": 6,
+    "satir": [
+     "mortalite ve morbiditeyi azaltmak mümkün müdür?"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kortikosteroid kullanımına örnek olarak ağır Pneumocystis jiroveci zatürresi ve Streptococcus pneumoniae menenjiti verilir.",
+    "sayfa": 6,
+    "satir": [
+     "Pneumocystis jiroveci zatürresinin ya da Streptococcus pneumoniae’dan ileri gelen"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik ajanlar çoğu zaman sorumlu patojen ya da ilaç duyarlılığı bilinmeden önce kullanılır.",
+    "sayfa": 7,
+    "satir": [
+     "da belli bir ajana duyarlılık bilinmeden önce kullanılır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kullanıma ampirik ya da tahminsel tedavi denir ve belli bir klinik tabloyla edinilmiş deneyime dayanır.",
+    "sayfa": 7,
+    "satir": [
+     "Antimikrobik ajanların bu şekilde kullanımına ampirik (ya da tahminsel)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ampirik tedavinin gerekçesi, erken müdahalenin sonucu iyileştireceği umududur.",
+    "sayfa": 7,
+    "satir": [
+     "Ampirik tedavinin olağan haklı yanı, erken müdahalenin sonucu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin nötropenik kanser hastasında ateşin ampirik tedavisi, etken nadiren bulunsa bile mortalite ve morbiditede çok etkileyici yarar sağlar.",
+    "sayfa": 7,
+    "satir": [
+     "Örneğin, nötropenik kanser hastalarında ateşli epizodların ampirik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Toplumdan edinilen bazı zatürre epizodlarında olduğu gibi, özel patojeni belirlemek çoğu zaman zordur.",
+    "sayfa": 8,
+    "satir": [
+     "Toplumdan geçen ve özel patojenin belirlenmesi zor olan belli zatürre"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böyle tablolarda ampirik tedaviye alınan klinik yanıt, olası patojen için önemli bir ipucu olabilir.",
+    "sayfa": 8,
+    "satir": [
+     "Bu gibi olgularda ampirik tedaviye klinik bir yanıt, olası patojen için"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ampirik tedaviyle belirtiler çoğunlukla azalırken mikrobiyolojik test sonuçları da hazır hale gelir.",
+    "sayfa": 8,
+    "satir": [
+     "mikrobiyolojik test sonuçları hazır hale gelir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Etken belirlenince ampirik tedavi bırakılır ve uygun süreli, hedefe yönelik yani kesin tedaviye geçilir.",
+    "sayfa": 8,
+    "satir": [
+     "uygun süreyle uygulanacak hedefe yönelik (kesin) tedaviye geçilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Klinik verilerin yetersiz kaldığı durumlarda ise seçim klinik deneyime göre yapılır.",
+    "sayfa": 8,
+    "satir": [
+     "deneyime göre yapılır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ampirik tedaviye başlamak sistematik bir yaklaşım ister ve bu yaklaşımın ilk adımı enfeksiyonun klinik tanısını formüle etmektir.",
+    "sayfa": 9,
+    "satir": [
+     "A. Mikrobik enfeksiyonun klinik tanısını formüle etmek"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Klinik tanı adımında hekim tüm verileri kullanarak zatürre, selülit ya da sinüzit gibi enfeksiyonla uyumlu bir sendromu belirler.",
+    "sayfa": 9,
+    "satir": [
+     "klinik sendromun (örn. zatürre, selülit, sinüzit) varlığını belirlemelidir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci adım laboratuvar muayenesi için örnek almaktır.",
+    "sayfa": 9,
+    "satir": [
+     "B. Laboratuvar muayenesi için örnekler alınması"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Santrifüj edilmemiş idrarda beyaz küre ve bakteriye basitçe bakmak bile çok kısa sürede önemli etiyolojik ipucu verebilir.",
+    "sayfa": 9,
+    "satir": [
+     "bakteriler için santrifüj edilmemiş idrar numunesinin basitçe"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kan, balgam, idrar, beyin omurilik sıvısı ve dışkı kültürleri ile antijen testi, polimeraz zincir reaksiyonu ve seroloji gibi kültürsüz yöntemler etkeni doğrulayabilir.",
+    "sayfa": 9,
+    "satir": [
+     "ve seroloji) de spesifik etiyolojik ajanları doğrulayabilir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Üçüncü adım mikrobiyolojik bir tanı formüle etmektir; hikaye, fizik muayene ve idrar ya da balgamın gram boyaması çok özel bilgi sağlayabilir.",
+    "sayfa": 10,
+    "satir": [
+     "C. Mikrobiyolojik bir tanı formüle etmek"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin uretriti olan genç bir erkekte uretral yaymada hücre içi gram negatif diplokok görülürse en olası etken Neisseria gonorrhoeae'dır.",
+    "sayfa": 10,
+    "satir": [
+     "boyamasında hücre-içi gram-negatif diplokoklar görülen genç bir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak gonokoksik uretritli hastaların çoğunda gram boyamada görülmeyen eşzamanlı Chlamydia trachomatis enfeksiyonu da bulunur ve bu akılda tutulmalıdır.",
+    "sayfa": 10,
+    "satir": [
+     "trachomatis) barındırdığını göz önünde bulundurmalıdır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Dördüncü adım ampirik tedavinin gerekliliğini belirlemektir; bu karar kısmen deneyime, kısmen klinik deneme verilerine dayanır.",
+    "sayfa": 11,
+    "satir": [
+     "D. Ampirik tedavinin gerekliliğini belirleyin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Patojen saptanana kadar tedavi bekletilirse ciddi morbidite veya mortalite riski doğacaksa ampirik tedavi endikedir.",
+    "sayfa": 11,
+    "satir": [
+     "mevcut olduğu durumlarda ampirik tedavi endikedir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bazı durumlarda ampirik tedavi, o hastadaki üstünlüğünden değil toplum sağlığı açısından gereklidir.",
+    "sayfa": 11,
+    "satir": [
+     "kanıtlanan üstünlüğünden dolayı değil toplum sağlığı açısından"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin cinsel yönden aktif genç erkekte uretrit, mikrobiyolojik onay beklenmeden Neisseria gonorrhoeae ve Chlamydia trachomatis yönünden tedavi edilir.",
+    "sayfa": 11,
+    "satir": [
+     "Chlamydia trachomatis yönünden tedaviye ihtiyacı vardır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Beşinci adım tedaviyi oluşturmaktır; ampirik seçim mikrobiyolojik ya da klinik tanıya dayanır.",
+    "sayfa": 12,
+    "satir": [
+     "E. Tedaviyi oluştur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hiç mikrobiyolojik bilgi yoksa, olası tüm sorumlu patojenler düşünülerek seçilen ilacın spektrumu mutlaka geniş olmalıdır.",
+    "sayfa": 12,
+    "satir": [
+     "ilaçların antimikrobik spektrumu mutlaka geniş olmalıdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç seçimi konak faktörlerine bağlıdır ve ilk konak faktörü AIDS, nötropeni, organ nakli, ağır karaciğer ya da böbrek hastalığı gibi eşlik eden durumlardır.",
+    "sayfa": 12,
+    "satir": [
+     "faktörlerine bağlıdır:"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İmmünosupresif ilaç kullanımı da bu ilk konak faktörüne girer.",
+    "sayfa": 12,
+    "satir": [
+     "immunosupresif ilaçların kullanılması,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci konak faktörü hastanın önceki ilaç yan etkileridir.",
+    "sayfa": 12,
+    "satir": [
+     "(2) Önceki ilaç yan etkileri,"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Üçüncü konak faktörü ilaç eliminasyonu ya da detoksifikasyonunun bozulmasıdır; bu genetik olabilir ama sıklıkla böbrek ya da karaciğer bozukluğundan kaynaklanır.",
+    "sayfa": 13,
+    "satir": [
+     "(3) İlaç eliminasyonu ya da detoksifikasyonunun bozulması (genetik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Diğer konak faktörleri hastanın yaşı ve gebelik durumudur.",
+    "sayfa": 13,
+    "satir": [
+     "(4) Hastanın yaşı,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Son konak faktörü epidemiyolojik bulaştır; hayvan teması, yakın zamanda hastane yatışı, yolculuk, mesleki maruziyet ya da yeni seks arkadaşı sorgulanır.",
+    "sayfa": 13,
+    "satir": [
+     "(6) Epidemiyolojik bulaşma (ör. hasta aile bireyi ya da hayvan ile temas,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Farmakolojik faktörler ise emilim, dağılım ve eliminasyon kinetiği ile ilacın enfeksiyon bölgesine ulaşabilme yeteneğidir.",
+    "sayfa": 13,
+    "satir": [
+     "(2) İlacın enfeksiyon bölgesine dağılma yeteneği,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Farmakolojik faktörlere ilacın potansiyel toksisitesi ve diğer ilaçlarla farmakokinetik ya da farmakodinamik etkileşimleri de eklenir.",
+    "sayfa": 13,
+    "satir": [
+     "(4) Diğer ilaçlarla farmakokinetik ya da farmakodinamik etkileşimler."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hastanede ya da toplumda bir organizmanın ilaca duyarlılığı hakkındaki yerel bilgi, ampirik seçimde önemlidir.",
+    "sayfa": 14,
+    "satir": [
+     "duyarlılığı hakkındaki bilgi ampirik tedavinin seçiminde önemlidir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Etkinliği ve toksisitesi benzer çok ilaç bulunduğunda tedavinin maliyeti giderek daha çok dikkate alınır.",
+    "sayfa": 14,
+    "satir": [
+     "karşı giderek artan bir ilgi oluşmaktadır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uzun süreli tedavide damar içi antibiyotikten oral antibiyotiğe geçmek maliyet açısından özellikle etkilidir.",
+    "sayfa": 14,
+    "satir": [
+     "antibiyotiklere geçme, maliyet bakımından özellikle etkili olabilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ampirik tedavi için tahmini tanı ve enfeksiyon yerine dayanan kısa rehber ders kitabının tablolarında verilmiştir.",
+    "sayfa": 14,
+    "satir": [
+     "Tablo 51-1 ve 51-2’de ampirik tedavi için, tahmini mikrobik tanı ve enfeksiyon yerine"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bu sayfa, mikrobiyolojik etiyolojiye dayalı ampirik tedaviyi gösteren elli bir tire bir numaralı tablodur.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tablo, şüphelenilen ya da kanıtlanan etkeni, ilk tercih edilecek ilacı ve alternatif ilacı yan yana verir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Neisseria meningitidis için ilk tercih penisilin G, Pseudomonas aeruginosa için antipsödomonal penisilin artı ya da eksi aminoglikozid, metisiline dirençli Staphylococcus aureus için vankomisindir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Anaerobların bölümünde Clostridium difficile ve Bacteroides fragilis için ilk tercih metronidazoldür; Listeria için ampisilin, gerekirse aminoglikozid ile birlikte önerilir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tablonun devamında mikobakteriler ve mantarlar yer alır.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mycobacterium tuberculosis için izoniazid, rifampin, etambutol ve pirazinamid birlikte önerilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aspergillus için varikonazol, kriptokok için amfoterisin B artı ya da eksi flusitozin önerilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bu sayfadaki elli bir tire iki numaralı tablo ise ampirik tedaviyi etkene göre değil, enfeksiyonun yerine göre sıralar.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tabloda her enfeksiyon yeri için genel patojenler, ilk seçilecek ilaç ve alternatif ilaçlar verilir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut bakteriyel endokarditte ilk seçenek vankomisin artı gentamisindir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Erişkin menenjitinde ilk seçenek seftriakson ya da sefotaksimdir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Etiyolojisi bilinen enfeksiyonlara geçtiğimizde, düzgün alınıp iyi çalışılan kültür örnekleri genellikle güvenilir bilgi verir.",
+    "sayfa": 18,
+    "satir": [
+     "Kültür yapmak için düzgün olarak alınan ve iyi çalışılan örnekler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Doğrulayıcı tanı çıkmamasının ilk nedeni örnek hatasıdır; kültürün antimikrobik verildikten sonra alınması ya da örneğin kontamine olması buna örnektir.",
+    "sayfa": 18,
+    "satir": [
+     "1. Örnek hatası: ör. kültürlerin antimikrobik ilaçların verilmesinden sonra yapılması"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci neden, Histoplasma capsulatum, Bartonella ya da Brucella gibi yavaş büyüyen organizmaların kültürlerinin yeterince üremeden atılmasıdır.",
+    "sayfa": 18,
+    "satir": [
+     "(Histoplasma capsulatum, Bartonella veya Brucella sp.) ortaya çıkarmak için"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü olarak etken bakteri dışı bir mikroorganizma olabilir ve bunun için uygun incelemeler istenmelidir.",
+    "sayfa": 18,
+    "satir": [
+     "3. Enfeksiyona neden olan etkenin bakteri dışındaki bir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü neden, özel besiyerleri ya da izolasyon tekniklerinin önemini kavrayamamaktır.",
+    "sayfa": 18,
+    "satir": [
+     "4. Özel vasatlar ya da izolasyon tekniklerinin önemini kavrayamamak"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bakterilerin in vitro duyarlılığını belirlemek, özellikle dar spektrumlu ve toksisitesi düşük ilacı seçmede büyük önem taşır.",
+    "sayfa": 19,
+    "satir": [
+     "düşük antimikrobiyal ilaçların seçilmesinde büyük önem taşır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Duyarlılık testleri, üremeyi durduran minimal inhibitör konsantrasyonu, yani MİK değerini ölçer.",
+    "sayfa": 19,
+    "satir": [
+     "konsantrasyonunu (minimal inhibitör konsantrasyon, (MİK, MIC)) ya da"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Organizmayı öldüren konsantrasyon ise minimal bakterisit konsantrasyon, yani MBK olarak adlandırılır.",
+    "sayfa": 19,
+    "satir": [
+     "organizmayı öldüren konsantrasyonu (minimal bakterisit konsantrasyon,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Enfeksiyonların çoğunda günlük olarak yalnız MİK ölçülür, bakterisit tedavi gereken enfeksiyonlarda ise MBK ölçümü bazen yararlıdır.",
+    "sayfa": 19,
+    "satir": [
+     "Enfeksiyonların çoğunda sadece MIC günlük olarak ölçülür, buna"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özel tayin yöntemlerinden ilki beta laktamaz tayinidir; Haemophilus gibi birçok suşun duyarlılık profili, beta laktamaz üretimi dışında büyük ölçüde benzerdir.",
+    "sayfa": 20,
+    "satir": [
+     "A. Beta-Laktamaz tayini"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle her olguda kapsamlı duyarlılık testi gerekmeyebilir, beta laktamaz varlığına bakmak yeterli olabilir.",
+    "sayfa": 20,
+    "satir": [
+     "nedenle, her olguda kapsamlı duyarlılık testlerine gerek"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beta laktamaz tayininde nitrosefin diski gibi renk değişimine dayalı testler kullanılır ve enzim aktivitesi varsa renk sarıdan kırmızıya döner.",
+    "sayfa": 20,
+    "satir": [
+     "-laktamaz aktivitesi sonucunda sarıdan kırmızıya döner."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci yöntem olan sinerji çalışmaları, ilaçlar arasındaki sinerjik, aditif, kayıtsız ya da antagonist etkileşimleri ölçen in vitro testlerdir.",
+    "sayfa": 20,
+    "satir": [
+     "Sinerji çalışmaları sinerjik, aditif, kayıtsız ya da antagonist ilaç"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Terapötik yanıt mikrobiyolojik ya da klinik olarak izlenebilir.",
+    "sayfa": 21,
+    "satir": [
+     "Terapötik yanıt mikrobiyolojik ya da klinik olarak izlenebilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi sonunda enfeksiyon bölgesinden alınan kültürde patojen üremesi olmaması eradikasyonu gösterir ve olası nüksleri saptamaya yardım eder.",
+    "sayfa": 21,
+    "satir": [
+     "kültürlerinde patojen mikroorganizmanın ürememesi, enfeksiyonun"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İzlem kültürleri süperenfeksiyonu ya da direnç gelişimini saptamada da yararlıdır.",
+    "sayfa": 21,
+    "satir": [
+     "İzlenen kültürler ayrıca süperenfeksiyonların ya da direnç"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Klinik yanıtta halsizlik, ateş ve lökositoz gibi sistemik belirtilerin hafiflemesi beklenir.",
+    "sayfa": 21,
+    "satir": [
+     "Klinik olarak, hastaların sistemik enfeksiyon belirtileri (halsizlik, ateş,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kesin tedavi süresi patojene, enfeksiyon yerine ve konak faktörlerine bağlıdır; bağışıklığı zayıf hastalar genellikle daha uzun tedavi ister.",
+    "sayfa": 21,
+    "satir": [
+     "İyileşme için gerekli kesin tedavi süresi patojene, enfeksiyon yerine,"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Streptokoksik farenjit, sifiliz, gonore, tüberküloz ve streptokoksik menenjit için tedavi süresine ait kesin veriler vardır.",
+    "sayfa": 22,
+    "satir": [
+     "bulunmaktadır (ör. streptokoksik farenjit, sifilis, gonore, tüberküloz ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Diğer birçok durumda süre ampirik belirlenir; sinüzit ve idrar yolu enfeksiyonu gibi yineleyen enfeksiyonlar daha uzun tedavi ya da cerrahi gerektirebilir.",
+    "sayfa": 22,
+    "satir": [
+     "Yineleyen enfeksiyonlarda (ör. sinüzit, idrar yolu enfeksiyonları) kökünü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hasta duyarlılık testine göre seçilen tedaviye yetersiz yanıt verirse, klinik başarısızlığın nedeni sistematik olarak araştırılır.",
+    "sayfa": 22,
+    "satir": [
+     "yetersizliğin sebebini belirlemek için sistemik araştırma yapılır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Duyarlılık testinde hata ender olsa da orijinal sonuç testi yineleyerek doğrulanmalıdır.",
+    "sayfa": 22,
+    "satir": [
+     "Duyarlılık testinde hata enderdir, fakat yine de testi yineleyerek"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Klinik başarısızlıkta hastanın bağışıklık fonksiyonunun yeterli olup olmadığı ve nasıl en üst düzeye çıkarılacağı gözden geçirilir.",
+    "sayfa": 23,
+    "satir": [
+     "Hastanın bağışıklık fonksiyonunun yeterli olup olmadığını, eğer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bağışıklık değerlendirmesinde granülosit sayısının yeterliliği, HIV enfeksiyonu, kötü beslenme ve altta yatan malignite sorgulanır.",
+    "sayfa": 23,
+    "satir": [
+     "Örneğin, mevcut granülositlerin sayısı yeterli mi ve HIV enfeksiyonu,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Apse ya da yabancı cisim varlığı da başarısızlık nedeni olarak düşünülmelidir.",
+    "sayfa": 23,
+    "satir": [
+     "Ayrıca, apselerin ya da yabancı cisimlerin bulunması da göz önünde"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Süperenfeksiyon ya da kazanılmış direnci ayırmak için kültür ve duyarlılık testleri tekrarlanmalıdır.",
+    "sayfa": 23,
+    "satir": [
+     "belirlemek amacıyla kültür ve duyarlılık testleri tekrarlanmalıdır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik farmakodinamikte ilaç konsantrasyonu, enfeksiyon yerindeki etki ve toksik etkilerle yakından ilişkilidir.",
+    "sayfa": 24,
+    "satir": [
+     "İlaç konsantrasyonu, enfeksiyon yerindeki antimikrobik etki ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Farmakodinamik fonksiyon, bakterisit ve bakteriyostatik aktiviteye göre patojen duyarlılığını, ilaç sinerjisini, antagonizmayı ve antibiyotik sonrası etkiyi kapsar.",
+    "sayfa": 24,
+    "satir": [
+     "antibiyotik-sonrası etki (post-antibiyotik etki, PAE)."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Farmakokinetik bilgiyle birleşen farmakodinamik bilgi, optimal dozaj rejimini seçmemizi sağlar.",
+    "sayfa": 24,
+    "satir": [
+     "Farmakokinetik ile birlikte farmakodinamik bilgi optimal antimikrobik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik ajanlar bakteriyostatik ve bakterisit olarak sınıflandırılır.",
+    "sayfa": 25,
+    "satir": [
+     "Antimikrobik ajanlar bakteriyostatik ve bakterisit olarak"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gerçek bakteriyostatik ilaçlarda inhibitör konsantrasyon, bakterisit konsantrasyondan çok daha düşüktür.",
+    "sayfa": 25,
+    "satir": [
+     "bakterisit ilaç konsantrasyonlarından çok daha düşüktür."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Genel kural olarak hücre duvarına etkili ilaçlar bakterisit, protein sentezini inhibe edenler bakteriyostatiktir.",
+    "sayfa": 25,
+    "satir": [
+     "Genel olarak, hücre duvarına etkili ilaçlar bakterisit fakat protein"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sınıflamanın sınırları vardır, çünkü bakteriyostatik sanılan bazı ajanlar belli mikroorganizmalara karşı bakterisit olabilir.",
+    "sayfa": 25,
+    "satir": [
+     "olduğu sanılan bazı ajanlar belli mikroorganizmalara karşı bakterisit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tersine, tek başına vankomisin, penisilin ya da ampisilin enterokokları yalnız inhibe eder, öldürmez.",
+    "sayfa": 25,
+    "satir": [
+     "ampisilin enterokokları sadece inhibe eder fakat öldürmez."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bağışıklığı yerinde olan konakta bakteriyostatik ve bakterisit ilaçlar pek çok enfeksiyonda aynı derecede etkilidir.",
+    "sayfa": 26,
+    "satir": [
+     "Bakteriyostatik ve bakterisit ilaçlar, bağışıklığı yerinde olan"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yerel ya da sistemik konak savunması bozuksa bakterisit ajanlar tercih edilmelidir.",
+    "sayfa": 26,
+    "satir": [
+     "Yerel ve sistemik konak savunmasının bozuk olduğu durumlarda"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Endokardit ve diğer damar içi enfeksiyonlar, menenjit ve nötropenik kanser hastasındaki enfeksiyonlar bakterisit ilaç gerektirir.",
+    "sayfa": 26,
+    "satir": [
+     "Endokarditler ve diğer damar içi enfeksiyonlar, menenjitler ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bakterisit ilaçlar iki gruba ayrılır: aminoglikozid ve kinolonlar gibi konsantrasyona bağımlı öldürenler ile beta laktamlar ve vankomisin gibi zamana bağımlı öldürenler.",
+    "sayfa": 26,
+    "satir": [
+     "(1) Konsantrasyona-bağımlı öldürme yapan ilaçlar (ör. aminoglikozidler,"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Konsantrasyona bağımlı ilaçlarda öldürmenin hızı ve derecesi, ilaç konsantrasyonu arttıkça artar.",
+    "sayfa": 27,
+    "satir": [
+     "Öldürme işi konsantrasyona bağımlı ilaçlarda öldürmenin hızı ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aminoglikozidlerin günde tek doz verilmesinin etkinliği bu konsantrasyona bağımlı öldürmeden kaynaklanır.",
+    "sayfa": 27,
+    "satir": [
+     "Konsantrasyona bağımlı öldürme, aminoglikozidlerin günde bir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Zamana bağımlı ilaçlarda bakterisit etki, serum konsantrasyonu MİK üzerinde kaldığı sürece devam eder.",
+    "sayfa": 27,
+    "satir": [
+     "konsantrasyonları MIC’dan yüksek olduğu sürece devam eder."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden zamana bağımlı öldüren ve antibiyotik sonrası etkisi olmayan ilaçların düzeyi tüm doz aralığı boyunca MİK üzerinde tutulmalıdır.",
+    "sayfa": 27,
+    "satir": [
+     "ilaçların konsantrasyonları tüm doz aralığı boyunca MIC üzerinde"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bakterisidal ve bakteriyostatik ilaç tablosunda bakterisit ilaçlar arasında aminoglikozidler, basitrasin, beta laktamlar, daptomisin, fosfomisin ve glikopeptidler yer alır.",
+    "sayfa": 28,
+    "satir": [
+     "Bakterisidal ilaçlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bakterisit listeyi izoniazid, ketolidler, metronidazol, polimiksinler, pirazinamid, kinolonlar, rifampin ve streptograminler tamamlar.",
+    "sayfa": 28,
+    "satir": [
+     "Metronidazol"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bakteriyostatik ilaçlar ise kloramfenikol, klindamisin, etambutol, makrolidler, nitrofurantoin ve novobiosindir.",
+    "sayfa": 28,
+    "satir": [
+     "Bakteriyostatik ilaçlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bakteriyostatik listede ayrıca oksazolidinonlar, sülfonamidler, tetrasiklinler, tigesiklin ve trimetoprim bulunur.",
+    "sayfa": 28,
+    "satir": [
+     "Oksazolidinonlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tablonun notu, bu sınıflamanın bazı ilaçlarda mikroorganizmaya ve konsantrasyona göre değişebileceğini hatırlatır.",
+    "sayfa": 28,
+    "satir": [
+     "değişebilir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobiyal maddeye kısa süreli maruziyetten sonra bakteri üremesinin kalıcı olarak baskılanmasına antibiyotik sonrası etki, yani PAE denir.",
+    "sayfa": 29,
+    "satir": [
+     "(postantibiyotik etki, PAE) olarak adlandırılır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antibiyotik sonrası etki tanımı çıkmış sınavda sorulmuştur.",
+    "sayfa": 29,
+    "satir": [
+     "(postantibiyotik etki, PAE) olarak adlandırılır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "PAE matematiksel olarak T eksi C diye ifade edilir.",
+    "sayfa": 29,
+    "satir": [
+     "PAE = T - C"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "T, test kültüründeki canlı bakteri sayısının ilaç uzaklaştırılmadan hemen önceki sayıya göre on kat artması için geçen süredir.",
+    "sayfa": 29,
+    "satir": [
+     "Burada T, test (in vitro) kültüründeki canlı bakteri sayısının, ilaç"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "C ise işlem görmemiş kontrol kültüründe bakteri sayısının aynı prosedürden sonra on kat artması için geçen süredir.",
+    "sayfa": 29,
+    "satir": [
+     "C ise, herhangi bir işleme tabi tutulmamış bir kültürdeki bakteri"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "PAE için öne sürülen ilk mekanizma, geri dönüşümlü ve ölümcül olmayan hücre hasarından sonra toparlanmanın yavaş olmasıdır.",
+    "sayfa": 30,
+    "satir": [
+     "(1) Hücre yapılarında meydana gelen geri dönüşümlü ve ölümcül"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci mekanizma, ilacın bir bağlanma bölgesinde ya da periplazmik aralıkta kalmayı sürdürmesidir.",
+    "sayfa": 30,
+    "satir": [
+     "(2) İlacın bir bağlanma bölgesinde veya periplazmik aralıkta varlığını"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü mekanizma, üremenin yeniden başlaması için yeni enzim sentezinin gerekmesidir.",
+    "sayfa": 30,
+    "satir": [
+     "(3) Üremenin yeniden başlayabilmesi için yeni enzimlerin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çoğu antimikrobiyal madde, duyarlı gram pozitif koklara karşı in vitro en az bir buçuk saatlik belirgin PAE gösterir.",
+    "sayfa": 30,
+    "satir": [
+     "vitro ortamda belirgin bir PAE (≥1,5 saat) gösterir (Tablo 51–5)."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antibiyotik sonrası etki tablosuna göre gram pozitif koklara karşı PAE gösteren ilaç listesi uzundur ve aminoglikozid, karbapenem, sefalosporin, makrolid ile penisilinleri içerir.",
+    "sayfa": 31,
+    "satir": [
+     "Gram-Pozitif Koklara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gram negatif basillere karşı bir buçuk saatlik PAE gösteren ilaçlar ise yalnız yedi tanedir: aminoglikozidler, karbapenemler, kloramfenikol, kinolonlar, rifampin, tetrasiklinler ve tigesiklin.",
+    "sayfa": 31,
+    "satir": [
+     "Gram-Negatif Basillere"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Penisilin ve sefalosporinlerin gram negatif basil sütununda yer almadığına, karbapenemlerin ise her iki sütunda bulunduğuna dikkat edilmelidir.",
+    "sayfa": 31,
+    "satir": [
+     "Karbapenemler"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İn vivo PAE, genellikle in vitro gözlenen PAE'den çok daha uzun sürer.",
+    "sayfa": 32,
+    "satir": [
+     "İn vivo antibiyotik sonrası etki (PAE), genellikle in vitro koşullarda"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İn vivo uzamanın nedeni, tedaviden sonra lökositlerin antibakteriyel etkinliğinin artması ve bakterilerin inhibitör altı düzeylere maruz kalmaya devam etmesidir.",
+    "sayfa": 32,
+    "satir": [
+     "antibakteriyel etkinliğinin artması ve bakterilerin inhibitör"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Günde tek doz rejimlerinin etkinliği kısmen PAE'den kaynaklanır.",
+    "sayfa": 32,
+    "satir": [
+     "Günde-bir dozaj rejimlerinin etkinliği kısmen PAE’lerden ileri gelir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aminoglikozid ve kinolonların PAE'si konsantrasyona bağımlıdır, bu yüzden günde bir kez verilen yüksek aminoglikozid dozu hem öldürmeyi artırır hem PAE'yi uzatır.",
+    "sayfa": 32,
+    "satir": [
+     "Aminoglikozidler ve kinolonlar konsantrasyona bağımlı PAE’lere"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu iki etkinin birleşimi, serum aminoglikozid düzeyi MİK altına düştükten sonra da etkinin uzun süre sürmesini sağlar.",
+    "sayfa": 32,
+    "satir": [
+     "MIC altında olan serum aminoglikozid konsantrasyonlarının daha uzun"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Farmakokinetik yaklaşımlarda uygulama yolu önemlidir; tetrasiklinler, trimetoprim sülfametoksazol, kinolonlar ve metronidazol oral ve parenteral verildiğinde benzer kinetik gösterir.",
+    "sayfa": 33,
+    "satir": [
+     "benzer farmakokinetik özellikler gösterir (ör. tetrasiklinler, trimetoprim-"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Oral ve parenteral kinetiği benzer olan bu gruba klindamisin, rifampin, linezolid ve flukonazol de girer.",
+    "sayfa": 33,
+    "satir": [
+     "flukonazol)."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ilaçlarla oral tedavi çoğu olguda parenteral kadar etkilidir, daha ucuzdur ve daha az komplikasyona yol açar.",
+    "sayfa": 33,
+    "satir": [
+     "Olguların çoğunda bu ilaçlarla yapılan oral tedavi, parenteral tedavi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Damar içi yol kritik hastalarda ve bakteriyel menenjit ya da endokardit hastalarında tercih edilir.",
+    "sayfa": 33,
+    "satir": [
+     "(2) bakteriyel menenjit ya da endokarditi olan hastalar,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Damar içi yolun tercih edildiği durumlar çıkmış sınavda sorulmuştur.",
+    "sayfa": 33,
+    "satir": [
+     "(2) bakteriyel menenjit ya da endokarditi olan hastalar,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kusma, gastrektomi gibi oral emilimi bozan durumlarda ve oral yoldan az emilen ilaçlarda da damar içi yol seçilir.",
+    "sayfa": 33,
+    "satir": [
+     "(4) oral uygulamayı takiben az emilen antimikrobik ilaçları verirken."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Birçok hastalık ve fizyolojik durum antimikrobik ajanların farmakokinetiğini değiştirir.",
+    "sayfa": 34,
+    "satir": [
+     "Birçok hastalıklar ve fizyolojik durumlar antimikrobik ajanların"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böbrek ya da karaciğer bozukluğu eliminasyonu azaltır ve dozu azaltılmayan ilaç toksik etkiye yol açabilir.",
+    "sayfa": 34,
+    "satir": [
+     "Böbrek ya da karaciğer fonksiyonunun bozulması eliminasyonun"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antimikrobik ajanların farmakokinetiği yaşlılarda, yenidoğanlarda ve gebelikte de değişir.",
+    "sayfa": 34,
+    "satir": [
+     "doğanlarda ve gebelikte de değişir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Organ yetmezliği tablosuna göre böbrek yetmezliğinde aminoglikozidler, karbapenemler, vankomisin, kinolonlar ve trimetoprim sülfametoksazol gibi birçok ilacın dozu ayarlanmalıdır.",
+    "sayfa": 35,
+    "satir": [
+     "Böbrek Yetmezliğinde Doz Ayarlaması Gerekenler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böbrek dozu listesindeki istisnalar seftriakson, nafsilin ve dikloksasilin gibi antistafilokokal penisilinler ve moksifloksasindir.",
+    "sayfa": 35,
+    "satir": [
+     "1. Seftriakson hariçtir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böbrek yetmezliğinde kullanımı kontrendike olanlar sidofovir, metenamin, nalidiksik asit, nitrofurantoin, uzun etkili sülfonamidler ve tetrasiklinlerdir.",
+    "sayfa": 35,
+    "satir": [
+     "Kullanımı Kontrendike"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kontrendike tetrasiklinlerin istisnası doksisiklin ve minosiklindir.",
+    "sayfa": 35,
+    "satir": [
+     "4. Doksisiklin ve minosiklin hariçtir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer yetmezliğinde doz ayarlaması gerekenler arasında kloramfenikol, klindamisin, eritromisin, metronidazol, kaspofungin ve tigesiklin bulunur.",
+    "sayfa": 35,
+    "satir": [
+     "Ayarlaması"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik ajanların çoğu vücut doku ve sıvılarına iyi dağılır ama beyin omurilik sıvısı bir istisnadır.",
+    "sayfa": 36,
+    "satir": [
+     "Beyin-omurilik sıvısı içine geçme bir istisnadır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çoğu ilaç iltihaplı olmayan meninkslerden belirgin ölçüde geçmez, menenjitte ise beyin omurilik sıvısındaki miktarları artar.",
+    "sayfa": 36,
+    "satir": [
+     "Menenjit olduğu zaman birçok antimikrobik ajanın beyin-omurilik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Çoğu antimikrobiyal ajanda doz ile sonuç ilişkisi iyi tanımlandığından serum konsantrasyonu takibine gerek yoktur.",
+    "sayfa": 36,
+    "satir": [
+     "takibine gerek duyulmaz."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Rutin serum düzeyi izlemi için ilk koşul, ilaç konsantrasyonu ile etkinlik ya da toksisite arasında doğrudan ilişki bulunmasıdır.",
+    "sayfa": 37,
+    "satir": [
+     "(1) ilaç konsantrasyonları ile etkinlik veya toksisite arasında"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci koşul, standart dozlarda hastalar arasında serum düzeylerinde önemli değişkenlik olmasıdır.",
+    "sayfa": 37,
+    "satir": [
+     "(2) standart dozlarda hastalar arasında serum konsantrasyonları"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü koşul, terapötik ve toksik serum konsantrasyonları arasındaki farkın küçük olmasıdır.",
+    "sayfa": 37,
+    "satir": [
+     "(3) terapötik serum konsantrasyonları ile toksik serum"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü koşul, etkinlik ya da toksisitenin geç ortaya çıkması veya zor ölçülmesidir.",
+    "sayfa": 37,
+    "satir": [
+     "(4) ilacın klinik etkinliğinin veya toksisitesinin geç ortaya çıkması ya"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beşinci koşul ise güvenilir bir ölçüm yönteminin bulunmasıdır.",
+    "sayfa": 37,
+    "satir": [
+     "(5) güvenilir bir ölçüm yönteminin mevcut olması."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Klinikte azoller, aminoglikozidler ve vankomisin alan hastalarda serum düzeyi rutin olarak izlenir.",
+    "sayfa": 38,
+    "satir": [
+     "Klinik uygulamada; azoller, aminoglikozidler veya vankomisin alan"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Flusitozinde pik konsantrasyonu yüz mikrogram bölü mililitrenin altında tutacak doz ayarı toksisiteyi azaltır.",
+    "sayfa": 38,
+    "satir": [
+     "Flusitozin tedavisinde, pik konsantrasyonları 100 mcg/mL'nin altında"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç toksisitesi gelişen hastada çok sayıda antimikrobik bulunduğu için genellikle bir alternatif seçilebilir.",
+    "sayfa": 38,
+    "satir": [
+     "toksisitesi geliştiren hastalarda bir alternatif seçmek genellikle"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden alerji ve diğer yan etkiler hakkında iyi bir öykü almak önemlidir.",
+    "sayfa": 38,
+    "satir": [
+     "Alerji ve diğer ilaç yan etkileri hakkında iyi bir hikayesinin alınması"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik alerjisi belgelenmiş hasta, ilacın adı ve reaksiyonun tarifini içeren bir kart taşımalıdır.",
+    "sayfa": 39,
+    "satir": [
+     "Belirlenmiş antimikrobik alerjisi olan bir hasta üzerinde ilacın ismi ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Penisilin ve sefalosporinler arasında çapraz reaktivite yüzde ondan azdır.",
+    "sayfa": 39,
+    "satir": [
+     "Penisilin ve sefalosporinler arasında çapraz-reaktivite %10’dan azdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Penisiline bağlı makülopapüler döküntüsü olan hastaya sefalosporin verilebilir, ama ani aşırı duyarlılık öyküsü varsa sefalosporinden kaçınılır.",
+    "sayfa": 39,
+    "satir": [
+     "Penisiline bağlı makülopapüler döküntüsü olan hastalara"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Aztreonam penisilinlerle çapraz reaksiyon vermez ve penisilin anafilaksisi öyküsü olan hastaya güvenle uygulanabilir.",
+    "sayfa": 39,
+    "satir": [
+     "Diğer taraftan, aztreonam penisilinlerle çapraz etkileşmeye girmez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hafif reaksiyonlarda yardımcı ajanlarla ya da doz azaltarak tedavi sürdürülebilir.",
+    "sayfa": 39,
+    "satir": [
+     "Hafif reaksiyonlarda, yardımcı ajanları kullanarak ya da doz"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yenidoğanlar, yaşlılar, böbrek yetmezlikliler ve AIDS hastalarında antimikrobik yan etkilerin sıklığı artmıştır.",
+    "sayfa": 40,
+    "satir": [
+     "Yenidoğanlar, yaşlı hastalar, böbrek yetersizliği olan hastalar ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böbrek bozukluğunda ciddi toksisite hızı arttığı için pek çok ilaç kontrendikedir.",
+    "sayfa": 40,
+    "satir": [
+     "Böbrek bozukluğu olan hastalarda ciddi toksisite hızının artmasından"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "AIDS hastalarında mekanizması tam bilinmese de klindamisin, aminopenisilinler ve sülfonamidlere karşı yüksek oranda toksik reaksiyon gelişir.",
+    "sayfa": 40,
+    "satir": [
+     "birlikte, AIDS hastalarında klindamisin, aminopenisilinler ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Döküntü ve ateş içeren bu reaksiyonların çoğu doz azaltma ya da kortikosteroid ve antihistaminiklerle düzelebilir.",
+    "sayfa": 40,
+    "satir": [
+     "azaltılmasına ya da kortikosteroidler ve antihistaminikler ile"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Birçok enfeksiyon tek ajanla tedavi edilir, ama klinikte antimikrobik kombinasyonlar çoğu zaman gereğinden fazla kullanılır.",
+    "sayfa": 41,
+    "satir": [
+     "antimikrobik kombinasyonlar çoğunlukla gereğinden fazla kullanılır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Gereksiz kombinasyon toksisiteyi ve maliyeti artırır, ayrıca bir ilacın diğerini antagonize etmesiyle etkinliği sıklıkla azaltır.",
+    "sayfa": 41,
+    "satir": [
+     "Gereksiz antimikrobik kombinasyonlar, toksisite ve maliyeti artırır;"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kombinasyonun ilk endikasyonu, ağır hastalarda geniş spektrumlu ampirik tedavi sağlamaktır.",
+    "sayfa": 41,
+    "satir": [
+     "1. Ağır hastalarda geniş-spektrumlu ampirik tedavi sağlamak için,"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kombinasyonun diğer endikasyonları mikst yani polimikrobiyal enfeksiyonları tedavi etmek ve dirençli suşların ortaya çıkışını azaltmaktır.",
+    "sayfa": 42,
+    "satir": [
+     "3. Dirençli suşların ortaya çıkmasını azaltmak için,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kombinasyon tedavisinin gerekçeleri çıkmış sınavda sorulmuştur.",
+    "sayfa": 42,
+    "satir": [
+     "3. Dirençli suşların ortaya çıkmasını azaltmak için,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bileşenlerin dozunu düşürerek doza bağımlı toksisiteyi azaltmak ve güçlü inhibisyonla öldürme sağlamak da kombinasyon nedenidir.",
+    "sayfa": 42,
+    "satir": [
+     "4. İlaç rejiminin bileşenlerinden biri ya da çoğunun azaltılmış"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İki ya da daha fazla ilacın birlikte etkisi tek başlarına beklenenden önemli ölçüde büyükse sinerji oluşur.",
+    "sayfa": 42,
+    "satir": [
+     "İki veya daha fazla antimikrobiyal ilacın birlikte kullanıldığında"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sinerji, kombinasyonda her ilacın MİK ya da MBK değerinde tek başına kullanıma göre dört kat ya da daha fazla azalmayla tanımlanır.",
+    "sayfa": 43,
+    "satir": [
+     "kullanıldıklarına kıyasla kombinasyon halinde kullanıldıklarında dört"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antagonizma ise birlikte verilen ilaçların etkisinin tek başlarına gözlenenden önemli ölçüde az olmasıdır.",
+    "sayfa": 43,
+    "satir": [
+     "Antagonizm ise, iki veya daha fazla antimikrobiyal ilacın birleşik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinerjik kombinasyon gereksinimi en açık biçimde enterokoksik endokardit tedavisinde gösterilmiştir.",
+    "sayfa": 43,
+    "satir": [
+     "Enterokoksik endokarditin tedavisinde sinerjik antimikrobik ilaç"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Enterokoksik endokarditte penisilin ya da ampisilinin gentamisin veya streptomisinle birlikte verilmesi, tek başına penisilin ya da vankomisinden üstündür.",
+    "sayfa": 43,
+    "satir": [
+     "Penisilin ya da ampisilinin gentamisin veya streptomisin ile kombine"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Penisilin ve vankomisin duyarlı enterokoklara karşı tek başına yalnız bakteriyostatiktir, aminoglikozid eklenince bakterisit etki ortaya çıkar.",
+    "sayfa": 44,
+    "satir": [
+     "Fakat bu ajanlar bir aminoglikozid ile kombine edildiği zaman,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Viridans streptokok endokarditinde penisiline gentamisin ya da streptomisin eklemek tedavi süresini kısaltır.",
+    "sayfa": 44,
+    "satir": [
+     "streptokoksik endokarditli hastalarda tedavi süresinin kısalmasına"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinerjik kombinasyonlar nötropenik ateşli kanser hastalarındaki gram negatif basil enfeksiyonlarında ve Pseudomonas aeruginosa sistemik enfeksiyonlarında da yarar sağlar.",
+    "sayfa": 44,
+    "satir": [
+     "tedavisinde ve Pseudomonas aeruginosa’nın sebep olduğu sistemik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Trimetoprim sülfametoksazol kombinasyonu bakteriyel enfeksiyonlarda ve Pneumocystis jiroveci zatürresinde başarıyla kullanılmıştır.",
+    "sayfa": 45,
+    "satir": [
+     "Trimetoprim-sulfametoksazol kombinasyonu bakteriyel enfeksiyonlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beta laktamaz inhibitörleri, hidrolize olabilen beta laktamların Staphylococcus aureus ve Bacteroides fragilis'e karşı aktivitesini geri kazandırır.",
+    "sayfa": 45,
+    "satir": [
+     "fragilis gibi organizmalara karşı aktivitesini düzeltir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antimikrobik sinerjinin üç ana mekanizması vardır ve ilki bir metabolik zincirde ardışık basamakların blokajıdır.",
+    "sayfa": 45,
+    "satir": [
+     "1. Bir metabolik zincirde ardışıl basamaklarının blokajı: Folik asit"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ardışık blokajın örneği, trimetoprim sülfametoksazolün folik asit yolağında iki ardışık basamağı bloke etmesidir.",
+    "sayfa": 45,
+    "satir": [
+     "yolağında iki ardışık basamağın trimetoprim-sulfametoksazol"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İkinci sinerji mekanizması enzimatik inaktivasyonun inhibisyonudur, çünkü beta laktamların enzimle yıkımı en temel direnç mekanizmasıdır.",
+    "sayfa": 46,
+    "satir": [
+     "2. Enzimatik inaktivasyonun inhibisyonu:"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sulbaktam, tazobaktam ve klavulanik asit gibi beta laktamaz inhibitörleri bu enzimi baskılayarak sinerji oluşturur.",
+    "sayfa": 46,
+    "satir": [
+     "tazobaktam, klavulanik asit)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü mekanizma ilacın hücre içine alınmasının artmasıdır; penisilin gibi hücre duvarına etkili ajanlar aminoglikozidlerin bakteri içine girişini artırır.",
+    "sayfa": 46,
+    "satir": [
+     "3. Antimikrobik ajanın hücre içine alınmasının artması: Penisilinler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Enterokokların aminoglikozidlere intrinsik direnci geçirgenlik bariyerine bağlanır.",
+    "sayfa": 46,
+    "satir": [
+     "Geçirgenlik bariyerleri nedeni ile enterokokların aminoglikozidlere"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Benzer şekilde amfoterisin B'nin mantarların flusitozin alımını artırdığı düşünülür.",
+    "sayfa": 46,
+    "satir": [
+     "Benzer şekilde, amfoterisin B’nin mantarlar tarafından flusitozin"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Klinik açıdan önemli antimikrobiyal antagonizma örnekleri azdır ve en çarpıcısı pnömokok menenjiti çalışmasıdır.",
+    "sayfa": 47,
+    "satir": [
+     "Bunun en çarpıcı örneği, pnömokok menenjiti olan hastalar üzerinde"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pnömokok menenjiti çalışmasında penisilin ve klortetrasiklin kombinasyonuyla ölüm oranı yüzde yetmiş dokuz, yalnız penisilinle yüzde yirmi bir bulunmuştur.",
+    "sayfa": 47,
+    "satir": [
+     "Penisilin ve klortetrasiklin kombinasyonuyla tedavi edilen hastalarda"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antagonistik bir kombinasyon, başka olası yararlı etkileşimlerin gerçekleşmesini engellemez.",
+    "sayfa": 47,
+    "satir": [
+     "Antagonistik bir antimikrobiyal kombinasyonun kullanılması, diğer"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin rifampisin stafilokoklara karşı penisilin ya da vankomisinin etkisini antagonize edebilir, ama bu ilaçlar rifampisine direnç gelişimini önleyebilir.",
+    "sayfa": 47,
+    "satir": [
+     "Örneğin rifampisin; stafilokoklara karşı kullanılan penisilinlerin veya"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antagonizmanın ilk mekanizması statik ajanın öldürücü etkiyi baskılamasıdır; tetrasiklin ve kloramfenikol hücre duvarına etkili bakterisitleri antagonize edebilir.",
+    "sayfa": 48,
+    "satir": [
+     "1. Statik ajanların, öldürücü etkiyi baskılaması: Tetrasiklinler ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Statik ajanın antagonize etmesinin nedeni, hücre duvarı ajanlarının çalışabilmesi için bakterinin aktif olarak büyüyüp bölünmesi gerekmesidir.",
+    "sayfa": 48,
+    "satir": [
+     "eden ajanların işlev görebilmesi için bakterilerin aktif olarak"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci mekanizma enzimatik inaktivasyonun indüklenmesidir; Enterobacter, Pseudomonas aeruginosa, Serratia marcescens ve Citrobacter freundii indüklenebilir beta laktamaza sahiptir.",
+    "sayfa": 48,
+    "satir": [
+     "2. Enzimatik inaktivasyonun indüklenmesi: Enterobakter türleri,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İmipenem, sefoksitin ve ampisilin beta laktamaz üretimini güçlü biçimde indükler.",
+    "sayfa": 48,
+    "satir": [
+     "İmipenem, sefoksitin ve ampisilin gibi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İndükleyici ajan, tek başına etkili ama hidrolize olabilen piperasilin gibi bir beta laktamla verilirse antagonizma ortaya çıkabilir.",
+    "sayfa": 48,
+    "satir": [
+     "edilebilen piperasilin gibi bir"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antimikrobik profilaksi cerrahi ve cerrahi olmayan profilaksi olarak ikiye ayrılır.",
+    "sayfa": 49,
+    "satir": [
+     "Antimikrobik profilaksi cerrahi profilaksi ve cerrahi olmayan"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Cerrahi yara enfeksiyonları hastaneden kazanılan yani nozokomiyal enfeksiyonların ana kategorilerinden biridir.",
+    "sayfa": 49,
+    "satir": [
+     "Cerrahi yara enfeksiyonları hastaneden kazanılan (nozokomiyal)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yara enfeksiyonunun dört bağımsız risk faktörü karın ameliyatı, iki saatten uzun süren ameliyat, kontamine ya da kirli yara ve en az üç tıbbi tanıdır.",
+    "sayfa": 49,
+    "satir": [
+     "Karın ameliyatları, 2 saatten fazla süren ameliyatlar, kontamine veya"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Temiz cerrahi geçiren ve en az iki risk faktörü taşıyan hastanın yara enfeksiyonu riski artmıştır ve profilaksi almalıdır.",
+    "sayfa": 50,
+    "satir": [
+     "En az iki HKEKÇ risk faktörü olan temiz cerrahi müdahale geçiren"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kontamine ya da temiz kontamine ameliyatlar, açık kalp cerrahisi ve enfeksiyonun vahim olabileceği seçilmiş ameliyatlar profilaksi gerektirir.",
+    "sayfa": 50,
+    "satir": [
+     "ameliyatlar, açık kalp cerrahisi, ameliyat sonrası enfeksiyonun vahim"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Cerrahi profilaksinin ilk ilkesi, antibiyotiğin yara patojenlerine etkili olması ama gereğinden geniş olmamasıdır.",
+    "sayfa": 50,
+    "satir": [
+     "gereğinden fazla geniş kapsamlı olmasından kaçınılmalıdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci ilke, antibiyotiğin klinik denemelerde kanıtlanmış etkinliğe sahip olmasıdır.",
+    "sayfa": 50,
+    "satir": [
+     "2. Antibiyotik klinik denemelerde kanıtlanmış etkinliğe sahip"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Üçüncü ilke, antibiyotiğin şüpheli patojenin MİK değerinden yüksek düzeye insizyon anında ulaşmış olmasıdır.",
+    "sayfa": 51,
+    "satir": [
+     "konsantrasyonlar oluşturmalı ve bu konsantrasyonlar insizyon yapılma"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dördüncü ilke, en etkili ve en az toksik antibiyotiğin mümkün olan en kısa sürede kullanılmasıdır.",
+    "sayfa": 51,
+    "satir": [
+     "4. En etkili ve en az toksik olan antibiyotiğin mümkün olan en kısa"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Beşinci ilke, geniş spektrumlu yeni antibiyotiklerin dirençli enfeksiyonların tedavisine ayrılmasıdır.",
+    "sayfa": 51,
+    "satir": [
+     "5. Geniş spektrumlu yeni antibiyotikler dirençli enfeksiyonların"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Altıncı ilke, tüm faktörler eşitse en ucuz ajanın seçilmesidir.",
+    "sayfa": 51,
+    "satir": [
+     "6. Eğer bütün faktörler eşit ise en ucuz ajan kullanılmalıdır."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Cerrahi profilaksi tablosuna göre kardiyak, torasik, vasküler, nöroşirürjik ve ortopedik implant ameliyatlarında tercih edilen ilaç sefazolindir.",
+    "sayfa": 52,
+    "satir": [
+     "Ortopedik (implant yerleştirilmesi)          Stafilokoklar                    Sefazolin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Orofarenkse girilen baş boyun cerrahisinde sefazolin ve metronidazol birlikte verilir.",
+    "sayfa": 52,
+    "satir": [
+     "Baş ve boyun (orofarenkse giriş yapılan)                                      Sefazolin + metronidazol"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Elektif kolorektal cerrahide mekanik bağırsak temizliğiyle birlikte oral eritromisin ve neomisin kullanılır.",
+    "sayfa": 52,
+    "satir": [
+     "Kolorektal cerrahi (elektif)                                                  Oral eritromisin + neomisin¹"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Perforasyonsuz apendektomide sefoksitin, sefotetan ya da sefazolin ve metronidazol tercih edilir.",
+    "sayfa": 52,
+    "satir": [
+     "Apendektomi (perforasyon olmayan)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Apendektomi profilaksisi çıkmış sınavda sorulmuştur.",
+    "sayfa": 52,
+    "satir": [
+     "Apendektomi (perforasyon olmayan)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Histerektomide sefazolin, sefotetan veya sefoksitin, sezaryende ise sefazolin önerilir.",
+    "sayfa": 52,
+    "satir": [
+     "Sezaryen                                     anaeroblar, enterokoklar, Grup Sefazolin"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sefazolin baş boyun, mide barsak, safra yolu, jinekolojik ve temiz girişimler için seçilmesi gereken profilaktik ajandır.",
+    "sayfa": 53,
+    "satir": [
+     "Sefazolin baş-boyun, mide-barsak, safra yolu, jinekoloji ve temiz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilaksi seçiminde yerel yara enfeksiyonu örüntüleri göz önünde tutulmalıdır.",
+    "sayfa": 53,
+    "satir": [
+     "Antimikrobik profilaksiyi seçerken yerel yara enfeksiyonu şekilleri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Metisiline dirençli Staphylococcus aureus ya da Staphylococcus epidermidis oranı yüksek hastanelerde sefazolin yerine vankomisin seçilebilir.",
+    "sayfa": 53,
+    "satir": [
+     "seçilmesi gerekli olabilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Antibiyotik kesiden önce ve ameliyat boyunca yeterli düzeyde bulunmalı, parenteral ajan kesiden önceki altmış dakikalık aralıkta verilmelidir.",
+    "sayfa": 53,
+    "satir": [
+     "Parenteral ajanlar kesi yapılmadan 60 dakika önce başlayan aralık"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sezaryende antibiyotik, göbek kordonu klemplendikten sonra uygulanır.",
+    "sayfa": 54,
+    "satir": [
+     "Sezaryen kesisinde antibiyotik göbek kordonu klampe edildikten"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Birçok ajanda işlem iki ila altı saati aşarsa doz tekrarlanmalıdır.",
+    "sayfa": 54,
+    "satir": [
+     "Birçok antimikrobiyal ajan için işlemin süresi 2-6 saati aşarsa dozlar"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tek doz profilaksi çoğu cerrahi girişimde etkilidir ve toksisiteyle direnç gelişimini azaltır.",
+    "sayfa": 54,
+    "satir": [
+     "Tek doz profilaksi, çoğu cerrahi girişim için etkilidir; ayrıca"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilaksinin hatalı uygulanması cerrahi yara enfeksiyonu oranını artırır.",
+    "sayfa": 54,
+    "satir": [
+     "profilaksinin hatalı uygulanması cerrahi yara enfeksiyonu oranlarının"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sık hatalar yanlış antibiyotik, ilk dozun çok erken ya da geç verilmesi, uzun ameliyatta dozun tekrarlanmaması, uzun profilaksi ve geniş spektrumun gelişigüzel kullanımıdır.",
+    "sayfa": 54,
+    "satir": [
+     "Yanlış antibiyotik seçimi, ilk dozu çok erken ya da çok geç uygulama,"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Cerrahi olmayan profilaksi, kolonizasyonu ya da asemptomatik enfeksiyonu önlemek ve patojen yerleştikten sonra hastalık gelişmeden ilaç vermek için uygulanır.",
+    "sayfa": 55,
+    "satir": [
+     "Cerrahi olmayan profilaksi; kolonizasyonu veya asemptomatik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Cerrahi olmayan profilaksi, virulan patojene geçici yüksek riskli maruziyeti olanlarda ve bağışıklığı baskılanmış hastalarda endikedir.",
+    "sayfa": 55,
+    "satir": [
+     "maruz kalma riski yüksek olan bireylerde ve altta yatan bir hastalık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Profilaksi, ilaca duyarlı olduğu öngörülebilen mikroorganizmalara karşı en yüksek etkiyi gösterir.",
+    "sayfa": 55,
+    "satir": [
+     "Profilaksi, antimikrobiyal ajanlara duyarlı olduğu öngörülebilen"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Cerrahi dışı profilaksi tablosuna göre şarbon maruziyetinde siprofloksasin ya da doksisiklin, lösemi ve transplantasyonda Candida için flukonazol, posakonazol ya da ekinokandin verilir.",
+    "sayfa": 56,
+    "satir": [
+     "Şarbon                               Şüpheli maruziyet                                        Siprofloksasin veya doksisiklin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Endokardit profilaksisinde riskli hastanın diş ya da üst solunum yolu girişiminde amoksisilin, sefaleksin ya da klindamisin kullanılır.",
+    "sayfa": 56,
+    "satir": [
+     "Riskli hastalarda diş, ağız veya üst solunum yolu        Amoksisilin, sefaleksin veya            Etkili olduğu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Grup B streptokok kolonizasyonu olan annelerde ampisilin ya da penisilin, Haemophilus influenzae tip B temaslılarında rifampin önerilir.",
+    "sayfa": 56,
+    "satir": [
+     "Haemophilus influenzae tip B         İndeks olgu, yakın temaslılar ve belirli yüksek riskli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İğne batmasıyla kana maruz kalan sağlık çalışanında HIV profilaksisi tenofovir emtrisitabin ile raltegravir ya da dolutegravirdir.",
+    "sayfa": 56,
+    "satir": [
+     "İğne batması sonrası kana maruz kalan sağlık             Tenofovir/emtrisitabin ve raltegravir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Meningokok temaslılarına rifampin, siprofloksasin ya da seftriakson, CD4 sayısı elliden düşük HIV hastasında Mycobacterium avium için azitromisin verilir.",
+    "sayfa": 56,
+    "satir": [
+     "Meningokok enfeksiyonu               Olgunun yakın temaslıları ve asplenisi olanlar                                                   Mükemmel"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tablonun devamında boğmaca temaslılarına azitromisin, orak hücre ya da aspleni olan çocuklarda pnömokoksemi için penisilin önerilir.",
+    "sayfa": 57,
+    "satir": [
+     "Boğmaca                                    Olgunun yakın temaslıları                                  Azitromisin                                     Mükemmel"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Pneumocystis jirovecii pnömonisi profilaksisinde trimetoprim sülfametoksazol, dapson, atovakon ya da pentamidin kullanılır.",
+    "sayfa": 57,
+    "satir": [
+     "Pneumocystis jirovecii pnömonisi transplantasyon veya yüksek doz sistemik                             Trimetoprim-sülfametoksazol,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dapson öncesinde hemolitik anemi riski nedeniyle glukoz altı fosfat dehidrogenaz düzeyi kontrol edilmelidir.",
+    "sayfa": 57,
+    "satir": [
+     "4. G6PD kontrolü: Hemolitik anemi riski nedeniyle tedaviye başlamadan önce glukoz-6-fosfat dehidrogenaz (G6PD) düzeyi kontrol edilmelidir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Romatizmal ateş öyküsünde benzatin penisilin, latent tüberkülozda izoniazid ya da rifampin, tekrarlayan idrar yolu enfeksiyonunda trimetoprim sülfametoksazol veya nitrofurantoin verilir.",
+    "sayfa": 57,
+    "satir": [
+     "Romatizmal ateş                                                                                       Benzatin penisilin                              Mükemmel"
+    ],
+    "sekil": null
+   }
+  ]
+ ]
+}

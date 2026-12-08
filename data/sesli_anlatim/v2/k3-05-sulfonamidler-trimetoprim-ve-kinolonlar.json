@@ -1,0 +1,4096 @@
+{
+ "surum": 2,
+ "ders_id": "k3-05",
+ "anahtar": "k3-05-sulfonamidler-trimetoprim-ve-kinolonlar",
+ "baslik": "Sülfonamidler, Trimetoprim ve Kinolonlar",
+ "bolumler": [
+  {
+   "id": "k3-05-b01",
+   "baslik": "Giriş",
+   "paragraflar": [
+    {
+     "id": "k3-05-p001",
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "ses": "Bu derste bakterinin folik asit yolunu bozan sülfonamidleri ve trimetoprimi, ardından DNA jirazını hedefleyen kinolonları öğreneceğiz.",
+       "ekran": "Dersin konusu: üç ilaç grubu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": []
+       },
+       "id": "k3-05-c0001"
+      },
+      {
+       "ses": "Hocanın açılış sözüne göre tababet sanatı üç şeydir: el mahareti ile aletler, ilaç ve ahlak.",
+       "ekran": "Tababet: maharet, ilaç, ahlak",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "Tababet sanatı üç şeydir"
+        ]
+       },
+       "id": "k3-05-c0002"
+      }
+     ]
+    },
+    {
+     "id": "k3-05-p002",
+     "sayfa": 2,
+     "cumleler": [
+      {
+       "ses": "Önce sülfonamidlerin ve trimetoprimin etki yolunu, kullanımını ve yan etkilerini, sonra kinolonların kuşaklarını, farmakokinetiğini ve etkileşimlerini göreceğiz.",
+       "ekran": "Ders planı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "Sülfonamidler, trimetoprim ve Kinolonlar"
+        ]
+       },
+       "id": "k3-05-c0003"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b02",
+   "baslik": "Prontosil 1932",
+   "paragraflar": [
+    {
+     "id": "k3-05-p003",
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Sülfonamidler ilk olarak bin dokuz yüz otuz ikide Domagk tarafından prontosil adlı ilaçla kullanılmaya başlandı.",
+       "ekran": "1932, Domagk, prontosil",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "prontosil",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Sülfonamidler ilk olarak 1932’de (G. Domagk) prontosil ile kullanılmaya başlandı."
+        ]
+       },
+       "id": "k3-05-c0004"
+      },
+      {
+       "ses": "Kökenleri anilin boyasıdır ve yapıca para-aminobenzoik asit, yani PABA türevidirler.",
+       "ekran": "Anilin boya kökenli, PABA türevi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "PABA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Aslında anilin boya kökenli paraamino-benzo sulfanilamid (PABA) türevidirler."
+        ]
+       },
+       "id": "k3-05-c0005"
+      },
+      {
+       "ses": "Bakteriler folik asidi memeliler gibi dışarıdan alamaz, kendileri PABA'dan sentezlemek zorundadır.",
+       "ekran": "Bakteri folik asidi kendisi yapar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Bakteriler folik asidi memeliler gibi dışarıdan alamazlar."
+        ]
+       },
+       "id": "k3-05-c0006"
+      },
+      {
+       "ses": "Seçici etkinin temeli budur, çünkü insan hücresi folik asidi besinden aldığı için bu yolun bozulmasından etkilenmez.",
+       "ekran": "Seçici toksisitenin temeli",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Bakteriler folik asidi memeliler gibi dışarıdan alamazlar."
+        ]
+       },
+       "id": "k3-05-c0007"
+      },
+      {
+       "ses": "Sülfonamidler PABA'nın benzeri, yani antimetabolitidir ve dihidropteroat sentetaz enzimine bağlanmak için PABA ile yarışır.",
+       "ekran": "PABA analoğu, dihidropteroat sentetaz",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dihidropteroat sentetaz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Sülfonamidler ise PABA analoglarıdır (antimetaboliti) olup dihidropteroat"
+        ]
+       },
+       "id": "k3-05-c0008"
+      },
+      {
+       "ses": "Bu yarışmanın sonucunda folik asit sentezi durur ve bakteri çoğalamaz, bu yüzden sülfonamidler tek başına bakteriyostatiktir.",
+       "ekran": "Tek başına bakteriyostatik",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bakteriyostatik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "etkilidirler."
+        ]
+       },
+       "id": "k3-05-c0009"
+      },
+      {
+       "ses": "Trimetoprim aynı yolun bir sonraki basamağında dihidrofolat redüktaz enzimini inhibe eder.",
+       "ekran": "Trimetoprim: dihidrofolat redüktaz",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "dihidrofolat redüktaz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Trimetoprim ise bu sentez yolağı üzerinde dihidrofolat redüktaz enzimini"
+        ]
+       },
+       "id": "k3-05-c0010"
+      },
+      {
+       "ses": "İkisi birlikte verildiğinde yol iki ardışık noktadan kesilir ve kombinasyon bakterisit etki yapar.",
+       "ekran": "Ardışık inhibisyon, bakterisit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "İkisinin kombinasyonu, folik asid sentez yolağında ardışık inhibisyonla"
+        ]
+       },
+       "id": "k3-05-c0011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b03",
+   "baslik": "PABA→dihidropteroik asit→dihidrofolik asit→tetrahidrofolik asit",
+   "paragraflar": [
+    {
+     "id": "k3-05-p004",
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Folik asit yolunun şeması, bu iki enzimin yolun hangi basamağında durduğunu sırayla gösterir.",
+       "ekran": "Folik asit yolu şeması",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": []
+       },
+       "id": "k3-05-c0012"
+      },
+      {
+       "ses": "Yol, PABA'nın dihidropteroik aside, onun dihidrofolik aside, onun da tetrahidrofolik aside dönüşmesiyle ilerler.",
+       "ekran": "PABA → dihidropteroik → dihidrofolik → tetrahidrofolik",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": []
+       },
+       "id": "k3-05-c0013"
+      },
+      {
+       "ses": "Sülfonamid ilk basamağı, yani PABA'dan dihidropteroik asit oluşumunu keser.",
+       "ekran": "Sülfonamid: ilk basamak",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": []
+       },
+       "id": "k3-05-c0014"
+      },
+      {
+       "ses": "Trimetoprim ise dihidrofolik asidin tetrahidrofolik aside indirgenmesini engeller.",
+       "ekran": "Trimetoprim: son basamak",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": []
+       },
+       "id": "k3-05-c0015"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b04",
+   "baslik": "Kısa, orta, uzun etkili",
+   "paragraflar": [
+    {
+     "id": "k3-05-p005",
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Sülfonamidlerin antimikrobiyal etki alanına geçiyoruz, çünkü mekanizmayı bilince hangi mikroplara etkili olduğu anlam kazanır.",
+       "ekran": "Antimikrobiyal etkinlik",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Antimikrobiyal etkinlikleri;"
+        ]
+       },
+       "id": "k3-05-c0016"
+      },
+      {
+       "ses": "Sülfonamidler gram pozitif ve gram negatif birçok bakteriyle birlikte Actinomyces, Chlamydia, Plasmodium ve Toxoplasma türlerine etkilidir.",
+       "ekran": "Actinomyces, Chlamydia, Plasmodium, Toxoplasma",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Toxoplasma",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "ve Toxoplasma spp.’e karşı etkilidirler."
+        ]
+       },
+       "id": "k3-05-c0017"
+      },
+      {
+       "ses": "Ne var ki gıdada ve ilaç olarak yaygın kullanıldıkları için direnç gelişmiş, spektrumları daralmıştır.",
+       "ekran": "Direnç → spektrum zayıfladı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Ne var ki gıda ve ilaç olarak kullanımlarından dolayı direnç gelişimi nedeniyle"
+        ]
+       },
+       "id": "k3-05-c0018"
+      },
+      {
+       "ses": "Sülfonamidler çok yüksek konsantrasyonda bakterisit etki yapabilir.",
+       "ekran": "Yüksek konsantrasyonda bakterisit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Çok yüksek konsantrasyonda bakterisid etki yapabilirler."
+        ]
+       },
+       "id": "k3-05-c0019"
+      },
+      {
+       "ses": "İdrarda serbest sülfonamid düzeyi plazmadakinin on ile yirmi katına çıkabildiği için idrarda bakterisit etki görülebilir.",
+       "ekran": "İdrar düzeyi plazmanın 10-20 katı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "sulfonamid konsantrasyonu plazmadakinin 10-20 katına çıkabilir."
+        ]
+       },
+       "id": "k3-05-c0020"
+      },
+      {
+       "ses": "Sülfametoksazol ile trimetoprimin birleşimi olan ko-trimoksazol genellikle bakterisit etki gösterir.",
+       "ekran": "Ko-trimoksazol bakterisit",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ko-trimoksazol",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Ko-trimoksazol (Sülfometoksazol:Trimetoprim) genellikle bakterisid"
+        ]
+       },
+       "id": "k3-05-c0021"
+      },
+      {
+       "ses": "Oral sülfonamidler yarılanma ömrüne göre üç gruba ayrılır: kısa, orta ve uzun etkililer.",
+       "ekran": "Sınıflandırma: kısa, orta, uzun",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Sınıflandırma (Oral)"
+        ]
+       },
+       "id": "k3-05-c0022"
+      },
+      {
+       "ses": "Kısa etkililer sulfasitin, sulfisoksazol ve sulfametizoldür; yarılanma ömürleri bir ile dokuz saat arasındadır ve hızlı emilirler.",
+       "ekran": "Kısa: sulfasitin, sulfisoksazol, sulfametizol",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Sulfasitin"
+        ]
+       },
+       "id": "k3-05-c0023"
+      },
+      {
+       "ses": "Orta etkililer sulfadiazin, sulfametoksazol ve sulfapiridindir; yarılanma ömürleri on ile on yedi saat arasındadır.",
+       "ekran": "Orta: sulfadiazin, sulfametoksazol, sulfapiridin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Sulfadiazin"
+        ]
+       },
+       "id": "k3-05-c0024"
+      },
+      {
+       "ses": "Uzun etkili sulfadoksinin yarılanma ömrü yedi ile dokuz gündür.",
+       "ekran": "Uzun: sulfadoksin, 7-9 gün",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Sulfadoksin"
+        ]
+       },
+       "id": "k3-05-c0025"
+      },
+      {
+       "ses": "Aynı tabloda pirimidinler de yer alır: trimetoprimin yarılanma ömrü on bir saat, primetaminin dört ile altı saattir.",
+       "ekran": "Pirimidinler: trimetoprim, primetamin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Pirimidinler"
+        ]
+       },
+       "id": "k3-05-c0026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b05",
+   "baslik": "Sülfametoksazol:trimetoprim 5:1",
+   "paragraflar": [
+    {
+     "id": "k3-05-p006",
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Ko-trimoksazolde sülfametoksazol ile trimetoprim beşe bir oranında birleştirilir.",
+       "ekran": "SMX:TMP = 5:1",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": []
+       },
+       "id": "k3-05-c0027"
+      },
+      {
+       "ses": "Bu beşe bir oranı çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "be2d8c6f55c3"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": []
+       },
+       "id": "k3-05-c0197"
+      },
+      {
+       "ses": "Bu birleşim, iki enzimi art arda kestiği için tek ilaçtan daha güçlü bir etki sağlar.",
+       "ekran": "İki enzim, art arda blok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": []
+       },
+       "id": "k3-05-c0028"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b06",
+   "baslik": "Oral form iyi emilir",
+   "paragraflar": [
+    {
+     "id": "k3-05-p007",
+     "sayfa": 7,
+     "cumleler": [
+      {
+       "ses": "Sülfonamidlerin farmakokinetiğinde ilk nokta emilimdir.",
+       "ekran": "Farmakokinetik",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Farmakokinetik"
+        ]
+       },
+       "id": "k3-05-c0029"
+      },
+      {
+       "ses": "Trimetoprim ve primetaminin oral formları iyi emilir ve biyoyararlanımları yüksektir.",
+       "ekran": "Oral emilim iyi",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Trimetoprim ve primetamin oral formları iyi absorbe edilir ve biyoyararlanımı"
+        ]
+       },
+       "id": "k3-05-c0030"
+      },
+      {
+       "ses": "Proteine bağlanma yüzde yirmi ile doksan arasında değişir: sulfadiazinde yüzde elliden az, sulfadoksinde yüzde doksana kadardır.",
+       "ekran": "Proteine bağlanma %20-90",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Proteinlere bağlanma (%20-90) dengesizdir."
+        ]
+       },
+       "id": "k3-05-c0031"
+      },
+      {
+       "ses": "Sülfonamidler santral sinir sistemine, beyin omurilik sıvısına, plasentaya ve fetusa iyi dağılır.",
+       "ekran": "SSS, BOS, plasenta, fetus",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "SSS, BOS fetus ve plasentaya dağılımları iyidir."
+        ]
+       },
+       "id": "k3-05-c0032"
+      },
+      {
+       "ses": "Karaciğerde asetilasyon ve glukuronidasyonla metabolize edilirler.",
+       "ekran": "Hepatik asetilasyon, glukuronidasyon",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Hepatik asetilasyon ve glikuronidasyonla metabolize edilirler."
+        ]
+       },
+       "id": "k3-05-c0033"
+      },
+      {
+       "ses": "Çoğu ağızdan kullanılır; trimetoprim, sülfametoksazol ve sulfadiazinin damar içi formları da vardır.",
+       "ekran": "Çoğu oral; IV formlar var",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Trimetoprim, sulfametoksazol ve sulfadiazin aynı zamanda intravenöz olarak da"
+        ]
+       },
+       "id": "k3-05-c0034"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b07",
+   "baslik": "Sülfadiazin",
+   "paragraflar": [
+    {
+     "id": "k3-05-p008",
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Sülfonamidler içinde beyin omurilik sıvısına en iyi geçen sulfadiazindir.",
+       "ekran": "BOS'a en iyi: sulfadiazin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sulfadiazin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "BOS’a en iyi geçebilen sülfadiazin dir."
+        ]
+       },
+       "id": "k3-05-c0035"
+      },
+      {
+       "ses": "Sülfonamidler idrarda çökmeye meyillidir, bu yüzden idrarı bazik yapmak hem atılımı artırır hem çökmeyi önler.",
+       "ekran": "İdrarı bazikleştir: atılım artar, çökme önlenir",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "İdrarın bazik yapılması ekskresyonu arttırdığı gibi çökmeye zaten meyilli olan"
+        ]
+       },
+       "id": "k3-05-c0036"
+      },
+      {
+       "ses": "Sodyum sulfasetamid konjonktivit ve trahom tedavisinde solüsyon ve pomat olarak kullanılır.",
+       "ekran": "Sodyum sulfasetamid: konjonktivit, trahom",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Sodyum sulfasetamid konjuktivit ve trahom tedavisinde solusyon ve pomad olarak"
+        ]
+       },
+       "id": "k3-05-c0037"
+      },
+      {
+       "ses": "Gümüş sulfadiazin yanık yarası tedavisinde kullanılan, görece daha az toksik bir türevdir.",
+       "ekran": "Gümüş sulfadiazin: yanık",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "gümüş sulfadiazin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Gümüş sülfadiazin yanık yarası tedavisinde kullanılan nisbeten daha az toksik bir"
+        ]
+       },
+       "id": "k3-05-c0038"
+      },
+      {
+       "ses": "Mafenid de topikal olarak kullanılan bir sülfonamiddir.",
+       "ekran": "Mafenid topikal",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Mafenid de topikal kullanılmaktadır"
+        ]
+       },
+       "id": "k3-05-c0039"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b08",
+   "baslik": "Salisilik asit + sülfapiridin",
+   "paragraflar": [
+    {
+     "id": "k3-05-p009",
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Sülfasalazin, antienflamatuvar salisilik asit ile sülfapiridinin birleşiminden oluşur.",
+       "ekran": "Sülfasalazin = salisilik asit + sülfapiridin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sülfasalazin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Sülfasalazin Antienflamatuvar etkili salisilat türevi olan salisilik asit ile"
+        ]
+       },
+       "id": "k3-05-c0040"
+      },
+      {
+       "ses": "Sülfasalazin bağırsakta sülfapiridin ve beş-aminosalisilik aside ayrılır.",
+       "ekran": "Bağırsakta ayrışır: sülfapiridin + 5-ASA",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Barsakta sülfapiridin ve 5- aminosalisilik asite ayrılır."
+        ]
+       },
+       "id": "k3-05-c0041"
+      },
+      {
+       "ses": "Böylece hem antienflamatuvar hem antibakteriyel etki ortaya çıkar ve ilaç kalın bağırsak iltihabında kullanılır.",
+       "ekran": "Kalın bağırsak iltihabı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Kalın barsak iltihabında kullanılmaktadır"
+        ]
+       },
+       "id": "k3-05-c0042"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b09",
+   "baslik": "Toplum kökenli ve nozokomiyal",
+   "paragraflar": [
+    {
+     "id": "k3-05-p010",
+     "sayfa": 10,
+     "cumleler": [
+      {
+       "ses": "Sülfonamidlerde direnç, toplum kökenli ve hastane kökenli enfeksiyonların her ikisinde de çok yaygındır.",
+       "ekran": "Direnç çok yaygın",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Hem toplum kökenli hem nozokomiyal enfeksiyonlarda sulfonamidlere"
+        ]
+       },
+       "id": "k3-05-c0043"
+      },
+      {
+       "ses": "Sülfonamid direnci genellikle kromozomal mutasyonla farklı bir dihidropteroat sentetaz enzimi yapılmasından kaynaklanır.",
+       "ekran": "Mutasyon → farklı dihidropteroat sentetaz",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Bu direnç; genellikle kromozomal mutasyonlar sonucu farklı bir dihidropteroat"
+        ]
+       },
+       "id": "k3-05-c0044"
+      },
+      {
+       "ses": "Özellikle Enterobacteriaceae ailesinde plazmid aracılı direnç yaygındır.",
+       "ekran": "Enterobacteriaceae: plazmid",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Özellikle Enterobacteriaceae ailesinde plazmid aracılı direnç yaygındır."
+        ]
+       },
+       "id": "k3-05-c0045"
+      },
+      {
+       "ses": "Sülfonamidlerin yan etkileri bulantı, kusma, deri döküntüsü, ateş yükselmesi, aplastik anemi, pansitopeni, karaciğer enzim artışı ve kristalüridir.",
+       "ekran": "Yan etkiler: döküntü, aplastik anemi, kristalüri",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kristalüri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Bulant, kusma, deri döküntüsü, hipertermi, aplastik anemi, pansitopeni, hepatik"
+        ]
+       },
+       "id": "k3-05-c0046"
+      },
+      {
+       "ses": "Kristalüri, ilacın idrarda kristal oluşturarak çökmesidir.",
+       "ekran": "Böbrek yetmezliğinde dikkat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "böbrek fonksiyonları iyi olmayan hastalarda dikkat edilmesi gerekir."
+        ]
+       },
+       "id": "k3-05-c0047"
+      },
+      {
+       "ses": "AIDS'li ve Pneumocystis carinii pnömonili hastalarda yüksek doz trimetoprim-sülfametoksazol ciddi deri reaksiyonlarına yol açabilir.",
+       "ekran": "AIDS + PCP: yüksek doz → ciddi deri reaksiyonu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "TMP-SMX tedavisi ciddi dermatolojik reaksiyonlara neden olabilir."
+        ]
+       },
+       "id": "k3-05-c0048"
+      },
+      {
+       "ses": "Nadir ama ciddi bir yan etki Stevens-Johnson sendromudur; bu sendromda deri ve mukoza ilaca ya da enfeksiyona ağır tepki verir.",
+       "ekran": "Stevens-Johnson sendromu",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Stevens-Johnson sendromu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Johnson sendromu gibi nadir de olsa bazı yan etkileri görülebilir."
+        ]
+       },
+       "id": "k3-05-c0049"
+      },
+      {
+       "ses": "Uzun etkili sülfonamidler lipofilik oldukları için hızlı emilip yavaş atılır ve yarılanma ömürleri otuz beş ile kırk saattir.",
+       "ekran": "Uzun etkililer: t½ 35-40 saat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Uzun etkili sülfonamidler absorpsiyonları hızlı atılımları yavaş (lipofilite)"
+        ]
+       },
+       "id": "k3-05-c0050"
+      },
+      {
+       "ses": "Etki süresine göre yapılan sınıflamada hiçbir sınıfın diğerine klinik üstünlüğü yoktur.",
+       "ekran": "Sınıflar arası klinik üstünlük yok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Sülfonamidlerde etki sürelilerine göre yapılan sınıflandırmada hiçbir sınıfın"
+        ]
+       },
+       "id": "k3-05-c0051"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b10",
+   "baslik": "Bactrim, Septrin, Kemoprim",
+   "paragraflar": [
+    {
+     "id": "k3-05-p011",
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim, piyasada sülfametoksazolle birlikte Bactrim, Septrin, Kemoprim ve Metoprim gibi adlarla bulunur.",
+       "ekran": "Ticari adlar: Bactrim, Septrin, Kemoprim",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "BACTRIM 30 tablet"
+        ]
+       },
+       "id": "k3-05-c0052"
+      },
+      {
+       "ses": "Bu preparatların tablet, şurup, süspansiyon ve damar içi ampul formları vardır; fort tabletler dört yüz seksen yerine sekiz yüz yüz altmış miligram içerir.",
+       "ekran": "Formlar; fort 800/160 mg",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "TRIFEN FORT 800/160 20 tablet"
+        ]
+       },
+       "id": "k3-05-c0053"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b11",
+   "baslik": "Dihidropteroat sentetazın kompetitif inhibitörü",
+   "paragraflar": [
+    {
+     "id": "k3-05-p012",
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim-sülfametoksazolün farmakodinamisinde etki mekanizması iki enzim üzerinden kurulur.",
+       "ekran": "Farmakodinami",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Etki mekanizması:"
+        ]
+       },
+       "id": "k3-05-c0054"
+      },
+      {
+       "ses": "Sülfametoksazol, dihidropteroat sentetaz enziminin kompetitif inhibitörüdür.",
+       "ekran": "SMX: kompetitif inhibitör",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Sülfametoksazol, dihidropteroat sentetaz enziminin kompetetif bir inhibitörüdür."
+        ]
+       },
+       "id": "k3-05-c0055"
+      },
+      {
+       "ses": "Trimetoprim bakteriyel dihidrofolat redüktazı geri dönüşlü olarak inhibe eder.",
+       "ekran": "TMP: DHFR'yi geri dönüşlü inhibe eder",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Trimetroprim, bakteriyel dihidrofolat redüktaza (DHFR) reversibl inhibe eder"
+        ]
+       },
+       "id": "k3-05-c0056"
+      },
+      {
+       "ses": "Sonuçta tetrahidrofolat üretimi durur, bu da pürin sentezinde iki ardışık adımın bloke olması demektir.",
+       "ekran": "Pürin sentezinde iki ardışık blok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Bu olay pürin biyosentezinde iki ardışık adımın blokajı anlamındadır."
+        ]
+       },
+       "id": "k3-05-c0057"
+      },
+      {
+       "ses": "İki ilaç arasında laboratuvarda sinerjistik ve birbirinin etkisini artıran bir etkileşim görülür.",
+       "ekran": "In vitro sinerji",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "İki ajan arasında in-vitro olarak sinerjistik ve potansiyalizan bir etki görülür."
+        ]
+       },
+       "id": "k3-05-c0058"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b12",
+   "baslik": "Direnç daha yavaş gelişir",
+   "paragraflar": [
+    {
+     "id": "k3-05-p013",
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Kombinasyondaki direnç mekanizmalarına geçersek, laboratuvar çalışmaları bu birleşimde direncin daha yavaş gelişebileceğini göstermiştir.",
+       "ekran": "Kombinasyonda direnç daha yavaş",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "In vitro çalışmalar, direncin bu kombinasyonda, daha yavaş gelişebileceğini"
+        ]
+       },
+       "id": "k3-05-c0059"
+      },
+      {
+       "ses": "Direnç bakteriyel mutasyonla ya da plazmide bağlı olarak gelişebilir.",
+       "ekran": "Mutasyon veya plazmid",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Direnç, farklı mekanizmalarla oluşabilir. Bakteriyel mutasyonlar ve plazmid bağımlı"
+        ]
+       },
+       "id": "k3-05-c0060"
+      },
+      {
+       "ses": "Trimetoprime karşı direnç plazmide bağlı bir mutasyonla gerçekleşir.",
+       "ekran": "TMP direnci plazmid bağımlı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Trimetoprime karşı direnç, plazmid bağımlı bir mutasyon vasıtası ile gerçekleşir."
+        ]
+       },
+       "id": "k3-05-c0061"
+      },
+      {
+       "ses": "Direnç sıklığı bölgeden bölgeye ve zamanla değiştiği için, özellikle ciddi enfeksiyonda yerel direnç bilgisini bilmek tedaviye yardım eder.",
+       "ekran": "Yerel direnç bilgisi önemli",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Dirençle ilgili yerel bilgilerin bilinmesi, özellikle ciddi enfeksiyonların tedaviside"
+        ]
+       },
+       "id": "k3-05-c0062"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b13",
+   "baslik": "Listeria, Nocardia, S. aureus",
+   "paragraflar": [
+    {
+     "id": "k3-05-p014",
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Beşe bir oranındaki kombinasyonun antimikrobiyal spektrumu geniştir.",
+       "ekran": "Spektrum (5:1)",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "*(5:1 oranında )"
+        ]
+       },
+       "id": "k3-05-c0063"
+      },
+      {
+       "ses": "Gram pozitiflerden streptokoklar, Staphylococcus aureus, Staphylococcus epidermidis, Listeria monocytogenes ve Nocardia bu listede yer alır.",
+       "ekran": "Gram (+): streptokok, stafilokok, Listeria, Nocardia",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "Listeria monocytogenes,"
+        ]
+       },
+       "id": "k3-05-c0064"
+      },
+      {
+       "ses": "Gram negatiflerden Escherichia coli, Shigella, Salmonella typhi, Klebsiella, Proteus mirabilis ve Stenotrophomonas maltophilia sayılır.",
+       "ekran": "Gram (-): E. coli, Shigella, Klebsiella, Stenotrophomonas",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "Stenotrophomonas maltophilia,"
+        ]
+       },
+       "id": "k3-05-c0065"
+      },
+      {
+       "ses": "Haemophilus influenzae, Bordetella pertussis, Brucella melitensis ve Neisseria türleri de spektrumdadır.",
+       "ekran": "Haemophilus, Bordetella, Brucella, Neisseria",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "Brucella melitensis,"
+        ]
+       },
+       "id": "k3-05-c0066"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b14",
+   "baslik": "S. aureus, S. saprophyticus, S. pyogenes",
+   "paragraflar": [
+    {
+     "id": "k3-05-p015",
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim-sülfametoksazolün duyarlılık listesi üç gruba ayrılır: duyarlılar, tolerans sorunu olabilecekler ve doğal dirençliler.",
+       "ekran": "Duyarlı / tolerans sorunu / doğal dirençli",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Bir çok bakteriye karşı trimetoprim/sülfametoksazol etkilidir"
+        ]
+       },
+       "id": "k3-05-c0067"
+      },
+      {
+       "ses": "Duyarlılar arasında Staphylococcus aureus, Staphylococcus saprophyticus, Streptococcus pyogenes, Haemophilus influenzae, Moraxella catarrhalis ve Salmonella vardır.",
+       "ekran": "Duyarlılar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Gram (+) aeroblardan Staph. aureus , Staph. saprophyticus ve Strep. pyogenes vd."
+        ]
+       },
+       "id": "k3-05-c0068"
+      },
+      {
+       "ses": "Tolerans sorunu olabilecekler arasında enterokoklar, Streptococcus pneumoniae, Escherichia coli ve Klebsiella pneumoniae sayılır.",
+       "ekran": "Tolerans sorunu: enterokok, pnömokok, E. coli",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Tolerans problemi olabilecekler gram (+) aeroblardan Enterococcus faecalis ,"
+        ]
+       },
+       "id": "k3-05-c0069"
+      },
+      {
+       "ses": "Doğal olarak dirençli olanlar Pseudomonas aeruginosa ve Shigella türleridir.",
+       "ekran": "Doğal dirençli: Pseudomonas, Shigella",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Gram (-) aeroblardan Pseudomonas aeruginosa, Shigella spp."
+        ]
+       },
+       "id": "k3-05-c0070"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b15",
+   "baslik": "Hızlı ve tama yakın",
+   "paragraflar": [
+    {
+     "id": "k3-05-p016",
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim ve sülfametoksazol ağızdan alındıktan sonra hızla ve neredeyse tamamen emilir, besinler emilimi geciktirmez.",
+       "ekran": "Hızlı, tama yakın emilim; besin geciktirmez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Oral uygulamadan sonra trimetoprim ve sülfametoksazol hızlı bir şekilde hemen"
+        ]
+       },
+       "id": "k3-05-c0071"
+      },
+      {
+       "ses": "Serumda en yüksek düzey bir ile dört saatte oluşur ve tedavi dozunda etkin düzey yirmi dört saat sürer.",
+       "ekran": "Pik 1-4 saat; etki 24 saat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Serum pik konsantrasyonu 1-4 saatte gerçekleşir ."
+        ]
+       },
+       "id": "k3-05-c0072"
+      },
+      {
+       "ses": "Erişkinlerde kararlı duruma ilk dozdan iki üç gün sonra ulaşılır ve iki ilacın kan düzeyleri birbirinden bağımsızdır.",
+       "ekran": "Kararlı durum 2-3 gün",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Erişkinlerde, kararlı durum konsantrasyonuna iilk dozdan 2-3 gün sonra ulaşılır."
+        ]
+       },
+       "id": "k3-05-c0073"
+      },
+      {
+       "ses": "Trimetoprim, pKa değeri yedi virgül dört olan zayıf bir bazdır ve lipofiliktir.",
+       "ekran": "TMP: zayıf baz, lipofilik",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Trimetoprim pKa 7.4 olan zayıf bir bazdır."
+        ]
+       },
+       "id": "k3-05-c0074"
+      },
+      {
+       "ses": "Trimetoprimin zayıf baz olması da çıkmış sınavda sorulmuştur.",
+       "ekran": "Çıkmış sınavda soruldu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "56a2a10fc43c"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Trimetoprim pKa 7.4 olan zayıf bir bazdır."
+        ]
+       },
+       "id": "k3-05-c0198"
+      },
+      {
+       "ses": "Trimetoprimin doku düzeyi plazmadan yüksektir, özellikle böbrek ve akciğerde.",
+       "ekran": "Doku > plazma: böbrek, akciğer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Lipofıliktir. Doku düzeyi plazman daha yüksektir. (Özellikle böbrek ve akciğer)"
+        ]
+       },
+       "id": "k3-05-c0075"
+      },
+      {
+       "ses": "Safra, prostat sıvısı, tükürük, balgam ve vajinal salgıdaki trimetoprim düzeyi plazmanın üzerindedir.",
+       "ekran": "Safra, prostat, balgam > plazma",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Trimetorpim konsantrasyonu safrada, prostatik sıvıda tükürükte, balgamda ve vajinal"
+        ]
+       },
+       "id": "k3-05-c0076"
+      },
+      {
+       "ses": "Anne sütü, beyin omurilik sıvısı, orta kulak ve eklem sıvısındaki düzeyler antibakteriyel etki için yeterlidir.",
+       "ekran": "Süt, BOS, orta kulak: yeterli",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Anne sütü, beyin-omurilik sıvısı, orta kulak sıvısı, sinoviyal sıvı ve doku (intestinal)"
+        ]
+       },
+       "id": "k3-05-c0077"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b16",
+   "baslik": "Amniyon sıvısı ve fetal doku",
+   "paragraflar": [
+    {
+     "id": "k3-05-p017",
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Trimetoprim amniyon sıvısına ve fetal dokulara annedeki serum düzeyine yakın oranda geçer.",
+       "ekran": "Amniyon ve fetusa geçer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Trimetoprim amniyoitk sıvıya ve fetal dokulara maternal serum"
+        ]
+       },
+       "id": "k3-05-c0078"
+      },
+      {
+       "ses": "Plazmada trimetoprimin yarısı proteine bağlıdır ve böbrek normalken yarılanma ömrü sekiz virgül altı ile on yedi saattir.",
+       "ekran": "%50 proteine bağlı; t½ 8,6-17 saat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Plazmada trimetoprimin %50’si poteine bağlıdır."
+        ]
+       },
+       "id": "k3-05-c0079"
+      },
+      {
+       "ses": "Kreatinin klirensi dakikada on mililitrenin altına inerse trimetoprimin yarılanma ömrü iki katına çıkar.",
+       "ekran": "KrKl < 10 → t½ iki kat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Kreatinin klirensi 10 ml/dk’dan düşükse yarılanma ömrü iki katına çıkar."
+        ]
+       },
+       "id": "k3-05-c0080"
+      },
+      {
+       "ses": "Biyotransformasyon asetilasyon ve glukuronid konjugasyonuyla olur, metabolitleri hidroksi türevleridir.",
+       "ekran": "Asetilasyon, glukuronid",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Asetilasyon ve glukuronid konjugasyonu ile olur."
+        ]
+       },
+       "id": "k3-05-c0081"
+      },
+      {
+       "ses": "Trimetoprim-sülfametoksazol gebelik kategorisi C'dir.",
+       "ekran": "Gebelik kategorisi C",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Trimetoprim X sülfametoksazol Gebelik kategorisi C dir."
+        ]
+       },
+       "id": "k3-05-c0082"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b17",
+   "baslik": "%50 değişmeden idrarla",
+   "paragraflar": [
+    {
+     "id": "k3-05-p018",
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Eliminasyonda trimetoprimin yarısı yirmi dört saat içinde böbrekten değişmeden atılır.",
+       "ekran": "TMP %50 değişmeden idrarla",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Trimetoprimin %50’si böbrekler üzerinden idrardan 24 saat içinde değişmeden"
+        ]
+       },
+       "id": "k3-05-c0083"
+      },
+      {
+       "ses": "Sülfametoksazol ise pKa değeri altı olan zayıf bir asittir.",
+       "ekran": "SMX: zayıf asit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Sülfametoksazol pKa 6.0 olan zayıf bir asittir."
+        ]
+       },
+       "id": "k3-05-c0084"
+      },
+      {
+       "ses": "Sülfametoksazolün vücut sıvılarındaki aktif düzeyi plazmanın yüzde yirmi ile ellisi kadardır ve plazmada yaklaşık üçte ikisi proteine bağlıdır.",
+       "ekran": "Sıvılarda %20-50; %66 proteine bağlı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Plazmada sülfametoksazolün yaklaşık olarak %66’sı proteine bağlıdır."
+        ]
+       },
+       "id": "k3-05-c0085"
+      },
+      {
+       "ses": "Sülfametoksazolün yarılanma ömrü dokuz ile on bir saattir ve böbrek fonksiyonunun azalması bunu değiştirmez.",
+       "ekran": "t½ 9-11 saat; böbrek etkilemez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Böbrek fonksiyonundaki azalma aktif sülfametoksazolün t ½ sini"
+        ]
+       },
+       "id": "k3-05-c0086"
+      },
+      {
+       "ses": "Ancak kreatinin klirensi dakikada yirmi beş mililitrenin altındaysa asetile ana metabolitin yarılanma ömrü uzar.",
+       "ekran": "KrKl < 25 → metabolit t½ uzar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "FAKAT kreatinin klirensi 25 ml/dk’nın altında ise asetile majör metabolitin yarı"
+        ]
+       },
+       "id": "k3-05-c0087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b18",
+   "baslik": "DNA jiraz inhibitörleri",
+   "paragraflar": [
+    {
+     "id": "k3-05-p019",
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Florokinolonlarla konu değişiyor: folik asit yolunu bırakıp DNA jirazını inhibe eden florokinolonlara geçiyoruz.",
+       "ekran": "Florokinolonlar: DNA jiraz inhibitörleri",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "florokinolon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "(DNA jiraz inhibitörleri)"
+        ]
+       },
+       "id": "k3-05-c0088"
+      },
+      {
+       "ses": "Kinolonlar kimyasal yolla elde edilen sentetik antibakteriyellerdir, bu yüzden antibiyotik değil kemoterapötik ajan sayılırlar.",
+       "ekran": "Sentetik → kemoterapötik ajan",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kemoterapötik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Dolayısı ile ANTİBİYOTİK değil kemoterapötik ajanlardır."
+        ]
+       },
+       "id": "k3-05-c0089"
+      },
+      {
+       "ses": "Kinolonların öyküsü bin dokuz yüz altmış ikide sıtma ilacı klorokin sentezlenirken tesadüfen bulunan nalidiksik asitle başladı.",
+       "ekran": "1962, klorokin sentezi, nalidiksik asit",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "nalidiksik asit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Kinolonların öyküsü 1962 yılında klorokin (antimalarial bir KİMYASAL) sentezi sırasında"
+        ]
+       },
+       "id": "k3-05-c0090"
+      },
+      {
+       "ses": "Florokinolonlar, nalidiksik aside flor eklenerek türetilmiş sentetik bileşiklerdir.",
+       "ekran": "Nalidiksik asit + flor",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Kinolonlar nalidiksik asitin sentetik florin ilaveli deriveleridir."
+        ]
+       },
+       "id": "k3-05-c0091"
+      },
+      {
+       "ses": "Bakteriyel DNA jirazını, yani topoizomeraz iki ve dördü inhibe ederek DNA replikasyonunu bozarlar.",
+       "ekran": "Topoizomeraz II ve IV inhibisyonu",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Bakteriyel DNA giraz(topoizomeraz ıı ve ıv) inhibisyonuyla DNA replikasyonunu bozarlar."
+        ]
+       },
+       "id": "k3-05-c0092"
+      },
+      {
+       "ses": "Kinolonlar insanda kemik gelişimini bozdukları için on sekiz yaş altında kullanılmaz.",
+       "ekran": "18 yaş altında kullanılmaz",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "İnsanda kemik gelişimini bozduklarından 18 yaş altında kullanılmazlar."
+        ]
+       },
+       "id": "k3-05-c0093"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b19",
+   "baslik": "Norfloksasin, lomefloksasin, enoksasin",
+   "paragraflar": [
+    {
+     "id": "k3-05-p020",
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Kinolonların uygulama yolu ilaçtan ilaca değişir.",
+       "ekran": "Uygulama yolları",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": []
+       },
+       "id": "k3-05-c0094"
+      },
+      {
+       "ses": "Moksifloksasin, siprofloksasin, ofloksasin ve levofloksasinin hem damar içi hem ağızdan formu vardır.",
+       "ekran": "IV + oral: moksi, sipro, oflo, levo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Ciprofloksazin …………………………….iv………………………………….po"
+        ]
+       },
+       "id": "k3-05-c0095"
+      },
+      {
+       "ses": "Norfloksasin, lomefloksasin, enoksasin, sparfloksasin ve gemifloksasin gibi diğerleri yalnız ağızdan kullanılır.",
+       "ekran": "Yalnız oral: norfloksasin, lomefloksasin, enoksasin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 20,
+        "satir": [
+         "Lomefloksazin"
+        ]
+       },
+       "id": "k3-05-c0096"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b20",
+   "baslik": "I–V. kuşak",
+   "paragraflar": [
+    {
+     "id": "k3-05-p021",
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Kinolonlar beş kuşakta sınıflandırılır.",
+       "ekran": "I–V. kuşak",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Kinolonların Sınıflandırılması"
+        ]
+       },
+       "id": "k3-05-c0097"
+      },
+      {
+       "ses": "Birinci kuşakta nalidiksik asit, oksolinik asit, sinoksasin, piromidik asit, pipemidik asit ve flumekin bulunur.",
+       "ekran": "I. kuşak: nalidiksik asit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Nalidiksik asit"
+        ]
+       },
+       "id": "k3-05-c0098"
+      },
+      {
+       "ses": "İkinci kuşakta norfloksasin, pefloksasin, enoksasin, siprofloksasin, lomefloksasin, ofloksasin ve fleroksasin vardır.",
+       "ekran": "II. kuşak: siprofloksasin, ofloksasin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Siprofloksasin1,4"
+        ]
+       },
+       "id": "k3-05-c0099"
+      },
+      {
+       "ses": "Tablonun dipnotuna göre siprofloksasin Pseudomonas aeruginosa'ya etkili olmasıyla ayrılır.",
+       "ekran": "Sipro: P. aeruginosa",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "1P.aeruginosa,"
+        ]
+       },
+       "id": "k3-05-c0100"
+      },
+      {
+       "ses": "Üçüncü kuşakta levofloksasin, sparfloksasin ve gatifloksasin, dördüncü kuşakta trovafloksasin, moksifloksasin ve gemifloksasin yer alır.",
+       "ekran": "III–IV. kuşak",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Moksifloksasin 3"
+        ]
+       },
+       "id": "k3-05-c0101"
+      },
+      {
+       "ses": "Üçüncü ve dördüncü kuşak Streptococcus pneumoniae ve anaeroplara etkilidir, yıldızlı olanlar yan etkileri nedeniyle kullanımdan kaldırılmıştır.",
+       "ekran": "Pnömokok + anaerop; yıldızlılar kaldırıldı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "* Yan etkilerinin çokluğu nedeniyle kullanımdan kaldırıldı"
+        ]
+       },
+       "id": "k3-05-c0102"
+      },
+      {
+       "ses": "Beşinci kuşak ise henüz yoldadır.",
+       "ekran": "V. kuşak: yolda",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Yolda!!!!4"
+        ]
+       },
+       "id": "k3-05-c0103"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b21",
+   "baslik": "C-6'da florin yok",
+   "paragraflar": [
+    {
+     "id": "k3-05-p022",
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Yeni kinolonlar olarak nadifloksasin, pazufloksasin ve sitafloksasin üzerinde çalışılmaktadır.",
+       "ekran": "Nadifloksasin, pazufloksasin, sitafloksasin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Nadifloksasin,"
+        ]
+       },
+       "id": "k3-05-c0104"
+      },
+      {
+       "ses": "Bu yeni kinolonların C-6 konumunda flor grubu yoktur ve gram negatif ile gram pozitiflere etkinlikleri en üst düzeye çıkarılmıştır.",
+       "ekran": "C-6'da flor yok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Bu yeni sınıf kinolon moleküllerinin C-6 pozisyonunda florin grubu olmayıp gram"
+        ]
+       },
+       "id": "k3-05-c0105"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b22",
+   "baslik": "Geniş spektrum",
+   "paragraflar": [
+    {
+     "id": "k3-05-p023",
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Kinolonların genel özellikleri, neden bu kadar sık kullanıldıklarını açıklar.",
+       "ekran": "Kinolonların özellikleri",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Özellikleri"
+        ]
+       },
+       "id": "k3-05-c0106"
+      },
+      {
+       "ses": "Kinolonlar geniş spektrumları nedeniyle popülerdir ve nalidiksik asit molekülüne ekleme çıkarmalarla çok sayıda türev elde edilmiştir.",
+       "ekran": "Geniş spektrum, çok türev",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Kinolonlar, geniş spektrumu nedeniyle popüler antibiyotiklerdir."
+        ]
+       },
+       "id": "k3-05-c0107"
+      },
+      {
+       "ses": "Yeni kuşak kinolonlar gram negatiflerin yanında gram pozitif ve anaerop enfeksiyonlara da etkilidir.",
+       "ekran": "Yeni kuşak: + gram (+), anaerop",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Yeni nesil kinolonlar gram (-) lere ek olarak, gram(+) ve anaerop bakteriyel"
+        ]
+       },
+       "id": "k3-05-c0108"
+      },
+      {
+       "ses": "Farmakokinetikleri, doz düzenleri, hasta uyumu ve güvenli yan etki profilleriyle beta laktamlara rakiptirler.",
+       "ekran": "Beta laktamlara rakip",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "profilleriyle beta laktamlara rakiptirler."
+        ]
+       },
+       "id": "k3-05-c0109"
+      },
+      {
+       "ses": "Kinolonların yarılanma süreleri uzundur, konsantrasyona bağlı etki ve postantibiyotik etki gösterirler.",
+       "ekran": "Uzun t½; konsantrasyona bağlı; postantibiyotik etki",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "postantibiyotik etki",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Konsantrasyona bağlı etki gösterirler"
+        ]
+       },
+       "id": "k3-05-c0110"
+      },
+      {
+       "ses": "Oral emilimleri ve biyoyararlanımları iyidir, proteinlere az bağlanırlar ve doku düzeyleri serum düzeyinden yüksektir.",
+       "ekran": "Doku C > serum C",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Doku C > Serum C"
+        ]
+       },
+       "id": "k3-05-c0111"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b23",
+   "baslik": "Enterobacteriaceae, gonore, P. aeruginosa",
+   "paragraflar": [
+    {
+     "id": "k3-05-p024",
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Kinolonların spektrumunda gram negatifler ağır basar.",
+       "ekran": "Spektrum: gram (-) ağırlıklı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Spektrum"
+        ]
+       },
+       "id": "k3-05-c0112"
+      },
+      {
+       "ses": "Gram negatiflerden Enterobacteriaceae, gonore, gonokok dışı üretrit, prostatit, Haemophilus, Moraxella ve Salmonella, Shigella, Brucella, Legionella sayılır.",
+       "ekran": "Enterobacteriaceae, gonore, prostatit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Enterobakteriaceae, Gonore, non-gonokoksik üretrit"
+        ]
+       },
+       "id": "k3-05-c0113"
+      },
+      {
+       "ses": "Pseudomonas aeruginosa'ya siprofloksasin etkilidir, klamidyalara ise ofloksasin etkilidir.",
+       "ekran": "P. aeruginosa: sipro; klamidya: oflo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "P. aeruginosa (Ciprofloksasin)"
+        ]
+       },
+       "id": "k3-05-c0114"
+      },
+      {
+       "ses": "Gram pozitiflerden Staphylococcus aureus'a kısmen, streptokoklara etkilidirler.",
+       "ekran": "Gram (+): S. aureus kısmen",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Stafilococcus aureus (kısmen)"
+        ]
+       },
+       "id": "k3-05-c0115"
+      },
+      {
+       "ses": "Kullanım alanları pnömoni, idrar yolu enfeksiyonu, turist ishali, kolera, kemik eklem enfeksiyonu ve atipik mikobakteri enfeksiyonlarıdır.",
+       "ekran": "Pnömoni, İYE, turist ishali, kemik-eklem",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Turist ishali, kolera, Shigella,"
+        ]
+       },
+       "id": "k3-05-c0116"
+      },
+      {
+       "ses": "Kombinasyon tedavisinde dirençli tüberküloz, bruselloz ve karın içi enfeksiyonlarda kullanılırlar.",
+       "ekran": "Kombinasyonda: dirençli TB, bruselloz",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Dirençli tüberküloz"
+        ]
+       },
+       "id": "k3-05-c0117"
+      },
+      {
+       "ses": "Yeni kuşak kinolonlar ayrıca anaerop ve penisiline dirençli pnömokok enfeksiyonlarında kullanılır.",
+       "ekran": "Yeni kuşak: anaerop, penisilin dirençli pnömokok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Pensilin dirençli pneumokok enf."
+        ]
+       },
+       "id": "k3-05-c0118"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b24",
+   "baslik": "Terapötik değer yok",
+   "paragraflar": [
+    {
+     "id": "k3-05-p025",
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Kuşakların klinik değerine bakarsak, birinci kuşak kinolonların bugün tedavi değeri yoktur.",
+       "ekran": "I. kuşak: değeri yok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "1. Kuşak kinolonların bugün için terapötik değeri yoktur."
+        ]
+       },
+       "id": "k3-05-c0119"
+      },
+      {
+       "ses": "İkinci kuşaktan siprofloksasin en geniş endikasyon alanına sahip ajan olarak görünmektedir.",
+       "ekran": "Sipro: en geniş endikasyon",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "2. Kuşaktan siprofloksasin en fazla endikasyon alanı olan ajan gibi duruyor."
+        ]
+       },
+       "id": "k3-05-c0120"
+      },
+      {
+       "ses": "Siprofloksasin idrar yolu enfeksiyonu, sistit, piyelonefrit, prostat enfeksiyonu, kemik eklem enfeksiyonu, enfeksiyöz ishal ve gonorede kullanılır.",
+       "ekran": "Sistit, piyelonefrit, prostat, gonore",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "Üriner sistem enfeksiyonlarında (sistit, piyelonefrit, prostat enf.), kemik ve"
+        ]
+       },
+       "id": "k3-05-c0121"
+      },
+      {
+       "ses": "Karın içi enfeksiyonlarda ikinci kuşak kinolon metronidazolle birlikte verilir.",
+       "ekran": "Karın içi: + metronidazol",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "metronidazol) vd. çok sayıda endikasyon alanı ümkündür."
+        ]
+       },
+       "id": "k3-05-c0122"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b25",
+   "baslik": "Küçük ve lipofilik",
+   "paragraflar": [
+    {
+     "id": "k3-05-p026",
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Kinolonların farmakokinetiğinde temel özellik küçük ve lipofilik molekül olmalarıdır.",
+       "ekran": "Küçük, lipofilik",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Kinolonlar küçük ve lipofilik moleküllerdir."
+        ]
+       },
+       "id": "k3-05-c0123"
+      },
+      {
+       "ses": "Kinolonlar üst sindirim kanalından iyi emilir ve biyoyararlanımları ortalama yüzde elli ile yüz arasındadır.",
+       "ekran": "Biyoyararlanım %50-100",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Biyoyararlanımları tüm grup bileşiklerinde ortalama % 50-100 arasındadır."
+        ]
+       },
+       "id": "k3-05-c0124"
+      },
+      {
+       "ses": "İyi oral biyoyararlanım, kinolonların en önemli avantajıdır.",
+       "ekran": "En önemli avantaj: oral biyoyararlanım",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Oral biyoyararlanımlarının iyi olması kinolonların en önemli avantajıdır."
+        ]
+       },
+       "id": "k3-05-c0125"
+      },
+      {
+       "ses": "Ofloksasin ve levofloksasinde bu oran yüzde altmış ile doksan beş, siprofloksasinde elli ile yetmiş, norfloksasinde otuz ile ellidir.",
+       "ekran": "Oflo/levo yüksek; norflo en düşük",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Norfloksasinin oral biyoyararlanımı %30-50,"
+        ]
+       },
+       "id": "k3-05-c0126"
+      },
+      {
+       "ses": "En yüksek serum düzeyine bir ile üç saatte ulaşılır ve en yüksek düzey levofloksasinde görülür.",
+       "ekran": "Pik 1-3 saat; en yüksek levofloksasin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Maksimum serum konsantrasyonu levofloksasin’de en yüksektir."
+        ]
+       },
+       "id": "k3-05-c0127"
+      },
+      {
+       "ses": "Gıda emilimi azaltmaz ama en yüksek düzeye ulaşma süresini uzatır.",
+       "ekran": "Gıda: emilim azalmaz, tmax uzar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Gıda alımı İlacın emilimini azaltmaz tmax süresini uzatır."
+        ]
+       },
+       "id": "k3-05-c0128"
+      },
+      {
+       "ses": "İki ve üç değerlikli katyonlar ile antasitler ise kinolonların ağızdan emilimini bozar.",
+       "ekran": "Katyon ve antasit emilimi bozar",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "antasit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "İki ve 3 değerli katyonlar ile antasitler ORAL alımlarını bozarlar."
+        ]
+       },
+       "id": "k3-05-c0129"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b26",
+   "baslik": "%20-60",
+   "paragraflar": [
+    {
+     "id": "k3-05-p027",
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Kinolonların dağılımına geçince, proteinlere yüzde yirmi ile altmış oranında ve geri dönüşlü bağlandıklarını görüyoruz.",
+       "ekran": "Proteine bağlanma %20-60",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Proteinlere düşük oranda reversibl bağlanırlar. (%20- 60)"
+        ]
+       },
+       "id": "k3-05-c0130"
+      },
+      {
+       "ses": "Kinolonlar tüm vücut sıvılarına yüksek oranda geçtiği için dağılım hacimleri büyüktür ve serum yarılanma ömürleri üç ile on saattir.",
+       "ekran": "Dağılım hacmi yüksek; t½ 3-10 saat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Serum t ½ leri 3-10 saattir."
+        ]
+       },
+       "id": "k3-05-c0131"
+      },
+      {
+       "ses": "Hücre içine iyi girdikleri için Mycoplasma, tüberküloz basili, Chlamydia, Brucella ve Legionella gibi hücre içi patojenlere etkilidirler.",
+       "ekran": "Hücre içi patojenlere etkili",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hücre içi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Sellüler penetrasyonları iyi olduğundan Mycoplasma, M. Tuberculosis, M. avium"
+        ]
+       },
+       "id": "k3-05-c0132"
+      },
+      {
+       "ses": "Dağılım hacmi en düşük olan ofloksasin, en yüksek olanlar grepafloksasin ve sparfloksasindir.",
+       "ekran": "Vd en düşük oflo; en yüksek grepa, sparfo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Sanal dağılım hacmi en düşük ofloksasin ve en yüksek olan grepafloksasin"
+        ]
+       },
+       "id": "k3-05-c0133"
+      },
+      {
+       "ses": "Safra, akciğer, bronş mukozası, prostat, kas, nötrofil, makrofaj, dışkı ve idrardaki kinolon düzeyi plazmadan yüksektir.",
+       "ekran": "Doku düzeyi plazmadan yüksek",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Kinolonların safra, akciğer, bronş mukozası başta olmak üzere prostat, çizgili"
+        ]
+       },
+       "id": "k3-05-c0134"
+      },
+      {
+       "ses": "Örneğin siprofloksasin nötrofillerde plazmanın yaklaşık beş altı katı düzeye ulaşır.",
+       "ekran": "Sipro nötrofilde 5-6 kat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Siprofloksasin nötrofillerde plazma konsantrasyonunun yaklaşık 5-6"
+        ]
+       },
+       "id": "k3-05-c0135"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b27",
+   "baslik": "Böbrek/idrar düzeyi düşük",
+   "paragraflar": [
+    {
+     "id": "k3-05-p028",
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Kinolonların böbrek ve idrar düzeyleri moksifloksasin dışında yüksektir.",
+       "ekran": "Moksi hariç idrar düzeyi yüksek",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Moksifloksasin hariç böbrek ve idrar konsantrasyonları yüksektir**."
+        ]
+       },
+       "id": "k3-05-c0136"
+      },
+      {
+       "ses": "Beyin omurilik sıvısındaki kinolon düzeyi plazmanın yüzde kırk ile ellisi kadardır; pefloksasin ve ofloksasin oraya iyi geçer.",
+       "ekran": "BOS %40-50; peflo, oflo iyi geçer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Pefloksasin ve ofloksasin BOS’a iyi geçer ancak fagosit penetrasyonu tür."
+        ]
+       },
+       "id": "k3-05-c0137"
+      },
+      {
+       "ses": "Siprofloksasinin göz içinde vitreus ve lense ulaştığı gösterilmiştir.",
+       "ekran": "Sipro: vitreus ve lens",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Siprofloksasinin vitreus ve lense ulaştığı ispat edilmiştir."
+        ]
+       },
+       "id": "k3-05-c0138"
+      },
+      {
+       "ses": "Kinolonlar aminoglikozitler gibi konsantrasyona bağlı, iki ile altı saat süren postantibiyotik etki gösterir.",
+       "ekran": "PAE 2-6 saat (aminoglikozit gibi)",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Kinolonlar konsantrasyon bağımlı postantibiyotik etki (2-6 saat) gösterirler."
+        ]
+       },
+       "id": "k3-05-c0139"
+      },
+      {
+       "ses": "Slayttaki soru, kreatinin klirensi dakikada ellinin altındaki hastaya hangi kinolonu yazacağımızdır.",
+       "ekran": "Soru: KrKl < 50'de hangi kinolon?",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "reçeteleyebilirsiniz?"
+        ]
+       },
+       "id": "k3-05-c0140"
+      },
+      {
+       "ses": "Cevap moksifloksasindir, çünkü idrar düzeyi düşüktür ve ileride göreceğimiz gibi böbrek yetmezliğinde doz ayarı gerekmez.",
+       "ekran": "Cevap: moksifloksasin",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "SORU: Kreatinin klirensi < 50ml/dk olan hastalara kinolon grubu olarak ne"
+        ]
+       },
+       "id": "k3-05-c0141"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b28",
+   "baslik": "Biyoyararlanım ve renal atılım",
+   "paragraflar": [
+    {
+     "id": "k3-05-p029",
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Günal ve Erdem'in iki bin on dört tarihli tablosu, kinolonların biyoyararlanım ve renal atılım değerlerini karşılaştırır.",
+       "ekran": "Kaynak tablo: Günal ve Erdem 2014",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Günal ve Erdem 2014"
+        ]
+       },
+       "id": "k3-05-c0142"
+      },
+      {
+       "ses": "Bu tablo bir önceki sorunun yanıtını destekler: renal atılımı düşük olan kinolon böbrek yetmezliğinde daha güvenle kullanılır.",
+       "ekran": "Renal atılım düşük → böbrek yetmezliğinde uygun",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": []
+       },
+       "id": "k3-05-c0143"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b29",
+   "baslik": "Renal: filtrasyon ve sekresyon",
+   "paragraflar": [
+    {
+     "id": "k3-05-p030",
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Kinolonların atılım yolu molekül ve konsantrasyona göre değişir.",
+       "ekran": "Ekskresyon",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "Kinolonların eliminasyon yolları molekül ve konsantrasyona göre değişir."
+        ]
+       },
+       "id": "k3-05-c0144"
+      },
+      {
+       "ses": "Kinolonların başlıca atılımı böbrekten, glomerüler filtrasyon ve tübüler sekresyonla olur.",
+       "ekran": "Renal: filtrasyon + sekresyon",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "Başlıca atılımı renal olup glomerüler filtrasyon ve/veya tübüler sekresyon iledir."
+        ]
+       },
+       "id": "k3-05-c0145"
+      },
+      {
+       "ses": "Ofloksasin, levofloksasin, norfloksasin, gatifloksasin ve lomefloksasin karaciğerde neredeyse hiç değişmeden atılır.",
+       "ekran": "Değişmeden atılanlar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "uğramadan ekskresyona uğrarlar."
+        ]
+       },
+       "id": "k3-05-c0146"
+      },
+      {
+       "ses": "Probenesid asidik ilaçların tübüler sekresyonunu engellediği için siprofloksasin ve norfloksasinin atılımını yavaşlatır ve serum düzeyini artırır.",
+       "ekran": "Probenesid → sipro/norflo düzeyi artar",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "probenesid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "Asidik ilaçların tübüler sekresyonunu inhibe eden probenesid, siprofloksasin ve"
+        ]
+       },
+       "id": "k3-05-c0147"
+      },
+      {
+       "ses": "Norfloksasin, ofloksasin ve levofloksasinin idrar düzeyi plazmanın iki yüz ile dört yüz katına çıkar.",
+       "ekran": "İdrar: plazmanın 200-400 katı",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "200-ile 400 katına kadar çıkarlar.*"
+        ]
+       },
+       "id": "k3-05-c0148"
+      },
+      {
+       "ses": "Bu yüzden slayttaki sorunun yanıtı olarak idrar yolu enfeksiyonunda norfloksasin, ofloksasin ve levofloksasin tercih edilir.",
+       "ekran": "İYE: norflo, oflo, levo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "Hangisini tercih edersiniz?"
+        ]
+       },
+       "id": "k3-05-c0149"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b30",
+   "baslik": "CYP450",
+   "paragraflar": [
+    {
+     "id": "k3-05-p031",
+     "sayfa": 31,
+     "cumleler": [
+      {
+       "ses": "Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olur.",
+       "ekran": "CYP450 ile metabolizma",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "CYP450",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Kinolonlar karaciğerde CYP450 enzimleriyle metabolize olurlar."
+        ]
+       },
+       "id": "k3-05-c0150"
+      },
+      {
+       "ses": "Hepatik metabolizması en yüksek olan pefloksasindir, yaklaşık yüzde seksen beş, ve metaboliti de aktiftir.",
+       "ekran": "Peflo: %85 hepatik, aktif metabolit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Pefloksasin hepatik metabolizasyonu en yüksektir(%85). Metaboliti de aktiftir."
+        ]
+       },
+       "id": "k3-05-c0151"
+      },
+      {
+       "ses": "Siprofloksasin ve enoksasinin çoğu değişmeden safrayla atılır; siprofloksasin ilk geçiş etkisine uğrar ve safra düzeyi çok yüksektir.",
+       "ekran": "Sipro: safra düzeyi yüksek",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Siprofloksasin ilk geçiş etkisine uğrar. Safra konsantrasyonu oldukça yüksektir*."
+        ]
+       },
+       "id": "k3-05-c0152"
+      },
+      {
+       "ses": "Siprofloksasin safra yolu enfeksiyonlarında bu yüksek safra düzeyi nedeniyle tercih edilir.",
+       "ekran": "Soru: neden safra yolunda sipro?",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Soru: Siprofloksasin neden safra yolu enfeksiyonlarında tercih"
+        ]
+       },
+       "id": "k3-05-c0153"
+      },
+      {
+       "ses": "Moksifloksasinin ana atılım yolu karaciğer ve safradır: yüzde yirmi beşi değişmeden, yüzde otuz sekizi sülfat, yüzde on dördü glukuronid olarak atılır.",
+       "ekran": "Moksi: hepatik + biliyer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Hepatik metabolizasyon ve biliyer ekskresyon moksifloksasin için ana"
+        ]
+       },
+       "id": "k3-05-c0154"
+      },
+      {
+       "ses": "Diğer kinolonların atılımı hem karaciğer hem böbrek yoluyladır.",
+       "ekran": "Diğerleri hepato-renal",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Diğer kinolonların ekskresyonu hepato-renaldir."
+        ]
+       },
+       "id": "k3-05-c0155"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b31",
+   "baslik": "Doz ayarı gerekmez",
+   "paragraflar": [
+    {
+     "id": "k3-05-p032",
+     "sayfa": 32,
+     "cumleler": [
+      {
+       "ses": "Kinolonlarda doz ayarına gelince, moksifloksasin için böbrek yetmezliğinde doz ayarı gerekmez.",
+       "ekran": "Moksi: renal yetmezlikte doz ayarı yok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Moksifloksasin için renal yetmezlikte doz ayarı gerekmez."
+        ]
+       },
+       "id": "k3-05-c0156"
+      },
+      {
+       "ses": "Levofloksasin ve ofloksasinde kreatinin klirensi dakikada elli mililitrenin, siprofloksasin ve norfloksasinde otuzun altına düşerse doz ayarlanır.",
+       "ekran": "Levo/oflo < 50; sipro/norflo < 30",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Kreatinin klerensi <30 mL/ dakika……. Siprofloksasin, norfloksasin….İSE"
+        ]
+       },
+       "id": "k3-05-c0157"
+      },
+      {
+       "ses": "Ayar iki yoldan yapılır: ya doz yarıya indirilir ya da doz aralığı iki katına çıkarılır.",
+       "ekran": "Doz/2 veya aralık ×2",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Ya doz/2 YAP"
+        ]
+       },
+       "id": "k3-05-c0158"
+      },
+      {
+       "ses": "Yalnız karaciğer yetmezliği olan hastada doz ayarı gerekmez.",
+       "ekran": "Yalnız karaciğer yetmezliğinde ayar yok",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Yalnızca karaciğer yetmezliği olan hastalarda doz ayarı gerekmez."
+        ]
+       },
+       "id": "k3-05-c0159"
+      },
+      {
+       "ses": "Sirozlu hastada norfloksasin, siprofloksasin ve ofloksasin, Child-Pugh A hastada moksifloksasin için de doz ayarı gerekmez.",
+       "ekran": "Siroz: ayar gerekmez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Sirozlu hastalarda norfloksasin, siprofloksasin, ofloksasin ve Childs-Pugh sınıf A"
+        ]
+       },
+       "id": "k3-05-c0160"
+      },
+      {
+       "ses": "Norfloksasin, siprofloksasin ve ofloksasin hemodiyalizle kısmen atılır; periton diyalizi ofloksasin ve siprofloksasinde kısmen etkilidir.",
+       "ekran": "Diyalizle kısmi atılım",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Norfloksasin, siprofloksasin ve ofloksasinin hemodiyaliz le atılımı kısmidir."
+        ]
+       },
+       "id": "k3-05-c0161"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b32",
+   "baslik": "Lomefloksasin, sparfloksasin",
+   "paragraflar": [
+    {
+     "id": "k3-05-p033",
+     "sayfa": 33,
+     "cumleler": [
+      {
+       "ses": "Kinolonların yan etkilerinde her ilacın kendine özgü bir sorunu öne çıkar.",
+       "ekran": "Yan etkiler",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Yan etkileri"
+        ]
+       },
+       "id": "k3-05-c0162"
+      },
+      {
+       "ses": "Alerjik deri reaksiyonları yüzde iki virgül ikiden azdır; gemifloksasinde yedi günden uzun kullanımda ve kırk yaş altı kadınlarda döküntü görülür.",
+       "ekran": "Alerji < %2,2; gemifloksasin döküntüsü",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Allerjik deri reaksiyonları < % 2.2"
+        ]
+       },
+       "id": "k3-05-c0163"
+      },
+      {
+       "ses": "Lomefloksasin ve sparfloksasin ışığa duyarlılık yapar.",
+       "ekran": "Fotosensitivite: lomeflo, sparflo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Fotosensitivite (lomefloksasin, sparfloksasin)"
+        ]
+       },
+       "id": "k3-05-c0164"
+      },
+      {
+       "ses": "Grepafloksasin kalp yan etkileri nedeniyle yedi ölümden sonra ruhsatını kaybetmiş, trovafloksasin karaciğer yetmezliği nedeniyle geri çekilmiştir.",
+       "ekran": "Grepa: kalp; trova: karaciğer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Kardiyovasküler yan etkiler (grepafloksasin)( 7 ölüm ve ruhsat iptali)"
+        ]
+       },
+       "id": "k3-05-c0165"
+      },
+      {
+       "ses": "Sindirim yan etkileri yüzde onun üzerindedir: bulantı, kusma, karın ağrısı, iştahsızlık ve ishal.",
+       "ekran": "GİS > %10",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "GİS yan etkileri (>%10 bulantı, kusma, batın ağrısı, iştahsızlık ve ishal)"
+        ]
+       },
+       "id": "k3-05-c0166"
+      },
+      {
+       "ses": "Santral sinir sistemi yan etkileri baş ağrısı, uykusuzluk, baş dönmesi, anksiyete, ajitasyon, halüsinasyon ve deliryumdur.",
+       "ekran": "SSS: baş ağrısı… deliryum",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "sersemlik, anksiyete, ajitasyon, halüsinasyon ve deliryum)"
+        ]
+       },
+       "id": "k3-05-c0167"
+      },
+      {
+       "ses": "İlaç ateşi, vaskülit, anjiyoödem, serum hastalığı benzeri tablo ve akut interstisyel nefrit de görülebilir.",
+       "ekran": "İlaç ateşi, vaskülit, interstisyel nefrit",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Akut interstisyel nefrit, lenfosit infiltrasyonu ve eozinofilüri,"
+        ]
+       },
+       "id": "k3-05-c0168"
+      },
+      {
+       "ses": "Teofilin birikimi olan ya da NSAİİ kullanan hastada nadiren felç gelişebilir.",
+       "ekran": "Teofilin/NSAİİ + kinolon → felç",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Teofilin birikimi olan veya NSAİİ kullanan hastalarda nadiren felç."
+        ]
+       },
+       "id": "k3-05-c0169"
+      },
+      {
+       "ses": "On sekiz yaş altında kıkırdak hasarı olur, hayvan deneylerinde kıkırdak erozyonu ve artropati gösterilmiştir.",
+       "ekran": "Kıkırdak hasarı, artropati",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "18 yaş altı çocuklarda kıkırdak hasarı,"
+        ]
+       },
+       "id": "k3-05-c0170"
+      },
+      {
+       "ses": "Hollanda'daki bir çalışmada kinolon kullanan kırk altı bin hastanın yedi yüz dördünde aşil tendiniti, otuz sekizinde aşil tendon yırtılması görülmüştür.",
+       "ekran": "Aşil tendiniti ve rüptürü",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "tendiniti, 38’inde ise aşil tendon rüptürü tespit edilmiştir (Hollanda)."
+        ]
+       },
+       "id": "k3-05-c0171"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b33",
+   "baslik": "Sparfloksasin, moksifloksasin",
+   "paragraflar": [
+    {
+     "id": "k3-05-p034",
+     "sayfa": 34,
+     "cumleler": [
+      {
+       "ses": "Kinolonların hematolojik yan etkileri yüzde birden azdır: eozinofili ve lökopeni.",
+       "ekran": "Hematolojik < %1",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Hematolojik yan etkiler < ( %1) eozinofili, lökopeni,"
+        ]
+       },
+       "id": "k3-05-c0172"
+      },
+      {
+       "ses": "Sparfloksasin, moksifloksasin ve nadiren grepafloksasin QT uzaması ve ventriküler aritmi yapabilir.",
+       "ekran": "QT uzaması: sparflo, moksi, grepa",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "QT uzaması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Sparfloksasin, m oksifloksasin ve nadiren grepafloksasin alımında QT uzaması"
+        ]
+       },
+       "id": "k3-05-c0173"
+      },
+      {
+       "ses": "Trovafloksasin karaciğer enzimlerini yükseltip karaciğer yetmezliği yaptığı için piyasadan çekilmiştir.",
+       "ekran": "Trova: karaciğer yetmezliği",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Travofloksasin (piyasadan çekilmiş ajan)de hepatik transaminaz yükselmeleri"
+        ]
+       },
+       "id": "k3-05-c0174"
+      },
+      {
+       "ses": "Gatifloksasin hipoglisemiyi izleyen hiperglisemi yapabilir, levofloksasinde de hipoglisemi riski vardır.",
+       "ekran": "Gati: hipo + hiperglisemi; levo: hipoglisemi",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Gatifloksasin ve levofloksasinde hipoglisemi riski,"
+        ]
+       },
+       "id": "k3-05-c0175"
+      },
+      {
+       "ses": "Kinolonların gebelikteki FDA kategorisi C'dir, yarar riskten fazlaysa kullanılır.",
+       "ekran": "Gebelik C; yarar > risk",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Kinolonlar ın gebelikte kullanım FDA’ya göre C’ dir."
+        ]
+       },
+       "id": "k3-05-c0176"
+      },
+      {
+       "ses": "Kinolonlar anne sütüne geçer.",
+       "ekran": "Anne sütüne geçer",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Kinolonlar ANNE SÜTÜNE GEÇER."
+        ]
+       },
+       "id": "k3-05-c0177"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b34",
+   "baslik": "Antasit, sükralfat, mineral",
+   "paragraflar": [
+    {
+     "id": "k3-05-p035",
+     "sayfa": 35,
+     "cumleler": [
+      {
+       "ses": "Kinolonların ilaç etkileşimlerinde ilk grup, ağızdan alınan kinolonun emilimini bozan maddelerdir.",
+       "ekran": "Emilimi bozan etkileşimler",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Kinolonlarda ilaç etkileşimleri"
+        ]
+       },
+       "id": "k3-05-c0178"
+      },
+      {
+       "ses": "Alüminyum içeren sükralfat ve alüminyum, magnezyum, çinko, demir ya da kalsiyum içeren antasitler kinolonla birlikte alınmamalıdır.",
+       "ekran": "Sükralfat, Al/Mg/Zn/Fe/Ca antasit",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "sükralfat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Al+2-+3, Mg +2, Zn +2, Fe+2-+3 , Ca+2 içeren antiasitlerle oral"
+        ]
+       },
+       "id": "k3-05-c0179"
+      },
+      {
+       "ses": "Zwitteriyondan zengin besinler, H2 reseptör blokerleri, proton pompası inhibitörleri ve mineralli gıda destekleri de oral alımı etkiler.",
+       "ekran": "H2 bloker, PPI, mineral destek",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "H2 reseptör blokerleri ve proton pompa inhibitörleri ile oral"
+        ]
+       },
+       "id": "k3-05-c0180"
+      },
+      {
+       "ses": "Amoksisilin, aminofilin ve flukloksasilin siprofloksasinle aynı damar içi katetere verilemez; bu farmasötik bir etkileşimdir.",
+       "ekran": "Aynı katetere verilmez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Amoksisilin, aminofilin, ve flukloksasilin, siprofloksasin ile aynı kataterde (İV)"
+        ]
+       },
+       "id": "k3-05-c0181"
+      },
+      {
+       "ses": "Kinolonlar CYP450 indükleyicisi fenitoin ve rifampinle dikkatli kullanılmalıdır.",
+       "ekran": "Fenitoin, rifampin: dikkat",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Kinolonlar CYP450 indükleyicileri olan fenitoin ve rifampinle dikkatli kullanılmalıdır"
+        ]
+       },
+       "id": "k3-05-c0182"
+      },
+      {
+       "ses": "Kinolonlar CYP1A2 üzerinden teofilin, kafein, teobromin ve aminofilin gibi metilksantinlerin atılımını uzatır.",
+       "ekran": "Metilksantin atılımı uzar (CYP1A2)",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Kinolonlar teofilin, metilksantinler (kafein, teofilin,teobromin, aminofilin)özellikle"
+        ]
+       },
+       "id": "k3-05-c0183"
+      },
+      {
+       "ses": "Teofilin klirensini en çok enoksasin azaltır, ardından siprofloksasin, norfloksasin ve pefloksasin gelir, levofloksasin en az etkiler.",
+       "ekran": "Enoksasin > sipro > norflo/peflo > levo",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Teofilin klerensini enoksasin > % 100, siprofloksasin %20-90, norfloksasin,"
+        ]
+       },
+       "id": "k3-05-c0184"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3-05-b35",
+   "baslik": "Serum düzeyi izlenir, doz azaltılır",
+   "paragraflar": [
+    {
+     "id": "k3-05-p036",
+     "sayfa": 36,
+     "cumleler": [
+      {
+       "ses": "Kinolon alan hastada teofilin kullanılıyorsa serum teofilin düzeyi izlenir ve çoğunlukla teofilin dozu azaltılır.",
+       "ekran": "Teofilin düzeyi izlenir, doz azaltılır",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Kinolon alan hastalarda teofilin kullanılıyor ise serum teofilin düzeyi izlenmelidir."
+        ]
+       },
+       "id": "k3-05-c0185"
+      },
+      {
+       "ses": "NSAİİ'ler kinolonların santral sinir sistemini uyarıcı etkisini tetikleyebilir.",
+       "ekran": "NSAİİ: SSS uyarısı artar",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "NSAİİ’lar kinolonların SSS uyarıcı etkisini tetikleyebilirler*."
+        ]
+       },
+       "id": "k3-05-c0186"
+      },
+      {
+       "ses": "Bunun nedeni kinolonların GABA reseptörlerini bloke etmesidir ve bu etki teofilin ve fenbufenle uzar.",
+       "ekran": "GABA reseptör blokajı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "GABA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Kinolonlar GABA reseptörlerini bloke ettikleri gösterilmiş olup bu etki süresi teofilin ve"
+        ]
+       },
+       "id": "k3-05-c0187"
+      },
+      {
+       "ses": "Örneğin bir grup Japon hastada fenbufen ile enoksasinin birlikte kullanımı felç ile sonuçlanmıştır.",
+       "ekran": "Fenbufen + enoksasin = felç",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "*NSAİİ (fenbufen) + Enoksasin = felç (bir grup Japon hasta)"
+        ]
+       },
+       "id": "k3-05-c0188"
+      },
+      {
+       "ses": "Bu yüzden kinolon ve NSAİİ birlikte veriliyorsa hasta izlenir, konvülziyon öyküsü varsa ikisi birlikte verilmez.",
+       "ekran": "Konvülziyon öyküsünde birlikte verilmez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Konvülziyon öyküsü olan hastalarda iki grup birlikte kullanılmamalıdır."
+        ]
+       },
+       "id": "k3-05-c0189"
+      },
+      {
+       "ses": "Enoksasin ve siprofloksasin varfarinin metabolizmasını yavaşlatıp düzeyini artırdığı için protrombin zamanı izlenmelidir.",
+       "ekran": "Varfarin düzeyi artar → PT izle",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "varfarin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Enoksasin ve siprofloksasin varfarinin metabolizmasını yavaşlatır."
+        ]
+       },
+       "id": "k3-05-c0190"
+      },
+      {
+       "ses": "Florokinolonlar potasyum kanallarını kapatarak QT aralığını uzatır.",
+       "ekran": "K kanalı blokajı → QT uzaması",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Florokinolonların potasyum kanallarını kapatmak suretiyle QT uzamasına neden"
+        ]
+       },
+       "id": "k3-05-c0191"
+      },
+      {
+       "ses": "Bu nedenle sotalol, propranolol ya da kinidin gibi antiaritmiklerle birlikte aritmi riski artar.",
+       "ekran": "Antiaritmiklerle aritmi riski",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Eğer kinolonlar sotalol, propanolol, kinidin gibi antiaritmiklerle verileceksese aritmi"
+        ]
+       },
+       "id": "k3-05-c0192"
+      },
+      {
+       "ses": "Temel kural şudur: kinolonlar QT aralığını uzattığı bilinen ilaçlarla birlikte verilmez.",
+       "ekran": "KURAL: QT uzatanlarla verilmez",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "KURAL: Kinolonlar QT aralığını uzattığı bilinen ilaçlarla birlikte verilmez."
+        ]
+       },
+       "id": "k3-05-c0193"
+      },
+      {
+       "ses": "Özetle, sülfonamid ve trimetoprim folik asit yolunu iki basamaktan keserken kinolonlar DNA jirazını inhibe eder.",
+       "ekran": "Toparlama: iki farklı hedef",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": []
+       },
+       "id": "k3-05-c0194"
+      },
+      {
+       "ses": "Sülfonamidlerde kristalüri ve deri reaksiyonları, kinolonlarda kıkırdak, tendon, QT ve santral sinir sistemi etkileri sınavın ana yan etki noktalarıdır.",
+       "ekran": "Toparlama: yan etkiler",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": []
+       },
+       "id": "k3-05-c0195"
+      },
+      {
+       "ses": "Kinolon seçimini böbrek ve safra düzeyi, böbrek yetmezliğinde doz ayarı ve teofilin, antasit gibi etkileşimler belirler.",
+       "ekran": "Toparlama: seçim ölçütleri",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": []
+       },
+       "id": "k3-05-c0196"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
