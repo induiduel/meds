@@ -1,5 +1,5 @@
 {
- "mdSha1": "c67dc4da637dfed6b09db092263f717327f82a3a",
+ "mdSha1": "1b0c4ae5d0527655d5472895603bfd2cd252889c",
  "p": [
   [
    {
@@ -337,13 +337,7 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda bu konuda şöyle bir soru soruldu: dört ifadeden hangilerinin doğru olduğu soruldu.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru ifadeler iki tanesiydi.",
+    "ses": "Sınavda bu iki ilacın hedef enzimleri yoklandı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -361,25 +355,17 @@
     "sekil": null
    },
    {
-    "ses": "Yanlış ifade şuydu: trimetoprim bir sülfonamiddir diyen ifade.",
+    "ses": "Trimetoprim bir sülfonamid değildir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Trimetoprim sülfonamid değildir.",
+    "ses": "Sık karıştırılan nokta: sülfametoksazolün dihidrofolat redüktazı engellediğini sanmak.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
-   {
-    "ses": "Yine yanlış olan ifade, sülfametoksazolün dihidrofolat redüktazı engellediğini söyleyen ifadeydi.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
    {
     "ses": "Bu iki enzimi karıştırmak tuzaktır.",
     "sayfa": 4,
@@ -469,39 +455,19 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu: sülfonamid kullanımı ve direnç hakkında hangisi doğrudur.",
+    "ses": "Çözmek için şunu bil: dirençli bakteri suşlarında hücre içi ilaç birikimi azalır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, dirençli bakteri suşlarında hücre içi ilaç birikiminin azaldığıydı.",
+    "ses": "Sülfonamidler dihidrofolat redüktazı engellemez, çünkü o enzimi trimetoprim engeller.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış şıklardan biri, sülfonamidlerin dihidrofolat redüktazı engellediğini söylüyordu.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yanlıştır, çünkü o enzimi trimetoprim engeller.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Başka bir yanlış şık, sülfonamidlerin artmış PABA üretimi olan bakterilerde daha etkili olduğunu söylüyordu.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu da yanlıştır, çünkü sülfonamid PABA ile yarışır.",
+    "ses": "Sülfonamid PABA ile yarışır, bu yüzden PABA üretimi artmış bakterilerde daha etkili olmaz.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -523,7 +489,9 @@
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Ama çok yüksek derişimde bakteriyi öldürebilirler.",
     "sayfa": 5,
@@ -615,9 +583,7 @@
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Sülfapiridinin yarı ömrü on yedi saattir ve emilimi yavaştır.",
     "sayfa": 5,
@@ -641,7 +607,9 @@
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Yarı ömrü uzun olan ilacı sık sık vermek gerekmez.",
     "sayfa": 5,
@@ -969,7 +937,7 @@
     "sekil": null
    },
    {
-    "ses": "Aynı soruda sülfadiazin de seçilebilir, çünkü onun da damar yolu vardır.",
+    "ses": "Aynı durumda sülfadiazin de verilebilir, çünkü onun da damar yolu vardır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -995,43 +963,31 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konuda ayrıca şöyle bir soru soruldu.",
+    "ses": "Sınavda sülfonamidlerin klinik kullanımı ve direnci yoklandı.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sülfonamidlerin klinik kullanımı ve direncine ilişkin hangi ifade doğrudur?",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru şık, az önce gördüğümüz direnç mekanizmasıydı.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış şıklarda, sülfonamidlerin klamidya göz enfeksiyonunda tek başına yeterli olduğu yazılıydı.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir diğer yanlış şık, kronik prostatitte tek ilaç olarak çok etkili olduklarını söylüyordu.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu şıkları ders notunda geçen bilgilerle karıştırmamak gerekir.",
+    "ses": "Burada önceki sayfada gördüğümüz direnç mekanizmasını bilmek gerekir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Notta sülfonamidlerin Chlamydia'ya etkili olduğu yazar, ama tek başına tedavi gibi bir iddia yoktur.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sık karıştırılan nokta: sülfonamidlerin klamidya göz enfeksiyonunda tek başına yeterli olduğunu sanmak.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir diğeri, kronik prostatitte tek ilaç olarak çok etkili olduklarını sanmaktır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -1571,7 +1527,7 @@
     "sekil": null
    },
    {
-    "ses": "Sülfodoksin yanlış seçenek olur.",
+    "ses": "Sülfodoksin burada uygun olmaz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -1869,53 +1825,25 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda TMP-SMX konusundan şöyle bir soru soruldu.",
+    "ses": "Sınavda TMP-SMX'in yan etkileri ve kullanım alanı yoklandı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İfadelerden hangisi yanlıştır?",
+    "ses": "AIDS hastalarında yüksek doz TMP-SMX ciddi yan etki yapabilir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Seçeneklerden biri AIDS hastalarında ateş, döküntü ve pansitopeninin daha sık görüldüğünü söylüyordu.",
+    "ses": "Bu hastalarda ateş, döküntü ve pansitopeni daha sık görülür.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ifade doğrudur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü AIDS'li hastalarda yüksek doz TMP-SMX ciddi yan etki yapabilir.",
-    "sayfa": 10,
-    "satir": [
-     "✓ Özellikle AIDS’li ve Pneumocystis carinii pnömonili hastalarda yüksek doz"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş, döküntü ve pansitopeni yan etkiler arasındadır.",
-    "sayfa": 10,
-    "satir": [
-     "Sulfonamidlerde tolerans , etkileşim ve Yan etkiler"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çeldirici olarak toplum kökenli pnömoni için uygun olduğu yazılıyordu.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ifade yanlış cevaptı.",
+    "ses": "Sık karıştırılan nokta: TMP-SMX'in toplum kökenli pnömoni için uygun olduğunu sanmak; bu yanlıştır.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -2275,27 +2203,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan sorulan bir soruda şöyle denmişti.",
+    "ses": "Sınavda bakteriyel dihidrofolat redüktazı hangi ilacın engellediği yoklandı.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangi ajan bakteriyel dihidrofolat redüktazı inhibe eder?",
-    "sayfa": 12,
-    "satir": [
-     "Trimetroprim, bakteriyel dihidrofolat redüktaza (DHFR) reversibl inhibe eder"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap trimetoprimdi.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçeneklerde ampisilin, levofloksasin, sülfasetamid ve vankomisin yer alıyordu.",
+    "ses": "Bu ilaç trimetoprimdir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -2313,19 +2227,13 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir soruda bir ifade doğruydu.",
+    "ses": "Başka bir yılda TMP-SMX'in folat sentezinin ardışık iki basamağını bloke ederek sinerjik etki gösterdiği yoklandı.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "TMP-SMX folat sentezinin ardışık iki basamağını bloke ederek sinerjik etki gösterir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı konuyu soran iki soru da bu bilgiyi doğru ifade olarak vermişti.",
+    "ses": "Bu bilgi sınavda iki ayrı yılda doğru bilgi olarak yer almıştır.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -2881,13 +2789,7 @@
     "sekil": null
    },
    {
-    "ses": "Soruda şu özellikler birlikte veriliyordu: zayıf baz karakterli, doku düzeyi plazmaya yakın ve kullananda folik asit desteğiyle anemi önlenebilen ilaç.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap trimetoprimdir.",
+    "ses": "Sınavda tarif edilen ilaç şu özellikleri taşıyordu: zayıf baz karakterli, doku düzeyi plazmaya yakın ve kullananda folik asit desteğiyle anemi önlenebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -2899,13 +2801,7 @@
     "sekil": null
    },
    {
-    "ses": "Şıklarda siprofloksasin, norfloksasin, ofloksasin ve sülfasetamid de vardı.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda tuzak şudur: kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole vermek.",
+    "ses": "Sık karıştırılan nokta: kombinasyonun iki bileşenini karıştırıp zayıf baz özelliğini sülfametoksazole vermek.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -3473,27 +3369,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
+    "ses": "Sınavda kinolon olmayan antibakteriyel ilacın hangisi olduğu yoklandı.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, kinolon grubu antibakteriyel ilaçlardan hangisinin kinolon olmadığını soruyordu.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şıklar azitromisin, gatifloksasin, norfloksasin, nalidiksik asit ve levofloksasindi.",
-    "sayfa": 21,
-    "satir": [
-     "Nalidiksik asit          Norfloksasin      Levofloksasin2,4         Trovafloksasin3*"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap azitromisindir.",
+    "ses": "Azitromisin kinolon değildir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -3907,25 +3789,25 @@
   ],
   [
    {
-    "ses": "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
+    "ses": "Sınavda üretrit hastasında etkenin ne olduğu yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Otuz beş yaşında bir erkekte bir haftadır penis ucundan sarı akıntı ve idrarda yanma vardı.",
+    "ses": "Hasta otuz beş yaşında bir erkektir ve bir haftadır penis ucundan sarı akıntısı ve idrarda yanması vardır.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akıntının Gram boyamasında lökositlerin içinde gram negatif diplokoklar görüldü.",
+    "ses": "Akıntının Gram boyamasında lökositlerin içinde gram negatif diplokoklar görülür.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, üretrit ve etkenin Neisseria gonorrhoeae olmasıydı.",
+    "ses": "Bu tablo üretrit ve etkenin Neisseria gonorrhoeae olduğunu gösterir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -3938,12 +3820,6 @@
    },
    {
     "ses": "Bu sayfada da gonore ve üretrit gram negatif etkenler arasında sayılır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, klamidya ve mikoplazma gibi başka üretrit etkenlerini seçmektir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -4335,19 +4211,13 @@
   ],
   [
    {
-    "ses": "Şimdi geçmiş yıllarda sorulmuş bir soruya bakalım.",
+    "ses": "Sınavda atipik pnömoni etkenleri yoklandı.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangisi atipik pnömoni etkenidir: Mycoplasma pneumoniae, Chlamydia pneumoniae, virüsler ve Legionella pneumophila.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap hepsiydi.",
+    "ses": "Mycoplasma pneumoniae, Chlamydia pneumoniae, virüsler ve Legionella pneumophila atipik pnömoni etkenidir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -5333,25 +5203,13 @@
   ],
   [
    {
-    "ses": "Bu bilgiyi ölçen eski bir sınav sorusu var.",
+    "ses": "Sınavda siprofloksasin ile moksifloksasinin atılımı karşılaştırıldı.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, siprofloksasin ve moksifloksasini karşılaştırıyor ve yanlış ifadeyi bulduruyor.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış ifade şudur: ikisinin de dozunun tamamına yakını değişmeden idrarla atılır.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yanlıştır.",
+    "ses": "İkisinin de dozunun tamamına yakınının değişmeden idrarla atıldığını söylemek yanlıştır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -5370,12 +5228,6 @@
    },
    {
     "ses": "Siprofloksasinin ise çoğu safrayla atılır.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şıklardaki diğer bilgiler doğrudur.",
     "sayfa": 32,
     "satir": [],
     "sekil": null

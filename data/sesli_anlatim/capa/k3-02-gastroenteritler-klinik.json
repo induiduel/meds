@@ -1,5 +1,5 @@
 {
- "mdSha1": "d7b2174f7fc05c45e0c16cb04b6257406e62eb96",
+ "mdSha1": "6b9845241c44a27b7cec71b357bb72f3f305ae23",
  "p": [
   [
    {
@@ -303,6 +303,12 @@
     "sekil": null
    },
    {
+    "ses": "Sekretuvar ishalde su ve elektrolit sekresyonu artar.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Kolera ve ETEC, yani enterotoksijenik Escherichia coli, bunun klinik örnekleridir.",
     "sayfa": 4,
     "satir": [],
@@ -311,19 +317,13 @@
   ],
   [
    {
-    "ses": "Sekretuvar ishali anlatan bir çıkmış soru var.",
+    "ses": "Sınavda sekretuvar ishalin özelliği olmayan bilgi yoklandı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, sekretuvar ishalin özelliği olmayanı soruyordu.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap şuydu: osmolalitesi düşüktür, bu bir sekretuvar özellik değildir.",
+    "ses": "Düşük osmolalite sekretuvar ishalin özelliği değildir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -475,25 +475,25 @@
     "sekil": null
    },
    {
-    "ses": "Soru ayrıca Salmonella'nın çiğ kümes hayvanı, yumurta ve deniz ürünüyle bulaştığını da içeriyordu.",
+    "ses": "Aynı konuda Salmonella'nın çiğ kümes hayvanı, yumurta ve deniz ürünüyle bulaştığı bilgisi de yoklandı.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak, dördüncü öncülü doğru sanıp seçmekti.",
+    "ses": "Sık karıştırılan: dördüncü öncülü de doğru saymak.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru yanıt yalnız ilk üç öncüldü.",
+    "ses": "Yalnız ilk üç öncül doğrudur.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Antibiyotik sonrası kolitin etkeni sorulduğunda ise Salmonella seçilmez.",
+    "ses": "Antibiyotik sonrası kolitte etken Salmonella olmaz.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -767,6 +767,12 @@
     "sekil": null
    },
    {
+    "ses": "Shigella insandan insana geçer.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Ateş, tenesmus yani dışkılama hissinin sürmesi ve kanlı-mukuslu ishal olan dizanteri tablosu yapar.",
     "sayfa": 7,
     "satir": [],
@@ -855,19 +861,13 @@
   ],
   [
    {
-    "ses": "Shigella hakkında doğru bilgiyi soran bir çıkmış var.",
+    "ses": "Sınavda Shigella hakkındaki yanlış bilgiyi bulmak istendi.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış ifadeyi bulmak isteniyordu.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış ifade şuydu: bulaştırıcılık oranı çok düşüktür.",
+    "ses": "Yanlış bilgi, Shigella'nın bulaştırıcılık oranının çok düşük olduğunu söylemektir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -903,13 +903,13 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir çıkmış da hangi etkenin doku invazyonundan çok doğrudan toksinle etki yaptığını soruyordu.",
+    "ses": "Sınavda ayrıca doku invazyonundan çok doğrudan toksinle etki yapan etken yoklandı.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap Clostridium botulinum'du.",
+    "ses": "Bu etken Clostridium botulinum'dur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -1137,25 +1137,19 @@
   ],
   [
    {
-    "ses": "Bu bilgiyle ilgili bir çıkmış soru sorulmuştur.",
+    "ses": "Bu bilgiyle ilgili bir tablo sınavda yoklanmıştır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önceden pişirilip ılık ortamda bekletilmiş pirinç pilavı yenmiş.",
+    "ses": "Önceden pişirilip ılık ortamda bekletilmiş pirinç pilavı yedikten bir ila beş saat sonra şiddetli bulantı ve kusma başlar.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir ila beş saat sonra şiddetli bulantı ve kusma başlamış.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş ve ishal yok.",
+    "ses": "Ateş ve ishal yoktur.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1187,7 +1181,7 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir çıkmış da ilk basamak yaklaşımı soruyordu.",
+    "ses": "Sınavda ilk basamak yaklaşımı da yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1219,13 +1213,13 @@
   ],
   [
    {
-    "ses": "Akut ishal sınıflamasını soran bir çıkmışta yanlış ifade bulunacaktı.",
+    "ses": "Sınavda akut ishal sınıflamasıyla ilgili yanlış bilgiyi bulmak istendi.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış olan şuydu: çölyak, ülseratif kolit ve Crohn akut ishale örnektir.",
+    "ses": "Yanlış bilgi, çölyak, ülseratif kolit ve Crohn hastalığını akut ishale örnek göstermektir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1561,13 +1555,13 @@
   ],
   [
    {
-    "ses": "Bu konuda geçmiş yıllarda şöyle bir çıkmış soru soruldu: ishal tipleriyle ilgili yanlış olan hangisi?",
+    "ses": "Sınavda ishal tipleriyle ilgili yanlış bilgiyi bulmak istendi.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap, Vibrio cholerae kalın bağırsak tipi ishal yapar cümlesidir.",
+    "ses": "Yanlış bilgi, Vibrio cholerae'nin kalın bağırsak tipi ishal yaptığını söylemektir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1599,7 +1593,7 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir çıkmışta ishalın süresi sorulur.",
+    "ses": "Sınavda ishalin süresi de yoklanır.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -2815,7 +2809,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu yüzden sınavda \"loperamid hangi hastada verilmez?\" sorusunu beklemelisin.",
+    "ses": "Bu yüzden sınavda loperamidin hangi hastada verilmeyeceği yoklanabilir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -3469,25 +3463,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
+    "ses": "Sınavda, dışkıda bol eritrosit, bağırsak mukozasına invazyon ve dizanteri tipi ishal bulunan hastanın etkeni yoklandı.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkıda bol eritrosit görülüyor, bağırsak mukozasına invazyon var ve dizanteri tipi ishal vardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Etken hangisidir?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap Shigella'dır.",
+    "ses": "Bu etken Shigella'dır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -3527,7 +3509,7 @@
     "sekil": null
    },
    {
-    "ses": "Ama bu soruda invazyon vurgusu Shigella'yı gösteriyor.",
+    "ses": "Ama burada invazyon vurgusu Shigella'yı gösterir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null

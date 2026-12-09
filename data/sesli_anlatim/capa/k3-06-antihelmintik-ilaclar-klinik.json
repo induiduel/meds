@@ -1,5 +1,5 @@
 {
- "mdSha1": "1b9aec0fb5ee97a26512440549d05829a312d985",
+ "mdSha1": "deaf9f395ebc2756ab391b81a83a494102b2ce60",
  "p": [
   [
    {
@@ -33,7 +33,7 @@
     "sekil": null
    },
    {
-    "ses": "Sonunda geçmiş yıllarda sorulan bir soruyu ve bir hasta vakasını çözeceksin.",
+    "ses": "Sonunda sınavda yoklanan noktaları ve bir hasta vakasını göreceksin.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -159,7 +159,9 @@
     "sayfa": 3,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Başlıca zararları ağızda oral submukoz fibroz ve oral skuamöz hücreli karsinom yapmasıdır.",
     "sayfa": 3,
@@ -723,7 +725,9 @@
     "sayfa": 8,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bu yüzden klinikte çocuğun bağırsağı kurtla tıkandıysa piperazin akla gelir.",
     "sayfa": 8,
@@ -791,25 +795,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
+    "ses": "Sınavda antihelmintik olmayan ilaçların hangileri olduğu yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soruda dört ilaç verilir: klotrimazol, niklozamid, metamizol ve prazikuantel.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hangisinin ya da hangilerinin antihelmintik olmadığı sorulur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap klotrimazol ile metamizoldür.",
+    "ses": "Klotrimazol ile metamizol antihelmintik değildir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -845,19 +837,19 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda ivermektinin etkisi için şöyle bir soru soruldu.",
+    "ses": "Sınavda ivermektinin etki mekanizması da yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, glutamat kapılı klorür kanallarına bağlanıp hiperpolarizasyon ve felç yapmasıdır.",
+    "ses": "İvermektin glutamat kapılı klorür kanallarına bağlanır ve hiperpolarizasyon ile felç yapar.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu cevap, avermektinin glutamat üzerinden etki ettiği bilgisiyle uyumludur.",
+    "ses": "Bu bilgi, avermektinin glutamat üzerinden etki ettiği bilgisiyle uyumludur.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1005,7 +997,9 @@
      "✓ Doz aşımı belirtileri arasında kas yorgunluğu, nöbetler ve nefes almada"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bu yüzden klinikte doz aşımından şüphelenilen hastada kas güçsüzlüğü, nöbet ve nefes darlığı aranır.",
     "sayfa": 9,
@@ -1271,7 +1265,9 @@
     "sayfa": 11,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bunun böyle olduğuna inanılıyor, yani kesin kanıtlanmış gibi sunulmuyor.",
     "sayfa": 11,
@@ -1491,7 +1487,9 @@
     "sayfa": 12,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Çünkü kist doku içindedir ve ilacın kana geçmesi gerekir.",
     "sayfa": 12,
@@ -1951,31 +1949,25 @@
     "sekil": null
    },
    {
-    "ses": "Birinci soru albendazol için hangisini söylemek imkansızdır, diye sorar.",
+    "ses": "Sınavda albendazolün emilimi ve besin etkisi yoklandı.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap şudur: emilimi çok iyidir ve besinlerden etkilenmez, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Albendazolün emilimi düzensizdir ve yağlı besinle artar, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden yanlış?",
+    "ses": "Yani emiliminin çok iyi olduğunu ve besinlerden etkilenmediğini söylemek yanlıştır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Albendazolün emilimi düzensizdir ve yağlı besinle artar.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, besin etkisini tersine çevirmektir.",
+    "ses": "Sık karıştırılan nokta: besin etkisini tersine çevirmek.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -1987,31 +1979,19 @@
     "sekil": null
    },
    {
-    "ses": "Diğer şıklar doğrudur.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
     "ses": "Geniş endikasyon, ovisidal etki, mikrotübül bozulması ve iyi doku girişi albendazolün özellikleridir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkinci soru tarif eder.",
+    "ses": "Sınavda toprak bakterisi Streptomyces türünden elde edilen, glutamat kapılı klorür kanallarına bağlanan onkoserkiyazis ilacı da tarif edildi.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Toprak bakterisi Streptomyces türünden elde edilen, glutamat kapılı klorür kanallarına bağlanan, onkoserkiyazis ilacı sorulur, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap ivermektindir.",
+    "ses": "Bu ilaç ivermektindir, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2023,25 +2003,19 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak, glutamat kapılı klorür kanalını prazikuantelin kalsiyum geçirgenliği mekanizmasıyla karıştırmaktır.",
+    "ses": "Sık karıştırılan nokta: glutamat kapılı klorür kanalını prazikuantelin kalsiyum geçirgenliği mekanizmasıyla karıştırmak.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda kist hidatik hakkında şöyle bir soru soruldu.",
+    "ses": "Kist hidatikte Echinococcus granulosus etrafı düzgün, yuvarlak, tek bir kist oluşturur.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru bilgi, Echinococcus granulosusun etrafı düzgün, yuvarlak, tek bir kist oluşturmasıdır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yıllarda başka bir soru da ara konak bilgisini sordu.",
+    "ses": "Sınavda ara konak bilgisi de yoklandı.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2057,7 +2031,9 @@
     "sayfa": 15,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Taenia saginatada ise insan kesin konak olabilir.",
     "sayfa": 15,
@@ -2065,7 +2041,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu yüzden o şık doğru cevaba girmez.",
+    "ses": "Bu yüzden Taenia saginata ara konak listesine girmez.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2213,7 +2189,9 @@
     "sayfa": 16,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Amerika hastalık kontrol merkezi, serbest yaşayan amip enfeksiyonlarında da ilacı birinci basamak önermiştir.",
     "sayfa": 16,
@@ -2541,7 +2519,9 @@
     "sayfa": 18,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "İlaç ayrıca mikrofilaryanın yüzey yapısını bozar ve onu hareketsiz bırakır.",
     "sayfa": 18,
@@ -3435,37 +3415,25 @@
   ],
   [
    {
-    "ses": "Bu konudan çıkmış sınavda bir soru sorulmuştur.",
+    "ses": "Sınavda ivermektinin kaynağı ve özellikleri yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru şuydu: ivermektin için hangisi söylenemez?",
+    "ses": "İvermektin sentetik bir antiparaziter değildir, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, ivermektinin sentetik bir antiparaziter olduğudur, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden yanlış: ivermektin Streptomyces avermitilis fermentasyonundan elde edilir.",
+    "ses": "İvermektin Streptomyces avermitilis fermentasyonundan elde edilir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Yani doğal kaynaklıdır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Diğer şıklar doğrudur.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -3489,19 +3457,19 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir çıkmış soruda felç ve şiddetli kas spazmı anlatılıyordu.",
+    "ses": "Sınavda ayrıca felç ve şiddetli kas spazmı yapan bir ilaç tarif edildi.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, şistozomun içine hızlı kalsiyum girişini ve sestod enfeksiyonlarını tarif ediyordu, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Şistozomun içine hızlı kalsiyum girişi yapan, sestod enfeksiyonlarında kullanılan bu ilaç prazikuanteldir, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap prazikuantel, ivermektin değil.",
+    "ses": "Bu ilaç ivermektin değildir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -3689,31 +3657,27 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda ivermektinle ilgili dört ifadeli bir soru soruldu.",
+    "ses": "Sınavda ivermektinin kaynağı ve kullanım alanı bir ifade olarak yoklandı.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk ifade, ivermektinin avermektinlerden türetilmiş bir antiparaziter ilaç olduğunu ve esas olarak onkoserkiazis tedavisinde kullanıldığını söylüyordu.",
+    "ses": "İvermektin avermektinlerden türetilmiş bir antiparaziter ilaçtır ve esas olarak onkoserkiazis tedavisinde kullanılır.",
+    "sayfa": 25,
+    "satir": [
+     "İvermektin 4"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bilgi derste anlatılanla uyumludur: ivermektin Streptomyces avermitilis ürünü avermektinle ilişkilidir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu bilgi derste anlatılanla uyumludur: ivermektin Streptomyces avermitilis ürünü avermektinle ilişkilidir ve onkoserkiazis tedavisinde kullanılır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soruda başka ifadeler de vardı.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Onların bilgisi bu derste anlatılmadığı için burada yorumlanmıyor.",
+    "ses": "Aynı konuda başka ifadeler de yoklandı, ama onların bilgisi bu derste anlatılmadığı için burada yorumlanmıyor.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -3907,9 +3871,11 @@
     "sayfa": 26,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bunda iki yüz miligram, günde iki kez, yirmi bir gün kullanılır.",
+    "ses": "İntestinal kapillariyaziste doz iki yüz miligramdır, günde iki kez, yirmi bir gün kullanılır.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -5025,7 +4991,9 @@
     "sayfa": 32,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bunun için yüzde on potasyum hidroksit, boyama ya da mineral yağ kullanılır.",
     "sayfa": 32,
@@ -5201,7 +5169,9 @@
     "sayfa": 33,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Yüzde onluk losyon ve krem olarak bulunur.",
     "sayfa": 33,
@@ -5427,7 +5397,9 @@
      "✓ Gebelerde, emziren hastalarda ve 15 kg altındaki çocuklarda kullanımı uygun"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "On beş kilogramın altındaki çocuklarda da uygun değildir.",
     "sayfa": 34,
@@ -5551,7 +5523,7 @@
     "sekil": null
    },
    {
-    "ses": "Soruda kitlesel tedavinin damar yoluyla üç dozla yapılabileceği ifadesi yanlış şıktı.",
+    "ses": "Kitlesel tedavinin damar yoluyla üç dozla yapılabileceğini söylemek yanlıştır.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -5569,7 +5541,7 @@
     "sekil": null
    },
    {
-    "ses": "Aynı çıkmış soruda başka doğru ifadeler de vardı.",
+    "ses": "Aynı konuda sınavda başka doğru bilgiler de yoklandı.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -5661,7 +5633,9 @@
      "✓ Fenitoin karbamazepin ve kortikosteroidler biyoyararlanımını azaltır."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bu yüzden nöbet ilacı kullanan hastada ilacın etkisi azalabilir, etki mekanizması şöyledir.",
     "sayfa": 35,
@@ -5853,7 +5827,9 @@
     "sayfa": 36,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Ama germinal membranı aşamaz.",
     "sayfa": 36,
@@ -5891,25 +5867,19 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda bu ilaçtan şöyle bir soru soruldu.",
+    "ses": "Sınavda parazit ilaç eşleştirmesi yoklandı.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Parazit ilaç eşleştirmesinde Echinococcus granulosus için albendazol doğruydu.",
+    "ses": "Echinococcus granulosus için ilaç albendazoldür.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şistozom için albendazol yanlış şıktı.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü şistozomda ilaç prazikuantel olur.",
+    "ses": "Şistozomda ilaç albendazol değil, prazikuanteldir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -6479,7 +6449,9 @@
     "sayfa": 39,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Zehirli olması yüzünden hastayı yan etkiler açısından yakından izlemek gerekir.",
     "sayfa": 39,

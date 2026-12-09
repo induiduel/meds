@@ -1,5 +1,5 @@
 {
- "mdSha1": "6ea857823a03ded21ea2bcfcda6e776067c18b37",
+ "mdSha1": "1bdd529acb347238a657410c2c74b80b5ef167e8",
  "p": [
   [
    {
@@ -331,13 +331,13 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda sülfonamid antibiyotiklerle ilgili bir soru soruldu.",
+    "ses": "Sınavda sülfonamid antibiyotiklerle ilgili bilgi yoklandı.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soruda yanlış şık dışında şu doğru bilgi yer alıyordu: sülfonamidler bilirubini albümininden ayırır.",
+    "ses": "Sülfonamidler bilirubini albümininden ayırır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -349,13 +349,13 @@
     "sekil": null
    },
    {
-    "ses": "Aynı bankada yenidoğanda konjenital hipotiroidinin bulgularını soran bir soru da vardı.",
+    "ses": "Sınavda yenidoğanda konjenital hipotiroidinin bulguları da yoklandı.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Orada uzamış indirekt sarılık, erken bulgu olarak sayılmıştı.",
+    "ses": "Uzamış indirekt sarılık erken bulgu olarak sayılır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -1167,19 +1167,19 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu: idrarda bulunması patolojik olan madde hangisidir?",
+    "ses": "Sınavda idrarda bulunması patolojik olan madde yoklandı.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap bilirubindir.",
+    "ses": "Bu madde bilirubindir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden: bilirubin yalnız konjuge formda idrara geçer ve normalde kanda neredeyse yoktur.",
+    "ses": "Bilirubin yalnız konjuge formda idrara geçer ve normalde kanda neredeyse yoktur.",
     "sayfa": 14,
     "satir": [
      "• Direkt bilirubin normalde kanda bulunmaz"
@@ -1187,7 +1187,7 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak: ürobilinojen normal bir idrar bileşenidir, bu yüzden bulunması patolojik sayılmaz.",
+    "ses": "Sık karıştırılan nokta: ürobilinojen normal bir idrar bileşenidir, bu yüzden bulunması patolojik sayılmaz.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -1199,19 +1199,13 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir soruda konjuge bilirubinin özelliği olmayan şık soruldu.",
+    "ses": "Sınavda konjuge bilirubinin özellikleri de yoklandı.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap suda çözünmez şıkkıdır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü konjuge bilirubin suda çözünür, idrarla atılabilir ve toksik değildir.",
+    "ses": "Konjuge bilirubin suda çözünür, idrarla atılabilir ve toksik değildir; suda çözünmez demek yanlıştır.",
     "sayfa": 14,
     "satir": [
      "• Direkt bilirubin suda çözünür ve safra ile atılır"
@@ -1219,19 +1213,13 @@
     "sekil": null
    },
    {
-    "ses": "Bir başka soru bilirubin için yanlış olanı soruyordu.",
+    "ses": "Bilirubinin çoğu alyuvarların yıkımından makrofajlarda oluşur.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış şık, bilirubinin başta dalak ve tiroidde oluştuğunu söyleyen şıktı.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğrusu, bilirubinin çoğu alyuvarların yıkımından makrofajlarda oluşur.",
+    "ses": "Bilirubinin başta dalak ve tiroidde oluştuğunu söylemek yanlıştır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -2245,13 +2233,7 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle sorular soruldu.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Primer biliyer kolanjit sorusunda doğru ifade şuydu.",
+    "ses": "Sınavda primer biliyer kolanjit yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -2269,19 +2251,19 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak şudur: Bu hastalık hızla siroza gitmez.",
+    "ses": "Sık karıştırılan nokta: bu hastalık hızla siroza gitmez.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Primer sklerozan kolanjit sorusunda yanlış ifade şuydu.",
+    "ses": "Sınavda primer sklerozan kolanjit de yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastalığın kesin tanısı rutin karaciğer biyopsisiyle konur denmişti.",
+    "ses": "Bu hastalığın kesin tanısının rutin karaciğer biyopsisiyle konduğunu söylemek yanlıştır.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -2305,19 +2287,13 @@
     "sekil": null
    },
    {
-    "ses": "Safra yolu iltihabı sorusunda yanlış ifade şuydu.",
+    "ses": "Sınavda safra yolu iltihabı da yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akut kolanjitin en acil ve ölümcül komplikasyonu basit kolestazdır denmişti.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yanlıştır.",
+    "ses": "Akut kolanjitin en acil ve ölümcül komplikasyonunun basit kolestaz olduğunu söylemek yanlıştır.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -2329,13 +2305,13 @@
     "sekil": null
    },
    {
-    "ses": "Yine geçmiş yıllarda Dubin-Johnson sendromunda karaciğerin koyu görünme nedeni soruldu.",
+    "ses": "Dubin-Johnson sendromunda karaciğerin koyu görünme nedeni de yoklandı.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap hepatositlerde epinefrin metabolitlerinden oluşan pigment birikimiydi.",
+    "ses": "Neden, hepatositlerde epinefrin metabolitlerinden oluşan pigment birikimidir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -3325,55 +3301,37 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan sık soru soruldu.",
+    "ses": "Sınavda bu konu sık yoklandı.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru kökü hep aynı: hangisi unkonjuge hiperbilirubinemi nedeni değildir?",
+    "ses": "En çok yoklanan nokta, hangi hastalığın unkonjuge hiperbilirubinemi nedeni olmadığıdır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap hep Dubin-Johnson sendromuydu.",
+    "ses": "Bu hastalık Dubin-Johnson sendromudur, çünkü yükselen bilirubin konjuge türdür.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü Dubin-Johnson'da yükselen bilirubin konjuge türdür.",
+    "ses": "Gilbert, Crigler-Najjar, yenidoğanın fizyolojik sarılığı ve hemolitik anemi unkonjuge artış yapar.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şıklarda Gilbert, Crigler-Najjar, yenidoğanın fizyolojik sarılığı ve hemolitik anemi vardı.",
+    "ses": "Sınavda ilk olarak konjuge olmayan artışın hangi hastalıkta olduğu da yoklandı.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunların hepsi unkonjuge artış yapar.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir başka soruda fizyolojik sarılık, Dubin-Johnson, Gilbert ve kolelitiyazis sıralanmıştı.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk olarak konjuge olmayan artış hangisinde olur diye soruldu.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap fizyolojik sarılık ile Gilbert'ti.",
+    "ses": "Bu artış fizyolojik sarılıkta ve Gilbert'te görülür.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -3385,43 +3343,31 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda şöyle bir soru da soruldu.",
+    "ses": "Bilirubin glukuronidlerinin safraya taşınmasının bozuk olduğu, karaciğerin siyah olduğu tablo Dubin-Johnson sendromudur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin glukuronidlerinin safraya taşınması bozuk, karaciğer siyah.",
+    "ses": "Konjuge hiperbilirubinemiye bağlı herediter defekt olarak Rotor sendromu çıkmıştır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap Dubin-Johnson sendromuydu.",
+    "ses": "Hemolizi olmayan, direkt bilirubini yüksek, total bilirubini altı buçuk olan yirmi beş yaşındaki hasta Dubin-Johnson sendromludur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjuge hiperbilirubinemiye bağlı herediter defekt sorulduğunda cevap Rotor sendromuydu.",
+    "ses": "Direkt bilirubin yüksek olduğu için tanı budur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yirmi beş yaşında hasta, hemoliz yok, direkt bilirubin yüksek, total altı buçuk gibi bir vaka da soruldu.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Direkt bilirubin yüksek olduğu için cevap Dubin-Johnson'du.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yaşta, direkt bilirubini düşük, açlık ve stresle sararan hastada cevap Gilbert'ti.",
+    "ses": "Aynı yaştaki, direkt bilirubini düşük ve açlık ve stresle sararan hasta Gilbert sendromludur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null

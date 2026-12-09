@@ -1,5 +1,5 @@
 {
- "mdSha1": "41f44a42767c56c9b05bf0b95207debaacb64d8d",
+ "mdSha1": "48f8fbcbf148b11198a19079ef58ee1eaf02ca35",
  "p": [
   [
    {
@@ -817,7 +817,7 @@
     "sekil": null
    },
    {
-    "ses": "Yanlış seçenek, kültürü beklemektir.",
+    "ses": "Kültürü beklemek ise hatadır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -967,13 +967,13 @@
     "sekil": null
    },
    {
-    "ses": "Soru şöyle: antimikrobik tedavide hangi durumda ven içi yol tercih edilmez?",
+    "ses": "Sınavda, antimikrobik tedavide hangi durumda ven içi yolun tercih edilmediği yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, ilaç eliminasyonunu azaltmak amacıyla ven içi yol seçmektir.",
+    "ses": "İlaç eliminasyonunu azaltmak amacıyla ven içi yol seçilmez.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -985,7 +985,7 @@
     "sekil": null
    },
    {
-    "ses": "Burada tuzak şudur.",
+    "ses": "Sık karıştırılan nokta şudur.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1003,13 +1003,13 @@
     "sekil": null
    },
    {
-    "ses": "Diğer dört seçenek ven içi yolun gerekçesidir.",
+    "ses": "Ven içi yolun gerçek gerekçeleri şunlardır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar kritik hastalık, menenjit ya da endokardit, bulantı kusma ve emilimi bozan durumlardır.",
+    "ses": "Kritik hastalık, menenjit ya da endokardit, bulantı kusma ve emilimi bozan durumlar bu gerekçelerdir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1027,19 +1027,19 @@
     "sekil": null
    },
    {
-    "ses": "Şimdi geçmiş yıllarda sorulan başka sorulara bakalım.",
+    "ses": "Şimdi sınavda yoklanan başka noktalara bakalım.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda erişkinde en sık bakteriyel menenjit etkeni sorulmuştur.",
+    "ses": "Erişkinde en sık bakteriyel menenjit etkeni de yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap Streptococcus pneumoniae idi.",
+    "ses": "Bu etken Streptococcus pneumoniae'dir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1051,19 +1051,25 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda doğal direnç eşleştirmesi de sorulmuştur.",
+    "ses": "Doğal direnç eşleştirmesi de yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru eşleştirme Escherichia coli ile vankomisindi.",
+    "ses": "Escherichia coli vankomisine doğal olarak dirençlidir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani Escherichia coli vankomisine doğal olarak dirençlidir.",
+    "ses": "Sık karıştırılan: Escherichia coli ile ampisilin ve Staphylococcus aureus ile vankomisin.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu iki eşleştirme doğal direnç değildir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1071,31 +1077,19 @@
   ],
   [
    {
-    "ses": "Tuzaklar Escherichia coli ile ampisilin ve Staphylococcus aureus ile vankomisindi.",
+    "ses": "Atipik hemolitik üremik sendrom tedavisi de yoklandı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ikisi doğru eşleştirme değildi.",
+    "ses": "Uygulanabilecek tedaviler plazma değişimi, ekulizumab ve karaciğer veya böbrek naklidir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Geçmiş yıllarda bir soruda atipik hemolitik üremik sendrom tedavisi sorulmuştu.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ampirik geniş spektrumlu antibiyotik, uygulanabilecek tedaviler arasında doğru cevapta yer almamıştı.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap plazma değişimi, ekulizumab ve karaciğer veya böbrek nakli seçeneğiydi.",
+    "ses": "Ampirik geniş spektrumlu antibiyotik bu tedaviler arasında yer almaz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1455,37 +1449,25 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
+    "ses": "Sınavda, korunmasız ilişkiden üç gün sonra irinli üretral akıntısı olan yirmi beş yaşındaki erkekte etken yoklandı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yirmi beş yaşında erkek hastada üç gün önceki korunmasız ilişkiden sonra irinli üretral akıntı var.",
+    "ses": "Bu hastada Gram boyamada gram negatif diplokoklar görülür.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gram boyamada gram negatif diplokoklar görülüyor.",
+    "ses": "Gram negatif diplokok görmek Neisseria gonorrhoeae'yi gösterir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap Neisseria gonorrhoeae'dir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gram negatif diplokok görmek, bu bakteriyi gösterir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka bir çıkmış soru daha zordur.",
+    "ses": "Daha zor bir tablo da yoklandı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1497,7 +1479,7 @@
     "sekil": null
    },
    {
-    "ses": "Doğru cevap Chlamydia trachomatis'tir.",
+    "ses": "Bu tablo Chlamydia trachomatis'i gösterir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1521,19 +1503,19 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak şudur.",
+    "ses": "Sık karıştırılan: bu durumda gonokok seçmek.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu durumda gonokok seçmek yanlıştır, çünkü gonokok Gram boyamada hücre içinde diplokok olarak görülürdü.",
+    "ses": "Gonokok Gram boyamada hücre içinde diplokok olarak görülürdü.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir başka soru da yayma sitolojisiyle ilgilidir.",
+    "ses": "Yayma sitolojisi de yoklandı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -4619,13 +4601,7 @@
     "sekil": null
    },
    {
-    "ses": "Sana iki seçenek veriliyor.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birincisi bakteriyostatik bir ilaç, ikincisi bakterisit bir ilaç.",
+    "ses": "Bakteriyostatik ve bakterisit ilaç arasında seçim yapman gerekiyor.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -5025,19 +5001,13 @@
   ],
   [
    {
-    "ses": "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
+    "ses": "Sınavda, aminoglikozid grubu için yanlış ifade yoklandı.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aminoglikozid grubu için yanlış ifade hangisidir?",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap, bakteriyostatik etkilidirler ifadesidir.",
+    "ses": "Yanlış ifade, aminoglikozidlerin bakteriyostatik etkili olduğudur.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -5049,31 +5019,19 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak şuradadır.",
+    "ses": "Konsantrasyona bağlı etki, parenteral kullanım ve belirgin sonrası etki ise aminoglikozidlere uyar.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Diğer şıklar doğru bilgidir.",
+    "ses": "Sık karıştırılan: yanlış olanı ararken doğru görünen ifadelere kapılmak.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konsantrasyona bağlı etki, parenteral kullanım ve belirgin sonrası etki aminoglikozidlere uyar.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru yanlış olanı sorduğu için, doğru görünen şıklara kapılma.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir başka çıkmış soru basitrasinle ilgiliydi.",
+    "ses": "Basitrasin de yoklandı.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -5091,7 +5049,7 @@
     "sekil": null
    },
    {
-    "ses": "Soruda doğru cevap glikopeptid grubuydu.",
+    "ses": "Bu konuda aranan grup glikopeptidlerdir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -5595,31 +5553,19 @@
   ],
   [
    {
-    "ses": "Şimdi geçmiş yıllarda sorulmuş bir soruya bakalım.",
+    "ses": "Sınavda, kandaki ilaç düzeyi MİK'in altına inse de üremenin bir süre baskılanmasına verilen ad yoklandı.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kandaki ilaç düzeyi MİK'in altına inse de üremenin bir süre baskılanmasına ne denir?",
+    "ses": "Bu kavram postantibiyotik etkidir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap postantibiyotik etkidir.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şıklarda sinerjistik etki, antagonistik etki ve terapötik tolerans gibi çeldiriciler vardı.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, adı benzeyen kavramlara kapılmaktır.",
+    "ses": "Sık karıştırılan: adı benzeyen kavramlar, yani sinerjistik etki, antagonistik etki ve terapötik tolerans.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -5637,13 +5583,13 @@
     "sekil": null
    },
    {
-    "ses": "Bir başka çıkmış soruda aminoglikozid için yanlış olanı soruyordu.",
+    "ses": "Aminoglikozid için yanlış ifade de yoklandı.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap bakteriyostatik etkilidir ifadesiydi.",
+    "ses": "Yanlış ifade, bakteriyostatik etkili olduklarıdır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -6327,25 +6273,13 @@
     "sekil": null
    },
    {
-    "ses": "Hangi tedavi uygundur?",
+    "ses": "Sınavda bu tabloda uygun tedavinin ne olduğu yoklandı.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu bilgiyi ölçen eski bir sınav sorusu var.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap, vankomisin ve seftriaksondur.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani yalnız dördüncü seçenek.",
+    "ses": "Uygun tedavi vankomisin ve seftriaksondur.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -6363,13 +6297,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu soruda kaynak dışına çıkmıyoruz.",
+    "ses": "Burada kaynak dışına çıkmıyoruz.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevabı bilmek için seçeneği menenjit sorusuyla eşleştirmen yeterlidir.",
+    "ses": "Yeterli olan, menenjit tablosunu bu ilaç çiftiyle eşleştirmektir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -6831,25 +6765,19 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan bir soru soruldu.",
+    "ses": "Sınavda, kondrotoksik etkisi nedeniyle gebede ve büyüme çağındaki çocukta kontrendike antibiyotik grubu yoklandı.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kondrotoksik etkisi nedeniyle gebede ve büyüme çağındaki çocukta kontrendike antibiyotik grubu hangisidir?",
+    "ses": "Bu grup kinolonlardır.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap kinolonlardır.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sefalosporinler, aminoglikozidler, tetrasiklinler ve makrolidler bu soruda yanlış seçeneklerdi.",
+    "ses": "Sefalosporinler, aminoglikozidler, tetrasiklinler ve makrolidler bu özellikte aranan grup değildir.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
@@ -6867,25 +6795,25 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak şudur.",
+    "ses": "Sık karıştırılan: tetrasiklinler.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tetrasiklinler de benzer risk gruplarında akla gelir ama bu soruda doğru cevap kinolondur.",
+    "ses": "Benzer risk gruplarında akla gelirler ama kondrotoksik etkiyle kontrendike olan grup kinolondur.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı konudan menenjit sorusu da çıkmıştır.",
+    "ses": "Aynı konudan menenjit tedavisi de yoklandı.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Vankomisin ve seftriakson, penisilin MİK değeri ikiyken doğru seçenekti.",
+    "ses": "Penisilin MİK değeri ikiyken doğru tedavi vankomisin ve seftriaksondur.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
@@ -7155,13 +7083,13 @@
   ],
   [
    {
-    "ses": "Soru şöyle: antimikrobik ilaçların kombinasyon hâlinde kullanımı hangisi için tercih edilmez?",
+    "ses": "Sınavda, antimikrobik ilaçların kombinasyon hâlinde kullanımının hangi amaçla tercih edilmediği yoklandı.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, duyarlı suşları azaltmak için.",
+    "ses": "Duyarlı suşları azaltmak için kombinasyon tercih edilmez.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -7179,31 +7107,25 @@
     "sekil": null
    },
    {
-    "ses": "Diğer şıklar doğrudur.",
+    "ses": "Güçlü inhibisyon, ağır hastada geniş spektrum, karma enfeksiyon ve toksisiteyi azaltma kombinasyonun geçerli nedenleridir.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Güçlü inhibisyon, ağır hastada geniş spektrum, karma enfeksiyon ve toksisiteyi azaltma geçerli nedenlerdir.",
+    "ses": "Sık karıştırılan: dirençli suşları azaltmak yerine duyarlı suşları azaltmak ifadesini doğru sanmak.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak şu: dirençli suşları azaltmak yerine duyarlı suşları azaltmak ifadesini doğru sanmak.",
+    "ses": "Apendektomi öncesi koruyucu ilaç da yoklandı.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir de apendektomi öncesi koruyucu ilaç sorusu vardı.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap sefoksitin tek başına idi.",
+    "ses": "Bu amaçla sefoksitin tek başına kullanılır.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -7227,7 +7149,7 @@
     "sekil": null
    },
    {
-    "ses": "Sorudaki tuzak, sefazolini tek başına apendektomi koruması sanmaktır.",
+    "ses": "Sık karıştırılan: sefazolini tek başına apendektomi koruması sanmak.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -9401,13 +9323,7 @@
   ],
   [
    {
-    "ses": "Geçmiş sınavlardan bu konuya ait bir soru inceleyelim.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru, kanıyla kontamine bir iğnenin batması sonucu mesleki maruziyet yaşayan bir hemşire için en uygun yaklaşımı soruyordu.",
+    "ses": "Sınavda, kanıyla kontamine bir iğnenin batmasıyla mesleki maruziyet yaşayan hemşire için en uygun yaklaşım yoklandı.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
@@ -9421,13 +9337,13 @@
     "sekil": null
    },
    {
-    "ses": "Doğru cevap, yirmi sekiz gün boyunca zidovudin ve lamivudini birlikte vermektir.",
+    "ses": "Uygun yaklaşım, iki ilacın, yani zidovudin ve lamivudinin yirmi sekiz gün boyunca birlikte verilmesidir.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden doğru?",
+    "ses": "Neden?",
     "sayfa": 55,
     "satir": [],
     "sekil": null
@@ -9445,37 +9361,19 @@
     "sekil": null
    },
    {
-    "ses": "Tuzaklar şunlardır.",
+    "ses": "Sık karıştırılan: tek doz ilaç, yalnız kan takibi yapıp beklemek, tek ilaçla ya da on beş gün verilen şemalar.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tek doz ilaç yetmez.",
+    "ses": "Bunların hiçbiri yeterli değildir.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yalnız kan takibi yapıp beklemek de yanlıştır.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tek ilaçla ve on beş gün verilen şemalar da seçenekler arasında tuzak olarak yer aldı.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap iki ilacın birlikte, yirmi sekiz gün verilmesidir.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka bir soru bağışıklığı baskılanmış kişileri sordu.",
+    "ses": "Bağışıklığı baskılanmış kişiler de yoklandı.",
     "sayfa": 55,
     "satir": [],
     "sekil": null

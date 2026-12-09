@@ -1,5 +1,5 @@
 {
- "mdSha1": "ceeaac61af3ce4bf7eb21c625b0551b4e833e5f5",
+ "mdSha1": "7e7cfed3af809a84d3f7bfac3681951810de81bd",
  "p": [
   [
    {
@@ -605,13 +605,13 @@
   ],
   [
    {
-    "ses": "Bu bilgiyi geçmiş yıllarda sınav şöyle sordu.",
+    "ses": "Sınavda bu hastalığın kalıtımı ve başlangıç yaşı yoklandı.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soruda \"otozomal resesif geçişlidir ve olguların yüzde doksanı ilk atağını yirmi yaşına kadar geçirir\" ifadesi doğru kabul edildi.",
+    "ses": "Otozomal resesif geçişlidir ve olguların yüzde doksanı ilk atağını yirmi yaşına kadar geçirir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -813,6 +813,20 @@
     "sekil": null
    },
    {
+    "ses": "MEFV geni on altıncı kromozomun kısa kolunda yer alır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "On ekzonludur ve yedi yüz seksen bir aminoasitlik pirin proteinini kodlar, mEFV geni on altıncı kromozomun kısa kolunda yer alır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
     "ses": "On ekzonludur ve yedi yüz seksen bir aminoasitlik pirin proteinini kodlar.",
     "sayfa": 7,
     "satir": [],
@@ -891,25 +905,25 @@
   ],
   [
    {
-    "ses": "Çıkmışlarda bu sayfa iki kez karşımıza çıktı.",
+    "ses": "Sınavda bu sayfa iki kez yoklandı.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlkinde yanlış ifade sorulmuştu: M altı yüz doksan dörtV mutasyonu iyi prognoz göstergesidir diyordu.",
+    "ses": "İlkinde yanlış bilgi, M altı yüz doksan dörtV mutasyonunun iyi prognoz göstergesi olduğunu söylemektir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ifade yanlıştır, çünkü M altı yüz doksan dörtV ağır seyirle ilişkilidir.",
+    "ses": "Bu yanlıştır, çünkü M altı yüz doksan dörtV ağır seyirle ilişkilidir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı soruda E yüz kırk sekizQ'nun diğer varyantlara göre daha hafif seyrettiği doğru kabul edildi.",
+    "ses": "E yüz kırk sekizQ'nun diğer varyantlara göre daha hafif seyrettiği de doğrudur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -921,7 +935,7 @@
     "sekil": null
    },
    {
-    "ses": "İkincisinde \"E yüz kırk sekizQ en ağır prognozlu mutasyondur\" ifadesi yanlış olarak seçildi.",
+    "ses": "İkincisinde yanlış bilgi, E yüz kırk sekizQ'nun en ağır prognozlu mutasyon olduğunu söylemektir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -933,13 +947,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu soruda ayrıca doğru olan şu ifadeler vardı: otozomal resesif geçiş, on altı.",
+    "ses": "Doğru bilgiler de şunlardır: otozomal resesif geçiş, on altı.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "kromozomun kısa kolundaki MEFV geni ve pirin, yani marenostrin proteini.",
+    "ses": "Kromozomun kısa kolundaki MEFV geni ve pirin, yani marenostrin proteini.",
     "sayfa": 7,
     "satir": [
      "MEFV geni ve pirin proteini"
@@ -1443,6 +1457,12 @@
   ],
   [
    {
+    "ses": "En sık bulgu yüzde doksan üç virgül yedi ile peritonittir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Ateş yüzde doksan iki virgül beş, artrit yüzde kırk yedi virgül dördür.",
     "sayfa": 10,
     "satir": [],
@@ -1607,7 +1627,7 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda şöyle bir soru soruldu: peritonit, plevrit ve perikardit hakkında hangisi doğru değildir.",
+    "ses": "Sınavda peritonit, plevrit ve perikardit hakkındaki yanlış bilgiyi bulmak istendi.",
     "sayfa": 11,
     "satir": [
      "Serozit: peritonit ve plörit"
@@ -1615,7 +1635,7 @@
     "sekil": null
    },
    {
-    "ses": "Yanlış şık şuydu: bunlar minör tanı kriteridir.",
+    "ses": "Yanlış bilgi, bu bulguların minör tanı kriteri olduğunu söylemektir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -1789,19 +1809,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda sorulan bir çıkmış soru tam buraya oturuyor.",
+    "ses": "Sınavda FMF ile ilgili yanlış bilgiyi bulmak istendi.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "FMF ile ilgili hangisi yanlıştır diye soruluyordu.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış şık şuydu: FMF'de genellikle poliartrit şeklinde eklem tutulumu olur.",
+    "ses": "Yanlış bilgi, FMF'de genellikle poliartrit şeklinde eklem tutulumu olduğunu söylemektir.",
     "sayfa": 12,
     "satir": [
      "Eklem ve deri tutulumu"
@@ -1821,7 +1835,7 @@
     "sekil": null
    },
    {
-    "ses": "Aynı soruda erizipel benzeri eritem doğru bir şıktı.",
+    "ses": "Erizipel benzeri eritem ise doğru bilgidir.",
     "sayfa": 12,
     "satir": [
      "Erizipel benzeri eritem"
@@ -1954,6 +1968,12 @@
    },
    {
     "ses": "Öğrenci notuna göre buradaki kansızlık, kronik hastalık anemisidir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ailesel Akdeniz ateşi IgA vasküliti ve poliarteritis nodoza ile birlikte görülebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -3317,7 +3337,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu, sınavda yanlış şık olarak çıkabilir.",
+    "ses": "Sınavda bunun tersini söyleyen ifade yanlış bilgi olarak çıkabilir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -4653,21 +4673,19 @@
   ],
   [
    {
-    "ses": "Şimdi üç değerlendirme sorusunu birlikte çözelim.",
+    "ses": "Şimdi üç değerlendirme noktasını birlikte çözelim.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci soru: Kolşisin kullanan hastada hangi antibiyotik ciddi zehirlenme riskini artırır?",
+    "ses": "Birinci nokta: kolşisin kullanan hastada ciddi zehirlenme riskini artıran antibiyotik.",
     "sayfa": 31,
-    "satir": [
-     "1. Kolşisin kullanan AAA hastasında hangi antibiyotik ciddi toksisite riskini artırır?"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap klaritromisindir.",
+    "ses": "Bu antibiyotik klaritromisindir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -4691,13 +4709,13 @@
     "sekil": null
    },
    {
-    "ses": "Amoksisilin, seftriakson ve levofloksasin bu soruda yanlış seçeneklerdir.",
+    "ses": "Amoksisilin, seftriakson ve levofloksasin bu riski artırmaz.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkinci soru: Uyumlu hasta en yüksek tolere edilen dozla bile üç aydır ayda iki atak geçiriyor.",
+    "ses": "İkinci nokta: uyumlu hasta en yüksek tolere edilen dozla bile üç aydır ayda iki atak geçiriyorsa tedavi şöyle olur.",
     "sayfa": 31,
     "satir": [
      "2. Uyumlu hastada maksimum tolere edilen kolşisine rağmen 3 aydır ayda 2 atak:"
@@ -4705,7 +4723,7 @@
     "sekil": null
    },
    {
-    "ses": "Doğru cevap kolşisin artı IL-bir inhibitörüdür.",
+    "ses": "Tedavi kolşisin artı IL-bir inhibitörüdür.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -4735,17 +4753,11 @@
     "sekil": null
    },
    {
-    "ses": "Üçüncü soru: AA amiloidozun erken böbrek bulgusunu hangi test gösterir?",
+    "ses": "Üçüncü nokta: AA amiloidozun erken böbrek bulgusunu gösteren test idrarda proteindir.",
     "sayfa": 31,
     "satir": [
      "3. AA amiloidozun erken böbrek bulgusunu saptamada hangi test önemlidir?"
     ],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap idrarda proteindir.",
-    "sayfa": 31,
-    "satir": [],
     "sekil": null
    },
    {

@@ -410,3 +410,9 @@
 - **Kök neden:** `yuksek_yeniden_kodla.py` (H797) tam sesi 128 kbps ile yeniden yazdı, ama `kelime_zaman/<key>.json` (ve kısmen `cumle_zaman`) eski 64 kbps dosyanın `bayt`ıyla kaldı. `canliDers.ts` zamanları yalnız `stat.size === bayt` ise sunar; tutmayınca kelime zamanı düştü, istemci cümle/paragraf orantısına geçti → takip gecikti. Yeniden kodlama yaparken zaman dosyaları yenilenmedi ve T6 (`takip_kapisi --api`) koşulmadı.
 - **Çözüm:** Tüm `ses/k3-*` varyantları için `cumle_zaman.py` + `kelime_zaman.py --gpu` yeniden koşuldu, takip kapısı 0 HATA, zaman dosyaları Oracle'a aktarıldı, canlıda `kelimeZaman` doğrulandı.
 - **Kural:** Ses dosyasının baytını değiştiren her iş (yeniden kodlama, kırpma, birleştirme) aynı koşuda `cumle_zaman` + `kelime_zaman` + `takip_kapisi --api` çalıştırır; canlıda `kelimeZaman` boş olan ders "tamam" sayılmaz.
+
+### H802 — Klinik derste çıkmış soru okunuyordu: "geçmiş yıllarda şöyle bir soru… soruda… bankada… doğru cevap" (2026-12-09, kullanıcı bildirdi)
+- **Belirti:** Klinik sesli derste "Geçmiş yıllarda … bir soru soruldu. Soruda yanlış şık dışında … Aynı bankada …" gibi öğretmen/doktor diline benzemeyen, soru kökü ve şık okuyan anlatım.
+- **Kök neden:** `KLINIK_MOD.md` §5 yazara çıkmışı "kök kısaca → doğru cevap → neden → tuzak" sırasıyla, yani okutarak anlatmasını söylüyordu; `klinik.py` `GECMIS_CESIT` "şöyle bir soru soruldu" giriş kalıplarını ekliyordu; parça girdisi "bankadan" başlığıyla geliyor, yazar bu iç terimi metne taşıdı. Kapı üslubu denetlemiyordu.
+- **Çözüm:** §5 yeniden yazıldı (neyi yokladı → ne bilmek gerek → neden → karıştırılan; kök/şık okunmaz); `GECMIS_CESIT` öğretmen cümleleri; kapı `[cikmis_uslup]` (banka/şık/soruda/doğru cevap/soru kökü/şöyle bir soru) HATA. 11 klinik dersin çıkmış paragrafları yeniden yazıldı, ses yenilendi.
+- **Kural:** Çıkmış soru derste öğretilir, okunmaz; iç iş terimi ("banka", "aday", "çıkmış id") ses metnine girmez.

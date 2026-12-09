@@ -367,10 +367,28 @@ def birlestir(k: str) -> None:
 
 GENEL_CIKMIS = re.compile(r"^bu bilgi (çıkmış|geçmiş) sınav(da|larda) (sorulmuştur|soruldu)\.?$", re.I)
 GECMIS_GIRIS = re.compile(r"^geçmiş yıllarda bu konudan şöyle bir soru soruldu\.?$", re.I)
-GECMIS_CESIT = ["Geçmiş yıllarda bu konudan şöyle bir soru soruldu.", "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
-                "Şimdi geçmiş yıllarda sorulmuş bir soruya bakalım.", "Bu bilgiyi ölçen eski bir sınav sorusu var.",
-                "Geçmiş sınavlardan bu konuya ait bir soru inceleyelim.", "Bu başlıktan eski yıllarda sorulan bir soru şöyleydi.",
-                "Şimdi bu bilgiyi geçmiş yılların bir sorusuyla pekiştirelim.", "Geçmiş yıllarda sorulan bir soruyla devam edelim."]
+GECMIS_CESIT = ["Bu konu sınavda da soruldu.", "Bu bilgi sınavlarda sık yoklanır.", "Sınavda bu noktaya dikkat edildi.",
+                "Bu ayrıntı sınavda karşına çıkmıştır.", "Sınavlar bu bilgiyi sever.", "Bu konu sınavda da önüne gelir."]
+# H802: çıkmış soru okunmaz, öğretilir — soru kökü/şık/banka dili yasak
+CIKMIS_USLUP = re.compile(r"\b[Bb]anka|\b[Şş]ık(?:k|lar|ta|ı)?\b|[Dd]oğru cevap|\b[Ss]oruda\b|[Ss]oru kökü|sorunun kökü|şöyle bir soru|[Yy]anlış seçenek")  # re.I yok: ı/i eşlemesi "şikâyet"e takılıyordu
+
+
+YANLIS_SIK = re.compile(r"(?:^|(?<=[;:] ))[^;:]*? çıkmış sınavda yanlış şık olarak sorulmuştur")
+
+
+def _yanlis_sik(t: str) -> str:
+    """H802: V1 uyarısındaki "X ifadesi çıkmış sınavda yanlış şık olarak sorulmuştur" şık okur → "bu ayrım çıkmış sınavda sorulmuştur"."""
+    def r(m):
+        x = m.group(0)[: -len(" çıkmış sınavda yanlış şık olarak sorulmuştur")]
+        if m.start() > 0:   # öncesinde bilgi cümlesi var (";" sonrası)
+            return "bu ayrım çıkmış sınavda sorulmuştur"
+        x = re.sub(r" (ifadesi|söyleyen ifade)$", "", x)
+        return f"{x} doğru değildir; bu tuzak çıkmış sınavda sorulmuştur"
+    t = YANLIS_SIK.sub(r, t.strip())
+    t = re.sub(r"[;,] (yanıt|cevap) hepsidir\.?$", ".", t, flags=re.I)   # şık okuma artığı
+    if len(t.split()) > CUMLE_UST:   # uzun uyarıda genel önek atılır (rozet çıkmışı zaten gösterir)
+        t = re.sub(r"^Bu bilgi (çıkmış|geçmiş) sınav\w* sorulmuştur:\s*", "", t)
+    return t[:1].upper() + t[1:]
 
 
 def _v1_uyari(k: str) -> dict[str, list[dict]]:
@@ -403,9 +421,13 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
                     if len(t.split()) > CUMLE_UST - 6 and ay:   # uzun V1 uyarısı (normalle kelime ekleyebilir) iki cümle (H798)
                         a_, b_ = t.split(ay, 1)
                         t = b_.strip()[:1].upper() + b_.strip()[1:]
+                    t = _yanlis_sik(t)
                     c.update(ses=t, ekran=t, cikmis=list(ids))
                     if j:
                         cs[j - 1]["cikmis"] = []
+    for p in P:   # H802: hangi yoldan gelirse gelsin şık dili kalmaz
+        for c in p["cumleler"]:
+            c["ses"] = _yanlis_sik(c["ses"]); c["ekran"] = _yanlis_sik(c["ekran"])
     var = {i for p in P for c in p["cumleler"] for i in c.get("cikmis") or []}
     for i in plan["dogrulanmis_cikmis"]:
         if i in var or not v1.get(i):
@@ -415,11 +437,14 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
             sorted([p for p in P if p.get("tur") is None], key=lambda p: abs(p["sayfa"] - u["sayfa"]))[:1]
         if hedef:
             # V1 uyarısı 22 kelimeyi aşıyorsa noktalı virgülden iki cümleye bölünür; kimlik son cümlede (H798)
-            ps = [u["ses"]]
-            ay = next((x for x in (";", ":") if x in u["ses"]), None)
-            if len(u["ses"].split()) > CUMLE_UST - 6 and ay:
-                a_, b_ = u["ses"].split(ay, 1)
-                ps = [b_.strip()[:1].upper() + b_.strip()[1:]]   # genel önek atılır: rozet zaten gösterir, yinelenince birleşip uzuyordu
+            us = _yanlis_sik(u["ses"])
+            ps = [us]
+            ay = next((x for x in (";", ":") if x in us), None)
+            if len(us.split()) > CUMLE_UST - 6 and ay:
+                a_, b_ = us.split(ay, 1)
+                bb = b_.strip()[:1].upper() + b_.strip()[1:]
+                # ":" öncesi genel önektir, atılır; ";" öncesi bilginin kendisidir, korunur (H802: "bu ayrım…" tek başına kalmaz)
+                ps = [bb] if ay == ":" else [a_.strip() + ".", bb]   # genel önek atılır: rozet zaten gösterir, yinelenince birleşip uzuyordu
             for j, t in enumerate(ps):
                 hedef[0]["cumleler"].append({"ses": t, "ekran": t, "duzey": 0, "vurgu": [], "slayt_adim": None,
                                              "cikmis": [i] if j == len(ps) - 1 else [], "spot": None, "ogrenci": None,
@@ -536,6 +561,9 @@ def kapi(k: str) -> int:
             for p in b["paragraflar"]:
                 for c in p["cumleler"]:
                     c["_son"] = True
+    us = [c["id"] for c in C if CIKMIS_USLUP.search(c["ses"])]
+    if us:
+        hata.append(f"[cikmis_uslup] {len(us)} cümle çıkmışı okuyor (kök/şık/banka dili; KLINIK_MOD §5, H802): {us[:8]}")
     tek = _tekrar(C)
     if tek:
         hata.append(f"[tekrar] {len(tek)} cümle derste daha önce söylenmiş bilgiyi yineliyor (≥%{int(TEKRAR_ESIK*100)} ortak kök): {tek[:8]}")

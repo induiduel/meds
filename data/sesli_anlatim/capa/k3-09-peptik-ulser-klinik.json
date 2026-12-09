@@ -1,5 +1,5 @@
 {
- "mdSha1": "8512f7dac13cdcf4d27879c715e33419683d2310",
+ "mdSha1": "ea8a369b3584d498762644d2f75a2ea9cfff8723",
  "p": [
   [
    {
@@ -785,25 +785,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
+    "ses": "Sınavda akut peptik ülserasyonun özelliği olmayan ifade yoklandı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, akut peptik ülserasyonun özelliği olmayan şıkkı soruyordu.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap şuydu: ülserler sıklıkla tek tek olup nadiren çoklu olur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu cümle yanlış kabul edildi, çünkü akut ülserler çoğul de olabiliyordu.",
+    "ses": "Akut ülserlerin sıklıkla tek tek olup nadiren çoklu olduğunu söylemek yanlıştır, çünkü akut ülserler çoğul de olabilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -815,37 +803,31 @@
     "sekil": null
    },
    {
-    "ses": "Seçeneklerdeki ağır durumlarda derin ülser ve perforasyon gelişebileceği bilgisi doğru kabul edildi.",
+    "ses": "Ağır durumlarda derin ülser ve perforasyon gelişebilir; bu bilgi doğrudur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı bilgi ülserin derin olabileceğini ve delinebileceğini yine anlatıyor.",
+    "ses": "Sık karıştırılan nokta: akut ülserde skar dokusu ve damar duvarı kalınlaşması görülmez bilgisini yanlış sanmak.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak şuydu: şıklardan biri skar dokusu ve damar duvarı kalınlaşması görülmez diyordu.",
+    "ses": "Bu bilgi akut ülserin özelliğidir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada doğru cevap bu şık değildi.",
+    "ses": "Sınavda peptik ülserin en sık komplikasyonu da yoklandı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka bir geçmiş yıl sorusu peptik ülserin en sık komplikasyonunu sordu.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap kanamaydı.",
+    "ses": "Bu komplikasyon kanamadır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -1667,19 +1649,13 @@
   ],
   [
    {
-    "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu: \"Hangi durumdan hemen her zaman HP sorumludur?\"",
+    "ses": "Sınavda HP ile ilişkili durumlar çok yönlü yoklandı.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap duodenal ülserdi.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çeldiriciler özofagus ülseri, gastrik ülser, kronik gastrit ve akut gastritti.",
+    "ses": "Duodenal ülserden hemen her zaman HP sorumludur.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1691,13 +1667,13 @@
     "sekil": null
    },
    {
-    "ses": "Başka bir yıl şu soru soruldu: \"HP ile ilişkili olmayan hangisidir?\"",
+    "ses": "Özofagus ülseri, kronik gastrit ve akut gastrit için bu söylenemez.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap gastrointestinal stromal tümördü.",
+    "ses": "HP ile ilişkili olmayan hastalık gastrointestinal stromal tümördür.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1709,25 +1685,13 @@
     "sekil": null
    },
    {
-    "ses": "Bir soruda HP'nin yol açabileceği tablolar listelenmişti: gastrik ülser, duodenal ülser, gastrik adenokarsinom ve lenfoma.",
+    "ses": "HP gastrik ülser, duodenal ülser, gastrik adenokarsinom ve lenfomaya yol açabilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap dördünün hepsiydi.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir başka soru mide kanseri için risk faktörü olmayan durumu sordu.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap, komplike olmayan benign duodenal peptik ülserdi.",
+    "ses": "Mide kanseri için risk faktörü olmayan durum komplike olmayan benign duodenal peptik ülserdir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1745,21 +1709,19 @@
     "sekil": null
    },
    {
-    "ses": "Bir de NSAİİ sorusu vardı: HP ve NSAİİ birlikte ülser kanaması riskini sinerjistik olarak artırır.",
+    "ses": "Sınavda NSAİİ ile HP ilişkisi de yoklandı: birlikte ülser kanaması riskini sinerjistik olarak artırırlar.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ayrıca bir soruda uzun süreli NSAİİ kullanımının HP eradikasyonu için zorunlu bir neden olmadığı belirtilmişti.",
+    "ses": "Uzun süreli NSAİİ kullanımı da HP eradikasyonu için zorunlu bir neden değildir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
-    "ses": "Bu soruyu eradikasyon bölümünde yeniden göreceksin.",
+    "ses": "Bu bilgiyi eradikasyon bölümünde yeniden göreceksin.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -2673,7 +2635,7 @@
     "sekil": null
    },
    {
-    "ses": "pH bir ya da altındadır.",
+    "ses": "PH bir ya da altındadır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -3689,31 +3651,25 @@
   ],
   [
    {
-    "ses": "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
+    "ses": "Sınavda bizmut ve metronidazolün helikobakter tedavisindeki yeri yoklandı.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru, metronidazol ve bizmutun helikobakter tedavisindeki yerini soruyordu.",
+    "ses": "Bizmutlu dörtlü tedavide bizmut ve metronidazol, bir proton pompa inhibitörü ve tetrasiklinle birlikte verilir.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru cevap şuydu: bizmutlu dörtlü tedavide bizmut ve metronidazol, bir proton pompa inhibitörü ve tetrasiklinle birlikte verilir.",
+    "ses": "Bu bilgi, az önceki dördüncü rejimle birebir aynıdır.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu cevap, az önceki dördüncü rejimle birebir aynıdır.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şuydu: bizmut asit azaltan bir ilaç gibi sunulabilir.",
+    "ses": "Sık karıştırılan nokta: bizmutu asit azaltan bir ilaç sanmak.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
@@ -4503,27 +4459,13 @@
   ],
   [
    {
-    "ses": "Şimdi geçmiş yıllarda sorulmuş bir soruya bakalım.",
+    "ses": "Sınavda PPİ'nin hangi durumda zorunlu olmadığı yoklandı.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangi durumda PPİ vermek zorunlu değildir?",
-    "sayfa": 43,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şıklar mide ülseri, duodenal ülser, dispepsi, masif kanama ve NSAİİ kullanması zorunlu hastaydı.",
-    "sayfa": 43,
-    "satir": [
-     "Duodenal Ülser ~ 4 weeks"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru cevap dispepsidir.",
+    "ses": "PPİ'nin zorunlu olmadığı durum dispepsidir.",
     "sayfa": 43,
     "satir": [],
     "sekil": null

@@ -33,10 +33,13 @@ seçilmez").
    → soru ("hangi ilacı seçersin / hangisini vermezsin?") → cevap → neden (ve en çok karıştırılan seçenek neden yanlış).
    Vaka bilgisi kaynaktaki endikasyon/kontrendikasyon/yan etkiden kurulur.
 5. **Çıkmış paragrafı (`## S: <sayfa> cikmis`):** parça girdisindeki ilgili çıkmışlardan konuyu en iyi öğretenler sesli
-   çözülür: kök kısaca → doğru cevap → neden → tuzak. Hepsini sırayla okumak gerekmez; aynı bilgiyi soran çıkmışlar tek
-   paragrafta toplanır. `dogrulanmis=evet` olan çıkmışın bilgisi anlatılan cümlenin sonuna `[ç:<id>]` konur ve hemen ardından
-   özgün bir uyarı cümlesi gelir ("… çıkmış sınavda sorulmuştur."). Doğrulanmamış banka sorusu için "geçmiş yıllarda bu
-   konudan şöyle bir soru soruldu" denir, `[ç:]` konmaz (H96).
+   anlatılır, **okunmaz** (H802, kullanıcı kararı 2026-12-09): soru kökü ve şıklar söylenmez; öğretmen/doktor gibi
+   **sınavın neyi yokladığı → çözmek için ne bilmek gerektiği → nedeni (mekanizma) → en çok karıştırılan nokta** anlatılır
+   ("Sınavda sülfonamidin yenidoğanda neden verilmediği soruldu. Bunu çözmek için bilmen gereken: …, çünkü …").
+   "banka", "soruda", "şık", "doğru cevap", "soru kökü" sözcükleri ve "şöyle bir soru soruldu" kalıbı YASAK (kapı `[cikmis_uslup]`).
+   Aynı bilgiyi yoklayan çıkmışlar tek paragrafta toplanır. `dogrulanmis=evet` olan çıkmışın bilgisi anlatılan cümlenin sonuna
+   `[ç:<id>]` konur ve hemen ardından özgün bir uyarı cümlesi gelir ("… çıkmış sınavda sorulmuştur."); doğrulanmamış
+   çıkmışta `[ç:]` konmaz (H96).
 6. **Giriş/son tekrar:** ilk parça 3–6 cümlelik yol haritası (dersin ilaç grupları ve klinik önemi); son parça `# B: Son tekrar`
    bölümünde en kritik 8–15 klinik bilgiyi kısa cümlelerle toplar (yeni bilgi yok).
 7. **Dil ve imla:** sade, saygılı öğretmen dili, "sen" hitabı. Türkçe imla (TDK), ilaç adı Türkçe yazımla (siprofloksasin,
