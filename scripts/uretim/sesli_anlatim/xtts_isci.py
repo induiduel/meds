@@ -56,7 +56,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import okunus  # noqa: E402 — kısaltma okunuşu ("de ne a" → "denea"); yalnız modele giden metin
 VERI = Path(os.environ.get("MEDS_XTTS_VERI", Path.home() / ".local/share/meds-xtts"))
 SR = 24000
-KBPS = 64
+KBPS = 128  # H797 (2026-12-09): yüksek kalite 128 kbps (eski 64); düşük kopya dusuk_bit.py 32 kbps
 ARA_SN = 0.6  # paragraf sonu sessizliği (Gemini çıktısıyla aynı)
 BOLUM_ONCE_SN = 0.6  # bölüm başı (ilk parça hariç) önde sessizlik
 KARAKTER_SN = 14.0  # XTTS Türkçe ~ karakter/sn (süre denetimi için kaba ölçü)

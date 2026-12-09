@@ -225,7 +225,7 @@ def main():
     raw = struct.pack('<%dh' % len(yeni), *yeni)
     yedek = mp3.with_suffix('.yedek.mp3')
     if not yedek.exists(): os.rename(mp3, yedek)
-    subprocess.run([FF, '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '64k', str(mp3)], input=raw, check=True)
+    subprocess.run([FF, '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '128k', str(mp3)], input=raw, check=True)
     kayit = json.load(open(KOK / 'kayit.json'))
     v = next(x for x in kayit[key] if x['id'] == vid)
     v['sureSn'] = round(len(yeni) / SR); v['bayt'] = mp3.stat().st_size; v['zamanlama'] = yeni_zam

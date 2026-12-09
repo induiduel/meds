@@ -52,7 +52,7 @@ def main():
     yedek = mp3.with_name(f'{vid}.kapanis-oncesi.mp3')
     if not yedek.exists(): os.rename(mp3, yedek)
     raw = struct.pack('<%dh' % len(pcm), *pcm)
-    subprocess.run([y.FF, '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '64k', str(mp3)], input=raw, check=True)
+    subprocess.run([y.FF, '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '128k', str(mp3)], input=raw, check=True)
     kayit = json.load(open(y.KOK / 'kayit.json'))
     v = next(x for x in kayit[key] if x['id'] == vid)
     v['bayt'] = mp3.stat().st_size

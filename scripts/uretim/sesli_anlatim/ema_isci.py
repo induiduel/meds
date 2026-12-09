@@ -61,7 +61,7 @@ import okunus  # noqa: E402 — kısaltma okunuşu düzeltmesi
 VERI = Path(os.environ.get("MEDS_EMA_VERI", Path.home() / ".local/share/meds-ema"))
 SAGLAYICI = "ema-yerel"
 SR = 24000
-KBPS = 64
+KBPS = 128  # H797 (2026-12-09): yüksek kalite 128 kbps (eski 64); düşük kopya dusuk_bit.py 32 kbps
 ARA_SN = 0.6  # paragraf sonu sessizliği (XTTS/Gemini çıktısıyla aynı)
 BOLUM_ONCE_SN = 0.6  # bölüm başı (ilk parça hariç) önde sessizlik
 KARAKTER_SN = 18.0  # EMA hız 1.0'da Türkçe ~ karakter/sn (ders metninde ölçüldü; süre denetimi için)
