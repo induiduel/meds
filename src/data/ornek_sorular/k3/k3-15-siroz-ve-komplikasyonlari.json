@@ -1,0 +1,1705 @@
+{
+ "id": "k3-15-siroz-ve-komplikasyonlari",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Siroz ve Komplikasyonları",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Kenan Koşar",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "Karaciğerin protein, safra, glikojen, detoksifikasyon ve immün görevlerini sayar (s. 2).",
+   "_s": [
+    2
+   ],
+   "_bp": "bp1",
+   "_baslik": "Karaciğerin görevleri: protein ve yağ sentezi, safra üretimi, glikojen depolama, detoksifikasyon, eliminasyon ve immün yanıt",
+   "sorular": []
+  },
+  {
+   "no": 2,
+   "metin": "Sirozu hepatik yapısal bozulma ve rejenerasyon nodülü olarak tanımlar, geri dönüşlülüğünü evreye göre yorumlar (s. 3).",
+   "_s": [
+    3
+   ],
+   "_bp": "bp2",
+   "_baslik": "Siroz hepatik yapısal bozulma ve rejenerasyon nodüllerinin oluşumudur; fibrozisin geç aşamasıdır",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Siroz ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Rejenerasyon nodülleri oluşmadan fibrozis tek başına sirozdur",
+      "B": "İleri evrede yalnızca ilaç tedavisiyle tamamen düzelir",
+      "C": "Hepatik yapı korunur, yalnızca fonksiyon bozulur",
+      "D": "Erken evrelerde altta yatan nedenin tedavisiyle geri dönüşlü olabilir",
+      "E": "Geç evrede de nedenin tedavisiyle her zaman tamamen düzelir"
+     },
+     "dogru": "D",
+     "aciklama": "Siroz, rejenerasyon nodülleriyle giden yapısal bozulmadır. Erken evrede nedene yönelik tedavi geri dönüşü sağlayabilir; ileri evrede tek seçenek karaciğer naklidir.",
+     "sik_aciklamalari": {
+      "A": "Siroz tanımı yalnızca fibrozis değil, hepatik yapısal bozulma ile rejenerasyon nodüllerinin birlikte oluşmasıdır. Nodül oluşumu olmayan fibrozis henüz siroz aşamasına gelmemiştir.",
+      "B": "İleri evre siroz geri dönüşsüz kabul edilir ve bu düzeydeki tek tedavi seçeneği karaciğer naklidir. İlaç tedavisi yapısal bozulmayı tamamen düzeltmez.",
+      "C": "Sirozda hem hepatik yapı hem de işlev bozulur; yapısal bozulma ve rejenerasyon nodülleri tanımın temel parçasıdır. Yapının korunduğunu, yalnız işlevin bozulduğunu söylemek siroz kavramıyla çelişir ve sirozu salt fonksiyonel bir sorun gibi gösterir.",
+      "D": "Siroz fibrozisin geç aşamasıdır ve erken evrelerde nedenin ortadan kaldırılması yapısal bozulmayı geriletebilir. Bu nedenle geri dönüşlülük olasılığını belirten ifade doğrudur.",
+      "E": "Geri dönüşlülük yalnızca erken evrelerde mümkündür; ileri evrede siroz geri dönüşsüz sayılır. Nedene yönelik tedavi ileri evrede nakil ihtiyacını ortadan kaldırmaz."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q01"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Sirozun başlıca etiyolojik nedenlerini ve en sık nedenleri sayar (s. 4).",
+   "_s": [
+    4
+   ],
+   "_bp": "bp3",
+   "_baslik": "Sirozun başlıca etiyolojik nedenleri: hepatit B-C, alkol, non-alkolik yağlı karaciğer, otoimmün ve metabolik hastalıklar",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi sirozun en sık görülen nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Hepatit B",
+      "B": "Hepatit C",
+      "C": "Alkol",
+      "D": "Non-alkolik steatohepatit",
+      "E": "Wilson hastalığı"
+     },
+     "dogru": "E",
+     "aciklama": "Sirozun en sık nedenleri hepatit B ve C, alkol ve non-alkolik steatohepatittir. Wilson hastalığı bu en sık nedenler arasında sayılmaz.",
+     "sik_aciklamalari": {
+      "A": "Hepatit B kronik viral hepatit olarak sirozun en sık nedenleri arasında sayılır. Nedene yönelik tedavi, yani hepatit B tedavisi, dekompansasyon gelişimini azaltır ve yaşam beklentisini artırır.",
+      "B": "Hepatit C kronik viral hepatit olarak sirozun en sık görülen nedenlerinden biridir. Hepatit C'nin tedavisi dekompansasyon gelişimini azaltır ve yaşam beklentisini artırır.",
+      "C": "Alkol, hepatit B-C ve NASH ile birlikte sirozun en sık nedenlerinden biridir. Bu nedenle nedene yönelik tedavide alkolün bırakılması en önemli adımdır; dekompansasyon gelişimini azaltır ve yaşam beklentisini artırır.",
+      "D": "Non-alkolik steatohepatit, yani NASH denen yağlı karaciğerin iltihaplı biçimi, hepatit B, hepatit C ve alkolle birlikte en sık nedenler arasında sayılır. Bu yüzden 'en sık nedenlerden biri değildir' diyen bu soruda cevap olamaz.",
+      "E": "Sirozun en sık nedenleri hepatit B-C, alkol ve NASH'tır; Wilson hastalığı bu gruba girmez. Soru 'en sık nedenlerden biri değildir' dediği için doğru cevap Wilson hastalığıdır."
+     },
+     "s": 3,
+     "kazanim": 3,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q02"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Etiyolojik tedavinin ve rifaksimin, albümin, statin, beta blokerin siroz progresyonuna etkisini açıklar (s. 5).",
+   "_s": [
+    5
+   ],
+   "_bp": "bp4",
+   "_baslik": "Sirozda etiyolojik nedene yönelik tedavi dekompansasyonu azaltır; rifaksimin, albümin, statin ve beta bloker progresyonu yavaşlatır",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Bağırsak-karaciğer aksına etki ederek siroz progresyonunu yavaşlatabilen ilaç aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Albümin",
+      "B": "Statin",
+      "C": "Propranolol",
+      "D": "Spironolakton",
+      "E": "Rifaksimin"
+     },
+     "dogru": "E",
+     "aciklama": "Rifaksimin bağırsak-karaciğer aksını hedefler. Albümin dolaşımı, statin inflamasyonu, beta bloker ise portal basıncı hedefleyerek progresyonu yavaşlatır.",
+     "sik_aciklamalari": {
+      "A": "Albümin, sistemik dolaşım disfonksiyonunu düzelterek siroz progresyonunu yavaşlatan bir tedavidir. Etki alanı bağırsak-karaciğer aksı değil sistemik dolaşımdır; bu aksı hedefleyen ajan rifaksimindir.",
+      "B": "Statin inflamasyonu azaltarak siroz progresyonunu yavaşlatabilen bir ilaçtır. Etkisini bağırsak kaynaklı yolak üzerinden değil inflamasyonun baskılanması yoluyla gösterir; bağırsak-karaciğer aksı rifaksiminin alanıdır.",
+      "C": "Propranolol gibi nonselektif beta blokerler portal basıncı düşürerek siroz progresyonunu yavaşlatabilir. Etki yeri portal dolaşımdır; bağırsak-karaciğer aksına etki eden ajan ise rifaksimindir.",
+      "D": "Spironolakton asitte ilk başlanan antimineralokortikoid diüretiktir ve böbrekte sodyum tutulumunu azaltır. Asit tedavisinde yer alır; bağırsak-karaciğer aksını hedeflemediği için bu soruda cevap olamaz.",
+      "E": "Rifaksimin bağırsak-karaciğer aksı üzerinden etki eden bir antibiyotiktir. Bu aksı hedeflediği için siroz progresyonunu yavaşlatabilen girişimler arasında doğru yanıttır."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q03"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Mikronodüler ve makronodüler sirozu nedenleriyle eşleştirir (s. 6).",
+   "_s": [
+    6
+   ],
+   "_bp": "bp5",
+   "_baslik": "Mikronodüler ve makronodüler siroz sınıflaması etiyoloji açısından spesifik değildir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi mikronodüler sirozla ilişkili değildir?",
+     "secenekler": {
+      "A": "Kronik viral hepatitler",
+      "B": "Alkol",
+      "C": "Hemokromatoz",
+      "D": "Kolestatik nedenler",
+      "E": "Hepatik venöz çıkış yolu obstrüksiyonu"
+     },
+     "dogru": "A",
+     "aciklama": "Mikronodüler siroz 3 mm altı nodüllerle alkol, hemokromatoz, kolestatik nedenler ve hepatik venöz çıkış obstrüksiyonuyla ilişkilidir. Kronik viral hepatitler makronodüler sirozdadır.",
+     "sik_aciklamalari": {
+      "A": "Kronik viral hepatitler makronodüler sirozla ilişkilidir ve nodüller 3 mm'den büyüktür. Mikronodüler grupta yer almadığı için 'ilişkili değildir' diyen soruda doğru yanıt budur.",
+      "B": "Alkol, 3 mm altındaki küçük nodüllerle giden mikronodüler sirozun tipik nedenidir; alkolik siroz bu gruba girer. Soru mikronodüler sirozla ilişkisi olmayanı sorduğundan bu seçenek elenir.",
+      "C": "Hemokromatoz, 3 mm'den küçük nodüllerle giden mikronodüler sirozun nedenleri arasında sayılır. Mikronodüler sınıfla ilişkili olduğu için 'ilişkili değildir' sorusunda elenir.",
+      "D": "Kolestatik nedenler mikronodüler siroz grubundadır ve nodüller 3 mm'den küçüktür. Soru ilişkili olmayan nedeni sorduğu için bu seçenek elenir; doğru cevap makronodüler grubun nedenidir.",
+      "E": "Hepatik venöz çıkış yolu obstrüksiyonu da mikronodüler sirozla ilişkili nedenler arasındadır. Mikronodüler grupta yer aldığı için bu soruda doğru cevap olamaz; makronodüler grup kronik viral hepatitleri içerir."
+     },
+     "s": 6,
+     "kazanim": 5,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q04"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Kompanse ve dekompanse siroz bulgularını ve yıllık geçiş oranını ayırt eder (s. 7).",
+   "_s": [
+    7
+   ],
+   "_bp": "bp6",
+   "_baslik": "Kompanse dönemde asemptomatik olabilen siroz, dekompansasyonla asit, ikter, varis kanaması ve ensefalopati verir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Uzun süredir alkol kullanan 56 yaşındaki erkek hasta karın şişliği, sarılık ve uyku düzensizliğiyle başvuruyor. Bu tablo sirozun hangi evresini gösterir?",
+     "secenekler": {
+      "A": "Kompanse siroz",
+      "B": "Erken fibrozis",
+      "C": "Basit karaciğer yağlanması",
+      "D": "Akut viral hepatit",
+      "E": "Dekompanse siroz"
+     },
+     "dogru": "E",
+     "aciklama": "Asit, ikter, varis kanaması ve hepatik ensefalopati dekompansasyonla ortaya çıkar. Kompanse evreden dekompanse evreye geçiş yılda yüzde beş ile yedi oranındadır.",
+     "sik_aciklamalari": {
+      "A": "Kompanse dönemde hastalar asemptomatik olabilir ya da halsizlik, kilo kaybı gibi nonspesifik yakınmalar görülür. Asit, sarılık ve ensefalopati bu evreye uymaz.",
+      "B": "Erken fibrozis nodül oluşumu öncesi aşamadır ve klinik olarak genellikle sessizdir. Asit, ikter ve ensefalopati gibi dekompansasyon bulguları bu evrede beklenmez, bu yüzden hastadaki tabloyu açıklamaz.",
+      "C": "Basit karaciğer yağlanması yapısal bozulma ve komplikasyon yapan bir evre değildir. Asit, ikter ve uyku düzensizliği gibi bulgular sirozun ileri, dekompanse evresine işaret eder ve yağlanmayla açıklanamaz.",
+      "D": "Akut viral hepatit kısa sürede gelişen karaciğer iltihabıdır. Uzun süreli alkol öyküsü ve asitle birlikte uyku bozukluğu kronik, dekompanse tabloyu düşündürür.",
+      "E": "Asit, ikter ve hepatik ensefalopatiye bağlı uyku düzensizliği dekompansasyonun klinik bulgularıdır. Bu nedenle dekompanse siroz doğru yanıttır ve yaşam beklentisi ortalama 12 yıldan 2 yıla düşer."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q05"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Sirozun evrelemesinde Child-Pugh-Turcotte ve MELD skorlarını kullanır (s. 8).",
+   "_s": [
+    8
+   ],
+   "_bp": "bp7",
+   "_baslik": "Sirozun evrelemesinde Child-Pugh-Turcotte ve MELD skorları kullanılır",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirozun evrelemesinde kullanılan MELD skoruyla ilgili: I. Total bilirubin bileşenlerinden biridir. II. Kreatinin bileşenlerinden biridir. III. INR bileşenlerinden biridir. IV. Albümin bileşenlerinden biridir. Hangileri doğrudur?",
+     "secenekler": {
+      "A": "I, II ve III",
+      "B": "I ve IV",
+      "C": "II ve IV",
+      "D": "Yalnız I",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "A",
+     "aciklama": "MELD skoru total bilirubin, kreatinin, INR ile hesaplanır. Sirozun evrelemesinde Child-Pugh-Turcotte skoruyla birlikte kullanılır.",
+     "sik_aciklamalari": {
+      "A": "MELD skorunun bileşenleri total bilirubin, kreatinin, INR olduğundan birinci, ikinci ve üçüncü ifadeler doğrudur. Dördüncü ifade yanlış olduğu için yanıt bu bileşimdir.",
+      "B": "Birinci ifade doğrudur; ancak albümin MELD skorunun bileşeni değildir. Dördüncü ifade yanlış olduğu için bu seçenek elenir; MELD total bilirubin, kreatinin ve INR ile hesaplanır.",
+      "C": "İkinci ifade doğrudur; dördüncü ifade ise yanlıştır çünkü albümin MELD skorunda yer almaz. Üçüncü ifade de doğru olduğu için bu seçenek eksiktir.",
+      "D": "Total bilirubin MELD bileşenlerinden biridir ancak tek bileşen değildir. Kreatinin ve INR de skora girdiği için yalnız birinci ifadeyi seçen bu seçenek eksik kalır.",
+      "E": "Dört ifadenin hepsi doğru olsaydı bu seçenek geçerli olurdu. Albümin Child-Pugh-Turcotte skorunda yer alır, MELD skorunda yer almaz; bu yüzden dördüncü ifade bu seçeneği geçersiz kılar."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q06"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Sirozun periferik fizik muayene bulgularını sayar (s. 9).",
+   "_s": [
+    9
+   ],
+   "_bp": "bp8",
+   "_baslik": "Sirozun periferik fizik muayene bulguları: spider anjiom, palmar eritem, jinekomasti, asit ve splenomegali",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirozun periferik fizik muayene bulgularıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Parotid bez hipertrofisi alkolle ilişkilidir",
+      "B": "Spider anjiom ve jinekomasti saptanabilir",
+      "C": "Palmar eritem ve tenar atrofi sirozda görülmez",
+      "D": "Splenomegali ve abdominal kollateraller görülebilir",
+      "E": "Testiküler atrofi ve flapping tremor görülebilir"
+     },
+     "dogru": "C",
+     "aciklama": "Sirozun periferik bulguları sarılık, telenjiektazi, spider anjiom, jinekomasti, palmar eritem, tenar atrofi ve testiküler atrofidir. Parotid hipertrofisi alkolle ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Parotid bez hipertrofisi özellikle alkole bağlı sirozda görülen periferik bir bulgudur. Doğru bir ifade olduğundan 'yanlış olan' aranırken bu seçenek seçilmez.",
+      "B": "Spider anjiom ve jinekomasti, sirozun periferik fizik muayene bulguları arasında yer alır. Sirozu doğru tarif ettiğinden yanlış ifade arayan soruda bu seçenek elenir.",
+      "C": "Palmar eritem ve tenar atrofi sirozun periferik bulgularındandır. Sirozda görülmediğini söyleyen ifade yanlış olduğundan 'yanlış olan' sorusunun doğru cevabı bu seçenektir.",
+      "D": "Fizik muayenede splenomegali ve abdominal kollateraller portal hipertansiyonu yansıtır; Cruveilhier-Baumgarten üfürümü de saptanabilir. Doğru bir ifadedir, bu yüzden yanlış ifade soran soruda cevap olmaz.",
+      "E": "Testiküler atrofi ve flapping tremor sirozun muayene bulguları arasındadır; flapping tremor hepatik ensefalopatiyle de ilişkilidir. İfade sirozdaki bulgularla uyumludur ve yanlış olan seçilirken dışarıda kalır."
+     },
+     "s": 9,
+     "kazanim": 8,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q07"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Sirozda AST, ALT, ALP, bilirubin, albümin ve PT değişikliklerini yorumlar (s. 11).",
+   "_s": [
+    11
+   ],
+   "_bp": "bp9",
+   "_baslik": "Sirozda AST ve ALT genelde orta düzeyde artar; ALP, GGT, bilirubin, albümin ve PT değişiklikleri görülür",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi sirozda laboratuvar bulgusu olarak beklenmez?",
+     "secenekler": {
+      "A": "PT uzaması",
+      "B": "AST yüksekliği",
+      "C": "Albümin düzeyinde artış",
+      "D": "ALP yüksekliği",
+      "E": "Bilirubin artışı"
+     },
+     "dogru": "C",
+     "aciklama": "Sirozda albümin düşer, PT uzar, bilirubin ilerledikçe artar. AST ve ALT orta düzeyde yükselir; genelde AST ALT değerinden büyüktür.",
+     "sik_aciklamalari": {
+      "A": "Karaciğer pıhtılaşma faktörlerini sentezler; sirozda sentez azaldığı için PT uzar. Bu bulgu sirozda beklenen laboratuvar değişikliğidir, bu yüzden 'beklenmez' sorusunda elenir.",
+      "B": "AST sirozda genelde orta düzeyde artar ve çoğunlukla ALT değerinden yüksektir. Normal düzeyler de sirozu dışlatmaz; AST yüksekliği beklenen bir bulgu olduğu için elenir.",
+      "C": "Albümin karaciğerde sentezlenir; sirozda sentez işlevi azaldığı için düzeyi düşer. Albümin artışı beklenen bir bulgu olmadığından 'beklenmez' sorusunun doğru cevabı bu seçenektir.",
+      "D": "ALP sirozda iki ila üç kat yükselebilir; belirgin yükseklikler PBC ve PSK ile ilişkili olabilir. GGT de ALP ile birlikte artabilir, bu yüzden bu bulgu beklenir ve seçenek elenir.",
+      "E": "Kompanse dönemde bilirubin normal olabilir, ancak siroz ilerledikçe bilirubin artar. İlerleyen hastalıkta bilirubin artışı beklenen bir bulgu olduğu için 'beklenmez' sorusunda elenir."
+     },
+     "s": 11,
+     "kazanim": 9,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q08"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Sirozda hiponatremi, trombositopeni, lökopeni, anemi ve globulin değişimini mekanizmasıyla açıklar (s. 12).",
+   "_s": [
+    12
+   ],
+   "_bp": "bp10",
+   "_baslik": "Sirozda hiponatremi, trombositopeni, lökopeni ve anemi görülür; globulinler artar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirozdaki hematolojik ve elektrolit değişikliklerle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Hiponatremi serbest su atılımının artmasına bağlıdır",
+      "B": "Trombositopeni konjestif splenomegaliyle ilişkilidir",
+      "C": "Lökopeni hipersplenizmle ilişkilidir",
+      "D": "Anemi multifaktöriyeldir",
+      "E": "Globulin düzeyleri artar"
+     },
+     "dogru": "A",
+     "aciklama": "Sirozda hiponatremi serbest su atılımının bozulması ve ADH artışıyla ilişkilidir. Trombositopeni splenomegali, lökopeni hipersplenizm kaynaklıdır; globulinler artar.",
+     "sik_aciklamalari": {
+      "A": "Sirozda hiponatremi, serbest su atılımındaki bozulma ve ADH artışına bağlıdır; atılımın artmasına bağlı değildir. İfade yanlış olduğu için doğru cevap budur.",
+      "B": "Trombositopeni, konjestif splenomegali ve azalmış trombopoetin düzeyiyle ilişkilidir; büyüyen dalakta trombositler tutulur. Doğru bir ifade olduğundan yanlış ifadeyi arayan soruda bu seçenek elenir.",
+      "C": "Lökopeni hipersplenizmle ilişkilidir; büyümüş dalak kan hücrelerini tutarak beyaz küre sayısını düşürür. Bu ifade doğrudur ve yanlış olan seçilirken dışarıda kalır.",
+      "D": "Sirozdaki anemi tek bir nedene bağlanamaz; birden fazla mekanizmanın birleşimiyle oluşur, yani multifaktöriyeldir. İfade doğrudur; yanlış ifade soran soruda cevap olamaz.",
+      "E": "Sirozda globulin düzeyleri artar ve beta-gama köprüleşmesi görülür. Laboratuvar bulgusuyla uyuştuğundan doğrudur ve yanlış olan arandığında bu seçenek elenir."
+     },
+     "s": 12,
+     "kazanim": 10,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q09"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Sirozda USG bulgularını ve görüntüleme yöntemlerini sayar (s. 13).",
+   "_s": [
+    13
+   ],
+   "_bp": "bp11",
+   "_baslik": "Sirozda USG ile artmış ekojenite, düzensiz sınırlar ve nodülarite görülür; diğer görüntüleme yöntemleri kullanılır",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Sirozda ultrasonografide karaciğer loblarına ilişkin tipik bulgu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sol lobda atrofi, sağ lobda hipertrofi",
+      "B": "Tüm loblarda eşit büyüme",
+      "C": "Yalnız kaudat lobda atrofi",
+      "D": "Karaciğer boyutunda değişiklik olmaması",
+      "E": "Sağ lobda atrofi, kaudat ve sol lobda hipertrofi"
+     },
+     "dogru": "E",
+     "aciklama": "Sirozda USG artmış ekojenite, düzensiz sınır ve nodülarite gösterir; sağ lobda atrofi, kaudat ve sol lobda hipertrofi vardır. USG HCC taramasında da kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Sirozda atrofi sağ lobda gelişir, sol lobda değil. Sol lobda atrofi, sağ lobda hipertrofi diyen ifade ters yönlüdür ve ultrasonografideki tipik lob değişikliğini yanlış tarif eder.",
+      "B": "Sirozda loblar eşit büyümez; sağ lob küçülürken kaudat lob ve sol lob büyür. Tüm loblarda eşit büyüme, tarif edilen bu seçici lob değişikliğiyle uyuşmaz.",
+      "C": "Atrofi sağ lobdadır; kaudat lobda ise hipertrofi görülür. Yalnız kaudat lobda atrofiyi sirozun tipik bulgusu gibi sunmak, sirozdaki lob değişikliğiyle çelişir.",
+      "D": "Sirozda USG'de artmış ekojenite, düzensiz sınırlar ve nodülarite ile birlikte lob oranı değişir. Boyut değişimi olmaması tipik bulguya uymaz.",
+      "E": "USG'de sağ lobda atrofi, kaudat ve sol lobda hipertrofi sirozun karakteristik lob değişikliğidir. Artmış ekojenite ve nodülarite ile birlikte doğru yanıt budur."
+     },
+     "s": 13,
+     "kazanim": 11,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q10"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Elastografinin kullanım alanını ve sertliği etkileyen faktörleri açıklar (s. 14).",
+   "_s": [
+    14
+   ],
+   "_bp": "bp12",
+   "_baslik": "Elastografi hepatik fibrozisi değerlendirir; karaciğer sertliği pek çok faktörle ilişkilidir",
+   "sorular": []
+  },
+  {
+   "no": 13,
+   "metin": "Transient elastografide F2 ve F4 fibrozis eşik değerlerini bilir (s. 15).",
+   "_s": [
+    15
+   ],
+   "_bp": "bp13",
+   "_baslik": "Transient elastografide F2 fibrozis için >7 kPa, F4 için >11-14 kPa eşik değerleri kullanılır",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Transient elastografide F4 fibrozis tanısı için kullanılan kesme değeri aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": ">7 kPa",
+      "B": "<5 kPa",
+      "C": ">3 kPa",
+      "D": ">11-14 kPa",
+      "E": ">25 kPa"
+     },
+     "dogru": "D",
+     "aciklama": "Transient elastografide F2 fibrozis için 7 kPa üzeri, F4 fibrozis için 11-14 kPa üzeri eşik değerleri kullanılır. Ölçüm sağ lobdan 9-10-11. interkostal aralıktan yapılır.",
+     "sik_aciklamalari": {
+      "A": "7 kPa üzeri değer transient elastografide F2 fibrozis için kullanılan kesme değeridir. F4 fibrozis, yani siroz, için gereken değer daha yüksektir ve 11-14 kPa üzeridir.",
+      "B": "5 kPa altı değerler, F2 eşiği olan 7 kPa'nın da altındadır; F4 kesme değeri olamaz. F4 için 11-14 kPa üzeri gerekir.",
+      "C": "3 kPa üzerindeki değer fibrozis evrelemesinde tanımlı bir kesme değeri olarak kullanılmaz. Evreleme için eşikler F2'de 7 kPa, F4'te 11-14 kPa üzeridir; 3 kPa bu eşiklerin çok altındadır.",
+      "D": "Transient elastografide F4 fibrozis, yani siroz, için kesme değeri 11-14 kPa üzeridir. F2 için ise 7 kPa üzeri kullanılır; sorulan değer bu aralık olduğundan doğru cevap bu seçenektir.",
+      "E": "25 kPa üzeri değer, F4 eşiği olan 11-14 kPa'nın çok üzerindedir. Tanımlı kesme değerleri F2 için 7 kPa, F4 için 11-14 kPa üzeridir."
+     },
+     "s": 15,
+     "kazanim": 13,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q11"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Sirozun komplikasyonlarını sayar (s. 16).",
+   "_s": [
+    16
+   ],
+   "_bp": "bp14",
+   "_baslik": "Sirozun komplikasyonları: asit, hidrotoraks, hiponatremi, kanama, infeksiyon, böbrek, kardiyovasküler, HCC ve ensefalopati",
+   "sorular": []
+  },
+  {
+   "no": 15,
+   "metin": "Dekompansasyonu tanımlar, risk faktörlerini ve nakil değerlendirmesini açıklar (s. 17).",
+   "_s": [
+    17
+   ],
+   "_bp": "bp15",
+   "_baslik": "Komplikasyonlardan birinin gelişmesi dekompansasyon demektir; risk faktörleri ve nakil değerlendirmesi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirozda dekompansasyonla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Komplikasyonlardan birinin gelişmesi dekompansasyon demektir",
+      "B": "Kanama ve infeksiyon dekompansasyon için risk faktörüdür",
+      "C": "Dekompanse hasta karaciğer nakli açısından değerlendirilir",
+      "D": "Portal ven trombozu gelişimi dekompansasyon bulgusudur",
+      "E": "Dehidratasyon ve konstipasyon dekompansasyonu kolaylaştırabilir"
+     },
+     "dogru": "D",
+     "aciklama": "Dekompansasyon asit, varis kanaması, ensefalopati gibi komplikasyonlardan birinin gelişmesidir. Portal ven trombozu ve kardiyomiyopati bu tanıma girmez; hasta nakil için değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "Sirozun komplikasyonlarından birinin, yani asit, ikter, varis kanaması ya da ensefalopatinin gelişmesi dekompansasyon demektir. İfade doğru olduğu için 'yanlıştır' sorusunda elenir.",
+      "B": "Kanama, infeksiyon, alkol alımı, ilaçlar, dehidratasyon ve konstipasyon dekompansasyonu tetikleyen risk faktörleridir. İfade doğru bilgiyi verdiği için 'yanlış olan' sorusunda elenir.",
+      "C": "Dekompansasyon gelişmişse hasta karaciğer nakli açısından değerlendirilmelidir. İfade bu yönlendirmeyle uyuştuğu için doğrudur ve 'yanlış olan' sorusunda bu seçenek elenir.",
+      "D": "Portal ven trombozu ve kardiyomiyopati gelişimi dekompansasyon bulgusu sayılmaz. Bunları dekompansasyon bulgusu olarak sunan ifade yanlış olduğu için doğru cevap budur.",
+      "E": "Dehidratasyon ve konstipasyon, dekompansasyon gelişimi için risk faktörleri arasındadır ve dekompansasyonu kolaylaştırır. İfade doğru olduğu için 'yanlış olan' sorusunda elenir."
+     },
+     "s": 17,
+     "kazanim": 15,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q12"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Asitin tanımını, sıklığını ve patogenezini açıklar (s. 18).",
+   "_s": [
+    18
+   ],
+   "_bp": "bp16",
+   "_baslik": "Asit portal hipertansiyona bağlı abdomende sıvı birikimidir ve sirozun en sık komplikasyonudur",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi asitin sonucu olarak gelişen bir durum değildir?",
+     "secenekler": {
+      "A": "Trombositopeni",
+      "B": "Spontan bakteriyel peritonit",
+      "C": "Restriktif ventilatuar disfonksiyon",
+      "D": "Abdominal herni",
+      "E": "Çalışma ve sosyal hayatın olumsuz etkilenmesi"
+     },
+     "dogru": "A",
+     "aciklama": "Asit sirozun en sık komplikasyonudur ve SBP, restriktif ventilatuar disfonksiyon ve abdominal herniye yol açar. Trombositopeni hipersplenizm ve azalmış trombopoetinle ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Trombositopeni konjestif splenomegali ve azalmış trombopoetin düzeyine bağlıdır; asitin sonucu değildir. Bu nedenle 'asitin sonucu olarak gelişmeyen' durumu soran bu soruda doğru cevap bu seçenektir.",
+      "B": "Spontan bakteriyel peritonit asit sıvısının infeksiyonudur ve asitin neden olduğu komplikasyonlardandır. Asit bu infeksiyon için zemin hazırlar; bu yüzden asitin sonucu olarak elenir.",
+      "C": "Karında biriken sıvı diyaframı yukarı iter ve restriktif ventilatuar disfonksiyona yol açar. Bu durum asitin sonuçlarından biridir, bu yüzden 'sonucu değildir' sorusunda elenir.",
+      "D": "Asitle artan karın içi basınç abdominal herni gelişimine neden olur. Herni asitin komplikasyonları arasındadır, bu yüzden 'sonucu değildir' sorusunda elenir.",
+      "E": "Asit hastanın çalışma ve sosyal hayatını olumsuz etkiler; distansiyon ve solunum kısıtlılığı günlük işlevi azaltır. Bu etki asitin sonuçlarındandır, bu yüzden elenir."
+     },
+     "s": 18,
+     "kazanim": 16,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q13"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik hastalarda asit patogenezinde renal sodyum retansiyonuna yol açan mekanizma aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Portal basıncın azalması",
+      "B": "Albümin sentezinin artması",
+      "C": "Glikojen depolanmasının artması",
+      "D": "RAAS ve sempatik sinir sistemi aktivasyonu",
+      "E": "Kupffer hücre işlevinin artması"
+     },
+     "dogru": "D",
+     "aciklama": "Asit portal hipertansiyona bağlıdır; RAAS ve sempatik sinir sistemi aktivasyonu böbrekte sodyum tutulumuna yol açar. Asit sirozun en sık komplikasyonudur ve on yılda hastaların yüzde altmışında gelişir.",
+     "sik_aciklamalari": {
+      "A": "Asit portal hipertansiyona bağlıdır; yani portal basınç artar, azalmaz. Portal basıncın azalması sıvı birikimini açıklamaz; mekanizmanın temelinde basınç yüksekliği ve renal sodyum retansiyonu vardır.",
+      "B": "Sirozda albümin sentezi azalır, artmaz. Düşük albümin onkotik basıncı düşürür; ancak renal sodyum tutulumunu başlatan mekanizma RAAS ve sempatik sinir sistemi aktivasyonudur.",
+      "C": "Glikojen depolama karaciğerin metabolik görevidir ve açken glukoz kaynağı sağlar. Böbrekteki sodyum tutulumuyla ilişkisi yoktur; asitteki sodyum retansiyonu bu işleve bağlı değildir.",
+      "D": "Portal hipertansiyonla birlikte RAAS ve sempatik sinir sistemi aktive olur ve böbrek sodyumu tutar. Böylece sıvı birikir; doğru mekanizma budur.",
+      "E": "Kupffer hücreleri karaciğerin immün yanıtına katılan hücrelerdir. Asitteki renal sodyum retansiyonu bu hücrelerin işleviyle açıklanmaz; sorumlu mekanizma RAAS ve sempatik sistem aktivasyonudur."
+     },
+     "s": 18,
+     "kazanim": 16,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q14"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Diagnostik parasentezi, SAAG ve SBP ölçütlerini yorumlar (s. 19).",
+   "_s": [
+    19
+   ],
+   "_bp": "bp17",
+   "_baslik": "Asitte diagnostik parasentez: asit sıvısı tetkikleri, SAAG ve SBP ölçütleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Asit sıvısında SAAG değerinin 1,1 g/dL ve üzerinde olması tanıda neyi gösterir?",
+     "secenekler": {
+      "A": "SBP varlığını",
+      "B": "Portal tipte asiti",
+      "C": "Hepatik hidrotoraksı",
+      "D": "Refrakter asiti",
+      "E": "Bakterasiti"
+     },
+     "dogru": "B",
+     "aciklama": "SAAG 1,1 g/dL ve üzeri portal tipte asiti gösterir. Hücre sayımı, total protein, albümin ve kültür de asit sıvısından çalışılır.",
+     "sik_aciklamalari": {
+      "A": "SBP tanısı SAAG ile değil, asitte 250/mm3 üzerinde nötrofil sayısı ya da pozitif kültürle konur. SAAG yalnız asitin portal tipte olup olmadığını gösterir, infeksiyonu göstermez.",
+      "B": "SAAG 1,1 g/dL ve üzeri olduğunda portal tipte asit düşünülür; sirozdaki portal hipertansif asit bu gruba girer. Doğru yanıt budur.",
+      "C": "Hepatik hidrotoraks sirotik hastada transuda vasfında plevral efüzyondur ve tanısı diagnostik torasentezle konur. SAAG bu tablonun ölçütü değildir, asit sıvısının tipini belirler.",
+      "D": "Refrakter asit, diüretik tedaviye yanıt vermeyen ya da diüretik komplikasyonları nedeniyle yeterli doz verilemeyen asittir ve klinik ölçütlerle tanımlanır. SAAG bu tanımın parçası değildir.",
+      "E": "Bakterasit, asit kültürünün pozitif olmasıdır ve infeksiyon bulgusu yoksa izlenir. SAAG değeri kültür sonucunu yansıtmaz; SAAG asitin portal hipertansiyonla ilişkisini gösterir."
+     },
+     "s": 19,
+     "kazanim": 17,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q15"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Grade 3 asit nedeniyle hastaneye başvuran 61 yaşındaki sirotik hastadan parasentezle sıvı alınıyor. Asit kültürü için aşağıdakilerden hangisi doğru yaklaşımdır?",
+     "secenekler": {
+      "A": "Örneğin laboratuvara sonra gönderilmesi",
+      "B": "Yalnız hücre sayımı istenmesi",
+      "C": "Kültürün yalnız ateş varsa alınması",
+      "D": "Yatak başında kan kültürü şişelerine 10 mL ekim",
+      "E": "Örneğin oda sıcaklığında bekletilmesi"
+     },
+     "dogru": "D",
+     "aciklama": "Asit kültürü mutlaka yatak başında, kan kültürü şişelerine 10 mL ekilerek yapılır. Hücre sayımı, total protein ve albümin de çalışılır.",
+     "sik_aciklamalari": {
+      "A": "Örnek laboratuvara sonradan gönderilirse bekleme sırasında üreme verimi düşer. Bu yüzden kültür yatak başında, kan kültürü şişelerine 10 mL ekilerek hazırlanmalıdır.",
+      "B": "Asit sıvısından hücre sayımı, total protein, albümin ve kültür birlikte çalışılmalıdır. Yalnız hücre sayımı istemek, kültürü ve proteini atladığı için infeksiyon açısından eksik bilgi verir.",
+      "C": "Grade 2-3 asiti olan ya da herhangi bir komplikasyonla başvuran her hastada diagnostik parasentez yapılır. Kültür ateş varlığına bağlı olmadan çalışılmalıdır; kültürü yalnız ateşe bağlamak yanlıştır.",
+      "D": "Asit kültürü mutlaka yatak başında, kan kültürü şişelerine 10 mL ekilerek yapılır. Bu yöntem üreme olasılığını artırdığı için doğru yaklaşımdır.",
+      "E": "Bekletme asit kültürünün verimini düşürür; örnek bekletilmeden, yatak başında kan kültürü şişelerine ekilmelidir. Oda sıcaklığında bekletmek bu kurala aykırıdır ve üreme olasılığını azaltır."
+     },
+     "s": 19,
+     "kazanim": 17,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q16"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Komplike olmayan asitte sodyum kısıtlaması ve diüretik tedavisini uygular (s. 20).",
+   "_s": [
+    20
+   ],
+   "_bp": "bp18",
+   "_baslik": "Komplike olmayan asitte sodyum kısıtlaması ve diüretik tedavi; tens asitte boşaltıcı parasentez",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Distal tübülde sodyum geri emilimine etki ederek komplike olmayan asitte ilk başlanan diüretik aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Spironolakton",
+      "B": "Furosemid",
+      "C": "Albümin",
+      "D": "Terlipressin",
+      "E": "Baklofen"
+     },
+     "dogru": "A",
+     "aciklama": "Komplike olmayan asitte orta düzeyde sodyum kısıtlaması yapılır ve ilk ajan spironolaktondur. Gerekirse furosemid eklenir.",
+     "sik_aciklamalari": {
+      "A": "Spironolakton antimineralokortikoiddir ve komplike olmayan asitte ilk seçilen ajandır. Doz artışı 72 saatten önce yapılmaz; bu nedenle doğru yanıt budur.",
+      "B": "Furosemid, spironolaktona gerekirse eklenen ikinci diüretiktir. Komplike olmayan asitte tedaviye spironolaktonla başlanır; furosemidin tek başına ilk ajan olarak seçilmesi bu sıraya uymaz.",
+      "C": "Albümin diüretik değildir; büyük hacimli parasentezde ve SBP'de replasman için kullanılır. Asit tedavisinde sodyum atılımını artıran ilk ajan olarak seçilmez, bu rol spironolaktona aittir.",
+      "D": "Terlipressin vazokonstriktör bir ajandır ve hepatorenal sendrom ile varis kanamasında kullanılır. Distal tübülde sodyum geri emilimini etkilemez, bu yüzden asit tedavisinde diüretik yerine geçmez.",
+      "E": "Baklofen diüretik kaynaklı kas kramplarında kullanılır ve günlük 30 mg verilir. Kramplara yönelik bir ilaç olduğu için asit sıvısını mobilize etmez ve ilk diüretik olamaz."
+     },
+     "s": 20,
+     "kazanim": 18,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q17"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Komplike olmayan asit tedavisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Diyette orta düzeyde sodyum kısıtlaması uygulanır",
+      "B": "Potasyum 6 mmol/L üzerindeyse spironolakton kesilir",
+      "C": "Kas kramplarında albümin infüzyonu ya da baklofen kullanılır",
+      "D": "Ödemi olmayan hastada günlük kilo kaybı 0,5 L'yi geçmemelidir",
+      "E": "Spironolakton dozu 24 saatte bir artırılabilir"
+     },
+     "dogru": "E",
+     "aciklama": "Spironolakton doz artışı 72 saatten önce yapılmaz. Sodyum 125 mmol/L altı, AKI, hepatik ensefalopati ve kontrol edilemeyen kramplarda diüretik kesilir.",
+     "sik_aciklamalari": {
+      "A": "Komplike olmayan asitte diyette orta düzeyde sodyum kısıtlaması uygulanır; bu günde 80-120 mmol sodyum, yani yaklaşık 4,6-6,9 g tuz demektir. Doğru bir ifade olduğundan 'yanlış olan' sorusunda elenir.",
+      "B": "Potasyumun 6 mmol/L üzerinde olması spironolaktonun kesilmesini gerektirir; potasyum 3 mmol/L altındaysa furosemid kesilir. İfade doğru olduğu için 'yanlış olan' sorusunda elenir.",
+      "C": "Diüretik tedavisi sırasında kontrol edilemeyen kas kramplarında diüretik kesilir; kramplar için albümin infüzyonu ya da günde 30 mg baklofen kullanılabilir. Bu ifade de doğrudur ve yanlış olan arandığında elenir.",
+      "D": "Periferik ödemi olmayan hastada günlük kilo kaybı 0,5 L'yi, ödem varsa 1 L'yi geçmemelidir. İfade bu sınırlarla uyuştuğu için doğrudur ve 'yanlış olan' sorusunda elenir.",
+      "E": "Spironolakton doz artışı 72 saatten önce yapılmaz; 24 saatte bir artırmak bu kurala aykırıdır. İfade yanlış olduğu için doğru cevap budur."
+     },
+     "s": 20,
+     "kazanim": 18,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q18"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Tens asitte boşaltıcı parasentez ve albümin replasmanını açıklar (s. 21).",
+   "_s": [
+    21
+   ],
+   "_bp": "bp19",
+   "_baslik": "Tens asitte boşaltıcı parasentez sonrası dolaşım bozukluğu ve albümin replasmanı",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Tens asit nedeniyle boşaltıcı parasentez yapılan hastada post parasentez dolaşım bozukluğunda: I. Böbrek yetmezliği II. Dilüsyonel hiponatremi III. Yaşam beklentisinde artış ifadelerinden hangileri görülür?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I ve III",
+      "C": "II ve III",
+      "D": "Yalnız III",
+      "E": "I, II ve III"
+     },
+     "dogru": "A",
+     "aciklama": "Post parasentez dolaşım bozukluğu böbrek yetmezliği, dilüsyonel hiponatremi, hepatik ensefalopati ve yaşam beklentisinde azalmaya yol açar. Önlemek için 5 L üzeri parasentezde litre başına 8 g albümin verilir.",
+     "sik_aciklamalari": {
+      "A": "Post parasentez dolaşım bozukluğunda böbrek yetmezliği ve dilüsyonel hiponatremi gelişir, yaşam beklentisi ise azalır. Birinci ve ikinci ifadeler doğru olduğu için bu seçenek doğrudur.",
+      "B": "Birinci ifade doğrudur ancak üçüncü ifade yanlıştır; post parasentez dolaşım bozukluğunda yaşam beklentisi artmaz, azalır. İkinci ifadeyi de dışarıda bıraktığı için bu seçenek eksiktir ve elenir.",
+      "C": "İkinci ifade doğru, üçüncü ifade yanlıştır. Böbrek yetmezliği de görüldüğü için birinci ifadeyi dışarıda bırakmak eksik olur; ayrıca yaşam beklentisi artmaz, azalır.",
+      "D": "Üçüncü ifade yanlıştır; yaşam beklentisinde artış değil azalma görülür. Yalnız bu ifadeyi seçmek yanlış önermeyi onaylar ve böbrek yetmezliği ile dilüsyonel hiponatremiyi dışarıda bırakır.",
+      "E": "Üç ifadenin hepsi doğru olsaydı bu seçenek geçerli olurdu. Üçüncü ifade yanlış olduğundan seçenek elenir; post parasentez dolaşım bozukluğunda yaşam beklentisi artmaz, azalır."
+     },
+     "s": 21,
+     "kazanim": 19,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q19"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Refrakter asiti ve tanı ölçütlerini tanımlar (s. 22).",
+   "_s": [
+    22
+   ],
+   "_bp": "bp20",
+   "_baslik": "Refrakter asit tanımı ve tanı ölçütleri: diüretiğe dirençli ve diüretiğe dayanıksız asit",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Refrakter asit tanısı için en az bir hafta uygulanması gereken yoğun diüretik tedavinin dozu hangisidir?",
+     "secenekler": {
+      "A": "Spironolakton 100 mg ve furosemid 40 mg",
+      "B": "Spironolakton 400 mg ve furosemid 160 mg",
+      "C": "Spironolakton 200 mg ve furosemid 80 mg",
+      "D": "Yalnız furosemid 160 mg",
+      "E": "Yalnız spironolakton 400 mg"
+     },
+     "dogru": "B",
+     "aciklama": "Refrakter asit tanısı için hasta en az bir hafta spironolakton 400 mg ve furosemid 160 mg ile tedavi edilir ve günlük 90 mmol altı sodyumlu diyet uygular. Dört günde ortalama 0,8 kg altı kilo kaybı yanıtsızlıktır.",
+     "sik_aciklamalari": {
+      "A": "100 mg spironolakton ve 40 mg furosemid, tabloda tanımlanan yoğun diüretik tedavi dozu değildir. Refrakterlik değerlendirmesi için 400 mg ve 160 mg gerekir.",
+      "B": "Refrakter asit tanısı için hasta en az bir hafta günlük 400 mg spironolakton ve 160 mg furosemid almalıdır. Bu doz kombinasyonu doğru yanıttır ve sodyum kısıtlı diyetle birlikte uygulanır.",
+      "C": "200 mg spironolakton ve 80 mg furosemid, tabloda tanımlanan yoğun doz değildir. Refrakter asit tanısı için en az bir hafta 400 mg spironolakton ve 160 mg furosemid gerekir.",
+      "D": "Refrakter asit tanı ölçütü iki ajanın, spironolakton ve furosemidin, birlikte yoğun dozda verilmesini içerir. Yalnız furosemid 160 mg ile değerlendirme yapılmaz, spironolakton 400 mg da gereklidir.",
+      "E": "Spironolakton 400 mg tanımlı yoğun dozun yalnız yarısıdır. Tanı ölçütü için furosemid 160 mg de birlikte verilmelidir ve bu tedavi en az bir hafta sürdürülmelidir."
+     },
+     "s": 22,
+     "kazanim": 20,
+     "gorsel": true,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q20"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi diüretik kaynaklı komplikasyon ölçütlerinden biri değildir?",
+     "secenekler": {
+      "A": "Serum sodyumunun 125 mmol/L altına inmesi",
+      "B": "Serum potasyumunun 4 mmol/L olması",
+      "C": "Serum potasyumunun 6 mmol/L üzerine çıkması",
+      "D": "Engelleyici kas kramplarının gelişmesi",
+      "E": "Diüretik kaynaklı ensefalopati gelişmesi"
+     },
+     "dogru": "B",
+     "aciklama": "Diüretik kaynaklı komplikasyonlar ensefalopati, kreatininde yüzde yüzden fazla artışla 2 mg/dL üzerine çıkış, sodyumun 125 mmol/L altına inmesi, potasyumun 3 altı ya da 6 mmol/L üzeri olması ve engelleyici kramplardır.",
+     "sik_aciklamalari": {
+      "A": "Serum sodyumunun 10 mmol/L üzerinde düşüşle 125 mmol/L altına inmesi diüretik kaynaklı hiponatremi ölçütüdür. Bu nedenle komplikasyon sayılır.",
+      "B": "Potasyum 4 mmol/L normal aralıktadır; diüretik komplikasyonu potasyumun 3 mmol/L altına inmesi ya da 6 mmol/L üzerine çıkmasıdır. Ölçüt olmadığı için 'değildir' sorusunun doğru cevabı budur.",
+      "C": "Potasyumun 3 mmol/L altına inmesi ya da 6 mmol/L üzerine çıkması, uygun önlemlere rağmen sürüyorsa diüretik kaynaklı komplikasyon ölçütüdür. Dolayısıyla bu değerler tanımlı komplikasyon sayılır.",
+      "D": "Engelleyici kas kramplarının gelişmesi diüretik kaynaklı komplikasyon ölçütlerinden biridir ve etkili diüretik dozunun kullanılmasını kısıtlar. Ölçüt olduğu için 'değildir' sorusunda elenir.",
+      "E": "Başka presipitan olmaksızın gelişen ensefalopati, diüretik kaynaklı komplikasyon ölçütlerinden biridir ve etkili diüretik dozunun kullanılmasını engeller. Tanımlı ölçütlerden biri olduğundan, ölçüt olmayanı soran soruda cevap olamaz."
+     },
+     "s": 22,
+     "kazanim": 20,
+     "gorsel": true,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q21"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Refrakter asitte LVP, albümin ve TIPS yaklaşımını açıklar (s. 23).",
+   "_s": [
+    23
+   ],
+   "_bp": "bp21",
+   "_baslik": "Refrakter asitte LVP ve albümin, TIPS değerlendirmesi ve TIPS önerilmeyen durumlar",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Refrakter asitte TIPS uygulanmasını engelleyen durumlardan biri değildir. Aşağıdakilerden hangisi bu durumdur?",
+     "secenekler": {
+      "A": "Aktif infeksiyon varlığı",
+      "B": "Progresif böbrek yetmezliği",
+      "C": "Serum bilirubininin 2 mg/dL olması",
+      "D": "Trombosit sayısının 75 binin altında olması",
+      "E": "Grade 2 ve üzeri hepatik ensefalopati"
+     },
+     "dogru": "C",
+     "aciklama": "TIPS bilirubin 3 mg/dL üzerinde, ağır ensefalopati, aktif infeksiyon ve progresif böbrek yetmezliğinde önerilmez. Bilirubin 2 mg/dL bu sınırın altında kaldığından engel değildir.",
+     "sik_aciklamalari": {
+      "A": "Aktif infeksiyon varlığı TIPS önerilmeyen durumlar arasında sayılır. Engel olduğu için bu seçenek elenir; engel olmayan durum bilirubin sınırının altındaki değerdir.",
+      "B": "Progresif böbrek yetmezliği de TIPS önerilmeyen durumlardandır. TIPS'i engelleyen bir durum olduğundan, engel olmayanı soran bu soruda bu seçenek elenir.",
+      "C": "TIPS için bilirubin sınırı 3 mg/dL üzeridir; 2 mg/dL bu sınırın altında olduğu için engel oluşturmaz. Bu yüzden 'engel değildir' sorusunun doğru cevabı budur.",
+      "D": "Trombosit sayısının 75 binin altında olması TIPS önerilmeyen durumlar arasındadır. Engelleyici bir ölçüt olduğu için bu seçenek doğru cevap olamaz.",
+      "E": "Grade 2 ve üzeri hepatik ensefalopati TIPS önerilmeyen durumdur. Engelleyici bir ölçüt olduğundan, engel olmayanı soran soruda bu seçenek elenir."
+     },
+     "s": 23,
+     "kazanim": 21,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q22"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Hepatik hidrotoraksın mekanizmasını, tanısını ve tedavisini açıklar (s. 24).",
+   "_s": [
+    24
+   ],
+   "_bp": "bp22",
+   "_baslik": "Hepatik hidrotoraks, sirotik hastada transuda vasfında plevral efüzyondur",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hepatik hidrotoraksın oluşum mekanizması aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Plevral zarın doğrudan infeksiyonu",
+      "B": "Kalp yetmezliğine bağlı hidrostatik basınç artışı",
+      "C": "Akciğer kanserinin plevraya yayılması",
+      "D": "Sağ diyafragma defektlerinden asitin yer değiştirmesi",
+      "E": "Pulmoner embolinin plevral sıvı yapması"
+     },
+     "dogru": "D",
+     "aciklama": "Hepatik hidrotoraks, kardiyak-pulmoner-plevral hastalık yokluğunda sirotik hastada görülen transuda vasfında efüzyondur. Sağ diyafragma defektleri üzerinden asit sıvısı göğse geçer.",
+     "sik_aciklamalari": {
+      "A": "Plevral zarın infeksiyonu ampiyem tablosunu oluşturur. Hepatik hidrotoraks ise transuda vasfındadır ve infeksiyöz bir zar iltihabı değildir; asit sıvısının diyafragmadan geçişiyle oluşur.",
+      "B": "Kalp yetmezliği plevral transuda yapabilir; ancak hepatik hidrotoraks, kardiyak-pulmoner-plevral hastalık yokluğunda sirotik hastada görülen efüzyondur. Kalp yetmezliğine bağlı basınç artışı bu tablonun mekanizması değildir.",
+      "C": "Malign plevral efüzyon tümör yayılımına bağlıdır ve genellikle eksüda vasfındadır. Hepatik hidrotoraks ise sirotik hastada transuda vasfında görülür ve mekanizması asitin diyafragma defektlerinden geçişidir.",
+      "D": "Sağ diyafragmadaki defektlerden, inspiryumda intratorasik negatif basınca bağlı olarak asit sıvısı plevral aralığa geçer. Hepatik hidrotoraksın mekanizması budur; yanıt doğrudur.",
+      "E": "Pulmoner emboli bir pulmoner hastalık nedenidir; hepatik hidrotoraks tanımı kardiyak-pulmoner-plevral hastalık yokluğunu gerektirir. Gerçek mekanizma sağ diyafragma defektlerinden asitin göğse geçmesidir."
+     },
+     "s": 24,
+     "kazanim": 22,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q23"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Hepatik hidrotoraksla ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Diagnostik torasentezle tanı konur ve ampiyem dışlanır",
+      "B": "Plörodezi birinci basamak tedavidir",
+      "C": "Plevral sıvı eksüda vasfındadır",
+      "D": "Hastalar nakil açısından değerlendirilmez",
+      "E": "Yalnız kalp yetmezliğinde görülür"
+     },
+     "dogru": "A",
+     "aciklama": "Hepatik hidrotoraksta tanı diagnostik torasentezle konur ve ampiyem dışlanır. Birinci basamak tedavi diüretikler ve torasentezdir; hastalar nakil açısından değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "Diagnostik torasentez hem hepatik hidrotoraks tanısını koydurur hem de ampiyemi dışlar. İfade tanı yaklaşımıyla uyuştuğu için doğrudur ve doğru cevap bu seçenektir.",
+      "B": "Plörodezi ve mesh onarımı yalnız refrakter hepatik hidrotoraks olgularında uygulanır. Birinci basamak tedavi diüretikler ve torasentezdir; bu yüzden plörodezi birinci basamak değildir.",
+      "C": "Hepatik hidrotoraks transuda vasfında bir plevral efüzyondur. Eksüda vasfında bir sıvı hepatik hidrotoraksla uyuşmaz ve başka bir plevral nedeni düşündürür.",
+      "D": "Hepatik hidrotoraksı olan hastalar karaciğer nakli açısından değerlendirilmelidir. Hastaların nakil açısından değerlendirilmediğini söyleyen ifade, bu yönlendirmeye aykırı olduğu için yanlıştır.",
+      "E": "Hepatik hidrotoraks, kardiyak-pulmoner-plevral hastalık yokluğunda sirotik hastada görülen plevral efüzyondur. Yalnız kalp yetmezliğinde görüldüğünü söylemek bu tanımla çelişir."
+     },
+     "s": 24,
+     "kazanim": 22,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q24"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Sirotik hastada infeksiyon yatkınlığını ve en sık infeksiyonları açıklar (s. 25).",
+   "_s": [
+    25
+   ],
+   "_bp": "bp23",
+   "_baslik": "Sirotik hastalarda bakteriyel infeksiyonlar sıktır; en sık infeksiyonlar ve patojenler",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Sirotik hastalarda en sık görülen infeksiyonlar aşağıdakilerden hangisinde doğru olarak verilmiştir?",
+     "secenekler": {
+      "A": "Menenjit, endokardit, osteomiyelit",
+      "B": "Apandisit, divertikülit, kolesistit",
+      "C": "SBP, üriner sistem infeksiyonu, pnömoni, sellülit",
+      "D": "Septik artrit, perikardit, mediastinit",
+      "E": "Otitis media, sinüzit, farenjit"
+     },
+     "dogru": "C",
+     "aciklama": "Sirotik hastalarda SBP, üriner sistem infeksiyonu, pnömoni ve sellülit en sık görülen infeksiyonlardır. En sık patojenler gram negatif bakteriler ile gram pozitif koklardır.",
+     "sik_aciklamalari": {
+      "A": "Menenjit, endokardit ve osteomiyelit sirotik hastada görülebilen ama en sık infeksiyonlar arasına girmeyen tablolardır. Sirotik hastada sık görülenler karın, idrar yolu, akciğer ve deri kaynaklıdır.",
+      "B": "Apandisit, divertikülit ve kolesistit cerrahi nedenli karın içi hastalıklardır. Sirotik hastada sık görülen karın infeksiyonu ise cerrahi neden olmaksızın asitte gelişen SBP'dir.",
+      "C": "Sirotik hastalarda SBP, üriner sistem infeksiyonu, pnömoni ve sellülit en sık görülen infeksiyonlardır. En sık patojenler gram negatif bakteriler ve gram pozitif koklardır; yanıt doğrudur.",
+      "D": "Septik artrit, perikardit ve mediastinit sirotik hastalarda sık infeksiyonlar arasında değildir. En sık odaklar asit, üriner sistem, akciğer ve deridir.",
+      "E": "Otitis media, sinüzit ve farenjit sirotik hastaya özgü sık infeksiyonlar olarak anılmaz. Sirotik hastada en sık infeksiyonlar SBP, üriner sistem infeksiyonu, pnömoni ve sellülittir."
+     },
+     "s": 25,
+     "kazanim": 23,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q25"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik hastalarda infeksiyon yatkınlığıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Disbiyozis vardır",
+      "B": "Bakteriyel translokasyon azalmıştır",
+      "C": "Portosistemik şantlar bulunur",
+      "D": "NOD2 varyantı SBP riskini artırır",
+      "E": "Karaciğer disfonksiyonu yatkınlığa katkıda bulunur"
+     },
+     "dogru": "B",
+     "aciklama": "Sirozda karaciğer disfonksiyonu, portosistemik şantlar, disbiyozis, artmış bakteriyel translokasyon, immünsüpresyon ve genetik etkenler infeksiyon yatkınlığı yapar.",
+     "sik_aciklamalari": {
+      "A": "Disbiyozis, yani bağırsak florasının bozulması, sirotik hastada infeksiyon yatkınlığını artıran etkenler arasında sayılır. İfade doğru olduğu için 'yanlıştır' sorusunda elenir.",
+      "B": "Sirozda bakteriyel translokasyon azalmaz, artar; bağırsaktaki bakteriler dolaşıma daha kolay geçer. Azaldığını söyleyen ifade yanlış olduğu için 'yanlış olan' sorusunun doğru cevabı bu seçenektir.",
+      "C": "Portosistemik şantlar infeksiyon yatkınlığı nedenleri arasında sayılır; bağırsak kaynaklı bakteriler karaciğer süzgecinden geçmeden dolaşıma ulaşabilir. İfade doğru olduğu için elenir.",
+      "D": "NOD2 varyantı taşıyanlarda bakteriyel muramil dipeptidin tanınması bozulur ve SBP riski artar. İfade bu bilgiyle uyuştuğu için doğrudur ve 'yanlış olan' sorusunda elenir.",
+      "E": "Karaciğer disfonksiyonu, immünsüpresyon ve genetik etkenler sirotik hastada infeksiyon yatkınlığının nedenleri arasındadır. İfade doğru olduğu için 'yanlış olan' sorusunda elenir."
+     },
+     "s": 25,
+     "kazanim": 23,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q26"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "SBP tanısını, klinik bulgularını ve sekonder peritonitten ayrımını yapar (s. 26).",
+   "_s": [
+    26
+   ],
+   "_bp": "bp24",
+   "_baslik": "Spontan bakteriyel peritonit asitte cerrahi neden olmaksızın görülen infeksiyondur; tanı ve sekonder peritonitten ayrım",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Asiti olan 58 yaşındaki sirotik hastada rutin parasentezde asit kültürü pozitif saptanıyor; hastada ateş ve karın ağrısı yok. Aşağıdakilerden hangisi uygun yaklaşımdır?",
+     "secenekler": {
+      "A": "Hemen cerrahi laparotomi yapmak",
+      "B": "Hiç izlemeden bırakmak",
+      "C": "Kültürü yinelemek",
+      "D": "Yalnız diüretik dozunu artırmak",
+      "E": "Karaciğer nakli planlamak"
+     },
+     "dogru": "C",
+     "aciklama": "Bakterasit, infeksiyon bulgusu varsa ya da ikinci örneklemede de kültür pozitifse tedavi edilir. SBP tanısı ise asitte 250 üzeri PNL ve ya da pozitif kültürle konur.",
+     "sik_aciklamalari": {
+      "A": "Cerrahi neden olmaksızın asitte gelişen infeksiyon SBP'dir ve cerrahi girişim gerektirmez. Laparotomi sekonder peritonit düşünüldüğünde gündeme gelir; belirtisiz kültür pozitifliğinde ilk adım değildir.",
+      "B": "Bakterasit tedavisiz ve izlemsiz bırakılmaz; ikinci örnekleme yapılır ve infeksiyon bulgusu gelişirse tedavi başlanır. Hiç izlemeden bırakmak bu yaklaşıma aykırıdır.",
+      "C": "Belirtisiz kültür pozitifliği bakterasit olarak değerlendirilir ve ikinci örneklemede de kültür pozitifse ya da infeksiyon bulgusu gelişirse tedavi edilir. Bu yaklaşım doğrudur.",
+      "D": "Diüretik dozu asit kontrolü için ayarlanır ve infeksiyonu tedavi etmez. Pozitif kültürün bakterasit olarak değerlendirilmesi ve ikinci örneklemeyle izlenmesi gerekir.",
+      "E": "Nakil değerlendirmesi dekompansasyon geliştiğinde yapılır, tek bir kültür pozitifliği nedeniyle yapılmaz. Belirtisiz hastada ilk adım, ikinci örneklemede de kültür pozitif olup olmadığına bakmaktır."
+     },
+     "s": 26,
+     "kazanim": 24,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q27"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Sekonder bakteriyel peritoniti SBP'den ayırmaya yardımcı olan bulgu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Asit sıvısında düşük protein düzeyi",
+      "B": "Kültürde multipl organizmaların üremesi",
+      "C": "Yalnız tek tip bakteri üremesi",
+      "D": "Yaygın olmayan hafif karın ağrısı",
+      "E": "Asit nötrofil sayısının sınırda olması"
+     },
+     "dogru": "B",
+     "aciklama": "Sekonder bakteriyel peritonit lokalize abdominal bulgu, çok yüksek asit nötrofili, kültürde multipl organizma ve yüksek asit proteiniyle SBP'den ayrılır. SBP cerrahi neden olmaksızın gelişir.",
+     "sik_aciklamalari": {
+      "A": "Düşük asit total proteini, yani 1,5 g/dL altı değer, SBP için risk faktörüdür. Sekonder peritonitte ise asit proteini yüksektir; bu nedenle düşük protein sekonder peritoniti SBP'den ayırmaz, SBP'yi destekler.",
+      "B": "Sekonder peritonitte kültürde multipl organizmalar, lokalize abdominal bulgular, çok yüksek asit nötrofili ve yüksek asit proteini görülür. Bu nedenle çoklu üreme doğru yanıttır.",
+      "C": "Yalnız tek tip bakteri üremesi ayırt edici değildir; sekonder peritonitte kültürde multipl organizmalar üretilir. Ayrımı çoklu üreme, lokalize karın bulguları, çok yüksek asit nötrofili ve yüksek asit proteini sağlar.",
+      "D": "Sekonder peritonitte lokalize abdominal semptomlar ve bulgular belirgindir. Bu nedenle hafif ve yaygın olmayan ağrı ayırt edici değildir; ayırıcı olan lokalize karın bulgularıdır.",
+      "E": "Sekonder peritonitte asit nötrofili çok yüksektir; nötrofil sayısının sınırda olması sekonder peritoniti düşündürmez. Ayırt edici olan çok yüksek nötrofil sayısıdır."
+     },
+     "s": 26,
+     "kazanim": 24,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q28"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "SBP tedavisini antibiyotik ve albümin ile planlar (s. 27).",
+   "_s": [
+    27
+   ],
+   "_bp": "bp25",
+   "_baslik": "SBP tedavisi geniş spektrumlu antibiyotik ve albümin replasmanıdır",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "SBP tedavisinde kısa dönem mortaliteyi ve hepatorenal sendromu önlemek için ilk gün uygulanan albümin miktarı hangisidir?",
+     "secenekler": {
+      "A": "1,5 g/kg",
+      "B": "0,5 g/kg",
+      "C": "1 g/kg",
+      "D": "3 g/kg",
+      "E": "8 g/kg"
+     },
+     "dogru": "A",
+     "aciklama": "SBP'de geniş spektrumlu antibiyotikle birlikte albümin uygulanır: birinci gün 1,5 g/kg, üçüncü gün 1 g/kg. Amaç kısa dönem mortaliteyi ve hepatorenal sendromu önlemektir.",
+     "sik_aciklamalari": {
+      "A": "SBP'de albümin birinci gün 1,5 g/kg, üçüncü gün 1 g/kg verilir. İlk gün miktarı bu nedenle 1,5 g/kg'dır, yanıt doğrudur.",
+      "B": "0,5 g/kg, SBP'de uygulanan albümin dozlarından biri değildir. Birinci gün 1,5 g/kg, üçüncü gün 1 g/kg verilir; birinci gün miktarı bunun üç katıdır.",
+      "C": "1 g/kg, SBP'de üçüncü günde uygulanan albümin miktarıdır. Soru birinci günü sorduğundan bu doz yetersizdir; birinci gün miktarı 1,5 g/kg'dır ve amaç hepatorenal sendromu önlemektir.",
+      "D": "3 g/kg, SBP için önerilen birinci gün albümin miktarının iki katıdır. Önerilen birinci gün miktarı 1,5 g/kg, üçüncü gün miktarı 1 g/kg'dır; 3 g/kg bu dozlardan hiçbirine uymaz.",
+      "E": "8 g/L, litre başına verilen albümin miktarıdır ve 5 L üzeri parasentezde uygulanır. SBP tedavisinde kullanılan miktar bu değildir."
+     },
+     "s": 27,
+     "kazanim": 25,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q29"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "SBP primer ve sekonder proflaksisini koşullarıyla açıklar (s. 28).",
+   "_s": [
+    28
+   ],
+   "_bp": "bp26",
+   "_baslik": "SBP proflaksisi: norfloksasin ile primer proflaksi koşulları ve sekonder proflaksi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "SBP primer proflaksisi koşullarıyla ilgili: I. Child-Pugh skoru 9 ve üzeri II. Bilirubin 3 mg/dL ve üzeri III. Asit total proteini 1,5 g/dL altı IV. Normal renal fonksiyon. Hangileri koşullar arasındadır?",
+     "secenekler": {
+      "A": "I ve IV",
+      "B": "I, II ve III",
+      "C": "II ve IV",
+      "D": "Yalnız IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "B",
+     "aciklama": "SBP primer proflaksisinde günde 400 mg norfloksasin verilir. Koşullar Child-Pugh 9 ve üzeri, bilirubin 3 mg/dL ve üzeri, bozulmuş renal fonksiyon ya da hiponatremi ve asit proteini 1,5 g/dL altıdır.",
+     "sik_aciklamalari": {
+      "A": "Birinci ifade doğrudur; ancak koşul normal değil, bozulmuş renal fonksiyondur. Dördüncü ifade yanlış olduğu için bu seçenek elenir ve ikinci ile üçüncü koşulları dışarıda bırakır.",
+      "B": "Primer proflaksi koşulları Child-Pugh 9 ve üzeri ile bilirubin 3 mg/dL ve üzeridir. Asit total proteini 1,5 g/dL altı ve bozulmuş renal fonksiyon ya da hiponatremi de koşuldur. Birinci, ikinci ve üçüncü ifadeler doğrudur.",
+      "C": "İkinci ifade doğrudur ve dördüncü ifade yanlıştır; üçüncü ifade de koşullardandır. Bu seçenek hem yanlış dördüncü ifadeyi içerir hem de birinci ve üçüncü koşulları eksik bırakır.",
+      "D": "Yalnız dördüncü ifade seçilirse yanlış önerme onaylanır. Koşul normal değil bozulmuş renal fonksiyondur; Child-Pugh 9 ve üzeri, bilirubin 3 mg/dL ve üzeri ve asit proteini 1,5 g/dL altı da dışarıda kalır.",
+      "E": "Dört ifade arasında normal renal fonksiyon bir koşul değildir; koşul bozulmuş renal fonksiyon ya da hiponatremidir. Bu nedenle dördüncü ifadeyi de içeren, hepsini kapsayan seçenek yanlıştır."
+     },
+     "s": 28,
+     "kazanim": 26,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q30"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "Sirotik hastada üst GİS kanamayı varis kanaması olarak yönetir ve proflaksiyi açıklar (s. 29).",
+   "_s": [
+    29
+   ],
+   "_bp": "bp27",
+   "_baslik": "Sirotik hastada üst GİS kanama varis kanaması olarak kabul edilir; varis taraması ve NSBB",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Sirotik hastada üst gastrointestinal sistem kanaması aksi ispat edilene kadar hangi kanama olarak kabul edilir?",
+     "secenekler": {
+      "A": "Peptik ülser kanaması",
+      "B": "Mallory-Weiss yırtığı",
+      "C": "Anjiyodisplazi kanaması",
+      "D": "Varis kanaması",
+      "E": "Hemoroid kanaması"
+     },
+     "dogru": "D",
+     "aciklama": "Sirotik hastada üst gastrointestinal kanama aksi ispat edilene kadar varis kanamasıdır ve mortalitesi yüksektir. Dekompansasyon gelişen her hasta gastroskopik olarak varis açısından değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "Peptik ülser sirotik hastada da kanama yapabilir ancak varsayılan tanı değildir. Sirotik hastada önce varis kanaması düşünülür; ayrım gastroskopik değerlendirmeyle yapılır.",
+      "B": "Mallory-Weiss yırtığı kusma sonrası gelişen mukozal yırtıktır. Sirotik hastada üst gastrointestinal kanamada ilk düşünülen neden değildir; varsayılan neden varis kanamasıdır.",
+      "C": "Anjiyodisplazi kanaması daha seyrek bir nedendir ve varsayılan tanı olarak anılmaz. Sirotik hastada üst gastrointestinal kanamada aksi ispat edilene kadar varsayılan tanı, portal hipertansiyona bağlı varis kanamasıdır.",
+      "D": "Sirotik hastada üst gastrointestinal kanama aksi ispat edilene kadar varis kanaması olarak yönetilir. Mortalite yüksek olduğundan bu varsayım doğru yaklaşımdır.",
+      "E": "Hemoroid alt gastrointestinal sistem kanaması kaynağıdır. Soru üst gastrointestinal kanamayı sorduğundan hemoroid düşünülmez; sirotik hastada üst kanamada aksi ispat edilene kadar varis kanaması kabul edilir."
+     },
+     "s": 29,
+     "kazanim": 27,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q31"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanamasının primer proflaksisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Yalnız NSBB etkilidir",
+      "B": "Band ve NSBB eşit etkilidir",
+      "C": "Yalnız band ligasyonu etkilidir",
+      "D": "Hiçbir yöntem etkili değildir",
+      "E": "Skleroterapi tek önerilen yöntemdir"
+     },
+     "dogru": "B",
+     "aciklama": "Varis kanamasının primer proflaksisinde EBL ve NSBB eşit oranda etkilidir. NSBB refrakter asit, düşük kan basıncı, yüksek kreatinin ya da düşük sodyumda azaltılır ya da kesilir.",
+     "sik_aciklamalari": {
+      "A": "Beta blokerler, yani NSBB, etkilidir; ancak band ligasyonu da aynı oranda etkili olduğundan 'yalnız NSBB etkilidir' demek eksiktir. İki yöntem birbirine eşit kabul edilir.",
+      "B": "Primer proflakside endoskopik band ligasyonu ve nonselektif beta blokerler eşit oranda etkilidir; ifade doğrudur. NSBB refrakter asitte ve sistolik basınç 90 mmHg altında azaltılır ya da kesilir. Kreatinin 1,5 mg/dL üzeri ya da sodyum 130 mmol/L altında da aynı uygulanır.",
+      "C": "Band ligasyonu primer proflakside etkilidir; ancak NSBB de eşit oranda etkilidir. Yalnız ligasyonun etkili olduğunu savunmak, beta blokerleri dışarıda bıraktığı için yanlıştır.",
+      "D": "Hem band ligasyonu hem NSBB primer proflakside etkili yöntemlerdir ve eşit oranda etkili kabul edilir. Hiçbir yöntemin etkili olmadığını söylemek bu nedenle yanlıştır.",
+      "E": "Primer proflakside skleroterapi tek önerilen yöntem değildir; band ligasyonu ve NSBB eşit etkili gösterilir. Skleroterapi endoskopik tedavi seçenekleri arasında sayılır, primer proflakside öne çıkarılmaz."
+     },
+     "s": 29,
+     "kazanim": 27,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q32"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "Varis kanamasında hemodinamik ve transfüzyon yaklaşımını uygular (s. 30).",
+   "_s": [
+    30
+   ],
+   "_bp": "bp28",
+   "_baslik": "Varis kanamada hemodinamik stabilite, damar yolu, kristaloid ve transfüzyon yaklaşımı",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Varis kanaması nedeniyle acile başvuran sirotik hastada hemoglobin 6,5 g/dL saptanıyor ve eritrosit transfüzyonu planlanıyor. Transfüzyon hedefi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Hemoglobini 12-14 düzeyine getirmek",
+      "B": "Hemoglobini 10-11 düzeyine getirmek",
+      "C": "Hemoglobini 15 üzerine çıkarmak",
+      "D": "Hemoglobini 8-9 düzeyine getirmek",
+      "E": "Transfüzyon yapmadan izlemek"
+     },
+     "dogru": "D",
+     "aciklama": "Varis kanamasında hemoglobin 7 altındaysa transfüzyon yapılır ve hedef 8-9 olur. Agresif transfüzyon portal basıncı artırarak yeniden kanama ve mortaliteyi yükseltir.",
+     "sik_aciklamalari": {
+      "A": "Hemoglobinin 12-14 düzeyine yükseltilmesi agresif transfüzyon anlamına gelir. Portal basıncı artırarak yeniden kanamaya, yani rebleeding'e ve mortalite artışına neden olabilir; hedef 8-9'dur.",
+      "B": "10-11 hedefi gereğinden yüksektir ve liberal transfüzyonu temsil eder. Önerilen hedef 8-9 aralığıdır; daha yüksek hedef portal basıncı artırarak yeniden kanama riskini yükseltir.",
+      "C": "15 üzeri hemoglobin hedefi aşırıdır. Agresif transfüzyon portal basınçta artışa yol açarak rebleeding ve mortaliteyi artırır; bu nedenle hedef 8-9 olarak belirlenir ve hastayı korumaz.",
+      "D": "Hemoglobin 7 altındaysa eritrosit transfüzyonu yapılır ve hedef düzey 8-9 olarak belirlenir. Bu hedef doğrudur; agresif transfüzyon portal basıncı artırır.",
+      "E": "Hemoglobin 7 altındayken transfüzyon yapmadan izlemek aktif kanamalı sirotik hastada güvenli değildir. Bu düzeyde eritrosit transfüzyonu endikasyonu vardır ve hedef düzey 8-9 olarak belirlenir."
+     },
+     "s": 30,
+     "kazanim": 28,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q33"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "Varis kanamasında vazoaktif ilaç ve antibiyotik proflaksisini uygular (s. 31).",
+   "_s": [
+    31
+   ],
+   "_bp": "bp29",
+   "_baslik": "Varis kanamada vazopressör tedavi ve antibiyotik proflaksisi: terlipressin, somatostatin, oktreotid, seftriakson",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanaması şüphesinde başlanan vazoaktif tedavilerle ilgili: I. Terlipressin II. Somatostatin III. Oktreotid IV. Furosemid. Hangileri bu amaçla kullanılır?",
+     "secenekler": {
+      "A": "I, II ve III",
+      "B": "I ve IV",
+      "C": "II ve IV",
+      "D": "Yalnız IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "A",
+     "aciklama": "Varis kanama şüphesinde vazopressör tedavi ve antibiyotik proflaksisi hemen başlanır. Terlipressin, somatostatin ve oktreotid kullanılır; antibiyotik olarak seftriakson verilir.",
+     "sik_aciklamalari": {
+      "A": "Terlipressin, somatostatin ve oktreotid varis kanamasında kullanılan vazoaktif ajanlardır ve kanama şüphesi olduğu anda başlanır. Birinci, ikinci ve üçüncü ifadeler doğrudur.",
+      "B": "Terlipressin varis kanamasında kullanılan vazoaktif ajandır; ancak furosemid vazoaktif tedavi değil diüretiktir. Somatostatin ve oktreotid de bu seçenekte eksik bırakıldığı için seçenek elenir.",
+      "C": "Somatostatin varis kanamasında kullanılır; furosemid ise kanama tedavisi değildir. Terlipressin ve oktreotid de dışarıda bırakıldığı için bu seçenek hem hatalı hem eksiktir.",
+      "D": "Furosemid asitte kullanılan bir diüretiktir. Varis kanamasında vazoaktif ajan sayılmaz; vazoaktif tedavi terlipressin, somatostatin ve oktreotidle yapılır, bu yüzden yalnız furosemid seçilemez.",
+      "E": "Dörtlü seçenek furosemidi de içerdiği için yanlıştır. Varis kanaması şüphesinde vazoaktif tedavi terlipressin, somatostatin ve oktreotidle yapılır; furosemid bu gruba girmez."
+     },
+     "s": 31,
+     "kazanim": 29,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q34"
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "metin": "Varis kanamasında endoskopi zamanını, köprü tedaviyi ve sekonder proflaksiyi açıklar (s. 32).",
+   "_s": [
+    32
+   ],
+   "_bp": "bp30",
+   "_baslik": "Varis kanamada gastroskopi zamanı, endoskopik tedaviler ve sekonder proflaksi",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Varis kanamasında gastroskopi en geç hangi zaman diliminde yapılmalıdır?",
+     "secenekler": {
+      "A": "İlk 48 saat",
+      "B": "İlk 72 saat",
+      "C": "İlk 1 hafta",
+      "D": "Kanama durduktan 1 ay sonra",
+      "E": "İlk 12 saat"
+     },
+     "dogru": "E",
+     "aciklama": "Varis kanamasında gastroskopi ilk 12 saatte yapılır. Yüksek volümlü hematemez ya da hepatik ensefalopatide havayolu için entübasyon sonrası endoskopi aspirasyon riskini azaltır.",
+     "sik_aciklamalari": {
+      "A": "48 saat, terlipressinin yüksek dozla, yani 2 mg/4 saat uygulandığı ilk süredir; gastroskopi zamanı değildir. Endoskopi bundan çok daha erken, ilk 12 saatte yapılmalıdır.",
+      "B": "72 saat, asit tedavisinde spironolakton doz artışı için beklenen süredir. Varis kanamasında endoskopi için çok geçtir; gastroskopi ilk 12 saatte yapılmalıdır.",
+      "C": "Bir hafta beklemek, kanayan varisin saptanmasını ve endoskopik tedavisini geciktirir. Gastroskopi ilk 12 saat içinde yapılmalıdır; bir hafta bu sürenin çok dışındadır.",
+      "D": "Kanama durduktan bir ay sonra yapılan girişimler sekonder proflaksiye aittir. Akut kanamada tanı ve endoskopik tedavi için gastroskopi ilk 12 saat içinde yapılmalıdır, bir ay beklenmez.",
+      "E": "Gastroskopi ilk 12 saat içinde yapılmalıdır. Yüksek volümlü hematemezi ya da ensefalopatisi olanlarda önce entübasyon yapılır; doğru yanıt bu zaman dilimidir."
+     },
+     "s": 32,
+     "kazanim": 30,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q35"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Endoskopik tedaviyle hemostaz sağlanamayan varis kanamasında köprü tedavi olarak en çok 24 saat kullanılabilen yöntem aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Skleroterapi",
+      "B": "Sengstaken-Blackmore tüpü",
+      "C": "Siyanoakrilat enjeksiyonu",
+      "D": "EUS rehberli koil",
+      "E": "Seftriakson verilmesi"
+     },
+     "dogru": "B",
+     "aciklama": "Hemostaz sağlanamazsa Sengstaken-Blackmore tüpü en çok 24 saat ya da çıkarılabilir kaplı SEMS köprü olarak kullanılır. Sonrasında hasta TIPS ve cerrahi açısından değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "Skleroterapi bir endoskopik tedavi yöntemidir; hemostaz sağlanamayınca başvurulan köprü tedavi değildir. Köprü olarak süre sınırı olan Sengstaken-Blackmore tüpü ve kaplı SEMS kullanılır.",
+      "B": "Hemostaz sağlanamazsa Sengstaken-Blackmore tüpü en çok 24 saat köprü tedavide kullanılır. Doğru yanıt budur; sonrasında TIPS ve cerrahi değerlendirilir.",
+      "C": "Siyanoakrilat enjeksiyonu gastrik varislerde uygulanan endoskopik tedavi yöntemidir. Endoskopik tedaviyle hemostaz sağlanamadığında başvurulan, süre sınırı olan köprü tedavi ise Sengstaken-Blackmore tüpüdür.",
+      "D": "EUS rehberli koil uygulaması bir endoskopik tedavi seçeneğidir. Hemostaz sağlanamayınca köprü olarak kullanılan ve 24 saat sınırı bulunan araç ise Sengstaken-Blackmore tüpüdür.",
+      "E": "Seftriakson, kanama şüphesinde başlanan antibiyotik proflaksisidir ve enfeksiyonları önleyip kanamanın kontrolüne yardımcı olur. Hemostaz sağlanamadığında köprü olarak kullanılan bir girişim değildir."
+     },
+     "s": 32,
+     "kazanim": 30,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q36"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanaması sonrası sekonder proflaksi için: I. Nonselektif beta bloker kullanılır. II. Band ligasyonuyla kombine edilir. III. Karvedilol 6,25/12,5 mg/gün kullanılabilir. IV. Skleroterapi tek başına yeterlidir. Hangileri doğrudur?",
+     "secenekler": {
+      "A": "I ve IV",
+      "B": "II ve IV",
+      "C": "Yalnız IV",
+      "D": "I, II ve III",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "D",
+     "aciklama": "Sekonder proflakside nonselektif beta bloker, karvedilol 6,25/12,5 mg/gün ya da propranolol, band ligasyonuyla kombine edilir.",
+     "sik_aciklamalari": {
+      "A": "Birinci ifade doğrudur; ancak skleroterapi tek başına önerilen sekonder proflaksi değildir. Dördüncü ifade yanlış olduğundan seçenek elenir ve ikinci ile üçüncü ifadeler dışarıda kalır.",
+      "B": "İkinci ifade doğrudur; dördüncü ifade yanlıştır. Üçüncü ifade de doğru olduğu için bu seçenek eksik kalır; birinci ifadeyi dışarıda bırakır ve skleroterapiyi tek başına yeterli gösteren yanlış ifadeyi içerir.",
+      "C": "Skleroterapi tek başına önerilmez; sekonder proflakside nonselektif beta bloker ve band ligasyonu birlikte kullanılır. Yalnız dördüncü ifadeyi seçmek yanlış önermeyi onaylar ve doğru üç ifadeyi dışarıda bırakır.",
+      "D": "Sekonder proflakside nonselektif beta bloker, yani karvedilol 6,25/12,5 mg/gün ya da propranolol, band ligasyonuyla kombine önerilir. Birinci, ikinci ve üçüncü ifadeler doğrudur; dördüncü ifade yanlıştır.",
+      "E": "Dört ifadenin tümü doğru değildir; skleroterapi tek başına yeterli sayılmaz. Bu seçenek dördüncü yanlış ifadeyi de içerdiği için hepsini kapsasa bile geçersizdir."
+     },
+     "s": 32,
+     "kazanim": 30,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q37"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "metin": "Hepatik ensefalopatinin tanısını, presipitanlarını ve tedavisini açıklar (s. 33).",
+   "_s": [
+    33
+   ],
+   "_bp": "bp31",
+   "_baslik": "Hepatik ensefalopati sirotik hastada nörolojik anormalliktir; presipitanlar, laktuloz ve rifaksimin",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Siroz tanılı 64 yaşındaki hasta uyku düzensizliği ve konfüzyonla başvuruyor; flapping tremor saptanıyor ve haftalardır kabızlığı var. Ensefalopati için ilk basamak tedavi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Rifaksimin tek başına",
+      "B": "Serum amonyak ölçümü",
+      "C": "Diüretik dozunu artırmak",
+      "D": "Terlipressin",
+      "E": "Laktuloz"
+     },
+     "dogru": "E",
+     "aciklama": "Hepatik ensefalopatide presipitanlar araştırılır ve laktuloz günde 2-3 yumuşak defekasyon sağlayacak şekilde başlanır. Laksatif yanıt yoksa rifaksimin 550 mg 2x1 eklenir.",
+     "sik_aciklamalari": {
+      "A": "Rifaksimin 550 mg 2x1, laksatife yanıt alınamazsa tedaviye eklenir. İlk basamak tedavi laktulozdur; bu nedenle rifaksimini tek başına ilk seçmek tedavi sırasına uymaz.",
+      "B": "Serum amonyak düzeyi ölçümü tanı için kullanılmaz ve tedavi sağlamaz. Tedavi, presipitanların düzeltilmesi ve günde 2-3 yumuşak defekasyon sağlayan laktulozla yapılır.",
+      "C": "Diüretik dozunu artırmak sıvı ve elektrolit dengesini bozarak ensefalopatiyi ağırlaştırabilir. Diüretikler ensefalopati tedavisinde değil asit tedavisinde kullanılır; ensefalopatide ilk basamak laktulozdur.",
+      "D": "Terlipressin hepatorenal sendromda ve varis kanamasında kullanılan vazoaktif bir ajandır. Hepatik ensefalopatinin ilk basamak tedavisi laktulozdur; terlipressin bu tabloyu düzeltmez.",
+      "E": "Presipitan faktörler tedavi edilir ve günde 2-3 kez yumuşak defekasyon sağlayacak şekilde laktuloz başlanır. Konstipasyon da presipitan olduğundan doğru tedavi budur."
+     },
+     "s": 33,
+     "kazanim": 31,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q38"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi hepatik ensefalopati tanısında kullanılan bir yöntem değildir?",
+     "secenekler": {
+      "A": "Flapping tremor varlığının aranması",
+      "B": "Mental durumu değiştirebilecek diğer nedenlerin dışlanması",
+      "C": "Serum amonyak düzeyi ölçümü",
+      "D": "Presipitan faktörlerin araştırılması",
+      "E": "Subdural hematom şüphesinde BT çekilmesi"
+     },
+     "dogru": "C",
+     "aciklama": "Hepatik ensefalopati tanısında flapping tremor aranır, diğer nedenler dışlanır ve presipitanlar araştırılır. Serum amonyak ölçümü tanı için kullanılmaz.",
+     "sik_aciklamalari": {
+      "A": "Flapping tremor hepatik ensefalopatiyi düşündüren muayene bulgusudur. Bu bulguya bakılması tanı sürecinin parçasıdır; bu nedenle 'kullanılan yöntem değildir' sorusunda elenir.",
+      "B": "Mental durumu değiştirebilecek diğer nedenler dışlanmalıdır; tanı bir dışlama sürecidir. Bu yaklaşım tanıda kullanıldığı için 'kullanılan yöntem değildir' sorusunda elenir.",
+      "C": "Serum amonyak düzeyi ölçümü hepatik ensefalopati tanısında kullanılmaz. Bu yüzden 'tanıda kullanılan yöntem değildir' diyen soruda doğru cevap bu seçenektir; tanı flapping tremor, dışlama ve presipitan araştırmasına dayanır.",
+      "D": "İnfeksiyon, konstipasyon, elektrolit bozuklukları, sedatif ilaçlar ve gastrointestinal kanama gibi presipitan faktörler araştırılır ve tedavi edilir. Bu araştırma tanı sürecinin parçası olduğu için seçenek elenir.",
+      "E": "Subdural hematom şüphesinde BT görüntüleme yapılır ve mental durum değişikliğine yol açan başka nedenler ayrılır. Bu yaklaşım tanı sürecinde kullanıldığı için 'kullanılan yöntem değildir' sorusunda elenir."
+     },
+     "s": 33,
+     "kazanim": 31,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q39"
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "metin": "Alkole bağlı hepatiti ve Maddrey skoruna göre steroid tedavisini açıklar (s. 34).",
+   "_s": [
+    34
+   ],
+   "_bp": "bp32",
+   "_baslik": "Alkole bağlı hepatit sarılık, karaciğer yetersizliği ve sistemik inflamasyonla seyreder; Maddrey ve steroid tedavisi",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Alkole bağlı hepatitte Maddrey diskriminant fonksiyonu 32 üzerindeyse düşünülen spesifik tedavi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Spironolakton",
+      "B": "Norfloksasin",
+      "C": "Prednizolon",
+      "D": "Laktuloz",
+      "E": "Terlipressin"
+     },
+     "dogru": "C",
+     "aciklama": "Alkole bağlı hepatitte alkolün bırakılması önemlidir; Maddrey diskriminant fonksiyonu 32 üzerindeyse prednizolon 40 mg 28 gün düşünülür.",
+     "sik_aciklamalari": {
+      "A": "Spironolakton asitte ilk başlanan diüretiktir. Alkole bağlı hepatitin spesifik tedavisi değildir; Maddrey diskriminant fonksiyonu 32 üzerindeyse düşünülen spesifik tedavi prednizolondur.",
+      "B": "Norfloksasin SBP proflaksisinde kullanılan antibiyotiktir. Alkole bağlı hepatitin spesifik tedavisi sayılmaz; Maddrey değeri 32 üzerindeyse prednizolon 40 mg 28 gün düşünülür.",
+      "C": "Maddrey diskriminant fonksiyonu 32 üzerindeyse prednizolon 40 mg 28 gün düşünülür. STOPAH çalışmasında steroid kısa dönem mortaliteyi azaltmıştır; doğru yanıt budur.",
+      "D": "Laktuloz hepatik ensefalopatide günde 2-3 yumuşak defekasyon sağlamak için kullanılır. Alkole bağlı hepatitin spesifik tedavisi bu değildir; Maddrey değeri 32 üzerindeyse prednizolon düşünülür.",
+      "E": "Terlipressin varis kanaması ve hepatorenal sendromda kullanılan vazoaktif bir ajandır. Alkole bağlı hepatitte spesifik tedavi olarak önerilmez; bu rol Maddrey 32 üzerinde prednizolona aittir."
+     },
+     "s": 34,
+     "kazanim": 32,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q40"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Alkole bağlı hepatitte laboratuvar bulgusu olarak aşağıdakilerden hangisi beklenmez?",
+     "secenekler": {
+      "A": "Hiperbilirubinemi",
+      "B": "Nötropeni",
+      "C": "Koagülopati",
+      "D": "AST/ALT oranının 2 üzerinde olması",
+      "E": "Transaminazlarda 2-6 kat artış"
+     },
+     "dogru": "B",
+     "aciklama": "Alkole bağlı hepatitte hiperbilirubinemi, koagülopati, nötrofili ve 2-6 kat artmış transaminazlar görülür; AST/ALT 2 üzerindedir. Sepsis dışlanmalıdır.",
+     "sik_aciklamalari": {
+      "A": "Hiperbilirubinemi alkole bağlı hepatitte beklenen laboratuvar bulgusudur ve sarılıkla uyumludur. Beklenen bir bulgu olduğu için 'beklenmez' sorusunda elenir; beklenmeyen bulgu nötropenidir.",
+      "B": "Alkole bağlı hepatitte nötrofili görülür, yani nötrofil sayısı artar. Nötropeni, yani azalma beklenmez; bu yüzden 'beklenmez' sorusunun doğru cevabı bu seçenektir.",
+      "C": "Koagülopati karaciğerin sentez yetersizliğinin göstergesidir. Alkole bağlı hepatitte beklenen bulgular arasındadır; beklenen bir bulgu olduğu için 'beklenmez' sorusunda bu seçenek elenir.",
+      "D": "AST/ALT oranı 2'nin üzerindedir ve alkole bağlı hepatit için tipik bulgudur. Beklenen bir bulgu olduğu için 'beklenmez' sorusunda elenir.",
+      "E": "Alkole bağlı hepatitte transaminazlarda 2-6 kat artış görülür. Bu artış tablonun laboratuvar bulgularından biridir ve AST/ALT oranı 2'nin üzerindedir; beklenen bulgu olduğu için elenir."
+     },
+     "s": 34,
+     "kazanim": 32,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q41"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "metin": "Sirotik hastada AKI nedenlerini ve tanımını açıklar (s. 35).",
+   "_s": [
+    35
+   ],
+   "_bp": "bp33",
+   "_baslik": "AKI sirotik hastalarda sıktır; nedenleri ve tanımı",
+   "sorular": []
+  },
+  {
+   "no": 34,
+   "metin": "ICA-AKI tanımını, evrelerini ve tedavi yanıtını ayırt eder (s. 36).",
+   "_s": [
+    36
+   ],
+   "_bp": "bp34",
+   "_baslik": "Sirotik hastalarda AKI, serum kreatininin 48 saatte ≥0,3 mg/dL artışı olarak tanımlanır; evreleri ve tedavi yanıtı",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "ICA-AKI sınıflamasında evre 2 için serum kreatininin bazale göre kaç kat artması gerekir?",
+     "secenekler": {
+      "A": "1,5 ile 2 kat",
+      "B": "2 ile 3 kat",
+      "C": "3 kattan fazla",
+      "D": "0,3 mg/dL",
+      "E": "Değişmemesi"
+     },
+     "dogru": "B",
+     "aciklama": "Evre 2 serum kreatininin bazale göre 2 ile 3 kat artmasıdır. Evre 1 1,5 ile 2 kat, evre 3 ise 3 kat üzeridir.",
+     "sik_aciklamalari": {
+      "A": "1,5-2 kat artış evre 1 aralığıdır. Kreatininin bazale göre 2 katı aşan artışı evre 2'ye geçişi gösterir; bu nedenle evre 2 için bu aralık yetersizdir.",
+      "B": "Evre 2, serum kreatininde bazale göre 2 ila 3 kat artıştır. Evre 1 1,5-2 kat, evre 3 ise 3 kattan fazla artışla tanımlandığından sorulan evre için doğru aralık budur.",
+      "C": "Bazale göre 3 kattan fazla artış, ya da kreatinin 4,0 mg/dL ve üzeri, evre 3'tür. Evre 2 bu düzeye ulaşmaz.",
+      "D": "0,3 mg/dL artış, 48 saat içinde gelişen AKI tanım ölçütü ve evre 1 ölçütüdür. Evre 2 ise bazale göre 2-3 kat gibi oransal bir artışla tanımlanır.",
+      "E": "Kreatinin hiç değişmiyorsa AKI düşünülmez. Evre 2 için kreatininin bazale göre 2 ile 3 kat artmış olması gerekir; bu nedenle değişmeme evre 2'yi karşılamaz."
+     },
+     "s": 36,
+     "kazanim": 34,
+     "gorsel": true,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q42"
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "metin": "AKI tedavisinde hipovolemi düzeltmesini ve HRS tedavisini açıklar (s. 37).",
+   "_s": [
+    37
+   ],
+   "_bp": "bp35",
+   "_baslik": "AKI tedavisinde hipovolemi düzeltilir; 48 saatte yanıt yoksa HRS düşünülür ve terlipressin başlanır",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik 60 yaşındaki hastada AKI gelişiyor; diüretikler kesilerek iv sıvı ve albümin replasmanı uygulanıyor, ancak 48 saat sonunda kreatinin düzelmiyor. Aşağıdakilerden hangisi uygun sonraki adımdır?",
+     "secenekler": {
+      "A": "Diüretik dozunu artırmak",
+      "B": "Nefrotoksik ilaçlara devam etmek",
+      "C": "Yalnız sıvı kısıtlaması uygulamak",
+      "D": "Vazodilatatör başlamak",
+      "E": "Hepatorenal sendromu düşünüp terlipressin başlamak"
+     },
+     "dogru": "E",
+     "aciklama": "AKI'de önce hipovolemi iv sıvı ve albümin ile düzeltilir; diüretik, nefrotoksik ajan ve vazodilatatör kesilir. 48 saatte yanıt yoksa HRS düşünülür ve terlipressin 2 mg 24 saatlik infüzyonla başlanır.",
+     "sik_aciklamalari": {
+      "A": "AKI'de diüretikler kesilmelidir; doz artırmak hipovolemiyi ve böbrek hasarını ağırlaştırır. Öncelikli hedef iv sıvı ve albümin replasmanıyla hipovoleminin düzeltilmesidir.",
+      "B": "Nefrotoksik ajanlar sirotik hastada AKI geliştiğinde kesilmesi gereken ilaçlardandır. Bunlara devam etmek böbrek disfonksiyonunu derinleştirir ve hipovolemiyi düzeltme hedefiyle çelişir.",
+      "C": "AKI'de öncelikli hedef hipovoleminin iv sıvı ve albümin replasmanıyla düzeltilmesidir; sıvı kısıtlaması bu hedefle çelişir. Sıvı kısıtlaması övolemik ve hipervolemik hiponatremideki yaklaşımdır.",
+      "D": "Vazodilatatörler sirotik hastada AKI geliştiğinde kesilmesi gereken ilaçlar arasındadır. Yeni bir vazodilatatör başlamak renal perfüzyonu daha da kötüleştirir ve hipovolemiyi düzeltme hedefine ters düşer.",
+      "E": "Mevcut tedaviye 48 saat içinde yanıt alınamazsa hepatorenal sendrom düşünülür ve terlipressin 2 mg/24 saat infüzyonla başlanır. Bu yaklaşım doğru basamaktır ve doğru cevap bu seçenektir."
+     },
+     "s": 37,
+     "kazanim": 35,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q43"
+    }
+   ]
+  },
+  {
+   "no": 36,
+   "metin": "AKI yönetim algoritmasını evre 1a ve evre >1a için uygular (s. 38).",
+   "_s": [
+    38
+   ],
+   "_bp": "bp36",
+   "_baslik": "AKI'de ilk evre 1a ise yakın izlem ve risk faktörlerinin giderilmesi; evre >1a ise diüretik kesilir ve albümin verilir",
+   "sorular": []
+  },
+  {
+   "no": 37,
+   "metin": "Sirotik hiponatremiyi volüm durumuna göre tedavi eder (s. 39).",
+   "_s": [
+    39
+   ],
+   "_bp": "bp37",
+   "_baslik": "Sirotik hastalarda hiponatremi sık ve multifaktöriyeldir; volüm durumuna göre tedavi edilir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik hastalarda hiponatremi tedavisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Vaptanlar sağkalımı artırdığı için önerilir",
+      "B": "Presipite eden ilaçlar kesilmelidir",
+      "C": "Hipovolemik hastada hidrasyon ve albümin uygulanır",
+      "D": "Övolemik hastada sıvı kısıtlaması yapılır",
+      "E": "Hastanın volüm durumu değerlendirilmelidir"
+     },
+     "dogru": "A",
+     "aciklama": "Hiponatremide presipite eden ilaçlar kesilir, volüm durumu değerlendirilir; hipovolemide hidrasyon ve albümin, övolemi ve hipervolemide 1000 mL sıvı kısıtlaması yapılır. Vaptanlar önerilmez.",
+     "sik_aciklamalari": {
+      "A": "Vaptanlar sağkalım üzerine etki etmedikleri ve hepatotoksisite riski taşıdıkları için önerilmez. Önerildiğini söyleyen ifade yanlış olduğu için doğru cevap budur.",
+      "B": "Hiponatreminin presipite edicileri, yani diüretikler, PPI'lar, alkol ve hipotonik iv solüsyonlar, kesilmelidir. Bu ifade doğrudur ve yanlış ifadeyi arayan soruda elenir.",
+      "C": "Hipovolemik hastada hiponatremi hidrasyon ve albümin replasmanıyla düzeltilir; kaybedilen volüm tamamlanır. Bu ifade doğrudur, bu yüzden 'yanlış olan' sorusunda cevap olamaz.",
+      "D": "Hiponatremide övolemik ve hipervolemik hastalarda günde 1000 mL sıvı kısıtlaması uygulanır. Hiponatremi yaklaşımıyla uyuştuğundan ifade doğrudur ve bu seçenek elenir.",
+      "E": "Hiponatremi tedavisi hastanın volüm durumuna göre seçilir: hipovolemide hidrasyon, övolemi ve hipervolemide sıvı kısıtlaması yapılır. Bu nedenle volüm değerlendirmesi gereklidir ve ifade doğrudur."
+     },
+     "s": 39,
+     "kazanim": 37,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q44"
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "metin": "Hiponatremi düzeltme hızını ve hipertonik salin kullanımını açıklar (s. 40).",
+   "_s": [
+    40
+   ],
+   "_bp": "bp38",
+   "_baslik": "Hipervolemik hiponatremide hipertonik salin kısıtlıdır; sodyum düzeltmesi yavaş olmalıdır",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik hastada hiponatremi düzeltilirken serum sodyumundaki artış 24 saatte en çok kaç mmol/L olmalıdır?",
+     "secenekler": {
+      "A": "3 mmol/L",
+      "B": "12 mmol/L",
+      "C": "15 mmol/L",
+      "D": "20 mmol/L",
+      "E": "8 mmol/L"
+     },
+     "dogru": "E",
+     "aciklama": "Sirotik hastada 24 saatte serum sodyum artışı 8 mmol/L'yi geçmemelidir; aksi halde santral pontin miyelinoliz gibi geri dönüşsüz nörolojik sekeller gelişebilir.",
+     "sik_aciklamalari": {
+      "A": "3 mmol/L çok yavaş bir hızdır ve üst sınır değildir. Önerilen üst sınır 24 saatte 8 mmol/L'dir; 3 mmol/L soruda sorulan sınırı vermez.",
+      "B": "12 mmol/L, 8 mmol/L'lik sınırın üzerindedir. Bu hızda düzeltme santral pontin miyelinoliz riskini artırır, bu nedenle izin verilen en yüksek artış değildir.",
+      "C": "15 mmol/L güvenli sınırın neredeyse iki katıdır. Bu hızda düzeltme santral pontin miyelinoliz, yani geri dönüşsüz nörolojik sekel riski taşır; sınır 8 mmol/L'dir.",
+      "D": "20 mmol/L hızlı düzeltmedir; 24 saatte 8 mmol/L'yi aşan artış santral pontin miyelinoliz riskini artırır. Bu yüzden izin verilen sınır olamaz.",
+      "E": "Serum sodyumundaki artış 24 saatte 8 mmol/L'yi geçmemelidir. Daha hızlı düzeltme santral pontin miyelinoliz riskini artırdığından doğru sınır budur."
+     },
+     "s": 39,
+     "kazanim": 38,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q45"
+    }
+   ]
+  },
+  {
+   "no": 39,
+   "metin": "Sirotik kardiyomiyopatinin bulgularını ve değerlendirmesini sayar (s. 41).",
+   "_s": [
+    41
+   ],
+   "_bp": "bp39",
+   "_baslik": "Sirotik hastalarda ekokardiyografi dinamik stres testiyle yapılır; sistolik ve diyastolik disfonksiyon, QT uzaması görülür",
+   "sorular": []
+  },
+  {
+   "no": 40,
+   "metin": "Hepatopulmoner sendromun mekanizmasını ve platipne ile ortodeoksiyi açıklar (s. 42).",
+   "_s": [
+    42
+   ],
+   "_bp": "bp40",
+   "_baslik": "Hepatopulmoner sendrom pulmoner oksijenizasyonu bozar; platipne ve ortodeoksi görülür",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sirotik 59 yaşındaki hasta nefes darlığıyla başvuruyor; otururken dispnesi artıyor, yattığında rahatlıyor. Bu tablo aşağıdakilerden hangisini düşündürür?",
+     "secenekler": {
+      "A": "Portopulmoner hipertansiyon",
+      "B": "Hepatik hidrotoraks",
+      "C": "Hepatopulmoner sendrom",
+      "D": "Pulmoner emboli",
+      "E": "Konjestif kalp yetmezliği"
+     },
+     "dogru": "C",
+     "aciklama": "Hepatopulmoner sendromda intrapulmoner vazodilatasyon ve arteriyovenöz şantlar ventilasyon-perfüzyon dengesini bozar. Platipne ve ortodeoksi görülür.",
+     "sik_aciklamalari": {
+      "A": "Portopulmoner hipertansiyon pulmoner vazokonstriksiyonla giden bir tablodur; platipne ve ortodeoksi hepatopulmoner sendromla ilişkilendirilir. Oturunca artıp yatınca rahatlayan dispne bu tabloyu tarif etmez.",
+      "B": "Hepatik hidrotoraks plevral efüzyondur ve ampiyem dışlanarak tanı konur. Pozisyonla değişen dispneyle, yani platipneyle tarif edilmez; bu tablo hepatopulmoner sendromun özelliğidir.",
+      "C": "Oturunca artan, yatınca rahatlayan dispne platipnedir ve ortodeoksiyle birlikte hepatopulmoner sendromun özelliğidir. İntrapulmoner vazodilatasyon ve A-V şantlar bu tabloyu açıklar, bu nedenle doğru cevap bu seçenektir.",
+      "D": "Pulmoner emboli akut gelişen dispne yapar. Pozisyona bağlı rahatlama, yani platipne, embolinin tipik özelliği değildir; platipne ise hepatopulmoner sendromla ilişkilidir ve bu hastadaki tabloyu açıklar.",
+      "E": "Kalp yetmezliğinde dispne tipik olarak yatınca artar. Oturunca artıp yatınca rahatlayan dispne, yani platipne, hepatopulmoner sendromun özelliğidir ve bu hastadaki tabloyu açıklar."
+     },
+     "s": 42,
+     "kazanim": 40,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q46"
+    }
+   ]
+  },
+  {
+   "no": 41,
+   "metin": "Hepatopulmoner sendrom patogenezini açıklar (s. 43).",
+   "_s": [
+    43
+   ],
+   "_bp": "bp41",
+   "_baslik": "Hepatopulmoner sendrom patogenezi: endotelin-1, NO ve sistemik inflamasyon yolları",
+   "sorular": []
+  },
+  {
+   "no": 42,
+   "metin": "Hepatopulmoner sendromda arter kan gazı, oksijen ve nakil değerlendirmesini yapar (s. 44).",
+   "_s": [
+    44
+   ],
+   "_bp": "bp42",
+   "_baslik": "Hepatopulmoner sendromda arter kan gazı, uzun süreli oksijen ve nakil değerlendirmesi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Dispne ya da platipnesi olan sirotik hastada pulse oksimetrede hangi saturasyon düzeyinde hepatopulmoner sendrom tanısı için arter kan gazı değerlendirmesi yapılmalıdır?",
+     "secenekler": {
+      "A": "%99 üzerinde",
+      "B": "%100",
+      "C": "%96 altında",
+      "D": "%98",
+      "E": "Hiçbir düzeyde gerekmez"
+     },
+     "dogru": "C",
+     "aciklama": "Sirotik dispne ya da platipne varlığında saturasyon %96 altındaysa arter kan gazı bakılır. Tedavide uzun süreli oksijen uygulanır; PaO2 60 mmHg altındaysa nakil değerlendirilir.",
+     "sik_aciklamalari": {
+      "A": "%99 üzeri saturasyon normal oksijenizasyonu gösterir. Arter kan gazı için tanımlı eşik %96'nın altındaki değerdir; bu nedenle %99 üzerinde ek değerlendirme gerekmez.",
+      "B": "%100 saturasyon tam oksijenlenmeyi gösterir. Hepatopulmoner sendrom değerlendirmesi için arter kan gazı eşiği %96'nın altıdır; bu nedenle bu değer arter kan gazı gerektirmez.",
+      "C": "Pulse oksimetrede saturasyon %96 altındaysa arter kan gazı değerlendirmesi yapılır. Böylece hepatopulmoner sendromdaki oksijenizasyon bozukluğu gösterilir. Bu nedenle doğru yanıttır.",
+      "D": "%98 normal kabul edilen bir saturasyon düzeyidir. Dispne ya da platipnesi olan sirotik hastada arter kan gazı için eşik %96'nın altıdır; %98 bu eşiğin üzerindedir.",
+      "E": "Dispne ya da platipne varlığında saturasyon %96'nın altına inerse arter kan gazı değerlendirmesi yapılır. Değerlendirmenin hiçbir düzeyde gerekmediğini söylemek bu eşik kuralıyla çelişir."
+     },
+     "s": 44,
+     "kazanim": 42,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q47"
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "metin": "Portopulmoner hipertansiyonda tarama, nakil kontrendikasyonu ve tedaviyi açıklar (s. 45).",
+   "_s": [
+    45
+   ],
+   "_bp": "bp43",
+   "_baslik": "Portopulmoner hipertansiyonda mPAP taraması, nakil kontrendikasyonu ve PAH ilaçları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Portopulmoner hipertansiyonda ortalama pulmoner arter basıncı kaç mmHg ve üzerindeyse karaciğer nakli kontrendikedir?",
+     "secenekler": {
+      "A": "25",
+      "B": "30",
+      "C": "60",
+      "D": "45",
+      "E": "35"
+     },
+     "dogru": "D",
+     "aciklama": "Portopulmoner hipertansiyonda tarama transtorasik doppler ekoyla yapılır; mPAP 25 mmHg üzeriyse sağ kalp kateterizasyonu düşünülür. mPAP 45 mmHg ve üzeriyse nakil kontrendikedir.",
+     "sik_aciklamalari": {
+      "A": "mPAP'ın 25 mmHg üzerinde olması, hastanın sağ kalp kateterizasyonu için değerlendirilmesini gerektiren eşiktir. Karaciğer naklini kontrendike yapan eşik ise mPAP 45 mmHg ve üzeridir.",
+      "B": "30 mmHg tanımlı bir eşik değildir. Sağ kalp kateterizasyonu için eşik 25 mmHg, nakil kontrendikasyonu için eşik ise 45 mmHg ve üzeridir; 30 bu iki eşiğin arasında kalır.",
+      "C": "60 mmHg nakil kontrendikasyonu sınırının çok üzerindedir. Nakil mPAP 45 mmHg ve üzerinde zaten kontrendikedir; soru bu en düşük kontrendikasyon sınırını sorar.",
+      "D": "mPAP 45 mmHg ve üzerindeyse karaciğer nakli kontrendikedir. Doğru eşik budur; 25 üzeri ise sağ kalp kateterizasyonu için değerlendirme sınırıdır.",
+      "E": "35 mmHg nakil için tanımlı kontrendikasyon eşiği değildir. Sağ kalp kateterizasyonu 25 mmHg üzerinde düşünülür, nakil ise mPAP 45 mmHg ve üzerinde kontrendikedir."
+     },
+     "s": 45,
+     "kazanim": 43,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q48"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Portopulmoner hipertansiyon tanısı konulan sirotik hastada aşağıdakilerden hangisi uygun değildir?",
+     "secenekler": {
+      "A": "Gerekirse varisler için band ligasyonu yapılması",
+      "B": "Endotelin reseptör antagonisti kullanılması",
+      "C": "Fosfodiesteraz 5 inhibitörü kullanılması",
+      "D": "Prostasiklin analogu kullanılması",
+      "E": "Nonselektif beta bloker tedavisine devam edilmesi"
+     },
+     "dogru": "E",
+     "aciklama": "Portopulmoner hipertansiyonda pulmoner vazokonstriksiyon vardır. NSBB kesilir, gerekirse varisler için band ligasyonu yapılır ve PAH ilaçları kullanılabilir.",
+     "sik_aciklamalari": {
+      "A": "NSBB kesildikten sonra varis kanaması riski endoskopik band ligasyonuyla azaltılır. Portopulmoner hipertansiyonda varisler için bu uygulama uygundur ve gerektiğinde yapılması önerilen bir yaklaşımdır.",
+      "B": "Endotelin reseptör antagonistleri pulmoner arteriyel hipertansiyon tedavisinde kullanılan bir ilaç grubudur. Pulmoner damar direncini düşürerek portopulmoner hipertansiyonda da uygulanabilir ve bu nedenle uygundur.",
+      "C": "Fosfodiesteraz 5 inhibitörleri pulmoner damarları genişleten ve basıncı düşüren PAH ilaçlarıdır. Portopulmoner hipertansiyonda bu ilaçlar kullanılabildiği için bu uygulama uygundur ve tedavide yer alır.",
+      "D": "Prostasiklin analogları pulmoner vazodilatasyon sağlayan ve damar basıncını düşüren PAH ilaçlarıdır. Portopulmoner hipertansiyonda da kullanılabildikleri için bu uygulama uygundur ve tedavi seçenekleri arasındadır.",
+      "E": "Portopulmoner hipertansiyon tanısı konunca NSBB tedavisi kesilmelidir; devam edilmesi uygun olmadığı için doğru cevap budur. Kanamadan korunmak gerekirse varisler için band ligasyonu uygulanır."
+     },
+     "s": 45,
+     "kazanim": 43,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q49"
+    }
+   ]
+  },
+  {
+   "no": 44,
+   "metin": "HCC'nin epidemiyolojisini, klinik bulgularını ve tarama amacını açıklar (s. 46).",
+   "_s": [
+    46
+   ],
+   "_bp": "bp44",
+   "_baslik": "HCC dünya genelinde kansere bağlı ölümlerin dördüncü en sık nedenidir; siroz zemininde gelişir ve tarama amacı küçük tümörleri yakalamaktır",
+   "sorular": []
+  },
+  {
+   "no": 45,
+   "metin": "HCC'de metastaz yerlerini ve AFP belirtecini açıklar (s. 47).",
+   "_s": [
+    47
+   ],
+   "_bp": "bp45",
+   "_baslik": "Hepatosellüler kanserde ekstrahepatik metastazlar ve AFP serum belirteci",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Hepatosellüler kanserde en sık kullanılan serum belirteci aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "CA 19-9",
+      "B": "CEA",
+      "C": "Alfa-fetoprotein",
+      "D": "CA 125",
+      "E": "PSA"
+     },
+     "dogru": "C",
+     "aciklama": "HCC'de en sık kullanılan serum belirteci alfa-fetoproteindir; kesme değeri 20 ng/mL'dir. En sık ekstrahepatik metastaz yerleri akciğer, intraabdominal lenf nodları, kemik ve adrenal bezdir.",
+     "sik_aciklamalari": {
+      "A": "CA 19-9 safra yolu ve pankreas kanserlerinde kullanılan bir tümör belirtecidir. Hepatosellüler kanserde en sık kullanılan serum belirteci alfa-fetoproteindir; kesme değeri 20 ng/mL'dir.",
+      "B": "CEA kolorektal kanserlerde izlemde kullanılan bir tümör belirtecidir. Hepatosellüler kanserde en sık kullanılan serum belirteci ise alfa-fetoproteindir ve kesme değeri 20 ng/mL'dir.",
+      "C": "Alfa-fetoprotein, kısaca AFP, hepatosellüler kanserde en sık kullanılan serum belirtecidir ve kesme değeri 20 ng/mL'dir. Karaciğer kanseri taramasında bu belirteç kullanılır; doğru yanıt budur.",
+      "D": "CA 125 over kanserinde kullanılan bir tümör belirtecidir. Hepatosellüler kanserde en sık kullanılan serum belirteci alfa-fetoproteindir; CA 125 bu amaçla kullanılmaz.",
+      "E": "PSA prostat kanserinde kullanılan bir tümör belirtecidir. Hepatosellüler kanserde en sık kullanılan serum belirteci alfa-fetoproteindir; PSA karaciğer kanseri için kullanılmaz."
+     },
+     "s": 47,
+     "kazanim": 45,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q50"
+    }
+   ]
+  },
+  {
+   "no": 46,
+   "metin": "HCC sürveyans görüntüleme algoritmasını uygular (s. 48).",
+   "_s": [
+    48
+   ],
+   "_bp": "bp46",
+   "_baslik": "HCC sürveyans görüntülemesinde lezyon boyutuna göre izlem algoritması",
+   "sorular": []
+  },
+  {
+   "no": 47,
+   "metin": "HCC'nin MRG bulgularını tanır (s. 49).",
+   "_s": [
+    49
+   ],
+   "_bp": "bp47",
+   "_baslik": "HCC MRG bulguları: kapsüllü hiperintens kitle ve washout",
+   "sorular": []
+  },
+  {
+   "no": 48,
+   "metin": "BCLC evrelemesine göre HCC tedavisini seçer (s. 50).",
+   "_s": [
+    50
+   ],
+   "_bp": "bp48",
+   "_baslik": "BCLC evrelemesine göre HCC tedavisi: evre 0, A, B, C ve D",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "BCLC evre B hepatosellüler karsinomda uygulanan tedavi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Kemoembolizasyon",
+      "B": "Rezeksiyon",
+      "C": "Transplantasyon",
+      "D": "Atezolizumab ve bevacizumab",
+      "E": "En iyi destek tedavisi"
+     },
+     "dogru": "A",
+     "aciklama": "BCLC evre 0'da ablasyon ya da rezeksiyon, evre A'da rezeksiyon, transplantasyon ya da ablasyon, evre B'de kemoembolizasyon, evre C'de sistemik tedavi, evre D'de en iyi destek tedavisi uygulanır.",
+     "sik_aciklamalari": {
+      "A": "Evre B multinodüler tümörü, Child-Pugh A-B ve ECOG 0 hastayı kapsar; tedavi kemoembolizasyondur. Medyan sağkalım 26-30 ayın üzerindedir. Bu nedenle doğru yanıttır.",
+      "B": "Rezeksiyon, BCLC evre 0 ve A hastalarında uygulanan tedavidir. Evre B multinodüler hastalıkta kemoembolizasyon seçilir; Child-Pugh A-B ve ECOG 0 bu evrenin özelliğidir.",
+      "C": "Transplantasyon, 2-3 nodüllü erken evre A hastalarında uygun nakil adaylarına uygulanan tedavidir. Multinodüler tümörlü evre B hastasında ise standart tedavi kemoembolizasyondur.",
+      "D": "Atezolizumab ve bevacizumab portal invazyonu ya da metastazı olan evre C hastalıkta birinci basamak sistemik tedavidir. Evre B multinodüler hastalıkta uygulanan tedavi ise kemoembolizasyondur.",
+      "E": "En iyi destek tedavisi, Child-Pugh C ve ECOG >3 olan terminal evre D hastalar içindir. Evre B hastasında Child-Pugh A-B ve ECOG 0 olduğundan kemoembolizasyon yapılır."
+     },
+     "s": 50,
+     "kazanim": 48,
+     "gorsel": true,
+     "id": "k3-15-siroz-ve-komplikasyonlari-q51"
+    }
+   ]
+  }
+ ],
+ "soru_sayisi": 51
+}

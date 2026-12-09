@@ -1,0 +1,1712 @@
+{
+ "id": "k3-10-sarilikli-hastaya-yaklasim",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Sarılıklı Hastaya Yaklaşım",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Kenan Koşar",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "Sarılığı, bilirubin artışına bağlı sklera, deri ve mukozada sararma olarak tanımlar (s. 2).",
+   "_s": [
+    2
+   ],
+   "_bp": "bp1",
+   "_baslik": "Sarılık: bilirubin artışıyla sklera, deri ve mukozada sararma",
+   "sorular": []
+  },
+  {
+   "no": 2,
+   "metin": "Hiperbilirubinemi eşiklerini ve sarılığın görülmeye başladığı bilirubin düzeyini bilir (s. 3).",
+   "_s": [
+    3
+   ],
+   "_bp": "bp2",
+   "_baslik": "Normal bilirubin düzeyi ve hiperbilirubinemi eşikleri: sarılık 2,5–3,0 mg/dl'de görünür",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Sarılığın sklera ve ciltte görülebilmesi için serum bilirubin düzeyi genellikle kaç mg/dl'yi aşmalıdır?",
+     "secenekler": {
+      "A": "2,5–3,0 mg/dl",
+      "B": "1,0 mg/dl",
+      "C": "1,5 mg/dl",
+      "D": "0,3 mg/dl",
+      "E": "5,0 mg/dl"
+     },
+     "dogru": "A",
+     "aciklama": "Hiperbilirubinemi eşikleri laboratuvar tanımıdır; sklera ve cilt ise serum bilirubin düzeyi genellikle 2,5–3,0 mg/dl'yi aştığında sararır.",
+     "sik_aciklamalari": {
+      "A": "Sklera ve ciltte sararma genellikle serum bilirubin düzeyi 2,5–3,0 mg/dl'yi aştığında fark edilir. Bu yüzden hafif hiperbilirubinemi görünür sarılık olmadan seyredebilir; doğru cevap bu aralıktır.",
+      "B": "1,0 mg/dl unkonjuge bilirubin için hiperbilirubinemi sınırıdır. Bu eşik laboratuvar tanımını belirler; sklera ve cilt bu düzeyde henüz sararmaz.",
+      "C": "1,5 mg/dl total bilirubin için hiperbilirubinemi sınırıdır. Tanı değeri taşır, ancak klinik sarılık için serum düzeyinin bunun da üzerine çıkması gerekir.",
+      "D": "0,3 mg/dl konjuge bilirubin için hiperbilirubinemi eşiğidir. Bu düzey laboratuvarda yükselme olarak görülür, fakat gözle fark edilen bir sararma oluşturmaz.",
+      "E": "5,0 mg/dl, Gilbert sendromunda açlık ve stres gibi tetikleyicilerle ulaşılabilen bilirubin düzeyini anlatır. Sarılık bundan çok önce, 2,5–3,0 mg/dl dolayında görünür hale gelir."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q01"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki bilirubin değerlerinden hangisi hiperbilirubinemi sınırını aşan bir değer değildir?",
+     "secenekler": {
+      "A": "Total bilirubin 1,8 mg/dl",
+      "B": "Konjuge bilirubin 0,2 mg/dl",
+      "C": "Konjuge bilirubin 0,5 mg/dl",
+      "D": "Total bilirubin 2,0 mg/dl",
+      "E": "Unkonjuge bilirubin 1,2 mg/dl"
+     },
+     "dogru": "B",
+     "aciklama": "Hiperbilirubinemi total bilirubin 1,5, unkonjuge bilirubin 1,0 ve konjuge bilirubin 0,3 mg/dl üzerinde tanımlanır; bu sınırların altındaki değer normaldir.",
+     "sik_aciklamalari": {
+      "A": "Total bilirubin 1,8 mg/dl, 1,5 mg/dl'lik total bilirubin eşiğinin üzerindedir. Bu nedenle hiperbilirubinemi tanımını karşılar ve sorunun yanıtı olamaz.",
+      "B": "Konjuge bilirubin 0,2 mg/dl, 0,3 mg/dl'lik eşiğin altında kalır. Bu nedenle konjuge hiperbilirubinemi tanımını karşılamaz ve doğru cevap budur.",
+      "C": "Konjuge bilirubin için eşik 0,3 mg/dl'dir. 0,5 mg/dl bu eşiğin üzerinde olduğundan konjuge hiperbilirubinemi vardır ve değer anormaldir.",
+      "D": "Total bilirubin 2,0 mg/dl, 1,5 mg/dl sınırını aşar. Sarılık henüz görülmese bile hiperbilirubinemi tanımı karşılanmış olur.",
+      "E": "Unkonjuge bilirubin için sınır 1,0 mg/dl'dir. 1,2 mg/dl bu sınırı aştığı için hiperbilirubinemi sayılır; indirekt bilirubin yüksekliğini gösterir."
+     },
+     "s": 3,
+     "kazanim": 2,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q02"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Bilirubinin hemoglobinden hem, biliverdin ve bilirubin basamaklarıyla oluşumunu açıklar (s. 4).",
+   "_s": [
+    4
+   ],
+   "_bp": "bp3",
+   "_baslik": "Bilirubin oluşumu: Hgb yıkımı, hem, biliverdin ve bilirubin",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hem, hemoksijenaz enzimiyle biliverdine çevrilirken aşağıdakilerden hangileri açığa çıkar?",
+     "secenekler": {
+      "A": "Ürobilinojen ve sterkobilin",
+      "B": "Monoglukronid ve UDP",
+      "C": "Karbonmonoksit ve Fe3+",
+      "D": "Delta bilirubin ve albümin",
+      "E": "Biliverdin redüktaz ve bilirubin"
+     },
+     "dogru": "C",
+     "aciklama": "Hemoksijenaz hemi biliverdine çevirirken NADPH ve oksijen kullanır; ürün olarak karbonmonoksit ve Fe3+ açığa çıkar, biliverdin ise redüktazla bilirubine dönüşür.",
+     "sik_aciklamalari": {
+      "A": "Ürobilinojen ve sterkobilin, konjuge bilirubinin barsak florasındaki dönüşümünden doğar. Ürobilinojen renksizdir, sterkobilin ise gaitaya rengini verir; hemoksijenazın etki ettiği ilk basamakta bunlar oluşmaz.",
+      "B": "Monoglukronid ve UDP, UDP-glukronil transferazın bilirubini konjuge ettiği hepatositteki basamağın ürünleridir. Bu basamak hemoksijenaz basamağından çok sonra, hepatosit içinde gerçekleşir.",
+      "C": "Hemoksijenaz, hemi NADPH ve oksijen kullanarak biliverdine çevirir; bu sırada karbonmonoksit ve Fe3+ açığa çıkar. Bu iki ürün hem yıkımının ilk basamağına özgüdür ve doğru cevaptır.",
+      "D": "Delta bilirubin, uzamış kolestazda albümine kovalent bağlanan konjuge bilirubindir. Karaciğer hastalığı iyileşirken sarılığın yavaş çözülmesine neden olur; hemoksijenaz basamağıyla ilişkisi yoktur.",
+      "E": "Biliverdin redüktaz, biliverdini NADPH harcayarak bilirubine indirgeyen bir enzimdir. Enzim reaksiyondan açığa çıkan bir ürün sayılmaz; hemden ilk basamakta biliverdin doğar."
+     },
+     "s": 4,
+     "gorsel": true,
+     "kazanim": 3,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q03"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Hemoglobinin yıkımından bilirubinin oluşum basamakları aşağıdakilerden hangisinde doğru sıradadır?",
+     "secenekler": {
+      "A": "Bilirubin, biliverdin, hem",
+      "B": "Hem, bilirubin, biliverdin",
+      "C": "Biliverdin, hem, bilirubin",
+      "D": "Hem, biliverdin, bilirubin",
+      "E": "Hem, ürobilinojen, bilirubin"
+     },
+     "dogru": "D",
+     "aciklama": "Retiküloendotelyal sistemde Hgb yıkılır; hem önce hemoksijenazla biliverdine, ardından biliverdin redüktazla bilirubine çevrilir.",
+     "sik_aciklamalari": {
+      "A": "Bu sıra oluşumun tersidir. Bilirubin son üründür; biliverdinden redüktaz enzimiyle indirgenerek meydana gelir, hemden değil. Dersteki şemada akış hemoglobinden bilirubine doğru tek yönlü ilerler.",
+      "B": "Bilirubin biliverdinden önce oluşmaz. Hemoksijenaz hemi önce biliverdine çevirir, ardından biliverdin redüktaz biliverdini bilirubine indirger. Şemada ortadaki basamak yeşil pigment biliverdindir ve son ürün bilirubindir.",
+      "C": "Biliverdin hemden sonra gelir, öncesinde yer almaz. Hemoglobinin hem kısmı hemoksijenazla biliverdine dönüştürülür. Zincirin başlangıcı retiküloendotelyal sistemde yıkılan eritrositlerin hemidir, biliverdin değil.",
+      "D": "Eritrositlerin yıkımıyla açığa çıkan hem önce hemoksijenazla biliverdine, sonra biliverdin redüktazla bilirubine çevrilir. Basamakların doğru sırası budur. Bu zincirde hemoksijenaz ile biliverdin redüktaz sırayla görev alır ve her basamakta NADPH kullanılır.",
+      "E": "Ürobilinojen bilirubinin öncülü değildir. Konjuge bilirubinin barsak florasındaki glukronidazlarla hidrolizinden sonra oluşan renksiz bir üründür. Ürobilinojen barsakta, bilirubinden sonra oluşan konjuge bilirubin yıkım ürünüdür."
+     },
+     "s": 4,
+     "gorsel": true,
+     "kazanim": 3,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q04"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Bilirubin kaynaklarını sayar (s. 5).",
+   "_s": [
+    5
+   ],
+   "_bp": "bp4",
+   "_baslik": "Bilirubin kaynakları: eritrosit hemi, miyoglobin, katalaz, peroksidaz, sitokromlar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi insan kanında bilirubin kaynaklarından biri değildir?",
+     "secenekler": {
+      "A": "Karaciğerde yıkılan miyoglobin",
+      "B": "Katalaz ve peroksidaz",
+      "C": "Sitokrom p-450",
+      "D": "Parçalanan eritrositler",
+      "E": "Albümin"
+     },
+     "dogru": "E",
+     "aciklama": "Bilirubin kaynakları eritrositler, Hgb olmayan hemler, miyoglobin, katalaz, peroksidaz ve sitokromlardır; albümin ise yalnızca taşıyıcıdır.",
+     "sik_aciklamalari": {
+      "A": "Miyoglobin hem içeren bir proteindir ve karaciğerde yıkıldığında bilirubin kaynağı olur. Bu nedenle kaynaklar arasında sayılır. Dersteki kaynak listesinde miyoglobin açıkça ayrı bir madde olarak sayılır.",
+      "B": "Katalaz ve peroksidaz hem içeren enzimlerdir; yıkımlarında açığa çıkan hem bilirubine dönüşür. Bunlar da kaynaklar arasındadır. Kaynaklar listesinde bu enzimler miyoglobin ve sitokromlarla birlikte yer alır.",
+      "C": "Sitokrom p-450 hem içeren bir enzim sistemidir. Yıkımında ortaya çıkan hem, bilirubin yapımına katkı sağlar. Dersin listesinde sitokrom b5 ve sitokrom p-450 hem içeren kaynaklar olarak anılır.",
+      "D": "Parçalanan eritrositler bilirubinin kaynaklarındandır. Eritrositlerden açığa çıkan Hgb retiküloendotelyal sistemde yıkılır ve hem kısmından bilirubin oluşur. Dersteki kaynak listesinin ilk maddesi budur.",
+      "E": "Albümin bir hem proteini değildir; kanda unkonjuge bilirubini karaciğere taşıyan taşıyıcı proteindir. Bilirubin kaynağı değil, taşıyıcısıdır; doğru cevap budur. Albümin plazma proteinidir ve hem grubu taşımadığı için bilirubine dönüşebilecek bir yapı sunmaz."
+     },
+     "s": 5,
+     "gorsel": true,
+     "kazanim": 4,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q05"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Unkonjuge bilirubinin hidrofobik, albümine bağlı ve idrara geçmeyen yapısını açıklar (s. 6).",
+   "_s": [
+    6
+   ],
+   "_bp": "bp5",
+   "_baslik": "Unkonjuge (indirekt) bilirubin: hidrofobik, albümine bağlı, idrara geçmez",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Unkonjuge (indirekt) bilirubinle ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Suda kolayca çözünür",
+      "B": "İdrara geçer",
+      "C": "Normalde kanda bulunmaz",
+      "D": "Safra ile atılır",
+      "E": "Albümine bağlanarak taşınır"
+     },
+     "dogru": "E",
+     "aciklama": "Unkonjuge bilirubin hidrofobiktir, albümine bağlanarak taşınır ve idrara geçmez; suda çözünür olan direkt bilirubindir.",
+     "sik_aciklamalari": {
+      "A": "Suda kolayca çözünme direkt bilirubinin özelliğidir. Unkonjuge bilirubin hidrofobiktir; bu yüzden taşıyıcı protein gerektirir. Suda çözünür olan form idrara geçebilen direkt bilirubindir.",
+      "B": "İdrara geçiş, düzeyi 1,5 mg'ı aşan direkt bilirubin için geçerlidir ve çay rengi idrara yol açar. Unkonjuge bilirubin suda çözünmediği için idrara geçmez.",
+      "C": "Normalde kanda bulunmayan ya da çok az bulunan form direkt bilirubindir. Normal bilirubinin %95'ten fazlası unkonjugedir ve kanda sürekli bulunur.",
+      "D": "Safra ile atılım konjuge bilirubinin özelliğidir. İndirekt bilirubin safra ile atılmaz; atılabilmesi için önce hepatositte glukronidle konjuge edilmesi gerekir. Ayrımda ölçüt formun suda çözünürlüğüdür.",
+      "E": "Hidrofobik olan unkonjuge bilirubin suda çözünmediği için kanda albümine bağlanarak karaciğere taşınır; doğru cevap budur. Aynı hidrofobik yapı idrara geçmemesini ve membranlardan geçerek dokulara diffüze olabilmesini açıklar."
+     },
+     "s": 6,
+     "kazanim": 5,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q06"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Bilirubinin hepatositte alım, glukronidle konjugasyon ve safraya atılım basamaklarını açıklar (s. 7).",
+   "_s": [
+    7
+   ],
+   "_bp": "bp6",
+   "_baslik": "Bilirubinin hepatik temizlenmesi: alım, glukronidle konjugasyon, safraya atılım",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bilirubinin hepatosit içinde glukronidle konjuge edilmesini sağlayan enzim aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Hemoksijenaz",
+      "B": "UDP-glukronil transferaz",
+      "C": "Biliverdin redüktaz",
+      "D": "Glukronidaz",
+      "E": "MRP2"
+     },
+     "dogru": "B",
+     "aciklama": "Hepatositte bilirubin UDP-glukronil transferazla UDP-glukronik asite bağlanır; önce monoglukronid, sonra diglukronid oluşur.",
+     "sik_aciklamalari": {
+      "A": "Hemoksijenaz hemi biliverdine çeviren enzimdir. Bilirubin oluşumunun ilk basamağında rol alır ve hepatositteki konjugasyonla ilgisi yoktur. Hemoksijenaz karbonmonoksit ve Fe3+ açığa çıkararak çalışır, glukronid bağlamaz.",
+      "B": "UDP-glukronil transferaz bilirubini UDP-glukronik asitle önce monoglukronide, sonra diglukronide çevirir. Konjugasyonu yürüten enzim olduğu için doğru cevaptır. Bu enzim hepatositte sinüzoidal alımdan sonra gelen ikinci basamağı yürütür.",
+      "C": "Biliverdin redüktaz biliverdini NADPH harcayarak bilirubine indirger. Bilirubini oluşturur; konjuge etmez. Bu enzimin ürünü indirekt bilirubindir; glukronid bağlanması daha sonra, hepatositte olur.",
+      "D": "Glukronidaz barsak florasında bulunur ve konjuge bilirubini hidrolize ederek renksiz ürobilinojene çevirir. Konjugasyonun tersine, glukronidi ayırır. Glukronidaz barsakta çalıştığı için hepatositteki konjugasyon basamağıyla karıştırılmamalıdır.",
+      "E": "MRP2 kanaliküler membranda yer alan bir taşıyıcı proteindir ve konjuge bilirubini safraya salgılar. Konjugasyonu yapan bir enzim değildir; yalnızca konjuge edilmiş bilirubinin hepatositten çıkışını sağlar."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q07"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "I. İndirekt bilirubin sinüzoidal membrandan hepatosit içine alınır.\nII. Hepatosit içinde glukronid ile konjuge edilir.\nIII. Konjuge bilirubin kanaliküler membrandan safra kanaliküllerine taşınır.\nIV. Konjugasyon barsak florasında gerçekleşir.\nBilirubinin hepatik temizlenmesiyle ilgili ifadelerden hangileri doğrudur?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "II ve IV",
+      "C": "I, II ve III",
+      "D": "I, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "C",
+     "aciklama": "Kandaki indirekt bilirubin hepatosite alınır, hepatosit içinde glukronidle konjuge edilir ve kanaliküler membrandan safra kanaliküllerine taşınır; barsak florası konjugasyon yapmaz.",
+     "sik_aciklamalari": {
+      "A": "I ve II doğru basamaklardır, fakat bu seçenek temizlenmenin üçüncü aşamasını dışarıda bırakır. Konjuge bilirubinin safra kanaliküllerine taşınması da bu sürecin parçasıdır.",
+      "B": "II doğrudur; konjugasyon hepatosit içinde olur. IV ise yanlıştır, çünkü barsak florası konjugasyon yapmaz, konjuge bilirubini hidrolize ederek ürobilinojene çevirir.",
+      "C": "Kandaki indirekt bilirubin hepatosite alınır, orada glukronidle konjuge edilir ve ardından başka bir taşıyıcıyla safra kanaliküllerine verilir. Üç aşamayı da içeren bu seçenek doğrudur.",
+      "D": "I ve III doğrudur; IV ise yanlıştır. II dışarıda bırakıldığı için seçenek eksiktir, çünkü glukronidle konjugasyon hepatosit içindeki ikinci aşamadır.",
+      "E": "IV barsak florasında konjugasyon olduğunu söyler; oysa barsaktaki glukronidazlar konjuge bilirubini hidrolize eder. Yanlış öncül içerdiği için bu seçenek geçersizdir."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q08"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Bilirubin metabolizmasının şemasını retiküloendotelyal sistemden böbreğe kadar izler (s. 8).",
+   "_s": [
+    8
+   ],
+   "_bp": "bp7",
+   "_baslik": "Bilirubin metabolizması şeması: RES, albümin kompleksi, hepatosit, barsak ve böbrek",
+   "sorular": []
+  },
+  {
+   "no": 8,
+   "metin": "Hepatositteki bilirubin taşıyıcılarını ve işlevlerini ayırt eder (s. 9).",
+   "_s": [
+    9
+   ],
+   "_bp": "bp8",
+   "_baslik": "Hepatositte bilirubin taşıyıcıları: B-UGT, MRP2, MRP3, OATP1B1/1B3",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Hepatositin sinüzoidal membranında yer alıp az miktarda konjuge bilirubini plazmaya geri veren protein aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "MRP3",
+      "B": "OATP1B1",
+      "C": "MRP2",
+      "D": "OATP1B3",
+      "E": "UGT1A1"
+     },
+     "dogru": "A",
+     "aciklama": "Hepatositte MRP2 konjuge bilirubini safraya salgılar. Sinüzoidal membrandaki MRP3 az miktarda konjuge bilirubini plazmaya geri verir.",
+     "sik_aciklamalari": {
+      "A": "MRP3 sinüzoidal membrandaki taşıyıcıdır ve az miktarda konjuge bilirubini plazmaya geri verir; doğru cevap budur. OATP1B1 ve OATP1B3 ise ters yönde çalışır, plazmadaki konjuge bilirubini hepatosite yeniden alır.",
+      "B": "OATP1B1 sinüzoidal membranda yer alır, fakat plazmadaki konjuge bilirubini yeniden hepatosite alır. Yönü plazmaya geri vermenin tersidir. Rotor sendromunda eksik olan taşıyıcılardan biri olduğu için yönü karıştırılmamalıdır.",
+      "C": "MRP2 kanaliküler membranda bulunan taşıyıcıdır ve konjuge bilirubini safraya salgılar. Plazmaya geri vermez; konum olarak da sinüzoidal değil kanaliküler yüzdedir.",
+      "D": "OATP1B3 de OATP1B1 gibi konjuge bilirubini plazmadan hepatosite yeniden alır. Rotor sendromunda her ikisinin birlikte eksikliği görülür. Bu taşıyıcının yönü hepatosite doğrudur; plazmaya geri verme işi MRP3'te kalır.",
+      "E": "UGT1A1 bir taşıyıcı değil, bilirubini glukronidle konjuge eden enzimdir. Gilbert sendromunda kısmi defekti vardır; plazmaya bilirubin vermez. Taşıyıcılar membranda yer alır, UGT1A1 ise hepatosit içindeki konjugasyon enzimidir."
+     },
+     "s": 9,
+     "gorsel": true,
+     "kazanim": 8,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q09"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "UDP-glukronil transferazın bilirubini mono ve diglukronide çevirmesini açıklar (s. 10).",
+   "_s": [
+    10
+   ],
+   "_bp": "bp9",
+   "_baslik": "UDP-glukronil transferaz bilirubini mono- ve diglukronide çevirir",
+   "sorular": []
+  },
+  {
+   "no": 10,
+   "metin": "Konjuge bilirubinin barsaktaki dönüşümünü ve enterohepatik dolaşımı açıklar (s. 11).",
+   "_s": [
+    11
+   ],
+   "_bp": "bp10",
+   "_baslik": "Konjuge bilirubinin barsaktaki akıbeti: ürobilinojen, enterohepatik dolaşım, sterkobilin",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Safra kanalikülleriyle barsağa geçen konjuge bilirubinin intestinal florada glukronidazlarla hidrolizi sonucu oluşan renksiz madde aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Sterkobilin",
+      "B": "Delta bilirubin",
+      "C": "Biliverdin",
+      "D": "Ürobilinojen",
+      "E": "Direkt bilirubin"
+     },
+     "dogru": "D",
+     "aciklama": "Barsak florasındaki glukronidazlar konjuge bilirubini hidrolize ederek renksiz ürobilinojene çevirir; bir kısmı oksidasyonla gaitanın rengini veren sterkobiline dönüşür.",
+     "sik_aciklamalari": {
+      "A": "Sterkobilin, ürobilinojenin oksidasyonuyla oluşan fekal pigmenttir ve gaitaya rengini verir. Renksiz değildir; hidrolizin doğrudan ürünü de değildir. Sterkobilin ürobilinojenden sonraki basamaktır ve gaita renginin kaynağıdır.",
+      "B": "Delta bilirubin uzamış kolestazda albümine kovalent bağlanan konjuge bilirubindir. Barsakta hidroliz sonucu oluşmaz. Delta bilirubin kolestazın sonucu olan kandaki bir formdur, barsağın ürünü değildir.",
+      "C": "Biliverdin hemoksijenazın hemden oluşturduğu yeşil pigmenttir ve bilirubinin öncülüdür. Barsak florasındaki işlemle ilgisi yoktur. Biliverdin bilirubin zincirinin başında yer alır; barsak sürecinin sonunda değil.",
+      "D": "Konjuge bilirubin barsak florasındaki glukronidazlarla hidrolize edilerek renksiz ürobilinojene çevrilir. Büyük kısmı feçesle atılır; doğru cevap budur. Ürobilinojenden sonra sterkobilin oluşur ve gaita rengini bu pigment verir.",
+      "E": "Direkt bilirubin hidrolize edilen maddenin kendisidir, ürünü değildir. Konjuge bilirubinin diğer adıdır; suda çözünür ve safra ile atılır. Hidrolizin girdisi direkt bilirubindir; bunun sonucunda ürobilinojen ortaya çıkar."
+     },
+     "s": 11,
+     "kazanim": 10,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q10"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Ürobilinojenin barsaktaki akıbetiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Büyük çoğunluğu feçesle atılır",
+      "B": "Yaklaşık %10-20'si geri emilir",
+      "C": "Bir kısmı oksidasyonla sterkobiline dönüşür",
+      "D": "Geri emilenin büyük kısmı safraya atılır",
+      "E": "Tamamı idrarla atılır"
+     },
+     "dogru": "E",
+     "aciklama": "Ürobilinojenin büyük çoğunluğu feçesle atılır; yalnızca %10-20'si geri emilir ve bunun çok küçük bir kısmı idrarla çıkar.",
+     "sik_aciklamalari": {
+      "A": "Ürobilinojenin büyük çoğunluğu feçesle atılır. Yalnızca %10-20'si geri emilir; geri kalan büyük pay barsakta kalıp dışkıyla dışarı çıktığı için ifade doğrudur.",
+      "B": "Ürobilinojenin yaklaşık %10-20'si geri emilerek enterohepatik sirkülasyona girer. Bu pay küçüktür, ancak enterohepatik dolaşımı oluşturduğu için yanlış olanı arayan soruda cevap olamaz.",
+      "C": "Barsakta ürobilinojenin bir kısmı oksidasyonla fekal pigment olan sterkobiline çevrilir. Sterkobilin gaitaya has rengini verdiği için bu seçenek doğru bir bilgi içerir.",
+      "D": "Geri emilen ürobilinojenin büyük kısmı tekrar safra yoluna atılır, küçük bir kısmı idrarla çıkar. İdrara geçen pay azdır; ifade doğrudur ve aranan yanlış ifade değildir.",
+      "E": "İdrarla çıkan ürobilinojen, geri emilen miktarın yalnızca küçük bir kısmıdır; asıl atılım yolu dışkıdır. Tamamının idrarla atıldığını söyleyen ifade bu yüzden yanlıştır ve doğru cevaptır."
+     },
+     "s": 11,
+     "kazanim": 10,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q11"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Tam obstrüksiyonda idrar ürobilinojeninin kaybolmasını ve gaita renginin açılmasını açıklar (s. 12).",
+   "_s": [
+    12
+   ],
+   "_bp": "bp11",
+   "_baslik": "Tam obstrüksiyonda idrar ürobilinojeni kaybolur ve gaita rengi açılır (camcı macunu)",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Tam tıkanma sarılığında gaita renginin açılmasının nedeni aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Hemolizin artması",
+      "B": "Delta bilirubin birikmesi",
+      "C": "İndirekt bilirubin artışı",
+      "D": "Barsakta sterkobilinojen oluşmaması",
+      "E": "İdrarda ürobilinojenin artması"
+     },
+     "dogru": "D",
+     "aciklama": "Tam obstrüksiyonda konjuge bilirubin barsağa geçemez; ürobilinojen ve sterkobilinojen oluşmaz, gaita rengi açılır ve idrarda ürobilinojen kaybolur.",
+     "sik_aciklamalari": {
+      "A": "Hemoliz bilirubin yapımını artırır ve prehepatik sarılığa yol açar. Gaita rengini açmaz; açık renk safranın barsağa ulaşamamasından kaynaklanır. Prehepatik sarılıkta safra akımı korunur ve gaita rengi normal kalır.",
+      "B": "Delta bilirubin uzamış kolestazda albümine kovalent bağlanan konjuge bilirubindir. Sarılığın yavaş çözülmesini açıklar, gaita rengini belirlemez. Delta bilirubinin tıkanmayla bağı yoktur; yalnız iyileşmedeki gecikmeyi açıklar.",
+      "C": "İndirekt bilirubin artışı hemoliz ve konjugasyon bozukluklarında görülür. Barsağa safra gelişini etkilemediği için gaita rengini değiştirmez. Aynı bulgu hemolizde de görülür ve gaita rengi hemolizde değişmez.",
+      "D": "Kolestazda konjuge bilirubin barsağa ulaşmaz, bu yüzden ürobilinojen ve sterkobilinojen oluşmaz. Gaita rengi açılır ve camcı macununa benzer; doğru cevap budur.",
+      "E": "Tam obstrüksiyonda ürobilinojen barsakta oluşamadığından idrarda da kaybolur. İdrarda artması bu tabloya ters düşer ve gaita rengini açıklamaz. İdrar ürobilinojeni tam tıkanmada kaybolur; bu kayıp gaita renginin açılmasıyla birlikte görülen bulgudur."
+     },
+     "s": 12,
+     "kazanim": 11,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q12"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "İndirekt bilirubinin suda çözünmeyen, liposolubl ve albümine bağlı özelliklerini bilir (s. 13).",
+   "_s": [
+    13
+   ],
+   "_bp": "bp12",
+   "_baslik": "İndirekt (unkonjuge) bilirubin: suda çözünmez, liposolubldur, albümine bağlıdır",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "İndirekt bilirubinin özellikleri bakımından aşağıdakilerden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Suda çözünmez",
+      "B": "Safra atılımı engellenince kanda artar",
+      "C": "Safra ile atılmaz",
+      "D": "Membranlardan geçerek dokulara yayılabilir",
+      "E": "İdrara geçmez"
+     },
+     "dogru": "B",
+     "aciklama": "İndirekt bilirubin suda çözünmez, idrara geçmez ve safra ile atılmaz; safra atılımı engellendiğinde kanda artan form direkt bilirubindir.",
+     "sik_aciklamalari": {
+      "A": "İndirekt bilirubin suda çözünmez; bu doğru bir ifadedir. Hidrofobik yapısı nedeniyle kanda albümine bağlı taşınır ve bu yüzden idrara geçmez.",
+      "B": "Safra ile atılımın engellenmesi sonucu kanda artan form direkt bilirubindir. İndirekt bilirubin için söylenmesi yanlıştır; doğru cevap budur. Atılımın engellenmesiyle birikme direkt bilirubin için geçerlidir, bu yüzden ifade yanlıştır.",
+      "C": "İndirekt bilirubin safra ile atılmaz; doğru bir ifadedir. Atılabilmesi için önce hepatositte konjuge edilmesi gerekir. Atılım için konjugasyon gerekli olduğundan bu bilgi de dersle uyumludur.",
+      "D": "İndirekt bilirubin liposolubldur; membranlardan kolayca geçerek dokulara diffüze olabilir. Bu ifade doğrudur ve indirekt bilirubinin hepatositlere girişini de açıklayan bir özelliktir.",
+      "E": "İndirekt bilirubin idrara geçmez; doğru bir ifadedir. Suda çözünmediği ve albümine bağlı olduğu için böbrekten süzülmez. Bu özellik direkt bilirubini ayıran idrar bulgusunun karşıtıdır ve doğru bir bilgidir."
+     },
+     "s": 13,
+     "kazanim": 12,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q13"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Direkt bilirubinin suda çözünür özelliğini ve çay rengi idrarla ilişkisini bilir (s. 14).",
+   "_s": [
+    14
+   ],
+   "_bp": "bp13",
+   "_baslik": "Direkt bilirubin: suda çözünür, safra ile atılır, idrara geçer (çay rengi idrar)",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kandaki düzeyi 1,5 mg'ı aştığında idrarda saptanır hale gelen ve çay rengi idrara yol açan bilirubin formu aşağıdakilerden hangisi olarak adlandırılır?",
+     "secenekler": {
+      "A": "Direkt bilirubin",
+      "B": "İndirekt bilirubin",
+      "C": "Serbest bilirubin",
+      "D": "Albümine bağlı unkonjuge bilirubin",
+      "E": "Delta bilirubin"
+     },
+     "dogru": "A",
+     "aciklama": "Suda çözünen direkt bilirubin safra ile atılır; düzeyi 1,5 mg'ı aştığında idrarda saptanır ve çay rengi idrar oluşur.",
+     "sik_aciklamalari": {
+      "A": "Direkt bilirubin suda çözünür; kandaki düzeyi 1,5 mg'ı aştığında idrarda saptanır ve çay rengi idrara yol açar. Doğru cevap budur.",
+      "B": "İndirekt bilirubin suda çözünmez ve idrara geçmez. Kan düzeyi ne kadar yükselirse yükselsin idrarda saptanmaz. Hidrofobik olduğu için idrardaki çay rengini yapan form bu değildir.",
+      "C": "Serbest bilirubin, indirekt bilirubinin diğer adıdır. Suda çözünmediği için idrara geçemez ve idrar rengini koyulaştırmaz. Bu form kanda albümine bağlı taşınan unkonjuge bilirubindir ve idrar bulgusu vermez.",
+      "D": "Albümine bağlı unkonjuge bilirubin taşınma durumundaki indirekt bilirubindir. Albümine bağlı olduğu için böbrekten süzülmez ve idrarda görülmez. Dersin bilgisine göre idrara geçen form suda çözünen direkt bilirubindir.",
+      "E": "Delta bilirubin albümine kovalent bağlıdır. Albümine bağlı olduğu için idrara geçmez; uzamış kolestazda sarılığın yavaş çözülmesine neden olur. Üçüncü form olan delta bilirubin sarılığın uzamasını açıklar, idrar rengini değil."
+     },
+     "s": 14,
+     "kazanim": 13,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q14"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Hiperbilirubineminin unkonjuge ve konjuge artışla oluşan türlerini ayırt eder (s. 15).",
+   "_s": [
+    15
+   ],
+   "_bp": "bp14",
+   "_baslik": "Hiperbilirubinemi: unkonjuge ya da konjuge bilirubin artışı",
+   "sorular": []
+  },
+  {
+   "no": 15,
+   "metin": "Delta bilirubinin özelliğini ve sarılığın yavaş çözülmesindeki rolünü açıklar (s. 16).",
+   "_s": [
+    16
+   ],
+   "_bp": "bp15",
+   "_baslik": "Delta bilirubin: albümine kovalent bağlı konjuge bilirubin, yavaş çözülen sarılık",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Uzamış kolestazda albümine kovalent olarak bağlanan ve karaciğer hastalığı iyileşen hastalarda sarılığın yavaş çözülmesine neden olan bilirubin formu hangisi olarak adlandırılır?",
+     "secenekler": {
+      "A": "Unkonjuge bilirubin",
+      "B": "Biliverdin",
+      "C": "Ürobilinojen",
+      "D": "Delta bilirubin",
+      "E": "Sterkobilin"
+     },
+     "dogru": "D",
+     "aciklama": "Delta bilirubin uzamış kolestazda oluşan, albümine kovalent bağlı konjuge bilirubindir; karaciğer hastalığı düzelirken sarılığın yavaş geçmesini açıklar.",
+     "sik_aciklamalari": {
+      "A": "Unkonjuge bilirubin albümine bağlı taşınır, fakat bu bağ kovalent değildir. Uzamış kolestazın üçüncü formu olarak tanımlanmaz. Albümine kovalent bağlanma özelliği bu forma ait değildir; asıl ayırt edici özellik budur.",
+      "B": "Biliverdin hemoksijenazın hemden oluşturduğu pigmenttir. Albümine kovalent bağlanmaz ve sarılığın seyriyle ilgili değildir. Bilirubin zincirinin başında yer alır ve kolestazla bir ilgisi bulunmaz.",
+      "C": "Ürobilinojen barsakta konjuge bilirubinin hidrolizinden doğan renksiz maddedir. Albümine bağlanmaz ve sarılığın çözülmesini geciktirmez. Ürobilinojen barsakta oluştuğu için kandaki albümin bağlı formlarla karıştırılmaz.",
+      "D": "Delta bilirubin, uzamış kolestazda görülen üçüncü bilirubin formudur ve albümine kovalent bağlıdır. Bu form sarılığın yavaş çözülmesinin nedenidir; doğru cevap budur. Delta bilirubin bu özelliği nedeniyle kandan geç temizlenir ve sarılık uzun sürer.",
+      "E": "Sterkobilin ürobilinojenin oksidasyonuyla oluşan fekal pigmenttir. Gaitaya rengini verir; albümine bağlanmaz. Sterkobilin barsakta oluşur ve gaita rengini verir, kandaki bilirubin formu değildir."
+     },
+     "s": 16,
+     "kazanim": 15,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q15"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Prehepatik sarılığı hemolize bağlı aşırı bilirubin üretimi olarak açıklar (s. 17).",
+   "_s": [
+    17
+   ],
+   "_bp": "bp16",
+   "_baslik": "Prehepatik (hemolitik) sarılık: bilirubin aşırı üretimi, plazmada unkonjuge artış",
+   "sorular": []
+  },
+  {
+   "no": 17,
+   "metin": "İntrahepatik sarılığı konjugasyon ya da sekresyon bozukluğu olarak açıklar (s. 18).",
+   "_s": [
+    18
+   ],
+   "_bp": "bp17",
+   "_baslik": "İntrahepatik sarılık: konjugasyon veya sekresyon bozukluğu, hepatosit disfonksiyonu",
+   "sorular": []
+  },
+  {
+   "no": 18,
+   "metin": "Posthepatik sarılığı safra yolu obstrüksiyonu ve bulgularıyla açıklar (s. 19).",
+   "_s": [
+    19
+   ],
+   "_bp": "bp18",
+   "_baslik": "Posthepatik sarılık: safra yolu obstrüksiyonu, açılan gaita ve koyu idrar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "45 yaşında erkek hasta sarılık, açık renkli dışkı ve koyu renkli idrar yakınmasıyla başvuruyor. Bu hastada en olası sarılık tipi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Prehepatik",
+      "B": "İntrahepatik",
+      "C": "Posthepatik",
+      "D": "Hemolitik",
+      "E": "Gilbert sendromuna bağlı"
+     },
+     "dogru": "C",
+     "aciklama": "Açık renkli dışkı ve koyu idrar, safra yollarının tıkandığı posthepatik sarılığı gösterir; konjuge bilirubin ve safra asitleri plazmada birikir.",
+     "sik_aciklamalari": {
+      "A": "Prehepatik sarılık hemolizle bilirubinin aşırı üretimi sonucu oluşur. Artan form unkonjuge bilirubin olduğundan idrarda bilirubin görülmez; safra yolu açık olduğu için dışkı rengi de açılmaz.",
+      "B": "İntrahepatik sarılık hepatosit disfonksiyonunu yansıtır ve çoğunlukla AST ile ALT yüksekliği eşlik eder. Dışkı renginde belirgin açılma tipik bulgusu değildir.",
+      "C": "Posthepatik sarılık safra yollarındaki obstrüksiyona bağlıdır. Dışkıda ürobilin eksikliği rengi açar, artmış konjuge bilirubin ise idrarı koyulaştırır; doğru cevap budur.",
+      "D": "Hemolitik sarılık prehepatik sarılığın diğer adıdır. Unkonjuge bilirubin arttığı için idrar bilirubini olmaz; bu yüzden koyu idrar ve açık renkli dışkı tablosunu açıklamaz.",
+      "E": "Gilbert sendromu kısmi UGT defektiyle unkonjuge hiperbilirubinemi yapar. Etkilenen hastalar çoğunlukla asemptomatiktir; açık renkli dışkı ve koyu idrar bu tabloya uymaz."
+     },
+     "s": 19,
+     "gorsel": true,
+     "kazanim": 18,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q16"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Sarılık tiplerinin nedenlerini prehepatik, hepatik ve posthepatik olarak sınıflar (s. 20).",
+   "_s": [
+    20
+   ],
+   "_bp": "bp19",
+   "_baslik": "Sarılık tipleri ve nedenleri: prehepatik, hepatik ve posthepatik",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi posthepatik sarılığın nedenlerinden biridir?",
+     "secenekler": {
+      "A": "Kolanjiokarsinom",
+      "B": "Alkol hepatotoksisitesi",
+      "C": "Wilson hastalığı",
+      "D": "Hepatit B",
+      "E": "Gilbert sendromu"
+     },
+     "dogru": "A",
+     "aciklama": "Posthepatik sarılık nedenleri safra taşları, kolanjit, pankreas kanseri ve kolanjiokarsinomdur; hepatit, alkol, Wilson ve Gilbert hepatik nedenlerdir.",
+     "sik_aciklamalari": {
+      "A": "Kolanjiokarsinom ekstrahepatik safra yollarını tıkar ve posthepatik sarılık yapar. Pankreas kanseri, safra taşları ve kolanjit de bu gruptadır; doğru cevap budur.",
+      "B": "Alkol ve asetaminofen gibi kimyasal ve ilaç hasarı hepatositi bozarak hepatik sarılığa yol açar. Safra yollarında tıkanma yapmaz. Posthepatik grup safra yolu obstrüksiyonlarını kapsar; hepatotoksisite hepatik gruptadır.",
+      "C": "Wilson hastalığı genetik hepatik nedenler arasında sayılır. Kayser-Fleischer halkasıyla düşünülür ve safra yolu obstrüksiyonu yapmaz. Posthepatik nedenler safra yolu taşı ve tümörü gibi mekanik tıkanıklıklardır.",
+      "D": "Hepatit A, B ve C enfeksiyonları hepatik sarılık nedenleridir. Karaciğer hücresini hasarlar; safra yolu tıkanıklığı yapmaz. Hepatik grupta hepatit ve alkol gibi hepatosit hasarı yapan nedenler yer alır.",
+      "E": "Gilbert sendromu bilirubin metabolizması bozukluğu olup hepatik nedenler arasındadır. Kısmi UGT defektiyle unkonjuge hiperbilirubinemi yapar. Posthepatik grup, mekanik tıkanma yapan taş, darlık ve tümörlerden oluşur."
+     },
+     "s": 20,
+     "gorsel": true,
+     "kazanim": 19,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q17"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Sarılık tiplerini laboratuvar örüntüleriyle ayırt eder (s. 21).",
+   "_s": [
+    21
+   ],
+   "_bp": "bp20",
+   "_baslik": "Sarılığın tanısı: prehepatik, intrahepatik ve posthepatik laboratuvar örüntüleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Prehepatik sarılıkla ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Konjuge bilirubinde belirgin artış",
+      "B": "İdrarda bilirubin saptanmaması",
+      "C": "Alkalen fosfatazda belirgin artış",
+      "D": "Dışkı renginde açılma",
+      "E": "İdrar ürobilinojeninin kaybolması"
+     },
+     "dogru": "B",
+     "aciklama": "Prehepatik sarılıkta konjuge bilirubin artmaz, unkonjuge bilirubin yükselir; bu form idrara geçmediği için idrarda bilirubin yoktur ve ürobilinojen belirgin artmıştır.",
+     "sik_aciklamalari": {
+      "A": "Konjuge bilirubin prehepatik sarılıkta artmaz; artış intrahepatik ve posthepatik sarılığın özelliğidir. Prehepatik tabloda yükselen form hemolizle aşırı üretilen unkonjuge bilirubindir.",
+      "B": "Prehepatik sarılıkta yükselen unkonjuge bilirubin idrara geçmediği için idrarda bilirubin yoktur. Konjuge bilirubin normal kaldığından bu bulgu beklenir; doğru cevap budur.",
+      "C": "ALP prehepatik sarılıkta normaldir. Belirgin ALP artışı safra akımındaki engeli gösterir ve posthepatik sarılığın bulgusudur; bu yüzden bu seçenek prehepatik tabloyu anlatmaz.",
+      "D": "Dışkı renginde açılma, safranın barsağa ulaşamadığı posthepatik sarılıkta görülür. Prehepatik sarılıkta safra akımı korunduğundan dışkı normal renklidir ve bu seçenek tabloya uymaz.",
+      "E": "İdrar ürobilinojeninin kaybolması tam obstrüksiyonun bulgusudur. Prehepatik sarılıkta ise idrar ürobilinojeni belirgin artmıştır, bu yüzden bu seçenek prehepatik tabloyu anlatmaz."
+     },
+     "s": 21,
+     "gorsel": true,
+     "kazanim": 20,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q18"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "I. Prehepatik sarılıkta AST ve ALT normaldir.\nII. İntrahepatik sarılıkta AST ve ALT artmıştır.\nIII. Posthepatik sarılıkta ALP artmıştır.\nIV. Posthepatik sarılıkta idrar ürobilinojeni belirgin artmıştır.\nSarılık tiplerinin laboratuvar bulgularıyla ilgili ifadelerden hangileri doğrudur?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I, II ve III",
+      "C": "II ve IV",
+      "D": "I, III ve IV",
+      "E": "Yalnız IV"
+     },
+     "dogru": "B",
+     "aciklama": "Prehepatik sarılıkta AST ve ALT normaldir, intrahepatik sarılıkta artar; posthepatik sarılıkta ALP artar ve idrar ürobilinojeni yoktur.",
+     "sik_aciklamalari": {
+      "A": "I ve II doğrudur; fakat seçenek III'ü dışarıda bırakır. Posthepatik sarılıkta ALP belirgin arttığı için III de doğru bir öncüldür.",
+      "B": "Prehepatik sarılıkta AST ve ALT normaldir, intrahepatik sarılıkta artmıştır ve posthepatik sarılıkta ALP artar. İdrar ürobilinojeni ise posthepatik sarılıkta yoktur; üç öncül doğrudur.",
+      "C": "II doğrudur, ancak IV yanlıştır. Posthepatik sarılıkta safra barsağa ulaşamadığı için ürobilinojen oluşmaz ve idrarda bulunmaz; ayrıca I ve III de doğru olduğundan seçenek eksik kalır.",
+      "D": "IV yanlış öncüldür. İdrar ürobilinojeni posthepatik sarılıkta yoktur; belirgin artış prehepatik sarılığın bulgusudur. Ayrıca doğru olan II seçenekte yer almaz.",
+      "E": "Yalnız IV içeren seçenek yanlış öncüle dayanır. Posthepatik sarılıkta idrar ürobilinojeni bulunmaz; I, II ve III ise tablodaki değerlerle uyuşur: prehepatikte AST ve ALT normal, intrahepatikte artmış, posthepatikte ALP artmıştır."
+     },
+     "s": 21,
+     "gorsel": true,
+     "kazanim": 20,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q19"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Unkonjuge, konjuge ve hepatoselüler hiperbilirubinemi ayırıcı tanısını yapar (s. 22).",
+   "_s": [
+    22
+   ],
+   "_bp": "bp21",
+   "_baslik": "Sarılık ve hiperbilirubineminin ayırıcı tanısı: unkonjuge, konjuge, hepatoselüler, kolestatik ve obstrüktif nedenler",
+   "sorular": []
+  },
+  {
+   "no": 22,
+   "metin": "Konjuge hiperbilirubinemi nedenlerini intrahepatik ve ekstrahepatik kolestaz olarak sınıflar (s. 23).",
+   "_s": [
+    23
+   ],
+   "_bp": "bp22",
+   "_baslik": "Konjuge hiperbilirubinemi nedenleri: intrahepatik ve ekstrahepatik kolestaz",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi ekstrahepatik kolestaz nedenlerinden biridir?",
+     "secenekler": {
+      "A": "Gebelik kolestazı",
+      "B": "Benign rekürren intrahepatik kolestaz",
+      "C": "Konjenital biliyer atrezi",
+      "D": "Alkolik karaciğer hastalığı",
+      "E": "Safra kanalında taş"
+     },
+     "dogru": "E",
+     "aciklama": "Ekstrahepatik kolestaz ana safra yolunu ilgilendirir; safra kanalı taşı, parazit, darlık, kolanjiokarsinom ve sklerozan kolanjit bu gruptadır.",
+     "sik_aciklamalari": {
+      "A": "Gebelik kolestazı intrahepatik kolestaz nedenleri arasında sayılır. Ekstrahepatik kolestaz ise ana safra yolunu ilgilendirir; bu soruda aranan, ana safra yolunda tıkanıklık yapan nedendir.",
+      "B": "Benign rekürren intrahepatik kolestaz yoğun kaşıntı ve yüksek ALP ile seyreden intrahepatik bir tablodur; adı da tutulum yerini gösterir. Ekstrahepatik nedenler ana safra yolunu tıkayan taş, parazit, darlık ve tümör gibi engellerdir.",
+      "C": "Konjenital biliyer atrezi intrahepatik kolestaz nedenleri arasında listelenir. Ekstrahepatik kolestaz ana safra yolunu tutarken bu hastalık intrahepatik grupta yer alır.",
+      "D": "Alkolik karaciğer hastalığı intrahepatik kolestaz nedenlerindendir ve hasar hepatosit düzeyindedir. Ekstrahepatik kolestazda ise tıkanıklık ana safra yolundadır; bu yüzden aranan seçenek bu değildir.",
+      "E": "Safra kanalında taş, ana safra yolunu tıkayarak ekstrahepatik kolestaz yapar. Safra kanalında parazit, darlık ve kolanjiokarsinom da bu gruptadır; doğru cevap budur."
+     },
+     "s": 23,
+     "kazanim": 22,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q20"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi intrahepatik kolestaz nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Gebelik kolestazı",
+      "B": "Alkolik karaciğer hastalığı",
+      "C": "Safra kanalında parazit",
+      "D": "Konjenital biliyer atrezi",
+      "E": "Viral hepatit"
+     },
+     "dogru": "C",
+     "aciklama": "Safra kanalında parazit ve taş ekstrahepatik kolestaz nedenidir; gebelik kolestazı, alkolik karaciğer hastalığı, viral hepatit ve biliyer atrezi intrahepatiktir.",
+     "sik_aciklamalari": {
+      "A": "Gebelik kolestazı intrahepatik kolestaz nedenlerindendir. Dersin intrahepatik listesinde açıkça yer alır ve kanaliküler düzeyde safra atılımını bozan nedenler arasında gösterilir.",
+      "B": "Alkolik karaciğer hastalığı intrahepatik kolestaz nedenlerinden biridir ve dersin intrahepatik listesinde yer alır. Hasar hepatosit düzeyindedir; bu yüzden istisna olan seçenek bu değildir.",
+      "C": "Safra kanalında parazit ana safra yolunu tıkar ve ekstrahepatik kolestaz yapar. İntrahepatik grupta bulunmaz; doğru cevap budur. Parazitler ana safra yolunu mekanik olarak tıkadığı için ekstrahepatik gruptadır.",
+      "D": "Konjenital biliyer atrezi intrahepatik kolestaz nedenleri arasında listelenir ve interlobüler ve septal safra yollarını ilgilendirir. İntrahepatik grupta olduğu için istisna olan seçenek bu değildir.",
+      "E": "Viral hepatit hepatosit düzeyinde safra atılımını bozar ve intrahepatik kolestaz nedenleri arasında yer alır. Ekstrahepatik grupta bulunmadığı için istisna olan seçenek bu değildir."
+     },
+     "s": 23,
+     "gorsel": true,
+     "kazanim": 22,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q21"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Rotor sendromunu özellikleri ve taşıyıcı defektiyle tanır (s. 24).",
+   "_s": [
+    24
+   ],
+   "_bp": "bp23",
+   "_baslik": "Rotor sendromu: hafif konjuge hiperbilirubinemi, OATP1B1/1B3 eksikliği, pigmentasyon yok",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Rotor sendromunda birlikte eksikliği konjuge bilirubinin hepatosite yeniden alınmasını azaltarak hiperbilirubinemiye yol açan sinüzoidal taşıyıcılar aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "OATP1B1 ve OATP1B3 adlı iki protein",
+      "B": "MRP2 ve MRP3 adlı iki protein",
+      "C": "UGT1A1 ve MRP2 adlı iki protein",
+      "D": "MRP3 ve UGT1A1 adlı iki protein",
+      "E": "Yalnız MRP2"
+     },
+     "dogru": "A",
+     "aciklama": "Rotor sendromu OATP1B1 ve OATP1B3'ün birlikte eksikliğiyle konjuge bilirubinin yeniden alımının bozulmasından kaynaklanır; Dubin-Johnson sendromunda ise MRP2 işlevi kaybolur.",
+     "sik_aciklamalari": {
+      "A": "MRP3 konjuge bilirubini plazmaya verir. OATP1B1 ve OATP1B3 onu hepatosite geri alır; ikisinin birlikte eksikliği Rotor sendromuna yol açar; bu yüzden doğru cevaptır.",
+      "B": "MRP2 kanaliküler yüzde konjuge bilirubini safraya salgılar; MRP3 ise plazmaya geri verir. İkisi de yeniden alım proteini değildir; MRP2 kaybı Dubin-Johnson sendromunda görülür. Rotor sendromunda her iki taşıyıcı birlikte eksiktir.",
+      "C": "UGT1A1 konjugasyon enzimidir; defekti Gilbert sendromunda görülür. MRP2 kaybıyla birleştiğinde Rotor sendromunu açıklamaz. Gilbert sendromunda sorun konjugasyondadır; Rotor sendromunda ise yeniden alım bozulur.",
+      "D": "MRP3 plazmaya salgılayan taşıyıcıdır, yeniden alım yapmaz. UGT1A1 ile birlikte anılması konjugasyon sorunlarına işaret eder; Rotor sendromuna uymaz. Rotor sendromunda eksik olan taşıyıcılar OATP1B1 ve OATP1B3'tür.",
+      "E": "MRP2 yalnız başına işlevini yitirdiğinde Dubin-Johnson sendromu ortaya çıkar. Bu tablo kanaliküler ihracat bozukluğudur; Rotor sendromunda ise sorun sinüzoidal yeniden alımdadır."
+     },
+     "s": 24,
+     "gorsel": true,
+     "kazanim": 23,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q22"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Rotor sendromuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Otozomal resesif geçişlidir",
+      "B": "Asemptomatiktir",
+      "C": "Hepatik pigmentasyon gözlenir",
+      "D": "Biliyer sintigrafide sekresyon yoktur ya da gecikmiştir",
+      "E": "Çocuklukta hafif konjuge hiperbilirubinemi yapar"
+     },
+     "dogru": "C",
+     "aciklama": "Rotor sendromunda karaciğer pigmentasyonu gözlenmez; bu özellik Dubin-Johnson sendromunu ayırır.",
+     "sik_aciklamalari": {
+      "A": "Rotor sendromu otozomal resesif geçişli bir hastalıktır. Bu ifade doğrudur. Dersteki özet ifadelerinden biri de kalıtım şeklinin otozomal resesif olmasıdır.",
+      "B": "Rotor sendromu nadir görülen, asemptomatik bir hastalıktır. Hastalar yakınma yapmadığı için bu ifade doğrudur ve yanlış olanı arayan bu soruda cevap olamaz.",
+      "C": "Dubin-Johnson sendromundan farklı olarak Rotor sendromunda hepatik pigmentasyon gözlenmez. Pigmentasyon olduğunu söyleyen ifade yanlıştır; doğru cevap budur. Pigmentasyon Dubin-Johnson sendromunu Rotor sendromundan ayıran bulgudur.",
+      "D": "Oral kolesistografi normal görünse de biliyer sintigrafi sekresyonun olmadığını ya da geciktiğini gösterir. Bu ifade doğrudur. Bu bulgu kolesistografi normal olsa bile sintigrafide sekresyon bozukluğunu gösterir.",
+      "E": "Rotor sendromu çocuklukta 2-5 mg/dl aralığında hafif konjuge hiperbilirubinemi ile kendini gösterir. İfade doğrudur. Bilirubin düzeyi 2-5 mg/dl aralığındadır ve çocukluk çağında fark edilir."
+     },
+     "s": 24,
+     "kazanim": 23,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q23"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Çocukluk çağında hafif konjuge hiperbilirubinemi saptanan, şikâyeti olmayan hastada oral kolesistografi normal bulunuyor, biliyer sintigrafide sekresyon gecikmiş görülüyor ve karaciğerde pigmentasyon izlenmiyor. En olası tanı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Dubin-Johnson sendromu",
+      "B": "Gilbert sendromu",
+      "C": "Crigler-Najjar sendromu tip II",
+      "D": "Rotor sendromu",
+      "E": "Benign rekürren intrahepatik kolestaz"
+     },
+     "dogru": "D",
+     "aciklama": "Rotor sendromunda konjuge hiperbilirubinemi hafiftir, kolesistografi normaldir, sintigrafide sekresyon gecikir ve Dubin-Johnson sendromundan farklı olarak pigmentasyon yoktur.",
+     "sik_aciklamalari": {
+      "A": "Dubin-Johnson sendromunda kolesistografide safra kesesi görülmez ve karaciğer koyu kahve-siyah pigmentlidir. Pigmentasyonun olmaması tabloyu dışlar. Rotor sendromunda hepatik pigmentasyon gözlenmediği için Dubin-Johnson sendromu elenir.",
+      "B": "Gilbert sendromu kısmi UGT defektiyle unkonjuge hiperbilirubinemi yapar. Konjuge artış ve sintigrafik sekresyon gecikmesi bu hastalığa uymaz. Gilbert sendromunda artan form unkonjuge bilirubindir, bu hastada konjuge artış vardır.",
+      "C": "Crigler-Najjar sendromu tip II UGT aktivitesinin yüzde onuyla seyreder ve unkonjuge hiperbilirubinemi yapar. Konjuge artışa yol açmaz. Konjuge artış ve sintigrafik bozukluk Crigler-Najjar sendromunda görülmez.",
+      "D": "Rotor sendromunda hafif konjuge hiperbilirubinemi, normal kolesistografi, geciken sintigrafik sekresyon ve pigmentasyon yokluğu birlikte görülür. Doğru cevap budur. Rotor sendromunda OATP1B1 ve OATP1B3 eksikliği konjuge bilirubinin yeniden alınmasını engeller.",
+      "E": "Benign rekürren intrahepatik kolestaz yoğun kaşıntı ve yüksek ALP ile atak yapar. Asemptomatik seyretmez ve ALP yüksekliği bu hastada yoktur."
+     },
+     "s": 24,
+     "kazanim": 23,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q24"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "Dubin-Johnson sendromunu MRP2 kaybı ve bulgularıyla tanır (s. 25).",
+   "_s": [
+    25
+   ],
+   "_bp": "bp24",
+   "_baslik": "Dubin-Johnson sendromu: MRP2 kaybıyla konjuge bilirubin atılımı bozulur, karaciğer siyah",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Dubin-Johnson sendromuyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Hepatik pigmentasyon yokluğu",
+      "B": "Hepatositte UGT aktivitesinin yokluğu",
+      "C": "Kolesistografide safra kesesinin normal görünmesi",
+      "D": "Unkonjuge hiperbilirubinemi",
+      "E": "Karaciğerin koyu kahve-siyah görünmesi"
+     },
+     "dogru": "E",
+     "aciklama": "Dubin-Johnson sendromunda MRP2 işlevi kaybolur; hepatositlerde melanin benzeri pigment birikir ve karaciğer koyu kahve-siyah görünür.",
+     "sik_aciklamalari": {
+      "A": "Hepatik pigmentasyonun olmaması Rotor sendromunu ayırır. Dubin-Johnson sendromunda hepatositlerde melanin benzeri pigment birikir. Dubin-Johnson sendromunda karaciğer koyu kahve-siyah görünür; pigmentasyon bu hastalığın belirleyici bulgusudur.",
+      "B": "UGT aktivitesinin yokluğu tip I Crigler-Najjar sendromunu tanımlar. Dubin-Johnson sendromunda konjugasyon korunur, atılım bozulur. UGT aktivitesi bu hastalıkta korunur ve asıl sorun kanaliküler atılımdadır.",
+      "C": "Dubin-Johnson sendromunda kolesistografide safra yolları ve safra kesesi görüntülenemez. Normal görünmesi bu hastalığa uymaz. Kolesistografide görüntülenememe Dubin-Johnson sendromunu Rotor sendromundan ayıran bulgudur.",
+      "D": "Unkonjuge hiperbilirubinemi Gilbert ve Crigler-Najjar sendromlarının özelliğidir. Dubin-Johnson sendromunda MRP2 kaybı nedeniyle konjuge bilirubinin safraya atılımı bozulur. Dubin-Johnson sendromunda konjuge artış vardır; unkonjuge artış kalıtsal konjugasyon hastalıklarında görülür.",
+      "E": "Dubin-Johnson sendromunda hepatositlerde biriken melanin benzeri pigment nedeniyle karaciğer makroskopik olarak koyu kahve-siyah görünür. Histoloji bunun dışında normaldir; doğru cevap budur."
+     },
+     "s": 25,
+     "gorsel": true,
+     "kazanim": 24,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q25"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "I. Total koproporfirin normal ya da çok hafif artmıştır.\nII. Koproporfirin 1 oranı belirgin artar.\nIII. Kolesistografide safra kesesi görüntülenemez.\nIV. Hepatositlerde melanin benzeri pigment birikir.\nDubin-Johnson sendromuyla ilgili ifadelerden hangileri doğrudur?",
+     "secenekler": {
+      "A": "I ve III",
+      "B": "II ve IV",
+      "C": "I, II ve III",
+      "D": "I, III ve IV",
+      "E": "I, II, III ve IV"
+     },
+     "dogru": "E",
+     "aciklama": "Dubin-Johnson sendromunda toplam koproporfirin normal ya da hafif artar, koproporfirin 1 oranı yükselir, safra kesesi kolesistografide görülmez ve hepatositte pigment birikir.",
+     "sik_aciklamalari": {
+      "A": "I ve III doğrudur, fakat II ve IV de görülür. Seçenek tabloyu eksik anlatır. Dubin-Johnson sendromunda dört öncül de bu hastalığı anlatır, bu yüzden bu seçenek yetersizdir.",
+      "B": "II ve IV doğrudur, ancak I ve III de bu sendromda vardır. İdrar koproporfirin bulgusu ve kolesistografi sonucu seçeneğe katılmamıştır.",
+      "C": "I, II ve III doğrudur; IV de görülür. Hepatositteki pigment birikimi atlandığı için seçenek eksiktir. Dört öncülün tamamı Dubin-Johnson sendromunun bulgusudur ve hiçbiri dışarıda bırakılmamalıdır.",
+      "D": "I, III ve IV doğrudur; II de görülür. İdrarda koproporfirin 1 oranı belirgin artar, bu yüzden II'yi dışarıda bırakan seçenek eksiktir.",
+      "E": "Dubin-Johnson sendromunda toplam koproporfirin normal ya da çok hafif artar, koproporfirin 1 oranı belirgin yükselir, kolesistografide safra kesesi görüntülenemez ve hepatositlerde pigment birikir. Dört öncül de doğrudur."
+     },
+     "s": 25,
+     "gorsel": true,
+     "kazanim": 24,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q26"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "Ailesel intrahepatik kolestazları PFIC ve BRIC olarak ayırt eder (s. 26).",
+   "_s": [
+    26
+   ],
+   "_bp": "bp25",
+   "_baslik": "Ailesel intrahepatik kolestazlar: PFIC ve BRIC",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Yoğun kaşıntı ve yüksek ALP düzeyleriyle başvuran, aminotransferaz ve serum bilirubin düzeylerinde hafif artış saptanan hastada hangi ailesel kolestaz düşünülür?",
+     "secenekler": {
+      "A": "Benign rekürren intrahepatik kolestaz",
+      "B": "Rotor sendromu",
+      "C": "Dubin-Johnson sendromu",
+      "D": "Progresif ailesel intrahepatik kolestaz",
+      "E": "Gilbert sendromu"
+     },
+     "dogru": "A",
+     "aciklama": "Yoğun kaşıntı, yüksek ALP ve hafif aminotransferaz ile bilirubin artışı benign rekürren intrahepatik kolestazı gösterir; progresif formda sulu diyare ve vitamin eksikliği öne çıkar.",
+     "sik_aciklamalari": {
+      "A": "Benign rekürren intrahepatik kolestaz yoğun kaşıntı ve yüksek ALP düzeyleriyle kendini gösterir. Aminotransferaz ve bilirubinde hafif artış görülür; doğru cevap budur.",
+      "B": "Rotor sendromu asemptomatik seyreden hafif konjuge hiperbilirubinemidir. Yoğun kaşıntı ve yüksek ALP bu hastalığa uymaz. Rotor sendromunda bilirubin 2-5 mg/dl aralığındadır; kaşıntı ve ALP yüksekliği beklenmez.",
+      "C": "Dubin-Johnson sendromu da asemptomatiktir ve MRP2 kaybıyla konjuge bilirubin atılımı bozulur. Kaşıntı ve ALP yüksekliği tablonun parçası değildir; bu hastada ise kolestaz örüntüsü vardır.",
+      "D": "Progresif ailesel intrahepatik kolestaz sulu diyare, kolestaz, yağda çözünen vitamin eksikliği ve sarılıkla başvurur. Yoğun kaşıntı ve hafif artışlar benign rekürren kolestazı tanımlar.",
+      "E": "Gilbert sendromu unkonjuge hiperbilirubinemi yapar ve çoğunlukla asemptomatiktir. ALP yüksekliği ve yoğun kaşıntı beklenmez. Gilbert sendromunda bilirubin unkonjuge düzeyde artarken, kolestaz örüntüsü bulunmaz."
+     },
+     "s": 26,
+     "kazanim": 25,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q27"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "PFIC alt tiplerini ilişkili genleriyle eşleştirir (s. 27).",
+   "_s": [
+    27
+   ],
+   "_bp": "bp26",
+   "_baslik": "PFIC alt tipleri ve genleri: ATP8B1, ABCB11, ABCB4, TJP2, FXR, Myo5B",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Progresif ailesel intrahepatik kolestaz tip 2 aşağıdaki genlerden hangisiyle ilişkilidir?",
+     "secenekler": {
+      "A": "ATP8B1",
+      "B": "ABCB11",
+      "C": "TJP2",
+      "D": "ABCB4",
+      "E": "Myo5B"
+     },
+     "dogru": "B",
+     "aciklama": "Alt tip numarası gen sırasına karşılık gelir. İkinci alt tipin geni ABCB11'dir; ATP8B1 birinci, ABCB4 üçüncü tiptir.",
+     "sik_aciklamalari": {
+      "A": "ATP8B1 progresif ailesel intrahepatik kolestaz tip 1 ile ilişkili gendir. Tip 2'nin geni değildir; şemada ATP8B1 PFIC1, ABCB11 ise PFIC2 olarak gösterilir.",
+      "B": "ABCB11 progresif ailesel intrahepatik kolestaz tip 2 ile ilişkilidir. Altı alt tipten ikincisinin geni bu olduğu için doğru cevaptır. Tip 2'nin geni ABCB11'dir, tip 1'inki ATP8B1, tip 3'ünki ABCB4'tür.",
+      "C": "TJP2 tip 4 ile ilişkili gendir; tip 2'nin geni değildir. Şemada TJP2 hücreler arası bağlantıda PFIC4 olarak gösterilir. FXR PFIC5'e, Myo5B ise PFIC6'ya karşılık gelir.",
+      "D": "ABCB4, MDR3 adıyla da bilinir ve progresif ailesel intrahepatik kolestaz tip 3 ile ilişkilidir. Tip 2'yi tanımlayan gen değildir; tip 2 ABCB11 ile ilişkilidir.",
+      "E": "Myo5B progresif ailesel intrahepatik kolestaz tip 6 ile ilişkili gendir. İkinci alt tipin geni değildir; tip 2 ABCB11 ile ilişkilidir ve şemada PFIC2 olarak gösterilir."
+     },
+     "s": 27,
+     "gorsel": true,
+     "kazanim": 26,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q28"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "Unkonjuge hiperbilirubinemi nedenlerini ve etkileyen ilaçları sayar (s. 28).",
+   "_s": [
+    28
+   ],
+   "_bp": "bp27",
+   "_baslik": "Unkonjuge hiperbilirubinemi nedenleri: hemoliz, neonatal sarılık, Gilbert, Crigler-Najjar ve ilaçlar",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi unkonjuge hiperbilirubinemi nedenlerinden biridir?",
+     "secenekler": {
+      "A": "Rotor sendromu",
+      "B": "Dubin-Johnson sendromu",
+      "C": "Glukoz-6-fosfat dehidrogenaz eksikliği",
+      "D": "Progresif ailesel intrahepatik kolestaz",
+      "E": "Safra kanalında taş"
+     },
+     "dogru": "C",
+     "aciklama": "Hemolitik hastalıklar, inefektif eritropoez, neonatal sarılık, Gilbert ve Crigler-Najjar sendromları unkonjuge hiperbilirubinemi yapar.",
+     "sik_aciklamalari": {
+      "A": "Rotor sendromu konjuge bilirubinin yeniden alımının bozulmasıyla konjuge hiperbilirubinemi yapar. Unkonjuge artışın nedeni olarak kabul edilmez. Rotor sendromu konjuge artış yapar; unkonjuge artışın nedenleri konjugasyon bozuklukları ve hemolizdir.",
+      "B": "Dubin-Johnson sendromunda MRP2 kaybı konjuge bilirubinin safraya atılımını bozar. Konjuge hiperbilirubinemi yapar. Bu sendrom konjuge bilirubinin safraya atılamamasıyla ortaya çıkar, yapım artışıyla değil.",
+      "C": "Glukoz-6-fosfat dehidrogenaz eksikliği hemolitik hastalıklar arasındadır; eritrosit yıkımı bilirubin yapımını artırır ve unkonjuge hiperbilirubinemi doğurur. Doğru cevap budur.",
+      "D": "Progresif ailesel intrahepatik kolestaz kanaliküler safra asidi sekresyon bozukluğudur ve konjuge hiperbilirubinemi yapar. Bu grupta bilirubin safra asidi sekresyonu kusuruyla konjuge olarak yükselir, hemolizle yükselmez.",
+      "E": "Safra kanalında taş ekstrahepatik kolestaz nedenidir ve konjuge bilirubini yükseltir. Unkonjuge artışın nedeni değildir. Taş safra yolunu tıkar ve kolestaz yapar, bu yüzden konjuge artış görülür."
+     },
+     "s": 28,
+     "gorsel": true,
+     "kazanim": 27,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q29"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdaki ilaçlardan hangisi hepatik bilirubin alımını doğrudan azaltarak unkonjuge hiperbilirubinemiye yol açar?",
+     "secenekler": {
+      "A": "Penisilin",
+      "B": "Kinin",
+      "C": "Metildopa",
+      "D": "Rifampin",
+      "E": "Sülfonamid"
+     },
+     "dogru": "D",
+     "aciklama": "Rifampin ve probenesid hepatik bilirubin alımını azaltır; penisilin, kinin ve metildopa hemolizi indükler, sülfonamid ve aspirin bilirubini albümin bağından uzaklaştırır.",
+     "sik_aciklamalari": {
+      "A": "Penisilin hemolizi indükleyerek bilirubin yapımını artırır. Hepatik alımı azaltan bir ilaç olarak tanımlanmaz. Hemolizi indükleyen ilaçlar penisilin, kinin ve metildopadır, bilirubin yükünü artırırlar.",
+      "B": "Kinin de hemolizi indükleyen ilaçlardandır. Bilirubin alımını hepatositte engellemez. Bu ilaç eritrosit yıkımı üzerinden bilirubin yapımını artırır, hepatik alımla ilgisi yoktur.",
+      "C": "Metildopa hemoliz yaparak bilirubin yükünü artırır. Hepatik alım üzerinde doğrudan etkisi tanımlanmamıştır. Dersteki üç mekanizma alımın azalması, albümin bağının gevşemesi ve hemolizdir; bu ilaç hemoliz grubundadır.",
+      "D": "Rifampin ve probenesid hepatik bilirubin alımını azaltır; bilirubin hepatosit içine giremediği için kanda unkonjuge form artar. Doğru cevap budur. Rifampin ve probenesid birlikte hepatik alımı azaltan ilaçlar olarak ezberlenir.",
+      "E": "Sülfonamidler ve aspirin bilirubini albümin bağından uzaklaştırır. Dersteki sınıflamada bu ilaçlar, alımı azaltan ilaçlardan ayrı olarak albümin bağını gevşeten grupta verilir."
+     },
+     "s": 28,
+     "kazanim": 27,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q30"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdaki ilaç-mekanizma ikililerinden hangisi doğru değildir?",
+     "secenekler": {
+      "A": "Penisilin, bilirubin konjugasyonunu artırır",
+      "B": "Rifampin, hepatik bilirubin alımını azaltır",
+      "C": "Aspirin, bilirubini albümin bağından uzaklaştırır",
+      "D": "Metildopa, hemolizi indükler",
+      "E": "Probenesid, hepatik bilirubin alımını azaltır"
+     },
+     "dogru": "A",
+     "aciklama": "Penisilin, kinin ve metildopa hemolizi indükler; probenesid ve rifampin hepatik alımı azaltır, aspirin albümin bağını gevşetir.",
+     "sik_aciklamalari": {
+      "A": "Penisilin hemolizi indükleyen ilaçlardandır; konjugasyonu artırmaz. Bu eşleşme yanlıştır, doğru cevap budur. Dersin ilaç tablosunda penisilin hemolizi indükleyen ilaçlar grubunda anılır.",
+      "B": "Rifampin de hepatik bilirubin alımını azaltır; eşleşme doğrudur ve unkonjuge hiperbilirubinemiye yol açar. Probenesid ile birlikte hepatik bilirubin alımını azaltan ilaç olarak anılır.",
+      "C": "Aspirin ve sülfonamidler bilirubini albümin bağından uzaklaştırır, hepatosite taşınmasını azaltır. Eşleşme doğrudur. Albümine bağlı bilirubin hepatosite giremediği için kanda kalır ve unkonjuge artış oluşur.",
+      "D": "Metildopa hemolizi indükler; eşleşme doğrudur. Eritrosit yıkımı bilirubin yapımını artırır. Eritrosit yıkımının artması bilirubin yapımını artırdığı için bu ilaç penisilin ve kinin ile aynı grupta anılır.",
+      "E": "Probenesid hepatik bilirubin alımını azaltır; eşleşme doğrudur. Bilirubin hepatositin dışında kalır. Probenesid alımı azaltan iki ilaçtan biri olarak dersin ilaç listesinde yer alır."
+     },
+     "s": 28,
+     "kazanim": 27,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q31"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "Gilbert sendromunun özelliklerini ve tetikleyicilerini açıklar (s. 29).",
+   "_s": [
+    29
+   ],
+   "_bp": "bp28",
+   "_baslik": "Gilbert sendromu: unkonjuge hiperbilirubineminin en sık nedeni, UGT kısmi defekti",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Gilbert sendromunun kalıtım şekli ve bilirubin konjugasyonundaki bozukluk ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Otozomal dominant, tam UGT yokluğu",
+      "B": "Otozomal resesif, MRP2 kaybı",
+      "C": "Otozomal resesif, kısmi UGT defekti",
+      "D": "X'e bağlı resesif, OATP eksikliği",
+      "E": "Otozomal dominant, kısmi UGT defekti"
+     },
+     "dogru": "C",
+     "aciklama": "Gilbert sendromu otozomal resesif kalıtılan, UGT'nin kısmi defektine bağlı, nüfusun %3-8'ini etkileyen ve unkonjuge hiperbilirubineminin en sık nedenidir.",
+     "sik_aciklamalari": {
+      "A": "Tam UGT yokluğu tip I Crigler-Najjar sendromunu tanımlar. Gilbert sendromunda enzim defekti kısmidir ve kalıtım resesiftir. Gilbert sendromunda enzim kısmen çalışır ve geçiş otozomal resesiftir.",
+      "B": "MRP2 kaybı Dubin-Johnson sendromunun nedenidir. Gilbert sendromunda sorun atılımda değil, konjugasyondadır. Gilbert sendromunda atılım sorunu yoktur; sorun UGT enziminin kısmi defektidir.",
+      "C": "Gilbert sendromu otozomal resesif kalıtılır ve üridin difosfat glukuronosiltransferazın kısmi defektiyle bilirubin konjugasyonunu azaltır. Doğru cevap budur. Gilbert sendromu nüfusun %3-8'inde görülür ve unkonjuge hiperbilirubineminin en sık nedenidir.",
+      "D": "OATP eksikliği Rotor sendromunda konjuge bilirubinin yeniden alımını bozar. Gilbert sendromunun kalıtımı X'e bağlı değildir. Rotor sendromu sinüzoidal alım bozukluğudur ve otozomal resesif kalıtılır.",
+      "E": "Otozomal dominant geçiş tip II Crigler-Najjar sendromunda görülür. Gilbert sendromu otozomal resesif kalıtılır. Otozomal dominant geçiş tip II Crigler-Najjar'a aittir ve enzim aktivitesi yaklaşık yüzde on kalır."
+     },
+     "s": 29,
+     "kazanim": 28,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q32"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Gilbert sendromuyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Nüfusun %3-8'ini etkiler",
+      "B": "Konjuge bilirubin belirgin artar",
+      "C": "Açlık ve stresle sarılık belirginleşebilir",
+      "D": "Bilirubin 5 mg/dl'ye kadar çıkabilir",
+      "E": "Hastalar çoğunlukla asemptomatiktir"
+     },
+     "dogru": "B",
+     "aciklama": "Gilbert sendromu kısmi konjugasyon defektidir; unkonjuge bilirubin artar, hastalar asemptomatiktir ve atak açlık, stres, yorgunluk veya alkolle gelir.",
+     "sik_aciklamalari": {
+      "A": "Gilbert sendromu nüfusun %3-8'ini etkiler ve unkonjuge hiperbilirubineminin en sık nedenidir. Bu ifade doğrudur; bu yüzden yanlış olanı arayan soruda cevap olamaz.",
+      "B": "Gilbert sendromunda artan form unkonjuge bilirubindir. Konjuge artış Dubin-Johnson ve Rotor sendromlarında görülür; bu yüzden konjuge bilirubinin belirgin arttığını söyleyen ifade yanlıştır ve doğru cevaptır.",
+      "C": "Açlık, stres, yorgunluk, alkol kullanımı ve premens dönem sarılığı tetikleyebilir. İfade doğrudur. Bu tetikleyicilerin ortak sonucu bilirubinin geçici ve kısa süreli yükselmesidir.",
+      "D": "Tetikleyicilerle bilirubin düzeyi 5 mg/dl'ye kadar çıkabilir. İfade doğrudur. Yükselme 5 mg/dl düzeyini geçmez ve hasta sarılık dışında yakınmasızdır.",
+      "E": "Etkilenen hastalar asemptomatiktir. Bu ifade doğrudur; sarılık yalnızca ara sıra, açlık, stres, yorgunluk, alkol ya da premens dönem gibi tetikleyicilerle gelişir."
+     },
+     "s": 29,
+     "kazanim": 28,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q33"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "Crigler-Najjar sendromunun tip I ve tip II özelliklerini ayırt eder (s. 30).",
+   "_s": [
+    30
+   ],
+   "_bp": "bp29",
+   "_baslik": "Crigler-Najjar sendromu: tip I ve tip II",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Tip I Crigler-Najjar sendromunda küratif tedavi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Fototerapi",
+      "B": "Plazmaferez",
+      "C": "Rifampin",
+      "D": "Karaciğer nakli",
+      "E": "ERCP ile taş çıkarılması"
+     },
+     "dogru": "D",
+     "aciklama": "Tip I Crigler-Najjar sendromunda UGT aktivitesi yoktur; fototerapi ve plazmaferez destek sağlar, küratif tedavi karaciğer naklidir.",
+     "sik_aciklamalari": {
+      "A": "Fototerapi tip I Crigler-Najjar sendromunda kullanılan destek tedavilerinden biridir. Bilirubini azaltır, fakat enzim yokluğunu gidermediği için küratif değil, yalnızca destekleyici bir tedavidir.",
+      "B": "Plazmaferez de tip I Crigler-Najjar sendromunda bilirubin düzeyini düşüren bir destek tedavidir. Enzim yokluğunu gidermediği için küratif sayılmaz; küratif olan tedavi karaciğer naklidir.",
+      "C": "Rifampin hepatik bilirubin alımını azaltarak unkonjuge hiperbilirubinemiyi artırır. Tedavi değil, kötüleştirici bir ilaçtır. Rifampin alımı azaltan bir ilaçtır ve bu hastalıkta kötüleştirici etki yapar.",
+      "D": "Tip I Crigler-Najjar sendromunda UGT aktivitesi hiç yoktur ve tedavi edilmezse hastalar 18. ayda ölür. Küratif tedavi karaciğer naklidir; doğru cevap budur.",
+      "E": "ERCP safra yolu taşları gibi obstrüktif nedenlerde terapötik işlem sağlar. Enzim yokluğuna bağlı tablonun tedavisi değildir. ERCP taş ve darlık gibi obstrüktif nedenlerde kullanılır, enzim yokluğu için değil."
+     },
+     "s": 30,
+     "kazanim": 29,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q34"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Tip II Crigler-Najjar sendromu (Arias hastalığı) ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "UGT aktivitesi tamamen yoktur",
+      "B": "Yalnız konjuge bilirubin artar",
+      "C": "Tedavisiz 18. ayda ölüme yol açar",
+      "D": "Karaciğer nakli zorunludur",
+      "E": "Otozomal dominant geçişlidir"
+     },
+     "dogru": "E",
+     "aciklama": "Tip II Crigler-Najjar sendromunda UGT aktivitesi %10 dolayındadır, kalıtım otozomal dominanttır ve sarılık genellikle 1 yaşa kadar sürer.",
+     "sik_aciklamalari": {
+      "A": "UGT aktivitesinin tamamen yokluğu tip I'i tanımlar. Tip II'de aktivite yaklaşık %10 düzeyindedir. Tip II'de enzim aktivitesi yüzde on kadardır ve tablo tip I'den daha hafiftir.",
+      "B": "Crigler-Najjar sendromlarında artan form unkonjuge bilirubindir. Konjugasyon eksikliği konjuge bilirubini yükseltmez. Artan form unkonjuge bilirubindir ve tip II'de kalıtım otozomal dominanttır.",
+      "C": "Tedavisiz 18. ayda ölüm tip I'in seyrini anlatır. Tip II'de kalan enzim aktivitesi daha hafif bir tablo oluşturur.",
+      "D": "Karaciğer nakli tip I'in küratif tedavisidir. Tip II için zorunlu bir tedavi olarak tanımlanmaz. Tip II genellikle 1 yaşa kadar sarılığa yol açan daha hafif bir tablodur.",
+      "E": "Tip II Crigler-Najjar sendromu UGT aktivitesinin %10'u ile karakterizedir ve otozomal dominant geçişlidir. Genellikle 1 yaşa kadar sarılığa yol açar; doğru cevap budur."
+     },
+     "s": 30,
+     "kazanim": 29,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q35"
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "metin": "Kalıtsal bilirubin bozukluklarını bilirubin düzeyi ve defekt yerine göre karşılaştırır (s. 31).",
+   "_s": [
+    31
+   ],
+   "_bp": "bp30",
+   "_baslik": "Kalıtsal bilirubin bozukluklarının karşılaştırması: Gilbert, Crigler-Najjar, Dubin-Johnson, Rotor",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Bilirubin düzeyi genellikle 20 mg/dL'nin üzerinde olan, tamamen unkonjuge ve fenobarbitale yanıtsız kalıtsal hiperbilirubinemi aşağıdakilerden hangisi olarak adlandırılır?",
+     "secenekler": {
+      "A": "Tip I Crigler-Najjar sendromu",
+      "B": "Gilbert sendromu",
+      "C": "Dubin-Johnson sendromu",
+      "D": "Rotor sendromu",
+      "E": "Progresif ailesel intrahepatik kolestaz"
+     },
+     "dogru": "A",
+     "aciklama": "Tip I Crigler-Najjar sendromunda konjugasyon yoktur, bilirubin genellikle 20 mg/dL'yi aşar, tamamen unkonjugedir ve fenobarbital etkisizdir.",
+     "sik_aciklamalari": {
+      "A": "Tip I Crigler-Najjar sendromunda bilirubin konjugasyonu yoktur; düzey genellikle 20 mg/dL'nin üzerindedir ve tamamen unkonjugedir. Fenobarbitale yanıt olmaması bu tipi ayırır; doğru cevap budur.",
+      "B": "Gilbert sendromunda bilirubin açlık ve hemoliz yokken 3 mg/dL'yi geçmez. Kısmi UGT defekti hafif seyreder. Gilbert sendromunda bilirubin 3 mg/dL'yi geçmez, bu yüzden 20 mg/dL değeri onu dışlar.",
+      "C": "Dubin-Johnson sendromunda bilirubin genellikle 7 mg/dL'nin altındadır ve yaklaşık yarısı konjugedir. Kanaliküler ihracat bozukluğudur. Dubin-Johnson sendromunda bilirubinin yaklaşık yarısı konjugedir, tamamen unkonjuge değildir.",
+      "D": "Rotor sendromunda da bilirubin genellikle 7 mg/dL'nin altındadır ve yaklaşık yarısı konjugedir. Sinüzoidal ekstraksiyon bozukluğu vardır. Rotor sendromunda da konjuge bilirubin payı yüksektir, tamamen unkonjuge bir tablo değildir.",
+      "E": "Progresif ailesel intrahepatik kolestaz safra asidi sekresyon bozukluğuyla sulu diyare ve kolestaz yapar. Tamamen unkonjuge bir hiperbilirubinemi değildir. Tamamen unkonjuge bilirubinle seyreden bozukluklar Gilbert ve Crigler-Najjar sendromlarıdır."
+     },
+     "s": 31,
+     "gorsel": true,
+     "kazanim": 30,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q36"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "metin": "Kolestazı tanımlar ve ekstrahepatik ile intrahepatik formunu ayırt eder (s. 32).",
+   "_s": [
+    32
+   ],
+   "_bp": "bp31",
+   "_baslik": "Kolestaz: safranın barsağa ulaşamaması, ekstrahepatik ve intrahepatik",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Karaciğerde yapılan safranın barsağa herhangi bir nedenle kısmen ya da tamamen ulaşamaması durumuna ne denir?",
+     "secenekler": {
+      "A": "Hemoliz",
+      "B": "Kolestaz",
+      "C": "Delta bilirubinemi",
+      "D": "Enterohepatik dolaşım",
+      "E": "Konjugasyon bozukluğu"
+     },
+     "dogru": "B",
+     "aciklama": "Kolestaz safranın barsağa ulaşamamasıdır; ekstrahepatik formda ana safra yolu, intrahepatik formda mikro çaplı küçük safra yolları tutulur.",
+     "sik_aciklamalari": {
+      "A": "Hemoliz eritrositlerin parçalanmasıdır ve bilirubin yapımını artırır. Safranın barsağa ulaşmasıyla ilgili bir durum değildir. Hemoliz unkonjuge bilirubini artıran prehepatik bir nedendir ve kolestazla karıştırılmamalıdır.",
+      "B": "Kolestaz, karaciğerde yapılan safranın barsağa kısmen ya da tamamen ulaşamamasıdır. Ekstrahepatik ana safra yolunu, intrahepatik ise mikro çaplı küçük safra yollarını ilgilendirir; doğru cevap budur.",
+      "C": "Delta bilirubinemi uzamış kolestazda albümine kovalent bağlı konjuge bilirubinin birikimidir. Kolestazın sonucudur, kendisi değildir. Delta bilirubin kolestazın uzamasıyla oluşur, safra akımının durmasını tanımlamaz.",
+      "D": "Enterohepatik dolaşım ürobilinojenin geri emilip safra yoluna atılmasını anlatır. Safra akımının engellenmesini tanımlamaz. Enterohepatik dolaşım normal fizyolojidir ve tıkanma anlamına gelmez.",
+      "E": "Konjugasyon bozukluğu bilirubinin hepatositte glukronidle bağlanamamasıdır. Safra akımı korunur, unkonjuge bilirubin artar. Bu bozuklukta safra akımı normaldir; kolestazda ise akış engellenir."
+     },
+     "s": 32,
+     "kazanim": 31,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q37"
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "metin": "Safra atılımını bozan hastalıkları tutulan düzeye göre sınıflar (s. 33).",
+   "_s": [
+    33
+   ],
+   "_bp": "bp32",
+   "_baslik": "Safra atılımını bozan hastalıkların histopatolojik düzeyleri",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdakilerden hangisi segmental ve ana safra yollarında safra atılımını bozan nedenlerden biridir?",
+     "secenekler": {
+      "A": "Viral hepatit",
+      "B": "Gebelik kolestazı",
+      "C": "Primer sklerozan kolanjit",
+      "D": "Alkolik hepatit",
+      "E": "Primer biliyer kolanjit"
+     },
+     "dogru": "C",
+     "aciklama": "Segmental ve ana safra yollarında primer sklerozan kolanjit, safra taşları ve kolanjiyokarsinom safra atılımını bozar; primer biliyer kolanjit interlobüler yolları tutar.",
+     "sik_aciklamalari": {
+      "A": "Viral hepatit hepatosit düzeyinde safra atılımını bozar. Segmental ve ana safra yollarını ilgilendirmez. Hepatosit düzeyinde viral ve alkolik hepatit, siroz ve bazı ilaçlar yer alır.",
+      "B": "Gebelik kolestazı kanaliküler düzeyde safra atılımını bozan nedenler arasında gösterilir. Daha küçük safra yollarını ilgilendirir. Kanaliküler düzeyde kistik fibrozis, gebelik kolestazı ve klorpromazin gibi nedenler vardır.",
+      "C": "Primer sklerozan kolanjit, safra taşları, kolanjiyokarsinom, Clonorchis sinensis ve Fasciola hepatica ile birlikte segmental ve ana safra yollarını tutar. Doğru cevap budur.",
+      "D": "Alkolik hepatit hepatosit düzeyinde safra atılımını bozar. Segmental ve ana safra yollarıyla ilgisi yoktur. Segmental ve ana yollarda ise sklerozan kolanjit, taşlar ve kolanjiyokarsinom bulunur.",
+      "E": "Primer biliyer kolanjit interlobüler ve septal safra yollarını tutar. Segmental ve ana safra yollarının hastalığı değildir; ksantomlarla düşünülür. İnterlobüler ve septal düzeyde sarkoidoz ve intrahepatik biliyer atrezi de sayılır."
+     },
+     "s": 33,
+     "gorsel": true,
+     "kazanim": 32,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q38"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "metin": "Fizik muayenede kolanjit, kitle ve ameliyat izi bulgularını yorumlar (s. 34).",
+   "_s": [
+    34
+   ],
+   "_bp": "bp33",
+   "_baslik": "Sarılıklı hastada fizik muayene: kolanjit, kitle ve ameliyat izi bulguları",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Ateş, sağ üst kadranda hassasiyet ve sarılığı olan bir hastada ilk olarak aşağıdakilerden hangisi düşünülmelidir?",
+     "secenekler": {
+      "A": "Hemolitik anemi",
+      "B": "Gilbert sendromu",
+      "C": "Rotor sendromu",
+      "D": "Hemokromatoz",
+      "E": "Kolanjit"
+     },
+     "dogru": "E",
+     "aciklama": "Sarılıklı hastada yüksek ateş ve sağ üst kadran hassasiyeti kolanjiti düşündürür; abdomende kitle malign tıkanmayı, operasyon izi geçirilmiş safra yolu cerrahisini düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Hemolitik anemi prehepatik sarılık yapar ve unkonjuge bilirubini yükseltir. Yüksek ateş ve sağ üst kadran hassasiyeti tabloya uymaz. Hemolitik anemide bilirubin yükselir, fakat ateş ve sağ üst kadran hassasiyeti görülmez.",
+      "B": "Gilbert sendromu asemptomatik seyreden kısmi UGT defektidir. Ateş ve sağ üst kadran hassasiyeti yapmaz. Gilbert sendromunda sarılık dışında yakınma yoktur, ateş bu hastalığı düşündürmez.",
+      "C": "Rotor sendromu çocuklukta hafif konjuge hiperbilirubinemiyle asemptomatik seyreder. Ateş ve kadran hassasiyeti görülmez. Rotor sendromu hafif seyreder ve ateşle birlikte olmaz.",
+      "D": "Hemokromatoz ciltte hiperpigmentasyonla düşünülür. Ateş ve sağ üst kadran hassasiyeti bu hastalığın tipik bulgusu değildir. Hemokromatozda hiperpigmentasyon öne çıkar ve ateşle kolanjit tablosu oluşmaz.",
+      "E": "Yüksek ateş ve sağ üst kadranda hassasiyet saptanması safra yolu enfeksiyonu olan kolanjiti düşündürmelidir. Sarılıklı hastadaki bu muayene bulgusu doğru cevabı gösterir."
+     },
+     "s": 34,
+     "kazanim": 33,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q39"
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "metin": "Courvoisier yasası ve bulgusunu taş ve malign tıkanma ayrımında kullanır (s. 35).",
+   "_s": [
+    35
+   ],
+   "_bp": "bp34",
+   "_baslik": "Courvoisier bulgusu: taşa bağlı tıkanmada safra kesesi distandü değil, malign tıkanmada distandü",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Koledok hangi nedenle tıkandığında safra kesesi biliyer basıncı azaltmak için distandü hale gelir ve Courvoisier bulgusu ortaya çıkar?",
+     "secenekler": {
+      "A": "Safra taşı",
+      "B": "Hemoliz",
+      "C": "Viral hepatit",
+      "D": "Malign büyüme",
+      "E": "Rotor sendromu"
+     },
+     "dogru": "D",
+     "aciklama": "Koledok taşla tıkandığında safra kesesi genellikle distandü olmaz; malign büyümeyle tıkandığında distandü hale gelir ve Courvoisier bulgusu ortaya çıkar.",
+     "sik_aciklamalari": {
+      "A": "Taşa bağlı tıkanmada safra kesesi önceki inflamatuvar fibrozis nedeniyle genellikle distandü olmaz. Bu durum Courvoisier yasası olarak bilinir. Taşla tıkanmada kesenin distandü olmaması Courvoisier bulgusunun tersidir.",
+      "B": "Hemoliz bilirubin yapımını artırır ve prehepatik sarılığa neden olur. Koledokta mekanik tıkanma oluşturmaz. Hemolizde safra yolu açıktır ve safra kesesi genişlemez.",
+      "C": "Viral hepatit hepatosit hasarıdır ve koledokta tıkanıklık yapmaz. Safra kesesi distansiyonuyla ilişkilendirilmez. Hepatosit hasarı safra yolunda mekanik bir engel yaratmaz.",
+      "D": "Koledok malign büyümeye bağlı tıkandığında safra kesesi biliyer sistemdeki basıncı azaltmak için distandü hale gelir. Courvoisier bulgusu budur; doğru cevap budur.",
+      "E": "Rotor sendromu konjuge bilirubinin yeniden alımının bozulmasıdır. Safra yollarında tıkanma yapmaz. Bu sendromda safra yollarında tıkanma yoktur, sorun alım düzeyindedir."
+     },
+     "s": 35,
+     "gorsel": true,
+     "kazanim": 34,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q40"
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "metin": "Muayenede portal hipertansiyon, karaciğer yetmezliği ve eşlik eden hastalık ipuçlarını tanır (s. 36).",
+   "_s": [
+    36
+   ],
+   "_bp": "bp35",
+   "_baslik": "Fizik muayene: portal hipertansiyon, karaciğer yetmezliği, hiperpigmentasyon, ksantom ve Kayser-Fleischer",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sarılıklı hastanın muayenesinde Kayser-Fleischer halkası saptanırsa aşağıdakilerden hangisi düşünülmelidir?",
+     "secenekler": {
+      "A": "Wilson hastalığı",
+      "B": "Primer biliyer kolanjit",
+      "C": "Hemokromatoz",
+      "D": "Kolanjit",
+      "E": "Portal hipertansiyon"
+     },
+     "dogru": "A",
+     "aciklama": "Kayser-Fleischer halkası Wilson hastalığını, ksantomlar primer biliyer kolanjiti, ciltte hiperpigmentasyon hemokromatozu düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Kayser-Fleischer halkası Wilson hastalığını düşündürmelidir. Genetik hepatik sarılık nedenleri arasında sayılan bu hastalık, halka bulgusuyla ayrılır; doğru cevap budur.",
+      "B": "Primer biliyer kolanjit ksantomlarla düşünülür. Korneadaki halka bu hastalığın değil, bakır birikiminin bulgusudur. Primer biliyer kolanjitte ksantomlar görülür ve Wilson hastalığının halkasıyla karıştırılmamalıdır.",
+      "C": "Hemokromatoz ciltte hiperpigmentasyonla düşünülür. Kayser-Fleischer halkası bu hastalığın muayene bulgusu değildir. Hiperpigmentasyon ciltte görülür, bu nedenle muayenede korneal halka görülmesi başka bir hastalığa işaret eder.",
+      "D": "Kolanjit yüksek ateş ve sağ üst kadran hassasiyetiyle düşünülür. Göz bulgusu içermez. Kolanjit bulguları ateş ve sağ üst kadran hassasiyetidir.",
+      "E": "Portal hipertansiyon asit, splenomegali ve göbek çevresinde ven belirginleşmesiyle düşünülür. Göz halkasıyla ilgisi yoktur. Portal hipertansiyonda asit ve splenomegali bulunur, korneal bir bulgu bulunmaz."
+     },
+     "s": 36,
+     "kazanim": 35,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q41"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Sarılıklı hastanın fizik muayenesinde aşağıdakilerden hangisi saptanırsa portal hipertansiyon düşünülmelidir?",
+     "secenekler": {
+      "A": "Spider anjiyom",
+      "B": "Göbek çevresinde ven belirginleşmesi",
+      "C": "Jinekomasti",
+      "D": "Flapping tremor",
+      "E": "Ksantom"
+     },
+     "dogru": "B",
+     "aciklama": "Asit, splenomegali ve göbek çevresinde ven belirginleşmesi portal hipertansiyonu; spider anjiyom, jinekomasti ve flapping tremor karaciğer yetmezliğini düşündürür.",
+     "sik_aciklamalari": {
+      "A": "Spider anjiyom karaciğer yetmezliği bulgusudur ve karaciğer işlevinin bozulduğunu gösterir. Portal hipertansiyonun değil, jinekomasti ve flapping tremorla aynı grupta sayılan karaciğer yetmezliğinin bulgusudur.",
+      "B": "Asit, splenomegali ve göbek çevresinde ven belirginleşmesi portal hipertansiyon bulgularıdır. Kronik karaciğer hastalığını düşündürür; doğru cevap budur. Portal hipertansiyon asit, splenomegali ve göbek çevresinde belirgin venlerle ortaya çıkar.",
+      "C": "Jinekomasti karaciğer yetmezliği bulgularından biridir. Portal hipertansiyonun muayene bulgusu olarak sayılmaz. Jinekomasti karaciğer yetmezliği grubunda sayılır ve portal basıncı göstermez.",
+      "D": "Flapping tremor karaciğer yetmezliği bulgusudur. Portal basınç artışını değil, işlev kaybını yansıtır. Bu bulgu karaciğer işlev kaybının nörolojik yansımasıdır ve portal basınç artışını göstermez.",
+      "E": "Ksantomlar primer biliyer kolanjiti düşündürür. Portal hipertansiyonla ilişkilendirilmez; portal hipertansiyonu asit, splenomegali ve göbek çevresinde belirginleşen venler düşündürür. Bu nedenle ksantom bulgusu bu soruda cevap olamaz."
+     },
+     "s": 36,
+     "kazanim": 35,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q42"
+    }
+   ]
+  },
+  {
+   "no": 36,
+   "metin": "Sarılıklı hastada ilk bakılacak laboratuvar testlerini sayar (s. 37).",
+   "_s": [
+    37
+   ],
+   "_bp": "bp36",
+   "_baslik": "Sarılıklı hastada ilk bakılacak laboratuvar testleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Sarılıklı hastada ilk bakılması gereken laboratuvar testleri arasında aşağıdakilerden hangisi bulunmaz?",
+     "secenekler": {
+      "A": "Total ve direkt bilirubin",
+      "B": "Protrombin zamanı",
+      "C": "Seruloplazmin",
+      "D": "Gama glutamil transferaz",
+      "E": "Alkalen fosfataz"
+     },
+     "dogru": "C",
+     "aciklama": "İlk bakılacak testler total ve direkt bilirubin, AST, ALT, ALP, GGT ve protrombin zamanıdır. Seruloplazmin ve viral markerlar serolojik testler arasındadır.",
+     "sik_aciklamalari": {
+      "A": "Total ve direkt bilirubin ilk bakılan testlerdir. Sarılığın hangi bilirubin formundan kaynaklandığını ayırmayı sağlar. İlk testlerden biri olarak bu bilirubin ayrımı sarılığın tipini belirlemeye yarar.",
+      "B": "Protrombin zamanı ilk testler arasındadır. Karaciğer sentez işlevini ve K vitamini durumunu yansıtır. Uzaması hem karaciğer sentez bozukluğunu hem K vitamini yetersizliğini gösterebilir.",
+      "C": "Seruloplazmin serolojik testler arasında yer alır; ilk basamakta bakılan testlerden biri değildir. Doğru cevap budur. Seruloplazmin Wilson hastalığı için istenen serolojik gruptaki bir testtir.",
+      "D": "Gama glutamil transferaz ilk bakılan testlerdendir. ALP ile birlikte kolestaz yönünden bilgi verir. Bu enzim ALP ile birlikte kolestaz ve safra yolu hastalığını destekler.",
+      "E": "Alkalen fosfataz ilk bakılan testlerdendir ve safra akımındaki engelin göstergesidir. Yüksekliği safra akımındaki engeli gösterdiği için ilk test paketinde mutlaka bulunur."
+     },
+     "s": 37,
+     "kazanim": 36,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q43"
+    }
+   ]
+  },
+  {
+   "no": 37,
+   "metin": "Transaminaz yüksekliğini hepatoselüler hasar ve nadir obstrüksiyon açısından yorumlar (s. 38).",
+   "_s": [
+    38
+   ],
+   "_bp": "bp37",
+   "_baslik": "Transaminazlar: hepatoselüler hasarda artış, koledok taşında nadiren dramatik yükseklik",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Koledok taşlarına bağlı obstrüktif hastalıklarda transaminaz artışı nadiren kaç katlık yüksekliklere ulaşabilir?",
+     "secenekler": {
+      "A": "2-3 kat",
+      "B": "5 kat",
+      "C": "50 kat",
+      "D": "10-20 kat",
+      "E": "100 kat"
+     },
+     "dogru": "D",
+     "aciklama": "Transaminazlar öncelikle hepatoselüler hasarda artar; nadiren koledok taşlarına bağlı obstrüktif hastalıklarda da 10-20 kata varan yüksekliğe çıkabilir.",
+     "sik_aciklamalari": {
+      "A": "Koledok taşına bağlı obstrüksiyonda transaminazlar nadiren dramatik biçimde yükselir ve dersin bilgisine göre bu yükseklik 10-20 kattır. 2-3 kat bu değer değildir.",
+      "B": "Obstrüktif hastalıkta nadiren görülen dramatik transaminaz yüksekliği 10-20 kata varır. 5 kat bu aralığın altında kaldığı için aranan değer değildir.",
+      "C": "Obstrüksiyondaki dramatik transaminaz yüksekliği dersin bilgisine göre 10-20 kata kadardır. 50 kat bu aralığın çok ötesinde kaldığı için doğru değildir ve obstrüksiyondan çok hepatosit hasarını akla getirir.",
+      "D": "Koledok taşlarına bağlı obstrüktif hastalıklarda transaminazlar nadiren 10-20 kata varan dramatik yüksekliklere ulaşabilir. Doğru cevap budur. Bu bilgi hepatoselüler hastalıkla karıştırılabilecek bir tuzaktır, çünkü transaminazlar normalde hepatosit hasarında artar.",
+      "E": "Koledok taşlı obstrüksiyonda transaminazların nadiren ulaştığı dramatik düzey 10-20 kattır. 100 kat bu düzeyin kat kat ötesindedir ve verilen bilgiyle uyuşmaz."
+     },
+     "s": 38,
+     "kazanim": 37,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q44"
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "metin": "Protrombin zamanının neyi gösterdiğini ve uzama nedenlerini açıklar (s. 39).",
+   "_s": [
+    39
+   ],
+   "_bp": "bp38",
+   "_baslik": "Protrombin zamanı: sentez bozukluğu ya da K vitamini yetersizliğinde uzar",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Protrombin zamanıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Faktör II, V, VII ve X aktivitesini gösterir",
+      "B": "Uzaması karaciğer sentez bozukluğunu gösterebilir",
+      "C": "K vitamini yetersizliğinde uzayabilir",
+      "D": "Karaciğerde sentezlenen faktörlere bağlıdır",
+      "E": "Hepatosellüler hastalıkta K vitaminiyle düzelir"
+     },
+     "dogru": "E",
+     "aciklama": "PTZ, karaciğerde sentezlenen faktör II, V, VII ve X'u yansıtır; K vitamini eksikliğinde uzar ve K vitaminiyle düzelir, hepatosellüler hastalıkta düzelmez.",
+     "sik_aciklamalari": {
+      "A": "Protrombin zamanı karaciğerde sentezlenen faktör II, V, VII ve X'un plazma aktivitesini gösterir. İfade doğrudur. Bu ifade protrombin zamanının tanımıdır ve karaciğer işlevini değerlendirmede kullanılır.",
+      "B": "PTZ uzaması karaciğerde sentez bozukluğunu gösterebilir. İfade doğrudur. Bu nedenle uzamış PTZ tek başına hasarı göstermez, K vitamini yanıtı da değerlendirilir.",
+      "C": "PTZ uzaması K vitamini yetersizliğine de bağlı olabilir. İfade doğrudur; bu nedenle tıkanma sarılığında uzamış PTZ parenteral K vitamini ile düzelir.",
+      "D": "PTZ karaciğerde sentezlenen koagülasyon faktörlerinin aktivitesini yansıtır. Bu ifade doğrudur; faktör sentezi bozulduğunda PTZ uzar ve ifade yanlış olanı arayan soruda cevap olamaz.",
+      "E": "Hepatosellüler hastalıklarda parenteral K vitamini ile PTZ düzelmez. Düzeldiğini söyleyen ifade yanlıştır; doğru cevap budur. K vitamini yanıtı tıkanma sarılığını hepatosellüler hastalıktan ayıran önemli bir testtir."
+     },
+     "s": 39,
+     "kazanim": 38,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q45"
+    }
+   ]
+  },
+  {
+   "no": 39,
+   "metin": "K vitamini yanıtıyla tıkanma sarılığını hepatosellüler hastalıktan ayırır (s. 40).",
+   "_s": [
+    40
+   ],
+   "_bp": "bp39",
+   "_baslik": "K vitamini yanıtı: tıkanma sarılığında PTZ düzelir, hepatosellüler hastalıkta düzelmez",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Uzamış protrombin zamanı parenteral K vitamini ile düzelen sarılıklı hastada en olası mekanizma aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Safra yolu tıkanıklığı",
+      "B": "Karaciğer sentez bozukluğu",
+      "C": "Hemoliz",
+      "D": "Hepatoselüler hasar",
+      "E": "Gilbert sendromu"
+     },
+     "dogru": "A",
+     "aciklama": "Tıkanma sarılığında uzamış PTZ parenteral K vitamini ile düzelir. Hepatosellüler hastalıkta ise düzelmez.",
+     "sik_aciklamalari": {
+      "A": "Safra yolları tıkanıklığında uzamış PTZ parenteral K vitamini ile düzelir; bu, uzamanın K vitamini yetersizliğine bağlı olduğunu gösterir. Doğru cevap budur.",
+      "B": "Karaciğer sentez bozukluğunda faktör II, V, VII ve X yapılamaz; K vitamini verilmesi PTZ'yi düzeltmez. Bu durumda faktör II, V, VII ve X sentezi bozulduğundan parenteral K vitamini işe yaramaz.",
+      "C": "Hemoliz bilirubin yapımını artırır ve PTZ'yi uzatmaz. K vitamini yanıtını açıklamaz. Hemoliz pıhtılaşma faktörlerini etkilemediği için PTZ'de uzamaya yol açmaz.",
+      "D": "Hepatoselüler hastalıklarda parenteral K vitamini ile PTZ düzelmez. Sentez kapasitesinin kendisi bozulmuştur. K vitaminine yanıt tıkanma sarılığında görülür ve sentez bozukluğu ile karıştırılmamalıdır.",
+      "E": "Gilbert sendromu kısmi UGT defektidir ve pıhtılaşma faktörlerini etkilemez. PTZ uzamaz. Bu sendromda pıhtılaşma faktör sentezi bozulmadığı için PTZ normal kalır."
+     },
+     "s": 40,
+     "kazanim": 39,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q46"
+    }
+   ]
+  },
+  {
+   "no": 40,
+   "metin": "Sarılıkta istenen serolojik testleri sayar (s. 41).",
+   "_s": [
+    41
+   ],
+   "_bp": "bp40",
+   "_baslik": "Sarılıkta serolojik testler: viral markerlar, demir, seruloplazmin, AMA, ANA, alfa-1 antitripsin",
+   "sorular": []
+  },
+  {
+   "no": 41,
+   "metin": "Abdominal ultrasonografinin biliyer obstrüksiyondaki yerini ve sınırlarını bilir (s. 42).",
+   "_s": [
+    42
+   ],
+   "_bp": "bp41",
+   "_baslik": "Abdominal ultrasonografi: biliyer obstrüksiyonda duyarlılık ve özgüllük",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Abdominal ultrasonografiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Noninvaziv ve ucuzdur",
+      "B": "Portabl bir yöntemdir",
+      "C": "Terapötik işlem yapılabilir",
+      "D": "Biliyer obstrüksiyonda duyarlılığı %55-91'dir",
+      "E": "Gaz ve obezite tanı değerini düşürür"
+     },
+     "dogru": "C",
+     "aciklama": "USG noninvaziv, portabl ve ucuzdur; gaz ve obezite değerini düşürür, tedavi sağlamaz. Terapötik işlem ERCP ve perkutan transhepatik kolanjiografiyle yapılır.",
+     "sik_aciklamalari": {
+      "A": "Abdominal USG noninvaziv ve ucuz bir yöntemdir. Bu ifade doğrudur; yanlış olanı arayan bu soruda cevap olamaz, çünkü bunlar USG'nin tanıdaki avantajları arasında sayılır.",
+      "B": "Abdominal USG portabl bir yöntemdir ve yatak başında uygulanabilir. İfade doğrudur. Taşınabilir olması USG'yi yatak başında kullanışlı bir yöntem yapar.",
+      "C": "Terapötik işlem yapılabilmesi ERCP ve perkutan transhepatik kolanjiografinin özelliğidir. USG yalnızca görüntü verir; ifade yanlıştır, doğru cevap budur. Terapötik işlem yapan yöntemler invaziv olduğu için USG gibi basit bir yöntemle karıştırılmamalıdır.",
+      "D": "Abdominal USG'nin biliyer obstrüksiyonu saptamadaki duyarlılığı %55-91, özgüllüğü %82-95'tir. İfade doğrudur. Özgüllüğü %82-95 olan USG obstrüksiyonu gösterir, ancak terapötik işlem yapılamaz.",
+      "E": "Gaz ve obezite USG'nin tanı değerini düşürür. İfade doğrudur. Bu sınırlılık nedeniyle özellikle obez hastalarda ek görüntüleme yöntemi gerekebilir."
+     },
+     "s": 42,
+     "kazanim": 41,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q47"
+    }
+   ]
+  },
+  {
+   "no": 42,
+   "metin": "Tomografinin biliyer obstrüksiyondaki değerini ve kalsifiye taş sınırını bilir (s. 43).",
+   "_s": [
+    43
+   ],
+   "_bp": "bp42",
+   "_baslik": "Tomografi: biliyer obstrüksiyonda duyarlılık, özgüllük ve kalsifiye taş sınırı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Safra yolu taşlarından yalnızca kalsifiye olanları gösterebilen ve operatörden bağımsız görüntüleme yöntemi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Abdominal ultrasonografi",
+      "B": "Tomografi",
+      "C": "ERCP",
+      "D": "Perkutan transhepatik kolanjiografi",
+      "E": "Biliyer sintigrafi"
+     },
+     "dogru": "B",
+     "aciklama": "Tomografi noninvaziv ve operatörden bağımsızdır; çözünürlüğü USG'den iyidir fakat yalnızca kalsifiye, radyoopak taşları gösterebilir.",
+     "sik_aciklamalari": {
+      "A": "Abdominal ultrasonografi noninvaziv, portabl ve ucuzdur. Gaz ve obezite tanı değerini düşürür; kalsifikasyona bağlı bir sınırlılığı tanımlanmaz. USG'de yalnız kalsifiye taşlarla sınırlılık söz konusu olmaz, sınırlılığı gaz ve obezitedir.",
+      "B": "Tomografi noninvazivdir, çözünürlüğü USG'den iyidir ve operatörden bağımsızdır. Yalnızca kalsifiye taşları gösterebilir; doğru cevap budur. Tomografinin duyarlılığı %63-96 ve özgüllüğü %93-100'dür.",
+      "C": "ERCP safra yollarını direkt görüntüler ve terapötik işleme olanak verir. İnvazivdir; taş türüne bağlı bir sınırlılığı yoktur. ERCP safra yollarını direkt gösterir ve tomografi gibi yalnız kalsifiye taşlarla sınırlı değildir.",
+      "D": "Perkutan transhepatik kolanjiografi safra yollarını direkt görüntüler. İnvazivdir ve safra yollarının dilate olmasını gerektirir. Bu yöntem invazivdir ve duyarlılığı %98-100 gibi yüksektir.",
+      "E": "Biliyer sintigrafi sekresyonun varlığını ve gecikmesini gösterir. Rotor sendromu ve Dubin-Johnson sendromunda kullanılır. Sintigrafi taş görüntülemek için değil, safra sekresyonunu değerlendirmek için kullanılır."
+     },
+     "s": 43,
+     "kazanim": 42,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q48"
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "metin": "MR kolanjiografinin tanı değerini ve yalnızca görüntü verdiğini bilir (s. 44).",
+   "_s": [
+    44,
+    45
+   ],
+   "_bp": "bp43",
+   "_baslik": "MR kolanjiografi: tanı değeri ERCP'ye yakın, yalnızca görüntü verir",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Biliyer obstrüksiyonda tanı değeri ERCP'ye yakın olan, yalnızca görüntü veren noninvaziv yöntem aşağıdakilerden hangisi olarak adlandırılır?",
+     "secenekler": {
+      "A": "Abdominal ultrasonografi",
+      "B": "ERCP",
+      "C": "Perkutan transhepatik kolanjiografi",
+      "D": "MR kolanjiografi",
+      "E": "Tomografi"
+     },
+     "dogru": "D",
+     "aciklama": "MR kolanjiografi noninvazivdir, tanı değeri ERCP'ye yakındır ve yalnızca görüntü verir; terapötik işlem ERCP ve perkutan transhepatik yolla yapılır.",
+     "sik_aciklamalari": {
+      "A": "Abdominal ultrasonografinin duyarlılığı %55-91'dir. Tanı değeri ERCP'ye yakın olarak tanımlanmaz. USG'nin duyarlılığı %55-91 olduğu için ERCP düzeyinde bir tanı değeri sunmaz.",
+      "B": "ERCP, yakınlığı ölçüt alınan yöntemin kendisidir. Terapötik işlem yapılabilir ve invazivdir. ERCP invazivdir ve terapötik işlem yapılabildiği için yalnızca görüntü veren yöntemlerden ayrılır.",
+      "C": "Perkutan transhepatik kolanjiografi invazivdir ve terapötik işleme olanak verir. Dilate safra yolu gerektirir. Bu yöntemde duyarlılık %98-100'dür ve invaziv işlem gerekir.",
+      "D": "MR kolanjiografinin biliyer obstrüksiyonda tanı değeri ERCP'ye yakındır ve yalnızca görüntü verir. Doğru cevap budur. Bu yöntem noninvazivdir; ERCP ve perkutan transhepatik kolanjiografi invazivdir.",
+      "E": "Tomografinin duyarlılığı %63-96'dır. Yalnızca kalsifiye taşları gösterir; ERCP'ye yakınlığı tanımlanan yöntem değildir. Tomografi çözünürlük bakımından USG'den iyidir, fakat ERCP'ye yakın tanı değeri MR kolanjiografiye aittir."
+     },
+     "s": 44,
+     "gorsel": true,
+     "kazanim": 43,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q49"
+    }
+   ]
+  },
+  {
+   "no": 44,
+   "metin": "ERCP'nin tanı değerini, avantajını ve sınırlarını açıklar (s. 46).",
+   "_s": [
+    46,
+    47
+   ],
+   "_bp": "bp44",
+   "_baslik": "ERCP'nin biliyer obstrüksiyonda duyarlılığı ve özgüllüğü: direkt görüntüleme, terapötik işlem, invazivlik",
+   "sorular": []
+  },
+  {
+   "no": 45,
+   "metin": "Perkutan transhepatik kolanjiografinin tanı değerini ve koşullarını açıklar (s. 48).",
+   "_s": [
+    48
+   ],
+   "_bp": "bp45",
+   "_baslik": "Perkutan transhepatik kolanjiografi: yüksek tanı değeri, dilate safra yolu gerekir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Safra yollarının dilate olmasının gerekli olduğu invaziv görüntüleme yöntemi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "ERCP",
+      "B": "Tomografi",
+      "C": "MR kolanjiografi",
+      "D": "Abdominal ultrasonografi",
+      "E": "Perkutan transhepatik kolanjiografi"
+     },
+     "dogru": "E",
+     "aciklama": "Perkutan transhepatik kolanjiografi invazivdir, teknik başarısızlık olabilir ve safra yollarının dilate olması gerekir; ERCP'de bu şart yoktur.",
+     "sik_aciklamalari": {
+      "A": "ERCP safra yollarını ve periampüller bölgeyi direkt gösterir ve terapötik işlem yapılabilir. Safra yollarının dilate olması şartı aranmaz. ERCP'de safra yollarının dilate olması koşulu yoktur ve periampüller bölge de görülür.",
+      "B": "Tomografi noninvazivdir ve çözünürlüğü USG'den iyidir. Kalsifiye taşları gösterebilir. Tomografi invaziv olmayan bir yöntemdir ve safra yolu genişliğine bağlı değildir.",
+      "C": "MR kolanjiografi noninvazivdir ve yalnızca görüntü verir. Dilate safra yolu şartı bu yöntem için tanımlanmaz. MR kolanjiografi invaziv olmadığı için safra yolu genişliğine bağımlı değildir.",
+      "D": "Abdominal USG noninvaziv, portabl ve ucuzdur. Gaz ve obezite değerini düşürür. USG'nin sınırlılığı gaz ve obezitedir; dilate yol koşulu bu yönteme ait değildir.",
+      "E": "Perkutan transhepatik kolanjiografide safra yolları direkt görüntülenir ve terapötik işlem yapılabilir. İnvazivdir ve safra yollarının dilate olması gerekir; doğru cevap budur."
+     },
+     "s": 48,
+     "kazanim": 45,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q50"
+    }
+   ]
+  },
+  {
+   "no": 46,
+   "metin": "Görüntüleme yöntemlerini duyarlılık, özgüllük, morbidite ve mortaliteyle karşılaştırır (s. 49).",
+   "_s": [
+    49
+   ],
+   "_bp": "bp46",
+   "_baslik": "Görüntüleme yöntemleri tablosu: duyarlılık, özgüllük, morbidite ve mortalite",
+   "sorular": []
+  },
+  {
+   "no": 47,
+   "metin": "Sarılık değerlendirme algoritmasını biliyer obstrüksiyon şüphesine göre uygular (s. 50).",
+   "_s": [
+    50,
+    51
+   ],
+   "_bp": "bp47",
+   "_baslik": "Sarılık ve hiperbilirubinemi değerlendirme algoritması: ALP/aminotransferaz, USG, ERCP, MRCP, EUS",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Biliyer obstrüksiyon şüphesi düşük olan sarılıklı hastada değerlendirme algoritmasında ilk olarak yapılacak işlem aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Abdominal ultrasonografi",
+      "B": "Perkutan transhepatik kolanjiografi",
+      "C": "Girişimsel tedavi",
+      "D": "ERCP",
+      "E": "Karaciğer biyopsisi"
+     },
+     "dogru": "A",
+     "aciklama": "Şüphe yüksekse ERCP, MRCP ya da PTK ile ilerlenir; şüphe düşükse önce abdominal USG, BT, MRI veya MRCP yapılır.",
+     "sik_aciklamalari": {
+      "A": "Şüphe düşükse abdominal ultrasonografi, BT, MRI ya da MRCP yapılır; safra kanallarında dilatasyon yoksa spesifik karaciğer hastalığı için biyokimyasal testlere geçilir. İlk adım USG olduğu için doğru cevaptır.",
+      "B": "Perkutan transhepatik kolanjiografi de şüphe yüksekken seçilen invaziv bir yöntemdir. Düşük şüphede ilk adım olmaz. İnvaziv yöntemler yalnızca obstrüksiyon şüphesi yüksek olduğunda öne alınır.",
+      "C": "Girişimsel tedavi obstrüksiyon gösterildikten sonra uygulanır. İlk basamak tanı yöntemi değildir. Tedavi obstrüksiyon belirlendikten sonra yapıldığı için algoritmanın başında yer almaz.",
+      "D": "ERCP, biliyer obstrüksiyon şüphesi yüksek olduğunda tercih edilen tanı ve tedavi yöntemidir. Şüphe düşükken ilk basamak değildir. ERCP invaziv bir yöntemdir; şüphe düşük olduğunda önce noninvaziv incelemeler seçilir.",
+      "E": "Karaciğer biyopsisi, tedavi gerekmediğinde gözlem ile birlikte ileri aşamada düşünülür. Algoritmanın ilk basamağı değildir. Biyopsi ileri aşamada düşünülür ve ilk adım noninvaziv görüntülemedir."
+     },
+     "s": 51,
+     "gorsel": true,
+     "kazanim": 47,
+     "id": "k3-10-sarilikli-hastaya-yaklasim-q51"
+    }
+   ]
+  }
+ ],
+ "soru_sayisi": 51
+}

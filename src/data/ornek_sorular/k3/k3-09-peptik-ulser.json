@@ -1,0 +1,1219 @@
+{
+ "id": "k3-09-peptik-ulser",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Peptik Ülser Hastalığı",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Kenan KOŞAR",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "Araştırılmamış dispepside endoskopik bulguların oranını açıklar. (s. 2)",
+   "_s": [
+    2
+   ],
+   "_bp": "bp1",
+   "_baslik": "Araştırılmamış dispepsi: endoskopide %70 fonksiyonel, %30 organik dispepsi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Araştırılmamış dispepsisi olan hastalarda endoskopi yapıldığında en sık saptanan tablo aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Peptik ülser",
+      "B": "Fonksiyonel dispepsi",
+      "C": "Özofajit",
+      "D": "Çölyak hastalığı",
+      "E": "Giardiazis"
+     },
+     "dogru": "B",
+     "aciklama": "Araştırılmamış dispepside endoskopide yaklaşık yüzde 70 hastada fonksiyonel, yaklaşık yüzde 30 hastada organik dispepsi saptanır. Organik nedenler arasında peptik ülser şemada vurgulanan hastalıktır.",
+     "sik_aciklamalari": {
+      "A": "Peptik ülser organik dispepsinin nedenlerinden biridir ve mukozal kayıpla seyreder. Organik nedenler hastaların yalnızca yaklaşık yüzde 30'unda bulunduğundan en sık tablo değildir.",
+      "B": "Fonksiyonel dispepsi, endoskopide organik neden saptanmayan dispepsidir ve araştırılmamış dispepsili hastaların yaklaşık yüzde yetmişinde bulunur. Hastaların çoğunu oluşturduğu için doğru cevaptır.",
+      "C": "Özofajit organik dispepsi nedenleri arasında sayılan bir özofagus iltihabıdır. Organik dispepsi yaklaşık yüzde 30 oranında olduğundan en sık bulgu değildir.",
+      "D": "Çölyak hastalığı şemada organik dispepsi nedenleri arasında sayılır. Araştırılmamış dispepsili hastaların çoğunda saptanan tablo organik değil fonksiyonel dispepsi olduğundan bu soruda yanıt değildir.",
+      "E": "Giardiazis organik dispepsi nedenleri arasında sayılan bir bağırsak paraziter enfeksiyonudur. Organik nedenler az sayıda hastada bulunduğundan en sık tablo olamaz."
+     },
+     "s": 2,
+     "kazanim": 1,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q01"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Ülser ile erozyonu histolojik ve klinik olarak ayırır. (s. 4)",
+   "_s": [
+    4
+   ],
+   "_bp": "bp2",
+   "_baslik": "Peptik ülserin histolojik ve klinik tanımı, erozyondan ayrımı (5 mm ölçütü)",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi erozyonun özelliklerinden biri değildir?",
+     "secenekler": {
+      "A": "5 mm'den küçüktür",
+      "B": "Yüzeyeldir",
+      "C": "Sızıntı şeklinde kanar",
+      "D": "Skar ve perforasyona neden olur",
+      "E": "Ülserden daha küçük çaplıdır"
+     },
+     "dogru": "D",
+     "aciklama": "Erozyon 5 mm'den küçük ve yüzeyel bir mukozal kayıptır; sızıntı şeklinde kanar ancak skar ve perforasyona neden olmaz. Skar ve perforasyon derin ülserlerin özelliğidir.",
+     "sik_aciklamalari": {
+      "A": "Erozyon 5 mm'den küçük bir yüzey kaybıdır; 5 mm'den geniş kayıp klinik olarak ülser sayılır. İfade doğru olduğundan yanıt değildir.",
+      "B": "Erozyon yüzeyel bir kayıptır; muskularis mukozaya kadar varan derin kayıp ülsere özgüdür. İfade erozyonu doğru tanımladığı için yanlış ifadeyi arayan bu soruda yanıt olamaz.",
+      "C": "Erozyonlar sızıntı şeklinde kanar ve genellikle ciddi kanama yapmaz. Bu doğru bir özellik olduğundan yanlış ifadeyi arayan bu soruda yanıt olamaz.",
+      "D": "Erozyonlar skar ve perforasyona neden olmaz; bu özellikler muskularis mukozaya inen derin ülsere aittir. İfade erozyon için yanlış olduğundan yanlış ifadeyi arayan bu soruda doğru cevaptır.",
+      "E": "Erozyon 5 mm'den küçüktür, ülser ise bundan geniştir; bu yüzden erozyonun çapı ülserden küçüktür. Çap karşılaştırması 5 mm ölçütüyle uyuştuğu için bu ifade doğrudur ve seçilmez."
+     },
+     "s": 4,
+     "kazanim": 2,
+     "id": "k3-09-peptik-ulser-q02"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "metin": "Peptik sözcüğünün kökenini ve ülserin yerleştiği yerleri sayar. (s. 5)",
+   "_s": [
+    5,
+    6
+   ],
+   "_bp": "bp3",
+   "_baslik": "Peptik sözcüğü ve peptik sıvıya maruz kalan ülser yerleşimleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi peptik ülserin yerleşebildiği yerlerden biri değildir?",
+     "secenekler": {
+      "A": "Safra kesesi",
+      "B": "Duodenum",
+      "C": "Özofagus",
+      "D": "Meckel divertikülü",
+      "E": "Gastroenterik anastomoz"
+     },
+     "dogru": "A",
+     "aciklama": "Peptik ülser asit ve pepsinden oluşan peptik sıvıya maruz kalan yerlerde gelişir. Duodenum, mide, özofagus, ince barsak, gastroenterik anastomoz ve Meckel divertikülü bu yerlerdir.",
+     "sik_aciklamalari": {
+      "A": "Safra kesesi mideden gelen peptik sıvıyla temas etmeyen bir organdır ve peptik ülserin yerleştiği yerlerden biri değildir. Bu nedenle yerleşim yeri olmayanı arayan bu soruda doğru cevaptır.",
+      "B": "Duodenum peptik sıvıya maruz kalan yerlerin başında sayılır ve mideden gelen asitle karşılaşır. Ülser yerleşimi olduğu için yerleşim yeri olmayanı arayan bu soruda yanıt değildir.",
+      "C": "Özofagus mideden gelen peptik sıvıya maruz kalabilir ve ülser burada da gelişebilir. Ülser yerleşimi olduğundan yerleşim yeri olmayanı arayan bu soruda yanıt olamaz.",
+      "D": "Meckel divertikülü gastrik tip mukoza taşıyabilir ve bu mukoza peptik sıvıya maruz kalabilir. Ülser yerleşimi olduğundan yerleşim yeri olmayanı arayan bu soruda yanıt değildir.",
+      "E": "Gastroenterik anastomozlar asit ve pepsin etkisine açık bölgelerdir ve ülser burada gelişebilir. Ülserin yerleştiği bölge olduğundan yerleşim yeri olmayanı arayan bu soruda yanıt olamaz."
+     },
+     "s": 5,
+     "kazanim": 3,
+     "id": "k3-09-peptik-ulser-q03"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Peptik ülserin multifaktöryel etyolojisini ve iki çevresel faktörünü açıklar. (s. 7)",
+   "_s": [
+    7
+   ],
+   "_bp": "bp4",
+   "_baslik": "Peptik ülser multifaktöryel etyolojisi: HP ve NSAİİ iki çevresel faktör",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülser etyolojisi ile ilgili I. Helicobacter pylori ve NSAİİ iki çevresel faktördür. II. Ailesel ülserde aile içi HP bulaşı düşünülür. III. Sigara yalnızca NSAİİ hasarını artırır. ifadelerinden hangileri doğrudur?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+     },
+     "dogru": "B",
+     "aciklama": "Helicobacter pylori ve NSAİİ iki çevresel faktördür; ailesel ülserde aile içi HP bulaşı düşünülür. Sigara hem HP hem de NSAİİ hasarını artırdığı için üçüncü ifade yanlıştır.",
+     "sik_aciklamalari": {
+      "A": "Yalnız birinci ifadeyi seçmek, doğru olan ikinci ifadeyi dışarıda bıraktığı için eksik kalır; ailesel ülserde aile içi HP bulaşı da düşünülür. Bu nedenle bu seçenek yanıt değildir.",
+      "B": "Birinci ve ikinci ifade doğrudur. Sigaranın yalnızca NSAİİ hasarını artırdığını söyleyen üçüncü ifade ise yanlıştır, çünkü sigara hem HP hem NSAİİ hasarını artırır. Bu yüzden doğru cevaptır.",
+      "C": "Üçüncü ifade yanlıştır, çünkü sigara hem HP hem de NSAİİ hasarını artıran bir risk faktörüdür. Üçüncüyü içeren seçenek doğru ifadelerle birlikte yanlış bir ifadeyi de taşıdığı için yanıt olamaz.",
+      "D": "İkinci ifade doğrudur ve birinci ifade de doğrudur; ancak üçüncü ifade yanlış olduğu için üçlü kombinasyon hatalıdır. Bu seçenek doğru ifadeleri eksik ve yanlışı fazla taşıdığından yanıt değildir.",
+      "E": "Sigara yalnızca NSAİİ hasarını değil HP hasarını da artıran bir risk faktörüdür. Bu yüzden üçüncü ifade yanlıştır ve üçünün birden doğru olduğunu söyleyen seçenek hatalı kalır."
+     },
+     "s": 7,
+     "kazanim": 4,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q04"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Ülserin hipersekretuar, malign, enfeksiyöz ve sistemik nedenlerini sayar. (s. 7)",
+   "_s": [
+    7
+   ],
+   "_bp": "bp5",
+   "_baslik": "Peptik ülserin hipersekretuar, malign, enfeksiyöz ve sistemik nedenleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdaki hipersekretuar durumlardan hangisi peptik ülserlerin yaklaşık yüzde 1'ine yol açar?",
+     "secenekler": {
+      "A": "Sistemik mastositoz",
+      "B": "Bazofilik lösemi",
+      "C": "Antral G hücre hiperplazisi",
+      "D": "Hiperparatiroidi",
+      "E": "Zollinger-Ellison sendromu"
+     },
+     "dogru": "E",
+     "aciklama": "Hipersekretuar durumlardan Zollinger-Ellison sendromu peptik ülserlerin yaklaşık yüzde 1'inden sorumludur. Gastrinoma ile ilişkili bu hastalıkta asit salgısı aşırı artar.",
+     "sik_aciklamalari": {
+      "A": "Sistemik mastositoz hipersekretuar nedenler arasında sayılan bir hastalıktır. Peptik ülserlerin yaklaşık yüzde birinden sorumlu tutulan hastalık Zollinger-Ellison sendromu olduğu için yanıt değildir.",
+      "B": "Bazofilik lösemi hipersekretuar nedenler arasında anılan bir kan hastalığıdır. Peptik ülserlerin yüzde birini oluşturan hastalık olmadığı için bu soruda yanıt değildir.",
+      "C": "Antral G hücre hiperplazisi gastrin salgılayan hücrelerin çoğalmasıdır ve hipersekretuar nedenler arasındadır. Yüzde birlik payla anılan hastalık gastrinomadır, bu nedenle bu seçenek yanıt olamaz.",
+      "D": "Hiperparatiroidi ülser nedenleri arasında anılan bir hastalıktır ve atipik tabloda gastrinle birlikte kalsiyum da ölçülür. Peptik ülserlerin yaklaşık yüzde birinden sorumlu olan hastalık bu olmadığı için yanıt değildir.",
+      "E": "Zollinger-Ellison sendromu gastrinomaya bağlı aşırı asit salgısıyla giden bir hipersekretuar durumdur. Ülserlerin yaklaşık yüzde 1'inden sorumlu tutulduğu için doğru cevaptır."
+     },
+     "s": 7,
+     "kazanim": 5,
+     "id": "k3-09-peptik-ulser-q05"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Saldırgan ve savunma faktörleri denge teorisini açıklar. (s. 8)",
+   "_s": [
+    8
+   ],
+   "_bp": "bp6",
+   "_baslik": "Balance Theory: saldırgan faktörler ile savunma faktörleri dengesi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi ülser oluşumunda savunma faktörlerinden biri değildir?",
+     "secenekler": {
+      "A": "Bikarbonat",
+      "B": "Mukus",
+      "C": "Safra asitleri",
+      "D": "Prostaglandinler",
+      "E": "Mukozal kan akımı"
+     },
+     "dogru": "C",
+     "aciklama": "Savunma tarafında bikarbonat, mukus, rejenerasyon, prostaglandinler ve mukozal kan akımı yer alır. Safra asitleri ise asit, pepsin ve pankreas enzimleri gibi saldırgan faktörlerdendir.",
+     "sik_aciklamalari": {
+      "A": "Bikarbonat, mukoza yüzeyindeki asidi nötralize eden bir savunma faktörüdür ve epiteli korur. Savunma tarafında yer aldığı için savunma faktörü olmayanı arayan bu soruda yanıt değildir.",
+      "B": "Mukus epitel üzerinde koruyucu bir tabaka oluşturan savunma faktörüdür ve asidin epitele ulaşmasını yavaşlatır. Bu yüzden savunma faktörü olmayanı arayan bu soruda yanıt olamaz.",
+      "C": "Safra asitleri mukozayı aşındıran saldırgan faktörler arasındadır ve savunmaya katkı yapmaz. Savunma faktörü olmadığı için savunma faktörü olmayanı arayan bu soruda doğru cevaptır.",
+      "D": "Prostaglandinler denge şemasında bikarbonat ve mukusla aynı tarafta, yani savunma tarafında yer alır ve mukozayı korur. Savunma faktörü oldukları için savunma faktörü olmayanı arayan bu soruda yanıt değildir.",
+      "E": "Mukozal kan akımı mukozanın beslenmesini ve onarımını sağlayan bir savunma faktörüdür. Savunma tarafında yer aldığı için savunma faktörü olmayanı arayan bu soruda yanıt olamaz."
+     },
+     "s": 8,
+     "kazanim": 6,
+     "id": "k3-09-peptik-ulser-q06"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "HP sıklığının coğrafi dağılımını ve NSAİİ ile ilişkili tanı güçlüğünü açıklar. (s. 9)",
+   "_s": [
+    9
+   ],
+   "_bp": "bp7",
+   "_baslik": "HP sıklığı coğrafi dağılım gösterir; ABD ve Türkiye oranları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdaki ilaç gruplarından hangisi asemptomatik peptik ülserin belirti vermesine yol açar?",
+     "secenekler": {
+      "A": "Proton pompa inhibitörü",
+      "B": "Sükralfat",
+      "C": "Misoprostol",
+      "D": "Antimuskarinik ilaç",
+      "E": "NSAİİ"
+     },
+     "dogru": "E",
+     "aciklama": "Asemptomatik ülserlerin prevalansı fazladır ve bu hastalar NSAİİ aldığında semptomatik olur. NSAİİ prostaglandin sentezini azaltarak mukoza savunmasını zayıflatır.",
+     "sik_aciklamalari": {
+      "A": "Proton pompa inhibitörü asit salgısını en güçlü biçimde baskılayan ve ülser tedavisinde kullanılan ilaç grubudur. Asemptomatik ülseri belirtiye çıkaran bir ilaç olmadığı için bu soruda yanıt değildir.",
+      "B": "Sükralfat tedavi şemasında mukozal koruma grubunda yer alır. Asemptomatik ülseri semptomatik hale getiren bir ilaç olmadığı için bu soruda yanıt değildir.",
+      "C": "Misoprostol tedavi şemasında mukozal koruma grubunda sayılır ve savunmayı destekler. Ülseri belirtiye çıkaran bir etken olmadığı için bu soruda yanıt değildir.",
+      "D": "Antimuskarinik ilaçlar asit azaltan gruptadır ve asetilkolinin etkisini engeller. Asemptomatik ülseri belirtiye çıkaran bir etkileri olmadığı için bu soruda yanıt olamazlar.",
+      "E": "Asemptomatik ülserli hastalar NSAİİ aldığında semptomatik olur. NSAİİ siklooksijenazı inhibe ederek prostaglandin sentezini azaltır ve mukoza savunmasını zayıflatır; bu nedenle doğru cevaptır."
+     },
+     "s": 9,
+     "kazanim": 7,
+     "id": "k3-09-peptik-ulser-q07"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Helicobacter pylori'nin bulaş yollarını sayar. (s. 12)",
+   "_s": [
+    12
+   ],
+   "_bp": "bp8",
+   "_baslik": "Helicobacter pylori bulaşı: kişiden kişiye ve fekal-oral",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Helicobacter pylori'nin bulaş yolları aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yalnızca solunum yolu",
+      "B": "Kişiden kişiye ve fekal-oral yol",
+      "C": "Kan transfüzyonu ve enjeksiyon",
+      "D": "Böcek vektörleri aracılığıyla",
+      "E": "Cinsel yolla"
+     },
+     "dogru": "B",
+     "aciklama": "Helicobacter pylori kişiden kişiye ve fekal-oral yolla bulaşır. Ailesel peptik ülserde aile içi bulaş düşünülür.",
+     "sik_aciklamalari": {
+      "A": "Solunum yolu Helicobacter pylori için tanımlanmış bir bulaş yolu değildir. Bakteri mide mukozasına yerleşir ve ağız ile dışkı yoluyla yayılır.",
+      "B": "Kişiden kişiye ve fekal-oral yol bakterinin tanımlı bulaş yollarıdır; aile içi bulaş bu nedenle düşünülür. Bu yüzden doğru cevaptır.",
+      "C": "Kan transfüzyonu ve enjeksiyon bu bakterinin bulaş yolları olarak anlatılmaz. Bulaşın temeli kişiler arası temas ve fekal-oral yoldur, bu nedenle bu seçenek yanıt değildir.",
+      "D": "Helicobacter pylori mide mukozasında yaşayan gram-negatif bir bakteridir. Böcek vektörleriyle yayıldığı anlatılmadığından bu seçenek, sorulan doğru bulaş yolunu vermez.",
+      "E": "Aile içi peptik ülserde Helicobacter pylori bulaşı düşünülür ve bu bulaş kişiler arası temasla olur. Cinsel yol anlatılan bir bulaş yolu olmadığından bu seçenek yanıt değildir."
+     },
+     "s": 12,
+     "kazanim": 8,
+     "id": "k3-09-peptik-ulser-q08"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Helicobacter pylori'nin mikrobiyolojik özelliklerini ve yerleşim alanlarını açıklar. (s. 13)",
+   "_s": [
+    13,
+    14,
+    15
+   ],
+   "_bp": "bp9",
+   "_baslik": "Helicobacter pylori mikrobiyolojisi: gram-negatif, flagella, üreaz, müsinaz",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Helicobacter pylori epitel hücre yüzeyine aşağıdaki yapılardan hangisi aracılığıyla bağlanır?",
+     "secenekler": {
+      "A": "Flagellalar",
+      "B": "Müsinaz",
+      "C": "Üreaz",
+      "D": "Adezinler",
+      "E": "Prostaglandinler"
+     },
+     "dogru": "D",
+     "aciklama": "Adezinler Helicobacter pylori'nin epitel yüzeyine tutunmasını sağlayan yapılardır. Elektron mikroskobu görüntüsünde bakterinin epitele bağlanması oklarla gösterilir.",
+     "sik_aciklamalari": {
+      "A": "Flagellalar bakterinin çok sayıdaki kamçılarıdır ve hareketini sağlar. Epitele tutunmayı sağlayan yapı adezinlerdir, flagellalar değildir; bu nedenle bu seçenek yanıt değildir.",
+      "B": "Müsinaz mide mukus jelini çözen enzimdir ve bakterinin mukozaya ulaşmasını kolaylaştırır. Epitele tutunmayı sağlayan yapı adezindir, müsinaz değildir; bu nedenle seçenek yanıt değildir.",
+      "C": "Üreaz bakterinin sahip olduğu bir enzimdir ve bakteri üreaz pozitiftir. Epitele tutunma görevi bu enzime ait olmadığı için bu seçenek yanıt değildir.",
+      "D": "Adezinler bakterinin epitel hücre yüzeyine tutunmasını sağlayan yapılardır. Elektron mikroskobu görüntüsündeki oklar bu bağlanmayı gösterdiği için bu seçenek doğru cevaptır.",
+      "E": "Prostaglandinler bakteriye ait olmayıp mukozayı koruyan konak maddeleridir ve mukus yapımını destekler. Bakterinin tutunma yapısı olmadıkları için bu seçenek yanıt değildir."
+     },
+     "s": 13,
+     "kazanim": 9,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q09"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Helicobacter pylori ile ilgili I. Gram-negatif bir bakteridir. II. Üreaz pozitiftir. III. Yalnızca kolon mukozasında yaşar. ifadelerinden hangileri doğrudur?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "I ve III",
+      "D": "II ve III",
+      "E": "I, II ve III"
+     },
+     "dogru": "B",
+     "aciklama": "Helicobacter pylori gram-negatiftir ve üreaz pozitiftir; yalnızca gastrik tipte mukozada yaşar. Kolon mukozası gastrik tip olmadığı için üçüncü ifade yanlıştır.",
+     "sik_aciklamalari": {
+      "A": "Yalnız birinci ifadeyi seçmek eksik kalır, çünkü üreaz pozitifliği de doğrudur ve bakterinin tanımında yer alır. Bu nedenle bu seçenek yanıt değildir.",
+      "B": "Gram-negatiflik ve üreaz pozitifliği doğrudur; bakteri kolonda değil gastrik tip mukozada yaşar. Bu iki doğru ifadeyi seçtiği için bu seçenek doğru cevaptır.",
+      "C": "Üçüncü ifade yanlıştır, çünkü bakteri yalnızca gastrik tipte mukozada yaşar ve kolonda yerleşemez. Bu ifadeyi içeren seçenek doğru ifadelerle birlikte yanlış bir bilgi taşıdığı için yanıt olamaz.",
+      "D": "Üçüncü ifade yanlış olduğundan ikinci ve üçüncüyü birlikte içeren seçenek de yanlıştır. Birinci ifade de doğru olduğu için bu seçenek eksik ve hatalıdır, yanıt olamaz.",
+      "E": "Üç ifadenin ikisi doğrudur; kolon mukozasında yaşama ifadesi ise yanlıştır ve bakteri gastrik tip mukozaya bağlıdır. Bu yüzden hepsini kapsayan seçenek hatalıdır ve yanıt olamaz."
+     },
+     "s": 13,
+     "kazanim": 9,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q10"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Helicobacter pylori enfeksiyonunun üç potansiyel sonucunu karşılaştırır. (s. 16)",
+   "_s": [
+    16
+   ],
+   "_bp": "bp10",
+   "_baslik": "H. pylori üç potansiyel sonuç: antral, korpus predominant gastrit ve pangastrit",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Helicobacter pylori enfeksiyonunun en sık görülen sonucu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Antral predominant gastrit",
+      "B": "Korpus predominant gastrit",
+      "C": "Duodenal ülser",
+      "D": "Pangastrit",
+      "E": "Mide kanseri"
+     },
+     "dogru": "D",
+     "aciklama": "Helicobacter pylori'nin en sık sonucu yaklaşık yüzde 90 ile pangastrittir; asit normaldir, atrofi yoktur ve belirgin klinik yoktur. Antral ve korpus tutulumu çok daha seyrektir.",
+     "sik_aciklamalari": {
+      "A": "Antral predominant gastrit yaklaşık yüzde on oranında görülür ve yüksek asitle seyreder. Oranı düşük olduğu için enfeksiyonun en sık sonucu olarak yanıt olamaz.",
+      "B": "Korpus predominant gastrit yüzde 1'den azdır ve atrofi, düşük asit ve yüksek gastrinle giden tablodur. Seyrek olduğundan yanıt değildir.",
+      "C": "Duodenal ülser antral predominant gastritin bir sonucudur ve yüksek asitle ilişkilidir. Seyrek görüldüğü için enfeksiyonun en sık sonucu olarak yanıt olamaz.",
+      "D": "Pangastrit enfeksiyonun en sık sonucudur; asit normaldir, atrofi gelişmez ve belirgin klinik bulgu vermez. Bu özellikleri taşıyan tablo olduğu için bu seçenek doğru cevaptır.",
+      "E": "Mide kanseri korpus predominant gastrit zemininde artan bir risktir ve atrofiyle ilişkilidir. Seyrek bir sonuç olduğu için enfeksiyonun en sık sonucu olarak yanıt olamaz."
+     },
+     "s": 16,
+     "kazanim": 10,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q11"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "NSAİİ'ye bağlı ülserin sıklığını ve hasar yollarını açıklar. (s. 17)",
+   "_s": [
+    17,
+    18,
+    19
+   ],
+   "_bp": "bp11",
+   "_baslik": "NSAİİ ve peptik ülser: uzun süreli kullananlarda sıklık, topikal ve sistemik hasar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "NSAİİ'yi uzun süreli kullananlarda ülser gelişme sıklığı yaklaşık yüzde kaçtır?",
+     "secenekler": {
+      "A": "%25",
+      "B": "%1",
+      "C": "%10",
+      "D": "%50",
+      "E": "%84"
+     },
+     "dogru": "A",
+     "aciklama": "NSAİİ'yi uzun süreli kullananların yaklaşık yüzde 25'inde ülser gelişir. Yüzde 84 ise Türkiye'deki HP pozitifliğidir.",
+     "sik_aciklamalari": {
+      "A": "Uzun süreli NSAİİ kullananların yüzde 25'inde ülser gelişir ve bu risk prostaglandin azalmasına bağlıdır. Soruda istenen sıklık bu olduğu için bu seçenek doğru cevaptır.",
+      "B": "Yüzde 1, Zollinger-Ellison sendromunun peptik ülserlerdeki payıdır ve gastrinomaya bağlı hipersekresyonu anlatır. NSAİİ kullanıcılarındaki ülser sıklığı bu kadar düşük olmadığı için yanıt değildir.",
+      "C": "Yüzde 10, antral predominant gastritin görülme sıklığıdır ve duodenal ülsere zemin hazırlayan sonucu anlatır. NSAİİ ülseri sıklığı bu oran olmadığı için yanıt değildir.",
+      "D": "Uzun süreli kullananlarda yaklaşık dörtte biri ülser geliştirir ve bu oran yüzde yirmi beştir. Yüzde 50 bu sıklığın iki katı olduğu için bu seçenek yanıt değildir.",
+      "E": "Yüzde 84, Türkiye'deki HP pozitifliği oranıdır ve enfeksiyon sıklığını anlatır. NSAİİ kullananlardaki ülser sıklığıyla karıştırıldığı için bu seçenek yanıt değildir."
+     },
+     "s": 17,
+     "kazanim": 11,
+     "id": "k3-09-peptik-ulser-q12"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "NSAİİ'lerin siklooksijenaz ve prostaglandin üzerinden ülser yapma mekanizmasını açıklar. (s. 20)",
+   "_s": [
+    20,
+    21
+   ],
+   "_bp": "bp12",
+   "_baslik": "NSAİİ siklooksijenazı inhibe eder ve prostaglandin sentezini azaltır",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "NSAİİ'lerin peptik ülser oluşturma mekanizmasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Siklooksijenazı inhibe ederler",
+      "B": "Araşidonik asitten prostaglandin oluşumunu azaltırlar",
+      "C": "Proton pompasını inhibe ederek prostaglandin sentezini azaltırlar",
+      "D": "Prostaglandinler savunma faktörleri arasındadır",
+      "E": "Prostaglandin azalması mukozal savunmayı zayıflatır"
+     },
+     "dogru": "C",
+     "aciklama": "NSAİİ'ler siklooksijenazı inhibe ederek araşidonik asitten prostaglandin oluşumunu azaltır. Proton pompasını inhibe etmek proton pompa inhibitörlerinin etkisidir.",
+     "sik_aciklamalari": {
+      "A": "NSAİİ'ler siklooksijenazı inhibe eder ve ülser bu yolla gelişir; mekanizmanın ilk basamağı budur. İfade doğru olduğu için yanlış olanı arayan bu soruda yanıt değildir.",
+      "B": "Siklooksijenaz inhibisyonu araşidonik asitten prostaglandin oluşumunu azaltır ve savunmayı zayıflatır. Bu doğru bir bilgidir; bu yüzden yanlış olanı arayan soruda yanıt olamaz.",
+      "C": "Prostaglandin sentezini azaltan enzim proton pompası değil siklooksijenazdır; proton pompasını inhibe eden ilaçlar PPI grubudur. İfade yanlış olduğundan doğru cevaptır.",
+      "D": "Prostaglandinler mukus, bikarbonat ve mukozal kan akımını destekleyen savunma faktörleridir ve mukozayı korur. İfade doğru olduğundan yanlış olanı arayan bu soruda yanıt olamaz.",
+      "E": "Prostaglandin azalması denge şemasında savunma tarafını zayıflatır ve ülsere zemin hazırlar. İfade doğru olduğundan yanlış olanı arayan bu soruda yanıt değildir."
+     },
+     "s": 20,
+     "kazanim": 12,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q13"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Ülserin diğer nedenlerini sayar. (s. 22)",
+   "_s": [
+    22
+   ],
+   "_bp": "bp13",
+   "_baslik": "Peptik ülserin diğer nedenleri: viral enfeksiyonlar, ilaçlar, vaskülit, iskemi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi peptik ülser nedenleri arasında sayılan ilaçlardan biri değildir?",
+     "secenekler": {
+      "A": "Alendronat",
+      "B": "Kokain",
+      "C": "Steroid",
+      "D": "NSAİİ",
+      "E": "Misoprostol"
+     },
+     "dogru": "E",
+     "aciklama": "Alendronat, kokain, steroid ve NSAİİ peptik ülserin nedenleri arasında sayılan ilaçlardır. Misoprostol ise mukozal savunmayı artıran bir koruyucudur.",
+     "sik_aciklamalari": {
+      "A": "Alendronat peptik ülserin diğer nedenleri arasında sayılan ilaçlardandır. Ülsere neden olan bir ilaç olduğu için ülsere neden olmayanı arayan bu soruda yanıt değildir.",
+      "B": "Kokain de peptik ülser nedenleri arasında anılan ilaçlardan biridir. Ülsere neden olan bir ilaç olduğu için ülsere neden olmayan ilacı arayan bu soruda yanıt olamaz.",
+      "C": "Steroid gibi ilaçlar etyolojide ülser nedenleri arasında anılır. Ülsere yol açtığı için ülsere neden olmayanı arayan bu soruda yanıt olamaz.",
+      "D": "NSAİİ, HP ile birlikte tanımlanan iki çevresel faktörden biridir ve prostaglandin sentezini azaltır. Ülser nedeni olduğundan ülsere neden olmayanı arayan bu soruda yanıt değildir.",
+      "E": "Misoprostol tedavi şemasında mukozal koruma grubunda yer alır ve mukozayı korur. Ülsere neden olan ilaçlar arasında bulunmadığı için bu soruda doğru cevaptır."
+     },
+     "s": 22,
+     "kazanim": 13,
+     "id": "k3-09-peptik-ulser-q14"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Hipersekretuar nedenleri sayar. (s. 23)",
+   "_s": [
+    23
+   ],
+   "_bp": "bp14",
+   "_baslik": "Hipersekretuar nedenler: Zollinger-Ellison sendromu, G hücre hiperplazisi, mastositoz",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi hipersekretuar ülser nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Zollinger-Ellison sendromu",
+      "B": "Crohn hastalığı",
+      "C": "Antral G hücre hiperplazisi",
+      "D": "Sistemik mastositoz",
+      "E": "Bazofilik lösemi"
+     },
+     "dogru": "B",
+     "aciklama": "Hipersekretuar nedenler Zollinger-Ellison sendromu, antral G hücre hiperplazisi, gastrik çıkış veya duodenal obstrüksiyon, sistemik mastositoz ve bazofilik lösemidir. Crohn hastalığı ayrı bir ülser nedenidir.",
+     "sik_aciklamalari": {
+      "A": "Zollinger-Ellison sendromu gastrinomaya bağlı hipersekretuar bir durumdur ve asit salgısını aşırı artırır. Hipersekretuar nedenler listesinin başında yer aldığı için yanıt değildir.",
+      "B": "Crohn hastalığı hipersekretuar grupta değil, ülserin diğer nedenleri arasında yer alan sistemik bir hastalıktır. Hipersekretuar nedenlere ait olmadığı için bu soruda doğru cevaptır.",
+      "C": "Antral G hücre hiperplazisi gastrin salgılayan hücrelerin çoğalmasıdır ve hipersekretuar nedenler listesinde bulunur. Listeye ait olduğundan hipersekretuar olmayanı arayan bu soruda yanıt olamaz.",
+      "D": "Sistemik mastositoz, hipersekretuar nedenler listesinde yer alan sistemik bir hastalıktır. Gruba ait olduğundan hipersekretuar olmayanı arayan bu soruda yanıt olamaz.",
+      "E": "Bazofilik lösemi hipersekretuar nedenler listesinin son maddelerinden biridir ve asit salgısını artıran bir kan hastalığıdır. Grup içinde olduğundan hipersekretuar olmayanı arayan bu soruda yanıt değildir."
+     },
+     "s": 23,
+     "kazanim": 14,
+     "id": "k3-09-peptik-ulser-q15"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "metin": "Duodenal ülserin tipik klinik bulgularını ve ağrı özelliklerini açıklar. (s. 24)",
+   "_s": [
+    24,
+    25
+   ],
+   "_bp": "bp15",
+   "_baslik": "Klinik bulgular ve duodenal ülserin tipik ağrı özelliği: ritmik, gece ağrısı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Yıllardır yemekten sonra tekrarlayan ve antiasitle geçen ritmik epigastrik ağrısı olan 58 yaşında hastanın ağrısı ritmisitesini kaybetmiş ve sürekli sırt ağrısına dönüşmüştür. En olası komplikasyon hangisidir?",
+     "secenekler": {
+      "A": "Perforasyon",
+      "B": "Akut kanama",
+      "C": "Gastrik çıkış obstrüksiyonu",
+      "D": "Ülserin iyileşmesi",
+      "E": "Penetrasyon"
+     },
+     "dogru": "E",
+     "aciklama": "Ritmisitesini kaybeden ve persiste eden sırt ağrısı penetrasyonu düşündürür. Penetrasyon genellikle yoğun medikal tedaviyle yüksek doz PPI'ya yanıt verir.",
+     "sik_aciklamalari": {
+      "A": "Perforasyon ani şiddetli karın ağrısı ve serbest havayla kendini gösteren bir komplikasyondur. Yavaş gelişen ve sırta vuran ağrıyı açıklamadığı için bu hastada yanıt değildir.",
+      "B": "Akut kanama hematemez veya melenayla ortaya çıkan bir komplikasyondur. Ağrının ritim kaybı ve sırta vurması kanamayla açıklanmadığı için bu hastada yanıt değildir.",
+      "C": "Gastrik çıkış obstrüksiyonu kusma, kilo kaybı ve metabolik değişikliklerle seyreden bir komplikasyondur. Sürekli sırt ağrısını açıklamadığı için bu hastada yanıt değildir.",
+      "D": "Ülserin iyileşmesi, ağrının azalmasıyla beklenen bir sonuçtur. Ritmisitesini kaybedip sürekli sırt ağrısına dönüşen ağrı ise penetrasyonu düşündürdüğü için bu seçenek yanıt değildir.",
+      "E": "Penetrasyon ülserin duvarı aşıp komşu yapıya ilerlemesidir ve ritmisitesini kaybeden, sırta vuran ağrıyla düşünülür. Hastadaki tabloyu açıkladığı için bu seçenek doğru cevaptır."
+     },
+     "s": 25,
+     "kazanim": 15,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q16"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Gastrik ülser ağrısını duodenal ülserden ayırır. (s. 26)",
+   "_s": [
+    26
+   ],
+   "_bp": "bp16",
+   "_baslik": "Gastrik ülser ağrısı: periyodisite, açlıkta azalma, yemekle artma, kilo kaybı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülserde bulantı ve kusma hangi komplikasyonun belirtisi olabilir?",
+     "secenekler": {
+      "A": "Perforasyon",
+      "B": "Obstrüksiyon",
+      "C": "Penetrasyon",
+      "D": "Kanama",
+      "E": "Erozyon"
+     },
+     "dogru": "B",
+     "aciklama": "Bulantı-kusma obstrüksiyon belirtisi olabilir; duodenal ülserde nadirdir, gastrik ülserde ise provake kusmalar görülebilir. Kronik obstrüksiyon kilo kaybı ve metabolik değişiklik yapar.",
+     "sik_aciklamalari": {
+      "A": "Perforasyon ani şiddetli karın ağrısı ve serbest havayla tanınan bir komplikasyondur. Kusma tipik belirtisi olmadığı için kusmayı açıklayan komplikasyon olarak yanıt değildir.",
+      "B": "Mide çıkış yolunun daralması mide boşalmasını engeller ve kusmaya yol açar. Kusmayı bu mekanizmayla açıkladığı için bu seçenek doğru cevaptır.",
+      "C": "Penetrasyon ritmisitesini kaybeden, sırta vuran ağrıyla düşünülen bir komplikasyondur. Kusma bu komplikasyonun tipik belirtisi olmadığı için kusmayı açıklayan komplikasyon olarak yanıt değildir.",
+      "D": "Kanama hematemez veya melena yapan bir komplikasyondur ve kan kaybıyla ilerler. Bulantı ve kusma tek başına kanamayı göstermediği için bu soruda yanıt değildir.",
+      "E": "Erozyon yüzeysel bir mukozal kayıptır ve ülserin komplikasyonlarından biri olarak tanımlanmaz. Kusmayla ilişkili bir komplikasyon olmadığı için bu soruda yanıt değildir."
+     },
+     "s": 26,
+     "kazanim": 16,
+     "id": "k3-09-peptik-ulser-q17"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Atipik prezentasyonu ve hipersekretuar hastalık bulgularını açıklar. (s. 27)",
+   "_s": [
+    27
+   ],
+   "_bp": "bp17",
+   "_baslik": "Atipik prezentasyon: hipersekretuar hastalıklar, ZE sendromu, serum gastrini ve kalsiyum",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Peptik ülser tanılı 45 yaşındaki hastada diyare ve kilo kaybı vardır ve hipersekretuar bir hastalıktan şüphelenilmektedir. Bu hastada beklenen gastrik pH düzeyi hangisidir?",
+     "secenekler": {
+      "A": "Normal sınırlarda",
+      "B": "6 ile 7 arasında",
+      "C": "Ölçülemeyecek kadar yüksek",
+      "D": "1 veya altı",
+      "E": "Değişken ve belirgin bir değer yoktur"
+     },
+     "dogru": "D",
+     "aciklama": "Hipersekretuar hastalıklarda diyare, kilo kaybı ve çok düşük gastrik pH, yani 1 veya altı bir değer görülür. Bu bulgu asit salgısının aşırı artışını gösterir.",
+     "sik_aciklamalari": {
+      "A": "Normal pH, asit salgısının dengede olduğunu gösterir. Hipersekretuar hastalıkta asit salgısı aşırı arttığı ve pH çok düştüğü için bu seçenek yanıt değildir.",
+      "B": "Altı ile yedi arasındaki pH asit salgısının yetersiz olduğunu gösterir. Hipersekretuar hastalıkta asit çok, pH ise düşük olduğundan bu seçenek yanıt değildir.",
+      "C": "Çok yüksek pH asit yokluğuna işaret eder ve düşük asitli durumlarda görülür. Hipersekretuar hastalıkta ise bunun tersi görüldüğü için bu seçenek yanıt değildir.",
+      "D": "Hipersekretuar hastalıklarda gastrik pH çok düşüktür ve bir veya altına iner. Aşırı asit salgısını gösterdiği için bu seçenek doğru cevaptır.",
+      "E": "Hipersekretuar hastalıkta pH belirgin biçimde düşüktür ve bu bir ölçüm bulgusudur. Değerin belirsiz olduğunu söylemek bu bulguyla uyuşmadığı için bu seçenek yanıt değildir."
+     },
+     "s": 27,
+     "kazanim": 17,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q18"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Ayırıcı tanıyı, tanı yöntemlerini ve laboratuvarın yerini açıklar. (s. 28)",
+   "_s": [
+    28,
+    29,
+    30
+   ],
+   "_bp": "bp18",
+   "_baslik": "Peptik ülserde ayırıcı tanı, tanı yöntemleri ve laboratuvarın yeri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülserde laboratuvar incelemeleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Tanıyı tek başına koydurur",
+      "B": "Tanı ve tedavide önemsizdir",
+      "C": "Zollinger-Ellison sendromu gibi hastalıkları saptamada yararlı olabilir",
+      "D": "Komplikasyonların saptanmasında yararlı olabilir",
+      "E": "Tanıda endoskopi ve radyografik çalışmalar ön plandadır"
+     },
+     "dogru": "A",
+     "aciklama": "Laboratuvar tanı ve tedavide önemsizdir; ancak ZE sendromu gibi altta yatan hastalıkların ve komplikasyonların saptanmasında yararlı olabilir. Tanıyı endoskopi ve radyografi koydurur.",
+     "sik_aciklamalari": {
+      "A": "Tanı için endoskopi ve radyografik çalışmalar kullanılır; laboratuvar tanıyı tek başına koydurmaz. İfade bu bilgiyi tersine çevirdiği için yanlıştır ve yanlışı arayan bu soruda doğru cevaptır.",
+      "B": "Laboratuvar incelemeleri tanı ve tedavide genellikle ikinci planda kalır; tanıda endoskopi ve radyografik çalışmalar ön plandadır. İfade bu bilgiyi doğru verdiği için yanlışı arayan bu soruda yanıt değildir.",
+      "C": "Altta yatan hastalıkların, örneğin ZE sendromunun saptanmasında laboratuvar yararlı olabilir. İfade doğru bir bilgi olduğu için yanlışı arayan bu soruda yanıt değildir.",
+      "D": "Laboratuvar komplikasyonların saptanmasında yararlı olabilir; örneğin kronik obstrüksiyonda hipokloremik alkaloz saptanır. İfade doğru olduğundan yanlışı arayan bu soruda yanıt olamaz.",
+      "E": "Tanı anamnez, fizik muayene, endoskopi ve radyografik çalışmalarla konur ve endoskopi ile radyografi ön plandadır. İfade doğru olduğundan yanlışı arayan bu soruda yanıt değildir."
+     },
+     "s": 28,
+     "kazanim": 18,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q19"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Ülserin endoskopik ve radyografik görünümünü tanır. (s. 31)",
+   "_s": [
+    31,
+    32
+   ],
+   "_bp": "bp19",
+   "_baslik": "Ülser tanısında endoskopi ve radyografi görüntüleri",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Radyografik incelemede peptik ülser nasıl görülür?",
+     "secenekler": {
+      "A": "Hilal şeklinde serbest hava",
+      "B": "Mide duvarında yaygın kalsifikasyon",
+      "C": "Baryum dolu krater",
+      "D": "Barsakta hava-sıvı seviyesi",
+      "E": "Safra yollarında genişleme"
+     },
+     "dogru": "C",
+     "aciklama": "Radyografik incelemede ülser okla işaretlenen baryum dolu krater olarak görülür. Aynı lezyon endoskopide doğrudan görüntülenir.",
+     "sik_aciklamalari": {
+      "A": "Hilal şeklinde serbest hava, ayakta direkt batın grafisinde perforasyonu gösteren bir bulgudur. Ülserin kendi görünümünü anlatmadığı için bu seçenek yanıt değildir.",
+      "B": "Yaygın kalsifikasyon başka hastalıklarda görülen bir bulgudur. Ülser ise radyografide baryumla dolan krater olarak izlenir ve kalsifikasyon yapmaz; bu nedenle bu seçenek yanıt değildir.",
+      "C": "Ülser baryumla dolan bir krater olarak görülür ve bu görünüm radyografik tanıyı sağlar. Ülserin görünümünü doğru verdiği için bu seçenek doğru cevaptır.",
+      "D": "Ülserin radyografik görünümü baryumla dolan kraterdir; hava-sıvı seviyesi ülseri anlatan bir bulgu değildir. Bu nedenle bu seçenek yanıt olamaz ve doğru cevap krater görünümüdür.",
+      "E": "Ülser, radyografide baryum dolu krater olarak görülen derinliği olan bir mukozal kayıptır. Safra yollarındaki genişleme bu görüntüye uymadığı için bu seçenek yanıt değildir."
+     },
+     "s": 31,
+     "kazanim": 19,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q20"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Helicobacter pylori tanı testlerini invaziv ve invaziv olmayan olarak ayırır. (s. 33)",
+   "_s": [
+    33
+   ],
+   "_bp": "bp20",
+   "_baslik": "Helicobacter pylori tanı testleri: invaziv olmayan ve invaziv",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Helicobacter pylori tanısında invaziv olmayan testler I. Nefes testi II. Üreaz testi III. Dışkı antijen testi IV. Histoloji arasından hangileridir?",
+     "secenekler": {
+      "A": "I ve II",
+      "B": "I ve III",
+      "C": "II ve IV",
+      "D": "I, III ve IV",
+      "E": "II, III ve IV"
+     },
+     "dogru": "B",
+     "aciklama": "Nefes testi, serolojik test ve dışkı antijen testi invaziv olmayan HP testleridir. Üreaz testi, histoloji ve kültür invaziv testlerdir.",
+     "sik_aciklamalari": {
+      "A": "Nefes testi invaziv olmayan bir testtir ancak üreaz testi biyopsi gerektirdiği için invazivdir. Seçenek iki türü karıştırdığı için invaziv olmayan testleri arayan bu soruda yanıt değildir.",
+      "B": "Nefes testi ve dışkı antijen testi invaziv olmayan testler arasındadır. Bu iki testi birlikte içerdiği için bu seçenek doğru cevaptır.",
+      "C": "Üreaz testi ve histoloji, endoskopiyle biyopsi alınmasını gerektiren invaziv testlerdir ve mukozadaki bakteriyi gösterir. Bu seçenek invaziv olmayan testleri içermediği için yanıt değildir.",
+      "D": "Histoloji biyopsi gerektiren invaziv bir testtir ve mukozadan örnek alınarak yapılır. Üçlü kombinasyon invaziv testi de içerdiği için invaziv olmayanları arayan bu soruda yanıt olamaz.",
+      "E": "Üreaz testi ve histoloji invaziv testlerdir ve biyopsi gerektirir. Bu seçenekte yalnızca dışkı antijen testi invaziv olmadığı için kombinasyon hatalıdır ve yanıt değildir."
+     },
+     "s": 33,
+     "kazanim": 20,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q21"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Ülser tedavisinin denge çerçevesini ve asit salgısı yollarını açıklar. (s. 35)",
+   "_s": [
+    35,
+    36
+   ],
+   "_bp": "bp21",
+   "_baslik": "Ülser tedavisinde denge çerçevesi ve gastrik asit sekresyonu yolları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Parietal hücreden H+ salgısı, aşağıdaki aracılardan hangisinin hormonal yolla reseptörüne bağlanmasıyla uyarılır?",
+     "secenekler": {
+      "A": "Asetilkolin",
+      "B": "Histamin",
+      "C": "Gastrin",
+      "D": "Somatostatin",
+      "E": "Prostaglandin"
+     },
+     "dogru": "C",
+     "aciklama": "Parietal hücreden H+ salgısı nöral yolla asetilkolin, hormonal yolla gastrin, parakrin yolla ECL hücresinden histamin ile uyarılır. Gastrin CCK-2 reseptörüne bağlanır.",
+     "sik_aciklamalari": {
+      "A": "Asetilkolin M3 reseptörü üzerinden nöral yolla asit salgısını uyarır. Hormonal değil nöral bir yol olduğu için hormonal uyarıyı arayan bu soruda yanıt değildir.",
+      "B": "Histamin ECL hücresinden salınır ve H2 reseptörüne bağlanarak parakrin yolla asit salgısını uyarır. Hormonal değil parakrin bir yol olduğu için bu seçenek yanıt değildir.",
+      "C": "Gastrin CCK-2 reseptörüne bağlanarak parietal hücreden asit salgısını hormonal yolla uyarır. Soruda istenen hormonal yol bu olduğu için bu seçenek doğru cevaptır.",
+      "D": "Somatostatin D hücresinden salınır ve SSTR2 üzerinden asit salgısını baskılar. Uyarıcı değil baskılayıcı olduğu için uyarıyı arayan bu soruda yanıt değildir.",
+      "E": "Prostaglandinler mukozayı koruyan savunma faktörleridir ve mukus yapımını destekler. Asit salgısını uyaran bir hormon olmadıkları için bu seçenek yanıt değildir."
+     },
+     "s": 35,
+     "kazanim": 21,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q22"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Ülser tedavisinin üç ana grubunu ve ilaçlarını sınıflar. (s. 37)",
+   "_s": [
+    37
+   ],
+   "_bp": "bp22",
+   "_baslik": "Ülser tedavisi üç ana grup: asit baskılama, mukozal koruma, HP eradikasyonu",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi asit azaltıcı ilaç değildir?",
+     "secenekler": {
+      "A": "Antasit",
+      "B": "Antimuskarinik",
+      "C": "H2 blokeri",
+      "D": "Proton pompa inhibitörü",
+      "E": "Sükralfat"
+     },
+     "dogru": "E",
+     "aciklama": "Asidi azaltan ilaçlar antasitler, antimuskarinikler, H2 blokerleri ve proton pompa inhibitörleridir. Sükralfat ise mukozal koruma grubundadır.",
+     "sik_aciklamalari": {
+      "A": "Antasitler salgılanan asidi nötralize eder ve asit azaltıcı gruptadır. Asit azaltıcı olduğu için asit azaltıcı olmayanı arayan bu soruda yanıt değildir.",
+      "B": "Antimuskarinik ilaçlar asetilkolin etkisini engelleyerek asit salgısını azaltır. Asit azaltıcı grupta olduğu için asit azaltıcı olmayanı arayan bu soruda yanıt değildir.",
+      "C": "H2 blokerleri histamin H2 reseptörünü engelleyerek parietal hücreden asit salgısını azaltan ilaçlardır. Asit baskılama grubunda yer aldıkları için asit azaltıcı olmayanı arayan bu seçenek seçilemez.",
+      "D": "Proton pompa inhibitörleri en güçlü asit blokajını yapar. Asit baskılamanın en güçlü yolu olan bu grup asit azaltıcı olduğundan bu soruda yanıt değildir.",
+      "E": "Sükralfat ülser tabanını örten mukozal koruyucudur ve asit salgısını azaltmaz. Asit azaltıcı grupta yer almadığı için asit azaltıcı olmayanı arayan bu soruda doğru cevaptır."
+     },
+     "s": 37,
+     "kazanim": 22,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q23"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Ülser tedavisinde asit azaltan ilaçlar I. Antasitler II. Sükralfat III. H2 blokerleri IV. Misoprostol arasından hangileridir?",
+     "secenekler": {
+      "A": "I ve III",
+      "B": "I ve II",
+      "C": "II ve IV",
+      "D": "I, II ve III",
+      "E": "II, III ve IV"
+     },
+     "dogru": "A",
+     "aciklama": "Antasitler ve H2 blokerleri asidi azaltan ilaçlardır. Sükralfat ve misoprostol ise mukozal koruma grubundadır.",
+     "sik_aciklamalari": {
+      "A": "Antasitler asidi nötralize eder, H2 blokerleri asit salgısını azaltır; ikisi de asit azaltıcı gruptadır. Soruda istenen kombinasyon bu olduğu için doğru cevaptır.",
+      "B": "Antasit asit azaltıcıdır ancak sükralfat mukozal koruyucudur ve asit salgısını azaltmaz. Kombinasyon iki gruptan ilacı birlikte içerdiği için hatalıdır ve yanıt değildir.",
+      "C": "Sükralfat ve misoprostol mukozal koruyucu ilaçlardır ve asit salgısını doğrudan azaltmaz. Asit azaltıcı kombinasyonu arayan bu soruda bu seçenek yanıt olamaz.",
+      "D": "Antasit ve H2 blokeri asit azaltıcı ilaçlardır ancak sükralfat mukozal koruyucu olduğu için bu gruba girmez. Üçlü kombinasyon karışık olduğundan hatalıdır ve yanıt değildir.",
+      "E": "Sükralfat ve misoprostol mukozal koruyucudur ve asidi azaltmaz. H2 blokeri asit azaltıcıdır ancak diğer ikisi bu gruba ait olmadığı için kombinasyon hatalıdır ve yanıt değildir."
+     },
+     "s": 37,
+     "kazanim": 22,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q24"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "HP birinci basamak tedavi rejimlerini sayar. (s. 38)",
+   "_s": [
+    38
+   ],
+   "_bp": "bp23",
+   "_baslik": "Helicobacter pylori tedavisi birinci basamak rejimleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Helicobacter pylori tedavisinde dörtlü rejimde PPI ile birlikte hangi ilaçlar kullanılır?",
+     "secenekler": {
+      "A": "Klaritromisin, amoksisilin ve levofloksasin",
+      "B": "Amoksisilin, rifabutin ve klaritromisin",
+      "C": "Sükralfat, misoprostol ve bizmut",
+      "D": "Bizmut subsalisilat, metronidazol ve tetrasiklin",
+      "E": "Famotidin, simetidin ve nizatidin"
+     },
+     "dogru": "D",
+     "aciklama": "Dörtlü tedavi PPI ile bizmut subsalisilat, metronidazol ve tetrasiklinden oluşur. Üçlü tedavide ise klaritromisin ve amoksisilin kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Klaritromisin ve amoksisilin üçlü tedavinin ilaçlarıdır; levofloksasin ise ikinci basamakta kullanılır. Dörtlü rejimin bileşimini vermediği için bu seçenek yanıt değildir.",
+      "B": "Rifabutinli üçlü tedavi PPI, amoksisilin ve rifabutinden oluşur ve ikinci basamakta kullanılır. Bu kombinasyon dörtlü rejimi vermediği için yanıt değildir.",
+      "C": "Sükralfat, misoprostol ve bizmut mukozal koruma grubundadır ve ülser yüzeyini korur. Bakteriyi öldüren bir antibiyotik rejimi oluşturmadıkları için bu seçenek yanıt değildir.",
+      "D": "Bizmut subsalisilat, metronidazol ve tetrasiklin PPI ile birlikte dörtlü rejimi oluşturur. Soruda istenen bileşim bu olduğu için bu seçenek doğru cevaptır.",
+      "E": "Famotidin, simetidin ve nizatidin H2 reseptör antagonistleridir ve asit salgısını azaltır. Bakteriyi eradike eden antibiyotik olmadıkları için eradikasyon rejimi sayılmaz ve yanıt değildir."
+     },
+     "s": 38,
+     "kazanim": 23,
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q25"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "metin": "HP ikinci basamak tedavi rejimlerini sayar. (s. 39)",
+   "_s": [
+    39
+   ],
+   "_bp": "bp24",
+   "_baslik": "Helicobacter pylori tedavisi ikinci basamak rejimleri",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "İkinci basamak Helicobacter pylori tedavileriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Eşzamanlı tedavide PPI, klaritromisin, amoksisilin ve nitroimidazol birlikte verilir",
+      "B": "Rifabutinli üçlü tedavi PPI, klaritromisin ve rifabutinden oluşur",
+      "C": "Levofloksasin temelli tedaviler üçlü, sıralı ya da eşzamanlı olabilir",
+      "D": "Rifabutinli üçlü tedavi yaklaşık 14 gün sürer",
+      "E": "Eşzamanlı tedavi dört ilaçtan oluşur"
+     },
+     "dogru": "B",
+     "aciklama": "Rifabutinli üçlü tedavi PPI, amoksisilin ve rifabutinden oluşur ve yaklaşık 14 gün sürer. Klaritromisin bu rejimin bileşeni değildir.",
+     "sik_aciklamalari": {
+      "A": "Eşzamanlı tedavide PPI, klaritromisin, amoksisilin ve nitroimidazol aynı anda verilir; ikinci basamak tablosunda böyle yer alır. Bu ifade tabloyla örtüştüğü için yanlış ifadeyi arayan bu soruda yanıt değildir.",
+      "B": "Rifabutinli üçlü tedavide klaritromisin değil amoksisilin bulunur ve rejim rifabutinle tamamlanır. İfade bu içeriği yanlış verdiği için yanlış ifadeyi arayan bu soruda doğru cevaptır.",
+      "C": "Levofloksasin temelli tedaviler tabloda üçlü, sıralı ve eşzamanlı olarak sıralanır. İfade tabloya uyduğundan doğru bir bilgidir ve aranan yanlış ifade değildir.",
+      "D": "Rifabutinli üçlü tedavi tabloda 14 gün olarak gösterilir. Süre doğru verildiği için bu seçenek yanlış ifade sayılmaz ve yanıt olamaz.",
+      "E": "Eşzamanlı tedavide dört ilaç birlikte kullanılır ve ilaçlar art arda değil aynı anda verilir. İfade doğru olduğu için yanlış ifadeyi arayan bu soruda yanıt olamaz."
+     },
+     "s": 39,
+     "kazanim": 24,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q26"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "NSAİİ'ye bağlı ülser tedavisini açıklar. (s. 40)",
+   "_s": [
+    40
+   ],
+   "_bp": "bp25",
+   "_baslik": "NSAİİ'ye bağlı ülser tedavisi: NSAİİ kesilir ve PPI verilir",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "NSAİİ'ye bağlı ülserin tedavisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Mümkünse NSAİİ kesilir",
+      "B": "Tedaviye PPI eklenir",
+      "C": "NSAİİ'nin analjezik etkisi ülser ağrısını baskılayabilir",
+      "D": "NSAİİ dozu artırılarak PPI eklenir",
+      "E": "Gizli NSAİİ kullanımı akılda tutulmalıdır"
+     },
+     "dogru": "D",
+     "aciklama": "NSAİİ'ye bağlı ülserde mümkünse NSAİİ kesilir ve PPI eklenir. NSAİİ dozunu artırmak mukoza hasarını ağırlaştırır.",
+     "sik_aciklamalari": {
+      "A": "Ülseri yapan ilaç mümkünse kesilir ve böylece nedenin etkisi ortadan kalkar. İfade doğru olduğundan yanlış ifadeyi arayan bu soruda yanıt değildir.",
+      "B": "Tedaviye proton pompa inhibitörü eklenir ve PPI en güçlü asit blokajını yapar. İfade tedaviyle örtüştüğü için yanlış ifadeyi arayan bu soruda yanıt değildir.",
+      "C": "NSAİİ'lerin analjezik etkisi klinikte ülser ağrısını baskılar ve tanıyı geciktirebilir. İfade bilgiyi doğru aktardığından yanlış ifadeyi arayan bu soruda yanıt olamaz.",
+      "D": "NSAİİ dozunun artırılması prostaglandin sentezini daha da azaltır ve ülseri ağırlaştırır. İfade yanlış olduğundan yanlış ifadeyi arayan bu soruda doğru cevaptır.",
+      "E": "NSAİİ ilişkisiz görünen olgularda gizli NSAİİ kullanımı söz konusu olabilir. Bu doğru bir bilgidir; bu yüzden yanlış ifadeyi arayan soruda yanıt değildir."
+     },
+     "s": 40,
+     "kazanim": 25,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q27"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "H2 reseptör antagonistlerini ve simetidinin özelliklerini sayar. (s. 41)",
+   "_s": [
+    41
+   ],
+   "_bp": "bp26",
+   "_baslik": "H2 reseptör antagonistleri ve simetidinin özellikleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "H2 reseptör antagonistleriyle tedavide yaklaşık ne kadar süre kullanım gerekir?",
+     "secenekler": {
+      "A": "Yaklaşık 8 hafta",
+      "B": "Yaklaşık 1 hafta",
+      "C": "Yaklaşık 3 gün",
+      "D": "Yaklaşık 6 ay",
+      "E": "Ömür boyu"
+     },
+     "dogru": "A",
+     "aciklama": "H2 reseptör antagonistleri simetidin, ranitidin, nizatidin ve famotidindir; tedavi süresi yaklaşık sekiz haftadır. Bu süre ülser iyileşmesi için gereklidir.",
+     "sik_aciklamalari": {
+      "A": "H2 reseptör antagonistleriyle tedavi yaklaşık sekiz hafta sürer ve bu süre ülserin kapanması için kullanılır. Bu süre ülser iyileşmesine yettiği için bu seçenek doğru cevaptır.",
+      "B": "Bir hafta ülser iyileşmesi için çok kısa bir süredir ve ülser kapanmadan tedavi biter. H2 blokeri tedavisi yaklaşık sekiz hafta sürdüğü için bu seçenek yanıt değildir.",
+      "C": "Üç günlük kullanım iyileşme için yetersizdir ve ülser kapanmaz. Gerekli süre haftalar düzeyinde olduğu için bu seçenek tedavi süresi olarak yanıt değildir.",
+      "D": "Ülser tedavisi haftalar düzeyinde sürer ve H2 blokerlerinde bu süre yaklaşık sekiz haftadır. Altı ay tedavi süresi olarak verilmediği için bu seçenek yanıt değildir.",
+      "E": "Ülser iyileşmesi için H2 blokerleri yaklaşık sekiz hafta kullanılır ve sonra tedavi sonlandırılır. Ömür boyu kullanım gerekli olmadığı için bu seçenek yanıt değildir."
+     },
+     "s": 41,
+     "kazanim": 26,
+     "id": "k3-09-peptik-ulser-q28"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "Proton pompa inhibitörlerinin özelliklerini ve tedavi sürelerini açıklar. (s. 42)",
+   "_s": [
+    42,
+    43
+   ],
+   "_bp": "bp27",
+   "_baslik": "Proton pompa inhibitörleri en güçlü asit blokajı yapar ve geri dönüşümsüz etkir",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi proton pompa inhibitörü değildir?",
+     "secenekler": {
+      "A": "Omeprazol",
+      "B": "Esomeprazol",
+      "C": "Nizatidin",
+      "D": "Lansoprazol",
+      "E": "Rabeprazol"
+     },
+     "dogru": "C",
+     "aciklama": "Omeprazol, esomeprazol, lansoprazol, deksansoprazol, pantoprazol ve rabeprazol proton pompa inhibitörleridir. Nizatidin ise H2 reseptör antagonistidir.",
+     "sik_aciklamalari": {
+      "A": "Omeprazol parietal hücrenin proton pompasını geri dönüşümsüz inhibe eden ilaçlardandır. Proton pompa inhibitörü grubuna ait olduğundan bu soruda yanıt değildir.",
+      "B": "Esomeprazol proton pompa inhibitörü grubunda yer alır ve grubun en güçlü asit blokajı bu ilaçlarla sağlanır. Gruba ait olduğundan proton pompa inhibitörü olmayanı arayan bu soruda yanıt olamaz.",
+      "C": "Nizatidin histamin H2 reseptörünü bloke eden bir ilaçtır ve asit salgısını bu yolla azaltır. Proton pompasını inhibe etmediği için proton pompa inhibitörü olmayanı arayan bu soruda doğru cevaptır.",
+      "D": "Lansoprazol proton pompa inhibitörleri arasında yer alır ve proton pompasını geri dönüşümsüz inhibe eder. Bu ilaç inhibitör grubunda olduğu için bu soruda yanıt değildir.",
+      "E": "Rabeprazol proton pompa inhibitörleri arasında sayılan ve asit salgısını güçlü biçimde baskılayan bir ilaçtır. Bu yüzden inhibitör olmayanı arayan bu soruda yanıt değildir."
+     },
+     "s": 42,
+     "kazanim": 27,
+     "id": "k3-09-peptik-ulser-q29"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "Peptik ülserin cerrahi tedavi seçeneklerini sayar. (s. 44)",
+   "_s": [
+    44
+   ],
+   "_bp": "bp28",
+   "_baslik": "Peptik ülserin cerrahi tedavisi: antrektomi ve piloroplasti ile trunkal vagotomi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülserin cerrahi tedavisinde antrektomi ile piloroplastiye ortak olarak eşlik eden girişim hangisidir?",
+     "secenekler": {
+      "A": "Total gastrektomi",
+      "B": "Splenektomi",
+      "C": "Biliyer drenaj",
+      "D": "Roux-en-Y gastrojejunostomi",
+      "E": "Trunkal vagotomi"
+     },
+     "dogru": "E",
+     "aciklama": "Cerrahi seçenekler antrektomi ile trunkal vagotomi ve Billroth I ya da piloroplasti ile trunkal vagotomidir. Her iki seçenekte de trunkal vagotomi vardır.",
+     "sik_aciklamalari": {
+      "A": "Total gastrektomi ülser cerrahisi seçenekleri arasında tanımlanmamış geniş bir ameliyattır. Antrektomi ve piloroplastiye eşlik eden ortak girişim olmadığı için yanıt değildir.",
+      "B": "Splenektomi, dalağın cerrahi olarak çıkarılmasıdır. Ülser cerrahisinde antrektomi ve piloroplastiye eşlik eden ortak girişim trunkal vagotomi olduğundan bu seçenek yanıt değildir.",
+      "C": "Biliyer drenaj safra akımını sağlayan bir girişimdir ve ülser cerrahisinde ortak olarak yapılmaz. Antrektomi ve piloroplastinin ortak girişimi trunkal vagotomidir; bu nedenle bu seçenek yanıt değildir.",
+      "D": "Roux-en-Y gastrojejunostomi başka mide ameliyatlarında kullanılan bir yeniden yapılandırmadır. Tanımlanan ülser cerrahisi ortak girişimi olmadığı için bu seçenek yanıt değildir.",
+      "E": "Trunkal vagotomi hem antrektomiye hem piloroplastiye eşlik eden ortak girişimdir ve vagus dalını keserek asit salgısını azaltır. Soruda istenen ortak girişim olduğu için doğru cevaptır."
+     },
+     "s": 44,
+     "kazanim": 28,
+     "id": "k3-09-peptik-ulser-q30"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "Peptik ülser komplikasyonlarını ve sıklık sırasını açıklar. (s. 45)",
+   "_s": [
+    45,
+    46
+   ],
+   "_bp": "bp29",
+   "_baslik": "Peptik ülser komplikasyonları: en sık komplikasyon kanama, en sık mortalite perforasyon",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Eskiden uygulanan agresif ülser cerrahisi parsiyel gastrik rezeksiyon, drenaj operasyonları ve hangi girişimi içerirdi?",
+     "secenekler": {
+      "A": "Omental yama",
+      "B": "Balon dilatasyonu",
+      "C": "Vagotomi",
+      "D": "Yüksek doz PPI tedavisi",
+      "E": "Baryumlu grafi"
+     },
+     "dogru": "C",
+     "aciklama": "Eskiden ülser cerrahisi parsiyel gastrik rezeksiyon, drenaj operasyonları ve vagotomi gibi agresif yöntemlerle yapılırdı. Artık gastrik fizyolojiyi değiştirmeyen yöntemler tercih edilir.",
+     "sik_aciklamalari": {
+      "A": "Omental yama perforasyonun kapatılmasında kullanılan ve gastrik fizyolojiyi değiştirmeyen bir yöntemdir. Eskiden uygulanan agresif rezeksiyon ve drenaj ameliyatlarının parçası olmadığı için yanıt değildir.",
+      "B": "Balon dilatasyonu mide çıkış yolu obstrüksiyonunda cerrahi gereksinimi azaltan bir yöntemdir. Eski agresif cerrahi girişimlerden biri olmadığı için bu seçenek yanıt değildir.",
+      "C": "Vagotomi eskiden uygulanan agresif ülser cerrahisinin parçasıydı ve vagus sinirini keserek asit salgısını azaltırdı. Soruda istenen girişim olduğu için bu seçenek doğru cevaptır.",
+      "D": "Yüksek doz PPI tedavisi penetrasyonda yanıt veren medikal bir tedavidir. Ameliyat olmayan bir tedavi olduğundan agresif cerrahi girişimleri soran bu soruda yanıt olamaz.",
+      "E": "Baryumlu grafi bir görüntüleme yöntemidir ve perforasyondan şüphelenildiğinde çekilmemesi gerekir. Cerrahi girişim olmadığı için agresif cerrahiyi soran bu soruda yanıt değildir."
+     },
+     "s": 46,
+     "kazanim": 29,
+     "id": "k3-09-peptik-ulser-q31"
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "metin": "Ülser kanamasının klinik özelliklerini ve doğal seyrini açıklar. (s. 46)",
+   "_s": [
+    46
+   ],
+   "_bp": "bp30",
+   "_baslik": "Ülser kanaması: mide ülserinde hematemez, duodenal ülserde melena, kendiliğinden durma",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Ülser kanamalarında mortalite oranı yaklaşık yüzde kaçtır?",
+     "secenekler": {
+      "A": "%1",
+      "B": "%5",
+      "C": "%25",
+      "D": "%90",
+      "E": "%10"
+     },
+     "dogru": "E",
+     "aciklama": "Ülser kanamalarının yüzde 90'ı kendiliğinden durur ve mortalite yüzde 10'dur. Yüzde 10-15 hastada kanama ülserin ilk belirtisi olabilir.",
+     "sik_aciklamalari": {
+      "A": "Yüzde 1, Zollinger-Ellison sendromunun peptik ülserlerdeki payıdır ve hipersekretuar hastalığı anlatır. Kanama mortalitesi olmadığı için bu seçenek yanıt değildir.",
+      "B": "Yüzde 5, gençlerde perforasyon mortalitesidir ve yaşlılardaki orandan çok düşüktür. Kanama mortalitesini vermediği için bu seçenek bu soruda yanıt değildir.",
+      "C": "Yüzde 25, NSAİİ'yi uzun süre kullananlarda ülser gelişme sıklığıdır ve riski anlatır. Kanama mortalitesini vermediği için bu seçenek yanıt değildir.",
+      "D": "Yüzde 90, kanamaların kendiliğinden durma oranıdır ve kanamanın doğal seyrini anlatır. Mortalite oranını vermediği için bu seçenek bu soruda yanıt değildir.",
+      "E": "Ülser kanamalarında mortalite yüzde 10'dur ve kanamaların çoğu kendiliğinden durur. Soruda istenen oran bu olduğu için bu seçenek doğru cevaptır."
+     },
+     "s": 46,
+     "kazanim": 30,
+     "id": "k3-09-peptik-ulser-q32"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "metin": "Perforasyon ve penetrasyonun belirti, yönetim ve mortalite özelliklerini açıklar. (s. 47)",
+   "_s": [
+    47
+   ],
+   "_bp": "bp31",
+   "_baslik": "Perforasyon ve penetrasyon: ilk belirti, yönetim, mortalite ve ağrı ritminin kaybı",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Ülser perforasyonunun ilk belirti olabildiği hasta grubu aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yalnızca genç kadınlar",
+      "B": "NSAİİ kullananlar ve ZE sendromlu hastalar",
+      "C": "Sigara içmeyenler",
+      "D": "HP negatif asemptomatik hastalar",
+      "E": "Yalnızca kronik böbrek yetmezliği olanlar"
+     },
+     "dogru": "B",
+     "aciklama": "NSAİİ kullananlarda ve ZE sendromunda ilk belirti ülser perforasyonu olabilir. Bazı hastalarda perforasyon bulguları silik olabilir.",
+     "sik_aciklamalari": {
+      "A": "Perforasyonun ilk belirti olduğu gruplar NSAİİ kullananlar ve ZE sendromlulardır. Genç kadınlar için böyle bir ilişki tanımlanmadığı için bu seçenek yanıt olamaz.",
+      "B": "NSAİİ kullananlarda ve ZE sendromlularda ülserin ilk belirtisi perforasyon olabilir; bu hastalarda bulgular silik kalır. Soruda istenen grup bu olduğu için doğru cevaptır.",
+      "C": "Sigara ülser riskini artıran bir faktördür ve perforasyonun ilk belirti olduğu grubu tanımlamaz. Sigara içmeyenlerle ilişki kurulmadığı için bu seçenek yanıt değildir.",
+      "D": "HP negatif asemptomatik hastalar perforasyonun ilk belirti olduğu grup olarak tanımlanmamıştır. Bu gruplar NSAİİ kullananlar ve ZE sendromlular olduğundan bu seçenek yanıt değildir.",
+      "E": "Kronik böbrek yetmezliği ülser için bir risk grubudur. Perforasyonun ilk belirti olduğu grup olarak anılmadığı için bu seçenek yanıt değildir."
+     },
+     "s": 47,
+     "kazanim": 31,
+     "id": "k3-09-peptik-ulser-q33"
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "metin": "Penetrasyon tedavisini ve mide çıkış yolu obstrüksiyonunu açıklar. (s. 48)",
+   "_s": [
+    48
+   ],
+   "_bp": "bp32",
+   "_baslik": "Penetrasyon tedavisi ve mide çıkış yolu obstrüksiyonu",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Mide çıkış yolu obstrüksiyonu ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Ülserlerin yüzde 1-3'ünde gelişir",
+      "B": "Hipokloremik alkaloz ve tetani görülebilir",
+      "C": "Balon dilatasyonları cerrahi gerekliliği azaltır",
+      "D": "Fibrozisle oluşan darlık girişim gerektirmez",
+      "E": "Darlık ödem-inflamasyon ya da fibrozisle olabilir"
+     },
+     "dogru": "D",
+     "aciklama": "Darlık ödem-inflamasyon ya da fibrozisle olabilir ve fibrozis girişim gerektirir. Balon dilatasyonları cerrahi girişim gerekliliğini azaltır.",
+     "sik_aciklamalari": {
+      "A": "Ülserlerin yüzde 1-3'ünde 10-20 yıl içinde obstrüksiyon gelişir ve geç komplikasyondur. Bu sıklık doğru verildiği için seçenek yanlış ifade sayılmaz.",
+      "B": "Kronik obstrüksiyonda hipokloremik alkaloz, tetani, kilo kaybı ve aspirasyon pnömonisi görülebilir. Bu bulgular kronik obstrüksiyonla uyumlu olduğu için yanlış ifadeyi arayan bu soruda yanıt değildir.",
+      "C": "Balon dilatasyonları darlığı açan endoskopik bir yöntemdir ve cerrahi girişim gereksinimini azaltır. İfade doğru olduğundan aranan yanlış ifade değildir ve bu seçenek yanıt olamaz.",
+      "D": "Fibrozisle oluşan darlık girişim gerektirir ve balon dilatasyonu ya da cerrahiyle açılır. İfade bunu yadsıdığı için yanlıştır ve yanlışı arayan bu soruda doğru cevaptır.",
+      "E": "Darlık ödem-inflamasyon ya da fibrozisle oluşabilir ve fibrozisli darlık girişim gerektirir. Bu ifade doğru olduğu için yanlış ifadeyi arayan bu soruda yanıt olamaz."
+     },
+     "s": 48,
+     "kazanim": 32,
+     "uslup": "hoca",
+     "id": "k3-09-peptik-ulser-q34"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "metin": "Perforasyon ve Forrest sınıflaması görüntülerini yorumlar. (s. 49)",
+   "_s": [
+    49,
+    50
+   ],
+   "_bp": "bp33",
+   "_baslik": "Perforasyon ve Forrest sınıflaması görüntüleri: ayakta direkt batın grafisinde serbest hava",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Ani başlayan şiddetli karın ağrısıyla başvuran 60 yaşında hastanın ayakta direkt batın grafisinde hilal şeklinde serbest hava saptanıyor. En olası komplikasyon hangisidir?",
+     "secenekler": {
+      "A": "Perforasyon",
+      "B": "Penetrasyon",
+      "C": "Kanama",
+      "D": "Obstrüksiyon",
+      "E": "Erozyon"
+     },
+     "dogru": "A",
+     "aciklama": "Ayakta direkt batın grafisinde serbest hava hilal bulgusu perforasyonu gösterir. Ameliyatta mide delinmesi izlenir ve genellikle omental yama yeterlidir.",
+     "sik_aciklamalari": {
+      "A": "Serbest hava hilal bulgusu ülser perforasyonunda görülür ve karın boşluğuna hava geçtiğini gösterir. Soruda istenen görüntü bu olduğu için bu seçenek doğru cevaptır.",
+      "B": "Penetrasyonda ülser komşu organa ilerler ve ağrı ritmisitesini kaybeder. Karın boşluğuna hava geçmediği için serbest hava görülmez ve bu seçenek yanıt değildir.",
+      "C": "Kanama hematemez ya da melenayla ortaya çıkar ve kan kaybı yapar. Serbest hava bulgusu vermediği için bu seçenek yanıt değildir.",
+      "D": "Obstrüksiyon kusma ve kilo kaybıyla seyreder ve mide çıkışını daraltır. Karın boşluğuna hava geçmediği için serbest hava bulgusu vermez ve bu seçenek yanıt değildir.",
+      "E": "Erozyon yüzeysel bir kayıptır ve duvarı delmez. Perforasyona neden olmadığı için serbest hava bulgusunu açıklamaz ve bu seçenek yanıt değildir."
+     },
+     "s": 49,
+     "kazanim": 33,
+     "uslup": "hoca",
+     "gorsel": true,
+     "id": "k3-09-peptik-ulser-q35"
+    }
+   ]
+  }
+ ],
+ "sira": 9,
+ "tarih": "2026-12-10",
+ "soru_sayisi": 35
+}

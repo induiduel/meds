@@ -416,3 +416,9 @@
 - **Kök neden:** `KLINIK_MOD.md` §5 yazara çıkmışı "kök kısaca → doğru cevap → neden → tuzak" sırasıyla, yani okutarak anlatmasını söylüyordu; `klinik.py` `GECMIS_CESIT` "şöyle bir soru soruldu" giriş kalıplarını ekliyordu; parça girdisi "bankadan" başlığıyla geliyor, yazar bu iç terimi metne taşıdı. Kapı üslubu denetlemiyordu.
 - **Çözüm:** §5 yeniden yazıldı (neyi yokladı → ne bilmek gerek → neden → karıştırılan; kök/şık okunmaz); `GECMIS_CESIT` öğretmen cümleleri; kapı `[cikmis_uslup]` (banka/şık/soruda/doğru cevap/soru kökü/şöyle bir soru) HATA. 11 klinik dersin çıkmış paragrafları yeniden yazıldı, ses yenilendi.
 - **Kural:** Çıkmış soru derste öğretilir, okunmaz; iç iş terimi ("banka", "aday", "çıkmış id") ses metnine girmez.
+
+### H804 — Çözücü sesi KeyError 'ıi' ile çöktü (2026-12-10)
+- **Belirti:** `spot_cozucu/ses.py --brans k3dahiliye 3i07 3i09` ilk klipte `KeyError: 'ıi'` ile durdu; k3-11/k3-15 çözücüsü sessiz kaldı (`birlestir` "EMA klibi eksik").
+- **Kök neden:** `ses_metin.kisa_kisaltma` harf dizisini `re.IGNORECASE` ile arıyor; Python bu kipte ı/I/i/İ'yi eş sayar, "ıı" deseni "ıi" gibi sözlükte olmayan diziyle eşleşir, `_KISA[...]` doğrudan dizinlendiği için anahtar yok hatası.
+- **Çözüm:** Eşleşmedeki her parça `_KISA.get` ile aranır; biri yoksa eşleşme olduğu gibi bırakılır.
+- **Kural:** IGNORECASE düzenli ifadeden gelen eşleşmeyi sözlükte ararken `get` + geri dönüş kullan; Türkçe ı/i büyük-küçük eşdeğerliği desen dışı diziler üretir.

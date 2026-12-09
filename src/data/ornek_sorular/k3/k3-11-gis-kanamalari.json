@@ -1,0 +1,1592 @@
+{
+ "id": "k3-11-gis-kanamalari",
+ "kurul": 3,
+ "ders": "İç Hastalıkları",
+ "konu": "Gastrointestinal Sistem Kanamaları",
+ "ogretim_uyesi": "Dr. Öğr. Üyesi Kenan Koşar",
+ "kazanimlar": [
+  {
+   "no": 1,
+   "metin": "GİS kanamalarının yıllık hastane yatışı sayısını ve üst-alt kaynak dağılımını açıklar. (s. 2)",
+   "_s": [
+    2
+   ],
+   "_bp": "bp1",
+   "_baslik": "GİS kanamalarının epidemiyolojisi: yıllık hastane yatışı ve üst-alt dağılımı",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "ABD'de yıllık hastane yatışlarına yol açan GİS kanamalarının yaklaşık yüzde kaçı üst GİS kaynaklıdır?",
+     "secenekler": {
+      "A": "%10",
+      "B": "%50",
+      "C": "%15",
+      "D": "%40",
+      "E": "%75"
+     },
+     "dogru": "B",
+     "aciklama": "GİS kanamalarının yaklaşık yarısı üst, yüzde 40 kadarı alt GİS kaynaklıdır; yaklaşık %10 oranında neden bilinmez.",
+     "sik_aciklamalari": {
+      "B": "GİS kanamalarının yarısı üst GİS kaynaklıdır; bu oran yaklaşık %50 olarak verilir. Bu yüzden doğru cevaptır. Geriye kalan kısım alt kaynaklı ve nedeni bilinmeyen kanamalardan oluşur.",
+      "A": "%10, GİS kanamalarında nedeni bilinmeyen olguların oranıdır ve kaynağı belirlenemeyen kanamayı anlatır. Üst GİS kaynaklı kanamaların payı değildir. Dağılımda bu oran en küçük paydır; üst ve alt kaynaklı kanamalardan çok daha seyrektir.",
+      "C": "%15, üst GİS kanamalarında hematokezyanın görülme oranıdır. Üst kaynağın tüm GİS kanamalardaki payını anlatmaz. Bu rakam, üst kaynaklı kanamada kırmızı kanın görülme sıklığıdır.",
+      "D": "%40, alt GİS kaynaklı kanamaların oranıdır. Üst GİS kaynaklı kanamaların payı değildir ve bu soruda elenir. Üst kaynaklı kanamalar bundan daha büyük paya sahiptir.",
+      "E": "%75, ağır hematokezyalı olgularda kolon kaynaklı olanların oranıdır. Üst GİS kanamalarının tüm GİS kanamalarındaki payını anlatmaz. Bu oran kanamanın nereden geldiğini değil, ağır hematokezyanın dağılımını gösterir."
+     },
+     "s": 2,
+     "kazanim": 1,
+     "id": "k3-11-gis-kanamalari-q01"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "metin": "Üst GİS kanamalarının varis dışı ve varis kanamaları olarak ikiye ayrıldığını açıklar. (s. 3)",
+   "_s": [
+    3
+   ],
+   "_bp": "bp2",
+   "_baslik": "Üst GİS kanamaları varis dışı ve varis kanamaları olarak ikiye ayrılır",
+   "sorular": []
+  },
+  {
+   "no": 3,
+   "metin": "Hematemez, melena, hematokezya ve volüm kaybı bulgularını klinik tablo içinde ayırt eder. (s. 4)",
+   "_s": [
+    4
+   ],
+   "_bp": "bp3",
+   "_baslik": "Klinik tablo: hematemez, melena, hematokezya ve volüm kaybı bulguları",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Hematokezya ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Taze ya da koyu kırmızı, vişne çürüğü renginde kan gelmesidir",
+      "B": "Üst GİS kanaması hiçbir koşulda hematokezya ile ortaya çıkmaz",
+      "C": "Genellikle alt GİS kanama bulgusudur",
+      "D": "Üst GİS kanamalarının yaklaşık %15'inde görülür",
+      "E": "Şiddetli üst GİS kanamalarında da görülebilir"
+     },
+     "dogru": "B",
+     "aciklama": "Hematokezya genellikle alt GİS kanama bulgusudur ancak şiddetli üst GİS kanamalarında da görülebilir; üst kanamaların yaklaşık %15'inde vardır.",
+     "sik_aciklamalari": {
+      "B": "Üst GİS kanaması hiçbir koşulda hematokezya yapmaz diyen ifade yanlıştır, çünkü şiddetli üst GİS kanamaları da hematokezya ile ortaya çıkabilir. Bu yüzden yanlış olanı arayan soruda doğru cevaptır.",
+      "A": "Hematokezya, taze ya da koyu kırmızı, vişne çürüğü renginde kanın gelmesidir. Bu tanım doğrudur, bu yüzden yanlış ifadeyi arayan soruda elenir.",
+      "C": "Hematokezya genellikle alt GİS kanamayı gösterir ve alt kanama lehine olan bulgudur. İfade doğru olduğundan yanlış olanı arayan soruda elenir.",
+      "D": "Üst GİS kanamalarının yaklaşık %15'inde hematokezya görülür ve bu oran klinik tabloda belirtilir. İfade doğrudur, bu yüzden yanlış olanı arayan soruda elenir.",
+      "E": "Bu ifade doğrudur: kırmızı kan şiddetli üst kanamada da görülebildiği için hematokezya tek başına alt kaynağı kanıtlamaz. Yanlış olanı arayan soruda bu yüzden elenir."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "id": "k3-11-gis-kanamalari-q02"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Kanama sonucu gelişen volüm kaybında aşağıdakilerden hangisi beklenmez?",
+     "secenekler": {
+      "A": "Hipotansiyon",
+      "B": "Taşikardi",
+      "C": "Bradikardi",
+      "D": "Terleme",
+      "E": "Solukluk"
+     },
+     "dogru": "C",
+     "aciklama": "Kanamaya bağlı volüm kaybında hipotansiyon, taşikardi, terleme, solukluk ve nörolojik bulgular görülür; kalp hızı artar, yavaşlamaz.",
+     "sik_aciklamalari": {
+      "C": "Bradikardi kalp hızının yavaşlamasıdır; kanamaya bağlı volüm kaybında kalp hızı artar. Bu yüzden beklenmeyen bulgu olarak doğru cevaptır. Kalp, azalan kan hacmini hızlanarak telafi etmeye çalışır.",
+      "A": "Hipotansiyon, damar içi hacim kaybının sonucudur ve volüm kaybı bulgularındandır. Kan kaybıyla damar içindeki hacim azalınca tansiyon düşer; bu yüzden beklenen bir bulgudur ve soruda elenir.",
+      "B": "Taşikardi, kalp hızının artmasıdır ve volüm kaybında görülür. Dolaşımdaki kan azaldığında kalp hızı artarak durumu dengelemeye çalışır; taşikardi beklenen bulgudur, bu yüzden elenir.",
+      "D": "Terleme, hipotansiyon ve taşikardi ile birlikte volüm kaybı bulguları arasında sayılır. Terleme beklenen bir bulgudur, bu yüzden elenir. Kalp hızını yavaşlatan bulgu bradikardidir ve volüm kaybında görülmez.",
+      "E": "Solukluk, terleme ve taşikardi ile birlikte volüm kaybı bulguları arasında sayılır. Solukluk beklenen bir bulgudur, bu yüzden elenir. Kalp hızının yavaşlaması ise volüm kaybı tablosuna uymaz."
+     },
+     "s": 4,
+     "kazanim": 3,
+     "id": "k3-11-gis-kanamalari-q03"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Ciddi GİS kanamayı tanımlayan şok, ortostatik hipotansiyon ve hemoglobin düşüşü ölçütlerini açıklar. (s. 5)",
+   "_s": [
+    5
+   ],
+   "_bp": "bp4",
+   "_baslik": "Ciddi GİS kanama: şok, ortostatik hipotansiyon ve hemoglobin düşüşü ölçütleri",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Ciddi GİS kanamayı tanımlayan ölçütler arasında aşağıdakilerden hangisi yer almaz?",
+     "secenekler": {
+      "A": "Şok",
+      "B": "Kahve telvesi görünümlü kusma olması",
+      "C": "Ortostatik hipotansiyon",
+      "D": "Hgb'de 2 g/dl düşüş",
+      "E": "2 ünite ES replasmanı gereksinimi"
+     },
+     "dogru": "B",
+     "aciklama": "Şok, ortostatik hipotansiyon, Hgb'de 2 g/dl düşüş, 2 ünite ES replasmanı ya da HCT'de %6 düşme ciddi GİS kanamayı tanımlar. Kusmanın görünümü ölçüt değildir.",
+     "sik_aciklamalari": {
+      "B": "Kahve telvesi görünümlü kusma, hemoglobin ile HCl etkileşimine bağlı hematemez görünümüdür ve kanamanın türünü gösterir. Ciddi kanama ölçütleri arasında yer almadığı için doğru cevaptır.",
+      "A": "Şok, hemodinamik dengenin bozulduğunu gösterir ve ciddi GİS kanamayı tanımlayan ölçütlerden biridir. Ölçüt listesinde yer aldığı için bu soruda elenir.",
+      "C": "Ortostatik hipotansiyon, ayağa kalkınca tansiyonun düşmesidir ve volüm kaybının göstergesidir. Ciddi GİS kanama ölçütleri arasında yer aldığı için elenir. Bu bulgu ciddi kanamayı tanımlayan ölçütler arasında yer alır.",
+      "D": "Hemoglobinde 2 g/dl düşüş, kan kaybının laboratuvar ölçütlerinden biridir ve ciddi GİS kanamanın tanımında yer alır. Bu nedenle soruda elenir.",
+      "E": "2 ünite eritrosit süspansiyonu replasmanı gereksinimi, kanamanın tedavi gereksinimi açısından ölçütlerinden biridir. Tanımda yer aldığı için bu soruda elenir. Kan ürünü gereksinimi kanamanın ağırlığını gösteren ölçütlerden biridir."
+     },
+     "s": 5,
+     "kazanim": 4,
+     "id": "k3-11-gis-kanamalari-q04"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Hematemezi taze kan ya da kahve telvesi görünümlü kusma olarak tanımlar ve daima üst GİS kaynaklı olduğunu açıklar. (s. 6)",
+   "_s": [
+    6
+   ],
+   "_bp": "bp5",
+   "_baslik": "Hematemez: taze kan ya da kahve telvesi görünümlü kusma, daima üst GİS kaynaklıdır",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Hematemez ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "Kanama kaynağı daima alt GİS'tedir",
+      "B": "Kahve telvesi görünümü hemoglobin ile bilirubin etkileşimine bağlıdır",
+      "C": "Hemoptizi ile aynı mekanizmayla oluşur",
+      "D": "Oluşması için 50-100 cc kanama yeterlidir",
+      "E": "Kanama kaynağı daima üst GİS'tedir"
+     },
+     "dogru": "E",
+     "aciklama": "Hematemez taze kan ya da kahve telvesi görünümlü kusmadır ve daima üst GİS kanamayı gösterir; sıklıkla melena eşlik eder.",
+     "sik_aciklamalari": {
+      "E": "Hematemez daima üst GİS kanamasını gösterir; kaynak nazofarenks, özofagus, mide ya da duodenum olabilir. Bu özellik hematemeze ait olduğu için doğru cevaptır.",
+      "A": "Alt GİS kaynaklı kanamalar genellikle hematokezya ile kendini gösterir. Hematemez ise kaynağı her zaman üst GİS olan kusma tablosudur. Yani kaynak mide ya da özofagus gibi üst yapılardan biridir.",
+      "B": "Kahve telvesi görünümü hemoglobin ile HCl etkileşimine bağlıdır, bilirubinle ilgisi yoktur. Bu görünüm kusmuğun asitle temas etmiş kan içerdiğini gösterir.",
+      "C": "Hemoptizi kanın solunum yolundan gelmesidir ve hematemezle karıştırılmaması gerekir. Hematemez ise üst GİS kaynaklıdır; ikisi aynı mekanizmayla oluşmaz. Hemoptizide kan öksürükle, hematemezde kusmayla gelir.",
+      "D": "50-100 cc kanama miktarı melenanın oluşması için yeterli olan eşiktir. Hematemez ise taze kan ya da kahve telvesi görünümündeki kusma olarak tanımlanır."
+     },
+     "s": 6,
+     "kazanim": 5,
+     "id": "k3-11-gis-kanamalari-q05"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Hematemez nedeniyle başvuran hastada kanama kaynağı aşağıdakilerden hangisi olamaz?",
+     "secenekler": {
+      "A": "Sigmoid kolon",
+      "B": "Nazofarenks",
+      "C": "Özofagus",
+      "D": "Mide",
+      "E": "Duodenum"
+     },
+     "dogru": "A",
+     "aciklama": "Hematemezde kanama kaynağı nazofarenks, özofagus, mide ya da duodenum olabilir; kaynak daima üst GİS'tedir.",
+     "sik_aciklamalari": {
+      "A": "Sigmoid kolon alt GİS bölümünde yer alır; hematemez daima üst GİS kanamasını gösterir. Bu yüzden kaynak olamayacağı için doğru cevaptır.",
+      "B": "Nazofarenks, hematemezde kanama kaynağı olabilen yapılardan biridir ve yutulan kanın kusulmasına yol açabilir. Burun ve ağız yoluyla yutulan kan da kusulabildiği için nazofarenks hematemezde kaynak sayılabilir; bu yüzden seçenek elenir.",
+      "C": "Özofagus, hematemezde kanama kaynağı olabilen üst GİS yapılarındandır. Özofagus kanaması kusmuğa taze kan olarak yansıyabilir; kaynak olabildiği için seçenek elenir.",
+      "D": "Mide, hematemezde kanama kaynağı olabilen üst GİS yapılarındandır ve kahve telvesi görünümü mide asidiyle ilişkilidir. Mide kaynaklı kanamada kan asitle temas edince kahve telvesi görünümü alır; mide hematemez kaynağı olabildiği için seçenek elenir.",
+      "E": "Duodenum, hematemezde kanama kaynağı olabilen üst GİS yapılarındandır. Duodenum mideden sonraki üst GİS parçasıdır ve ülser kanamasının sık yeridir; kaynak olabildiği için seçenek elenir."
+     },
+     "s": 6,
+     "uslup": "hoca",
+     "kazanim": 5,
+     "id": "k3-11-gis-kanamalari-q06"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Melenanın siyah, katran gibi, yapışkan ve pis kokulu dışkı olduğunu ve oluşum mekanizmasını açıklar. (s. 7)",
+   "_s": [
+    7
+   ],
+   "_bp": "bp6",
+   "_baslik": "Melena: siyah, katran gibi, yapışkan ve pis kokulu dışkı; üst GİS kanama bulgusudur",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Kanamaya bağlı melenanın oluşma mekanizması aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Kolon bakterilerinin etkisiyle hemoglobinin hematin ve diğer pigmentlere dönüşmesi",
+      "B": "Hemoglobinin mide asidi (HCl) ile etkileşerek kahve telvesi görünümü alması",
+      "C": "Taze kanın barsakta değişmeden rektumdan atılması",
+      "D": "Oral demir ya da bizmutun dışkıyı koyulaştırması",
+      "E": "Alt GİS kanamada kolon duvarından taze kanın damlaması"
+     },
+     "dogru": "A",
+     "aciklama": "Melena, kolon bakterilerinin hemoglobini hematin ve diğer pigmentlere dönüştürmesiyle oluşur; 50-100 cc kanama yeterlidir ve çoğunlukla üst GİS kanamayı gösterir.",
+     "sik_aciklamalari": {
+      "A": "Kolon bakterileri hemoglobini hematin ve diğer pigmentlere dönüştürür; bu dönüşüm dışkıyı siyah ve katran gibi yapar. Melenanın oluşum mekanizması bu olduğu için doğru cevaptır.",
+      "B": "Hemoglobin ile HCl etkileşimi, hematemezdeki kahve telvesi görünümünü oluşturur. Melenada ise dönüşümü kolon bakterileri sağlar, bu yüzden bu mekanizma yanıt olamaz.",
+      "C": "Taze kanın değişmeden atılması hematokezyayı oluşturur ve genellikle alt GİS kanamayı gösterir. Melena ise bakteriyel dönüşüme uğramış, siyah ve yapışkan dışkıdır.",
+      "D": "Oral demir ve bizmut dışkıyı koyulaştırarak melenayı taklit eder, ancak gerçek kanamadan kaynaklanmaz. Kanamaya bağlı melenanın mekanizması hemoglobinin bakteriyel dönüşümüdür.",
+      "E": "Taze kanın damlaması hemoroid gibi anorektal kaynaklarda görülen kırmızı kanamadır ve hematokezya tablosuna uyar. Melenada kan bakteriyel dönüşümle siyahlaşır, dışkı yapışkan ve pis kokulu olur."
+     },
+     "s": 7,
+     "kazanim": 6,
+     "id": "k3-11-gis-kanamalari-q07"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Melena ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Siyah, katran gibi, yapışkan ve pis kokulu dışkıdır",
+      "B": "Kolon bakterileri hemoglobini hematin ve diğer pigmentlere dönüştürür",
+      "C": "Çoğunlukla üst GİS kanama bulgusudur",
+      "D": "Oluşması için en az 500 cc kanama gerekir",
+      "E": "İnce barsak ve proksimal kolon kanamalarında da görülebilir"
+     },
+     "dogru": "D",
+     "aciklama": "Melena oluşması için 50-100 cc kanama yeterlidir; dışkı kolon bakterilerinin etkisiyle siyah ve katran gibi olur, çoğunlukla üst GİS kanamayı gösterir.",
+     "sik_aciklamalari": {
+      "A": "Melena siyah, katran gibi, yapışkan, cıvık ve pis kokulu dışkıdır ve bu görünüm tanımın temelini oluşturur. Bu tanım melenanın klinik görünümüdür; doğru bir ifade olduğu için yanlış ifadeyi arayan soruda elenir.",
+      "B": "Kolon bakterilerinin etkisiyle hemoglobin hematin ve diğer pigmentlere dönüşür; dışkının siyah rengi buradan gelir. Kan, kolondaki bakterilerle karşılaşınca bu dönüşümü yaşar. Doğru bir ifade olduğu için seçenek elenir.",
+      "C": "Melena çoğunlukla üst GİS kanama bulgusudur ve sıklıkla hematemezle birlikte görülür. Melena çoğu zaman üst kaynağı düşündürür; ifade doğru olduğu için seçenek elenir.",
+      "D": "Melena oluşması için 50-100 cc kanama yeterlidir; 500 cc gibi çok yüksek bir miktar gerekmez. İfade yanlış olduğu için doğru cevaptır.",
+      "E": "İnce barsak ve proksimal kolon kanamalarında da melena görülebilir; bu nedenle melena yalnız üst GİS kanamayı göstermez. Melena ince barsak ve proksimal kolon kanamalarında da görülebilir; ifade doğru olduğu için yanlış ifadeyi arayan soruda elenir."
+     },
+     "s": 7,
+     "uslup": "hoca",
+     "kazanim": 6,
+     "id": "k3-11-gis-kanamalari-q08"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Melenayı taklit eden yutulan kan, oral demir, bizmut, kömür ve ıspanak gibi nedenleri sayar. (s. 8)",
+   "_s": [
+    8
+   ],
+   "_bp": "bp7",
+   "_baslik": "Melenaya benzer koyu dışkı nedenleri: yutulan kan, oral demir, bizmut, kömür ve ıspanak",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Gerçek GİS kanama olmaksızın melenaya benzer koyu dışkı görülmesi aşağıdakilerden hangisinin sonucu olabilir?",
+     "secenekler": {
+      "A": "Kanayan internal hemoroid",
+      "B": "Bizmut kullanımı",
+      "C": "Kolonik divertikülozis",
+      "D": "Postpolipektomi ülseri",
+      "E": "Meckel divertikülü"
+     },
+     "dogru": "B",
+     "aciklama": "Yutulan kan, oral demir, bizmut, kömür ve ıspanak gerçek kanama olmadan dışkıyı koyulaştırıp melenayı taklit edebilir.",
+     "sik_aciklamalari": {
+      "B": "Bizmut, oral demir ve kömür gibi maddeler dışkıyı koyulaştırarak melenaya benzer görünüm oluşturur. Gerçek kanama olmadan bu tabloya yol açtığı için doğru cevaptır.",
+      "A": "Kanayan internal hemoroid damlayan kan öyküsüyle ilişkilidir ve gerçek bir alt GİS kanama nedenidir. Dışkıyı yalnız koyulaştıran bir madde değildir.",
+      "C": "Kolonik divertikülozis, karın ağrısız hematokezya ile ilişkili gerçek bir kanama nedenidir. Gerçek kanama olmadan koyu dışkıya yol açmaz. Kolon duvarındaki keseciklerden kan geldiği için gerçek bir kanamadır.",
+      "D": "Postpolipektomi ülseri, yakın zamanlı polipektomi ve antikoagülan kullanımı olan hastada görülen gerçek bir kanama nedenidir. Kanamasız dışkı koyulaşması değildir. Polipektomi yarasından kan geldiği için bu da gerçek bir kanamadır.",
+      "E": "Meckel divertikülü, 40 yaş ve altında açıklanamayan GİS kanamayla ilişkili gerçek bir kanama kaynağıdır. Dışkıyı kanamasız koyulaştıran bir neden değildir."
+     },
+     "s": 8,
+     "kazanim": 7,
+     "id": "k3-11-gis-kanamalari-q09"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "I. Oral demir kullanımı II. Bizmut kullanımı III. Kanayan internal hemoroid. Gerçek kanama olmadan melenaya benzer koyu dışkıya yol açabilen durumlar bunlardan hangileridir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "II ve III",
+      "E": "I, II ve III"
+     },
+     "dogru": "C",
+     "aciklama": "Oral demir, bizmut, kömür ve ıspanak gerçek kanama olmadan dışkıyı koyulaştırıp melenayı taklit edebilir; kanayan hemoroid ise gerçek bir kanama nedenidir.",
+     "sik_aciklamalari": {
+      "A": "Yalnız I seçeneği oral demiri doğru bulur ama bizmutu dışarıda bırakır. Bizmut ve kömür de dışkıyı koyulaştırdığı için seçenek eksiktir.",
+      "B": "Yalnız II seçeneği bizmutu doğru bulur ama oral demiri atlar. Oral demir de dışkıyı koyulaştırarak melenayı taklit ettiği için seçenek eksiktir.",
+      "C": "Oral demir ve bizmut kullanımı dışkıyı koyulaştırarak gerçek kanama olmadan melenaya benzer görünüm oluşturur. Kanayan hemoroid gerçek kanama olduğundan III yoktur; bu yüzden I ve II doğru cevaptır.",
+      "D": "II ve III seçeneği, kanayan internal hemoroidi de kanamasız koyu dışkı nedeni sayar. Hemoroid gerçek bir kanama nedenidir ve damlayan kan öyküsüyle ilişkilidir; bu yüzden seçenek yanlıştır.",
+      "E": "I, II ve III seçeneği kanayan hemoroidi de listeye katar. Hemoroid gerçek bir kanama nedenidir ve gerçek kanama olmadan koyu dışkıya yol açan durumlardan biri olarak kabul edilmez."
+     },
+     "s": 8,
+     "uslup": "hoca",
+     "kazanim": 7,
+     "id": "k3-11-gis-kanamalari-q10"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Hematokezyayı taze ya da koyu kırmızı kan olarak tanımlar ve kaynak değerlendirmesindeki yerini açıklar. (s. 9)",
+   "_s": [
+    9
+   ],
+   "_bp": "bp8",
+   "_baslik": "Hematokezya: taze ya da koyu kırmızı kan, genellikle alt GİS kanama bulgusudur",
+   "sorular": []
+  },
+  {
+   "no": 9,
+   "metin": "Özofagus, mide ve varis öykülerinden şüphelenilen GİS kanama kaynaklarını eşleştirir. (s. 11)",
+   "_s": [
+    11
+   ],
+   "_bp": "bp9",
+   "_baslik": "Öyküden şüphelenilen GİS kanama kaynağı: özofagus, mide ve varis öyküleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Alkol aldıktan sonra tekrarlayan kusması olan hastada ardından kanlı kusma gelişiyor. En olası kanama kaynağı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Özofagus varisi",
+      "B": "Gastrik anjiyodisplazi",
+      "C": "Cameron lezyonu",
+      "D": "Dieulafoy lezyonu",
+      "E": "Mallory-Weiss yırtığı"
+     },
+     "dogru": "E",
+     "aciklama": "Alkol alımı sonrası tekrarlayan kusmanın ardından gelen kanama Mallory-Weiss yırtığını düşündürür; yırtık gastroözofageal bileşkede boylamasınadır.",
+     "sik_aciklamalari": {
+      "E": "Alkol alımı sonrası kusma öyküsü Mallory-Weiss yırtığını düşündürür; yırtık gastroözofageal bileşkede boylamasına mukozal yırtık olarak görülür. Vakadaki tablo bu olduğundan doğru cevaptır.",
+      "A": "Özofagus varisleri, kronik karaciğer hastalığı ve siroz öyküsü olan hastalarda görülür. Alkol sonrası kusmayla ilişkilendirilen lezyon değildir. Bu nedenle alkol sonrası kusma değil, karaciğer hastalığı öyküsü varisi düşündürür.",
+      "B": "Gastrik anjiyodisplazi aort stenozu, kronik böbrek hastalığı ve sistemik skleroz ile ilişkilidir. Kusma öyküsüyle bağlantılı değildir. Bu lezyon kronik hastalıklarla birlikte anılan damarsal bir lezyondur.",
+      "C": "Cameron lezyonları büyük hiatal herni ile birlikte bulunur. Alkol sonrası kusmayla değil, herniyle ilişkilendirilir. Yani hiatal herni öyküsü olan hastada düşünülür.",
+      "D": "Dieulafoy lezyonunda altında mukozal lezyon olmaksızın aktif fışkıran damar görülür. Vakadaki alkol sonrası tekrarlayan kusma öyküsü bu lezyonun değil, başka bir yırtığın öyküsüdür."
+     },
+     "s": 11,
+     "gorsel": true,
+     "kazanim": 9,
+     "id": "k3-11-gis-kanamalari-q11"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdaki öykü ve kanama kaynağı çiftlerinden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Özofagus varisi ve büyük hiatal herni",
+      "B": "Mallory-Weiss yırtığı ve alkol sonrası kusma",
+      "C": "Gastrik anjiyodisplazi ve aort stenozu",
+      "D": "Meckel divertikülü ve 40 yaş ve altında açıklanamayan kanama",
+      "E": "Kolonik divertikülozis ve karın ağrısız hematokezya"
+     },
+     "dogru": "A",
+     "aciklama": "Varisler kronik karaciğer hastalığı ve siroz, Cameron lezyonu büyük hiatal herni, Mallory-Weiss alkol sonrası kusma, anjiyodisplazi aort stenozu ile ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Büyük hiatal herni Cameron lezyonlarıyla birlikte görülür; özofagus varisleri ise kronik karaciğer hastalığı ve siroz ile ilişkilidir. Çift yanlış olduğu için doğru cevaptır.",
+      "B": "Mallory-Weiss yırtığı alkol alımı sonrası kusma öyküsüyle ilişkilidir. Alkol sonrası tekrarlayan kusma bu yırtığın tipik öyküsüdür; çift doğru olduğu için seçenek elenir.",
+      "C": "Gastrik anjiyodisplazi aort stenozu, kronik böbrek hastalığı ve sistemik skleroz ile ilişkilidir. Aort stenozu, kronik böbrek hastalığı ve sistemik skleroz öyküsü bu lezyonu düşündürür; çift doğru olduğu için seçenek elenir.",
+      "D": "Meckel divertikülü 40 yaş ve altında açıklanamayan GİS kanamayla ilişkilidir. Kanamanın nedeni genç hastada başka türlü açıklanamıyorsa bu divertikül akla gelir; çift doğru olduğu için seçenek elenir.",
+      "E": "Kolonik divertikülozis karın ağrısız hematokezya ile ilişkilidir. Ağrının eşlik etmediği hematokezya bu kolon lezyonunu düşündürür; çift doğru olduğu için seçenek elenir."
+     },
+     "s": 11,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 9,
+     "id": "k3-11-gis-kanamalari-q12"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "I. Özofagus varisi II. Mide varisi III. Mallory-Weiss yırtığı. Kronik karaciğer hastalığı ve siroz öyküsüyle ilişkili olabilen kanama kaynakları bunlardan hangileridir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "I ve II",
+      "C": "II ve III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+     },
+     "dogru": "B",
+     "aciklama": "Kronik karaciğer hastalığı, siroz ve morbid obezite öyküsü özofagus ya da mide varisleri ve portal hipertansif gastropati ile ilişkilidir; Mallory-Weiss yırtığı alkol sonrası kusmayla ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Yalnız I seçeneği özofagus varislerini doğru bulur ama mide varislerini dışarıda bırakır. Siroz ve kronik karaciğer hastalığı öyküsü mide varisleriyle de ilişkili olduğu için seçenek eksiktir.",
+      "B": "Özofagus ve mide varisleri kronik karaciğer hastalığı, siroz ve morbid obezite öyküsüyle ilişkilidir. Mallory-Weiss yırtığı ise alkol sonrası kusmayla ilişkilidir; bu yüzden I ve II doğru cevaptır.",
+      "C": "II ve III seçeneği, Mallory-Weiss yırtığını da siroz öyküsüne bağlar; oysa bu yırtık alkol alımı sonrası kusma öyküsüyle ilişkilidir. Bu yüzden seçenek yanlıştır.",
+      "D": "I ve III seçeneği özofagus varisini doğru bulur ama Mallory-Weiss yırtığını da ekler. Bu yırtık alkol sonrası kusmayla ilişkili olduğu için seçenek yanlıştır.",
+      "E": "I, II ve III seçeneği Mallory-Weiss yırtığını da siroza bağlar. Bu yırtık alkol sonrası kusmayla ilişkilidir; üç ifadenin hepsi doğru olamaz. Kronik karaciğer hastalığı, siroz ve morbid obezite öyküsü özofagus ya da mide varisleri ve portal hipertansif gastropati ile ilişkilidir."
+     },
+     "s": 11,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 9,
+     "id": "k3-11-gis-kanamalari-q13"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "62 yaşında erkek hasta, giderek artan yutma güçlüğü, kilo kaybı ve Barrett özofagusu öyküsü ile başvuruyor. Bu hastada GİS kanama kaynağı olarak en olası neden aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Mallory-Weiss yırtığı",
+      "B": "Özofagus varisi",
+      "C": "Gastrik anjiyodisplazi",
+      "D": "Özofagus kanseri",
+      "E": "Cameron lezyonu"
+     },
+     "dogru": "D",
+     "aciklama": "Disfaji, Barrett özofagusu ve kilo kaybı öyküsü özofagus kanserini düşündürür; varis siroz, Mallory-Weiss alkol sonrası kusma, Cameron lezyonu hiatal herni ile ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Mallory-Weiss yırtığı alkol sonrası kusma öyküsüyle ilişkilidir. Yutma güçlüğü ve kilo kaybı öyküsü bu lezyonu düşündürmez. Bu yırtık ani kusma sonrasında gelişen, akut bir tablodur.",
+      "B": "Özofagus varisleri kronik karaciğer hastalığı ve siroz öyküsüyle ilişkilidir. Hastada karaciğer hastalığı öyküsü yoktur, yutma güçlüğü ve Barrett özofagusu vardır.",
+      "C": "Gastrik anjiyodisplazi aort stenozu, kronik böbrek hastalığı ve sistemik skleroz ile ilişkilidir. Bu hastanın öyküsünde bu hastalıklar bulunmaz. Bu hastalıklar hastanın öyküsünde yer almadığı için lezyon uymaz.",
+      "D": "Hastadaki bulgular bu öyküye uyduğu için doğru cevaptır. Yutma güçlüğü, Barrett özofagusu ve kilo kaybı öyküsü birlikte özofagus kanserini gösterir; bu yüzden doğru cevaptır.",
+      "E": "Cameron lezyonları büyük hiatal herni ile birliktedir. Hastada herni öyküsü yoktur; yutma güçlüğü ve Barrett özofagusu özofagus lezyonuna işaret eder."
+     },
+     "s": 11,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 9,
+     "id": "k3-11-gis-kanamalari-q14"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "metin": "Peptik ülser, ince barsak ve kolon kanamalarında öykü ipuçlarını açıklar. (s. 12)",
+   "_s": [
+    12
+   ],
+   "_bp": "bp10",
+   "_baslik": "Tablo 20.1 devamı: peptik ülser, ince barsak ve kolon kanamalarında öykü ipuçları",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "40 yaş ve altındaki hastada başka bir nedenle açıklanamayan GİS kanamada aşağıdakilerden hangisi akla gelmelidir?",
+     "secenekler": {
+      "A": "Kolonik divertikülozis",
+      "B": "Mallory-Weiss yırtığı",
+      "C": "Meckel divertikülü",
+      "D": "Gastrik anjiyodisplazi",
+      "E": "Postpolipektomi ülseri"
+     },
+     "dogru": "C",
+     "aciklama": "Meckel divertikülü, 40 yaş ve altında açıklanamayan GİS kanamayla ilişkilidir; kolonik divertikülozis karın ağrısız hematokezya, anjiyodisplazi aort stenozu ile ilişkilendirilir.",
+     "sik_aciklamalari": {
+      "C": "Soruda verilen yaş ve açıklanamayan kanama bu tabloya uyduğu için doğru cevaptır. Genç hastada başka türlü açıklanamayan kanama bu divertikülün tipik öyküsüdür; bu yüzden doğru cevaptır.",
+      "A": "Kolonik divertikülozis, karın ağrısız hematokezya ile ilişkilidir. Yaş sınırıyla ilişkilendirilmez ve açıklanamayan kanamayı anlatmaz. Divertikülozis kanaması öyküde ağrısızlıkla öne çıkar.",
+      "B": "Mallory-Weiss yırtığı, alkol alımı sonrası kusma öyküsüyle ilişkilidir. Yaş sınırı ya da açıklanamayan kanamayla ilişkilendirilmez. Bu yırtık kusma sonrası gelişen kanamayı akla getirir.",
+      "D": "Gastrik anjiyodisplazi aort stenozu, kronik böbrek hastalığı ve sistemik skleroz ile ilişkilidir. Genç yaşta açıklanamayan kanamayı anlatmaz. Bu lezyon aort stenozu gibi eşlik eden hastalıklarla anılır.",
+      "E": "Postpolipektomi ülseri, yakın zamanlı polipektomi ve antikoagülan ya da antiplatelet kullanımı öyküsüyle ilişkilidir. Açıklanamayan kanama değildir; kanamanın nedeni bellidir. Bu ülser polipektomi sonrasındaki yakın dönemde ortaya çıkar."
+     },
+     "s": 12,
+     "gorsel": true,
+     "kazanim": 10,
+     "id": "k3-11-gis-kanamalari-q15"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Üç gün önce kolonoskopi ile polipektomi yapılan ve antikoagülan kullanan 70 yaşındaki hasta, rektal kanama nedeniyle acile başvuruyor. En olası kanama kaynağı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Kolonik divertikülozis",
+      "B": "Hemoroid",
+      "C": "İskemik kolit",
+      "D": "Meckel divertikülü",
+      "E": "Postpolipektomi ülseri"
+     },
+     "dogru": "E",
+     "aciklama": "Yakın zamanlı polipektomi ve antikoagülan ya da antiplatelet kullanımı öyküsü postpolipektomi ülserini düşündürür; kolonik divertikülozis karın ağrısız hematokezya ile ilişkilidir.",
+     "sik_aciklamalari": {
+      "A": "Kolonik divertikülozis karın ağrısız hematokezya ile ilişkilidir ancak yakın zamanlı polipektomi öyküsüyle ilişkilendirilmez. Bu hastada daha uygun neden polipektomi bölgesindeki ülserdir.",
+      "B": "Hemoroid damlayan kan öyküsüyle ilişkilidir. Polipektomi ve antikoagülan öyküsü, hemoroidden çok polipektomi bölgesindeki ülseri düşündürür. Hemoroidde kan, dışkılama sırasında damlayarak gelir.",
+      "C": "İskemik kolit kardiyovasküler hastalık öyküsü ile ilişkilidir. Hastada yakın zamanlı polipektomi öyküsü bulunduğu için ilk akla gelen neden değildir. Bu kolit, damar hastalığı olan hastalarda akla gelir.",
+      "D": "Meckel divertikülü 40 yaş ve altında açıklanamayan GİS kanamayla ilişkilidir. Hasta 70 yaşındadır ve kanamanın nedeni polipektomi ile açıklanabilir. Bu nedenle genç hastadaki açıklanamayan kanamada akla gelen divertikül burada uymaz.",
+      "E": "Postpolipektomi ülseri, yakın zamanlı polipektomi ile yapılan kolonoskopi ve antikoagülan ya da antiplatelet kullanımı öyküsüyle ilişkilidir. Hastanın öyküsü bu tabloya uyduğu için doğru cevaptır."
+     },
+     "s": 12,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 10,
+     "id": "k3-11-gis-kanamalari-q16"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Ciddi üst GİS kanamanın nedenlerini ve sıklık sırasını açıklar. (s. 13)",
+   "_s": [
+    13
+   ],
+   "_bp": "bp11",
+   "_baslik": "Ciddi üst GİS kanama nedenleri: peptik ülser en sık, ardından varis kanamaları",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Ciddi üst GİS kanamalarında ikinci sırada yer alan neden aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Mallory-Weiss yırtığı",
+      "B": "Dieulafoy lezyonu",
+      "C": "Anjiyoektazi",
+      "D": "Özofagus veya gastrik varisler",
+      "E": "Özofajit"
+     },
+     "dogru": "D",
+     "aciklama": "Ciddi üst GİS kanamada ilk sırada peptik ülser, ikinci sırada özofagus ya da gastrik varisler gelir; Mallory-Weiss, Dieulafoy ve anjiyoektazi çok daha düşük oranlıdır.",
+     "sik_aciklamalari": {
+      "D": "Özofagus veya gastrik varisler, portal hipertansiyonda genişleyen venöz yapılardır ve ciddi üst GİS kanamada %21,9 ile ikinci sıradadır. Peptik ülserden hemen sonra geldiği için doğru cevaptır.",
+      "A": "Mallory-Weiss yırtığı, gastroözofageal bileşkede boylamasına mukozal yırtıktır ve alkol sonrası kusmayla ilişkilidir. Ciddi üst GİS kanamalarında yalnız %4,0 payı vardır, ikinci sırada değildir.",
+      "B": "Dieulafoy lezyonu, altında mukozal lezyon bulunmayan aktif fışkıran damardır. Ciddi üst GİS kanamaların yalnız %3,2'sinde görülür ve ikinci sıradaki neden değildir.",
+      "C": "Anjiyoektazi, GİS'te görülen vasküler ektazidir ve karpuz mide bunun bir örneğidir. Ciddi üst GİS kanamalardaki payı %4,0 olduğundan ikinci sıraya uymaz.",
+      "E": "Özofajit, ağır reflü, sitomegalovirüs, herpes simpleks ya da Candida gibi nedenlerle gelişen özofagus mukozası hastalığıdır. Ciddi üst GİS kanamalardaki payı %4,6'dır ve varislerin gerisinde kalır."
+     },
+     "s": 13,
+     "gorsel": true,
+     "kazanim": 11,
+     "id": "k3-11-gis-kanamalari-q17"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Ağır hematokezya ile başvuran hastalarda kolonik nedenler arasında en sık görülen aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Divertikülozis",
+      "B": "İskemik kolit",
+      "C": "Hemoroid",
+      "D": "Rektal ülser",
+      "E": "Postpolipektomi ülseri"
+     },
+     "dogru": "A",
+     "aciklama": "Kolonik nedenli ağır hematokezyada divertikülozis ilk sıradadır; iskemik kolit, hemoroid, rektal ülser ve postpolipektomi ülseri sonraki sıraları alır.",
+     "sik_aciklamalari": {
+      "A": "Divertikülozis, kolon duvarında çıkıntı yapan keseciklerle seyreder ve kolonik nedenli ağır hematokezyada %33 ile ilk sıradadır. En sık neden olduğu için doğru cevaptır.",
+      "B": "İskemik kolit, kolonik nedenli ağır hematokezyada %11,9 pay alır ve kardiyovasküler hastalıkla ilişkilidir. Sıklıkta divertikülozisin gerisinde kalır. Kolonun yetersiz kan akımı bu tablonun nedenidir.",
+      "C": "Hemoroid, ağır hematokezyanın kolonik nedenleri arasında %10,3 pay alır ve damlayan kan öyküsüyle ilişkilidir. En sık neden değildir. Pay yüzde on kadar olduğu için ikinci sırada sayılamaz.",
+      "D": "Rektal ülser, kolonik nedenli ağır hematokezyada %8,4 pay alır. Divertikülozis ve iskemik kolitten daha seyrek görülür. Tabloda bu nedenin payı divertikülozisin yaklaşık dörtte biri kadardır.",
+      "E": "Postpolipektomi ülseri %7,8 pay alır ve yakın zamanlı polipektomi öyküsüyle ilişkilidir. Sıklıkta listenin sonlarındadır. Yani sıklık bakımından divertikülozisin çok gerisindedir."
+     },
+     "s": 13,
+     "gorsel": true,
+     "kazanim": 11,
+     "id": "k3-11-gis-kanamalari-q18"
+    },
+    {
+     "zorluk": "kolay",
+     "soru": "Aşağıdakilerden hangisi kolonik nedenli ağır hematokezyanın nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Divertikülozis",
+      "B": "İskemik kolit",
+      "C": "Hemoroid",
+      "D": "Rektal ülser",
+      "E": "Mallory-Weiss yırtığı"
+     },
+     "dogru": "E",
+     "aciklama": "Kolonik nedenli ağır hematokezyada divertikülozis, iskemik kolit, hemoroid, rektal ülser ve postpolipektomi ülseri sayılır; Mallory-Weiss yırtığı üst GİS kaynaklıdır.",
+     "sik_aciklamalari": {
+      "A": "Divertikülozis, kolon duvarında çıkıntı yapan keseciklerle seyreder ve ağır hematokezyanın kolonik nedenleri arasında %33 ile ilk sıradadır. Divertikülozis kolonik nedenler listesinin başındadır, kolon kaynaklıdır; bu yüzden soruda elenir.",
+      "B": "İskemik kolit, kardiyovasküler hastalık öyküsüyle ilişkilidir ve kolonik nedenli ağır hematokezyada %11,9 pay alır. Kolonik nedenler listesinde yer aldığı için seçenek elenir.",
+      "C": "Hemoroid, damlayan kan öyküsüyle ilişkilidir ve kolonik nedenli ağır hematokezyada %10,3 pay alır. Kolonik neden olduğu için bu soruda elenir.",
+      "D": "Rektal ülser, rektumda yerleşir ve kolonik nedenli ağır hematokezyada %8,4 pay alır. Kolonik bir neden olduğu için bu soruda elenir.",
+      "E": "Mallory-Weiss yırtığı gastroözofageal bileşkede bulunan, alkol sonrası kusmayla ilişkili üst GİS kaynaklı bir lezyondur. Kolonik nedenler arasında sayılmadığı için doğru cevaptır."
+     },
+     "s": 13,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 11,
+     "id": "k3-11-gis-kanamalari-q19"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Ağır hematokezyanın kaynağı ve nedenleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Olguların %75'i kolon kaynaklıdır",
+      "B": "Olguların %5'i ince barsak kaynaklıdır",
+      "C": "Kolonik nedenler arasında divertikülozis ilk sıradadır",
+      "D": "Olguların %3'ünde kaynak bulunamaz",
+      "E": "Olguların çoğu üst GİS kaynaklıdır"
+     },
+     "dogru": "E",
+     "aciklama": "Ağır hematokezyanın %75'i kolon, %17'si üst GİS, %5'i ince barsak kaynaklıdır. %3'ünde kaynak bulunamaz; kolonik nedenlerde divertikülozis ilk sıradadır.",
+     "sik_aciklamalari": {
+      "A": "Ağır hematokezyanın %75'i kolon kaynaklıdır ve en büyük payı kolon alır. Kaynak dağılımında kolon dilimi %75 ile en büyüğüdür; ifade doğru olduğu için yanlış ifadeyi arayan soruda elenir.",
+      "B": "Ağır hematokezyanın %5'i ince barsak kaynaklıdır. İfade doğru olduğu için yanlış olanı arayan soruda elenir ve ince barsak payı düşüktür.",
+      "C": "Kolonik nedenli ağır hematokezyada divertikülozis %33 ile ilk sıradadır. Divertikülozisin ardından iskemik kolit ve hemoroid gelir; ifade doğru olduğu için seçenek elenir.",
+      "D": "Ağır hematokezyalı olguların %3'ünde kaynak bulunamaz. Kaynağı bulunamayan olguların dilimi %3 kadardır; ifade doğru olduğu için seçenek elenir. Bu pay tabloda en küçüklerdendir.",
+      "E": "Ağır hematokezyanın %75'i kolon, yalnız %17'si üst GİS kaynaklıdır; çoğunun üst GİS kaynaklı olduğunu söyleyen ifade yanlıştır. Bu yüzden doğru cevaptır."
+     },
+     "s": 13,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 11,
+     "id": "k3-11-gis-kanamalari-q20"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "metin": "Ciddi üst GİS kanama nedenlerinin zamanla değişimini ve ağır hematokezya kaynağı oranlarını açıklar. (s. 14)",
+   "_s": [
+    14
+   ],
+   "_bp": "bp12",
+   "_baslik": "Ciddi üst GİS kanama nedenlerinin zamanla değişimi ve ağır hematokezya kaynağı oranları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Yıllar içinde ciddi üst GİS kanamasında peptik ülserin payı aşağıdakilerden hangisi gibi değişmiştir?",
+     "secenekler": {
+      "A": "%35,2'den %21,9'a gerilemiştir",
+      "B": "%12'den %17'ye yükselmiştir",
+      "C": "%75'ten %17'ye gerilemiştir",
+      "D": "%59'dan %33'e gerilemiştir",
+      "E": "%33'ten %59'a yükselmiştir"
+     },
+     "dogru": "D",
+     "aciklama": "Ülserin payı %59'dan %33'e geriler. Varislerin payı ise %12'den %17'ye yükselir.",
+     "sik_aciklamalari": {
+      "D": "Ciddi üst GİS kanamasında ülserin payı %59'dan %33'e geriler; varislerin payı ise %12'den %17'ye çıkar. Zaman içindeki bu düşüş doğru cevabı oluşturur.",
+      "A": "Bu değişim, peptik ülser ile özofagus veya gastrik varislerin paylarını (%35,2 ve %21,9) karıştırır. Zamanla değişen ülserin payıdır; %59'dan %33'e gerilemiştir.",
+      "B": "Varis payı %12'den %17'ye yükselir; bu ülserin değil, varislerin payındaki değişimdir. Ülserin payı aynı dönemde geriler. Sorunun sorduğu ise peptik ülserin zaman içindeki değişimidir.",
+      "C": "%75 ve %17, ağır hematokezyanın kolon ve üst GİS kaynaklı olgu oranlarıdır. Ülserin zaman içindeki payını anlatmaz. Bunlar farklı bir grafikteki rakamlardır.",
+      "E": "%33'ten %59'a yükselme yönü ters çevrilmiş bir değişimdir. Ülserin payı 1983-1992'de %59 iken 2000-2008'de %33'e geriler. Karşılaştırmada ilk dönem değer olarak daha yüksek, ikinci dönem daha düşüktür."
+     },
+     "s": 14,
+     "gorsel": true,
+     "kazanim": 12,
+     "id": "k3-11-gis-kanamalari-q21"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "metin": "Reflü, sitomegalovirüs, herpes simpleks ve Candida özofajitinin nedenlerini açıklar. (s. 16)",
+   "_s": [
+    16
+   ],
+   "_bp": "bp13",
+   "_baslik": "Özofajit nedenleri: reflü, CMV, HSV ve Candida özofajiti endoskopik görünümleri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi özofajit nedenlerinden biri değildir?",
+     "secenekler": {
+      "A": "Mallory-Weiss yırtığı",
+      "B": "Ağır reflü",
+      "C": "Sitomegalovirüs",
+      "D": "Herpes simpleks virüsü",
+      "E": "Candida"
+     },
+     "dogru": "A",
+     "aciklama": "Özofajit; ağır reflü, sitomegalovirüs, herpes simpleks ve Candida nedenlerine bağlı olabilir; Mallory-Weiss yırtığı ise kusma sonrası oluşan boylamasına mukozal yırtıktır.",
+     "sik_aciklamalari": {
+      "A": "Mallory-Weiss yırtığı, alkol sonrası kusmayla gastroözofageal bileşkede oluşan boylamasına mukozal yırtıktır. Mukozal iltihap değil yırtık olduğu için özofajit nedeni sayılmaz; bu yüzden doğru cevaptır.",
+      "B": "Ağır reflü, mukozal ülserasyon ve frajilite ile giden özofajit nedenidir. Özofajit nedeni olduğu için bu soruda elenir. Endoskopide mukozada ülserasyon ve kolay kanayan, frajil bir mukoza görülür.",
+      "C": "Sitomegalovirüs özofajitin enfeksiyöz nedenlerinden biridir. Nedenler arasında yer aldığı için seçenek elenir. Bu etken özofagus mukozasında hasar yaparak özofajit tablosunu oluşturur.",
+      "D": "Herpes simpleks, özofagusta hedef tipi sığ ülserlere yol açan enfeksiyöz bir özofajit nedenidir. Endoskopide hedef tahtası görünümlü sığ ülserler yapar; özofajit nedeni olduğu için seçenek elenir.",
+      "E": "Candida, özofagus mukozasına yapışık beyaz plaklarla giden enfeksiyöz bir özofajit nedenidir. Beyaz plaklar özofajitin tipik görüntüsüdür; özofajit nedeni olduğu için seçenek elenir."
+     },
+     "s": 16,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 13,
+     "id": "k3-11-gis-kanamalari-q22"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "metin": "Özofagus varisleri, Mallory-Weiss yırtığı ve mide varislerinin endoskopik görünümlerini ayırt eder. (s. 17-19)",
+   "_s": [
+    17,
+    18,
+    19
+   ],
+   "_bp": "bp14",
+   "_baslik": "Özofagus varisleri, Mallory-Weiss yırtığı ve mide varisleri endoskopik görünümleri",
+   "sorular": []
+  },
+  {
+   "no": 15,
+   "metin": "Forrest sınıflamasındaki endoskopik stigmaları ve anlamlarını açıklar. (s. 20-21)",
+   "_s": [
+    20,
+    21
+   ],
+   "_bp": "bp15",
+   "_baslik": "Forrest sınıflaması: peptik ülser kanamasında endoskopik stigmalar",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Endoskopide ülser tabanında yoğun yapışık pıhtı saptanan hastada Forrest sınıflamasına göre tanı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Forrest 1b",
+      "B": "Forrest 2a",
+      "C": "Forrest 2b",
+      "D": "Forrest 2c",
+      "E": "Forrest 3"
+     },
+     "dogru": "C",
+     "aciklama": "Forrest 2b ülser tabanında yoğun yapışık pıhtıyı gösterir; 2a görünür damar, 2c düz pigmentli leke, 3 ise temiz taban demektir.",
+     "sik_aciklamalari": {
+      "C": "Forrest 2b, ülser tabanında yoğun yapışık pıhtı bulunan ülserdir. Soruda tarif edilen endoskopik görünüm bu olduğundan doğru cevaptır. Pıhtı kanamanın yakın zamanda olduğunu gösteren bir endoskopik işarettir.",
+      "A": "Forrest 1b, yıkama sonrası ülser ortasında pıhtı ya da görünür damar olmaksızın hafif sızıntı şeklinde kanamadır. Yapışık pıhtıyı değil, sızıntıyı tarif eder.",
+      "B": "Forrest 2a, pigmentli çıkıntı olarak görünen görünür damarlı ülserdir. Burada ayırt edici bulgu damardır; yapışık pıhtı değildir. Endoskopide ülser tabanında pigmentli bir çıkıntı gibi görünen damar vardır.",
+      "D": "Forrest 2c, ülser tabanında düz pigmentli lekeler bulunan ülserdir. Burada yoğun pıhtı değil, düz pigmentli leke vardır. Bu lekeler ülser tabanında düz noktalar halinde görünür.",
+      "E": "Forrest 3 temiz tabanlı ülserdir; tabanda pıhtı, damar ya da leke bulunmaz. Yoğun yapışık pıhtı varsa Forrest 3 düşünülmez. Bu grup kanama izi taşımayan, en düşük riskli gruptur."
+     },
+     "s": 20,
+     "gorsel": true,
+     "kazanim": 15,
+     "id": "k3-11-gis-kanamalari-q23"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "I. Forrest 1a aktif fışkırır tarzda kanayan ülserdir. II. Forrest 2c görünür damarlı ülserdir. III. Forrest 3 temiz tabanlı ülserdir. Forrest sınıflaması ile ilgili bu ifadelerden hangileri doğrudur?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız III",
+      "C": "II ve III",
+      "D": "I ve III",
+      "E": "I, II ve III"
+     },
+     "dogru": "D",
+     "aciklama": "Forrest 1a aktif fışkıran kanama, 2a görünür damar, 2b yapışık pıhtı, 2c düz pigmentli leke ve 3 temiz tabanlı ülserdir.",
+     "sik_aciklamalari": {
+      "A": "Yalnız I seçeneği, aktif fışkıran kanamayı tarif eden Forrest 1a ifadesini doğru bulur ama temiz tabanlı ülserle ilgili ifadeyi dışarıda bırakır. Forrest 3 de temiz tabanlı ülserdir, bu yüzden seçenek eksiktir.",
+      "B": "Yalnız III seçeneği, Forrest 3'ün temiz tabanlı ülser olduğunu doğru bulur ama Forrest 1a'nın aktif fışkıran kanama olduğunu atlar. Bu yüzden seçenek eksik kalır.",
+      "C": "II ve III seçeneği, Forrest 2c'yi görünür damarlı ülser sayar; oysa Forrest 2c düz pigmentli lekedir, görünür damar Forrest 2a'dır. Bu yüzden seçenek yanlıştır.",
+      "D": "I ve III doğrudur: Forrest 1a aktif fışkıran kanama, Forrest 3 temiz tabanlı ülserdir. Forrest 2c ise düz pigmentli leke olduğundan II yanlıştır; bu yüzden doğru cevaptır.",
+      "E": "I, II ve III seçeneği, Forrest 2c'nin görünür damarlı ülser olduğunu da doğru sayar. Oysa 2c düz pigmentli lekedir; görünür damar Forrest 2a'dır."
+     },
+     "s": 20,
+     "gorsel": true,
+     "kazanim": 15,
+     "id": "k3-11-gis-kanamalari-q24"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Forrest sınıflamasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Forrest 1a aktif fışkırır tarzda kanayan ülserdir",
+      "B": "Forrest 1b yıkama sonrası hafif sızıntı şeklindeki kanamadır",
+      "C": "Forrest 2b ülser tabanında düz pigmentli lekeleri tanımlar",
+      "D": "Forrest 2a pigmentli çıkıntı olarak görünen görünür damarlı ülserdir",
+      "E": "Forrest 3 temiz tabanlı ülserdir"
+     },
+     "dogru": "C",
+     "aciklama": "Forrest 1a aktif fışkıran kanama, 1b sızıntı, 2a görünür damar, 2b yapışık pıhtı, 2c düz pigmentli leke ve 3 temiz tabanlı ülserdir.",
+     "sik_aciklamalari": {
+      "A": "Forrest 1a aktif fışkırır tarzda kanayan ülserdir ve sınıflamanın en ağır grubudur. Sınıflamanın aktif kanama basamağı budur; ifade doğru olduğu için yanlış ifadeyi arayan soruda elenir.",
+      "B": "Forrest 1b, yıkama sonrası ülser ortasında pıhtı ya da görünür damar olmaksızın hafif sızıntı şeklindeki kanamadır. İfade doğru olduğu için elenir.",
+      "C": "Düz pigmentli lekeler Forrest 2c'yi tanımlar; Forrest 2b ise ülser tabanında yoğun yapışık pıhtıdır. İfade yanlış olduğu için doğru cevaptır.",
+      "D": "Forrest 2a, pigmentli çıkıntı olarak görünen görünür damarlı ülserdir. Görünür damar yeniden kanama riski yüksek bir bulgudur; ifade doğru olduğu için seçenek elenir.",
+      "E": "Forrest 3 temiz tabanlı ülserdir ve tabanda pıhtı, damar ya da leke yoktur. Forrest 3, tabanında kanama bulgusu olmayan ülserdir; ifade doğru olduğu için seçenek elenir."
+     },
+     "s": 20,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 15,
+     "id": "k3-11-gis-kanamalari-q25"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "metin": "Vasküler ektazi, Dieulafoy lezyonu, Crohn ileiti, kolonik divertikül ve hemoroid kanama görünümlerini ayırt eder. (s. 22-26)",
+   "_s": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "_bp": "bp16",
+   "_baslik": "Vasküler ektazi, Dieulafoy lezyonu, Crohn ileiti, kolonik divertikül ve hemoroid kanama görünümleri",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Endoskopide altında mukozal lezyon olmaksızın aktif fışkıran damar görülen ve histolojide submukozada kalibresi korunmuş persistan arter saptanan lezyonun tanısı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Mallory-Weiss yırtığı",
+      "B": "Karpuz mide",
+      "C": "Cameron lezyonu",
+      "D": "Özofagus varisi",
+      "E": "Dieulafoy lezyonu"
+     },
+     "dogru": "E",
+     "aciklama": "Dieulafoy lezyonunda altında mukozal lezyon olmaksızın aktif fışkıran damar görülür; histolojide submukozada kalibresi korunmuş persistan arter bulunur.",
+     "sik_aciklamalari": {
+      "E": "Dieulafoy lezyonunda altında mukozal lezyon yoktur; histolojide submukozada mukozanın hemen altında kalibresi korunmuş persistan arter bulunur. Soruda tarif edilen bu olduğu için doğru cevaptır.",
+      "A": "Mallory-Weiss yırtığı, gastroözofageal bileşkede boylamasına mukozal yırtık olarak görülür. Aktif fışkıran damarı ve persistan arteri tarif etmez. Bu yırtıkta ülser ya da damar yoktur, yalnız mukoza yırtılmıştır.",
+      "B": "Karpuz mide, mide antrumunda çizgili görünümle seyreden GİS vasküler ektazisidir. Fışkıran damar ve submukozada persistan arter bu lezyonun bulgusudur, karpuz mideninki değildir.",
+      "C": "Cameron lezyonları büyük hiatal herni ile birlikte bulunur. Altında lezyon olmayan fışkıran damarı anlatmaz. Bu lezyonlar diyafram hizasındaki herniyle ilişkili erozyonlardır.",
+      "D": "Özofagus varisleri, mukoza altında mavi-mor kıvrımlı venöz yapılar olarak lümene çıkıntı yapar. Varisler venöz yapılardır; submukozadaki kalibresi korunmuş persistan arter ise başka bir lezyonun histolojik bulgusudur."
+     },
+     "s": 23,
+     "gorsel": true,
+     "kazanim": 16,
+     "id": "k3-11-gis-kanamalari-q26"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Endoskopik görünümleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Özofagus varisleri lümene çıkıntı yapan mavi-mor kıvrımlı venöz yapılardır",
+      "B": "Mallory-Weiss yırtığı gastroözofageal bileşkede boylamasına mukozal yırtıktır",
+      "C": "Karpuz mide, mide antrumunda çizgili görünümle karakterizedir",
+      "D": "Fundal varisler mide fundusunda geniş yapılar olarak görülebilir",
+      "E": "Dieulafoy lezyonunda altında geniş bir mukozal ülser bulunur"
+     },
+     "dogru": "E",
+     "aciklama": "Dieulafoy lezyonunda altında mukozal lezyon olmaksızın aktif fışkıran damar görülür; özofagus varisleri mavi-mor venöz yapılar, Mallory-Weiss yırtığı boylamasına yırtık, karpuz mide antrumda çizgili görünümdür.",
+     "sik_aciklamalari": {
+      "A": "Özofagus varisleri endoskopide lümene çıkıntı yapan, mukoza altı mavi-mor kıvrımlı venöz yapılar olarak görülür. Özofagus varisleri endoskopide bu görünümle tanınır; ifade doğru olduğu için seçenek elenir.",
+      "B": "Mallory-Weiss yırtığı, gastroözofageal bileşkede boylamasına mukozal yırtık olarak görülür. Yırtığın yeri gastroözofageal bileşkedir; ifade doğru olduğu için seçenek elenir.",
+      "C": "Karpuz mide, GİS vasküler ektazisinin mide antrumunda çizgili görünümle ortaya çıkan örneğidir. Antral çizgilenme görüntüsü karpuz mide adını verir; ifade doğru olduğu için seçenek elenir.",
+      "D": "Mide varisleri fundusta geniş fundal varisler olarak görülebilir ve yakın zamanlı kanama stigması ok ile gösterilir. İfade doğru olduğu için elenir.",
+      "E": "Dieulafoy lezyonunda altında mukozal lezyon bulunmaz ve aktif fışkıran damar görülür; geniş mukozal ülser tarif eden ifade yanlıştır. Bu yüzden doğru cevaptır."
+     },
+     "s": 23,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 16,
+     "id": "k3-11-gis-kanamalari-q27"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "metin": "Glasgow-Blatchford, Rockall ve AIMS65 skorlamalarının parametrelerini açıklar. (s. 28)",
+   "_s": [
+    28
+   ],
+   "_bp": "bp17",
+   "_baslik": "Üst GİS kanama skorlamaları: Glasgow-Blatchford, Rockall ve AIMS65",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "AIMS65 skorunda puanlanan parametreler arasında aşağıdakilerden hangisi yer almaz?",
+     "secenekler": {
+      "A": "Sistolik kan basıncı <90 mmHg",
+      "B": "Albümin <3 g/dL",
+      "C": "Kalp hızı ≥100/dk",
+      "D": "INR >1,5",
+      "E": "Bilinç bozukluğu"
+     },
+     "dogru": "C",
+     "aciklama": "AIMS65 skorunda yaş >65, sistolik kan basıncı <90 mmHg ve bilinç bozukluğu 1 puan alır. INR >1,5 ve albümin <3 g/dL de puanlanır; kalp hızı başka skorun parametresidir.",
+     "sik_aciklamalari": {
+      "C": "Kalp hızı ≥100/dk, Glasgow-Blatchford skorunda puanlanan bir parametredir. AIMS65 skorunda yer almadığı için bu soruda doğru cevaptır. Skorda kalp hızı yerine kan basıncı ve bilinç değerlendirilir.",
+      "A": "Sistolik kan basıncı <90 mmHg, AIMS65 skorunda 1 puan alan parametrelerden biridir. Bu eşik AIMS65 içindeki S harfine karşılık gelir; skorda yer aldığı için seçenek elenir.",
+      "B": "Albümin <3 g/dL değeri, yaş >65 ile birlikte AIMS65 skorunda 1 puan alan parametrelerden biridir. Albümin, AIMS65 içindeki A harfine karşılık gelir; skorda yer aldığı için seçenek elenir.",
+      "D": "INR >1,5, pıhtılaşma bozukluğunu gösterir ve AIMS65 skorunda 1 puan alır. INR yüksekliği AIMS65 içindeki I harfine karşılık gelir; skorda yer aldığı için seçenek elenir.",
+      "E": "Bilinç bozukluğu, yaş >65 ve sistolik kan basıncı <90 mmHg ile birlikte AIMS65 skorunda 1 puan alır. Bilinç bozukluğu AIMS65 içindeki M harfidir; skorda yer aldığı için seçenek elenir."
+     },
+     "s": 28,
+     "gorsel": true,
+     "kazanim": 17,
+     "id": "k3-11-gis-kanamalari-q28"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdakilerden hangisi Glasgow-Blatchford skorunda puanlanan parametrelerden biri değildir?",
+     "secenekler": {
+      "A": "BUN",
+      "B": "Albümin <3 g/dL",
+      "C": "Hemoglobin",
+      "D": "Melena",
+      "E": "Kalp yetmezliği"
+     },
+     "dogru": "B",
+     "aciklama": "Glasgow-Blatchford skoru BUN, hemoglobin, sistolik kan basıncı, kalp hızı, melena, senkop, karaciğer hastalığı ve kalp yetmezliğini puanlar; albümin AIMS65 skorunun ölçütüdür.",
+     "sik_aciklamalari": {
+      "A": "BUN, hemoglobin ve sistolik kan basıncı ile birlikte Glasgow-Blatchford skorunda puanlanan parametrelerden biridir. BUN düzeyi basamaklara bölünerek puanlanır; skorda yer aldığı için seçenek elenir.",
+      "B": "Albümin <3 g/dL, AIMS65 skorunda 1 puan alan bir ölçüttür. Glasgow-Blatchford skorunda puanlanan parametreler arasında yer almadığı için doğru cevaptır.",
+      "C": "Hemoglobin düzeyi cinsiyete göre değerlendirilerek Glasgow-Blatchford skorunda puanlanır ve BUN ile birlikte laboratuvar parametrelerini oluşturur. Skorda yer aldığı için elenir.",
+      "D": "Melena, siyah ve katran gibi dışkıdır ve Glasgow-Blatchford skorunda klinik parametre olarak puanlanır. Melena Glasgow-Blatchford skorunda 1 puan alır; skorda yer aldığı için seçenek elenir.",
+      "E": "Kalp yetmezliği, karaciğer hastalığıyla birlikte Glasgow-Blatchford skorunda puanlanan eşlik eden hastalıklardandır. Kalp yetmezliği Glasgow-Blatchford skorunda 2 puan alır; skorda yer aldığı için seçenek elenir."
+     },
+     "s": 28,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 17,
+     "id": "k3-11-gis-kanamalari-q29"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "I. Yaş II. Şok III. Albümin <3 g/dL. Rockall skorunda puanlanan parametreler bunlardan hangileridir?",
+     "secenekler": {
+      "A": "Yalnız I",
+      "B": "Yalnız II",
+      "C": "I ve II",
+      "D": "I ve III",
+      "E": "II ve III"
+     },
+     "dogru": "C",
+     "aciklama": "Rockall skoru yaş, şok, komorbidite, tanı ve kanama stigmasını puanlar; albümin <3 g/dL AIMS65 skorunun ölçütüdür.",
+     "sik_aciklamalari": {
+      "A": "Yalnız I seçeneği yaşı doğru bulur ama şoku dışarıda bırakır. Rockall skoru yaş, şok, komorbidite, tanı ve kanama stigmasını puanladığı için seçenek eksiktir.",
+      "B": "Yalnız II seçeneği şoku doğru bulur ama yaşı atlar. Rockall skorunda yaş 0, 1 ya da 2 puan aldığı için seçenek eksiktir.",
+      "C": "Rockall skoru yaş, şok, komorbidite, tanı ve kanama stigmasını puanlar. Albümin <3 g/dL ise AIMS65 skorunun ölçütüdür; bu yüzden I ve II doğru cevaptır.",
+      "D": "I ve III seçeneği yaşı doğru bulur ama albümin <3 g/dL ölçütünü de ekler. Albümin AIMS65 skoruna aittir, Rockall skoruna ait değildir; bu yüzden seçenek yanlıştır.",
+      "E": "II ve III seçeneği şoku doğru bulur ama albümini de ekler. Albümin AIMS65 skorunda 1 puan alır, Rockall skorunda puanlanmaz; bu yüzden seçenek yanlıştır."
+     },
+     "s": 28,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 17,
+     "id": "k3-11-gis-kanamalari-q30"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "metin": "Kanamada hedef hemoglobin, trombosit ve INR eşiklerini ve çift damar yolu gereksinimini açıklar. (s. 29)",
+   "_s": [
+    29
+   ],
+   "_bp": "bp18",
+   "_baslik": "Transfüzyon eşikleri: hedef Hgb, trombosit, INR ve çift damar yolu",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Koroner arter hastalığı olan ve üst gastrointestinal sistem kanaması nedeniyle eritrosit süspansiyonu verilen hastada hedef hemoglobin düzeyi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": ">9 g/dl",
+      "B": ">5 g/dl",
+      "C": ">7 g/dl",
+      "D": ">11 g/dl",
+      "E": ">13 g/dl"
+     },
+     "dogru": "A",
+     "aciklama": "Kanamada hedef Hgb >7 g/dl, KAH ya da serebrovasküler olay varsa >9 olarak belirlenir; Plt >50000, INR <2 hedeflenir ve geniş çift damar yolu açılır.",
+     "sik_aciklamalari": {
+      "A": "Koroner arter hastalığı (KAH) ya da serebrovasküler olay varsa kanamada hedef Hgb >9 g/dl olarak belirlenir. Soruda KAH bulunduğu için doğru cevap budur.",
+      "B": "Hgb >5 g/dl, kanamalı hastada hedef olarak belirtilen bir eşik değildir. Hedef genel olarak >7 g/dl, KAH ya da serebrovasküler olay varsa >9 g/dl olarak belirlenir.",
+      "C": "Hgb >7 g/dl, KAH ya da serebrovasküler olay olmayan kanamalı hastadaki genel hedeftir. Koroner arter hastalığı varsa bu değer yetersiz kalır ve hedef yükseltilir.",
+      "D": "Hgb >11 g/dl, kanamada hedef olarak belirtilen bir değer değildir. Kanamada belirtilen hedefler >7 g/dl ve riskli hastada >9 g/dl olarak bellidir.",
+      "E": "Hgb >13 g/dl çok yüksek bir değerdir ve kanamada hedef olarak belirtilmez. Hedefler genel hastada >7, KAH ya da serebrovasküler olay olan hastada >9 g/dl olarak bellidir."
+     },
+     "s": 29,
+     "kazanim": 18,
+     "id": "k3-11-gis-kanamalari-q31"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Kanamalı hastada transfüzyon ve pıhtılaşma hedefleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "4 ünite ES sonrası yalnız eritrosit verilmeye devam edilir",
+      "B": "Kanamalı hastada genel hedef Hgb >7 g/dl olarak belirlenir",
+      "C": "Koroner arter hastalığı ya da serebrovasküler olay varsa hedef Hgb >9 olarak belirlenir",
+      "D": "Pıhtılaşma desteği için trombosit >50000 hedeflenir",
+      "E": "Pıhtılaşma düzeltmesi için INR <2 hedeflenir"
+     },
+     "dogru": "A",
+     "aciklama": "Kanamada hedef Hgb >7 g/dl, KAH ya da serebrovasküler olay varsa >9 olur. Trombosit >50000 ve INR <2 hedeflenir, 4 ünite ES sonrası TDP ve kalsiyum eklenir.",
+     "sik_aciklamalari": {
+      "A": "4 ünite ES transfüzyonundan sonra TDP, trombosit ve kalsiyum desteği düşünülür; yalnız eritrosit vermeye devam etmek doğru değildir. İfade yanlış olduğu için doğru cevaptır.",
+      "B": "Kanamalı hastada genel hedef Hgb >7 g/dl olarak belirlenir; koroner arter hastalığı gibi risk varsa bu değer yükselir. Genel hedef 7 g/dl, riskli hastada 9 g/dl olarak ayrılır. Hedef Hgb genel hastada 7 g/dl olarak belirlendiği için ifade doğrudur ve elenir.",
+      "C": "KAH ya da serebrovasküler olay varsa hedef Hgb >9 olarak belirlenir ve genel hedeften yüksektir. Riskli hastada hedef yükseltilir; ifade doğru olduğu için seçenek elenir.",
+      "D": "Trombosit >50000 hedeflenir; bu değer pıhtılaşma desteğinin hedeflerindendir. 4 ünite ES sonrasında TDP, trombosit ve kalsiyum kontrol edilir. Eşik trombosit için 50000 olduğundan ifade doğrudur ve yanlış ifadeyi arayan soruda elenir.",
+      "E": "INR <2 hedeflenir ve trombosit hedefiyle birlikte pıhtılaşma düzeltmesinin ölçütüdür. INR hedefi 2'nin altıdır. Pıhtılaşma hedefi INR için 2'nin altıdır; bu yüzden ifade yanlış sayılmaz."
+     },
+     "s": 29,
+     "uslup": "hoca",
+     "kazanim": 18,
+     "id": "k3-11-gis-kanamalari-q32"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "metin": "Varis kanamasında somatostatin, oktreotid, terlipressin, antibiyotik ve PPİ tedavisini açıklar. (s. 30-31)",
+   "_s": [
+    30,
+    31
+   ],
+   "_bp": "bp19",
+   "_baslik": "Varis kanamasında medikal tedavi: somatostatin, oktreotid, terlipressin, antibiyotik ve PPİ",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanaması şüphesinde terlipressin ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "secenekler": {
+      "A": "250 mcg puşe, ardından 250 mcg/saat infüzyon verilir",
+      "B": "50 mcg puşe, ardından 50 mcg/saat infüzyon verilir",
+      "C": "Tanı doğrulanıncaya kadar tedavi bekletilir",
+      "D": "6x2 mg başlanır, endoskopik tedavi sonrası 6x1 mg idame verilir (5 gün)",
+      "E": "6x1 mg ile başlanır, 6x2 mg idame verilir"
+     },
+     "dogru": "D",
+     "aciklama": "Terlipressin 6x2 mg ile başlanır ve endoskopik tedavi sonrasında 6x1 mg idame olarak 5 gün verilir; somatostatin ve oktreotid ise mikrogram dozlarla verilir.",
+     "sik_aciklamalari": {
+      "D": "Terlipressin 6x2 mg ile başlanır; endoskopik tedaviden sonra 6x1 mg idame olarak 5 gün sürdürülür. Doz basamağı bu şekilde olduğu için doğru cevaptır.",
+      "A": "250 mcg puşe ve 250 mcg/saat IV infüzyon somatostatinin dozudur. Mikrogram düzeyindeki bu doz terlipressinde uygulanmaz. Terlipressin ise miligram düzeyinde dozlanır.",
+      "B": "50 mcg puşe ve 50 mcg/saat IV infüzyon oktreotidin dozudur. Terlipressin ise miligram dozlarla 6x2 mg başlanır. Dozun biriminin farklı olması ilacı ayırt etmeye yardım eder.",
+      "C": "Varis kanamasında tedavi için tanı beklenmez; şüphe varsa tedavi hemen başlanır. Tedavinin bekletilmesi bu ilkeye aykırıdır. Çünkü kanama sürerken geçen her dakika hastayı riske sokar.",
+      "E": "6x1 mg dozu idame basamağıdır ve endoskopik tedaviden sonra uygulanır. Başlangıç dozu 6x2 mg'dır, bu seçenekte sıra tersine çevrilmiştir. Doğrusu yüksek dozla başlayıp endoskopi sonrası düşük doza geçmektir."
+     },
+     "s": 30,
+     "kazanim": 19,
+     "id": "k3-11-gis-kanamalari-q33"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanaması nedeniyle seftriakson başlanan ve erken taburcu edilecek hastada oral antibiyotik olarak aşağıdakilerden hangisi kullanılabilir?",
+     "secenekler": {
+      "A": "Terlipressin 6x1 mg",
+      "B": "Oktreotid 50 mcg/saat",
+      "C": "Levofloksasin 1x500 mg",
+      "D": "Somatostatin 250 mcg/saat",
+      "E": "PPİ 8 mg/saat IV infüzyon"
+     },
+     "dogru": "C",
+     "aciklama": "Erken taburcu olan varis kanamalı hastada seftriakson yerine siprofloksasin, norfloksasin ya da levofloksasin gibi oral antibiyotikler verilir; vazoaktif ilaçlar ve PPİ antibiyotik değildir.",
+     "sik_aciklamalari": {
+      "C": "Levofloksasin 1x500 mg, erken taburcu edilen varis kanamalı hastada seftriaksondan sonra kullanılabilen oral antibiyotiklerden biridir. Bu yüzden doğru cevaptır. Bu ilaç kinolon grubundandır ve seftriaksonun yerine ağızdan verilir.",
+      "A": "Terlipressin vazoaktif bir ilaçtır ve endoskopik tedavi sonrasında 6x1 mg idame olarak verilir. Antibiyotik değildir, oral antibiyotik seçeneği olamaz. Terlipressin kanamayı durdurmaya, antibiyotik ise enfeksiyonu önlemeye yarar.",
+      "B": "Oktreotid 50 mcg puşe ve 50 mcg/saat IV infüzyon şeklinde verilen vazoaktif bir ilaçtır. Bu ilaç damar yoluyla verilir ve ağızdan alınan antibiyotik değildir; bu yüzden seçenek elenir.",
+      "D": "Somatostatin 250 mcg puşe ve 250 mcg/saat IV infüzyonla verilen vazoaktif bir ilaçtır. Bu ilaç da damar yoluyla verilir ve antibiyotik yerine geçmez; bu yüzden seçenek elenir.",
+      "E": "PPİ 80 mg puşe ve 8 mg/saat IV infüzyonla verilir ve asit baskılayan bir ilaçtır. Oral antibiyotik seçenekleri ise siprofloksasin, norfloksasin ve levofloksasindir."
+     },
+     "s": 30,
+     "kazanim": 19,
+     "id": "k3-11-gis-kanamalari-q34"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Varis kanamasının medikal tedavisiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Seftriakson 1x1 gr IV olarak 7 gün verilir",
+      "B": "Tedavi için kesin tanı beklenmelidir",
+      "C": "Somatostatin 250 mcg puşe ve 250 mcg/saat infüzyonla 5 gün verilir",
+      "D": "Oktreotid 50 mcg puşe ve 50 mcg/saat infüzyonla 5 gün verilir",
+      "E": "PPİ 80 mg puşe ve 8 mg/saat infüzyonla verilir"
+     },
+     "dogru": "B",
+     "aciklama": "Varis kanamasında şüphe varsa tanı beklenmeden tedavi başlanır; somatostatin, oktreotid ve terlipressin vazoaktif ilaçlardır, seftriakson 7 gün ve PPİ infüzyonla verilir.",
+     "sik_aciklamalari": {
+      "A": "Varis kanamasında seftriakson 1x1 gr IV olarak 7 gün verilir ve erken taburcuda oral antibiyotiğe geçilir. Antibiyotik süresi 7 gündür; erken taburcuda oral seçeneğe geçilir. Süre 7 gün olduğu için ifade yanlış değildir ve elenir.",
+      "B": "Varis kanamasında tedavi için tanı beklenmez; şüphe varsa tedavi hemen başlanır. Kesin tanı beklenmesini öneren ifade yanlış olduğu için doğru cevaptır. Varis kanamasında şüphe varsa tanı beklenmeden tedavi başlanır.",
+      "C": "Somatostatin 250 mcg puşe ve ardından 250 mcg/saat IV sürekli infüzyonla 5 gün verilir. Somatostatin mikrogram dozla verilir ve 5 gün sürer. Somatostatin dozu doğru verildiği için ifade yanlış değildir ve elenir.",
+      "D": "Oktreotid 50 mcg puşe ve ardından 50 mcg/saat IV sürekli infüzyonla 5 gün verilir. Oktreotid, somatostatinden daha düşük mikrogram dozla verilir ve 5 gün sürer. Oktreotid dozu doğru verildiği için ifade yanlış değildir ve elenir.",
+      "E": "PPİ 80 mg puşe ve ardından 8 mg/saat IV sürekli infüzyonla verilir; 2x1 uygulama da mümkündür. PPİ puşe dozu 80 mg, infüzyon dozu 8 mg/saattir. PPİ dozu doğru verildiği için ifade yanlış değildir ve elenir."
+     },
+     "s": 30,
+     "uslup": "hoca",
+     "kazanim": 19,
+     "id": "k3-11-gis-kanamalari-q35"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "metin": "Peptik ülser kanamasında endoskopik stigmaya göre tedavi algoritmasını açıklar. (s. 32)",
+   "_s": [
+    32
+   ],
+   "_bp": "bp20",
+   "_baslik": "Peptik ülser kanamasında endoskopik stigmaya göre tedavi algoritması",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Üst GİS kanama nedeniyle yapılan endoskopide temiz tabanlı peptik ülser saptanan hastada aşağıdakilerden hangisi uygundur?",
+     "secenekler": {
+      "A": "Epinefrin enjeksiyonu ve multipolar elektrokoagülasyon",
+      "B": "72 saat yüksek doz IV PPİ infüzyonu",
+      "C": "Hemoklip ile endoskopik hemostaz",
+      "D": "Embolizasyon uygulanması",
+      "E": "Oral PPİ verilmesi ve erken taburculuk"
+     },
+     "dogru": "E",
+     "aciklama": "Majör stigmada kombine endoskopik hemostaz ve 72 saat IV PPİ uygulanır. Sızıntıda hemoklip ya da termal hemostaz, temiz tabanlı ülserde oral PPİ ve erken taburculuk yeterlidir.",
+     "sik_aciklamalari": {
+      "E": "Temiz tabanlı ülserde ya da düz pigmentli lekede yalnız oral PPİ verilir ve hasta erken taburcu edilir. Bu düşük riskli bulgu için uygun yaklaşım olduğundan doğru cevaptır.",
+      "A": "Epinefrin enjeksiyonu ve multipolar elektrokoagülasyon, aktif kanama, görünür damar ya da pıhtı gibi majör stigmalarda uygulanan kombine hemostazdır. Temiz tabanlı ülserde gerekmez.",
+      "B": "72 saat yüksek doz IV PPİ, majör stigmada endoskopik hemostazdan sonra verilir. Temiz tabanlı ülserde bu yoğun tedavi yerine oral PPİ yeterlidir.",
+      "C": "Hemoklip ya da termal hemostaz, sızıntı şeklinde kanayan ülserde uygulanır ve ardından günde iki kez oral PPİ verilir. Temiz tabanlı ülserde endoskopik hemostaz yapılmaz.",
+      "D": "Embolizasyon, endoskopik tedavi tekrarlanmasına rağmen kanama sürdüğünde başvurulan girişimsel radyoloji yöntemidir. Temiz tabanlı ülserde böyle bir girişim gerekmez. Majör stigmada kombine endoskopik hemostaz ve 72 saat IV PPİ uygulanır."
+     },
+     "s": 32,
+     "gorsel": true,
+     "kazanim": 20,
+     "id": "k3-11-gis-kanamalari-q36"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Peptik ülser kanamasında endoskopik stigmaya göre tedavi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "secenekler": {
+      "A": "Majör stigmada kombine endoskopik hemostaz yapılır",
+      "B": "Majör stigma sonrasında 72 saat yüksek doz IV PPİ verilir",
+      "C": "Sızıntı şeklindeki kanamada hemoklip ya da termal hemostaz uygulanır",
+      "D": "Düz pigmentli lekede epinefrin enjeksiyonu ve multipolar elektrokoagülasyon yapılır",
+      "E": "Temiz tabanlı ülserde oral PPİ verilir ve hasta erken taburcu edilir"
+     },
+     "dogru": "D",
+     "aciklama": "Majör stigmada kombine endoskopik hemostaz ve 72 saat IV PPİ uygulanır. Sızıntıda hemoklip ya da termal hemostaz, düz pigmentli lekede ve temiz tabanlı ülserde oral PPİ verilir.",
+     "sik_aciklamalari": {
+      "A": "Aktif kanama, görünür damar ya da pıhtı gibi majör stigmada kombine endoskopik hemostaz yapılır. Aktif kanama, görünür damar ve pıhtı majör stigmadır; bunlarda kombine hemostaz uygulanır ve ifade elenir.",
+      "B": "Majör stigmada endoskopik hemostazdan sonra 72 saat yüksek doz IV PPİ verilir ve ardından oral PPİ'ye geçilir. Yüksek doz PPİ, hemostazın ardından verilir; ifade doğru olduğu için seçenek elenir.",
+      "C": "Sızıntı şeklindeki kanamada hemoklip ya da termal hemostaz uygulanır ve günde iki kez oral PPİ verilir. Sızıntıda hemoklip ya da termal hemostaz kullanılır; ifade doğru olduğu için seçenek elenir.",
+      "D": "Düz pigmentli lekede yalnız oral PPİ verilir ve hasta erken taburcu edilir; epinefrin ve elektrokoagülasyon majör stigma içindir. İfade yanlış olduğu için doğru cevaptır.",
+      "E": "Temiz tabanlı ülserde oral PPİ yeterlidir ve hasta erken taburcu edilir. Bu düşük riskli bir ülserdir ve ek bir girişim gerekmez; ifade doğru olduğu için seçenek elenir."
+     },
+     "s": 32,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 20,
+     "id": "k3-11-gis-kanamalari-q37"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "metin": "Ağır hematokezyada öyküye göre tanı ve tedavi algoritmasını açıklar. (s. 33)",
+   "_s": [
+    33
+   ],
+   "_bp": "bp21",
+   "_baslik": "Ağır hematokezyada öyküye göre tanı ve tedavi algoritması",
+   "sorular": [
+    {
+     "zorluk": "zor",
+     "soru": "Belirgin risk faktörü olmayan 58 yaşında erkek hastada ağrısız ve ağır hematokezya gelişiyor; hemodinamik resüsitasyon sürmektedir. Aşağıdakilerden hangisi uygun ilk işlemdir?",
+     "secenekler": {
+      "A": "Kapsül endoskopi",
+      "B": "RBC sintigrafisi",
+      "C": "Anjiyografi",
+      "D": "Kolonik temizleme sonrası acil kolonoskopi",
+      "E": "Derin enteroskopi"
+     },
+     "dogru": "D",
+     "aciklama": "Ağır hematokezyada hemodinamik resüsitasyon sürerken risk faktörü yoksa kolonik temizleme ve acil kolonoskopi yapılır; kaynak bulunamazsa push enteroskopi, kapsül endoskopi, sintigrafi ya da anjiyografiye geçilir.",
+     "sik_aciklamalari": {
+      "D": "Belirgin risk faktörü olmayan ağrısız hematokezyada kolonik temizleme ve acil kolonoskopi yapılır. Hasta bu gruba girdiği için doğru cevaptır. Bağırsak temizlenince endoskopist kanama kaynağını daha rahat görür.",
+      "A": "Kapsül endoskopi, kolonoskopide kaynak bulunamadığında push enteroskopiden sonra başvurulan bir tetkiktir. Hasta henüz kolonoskopiden geçmediği için bu tetkike geçilmez; ilk işlem kolonik temizleme ve acil kolonoskopidir.",
+      "B": "RBC sintigrafisi, kolonoskopide kaynak bulunamadığında kapsül endoskopiyle birlikte seçenek olarak sayılan bir yöntemdir. Hastaya ilk işlem olarak uygulanmaz; önce acil kolonoskopi yapılır.",
+      "C": "Anjiyografi, kolonoskopide kaynak bulunamayan ağır hematokezyada başvurulan basamaklardan biridir. İlk işlem değil, sonraki basamaktır. Bu tetkik yaklaşımın sonraki aşamalarında kullanılır.",
+      "E": "Derin enteroskopi ya da cerrahi, kapsül endoskopi, sintigrafi ve anjiyografiyle de kaynak bulunamadığında düşünülür. İlk işlem değildir. Bu yöntem algoritmanın en son basamağına yakındır."
+     },
+     "s": 33,
+     "gorsel": true,
+     "kazanim": 21,
+     "id": "k3-11-gis-kanamalari-q38"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Hemoroid öyküsü olan 52 yaşında erkek hasta ağır hematokezya ile başvuruyor ve hemodinamik resüsitasyon sürüyor. Aşağıdakilerden hangisi bu öyküye göre uygun değerlendirmedir?",
+     "secenekler": {
+      "A": "Anoskopi ve fleksibl sigmoidoskopi",
+      "B": "EGD ve push enteroskopi",
+      "C": "Kapsül endoskopi",
+      "D": "RBC sintigrafisi",
+      "E": "Derin enteroskopi"
+     },
+     "dogru": "A",
+     "aciklama": "Hemoroid, pelvik radyasyon, kolit ya da ishal öyküsünde anoskopi ve fleksibl sigmoidoskopi yapılır; siroz, ülser, melena ya da hematemez öyküsünde EGD ve push enteroskopi tercih edilir.",
+     "sik_aciklamalari": {
+      "A": "Hastanın öyküsü bu gruba girdiği için doğru cevaptır. Hemoroid öyküsünde ilk bakılan yer anorektal bölgedir; bu yüzden anoskopi ve fleksibl sigmoidoskopi seçilir.",
+      "B": "EGD ve/veya push enteroskopi, siroz, ülser, melena ya da hematemez öyküsünde yapılır. Hemoroid öyküsünde ilk değerlendirme bu değildir. Bu işlem üst kaynağı gösteren öykülerde yapılır.",
+      "C": "Kapsül endoskopi, kolonoskopide kaynak bulunamayan hastada sonraki basamak olarak düşünülür. Öyküde hemoroid olduğu için önce anorektal bölge görülmelidir; kapsül endoskopiye bu aşamada geçilmez.",
+      "D": "RBC sintigrafisi, kolonoskopide kaynak bulunamadığında kapsül endoskopi ve anjiyografiyle birlikte sayılan bir yöntemdir. Bu görüntüleme, anorektal bölge ve kolon endoskopik olarak değerlendirilip kaynak bulunamadıktan sonra gelir; hemoroid öyküsünde ilk adım olamaz.",
+      "E": "Derin enteroskopi, kaynak bulunamayan kanamada en geç başvurulan yöntemlerdendir. Hemoroid öyküsünde anorektal bölgeye bakmadan derin enteroskopiye geçmek algoritmayı atlamak olur."
+     },
+     "s": 33,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 21,
+     "id": "k3-11-gis-kanamalari-q39"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "metin": "Varis kanamasında band ligasyonu, siyanoakrilat ve balon tamponad gibi girişimleri açıklar. (s. 35)",
+   "_s": [
+    35
+   ],
+   "_bp": "bp22",
+   "_baslik": "Varis kanamasında endoskopik ve mekanik girişimler: band ligasyonu, siyanoakrilat ve balon tamponad",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Özofagus varis kanamasında kanama stigması taşıyan varise uygulanan endoskopik yöntem aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Epinefrin enjeksiyonu",
+      "B": "Termal probe ile temas koagülasyonu",
+      "C": "Endoskopik band ligasyonu",
+      "D": "Argon plazma koagülasyonu",
+      "E": "Over-the-scope klips"
+     },
+     "dogru": "C",
+     "aciklama": "Özofagus varis kanamasında stigmalı varis endoskopik band ligasyonu ile bantlanır; epinefrin ve temas koagülasyonu duodenal ülsere, argon plazma jejunal ektaziye, over-the-scope klips pilorik kanal ülserine uygulanır.",
+     "sik_aciklamalari": {
+      "C": "Kanama stigması taşıyan özofagus varisleri endoskopik band ligasyonu ile bantlanır. Varis kanamasında uygulanan yöntem bu olduğu için doğru cevaptır. Bu yöntemde varisin etrafına lastik bant takılır.",
+      "A": "Epinefrin enjeksiyonu, görünür damarlı ve yapışık pıhtılı duodenal ülserde uygulanır. Özofagus varisinin bantlanması için kullanılmaz. Bu tedavi ülserin damarına yöneliktir, varise değil.",
+      "B": "Termal probe ile temas koagülasyonu, duodenal ülser tedavisinde kullanılır. Varisi bantlayan bir yöntem değildir. Bu işlemde ısıtılan prob ülser tabanına bastırılır.",
+      "D": "Argon plazma koagülasyonu, çift balon enteroskopi ile saptanan jejunal vasküler ektazinin ablasyonunda kullanılır. Özofagus varisine uygulanan yöntem değildir. Bu yöntem ince barsaktaki damarsal lezyonlarda kullanılır.",
+      "E": "Over-the-scope klips, scope üzerinden takılan ve pilorik kanal ülserinde hemostaz sağlayan klipstir. Özofagus varisi için kullanılan yöntem değildir. Bu klips, scope ucuna takılan bir başlıktan ülser üzerine bırakılır."
+     },
+     "s": 35,
+     "gorsel": true,
+     "kazanim": 22,
+     "id": "k3-11-gis-kanamalari-q40"
+    },
+    {
+     "zorluk": "zor",
+     "soru": "Aşağıdakilerden hangisi varis kanamasında kullanılan yöntemlerden biri değildir?",
+     "secenekler": {
+      "A": "Endoskopik band ligasyonu",
+      "B": "Argon plazma koagülasyonu",
+      "C": "Siyanoakrilat enjeksiyonu",
+      "D": "Gastrik ve özofageal balonlu tamponad tüpü",
+      "E": "TİPS"
+     },
+     "dogru": "B",
+     "aciklama": "Varis kanamasında band ligasyonu, siyanoakrilat enjeksiyonu, balonlu tamponad tüpü ve gerekirse TİPS kullanılır; argon plazma koagülasyonu jejunal vasküler ektazide uygulanır.",
+     "sik_aciklamalari": {
+      "A": "Band ligasyonu, kanama stigması taşıyan özofagus varislerine uygulanan endoskopik bantlama yöntemidir. Bu yöntemde özofagus varisine bant takılır; varis kanamasında kullanıldığı için seçenek elenir.",
+      "B": "Argon plazma koagülasyonu, jejunal vasküler ektazinin ablasyonunda kullanılır. Varis kanamasında uygulanan yöntemler arasında yer almadığı için doğru cevaptır. Bu yöntem varise değil, ince barsaktaki damar lezyonuna uygulanır.",
+      "C": "Siyanoakrilat, doku yapıştırıcısıdır ve varis kanamasında enjeksiyonla uygulanan yöntemlerden biridir. Varis kanamasında kullanıldığı için elenir. Varis içine verilen bu yapıştırıcı kanamayı durdurur.",
+      "D": "Gastrik ve özofageal balonlu tamponad tüpü, varis kanamasında kullanılan mekanik yöntemlerdendir. Tüpün gastrik ve özofageal olmak üzere iki ayrı balonu vardır; varis kanamasında kullanıldığı için seçenek elenir.",
+      "E": "TİPS, endoskopik tedaviye rağmen kanama sürdüğünde başvurulan girişimsel radyoloji yöntemlerindendir. Süren kanamada kullanıldığı için bu soruda elenir. Bu girişim karaciğer damarlarında yeni bir yol oluşturarak basıncı azaltır."
+     },
+     "s": 35,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 22,
+     "id": "k3-11-gis-kanamalari-q41"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "metin": "Epinefrin enjeksiyonu, klips, termal koagülasyon ve argon plazma gibi hemostaz yöntemlerini açıklar. (s. 36-39)",
+   "_s": [
+    36,
+    37,
+    38,
+    39
+   ],
+   "_bp": "bp23",
+   "_baslik": "Endoskopik hemostaz yöntemleri: epinefrin enjeksiyonu, klips, termal koagülasyon ve argon plazma",
+   "sorular": []
+  },
+  {
+   "no": 24,
+   "metin": "Tekrarlayan kanama için bağımsız risk faktörlerini ve Forrest sınıfına göre yeniden kanama oranlarını açıklar. (s. 40)",
+   "_s": [
+    40
+   ],
+   "_bp": "bp24",
+   "_baslik": "Tekrarlayan kanama riski: bağımsız risk faktörleri ve Forrest sınıfına göre yeniden kanama oranları",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Endoskopik hemostaz uygulanmayan peptik ülser kanamasında yeniden kanama riski yaklaşık %50 olan stigma aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Aktif arteriyel kanama (Forrest 1a)",
+      "B": "Yapışık pıhtı (Forrest 2b)",
+      "C": "Temiz taban (Forrest 3)",
+      "D": "Görünür damar (Forrest 2a)",
+      "E": "Düz pigmentli leke (Forrest 2c)"
+     },
+     "dogru": "D",
+     "aciklama": "Hemostaz yapılmazsa yeniden kanama riski Forrest 1a grubunda %90, 2a grubunda %50 olur. 2b grubunda %33, 3 grubunda %3 olarak verilir.",
+     "sik_aciklamalari": {
+      "D": "Görünür damar, Forrest 2a grubuna karşılık gelir ve endoskopik hemostaz yapılmazsa yeniden kanama riski yaklaşık %50'dir. Soruda verilen oran bu stigmaya ait olduğu için doğru cevaptır.",
+      "A": "Aktif arteriyel kanama, Forrest 1a grubudur ve yeniden kanama riski %90 ile en yüksektir. Sorudaki yaklaşık %50 oranı bu grubun oranı değildir.",
+      "B": "Yapışık pıhtı, Forrest 2b grubudur ve yeniden kanama riski yaklaşık %33 olarak verilir. Bu oran sorudaki orandan düşüktür. Sorulan oran %50 olduğu için bu daha düşük oranlı grup doğru cevap olmaz.",
+      "C": "Temiz taban, Forrest 3 grubudur ve yeniden kanama riski yalnız %3 olarak verilir. Bu çok düşük risk sorudaki orana uymaz.",
+      "E": "Düz pigmentli leke Forrest 2c grubudur. Hemostaz yapılmazsa yeniden kanama riski %10-25 arasındadır; %50 değildir. Sorulan oran bu gruptan çok daha yüksektir."
+     },
+     "s": 40,
+     "gorsel": true,
+     "kazanim": 24,
+     "id": "k3-11-gis-kanamalari-q42"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülser kanamasında tekrarlayan kanama için OR 13,9 ile bildirilen bağımsız risk faktörü aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Duodenum arka duvar ülseri",
+      "B": "Küçük kurvatur mide ülseri",
+      "C": "Pilorik kanal ülseri",
+      "D": "Duodenum üst duvar ülseri",
+      "E": "Temiz tabanlı ülser"
+     },
+     "dogru": "D",
+     "aciklama": "Tekrarlayan kanamada duodenum üst duvar ülseri OR 13,9, arka duvar ülseri OR 9,2 ile bağımsız risk faktörüdür; aktif kanama, yüksek riskli stigma, ≥2 cm ülser ve şok da risk faktörleridir.",
+     "sik_aciklamalari": {
+      "D": "Duodenum üst duvar ülseri, tekrarlayan kanama için OR 13,9 ile yüksek değerli bağımsız risk faktörü olarak bildirilir. Soruda verilen OR değeri bu yerleşime ait olduğundan doğru cevaptır.",
+      "A": "Duodenum arka duvar ülseri de tekrarlayan kanamanın bağımsız risk faktörüdür ancak OR değeri 9,2 olarak bildirilir. Soruda sorulan 13,9 değerinden düşüktür.",
+      "B": "Küçük kurvatur yüksek yerleşimli ülser tabloda risk faktörleri arasındadır ancak OR değeri 2,79'dur. Sorulan 13,9 değeri duodenum üst duvar ülserine aittir.",
+      "C": "Pilorik kanal ülseri, OR 13,9 ile anılan yerleşim değildir. Pilorik kanal ülserinde over-the-scope klips ile hemostaz sağlanır. Bu yerleşim için OR değeri bildirilmemiştir.",
+      "E": "Temiz tabanlı ülser Forrest 3 grubudur ve yeniden kanama riski %3 olarak verilir. Risk faktörü değil, düşük riskli bir bulgudur."
+     },
+     "s": 40,
+     "gorsel": true,
+     "kazanim": 24,
+     "id": "k3-11-gis-kanamalari-q43"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi peptik ülser kanamasında tekrarlayan kanama için bağımsız risk faktörlerinden biri değildir?",
+     "secenekler": {
+      "A": "Duodenum arka duvar ülseri",
+      "B": "Temiz tabanlı ülser",
+      "C": "Aktif kanama",
+      "D": "≥2 cm çaplı ülser",
+      "E": "Şok"
+     },
+     "dogru": "B",
+     "aciklama": "Tekrarlayan kanamanın bağımsız risk faktörleri duodenum üst ve arka duvar ülseri, aktif kanama, yüksek riskli stigma, ≥2 cm ülser ve şoktur; temiz tabanlı ülser düşük risklidir.",
+     "sik_aciklamalari": {
+      "A": "Duodenum arka duvar ülseri, tekrarlayan kanama için OR 9,2 ile bildirilen bağımsız risk faktörüdür. Risk faktörü olduğu için bu soruda elenir.",
+      "B": "Temiz tabanlı ülser Forrest 3 grubudur ve yeniden kanama riski %3 olarak verilir. Bağımsız risk faktörleri arasında yer almadığı için doğru cevaptır.",
+      "C": "Aktif kanama, tekrarlayan kanama için bağımsız risk faktörleri arasında sayılır ve Forrest IA grubunda yeniden kanama riski %90 ile en yüksektir. Süren kanama yeniden kanamayı öngörür; faktör olduğu için seçenek elenir.",
+      "D": "Ülser boyutunun ≥2 cm olması, duodenum üst duvar ülseri ve şokla birlikte tekrarlayan kanamanın bağımsız risk faktörleri arasında sayılır. Büyük ülser yeniden kanamayı öngörür; faktör olduğu için seçenek elenir.",
+      "E": "Şok, tekrarlayan kanama için bağımsız risk faktörleri arasında sayılır ve ciddi kanamanın tanım ölçütlerindendir. Şok klinik faktörlerdendir; faktör olduğu için seçenek elenir."
+     },
+     "s": 40,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 24,
+     "id": "k3-11-gis-kanamalari-q44"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "metin": "Peptik ülser kanamasında kötü prognoz belirleyicilerini sayar. (s. 41)",
+   "_s": [
+    41
+   ],
+   "_bp": "bp25",
+   "_baslik": "Peptik ülser kanamasında kötü prognoz belirleyicileri",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Peptik ülser kanamasında kötü prognoz belirleyicisi olan ülser yerleşimi aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Temiz tabanlı mide ülseri",
+      "B": "Duodenal bulbus arka duvar ülseri",
+      "C": "Düz pigmentli lekeli duodenal ülser",
+      "D": "Sızıntı şeklinde kanayan mide ülseri",
+      "E": "Antrum yerleşimli sığ mide ülseri"
+     },
+     "dogru": "B",
+     "aciklama": "Küçük kurvatur yüksek yerleşimli mide ülseri ve duodenal bulbus arka duvar ülseri, komşu arterler nedeniyle kötü prognoz belirleyicisidir.",
+     "sik_aciklamalari": {
+      "B": "Duodenal bulbus arka duvar ülseri gastroduodenal arter komşuluğunda yer alır ve yüksek kanama riski taşır; bu nedenle kötü prognoz belirleyicisidir. Bu yüzden doğru cevaptır.",
+      "A": "Temiz tabanlı ülser Forrest 3 grubudur ve yeniden kanama riski %3 ile düşüktür. Kötü prognoz belirleyicisi sayılmaz. Yerleşimi de kanama riskini artıran bir yer değildir.",
+      "C": "Düz pigmentli leke taşıyan ülser düşük riskli bir stigmadır ve hastaya oral PPİ ile erken taburculuk uygulanır. Kötü prognoz belirleyicisi değildir.",
+      "D": "Sızıntı şeklinde kanayan ülserde hemoklip ya da termal hemostaz yapılır ve günde iki kez oral PPİ verilir. Yerleşimi nedeniyle kötü prognoz belirleyicisi sayılan bir bulgu değildir.",
+      "E": "Kötü prognoz belirleyicisi olarak sayılan yerleşimler küçük kurvatur yüksek yerleşimli mide ülseri ve duodenal bulbus arka duvar ülseridir. Antrum yerleşimli sığ mide ülseri bu listede yer almaz."
+     },
+     "s": 41,
+     "gorsel": true,
+     "kazanim": 25,
+     "id": "k3-11-gis-kanamalari-q45"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi peptik ülser kanamasında kötü prognoz belirleyicilerinden biri değildir?",
+     "secenekler": {
+      "A": "Yaş >60",
+      "B": "Hastanede başlayan kanama",
+      "C": "Nazogastrik tüpte berrak içerik gelmesi",
+      "D": "Koagülopati",
+      "E": "Şok ya da ortostatik hipotansiyon"
+     },
+     "dogru": "C",
+     "aciklama": "Peptik ülser kanamasında yaş >60, hastanede başlayan kanama, ağır komorbidite, şok, nazogastrik tüpte taze kan ve koagülopati kötü prognoz göstergesidir.",
+     "sik_aciklamalari": {
+      "A": "Yaş >60, peptik ülser kanamasında kötü prognoz belirleyicilerinin başında yer alır ve hastanın dayanıklılığının azaldığını gösterir. Prognoz belirleyicilerinin ilk maddesidir; belirleyici olduğu için seçenek elenir.",
+      "B": "Hastanede başlayan kanama, hastanın başka bir hastalık nedeniyle yatarken kanamasıdır ve kötü prognoz belirleyicisidir. Belirleyici olduğu için elenir. Yani yatarak tedavi gören hastada kanamanın başlaması prognozu kötüleştirir.",
+      "C": "Kötü prognoz belirleyicileri arasında nazogastrik tüpte taze kan bulunması sayılır; berrak içerik gelmesi böyle bir belirleyici değildir. Bu yüzden doğru cevaptır.",
+      "D": "Koagülopati pıhtılaşma bozukluğunu anlatır ve kötü prognoz belirleyicileri arasında sayılır. Pıhtılaşma bozukluğu kanamanın durmasını zorlaştırır. Prognoz belirleyicisi olduğu için seçenek elenir.",
+      "E": "Şok ya da ortostatik hipotansiyon, hemodinamik bozulmayı gösterir ve kötü prognoz belirleyicisidir. Hemodinamik bozulma şok ya da ortostatik hipotansiyon olarak ortaya çıkar. Belirleyici olduğu için seçenek elenir."
+     },
+     "s": 41,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 25,
+     "id": "k3-11-gis-kanamalari-q46"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "metin": "Endoskopik tedavi başarısız olduğunda tekrar endoskopi, cerrahi, embolizasyon ve TİPS basamaklarını açıklar. (s. 42)",
+   "_s": [
+    42
+   ],
+   "_bp": "bp26",
+   "_baslik": "Endoskopik tedavi başarısız olursa: tekrar endoskopi, cerrahi, embolizasyon ve TİPS",
+   "sorular": [
+    {
+     "zorluk": "kolay",
+     "soru": "Endoskopik hemostazın 2 kez uygulanmasına rağmen kanaması süren hastada sıradaki seçenek aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Yalnız oral PPİ ile izlem",
+      "B": "Kapsül endoskopi",
+      "C": "Erken taburculuk",
+      "D": "Terlipressin idame dozuna geçilmesi",
+      "E": "Cerrahi ya da girişimsel radyoloji"
+     },
+     "dogru": "E",
+     "aciklama": "Endoskopik tedavi 2 kez yapılmalıdır; kanama sürerse cerrahi ya da girişimsel radyoloji, yani embolizasyon veya TİPS uygulanır.",
+     "sik_aciklamalari": {
+      "E": "Endoskopik tedavi 2 kez uygulanmasına rağmen kanama sürerse cerrahi ya da girişimsel radyolojiye geçilir; embolizasyon ve TİPS girişimsel radyoloji yöntemleridir. Bu yüzden doğru cevaptır.",
+      "A": "Yalnız oral PPİ ile izlem, temiz tabanlı ülser gibi düşük riskli bulgularda yeterlidir. Süren kanamada tedavi basamağı bu değildir. Bu yaklaşım kanaması durmuş, düşük riskli hastaya uygulanır.",
+      "B": "Kapsül endoskopi, kaynağı bulunamayan kanamada kullanılan ileri bir tetkiktir. Kaynağı bilinen ama endoskopik hemostazla durmayan kanamada sıradaki basamak değildir. Bu tetkik odağı arayan bir yöntemdir, tedavi edici bir basamak değildir.",
+      "C": "Erken taburculuk, düşük riskli ülserlerde oral PPİ ile uygulanır. Kanaması süren hastada güvenli bir seçenek değildir. Çünkü hastada yeniden kanama riski yüksektir.",
+      "D": "Terlipressin idame, varis kanamasında endoskopik tedavi sonrasında 6x1 mg olarak 5 gün verilen vazoaktif tedavidir. Başarısız endoskopik hemostazda sıradaki basamak değildir."
+     },
+     "s": 42,
+     "kazanim": 26,
+     "id": "k3-11-gis-kanamalari-q47"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "metin": "Odak bulunamayan kanamayı overt ve occult olarak ayırır ve ileri tetkikleri sayar. (s. 43-44)",
+   "_s": [
+    43,
+    44
+   ],
+   "_bp": "bp27",
+   "_baslik": "Odak bulunamayan kanama (obscure GİSK): overt ve occult ayrımı ve ileri tetkikler",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Overt ve occult olarak ayrılan, odak bulunamayan GİS kanamanın tanısı aşağıdakilerden hangisidir?",
+     "secenekler": {
+      "A": "Obscure GİS kanama",
+      "B": "Ciddi GİS kanama",
+      "C": "Varis kanaması",
+      "D": "Üst GİS non-varis kanama",
+      "E": "Ağır hematokezya"
+     },
+     "dogru": "A",
+     "aciklama": "Odak bulunamayan kanama obscure GİSK olarak adlandırılır; overt görünür, occult gizli kanamadır ve 2 farklı endoskopistin yaptığı endoskopi ile kolonoskopiden sonra ileri tetkikler istenir.",
+     "sik_aciklamalari": {
+      "A": "Odak bulunamayan kanama obscure GİSK olarak adlandırılır ve overt (görünür) ile occult (gizli) olarak ayrılır. Soruda tarif edilen sınıflama bu olduğu için doğru cevaptır.",
+      "B": "Ciddi GİS kanama; şok, ortostatik hipotansiyon, hemoglobinde 2 g/dl düşüş ya da 2 ünite ES replasmanı ile tanımlanır. Overt-occult ayrımı bu tanıma ait değildir, odak bulunamayan kanamaya aittir.",
+      "C": "Varis kanaması, özofagus ya da mide varislerinden kaynaklanır ve somatostatin, oktreotid ya da terlipressinle tedavi edilir. Overt-occult ayrımı bu başlığın parçası değildir.",
+      "D": "Üst GİS kanamaları varis dışı (non-varis) ve varis kanamaları olarak iki gruba ayrılır. Overt-occult ayrımı kanamanın kaynağına değil, odak bulunamamasına bağlıdır.",
+      "E": "Ağır hematokezya, kolondan kaynaklanan kanamaların çoğunu oluşturan ve divertikülozisin ilk sırada olduğu bir tablodur. Overt-occult ayrımı odak bulunamayan kanamaya aittir."
+     },
+     "s": 43,
+     "kazanim": 27,
+     "id": "k3-11-gis-kanamalari-q48"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Odak bulunamayan kanamada 2 farklı endoskopist tarafından yapılan endoskopi ve kolonoskopiden sonra başvurulan ileri tetkiklerden hangisi değildir?",
+     "secenekler": {
+      "A": "Sintigrafi",
+      "B": "BT anjiyografi",
+      "C": "Rektal tuşe",
+      "D": "Enteroskopi",
+      "E": "Kapsül endoskopi"
+     },
+     "dogru": "C",
+     "aciklama": "Odak bulunamayan kanamada 2 farklı endoskopist tarafından endoskopi ve kolonoskopi yapılır; sonra sintigrafi, BT anjiyografi, enteroskopi ve kapsül endoskopi kullanılır.",
+     "sik_aciklamalari": {
+      "A": "Sintigrafi, 2 farklı endoskopist tarafından yapılan endoskopi ve kolonoskopiden sonra odak bulunamayan kanamada kullanılan tetkiklerden biridir. Sintigrafi, kanayan bölgeyi işaretli kan hücreleriyle aramaya yarar. Odak bulunamayan kanamada başvurulan ileri tetkiklerdendir; bu yüzden seçenek elenir.",
+      "B": "BT anjiyografi, endoskopi ve kolonoskopiden sonra odak bulunamayan kanamada kullanılan tetkiklerdendir. BT anjiyografi kanayan damarı görüntülemeye yarar. İleri tetkikler arasında yer aldığı için seçenek elenir.",
+      "C": "Rektal tuşe, her kanama hastasında yapılan temel bir muayenedir ve ileri bir görüntüleme ya da endoskopik tetkik değildir. Odak bulunamayan kanamada başvurulan ileri tetkikler arasında yer almadığı için doğru cevaptır.",
+      "D": "Enteroskopi, odak bulunamayan kanamada ince barsağı değerlendirmek için kullanılan tetkiklerdendir. Enteroskopi endoskopla ince barsağa ulaşmayı sağlar. Odak arayan ileri tetkikler arasında olduğundan seçenek elenir.",
+      "E": "Kapsül endoskopi, odak bulunamayan kanamada kullanılan ileri tetkiklerdendir. Kapsül endoskopi yutulan kapsülle ince barsağı görüntüler. Bu da ileri tetkiklerden biri olduğu için seçenek elenir."
+     },
+     "s": 44,
+     "uslup": "hoca",
+     "kazanim": 27,
+     "id": "k3-11-gis-kanamalari-q49"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "metin": "Obscure GİS kanama nedenlerini ve şiddetli overt obscure kanama algoritmasını açıklar. (s. 45-46)",
+   "_s": [
+    45,
+    46
+   ],
+   "_bp": "bp28",
+   "_baslik": "Obscure GİS kanama nedenleri ve şiddetli overt obscure kanama algoritması",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi odak bulunamayan GİS kanamanın nedenleri arasında sayılmaz?",
+     "secenekler": {
+      "A": "Cameron lezyonu",
+      "B": "Dieulafoy lezyonu",
+      "C": "Meckel divertikülü",
+      "D": "İnce barsak anjiyoektazisi",
+      "E": "Peptik ülser hastalığı"
+     },
+     "dogru": "E",
+     "aciklama": "Obscure GİS kanamanın nedenleri üst GİS'te Cameron lezyonu, Dieulafoy lezyonu ve gastrik antral vasküler ektazidir. İnce barsakta anjiyoektazi, Meckel divertikülü ve neoplazm, kolonda ise anjiyoektazi, divertikülozis ve hemoroid sayılır.",
+     "sik_aciklamalari": {
+      "A": "Cameron lezyonu, büyük hiatal herni ile birlikte bulunan bir üst GİS lezyonudur ve odak bulunamayan kanama nedenleri arasında sayılır. Üst GİS nedenleri arasında sayılır; bu yüzden seçenek elenir.",
+      "B": "Dieulafoy lezyonu, altında mukozal lezyon bulunmayan fışkıran damardır ve odak bulunamayan kanama nedenleri arasında sayılır. Hem üst GİS hem ince barsak nedenleri arasında sayılır; bu yüzden seçenek elenir.",
+      "C": "Meckel divertikülü, ince barsakta odak bulunamayan kanama nedenleri arasında sayılır ve 40 yaş ve altında açıklanamayan kanamayla ilişkilidir. İnce barsak nedenleri arasında sayılır; bu yüzden seçenek elenir.",
+      "D": "Anjiyoektazi, ince barsakta ve kolonda odak bulunamayan kanama nedenleri arasında sayılan vasküler lezyondur. Obscure GİS kanamanın nedenleri üst GİS'te Cameron lezyonu, Dieulafoy lezyonu ve gastrik antral vasküler ektazidir.",
+      "E": "Peptik ülser, ciddi üst GİS kanamanın en sık nedenidir ve endoskopide gösterilebilir. Odak bulunamayan kanama yaygın üst GİS nedenleri dışlandıktan sonra söz konusu olduğundan nedenlerinden biri değildir; bu yüzden doğru cevaptır."
+     },
+     "s": 45,
+     "gorsel": true,
+     "uslup": "hoca",
+     "kazanim": 28,
+     "id": "k3-11-gis-kanamalari-q50"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "metin": "Kanama sonrası izlem ve ilk müdahale listesini açıklar. (s. 47)",
+   "_s": [
+    47
+   ],
+   "_bp": "bp29",
+   "_baslik": "Eve gidecek hasta için kanama sonrası izlem ve ilk müdahale listesi",
+   "sorular": [
+    {
+     "zorluk": "orta",
+     "soru": "Gastrik ülser kaynaklı üst GİS kanaması geçiren ve taburcu edilecek hastada aşağıdakilerden hangisi önerilir?",
+     "secenekler": {
+      "A": "Kontrol ÖGD ve biyopsi",
+      "B": "Terlipressin idame tedavisi",
+      "C": "PPİ'nin taburculukla birlikte kesilmesi",
+      "D": "Kapsül endoskopi uygulanması",
+      "E": "Rutin embolizasyon"
+     },
+     "dogru": "A",
+     "aciklama": "Gastrik ya da duodenal ülserde HP eradikasyonu verilir ve PPİ 1 ay sürdürülür; gastrik ülserde ayrıca kontrol ÖGD ve biyopsi önerilir.",
+     "sik_aciklamalari": {
+      "A": "Gastrik ülserde taburculuk sonrasında kontrol ÖGD ve biyopsi önerilir; ayrıca HP eradikasyonu verilir ve PPİ 1 ay sürdürülür. Bu yüzden doğru cevaptır.",
+      "B": "Terlipressin idame tedavisi, varis kanamasında endoskopik tedavi sonrasında 6x1 mg olarak 5 gün verilir. Gastrik ülser kanamasında taburculuk planına girmez.",
+      "C": "Taburculukla birlikte PPİ kesilmez; PPİ 1 ay devam edilir. Bu seçenek önerilen uygulamanın tersidir ve ülser iyileşmesini riske atar. Ülserin iyileşmesi için asit baskılaması en az bir ay sürmelidir.",
+      "D": "Kapsül endoskopi, odak bulunamayan kanamada başvurulan ileri bir tetkiktir. Kaynağı bilinen gastrik ülserde taburculuk planında yer almaz. Bu tetkik odağı bilinmeyen kanamalarda yapılır.",
+      "E": "Embolizasyon, endoskopik tedavi tekrarlanmasına rağmen kanama sürdüğünde düşünülen girişimsel radyoloji yöntemidir. Taburculuk planında rutin olarak yer almaz. Embolizasyon yalnız endoskopi tekrarlanıp başarısız olduğunda düşünülür."
+     },
+     "s": 47,
+     "kazanim": 29,
+     "id": "k3-11-gis-kanamalari-q51"
+    },
+    {
+     "zorluk": "orta",
+     "soru": "Aşağıdakilerden hangisi kanama hastasında ilk yapılacaklar arasında değildir?",
+     "secenekler": {
+      "A": "Oral alımın açılması ve beslenmeye başlanması",
+      "B": "Çift geniş damar yolu veya santral katater açılması",
+      "C": "PPİ başlanması",
+      "D": "Rektal tuşe yapılması",
+      "E": "Kan ve kan ürünlerinin rezerve edilmesi"
+     },
+     "dogru": "A",
+     "aciklama": "Kanama hastasında oral alım kapatılır, çift geniş damar yolu ya da santral katater açılır, PPİ başlanır, rektal tuşe yapılır ve kan ürünleri rezerve edilir.",
+     "sik_aciklamalari": {
+      "A": "Kanama hastasında oral alım açılmaz, aksine kapatılır. Beslenmeye başlanması ilk müdahale listesinde yer almadığı için doğru cevaptır. Çünkü hastada endoskopi ya da ameliyat gerekebilir.",
+      "B": "Kanama hastasında geniş çift damar yolu ya da santral katater açılır; bu, ilk müdahale listesinin maddelerindendir. Hızlı sıvı ve kan verebilmek için geniş damar yolu gerekir; bu yüzden ilk yapılacaklardandır ve seçenek elenir.",
+      "C": "PPİ başlanması kanama hastasında ilk müdahale listesinde yer alır ve taburculukta 1 ay sürdürülür. Üst kaynak olasılığı için PPİ erkenden başlanır; bu yüzden ilk yapılacaklardandır ve seçenek elenir.",
+      "D": "Rektal tuşe, her kanama hastasında unutulmaması gereken bir muayenedir ve ilk müdahale listesinde yer alır. Rektal tuşe kanamanın görünümünü ve rengini doğrudan gösterir; bu yüzden ilk yapılacaklardandır ve seçenek elenir.",
+      "E": "Kan ve kan ürünlerinin rezerve edilmesi, ilk müdahale listesinin maddelerinden biridir ve transfüzyon gerekebileceği için yapılır. Hasta kan kaybettiği için transfüzyon gerekebilir; bu yüzden ilk yapılacaklardandır ve seçenek elenir."
+     },
+     "s": 47,
+     "uslup": "hoca",
+     "kazanim": 29,
+     "id": "k3-11-gis-kanamalari-q52"
+    }
+   ]
+  }
+ ],
+ "sira": 11,
+ "tarih": "2026-12-10",
+ "soru_sayisi": 52
+}
