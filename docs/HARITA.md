@@ -23,7 +23,7 @@
 | `HOCA_TAHMIN_REHBERI.md` | Hocanın soracağı yerleri tahmin rehberi (sürüm v6; her test turunda genel kurallarla iyile | 941 | 2026-11-16 | 6 betik |
 | `HOCA_USLUBU_YONTEMI.md` | Hoca üslubu, kazanım haritası ve soru-yazım profili (2026-10-29) | 1458 | 2026-11-16 | AGENTS/CLAUDE, 4 betik |
 | `ICERIK_MOTORU_V3.md` | İçerik Motoru v3 — Kroki (L0/L1/L2), maliyet katmanlı model yönlendirme, canlı çizim ve te | 9303 | 2026-11-16 | AGENTS/CLAUDE, 30 betik |
-| `KLINIK_MOD.md` | Farmakoloji KLİNİK MOD — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09) | 1364 | izlenmiyor | AGENTS/CLAUDE, 8 betik |
+| `KLINIK_MOD.md` | Farmakoloji KLİNİK MOD — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09) | 1374 | 2026-12-09 | AGENTS/CLAUDE, 8 betik |
 | `KMB_2B_STIL.md` | KMB 2B Düz Çizgi Film Stili (sahne kitaplığı sözleşmesi) | 919 | 2026-11-16 | 18 betik |
 | `KMB_GORSEL_ASISTAN.md` | KMB Görsel Sesli Asistan — Yol Haritası ve İşletim | 1161 | 2026-11-18 | 5 betik |
 | `KURALLAR_ICERIK_HATTI.md` | İçerik Hattı Kuralları — İşletim Ayrıntısı (AGENTS.md'den taşındı, 2026-11-16) | 2894 | 2026-11-17 | AGENTS/CLAUDE |

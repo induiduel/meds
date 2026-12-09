@@ -68,7 +68,7 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 | K4 | onarım | yalnız hatalı parça, aynı yazar | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
 | K5 | denetçi | ders başına 1 ajan | tıbbi doğruluk + kaynak + vaka mantığı; bulgu → K4 | GEÇER |
 | K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` | 0 HATA |
-| K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı (H790) | 200 |
+| K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı + `cumle_zaman isaret kelime_zaman klip_zaman v2` dosyalarının rsync'i (dagit taşımaz, H790) | 200 |
 
 Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W` yüksek, `MEDS_CAPA_BOS_TAVAN=1.0`; imla, okunuş,
 üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
