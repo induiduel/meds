@@ -586,6 +586,7 @@
 - **H794** · K3 farmakoloji tam hat ölçümü: anlatıma çıkmış/görsel dilimi, tür adı kısaltması cümle sayacı, cikmis_konum K2+, runbook → hatalar/betik_altyapi.md
 - **H795** · Klinik mod: okunuş/çapa/çıkmış uyarısı/yineleme betikle (birlestir), doğrulanmış çıkmış statüden bağımsız → hatalar/betik_altyapi.md
 - **H796** · Klinik mod: 560 kelimelik paragraf klibi GPU belleğini aştı, sürücü çöktü → paragraf ≤150 kelime betikle → hatalar/betik_altyapi.md
+- **H798** · Klinik mod dahiliye: kuyruk parçası son tekrarı yuttu, madde imi, uzun çıkmış uyarısı, yinelenen uyarıda çıkmış kimliği kaybı → betik düzeltmeleri → hatalar/betik_altyapi.md
 - **H797** · Sesli ders "Yüksek"te de bozuk ses: otomatik kip takılma/bağlantı bilgisiyle sessizce 32 kbps kopyaya geçip ders boyu kalıyordu → düşük kopya yalnız kullanıcı isteğiyle, yavaşlıkta ders başına bir kez sorulur (`canliDersStore.ts` kaliteSor). Kural: kalite düşüren hiçbir geçiş kullanıcıya sormadan yapılmaz.
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

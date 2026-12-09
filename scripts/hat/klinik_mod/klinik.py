@@ -49,7 +49,10 @@ def tam_anahtar(k: str) -> dict:
     for x in json.loads((MEDS / "data/sesli_anlatim/dersler.json").read_text(encoding="utf-8")):
         if x["key"].startswith(k + "-") and not re.search(r"-(v[23]|oz|klinik)$", x["key"]):
             return x
-    sys.exit(f"{k}: dersler.json'da V1 yok")
+    m = kd(k) / "meta.json"   # V1'i olmayan ders (yalnız klinik sürüm, ör. dahiliye k3-09): key/no/baslik/deck/pdf elle
+    if m.exists():
+        return json.loads(m.read_text(encoding="utf-8"))
+    sys.exit(f"{k}: dersler.json'da V1 yok, klinik/meta.json da yok")
 
 
 # ---------------------------------------------------------------- hazirla
@@ -64,6 +67,36 @@ def _gorsel_sayfalar(pdf: Path) -> set[int]:
     boy = collections.Counter((s[3], s[4]) for s in satir)
     sablon = {b for b, c in boy.items() if c > max(3, n_sayfa // 2)}
     return {int(s[0]) for s in satir if (s[3], s[4]) not in sablon and int(s[3]) * int(s[4]) >= 40000}
+
+
+def _kokler(t: str) -> set[str]:
+    return {w[:5] for w in re.findall(r"[a-zçğıöşü]{5,}", t.lower().replace("İ", "i").replace("I", "ı"))}
+
+
+def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> dict[int, str]:
+    """Hoca dökümü (klinik/hoca.json, faster-whisper segmentleri) ~120 kelimelik pencerelere bölünür; her pencere slayt
+    kökleriyle en çok örtüştüğü parçaya gider (≥4 ortak kök). Parça başına en çok `ust` kelime, zaman sırasıyla."""
+    f = K / "hoca.json"
+    if not f.exists():
+        return {}
+    seg = [x["metin"].strip() for x in json.loads(f.read_text(encoding="utf-8")).get("segmentler", [])]
+    seg = [x for x in seg if len(x.split()) > 2 and not re.match(r"(MÜZİK|İzlediğiniz için)", x)]
+    pen, cur = [], []
+    for x in seg:
+        cur.append(x)
+        if sum(len(y.split()) for y in cur) >= 120:
+            pen.append(" ".join(cur)); cur = []
+    if cur:
+        pen.append(" ".join(cur))
+    pk = [_kokler(" ".join(sayf[s] for s in ss)) for ss in parca]
+    out: dict[int, list[str]] = collections.defaultdict(list)
+    for p in pen:
+        kk = _kokler(p)
+        sk = [len(kk & x) for x in pk]
+        i = max(range(len(pk)), key=lambda j: sk[j])
+        if sk[i] >= 4 and sum(len(y.split()) for y in out[i]) < ust:
+            out[i].append(p)
+    return {i: "\n".join(v) for i, v in out.items()}
 
 
 def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]:
@@ -99,12 +132,13 @@ def hazirla(k: str) -> None:
     D = OGR / k
     K = kd(k); K.mkdir(parents=True, exist_ok=True); (K / "gorsel").mkdir(exist_ok=True)
     sayf = {int(a): b for a, b in json.loads((D / "sayfalar.json").read_text(encoding="utf-8")).items()}
-    v1 = json.loads((D / "anlatim/v2/konusma_v2.json").read_text(encoding="utf-8"))
+    v1p = D / "anlatim/v2/konusma_v2.json"
+    v1 = json.loads(v1p.read_text(encoding="utf-8")) if v1p.exists() else {"bolumler": [], "baslik": tam_anahtar(k)["baslik"]}
     dog = {i for b in v1["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] for i in (c.get("cikmis") or [])}
     sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
     gor_atom = collections.defaultdict(list)
     pk = DEPO / k / "degerlendirme" / "paket.json"
-    A = json.loads(pk.read_text(encoding="utf-8")).get("atomik_bilgi_envanteri") or []
+    A = (json.loads(pk.read_text(encoding="utf-8")).get("atomik_bilgi_envanteri") or []) if pk.exists() else []
     A = A.get("atomlar", []) if isinstance(A, dict) else A
     for a in A:
         if a.get("gorsel") and a.get("s"):
@@ -130,6 +164,12 @@ def hazirla(k: str) -> None:
         cur.append(s); w += n
     if cur:
         parca.append(cur)
+    # H798: yalnız kaynakça/kapanış sayfası kalan son parça ayrı yazara gitmez (yazar "atla" der → son tekrar ve vaka yazılmaz)
+    if len(parca) > 1 and sum(len(sayf[x].split()) for x in parca[-1]) < 150:
+        son = parca.pop()
+        parca[-1] = parca[-1] + son
+    hoca = _hoca_dagit(K, sayf, parca)
+    notlar = sorted(int(f.stem[5:]) for f in (K / "ogrenci_not").glob("not_s*.png"))
     # çıkmışı en çok terim örtüşen parçaya ata
     def ort(q, ss):
         t = " ".join(sayf[s].lower() for s in ss)
@@ -153,6 +193,13 @@ def hazirla(k: str) -> None:
                 L += [f"  - {x}" for x in gor_atom[s]]
             if s in gsay:
                 L.append(f"GÖRSEL VAR → Read ile bak ve içindeki bilgiyi anlat: {K}/gorsel/s{s:02d}.png")
+            if s in notlar:
+                L.append(f"ÖĞRENCİ NOTU (derste slayta elle yazılan pembe ekler) → Read: {K}/ogrenci_not/not_s{s:02d}.png")
+            L.append("")
+        if hoca.get(i - 1):
+            L.append("## Hocanın bu sayfalarda derste söyledikleri (ses dökümü; konuşma dili, yazım hatası olabilir)")
+            L.append("Slayttaki bilgiyi açmak, örneklemek, sınav uyarısını almak için kullan. Dökümdeki anlaşılmaz yeri yazma.")
+            L.append(hoca[i - 1])
             L.append("")
         qs = pc.get(i - 1, [])
         if qs:
@@ -210,6 +257,8 @@ SIMGE = {"%": "yüzde ", "≥": " büyük eşit ", "≤": " küçük eşit ", "�
 
 def normalle(s: str) -> str:
     s = re.sub(r"\[ç:[^\]]+\]", "", s)
+    s = re.sub(r"(?<=[A-Za-zÇĞİÖŞÜçğıöşü])(?=\d)", " ", s)    # Stx1 → "Stx bir" (bitişik okunuş "Stxbir" olmaz)
+    s = re.sub(r"(?<=\w)/(?=\w)", " ", s)                     # A/E lezyonu → "A E" (eğik çizgi okunmaz)
     s = re.sub(r"\s*\(([^()]{1,80})\)", r", \1,", s)          # parantez okunmaz → virgüllü ara söz
     s = re.sub(r",\s*([.!?,;:])", r"\1", s)
     for a, b in YUNAN.items():
@@ -244,6 +293,10 @@ def _capa(ses: str, satirlar: list[str]) -> list[str] | None:
 
 
 def _cumleler(t: str) -> list[str]:
+    # yazar madde imi / numara / kalın yazı kullanırsa (H798) betik temizler: "- Steroid. - Hiperparatiroidi" → iki cümle
+    t = re.sub(r"(^|\s)[-•*]\s+", r"\1", t)
+    t = re.sub(r"^\d+[.)]\s+", "", t)
+    t = t.replace("**", "")
     sys.path.insert(0, str(MEDS / "scripts"))
     from sik_aciklama import cumleler
     return [c.strip() for c in cumleler(t) if c.strip()]
@@ -322,7 +375,8 @@ GECMIS_CESIT = ["Geçmiş yıllarda bu konudan şöyle bir soru soruldu.", "Bu k
 
 def _v1_uyari(k: str) -> dict[str, list[dict]]:
     """Doğrulanmış çıkmışın V1'deki cümleleri: kimliği taşıyan uyarı cümlesi (H66; denetçiden geçmiş, özgün)."""
-    v1 = json.loads((OGR / k / "anlatim/v2/konusma_v2.json").read_text(encoding="utf-8"))
+    f = OGR / k / "anlatim/v2/konusma_v2.json"
+    v1 = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"bolumler": []}
     m: dict[str, list[dict]] = collections.defaultdict(list)
     for b in v1["bolumler"]:
         for p in b["paragraflar"]:
@@ -344,7 +398,12 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
                 ids = (cs[j - 1].get("cikmis") if j else []) or c.get("cikmis") or []
                 u = next((v1[i][0] for i in ids if v1.get(i)), None)
                 if u:
-                    c.update(ses=u["ses"], ekran=u["ekran"], cikmis=list(ids))
+                    t = u["ses"]
+                    ay = next((x for x in (";", ":") if x in t), None)
+                    if len(t.split()) > CUMLE_UST - 6 and ay:   # uzun V1 uyarısı (normalle kelime ekleyebilir) iki cümle (H798)
+                        a_, b_ = t.split(ay, 1)
+                        t = b_.strip()[:1].upper() + b_.strip()[1:]
+                    c.update(ses=t, ekran=t, cikmis=list(ids))
                     if j:
                         cs[j - 1]["cikmis"] = []
     var = {i for p in P for c in p["cumleler"] for i in c.get("cikmis") or []}
@@ -355,8 +414,16 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
         hedef = [p for p in P if p.get("tur") is None and p["sayfa"] == u["sayfa"]] or \
             sorted([p for p in P if p.get("tur") is None], key=lambda p: abs(p["sayfa"] - u["sayfa"]))[:1]
         if hedef:
-            hedef[0]["cumleler"].append({"ses": u["ses"], "ekran": u["ekran"], "duzey": 0, "vurgu": [], "slayt_adim": None,
-                                         "cikmis": [i], "spot": None, "ogrenci": None, "hoca": None, "slayt": None})
+            # V1 uyarısı 22 kelimeyi aşıyorsa noktalı virgülden iki cümleye bölünür; kimlik son cümlede (H798)
+            ps = [u["ses"]]
+            ay = next((x for x in (";", ":") if x in u["ses"]), None)
+            if len(u["ses"].split()) > CUMLE_UST - 6 and ay:
+                a_, b_ = u["ses"].split(ay, 1)
+                ps = [b_.strip()[:1].upper() + b_.strip()[1:]]   # genel önek atılır: rozet zaten gösterir, yinelenince birleşip uzuyordu
+            for j, t in enumerate(ps):
+                hedef[0]["cumleler"].append({"ses": t, "ekran": t, "duzey": 0, "vurgu": [], "slayt_adim": None,
+                                             "cikmis": [i] if j == len(ps) - 1 else [], "spot": None, "ogrenci": None,
+                                             "hoca": None, "slayt": None})
 
 
 def _yineleme_coz(d: dict) -> None:
@@ -375,6 +442,8 @@ def _yineleme_coz(d: dict) -> None:
                 n = " ".join(c["ses"].lower().split())
                 if len(n) >= 25 and n in gor:
                     if yeni and " ".join(yeni[-1]["ses"].lower().split()) == n:
+                        # aynı uyarı cümlesi iki ayrı çıkmış için gelebilir: düşerken kimlik kaybolmaz (H798)
+                        yeni[-1]["cikmis"] = list(dict.fromkeys((yeni[-1].get("cikmis") or []) + (c.get("cikmis") or [])))
                         continue
                     if yeni and len(yeni[-1]["ses"].split()) + len(c["ses"].split()) <= 26:
                         o = yeni[-1]
@@ -418,6 +487,24 @@ def atesman(cumleler: list[str]) -> float:
     return 198.825 - 40.175 * (sum(hece(w) for w in W) / len(W)) - 2.610 * (len(W) / len(cumleler))
 
 
+TEKRAR_ESIK = 0.8   # iki cümle köklerinin %80'i ortaksa aynı bilgi yinelenmiştir (kullanıcı kararı 2026-12-09: kendi içinde tekrar yok)
+
+
+def _tekrar(C: list[dict]) -> list[str]:
+    """Ders içi tekrar: ≥6 köklü cümle, daha önceki (bitişik olmayan) bir cümleyle Jaccard ≥ TEKRAR_ESIK. "Son tekrar"
+    bölümü (ders sonu özet, KLINIK_MOD §3) ve çıkmış uyarı cümleleri hariç."""
+    onceki: list[set[str]] = []
+    out = []
+    for j, c in enumerate(C):
+        if c.get("cikmis") or str(c.get("id", "")).startswith("son") or c.get("_son"):
+            continue
+        kk = _kokler(c["ses"])
+        if len(kk) >= 6 and any(len(kk & x) / len(kk | x) >= TEKRAR_ESIK for x in onceki[:-1]):
+            out.append(c["id"])
+        onceki.append(kk)
+    return out
+
+
 def kapi(k: str) -> int:
     K = kd(k)
     D = OGR / k
@@ -444,6 +531,14 @@ def kapi(k: str) -> int:
     vaka = [p for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "vaka"]
     if len(vaka) < len(plan["parcalar"]):
         hata.append(f"[vaka] klinik vaka paragrafı {len(vaka)} < parça {len(plan['parcalar'])} (her parça ≥1 vaka)")
+    for b in d["bolumler"]:
+        if re.search(r"tekrar|özet", b["baslik"], re.I):
+            for p in b["paragraflar"]:
+                for c in p["cumleler"]:
+                    c["_son"] = True
+    tek = _tekrar(C)
+    if tek:
+        hata.append(f"[tekrar] {len(tek)} cümle derste daha önce söylenmiş bilgiyi yineliyor (≥%{int(TEKRAR_ESIK*100)} ortak kök): {tek[:8]}")
     uzun = [c["id"] for c in C if len(c["ses"].split()) > CUMLE_UST]
     if uzun:
         hata.append(f"[okunus] {len(uzun)} cümle {CUMLE_UST} kelimeden uzun: {uzun[:8]}")
@@ -467,8 +562,11 @@ def kapi(k: str) -> int:
 
 def yayinla(k: str, yerel: bool) -> None:
     v1 = tam_anahtar(k)
-    h = json.loads((MEDS / f"data/sesli_anlatim/hizalama/{v1['key']}.json").read_text(encoding="utf-8"))
-    f = h["dosyalar"][0]
+    if v1.get("dosya"):   # meta.json (V1'siz ders)
+        h, f = {"deckId": v1["deckId"]}, v1["dosya"]
+    else:
+        h = json.loads((MEDS / f"data/sesli_anlatim/hizalama/{v1['key']}.json").read_text(encoding="utf-8"))
+        f = h["dosyalar"][0]
     kom = [sys.executable, str(MEDS / "scripts/uretim/ogrenci_drive/sesli_yayinla.py"), "--key", v1["key"] + "-klinik", "--no", str(v1["no"]),
            "--baslik", v1["baslik"] + " · Klinik mod", "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
            "--pdf-ad", f["name"], "--sayfa", str(f["pages"])]

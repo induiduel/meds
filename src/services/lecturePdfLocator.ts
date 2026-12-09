@@ -476,6 +476,27 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/3)Antimikrobik Ajanların Klinik Kullanımı.pdf', name: '3)Antimikrobik Ajanların Klinik Kullanımı.pdf', pages: 58, fileId: '1F6vjuNs6m9GHroSdUK1rzfjHPNHQZ8BN' } as SourceFile],
   },
+  // 2026-12-09 Kurul 3 İç Hastalıkları yalnız klinik mod dersleri (k3-09/10/11/15, V1 yok): okul PDF'i sanal desteyle bağlı.
+  'k3p-k3-09-peptik-ulser': {
+    title: 'Peptik Ülser',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/5)Peptik Ülser.pdf', name: '5)Peptik Ülser.pdf', pages: 51, fileId: '1LOsn4fraQ1z1eivbZiWA4j1tvVBUvfEK' } as SourceFile],
+  },
+  'k3p-k3-10-sarilikli-hastaya-yaklasim': {
+    title: 'Sarılıklı Hastaya Yaklaşım',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/8)Sarılıklı Hastaya Yaklaşım.pdf', name: '8)Sarılıklı Hastaya Yaklaşım.pdf', pages: 51, fileId: '1kr3Vw6Sh0qIJi8ycqrP9f3rQxehDeRAY' } as SourceFile],
+  },
+  'k3p-k3-11-gis-kanamalari': {
+    title: 'GİS Kanamaları (Üst ve Alt)',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/6)GIS Kanamaları.pdf', name: '6)GIS Kanamaları.pdf', pages: 48, fileId: '1tSkHDNU9k7R4_WcPeSQPDdoYr9tPeuSa' } as SourceFile],
+  },
+  'k3p-k3-15-siroz-ve-komplikasyonlari': {
+    title: 'Siroz ve Komplikasyonları',
+    decks: [],
+    files: [{ path: 'Kurul 3/İç Hastalıkları/7)Siroz ve komplikasyonları.pdf', name: '7)Siroz ve komplikasyonları.pdf', pages: 51, fileId: '1eprPE4gE9KbjW8oiOKaUHRn55Pk9Hncv' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],

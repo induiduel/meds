@@ -1,4 +1,4 @@
-# Farmakoloji KLİNİK MOD — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09)
+# KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09)
 
 Tek kaynak. Farmakoloji derslerinin `<tam anahtar>-klinik` sürümü bu belgeyle üretilir; tam içerik işçisinin süre, kelime,
 çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.
@@ -45,6 +45,18 @@ seçilmez").
    sesli metinde mümkünse açık ad. Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
    (imza, motor, fren, anahtar oyuncu), "bu ilaç/bu durumda" diye adsız paragraf açılışı, papağan tekrar.
 
+8. **Dahiliye (iç hastalıkları, kullanıcı kararı 2026-12-09):** klinik eksenler hastalık için: hastayı nasıl tanırsın (en tipik
+   tablo, alarm bulgusu); en çok neyle karışır ve nasıl ayırırsın; hangi test ne zaman, neden (ilk test / kesin tanı); tedavide
+   ilk seçim, ne zaman neyi vermezsin; komplikasyon ve acil durum; sınavda tuzak. Vaka: hasta öyküsü → "tanın ne / ilk ne
+   yaparsın / hangi tetkik?" → cevap → neden. Sınırlama yok, ama her bilgi dersin içinde **bir kez** anlatılır.
+9. **Kendi içinde tekrar YOK (kullanıcı kararı 2026-12-09):** önceki parçada anlatılan bilgi yeniden anlatılmaz, yalnız bir
+   cümleyle bağlanır ("az önce gördüğümüz portal hipertansiyon burada da…"). Sayfa dizini (`icindekiler.md`) hangi bilginin
+   hangi parçada olduğunu gösterir. Kapı ≥%80 ortak köklü cümleyi `[tekrar]` HATA sayar ("Son tekrar" bölümü hariç).
+10. **Hoca sesi ve öğrenci notu:** girdide "Hocanın bu sayfalarda söyledikleri" dökümü ve "ÖĞRENCİ NOTU" görseli (slayta
+   derste elle yazılan ekler) varsa ikisi de anlatıma işlenir: hocanın örneği, açıklaması, "sınavda sorarım" uyarısı;
+   notun eklediği bilgi. Döküm konuşma dilidir — bilgiyi al, sözü kopyalama; anlaşılmayan yeri yazma. "Hoca vurguladı" yalnız
+   dökümde açıkça söylendiyse. Kaynak dışı bilgi yine YASAK (kural 4: kaynak = slayt + hoca sesi + öğrenci notu).
+
 ## 4. Yazar çıktı biçimi (`klinik/parca_NN.md`)
 ```
 # B: Sülfonamidlerin etki mekanizması
@@ -57,6 +69,15 @@ Yirmi beş yaşında, gebeliğinin son ayındaki bir kadın idrar yolu enfeksiyo
 ## S: 1 atla: kapak alıntısı
 ```
 Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, JSON, kimlik YOK.
+
+## 4b. V1'i olmayan ders (yalnız klinik sürüm) ve kaynak hazırlığı
+- `meds_temp/ogrenci_ders/<k>/orijinal.pdf` + `sayfalar.json` (pdftotext sayfa başına) + `klinik/meta.json`
+  (`key` tam anahtar EKSİZ, `no`, `baslik`, `deckId` = `k3p-<key>`, `dosya` {path, name, pages, fileId}); sanal deste
+  `src/services/lecturePdfLocator.ts` `SANAL_DESTELER` ve PDF `meds_downloads/drive_root/<path>` (yerel + Oracle).
+- Hoca sesi: `scripts/uretim/ogrenci_drive/hoca_dokum_gpu.sh <ses> klinik/hoca.json` (GPU, ders başına ~2 dk); `hazirla`
+  dökümü 120 kelimelik pencerelerle slayt köklerine göre parçalara dağıtır (parça başına ≤1400 kelime).
+- Öğrenci notu (slayt çıktısına pembe kalemle yazılmış PDF): `klinik/ogrenci_not/not_sNN.png` yalnız mürekkepli sayfalar
+  (renk sayımı; tam not PDF'i yazara okutulmaz — token).
 
 ## 5. Aşamalar (sıra; ölçüm her aşamada `scripts/hat/tam_hat/olcum.py basla|bitir <ders> klinik_<aşama>`)
 | # | aşama | kim | komut / çıktı | kapı |

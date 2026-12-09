@@ -203,8 +203,8 @@ def main() -> int:
           f"`olcum.py bitir {a.ders} <aşama> --token <alt ajan total_tokens> --hata <kapı İLK koşu HATA> --tur <koşu sayısı>`; "
           f"rapor: `olcum.py rapor [{a.ders}]`.\n")
     # AGENTS kural 33 (2026-12-09): farmakoloji dersinde V1 tamamlanınca KLİNİK MOD sürümü ayrı hatla üretilir
-    if re.search(r"farmakoloji|ila[çc]|antibiyotik|antimikrob|antihelmin|kinolon|sülfonamid", f"{a.ders} {a.klasor}", re.I):
-        print("Farmakoloji: V1 bitince KLİNİK MOD sürümü (`<anahtar>-klinik`) — ayrı kurallar docs/KLINIK_MOD.md; "
+    if re.search(r"farmakoloji|dahiliye|i[çc] hastal|ila[çc]|antibiyotik|antimikrob|antihelmin|kinolon|sülfonamid", f"{a.ders} {a.klasor}", re.I):
+        print("Farmakoloji/Dahiliye: V1 bitince (V1 yoksa klinik/meta.json) KLİNİK MOD sürümü (`<anahtar>-klinik`) — ayrı kurallar docs/KLINIK_MOD.md; "
               "`python3 scripts/hat/klinik_mod/klinik.py hazirla <kısa key>` → yazar/parça → birlestir → kapi → denetçi → "
               "yayinla → `scripts/hat/klinik_mod/ses.sh`.\n")
     if a.sentez:
