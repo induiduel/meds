@@ -1,0 +1,499 @@
+#!/usr/bin/env python3
+"""Farmakoloji KLİNİK MOD sesli ders hattı (kullanıcı kararı 2026-12-09) — tek giriş, LLM çağırmaz.
+
+Klinik mod, bir farmakoloji dersinin `<tam anahtar>-klinik` sürümüdür: süre/kelime sınırı yok, PDF'teki her metin, tablo ve
+görsel eksiksiz, "ilkokul çocuğuna anlatır gibi" anlatılır; her ilaç klinik eksenlerle (en uygun klinik tablo, kullanılamayacağı
+durum, en etkili/en zararlı olduğu klinik, ne zaman/neden, farkları, dikkat, ayırt edici özellik) pekiştirilir; her parça klinik
+vaka sorusu ve ilgili çıkmış sorularla biter. Çizim/çapa/ara soru/örnek soru dosyası YOK. Kurallar: docs/KLINIK_MOD.md.
+
+  klinik.py hazirla  <k3-05>   → meds_temp/ogrenci_ders/<k>/klinik/: parca_NN.girdi.md (sayfa metni + görsel + çıkmış), plan.json
+  klinik.py birlestir <k3-05>  → yazar çıktıları (parca_NN.md) → klinik/konusma_v2.json (okunuş/rakam/çapa/kimlik BETİKLE)
+  klinik.py kapi     <k3-05>   → anlatım kapısı (sınırsız kip) + kapsam + çıkmış + vaka + okunabilirlik (Ateşman) — 0 HATA
+  klinik.py yayinla  <k3-05> [--yerel]  → sesli_yayinla.py --key <tam>-klinik (EMA işi kuyruğa girer)
+
+Yazar biçimi (parca_NN.md) — modele kimlik/çapa/JSON yazdırılmaz (token ve kapı hatası kaynağı, H795):
+  # B: <bölüm başlığı>
+  ## S: <sayfa no>            (isteğe bağlı ek: "vaka" = klinik vaka paragrafı, "cikmis" = çıkmış soru paragrafı)
+  <cümleler; satır başına bir ya da birkaç cümle>  [ç:<çıkmış id>]  (yalnız doğrulanmış çıkmış kimliği, cümle sonuna)
+  ## S: 1 atla: <neden>       (kapak/alıntı/kaynakça gibi içeriksiz sayfa)
+"""
+from __future__ import annotations
+import sys as _sys
+from pathlib import Path as _Path
+_d = _Path(__file__).resolve().parent
+while not (_d / "kok.py").exists() and _d != _d.parent:
+    _d = _d.parent
+if str(_d) not in _sys.path:
+    _sys.path.append(str(_d))
+import kok as _kok  # noqa: E402
+
+import argparse, collections, json, os, re, subprocess, sys
+from pathlib import Path
+
+MEDS = _kok.MEDS
+PROJE = MEDS.parent
+OGR = PROJE / "meds_temp" / "ogrenci_ders"
+DEPO = PROJE / "meds_database_v2" / "ders_bilgi"
+SA = MEDS / "scripts" / "uretim" / "sesli_anlatim"
+PARCA_SAYFA, PARCA_KELIME = 8, 1600   # bir yazar ajanın tek seferde eksiksiz yazabileceği girdi (ölçüm: 2026-12-09)
+ATESMAN_ALT = 50.0                    # Ateşman okunabilirlik: 50–69 "orta", 70+ "kolay" → hedef kolay–orta (≥50)
+CUMLE_UST = 22                        # ses cümlesi en çok 22 kelime (EMA nefesi + kolay okunuş)
+PARAGRAF_UST = 150                    # klip = paragraf; 450–560 kelimelik klip GPU belleğini aştı, sürücü çöktü (H796)
+
+
+def kd(k: str) -> Path:
+    return OGR / k / "klinik"
+
+
+def tam_anahtar(k: str) -> dict:
+    for x in json.loads((MEDS / "data/sesli_anlatim/dersler.json").read_text(encoding="utf-8")):
+        if x["key"].startswith(k + "-") and not re.search(r"-(v[23]|oz|klinik)$", x["key"]):
+            return x
+    sys.exit(f"{k}: dersler.json'da V1 yok")
+
+
+# ---------------------------------------------------------------- hazirla
+def _gorsel_sayfalar(pdf: Path) -> set[int]:
+    """Gerçek içerik görseli olan sayfalar: şablon/logo (sayfaların yarısından çoğunda tekrar eden boyut) ve küçük görseller elenir."""
+    try:
+        out = subprocess.run(["pdfimages", "-list", str(pdf)], capture_output=True, text=True, timeout=60).stdout.splitlines()[2:]
+    except Exception:
+        return set()
+    satir = [l.split() for l in out if l.strip()]
+    n_sayfa = len({int(s[0]) for s in satir}) or 1
+    boy = collections.Counter((s[3], s[4]) for s in satir)
+    sablon = {b for b, c in boy.items() if c > max(3, n_sayfa // 2)}
+    return {int(s[0]) for s in satir if (s[3], s[4]) not in sablon and int(s[3]) * int(s[4]) >= 40000}
+
+
+def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]:
+    """Bankadan konuyu ilgilendiren çıkmışlar: dersin özgül terimleri (≥2 kez geçen, bankada seyrek) ile en az 2 terim örtüşen."""
+    kel = collections.Counter(w for w in re.findall(r"[a-zçğıöşü]{6,}", metin.lower()))
+    pq = json.loads((MEDS / "data/pastQuestions.json").read_text(encoding="utf-8"))
+    # H795: doğrulanmış çıkmış statüsünden bağımsız girer (k3-31'de 4 doğrulanmış kimlik "verified" olmadığı için yazara gitmedi)
+    pq = [q for q in pq if q["id"] in dogrulanmis or (q.get("status") == "verified" and q.get("isPastExam", True) is not False)]
+    df = collections.Counter()
+    gov = {}
+    for q in pq:
+        t = (q.get("stem", "") + " " + " ".join(o.get("text", "") for o in q.get("options", []))).lower()
+        g = set(re.findall(r"[a-zçğıöşü]{6,}", t))
+        gov[q["id"]] = g
+        df.update(g)
+    terim = {w for w, c in kel.items() if c >= 2 and 0 < df[w] <= 40}
+    puan = []
+    for q in pq:
+        s = len(gov[q["id"]] & terim)
+        if s >= 2 or q["id"] in dogrulanmis:
+            puan.append((s + (100 if q["id"] in dogrulanmis else 0), q))
+    puan.sort(key=lambda x: -x[0])
+    out = []
+    for s, q in puan[:n]:
+        dogru = next((o["text"] for o in q.get("options", []) if o.get("isCorrect")), q.get("correctAnswer"))
+        out.append({"id": q["id"], "yil": q.get("examYear"), "kok": q.get("stem", "")[:400], "cevap": dogru,
+                    "siklar": [o.get("text", "")[:120] for o in q.get("options", [])], "dogrulanmis": q["id"] in dogrulanmis,
+                    "terimler": sorted(gov[q["id"]] & terim)[:8]})
+    return out
+
+
+def hazirla(k: str) -> None:
+    D = OGR / k
+    K = kd(k); K.mkdir(parents=True, exist_ok=True); (K / "gorsel").mkdir(exist_ok=True)
+    sayf = {int(a): b for a, b in json.loads((D / "sayfalar.json").read_text(encoding="utf-8")).items()}
+    v1 = json.loads((D / "anlatim/v2/konusma_v2.json").read_text(encoding="utf-8"))
+    dog = {i for b in v1["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] for i in (c.get("cikmis") or [])}
+    sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
+    gor_atom = collections.defaultdict(list)
+    pk = DEPO / k / "degerlendirme" / "paket.json"
+    A = json.loads(pk.read_text(encoding="utf-8")).get("atomik_bilgi_envanteri") or []
+    A = A.get("atomlar", []) if isinstance(A, dict) else A
+    for a in A:
+        if a.get("gorsel") and a.get("s"):
+            gor_atom[int(a["s"])].append(a.get("ifade", ""))
+    analiz = {}
+    ca = DEPO / k / "degerlendirme" / "cikmis_analiz.json"
+    if ca.exists():
+        analiz = json.loads(ca.read_text(encoding="utf-8")).get("sorular", {})
+    gsay = _gorsel_sayfalar(D / "orijinal.pdf")
+    for s in sorted(gsay):
+        png = K / "gorsel" / f"s{s:02d}"
+        if not Path(str(png) + ".png").exists():
+            subprocess.run(["pdftoppm", "-r", "70", "-png", "-singlefile", "-f", str(s), "-l", str(s), str(D / "orijinal.pdf"), str(png)],
+                           capture_output=True, timeout=60)
+    tum = "\n".join(sayf.values())
+    cik = _ilgili_cikmis(tum, dog)
+    # sayfaları parçalara böl (ardışık, ≤PARCA_SAYFA sayfa ve ≈PARCA_KELIME kelime)
+    parca, cur, w = [], [], 0
+    for s in sorted(sayf):
+        n = len(sayf[s].split()) + 60 * len(gor_atom.get(s, [])) + (150 if s in gsay else 0)
+        if cur and (len(cur) >= PARCA_SAYFA or w + n > PARCA_KELIME):
+            parca.append(cur); cur, w = [], 0
+        cur.append(s); w += n
+    if cur:
+        parca.append(cur)
+    # çıkmışı en çok terim örtüşen parçaya ata
+    def ort(q, ss):
+        t = " ".join(sayf[s].lower() for s in ss)
+        return sum(1 for x in q["terimler"] if x in t)
+    pc = collections.defaultdict(list)
+    for q in cik:
+        en = max(range(len(parca)), key=lambda i: ort(q, parca[i]))
+        pc[en].append(q)
+    icindekiler = "\n".join(f"- s{s}: {' '.join(sayf[s].split())[:90]}" for s in sorted(sayf))
+    (K / "icindekiler.md").write_text(f"# {v1['baslik']} — sayfa dizini (bağlam; tekrar anlatma)\n{icindekiler}\n", encoding="utf-8")
+    for i, ss in enumerate(parca, 1):
+        L = [f"# Parça {i}/{len(parca)} · {v1['baslik']} · sayfa {ss[0]}–{ss[-1]}",
+             f"Çıktı: {K}/parca_{i:02d}.md  (biçim: docs/KLINIK_MOD.md §4). Sayfa dizini (önceki/sonraki parçalar): {K}/icindekiler.md",
+             "İlk parça dersin girişini, son parça 'son tekrar' bölümünü de yazar." if len(parca) > 1 else "Tek parça: giriş + son tekrar da senin.",
+             ""]
+        for s in ss:
+            L.append(f"## Sayfa {s}")
+            L.append(sayf[s].strip() or "(metin yok)")
+            if gor_atom.get(s):
+                L.append("Görsel içerik (değerlendirmede görüntüden okundu):")
+                L += [f"  - {x}" for x in gor_atom[s]]
+            if s in gsay:
+                L.append(f"GÖRSEL VAR → Read ile bak ve içindeki bilgiyi anlat: {K}/gorsel/s{s:02d}.png")
+            L.append("")
+        qs = pc.get(i - 1, [])
+        if qs:
+            L.append("## Bu parçayı ilgilendiren çıkmış sorular (bankadan; dogrulanmis=evet olanların kimliği [ç:<id>] ile işaretlenir)")
+            for q in qs:
+                a = analiz.get(q["id"], {})
+                L.append(f"- {q['id']} ({q['yil']}, dogrulanmis={'evet' if q['dogrulanmis'] else 'hayır'}): {q['kok']}")
+                L.append(f"  Şıklar: {' | '.join(q['siklar'])}  → Doğru: {q['cevap']}")
+                if a.get("tuzak"):
+                    L.append(f"  Tuzak: {a['tuzak']}")
+        (K / f"parca_{i:02d}.girdi.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    plan = {"ders": k, "baslik": v1["baslik"], "parcalar": parca, "dogrulanmis_cikmis": sorted(dog),
+            "gorsel_sayfa": sorted(gsay), "ilgili_cikmis": len(cik)}
+    (K / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{k}: {len(sayf)} sayfa → {len(parca)} parça, görsel sayfa {len(gsay)}, çıkmış {len(cik)} (doğrulanmış {len(dog)})")
+
+
+# ---------------------------------------------------------------- okunuş normalizasyonu (betik; yazara bırakılmaz)
+BIR = ["", "bir", "iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz"]
+ON = ["", "on", "yirmi", "otuz", "kırk", "elli", "altmış", "yetmiş", "seksen", "doksan"]
+
+
+def sayi_yazi(n: int) -> str:
+    if n == 0:
+        return "sıfır"
+    p = []
+    for bol, ad in ((10**9, "milyar"), (10**6, "milyon"), (1000, "bin")):
+        if n >= bol:
+            q, n = divmod(n, bol)
+            p.append(ad if (q == 1 and ad == "bin") else f"{sayi_yazi(q)} {ad}")
+    if n >= 100:
+        q, n = divmod(n, 100)
+        p.append("yüz" if q == 1 else f"{BIR[q]} yüz")
+    if n >= 10:
+        p.append(ON[n // 10]); n %= 10
+    if n:
+        p.append(BIR[n])
+    return " ".join(p)
+
+
+SERT = {"ç": "c", "t": "d", "p": "b", "k": "ğ"}
+
+
+def _ek(kok: str, ek: str) -> str:
+    if ek and ek[0] in "aeıioöuü" and kok[-1] in SERT and not kok.endswith(("üç", "dokuz")):
+        kok = kok[:-1] + SERT[kok[-1]]
+    return kok + ek
+
+
+YUNAN = {"α": "alfa", "β": "beta", "γ": "gama", "δ": "delta", "κ": "kappa", "λ": "lambda", "μ": "mü", "θ": "teta", "π": "pi",
+         "σ": "sigma", "Δ": "delta"}
+SIMGE = {"%": "yüzde ", "≥": " büyük eşit ", "≤": " küçük eşit ", "→": ", sonra ", "↑": " artışı", "↓": " azalması", "±": " artı eksi ",
+         "×": " çarpı ", "≈": " yaklaşık "}
+
+
+def normalle(s: str) -> str:
+    s = re.sub(r"\[ç:[^\]]+\]", "", s)
+    s = re.sub(r"\s*\(([^()]{1,80})\)", r", \1,", s)          # parantez okunmaz → virgüllü ara söz
+    s = re.sub(r",\s*([.!?,;:])", r"\1", s)
+    for a, b in YUNAN.items():
+        s = s.replace(a, b)
+    s = re.sub(r"%\s*(\d+(?:,\d+)?)", r"yüzde \1", s)
+    for a, b in SIMGE.items():
+        s = s.replace(a, b)
+    s = re.sub(r"(\d+),(\d+)", lambda m: f"{sayi_yazi(int(m.group(1)))} virgül {sayi_yazi(int(m.group(2)))}", s)
+    s = re.sub(r"(\d+)\s*[-–]\s*(\d+)", lambda m: f"{m.group(1)} ile {m.group(2)}", s)
+    s = re.sub(r"(\d+)'([a-zçğıöşü]+)", lambda m: _ek(sayi_yazi(int(m.group(1))), m.group(2)), s)
+    s = re.sub(r"\d+", lambda m: sayi_yazi(int(m.group(0))), s)
+    s = re.sub(r"\s{2,}", " ", s).strip()
+    return s
+
+
+def _katla(t: str) -> str:
+    return " ".join(re.sub(r"[^\wçğıöşü]+", " ", t.lower()).split())
+
+
+def _capa(ses: str, satirlar: list[str]) -> list[str] | None:
+    """Cümleye en çok örtüşen slayt satırı (birebir metin, kapı birebir denetler); örtüşme zayıfsa çapasız."""
+    w = set(_katla(ses).split())
+    en, ep = None, 0.0
+    for st in satirlar:
+        sw = set(_katla(st).split())
+        if len(sw) < 3:
+            continue
+        p = len(w & sw) / len(sw)
+        if p > ep:
+            en, ep = st, p
+    return [en] if en and ep >= 0.5 else None
+
+
+def _cumleler(t: str) -> list[str]:
+    sys.path.insert(0, str(MEDS / "scripts"))
+    from sik_aciklama import cumleler
+    return [c.strip() for c in cumleler(t) if c.strip()]
+
+
+def birlestir(k: str) -> None:
+    K = kd(k)
+    plan = json.loads((K / "plan.json").read_text(encoding="utf-8"))
+    v1 = tam_anahtar(k)
+    sayf = {int(a): b for a, b in json.loads((OGR / k / "sayfalar.json").read_text(encoding="utf-8")).items()}
+    satir = {s: [l.strip() for l in t.splitlines() if l.strip()] for s, t in sayf.items()}
+    d = {"surum": 2, "ders_id": k, "anahtar": v1["key"] + "-klinik", "baslik": plan["baslik"] + " · Klinik mod", "bolumler": []}
+    atla = {}
+    b = p = None
+    eksik = []
+    for i in range(1, len(plan["parcalar"]) + 1):
+        f = K / f"parca_{i:02d}.md"
+        if not f.exists():
+            eksik.append(f.name); continue
+        for l in f.read_text(encoding="utf-8").splitlines():
+            l = l.strip()
+            if not l:
+                continue
+            # Başlık düzeyi tolere edilir (k3-06'da yazar "## B:" yazdı → satır metin sanıldı, H795)
+            if re.match(r"#+\s*B:", l):
+                b = {"baslik": re.sub(r"^#+\s*B:", "", l).strip(), "paragraflar": []}; d["bolumler"].append(b); p = None
+            elif re.match(r"#+\s*S:", l):
+                m = re.match(r"#+\s*S:\s*(\d+)\s*(.*)", l)
+                if not m:
+                    continue
+                s, ek = int(m.group(1)), m.group(2).strip()
+                if ek.startswith("atla"):
+                    atla[s] = ek; p = None; continue
+                if b is None:
+                    b = {"baslik": plan["baslik"], "paragraflar": []}; d["bolumler"].append(b)
+                p = {"sayfa": s, "cumleler": []}
+                if ek.startswith(("vaka", "cikmis")):
+                    p["tur"] = ek.split()[0]
+                b["paragraflar"].append(p)
+            elif p is not None:
+                ids = re.findall(r"\[ç:([^\]]+)\]", l)
+                for j, c in enumerate(_cumleler(l)):
+                    ham = re.sub(r"\s*\[ç:[^\]]+\]", "", c).strip()
+                    ses = normalle(ham)
+                    if not ses:
+                        continue
+                    ekran = ham if len(ham.split()) <= 28 else " ".join(ham.split()[:24]).rstrip(",;:") + "."
+                    cap = _capa(ham, satir.get(p["sayfa"], []))
+                    c2 = {"ses": ses, "ekran": ekran, "duzey": 0, "vurgu": [], "slayt_adim": None,
+                          "cikmis": ids if (ids and j == len(_cumleler(l)) - 1) else [], "spot": None, "ogrenci": None, "hoca": None,
+                          "slayt": {"sayfa": p["sayfa"], "satir": cap} if cap else None}
+                    p["cumleler"].append(c2)
+    for bb in d["bolumler"]:
+        bb["paragraflar"] = [x for x in bb["paragraflar"] if x["cumleler"]]
+    d["bolumler"] = [x for x in d["bolumler"] if x["paragraflar"]]
+    _cikmis_uyari(k, d, plan, satir)
+    _yineleme_coz(d)
+    _paragraf_bol(d)
+    sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
+    import iskelet
+    iskelet.numarala(d, "anlatim", k)
+    (K / "konusma_v2.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    (K / "atlanan.json").write_text(json.dumps(atla, ensure_ascii=False), encoding="utf-8")
+    n = sum(len(p["cumleler"]) for b in d["bolumler"] for p in b["paragraflar"])
+    w = sum(len(c["ses"].split()) for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"])
+    print(f"{k}: {len(d['bolumler'])} bölüm, {n} cümle, {w} kelime ≈ {w / 120:.0f} dk" + (f"  EKSİK PARÇA: {eksik}" if eksik else ""))
+
+
+GENEL_CIKMIS = re.compile(r"^bu bilgi (çıkmış|geçmiş) sınav(da|larda) (sorulmuştur|soruldu)\.?$", re.I)
+GECMIS_GIRIS = re.compile(r"^geçmiş yıllarda bu konudan şöyle bir soru soruldu\.?$", re.I)
+GECMIS_CESIT = ["Geçmiş yıllarda bu konudan şöyle bir soru soruldu.", "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
+                "Şimdi geçmiş yıllarda sorulmuş bir soruya bakalım.", "Bu bilgiyi ölçen eski bir sınav sorusu var.",
+                "Geçmiş sınavlardan bu konuya ait bir soru inceleyelim.", "Bu başlıktan eski yıllarda sorulan bir soru şöyleydi.",
+                "Şimdi bu bilgiyi geçmiş yılların bir sorusuyla pekiştirelim.", "Geçmiş yıllarda sorulan bir soruyla devam edelim."]
+
+
+def _v1_uyari(k: str) -> dict[str, list[dict]]:
+    """Doğrulanmış çıkmışın V1'deki cümleleri: kimliği taşıyan uyarı cümlesi (H66; denetçiden geçmiş, özgün)."""
+    v1 = json.loads((OGR / k / "anlatim/v2/konusma_v2.json").read_text(encoding="utf-8"))
+    m: dict[str, list[dict]] = collections.defaultdict(list)
+    for b in v1["bolumler"]:
+        for p in b["paragraflar"]:
+            for c in p["cumleler"]:
+                for i in c.get("cikmis") or []:
+                    m[i].append({"ses": c["ses"], "ekran": c["ekran"], "sayfa": (c.get("slayt") or {}).get("sayfa") or p["sayfa"]})
+    return m
+
+
+def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
+    """H66 betikle (H795): yazarın genel "Bu bilgi çıkmış sınavda sorulmuştur." cümlesi V1'in özgün uyarısıyla değişir; yazarın
+    hiç işaretlemediği doğrulanmış çıkmışın V1 uyarı cümlesi aynı sayfanın paragrafına eklenir. Yazar uyarı uydurmaz."""
+    v1 = _v1_uyari(k)
+    P = [p for b in d["bolumler"] for p in b["paragraflar"]]
+    for p in P:
+        cs = p["cumleler"]
+        for j, c in enumerate(cs):
+            if GENEL_CIKMIS.match(c["ses"]):
+                ids = (cs[j - 1].get("cikmis") if j else []) or c.get("cikmis") or []
+                u = next((v1[i][0] for i in ids if v1.get(i)), None)
+                if u:
+                    c.update(ses=u["ses"], ekran=u["ekran"], cikmis=list(ids))
+                    if j:
+                        cs[j - 1]["cikmis"] = []
+    var = {i for p in P for c in p["cumleler"] for i in c.get("cikmis") or []}
+    for i in plan["dogrulanmis_cikmis"]:
+        if i in var or not v1.get(i):
+            continue
+        u = v1[i][0]
+        hedef = [p for p in P if p.get("tur") is None and p["sayfa"] == u["sayfa"]] or \
+            sorted([p for p in P if p.get("tur") is None], key=lambda p: abs(p["sayfa"] - u["sayfa"]))[:1]
+        if hedef:
+            hedef[0]["cumleler"].append({"ses": u["ses"], "ekran": u["ekran"], "duzey": 0, "vurgu": [], "slayt_adim": None,
+                                         "cikmis": [i], "spot": None, "ogrenci": None, "hoca": None, "slayt": None})
+
+
+def _yineleme_coz(d: dict) -> None:
+    """Birebir yinelenen cümle (kapı H683, ≥25 harf): tablo satırlarında aynı kısa hüküm farklı satır için doğal olarak
+    tekrarlar; bilgi kaybetmemek için önceki cümleyle birleştirilir ("İlk seçenek X'tir, bazen aminoglikozit de eklenir.").
+    Aynı paragrafta art arda birebir tekrar düşürülür. Geçmiş soru giriş kalıbı çeşitlenir."""
+    gor: set[str] = set()
+    n_gecmis = 0
+    for b in d["bolumler"]:
+        for p in b["paragraflar"]:
+            yeni = []
+            for c in p["cumleler"]:
+                if GECMIS_GIRIS.match(c["ses"]):
+                    t = GECMIS_CESIT[n_gecmis % len(GECMIS_CESIT)]; n_gecmis += 1
+                    c["ses"] = c["ekran"] = t
+                n = " ".join(c["ses"].lower().split())
+                if len(n) >= 25 and n in gor:
+                    if yeni and " ".join(yeni[-1]["ses"].lower().split()) == n:
+                        continue
+                    if yeni and len(yeni[-1]["ses"].split()) + len(c["ses"].split()) <= 26:
+                        o = yeni[-1]
+                        ek = {"İ": "i", "I": "ı"}.get(c["ses"][0], c["ses"][0].lower()) + c["ses"][1:]  # Türkçe küçük harf
+                        o["ses"] = o["ses"].rstrip(".!? ") + ", " + ek
+                        o["ekran"] = o["ses"] if len(o["ses"].split()) <= 28 else o["ekran"]
+                        o["cikmis"] = (o.get("cikmis") or []) + (c.get("cikmis") or [])
+                        gor.add(" ".join(o["ses"].lower().split()))
+                        continue
+                gor.add(n)
+                yeni.append(c)
+            p["cumleler"] = yeni
+
+
+def _paragraf_bol(d: dict) -> None:
+    """Klip birimi paragraftır: PARAGRAF_UST kelimeyi aşan paragraf cümle sınırından ardışık parçalara bölünür (aynı sayfa ve tür).
+    k3-31 klinikte 562 kelimelik tablo paragrafı tek klipte GPU belleğini aştı (H796); kısa klip metin takibini de kolaylaştırır."""
+    for b in d["bolumler"]:
+        yeni = []
+        for p in b["paragraflar"]:
+            parca, w = [], 0
+            for c in p["cumleler"]:
+                n = len(c["ses"].split())
+                if parca and w + n > PARAGRAF_UST:
+                    yeni.append({**{k: v for k, v in p.items() if k != "cumleler"}, "cumleler": parca}); parca, w = [], 0
+                parca.append(c); w += n
+            if parca:
+                yeni.append({**{k: v for k, v in p.items() if k != "cumleler"}, "cumleler": parca})
+        b["paragraflar"] = yeni
+
+
+# ---------------------------------------------------------------- kapı
+def hece(w: str) -> int:
+    return max(1, len(re.findall(r"[aeıioöuüâîû]", w.lower())))
+
+
+def atesman(cumleler: list[str]) -> float:
+    W = [w for c in cumleler for w in re.findall(r"[\wçğıöşüÇĞİÖŞÜ]+", c)]
+    if not W:
+        return 0.0
+    return 198.825 - 40.175 * (sum(hece(w) for w in W) / len(W)) - 2.610 * (len(W) / len(cumleler))
+
+
+def kapi(k: str) -> int:
+    K = kd(k)
+    D = OGR / k
+    plan = json.loads((K / "plan.json").read_text(encoding="utf-8"))
+    env = dict(os.environ, MEDS_METIN_MAX_W="400000", MEDS_CAPA_BOS_TAVAN="1.0")
+    r = subprocess.run([sys.executable, str(MEDS / "scripts/hat/tam_hat/anlatim_kapi.py"), str(K), "--sayfalar", str(D / "sayfalar.json"),
+                        "--key", k], capture_output=True, text=True, env=env, cwd=MEDS)
+    hata = [l for l in r.stdout.splitlines() if l.startswith("[")]
+    d = json.loads((K / "konusma_v2.json").read_text(encoding="utf-8"))
+    atla = json.loads((K / "atlanan.json").read_text(encoding="utf-8")) if (K / "atlanan.json").exists() else {}
+    sayf = json.loads((D / "sayfalar.json").read_text(encoding="utf-8"))
+    anlatilan = {p["sayfa"] for b in d["bolumler"] for p in b["paragraflar"]}
+    for s in sorted(int(x) for x in sayf):
+        if s not in anlatilan and str(s) not in atla:
+            hata.append(f"[kapsam] s{s} anlatılmadı ve 'atla' gerekçesi yok")
+    C = [c for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"]]
+    var = {i for c in C for i in c.get("cikmis") or []}
+    for i in plan["dogrulanmis_cikmis"]:
+        if i not in var:
+            hata.append(f"[cikmis] doğrulanmış çıkmış {i} derste işaretlenmedi")
+    bil = set(plan["dogrulanmis_cikmis"])
+    for i in var - bil:
+        hata.append(f"[cikmis] {i} doğrulanmış çıkmış değil — [ç:] yalnız doğrulanmış kimlik (H96)")
+    vaka = [p for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "vaka"]
+    if len(vaka) < len(plan["parcalar"]):
+        hata.append(f"[vaka] klinik vaka paragrafı {len(vaka)} < parça {len(plan['parcalar'])} (her parça ≥1 vaka)")
+    uzun = [c["id"] for c in C if len(c["ses"].split()) > CUMLE_UST]
+    if uzun:
+        hata.append(f"[okunus] {len(uzun)} cümle {CUMLE_UST} kelimeden uzun: {uzun[:8]}")
+    at = atesman([c["ses"] for c in C])
+    bol = [(b["baslik"], atesman([c["ses"] for p in b["paragraflar"] for c in p["cumleler"]])) for b in d["bolumler"]]
+    zor = [f"{a} ({v:.0f})" for a, v in bol if v < ATESMAN_ALT - 10]
+    if at < ATESMAN_ALT:
+        hata.append(f"[zorluk] Ateşman {at:.1f} < {ATESMAN_ALT} (kolay–orta hedef)")
+    if zor:
+        hata.append(f"[zorluk] zor bölümler (Ateşman < {ATESMAN_ALT - 10:.0f}): {zor[:6]}")
+    w = sum(len(c["ses"].split()) for c in C)
+    rapor = {"ders": k, "kelime": w, "dk": round(w / 120), "cumle": len(C), "ort_cumle": round(w / max(1, len(C)), 1),
+             "atesman": round(at, 1), "vaka": len(vaka), "cikmis_paragraf": sum(1 for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "cikmis"),
+             "atlanan": atla, "hata": len(hata)}
+    (K / "kapi_rapor.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=1), encoding="utf-8")
+    for h in hata[:80]:
+        print(h)
+    print(f"KLİNİK KAPI {k}: {len(hata)} HATA · {w} kelime ≈ {w // 120} dk · Ateşman {at:.1f} · vaka {len(vaka)}")
+    return 1 if hata else 0
+
+
+def yayinla(k: str, yerel: bool) -> None:
+    v1 = tam_anahtar(k)
+    h = json.loads((MEDS / f"data/sesli_anlatim/hizalama/{v1['key']}.json").read_text(encoding="utf-8"))
+    f = h["dosyalar"][0]
+    kom = [sys.executable, str(MEDS / "scripts/uretim/ogrenci_drive/sesli_yayinla.py"), "--key", v1["key"] + "-klinik", "--no", str(v1["no"]),
+           "--baslik", v1["baslik"] + " · Klinik mod", "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
+           "--pdf-ad", f["name"], "--sayfa", str(f["pages"])]
+    if f.get("fileId"):
+        kom += ["--file-id", f["fileId"]]
+    if yerel:
+        kom += ["--api", "http://127.0.0.1:3000", "--yerel"]
+    sys.exit(subprocess.run(kom, cwd=MEDS).returncode)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("komut", choices=["hazirla", "birlestir", "kapi", "yayinla"])
+    ap.add_argument("ders")
+    ap.add_argument("--yerel", action="store_true")
+    a = ap.parse_args()
+    if a.komut == "hazirla":
+        hazirla(a.ders)
+    elif a.komut == "birlestir":
+        birlestir(a.ders)
+    elif a.komut == "kapi":
+        sys.exit(kapi(a.ders))
+    else:
+        yayinla(a.ders, a.yerel)
+
+
+if __name__ == "__main__":
+    main()

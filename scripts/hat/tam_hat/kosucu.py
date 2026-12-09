@@ -202,6 +202,11 @@ def main() -> int:
     print(f"Ölçüm (ZORUNLU): her aşama başında `python3 scripts/hat/tam_hat/olcum.py basla {a.ders} <aşama>`, sonunda "
           f"`olcum.py bitir {a.ders} <aşama> --token <alt ajan total_tokens> --hata <kapı İLK koşu HATA> --tur <koşu sayısı>`; "
           f"rapor: `olcum.py rapor [{a.ders}]`.\n")
+    # AGENTS kural 33 (2026-12-09): farmakoloji dersinde V1 tamamlanınca KLİNİK MOD sürümü ayrı hatla üretilir
+    if re.search(r"farmakoloji|ila[çc]|antibiyotik|antimikrob|antihelmin|kinolon|sülfonamid", f"{a.ders} {a.klasor}", re.I):
+        print("Farmakoloji: V1 bitince KLİNİK MOD sürümü (`<anahtar>-klinik`) — ayrı kurallar docs/KLINIK_MOD.md; "
+              "`python3 scripts/hat/klinik_mod/klinik.py hazirla <kısa key>` → yazar/parça → birlestir → kapi → denetçi → "
+              "yayinla → `scripts/hat/klinik_mod/ses.sh`.\n")
     if a.sentez:
         print("  [SENTEZ] PDF okuyan aşamalar (değerlendirme/anlatım) op/ PNG'lerini toptan AÇMAZ: önce baglam/sentez.md + temas_N.png, "
               "yalnız seçilen sayfanın PNG'si (sentez_secim.json). Kapılar ve denetçi aynen.\n")

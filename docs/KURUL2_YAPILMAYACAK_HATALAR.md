@@ -584,5 +584,7 @@
 - **H792** · K3 GPU zaman, şekil çapası → hatalar/betik_altyapi.md
 - **H793** · 3i04 şık açıklaması dolgu son cümleleri (H555 tekrarı) → hatalar/soru_cozucu.md
 - **H794** · K3 farmakoloji tam hat ölçümü: anlatıma çıkmış/görsel dilimi, tür adı kısaltması cümle sayacı, cikmis_konum K2+, runbook → hatalar/betik_altyapi.md
+- **H795** · Klinik mod: okunuş/çapa/çıkmış uyarısı/yineleme betikle (birlestir), doğrulanmış çıkmış statüden bağımsız → hatalar/betik_altyapi.md
+- **H796** · Klinik mod: 560 kelimelik paragraf klibi GPU belleğini aştı, sürücü çöktü → paragraf ≤150 kelime betikle → hatalar/betik_altyapi.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

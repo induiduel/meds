@@ -76,6 +76,9 @@ def _katla(t):
 
 
 CAPA_BOS_TAVAN = 0.25  # slayt çapası olmayan (bağlam/geçiş) cümle oranı en çok
+# Klinik mod (docs/KLINIK_MOD.md): anlatım slaytı aşar (klinik eksen, vaka) → hat tavanı ortamdan verir; varsayılan değişmez.
+import os as _os
+CAPA_BOS_TAVAN = float(_os.environ.get("MEDS_CAPA_BOS_TAVAN") or CAPA_BOS_TAVAN)
 
 
 def dogrula(d, kaynak_sayfalar=None, kaynak_metin=None):

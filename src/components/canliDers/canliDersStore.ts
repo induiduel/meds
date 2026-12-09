@@ -825,7 +825,7 @@ export const useCdDersSesSurumu = (key: string) => useSyncExternalStore(
   () => cdDersSesSurumu(key),
   () => null,
 );
-export interface CdSurum { ad: string; key: string; vid?: string; sureSn?: number; yeni?: boolean; ozet?: boolean }
+export interface CdSurum { ad: string; key: string; vid?: string; sureSn?: number; yeni?: boolean; ozet?: boolean; klinik?: boolean }
 /** Dersin sürümleri sırayla: ders sürümleri (V1 = ana ders, V2 = …-v2) ve sesi adlandırılmış (surumAd) derslerde her ses ayrı
  *  sürüm (eski metin v1, yeni metin v2 …). En yüksek numara en yeni sürümdür. Tek sürüm varsa boş dizi. */
 export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[]): CdSurum[] {
@@ -834,12 +834,14 @@ export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[])
     const adli = (d.varyantlar || []).filter((v) => v.surumAd);
     // Sınav özeti (…-oz) numaralı sürüm değildir: "ÖZET" adıyla en başta durur, "güncel" (varsayılan) olmaz
     if (/-oz$/.test(d.key)) out.push({ ad: 'ÖZET', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, ozet: true });
+    // Klinik mod (…-klinik): numaralı sürüm değildir; "KLİNİK" adıyla en sonda durur, varsayılan olmaz (docs/KLINIK_MOD.md)
+    else if (/-klinik$/.test(d.key)) out.push({ ad: 'KLİNİK', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, klinik: true });
     else if (adli.length) adli.forEach((v) => out.push({ ad: v.surumAd!.toUpperCase(), key: d.key, vid: v.id, sureSn: v.sureSn }));
-    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-oz$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
+    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
   });
-  const n = (s: CdSurum) => (s.ozet ? -1 : Number(s.ad.replace(/\D/g, '')) || 0);
+  const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : Number(s.ad.replace(/\D/g, '')) || 0);
   out.sort((a, b) => n(a) - n(b));
-  const son = [...out].reverse().find((s) => !s.ozet);
+  const son = [...out].reverse().find((s) => !s.ozet && !s.klinik);
   if (son) son.yeni = true;
   return out.length > 1 ? out : [];
 }

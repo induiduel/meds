@@ -1,0 +1,112 @@
+# Farmakoloji KLİNİK MOD — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09)
+
+Tek kaynak. Farmakoloji derslerinin `<tam anahtar>-klinik` sürümü bu belgeyle üretilir; tam içerik işçisinin süre, kelime,
+çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.
+
+## 1. Amaç
+Farmakoloji sınavı zordur: çıkmış sorular kadar **klinik soru** sorulur. Klinik soru, hastayı ve hastalığı anlatıp uygun ilacı
+seçtirir ya da eletir; yan etkiden endikasyona kadar kliniği ilgilendiren her bilgi sorulabilir. Klinik mod dersi:
+- PDF'teki her metni, tabloyu ve görseli **eksiksiz** anlatır (konuyu ilgilendirdiği sürece hiçbir satır atlanmaz),
+- **ilkokul çocuğuna anlatır gibi** basit anlatır: açık nokta kalmaz, her yeni terim ilk geçtiği yerde tanımlanır,
+- her ilacı **klinik eksenlerle** pekiştirir, her parçayı **klinik vaka** ve **ilgili çıkmış soru** ile bitirir.
+Süre ve kelime sınırı YOKTUR (10 dk da olabilir 80 dk da; 20 bin kelime de olabilir). Dolgu da yoktur: her cümle yeni bilgi.
+
+## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
+Çizim, çapa, lazer, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK.
+Yazar JSON, kimlik, slayt çapası, okunuş yazmaz — bunları betik yapar (`klinik.py birlestir`). Ajan girdisi tek dosyadır
+(`klinik/parca_NN.girdi.md` + bu belge); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
+her bilgi slayttan, görselden, öğrenci notundan/hoca sesinden ya da verilen çıkmış sorudan gelir. Klinik eksende kaynakta
+yazmayan çıkarım yapılmaz; kaynaktaki bilgi klinik dile çevrilir ("kıkırdak hasarı yapar" → "bu yüzden çocukta ve gebede
+seçilmez").
+
+## 3. Anlatım kuralları (yazar)
+1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfanın her satırı anlatılır; tablo satır satır,
+   görsel (PNG verilmişse Read ile bak) içindeki bilgiyle. İçeriksiz sayfa (kapak, alıntı, kaynakça) `## S: <no> atla: <neden>`.
+2. **Basitlik (zorluk kolay–orta):** cümle en çok 18 kelime (betik 22'de keser); bir cümlede bir bilgi. Terimi önce gündelik
+   sözle söyle, sonra adını ver ("bakterinin çoğalmasını durduran, yani bakteriyostatik"). Mekanizmayı adım adım, neden–sonuç
+   zinciriyle anlat. Benzetme yalnız doğruysa ve kısa ise. Ölçüt: Ateşman okunabilirliği ≥ 50 (kapı ölçer).
+3. **Klinik eksenler (her ilaç/grup için kaynak izin verdiği kadar):** en çok kullanıldığı klinik tablo; en etkili olduğu klinik;
+   kullanılamayacağı/kontrendike olduğu durum; en zararlı olduğu klinik (risk grubu: çocuk, gebe, yaşlı, böbrek/karaciğer
+   yetmezliği, G6PD, etkileşim); ne zaman ve neden seçilir; benzerlerinden farkı ve ayırt edici özelliği; dikkat edilecek nokta
+   (izlem, doz ayarı, etkileşim). Bunlar ayrı başlık listesi değil, anlatımın içinde "bu yüzden klinikte…" diye bağlanır.
+4. **Vaka paragrafı (her parçada ≥1, `## S: <en ilgili sayfa> vaka`):** kısa hasta öyküsü (yaş, cinsiyet, yakınma, ek durum)
+   → soru ("hangi ilacı seçersin / hangisini vermezsin?") → cevap → neden (ve en çok karıştırılan seçenek neden yanlış).
+   Vaka bilgisi kaynaktaki endikasyon/kontrendikasyon/yan etkiden kurulur.
+5. **Çıkmış paragrafı (`## S: <sayfa> cikmis`):** parça girdisindeki ilgili çıkmışlardan konuyu en iyi öğretenler sesli
+   çözülür: kök kısaca → doğru cevap → neden → tuzak. Hepsini sırayla okumak gerekmez; aynı bilgiyi soran çıkmışlar tek
+   paragrafta toplanır. `dogrulanmis=evet` olan çıkmışın bilgisi anlatılan cümlenin sonuna `[ç:<id>]` konur ve hemen ardından
+   özgün bir uyarı cümlesi gelir ("… çıkmış sınavda sorulmuştur."). Doğrulanmamış banka sorusu için "geçmiş yıllarda bu
+   konudan şöyle bir soru soruldu" denir, `[ç:]` konmaz (H96).
+6. **Giriş/son tekrar:** ilk parça 3–6 cümlelik yol haritası (dersin ilaç grupları ve klinik önemi); son parça `# B: Son tekrar`
+   bölümünde en kritik 8–15 klinik bilgiyi kısa cümlelerle toplar (yeni bilgi yok).
+7. **Dil ve imla:** sade, saygılı öğretmen dili, "sen" hitabı. Türkçe imla (TDK), ilaç adı Türkçe yazımla (siprofloksasin,
+   sülfametoksazol). Rakam, yüzde, Yunan harfi, parantez yazılabilir — betik okunuşa çevirir; ama kesir/oran ("5:1"), birim
+   ("mg/kg"), aralık sözle yazılır ("beşe bir oranında", "kilogram başına miligram"). Kısaltma ilk geçtiğinde açık adıyla;
+   sesli metinde mümkünse açık ad. Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
+   (imza, motor, fren, anahtar oyuncu), "bu ilaç/bu durumda" diye adsız paragraf açılışı, papağan tekrar.
+
+## 4. Yazar çıktı biçimi (`klinik/parca_NN.md`)
+```
+# B: Sülfonamidlerin etki mekanizması
+## S: 6
+Bakteriler çoğalmak için folik asit adlı bir vitamini kendileri üretmek zorundadır.
+Sülfonamidler bu üretimin ilk basamağını durdurur. [ç:be2d8c6f55c3]
+Bu bilgi çıkmış sınavda sorulmuştur.
+## S: 9 vaka
+Yirmi beş yaşında, gebeliğinin son ayındaki bir kadın idrar yolu enfeksiyonuyla geliyor. …
+## S: 1 atla: kapak alıntısı
+```
+Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, JSON, kimlik YOK.
+
+## 5. Aşamalar (sıra; ölçüm her aşamada `scripts/hat/tam_hat/olcum.py basla|bitir <ders> klinik_<aşama>`)
+| # | aşama | kim | komut / çıktı | kapı |
+|---|---|---|---|---|
+| K0 | hazırlık | betik | `klinik.py hazirla <k>` → `klinik/parca_NN.girdi.md`, `plan.json`, `gorsel/` | — |
+| K1 | yazım | parça başına 1 yazar ajan (paralel, Sonnet) | `parca_NN.md` | — |
+| K2 | birleştirme | betik | `klinik.py birlestir <k>` → `konusma_v2.json` (okunuş, çapa, kimlik) | — |
+| K3 | kapı | betik | `klinik.py kapi <k>` | 0 HATA |
+| K4 | onarım | yalnız hatalı parça, aynı yazar | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
+| K5 | denetçi | ders başına 1 ajan | tıbbi doğruluk + kaynak + vaka mantığı; bulgu → K4 | GEÇER |
+| K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` | 0 HATA |
+| K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı (H790) | 200 |
+
+Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W` yüksek, `MEDS_CAPA_BOS_TAVAN=1.0`; imla, okunuş,
+üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
+yalnız doğrulanmış `[ç:]` + parça başına ≥1 vaka + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA). Rapor
+`klinik/kapi_rapor.json`.
+
+## 6. Ses (EMA, GPU — kural 10 istisnası, klinik modda tam yetki)
+Tek komut: `bash scripts/hat/klinik_mod/ses.sh <tam anahtar>-klinik …` (aşağıdaki yordamın hepsini yapar).
+EMA her zaman GPU'da: `meds-ema` durdurulur, yerel işçi `MEDS_EMA_SUNUCU=http://127.0.0.1:3000 bash
+scripts/uretim/patoloji_cozucu/cozucu_ses_gpu.sh <abs>/scripts/uretim/sesli_anlatim/ema_isci.py bekle` ile koşar, bitince PID ile
+durdurulup `meds-ema` geri açılır (`pkill -f` kendi kabuğunu öldürür). Kelime zamanı GPU'da `.venv-hizala` + `LD_LIBRARY_PATH`
+(H792). Uzun ders kuyrukta beklemez: ses işi yalnız bu dersin anahtarı için koşar. Koruyucu kapalıysa açılır; CPU'ya düşülmez.
+
+## 7. Arayüz
+`-klinik` eki ders sürümüdür (`CD_SURUM_RE`): ana dersin altında "KLİNİK" adıyla seçilir, varsayılan (güncel) sürüm olmaz,
+ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
+
+## 8. Tek seferde doğru (yeniden çalışmayı önleyen kurallar — H795)
+- Mekanik kapı hataları (rakam, simge, parantez, Yunan, çapa, kimlik, çok cümle) yazara bırakılmaz; betik çevirir/atar.
+- Yazar yalnız kendi parçasını yazar; parçalar paralel, girdi ≤ 8 sayfa / ≈1.600 slayt kelimesi (eksiksiz yazılabilir boy).
+- Kapı hatası olan parça yeniden yazılmaz, yalnız hatalı cümle düzeltilir.
+- Zorluk hedefi yazımın kuralıdır (cümle ≤ 18 kelime, terim önce tanım) — sonradan sadeleştirme turu gerekmez.
+- Paragraf "Bu sayfadaki tablo…" diye açılmaz; tablonun adıyla açılır ("Sülfonamidlerin kullanım tablosu …", H434).
+- Çıkmış uyarısını yazar genel kalıpla yazarsa ya da hiç yazmazsa betik V1'in özgün uyarısını koyar; yazar kalıp çeşitlemekle uğraşmaz.
+- Tablo satırlarında aynı kısa hüküm tekrar ederse betik önceki cümleyle birleştirir (bilgi kaybı yok).
+- Paragraf (= EMA klibi) en çok 150 kelime; uzun tablo anlatımını betik cümle sınırından böler (H796, GPU belleği).
+- Bilinmeyen kısaltma kapıda HATA verirse `src/data/kisaltma_sozluk.json`'a okunuşu eklenir (yazar değil, ana oturum).
+
+## 8b. İlk koşu ölçümü (2026-12-09, k3-05/06/31)
+| ders | sayfa | parça | kelime | ≈dk | Ateşman | vaka | yazım token | ilk kapı HATA → elle |
+|---|---|---|---|---|---|---|---|---|
+| k3-05 | 37 | 6 | 7.842 | 65 | 66,0 | 21 | 621k | 20 → 1 |
+| k3-06 | 40 | 6 | 6.777 | 56 | 67,2 | 13 | 610k | 26 → 1 |
+| k3-31 | 58 | 8 | 11.462 | 95 | 65,4 | 24 | 812k | 34 → 2 |
+Yazım duvar saati ~2,5 dk (paralel). Eski tam hatla karşılaştırma: ders başına ~1,5M token ve 330–700 ilk kapı hatası.
+
+## 9. Yol haritası
+- Kurul 3 farmakoloji (k3-05, k3-06, k3-31) ilk klinik sürüm 2026-12-09.
+- Sonraki: Kurul 2 farmakoloji dersleri (yalnız kullanıcı isterse); öğrenci notu / hoca sesi geldiğinde parça girdisine eklenir.
+- Ölçüm defteri (`meds_temp/hat_olcum/asamalar.jsonl`) her derste K1/K4/K5 token ve hata sayısıyla doldurulur; K4 turu
+  0'a inene dek kurallar §3/§8'e işlenir.

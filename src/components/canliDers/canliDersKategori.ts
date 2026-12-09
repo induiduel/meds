@@ -34,8 +34,9 @@ export const cdBransSlug = (ad: string) => {
 export const cdBransKisa = (brans: string) => KISA[brans] || brans.replace(/^Tıbbi\s+/, '');
 const bransAdi = (d: CdListeDers) => d.brans || 'Diğer';
 
-/** Ders sürümü eki: V2/V3 (`…-v2`, `…-v3`) ve kısa sınav özeti (`…-oz`, 5–15 dk, aynı orijinal PDF) */
-export const CD_SURUM_RE = /-(v[23]|oz)$/;
+/** Ders sürümü eki: V2/V3 (`…-v2`, `…-v3`), kısa sınav özeti (`…-oz`, 5–15 dk) ve farmakoloji klinik modu (`…-klinik`,
+ *  sınırsız ayrıntılı klinik anlatım, docs/KLINIK_MOD.md) — hepsi aynı orijinal PDF */
+export const CD_SURUM_RE = /-(v[23]|oz|klinik)$/;
 /** Sürüm anahtarından ana dersin anahtarı (sürüm değilse kendisi) */
 export const cdAnaKey = (key: string) => key.replace(CD_SURUM_RE, '');
 /** Aynı dersin V2/V3'ü ve sınav özeti V1'i varsa ayrı ders sayılmaz (Bitirdiklerim, sınav planı) */
