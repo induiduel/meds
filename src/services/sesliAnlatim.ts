@@ -825,9 +825,10 @@ async function birlestirKaydet(is: Is, md: string, parcalar: Parca[], dir: strin
 /** Klipli ders: işçi paragraf kliplerini (kayıpsız PCM) depoya yükler, TEK seferde MP3'e kodlayıp tam dosyayı ve ölçülü
  *  paragraf zamanlamasını gönderir. Parça ekleri yok (tek kodlama → ek yerinde tık/boşluk olmaz); klipler silinmez, metin
  *  değişince yalnız değişen paragraf seslendirilir. Eşleşme kapısı eski yolla aynıdır. */
-function klipKaydet(is: Is, md: string, mp3: Buffer, zamanlama: [number, number][], klipler: string[]) {
+function klipKaydet(is: Is, md: string, mp3: Buffer, zamanlama: [number, number][], klipler: string[], kbps = 64) {
   const paragrafSayisi = metinParagraflari(md).length;
-  const toplamSn = mp3Sure(mp3, 64);
+  // H799: işçi KBPS'i meta ile bildirir (128 kbps'e geçişte sabit 64 süreyi iki kat ölçüp her sesi reddediyordu)
+  const toplamSn = mp3Sure(mp3, kbps);
   const z = zamanlama;
   const sorun =
     klipler.length !== paragrafSayisi || !klipler.every((h) => KLIP_OZET.test(h) && fs.existsSync(P.klip(is.key, h)))
@@ -1346,7 +1347,7 @@ export function registerSesliAnlatimRoutes(
   app.put('/api/sesli-anlatim/yerel/is/:id/tam', guclu, express.raw({ type: '*/*', limit: '95mb' }), (req, res) => {
     const is = yerelIs(String(req.params.id));
     if (!is || is.durum !== 'calisiyor') return res.status(409).json({ error: 'iş çalışır durumda değil' });
-    let meta: { metinHash?: string; zamanlama?: [number, number][]; klipler?: string[] };
+    let meta: { metinHash?: string; zamanlama?: [number, number][]; klipler?: string[]; kbps?: number };
     try {
       meta = JSON.parse(Buffer.from(String(req.headers['x-tam-meta'] || ''), 'base64').toString('utf8'));
     } catch {
@@ -1358,7 +1359,7 @@ export function registerSesliAnlatimRoutes(
     if (!Buffer.isBuffer(buf) || buf.length < 1000 || !Array.isArray(meta.zamanlama) || !Array.isArray(meta.klipler))
       return res.status(400).json({ error: 'tam ses ya da meta eksik' });
     try {
-      klipKaydet(is, md, buf, meta.zamanlama, meta.klipler.map(String));
+      klipKaydet(is, md, buf, meta.zamanlama, meta.klipler.map(String), [32, 48, 64, 96, 128].includes(Number(meta.kbps)) ? Number(meta.kbps) : 64);
       sinyal(req, undefined, `${is.key} bitti`);
       res.json({ ok: true });
     } catch (e: any) {

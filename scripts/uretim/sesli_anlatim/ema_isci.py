@@ -447,7 +447,7 @@ def sentezle_klip(j: dict) -> int:
     k = gercek / (len(tum) / SR)  # kodlayıcı dolgusu: zamanları gerçek MP3 süresine ölçekle (eski yolla aynı)
     bas_sn = [b / SR * k for b in baslar]
     zamanlama = [[round(b, 3), round(bas_sn[i + 1] if i + 1 < len(bas_sn) else gercek, 3)] for i, b in enumerate(bas_sn)]
-    meta = {"metinHash": j["metinHash"], "zamanlama": zamanlama, "klipler": ozetler}
+    meta = {"metinHash": j["metinHash"], "zamanlama": zamanlama, "klipler": ozetler, "kbps": KBPS}
     # H539: tam MP3 yüklemesi tek denemeydi; Oracle'da eşzamanlı dağıtım (konteyner yeniden başlatma) işi "hata"ya düşürüyordu.
     # 3 deneme, artan bekleme (20/60 sn); kalıcı ret (4xx) beklenmez; her başarısızlık günlüğe.
     import gunluk

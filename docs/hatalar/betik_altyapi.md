@@ -398,3 +398,15 @@
 - **Kök neden:** (1) `hazirla` parça bölmesi kelime sınırıyla kuyrukta <150 kelimelik artık parça bırakıyordu. (2) Yazar `- ` madde imi kullandı, `_cumleler` bunu ses metnine taşıdı. (3) V1 uyarısı ("Bu bilgi çıkmış sınavda sorulmuştur: …") bölünse de genel önek `_yineleme_coz` ile önceki cümleye yapıştı ve yine uzadı. (4) `_yineleme_coz` birebir yinelenen uyarıyı düşürürken `cikmis` kimliğini atıyordu. Ayrıca `Stx1` "Stxbir", `A/E` simge sayıldı.
 - **Çözüm:** <150 kelimelik son parça öncekine katılır; `_cumleler` madde imi/numara/`**` temizler; uzun V1 uyarısında genel önek atılır, yalnız içerik cümlesi kalır (rozet çıkmışı gösterir); düşen yinelenen cümlenin `cikmis` kimlikleri öncekine taşınır; `normalle` harf+rakam arasına boşluk koyar, `x/y` → "x y". Yeni derste son tekrar bölümü yoksa ayrıca yazdırılır.
 - **Önleme:** Parça dosyasına sonradan ekleme yaparken önce satır sonu koy (`printf '\n' >>`). Kapı çıktısı (`kapi2.txt`) denetçi düzeltmesinden sonra eskir: her zaman `birlestir` → `kapi` yeniden koş, eski dosyaya bakıp yayınlama.
+
+### H799 — EMA 128 kbps'e geçti, sunucu klipli tam sesi 64 kbps varsayıp reddetti (2026-12-09)
+- **Belirti:** k3-05/k3-31 klinik ses işi `422 Eşleşme denetimi geçmedi: zamanlama sonu 3473.1 sn ≠ ses 6946.2 sn`; süre tam iki kat, ses yayına alınmadı.
+- **Kök neden:** `ema_isci.py` KBPS 64 → 128 yapıldı (e179de54), ama `sesliAnlatim.ts::klipKaydet` süreyi sabit `mp3Sure(mp3, 64)` (bayt·8/64000) ile ölçüyordu; iki kat bit hızı iki kat süre okundu. Kodlama hızı iki yerde ayrı sabitti.
+- **Çözüm:** İşçi `x-tam-meta`ya `kbps` yazar; sunucu bu değeri (32/48/64/96/128 izinli, yoksa 64) kullanır.
+- **Kural:** MP3 bit hızı tek yerde (işçi) belirlenir ve meta ile sunucuya taşınır; bit hızını değiştiren her iş sunucunun süre ölçümünü de sınar (bir klipli dersi uçtan uca yükleyerek).
+
+### H800 — 128 kbps yeniden kodlama sonrası Kurul 3 metin takibi gecikti (2026-12-09)
+- **Belirti:** Kurul 3 sesli derslerde metin takibi sesin gerisinde kalıyor; canlı `/api/canli-ders/<key>` tüm k3 varyantlarında `kelimeZaman: null`.
+- **Kök neden:** `yuksek_yeniden_kodla.py` (H797) tam sesi 128 kbps ile yeniden yazdı, ama `kelime_zaman/<key>.json` (ve kısmen `cumle_zaman`) eski 64 kbps dosyanın `bayt`ıyla kaldı. `canliDers.ts` zamanları yalnız `stat.size === bayt` ise sunar; tutmayınca kelime zamanı düştü, istemci cümle/paragraf orantısına geçti → takip gecikti. Yeniden kodlama yaparken zaman dosyaları yenilenmedi ve T6 (`takip_kapisi --api`) koşulmadı.
+- **Çözüm:** Tüm `ses/k3-*` varyantları için `cumle_zaman.py` + `kelime_zaman.py --gpu` yeniden koşuldu, takip kapısı 0 HATA, zaman dosyaları Oracle'a aktarıldı, canlıda `kelimeZaman` doğrulandı.
+- **Kural:** Ses dosyasının baytını değiştiren her iş (yeniden kodlama, kırpma, birleştirme) aynı koşuda `cumle_zaman` + `kelime_zaman` + `takip_kapisi --api` çalıştırır; canlıda `kelimeZaman` boş olan ders "tamam" sayılmaz.
