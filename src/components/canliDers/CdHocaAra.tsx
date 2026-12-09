@@ -24,7 +24,6 @@ const DIZIN = import.meta.glob('../../data/k*hocaara_cozucu/index.json', { eager
 const DERS = import.meta.glob('../../data/k*hocaara_cozucu/*.json', { import: 'default' }) as Record<string, () => Promise<CDers>>;
 const CIKMIS = import.meta.glob('../../data/k*cikmisara/k*.json', { import: 'default' }) as Record<string, () => Promise<{ kod: string; sorular: AraSoru[] }>>;
 const onbellek = new Map<string, Promise<AraDers | null>>();
-const kisaKey = (k: string) => /^k\d-\d{2}/.exec(k)?.[0] || k;
 
 /** Ders anahtarının ara soruları (yoksa null) */
 export function hocaAraYukle(key: string): Promise<AraDers | null> {
@@ -33,7 +32,8 @@ export function hocaAraYukle(key: string): Promise<AraDers | null> {
   p = (async () => {
     let hoca: AraDers | null = null;
     for (const [yol, d] of Object.entries(DIZIN)) {
-      const x = d.dersler.find((y) => y.key === key) || d.dersler.find((y) => y.key && kisaKey(y.key) === kisaKey(key));
+      // H801: yalnız tam anahtar — ayrı paragraflı sürüm (…-klinik) hoca sorusunu kendi hizalamasıyla k<N>cikmisara'dan alır
+      const x = d.dersler.find((y) => y.key === key);
       if (!x) continue;
       const brans = /data\/(k[^/]*)_cozucu\//.exec(yol)?.[1] as Brans;
       const f = DERS[yol.replace('index.json', `${x.kod}.json`)];
@@ -405,7 +405,7 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
     <div className="ha-kat" role="presentation">
       <div className="ha-sayfa" role="dialog" aria-modal="true" aria-label="Hocanın sorabileceği soru">
         <header className="ha-bas">
-          <span className="ha-et"><CircleAlert aria-hidden /> {q.kaynak ? `Çıkmış soru${q.sinav ? ` · ${q.sinav}` : ''}` : 'Hocanın sorabileceği soru'}</span>
+          <span className="ha-et"><CircleAlert aria-hidden /> {q.tur === 'cikmis' ? `Çıkmış soru${q.sinav ? ` · ${q.sinav}` : ''}` : 'Hocanın sorabileceği soru'}</span>
           <span className="ha-no">{hepsi || liste.length > 1 ? `${sira + 1}/${liste.length} · ` : ''}{q.ara.sayfa}. slayttan sonra</span>
           {(hepsi || liste.length > 1) && <button type="button" className="ha-ib" disabled={sira <= 0} onClick={() => git(sira - 1)} aria-label="Önceki soru"><ChevronLeft aria-hidden /></button>}
           {(hepsi || liste.length > 1) && <button type="button" className="ha-ib" disabled={sira >= liste.length - 1} onClick={() => git(sira + 1)} aria-label="Sonraki soru"><ChevronRight aria-hidden /></button>}

@@ -47,6 +47,17 @@ def cozucu_setleri(kurul: str, kod: str):
                 if f.exists(): yield brans, json.load(open(f, encoding='utf-8'))
 
 
+def hoca_setleri(kurul: str, key: str):
+    """Hoca ara sorusu taban derse (index key) yazılmıştır; aynı ders numaralı başka sürüm (…-klinik) için döner."""
+    idx = DATA / f'k{kurul}hocaara_cozucu' / 'index.json'
+    if not idx.exists(): return
+    for x in json.load(open(idx, encoding='utf-8')).get('dersler', []):
+        k = x.get('key') or ''
+        if k and key.startswith(k + '-'):
+            f = idx.parent / f"{x['kod']}.json"
+            if f.exists(): yield f'k{kurul}hocaara', json.load(open(f, encoding='utf-8'))
+
+
 def kayit_oku(brans, klasor):
     p = MEDS / 'data' / f'{brans}_cozucu' / 'ses' / klasor / 'kayit.json'
     return json.load(open(p)) if p.exists() else None
@@ -85,6 +96,19 @@ def kur(kurul: str):
                                 'ara': {'dosya': 0, 'sayfa': max(day), 'paragraf': par},
                                 'kaynak': {'brans': brans, 'klasor': d.get('klasor') or d['kod'], 'no': q['no'],
                                            'klip': {k: klip[k] for k in GEREK(q['no'])}}})
+        # H801: klinik/V2 gibi ayrı paragraflı sürüm hoca ara sorusunu kendi hizalamasıyla alır (taban dersin paragraf no'su yanlış yerde açılıyordu)
+        for brans, d in hoca_setleri(kurul, key):
+            klip = d.get('klip') or {}
+            for q in d.get('sorular', []):
+                y = f"{key} {d['kod']}#{q['no']} (hoca)"
+                day = [int(p) for p in q.get('sayfa') or [] if str(p).isdigit()]
+                par = son_paragraf(hz, max(day)) if day else None
+                if par is None: hata.append(f'{y}: dayanak slaytı derste eşlenmemiş — atlandı'); continue
+                kl = {k: v for k, v in klip.items() if k.split('-')[1] == str(q['no'])}
+                if [k for k in GEREK(q['no']) if k not in kl]: hata.append(f'{y}: EMA klibi eksik — atlandı'); continue
+                sorular.append({**{k: q[k] for k in q if k not in ('ara', 'no')}, 'no': 0,
+                                'ara': {'dosya': 0, 'sayfa': max(day), 'paragraf': par},
+                                'kaynak': {'brans': brans, 'klasor': d.get('klasor') or d['kod'], 'no': q['no'], 'klip': kl}})
         if sorular:
             sorular.sort(key=lambda q: (q['ara']['paragraf'], q['kaynak']['no']))
             for i, q in enumerate(sorular, 1): q['no'] = i

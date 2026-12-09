@@ -589,6 +589,7 @@
 - **H798** · Klinik mod dahiliye: kuyruk parçası son tekrarı yuttu, madde imi, uzun çıkmış uyarısı, yinelenen uyarıda çıkmış kimliği kaybı → betik düzeltmeleri → hatalar/betik_altyapi.md
 - **H799** · EMA 128 kbps, sunucu klipli sesi 64 kbps varsayıp süreyi iki kat ölçtü, her ses reddedildi → kbps meta ile taşınır → hatalar/betik_altyapi.md
 - **H800** · 128 kbps yeniden kodlama bayt değiştirdi, kelime/cümle zamanı eski baytla kaldı → sunucu zamanları düşürdü, takip gecikti → zamanlar yeniden, bayt değiştiren iş takip kapısını koşar → hatalar/betik_altyapi.md
+- **H801** · K3 çıkmış ara katmanı kurulmamış; klinik/V2 sürüm hoca ara sorusunu taban paragraf no ile yanlış yerde açıyordu → kur.py sürüm başına yeniden yerleştirir → hatalar/soru_cozucu.md
 - **H797** · Sesli ders "Yüksek"te de bozuk ses: otomatik kip takılma/bağlantı bilgisiyle sessizce 32 kbps kopyaya geçip ders boyu kalıyordu → düşük kopya yalnız kullanıcı isteğiyle, yavaşlıkta ders başına bir kez sorulur (`canliDersStore.ts` kaliteSor). Kural: kalite düşüren hiçbir geçiş kullanıcıya sormadan yapılmaz. Yüksek ses 128 kbps (yeni üretim varsayılanı); Kurul 3 klipli sesleri `yuksek_yeniden_kodla.py` ile PCM kliplerden yeniden kodlandı — MP3 → MP3 yeniden kodlama kalite getirmez.
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

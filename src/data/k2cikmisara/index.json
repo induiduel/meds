@@ -34,12 +34,20 @@
    "soru": 30
   },
   {
+   "key": "k2-07-genel-anestezik-ilaclarin-farmakolojisi-oz",
+   "soru": 41
+  },
+  {
    "key": "k2-07-genel-anestezik-ilaclarin-farmakolojisi",
    "soru": 30
   },
   {
    "key": "k2-08-beyin-ve-iskelet-sistemi-gelisimi-genetigi",
    "soru": 17
+  },
+  {
+   "key": "k2-09-sss-ilaclari-oz",
+   "soru": 36
   },
   {
    "key": "k2-09-sss-ilaclari",
@@ -51,7 +59,7 @@
   },
   {
    "key": "k2-11-psikiyatrik-semiyoloji-v2",
-   "soru": 13
+   "soru": 25
   },
   {
    "key": "k2-11-psikiyatrik-semiyoloji",
@@ -71,7 +79,7 @@
   },
   {
    "key": "k2-15-sizofrenik-bozukluklar-v2",
-   "soru": 18
+   "soru": 30
   },
   {
    "key": "k2-15-sizofrenik-bozukluklar",
@@ -91,7 +99,7 @@
   },
   {
    "key": "k2-19-bipolar-bozukluk-v2",
-   "soru": 20
+   "soru": 30
   },
   {
    "key": "k2-19-bipolar-bozukluk",
@@ -99,11 +107,15 @@
   },
   {
    "key": "k2-20-psikiyatrik-bozukluklarda-uygulanan-tedaviler-v2",
-   "soru": 7
+   "soru": 17
   },
   {
    "key": "k2-20-psikiyatrik-bozukluklarda-uygulanan-tedaviler",
    "soru": 7
+  },
+  {
+   "key": "k2-21-sedatif-ve-hipnotik-ilaclar-oz",
+   "soru": 35
   },
   {
    "key": "k2-21-sedatif-ve-hipnotik-ilaclar",
@@ -111,7 +123,7 @@
   },
   {
    "key": "k2-22-psikosomatik-bozukluklar-v2",
-   "soru": 12
+   "soru": 23
   },
   {
    "key": "k2-22-psikosomatik-bozukluklar",
@@ -119,7 +131,7 @@
   },
   {
    "key": "k2-23-cinsel-kimlik-bozukluklari-v2",
-   "soru": 9
+   "soru": 23
   },
   {
    "key": "k2-23-cinsel-kimlik-bozukluklari",
@@ -128,6 +140,10 @@
   {
    "key": "k2-24-epilepsi",
    "soru": 12
+  },
+  {
+   "key": "k2-25-antiepileptik-ilaclar-oz",
+   "soru": 19
   },
   {
    "key": "k2-25-antiepileptik-ilaclar",
@@ -162,12 +178,16 @@
    "soru": 9
   },
   {
+   "key": "k2-33-opioid-analjezikler-ve-antagonistleri-oz",
+   "soru": 30
+  },
+  {
    "key": "k2-33-opioid-analjezikler-ve-antagonistleri",
    "soru": 20
   },
   {
    "key": "k2-34-unipolar-depresyon-v2",
-   "soru": 11
+   "soru": 20
   },
   {
    "key": "k2-34-unipolar-depresyon",
@@ -175,7 +195,7 @@
   },
   {
    "key": "k2-35-kisilik-bozukluklari-v2",
-   "soru": 10
+   "soru": 20
   },
   {
    "key": "k2-35-kisilik-bozukluklari",
@@ -187,7 +207,7 @@
   },
   {
    "key": "k2-37-okb-ve-iliskili-bozukluklar-v2",
-   "soru": 9
+   "soru": 18
   },
   {
    "key": "k2-37-okb-ve-iliskili-bozukluklar",
@@ -195,11 +215,15 @@
   },
   {
    "key": "k2-38-travma-ve-stres-baglantili-bozukluklar-v2",
-   "soru": 6
+   "soru": 15
   },
   {
    "key": "k2-38-travma-ve-stres-baglantili-bozukluklar",
    "soru": 6
+  },
+  {
+   "key": "k2-39-kolinoseptor-bloke-edici-ilaclar-oz",
+   "soru": 30
   },
   {
    "key": "k2-39-kolinoseptor-bloke-edici-ilaclar",
@@ -210,12 +234,16 @@
    "soru": 20
   },
   {
+   "key": "k2-41-otonom-sinir-sistemi-farmakolojisi-oz",
+   "soru": 24
+  },
+  {
    "key": "k2-41-otonom-sinir-sistemi-farmakolojisi",
    "soru": 17
   },
   {
    "key": "k2-42-norogelisimsel-bozukluklar-v2",
-   "soru": 13
+   "soru": 22
   },
   {
    "key": "k2-42-norogelisimsel-bozukluklar",
@@ -223,7 +251,7 @@
   },
   {
    "key": "k2-43-konsultasyon-liyezon-psikiyatrisi-v2",
-   "soru": 4
+   "soru": 11
   },
   {
    "key": "k2-43-konsultasyon-liyezon-psikiyatrisi",
@@ -231,7 +259,7 @@
   },
   {
    "key": "k2-44-damgalama-v2",
-   "soru": 3
+   "soru": 8
   },
   {
    "key": "k2-44-damgalama",
@@ -239,14 +267,22 @@
   },
   {
    "key": "k2-45-intihar-ve-kendine-zarar-verme-v2",
-   "soru": 9
+   "soru": 21
   },
   {
    "key": "k2-45-intihar-ve-kendine-zarar-verme",
    "soru": 9
   },
   {
+   "key": "k2-46-sempatomimetikler-oz",
+   "soru": 22
+  },
+  {
    "key": "k2-46-sempatomimetikler",
+   "soru": 13
+  },
+  {
+   "key": "k2-47-adrenoseptor-antagonist-ilaclar-oz",
    "soru": 13
   },
   {
@@ -254,12 +290,16 @@
    "soru": 8
   },
   {
+   "key": "k2-48-lokal-anestezik-ilaclar-oz",
+   "soru": 22
+  },
+  {
    "key": "k2-48-lokal-anestezik-ilaclar",
    "soru": 13
   },
   {
    "key": "k2-49-dikkat-eksikligi-hiperaktivite-bozuklugu-v2",
-   "soru": 5
+   "soru": 13
   },
   {
    "key": "k2-49-dikkat-eksikligi-hiperaktivite-bozuklugu",
@@ -267,11 +307,15 @@
   },
   {
    "key": "k2-50-disa-atim-bozukluklari-v2",
-   "soru": 9
+   "soru": 18
   },
   {
    "key": "k2-50-disa-atim-bozukluklari",
    "soru": 9
+  },
+  {
+   "key": "k2-51-kolinoseptor-aktive-edici-ve-kolinesteraz-inhibitorleri-oz",
+   "soru": 33
   },
   {
    "key": "k2-51-kolinoseptor-aktive-edici-ve-kolinesteraz-inhibitorleri",
@@ -298,12 +342,20 @@
    "soru": 2
   },
   {
+   "key": "k2-58-alkoller-oz",
+   "soru": 24
+  },
+  {
    "key": "k2-58-alkoller",
    "soru": 10
   },
   {
    "key": "k2-59-psikiyatrik-hastaliklar-ve-genetik-analizi",
    "soru": 5
+  },
+  {
+   "key": "k2-60-miyorelaksan-ilaclar-oz",
+   "soru": 12
   },
   {
    "key": "k2-60-miyorelaksan-ilaclar",
@@ -316,6 +368,10 @@
   {
    "key": "k2-62-kraniyal-sinir-muayenesi",
    "soru": 10
+  },
+  {
+   "key": "k2-63-antidepresan-ilaclar-oz",
+   "soru": 19
   },
   {
    "key": "k2-63-antidepresan-ilaclar",

@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 45 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 46 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -172,4 +172,8 @@
 ### H793 — k3-04 (3i04) şık açıklamalarında uzunluk dolgusu: 20 kelime eşiğine taşıyan tekrar/kaynaksız üçüncü cümleler (2026-12-08)
 - **Kural:** Eşik altı açıklamaya son cümle eklerken cümle o şıkka yeni ve slayt kaynaklı bilgi katmalı; önceki cümleyi başka sözcüklerle yinelemek, "sık karıştırılır/yakın izlenir" gibi kaynaksız genellemeler YASAK.
 
+
 - H794 — K3 farmakoloji tam hattı (k3-05/06/31): ölçümle görülen tekrar eden hata ve ek turlar (2026-12-09) — betik denetler: `olcum.py`
+### H801 — Kurul 3'te çıkmış ara katmanı hiç kurulmamıştı; klinik/V2 sürümlerde hoca ara sorusu yanlış paragrafta açılıyordu (2026-12-09, kullanıcı bildirdi)
+- **Kural:** Kurul N'de çözücü, ses ya da yeni ders sürümü eklenen her işte `cikmis_ara/kur.py birlestir N` + `dogrula N` koşulur; paragraf numarası taşıyan veri yalnız kendi anahtarının hizalamasıyla eşlenir, önek eşleşmesiyle başka sürüme verilmez.
+
