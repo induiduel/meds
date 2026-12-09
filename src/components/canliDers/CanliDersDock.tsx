@@ -17,7 +17,7 @@ const ListOrdered = v16Ikonlu(LListOrdered, 'liste');
 import { navigateTo, pathFor } from '../../router';
 import {
   CD_HIZLAR, cdDuraklat, cdAtla, cdBolumAtla, cdBolumBaslari, cdDosyaAdi, cdHiz, cdHizDongu, cdKapat, cdSar, cdSesKisa, cdSesUrl, cdToggle, cdVaryant, cdDurum,
-  fmtSure, useCd, cdKaliteTercih, cdKaliteAyarla, cdKaliteAbone, type CdKaliteTercih,
+  fmtSure, useCd, cdKaliteTercih, cdKaliteAyarla, cdKaliteAbone, cdKaliteSorYanit, type CdKaliteTercih,
 } from './canliDersStore';
 import { ListeDockDenetim, ListeDockMenu, ListeDockSecici, TekrarSecici } from './CanliDersListem';
 import { CdDaha } from './CanliDersDaha';
@@ -414,7 +414,16 @@ function BolumMenu() {
 
 function Hata() {
   const hata = useCd((s) => s.hata);
-  return hata ? <p className="cd-hata">{hata}</p> : null;
+  const sor = useCd((s) => s.kaliteSor);
+  return <>
+    {hata ? <p className="cd-hata">{hata}</p> : null}
+    {sor ? (
+      <div className="cd-kalite-sor" role="alertdialog" aria-label="Bağlantı yavaş">
+        <span>Bağlantın yavaş, ses yüklenmekte zorlanıyor. Veri tasarruflu sese (daha düşük kalite) geçilsin mi?</span>
+        <div><button type="button" onClick={() => cdKaliteSorYanit(true)}>Geç</button><button type="button" onClick={() => cdKaliteSorYanit(false)}>Yüksek kalsın</button></div>
+      </div>
+    ) : null}
+  </>;
 }
 
 /** Önceki/sonraki bölüm (bölüm yoksa 30 sn sarar) */
@@ -556,12 +565,12 @@ function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void
   const yildiz = useYildizliParagraflar().filter((y) => (y.meta as { dersKey?: string } | undefined)?.dersKey === detay?.key);
   const [sekme, setSekme] = useState<'bolum' | 'yildiz'>('bolum');
   const sinavSuz = useCdSinavSuzgec();
-  const kTercih = React.useSyncExternalStore(cdKaliteAbone, cdKaliteTercih, () => 'oto' as CdKaliteTercih);
+  const kTercih = React.useSyncExternalStore(cdKaliteAbone, cdKaliteTercih, () => 'yuksek' as CdKaliteTercih);
   const kalite = useCd((s) => s.kalite);
   const dusukVar = useCd((s) => !!s.varyantlar.find((v) => v.id === s.vid)?.dusuk);
   const kaliteAciklama = !dusukVar ? 'Bu dersin düşük bit hızlı kopyası henüz yok'
     : kalite === 'dusuk' ? 'Şu an veri tasarruflu ses çalıyor (yarı boyut, süre aynı)'
-    : kTercih === 'oto' ? 'Bağlantı yavaşlarsa ya da ses takılırsa veri tasarruflu sese geçer' : 'Şu an yüksek kalite çalıyor';  const ptek = useCdParagrafTekrar();
+    : 'Şu an yüksek kalite çalıyor · bağlantı yavaşlarsa geçmek isteyip istemediğin sorulur';  const ptek = useCdParagrafTekrar();
   const aktifP = useCd((s) => s.aktif);
   const bolCik = useMemo(() => cdBolumCikmis(detay), [detay]);
   const toplamCik = bolCik.reduce((t, n) => t + n, 0);
@@ -580,7 +589,7 @@ function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void
           <div className="cd15-sat"><span className="cd15-sat-t"><b>Ses</b></span><SesSecici /></div>
           <div className="cd15-sat cd15-sat-blok"><span className="cd15-sat-t"><b>Ses kalitesi</b><small>{kaliteAciklama}</small></span>
             <div className="v15-seg" role="radiogroup" aria-label="Ses kalitesi">
-              {([['oto', 'Otomatik'], ['yuksek', 'Yüksek'], ['dusuk', 'Veri tasarrufu']] as [CdKaliteTercih, string][]).map(([k, ad]) => (
+              {([['yuksek', 'Yüksek'], ['dusuk', 'Veri tasarrufu']] as [CdKaliteTercih, string][]).map(([k, ad]) => (
                 <button key={k} type="button" role="radio" aria-checked={kTercih === k} disabled={!dusukVar && k === 'dusuk'} onClick={() => cdKaliteAyarla(k)}>{ad}</button>
               ))}
             </div></div>

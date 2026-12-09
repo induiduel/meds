@@ -1432,3 +1432,8 @@ a.cd-cikp-btn { display: inline-flex; align-items: center; text-decoration: none
     border-radius: 14px; background: var(--color-surface, var(--color-canvas)); box-shadow: 0 0 0 1px var(--color-line), 0 6px 18px rgb(0 0 0 / .18); }
   & .cd-pdf-sg { width: 44px; height: 44px; border-radius: 10px; }
 }
+/* H796: yavaş bağlantı sorusu */
+.cd-kalite-sor { display: flex; flex-direction: column; gap: 8px; margin: 6px 0 0; padding: 10px 12px; border-radius: 12px; background: var(--color-surface-2, var(--color-surface)); border: 1px solid var(--color-border); font-size: 13px; }
+.cd-kalite-sor > div { display: flex; gap: 8px; justify-content: flex-end; }
+.cd-kalite-sor button { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--color-border); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.cd-kalite-sor button:first-child { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent, #fff); }

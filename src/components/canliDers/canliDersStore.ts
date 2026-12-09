@@ -344,6 +344,8 @@ export interface CdState {
   zs: number;
   /** H709: çalan sesin kalitesi (yavaş bağlantıda düşük bit hızlı kopya) */
   kalite: 'yuksek' | 'dusuk';
+  /** H796: bağlantı yavaş/ses takılıyor → kullanıcıya "veri tasarrufuna geçilsin mi?" sorusu (ders başına bir kez) */
+  kaliteSor: boolean;
 }
 
 const okuHiz = () => {
@@ -357,7 +359,7 @@ const okuHiz = () => {
 
 let st: CdState = {
   key: null, no: '', baslik: '', detay: null, varyantlar: [], vid: null,
-  playing: false, t: 0, dur: 0, rate: 1, bekliyor: false, hata: null, aktif: -1, cumle: -1, bolum: -1, zs: 0, kalite: 'yuksek',
+  playing: false, t: 0, dur: 0, rate: 1, bekliyor: false, hata: null, aktif: -1, cumle: -1, bolum: -1, zs: 0, kalite: 'yuksek', kaliteSor: false,
 };
 const subs = new Set<() => void>();
 const set = (p: Partial<CdState>) => {
@@ -871,13 +873,16 @@ export function cdTercihVaryant(vs: CdVaryant[]): CdVaryant | undefined {
   return vs.find((x) => /ema/i.test(x.saglayici || '')) || vs[0];
 }
 
-/* ---------------- ses kalitesi (H709): yavaş bağlantıda düşük bit hızlı kopya ---------------- */
-export type CdKaliteTercih = 'oto' | 'yuksek' | 'dusuk';
+/* ---------------- ses kalitesi (H709 → H796): düşük bit hızlı kopya YALNIZ kullanıcı isterse ----------------
+ * H796: kendiliğinden düşüğe geçiş kaldırıldı (öğrenci "Yüksek"te de bozuk ses duyuyordu: otomatik kip takılma/bağlantı
+ * bilgisiyle sessizce 32 kbps kopyaya geçip ders boyunca orada kalıyordu). Artık varsayılan yüksek; yavaşlık sezilince
+ * ders başına bir kez sorulur, kopya yalnız "evet" ya da ayardan "Veri tasarrufu" seçilince çalar. */
+export type CdKaliteTercih = 'yuksek' | 'dusuk';
 const KALITE_KEY = 'medsoru_canli_ders_kalite';
 export const cdKaliteTercih = (): CdKaliteTercih => {
-  try { const v = localStorage.getItem(KALITE_KEY); return v === 'yuksek' || v === 'dusuk' ? v : 'oto'; } catch { return 'oto'; }
+  try { return localStorage.getItem(KALITE_KEY) === 'dusuk' ? 'dusuk' : 'yuksek'; } catch { return 'yuksek'; }
 };
-type Baglanti = { saveData?: boolean; effectiveType?: string; downlink?: number; addEventListener?: (t: string, f: () => void) => void };
+type Baglanti = { saveData?: boolean; effectiveType?: string; downlink?: number };
 const baglanti = (): Baglanti | undefined => (typeof navigator !== 'undefined' ? (navigator as any).connection : undefined);
 /** Tarayıcının bildirdiği bağlantı yavaş mı (veri tasarrufu, 2G/3G ya da < 1 Mbps). Bilgi yoksa (Safari/Firefox) hayır. */
 function yavasBaglanti(): boolean {
@@ -887,18 +892,21 @@ function yavasBaglanti(): boolean {
   if (/(^|-)2g|3g/.test(c.effectiveType || '')) return true;
   return typeof c.downlink === 'number' && c.downlink > 0 && c.downlink < 1;
 }
-/** Takılma ile düşük kaliteye geçildiyse (bağlantı bilgisi olmayan tarayıcılarda da) ders boyunca düşükte kalınır */
-let takildiDusuk = false;
 function dusukSec(v: CdVaryant | undefined): boolean {
-  if (!v?.dusuk) return false;
-  const t = cdKaliteTercih();
-  if (t !== 'oto') return t === 'dusuk';
-  return takildiDusuk || yavasBaglanti();
+  return !!v?.dusuk && cdKaliteTercih() === 'dusuk';
+}
+/** Bu oturumda sorusu sorulmuş dersler (ders başına bir kez) */
+const sorulanDersler = new Set<string>();
+function kaliteSorAc() {
+  if (!st.key || st.kalite === 'dusuk' || st.kaliteSor || sorulanDersler.has(st.key)) return;
+  if (!st.varyantlar.find((x) => x.id === st.vid)?.dusuk) return;
+  sorulanDersler.add(st.key);
+  set({ kaliteSor: true });
 }
 let takilmalar: number[] = [];
 let beklemeBas = 0;
 let sonSarma = 0;
-/** Çalarken art arda takılma: 60 sn içinde 2 kez ≥ 2 sn ya da bir kez ≥ 5 sn bekleme → düşük kopyaya geç (yalnız 'oto') */
+/** Çalarken art arda takılma: 60 sn içinde 2 kez ≥ 2 sn ya da bir kez ≥ 5 sn bekleme → kullanıcıya sor (geçiş yok) */
 function takilmaKaydet() {
   const bas = beklemeBas; beklemeBas = 0;
   if (!bas || !audio || kullaniciDurdurdu) return;
@@ -906,10 +914,7 @@ function takilmaKaydet() {
   if (bas - sonSarma < 1500 || sure < 2000) return; // sarma/ilk yükleme beklemesi sayılmaz
   const simdi = Date.now();
   takilmalar = [...takilmalar.filter((x) => simdi - x < 60000), simdi];
-  if (st.kalite === 'yuksek' && cdKaliteTercih() === 'oto' && (sure >= 5000 || takilmalar.length >= 2)) {
-    const v = st.varyantlar.find((x) => x.id === st.vid);
-    if (v?.dusuk) { takildiDusuk = true; kaliteUygula(true); }
-  }
+  if (sure >= 5000 || takilmalar.length >= 2) kaliteSorAc();
 }
 /** Çalan sesi konumu ve oynatma durumu korunarak öteki kopyaya geçirir (süre/zamanlar aynı) */
 function kaliteUygula(dusuk: boolean) {
@@ -926,26 +931,21 @@ function kaliteUygula(dusuk: boolean) {
   a.addEventListener('loadedmetadata', () => { try { a.currentTime = t; } catch { /* yok */ } if (calsin) a.play().catch(() => {}); }, { once: true });
   a.load();
 }
-/** Kullanıcı tercihi (oynatıcı seçenekleri): Otomatik / Yüksek / Veri tasarrufu */
+/** Kullanıcı tercihi (oynatıcı seçenekleri): Yüksek / Veri tasarrufu */
 export function cdKaliteAyarla(t: CdKaliteTercih) {
   try { localStorage.setItem(KALITE_KEY, t); } catch { /* yok */ }
-  if (t !== 'oto') takildiDusuk = false;
+  if (st.kaliteSor) set({ kaliteSor: false });
   const v = st.varyantlar.find((x) => x.id === st.vid);
   kaliteUygula(dusukSec(v));
   kaliteDinle.forEach((f) => f());
 }
+/** "Bağlantı yavaş" sorusunun yanıtı: evet → veri tasarrufu (kalıcı tercih), hayır → bu derste yüksek kalır */
+export function cdKaliteSorYanit(evet: boolean) {
+  if (evet) cdKaliteAyarla('dusuk');
+  else set({ kaliteSor: false });
+}
 const kaliteDinle = new Set<() => void>();
 export const cdKaliteAbone = (f: () => void) => { kaliteDinle.add(f); return () => void kaliteDinle.delete(f); };
-// Bağlantı değişince (Chromium): otomatikte hızlanınca yükseğe döner, yavaşlayınca düşüğe geçer
-try {
-  baglanti()?.addEventListener?.('change', () => {
-    if (cdKaliteTercih() !== 'oto' || !st.key) return;
-    const v = st.varyantlar.find((x) => x.id === st.vid);
-    if (!v?.dusuk) return;
-    if (yavasBaglanti()) kaliteUygula(true);
-    else if (!takilmalar.some((x) => Date.now() - x < 120000)) { takildiDusuk = false; kaliteUygula(false); }
-  });
-} catch { /* yok */ }
 
 /* ---------------- eylemler ---------------- */
 function kaynakKur(o: CdOzet, vid: string, t0: number, oynat: boolean) {
@@ -965,7 +965,8 @@ function kaynakKur(o: CdOzet, vid: string, t0: number, oynat: boolean) {
   });
   const dusuk = dusukSec(v);
   takilmalar = [];
-  set({ kalite: dusuk ? 'dusuk' : 'yuksek' });
+  set({ kalite: dusuk ? 'dusuk' : 'yuksek', kaliteSor: false });
+  if (yavasBaglanti()) kaliteSorAc();
   a.src = cdSesUrl(o.key, vid, false, dusuk);
   a.playbackRate = st.rate;
   a.defaultPlaybackRate = st.rate;
