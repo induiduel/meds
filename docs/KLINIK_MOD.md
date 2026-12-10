@@ -45,8 +45,16 @@ seçilmez").
 7. **Dil ve imla:** sade, saygılı öğretmen dili, "sen" hitabı. Türkçe imla (TDK), ilaç adı Türkçe yazımla (siprofloksasin,
    sülfametoksazol). Rakam, yüzde, Yunan harfi, parantez yazılabilir — betik okunuşa çevirir; ama kesir/oran ("5:1"), birim
    ("mg/kg"), aralık sözle yazılır ("beşe bir oranında", "kilogram başına miligram"). Kısaltma ilk geçtiğinde açık adıyla;
-   sesli metinde mümkünse açık ad. Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
+   sesli metinde mümkünse açık ad. Kısaltma hep standart yazımıyla yazılır (UDP, ALT); okunuşunu yazar yazmaz, betik
+   genel kullanımda söylendiği gibi okur (UDP → "Udepe", HIV → "hiv"; H803). Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
    (imza, motor, fren, anahtar oyuncu), "bu ilaç/bu durumda" diye adsız paragraf açılışı, papağan tekrar.
+
+7b. **Slaytın sözcükleri (kullanıcı kararı 2026-12-10, H805):** PDF takibi sesteki cümleyi slayttaki satıra SÖZCÜKLE bağlar.
+   Slayttaki her madde, anlatıldığı cümlede **slaytta yazan adıyla** anılır; sade anlatım o adın yanına gelir, yerine
+   geçmez ("Benign rekürren intrahepatik kolestaz, yani iyi huylu ve tekrarlayan tür"; yalnız "iyi huylu tekrarlayan
+   kolestaz" değil). Listeyi tek sözcükle özetleme ("sızıcı hastalıklar"): granülomatöz hastalıklar, karsinom, lenfoma,
+   amiloidoz adlarıyla sayılır. Slaytta kısaltma varsa (TPN) cümlede kısaltma da geçer. Seste adıyla geçmeyen madde PDF'te
+   işaretlenemez; takip kapısı T8 bunu sayar (>%25 UYARI).
 
 8. **Dahiliye (iç hastalıkları, kullanıcı kararı 2026-12-09):** klinik eksenler hastalık için: hastayı nasıl tanırsın (en tipik
    tablo, alarm bulgusu); en çok neyle karışır ve nasıl ayırırsın; hangi test ne zaman, neden (ilk test / kesin tanı); tedavide

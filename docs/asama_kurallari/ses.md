@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 46 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 48 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -155,6 +155,7 @@
 ### H775 — Çözücü sesinde öncül "IV" "i ve" okundu; "Iki" noktasız, cümle sonunda çift nokta; çıkmış kök sınırı (2026-12-06, y3c01)
 - **Kural:** Öncül numaraları seste sözcükle yazılır ("Bir, İki, Üç, Dört"); "i ve" yalnız damar içi (IV) anlamında kalır. Açık iş: okunus_denet öncül IV'ü yakalamalı.
 
+
 ### H782 — Yerel ders-ekle Oracle'sız yapılamıyordu; yerel EMA işi işçiye ulaşmadı; kelime zamanı CPU'ya düştü (2026-12-06, k3-02)
 - **Kural:** Yayın izni olmayan oturumda ders-ekle `--yerel --api http://127.0.0.1:3000`; yerel EMA işi için işçi yerel sunucuya yönlendirilir ve sonra `meds-ema` geri açılır.
 
@@ -167,4 +168,11 @@
 ### H799 — EMA 128 kbps'e geçti, sunucu klipli tam sesi 64 kbps varsayıp reddetti (2026-12-09)
 - **Kural:** MP3 bit hızı tek yerde (işçi) belirlenir ve meta ile sunucuya taşınır; bit hızını değiştiren her iş sunucunun süre ölçümünü de sınar (bir klipli dersi uçtan uca yükleyerek).
 
+
+### H803 — Kurul 3 derslerinde kısaltma ya ham okunuyor ya da yapay uzatılıyordu: "UDP" → "uu dee pee" (2026-12-09, kullanıcı bildirdi)
+- **Kural:** Kurul 3+ metninde kısaltma standart yazımıyla yazılır (UDP); okunuşu betik verir, yazar yazmaz. Okunuş genel kullanımdaki söyleyiştir: harf harf söylenen harf adıyla ("Udepe"), kelime gibi söylenen kelime olarak (HIV → "hiv") ve `ses_metin.KELIME_K3`'e girer (`modul_okunus.KELIME`'ye değil). Kural değişince `sinama_okunus.py` 0 HATA, toplu üretimden önce 10 kliplik dinleme.
+
+
+### H805 — Kurul 3'te seste söylenen slayt satırı PDF'te işaretlenmiyordu; cümlelerin %35'i "slaytta yok" görünüyordu (2026-12-10, kullanıcı bildirdi)
+- **Kural:** PDF eşlemesinde soru iki yönden sorulur (cümle → madde, madde → cümle); kapsam geçişi atlanmaz. Yeni benzerlik kuralı önce yanlış eşleşme örnekleriyle sınanır ("nefrotik/nefritik"). Yeniden seslendirilen ders, yeni ses varsayılan yapılmadan bitmiş sayılmaz. Kurul 3+ dersinde `takip_kapisi` T8 0 HATA olmadan ders tamamlanmaz. Anlatım slayt maddesini slayttaki adıyla anar.
 

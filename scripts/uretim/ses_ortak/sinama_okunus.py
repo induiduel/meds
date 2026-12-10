@@ -82,6 +82,21 @@ OKUNUS = [
     ("A, Williams sendromu.", "bitisik", "A, Vilyıms sendromu."),
 ]
 
+# (girdi, ders anahtarı, beklenen) — H803: Kurul 3+ kısaltma kısa harf adlarıyla tek sözcük; Kurul 2 uzun okunuşta kalır
+KISA = [
+    ("Bu tepkimeyi UDP-glukronil transferaz enzimi yapar.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Bu tepkimeyi Udepe glukronil transferaz enzimi yapar."),
+    ("ALT ve AST yükselir, ERCP yapılır.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Alete ve Asete yükselir, Erecepe yapılır."),
+    ("HBV'nin MRP2 ile ilişkisi, PPI.", "k3-09-peptik-ulser-klinik", "Habeve nin Merepe iki ile ilişkisi, Pepei."),
+    ("de ne a hasarı ve HIV ELISA.", "k3-02-gastroenteritler", "Denea hasarı ve hiv eliza."),
+    # genel kullanımda kelime gibi söylenenler (KELIME_K3): harf adıyla okunmaz
+    ("HIV'in yapısı, HIV-1, KOAH ve GİS kanaması.", "k3-11-gis-kanamalari-klinik", "hiv'in yapısı, hiv bir, koah ve gis kanaması."),
+    ("MR ve MRCP, NSAID'ler, NADPH, FADH2.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "emar ve Merecepe, ensayd'ler, nadepeha, fadeha iki."),
+    ("HIV ve KOAH.", "k2-09-sss-ilaclari", "haa ıı vee ve kaa oo aa haa."),
+    ("X kromozomu, T hücre, IL-6, XY ve hepatit A.", "k3-04-ailesel-akdeniz-atesi", "iks kromozomu, tee hücre, interlökin altı, iks yee ve hepatit aa."),
+    ("LGV'de de görülür.", "k3-02-gastroenteritler", "Legeve de de görülür."),
+    ("UDP ve ATP.", "k2-09-sss-ilaclari", "uu dee pee ve aa tee pee."),
+]
+
 # (anahtar, tür, beklenen kurul)
 KURUL = [
     ("learn-tromboz-patofizyolojisi-tam", "ders", 1),
@@ -122,6 +137,13 @@ def main() -> int:
             print(f"HATA  [{yol}] {girdi!r}\n      beklenen: {bek!r}\n      alınan  : {al!r}")
         elif v:
             print(f"ok    [{yol}] {girdi!r} → {al!r}")
+    for girdi, ders, bek in KISA:
+        al = S.hazirla(girdi, ders=ders)
+        if al != bek:
+            hata += 1
+            print(f"HATA  [{ders}] {girdi!r}\n      beklenen: {bek!r}\n      alınan  : {al!r}")
+        elif v:
+            print(f"ok    [{ders}] {girdi!r} → {al!r}")
     for anahtar, tur, bek in KURUL:
         al = S.ders_kurulu(anahtar) if tur == "ders" else S.modul_kurulu(anahtar)
         if al != bek:
@@ -134,7 +156,7 @@ def main() -> int:
         if al != bek:
             hata += 1
             print(f"HATA  tablo {girdi!r}\n      beklenen: {bek!r}\n      alınan  : {al!r}")
-    n = len(OKUNUS) + len(KURUL) + len(TABLO)
+    n = len(OKUNUS) + len(KISA) + len(KURUL) + len(TABLO)
     print(f"{n} sınama, {hata} HATA (sözlük {S.SOZLUK_SURUM})")
     return 1 if hata else 0
 

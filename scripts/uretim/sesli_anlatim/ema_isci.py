@@ -186,7 +186,8 @@ def tts_metni(metin: str) -> str:
     (H538: anahtar listesi gerekmez) MEDS_OKUNUS_ORTAK=1 ile açılır — kullanıcı kararı (değişecek paragraf sayısı:
     ses_ortak/okunus_farki.py raporu)."""
     sm = _ses_metin()
-    if os.environ.get("MEDS_OKUNUS_ORTAK") == "1":
+    # Kurul 3+ dersi DAİMA ortak yoldan (H803): anahtar listesi (MODUL_ANAHTARLAR) unutulunca yazımla kısaltma (UDP) motora ham gidiyordu
+    if os.environ.get("MEDS_OKUNUS_ORTAK") == "1" or (_ANAHTAR and (sm.ders_kurulu(_ANAHTAR) or 0) >= sm.KISA_KURUL):
         return sm.hazirla(metin, ders=_ANAHTAR or None)
     if not (UZUN_KISALTMA or MODUL_OKUNUS) and not _ANAHTAR:
         return sm.okunus.duzelt(metin)  # anahtarsız çağrı (dene, motivasyon): eski Kurul 1 yolu

@@ -180,15 +180,19 @@ def modul_kurulu(modul: str) -> int | None:
 _UYARILDI: set[tuple] = set()
 
 
+def _kurul_bul(kurul: int | None, ders: str | None, modul: str | None) -> int | None:
+    if kurul is None and ders:
+        kurul = ders_kurulu(ders)
+    if kurul is None and modul:
+        kurul = modul_kurulu(modul)
+    return kurul
+
+
 def yol_sec(*, kurul: int | None = None, ders: str | None = None, modul: str | None = None) -> str:
     """'uzun' ya da 'bitisik'. Bilinmeyende uzun yol + günlük uyarısı (sessiz düşüş YOK)."""
     if ders and modul_okunus.modul_mu(ders):  # geriye uyum eşlemesi (Kurul 1 yazımlı dersler, Son Prova, dış ajan)
         return "uzun"
-    k = kurul
-    if k is None and ders:
-        k = ders_kurulu(ders)
-    if k is None and modul:
-        k = modul_kurulu(modul)
+    k = _kurul_bul(kurul, ders, modul)
     if k is None:
         anahtar = (ders, modul)
         if anahtar not in _UYARILDI:
@@ -513,6 +517,35 @@ def uzun_yol(metin: str, ek_kisaltma: set[str] | None = None) -> str:
     return _geri(kisaltma_ses.uzat(metin, ek_kisaltma), korunan)
 
 
+# Kurul 3+ (kullanıcı kararı 2026-12-09, H803): kısaltma ekranda yazımıyla durur (UDP), seste gerçekte söylendiği gibi
+# kısa harf adlarıyla TEK sözcük okunur ("Udepe", "Asete", "Erecepe"); uzatılmış ayrık okunuş ("uu dee pee") yapaydı.
+# Uzun yolun çıktısındaki ≥2 harf adlı dizi birleştirilir; tek harf (hepatit "aa", "tee" hücre), "iks" ve sözlükten
+# kelime gibi okunanlar (eliza, eyds) aynen kalır. I harfi kısaltmada "i" söylenir (pe pe i).
+KISA_KURUL = 3
+_KISA = {u: u[:-1] for u in set(modul_okunus.UZUN.values()) - {"iks"}} | {"ıı": "i"}
+_KISA_DIZI = re.compile(r"(?<![\wÇĞİÖŞÜçğıöşü])(?:{0})(?: (?:{0}))+(?![\wÇĞİÖŞÜçğıöşü])".format("|".join(sorted(_KISA, key=len, reverse=True))),
+                        re.IGNORECASE)
+
+
+# Genel kullanımda KELİME gibi söylenen kısaltmalar (kullanıcı kararı 2026-12-09): harf adıyla değil söylendiği gibi okunur
+# (HIV → "hiv", KOAH → "koah", MR → "emar"). Yalnız Kurul 3+; modul_okunus.KELIME Kurul 1–2 kliplerini de beslediği için
+# oraya eklenmez. Yeni giriş eklerken ölçüt: hekim/öğrenci konuşurken harf harf mi, kelime gibi mi söylüyor?
+KELIME_K3 = {"HIV": "hiv", "KOAH": "koah", "GİS": "gis", "GIS": "gis", "İYE": "iye", "TİT": "tit", "DİK": "dik", "BUN": "bun",
+             "ASA": "asa", "ANA": "ana", "ENA": "ena", "MR": "emar", "MRI": "emar", "PET": "pet", "SPECT": "spekt",
+             "CPAP": "sipap", "BiPAP": "baypap", "NSAID": "ensayd", "NAD": "nad", "NADH": "nadeha", "NADPH": "nadepeha",
+             "FAD": "fad", "FADH": "fadeha"}
+_KELIME_K3_RX = re.compile(r"(?<![\wÇĞİÖŞÜçğıöşü])(" + "|".join(sorted(map(re.escape, KELIME_K3), key=len, reverse=True))
+                           + r")(?![A-Za-zÇĞİÖŞÜçğıöşü_])")
+
+
+def kisa_kisaltma(metin: str) -> str:
+    # re.IGNORECASE ı/I/i/İ'yi eş sayar: "ıi" gibi sözlükte olmayan dizi eşleşebilir (H804) → eşleşme bozulmadan bırakılır
+    def _cevir(m):
+        parca = [_KISA.get(_tr_kucuk(h)) for h in m.group(0).split(" ")]
+        return m.group(0) if None in parca else "".join(parca).capitalize()
+    return _KISA_DIZI.sub(_cevir, metin)
+
+
 def bitisik_yol(metin: str) -> str:
     return okunus.duzelt(_terim(_kutu_temizle(metin)))
 
@@ -551,13 +584,18 @@ def hazirla(metin: str, *, kurul: int | None = None, ders: str | None = None, mo
     y = yol or yol_sec(kurul=kurul, ders=ders, modul=modul)
     metin = re.sub("[\uE000-\uF8FF]", "", metin)  # girdideki simge yazı tipi karakterleri (okunmaz; yer tutucuyla çakışır)
     metin = _karsilastirma(metin)
-    return uzun_yol(metin, ek_kisaltma) if y == "uzun" else bitisik_yol(metin)
+    if y != "uzun":
+        return bitisik_yol(metin)
+    if (_kurul_bul(kurul, ders, modul) or 0) < KISA_KURUL:
+        return uzun_yol(metin, ek_kisaltma)
+    return kisa_kisaltma(uzun_yol(_KELIME_K3_RX.sub(lambda m: KELIME_K3[m.group(1)] + (" " if metin[m.end():m.end() + 1].isdigit() else ""), metin), ek_kisaltma))
 
 
 def okuyucu(**kw):
     """hazirla'nın kısmi uygulanmışı: ses_klip.seslendir(okunus=…) için."""
     y = kw.pop("yol", None) or yol_sec(**{k: kw.get(k) for k in ("kurul", "ders", "modul")})
-    return lambda m: hazirla(m, yol=y)
+    k = _kurul_bul(kw.get("kurul"), kw.get("ders"), kw.get("modul"))
+    return lambda m: hazirla(m, yol=y, kurul=k)
 
 
 # ---------------------------------------------------------------- eski yollar (eşdeğerlik ve fark raporu için; üretimde kullanılmaz)

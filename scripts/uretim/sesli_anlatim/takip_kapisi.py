@@ -10,6 +10,8 @@ daha garanti yollarla emin ol"). Yayından önce 0 HATA; LLM yok, yalnız veri t
   T6  --api verilirse: canlı /api/canli-ders/<key> varsayılan sesi için kelimeZaman'ı paragraf başına eksiksiz sunuyor.
   T5  PDF işareti: her cümlenin işareti var; çapa varsa işaretin sayfası çapadaki sayfa; "sayfa"/boş işaret oranı ≤ %5.
   T7  "ek" (slaytta anlamca karşılığı olmayan, açıkça etiketlenen cümle) oranı > %20 ise UYARI.
+  T8  PDF tarafı kapsamı (H805): slaytta yazan ve seste söylenen her madde işaretli (işaret dosyası `kapsam.kacan` boş);
+      Kurul 3+ dersinde kapsam özeti zorunlu. Seste adıyla geçmeyen madde payı > %25 ise UYARI.
 Kullanım: .venv-ocr/bin/python scripts/uretim/sesli_anlatim/takip_kapisi.py <key> [--kok data/sesli_anlatim] [--varyant ID]
 Çıkış: 0 geçti, 1 HATA.
 """
@@ -62,7 +64,9 @@ def main() -> int:
             H.append(f"{ad} dosyası yok")
     if H:
         print("\n".join("HATA " + h for h in H)); return 1
-    vid = a.varyant or next(iter(kz["varyantlar"]))
+    # varsayılan ses = kayit.json'da ilk sıradaki (sitede çalan); zaman dosyasındaki ilk anahtar eski ses olabilir (H805)
+    kay0 = [v.get("id") for v in (oku(K / "kayit.json") or {}).get(k) or []]
+    vid = a.varyant or next((v for v in kay0 if v in kz["varyantlar"]), None) or next(iter(kz["varyantlar"]))
     if vid not in kz["varyantlar"] or vid not in cz["varyantlar"]:
         H.append(f"varyant {vid} kelime/cümle zamanında yok")
         print("\n".join("HATA " + h for h in H)); return 1
@@ -132,6 +136,19 @@ def main() -> int:
     ek = sum(1 for x in tum if x and x.get("t") == "ek")
     if tum and ek / len(tum) > 0.20:
         print(f"UYARI T7 işaretlerin %{round(100 * ek / len(tum))}'i slayt dışı ek açıklama (>%20: hizalama/anlatım incelensin)")
+    # T8 (H805): PDF tarafı kapsamı — slaytta yazan ve seste söylenen her madde işaretli olmalı. pdf_isaret kapsam özetini
+    # işaret dosyasına yazar; "kacan" (söylendiği hâlde işaretsiz) > 0 HATA. Kurul 3+ dersinde özet yoksa (eski üretim) HATA.
+    kap = (isr or {}).get("kapsam")
+    if kap:
+        for d_, s_, m_ in kap.get("kacan") or []:
+            H.append(f"T8 s.{s_}: slayt maddesi seste söylendiği hâlde işaretsiz: {m_!r}")
+        if kap.get("madde"):
+            print(f"T8 slayt maddesi {kap['isaretli']}/{kap['madde']} işaretli (%{round(100 * kap['isaretli'] / kap['madde'])}); "
+                  f"seste söylenmeyen {kap.get('okunmayan', 0)}")
+            if kap.get("okunmayan", 0) / kap["madde"] > 0.25:
+                print("UYARI T8 slayt maddelerinin dörtte birinden fazlası seste adıyla geçmiyor (anlatım slaytın sözcüklerini kullanmıyor)")
+    elif isr and re.match(r"(y25-)?k[3-9]-", k):
+        H.append("T8 işaret dosyasında kapsam özeti yok (eski üretim): pdf_isaret.py --key <key> --zorla")
     for h in H:
         print("HATA", h)
     print(f"{k} [{vid}]: {len(pars)} paragraf · {sum(len(cumle_sonlari(t)) for t in pars)} cümle · {len(H)} HATA")

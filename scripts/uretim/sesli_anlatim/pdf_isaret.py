@@ -74,6 +74,7 @@ MADDE_IMI = re.compile(r"^(?:[•●▪■◦○➢➤►▶✓✔\-–—*]|\d{
 GORSEL = re.compile(r"\b(görsel|görüntü|şekil|resim|fotoğraf|grafik|şema|tablo|çizim|mikrograf|kesit|plak|görürsünüz|görüyoruz|görülüyor|görülen|bakın|bakalım)", re.I)
 SURUM = 14  # eşleme kuralı değişince artır: tüm dersler yeniden üretilir
 MADDE_ORAN = 0.80  # slayt maddesinin en az bu kadarı okunan cümlede geçmeli (kullanıcı kuralı)
+MADDE_YARI = 0.50  # ya da ≥3 ortak kökle en az yarısı (H805, kullanıcı: "PDF'te geçen her metin vurgulansın")
 CUMLE_RE = re.compile(r"[.!?…]+[\"'”’)\]]*(?:\s+|$)")
 BULLET_PREFIX = re.compile(r"^[^\wçğıöşüâîû]+", re.I)
 
@@ -101,6 +102,9 @@ SAYI_SOZ = {katla(w): str(n) for n, w in ((2, "iki"), (3, "üç"), (4, "dört"),
                                         (8, "sekiz"), (9, "dokuz"), (20, "yirmi"), (30, "otuz"), (40, "kırk"), (50, "elli"))}
 
 
+SIRA_SOZ = {katla(w): str(n + 1) for n, w in enumerate("birinci ikinci üçüncü dördüncü beşinci altıncı yedinci sekizinci dokuzuncu onuncu".split())}
+
+
 def kok(w: str) -> str | None:
     w = BULLET_PREFIX.sub("", w)
     k = katla(w)
@@ -111,14 +115,135 @@ def kok(w: str) -> str | None:
     # H605: anlatım sayıyı yazıyla okur ("en az beş"), slayt rakamla yazar ("en az 5"): eşlemede aynı kök
     if k in SAYI_SOZ:
         return "#" + SAYI_SOZ[k]
+    if k in SIRA_SOZ:   # H805: "İkinci aşama" ↔ slaytta "2. aşamada" (sıra sözcükleri STOP'taydı, eşleşemiyordu)
+        return "#" + SIRA_SOZ[k]
     if len(k) <= 2 or k in STOP:
         return None
     return k[:5]
 
 
-def tokenler(metin: str) -> list[tuple[str, int, int]]:
-    """(kök, başlangıç, bitiş) — anlamsız parçalar atılır."""
-    return [(k, m.start(), m.end()) for m in KELIME.finditer(metin) if (k := kok(m.group(0)))]
+# H805: bileşik sayı ("yirmi beş", "yüz elli", "bin iki yüz") slayttaki rakamla (25, 150, 1200) aynı köktür. Tek başına
+# "bir/altı/on/yüz/bin" çok anlamlıdır (belgisiz, "altında", "yüz" = surat): yalnız bileşiğin parçasıyken sayıdır.
+_BIRLER = {katla(w): n for n, w in enumerate("sıfır bir iki üç dört beş altı yedi sekiz dokuz".split())}
+_ONLAR = {katla(w): 10 * (n + 1) for n, w in enumerate("on yirmi otuz kırk elli altmış yetmiş seksen doksan".split())}
+_HARF_RAKAM = re.compile(r"[^\W\d_]+|\d+")
+
+
+def _sayi_birlestir(ws: list[tuple[str, int, int]]) -> list[tuple[str, int, int]]:
+    """ws: (katlanmış kelime, b, e). Ardışık sayı sözcükleri tek '#N' parçasına iner; öbürleri aynen döner."""
+    out, i = [], 0
+    while i < len(ws):
+        j, toplam, kisim, say = i, 0, 0, 0
+        while j < len(ws) and (j == i or ws[j][1] - ws[j - 1][2] <= 1):
+            w = ws[j][0]
+            if w in _BIRLER and w != "sifir" and kisim % 10 == 0:
+                kisim += _BIRLER[w]
+            elif w in _ONLAR and kisim % 100 == 0:
+                kisim += _ONLAR[w]
+            elif w == "yuz" and kisim < 10:
+                kisim = (kisim or 1) * 100
+            elif w == "bin" and toplam == 0:
+                toplam, kisim = (kisim or 1) * 1000, 0
+            else:
+                break
+            j += 1
+            say += 1
+        if say >= 2:
+            out.append(("#" + str(toplam + kisim), ws[i][1], ws[j - 1][2]))
+            i = j
+        else:
+            out.append(ws[i])
+            i += 1
+    return out
+
+
+def _yumusama(a: str, b: str) -> bool:
+    """kitap/kitabı, çocuk/çocuğu, kalp/kalbi: son ünsüzü yumuşayan yalın sözcük ile ekli biçimi."""
+    for i in (3, 4):
+        if len(a) > i and len(b) > i and a[:i] == b[:i] and min(len(a), len(b)) == i + 1 \
+                and frozenset((a[i], b[i])) in (frozenset("pb"), frozenset("td"), frozenset("kg")):
+            return True
+    return False
+
+
+def _unlu_dusmesi(a: str, b: str) -> bool:
+    """karın/karnı, beyin/beyni, ağız/ağzı: yalın biçimin son dar ünlüsü ekli biçimde düşer."""
+    for x, y in ((a, b), (b, a)):
+        if 4 <= len(x) <= 5 and x[-2] in "iu" and len(y) >= len(x) and y.startswith(x[:-2] + x[-1]):
+            return True
+    return False
+
+
+_EK = re.compile(r"^(?:l[ae]r)?(?:[iu]|[iu]n|[ae]|[dt][ae]n?|l[ae]|l[iu]|s[iu]|[iu]n[iu]n|[iu]n[ae]|[iu]n[dt][ae]n?|[dt][iu]r|[iu][dt][iu]r|[iu]m|[iu]n[iu])?$")
+
+
+def _kisa_ekli(a: str, b: str) -> bool:
+    """ilaç/ilaçlar, kist/kistleri, taş/taşı: 3–4 harfli yalın sözcük + çekim eki (5 harf kök kuralı bunları ayırıyordu).
+    "kan/kanal", "doku/dokuz" ek değildir, tutmaz."""
+    if len(a) > len(b):
+        a, b = b, a
+    return 3 <= len(a) <= 4 and len(b) > len(a) and b.startswith(a) and bool(_EK.match(b[len(a):]))
+
+
+def _lev1(a: str, b: str) -> bool:
+    """Düzenleme uzaklığı ≤ 1 (tek harf ekleme/silme/değişme)."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) > len(b):
+        a, b = b, a
+    i = 0
+    while i < len(a) and a[i] == b[i]:
+        i += 1
+    return a[i:] == b[i + 1:] if len(a) < len(b) else a[i + 1:] == b[i + 1:]
+
+
+def benzer(a: str, b: str) -> bool:
+    """İki katlanmış sözcük aynı sözcük mü (kökleri tutmadığı hâlde)? Ölçüt bilinçli dardır: yanlış yere vurgu, vurgusuzluktan
+    kötüdür. (1) ünsüz yumuşaması, (2) ünlü düşmesi, (3) ≥7 harfli sözcükte ilk 8 harfte tek harflik yazım/OCR farkı
+    ("glukronil"/"glukuronil", "hatalığı"/"hastalığı"); aynı boyda harf değişimi tutmaz ("nefrotik"/"nefritik")."""
+    if a == b or not a or not b or a[0] == "#" or b[0] == "#":
+        return a == b
+    if a[0] != b[0]:   # enfeksiyon/infeksiyon, ödem/edema değil: yalnız uzun sözcükte, ilk 8 harfte tek fark
+        return min(len(a), len(b)) >= 8 and _lev1(a[:8], b[:8])
+    if _yumusama(a, b) or _unlu_dusmesi(a, b) or _kisa_ekli(a, b):
+        return True
+    if min(len(a), len(b)) >= 7:
+        # yalnız harf EKSİĞİ/FAZLASI (yazım/OCR); aynı boyda harf değişimi ayrı terimdir: nefrotik ≠ nefritik
+        def ek1(x: str, y: str) -> bool:
+            return abs(len(x) - len(y)) == 1 and _lev1(x, y)
+        return any(ek1(a[:8], b[:n]) for n in (7, 8, 9)) or any(ek1(b[:8], a[:n]) for n in (7, 8, 9))
+    return False
+
+
+def tokenler(metin: str, sy: "Sayfa | None" = None) -> list[tuple[str, int, int]]:
+    """(kök, başlangıç, bitiş) — anlamsız parçalar atılır. `sy` verilirse kökü sayfada olmayan sözcük, sayfadaki BENZER
+    sözcüğün köküne çevrilir (H805): eşleme kök eşitliğiyle yürür, benzerlik burada bir kez kurulur."""
+    ws = []
+    for m in KELIME.finditer(metin):
+        # harf+rakam bitişik kod (MRP2, CD4): slaytta bitişik, seste "MRP iki" → iki parça, aynı konum
+        for q in (_HARF_RAKAM.finditer(m.group(0)) if any(c.isdigit() for c in m.group(0)) and not m.group(0).isdigit() else (None,)):
+            w = q.group(0) if q else m.group(0)
+            ws.append((katla(BULLET_PREFIX.sub("", w)), m.start() + (q.start() if q else 0), m.start() + (q.end() if q else len(w))))
+    out = []
+    for w, b, e in _sayi_birlestir(ws):
+        k = w if w.startswith("#") else kok(w)
+        if not k:
+            continue
+        if sy is not None and k not in sy.kokset and not k.startswith("#"):
+            k = sy.benzer_kok(w) or k
+        out.append((k, b, e))
+    if sy is not None and sy.kisaltma:
+        # H805: slaytta kısaltma (TPN), seste açılımı ("tam parenteral beslenme"): baş harfleri tutan ardışık sözcükler
+        # kısaltmanın köküyle ek bir parça olur (aynı konum aralığı).
+        bas = [(w[:1], b, e) for w, b, e in ws if w and not w[0].isdigit()]
+        for harf, k in sy.kisaltma.items():
+            n = len(harf)
+            for i in range(len(bas) - n + 1):
+                if "".join(x[0] for x in bas[i:i + n]) == harf and k not in {q for q, _, _ in out}:
+                    out.append((k, bas[i][1], bas[i + n - 1][2]))
+                    break
+        out.sort(key=lambda x: (x[1], x[2]))
+    return out
 
 
 def ocr_kelimeler(pg: pymupdf.Page, anahtar: str) -> list:
@@ -179,6 +304,9 @@ class Sayfa:
         # cümle sonuyla biter. Kelimeler (kök, madde no, kutu); madde → satır kutuları ve içerik kökü sayısı.
         self.kelimeler = []
         self.maddeler: list[dict] = []
+        self._tam: dict[str, str] = {}      # katlanmış tam sözcük → kök (benzer_kok için)
+        self._benzer: dict[str, str | None] = {}
+        self.kisaltma: dict[str, str] = {}  # büyük harfli kısaltma (katlanmış harfler) → kök
         satirlar: dict[tuple, list] = {}
         kelimeler = pg.get_text("words")
         self.ocr = False
@@ -193,7 +321,7 @@ class Sayfa:
             clean_ilk = BULLET_PREFIX.sub("", ilk)
             im = bool(MADDE_IMI.match(ilk)) or ilk != clean_ilk or bool(re.match(r"^[•●▪■◦○➢➤►▶✓✔\-–—*]\s*", ilk))
             if b != onceki_blok or im or acik is None or acik["bitti"]:
-                acik = {"satirlar": [], "kok": 0, "bitti": False, "metin": [], "koks": set()}
+                acik = {"satirlar": [], "kok": 0, "bitti": False, "metin": [], "koks": set(), "im": im}
                 self.maddeler.append(acik)
             onceki_blok = b
             r = (min(x[1][0] for x in ws), min(x[1][1] for x in ws), max(x[1][2] for x in ws), max(x[1][3] for x in ws))
@@ -204,12 +332,32 @@ class Sayfa:
                 # H645: PDF kelimesi boşlukla bölünür ("EKT(elektrokonvülzif"); konuşma tarafı (tokenler) KELIME ile
                 # noktalamadan da böler. Aynı parçalama yapılmazsa kök "ekt(e" olur, çapa satırı tutmaz → "sayfa".
                 for parca in (KELIME.findall(w) or [w]):
-                    k = kok(parca)
-                    if k:
-                        self.kelimeler.append((k, mi, box))
-                        acik["kok"] += 1
-                        acik["koks"].add(k)
+                    # H805: bitişik harf+rakam kodu (MRP2) seste "MRP iki" okunur → iki kök, aynı kutu
+                    for alt in (_HARF_RAKAM.findall(parca) if any(c.isdigit() for c in parca) and not parca.isdigit() else [parca]):
+                        k = kok(alt)
+                        if k:
+                            self.kelimeler.append((k, mi, box))
+                            acik["kok"] += 1
+                            acik["koks"].add(k)
+                            self._tam.setdefault(katla(BULLET_PREFIX.sub("", alt)), k)
+                            if 3 <= len(alt) <= 6 and alt.isalpha() and alt.isupper():
+                                self.kisaltma.setdefault(katla(alt), k)
             acik["bitti"] = bool(re.search(r"[.!?:]$", ws[-1][0])) or im
+        self.kokset = {k for k, _, _ in self.kelimeler}
+        # H805 — devam grubu: PDF üreteci bir maddenin her satırını ayrı bloğa koyabilir; madde dizini (yazılmış M# çapaları
+        # ona bakar) DEĞİŞMEZ, ama cümle sonuyla bitmemiş maddenin hemen altındaki imsiz, küçük harfle başlayan satır aynı
+        # maddenin devamıdır ve onunla birlikte işaretlenir. grup[m] = zincirin ilk maddesi.
+        self.grup = list(range(len(self.maddeler)))
+        for mi in range(1, len(self.maddeler)):
+            on, md = self.maddeler[mi - 1], self.maddeler[mi]
+            if not (on["satirlar"] and md["satirlar"] and on["kok"] and md["kok"]) or md["im"] or on["bitti"]:
+                continue
+            ilk = BULLET_PREFIX.sub("", md["metin"][0])
+            r0, r1 = on["satirlar"][-1], md["satirlar"][0]
+            boy = max(1.0, r0[3] - r0[1])
+            if ilk[:1].islower() and 0 <= r1[1] - r0[3] + 0.35 * boy and r1[1] - r0[3] <= 0.8 * boy \
+                    and r1[0] < r0[2] and abs((r1[3] - r1[1]) - boy) <= 0.25 * boy:
+                self.grup[mi] = self.grup[mi - 1]
         self.tablolar = []
         try:
             for t in pg.find_tables().tables:
@@ -254,6 +402,18 @@ class Sayfa:
             self.resimler.append((round(W * 0.04, 2), round(H * 0.04, 2), round(W * 0.96, 2), round(H * 0.96, 2)))
             self.tekil_resim = [0]
 
+    def benzer_kok(self, w: str) -> str | None:
+        """Sayfada kökü tutmayan ama aynı sözcük olan (benzer) kelimenin kökü; yoksa None. Birden çok aday → None (tahmin yok)."""
+        if w not in self._benzer:
+            ad = {k for t, k in self._tam.items() if benzer(w, t)}
+            self._benzer[w] = next(iter(ad)) if len(ad) == 1 else None
+        return self._benzer[w]
+
+    def genislet(self, ms: set[int]) -> set[int]:
+        """Madde kümesi → devam satırlarıyla (aynı grup) birlikte."""
+        g = {self.grup[m] for m in ms}
+        return {m for m in range(len(self.maddeler)) if self.grup[m] in g and self.maddeler[m]["kok"]} | set(ms)
+
     def tabloda(self, r) -> bool:
         cx, cy = (r[0] + r[2]) / 2, (r[1] + r[3]) / 2
         return any(t[0] <= cx <= t[2] and t[1] <= cy <= t[3] for t in self.tablolar)
@@ -285,27 +445,38 @@ def c_oran(c: int, n: int) -> float:
     return c / n if n else 0.0
 
 
+def okunan_maddeler(tk: list, sy: Sayfa) -> tuple[set[int], set[int]]:
+    """(anlatılan, tam): cümlede geçen maddeler ve ≥%80'i okunanlar. Devam satırları (grup) birlikte ölçülür: madde üç
+    satıra bölünmüşse oran üç satırın toplam kökü üzerinden hesaplanır, tutarsa üçü de işaretlenir (H805)."""
+    S = {k for k, _, _ in tk}
+    ilk3 = {k for k, _, _ in tk[:3]}
+    anlatilan, tam = set(), set()
+    birim: dict[int, list[int]] = {}
+    for m, md in enumerate(sy.maddeler):
+        if md["koks"]:
+            birim.setdefault(sy.grup[m], []).append(m)
+    for uyeler in birim.values():
+        for kume in ([[m] for m in uyeler] + ([uyeler] if len(uyeler) > 1 else [])):
+            ks = set().union(*(sy.maddeler[m]["koks"] for m in kume))
+            d = len(ks & S)
+            oran = d / len(ks)
+            # tek kelimelik madde (başlık: "Patoloji:") ancak cümle o kelimeyle açılıyorsa
+            if d >= 3 or (d >= 2 and oran >= 0.3) or (len(ks) == 1 and ks <= ilk3):
+                anlatilan.update(kume)
+                # H805: maddenin yarısını ≥3 kökle okuyan cümle de satırı işaretler (eskiden yalnız dağınık kelime kutusu)
+                if oran >= MADDE_ORAN or (d >= 3 and oran >= MADDE_YARI):
+                    tam.update(kume)
+    return anlatilan, tam
+
+
 def eslestir(cumle: str, sy: Sayfa):
     """Kelime eşlemesi: önce sıra korumalı (LCS), sonra madde içinde sırasız ortak kökler (anlatım slaytı başka sırayla
     anlatabilir). Madde zemini yalnız maddenin farklı köklerinin ≥%80'i cümlede geçiyorsa; kelime işareti yalnız
     gerçekten anlatılan maddede (≥2 farklı ortak kök ve maddenin en az %30'u, ya da ≥3 ortak kök)."""
-    tk = tokenler(cumle)
+    tk = tokenler(cumle, sy)
     if not tk or not sy.kelimeler:
         return 0, None
-    S = {k for k, _, _ in tk}
-    ilk3 = {k for k, _, _ in tk[:3]}
-    anlatilan, tam = set(), set()
-    for m, md in enumerate(sy.maddeler):
-        ks = md["koks"]
-        if not ks:
-            continue
-        d = len(ks & S)
-        oran = d / len(ks)
-        # tek kelimelik madde (başlık: "Patoloji:") ancak cümle o kelimeyle açılıyorsa
-        if d >= 3 or (d >= 2 and oran >= 0.3) or (len(ks) == 1 and ks <= ilk3):
-            anlatilan.add(m)
-            if oran >= MADDE_ORAN:
-                tam.add(m)
+    anlatilan, tam = okunan_maddeler(tk, sy)
     if not anlatilan:
         return 0, None
     # konuşulan kelime → slayt kelimesi: LCS çiftleri öncelikli, kalanlar ilk boş eşiyle (her iki taraf tekil)
@@ -344,7 +515,7 @@ def capa_maddeleri(sy: Sayfa, satirlar: list[str]) -> set[int]:
     taşıyabilir (OCR, bölünmüş satır): satırın köklerinin ≥%80'ini ardışık maddelerde toplayan en kısa aralık seçilir."""
     out: set[int] = set()
     for st in satirlar:
-        hedef = [k for k, _, _ in tokenler(st)]
+        hedef = [k for k, _, _ in tokenler(st, sy)]
         if not hedef:
             continue
         en = None
@@ -366,7 +537,10 @@ def capa_maddeleri(sy: Sayfa, satirlar: list[str]) -> set[int]:
 
 def eslestir_capa(cumle: str, sy: Sayfa, ms: set[int]):
     """Çapalı cümle: madde zemini yazarın gösterdiği maddeler; kelimeler yalnız bu maddelerde aranır."""
-    tk = tokenler(cumle)
+    tk = tokenler(cumle, sy)
+    # H805: çapa tek satırı gösterir; cümle aynı sayfada başka maddeyi de baştan sona okuyorsa (≥%80) o da, maddenin devam
+    # satırları da işaretlenir — eskiden yalnız çapa satırı yanıyor, okunan öteki satırlar atlanıyordu.
+    ms = sy.genislet(set(ms) | (okunan_maddeler(tk, sy)[1] if tk else set()))
     idx = [j for j, (_, mi, _) in enumerate(sy.kelimeler) if mi in ms]
     es = lcs([k for k, _, _ in tk], [sy.kelimeler[j][0] for j in idx]) if tk else []
     # H655: anlatım slaytı başka sözcüklerle anlatır; ortak kökler çapa, aradakiler sırayla dağıtılır (vurgu kesintisiz)
@@ -387,7 +561,7 @@ def zayif_esle(cumle: str, sy: "Sayfa | None"):
     işaret verilmez (tahmin yok). Tür "kelime": yalnız ortak kelimeler vurgulanır, madde zemini çizilmez."""
     if not sy or not sy.maddeler:
         return None
-    tk = tokenler(cumle)
+    tk = tokenler(cumle, sy)
     S = {k for k, _, _ in tk}
     sayac: dict[str, set[int]] = {}
     for k, mi, _ in sy.kelimeler:
@@ -474,8 +648,16 @@ def cumle_capalari(metin: str, sinir: list[int], capa: list[dict]) -> list[list[
     çapalar verilir (iki bölme farklı olabilir: v2 cümlesi istemcide ikiye bölünebilir ya da tersi)."""
     out: list[list[dict]] = [[] for _ in sinir]
     konum = 0
+    baslar = {0} | {e + len(metin[e:]) - len(metin[e:].lstrip()) for e in sinir}
     for c in capa:
-        i = metin.find(c.get("ses", "")[:40], konum)
+        on = c.get("ses", "")[:40]
+        i = j = metin.find(on, konum)
+        # H805: aynı söz önceki cümlenin ORTASINDA da geçebilir ("Bunlar Gilbert, tip bir…" / "Gilbert, tip bir…") →
+        # cümle başına oturan ilk eşleşme yeğlenir; yoksa eski davranış (ilk eşleşme)
+        while j >= 0 and j not in baslar:
+            j = metin.find(on, j + 1)
+        if j >= 0:
+            i = j
         if i < 0:
             continue
         konum = i + 1
@@ -489,6 +671,7 @@ class Pdf:
         self.doc = pymupdf.open(yol)
         self.kimlik = hashlib.sha1(f"{Path(yol).name}:{Path(yol).stat().st_size}".encode()).hexdigest()[:16]
         self.cache: dict[int, Sayfa] = {}
+        self._df: dict[str, int] | None = None
 
     def sayfa(self, s: int) -> Sayfa | None:
         if not 1 <= s <= self.doc.page_count:
@@ -496,6 +679,16 @@ class Pdf:
         if s not in self.cache:
             self.cache[s] = Sayfa(self.doc[s - 1], f"{self.kimlik}_{s}")
         return self.cache[s]
+
+    def nadir(self, k: str) -> bool:
+        """Kök belgede ayırt edici mi: en çok max(2, sayfaların %12'si) sayfada geçer. "neden", "hasta", "tedavi" gibi her
+        slaytta geçen sözcük tek başına kanıt olamaz (H605: tek genel kelimeyle işaret uydurulmaz)."""
+        if self._df is None:
+            self._df = {}
+            for s in range(1, self.doc.page_count + 1):
+                for q in (self.sayfa(s).kokset if self.sayfa(s) else ()):
+                    self._df[q] = self._df.get(q, 0) + 1
+        return self._df.get(k, 0) <= max(2, round(0.12 * self.doc.page_count))
 
 
 def pdf_indir(deck_id: str, f: dict, fi: int) -> Path | None:
@@ -737,6 +930,23 @@ def sayfa_onar(liste: list, cumleler: list[str], capali_ci: set[int], pdfler: li
             if ar:
                 yeni = {"d": x["d"], "s": ar[1], **ar[0]}
                 say["anlam"] = say.get("anlam", 0) + 1
+        if not yeni:
+            # H805: devralmadan önce — cümle, sayfada YALNIZ bir maddede geçen ve belgede nadir bir kök taşıyorsa o maddeyi
+            # anlatıyordur ("Ekstrahepatik grup mekanik tıkanmadır" → "Ekstrahepatik kolestaz"; eskiden önceki cümlenin
+            # ilgisiz maddesini devralıyordu).
+            sy = pdf.sayfa(x["s"])
+            if sy and sy.maddeler:
+                sayac: dict[str, set[int]] = {}
+                for k, mi, _ in sy.kelimeler:
+                    sayac.setdefault(k, set()).add(mi)
+                puan: dict[int, int] = {}
+                for k in {k for k, _, _ in tokenler(cumleler[ci], sy)}:
+                    if len(k) >= 4 and not k.startswith("#") and len(sayac.get(k, ())) == 1 and pdf.nadir(k):
+                        m = next(iter(sayac[k]))
+                        puan[m] = puan.get(m, 0) + 1
+                sira = sorted(puan.items(), key=lambda q: -q[1])
+                if sira and (len(sira) == 1 or sira[0][1] > sira[1][1]):
+                    yeni = {"d": x["d"], "s": x["s"], **eslestir_capa(cumleler[ci], sy, {sira[0][0]})}
         if not yeni and ci > 0 and ANLAM:
             # yalnız HEMEN önceki cümlenin maddesi ve ancak bu cümle o maddeyle (önceki cümleyle birlikte) anlamca
             # ilişkiliyse: "bunları karıştırmayın" türü gönderme. İlişkisiz devralma yanlış yer gösterir (H655 denetimi).
@@ -779,6 +989,177 @@ def sayfa_onar(liste: list, cumleler: list[str], capali_ci: set[int], pdfler: li
     for x in liste:
         if x:
             x.pop("_baglam", None)
+
+
+def _icinde(v, r) -> bool:
+    """v kutusunun merkezi r'nin içinde mi (ya da tersi) — ikisi de sayfa oranı."""
+    def m(a, b):
+        cx, cy = (a[0] + a[2]) / 2, (a[1] + a[3]) / 2
+        return b[0] - 0.004 <= cx <= b[2] + 0.004 and b[1] - 0.004 <= cy <= b[3] + 0.004
+    return m(v, r) or m(r, v)
+
+
+KAPSAM_ORAN = 0.6   # işaretsiz kalmış maddenin köklerinin en az bu kadarı TEK cümlede geçiyorsa o cümleye bağlanır
+KAPSAM_CIFT = 0.8   # iki ardışık cümleye bölünerek okunan madde: birleşik oran
+PENCERE_ORAN = 0.5  # sıra penceresinde ≥2 ortak kök, madde ile cümleden kısa olanın en az yarısını örtmeli
+
+
+def kapsam_tamamla(kayit: list[tuple[dict, str]], pdfler: list) -> dict:
+    """H805 — PDF tarafı kapsamı: "slaytta yazan ve seste söylenen her madde, söylendiği cümlede işaretlenir".
+
+    Cümle başına eşleme her cümleye EN İYİ maddeyi MUTLAK bir benzerlik eşiğiyle arar; anlatım slaytı başka sözcüklerle
+    söylediğinde, bir cümle birkaç maddeyi saydığında ya da çapa tek satırı gösterdiğinde okunan madde sahipsiz kalıyordu.
+    Bu geçiş soruyu sayfa bütününde, GÖRELİ sorar (dört adım, kesinlik sırasıyla; 4. adım sayımın içinde):
+      1. güçlü: işaretsiz maddenin köklerinin ≥%60'ı (≥2 kök) tek cümlede → o cümle; iki ardışık cümleye bölünmüşse ≥%80.
+      2. sıra penceresi (madde): anlatım slaytı sırayla okur. İşaretsiz madde, bir önceki ve bir sonraki işaretli maddeyi
+         söyleyen cümlelerin ARASINDA aranır; pencere dar olduğu için zayıf kanıt yeter: cümlenin başka maddeye
+         harcanmamış ≥2 ortak kökü ya da sayfada en çok iki maddede geçen tek ayırt edici kök (kısaltma açılımı dahil).
+      3. sıra penceresi (cümle): işaretsiz ("ek"/"sayfa"/"kelime") cümle, komşu işaretli cümlelerin maddeleri arasında
+         aranır; ≥2 ortak kök ya da tek ayırt edici kökle TEK madde öne çıkıyorsa ona bağlanır (eşitlikte bağlanmaz).
+    Hiçbir cümlede kanıtı olmayan madde işaretlenmez (seste söylenmemiştir): tahminle vurgu uydurulmaz, "okunmayan"
+    diye sayılır. Dönüş: kapsam özeti (takip kapısı T8)."""
+    from collections import Counter
+    sayfalar: dict[tuple[int, int], list[int]] = {}
+    for i, (isr, _) in enumerate(kayit):
+        if isr.get("s"):
+            sayfalar.setdefault((int(isr.get("d", 0)), int(isr["s"])), []).append(i)
+    ozet = {"madde": 0, "isaretli": 0, "eklenen": 0, "okunmayan": 0, "kacan": []}
+    for (d, sno), idxs in sorted(sayfalar.items()):
+        pdf = pdfler[d] if d < len(pdfler) else None
+        sy = pdf.sayfa(sno) if pdf else None
+        if not sy or not sy.maddeler:
+            continue
+        T = {i: tokenler(kayit[i][1], sy) for i in idxs}
+        S = {i: {k for k, _, _ in T[i]} for i in idxs}
+        aday = [i for i in idxs if kayit[i][0].get("t") != "resim"]   # görsele lazer tutan cümleye satır eklenmez
+        sayac: dict[str, set[int]] = {}
+        for k, mi, _ in sy.kelimeler:
+            sayac.setdefault(k, set()).add(mi)
+        dolu = [m for m, md in enumerate(sy.maddeler) if md["koks"]]
+        SAT = {m: [sy.n(r) for r in sy.maddeler[m]["satirlar"]] for m in dolu}
+        MK = {m: Counter(k for k, mi, _ in sy.kelimeler if mi == m) for m in dolu}
+
+        def bag(i: int) -> set[int]:
+            """Cümlenin satır zemini (l) taşıyan maddeleri."""
+            x = kayit[i][0]
+            return {m for m in dolu if any(_icinde(v, r) for r in SAT[m] for v in (x.get("l") or []))}
+
+        def isaretli(m: int) -> bool:
+            return any(m in BAG[i] or any(_icinde(w[2:6], r) for r in SAT[m] for w in (kayit[i][0].get("w") or [])) for i in aday)
+
+        def ayirt(k: str, en_cok: int = 2) -> bool:
+            return len(k) >= 4 and not k.startswith("#") and len(sayac.get(k, ())) <= en_cok and pdf.nadir(k)
+
+        def bagla(i: int, ms: set[int]) -> None:
+            x = kayit[i][0]
+            tk, tablo = T[i], 0
+            kul_b = {w[0] for w in x.get("w") or []}
+            for m in sorted(ms):
+                for r in sy.maddeler[m]["satirlar"]:
+                    tablo += sy.tabloda(r)
+                    x.setdefault("l", []).append(sy.n(r))
+                kutular = [(k, box) for k, mi, box in sy.kelimeler if mi == m]
+                kul_j: set[int] = set()
+                for k, b, e in tk:
+                    if b in kul_b:
+                        continue
+                    j = next((j for j, (kk, _) in enumerate(kutular) if kk == k and j not in kul_j), None)
+                    if j is not None:
+                        kul_j.add(j); kul_b.add(b)
+                        x.setdefault("w", []).append([b, e, *sy.n(kutular[j][1])])
+            x["w"] = sorted(x.get("w") or [], key=lambda w: w[0])
+            if x.get("t") in ("ek", "sayfa", "kelime"):
+                x["t"] = "tablo" if tablo * 2 >= sum(len(sy.maddeler[m]["satirlar"]) for m in ms) else "metin"
+            x["k"] = 1   # kapsam geçişiyle eklendi (denetim izi)
+            BAG[i] |= ms
+            ozet["eklenen"] += 1
+
+        BAG = {i: bag(i) for i in idxs}
+        # --- 1. güçlü kanıt (sayfanın bütün cümleleri)
+        for m in dolu:
+            if isaretli(m):
+                continue
+            uye = {x for x in sy.genislet({m}) if not isaretli(x)}
+            ks = set().union(*(sy.maddeler[x]["koks"] for x in uye))
+            en = max(aday, key=lambda i: (len(ks & S[i]), -i), default=None)
+            d1 = len(ks & S[en]) if en is not None else 0
+            if en is not None and d1 >= 2 and d1 / len(ks) >= KAPSAM_ORAN:
+                bagla(en, uye)
+                continue
+            cift = None
+            for a, b in zip(aday, aday[1:]):
+                if b == a + 1 and (ks & S[a]) and (ks & S[b]):
+                    u = len(ks & (S[a] | S[b]))
+                    if u >= 2 and u / len(ks) >= KAPSAM_CIFT and (cift is None or u > cift[0]):
+                        cift = (u, a if len(ks & S[a]) >= len(ks & S[b]) else b)
+            if cift:
+                bagla(cift[1], uye)
+        # --- 2. sıra penceresi, madde tarafı
+        for m in dolu:
+            if isaretli(m) or not aday:
+                continue
+            once = next((p for p in reversed(dolu[:dolu.index(m)]) if any(p in BAG[i] for i in aday)), None)
+            sonra = next((p for p in dolu[dolu.index(m) + 1:] if any(p in BAG[i] for i in aday)), None)
+            a = max((i for i in aday if once in BAG[i]), default=aday[0]) if once is not None else aday[0]
+            b = min((i for i in aday if sonra in BAG[i]), default=aday[-1]) if sonra is not None else aday[-1]
+            a, b = min(a, b), max(a, b)
+            uye = {x for x in sy.genislet({m}) if not isaretli(x)} or {m}
+            ks = set().union(*(sy.maddeler[x]["koks"] for x in uye))
+            en, enp = None, (0, 0)
+            for i in (i for i in aday if a <= i <= b):
+                bos = Counter(k for k, _, _ in T[i])
+                for q in BAG[i]:
+                    bos.subtract(MK[q])
+                ort = [k for k in ks if bos.get(k, 0) > 0]
+                if a == b:   # önceki ve sonraki madde AYNI cümlede okunmuş: aradaki madde de o cümlededir (harcanmış kök de kanıt)
+                    ort = [k for k in ks if k in S[i]]
+                puan = (len(ort), sum(ayirt(k) for k in ort))
+                # iki genel ortak sözcük ("hücreye girer") kanıt değildir: ortaklık kısa tarafın en az yarısını örtmeli
+                if ((puan[0] >= 2 and puan[0] / min(len(ks), len(S[i])) >= PENCERE_ORAN) or puan[1] >= 1) and puan > enp:
+                    en, enp = i, puan
+            if en is not None:
+                bagla(en, uye)
+        # --- 3. sıra penceresi, cümle tarafı
+        for n, i in enumerate(aday):
+            x = kayit[i][0]
+            if BAG[i] or x.get("t") not in ("ek", "sayfa", "kelime") or not S[i]:
+                continue
+            once = next((max(BAG[j]) for j in reversed(aday[:n]) if BAG[j]), None)
+            sonra = next((min(BAG[j]) for j in aday[n + 1:] if BAG[j]), None)
+            a = once if once is not None else dolu[0]
+            b = sonra if sonra is not None else dolu[-1]
+            a, b = min(a, b), max(a, b)
+            puanlar = []
+            for m in (m for m in dolu if a <= m <= b):
+                ort = sy.maddeler[m]["koks"] & S[i]
+                tekil = sum(1 for k in ort if ayirt(k, 1))
+                if (len(ort) >= 2 and len(ort) / min(len(sy.maddeler[m]["koks"]), len(S[i])) >= PENCERE_ORAN) or tekil >= 1:
+                    puanlar.append(((len(ort), tekil), m))
+            puanlar.sort(reverse=True)
+            if puanlar and (len(puanlar) == 1 or puanlar[0][0] > puanlar[1][0]):
+                bagla(i, sy.genislet({puanlar[0][1]}))
+        hepsi = set().union(*S.values()) if S else set()
+        for m in dolu:
+            md = sy.maddeler[m]
+            if len(md["koks"]) < 2:
+                continue
+            ozet["madde"] += 1
+            if isaretli(m):
+                ozet["isaretli"] += 1
+                continue
+            du = len(md["koks"] & hepsi)
+            if du >= 2 and du / len(md["koks"]) >= KAPSAM_CIFT and aday and max(len(md["koks"] & S[i]) for i in aday) >= 2:
+                # 4. dağınık madde: sözcüklerinin ≥%80'i bu sayfada söylenmiş ama üç+ cümleye dağılmış (tablo satırı: her
+                # cümle bir hücreyi okur) → en çok okuyan cümleye; yine bağlanamazsa "kacan" (T8 HATA)
+                en = max(aday, key=lambda i: (len(md["koks"] & S[i]), -i))
+                bagla(en, {m})
+                if isaretli(m):
+                    ozet["isaretli"] += 1
+                else:
+                    ozet["kacan"].append([d, sno, " ".join(md["metin"])[:90]])
+            else:
+                ozet["okunmayan"] += 1
+    return ozet
 
 
 def ders_isle(key: str, kuru: bool, zorla: bool = False) -> dict | None:
@@ -828,6 +1209,7 @@ def ders_isle(key: str, kuru: bool, zorla: bool = False) -> dict | None:
         return None
     say = {"metin": 0, "tablo": 0, "kelime": 0, "resim": 0, "sayfa": 0, "yok": 0, "capa": 0}
     c_out: dict[str, list] = {}
+    kayit: list[tuple[dict, str]] = []
     for pn, (p, es) in enumerate(zip(paras, hz["paragraflar"])):
         m = p["metin"]
         sinir = cumle_sonlari(m)
@@ -897,17 +1279,22 @@ def ders_isle(key: str, kuru: bool, zorla: bool = False) -> dict | None:
         capali_ci = {ci for ci in range(len(sinir)) if cc and cc[ci] and es}
         sayfa_onar(liste, cumleler, capali_ci, pdfler, say)
         c_out[str(p["i"])] = liste
-    toplam = sum(v for k, v in say.items() if k not in ("capa", "anlam")) or 1
+        kayit += [(x, c) for x, c in zip(liste, cumleler) if x]
+    kap = kapsam_tamamla(kayit, pdfler)
+    for t in ("metin", "tablo", "kelime", "resim", "sayfa", "ek"):   # kapsam geçişi türleri değiştirir: yeniden say
+        say[t] = sum(1 for x, _ in kayit if x.get("t") == t)
+    say["kapsam+"] = kap["eklenen"]
+    toplam = sum(v for k, v in say.items() if k not in ("capa", "anlam", "kapsam+")) or 1
     say.pop("capa") if not say["capa"] else None
     kapsama = (say["metin"] + say["tablo"] + say["kelime"] + say["resim"]) / toplam
-    sonuc = {"surum": SURUM, "metinHash": metin_hash, "hizHash": hiz_hash, "c": c_out}
+    sonuc = {"surum": SURUM, "metinHash": metin_hash, "hizHash": hiz_hash, "kapsam": kap, "c": c_out}
     if not kuru:
         CIKTI.mkdir(parents=True, exist_ok=True)
         out = CIKTI / f"{key}.json"
         tmp = out.with_suffix(".tmp")
         tmp.write_text(json.dumps(sonuc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         os.replace(tmp, out)
-    return {"say": say, "kapsama": kapsama, "c": c_out}
+    return {"say": say, "kapsama": kapsama, "c": c_out, "kapsam": kap}
 
 
 def main() -> int:
@@ -936,7 +1323,9 @@ def main() -> int:
             continue
         durum = "" if r["kapsama"] >= a.esik else "  << EŞİK ALTI"
         kotu += bool(durum)
-        print(f"{key}: kapsama {r['kapsama']:.0%} {r['say']}{durum}")
+        kp = r["kapsam"]
+        print(f"{key}: kapsama {r['kapsama']:.0%} {r['say']}{durum} | slayt maddesi {kp['isaretli']}/{kp['madde']} işaretli, "
+              f"okunmayan {kp['okunmayan']}, okunup işaretsiz {len(kp['kacan'])}")
     return 1 if hata or (kotu and a.esik) else 0
 
 
