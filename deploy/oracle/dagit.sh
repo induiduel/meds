@@ -96,4 +96,20 @@ if [[ "$SON" != "$HEDEF" ]]; then
   if git -C "$WT" push -q origin "HEAD:main"; then echo "==> eşitleme commit'i main'e gönderildi (${SON:0:8})"
   else echo "UYARI: eşitleme commit'i (${SON:0:8}) main'e gönderilemedi (main ilerlemiş) — elle birleştirin"; fi
 fi
+# Dağıtım günlüğü (2026-12-10): sessiz dahil HER dağıtım yönetim › Sürüm ve dağıtım'da görünsün.
+# Proje klasörünün dışında (rsync dokunmaz): Oracle /home/ubuntu/medsor, yerel /home/indu/medsor
+KAYIT="$(python3 - "$CANLI" "$HEDEF" "$YENI_ONEM" "$SESSIZ" "$WT" <<'PY'
+import json, subprocess, sys, datetime
+canli, hedef, onem, sessiz, wt = sys.argv[1:6]
+aralik = f"{canli}..{hedef}" if canli else f"-20 {hedef}"
+log = subprocess.run(["git", "-C", wt, "log", "--no-merges", "--format=%h%x09%s", *aralik.split()], capture_output=True, text=True).stdout
+commitler = [dict(zip(("kisa", "baslik"), l.split("\t", 1))) for l in log.splitlines() if "\t" in l][:100]
+print(json.dumps({"zaman": datetime.datetime.now().astimezone().isoformat(timespec="seconds"), "commit": hedef, "onceki": canli or None,
+                  "onem": int(onem), "sessiz": sessiz == "1", "commitler": commitler}, ensure_ascii=False))
+PY
+)"
+if [[ -n "$KAYIT" ]]; then
+  printf '%s\n' "$KAYIT" | $SSH 'cat >> /home/ubuntu/medsor/dagitim_gunlugu.jsonl' || echo "UYARI: Oracle dağıtım günlüğüne yazılamadı"
+  printf '%s\n' "$KAYIT" >> "$ANA/../dagitim_gunlugu.jsonl" || true
+fi
 echo "==> canlı: $(curl -s -m 15 https://api.nofrostlife.com.tr/api/surum | head -c 120)"
