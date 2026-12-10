@@ -50,3 +50,17 @@
    - Sesli derste çizim katmanı (`marks.cizim`) KESİNLİKLE VE YALNIZCA o an konuşulan aktif cümlenin çizimini (`(isr as any).z`) alır.
    - Slayttaki tüm çizimleri birleştirmek (`sayfaCizimleri`), henüz sırası gelmemiş çizimleri erken göstermek veya önceki cümlenin çizimini sonraki cümlelere yaymak KESİNLİKLE YASAKTIR.
    - Aynı anda birden fazla konumun işaretlenmesi, iki çizginin/konturun iç içe geçmesi veya animasyonun her yeni cümlede baştan oynaması KESİNLİKLE HATADIR. Bir çizim `t >= 1` olduğunda o cümle bitene kadar sabit kalır, re-render veya ufak zaman dalgalanmalarında baştan oynamaz.
+
+## Kural 20
+
+> Yasağın kendisi (hiçbir LLM işi kendiliğinden başlamaz; yalnız kullanıcı komutu) AGENTS.md kural 20'dedir; burada yalnız oradan taşınan ayrıntı durur.
+
+   - **Belirti:** 26.10 gecesi kullanıcıdan habersiz ~266 `claude -p` çağrısı (arşiv şekil/çizim onarımı) + Oracle `meds-ders-isci`
+     (Claude anahtarlı, `duraklat:false`, günde 8 ders) aboneliğin limitini tüketti. Yerel manuel moda geçiş Oracle'ı kapsamıyordu.
+   - Kilit: `meds/otomasyon/llm_kilit.py` — LLM çağıran her betik `MEDS_LLM_ELLE=1` olmadan çıkış 75 verir; systemd altında
+     (INVOCATION_ID) panel bayrağı `MEDS_LLM_PANEL=1` yoksa yine reddeder. `yonlendir._claude/_ajan` "kilit" döner. Yeni LLM betiği
+     yazan ajan bu kilidi eklemek ZORUNDADIR.
+   - Sunucu: Faz14 kullanıcı kuyruğu yalnız `POST /api/admin/faz14-kuyruk/baslat` ile; Gemini onarım işçisi duraklatılmış başlar
+     (panelden açılır). Eski davranış yalnız `MEDS_LLM_OTOMATIK=1` ile — bu değişken kullanıcı izni olmadan konmaz.
+   - Oracle `.env` içindeki `CLAUDE_CODE_OAUTH_TOKEN` devre dışıdır (`#KAPALI_2026-10-27`); kullanıcı istemeden geri açılmaz.
+   - Bir ajan bu kilidi gevşetemez, zamanlayıcı kuramaz, maskeyi kaldıramaz.

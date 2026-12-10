@@ -5,6 +5,22 @@
 > dokunuluyorsa bu belge okunur. Metin AGENTS.md'den **kelimesi kelimesine** taşındı; numaralar korunur (başka belgelerdeki
 > "kural 7", "kural 19" atıfları buraya işaret eder). Amaç: her oturumda okunan AGENTS.md'yi inceltmek (Faz 4).
 
+> Kural 1–3 (slayt anlatım biçimi) 2026-12-10'da AGENTS.md'den kelimesi kelimesine taşındı.
+
+1. **Bitişik Blok Metin Yasağı & Madde İmleri Standardı:**
+   - Anlatımlar asla 80-130 kelimelik tek bir bitişik devasa paragraf halinde yazılmamalıdır.
+   - Metinler **daha ayrık, nefes alan paragraflar ve maddeler halinde (`- **Başlık:** Açıklama`)** yapılandırılmalıdır.
+   - Anlatım yapısı:
+     * 1-2 cümlelik net giriş/kavram tanımı,
+     * Ardından mekanizmayı ve aşamaları tane tane açıklayan **madde imli bloklar**,
+     * Kritik sınav spotu veya klinik bağlantı için `> [!IMPORTANT]` veya `> [!NOTE]` vurgu kutusu.
+2. **Adımlar Arası Tekrarı Önleme (Sıfır Tekrar):**
+   - Her slayt mutlaka İLERİYE DOĞRU YENİ ve ÖZGÜN bir bilgi sunmalıdır.
+   - Aynı genel giriş cümleleri, tanımlar veya arka plan bilgileri (örneğin maternal yaş veya anöploidi tanımı) ardışık slaytların başında papağan gibi **TEKRARLANAMAZ**.
+   - Her adım yalnızca kendi başlığının spesifik alt mekanizmasına odaklanmalıdır.
+3. **Kelime Yoğunluğu (60–250 kelime):**
+   - Her slaytın anlatım metni (`synthesisNarrative` veya `content`) **EN AZ 60, EN ÇOK 250 KELİME** (ideal orta yoğunluk: **70 - 150 kelime**) içermelidir. Sayfalar asla boş, tek cümlelik veya 20-30 kelimelik yüzeysel özetlerle geçiştirilemez. Tane tane ve maddeli yapı içinde mekanizma tam ve doyurucu cümlelerle kurulmalıdır.
+
 5. **Eş Zamanlı Senkronizasyon:**
    - Tek doğruluk kaynağı `meds/src/data/interactive_learning_decks.json`'dur; içerik yalnız buraya yazılır. `meds/src/data/decks/items/<id>.json` derlemede (`splitLearningDecks`) kaynaktan üretilir; dışa aktarım paketleri (`meds_export/deste_paketleri/<id>/`: deck.json, deck.md, flashcards_anki.txt) `npm run decks:packages` ile yeniden üretilir. İkisine elle yazılmaz. Slayt gövdesindeki anlatım asla boş (`""`) bırakılmamalıdır.
 
