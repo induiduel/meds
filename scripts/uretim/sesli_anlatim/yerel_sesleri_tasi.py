@@ -78,6 +78,24 @@ if DOGRULA:
 kayit = json.loads((KOK / "kayit.json").read_text(encoding="utf-8"))
 uzak = json.loads(ssh(f"sudo cat {UZAK}/kayit.json"))
 aday = {k: [v for v in vs if v.get("saglayici") in YEREL and not any(u.get("id") == v["id"] for u in uzak.get(k, []))] for k, vs in kayit.items()}
+if "--degistir" in sys.argv:
+    # H813: "yenisi eskisinin yerine geçer" liste SIRASINA göre yapılıyordu; yeni ses varsayılan yapılınca (başa alınır)
+    # listenin sonundaki EN ESKİ yerel ses Oracle'daki yeniyi silip yerine geçiyordu. Aynı sağlayıcı + konuşmacıdan yalnız
+    # EN YENİ (olusturuldu) yerel ses adaydır; Oracle'da aynı sesin daha yenisi/aynısı varsa hiç aktarılmaz.
+    def _yeni(k, vs):
+        en = {}
+        for v in kayit[k]:
+            if v.get("saglayici") in YEREL:
+                g = (v["saglayici"], v.get("ses"))
+                if g not in en or str(v.get("olusturuldu") or "") > str(en[g].get("olusturuldu") or ""):
+                    en[g] = v
+        uz_en = {}
+        for u in uzak.get(k, []):
+            g = (u.get("saglayici"), u.get("ses"))
+            uz_en[g] = max(uz_en.get(g, ""), str(u.get("olusturuldu") or ""))
+        return [v for v in vs if en.get((v["saglayici"], v.get("ses"))) is v
+                and str(v.get("olusturuldu") or "") > uz_en.get((v["saglayici"], v.get("ses")), "")]
+    aday = {k: _yeni(k, vs) for k, vs in aday.items()}
 aday = {k: vs for k, vs in aday.items() if vs}
 dosyalar = [f"ses/{k}/{v['id']}.mp3" for k, vs in aday.items() for v in vs]
 eksik = [f for f in dosyalar if not (KOK / f).exists()]

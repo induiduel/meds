@@ -1,6 +1,6 @@
 # Aşama kuralları — yayin
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 61 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 62 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H6 — Birleştirici ders/dosya siliyor
 - **Kural:** birleştirici yalnız ekler/günceller; reddedilen ders eski hâliyle kalır.
@@ -257,3 +257,4 @@
 ### H790 — Dağıtımdan sonra yeni K3 dersleri canlı listede yoktu (2026-12-08, k3-01/k3-02)
 - **Kural:** `--yerel` ile eklenen ders, dağıtımdan sonra Oracle'a `sesli_yayinla.py` (yerelsiz) ya da aynı dosya taşıma + kayıtla eklenir ve `/api/canli-ders` listesinde doğrulanır.
 
+- H813 — Saat başı ses aktarımı Oracle'daki yeni sesi silip en eski yerel sesi yerine koyuyordu (2026-12-10) — betik denetler: `dagit.sh`

@@ -598,6 +598,7 @@
 - **H805** · Seste söylenen slayt satırı PDF'te yanmıyordu (eşleme yalnız cümle → madde) → madde → cümle kapsam geçişi, benzer sözcük, T8 kapısı → hatalar/ses.md
 - **H808** · Görsel slaytta aynı yazı üç kez madde oluyordu → OCR tekilleştirme → hatalar/ses.md
 - **H809** · Tireli kısaltma yapışık okunuyordu → tirede durak → hatalar/ses.md
+- **H813** · Ses aktarımı yeni sesi silip en eskiyi koyuyordu (liste sırası ≠ zaman) → `olusturuldu` ile seçim → hatalar/ses.md
 - **H810** · Çözücü açıklamayı yeniden yazıyordu → `cozucu_turet.py` → hatalar/betik_altyapi.md
 - **H812** · Aynı hata toplu yazımda yüzlerce kez → 5 soruluk `--pilot` → hatalar/betik_altyapi.md
 - **H811** · Kapı "şikayet"i "şık" sayıyordu → Türkçe küçültme → hatalar/soru_cozucu.md

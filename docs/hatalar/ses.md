@@ -350,3 +350,10 @@
 - **Kapsam:** Kurul 1–2 değişmedi. K3'te 8 derste 37 paragrafın okunuşu değişti; yalnız o klipler yeniden üretildi.
 - **Kural:** Kısaltma okunuşunda yazımdaki ayraç (tire) duraktır, silinmez. Türkçe metinde büyük/küçük harf çevirisi `str.upper/capitalize` ile yapılmaz (ı/i); `_tr_kucuk`/`_bas_buyuk` kullanılır.
 
+### H813 — Saat başı ses aktarımı Oracle'daki yeni sesi silip en eski yerel sesi yerine koyuyordu (2026-12-10)
+- **Belirti:** Yeni okunuşlu sesler canlıya alındıktan bir saat sonra 9 Kurul 3 dersinde eski ses yeniden çalıyordu; `takip_kapisi --api` iki derste HATA verdi, Oracle `kayit.json` listeleri tek eski varyanta inmişti.
+- **Kök neden:** `meds-ses-aktar.timer` → `yerel_sesleri_tasi.py --degistir`, Oracle'da olmayan her yerel sesi yerel LİSTE SIRASIYLA gönderip aynı sağlayıcı + konuşmacının Oracle'daki bütün seslerinin yerine koyuyor, eskilerin MP3'ünü siliyordu. Betik "sonda olan en yenidir" varsayıyordu; yeni ses varsayılan yapılınca (`/api/sesli-anlatim/varsayilan` başa alır) listenin sonunda en eski ses kalıyor, o kazanıyordu. Elle eşitlemede yalnız yeni sesi gönderip eski yerel sesleri Oracle'a koymamak onları aday yaptı.
+- **Çözüm:** `--degistir` kipinde aynı sağlayıcı + konuşmacıdan yalnız `olusturuldu` değeri en yeni yerel ses adaydır; Oracle'da aynı sesin daha yenisi ya da aynısı varsa hiç aktarılmaz. Düzeltilmiş betik 9 dersin doğru sesini geri koydu; 18 derste canlı kapı 0 HATA, Oracle'da yerelden eski ses kalmadı (tüm dersler tarandı).
+- **Kural:** Sıra ile zaman ayrı şeydir: "en yeni" kayıt liste konumuyla değil `olusturuldu` ile seçilir. Yeni ses varsayılan yapılacaksa önce Oracle'da öne alınır; `dagit.sh` sonundaki `sesli_cek` yerel sırayı Oracle'ınkine çevirir. Canlı doğrulama (`takip_kapisi --api`) dağıtım ve eşitlemeden SONRA koşulur.
+
+
