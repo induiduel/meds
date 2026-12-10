@@ -129,6 +129,7 @@ ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
 - Paragraf (= EMA klibi) en çok 150 kelime; uzun tablo anlatımını betik cümle sınırından böler (H796, GPU belleği).
 - İnce ajan (H806): yazar/denetçi `.claude/agents/icerik-yazar|icerik-denetci` türüyle başlatılır (genel ajan ~64k token sabit
   bağlam taşır; klinik yazarda harcamanın %64'üydü). Ajan kapı koşmaz; kapı → hatalı cümle listesi → yeni kısa ajan.
+- Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim (H802: onaysız 11 dersin metni ve sesi yenilendi).
 - Bilinmeyen kısaltma kapıda HATA verirse `src/data/kisaltma_sozluk.json`'a okunuşu eklenir (yazar değil, ana oturum).
 
 ## 8b. İlk koşu ölçümü (2026-12-09, k3-05/06/31)

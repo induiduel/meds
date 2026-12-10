@@ -49,7 +49,19 @@ def main() -> int:
     ap.add_argument("--sayfalar", type=Path, required=True)
     ap.add_argument("--cozucu", default=None, metavar="BRANS:KOD", help="çözücünün metin kurallarını da uygula (k3farmakoloji:3f01): "
                     "açıklamalar çözücüye betikle taşınır (cozucu_turet.py, H810), bu yüzden burada bir kez doğru yazılmalıdır")
+    ap.add_argument("--pilot", action="store_true", help="pilot parti (H812): yalnız sorusu yazılmış kazanımlar denetlenir; dağılım (--uslup), "
+                    "dizin ve doldurulmamış iskelet denetimi atlanır. İlk ~5 soru yazılınca koşulur, hatalar kalan yazımın brifine girer")
     a = ap.parse_args()
+    if a.pilot:
+        d0 = json.loads(a.dosya.read_text(encoding="utf-8"))
+        d0["kazanimlar"] = [k for k in d0.get("kazanimlar", []) if k.get("sorular")]
+        d0.pop("_iskelet", None)
+        for n, q in enumerate((q for k in d0["kazanimlar"] for q in k["sorular"]), 1):
+            q.setdefault("id", f"pilot-q{n:02d}")
+        gecici = KOK.parent / "meds_temp" / "onarim" / f"pilot_{a.dosya.name}"
+        gecici.parent.mkdir(parents=True, exist_ok=True)
+        gecici.write_text(json.dumps(d0, ensure_ascii=False, indent=1), encoding="utf-8")
+        a.dosya, a.uslup = gecici, None
     sys.path.insert(0, str(KOK / "scripts"))
     from sik_aciklama import denetle as sik_denetle
 
@@ -76,7 +88,7 @@ def main() -> int:
     if a.cozucu:
         brans, kod = a.cozucu.split(":")
         gecici = KOK.parent / "meds_temp" / "spot_cozucu" / brans / "_on_kapi" / f"{kod}.json"
-        r = subprocess.run([PY, "scripts/uretim/spot_cozucu/cozucu_turet.py", brans, kod, d.get("id", ""), "--zorla", "--cikti", str(gecici)],
+        r = subprocess.run([PY, "scripts/uretim/spot_cozucu/cozucu_turet.py", brans, kod, d.get("id") or "taslak", "--zorla", "--cikti", str(gecici), "--ornek", str(a.dosya.resolve())],
                            cwd=KOK, capture_output=True, text=True)
         if r.returncode:
             hata.append(f"[cozucu] türetilemedi: {(r.stdout + r.stderr).strip()[-200:]}")
@@ -90,10 +102,13 @@ def main() -> int:
     import iskelet as ISK
     if not any(kz.get("sorular") for kz in d.get("kazanimlar", [])):
         hata.append("[iskelet] hiç soru yok (boş iskelet)")
-    hata += [f"[iskelet] {x}" for x in ISK.denetle(d)]
+    if not a.pilot:
+        hata += [f"[iskelet] {x}" for x in ISK.denetle(d)]
 
     for x in hata[:200]:
         print(x)
+    if a.pilot:
+        print(f"PİLOT: {sum(len(k['sorular']) for k in d.get('kazanimlar', []))} soru denetlendi — hataları kalan yazımın brifine ekle; tam kapı --pilot'suz koşulur")
     print(f"ÖRNEK SORU KAPISI: {len(hata)} HATA  (şık açıklaması denetlenen: {sik_n})")
     return 1 if hata else 0
 

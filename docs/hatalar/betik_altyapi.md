@@ -443,3 +443,9 @@
 - **Sınama:** k3-05/k3-06 yayındaki örnek sorulardan türetilen dosyada kapı hatası 292 → 47 ve 225 → 116 (yalnız okunuş dönüşümüyle); kalanlar örnek soru metninden (k3-06'da 60'ı "doğru" sözcüğü) — yeni derste `--cozucu` bunları örnek soru yazarına gösterir. Doldurulmamış ipucu kapıda HATA.
 - **Kural:** Aynı metin iki aşamada yazılmaz: sonraki aşamanın metin kuralı, metnin ilk yazıldığı aşamanın kapısında denetlenir; taşıma betikle yapılır. `cozucu/<kod>.json` (önem örnekleri + çıkmış) henüz türetilmiyor.
 
+### H812 — Soru yazımı toplu yapılıyor, aynı hata yüzlerce kez yazılıyordu; kural değişince bütün dersler yenileniyordu (2026-12-10)
+- **Belirti:** k3-05/06/31 ilk kapı koşusunda 1.722 hata; çoğu aynı üç türün tekrarı ("doğru" sözcüğü yok, şık açıklaması kısa, çözüm kısa). H802'de üslup kuralı 11 klinik ders yazıldıktan sonra değişti, hepsinin metni ve sesi yenilendi.
+- **Kök neden:** Yazar bütün soruları tek seferde yazıp kapıyı sonda görüyordu; hata türü ilk 5 soruda belliyken 60–90 soruya yayılıyordu. Yeni kural tek derste dinlenip onaylanmadan toplu üretime geçiliyordu.
+- **Çözüm:** `ornek_soru_kapi.py --pilot` (yalnız sorusu yazılmış kazanımlar; dağılım, dizin, iskelet denetimi atlanır; `--cozucu` ile taslak dosyadan türetip çözücü kapısını da koşar — `cozucu_turet.py --ornek`). Koşucu örnek soru aşamasında pilotu zorunlu yazar. k3-06 sınaması: 7 soruluk pilot 7 hata, tam derste aynı türden 121.
+- **Kural:** Soru yazan aşamada önce 5 soru + pilot kapı, hata türleri kalan yazımın brifine. Yeni kural/yeni ders türü önce TEK derste üretilir, kullanıcı onaylar, sonra toplu üretim.
+

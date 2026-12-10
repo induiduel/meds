@@ -37,8 +37,8 @@ def ornek_dosyasi(ders):
     return None
 
 
-def beklenen(W, kod, ders):
-    p = ornek_dosyasi(ders)
+def beklenen(W, kod, ders, yol=None):
+    p = yol or ornek_dosyasi(ders)  # yol: kapının taslak/pilot denetimi (cozucu_turet --ornek, H812)
     if not p:
         return None
     onem = W / 'onem' / f'{kod}.json'
@@ -60,7 +60,7 @@ def check(p):
     o = json.load(open(p)); kod = o.get('kod') or p.stem; ders = o.get('ders')
     if not ders:
         return ['"ders" alanı (tam ders anahtarı) yok'], u, 0
-    B = beklenen(W, kod, ders)
+    B = beklenen(W, kod, ders, Path(o['_ornek']) if o.get('_ornek') else None)
     if B is None:
         return [f'örnek soru dosyası yok: src/data/ornek_sorular/k*/{ders}.json'], u, 0
     pdf = (W / 'pdf_metin' / f'{kod}.md').read_text(encoding='utf-8')

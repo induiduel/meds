@@ -222,6 +222,7 @@ SEMA = """# Aşama çıktı şemaları (read-once; 33k şablon + kapı-kaynağı
       vurgu:[{metin,tur:"terim|cikmis"}], slayt_adim:null, cikmis:[<dogrudan çıkmış id>],
       spot:null, ogrenci:null, hoca:null, slayt:{sayfa,satir:[<slayttan birebir>]}, id:"<key>-cNNNN"}]}]}]}
 Kural: 1→N sırayla, katı kronoloji, dolgu yok, "çıkmışta soruldu" YALNIZ seviye=dogrudan cümlede. ≥1150 kelime.
+`ekran` ve `ses` "…"/"..." ile BİTMEZ (kapı "kesik metin" HATA; k3-31'de 342 kez): not kısaltılamıyorsa cümlenin kendisi yazılır (≤28 kelime).
 Kapı: konusma_v2.py --turet DIZIN · --dogrula DIZIN · metin_denetle.py konusma_metni.md · turkce_uslup.denetle → hepsi 0 HATA.
 
 ## örnek sorular · src/data/ornek_sorular/k2/<key>.json

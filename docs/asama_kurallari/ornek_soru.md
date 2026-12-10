@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 48 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 49 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -181,6 +181,10 @@
 
 ### H810 — Sesli çözücü yazarı örnek sorudaki açıklamaları yeniden yazıyordu (2026-12-10)
 - **Kural:** Aynı metin iki aşamada yazılmaz: sonraki aşamanın metin kuralı, metnin ilk yazıldığı aşamanın kapısında denetlenir; taşıma betikle yapılır. `cozucu/<kod>.json` (önem örnekleri + çıkmış) henüz türetilmiyor.
+
+
+### H812 — Soru yazımı toplu yapılıyor, aynı hata yüzlerce kez yazılıyordu; kural değişince bütün dersler yenileniyordu (2026-12-10)
+- **Kural:** Soru yazan aşamada önce 5 soru + pilot kapı, hata türleri kalan yazımın brifine. Yeni kural/yeni ders türü önce TEK derste üretilir, kullanıcı onaylar, sonra toplu üretim.
 
 
 ### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)

@@ -87,6 +87,13 @@ okumadan ~64k token ile başlar ve bu, toplam harcamanın %34'üdür (klinik yaz
 - **Ajan yazar, kapıyı ana oturum koşar.** Kalan hata `onarim_paketi.py` ile yalnız hatalı kayıt + kapı mesajı + kaynak sayfa
   olarak YENİ kısa ajana verilir; aynı ajan kapı döngüsünde döndürülmez (bağlam her turda büyür ve yeniden okunur).
 - Bir dersin birden çok aşaması tek ajana verilmez. Tavana takılan ajan brif/şema eksiğidir: `olcum.py bitir --not`.
+- **Pilot parti (H812):** soru yazan aşamada (örnek soru, ara soru) yazar önce ilk 5 soruyu yazar; ana oturum
+  `ornek_soru_kapi.py … --pilot --cozucu <brans>:<kod>` koşar, çıkan hata türleri kalan yazımın brifine eklenir. k3-06 sınaması:
+  7 soruluk pilot 7 hata verdi ("doğru" sözcüğü, çözüm uzunluğu) — aynı hata tam derste 121 kez çıkıyordu.
+- **Çözücü türetilir (H810):** `cozucu_turet.py` → yazar yalnız `<kod>.ipucu_girdi` okuyup `{ref: {ipucu, kontrol}}` yazar → `--ipucu` ile işlenir.
+- **Yeni kural önce tek derste (H802 dersi):** üslup/biçim kuralı değişince ya da yeni ders türü açılınca önce TEK ders üretilir,
+  kullanıcı dinler/onaylar, sonra toplu üretim başlar. Onaysız toplu üretimde kural değişirse bütün derslerin metni ve sesi yenilenir
+  (H802: 11 klinik ders).
 
 **Nereye baglam, nereye ham slayt (ölçümle, 2026-11-16):**
 - **Örnek soru / önem / çözücü:** `baglam/kaynak.md` + `baglam/sema.md` + `docs/asama_kurallari/<aşama>.md` okur; 33k'lık örnek

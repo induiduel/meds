@@ -63,11 +63,12 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("brans"); ap.add_argument("kod"); ap.add_argument("ders")
     ap.add_argument("--cikti", type=_Path); ap.add_argument("--zorla", action="store_true")
+    ap.add_argument("--ornek", type=_Path, help="örnek soru dosyası (varsayılan: src/data/ornek_sorular/k*/<ders>.json; kapının pilot/taslak denetimi için)")
     ap.add_argument("--ipucu", type=_Path, help="yazarın {ref: {ipucu, kontrol}} dosyası; kayıtlara işlenir")
     a = ap.parse_args()
     W = _kok.MEDS.parent / "meds_temp" / "spot_cozucu" / a.brans
     cikti = a.cikti or W / "cozucu_ders" / f"{a.kod}.json"
-    B = DD.beklenen(W, a.kod, a.ders)
+    B = DD.beklenen(W, a.kod, a.ders, a.ornek)
     if B is None:
         print(f"HATA örnek soru dosyası yok: {a.ders}"); return 1
     eski = {} if a.zorla or not cikti.exists() else {q["ref"]: q for q in json.loads(cikti.read_text(encoding="utf-8")).get("sorular", [])}
@@ -88,7 +89,7 @@ def main() -> int:
     bos = [{"ref": q["ref"], "soru": q["soru"], "secenekler": q["secenekler"], "dogru": q["dogru"], "cozum": q["cozum"]["metin"]}
            for q in S if q["ipucu"]["metin"] == DOLDUR]
     cikti.with_suffix(".ipucu_girdi").write_text(json.dumps(bos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    cikti.write_text(json.dumps({"kod": a.kod, "ders": a.ders, "sorular": S}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    cikti.write_text(json.dumps({"kod": a.kod, "ders": a.ders, **({"_ornek": str(a.ornek)} if a.ornek else {}), "sorular": S}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     yeni = sum(1 for ref in B if ref not in eski)
     print(f"{cikti}: {len(S)} soru (türetilen {yeni}, korunan {len(S) - yeni}); ipucu bekleyen {len(bos)} → {cikti.with_suffix('.ipucu_girdi').name}")
     return 0
