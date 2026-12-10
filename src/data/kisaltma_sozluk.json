@@ -458,6 +458,14 @@
   "definition": "Aspartat aminotransferaz",
   "term": "AST"
  },
+ "ATN": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Akut tübüler nekroz",
+  "term": "ATN"
+ },
  "ATP": {
   "category": "kisaltma",
   "decks": [
@@ -1131,6 +1139,14 @@
   "definition": "Kromodomain helikaz DNA bağlayıcı protein 7 geni",
   "term": "CHD7"
  },
+ "CHILD": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Child-Pugh(-Turcotte) skoru; sirozda evreleme sınıflaması",
+  "term": "CHILD"
+ },
  "CHRNA4": {
   "baska": [
    "Nöronal nikotinik asetilkolin reseptörü alfa 4 alt birimi geni"
@@ -1731,6 +1747,14 @@
   "definition": "DJ-1 geni",
   "term": "DJ"
  },
+ "DJS": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "Dubin-Johnson sendromu",
+  "term": "DJS"
+ },
  "DKG": {
   "category": "kisaltma",
   "decks": [
@@ -2004,6 +2028,14 @@
   "definition": "Eğitim ve Araştırma Hastanesi",
   "term": "EAH"
  },
+ "EBL": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Endoskopik band ligasyonu",
+  "term": "EBL"
+ },
  "EBV": {
   "category": "kisaltma",
   "decks": [
@@ -2242,10 +2274,22 @@
   "definition": "Eksitatör postsinaptik potansiyel",
   "term": "EPSP"
  },
- "ES": {
+ "ERCP": {
   "category": "kisaltma",
   "decks": [
-   "k2-65-serebrovaskuler-hastaliklar"
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "Endoskopik retrograd kolanjiyopankreatografi",
+  "term": "ERCP"
+ },
+ "ES": {
+  "baska": [
+   "Eritrosit süspansiyonu"
+  ],
+  "category": "kisaltma",
+  "decks": [
+   "k2-65-serebrovaskuler-hastaliklar",
+   "k3-11-gis-kanamalari"
   ],
   "definition": "Ense sertliği",
   "term": "ES"
@@ -2427,6 +2471,14 @@
   "definition": "Fonksiyonel lümen görüntüleme probu (functional lumen imaging probe)",
   "term": "FLIP"
  },
+ "FM": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-09-peptik-ulser"
+  ],
+  "definition": "Fizik muayene",
+  "term": "FM"
+ },
  "FMF": {
   "category": "kisaltma",
   "decks": [
@@ -2466,6 +2518,14 @@
   ],
   "definition": "Frontonazal displazi",
   "term": "FND"
+ },
+ "FNH": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Fokal nodüler hiperplazi",
+  "term": "FNH"
  },
  "FOXI1": {
   "category": "kisaltma",
@@ -2704,6 +2764,22 @@
   "definition": "Glial Fibrillary Acidic Protein; astrositlerin iskelet yapısını oluşturan protein",
   "term": "GFAP"
  },
+ "GFR": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Glomerüler filtrasyon hızı",
+  "term": "GFR"
+ },
+ "GGT": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Gama glutamil transferaz",
+  "term": "GGT"
+ },
  "GIS": {
   "baska": [
    "Gastrointestinal sistem; sindirim kanalıdır. Beyin metastazlarının kaynaklarından biridir."
@@ -2716,6 +2792,14 @@
   ],
   "definition": "Gastrointestinal sistem",
   "term": "GIS"
+ },
+ "GISK": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Gastrointestinal sistem kanaması",
+  "term": "GISK"
  },
  "GJB2": {
   "baska": [
@@ -2878,6 +2962,14 @@
   "definition": "Gastrointestinal sistem",
   "term": "GİS"
  },
+ "GİSK": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Gastrointestinal sistem kanaması",
+  "term": "GİSK"
+ },
  "HARS2": {
   "category": "kisaltma",
   "decks": [
@@ -2886,6 +2978,14 @@
   "definition": "Mitokondriyal histidil-tRNA sentetaz 2 geni",
   "term": "HARS2"
  },
+ "HCI": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Hidroklorik asit (HCl)",
+  "term": "HCI"
+ },
  "HCN1": {
   "category": "kisaltma",
   "decks": [
@@ -2893,6 +2993,14 @@
   ],
   "definition": "Hiperpolarizasyonla aktive olan siklik nükleotid kapılı kanal 1 geni",
   "term": "HCN1"
+ },
+ "HCT": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Hematokrit",
+  "term": "HCT"
  },
  "HCV": {
   "baska": [
@@ -3022,6 +3130,14 @@
   "definition": "HOXD gen kümesi",
   "term": "HOXD"
  },
+ "HP": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-09-peptik-ulser"
+  ],
+  "definition": "Helicobacter pylori",
+  "term": "HP"
+ },
  "HPA": {
   "baska": [
    "Hipotalamus-hipofiz-adrenal aks; EKT'nin nöroendokrin etkisi bu aksın uyarılmasıyla açıklanır."
@@ -3050,6 +3166,14 @@
   "definition": "Hipoksantin-guanin fosforibozil transferaz geni",
   "term": "HPRT"
  },
+ "HPS": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Hepatopulmoner sendrom",
+  "term": "HPS"
+ },
  "HPV": {
   "baska": [
    "Human Papilloma Virüs. Serviks kanserinin başlıca nedeni olan virüstür; 30–65 yaş kadınlarda taramada HPV testi kullanılabilir."
@@ -3068,6 +3192,14 @@
   ],
   "definition": "Yüksek çözünürlüklü manometri",
   "term": "HRM"
+ },
+ "HRS": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Hepatorenal sendrom",
+  "term": "HRS"
  },
  "HS": {
   "category": "kisaltma",
@@ -3296,6 +3428,14 @@
   "definition": "İnternükleer oftalmopleji",
   "term": "INO"
  },
+ "INR": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Uluslararası normalleştirilmiş oran",
+  "term": "INR"
+ },
  "IP3": {
   "category": "kisaltma",
   "decks": [
@@ -3409,6 +3549,14 @@
   ],
   "definition": "Kan-beyin bariyeri",
   "term": "KBB"
+ },
+ "KBY": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-09-peptik-ulser"
+  ],
+  "definition": "Kronik böbrek yetmezliği",
+  "term": "KBY"
  },
  "KBÜ": {
   "category": "kisaltma",
@@ -3847,6 +3995,14 @@
   "definition": "Sol ventrikül",
   "term": "LV"
  },
+ "LVP": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Büyük hacimli parasentez (large-volume paracentesis)",
+  "term": "LVP"
+ },
  "M1": {
   "category": "kisaltma",
   "decks": [
@@ -4006,6 +4162,14 @@
   ],
   "definition": "Miyopati, epilepsi, laktik asidoz, inme",
   "term": "MELAS"
+ },
+ "MELD": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Son dönem karaciğer hastalığı modeli skoru (Model for End-stage Liver Disease; bilirubin, kreatinin, INR)",
+  "term": "MELD"
  },
  "MEOS": {
   "baska": [
@@ -4462,6 +4626,14 @@
   "definition": "Nörofibriler yumak",
   "term": "NFY"
  },
+ "NG": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Nazogastrik",
+  "term": "NG"
+ },
  "NGB": {
   "category": "kisaltma",
   "decks": [
@@ -4653,6 +4825,14 @@
   ],
   "definition": "Non-steroid antiinflamatuvar ilaç",
   "term": "NSAİİ"
+ },
+ "NSBB": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Non-selektif beta bloker",
+  "term": "NSBB"
  },
  "NTS": {
   "category": "kisaltma",
@@ -4965,6 +5145,14 @@
   "definition": "Panik bozukluk",
   "term": "PB"
  },
+ "PBC": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Primer biliyer kolanjit",
+  "term": "PBC"
+ },
  "PC": {
   "category": "kisaltma",
   "decks": [
@@ -5052,6 +5240,14 @@
   ],
   "definition": "Periyodik ateş, aftöz stomatit, farenjit ve servikal adenit sendromu",
   "term": "PFAPA"
+ },
+ "PFIC": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "Progresif ailesel intrahepatik kolestaz",
+  "term": "PFIC"
  },
  "PFK": {
   "category": "kisaltma",
@@ -5147,6 +5343,14 @@
   "definition": "Primitif nöroektodermal tümör",
   "term": "PNET"
  },
+ "PNH": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "Paroksismal noktürnal hemoglobinüri",
+  "term": "PNH"
+ },
  "PNL": {
   "category": "kisaltma",
   "decks": [
@@ -5194,6 +5398,22 @@
   ],
   "definition": "M-POWER (MPOWER): DSÖ tütün kontrol stratejileri — Monitor, Protect, Offer, Warn, Enforce, Raise",
   "term": "POWER"
+ },
+ "PPCD": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Parasentez sonrası dolaşım disfonksiyonu (post-paracentesis circulatory dysfunction)",
+  "term": "PPCD"
+ },
+ "PPHT": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Portopulmoner hipertansiyon",
+  "term": "PPHT"
  },
  "PPI": {
   "category": "kisaltma",
@@ -5303,6 +5523,14 @@
   "definition": "Presenilin 2 geni",
   "term": "PSEN2"
  },
+ "PSK": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Primer sklerozan kolanjit",
+  "term": "PSK"
+ },
  "PSM": {
   "baska": [
    "Periyodik sağlık muayenesi. Yaşa, cinsiyete ve risk faktörlerine göre biçimlendirilmiş, kişiye özgü koruyucu izlem programıdır."
@@ -5362,6 +5590,22 @@
   ],
   "definition": "Propiltiourasil",
   "term": "PTU"
+ },
+ "PTZ": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "Protrombin zamanı",
+  "term": "PTZ"
+ },
+ "PÜH": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-09-peptik-ulser"
+  ],
+  "definition": "Peptik ülser hastalığı",
+  "term": "PÜH"
  },
  "QT": {
   "category": "kisaltma",
@@ -5523,6 +5767,14 @@
   "definition": "Serum amiloid A",
   "term": "SAA"
  },
+ "SAAG": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Serum-asit albümin gradyanı",
+  "term": "SAAG"
+ },
  "SACS": {
   "category": "kisaltma",
   "decks": [
@@ -5543,6 +5795,14 @@
   ],
   "definition": "Subaraknoid kanama",
   "term": "SAK"
+ },
+ "SBP": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-15-siroz-ve-komplikasyonlari"
+  ],
+  "definition": "Spontan bakteriyel peritonit",
+  "term": "SBP"
  },
  "SC": {
   "category": "kisaltma",
@@ -6301,11 +6561,13 @@
  },
  "TDP": {
   "baska": [
-   "TAR DNA bağlayıcı protein"
+   "TAR DNA bağlayıcı protein",
+   "Taze donmuş plazma"
   ],
   "category": "kisaltma",
   "decks": [
    "k2-30-norodejeneratif-hastaliklar",
+   "k3-11-gis-kanamalari",
    "y25-k2-30-norodejeneratif-hastaliklar"
   ],
   "definition": "TDP-43 proteini",
@@ -6683,6 +6945,14 @@
   ],
   "definition": "Üridin difosfat",
   "term": "UDP"
+ },
+ "UGT": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-10-sarilikli-hastaya-yaklasim"
+  ],
+  "definition": "UDP-glukuronosiltransferaz (üridin difosfat glukuronosiltransferaz)",
+  "term": "UGT"
  },
  "UP": {
   "category": "kisaltma",
@@ -7124,6 +7394,14 @@
   ],
   "definition": "Çocuğun Psikososyal Gelişiminin Desteklenmesi Programı",
   "term": "ÇPGD"
+ },
+ "ÖGD": {
+  "category": "kisaltma",
+  "decks": [
+   "k3-11-gis-kanamalari"
+  ],
+  "definition": "Özofagogastroduodenoskopi",
+  "term": "ÖGD"
  },
  "ÖÖB": {
   "category": "kisaltma",
