@@ -97,6 +97,12 @@ export const dersAdi = (d: Pick<CdListeDers, 'no' | 'baslik' | 'parca'> & { key?
 /** Görünen adresler */
 export const bransYolu = (kurul: number, brans: string) => `/dersler/canliders/kurul${kurul}/${cdBransSlug(brans)}`;
 export const dersYolu = (key: string) => pathFor('ders_detay', key);
+/** Satırdan açılan sürüm: klinik sürüm varsa o (varsayılan, 2026-12-10), yoksa dersin kendisi */
+export const dersVarsayilanKey = (key: string, d: DersListeDurum) => {
+  const hepsi = d.hepsi || d.dersler || [];
+  const k = `${cdAnaKey(key)}-klinik`;
+  return key === cdAnaKey(key) && hepsi.some((x) => x.key === k) ? k : key;
+};
 export const merkezYolu = (kurul: number) => `/dersler/kurul${kurul}`;
 
 /** Kuruldaki branşlar: ders sayısına göre (çoktan aza) */

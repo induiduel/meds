@@ -4,7 +4,7 @@ import { linkClick, navigateTo } from '../../router';
 import { icKonum } from '../../siteHaritasi';
 import { cdBransKisa, cdBransSlug, cdSiraTur } from '../canliDers/canliDersKategori';
 import { useV15Baslik } from './baslik';
-import { dersAdi, dersBransi, dersKurulu, dersSirala, dersSurumleri, dersYolu, hocaYaz, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
+import { dersVarsayilanKey, dersAdi, dersBransi, dersKurulu, dersSirala, dersSurumleri, dersYolu, hocaYaz, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
 import SurumSecV15 from './SurumSecV15';
 import { cdDersSesSurumu } from '../canliDers/canliDersStore';
 import { Halka } from './Halka';
@@ -68,7 +68,7 @@ export default function BransV15() {
             const od = oz ? (liste0.hepsi || []).find((x) => x.key === oz.key) : undefined;
             const i = ilerleme(od || d);
             const hoca = hocaYaz(d.hoca);
-            const hedef = dersYolu(oz?.key || d.key);
+            const hedef = dersYolu(oz?.key || dersVarsayilanKey(d.key, liste0));
             return (
               <li key={d.key}>
                 <a className="b15-row" href={hedef} onClick={linkClick(() => navigateTo(hedef))}>

@@ -11,7 +11,7 @@ import KurulSecV15 from './KurulSecV15';
 import { useHazirVideolar } from './VideoDersV15';
 import { icerikGizli, kurulGizli, useSiteAyar } from '../../services/siteAyar';
 import IcerikKapaliV15 from './IcerikKapaliV15';
-import { bransYolu, dersAdi, dersKurulu, dersSirala, dersSurumleri, dersYolu, kurulBranslari, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
+import { dersVarsayilanKey, bransYolu, dersAdi, dersKurulu, dersSirala, dersSurumleri, dersYolu, kurulBranslari, merkezYolu, sureDk, useDersListesi, useIlerleme } from './dersVeri';
 import { cdBransKisa } from '../canliDers/canliDersKategori';
 import '../../styles/v15/dersler.css';
 
@@ -124,7 +124,7 @@ export default function DerslerMerkezV15() {
         ) : devam.length ? (
           <div className="d15-devam-l">
             {devam.map(({ d, i }) => (
-              <a key={d.key} className="d15-dk v15-card" href={dersYolu(d.key)} onClick={git(dersYolu(d.key))}>
+              <a key={d.key} className="d15-dk v15-card" href={dersYolu(dersVarsayilanKey(d.key, liste0))} onClick={git(dersYolu(dersVarsayilanKey(d.key, liste0)))}>
                 <span className="v15-label">{cdBransKisa(d.brans || 'Diğer')}</span>
                 <b className="d15-dk-t">{dersAdi(d)}</b>
                 <span className="v15-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={i.pct} aria-label="İlerleme">

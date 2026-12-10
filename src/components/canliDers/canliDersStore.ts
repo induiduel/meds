@@ -836,14 +836,14 @@ export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[])
     const adli = (d.varyantlar || []).filter((v) => v.surumAd);
     // Sınav özeti (…-oz) numaralı sürüm değildir: "ÖZET" adıyla en başta durur, "güncel" (varsayılan) olmaz
     if (/-oz$/.test(d.key)) out.push({ ad: 'ÖZET', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, ozet: true });
-    // Klinik mod (…-klinik): numaralı sürüm değildir; "KLİNİK" adıyla en sonda durur, varsayılan olmaz (docs/KLINIK_MOD.md)
+    // Klinik mod (…-klinik): numaralı sürüm değildir; "KLİNİK" adıyla en sonda durur ve varsa VARSAYILAN sürümdür (kullanıcı kararı 2026-12-10)
     else if (/-klinik$/.test(d.key)) out.push({ ad: 'KLİNİK', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, klinik: true });
     else if (adli.length) adli.forEach((v) => out.push({ ad: v.surumAd!.toUpperCase(), key: d.key, vid: v.id, sureSn: v.sureSn }));
     else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
   });
   const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : Number(s.ad.replace(/\D/g, '')) || 0);
   out.sort((a, b) => n(a) - n(b));
-  const son = [...out].reverse().find((s) => !s.ozet && !s.klinik);
+  const son = out.find((s) => s.klinik) || [...out].reverse().find((s) => !s.ozet && !s.klinik);
   if (son) son.yeni = true;
   return out.length > 1 ? out : [];
 }

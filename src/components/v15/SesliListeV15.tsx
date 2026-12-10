@@ -8,7 +8,7 @@ import { KURUL_NOLAR, kurulKaydet, useSeciliKurul } from '../kurul/KurulSecici';
 import { useV15Baslik } from './baslik';
 import KurulSecV15 from './KurulSecV15';
 import { cdSiraKaydet, cdSiraSecimi } from '../canliDers/canliDersKategori';
-import { bransYolu, dersAdi, dersNumaralari, dersSirala, type DersSiraTur, dersSurumleri, dersYolu, hocaYaz, kurulBranslari, sureDk, useDersListesi, useIlerleme } from './dersVeri';
+import { dersVarsayilanKey, bransYolu, dersAdi, dersNumaralari, dersSirala, type DersSiraTur, dersSurumleri, dersYolu, hocaYaz, kurulBranslari, sureDk, useDersListesi, useIlerleme } from './dersVeri';
 import SurumSecV15 from './SurumSecV15';
 import { cdDersSesSurumu } from '../canliDers/canliDersStore';
 import { Halka } from './Halka';
@@ -172,7 +172,7 @@ export default function SesliListeV15() {
                   const i = ilerleme(d);
                   return (
                     <li key={d.key} className="sl15-li">
-                      <a className="b15-row" href={satirYolu(d.key)} onClick={linkClick(() => navigateTo(satirYolu(d.key)))}>
+                      <a className="b15-row" href={satirYolu(dersVarsayilanKey(d.key, liste0))} onClick={linkClick(() => navigateTo(satirYolu(dersVarsayilanKey(d.key, liste0))))}>
                         <span className={`v15-tile ${i.tekrar ? 'is-tekrar' : i.bitti ? 'is-ok' : i.t != null ? '' : 'is-n'}`}>{i.tekrar ? <RotateCcw aria-hidden /> : i.bitti ? <Check aria-hidden /> : <Headphones aria-hidden />}</span>
                         <span className="b15-row-t">
                           <b>{dersAdi(d, g.numara.get(d.key))}{indirilen[d.key] && <Download className="sl15-indi" aria-label="İndirildi" />}</b>
