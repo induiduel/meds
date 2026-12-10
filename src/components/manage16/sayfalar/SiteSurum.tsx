@@ -49,7 +49,7 @@ export default function SiteSurum(_p: SayfaProps) {
           adresteDurum={false}
           sutunlar={[
             { anahtar: 'zaman', baslik: 'Zaman', genislik: '150px', sirala: true, deger: (g) => g.zaman, hucre: (g) => new Date(g.zaman).toLocaleString('tr-TR') },
-            { anahtar: 'tur', baslik: 'Tür', genislik: '90px', deger: (g) => (g.sessiz ? 'sessiz' : `önem ${g.onem}`) },
+            { anahtar: 'tur', baslik: 'Tür', genislik: '90px', deger: (g) => (g.sessiz ? 'sessiz' : `önem ${g.onem}`), hucre: (g) => (g.sessiz ? 'sessiz' : `önem ${g.onem}`) },
             { anahtar: 'commit', baslik: 'Commit', genislik: '90px', hucre: (g) => <code>{g.commit.slice(0, 8)}</code> },
             { anahtar: 'commitler', baslik: 'Değişiklikler', genislik: 'minmax(280px,4fr)', deger: (g) => g.commitler.map((c) => c.baslik).join(' '),
               hucre: (g) => <details><summary>{g.commitler.length} commit · {g.commitler[0]?.baslik || '—'}</summary><ul>{g.commitler.map((c) => <li key={c.kisa}><code>{c.kisa}</code> {c.baslik}</li>)}</ul></details> },
