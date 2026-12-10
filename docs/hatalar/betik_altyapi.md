@@ -422,3 +422,24 @@
 - **Kök neden:** `ses_metin.kisa_kisaltma` harf dizisini `re.IGNORECASE` ile arıyor; Python bu kipte ı/I/i/İ'yi eş sayar, "ıı" deseni "ıi" gibi sözlükte olmayan diziyle eşleşir, `_KISA[...]` doğrudan dizinlendiği için anahtar yok hatası.
 - **Çözüm:** Eşleşmedeki her parça `_KISA.get` ile aranır; biri yoksa eşleşme olduğu gibi bırakılır.
 - **Kural:** IGNORECASE düzenli ifadeden gelen eşleşmeyi sözlükte ararken `get` + geri dönüş kullan; Türkçe ı/i büyük-küçük eşdeğerliği desen dışı diziler üretir.
+
+### H806 — Alt ajan başına ~64k token sabit bağlam ve uzun turlu ajanlar harcamanın çoğunu yiyordu (2026-12-10)
+- **Belirti:** 8–9 Aralık'ta 143 alt ajan ≈78M ağırlıklı token (yazım×1,25 + okuma×0,1 + çıktı×5). Klinik parça yazarı 4 turda 0,16M; bütün dersi tek ajana veren brif 92 turda 3,7M; değerlendirme 43 turda 1,3M.
+- **Kök neden:** (1) Genel amaçlı alt ajan hiçbir dosya okumadan ~64k token taşır (bütün araç/MCP tanımları, skill listesi, proje talimatları); toplamın %34'ü, klinik yazarda %64'ü. (2) Ajan kapıyı kendi koşup onardıkça bağlam büyür ve her turda yeniden okunur. (3) Tur tavanı ve ajan türü kuralı yoktu.
+- **Çözüm:** `.claude/agents/icerik-yazar.md` (Read/Write/Edit, tavan 12 tur) ve `icerik-denetci.md` (Read/Grep/Write, tavan 20); oturum kökünde `.claude/agents` bağlantısı. Aynı araç kısıtlı ajanla dolaylı ölçüm: açılış bağlamı 64k → 25k. `kosucu.py` runbook satırı, `TAM_HAT_HIZLI_AKIS.md` §0.0d, `KLINIK_MOD.md` §5/§8.
+- **Kural:** İçerik yazımı/onarımı/denetimi yalnız ince ajan türleriyle. Ajan yazar, kapıyı ana oturum koşar; kalan hata `onarim_paketi.py` ile yeni kısa ajana gider. Bir dersin birden çok aşaması tek ajana verilmez. Yeni ajan türü oturum açılışında yüklenir (oturum içinde eklenen tür o oturumda çağrılamaz).
+
+### H807 — Tam hatta mekanik kapı hataları yazar ajana onartılıyordu (2026-12-10)
+- **Belirti:** 8–9 Aralık dökümlerinde değerlendirme aşamasında "kısaltma sözlükte yok" 67, "başlık ilk maddeyle örtüşmüyor (H648)" 39 hata satırı; çözücü/ara soruda 164 soruda "ipucu cevabı sızdırıyor". Her biri yazar ajanda ek tur (değerlendirme ortalama 43 tur, 1,3M ağırlık).
+- **Kök neden:** (1) Kısaltma denetimi yalnız PDF + sözlüğe bakar ama paket yazıldıktan sonra koşuyordu; eksik kısaltma yazar gittikten sonra çıkıyordu. (2) H648'in bilinen çözümü (örtüşen maddeyi başa al) elle yapılıyordu. (3) Sızıntı denetimi, soru kökünde zaten yazan sözcüğü de sızıntı sayıyordu (ölçüm: 163 sorunun 14'ü tümüyle, 17'si kısmen böyle; kalanı gerçek).
+- **Çözüm:** `degerlendirme_dogrula.py --kisaltma-on` (paketsiz ön tarama, E1'den önce ana oturum), `--duzelt` (başlıkla ≥2 ortak köklü ilk maddeyi başa alır, paketi yazar, her taşımayı basar; madde kümesi değişmez); `spot_cozucu/cozucu_dogrula.py` + `cozucu_ders_dogrula.py` kökte geçen sözcüğü sızıntı saymaz. `kosucu.py` değerlendirme satırı.
+- **Sınama:** 4 derste eski/yeni kapı çıktısı birebir aynı; bozulmuş k3-05 kopyasında 21 H648 → `--duzelt` → 0; K3 çözücü dosyalarında eski/yeni 0 HATA.
+- **Kural:** Yalnız PDF/sözlük gibi yazardan bağımsız girdiye bakan denetim yazımdan ÖNCE koşar. Çözümü belirli (deterministik) kapı hatası yazara değil kapının `--duzelt` kipine verilir. `--duzelt` şüpheli maddeyi tanımaz: bastığı taşımaları ana oturum `slayt_supheli.md` ile karşılaştırır.
+
+### H810 — Sesli çözücü yazarı örnek sorudaki açıklamaları yeniden yazıyordu (2026-12-10)
+- **Belirti:** Çözücü aşaması ders başına ~1,1M ağırlıklı token, ilk koşuda 51–215 kapı hatası; örnek soru aşamasıyla aynı büyüklükte. K3'te 607 `cozucu_ders` sorusunun %43'ünde şık açıklaması örnek soruyla birebir aynı, kalanında yeniden yazılmış.
+- **Kök neden:** `cozucu_ders` kaydının kökü, şıkları, doğru harfi, zorluğu, sayfası, şık açıklaması ve çözümü örnek soru dosyasında zaten var; okunuş mekanik. Ama iki kapının metin kuralları farklıydı (çözücü: doğru şıkta "doğru" sözcüğü, çözüm 10–44 kelime, "şık/çeldirici/kaynak" yasağı, parantez), örnek soru kapısı bunları denetlemiyordu; metin örnek soruda geçip çözücüde kalıyor, yazar baştan yazıyordu.
+- **Çözüm:** `spot_cozucu/cozucu_turet.py` kaydı örnek sorudan kurar (okunuş `ses_metin` uzun yol + işaret temizliği; `ipucu`/`kontrol` = `<DOLDUR>`; yeniden koşuda elle doldurulan korunur). `ornek_soru_kapi.py --cozucu <brans>:<kod>` çözücü kapısının metin/okunuş denetimini örnek soru aşamasına taşır. `kosucu.py` ve `TALIMAT_COZUCU.md` güncellendi.
+- **Sınama:** k3-05/k3-06 yayındaki örnek sorulardan türetilen dosyada kapı hatası 292 → 47 ve 225 → 116 (yalnız okunuş dönüşümüyle); kalanlar örnek soru metninden (k3-06'da 60'ı "doğru" sözcüğü) — yeni derste `--cozucu` bunları örnek soru yazarına gösterir. Doldurulmamış ipucu kapıda HATA.
+- **Kural:** Aynı metin iki aşamada yazılmaz: sonraki aşamanın metin kuralı, metnin ilk yazıldığı aşamanın kapısında denetlenir; taşıma betikle yapılır. `cozucu/<kod>.json` (önem örnekleri + çıkmış) henüz türetilmiyor.
+

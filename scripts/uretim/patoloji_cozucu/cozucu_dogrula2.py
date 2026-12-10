@@ -21,7 +21,10 @@ KARISIK = re.compile(r"\b\w*[a-zçğıöşü][A-ZÇĞİÖŞÜ]\w*\b")
 # "kaynak": yalnız süreç dili biçimleri (kaynakta, kaynağa göre, kaynakça …). "kaynaklı", "kaynaklanır", "enfeksiyon
 # kaynağı", "kaynak hasta" tıbbi Türkçedir — eski kalıp (kaynak\w*) bunları da yasaklıyordu (2026-10-23).
 IC_DIL = re.compile(r"\b(pdf\w*|kaynak(ta|tan|ça|lara göre|a göre)|kaynağa göre|kaynak metin\w*|slayt\w*|ders not\w*|talimat\w*|"
-                    r"ipucu(?!\s+hücre)\w*|çeldirici\w*|şık\w*|hoca\w*)\b", re.I)
+                    r"ipucu(?!\s+hücre)\w*|çeldirici\w*|şık\w*|hoca\w*)\b")
+# re.I Türkçede ı/i'yi eş sayar: "şikayet" "şık" diye yakalanıyordu (H811). Metin Türkçe küçültülür, kalıp harf duyarlı aranır.
+_tr_kucuk = lambda t: t.replace('İ', 'i').replace('I', 'ı').lower()  # noqa: E731
+ic_dil = lambda t: IC_DIL.search(_tr_kucuk(t))  # noqa: E731
 HARF_AN = re.compile(r"\b[A-E] ?(şıkkı|seçeneği|şıkk)|\b(be|ce|de) şıkkı", re.I)
 # birleşik okunan kısaltma (harf adları bitişik): denea, atepe, hapeve … ve kelime gibi okunan yasaklılar
 BIRLESIK = re.compile(r"\b(denea|renea|atepe|hapeve|anka|cede\w*|pese\w*|acete\w*)\b", re.I)
@@ -56,7 +59,7 @@ def cift(e, yer, x, enaz, encok, cumle=2):
     if not m or not s: e.append(f'{yer}: boş'); return False
     ses_denet(e, yer, s)
     for a in (m, s):
-        g = IC_DIL.search(a)
+        g = ic_dil(a)
         if g: e.append(f'{yer}: öğrenciye dönük olmayan sözcük {g.group()!r}')
         if HARF_AN.search(a): e.append(f'{yer}: harf anılmış')
     if '(' in m or ')' in m: e.append(f'{yer}: metin parantez içeriyor')

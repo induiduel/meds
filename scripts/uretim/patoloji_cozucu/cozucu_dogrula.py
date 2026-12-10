@@ -18,7 +18,10 @@ W = "/home/indu/medsor/meds_temp/patoloji_ornek26/cozucu"
 YASAK_SES = re.compile(r'[0-9%/→←↑↓±≈~<>=+⁺⁻²³()\[\]*#_{}@&$€£^\\:;"“”‘’«»…–—]')
 KISALTMA = re.compile(r'\b[A-ZÇĞİÖŞÜ]{2,}[0-9]*\b')
 KARISIK = re.compile(r"\b\w*[a-zçğıöşü][A-ZÇĞİÖŞÜ]\w*\b")
-IC_DIL = re.compile(r"\b(pdf\w*|kaynak\w*|slayt\w*|ders not\w*|talimat\w*|ipucu(?!\s+hücre)\w*|çeldirici\w*|şık\w*|hoca\w*)\b", re.I)
+IC_DIL = re.compile(r"\b(pdf\w*|kaynak\w*|slayt\w*|ders not\w*|talimat\w*|ipucu(?!\s+hücre)\w*|çeldirici\w*|şık\w*|hoca\w*)\b")
+# re.I Türkçede ı/i'yi eş sayar: "şikayet" "şık" diye yakalanıyordu (H811). Metin Türkçe küçültülür, kalıp harf duyarlı aranır.
+_tr_kucuk = lambda t: t.replace('İ', 'i').replace('I', 'ı').lower()  # noqa: E731
+ic_dil = lambda t: IC_DIL.search(_tr_kucuk(t))  # noqa: E731
 HARF_AN = re.compile(r"\b[A-E] ?(şıkkı|seçeneği|şıkk)|\b(be|ce|de) şıkkı", re.I)
 kelime = lambda s: len(re.findall(r'\w+', s))
 kok5 = lambda w: w.replace('İ', 'i').replace('I', 'ı').lower()[:5]
@@ -49,7 +52,7 @@ def cift(e, yer, x, enaz, encok, cumle=2):
     if not m or not s: e.append(f'{yer}: boş'); return False
     ses_denet(e, yer, s)
     for a in (m, s):
-        g = IC_DIL.search(a)
+        g = ic_dil(a)
         if g: e.append(f'{yer}: öğrenciye dönük olmayan sözcük {g.group()!r}')
         if HARF_AN.search(a): e.append(f'{yer}: harf anılmış: {HARF_AN.search(a).group()!r}')
     if '(' in m or ')' in m: e.append(f'{yer}: metin parantez içeriyor')

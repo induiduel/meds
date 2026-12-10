@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 46 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 48 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -169,6 +169,7 @@
 ### H775 — Çözücü sesinde öncül "IV" "i ve" okundu; "Iki" noktasız, cümle sonunda çift nokta; çıkmış kök sınırı (2026-12-06, y3c01)
 - **Kural:** Öncül numaraları seste sözcükle yazılır ("Bir, İki, Üç, Dört"); "i ve" yalnız damar içi (IV) anlamında kalır. Açık iş: okunus_denet öncül IV'ü yakalamalı.
 
+
 ### H793 — k3-04 (3i04) şık açıklamalarında uzunluk dolgusu: 20 kelime eşiğine taşıyan tekrar/kaynaksız üçüncü cümleler (2026-12-08)
 - **Kural:** Eşik altı açıklamaya son cümle eklerken cümle o şıkka yeni ve slayt kaynaklı bilgi katmalı; önceki cümleyi başka sözcüklerle yinelemek, "sık karıştırılır/yakın izlenir" gibi kaynaksız genellemeler YASAK.
 
@@ -176,4 +177,13 @@
 - H794 — K3 farmakoloji tam hattı (k3-05/06/31): ölçümle görülen tekrar eden hata ve ek turlar (2026-12-09) — betik denetler: `olcum.py`
 ### H801 — Kurul 3'te çıkmış ara katmanı hiç kurulmamıştı; klinik/V2 sürümlerde hoca ara sorusu yanlış paragrafta açılıyordu (2026-12-09, kullanıcı bildirdi)
 - **Kural:** Kurul N'de çözücü, ses ya da yeni ders sürümü eklenen her işte `cikmis_ara/kur.py birlestir N` + `dogrula N` koşulur; paragraf numarası taşıyan veri yalnız kendi anahtarının hizalamasıyla eşlenir, önek eşleşmesiyle başka sürüme verilmez.
+
+
+### H810 — Sesli çözücü yazarı örnek sorudaki açıklamaları yeniden yazıyordu (2026-12-10)
+- **Kural:** Aynı metin iki aşamada yazılmaz: sonraki aşamanın metin kuralı, metnin ilk yazıldığı aşamanın kapısında denetlenir; taşıma betikle yapılır. `cozucu/<kod>.json` (önem örnekleri + çıkmış) henüz türetilmiyor.
+
+
+### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)
+- **Kural:** Türkçe metinde `re.I` ile ı/i ayrımına dayanan kalıp aranmaz; metin Türkçe küçültülüp harf duyarlı aranır.
+
 

@@ -5,6 +5,10 @@
 > ⚠️ **Türkçe üslup standardı (ZORUNLU, 2026-10-18):** metin doğal, eksiksiz ve anlaşılır Türkçe olur; çeviri mecaz ("imzası",
 > "motoru", "freni") ve iç etiket ("Ayrım cümlesi:", "Akılda tut:", "Mantığı şudur:") YASAK. Ayrıntı: `meds/docs/TURKCE_USLUP_STANDARDI.md`.
 
+> ⚠️ **`cozucu_ders/<kod>.json` türetilmiş gelir (H810, 2026-12-10):** `cozucu_turet.py` kökü, şıkları, şık açıklamalarını, çözümü ve
+> okunuşları örnek soru dosyasından kurar. O dosyada YALNIZ `ipucu` (metin + ses) ve `kontrol` alanını doldur, `<DOLDUR>` kalmasın;
+> başka alanı ancak ana oturumun verdiği kapı hatası o alanı gösteriyorsa değiştir. `cozucu/<kod>.json` (önem örnekleri + çıkmış) aşağıdaki gibi baştan yazılır.
+
 Çalışma klasörü: `/home/indu/medsor/meds_temp/spot_cozucu/<brans>/`. 1. adımın çıktısı `onem/<kod>.json` hazır (maddeler, maddelerdeki
 `ornek` soruları, maddelerin `cikmis` listeleri, `elenen_cikmis`). Çıkmış soruların tam metni `cikmis/<kod>.json`'da (temsilciler).
 Ders PDF metni `pdf_metin/<kod>.md` — **tek kaynak**, baştan sona oku.

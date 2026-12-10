@@ -46,7 +46,7 @@ seçilmez").
    sülfametoksazol). Rakam, yüzde, Yunan harfi, parantez yazılabilir — betik okunuşa çevirir; ama kesir/oran ("5:1"), birim
    ("mg/kg"), aralık sözle yazılır ("beşe bir oranında", "kilogram başına miligram"). Kısaltma ilk geçtiğinde açık adıyla;
    sesli metinde mümkünse açık ad. Kısaltma hep standart yazımıyla yazılır (UDP, ALT); okunuşunu yazar yazmaz, betik
-   genel kullanımda söylendiği gibi okur (UDP → "Udepe", HIV → "hiv"; H803). Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
+   genel kullanımda söylendiği gibi okur (UDP → "Udepe", HIV → "hiv"; H803), tireli kısaltmada tirede kısa durak verir (B-UGT → "Be, Ugete"; H809). Yasak: markdown, madde imi, "slaytta/PDF'te", "hoca vurguladı" (kanıtsız), çeviri mecaz
    (imza, motor, fren, anahtar oyuncu), "bu ilaç/bu durumda" diye adsız paragraf açılışı, papağan tekrar.
 
 7b. **Slaytın sözcükleri (kullanıcı kararı 2026-12-10, H805):** PDF takibi sesteki cümleyi slayttaki satıra SÖZCÜKLE bağlar.
@@ -94,11 +94,11 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 | # | aşama | kim | komut / çıktı | kapı |
 |---|---|---|---|---|
 | K0 | hazırlık | betik | `klinik.py hazirla <k>` → `klinik/parca_NN.girdi.md`, `plan.json`, `gorsel/` | — |
-| K1 | yazım | parça başına 1 yazar ajan (paralel, Sonnet) | `parca_NN.md` | — |
+| K1 | yazım | parça başına 1 `icerik-yazar` ajanı (paralel, Sonnet; tur tavanı 12) | `parca_NN.md` | — |
 | K2 | birleştirme | betik | `klinik.py birlestir <k>` → `konusma_v2.json` (okunuş, çapa, kimlik) | — |
 | K3 | kapı | betik | `klinik.py kapi <k>` | 0 HATA |
-| K4 | onarım | yalnız hatalı parça, aynı yazar | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
-| K5 | denetçi | ders başına 1 ajan | tıbbi doğruluk + kaynak + vaka mantığı; bulgu → K4 | GEÇER |
+| K4 | onarım | yalnız hatalı cümleler, YENİ kısa `icerik-yazar` (kapıyı ana oturum koşar) | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
+| K5 | denetçi | ders başına 1 `icerik-denetci` ajanı (tur tavanı 20; `konusma_metni.md` okur, JSON değil) | tıbbi doğruluk + kaynak + vaka mantığı; bulgu → K4 | GEÇER |
 | K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` | 0 HATA |
 | K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı + `cumle_zaman isaret kelime_zaman klip_zaman v2 ses/<key>` rsync + Oracle `kayit.json`a ses kaydı (yoksa "sesi henüz yok", dagit taşımaz, H790) | 200 |
 
@@ -127,6 +127,8 @@ ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
 - Çıkmış uyarısını yazar genel kalıpla yazarsa ya da hiç yazmazsa betik V1'in özgün uyarısını koyar; yazar kalıp çeşitlemekle uğraşmaz.
 - Tablo satırlarında aynı kısa hüküm tekrar ederse betik önceki cümleyle birleştirir (bilgi kaybı yok).
 - Paragraf (= EMA klibi) en çok 150 kelime; uzun tablo anlatımını betik cümle sınırından böler (H796, GPU belleği).
+- İnce ajan (H806): yazar/denetçi `.claude/agents/icerik-yazar|icerik-denetci` türüyle başlatılır (genel ajan ~64k token sabit
+  bağlam taşır; klinik yazarda harcamanın %64'üydü). Ajan kapı koşmaz; kapı → hatalı cümle listesi → yeni kısa ajan.
 - Bilinmeyen kısaltma kapıda HATA verirse `src/data/kisaltma_sozluk.json`'a okunuşu eklenir (yazar değil, ana oturum).
 
 ## 8b. İlk koşu ölçümü (2026-12-09, k3-05/06/31)

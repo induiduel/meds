@@ -77,6 +77,17 @@ yayın/dağıtım kuralı; kaynak 6,8k'nın 4,1k'sı iki standart) ve aşama ba�
   Aşama: değerlendirme 10,7k → 8,1k · anlatım 9,4k → 8,4k (hoca dilimi 2,1k EKLENDİ) · önem 14,1k → 10,1k ·
   örnek soru 12,0k → 9,4k · çıkmış analizi 6,4k → 4,7k · denetçi 9,1k → 2,9k. Gerçek alt ajan tokeni ilk elle koşulan derste ölçülecek.
 
+### 0.0d İnce ajan + tur tavanı (kullanıcı kararı 2026-12-10, H806 — ZORUNLU)
+
+Ölçüm (8–9 Aralık, 143 alt ajan dökümü; ağırlık = yazım×1,25 + okuma×0,1 + çıktı×5): genel amaçlı alt ajan hiçbir şey
+okumadan ~64k token ile başlar ve bu, toplam harcamanın %34'üdür (klinik yazarda %64). Her tur bütün bağlamı yeniden okur:
+92 turluk "bütün ders tek ajan" 3,7M, 43 turluk değerlendirme 1,3M, 4 turluk klinik parça 0,16M ağırlık.
+- Yazım ve onarım **`icerik-yazar`**, denetim **`icerik-denetci`** ajan türüyle (`.claude/agents/`; araç Read/Write/Edit ya da
+  Read/Grep/Write, tur tavanı 12 / 20). Genel amaçlı ajan içerik yazımında kullanılmaz.
+- **Ajan yazar, kapıyı ana oturum koşar.** Kalan hata `onarim_paketi.py` ile yalnız hatalı kayıt + kapı mesajı + kaynak sayfa
+  olarak YENİ kısa ajana verilir; aynı ajan kapı döngüsünde döndürülmez (bağlam her turda büyür ve yeniden okunur).
+- Bir dersin birden çok aşaması tek ajana verilmez. Tavana takılan ajan brif/şema eksiğidir: `olcum.py bitir --not`.
+
 **Nereye baglam, nereye ham slayt (ölçümle, 2026-11-16):**
 - **Örnek soru / önem / çözücü:** `baglam/kaynak.md` + `baglam/sema.md` + `docs/asama_kurallari/<aşama>.md` okur; 33k'lık örnek
   şablon dosyasını, kapı kaynağını, standart belgelerin tamamını OKUMAZ (birebir slayt zorunluluğu yok; şablon elenir). Gerçek

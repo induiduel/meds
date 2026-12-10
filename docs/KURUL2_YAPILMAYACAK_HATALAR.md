@@ -593,7 +593,13 @@
 - **H802** · Klinik derste çıkmış okunuyordu (kök/şık/banka dili) → §5 neyi yokladı/ne bilmek gerek/neden, kapı [cikmis_uslup] → hatalar/betik_altyapi.md
 - **H804** · Çözücü sesi KeyError 'ıi' (IGNORECASE ı/i eşdeğerliği) → kisa_kisaltma get+geri dönüş → hatalar/betik_altyapi.md
 - **H803** · K3 kısaltması ham ya da "uu dee pee" okunuyordu (anahtar listesi + uzatılmış okunuş) → K3+ yazımla yazılır, betik "Udepe" okur, sesli ders ortak yoldan → hatalar/ses.md
+- **H806** · Alt ajan sabit bağlamı ve uzun tur → ince ajan → hatalar/betik_altyapi.md
+- **H807** · Mekanik kapı hatası yazara gidiyordu → `--duzelt` → hatalar/betik_altyapi.md
 - **H805** · Seste söylenen slayt satırı PDF'te yanmıyordu (eşleme yalnız cümle → madde) → madde → cümle kapsam geçişi, benzer sözcük, T8 kapısı → hatalar/ses.md
+- **H808** · Görsel slaytta aynı yazı üç kez madde oluyordu → OCR tekilleştirme → hatalar/ses.md
+- **H809** · Tireli kısaltma yapışık okunuyordu → tirede durak → hatalar/ses.md
+- **H810** · Çözücü açıklamayı yeniden yazıyordu → `cozucu_turet.py` → hatalar/betik_altyapi.md
+- **H811** · Kapı "şikayet"i "şık" sayıyordu → Türkçe küçültme → hatalar/soru_cozucu.md
 - **H797** · Sesli ders "Yüksek"te de bozuk ses: otomatik kip takılma/bağlantı bilgisiyle sessizce 32 kbps kopyaya geçip ders boyu kalıyordu → düşük kopya yalnız kullanıcı isteğiyle, yavaşlıkta ders başına bir kez sorulur (`canliDersStore.ts` kaliteSor). Kural: kalite düşüren hiçbir geçiş kullanıcıya sormadan yapılmaz. Yüksek ses 128 kbps (yeni üretim varsayılanı); Kurul 3 klipli sesleri `yuksek_yeniden_kodla.py` ile PCM kliplerden yeniden kodlandı — MP3 → MP3 yeniden kodlama kalite getirmez.
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

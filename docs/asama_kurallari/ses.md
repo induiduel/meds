@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 48 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 50 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -175,4 +175,13 @@
 
 ### H805 — Kurul 3'te seste söylenen slayt satırı PDF'te işaretlenmiyordu; cümlelerin %35'i "slaytta yok" görünüyordu (2026-12-10, kullanıcı bildirdi)
 - **Kural:** PDF eşlemesinde soru iki yönden sorulur (cümle → madde, madde → cümle); kapsam geçişi atlanmaz. Yeni benzerlik kuralı önce yanlış eşleşme örnekleriyle sınanır ("nefrotik/nefritik"). Yeniden seslendirilen ders, yeni ses varsayılan yapılmadan bitmiş sayılmaz. Kurul 3+ dersinde `takip_kapisi` T8 0 HATA olmadan ders tamamlanmaz. Anlatım slayt maddesini slayttaki adıyla anar.
+
+
+### H808 — Görselden ibaret slaytta aynı yazı 2–3 kez madde oluyordu; "seste söylenmeyen madde" sayısı şişiyordu (2026-12-10)
+- **Kural:** Kapsam oranı düşük çıkan derste önce `okunmayan` dökümüne bakılır: görsel yazısı mı, gerçek slayt maddesi mi? Anlatım yalnız gerçek slayt maddesi için düzeltilir; İngilizce şekil yazısını söyletmek için cümle uydurulmaz. Aynı kutuyu iki kez okuyan kaynak (OCR, katmanlı PDF) tekilleştirilmeden sayıma girmez.
+
+
+### H809 — Tireli kısaltma tek sözcüğe yapışıyordu ("B-UGT" → "Beugete"); İ ile başlayan kısaltma "ı" okunuyordu (2026-12-10, kullanıcı bildirdi)
+- **Kural:** Kısaltma okunuşunda yazımdaki ayraç (tire) duraktır, silinmez. Türkçe metinde büyük/küçük harf çevirisi `str.upper/capitalize` ile yapılmaz (ı/i); `_tr_kucuk`/`_bas_buyuk` kullanılır.
+
 

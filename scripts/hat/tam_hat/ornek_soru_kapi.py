@@ -47,6 +47,8 @@ def main() -> int:
     ap.add_argument("--uslup", type=Path, default=None, help="isteğe bağlı: soru_uslubu.json (yoksa yalnız soru düzeyi + hazır hoca profili)")
     ap.add_argument("--ders", required=True)
     ap.add_argument("--sayfalar", type=Path, required=True)
+    ap.add_argument("--cozucu", default=None, metavar="BRANS:KOD", help="çözücünün metin kurallarını da uygula (k3farmakoloji:3f01): "
+                    "açıklamalar çözücüye betikle taşınır (cozucu_turet.py, H810), bu yüzden burada bir kez doğru yazılmalıdır")
     a = ap.parse_args()
     sys.path.insert(0, str(KOK / "scripts"))
     from sik_aciklama import denetle as sik_denetle
@@ -69,13 +71,28 @@ def main() -> int:
                 sik_n += 1
                 for issue in (sik_denetle(t or "", f"{qid}.{h}") or []):
                     hata.append(f"[sik_aciklama] {issue}")
+    # H810: çözücü kaydı bu dosyadan betikle türetilir; çözücü kapısının metin/okunuş kuralları (ipucu ve kontrol hariç — onları
+    # çözücü yazarı doldurur) burada denetlenir ki aynı açıklama çözücü aşamasında yeniden yazılmasın.
+    if a.cozucu:
+        brans, kod = a.cozucu.split(":")
+        gecici = KOK.parent / "meds_temp" / "spot_cozucu" / brans / "_on_kapi" / f"{kod}.json"
+        r = subprocess.run([PY, "scripts/uretim/spot_cozucu/cozucu_turet.py", brans, kod, d.get("id", ""), "--zorla", "--cikti", str(gecici)],
+                           cwd=KOK, capture_output=True, text=True)
+        if r.returncode:
+            hata.append(f"[cozucu] türetilemedi: {(r.stdout + r.stderr).strip()[-200:]}")
+        else:
+            r = subprocess.run([PY, "scripts/uretim/spot_cozucu/cozucu_ders_dogrula.py", str(gecici)], cwd=KOK, capture_output=True, text=True)
+            if "Traceback (most recent call last)" in r.stdout + r.stderr:
+                hata.append(f"[cozucu] alt kapı çöktü: {(r.stdout + r.stderr).strip().splitlines()[-1][:200]}")
+            hata += [f"[cozucu] {l.strip()}" for l in r.stdout.splitlines()
+                     if l.startswith("HATA") and ".ipucu" not in l and "kontrol" not in l]
     # Boş/yarım iskelet (C7, iskelet.py) geçmesin: alt kapılar 0 soruda sessiz geçiyordu (ölçüm 2026-11-16, k2-28 iskeleti 0 HATA).
     import iskelet as ISK
     if not any(kz.get("sorular") for kz in d.get("kazanimlar", [])):
         hata.append("[iskelet] hiç soru yok (boş iskelet)")
     hata += [f"[iskelet] {x}" for x in ISK.denetle(d)]
 
-    for x in hata[:120]:
+    for x in hata[:200]:
         print(x)
     print(f"ÖRNEK SORU KAPISI: {len(hata)} HATA  (şık açıklaması denetlenen: {sik_n})")
     return 1 if hata else 0

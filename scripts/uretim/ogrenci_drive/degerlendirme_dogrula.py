@@ -42,12 +42,63 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+def bilinmeyen_kisaltma(pdf: str) -> list[str]:
+    """Slaytlarda geçip kısaltma sözlüğünde olmayan kısaltmalar (kapı + E0 ön taraması aynı kod)."""
+    eksik: list[str] = []
+    kis = json.loads((MEDS / "src/data/kisaltma_sozluk.json").read_text(encoding="utf-8"))
+    for s, sf in enumerate(pymupdf.open(pdf), 1):
+        metin = sf.get_text()
+        ilk = re.sub(r"\s+", "", metin.strip().split("\n", 1)[0]).upper()  # harf aralıklı başlık ("KAYN AKLAR") da yakalanır (H515)
+        if re.match(r"\s*(Kaynaklar|Kaynakça|Kaynak|References)\b", metin) or ilk.startswith(("KAYNAK", "REFERENCES", "OKUMALISTESI")):
+            continue  # kaynakça sayfası: yazar baş harfleri (MG, DS) kısaltma değildir (H510)
+        # H515: tasarım PDF'lerinde harf aralıklı başlıklar ("Y A N I TL A R", "DS M - 5 - T R") kısaltma gibi görünür;
+        # ardışık ≥4 kısa büyük harf parçası (1–2 harf, araya "-" girebilir) tek başlık sayılır ve adaylardan çıkarılır.
+        metin_k = re.sub(r"(?:(?<!\S)[A-ZÇĞİÖŞÜ]{1,2}(?:\s+-)?\s+){3,}[A-ZÇĞİÖŞÜ]{1,5}(?!\S)", " ", metin)
+        # Aynı neden: harf aralığı düzensiz de olabilir ("YAN ITLAR", "ALEKS IT IMI") → TAMAMI büyük harf olan satırlar
+        # (başlık/üst yazı) aday taramasından çıkarılır; kısaltma satır içinde küçük harfli metinle birlikte aranır.
+        metin_k = "\n".join(l for l in metin_k.split("\n") if re.search(r"[a-zçğıöşü]", l))
+        # Karyotip yazımı ("46,XX", "47,XXY") kısaltma değildir (H543 eki, k2-26 s84).
+        metin_k = re.sub(r"\b\d{2},\s*[XY]{1,4}\b", " ", metin_k)
+        # Atıf satırındaki yazar baş harfleri ("Yates GP, Feldman MD.") kısaltma değildir (H510 ile aynı kök).
+        metin_k = re.sub(r"\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:-[A-ZÇĞİÖŞÜ][a-zçğıöşü]+)? [A-ZÇĞİÖŞÜ]{1,3}(?=[,.;])", " ", metin_k)
+        # Slayt altındaki kaynak satırı ("Guan B, et al. BMJ Open. 2023;13:e075049.") dergi adı taşır, ders kısaltması değildir (H548).
+        metin_k = "\n".join(l for l in metin_k.split("\n") if not (re.search(r"\bet al\b", l) and re.search(r"\b(?:19|20)\d{2}\s*;\s*\d+", l)))
+        for k in set(re.findall(r"(?<![\wçğıöşü])([A-ZÇĞİÖŞÜ]{2,5})(?![\wçğıöşü])", metin_k)):
+            if k not in kis and KS.kisaltma_mi(k):
+                eksik.append(f"s{s}: kısaltma '{k}' sözlükte yok")
+    return eksik
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("ders")
     ap.add_argument("--pdf", required=True)
+    ap.add_argument("--kisaltma-on", action="store_true", help="E0 ön taraması: yalnız sözlükte olmayan slayt kısaltmaları (paket gerekmez; H807)")
+    ap.add_argument("--duzelt", action="store_true", help="mekanik onarım: başlıkla örtüşen maddeyi başa al (H648), paketi yaz, sonra denetle (H807)")
     a = ap.parse_args()
-    paket = json.loads((DEPO / a.ders / "degerlendirme" / "paket.json").read_text(encoding="utf-8"))
+    if a.kisaltma_on:
+        eksik = bilinmeyen_kisaltma(a.pdf)
+        for x in eksik:
+            print("HATA ", x)
+        print(f"{a.ders}: {len(eksik)} kısaltma sözlükte yok (src/data/kisaltma_sozluk.json — yazar değil ana oturum ekler)")
+        return 1 if eksik else 0
+    pyol = DEPO / a.ders / "degerlendirme" / "paket.json"
+    paket = json.loads(pyol.read_text(encoding="utf-8"))
+    if a.duzelt:
+        sys.path.insert(0, str(MEDS / "scripts" / "uretim" / "ders_analizi"))
+        from uret import _kelime_govde as _kg  # noqa: E402
+        n = 0
+        for b in paket["bilgi_paketleri"]:
+            m = b.get("maddeler") or []
+            if not (b.get("baslik") and m) or len(_kg(b["baslik"]) & _kg(m[0])) >= 2:
+                continue
+            i = next((j for j, x in enumerate(m) if len(_kg(b["baslik"]) & _kg(x)) >= 2), None)
+            if i:
+                m.insert(0, m.pop(i))
+                n += 1
+                print(f"DÜZELTİLDİ {b.get('id')}: madde {i + 1} başa alındı → {m[0][:70]}")
+        if n:
+            pyol.write_text(json.dumps(paket, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # H543: bazı PDF'lerde içi boş madde imi (Wingdings "o") pymupdf metninde satır başında "o" harfi olarak gelir
     # ("oMZ %62", "oPPP2R2B geni"); pdftotext'te yok. Satır başındaki bu imi büyük harf/rakam/% öncesinde siler.
     # Kanıt da aynı temizlikten geçer (simetrik): eski kanıtlar imi "oLIS1" diye taşıyabilir (k2-08).
@@ -88,27 +139,7 @@ def main() -> int:
             if i not in banka:
                 hata.append(f"atom {at['id']}: çıkmış {i} bankada yok")
 
-    kis = json.loads((MEDS / "src/data/kisaltma_sozluk.json").read_text(encoding="utf-8"))
-    for s, m in sayfa.items():
-        metin = pymupdf.open(a.pdf)[s - 1].get_text()
-        ilk = re.sub(r"\s+", "", metin.strip().split("\n", 1)[0]).upper()  # harf aralıklı başlık ("KAYN AKLAR") da yakalanır (H515)
-        if re.match(r"\s*(Kaynaklar|Kaynakça|Kaynak|References)\b", metin) or ilk.startswith(("KAYNAK", "REFERENCES", "OKUMALISTESI")):
-            continue  # kaynakça sayfası: yazar baş harfleri (MG, DS) kısaltma değildir (H510)
-        # H515: tasarım PDF'lerinde harf aralıklı başlıklar ("Y A N I TL A R", "DS M - 5 - T R") kısaltma gibi görünür;
-        # ardışık ≥4 kısa büyük harf parçası (1–2 harf, araya "-" girebilir) tek başlık sayılır ve adaylardan çıkarılır.
-        metin_k = re.sub(r"(?:(?<!\S)[A-ZÇĞİÖŞÜ]{1,2}(?:\s+-)?\s+){3,}[A-ZÇĞİÖŞÜ]{1,5}(?!\S)", " ", metin)
-        # Aynı neden: harf aralığı düzensiz de olabilir ("YAN ITLAR", "ALEKS IT IMI") → TAMAMI büyük harf olan satırlar
-        # (başlık/üst yazı) aday taramasından çıkarılır; kısaltma satır içinde küçük harfli metinle birlikte aranır.
-        metin_k = "\n".join(l for l in metin_k.split("\n") if re.search(r"[a-zçğıöşü]", l))
-        # Karyotip yazımı ("46,XX", "47,XXY") kısaltma değildir (H543 eki, k2-26 s84).
-        metin_k = re.sub(r"\b\d{2},\s*[XY]{1,4}\b", " ", metin_k)
-        # Atıf satırındaki yazar baş harfleri ("Yates GP, Feldman MD.") kısaltma değildir (H510 ile aynı kök).
-        metin_k = re.sub(r"\b[A-ZÇĞİÖŞÜ][a-zçğıöşü]+(?:-[A-ZÇĞİÖŞÜ][a-zçğıöşü]+)? [A-ZÇĞİÖŞÜ]{1,3}(?=[,.;])", " ", metin_k)
-        # Slayt altındaki kaynak satırı ("Guan B, et al. BMJ Open. 2023;13:e075049.") dergi adı taşır, ders kısaltması değildir (H548).
-        metin_k = "\n".join(l for l in metin_k.split("\n") if not (re.search(r"\bet al\b", l) and re.search(r"\b(?:19|20)\d{2}\s*;\s*\d+", l)))
-        for k in set(re.findall(r"(?<![\wçğıöşü])([A-ZÇĞİÖŞÜ]{2,5})(?![\wçğıöşü])", metin_k)):
-            if k not in kis and KS.kisaltma_mi(k):
-                hata.append(f"s{s}: kısaltma '{k}' sözlükte yok")
+    hata += bilinmeyen_kisaltma(a.pdf)
     for v in paket.get("hoca_vurgulari", []):
         if not (v.get("t") is not None and v.get("s") and v.get("alinti")):
             hata.append(f"hoca vurgusu eksik alan: {v}")

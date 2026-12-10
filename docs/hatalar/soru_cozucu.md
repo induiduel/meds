@@ -261,3 +261,10 @@
 - **Kök neden:** (1) `k3cikmisara/` yalnız `cikmis_ara/kur.py birlestir 3` ile türer; Kurul 3 çözücüleri yazıldıktan sonra kimse koşmadı (H763'ün Kurul 3 tekrarı). (2) `CdHocaAra.hocaAraYukle` tam anahtar yoksa `kisaKey` (k3-01) ile taban dersin hoca dosyasını alıyordu; `ara.paragraf` taban dersin paragraf numarası olduğundan ayrı paragraflı sürümde (…-klinik, …-v2) yanlış yerde açılıyordu. Aynı numaralı iki farklı K2 dersi (k2-05, k2-07) önek eşleşmesiyle karışmaya da açıktı.
 - **Çözüm:** `kur.py` `hoca_setleri`: anahtarı taban anahtar + `-` ile başlayan sürüm hoca sorusunu kendi hizalamasından (`son_paragraf`) yeniden yerleştirir, `kaynak` ile klipleri taşır; ön yüz yalnız tam anahtar eşler, etiket `tur` ile. K3: 14 ders 169 soru, K2: 16 V2 dersi hoca sorusunu doğru yerde aldı; iki kurul kapı 0 HATA.
 - **Kural:** Kurul N'de çözücü, ses ya da yeni ders sürümü eklenen her işte `cikmis_ara/kur.py birlestir N` + `dogrula N` koşulur; paragraf numarası taşıyan veri yalnız kendi anahtarının hizalamasıyla eşlenir, önek eşleşmesiyle başka sürüme verilmez.
+
+### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)
+- **Belirti:** k3-06 ipucu denemesinde `cozucu_ders_dogrula` "öğrenciye dönük olmayan sözcük 'şikayetlerin'" HATA'sı verdi; cümlede "şık" yoktu.
+- **Kök neden:** `patoloji_cozucu/cozucu_dogrula.py` ve `cozucu_dogrula2.py` `IC_DIL` kalıbını `re.I` ile arıyordu; Python bu kipte ı/I/i/İ'yi eş sayar, `şık\w*` "şik…" ile başlayan sözcüğü yakalar (H804 ile aynı mekanizma).
+- **Çözüm:** Kalıp harf duyarlı derlenir, metin önce Türkçe küçültülür (`İ→i`, `I→ı`, `lower`); arama `ic_dil()` ile. 15 örnek cümlede beklenen sonuç; 22 branşın bütün çözücü dosyalarında eski/yeni hata listesi birebir aynı.
+- **Kural:** Türkçe metinde `re.I` ile ı/i ayrımına dayanan kalıp aranmaz; metin Türkçe küçültülüp harf duyarlı aranır.
+

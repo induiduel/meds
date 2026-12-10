@@ -91,7 +91,8 @@ def check(p):
             ip = str(q['ipucu'].get('metin', '')) + ' ' + str(q['ipucu'].get('ses', ''))
             ipk = {D.kok5(w) for w in re.findall(r'\w{4,}', ip)}
             dg = q['secenekler'][q['dogru']] + ' ' + (q.get('secenek_ses') or {}).get(q['dogru'], '')
-            sizan = [w for w in re.findall(r'\w{4,}', dg) if D.kok5(w) in ipk and w.lower() not in D.DUR]
+            kokk = {D.kok5(w) for w in re.findall(r'\w{4,}', str(q.get('soru') or ''))}  # kökte zaten yazan sözcük sızıntı değildir (H807)
+            sizan = [w for w in re.findall(r'\w{4,}', dg) if D.kok5(w) in ipk and D.kok5(w) not in kokk and w.lower() not in D.DUR]
             if sizan: e.append(f'{y}.ipucu: cevabı sızdırıyor ({sizan[:3]})')
             for n in SAYI.findall(q['secenekler'][q['dogru']]):
                 if re.search(rf'(?<!\d){re.escape(n)}(?!\d)', q['ipucu'].get('metin', '')): e.append(f'{y}.ipucu: cevaptaki sayı {n} geçiyor')

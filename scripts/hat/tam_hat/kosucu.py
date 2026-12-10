@@ -45,7 +45,8 @@ EYLEM: dict[str, tuple[str, str, str]] = {
     "degerlendirme": ("E1", "llm", "Değerlendirme paketi: baglam yoktur (paketi BU üretir). OKU (kural için TEK dosya) {k}/baglam/kural_kaynak.md + "
                                    "sayfalar.json + op/ + cikmis_aday.json + {k}/hoca_dokum_kirpik.md (HAM hoca_dokum.json DEĞİL; tek slaytın hamı gerekirse: "
                                    "hoca_kirp.py {k} --ham <slayt>). Üret: meds_database_v2/ders_bilgi/{d}/degerlendirme/paket.json + cikmis_konum. "
-                                   "Kapı: degerlendirme_dogrula.py {d} --pdf {k}/orijinal.pdf → 0 HATA. SONRA: baglam üret."),
+                                   "ÖNCE (yazar başlamadan, ana oturum): degerlendirme_dogrula.py {d} --pdf {k}/orijinal.pdf --kisaltma-on → eksik kısaltmayı sözlüğe ekle (H807). "
+                                   "Kapı (ana oturum koşar): degerlendirme_dogrula.py {d} --pdf {k}/orijinal.pdf --duzelt → 0 HATA (--duzelt başlık–ilk madde sırasını betikle onarır, H648). SONRA: baglam üret."),
     "_baglam":     ("E1", "betik", "python3 scripts/hat/tam_hat/baglam.py {k} --ders {d} --mod {m} && python3 scripts/hat/tam_hat/iskelet.py uret {k} --ders {d}   (read-once: paket→baglam/is_<katman>.md [kural+şema+veri TEK dosya] + kural_<aşama>.md + kaynak_<dilim>.md + iskelet_<aşama>.json)"),
     "anlatim":     ("E2", "llm", "Anlatım konusma_v2: OKU yalnız 2 dosya — {k}/baglam/is_anlatim.md (kural paketi + şema + hoca vurguları/öğrenci önem; "
                                  "TEK okuma) + {k}/sayfalar.json (TAM slayt — `satir` çapası ve satır-birebir kapısı bunu gerektirir). "
@@ -65,7 +66,9 @@ EYLEM: dict[str, tuple[str, str, str]] = {
                                  "OKU yalnız {k}/baglam/is_ornek_soru.md (TEK okuma). ÜRET src/data/ornek_sorular/k<N>/{d}.json (baglam/iskelet_ornek_soru.json'u doldur; soru id → iskelet.py numarala <dosya> --tur ornek_soru) "
                                  "+ çözücü: önem örnekleri + çıkmışlar cozucu/<kod>.json'a, örnek soru dosyasının geri kalanı cozucu_ders/<kod>.json'a (H623; önem listesine EKLENMEZ — onem_dogrula kırılır, H794) — sesli çözücü dosyadaki TÜM soruları kapsar (AYRI alt ajan, önem listesi SONRASI: OKU yalnız {k}/baglam/is_cozucu.md + onem/<kod>.json). "
                                  "TEK KAPI (teslimden ÖNCE kendin çalıştır): python3 scripts/hat/tam_hat/ornek_soru_kapi.py src/data/ornek_sorular/k2/{d}.json "
-                                 "--ders \"<ders>\" --sayfalar {k}/sayfalar.json [--uslup {k}/soru_uslubu.json] → 0 HATA. Çözücü ayrı: cozucu_dogrula. Ayrı hoca_uslubu_sorular / k2patolojihoca kartı ÜRETİLMEZ."),
+                                 "--ders \"<ders>\" --sayfalar {k}/sayfalar.json [--uslup {k}/soru_uslubu.json] --cozucu <brans>:<kod> → 0 HATA (--cozucu: çözücünün metin/okunuş kuralları burada; açıklama bir kez yazılır, H810). "
+                                 "cozucu_ders YAZILMAZ, TÜRETİLİR: python3 scripts/uretim/spot_cozucu/cozucu_turet.py <brans> <kod> {d} → yazar yalnız `ipucu` + `kontrol` doldurur (kök/şık/açıklama/okunuş hazır) → cozucu_ders_dogrula 0 HATA. "
+                                 "cozucu/<kod>.json (önem örnekleri + çıkmış) eski yoldan: cozucu_dogrula. Ayrı hoca_uslubu_sorular / k2patolojihoca kartı ÜRETİLMEZ."),
     "hoca_sorulari": ("E2", "llm", "KAPALI (2026-11-17): hoca üslubu soruları ornek_soru katmanında tek kategoride. Eski hoca_uslubu_sorular/k2patolojihoca kayıtlarına dokunulmaz."),
     "ders_icerik": ("E3", "betik", "ders_icerik_uret.py {d} + ders_icerik_dogrula.py {d}  (terim/kısaltma+önem SONRASI)"),
     "capa_cizim":  ("E4", "llm", "Çapa + canlı çizim: .venv-ocr/bin/python capa_dok.py → cizim_uret.py {d} --kuru --capa <..> --isaret <..> --is-dizini {k}/cizim (parti dizinleri) → ajan parti sayfalar.md + görüntüleri okuyup parti/cizim.json yazar (çizimsiz partiye boş dosya, yoksa birleştirme LLM çağırır) → cizim_uret birleştirme → cizim_kapisi 0 HATA → pdf_isaret --zorla → takip_kapisi 0 HATA. Kapı 'şekil 0/0' gösterirse şekil cümlesini elle say (H713)."),
@@ -202,6 +205,11 @@ def main() -> int:
     print(f"Ölçüm (ZORUNLU): her aşama başında `python3 scripts/hat/tam_hat/olcum.py basla {a.ders} <aşama>`, sonunda "
           f"`olcum.py bitir {a.ders} <aşama> --token <alt ajan total_tokens> --hata <kapı İLK koşu HATA> --tur <koşu sayısı>`; "
           f"rapor: `olcum.py rapor [{a.ders}]`.\n")
+    # İnce ajan + tur tavanı (kullanıcı kararı 2026-12-10, H806): sabit bağlam ve tur sayısı token'ın asıl gideri.
+    print("Alt ajan (ZORUNLU): yazım/onarım `icerik-yazar`, denetim `icerik-denetci` ajan türüyle (.claude/agents; araç yalnız "
+          "Read/Write/Edit, tur tavanı 12/20). Ajan YAZAR, kapıyı ANA OTURUM koşar; kalan hata `onarim_paketi.py` ile yalnız "
+          "hatalı kayıtlar olarak YENİ kısa ajana gider (aynı ajan büyüyen bağlamla döndürülmez). Bir derse birden çok aşama "
+          "tek ajana verilmez. Tavana takılan ajan = brif/şema eksiği: olcum notuna yaz, brifi düzelt.\n")
     # AGENTS kural 33 (2026-12-09): farmakoloji dersinde V1 tamamlanınca KLİNİK MOD sürümü ayrı hatla üretilir
     if re.search(r"farmakoloji|dahiliye|i[çc] hastal|ila[çc]|antibiyotik|antimikrob|antihelmin|kinolon|sülfonamid", f"{a.ders} {a.klasor}", re.I):
         print("Farmakoloji/Dahiliye: V1 bitince (V1 yoksa klinik/meta.json) KLİNİK MOD sürümü (`<anahtar>-klinik`) — ayrı kurallar docs/KLINIK_MOD.md; "

@@ -1,6 +1,6 @@
 # Aşama kuralları — ders_icerik
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 25 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 26 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H36 — Cümle sayacı sıra sayısı noktasını cümle sonu sayıyordu (2026-10-24, oturum kuyruğu sınaması)
 
@@ -104,4 +104,8 @@
 
 ### H776 — Kısaltma kapısı "İLEUS:" başlığını kısaltma saydı (2026-12-06, y25-k3-02-v2)
 - **Kural:** Büyük harf başlık kelimesi kısaltma sayılırsa STOP'a eklenir; sözlüğe sahte açılım yazılmaz.
+
+### H809 — Tireli kısaltma tek sözcüğe yapışıyordu ("B-UGT" → "Beugete"); İ ile başlayan kısaltma "ı" okunuyordu (2026-12-10, kullanıcı bildirdi)
+- **Kural:** Kısaltma okunuşunda yazımdaki ayraç (tire) duraktır, silinmez. Türkçe metinde büyük/küçük harf çevirisi `str.upper/capitalize` ile yapılmaz (ı/i); `_tr_kucuk`/`_bas_buyuk` kullanılır.
+
 

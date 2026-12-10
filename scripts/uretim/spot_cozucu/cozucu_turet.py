@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Sesli çözücü (cozucu_ders) iskeletini örnek soru dosyasından TÜRETİR — LLM yok (H810, 2026-12-10).
+
+Neden: çözücü yazarı örnek sorudaki kök/şık/açıklamayı yeniden yazıyordu (ders başına ~1,1M ağırlıklı token, 51–215 kapı
+hatası). Kök, şıklar, doğru harf, zorluk, sayfa, şık açıklaması ve çözüm metni örnek soru dosyasında zaten kapıdan geçmiş
+durumda; okunuş (`ses`) ortak betikten (`ses_ortak/ses_metin.hazirla`) gelir. Yazara yalnız `ipucu` + `kontrol` ve kapının
+işaretlediği alanlar kalır.
+
+  python3 scripts/uretim/spot_cozucu/cozucu_turet.py <brans> <kod> <ders anahtarı> [--cikti <yol>] [--zorla]
+      → meds_temp/spot_cozucu/<brans>/cozucu_ders/<kod>.json   (ipucu.metin = "<DOLDUR>", kontrol.durum = "<DOLDUR>")
+  Var olan dosyada dolu `ipucu`/`kontrol` ve yazarın elle düzelttiği alanlar korunur (yalnız eksik soru eklenir); --zorla baştan kurar.
+  Yazar girdisi: <çıktı>.ipucu_girdi (yalnız ref + kök + şıklar + doğru + çözüm; tam dosya okutulmaz). Yazar TEK dosya yazar:
+      {"<ref>": {"ipucu": "<tek cümle>", "kontrol": "tamam" | "duzeltildi: <not>"}, …}
+  python3 … cozucu_turet.py <brans> <kod> <ders> --ipucu <yazarın dosyası>   → ipucu.metin/ses + kontrol kayıtlara işlenir
+  Sonra: cozucu_ders_dogrula.py <çıktı> → kalan HATA'lar yazar brifidir (yalnız o alanlar).
+"""
+from __future__ import annotations
+import sys as _sys
+from pathlib import Path as _Path
+_d = _Path(__file__).resolve().parent
+while not (_d / "kok.py").exists() and _d != _d.parent:
+    _d = _d.parent
+_sys.path.append(str(_d))
+import kok as _kok  # noqa: E402
+
+import argparse, json, re  # noqa: E402
+
+_sys.path.insert(0, str(_kok.SCRIPTS / "uretim" / "ses_ortak"))
+_sys.path.insert(0, str(_Path(__file__).resolve().parent))
+import ses_metin  # noqa: E402
+import cozucu_ders_dogrula as DD  # noqa: E402  (soru kümesi tek kaynak: beklenen())
+
+DOLDUR = "<DOLDUR>"
+
+
+def ses(metin: str) -> str:
+    """Çözücünün `ses` alanı: kısaltma harf harf ("de ne a"; kısa okunuşa klip üretiminde ses.py çevirir), sayı yazıyla,
+    kapının yasakladığı işaret yok (cozucu_dogrula2.YASAK_SES). Betiğin çeviremediği kalırsa kapı HATA verir → yazar brifi."""
+    t = re.sub(r"(?<=\d)[.,](?=\d)", " virgül ", str(metin))
+    t = re.sub(r"\s*\(([^()]*)\)", r", \1,", t)          # parantez içi ara söz olur
+    t = t.replace("+", " artı ").replace("%", " yüzde ")
+    t = ses_metin.hazirla(t, kurul=2, yol="uzun")           # kurul=2: uzun yol, kısa kısaltma (K3+) burada uygulanmaz
+    t = re.sub(r"\s*[;:]\s*", ", ", t)
+    t = re.sub(r"\s*[/–—]\s*", " ", t)
+    t = re.sub(r",\s*([.,!?])", r"\1", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def kayit(ref: str, q: dict) -> dict:
+    ms = lambda t: {"metin": t, "ses": ses(t)}  # noqa: E731
+    return {
+        "ref": ref, "tur": "ornek", "zorluk": q.get("zorluk"), "kontrol": {"durum": DOLDUR},
+        "soru": q["soru"], "secenekler": q["secenekler"], "dogru": q["dogru"],
+        "kok_ses": ses(q["soru"]), "secenek_ses": {h: ses(t) for h, t in q["secenekler"].items()},
+        "ipucu": {"metin": DOLDUR, "ses": DOLDUR},
+        "siklar": {h: ms(t) for h, t in (q.get("sik_aciklamalari") or {}).items()},
+        "cozum": ms(q.get("aciklama") or ""),
+        "sayfa": [q["s"]] if isinstance(q.get("s"), int) else list(q.get("s") or []),
+    }
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("brans"); ap.add_argument("kod"); ap.add_argument("ders")
+    ap.add_argument("--cikti", type=_Path); ap.add_argument("--zorla", action="store_true")
+    ap.add_argument("--ipucu", type=_Path, help="yazarın {ref: {ipucu, kontrol}} dosyası; kayıtlara işlenir")
+    a = ap.parse_args()
+    W = _kok.MEDS.parent / "meds_temp" / "spot_cozucu" / a.brans
+    cikti = a.cikti or W / "cozucu_ders" / f"{a.kod}.json"
+    B = DD.beklenen(W, a.kod, a.ders)
+    if B is None:
+        print(f"HATA örnek soru dosyası yok: {a.ders}"); return 1
+    eski = {} if a.zorla or not cikti.exists() else {q["ref"]: q for q in json.loads(cikti.read_text(encoding="utf-8")).get("sorular", [])}
+    S = [eski.get(ref) or kayit(ref, q) for ref, q in B.items()]
+    if a.ipucu:
+        Y = json.loads(a.ipucu.read_text(encoding="utf-8"))
+        bilinmeyen = sorted(set(Y) - {q["ref"] for q in S})
+        if bilinmeyen:
+            print(f"HATA ipucu dosyasında bilinmeyen ref: {bilinmeyen[:5]}"); return 1
+        for q in S:
+            y = Y.get(q["ref"])
+            if not y:
+                continue
+            q["ipucu"] = {"metin": y["ipucu"].strip(), "ses": ses(y["ipucu"])}
+            k = str(y.get("kontrol") or "tamam")
+            q["kontrol"] = {"durum": "duzeltildi", "not": k.split(":", 1)[1].strip()} if k.startswith("duzeltildi:") else {"durum": "tamam"}
+    cikti.parent.mkdir(parents=True, exist_ok=True)
+    bos = [{"ref": q["ref"], "soru": q["soru"], "secenekler": q["secenekler"], "dogru": q["dogru"], "cozum": q["cozum"]["metin"]}
+           for q in S if q["ipucu"]["metin"] == DOLDUR]
+    cikti.with_suffix(".ipucu_girdi").write_text(json.dumps(bos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    cikti.write_text(json.dumps({"kod": a.kod, "ders": a.ders, "sorular": S}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    yeni = sum(1 for ref in B if ref not in eski)
+    print(f"{cikti}: {len(S)} soru (türetilen {yeni}, korunan {len(S) - yeni}); ipucu bekleyen {len(bos)} → {cikti.with_suffix('.ipucu_girdi').name}")
+    return 0
+
+
+if __name__ == "__main__":
+    _sys.exit(main())
