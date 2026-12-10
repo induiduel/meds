@@ -435,3 +435,19 @@
 @media (min-width: 768px) and (max-width: 1099px) {
   :root[data-v15='on'] .cd15-bas .cd15-ad { font-size: 17px; line-height: 1.2; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: break-word; }
 }
+
+/* Hız seçici (açılır kart) */
+.cd-hizs { position: relative; display: inline-flex; flex: none; order: 1; }
+.cd-hizs-kart { position: absolute; bottom: calc(100% + 10px); left: 0; z-index: 60; width: 248px; padding: 12px; border-radius: 16px; background: var(--color-white, #fff); color: var(--color-ink, #111); border: 1px solid var(--color-line, rgba(0,0,0,.12)); box-shadow: 0 12px 32px rgba(0,0,0,.22); display: grid; gap: 10px; animation: cdHizsAc .14s ease-out; }
+@keyframes cdHizsAc { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.cd-mini .cd-hizs-kart, .cd-hizs:has(.cd-mini-hiz) .cd-hizs-kart { left: auto; right: 0; }
+.cd-hizs-ust { display: flex; align-items: center; justify-content: space-between; }
+.cd-hizs-deger { font: 700 1.25rem var(--font-sans); font-variant-numeric: tabular-nums; }
+.cd-hizs-adim { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--color-line, rgba(0,0,0,.12)); background: transparent; color: inherit; font: 600 1.1rem var(--font-sans); cursor: pointer; }
+.cd-hizs-adim:disabled { opacity: .35; cursor: default; }
+.cd-hizs-adim:hover:not(:disabled) { background: var(--color-field, rgba(0,0,0,.06)); }
+.cd-hizs-kay { width: 100%; accent-color: var(--color-accent, #0a84ff); }
+.cd-hizs-hazir { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.cd-hizs-hazir button { height: 30px; border-radius: 999px; border: 1px solid var(--color-line, rgba(0,0,0,.12)); background: transparent; color: inherit; font: 600 .8rem var(--font-sans); font-variant-numeric: tabular-nums; cursor: pointer; }
+.cd-hizs-hazir button:hover { background: var(--color-field, rgba(0,0,0,.06)); }
+.cd-hizs-hazir button.is-on { background: var(--color-accent, #0a84ff); border-color: transparent; color: #fff; }

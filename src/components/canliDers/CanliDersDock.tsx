@@ -16,7 +16,7 @@ const SkipForward = v16Ikonlu(LSkipForward, 'sonraki');
 const ListOrdered = v16Ikonlu(LListOrdered, 'liste');
 import { navigateTo, pathFor } from '../../router';
 import {
-  CD_HIZLAR, cdDuraklat, cdAtla, cdBolumAtla, cdBolumBaslari, cdDosyaAdi, cdHiz, cdHizDongu, cdKapat, cdSar, cdSesKisa, cdSesUrl, cdToggle, cdVaryant, cdDurum,
+  CD_HIZLAR, cdDuraklat, cdAtla, cdBolumAtla, cdBolumBaslari, cdDosyaAdi, cdHiz, cdKapat, cdSar, cdSesKisa, cdSesUrl, cdToggle, cdVaryant, cdDurum,
   fmtSure, useCd, cdKaliteTercih, cdKaliteAyarla, cdKaliteAbone, cdKaliteSorYanit, type CdKaliteTercih,
 } from './canliDersStore';
 import { ListeDockDenetim, ListeDockMenu, ListeDockSecici, TekrarSecici } from './CanliDersListem';
@@ -650,6 +650,45 @@ function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void
   );
 }
 
+/** Hız seçici: düğmeye dokununca yukarı açılan kart — hazır hızlar, ince ayar kaydırıcısı ve −/+ (Esc / dışarı tıklama kapatır). */
+const HIZ_HAZIR = [0.75, 1, 1.25, 1.5, 1.75, 2, 2.5, 3];
+function HizAcilir({ className }: { className: string }) {
+  const rate = useCd((s) => s.rate);
+  const [acik, setAcik] = useState(false);
+  const kok = useRef<HTMLDivElement>(null);
+  const liste = CD_HIZLAR as readonly number[];
+  const i = Math.max(0, liste.indexOf(rate));
+  useEffect(() => {
+    if (!acik) return;
+    const dis = (e: PointerEvent) => { if (kok.current && !kok.current.contains(e.target as Node)) setAcik(false); };
+    const tus = (e: KeyboardEvent) => { if (e.key === 'Escape') { e.stopPropagation(); setAcik(false); } };
+    document.addEventListener('pointerdown', dis);
+    document.addEventListener('keydown', tus, true);
+    return () => { document.removeEventListener('pointerdown', dis); document.removeEventListener('keydown', tus, true); };
+  }, [acik]);
+  const adim = (d: number) => cdHiz(liste[Math.max(0, Math.min(liste.length - 1, i + d))]);
+  return (
+    <div className="cd-hizs" ref={kok}>
+      <button type="button" className={className} onClick={() => setAcik((a) => !a)} aria-haspopup="dialog" aria-expanded={acik} aria-label={`Oynatma hızı ${hizYaz(rate)} (seç)`} title="Oynatma hızı">{hizYaz(rate)}</button>
+      {acik && (
+        <div className="cd-hizs-kart" role="dialog" aria-label="Oynatma hızı">
+          <div className="cd-hizs-ust">
+            <button type="button" className="cd-hizs-adim" onClick={() => adim(-1)} disabled={i <= 0} aria-label="Yavaşlat">−</button>
+            <output className="cd-hizs-deger" aria-live="polite">{hizYaz(rate)}</output>
+            <button type="button" className="cd-hizs-adim" onClick={() => adim(1)} disabled={i >= liste.length - 1} aria-label="Hızlandır">+</button>
+          </div>
+          <input className="cd-hizs-kay" type="range" min={0} max={liste.length - 1} step={1} value={i} onChange={(e) => cdHiz(liste[Number(e.target.value)])} aria-label="Hız ince ayarı" aria-valuetext={hizYaz(rate)} />
+          <div className="cd-hizs-hazir" role="radiogroup" aria-label="Hazır hızlar">
+            {HIZ_HAZIR.filter((r) => liste.includes(r)).map((r) => (
+              <button key={r} type="button" role="radio" aria-checked={rate === r} className={rate === r ? 'is-on' : ''} onClick={() => { cdHiz(r); setAcik(false); }}>{hizYaz(r)}</button>
+            ))}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /** v15 (tasarım S19 · bölüm dilimli oynatıcı): üstte bölüm parçalı çubuk, altında süre · "k · bölüm" · toplam,
  *  en altta hız hapı | önceki · −10 · büyük oynat · +10 · sonraki | ⋯ (bölümler, liste, ses, tekrar, MP3) */
 function TamOynaticiV15({ onKucult }: { onKucult: () => void }) {
@@ -663,7 +702,7 @@ function TamOynaticiV15({ onKucult }: { onKucult: () => void }) {
       <ZamanCubugu orta="" />
       <ListeDockDenetim dar />
       <div className="cd15-den">
-        <button type="button" className="cd15-hiz" onClick={cdHizDongu} aria-label={`Oynatma hızı ${hizYaz(rate)} (değiştir)`} title="Hız (dokundukça değişir)">{hizYaz(rate)}</button>
+        <HizAcilir className="cd15-hiz" />
         <div className="cd15-den-orta">
           <BolumAtla yon={-1} />
           <button type="button" className="cd-ib cd-sar" onClick={() => cdSar(-10)} aria-label="10 saniye geri" title="10 sn geri (←)"><RotateCcw aria-hidden /></button>
@@ -739,9 +778,7 @@ function MiniOynatici() {
       <OynatDugme />
       <ListeDockDenetim mini />
       <ListeDockMenu />
-      <button type="button" className="cd-ib cd-mini-hiz" onClick={cdHizDongu} aria-label={`Oynatma hızı ${hizYaz(rate)} (değiştir)`} title="Hız">
-        {hizYaz(rate)}
-      </button>
+      <HizAcilir className="cd-ib cd-mini-hiz" />
       <button type="button" className="cd-ib cd-mini-don" onClick={don} aria-label="Derse dön" title="Derse dön"><ArrowUpRight aria-hidden /></button>
       <button type="button" className="cd-ib" onClick={cdKapat} aria-label="Oynatıcıyı kapat" title="Kapat"><X aria-hidden /></button>
     </div>
