@@ -97,7 +97,7 @@ if [[ "$SON" != "$HEDEF" ]]; then
   else echo "UYARI: eşitleme commit'i (${SON:0:8}) main'e gönderilemedi (main ilerlemiş) — elle birleştirin"; fi
 fi
 # Dağıtım günlüğü (2026-12-10): sessiz dahil HER dağıtım yönetim › Sürüm ve dağıtım'da görünsün.
-# Proje klasörünün dışında (rsync dokunmaz): Oracle /home/ubuntu/medsor, yerel /home/indu/medsor
+# meds_temp'te (rsync dokunmaz, meds-app konteynerine aynı yolla bağlı): Oracle /home/ubuntu/medsor/meds_temp, yerel ../meds_temp
 KAYIT="$(python3 - "$CANLI" "$HEDEF" "$YENI_ONEM" "$SESSIZ" "$WT" <<'PY'
 import json, subprocess, sys, datetime
 canli, hedef, onem, sessiz, wt = sys.argv[1:6]
@@ -109,7 +109,7 @@ print(json.dumps({"zaman": datetime.datetime.now().astimezone().isoformat(timesp
 PY
 )"
 if [[ -n "$KAYIT" ]]; then
-  printf '%s\n' "$KAYIT" | $SSH 'cat >> /home/ubuntu/medsor/dagitim_gunlugu.jsonl' || echo "UYARI: Oracle dağıtım günlüğüne yazılamadı"
-  printf '%s\n' "$KAYIT" >> "$ANA/../dagitim_gunlugu.jsonl" || true
+  printf '%s\n' "$KAYIT" | $SSH 'cat >> /home/ubuntu/medsor/meds_temp/dagitim_gunlugu.jsonl' || echo "UYARI: Oracle dağıtım günlüğüne yazılamadı"
+  printf '%s\n' "$KAYIT" >> "$ANA/../meds_temp/dagitim_gunlugu.jsonl" || true
 fi
 echo "==> canlı: $(curl -s -m 15 https://api.nofrostlife.com.tr/api/surum | head -c 120)"

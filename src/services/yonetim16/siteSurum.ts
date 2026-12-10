@@ -1,6 +1,6 @@
 /**
  * Yönetim v16 › Site › Sürüm (salt okunur, server-only, 2026-10-28).
- *  GET /api/admin/site/surum → { not: guncelleme_notu.json, derleme: dist/surum.json, dagitim: dist/dagitim.json, gecmis: surum_gunlugu.json (son 50), dagitimlar: ../dagitim_gunlugu.jsonl }
+ *  GET /api/admin/site/surum → { not: guncelleme_notu.json, derleme: dist/surum.json, dagitim: dist/dagitim.json, gecmis: surum_gunlugu.json (son 50), dagitimlar: <MEDS_TEMP_DIR>/dagitim_gunlugu.jsonl }
  */
 import type express from 'express';
 import fs from 'fs';
@@ -25,7 +25,7 @@ export function registerSiteSurumRoutes(app: express.Express, d: { rootDir: stri
       derleme: oku(path.join(d.rootDir, 'dist', 'surum.json')),
       dagitim: oku(path.join(d.rootDir, 'dist', 'dagitim.json')),
       gecmis: Array.isArray(gunluk?.surumler) ? gunluk.surumler.slice(0, n) : [],
-      dagitimlar: dagitimGunlugu(path.join(d.rootDir, '..', 'dagitim_gunlugu.jsonl'), n),
+      dagitimlar: dagitimGunlugu(path.join(process.env.MEDS_TEMP_DIR || path.join(d.rootDir, '..', 'meds_temp'), 'dagitim_gunlugu.jsonl'), n),
       gecmisUretildi: gunluk?.uretildi || null,
     });
   });
