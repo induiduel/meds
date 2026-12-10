@@ -51,8 +51,23 @@ def main() -> int:
     ap.add_argument("dizin", type=Path)
     ap.add_argument("--sayfalar", type=Path, required=True)
     ap.add_argument("--key", required=True)
+    ap.add_argument("--pilot", action="store_true", help="pilot (H812): yalnız cümlesi yazılmış paragraflar denetlenir; bütün derse ait "
+                    "denetimler (toplam kelime, bölüm sayısı, kapsam, iskelet) atlanır. İlk bölüm yazılınca koşulur")
     a = ap.parse_args()
     dizin = a.dizin
+    if a.pilot:
+        d0 = json.loads((dizin / "konusma_v2.json").read_text(encoding="utf-8"))
+        dolu = lambda p: any(c.get("ses") and c["ses"] != "<DOLDUR>" for c in p.get("cumleler", []))  # noqa: E731
+        d0["bolumler"] = [{**b, "paragraflar": [p for p in b.get("paragraflar", []) if dolu(p)]} for b in d0.get("bolumler", [])]
+        d0["bolumler"] = [b for b in d0["bolumler"] if b["paragraflar"]]
+        d0.pop("_iskelet", None)
+        _kaynak_garanti(dizin, a.sayfalar)
+        gecici = KOK.parent / "meds_temp" / "onarim" / f"pilot_anlatim_{a.key}"
+        gecici.mkdir(parents=True, exist_ok=True)
+        (gecici / "konusma_v2.json").write_text(json.dumps(d0, ensure_ascii=False), encoding="utf-8")
+        if (dizin / "kaynak.md").exists():
+            (gecici / "kaynak.md").write_text((dizin / "kaynak.md").read_text(encoding="utf-8"), encoding="utf-8")
+        dizin = gecici
     import konusma_v2 as KV
     import metin_denetle as MD
     from turkce_uslup import denetle as uslup_denetle
@@ -73,7 +88,8 @@ def main() -> int:
     h = KV.dogrula(d, KV.kaynak_sayfa(dizin), KV.kaynak_metin(dizin))
     hata += [f"[dogrula] {x}" for x in h]
     import iskelet as ISK  # C7: doldurulmamış iskelet yeri (<DOLDUR>, _iskelet) kalmasın
-    hata += [f"[iskelet] {x}" for x in ISK.denetle(d)]
+    if not a.pilot:
+        hata += [f"[iskelet] {x}" for x in ISK.denetle(d)]
     # H683: toplu düzeltme betiği bir sayfanın tüm cümlelerini tek cümleyle ezdi (k2-59 p015, aynı cümle 5×); hiçbir
     # alt kapı birebir yinelenen cümleyi saymıyordu. Aynı `ses` metni derste ikinci kez geçerse HATA.
     gorulen: dict[str, str] = {}
@@ -112,6 +128,10 @@ def main() -> int:
     u = uslup_denetle((dizin / "konusma_metni.md").read_text(encoding="utf-8"), a.key)
     hata += [f"[turkce_uslup] {x}" for x in (u or [])]
 
+    if a.pilot:  # bütün derse ait ölçüler pilotta anlamsız
+        import re
+        hata = [x for x in hata if not re.search(r"toplam|kelime say|bölüm sayısı|kapsa|kelime \(en az|az kelime|≥", x)]
+        print(f"PİLOT: {sum(len(b['paragraflar']) for b in d['bolumler'])} paragraf denetlendi — hata türlerini kalan yazımın brifine ekle; tam kapı --pilot'suz")
     for x in hata[:120]:
         print(x)
     print(f"ANLATIM KAPISI: {len(hata)} HATA  (dogrula {len(h)} · metin {md_n} · uslup {len(u or [])})")

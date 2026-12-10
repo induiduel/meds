@@ -110,3 +110,12 @@ Sıra serbest (birleştirici ders akışına göre dizer).
 denetimi: `python3 /home/indu/medsor/meds/scripts/uretim/patoloji_cozucu/okunus_denet.py cozucu/<kod>.json` (Türkçe açılımla okunanlar burada da
 görünür; onlar doğru). JSON'u Python ile yaz (`ensure_ascii=False`, `indent=1`). Yerel GPU/LLM yok. Yalnız kendi derslerinin dosyalarını
 yaz; geçici dosyalar `/tmp/claude-1000/spot_<kod>/`.
+
+## Türetilmiş iskelet (H814, 2026-12-10)
+
+`cozucu/<kod>.json` da boş başlamaz: `python3 scripts/uretim/spot_cozucu/cozucu_turet.py <brans> <kod> --onem` kök, şıklar, anahtar,
+okunuş ve (örneklerde) çözümü türetir. Yazar `<kod>.ipucu_girdi` okur, tek dosya yazar:
+`{"<ref>": {"ipucu": "…", "kontrol": "tamam", "siklar": {"A": "…", … "E": "…"}, "sayfa": [..], "cozum": "<yalnız çıkmışta>",
+"kok_ses": "<yalnız kapı okunuş hatası verdiyse>", "secenek_ses": {"D": "…"}}}` → `--onem --ipucu <dosya>` ile işlenir. Doğru şıkta
+"doğru" sözcüğü yoksa betik "Doğru cevap budur:" ön ifadesini ekler.
+

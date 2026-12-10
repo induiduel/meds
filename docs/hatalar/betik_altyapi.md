@@ -449,3 +449,9 @@
 - **Çözüm:** `ornek_soru_kapi.py --pilot` (yalnız sorusu yazılmış kazanımlar; dağılım, dizin, iskelet denetimi atlanır; `--cozucu` ile taslak dosyadan türetip çözücü kapısını da koşar — `cozucu_turet.py --ornek`). Koşucu örnek soru aşamasında pilotu zorunlu yazar. k3-06 sınaması: 7 soruluk pilot 7 hata, tam derste aynı türden 121.
 - **Kural:** Soru yazan aşamada önce 5 soru + pilot kapı, hata türleri kalan yazımın brifine. Yeni kural/yeni ders türü önce TEK derste üretilir, kullanıcı onaylar, sonra toplu üretim.
 
+### H814 — Yönetici oturum 11 dersi tek oturumda yürütüyordu; önem çözücüsü boş başlıyordu; "doğru" sözcüğü yazara onartılıyordu (2026-12-10)
+- **Belirti:** 8–9 Aralık'ta 125 ajanı yöneten oturum 22,7M ağırlıklı token harcadı (797 tur, açılış 99k, ortalama bağlam 222k). k3-06 türetilmiş çözücüde 60 hata yalnız doğru şıkta "doğru" sözcüğü yokluğundandı. `cozucu/<kod>.json` her alanıyla elle yazılıyordu.
+- **Kök neden:** Yönetici maliyeti bağlam × tur; masaüstü oturumu bağlayıcı ve skill listesiyle açılıyor, dersler arasında bağlam sıfırlanmıyordu. Kapının mekanik şartı (sözcük varlığı) ve kopyalanabilir alanlar (kök, şık, okunuş) yazar işi sayılıyordu.
+- **Çözüm:** `scripts/hat/tam_hat/yalin_oturum.sh` (açılış ölçümü: masaüstü 99k, düz CLI 70k, yalın 36k); her ders yeni oturum. `cozucu_turet.py --onem` iskeleti (26 soruluk 3f02'de yayındakiyle 130 alanın 101'i birebir; yazar dosyası işlenince kapıda yalnız 6 okunuş hatası). Doğru şıka "Doğru cevap budur:" ön ifadesi betikten (k3-06: 121 → 61 hata). `anlatim_kapi.py --pilot`. Örnek soru şemasına çözücü sınırları.
+- **Kural:** Her ders yeni yalın oturumda yönetilir. Kopyalanabilir ya da sözcük ekiyle sağlanan kapı şartı betiğe yazılır. Ölçülüp işe yaramayan kapı eklenmez: ara soruda sözcük tabanlı ileri sızıntı sezgisi 738 soruda gerçek sızıntı bulmadı (2 yanlış alarm), eklenmedi; beyan edilen dayanak sayfası denetimi `kur.py`'de zaten var.
+

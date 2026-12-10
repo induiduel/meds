@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 49 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 50 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -185,6 +185,10 @@
 
 ### H812 — Soru yazımı toplu yapılıyor, aynı hata yüzlerce kez yazılıyordu; kural değişince bütün dersler yenileniyordu (2026-12-10)
 - **Kural:** Soru yazan aşamada önce 5 soru + pilot kapı, hata türleri kalan yazımın brifine. Yeni kural/yeni ders türü önce TEK derste üretilir, kullanıcı onaylar, sonra toplu üretim.
+
+
+### H814 — Yönetici oturum 11 dersi tek oturumda yürütüyordu; önem çözücüsü boş başlıyordu; "doğru" sözcüğü yazara onartılıyordu (2026-12-10)
+- **Kural:** Her ders yeni yalın oturumda yönetilir. Kopyalanabilir ya da sözcük ekiyle sağlanan kapı şartı betiğe yazılır. Ölçülüp işe yaramayan kapı eklenmez: ara soruda sözcük tabanlı ileri sızıntı sezgisi 738 soruda gerçek sızıntı bulmadı (2 yanlış alarm), eklenmedi; beyan edilen dayanak sayfası denetimi `kur.py`'de zaten var.
 
 
 ### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)

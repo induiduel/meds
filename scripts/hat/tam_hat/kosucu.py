@@ -52,7 +52,8 @@ EYLEM: dict[str, tuple[str, str, str]] = {
                                  "TEK okuma) + {k}/sayfalar.json (TAM slayt — `satir` çapası ve satır-birebir kapısı bunu gerektirir). "
                                  "Standart belgeleri/asama_kurallari'nı AYRICA açma. ÜRET {k}/anlatim/v2/konusma_v2.json "
                                  "(baglam/iskelet_anlatim.json'u doldur: b/p kimliği + sayfa hazır, cümle id'si boş → iskelet.py numarala {k}/anlatim/v2/konusma_v2.json --tur anlatim). "
-                                 "TEK KAPI (4 kapı + satır bütünlüğü, tek çağrı; teslimden ÖNCE kendin çalıştır): python3 scripts/hat/tam_hat/anlatim_kapi.py {k}/anlatim/v2 "
+                                 "PİLOT (ZORUNLU, H812): yazar önce yalnız İLK BÖLÜMÜ yazar → ana oturum aynı kapıyı `--pilot` ile koşar → hata türleri kalan bölümlerin brifine. "
+                                 "TEK KAPI (4 kapı + satır bütünlüğü, tek çağrı; ana oturum koşar): python3 scripts/hat/tam_hat/anlatim_kapi.py {k}/anlatim/v2 "
                                  "--sayfalar {k}/sayfalar.json --key {d} → 0 HATA. Sonra bağımsız denetçi GEÇER."),
     "ders_ekle":   ("E2", "şablon", "python3 scripts/uretim/ogrenci_drive/sesli_yayinla.py --key {d} --no <N> --baslik \"<konu>\" --v2 {k}/anlatim/v2 --deck k2p-{d} --pdf-yol \"Kurul N/<branş>/<dosya>.pdf\" --pdf-ad \"<dosya>.pdf\" --sayfa <N> --file-id <drive-id>  (ders-özel değerler elle doldurulur; Oracle tüneli 3310 açık olmalı. Yerel: `--api http://127.0.0.1:3000 --yerel` — varsayılan api 3310'dur, --yerel tek başına yetmez (H794). HEMEN ARDINDAN H627: lecturePdfLocator.ts SANAL_DESTELER kaydı + PDF'i meds_downloads/drive_root/Kurul N/<branş>/'a kopyala + ders_pdf_kapisi.py --statik 0 HATA; --yerel ders dağıtımdan sonra Oracle'a ayrıca eklenir (H790))"),
     "ema_ses":     ("E3", "ses", "EMA ses DAİMA GPU (kural 10). Ders: --yerel kuyruk YEREL sunucudadır, meds-ema Oracle'ı dinler → `systemctl --user stop meds-ema` + MEDS_EMA_SUNUCU=http://127.0.0.1:3000 bash scripts/uretim/patoloji_cozucu/cozucu_ses_gpu.sh <mutlak yol>/ema_isci.py bekle (işler bitince PID ile durdur — pkill -f kendi kabuğunu öldürür — ve meds-ema'yı başlat; H794). Çözücü: cozucu_ses_gpu.sh <mutlak yol>/spot_cozucu/ses.py --brans <brans> <kod…>."),
@@ -69,7 +70,7 @@ EYLEM: dict[str, tuple[str, str, str]] = {
                                  "TEK KAPI (ana oturum koşar): python3 scripts/hat/tam_hat/ornek_soru_kapi.py src/data/ornek_sorular/k2/{d}.json "
                                  "--ders \"<ders>\" --sayfalar {k}/sayfalar.json [--uslup {k}/soru_uslubu.json] --cozucu <brans>:<kod> → 0 HATA (--cozucu: çözücünün metin/okunuş kuralları burada; açıklama bir kez yazılır, H810). "
                                  "cozucu_ders YAZILMAZ, TÜRETİLİR: python3 scripts/uretim/spot_cozucu/cozucu_turet.py <brans> <kod> {d} → yazar yalnız `ipucu` + `kontrol` doldurur (kök/şık/açıklama/okunuş hazır) → cozucu_ders_dogrula 0 HATA. "
-                                 "cozucu/<kod>.json (önem örnekleri + çıkmış) eski yoldan: cozucu_dogrula. Ayrı hoca_uslubu_sorular / k2patolojihoca kartı ÜRETİLMEZ."),
+                                 "cozucu/<kod>.json (önem örnekleri + çıkmış) da iskeletten: cozucu_turet.py <brans> <kod> --onem → yazar ipucu + şık açıklamaları + sayfa (+ çıkmışta çözüm) yazar → --onem --ipucu <dosya> → cozucu_dogrula 0 HATA (H814). Ayrı hoca_uslubu_sorular / k2patolojihoca kartı ÜRETİLMEZ."),
     "hoca_sorulari": ("E2", "llm", "KAPALI (2026-11-17): hoca üslubu soruları ornek_soru katmanında tek kategoride. Eski hoca_uslubu_sorular/k2patolojihoca kayıtlarına dokunulmaz."),
     "ders_icerik": ("E3", "betik", "ders_icerik_uret.py {d} + ders_icerik_dogrula.py {d}  (terim/kısaltma+önem SONRASI)"),
     "capa_cizim":  ("E4", "llm", "Çapa + canlı çizim: .venv-ocr/bin/python capa_dok.py → cizim_uret.py {d} --kuru --capa <..> --isaret <..> --is-dizini {k}/cizim (parti dizinleri) → ajan parti sayfalar.md + görüntüleri okuyup parti/cizim.json yazar (çizimsiz partiye boş dosya, yoksa birleştirme LLM çağırır) → cizim_uret birleştirme → cizim_kapisi 0 HATA → pdf_isaret --zorla → takip_kapisi 0 HATA. Kapı 'şekil 0/0' gösterirse şekil cümlesini elle say (H713)."),
@@ -208,7 +209,7 @@ def main() -> int:
           f"rapor: `olcum.py rapor [{a.ders}]`.\n")
     # İnce ajan + tur tavanı (kullanıcı kararı 2026-12-10, H806): sabit bağlam ve tur sayısı token'ın asıl gideri.
     print("Alt ajan (ZORUNLU): yazım/onarım `icerik-yazar`, denetim `icerik-denetci` ajan türüyle (.claude/agents; araç yalnız "
-          "Read/Write/Edit, tur tavanı 12/20). Ajan YAZAR, kapıyı ANA OTURUM koşar; kalan hata `onarim_paketi.py` ile yalnız "
+          "Read/Write/Edit, tur tavanı 12/20). Dar doldurma işi (ipucu, onarım) `model: sonnet`. Her ders YENİ oturumda (yalin_oturum.sh). Ajan YAZAR, kapıyı ANA OTURUM koşar; kalan hata `onarim_paketi.py` ile yalnız "
           "hatalı kayıtlar olarak YENİ kısa ajana gider (aynı ajan büyüyen bağlamla döndürülmez). Bir derse birden çok aşama "
           "tek ajana verilmez. Tavana takılan ajan = brif/şema eksiği: olcum notuna yaz, brifi düzelt.\n")
     # AGENTS kural 33 (2026-12-09): farmakoloji dersinde V1 tamamlanınca KLİNİK MOD sürümü ayrı hatla üretilir

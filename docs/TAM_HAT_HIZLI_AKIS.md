@@ -91,6 +91,10 @@ okumadan ~64k token ile başlar ve bu, toplam harcamanın %34'üdür (klinik yaz
   `ornek_soru_kapi.py … --pilot --cozucu <brans>:<kod>` koşar, çıkan hata türleri kalan yazımın brifine eklenir. k3-06 sınaması:
   7 soruluk pilot 7 hata verdi ("doğru" sözcüğü, çözüm uzunluğu) — aynı hata tam derste 121 kez çıkıyordu.
 - **Çözücü türetilir (H810):** `cozucu_turet.py` → yazar yalnız `<kod>.ipucu_girdi` okuyup `{ref: {ipucu, kontrol}}` yazar → `--ipucu` ile işlenir.
+- **Yönetici oturum (H814, ölçüm 8–9 Aralık):** 125 ajanı yöneten oturum 22,7M ağırlıklı token harcadı (alt ajanların ~%29'u kadar);
+  maliyet bağlam × tur. Kural: **her ders YENİ oturumda** (11 dersi tek oturumda yürütmek ortalama bağlamı 222k'ya çıkardı);
+  oturum `bash scripts/hat/tam_hat/yalin_oturum.sh` ile açılır (açılış 99k → ~36k); kapı çıktısı `| tail`/sayımla okunur, tam döküm dosyaya.
+- **Model:** `<DOLDUR>` tamamlayan dar işler (çözücü ipucu, onarım paketi) `icerik-yazar` + `model: sonnet`; anlatım/örnek soru/denetim oturum modelinde.
 - **Yeni kural önce tek derste (H802 dersi):** üslup/biçim kuralı değişince ya da yeni ders türü açılınca önce TEK ders üretilir,
   kullanıcı dinler/onaylar, sonra toplu üretim başlar. Onaysız toplu üretimde kural değişirse bütün derslerin metni ve sesi yenilenir
   (H802: 11 klinik ders).

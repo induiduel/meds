@@ -230,6 +230,8 @@ Kapı: konusma_v2.py --turet DIZIN · --dogrula DIZIN · metin_denetle.py konusm
  kazanimlar:[{no, metin, sorular:[{kazanim, zorluk:"kolay|orta|zor", soru,
    secenekler:["A şık",...5 şık], dogru:"A", aciklama,
    sik_aciklamalari:{A:<ne/ne işe yarar/neden, 2-3 cümle>, ...E}}]}]}
+Sesli çözücü bu dosyadan TÜRETİLİR (H810/H814): `aciklama` 10–44 kelime; her şık açıklaması ≥18 kelime, cümle ≤25 kelime, birbirinin tekrarı değil;
+açıklamalarda "şık/şıkkı/çeldirici/talimat/slayt/PDF/hoca" gibi yazım dili YOK (öğrenciye konuşur gibi: "bu ilaç…", "bu seçenek…").
 Kural: 50<n≤100, hoca üslubu (üslup paylarına ±%20), yalnız o slayta kadarki bilgi, "hepsi/hiçbiri" yok,
 doğru şık en uzun değil, şık açıklamada geçiştirme ("cevabı değil") yok.
 Kapı (TEK, 2026-11-17): ornek_soru_kapi.py <dosya> --ders <ders> --sayfalar sayfalar.json [--uslup soru_uslubu.json] → 0 HATA. Genel + hoca üslubu soruları AYNI dosyada (hoca üslubundakine uslup:"hoca"); hepsi sesli çözücüye girer; hoca üslubu yeniden belirlenmez, aşağıdaki hazır profil kullanılır.
