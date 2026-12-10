@@ -246,12 +246,28 @@ def tokenler(metin: str, sy: "Sayfa | None" = None) -> list[tuple[str, int, int]
     return out
 
 
+def _ocr_tekil(ws: list) -> list:
+    """H808: PDF aynı görseli üst üste birkaç kez gömebilir (görsel + maskesi/kopyası); her kopya ayrı OCR'lanınca aynı
+    yazı aynı yerde 2–3 kez madde olur (kapsam sayımı şişer, "en çok iki maddede geçen kök" kanıtı hiç oluşmaz). Aynı
+    sözcük aynı yerde (merkez ±3 pt) ikinci kez gelirse atılır; ilk kopyanın blok/satır düzeni (madde dizini) değişmez."""
+    gorulen: dict[str, list] = {}
+    out = []
+    for w in ws:
+        cx, cy = (w[0] + w[2]) / 2, (w[1] + w[3]) / 2
+        yer = gorulen.setdefault(w[4], [])
+        if any(abs(cx - x) <= 3 and abs(cy - y) <= 3 for x, y in yer):
+            continue
+        yer.append((cx, cy))
+        out.append(w)
+    return out
+
+
 def ocr_kelimeler(pg: pymupdf.Page, anahtar: str) -> list:
     """Taranmış (metin katmanı olmayan) slayt: Tesseract (tur) ile kelime kutuları; sonuç önbelleğe yazılır.
     Tesseract yoksa boş döner (sayfa yalnız sayfa vurgusu alır)."""
     yol = Path(os.environ.get("PDF_ONBELLEK", str(KOK / ".pdf_onbellek"))) / "ocr" / f"{anahtar}.json"
     if yol.exists():
-        return json.loads(yol.read_text())
+        return _ocr_tekil(json.loads(yol.read_text()))
     import shutil
     import subprocess
     import tempfile
@@ -287,7 +303,7 @@ def ocr_kelimeler(pg: pymupdf.Page, anahtar: str) -> list:
                            bi * 1_000_000 + int(c[2]) * 1000 + int(c[3]), int(c[4]), int(c[5])])
     yol.parent.mkdir(parents=True, exist_ok=True)
     yol.write_text(json.dumps(ws, ensure_ascii=False))
-    return ws
+    return _ocr_tekil(ws)
 
 
 class Sayfa:
@@ -1023,7 +1039,9 @@ def kapsam_tamamla(kayit: list[tuple[dict, str]], pdfler: list) -> dict:
     for i, (isr, _) in enumerate(kayit):
         if isr.get("s"):
             sayfalar.setdefault((int(isr.get("d", 0)), int(isr["s"])), []).append(i)
-    ozet = {"madde": 0, "isaretli": 0, "eklenen": 0, "okunmayan": 0, "kacan": []}
+    # gorsel_*: OCR'la okunan (metin katmanı olmayan, görselden ibaret) sayfaların maddeleri ayrıca sayılır (H808): kitap
+    # şeklinin İngilizce yazısı/OCR artığı anlatımda adıyla geçmez, cümle görsel kutusunu işaretler; yazar ölçütü bunlar değil.
+    ozet = {"madde": 0, "isaretli": 0, "eklenen": 0, "okunmayan": 0, "kacan": [], "gorsel_madde": 0, "gorsel_okunmayan": 0}
     for (d, sno), idxs in sorted(sayfalar.items()):
         pdf = pdfler[d] if d < len(pdfler) else None
         sy = pdf.sayfa(sno) if pdf else None
@@ -1144,6 +1162,7 @@ def kapsam_tamamla(kayit: list[tuple[dict, str]], pdfler: list) -> dict:
             if len(md["koks"]) < 2:
                 continue
             ozet["madde"] += 1
+            ozet["gorsel_madde"] += bool(sy.ocr)
             if isaretli(m):
                 ozet["isaretli"] += 1
                 continue
@@ -1159,6 +1178,7 @@ def kapsam_tamamla(kayit: list[tuple[dict, str]], pdfler: list) -> dict:
                     ozet["kacan"].append([d, sno, " ".join(md["metin"])[:90]])
             else:
                 ozet["okunmayan"] += 1
+                ozet["gorsel_okunmayan"] += bool(sy.ocr)
     return ozet
 
 
@@ -1325,7 +1345,7 @@ def main() -> int:
         kotu += bool(durum)
         kp = r["kapsam"]
         print(f"{key}: kapsama {r['kapsama']:.0%} {r['say']}{durum} | slayt maddesi {kp['isaretli']}/{kp['madde']} işaretli, "
-              f"okunmayan {kp['okunmayan']}, okunup işaretsiz {len(kp['kacan'])}")
+              f"okunmayan {kp['okunmayan']} (görsel yazısı {kp.get('gorsel_okunmayan', 0)}), okunup işaretsiz {len(kp['kacan'])}")
     return 1 if hata or (kotu and a.esik) else 0
 
 

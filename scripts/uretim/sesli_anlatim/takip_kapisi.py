@@ -11,7 +11,7 @@ daha garanti yollarla emin ol"). Yayından önce 0 HATA; LLM yok, yalnız veri t
   T5  PDF işareti: her cümlenin işareti var; çapa varsa işaretin sayfası çapadaki sayfa; "sayfa"/boş işaret oranı ≤ %5.
   T7  "ek" (slaytta anlamca karşılığı olmayan, açıkça etiketlenen cümle) oranı > %20 ise UYARI.
   T8  PDF tarafı kapsamı (H805): slaytta yazan ve seste söylenen her madde işaretli (işaret dosyası `kapsam.kacan` boş);
-      Kurul 3+ dersinde kapsam özeti zorunlu. Seste adıyla geçmeyen madde payı > %25 ise UYARI.
+      Kurul 3+ dersinde kapsam özeti zorunlu. Seste adıyla geçmeyen yazı maddesi payı > %25 ise UYARI (görsel yazısı ayrı sayılır, H808).
 Kullanım: .venv-ocr/bin/python scripts/uretim/sesli_anlatim/takip_kapisi.py <key> [--kok data/sesli_anlatim] [--varyant ID]
 Çıkış: 0 geçti, 1 HATA.
 """
@@ -143,9 +143,12 @@ def main() -> int:
         for d_, s_, m_ in kap.get("kacan") or []:
             H.append(f"T8 s.{s_}: slayt maddesi seste söylendiği hâlde işaretsiz: {m_!r}")
         if kap.get("madde"):
+            # yazı = metin katmanlı slayt maddesi; görsel yazısı (OCR'lı sayfa: kitap şekli, İngilizce başlık) ayrı (H808)
+            gm, go = kap.get("gorsel_madde", 0), kap.get("gorsel_okunmayan", 0)
+            ym, yo = kap["madde"] - gm, kap.get("okunmayan", 0) - go
             print(f"T8 slayt maddesi {kap['isaretli']}/{kap['madde']} işaretli (%{round(100 * kap['isaretli'] / kap['madde'])}); "
-                  f"seste söylenmeyen {kap.get('okunmayan', 0)}")
-            if kap.get("okunmayan", 0) / kap["madde"] > 0.25:
+                  f"seste söylenmeyen: yazı {yo}/{ym}, görsel yazısı {go}/{gm}")
+            if ym and yo / ym > 0.25:
                 print("UYARI T8 slayt maddelerinin dörtte birinden fazlası seste adıyla geçmiyor (anlatım slaytın sözcüklerini kullanmıyor)")
     elif isr and re.match(r"(y25-)?k[3-9]-", k):
         H.append("T8 işaret dosyasında kapsam özeti yok (eski üretim): pdf_isaret.py --key <key> --zorla")

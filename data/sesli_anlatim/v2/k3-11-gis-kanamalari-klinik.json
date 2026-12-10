@@ -89,8 +89,8 @@
        "id": "k3-11-c0006"
       },
       {
-       "ses": "Bu hastaların yarısında kanama üst sindirim sisteminden gelir.",
-       "ekran": "Bu hastaların yarısında kanama üst sindirim sisteminden gelir.",
+       "ses": "Bu hastaların yüzde ellisinde kanama üst GİS kanamasıdır, yani üst sindirim sisteminden gelir.",
+       "ekran": "Bu hastaların yüzde ellisinde kanama üst GİS kanamasıdır, yani üst sindirim sisteminden gelir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -98,12 +98,17 @@
        "spot": null,
        "ogrenci": null,
        "hoca": null,
-       "slayt": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "• %50 Üst GİSK"
+        ]
+       },
        "id": "k3-11-c0007"
       },
       {
-       "ses": "Yüzde kırkında kanama alt sindirim sisteminden gelir.",
-       "ekran": "Yüzde kırkında kanama alt sindirim sisteminden gelir.",
+       "ses": "Yüzde kırkında kanama alt GİS kanamasıdır, yani alt sindirim sisteminden gelir.",
+       "ekran": "Yüzde kırkında kanama alt GİS kanamasıdır, yani alt sindirim sisteminden gelir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -111,7 +116,12 @@
        "spot": null,
        "ogrenci": null,
        "hoca": null,
-       "slayt": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "%40 Alt GİSK"
+        ]
+       },
        "id": "k3-11-c0008"
       },
       {
@@ -498,8 +508,8 @@
        "id": "k3-11-c0035"
       },
       {
-       "ses": "Tansiyon düşer.",
-       "ekran": "Tansiyon düşer.",
+       "ses": "Hipotansiyon olur, yani tansiyon düşer.",
+       "ekran": "Hipotansiyon olur, yani tansiyon düşer.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -511,8 +521,8 @@
        "id": "k3-11-c0036"
       },
       {
-       "ses": "Kalp hızlanır.",
-       "ekran": "Kalp hızlanır.",
+       "ses": "Taşikardi olur, yani kalp hızlanır.",
+       "ekran": "Taşikardi olur, yani kalp hızlanır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -548,7 +558,13 @@
        "hoca": null,
        "slayt": null,
        "id": "k3-11-c0039"
-      },
+      }
+     ],
+     "id": "k3-11-p003"
+    },
+    {
+     "sayfa": 4,
+     "cumleler": [
       {
        "ses": "Bilinç ve sinir sistemi bulguları ortaya çıkabilir.",
        "ekran": "Bilinç ve sinir sistemi bulguları ortaya çıkabilir.",
@@ -561,13 +577,7 @@
        "hoca": null,
        "slayt": null,
        "id": "k3-11-c0040"
-      }
-     ],
-     "id": "k3-11-p003"
-    },
-    {
-     "sayfa": 4,
-     "cumleler": [
+      },
       {
        "ses": "Öğrenci notuna göre hasta bu bulgularla gelebilir.",
        "ekran": "Öğrenci notuna göre hasta bu bulgularla gelebilir.",
@@ -736,8 +746,8 @@
        "id": "k3-11-c0052"
       },
       {
-       "ses": "Dördüncü ölçüt iki ünite eritrosit süspansiyonu, yani kırmızı kan hücresi vermen gerekmesidir.",
-       "ekran": "Dördüncü ölçüt iki ünite eritrosit süspansiyonu, yani kırmızı kan hücresi vermen gerekmesidir.",
+       "ses": "Dördüncü ölçüt iki ünite ES replasmanıdır.",
+       "ekran": "Dördüncü ölçüt iki ünite ES replasmanıdır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -749,8 +759,8 @@
        "id": "k3-11-c0053"
       },
       {
-       "ses": "Beşinci ölçüt hematokritte, yani kan hücrelerinin oranında, yüzde altı düşmedir.",
-       "ekran": "Beşinci ölçüt hematokritte, yani kan hücrelerinin oranında, yüzde altı düşmedir.",
+       "ses": "ES eritrosit süspansiyonudur, yani hastaya iki ünite kırmızı kan hücresi vermen gerekmiştir.",
+       "ekran": "ES eritrosit süspansiyonudur, yani hastaya iki ünite kırmızı kan hücresi vermen gerekmiştir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -760,6 +770,37 @@
        "hoca": null,
        "slayt": null,
        "id": "k3-11-c0054"
+      },
+      {
+       "ses": "Beşinci ölçüt HCT'de, yani hematokritte, yüzde altı düşmedir.",
+       "ekran": "Beşinci ölçüt HCT'de, yani hematokritte, yüzde altı düşmedir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "• HCT’de %6 düşme"
+        ]
+       },
+       "id": "k3-11-c0055"
+      },
+      {
+       "ses": "Hematokrit, kan hücrelerinin kandaki oranıdır.",
+       "ekran": "Hematokrit, kan hücrelerinin kandaki oranıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0056"
       },
       {
        "ses": "Öğrenci notunda ortostatik hipotansiyon, hemoglobin düşüşü ve hematokrit düşüşü özellikle işaretlenmiştir.",
@@ -772,7 +813,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0055"
+       "id": "k3-11-c0057"
       },
       {
        "ses": "Bunlar sınavlık ölçütlerdir.",
@@ -785,7 +826,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0056"
+       "id": "k3-11-c0058"
       }
      ],
      "id": "k3-11-p005"
@@ -795,34 +836,8 @@
      "tur": "cikmis",
      "cumleler": [
       {
-       "ses": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
-       "ekran": "Geçmiş yıllarda bu konudan şöyle bir soru soruldu.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0057"
-      },
-      {
-       "ses": "Kan kusan ya da melenası olan hasta acile geliyor.",
-       "ekran": "Kan kusan ya da melenası olan hasta acile geliyor.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0058"
-      },
-      {
-       "ses": "Nabzı hızlı, tansiyonu düşük.",
-       "ekran": "Nabzı hızlı, tansiyonu düşük.",
+       "ses": "Sınavda, kan kusan ya da melenası olan, nabzı hızlı ve tansiyonu düşük hastaya ilk yaklaşım yoklandı.",
+       "ekran": "Sınavda, kan kusan ya da melenası olan, nabzı hızlı ve tansiyonu düşük hastaya ilk yaklaşım yoklandı.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -834,8 +849,8 @@
        "id": "k3-11-c0059"
       },
       {
-       "ses": "İlk ve en öncelikli yaklaşım ne olmalı diye soruluyordu.",
-       "ekran": "İlk ve en öncelikli yaklaşım ne olmalı diye soruluyordu.",
+       "ses": "Bilmen gereken şudur: bu hasta şoktadır ve önce dengelenmesi gerekir.",
+       "ekran": "Bilmen gereken şudur: bu hasta şoktadır ve önce dengelenmesi gerekir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -847,8 +862,8 @@
        "id": "k3-11-c0060"
       },
       {
-       "ses": "Doğru cevap şuydu.",
-       "ekran": "Doğru cevap şuydu.",
+       "ses": "Hava yolunu güvene al, geniş damar yolu aç ve sıvı ile kan vererek dolaşımı düzelt.",
+       "ekran": "Hava yolunu güvene al, geniş damar yolu aç ve sıvı ile kan vererek dolaşımı düzelt.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -860,8 +875,8 @@
        "id": "k3-11-c0061"
       },
       {
-       "ses": "Hava yolunu güvene al, geniş damar yolu aç ve sıvı ile kan vererek hastanın dolaşımını düzelt.",
-       "ekran": "Hava yolunu güvene al, geniş damar yolu aç ve sıvı ile kan vererek hastanın dolaşımını düzelt.",
+       "ses": "Sık karıştırılan: hemen endoskopiye almak, tomografi çektirmek ya da kolonoskopi hazırlığı başlatmak.",
+       "ekran": "Sık karıştırılan: hemen endoskopiye almak, tomografi çektirmek ya da kolonoskopi hazırlığı başlatmak.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -871,58 +886,6 @@
        "hoca": null,
        "slayt": null,
        "id": "k3-11-c0062"
-      },
-      {
-       "ses": "Çünkü bu hasta şoktadır.",
-       "ekran": "Çünkü bu hasta şoktadır.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0063"
-      },
-      {
-       "ses": "Önce hastayı dengelemen gerekir.",
-       "ekran": "Önce hastayı dengelemen gerekir.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0064"
-      },
-      {
-       "ses": "Tuzak şuydu.",
-       "ekran": "Tuzak şuydu.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0065"
-      },
-      {
-       "ses": "Hemen endoskopiye almak, tomografi çektirmek ya da kolonoskopi hazırlığı başlatmak.",
-       "ekran": "Hemen endoskopiye almak, tomografi çektirmek ya da kolonoskopi hazırlığı başlatmak.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0066"
       },
       {
        "ses": "Bunlar hastayı dengeledikten sonra gelir.",
@@ -935,7 +898,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0067"
+       "id": "k3-11-c0063"
       }
      ],
      "id": "k3-11-p006"
@@ -954,7 +917,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0068"
+       "id": "k3-11-c0064"
       },
       {
        "ses": "Kusulan kan iki görünümde olabilir.",
@@ -967,7 +930,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0069"
+       "id": "k3-11-c0065"
       },
       {
        "ses": "Biri taze kandır.",
@@ -980,7 +943,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0070"
+       "id": "k3-11-c0066"
       },
       {
        "ses": "Diğeri kahve telvesi görünümüdür.",
@@ -998,7 +961,7 @@
          "• Kahve telvesi(Hgb+HCI)"
         ]
        },
-       "id": "k3-11-c0071"
+       "id": "k3-11-c0067"
       },
       {
        "ses": "Mide asidi kandaki hemoglobinle temas edince kanı koyulaştırır.",
@@ -1011,7 +974,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0072"
+       "id": "k3-11-c0068"
       },
       {
        "ses": "Kusmuk böylece kahve telvesine benzer.",
@@ -1024,7 +987,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0073"
+       "id": "k3-11-c0069"
       },
       {
        "ses": "Hematemez daima üst sindirim sisteminden gelir.",
@@ -1042,7 +1005,7 @@
          "• Daima üst GİS"
         ]
        },
-       "id": "k3-11-c0074"
+       "id": "k3-11-c0070"
       },
       {
        "ses": "Yani her hematemezde kaynak üsttedir.",
@@ -1055,7 +1018,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0075"
+       "id": "k3-11-c0071"
       },
       {
        "ses": "Çoğu zaman melena ile birlikte görülür.",
@@ -1073,7 +1036,7 @@
          "• Sıklıkla melena ile birlikte"
         ]
        },
-       "id": "k3-11-c0076"
+       "id": "k3-11-c0072"
       },
       {
        "ses": "Kanayan yer nazofarenks, yani burun arkası boğaz, özofagus, mide ya da duodenum olabilir.",
@@ -1091,7 +1054,7 @@
          "• Nazofarenks, özofagus, mide, duodenum"
         ]
        },
-       "id": "k3-11-c0077"
+       "id": "k3-11-c0073"
       },
       {
        "ses": "Burada önemli bir tuzak var.",
@@ -1104,7 +1067,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0078"
+       "id": "k3-11-c0074"
       },
       {
        "ses": "Hemoptizi, yani akciğerden kan tükürmek, hematemez gibi görünebilir.",
@@ -1117,7 +1080,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0079"
+       "id": "k3-11-c0075"
       },
       {
        "ses": "Öğrenci notuna göre hasta kan kusuyorum derken aslında kanı akciğerinden atıyor olabilir.",
@@ -1130,7 +1093,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0080"
+       "id": "k3-11-c0076"
       },
       {
        "ses": "Bu yüzden ayırt etmen gerekir.",
@@ -1143,7 +1106,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0081"
+       "id": "k3-11-c0077"
       },
       {
        "ses": "Taze kan, kahve telvesi ve daima üst kaynak.",
@@ -1161,7 +1124,7 @@
          "• Kahve telvesi(Hgb+HCI)"
         ]
        },
-       "id": "k3-11-c0082"
+       "id": "k3-11-c0078"
       },
       {
        "ses": "Öğrenci notunda bu üç madde özellikle işaretlenmiştir.",
@@ -1174,7 +1137,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0083"
+       "id": "k3-11-c0079"
       }
      ],
      "id": "k3-11-p007"
@@ -1193,7 +1156,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0084"
+       "id": "k3-11-c0080"
       },
       {
        "ses": "Bu dışkı katran gibi, yapışkan, cıvık ve pis kokuludur.",
@@ -1211,7 +1174,7 @@
          "• Siyah, katran gibi, yapışkan, cıvık ve pis kokulu"
         ]
        },
-       "id": "k3-11-c0085"
+       "id": "k3-11-c0081"
       },
       {
        "ses": "Bu görünüm şöyle oluşur.",
@@ -1224,7 +1187,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0086"
+       "id": "k3-11-c0082"
       },
       {
        "ses": "Kandaki hemoglobin kalın bağırsaktaki bakterilerle karşılaşır.",
@@ -1237,7 +1200,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0087"
+       "id": "k3-11-c0083"
       },
       {
        "ses": "Bakteriler hemoglobini hematin ve başka pigmentlere çevirir.",
@@ -1250,7 +1213,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0088"
+       "id": "k3-11-c0084"
       },
       {
        "ses": "Dışkı bu yüzden siyahlaşır.",
@@ -1263,7 +1226,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0089"
+       "id": "k3-11-c0085"
       },
       {
        "ses": "Melena çoğunlukla üst sindirim sistemi kanamasının bulgusudur.",
@@ -1276,7 +1239,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0090"
+       "id": "k3-11-c0086"
       },
       {
        "ses": "İnce bağırsak ve kalın bağırsağın ilk bölümü, yani proksimal kolon, kanaması da melena yapabilir.",
@@ -1294,7 +1257,7 @@
          "• İnce barsak ve proksimal kolon kanamaları!!"
         ]
        },
-       "id": "k3-11-c0091"
+       "id": "k3-11-c0087"
       },
       {
        "ses": "Melena oluşması için yaklaşık elli ile yüz mililitre kan yeterlidir.",
@@ -1307,7 +1270,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0092"
+       "id": "k3-11-c0088"
       },
       {
        "ses": "Öğrenci notunda da bu rakam yazılıdır.",
@@ -1320,7 +1283,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0093"
+       "id": "k3-11-c0089"
       },
       {
        "ses": "Hocanın açıklaması çok öğretici.",
@@ -1333,7 +1296,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0094"
+       "id": "k3-11-c0090"
       },
       {
        "ses": "Kan bağırsakta yeterince kalırsa bakterilerle temas eder ve siyahlaşır.",
@@ -1346,7 +1309,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0095"
+       "id": "k3-11-c0091"
       },
       {
        "ses": "Ama bir anda bir litre kan gelirse bağırsakta kalmaz.",
@@ -1359,7 +1322,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0096"
+       "id": "k3-11-c0092"
       },
       {
        "ses": "Kan olduğu gibi hızla aşağı iner.",
@@ -1372,7 +1335,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0097"
+       "id": "k3-11-c0093"
       },
       {
        "ses": "Bu yüzden çok şiddetli üst kanama, siyah dışkı yerine taze kanlı makat kanaması yapabilir.",
@@ -1385,7 +1348,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0098"
+       "id": "k3-11-c0094"
       }
      ],
      "id": "k3-11-p008"
@@ -1404,7 +1367,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0099"
+       "id": "k3-11-c0095"
       },
       {
        "ses": "Her kanamalı hasta da siyah dışkı yapmaz.",
@@ -1417,7 +1380,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0100"
+       "id": "k3-11-c0096"
       },
       {
        "ses": "Hemoptizi, burun kanaması ya da ağız içi kanaması yüzünden yutulan kan da melena yapabilir.",
@@ -1435,7 +1398,7 @@
          "• Hemoptizi, burun kanaması ve ağız içi kanama nedeni ile yutulan kan"
         ]
        },
-       "id": "k3-11-c0101"
+       "id": "k3-11-c0097"
       },
       {
        "ses": "Bu kan da mide ve bağırsaktan geçerken tıpkı sindirim sistemi kanaması gibi siyahlaşır.",
@@ -1448,7 +1411,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0102"
+       "id": "k3-11-c0098"
       },
       {
        "ses": "Öte yandan bazı şeyler dışkıyı siyah gösterir ama kanama yoktur.",
@@ -1461,7 +1424,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0103"
+       "id": "k3-11-c0099"
       },
       {
        "ses": "Bunlar oral demir, bizmut ve kömür kullanımıdır.",
@@ -1479,7 +1442,7 @@
          "• Oral demir, bizmut, kömür kullanımı"
         ]
        },
-       "id": "k3-11-c0104"
+       "id": "k3-11-c0100"
       },
       {
        "ses": "Ispanak da dışkıyı koyulaştırabilir.",
@@ -1492,7 +1455,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0105"
+       "id": "k3-11-c0101"
       },
       {
        "ses": "Öğrenci notuna göre ilaç ve besin kullanımını mutlaka sorgularsın, çünkü bunlar melenaya benzer dışkı yapar.",
@@ -1505,7 +1468,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0106"
+       "id": "k3-11-c0102"
       },
       {
        "ses": "Hocanın klinik önerisi şu.",
@@ -1518,7 +1481,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0107"
+       "id": "k3-11-c0103"
       },
       {
        "ses": "Kanama şüphesi olan her hastaya ne yediğini ve hangi ilaçları aldığını sor.",
@@ -1531,7 +1494,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0108"
+       "id": "k3-11-c0104"
       },
       {
        "ses": "Bu soru boşuna sorulmaz.",
@@ -1544,7 +1507,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0109"
+       "id": "k3-11-c0105"
       },
       {
        "ses": "Yanlış alarm vermeni ya da gerçek kanamayı kaçırmanı önler.",
@@ -1557,7 +1520,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0110"
+       "id": "k3-11-c0106"
       }
      ],
      "id": "k3-11-p009"
@@ -1577,7 +1540,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0111"
+       "id": "k3-11-c0107"
       },
       {
        "ses": "Ateşi yok, karın ağrısı yok.",
@@ -1590,7 +1553,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0112"
+       "id": "k3-11-c0108"
       },
       {
        "ses": "Hastanın tansiyonu normal.",
@@ -1603,7 +1566,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0113"
+       "id": "k3-11-c0109"
       },
       {
        "ses": "Nabzı normal.",
@@ -1616,7 +1579,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0114"
+       "id": "k3-11-c0110"
       },
       {
        "ses": "Cildi soluk değil.",
@@ -1629,7 +1592,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0115"
+       "id": "k3-11-c0111"
       },
       {
        "ses": "Hastaya bir de şunu soruyorsun.",
@@ -1642,7 +1605,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0116"
+       "id": "k3-11-c0112"
       },
       {
        "ses": "Demir hapı kullanıyor musun, ıspanak yedin mi?",
@@ -1655,7 +1618,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0117"
+       "id": "k3-11-c0113"
       },
       {
        "ses": "Hasta bir haftadır demir hapı kullandığını söylüyor.",
@@ -1668,7 +1631,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0118"
+       "id": "k3-11-c0114"
       },
       {
        "ses": "Soru şu.",
@@ -1681,7 +1644,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0119"
+       "id": "k3-11-c0115"
       },
       {
        "ses": "Bu hastada siyah dışkı neye bağlı olabilir ve ne yaparsın?",
@@ -1694,7 +1657,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0120"
+       "id": "k3-11-c0116"
       },
       {
        "ses": "Cevap şu.",
@@ -1707,7 +1670,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0121"
+       "id": "k3-11-c0117"
       },
       {
        "ses": "Oral demir kullanımı dışkıyı siyah yapar.",
@@ -1725,7 +1688,7 @@
          "• Oral demir, bizmut, kömür kullanımı"
         ]
        },
-       "id": "k3-11-c0122"
+       "id": "k3-11-c0118"
       },
       {
        "ses": "Gerçek melena olup olmadığını ayırman gerekir.",
@@ -1738,7 +1701,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0123"
+       "id": "k3-11-c0119"
       },
       {
        "ses": "Neden böyle?",
@@ -1751,7 +1714,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0124"
+       "id": "k3-11-c0120"
       },
       {
        "ses": "Gerçek melena katran gibi yapışkan ve pis kokuludur.",
@@ -1764,7 +1727,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0125"
+       "id": "k3-11-c0121"
       },
       {
        "ses": "Demir dışkıyı yalnızca koyulaştırır.",
@@ -1777,7 +1740,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0126"
+       "id": "k3-11-c0122"
       },
       {
        "ses": "Hastada volüm kaybı bulgusu da yok.",
@@ -1790,7 +1753,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0127"
+       "id": "k3-11-c0123"
       },
       {
        "ses": "Bu da kanamadan çok ilaç etkisini düşündürür.",
@@ -1803,7 +1766,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0128"
+       "id": "k3-11-c0124"
       },
       {
        "ses": "En çok karıştırılan durum ise şudur.",
@@ -1816,7 +1779,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0129"
+       "id": "k3-11-c0125"
       },
       {
        "ses": "Hasta şokta, soluk ve nabzı hızlıysa siyah dışkıyı demire bağlayıp geçmezsin.",
@@ -1829,7 +1792,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0130"
+       "id": "k3-11-c0126"
       },
       {
        "ses": "O hastayı kanama kabul edersin.",
@@ -1842,7 +1805,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0131"
+       "id": "k3-11-c0127"
       }
      ],
      "id": "k3-11-p010"
@@ -1862,7 +1825,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0132"
+       "id": "k3-11-c0128"
       },
       {
        "ses": "Kusmuk kahve telvesi gibi.",
@@ -1875,7 +1838,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0133"
+       "id": "k3-11-c0129"
       },
       {
        "ses": "Nabzı hızlı, tansiyonu düşük, cildi soluk ve terli.",
@@ -1888,7 +1851,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0134"
+       "id": "k3-11-c0130"
       },
       {
        "ses": "Yatarken ve otururken yapılan ölçümde diyastolik tansiyon düşüyor.",
@@ -1901,7 +1864,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0135"
+       "id": "k3-11-c0131"
       },
       {
        "ses": "Soru şu.",
@@ -1914,7 +1877,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0136"
+       "id": "k3-11-c0132"
       },
       {
        "ses": "Bu hastada kanama kaynağı nerede ve ne kadar ağırdır?",
@@ -1927,7 +1890,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0137"
+       "id": "k3-11-c0133"
       },
       {
        "ses": "Cevap şu.",
@@ -1940,7 +1903,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0138"
+       "id": "k3-11-c0134"
       },
       {
        "ses": "Kahve telvesi hematemez daima üst kaynağı gösterir.",
@@ -1953,7 +1916,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0139"
+       "id": "k3-11-c0135"
       },
       {
        "ses": "Volüm kaybı bulguları da ciddi kanama demektir.",
@@ -1966,7 +1929,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0140"
+       "id": "k3-11-c0136"
       },
       {
        "ses": "Neden böyle?",
@@ -1979,7 +1942,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0141"
+       "id": "k3-11-c0137"
       },
       {
        "ses": "Telve görünümü kanın mideye uğradığını gösterir.",
@@ -1992,7 +1955,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0142"
+       "id": "k3-11-c0138"
       },
       {
        "ses": "En çok karıştırılan durum hemoptizidir.",
@@ -2005,7 +1968,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0143"
+       "id": "k3-11-c0139"
       },
       {
        "ses": "Ama hemoptizi tipik olarak taze, köpüklü bir kan atmadır.",
@@ -2018,7 +1981,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0144"
+       "id": "k3-11-c0140"
       },
       {
        "ses": "Kahve telvesi hematemezdir.",
@@ -2031,7 +1994,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0145"
+       "id": "k3-11-c0141"
       }
      ],
      "id": "k3-11-p011"
@@ -2041,8 +2004,8 @@
      "tur": "cikmis",
      "cumleler": [
       {
-       "ses": "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
-       "ekran": "Bu konuyla ilgili geçmiş sınavlarda bir soru gelmişti.",
+       "ses": "Sınavda, hangi bulgunun alt sindirim sistemi kanaması lehine olduğu yoklandı.",
+       "ekran": "Sınavda, hangi bulgunun alt sindirim sistemi kanaması lehine olduğu yoklandı.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -2051,11 +2014,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0146"
+       "id": "k3-11-c0142"
       },
       {
-       "ses": "Aşağıdakilerden hangisi alt sindirim sistemi kanaması lehinedir diye soruluyordu.",
-       "ekran": "Aşağıdakilerden hangisi alt sindirim sistemi kanaması lehinedir diye soruluyordu.",
+       "ses": "Bu bulgu hematokezyadır.",
+       "ekran": "Bu bulgu hematokezyadır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -2064,20 +2027,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0147"
-      },
-      {
-       "ses": "Doğru cevap hematokezya saptanmasıydı.",
-       "ekran": "Doğru cevap hematokezya saptanmasıydı.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0148"
+       "id": "k3-11-c0143"
       },
       {
        "ses": "Neden?",
@@ -2090,7 +2040,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0149"
+       "id": "k3-11-c0144"
       },
       {
        "ses": "Hematokezya taze kandır ve çoğu zaman kanamanın aşağıdan olduğunu gösterir.",
@@ -2103,11 +2053,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0150"
+       "id": "k3-11-c0145"
       },
       {
-       "ses": "Tuzak şuydu.",
-       "ekran": "Tuzak şuydu.",
+       "ses": "Sık karıştırılan: kahve telvesi şeklinde kusma.",
+       "ekran": "Sık karıştırılan: kahve telvesi şeklinde kusma.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -2116,11 +2066,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0151"
+       "id": "k3-11-c0146"
       },
       {
-       "ses": "Kahve telvesi şeklinde hematemez şıkkı üst kanamayı gösterir, alt kanamayı değil.",
-       "ekran": "Kahve telvesi şeklinde hematemez şıkkı üst kanamayı gösterir, alt kanamayı değil.",
+       "ses": "Bu bulgu üst kanamayı gösterir, alt kanamayı değil.",
+       "ekran": "Bu bulgu üst kanamayı gösterir, alt kanamayı değil.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -2129,20 +2079,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0152"
-      },
-      {
-       "ses": "Bu yüzden bu şıkkı seçmemelisin.",
-       "ekran": "Bu yüzden bu şıkkı seçmemelisin.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0153"
+       "id": "k3-11-c0147"
       }
      ],
      "id": "k3-11-p012"
@@ -2167,7 +2104,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0154"
+       "id": "k3-11-c0148"
       },
       {
        "ses": "Kan parlak kırmızı olabilir.",
@@ -2180,7 +2117,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0155"
+       "id": "k3-11-c0149"
       },
       {
        "ses": "Koyu kırmızı, vişne çürüğü renginde de olabilir.",
@@ -2198,7 +2135,7 @@
          "• Taze kan ve/veya koyu kırmızı-vişne çürüğü"
         ]
        },
-       "id": "k3-11-c0156"
+       "id": "k3-11-c0150"
       },
       {
        "ses": "Daha önce melenayı gördük.",
@@ -2211,7 +2148,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0157"
+       "id": "k3-11-c0151"
       },
       {
        "ses": "Melena siyah ve katran gibiydi, çünkü kan bağırsakta uzun süre kalmıştı.",
@@ -2224,7 +2161,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0158"
+       "id": "k3-11-c0152"
       },
       {
        "ses": "Hematokezyada kan hızlı çıkar, bu yüzden rengini koruyabilir.",
@@ -2237,7 +2174,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0159"
+       "id": "k3-11-c0153"
       },
       {
        "ses": "Bu bulgu çoğunlukla alt sindirim sistemi kanamasını gösterir.",
@@ -2250,7 +2187,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0160"
+       "id": "k3-11-c0154"
       },
       {
        "ses": "Yani kalın bağırsak ve makat tarafını düşündürür.",
@@ -2263,7 +2200,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0161"
+       "id": "k3-11-c0155"
       },
       {
        "ses": "Ama bir tuzak var.",
@@ -2276,7 +2213,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0162"
+       "id": "k3-11-c0156"
       },
       {
        "ses": "Şiddetli bir üst sindirim sistemi kanaması da hematokezya yapabilir.",
@@ -2289,7 +2226,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0163"
+       "id": "k3-11-c0157"
       },
       {
        "ses": "Üst kanamada hız yüksekse kan koyulaşmaz; nedenini melena bölümünde gördün.",
@@ -2302,7 +2239,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0164"
+       "id": "k3-11-c0158"
       },
       {
        "ses": "Hematokezyayla gelen hastada önce hemodinamisine bak.",
@@ -2315,7 +2252,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0165"
+       "id": "k3-11-c0159"
       },
       {
        "ses": "Tansiyon düşükse ve nabız yüksekse üst kaynağı da akla getir.",
@@ -2328,7 +2265,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0166"
+       "id": "k3-11-c0160"
       },
       {
        "ses": "Öğrenci notunda iki satır işaretli: taze kan tanımı ve şiddetli üst kanama maddesi.",
@@ -2341,7 +2278,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0167"
+       "id": "k3-11-c0161"
       },
       {
        "ses": "Sınav için bu ikisini aklında tut.",
@@ -2354,7 +2291,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0168"
+       "id": "k3-11-c0162"
       }
      ],
      "id": "k3-11-p013"
@@ -2373,7 +2310,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0169"
+       "id": "k3-11-c0163"
       },
       {
        "ses": "Bu tablo, hastanın öyküsünden kanamanın kaynağını tahmin etmeyi öğretir.",
@@ -2386,7 +2323,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0170"
+       "id": "k3-11-c0164"
       },
       {
        "ses": "Her satırda önce bir kaynak, sonra o kaynağı düşündüren öykü vardır.",
@@ -2399,7 +2336,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0171"
+       "id": "k3-11-c0165"
       },
       {
        "ses": "Burun ve yutak kaynağı: Daha önce yutak bölgesine ışın tedavisi almışsa bu kaynak düşünülür.",
@@ -2412,7 +2349,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0172"
+       "id": "k3-11-c0166"
       },
       {
        "ses": "Yutak kanseri öyküsü de aynı şekilde işe yarar.",
@@ -2425,7 +2362,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0173"
+       "id": "k3-11-c0167"
       },
       {
        "ses": "Tekrarlayan burun kanaması da bu gruptadır.",
@@ -2438,7 +2375,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0174"
+       "id": "k3-11-c0168"
       },
       {
        "ses": "Akciğer kaynağı: Hasta kan öksürüyorsa kan akciğerden gelip yutulmuş olabilir.",
@@ -2451,7 +2388,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0175"
+       "id": "k3-11-c0169"
       },
       {
        "ses": "Yemek borusu ülseri: Mide asidinin yukarı kaçması, yani reflü, bunu düşündürür.",
@@ -2464,7 +2401,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0176"
+       "id": "k3-11-c0170"
       },
       {
        "ses": "Göğüste yanma, çok alkol ve yutarken ağrı da aynı yönü gösterir.",
@@ -2477,7 +2414,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0177"
+       "id": "k3-11-c0171"
       },
       {
        "ses": "Ayrıca hap yutmak ve burundan mideye sonda takılması yemek borusunu yaralayabilir.",
@@ -2490,7 +2427,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0178"
+       "id": "k3-11-c0172"
       },
       {
        "ses": "Yemek borusu kanseri: Yutma güçlüğü ve kilo kaybı olan hastada düşünülür.",
@@ -2503,7 +2440,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0179"
+       "id": "k3-11-c0173"
       },
       {
        "ses": "Barrett yemek borusu öyküsü de riski artırır.",
@@ -2516,7 +2453,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0180"
+       "id": "k3-11-c0174"
       },
       {
        "ses": "Barrett, yemek borusunun alt ucunun reflü yüzünden değişmesidir.",
@@ -2529,7 +2466,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0181"
+       "id": "k3-11-c0175"
       },
       {
        "ses": "Mallory-Weiss yırtığı: Önce çok alkol alıp sonra kusan hastada görülür.",
@@ -2542,7 +2479,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0182"
+       "id": "k3-11-c0176"
       },
       {
        "ses": "Kuvvetli kusma yemek borusunun ucunu yırtar.",
@@ -2555,7 +2492,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0183"
+       "id": "k3-11-c0177"
       },
       {
        "ses": "Öğrenci notuna göre bu yırtık gençlerde ve alkol kullananlarda sık görülür.",
@@ -2568,7 +2505,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0184"
+       "id": "k3-11-c0178"
       }
      ],
      "id": "k3-11-p014"
@@ -2587,7 +2524,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0185"
+       "id": "k3-11-c0179"
       },
       {
        "ses": "Hiyatal herni, midenin bir kısmının diyaframın yukarısına kaymasıdır.",
@@ -2600,7 +2537,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0186"
+       "id": "k3-11-c0180"
       },
       {
        "ses": "Varisler ve portal hipertansif gastropati: Kronik karaciğer hastalığı, siroz ya da aşırı kilo öyküsü olan hastada düşünülür.",
@@ -2613,7 +2550,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0187"
+       "id": "k3-11-c0181"
       },
       {
        "ses": "Mide anjiyodisplazisi: Aort darlığı olan hastada akla gelir.",
@@ -2626,7 +2563,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0188"
+       "id": "k3-11-c0182"
       },
       {
        "ses": "Kronik böbrek hastalığı ve sistemik skleroz da aynı yönü gösterir.",
@@ -2639,7 +2576,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0189"
+       "id": "k3-11-c0183"
       },
       {
        "ses": "Anjiyodisplazi, mide damarlarının bozuk ve kolay kanayan hâlidir.",
@@ -2652,7 +2589,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0190"
+       "id": "k3-11-c0184"
       }
      ],
      "id": "k3-11-p015"
@@ -2671,7 +2608,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0191"
+       "id": "k3-11-c0185"
       },
       {
        "ses": "Peptik ülser: Mide bakterisi olan Helicobacter pylori enfeksiyonu öyküsü önemlidir.",
@@ -2684,7 +2621,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0192"
+       "id": "k3-11-c0186"
       },
       {
        "ses": "Karnın üst orta kısmında rahatsızlık da tipiktir.",
@@ -2697,7 +2634,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0193"
+       "id": "k3-11-c0187"
       },
       {
        "ses": "Sık aspirin ya da diğer ağrı kesici kullanımı ve ülser öyküsü de bu gruptadır.",
@@ -2710,7 +2647,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0194"
+       "id": "k3-11-c0188"
       },
       {
        "ses": "Öğrenci notu burada açık: en sık neden peptik ülserdir.",
@@ -2723,7 +2660,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0195"
+       "id": "k3-11-c0189"
       },
       {
        "ses": "Notta bu satır daire içine alınmış.",
@@ -2736,7 +2673,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0196"
+       "id": "k3-11-c0190"
       },
       {
        "ses": "Mide kanseri: Çabuk doyma ve kilo kaybı öyküsü vardır.",
@@ -2749,7 +2686,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0197"
+       "id": "k3-11-c0191"
       },
       {
        "ses": "Primer aortoenterik fistül: Daha önce ameliyat olmamış hastada, nedensiz ve ağır bir kanamadır.",
@@ -2762,7 +2699,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0198"
+       "id": "k3-11-c0192"
       },
       {
        "ses": "Hastada karın aort damarında genişleme olabilir.",
@@ -2775,7 +2712,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0199"
+       "id": "k3-11-c0193"
       },
       {
        "ses": "Sekonder aortoenterik fistül: Karın aort genişlemesi için yapay damar yamasıyla ameliyat olmuş hastada görülür.",
@@ -2788,7 +2725,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0200"
+       "id": "k3-11-c0194"
       },
       {
        "ses": "Vater ampullası: Yakın zamanda endoskopik sfinkterotomi yapıldıysa düşünülür.",
@@ -2801,7 +2738,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0201"
+       "id": "k3-11-c0195"
       },
       {
        "ses": "Bu işlem, safra kanalının bağırsağa açıldığı yeri kesip genişletir.",
@@ -2814,7 +2751,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0202"
+       "id": "k3-11-c0196"
       },
       {
        "ses": "Safra yolları: Yakın zamanda karaciğer biyopsisi, kolanjiyografi ya da TIPS yapılmışsa akla gelir.",
@@ -2827,7 +2764,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0203"
+       "id": "k3-11-c0197"
       },
       {
        "ses": "Pankreas kanalları: Pankreatit, psödokist ya da yakın zamanda pankreas görüntülemesi olan hastada düşünülür.",
@@ -2840,7 +2777,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0204"
+       "id": "k3-11-c0198"
       }
      ],
      "id": "k3-11-p016"
@@ -2859,7 +2796,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0205"
+       "id": "k3-11-c0199"
       },
       {
        "ses": "Meckel divertikülü: Kırk yaş ve altında, nedeni açıklanamayan sindirim kanaması öyküsüdür.",
@@ -2872,7 +2809,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0206"
+       "id": "k3-11-c0200"
       },
       {
        "ses": "İnce ya da kalın bağırsak ülserleri: Enflamatuvar bağırsak hastalığı olan ya da aspirin ve ağrı kesici kullanan hastada olur.",
@@ -2885,7 +2822,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0207"
+       "id": "k3-11-c0201"
       },
       {
        "ses": "İnce bağırsak telanjiyektazisi: Sık burun kanaması ve Osler-Weber-Rendu hastalığı öyküsü vardır.",
@@ -2898,7 +2835,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0208"
+       "id": "k3-11-c0202"
       },
       {
        "ses": "İnce bağırsak anjiyodisplazisi: Altmış yaş üstünde, kronik kan kaybı ve demir eksikliği anemisi olan hastada görülür.",
@@ -2911,7 +2848,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0209"
+       "id": "k3-11-c0203"
       },
       {
        "ses": "Kolon divertikülozu: Karın ağrısı olmadan hematokezya olur.",
@@ -2924,7 +2861,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0210"
+       "id": "k3-11-c0204"
       },
       {
        "ses": "Daha önce divertikül tanısı da olabilir.",
@@ -2937,7 +2874,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0211"
+       "id": "k3-11-c0205"
       },
       {
        "ses": "Kolon neoplazisi: Bağırsak alışkanlığında değişiklik, kronik kanama ve kilo kaybı vardır.",
@@ -2950,7 +2887,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0212"
+       "id": "k3-11-c0206"
       },
       {
        "ses": "Kişide ya da ailede kolon neoplazisi öyküsü olabilir.",
@@ -2963,7 +2900,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0213"
+       "id": "k3-11-c0207"
       },
       {
        "ses": "İskemik kolit: Kalp-damar hastalığı olan hastada, karın ağrısıyla ya da ağrısız hematokezya yapar.",
@@ -2976,7 +2913,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0214"
+       "id": "k3-11-c0208"
       },
       {
        "ses": "Ülseratif kolit: Kanlı ishal, ailede enflamatuvar bağırsak hastalığı ya da kendinde ülseratif kolit öyküsü vardır.",
@@ -2989,7 +2926,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0215"
+       "id": "k3-11-c0209"
       }
      ],
      "id": "k3-11-p017"
@@ -3008,7 +2945,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0216"
+       "id": "k3-11-c0210"
       },
       {
        "ses": "Anal fissür: Makat ağrısıyla birlikte hematokezya olur.",
@@ -3021,7 +2958,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0217"
+       "id": "k3-11-c0211"
       },
       {
        "ses": "Şiddetli kabızlık da öyküde vardır.",
@@ -3034,7 +2971,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0218"
+       "id": "k3-11-c0212"
       },
       {
        "ses": "Hemoroid: Dışkılama sırasında kan damlaması tipiktir.",
@@ -3047,7 +2984,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0219"
+       "id": "k3-11-c0213"
       },
       {
        "ses": "Bağırsak alışkanlığı normal olduğu hâlde hematokezya da olabilir.",
@@ -3060,7 +2997,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0220"
+       "id": "k3-11-c0214"
       },
       {
        "ses": "Polipektomi sonrası ülser: Yakın zamanda polipli kolonoskopi yapılmıştır.",
@@ -3073,7 +3010,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0221"
+       "id": "k3-11-c0215"
       },
       {
        "ses": "Pıhtı önleyici ya da trombosit önleyici ilaç kullanımı da risktir.",
@@ -3086,7 +3023,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0222"
+       "id": "k3-11-c0216"
       },
       {
        "ses": "Kolon ya da ince bağırsak anjiyoektazisi: Yetmiş yaş üstü, kalp-damar hastalığı olan, demir eksikliği anemisiyle gelen hastadır.",
@@ -3099,7 +3036,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0223"
+       "id": "k3-11-c0217"
       },
       {
        "ses": "Kanama şiddeti değişkendir.",
@@ -3112,7 +3049,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0224"
+       "id": "k3-11-c0218"
       },
       {
        "ses": "Anastomoz ülseri: Daha önce bağırsak ameliyatı geçirmiş hastadır.",
@@ -3125,7 +3062,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0225"
+       "id": "k3-11-c0219"
       },
       {
        "ses": "Radyasyon enteriti ya da proktiti: Karına ışın tedavisi alma öyküsü vardır.",
@@ -3138,7 +3075,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0226"
+       "id": "k3-11-c0220"
       }
      ],
      "id": "k3-11-p018"
@@ -3157,7 +3094,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0227"
+       "id": "k3-11-c0221"
       },
       {
        "ses": "Soldaki tablo, ağır üst sindirim kanamasının nedenlerini yüzdeyle gösterir.",
@@ -3170,7 +3107,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0228"
+       "id": "k3-11-c0222"
       },
       {
        "ses": "Sağdaki ise ağır hematokezyanın kolon nedenlerini gösterir.",
@@ -3183,7 +3120,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0229"
+       "id": "k3-11-c0223"
       },
       {
        "ses": "Öğrenci notunda sol tablo üst GİS, sağ tablo alt GİS diye işaretlenmiş.",
@@ -3196,7 +3133,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0230"
+       "id": "k3-11-c0224"
       },
       {
        "ses": "Üst kanama nedenleri, sıklık sırasıyla şöyledir.",
@@ -3209,7 +3146,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0231"
+       "id": "k3-11-c0225"
       },
       {
        "ses": "Peptik ülser yüzde otuz beş ile en başta gelir.",
@@ -3222,7 +3159,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0232"
+       "id": "k3-11-c0226"
       },
       {
        "ses": "Yani üst kanamaların yaklaşık üçte birinden fazlasıdır.",
@@ -3235,7 +3172,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0233"
+       "id": "k3-11-c0227"
       },
       {
        "ses": "Yemek borusu ya da mide varisleri yüzde yirmi iki ile ikinci gelir.",
@@ -3248,7 +3185,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0234"
+       "id": "k3-11-c0228"
       },
       {
        "ses": "Portal hipertansiyona bağlı lezyonlar yüzde dört virgül altı ve özofajit yüzde dört virgül altı olarak yazılmış.",
@@ -3261,7 +3198,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0235"
+       "id": "k3-11-c0229"
       },
       {
        "ses": "Anjiyoektazi ve Mallory-Weiss yırtığı yüzde dörder sıklıktadır.",
@@ -3274,7 +3211,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0236"
+       "id": "k3-11-c0230"
       },
       {
        "ses": "Notta Mallory-Weiss yanına gençlerde ve alkolde sık diye yazılmış.",
@@ -3287,7 +3224,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0237"
+       "id": "k3-11-c0231"
       },
       {
        "ses": "Dieulafoy lezyonu yüzde üç virgül iki ve üst sindirim sistemi tümörü yüzde üç virgül bir sıklıktadır.",
@@ -3300,7 +3237,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0238"
+       "id": "k3-11-c0232"
       },
       {
        "ses": "Burun kanaması yüzde iki virgül iki, erozyonlar yüzde bir virgül iki'dir.",
@@ -3313,7 +3250,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0239"
+       "id": "k3-11-c0233"
       },
       {
        "ses": "Nedeni bulunamayan hastalar yüzde yedi virgül üç'tür.",
@@ -3326,7 +3263,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0240"
+       "id": "k3-11-c0234"
       },
       {
        "ses": "Öğrenci notunda peptik ülser, varis, portal hipertansif lezyon, özofajit ve anjiyoektazi işaretlenmiş.",
@@ -3339,7 +3276,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0241"
+       "id": "k3-11-c0235"
       }
      ],
      "id": "k3-11-p019"
@@ -3358,7 +3295,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0242"
+       "id": "k3-11-c0236"
       },
       {
        "ses": "En yeni çalışma UCLA CURE adlı çalışmadır.",
@@ -3371,7 +3308,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0243"
+       "id": "k3-11-c0237"
       },
       {
        "ses": "Divertikülozis her üç çalışmada da en başta, yaklaşık yüzde otuz ile otuz üç arasındadır.",
@@ -3384,7 +3321,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0244"
+       "id": "k3-11-c0238"
       },
       {
        "ses": "Kolon kanseri ve polipler yüzde beş ile yirmi bir arasında değişir.",
@@ -3397,7 +3334,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0245"
+       "id": "k3-11-c0239"
       },
       {
        "ses": "Kolit eski çalışmalarda yüzde on yedidir.",
@@ -3410,7 +3347,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0246"
+       "id": "k3-11-c0240"
       },
       {
        "ses": "İskemik kolit yeni çalışmada yüzde on bir virgül dokuz'dur.",
@@ -3423,7 +3360,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0247"
+       "id": "k3-11-c0241"
       },
       {
        "ses": "Hemoroid yüzde on virgül üç, rektal ülser yüzde sekiz virgül dört'tür.",
@@ -3436,7 +3373,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0248"
+       "id": "k3-11-c0242"
       },
       {
        "ses": "Polipektomi sonrası ülser yüzde yedi virgül sekiz, anjiyoektazi yüzde beş, radyasyon koliti yüzde iki virgül iki'dir.",
@@ -3449,7 +3386,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0249"
+       "id": "k3-11-c0243"
       },
       {
        "ses": "Kolon anastomoz ülseri yüzde iki virgül bir, enflamatuvar bağırsak hastalığı yüzde üç virgül altı'dır.",
@@ -3462,7 +3399,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0250"
+       "id": "k3-11-c0244"
       },
       {
        "ses": "Öğrenci notunda divertikülozis, kolon kanseri ve polipler, kolit ve iskemik kolit işaretlenmiş.",
@@ -3475,7 +3412,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0251"
+       "id": "k3-11-c0245"
       },
       {
        "ses": "Bu yüzden klinikte kanayan hastada sıklığa göre düşün.",
@@ -3488,7 +3425,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0252"
+       "id": "k3-11-c0246"
       },
       {
        "ses": "Üst kanamada önce peptik ülseri, sonra varisi ara.",
@@ -3501,7 +3438,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0253"
+       "id": "k3-11-c0247"
       },
       {
        "ses": "Alt kanamada önce divertikülozisi düşün.",
@@ -3514,7 +3451,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0254"
+       "id": "k3-11-c0248"
       }
      ],
      "id": "k3-11-p020"
@@ -3533,7 +3470,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0255"
+       "id": "k3-11-c0249"
       },
       {
        "ses": "Sol grafik, ağır üst kanamanın nedenlerinin zaman içinde değiştiğini gösterir.",
@@ -3546,7 +3483,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0256"
+       "id": "k3-11-c0250"
       },
       {
        "ses": "Bin dokuz yüz seksen üç ile doksan iki arasında incelenen hastalarda ülser yüzde elli dokuzdur.",
@@ -3559,7 +3496,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0257"
+       "id": "k3-11-c0251"
       },
       {
        "ses": "İki bin ile iki bin sekiz arasında ise ülser yüzde otuz üçe düşmüştür.",
@@ -3572,7 +3509,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0258"
+       "id": "k3-11-c0252"
       },
       {
        "ses": "Varis oranı yüzde on ikiden yüzde on yediye çıkmıştır.",
@@ -3585,7 +3522,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0259"
+       "id": "k3-11-c0253"
       },
       {
        "ses": "Diğer nedenler yüzde yirmi ikiden yüzde otuz dokuza çıkmıştır.",
@@ -3598,7 +3535,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0260"
+       "id": "k3-11-c0254"
       },
       {
        "ses": "Tanı konamayan ya da birden fazla lezyonu olan hastalar yüzde yediden yüzde on bire çıkmıştır.",
@@ -3611,7 +3548,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0261"
+       "id": "k3-11-c0255"
       },
       {
        "ses": "Yani ağır üst kanama sayısı ve ülser payı zamanla azalmıştır.",
@@ -3624,7 +3561,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0262"
+       "id": "k3-11-c0256"
       },
       {
        "ses": "Sağ grafik, ağır hematokezyanın kaynağını gösterir.",
@@ -3637,7 +3574,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0263"
+       "id": "k3-11-c0257"
       },
       {
        "ses": "Yüzde yetmiş beşi kolondandır.",
@@ -3650,7 +3587,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0264"
+       "id": "k3-11-c0258"
       },
       {
        "ses": "Yüzde on yedisi üst sindirim sistemindendir.",
@@ -3663,7 +3600,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0265"
+       "id": "k3-11-c0259"
       },
       {
        "ses": "Yani yemek borusu, mide ya da onikiparmak bağırsağı kaynaklıdır.",
@@ -3676,7 +3613,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0266"
+       "id": "k3-11-c0260"
       },
       {
        "ses": "İnce bağırsak kaynaklı olanlar yüzde beştir.",
@@ -3689,7 +3626,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0267"
+       "id": "k3-11-c0261"
       },
       {
        "ses": "Kaynağı bulunamayan hastalar yüzde üçtür.",
@@ -3702,7 +3639,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0268"
+       "id": "k3-11-c0262"
       },
       {
        "ses": "Klinikte hematokezyalı her hastada kolonu önce düşünürüz.",
@@ -3715,7 +3652,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0269"
+       "id": "k3-11-c0263"
       },
       {
        "ses": "Ama her altıncı hastada kaynak üsttür, bunu unutma.",
@@ -3728,7 +3665,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0270"
+       "id": "k3-11-c0264"
       }
      ],
      "id": "k3-11-p021"
@@ -3747,7 +3684,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0271"
+       "id": "k3-11-c0265"
       },
       {
        "ses": "A resmi şiddetli reflü özofajitidir.",
@@ -3760,7 +3697,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0272"
+       "id": "k3-11-c0266"
       },
       {
        "ses": "Mukozada ülserler vardır ve mukoza kolay kanar.",
@@ -3773,7 +3710,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0273"
+       "id": "k3-11-c0267"
       },
       {
        "ses": "B resmi sitomegalovirüs özofajitidir.",
@@ -3786,7 +3723,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0274"
+       "id": "k3-11-c0268"
       },
       {
        "ses": "C resmi herpes simpleks virüsü özofajitidir.",
@@ -3799,7 +3736,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0275"
+       "id": "k3-11-c0269"
       },
       {
        "ses": "Ülserler sığdır ve hedef tahtası gibi görünür.",
@@ -3812,7 +3749,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0276"
+       "id": "k3-11-c0270"
       },
       {
        "ses": "D resmi Candida özofajitidir.",
@@ -3825,7 +3762,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0277"
+       "id": "k3-11-c0271"
       },
       {
        "ses": "Yemek borusu duvarına yapışmış beyaz plaklar görülür.",
@@ -3838,7 +3775,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0278"
+       "id": "k3-11-c0272"
       },
       {
        "ses": "Bu yüzden endoskopi görüntüsüyle nedeni ayırırsın.",
@@ -3851,7 +3788,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0279"
+       "id": "k3-11-c0273"
       },
       {
        "ses": "Beyaz plaklar mantarı, hedef tahtası görünümü herpesi düşündürür.",
@@ -3864,7 +3801,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0280"
+       "id": "k3-11-c0274"
       }
      ],
      "id": "k3-11-p022"
@@ -3884,7 +3821,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0281"
+       "id": "k3-11-c0275"
       },
       {
        "ses": "Çok sayıda kanlı dışkılama ve baş dönmesi var.",
@@ -3897,7 +3834,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0282"
+       "id": "k3-11-c0276"
       },
       {
        "ses": "Tansiyonu düşük, nabzı yüksek.",
@@ -3910,7 +3847,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0283"
+       "id": "k3-11-c0277"
       },
       {
        "ses": "Tanın ne?",
@@ -3923,7 +3860,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0284"
+       "id": "k3-11-c0278"
       },
       {
        "ses": "Bu hematokezyadır ve hasta hemodinamik olarak bozuktur.",
@@ -3936,7 +3873,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0285"
+       "id": "k3-11-c0279"
       },
       {
        "ses": "İlk ne yaparsın?",
@@ -3949,7 +3886,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0286"
+       "id": "k3-11-c0280"
       },
       {
        "ses": "Önce damar yolu açıp sıvı verirsin, sonra hemoglobini izlersin.",
@@ -3962,7 +3899,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0287"
+       "id": "k3-11-c0281"
       },
       {
        "ses": "Kaynak hakkında ne düşünürsün?",
@@ -3975,7 +3912,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0288"
+       "id": "k3-11-c0282"
       },
       {
        "ses": "Hematokezya genellikle alt kaynağı düşündürür, ama hasta şokta olduğu için şiddetli üst kanamayı da dışlamazsın.",
@@ -3988,7 +3925,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0289"
+       "id": "k3-11-c0283"
       },
       {
        "ses": "Bu hastada yaş ve sıklık tablosu da yol gösterir.",
@@ -4001,7 +3938,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0290"
+       "id": "k3-11-c0284"
       },
       {
        "ses": "Alt kanamada divertikülozis en sık nedendir.",
@@ -4014,11 +3951,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0291"
+       "id": "k3-11-c0285"
       },
       {
-       "ses": "Seçeneklerde peptik ülser ve divertikülozis varsa, hastanın tansiyonuna bakarak karar verirsin.",
-       "ekran": "Seçeneklerde peptik ülser ve divertikülozis varsa, hastanın tansiyonuna bakarak karar verirsin.",
+       "ses": "Peptik ülser ile divertikülozis arasında kararı hastanın tansiyonuna bakarak verirsin.",
+       "ekran": "Peptik ülser ile divertikülozis arasında kararı hastanın tansiyonuna bakarak verirsin.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -4027,11 +3964,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0292"
+       "id": "k3-11-c0286"
       },
       {
-       "ses": "Karıştırılan şık, hematokeziyi her zaman kolon kaynağına bağlamaktır.",
-       "ekran": "Karıştırılan şık, hematokeziyi her zaman kolon kaynağına bağlamaktır.",
+       "ses": "Sık karıştırılan: hematokezyayı her zaman kolon kaynağına bağlamak.",
+       "ekran": "Sık karıştırılan: hematokezyayı her zaman kolon kaynağına bağlamak.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -4040,7 +3977,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0293"
+       "id": "k3-11-c0287"
       },
       {
        "ses": "Bu yanlıştır, çünkü hızlı üst kanama da kırmızı kan çıkarır.",
@@ -4053,7 +3990,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0294"
+       "id": "k3-11-c0288"
       }
      ],
      "id": "k3-11-p023"
@@ -4078,7 +4015,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0295"
+       "id": "k3-11-c0289"
       },
       {
        "ses": "İlk resimde yemek borusunda özofagus varisleri var.",
@@ -4091,7 +4028,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0296"
+       "id": "k3-11-c0290"
       },
       {
        "ses": "Varis, damarın şişip kıvrılarak yumru gibi çıkmasıdır.",
@@ -4104,7 +4041,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0297"
+       "id": "k3-11-c0291"
       },
       {
        "ses": "Resimde mor ve kırmızı, birbirine sarılmış şişkin damarlar görülür.",
@@ -4117,7 +4054,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0298"
+       "id": "k3-11-c0292"
       },
       {
        "ses": "Bu damarlar yemek borusunun iç yüzünde, ince bir örtünün hemen altındadır.",
@@ -4130,7 +4067,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0299"
+       "id": "k3-11-c0293"
       },
       {
        "ses": "Bu yüzden kolayca yırtılır ve kanar.",
@@ -4143,7 +4080,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0300"
+       "id": "k3-11-c0294"
       },
       {
        "ses": "Varis kanaması en çok siroz hastalarında görülür.",
@@ -4156,7 +4093,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0301"
+       "id": "k3-11-c0295"
       },
       {
        "ses": "Siroz, karaciğerin sertleşip bozulmasıdır.",
@@ -4169,7 +4106,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0302"
+       "id": "k3-11-c0296"
       },
       {
        "ses": "Hasta hem kan kusar, yani hematemez yapar, hem de siyah dışkı, yani melena yapar.",
@@ -4182,7 +4119,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0303"
+       "id": "k3-11-c0297"
       },
       {
        "ses": "Bu tablo üst sindirim sistemi kanamasıdır.",
@@ -4195,7 +4132,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0304"
+       "id": "k3-11-c0298"
       },
       {
        "ses": "Klinikte siroz hastasında kan kusma duyunca önce varisi düşünürsün.",
@@ -4208,7 +4145,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0305"
+       "id": "k3-11-c0299"
       }
      ],
      "id": "k3-11-p024"
@@ -4227,7 +4164,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0306"
+       "id": "k3-11-c0300"
       },
       {
        "ses": "Buna Mallory-Weiss yırtığı denir.",
@@ -4240,7 +4177,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0307"
+       "id": "k3-11-c0301"
       },
       {
        "ses": "Yırtık yalnız en üst tabakada, yani mukozadadır.",
@@ -4253,7 +4190,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0308"
+       "id": "k3-11-c0302"
       },
       {
        "ses": "Resimde yırtığın kenarı kırmızı, kanlı bir çizgi gibi görünür.",
@@ -4266,7 +4203,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0309"
+       "id": "k3-11-c0303"
       },
       {
        "ses": "Hasta genellikle önce şiddetle kusar, sonra kan getirir.",
@@ -4279,7 +4216,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0310"
+       "id": "k3-11-c0304"
       },
       {
        "ses": "Öğrenci notunda bu tablo kusma ve alkolle birlikte yazılmıştır.",
@@ -4292,7 +4229,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0311"
+       "id": "k3-11-c0305"
       },
       {
        "ses": "Yani alkol alan ve kusan hastada kanlı kusmuk gelirse bu yırtığı düşünürsün.",
@@ -4305,7 +4242,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0312"
+       "id": "k3-11-c0306"
       },
       {
        "ses": "Varisten farkı şudur: hastada siroz öyküsü yoktur, yırtık kusmanın baskısıyla oluşur.",
@@ -4318,7 +4255,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0313"
+       "id": "k3-11-c0307"
       }
      ],
      "id": "k3-11-p025"
@@ -4337,7 +4274,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0314"
+       "id": "k3-11-c0308"
       },
       {
        "ses": "Resmin A bölümünde midenin üst kısmında, fundusta büyük varisler görünür.",
@@ -4350,7 +4287,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0315"
+       "id": "k3-11-c0309"
       },
       {
        "ses": "B bölümünde aynı varisin üstünde küçük kırmızı bir nokta ve bir ok vardır.",
@@ -4363,7 +4300,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0316"
+       "id": "k3-11-c0310"
       },
       {
        "ses": "Bu nokta, varisin yakın zamanda kanadığını gösteren izdir.",
@@ -4376,7 +4313,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0317"
+       "id": "k3-11-c0311"
       },
       {
        "ses": "Öğrenci notu buna kırmızı nokta, yani red spot diyor.",
@@ -4389,7 +4326,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0318"
+       "id": "k3-11-c0312"
       },
       {
        "ses": "Endoskopide kırmızı nokta görmek, bu varisin kanamaya yatkın olduğunu söyler.",
@@ -4402,7 +4339,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0319"
+       "id": "k3-11-c0313"
       },
       {
        "ses": "Böylece yemek borusunda olduğu gibi midede de varis kanayabilir.",
@@ -4415,7 +4352,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0320"
+       "id": "k3-11-c0314"
       }
      ],
      "id": "k3-11-p026"
@@ -4434,7 +4371,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0321"
+       "id": "k3-11-c0315"
       },
       {
        "ses": "Bu sınıflamanın adı Forrest sınıflamasıdır.",
@@ -4447,7 +4384,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0322"
+       "id": "k3-11-c0316"
       },
       {
        "ses": "Bu sayfada ülserin görünümüne göre Forrest bira, birb, ikia, ikib, ikic ve üç evreleri bir çizimde sıralanır.",
@@ -4460,7 +4397,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0323"
+       "id": "k3-11-c0317"
       },
       {
        "ses": "Sınıflamanın amacı, yaranın üstündeki kanama izine bakıp tekrar kanama riskini anlamaktır.",
@@ -4473,7 +4410,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0324"
+       "id": "k3-11-c0318"
       }
      ],
      "id": "k3-11-p027"
@@ -4492,7 +4429,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0325"
+       "id": "k3-11-c0319"
       },
       {
        "ses": "Bunlara yakın zamanda kanamış ülserin izleri, yani stigmata denir.",
@@ -4505,7 +4442,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0326"
+       "id": "k3-11-c0320"
       },
       {
        "ses": "A resminde yaradan fışkırır gibi aktif kanama vardır.",
@@ -4518,7 +4455,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0327"
+       "id": "k3-11-c0321"
       },
       {
        "ses": "B resminde görülen damar, yani görünür damar, yanında bir pıhtıyla durur.",
@@ -4531,7 +4468,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0328"
+       "id": "k3-11-c0322"
       },
       {
        "ses": "C resminde yaranın üstüne yapışmış bir pıhtı vardır.",
@@ -4544,7 +4481,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0329"
+       "id": "k3-11-c0323"
       },
       {
        "ses": "D resminde yıkadıktan sonra yaranın ortasında hafif sızıntı kalır.",
@@ -4557,7 +4494,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0330"
+       "id": "k3-11-c0324"
       },
       {
        "ses": "Bu resimde ne pıhtı ne de görünür damar vardır.",
@@ -4570,7 +4507,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0331"
+       "id": "k3-11-c0325"
       },
       {
        "ses": "Resimde D, Forrest birb olarak işaretlenmiştir.",
@@ -4583,7 +4520,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0332"
+       "id": "k3-11-c0326"
       }
      ],
      "id": "k3-11-p028"
@@ -4602,7 +4539,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0333"
+       "id": "k3-11-c0327"
       },
       {
        "ses": "Ektazi, küçük damarların kalıcı olarak genişlemesidir.",
@@ -4615,7 +4552,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0334"
+       "id": "k3-11-c0328"
       },
       {
        "ses": "A resminde midenin çıkışında, antrumda ince kırmızı çizgiler vardır.",
@@ -4628,7 +4565,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0335"
+       "id": "k3-11-c0329"
       },
       {
        "ses": "Çizgiler karpuz kabuğuna benzediği için buna karpuz mide denir.",
@@ -4641,7 +4578,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0336"
+       "id": "k3-11-c0330"
       },
       {
        "ses": "B resminde aynı damar genişlemesi çekumda, yani kalın bağırsağın başında görülür.",
@@ -4654,7 +4591,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0337"
+       "id": "k3-11-c0331"
       },
       {
        "ses": "C resminde prostat kanseri tedavisi görmüş hastada rektumda ışınlamaya bağlı ektazi görülür.",
@@ -4667,7 +4604,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0338"
+       "id": "k3-11-c0332"
       },
       {
        "ses": "Öğrenci notuna göre bu damar genişlemeleri ciddi kan kaybı yapabilir.",
@@ -4680,7 +4617,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0339"
+       "id": "k3-11-c0333"
       },
       {
        "ses": "Klinikte yaşlı bir hastada nedeni bulunamayan kanamada ektazileri de akla getirirsin.",
@@ -4693,7 +4630,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0340"
+       "id": "k3-11-c0334"
       }
      ],
      "id": "k3-11-p029"
@@ -4712,7 +4649,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0341"
+       "id": "k3-11-c0335"
       },
       {
        "ses": "A resminde jejunumda, yani ince bağırsağın bir bölümünde, fışkıran bir kanama vardır.",
@@ -4725,7 +4662,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0342"
+       "id": "k3-11-c0336"
       },
       {
        "ses": "Ama altında bir yara ya da mukoza bozukluğu yoktur.",
@@ -4738,7 +4675,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0343"
+       "id": "k3-11-c0337"
       },
       {
        "ses": "B resmi mikroskop görüntüsüdür ve mide dokusunu gösterir.",
@@ -4751,7 +4688,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0344"
+       "id": "k3-11-c0338"
       },
       {
        "ses": "Oklar, mukozanın hemen altında kalın çaplı bir damarı işaret eder.",
@@ -4764,7 +4701,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0345"
+       "id": "k3-11-c0339"
       },
       {
        "ses": "Bu damar normalde incelmesi gerekirken kalın kalmıştır.",
@@ -4777,7 +4714,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0346"
+       "id": "k3-11-c0340"
       },
       {
        "ses": "Öğrenci notu bunu submukozal yerleşimli arteriyol kanaması olarak yazmıştır.",
@@ -4790,7 +4727,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0347"
+       "id": "k3-11-c0341"
       },
       {
        "ses": "Yani kanayan şey yara değil, mukozanın altında duran kalın bir atardamardır.",
@@ -4803,7 +4740,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0348"
+       "id": "k3-11-c0342"
       },
       {
        "ses": "Bu yüzden endoskopide yara görmediğin halde şiddetli kanama görebilirsin.",
@@ -4816,7 +4753,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0349"
+       "id": "k3-11-c0343"
       }
      ],
      "id": "k3-11-p030"
@@ -4835,7 +4772,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0350"
+       "id": "k3-11-c0344"
       },
       {
        "ses": "İleit, ince bağırsağın son kısmı olan ileumun iltihaplanmasıdır.",
@@ -4848,7 +4785,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0351"
+       "id": "k3-11-c0345"
       },
       {
        "ses": "Resimde bağırsak yüzeyi kırmızı, kabarık ve düzensizdir.",
@@ -4861,7 +4798,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0352"
+       "id": "k3-11-c0346"
       },
       {
        "ses": "Bu da alt sindirim kanamasında bağırsak iltihabının bir neden olabileceğini hatırlatır.",
@@ -4874,7 +4811,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0353"
+       "id": "k3-11-c0347"
       }
      ],
      "id": "k3-11-p031"
@@ -4894,7 +4831,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0354"
+       "id": "k3-11-c0348"
       },
       {
        "ses": "Yıllardır alkol kullanıyor ve siroz tanısı var.",
@@ -4907,7 +4844,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0355"
+       "id": "k3-11-c0349"
       },
       {
        "ses": "Soru şudur: kanamanın en olası kaynağı nedir?",
@@ -4920,7 +4857,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0356"
+       "id": "k3-11-c0350"
       },
       {
        "ses": "Cevap yemek borusu ya da mide varisidir.",
@@ -4933,7 +4870,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0357"
+       "id": "k3-11-c0351"
       },
       {
        "ses": "Neden: sirozlu hastada kan kusma önce varisi düşündürür.",
@@ -4946,7 +4883,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0358"
+       "id": "k3-11-c0352"
       },
       {
        "ses": "Kusmadan sonra kan gelen ama sirozu olmayan bir hastada ise Mallory-Weiss yırtığını düşünürsün.",
@@ -4959,7 +4896,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0359"
+       "id": "k3-11-c0353"
       },
       {
        "ses": "Çünkü orada kanamanın kaynağı varis değil, mukozadaki yırtıktır.",
@@ -4972,7 +4909,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0360"
+       "id": "k3-11-c0354"
       }
      ],
      "id": "k3-11-p032"
@@ -4997,7 +4934,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0361"
+       "id": "k3-11-c0355"
       },
       {
        "ses": "Bunlara divertikül denir.",
@@ -5010,7 +4947,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0362"
+       "id": "k3-11-c0356"
       },
       {
        "ses": "Görüntüde kalın bağırsak içinde birkaç divertikül ağzı görünüyor.",
@@ -5023,7 +4960,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0363"
+       "id": "k3-11-c0357"
       },
       {
        "ses": "Her biri duvardaki küçük bir çukur gibidir.",
@@ -5036,7 +4973,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0364"
+       "id": "k3-11-c0358"
       },
       {
        "ses": "Divertikül özellikle elli yaşın üstündeki kişilerde görülür.",
@@ -5049,7 +4986,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0365"
+       "id": "k3-11-c0359"
       },
       {
        "ses": "Divertiküller kanayabilir, delinebilir ya da iltihaplanabilir.",
@@ -5062,7 +4999,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0366"
+       "id": "k3-11-c0360"
       },
       {
        "ses": "İltihaplanmasına divertikülit denir.",
@@ -5075,7 +5012,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0367"
+       "id": "k3-11-c0361"
       },
       {
        "ses": "Bu komplikasyonlar ileride genel cerrahi ve gastroenteroloji stajında ayrıntılı anlatılacak.",
@@ -5088,7 +5025,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0368"
+       "id": "k3-11-c0362"
       },
       {
        "ses": "Öğrenci notuna göre divertikül, toplumda en sık alt gastrointestinal sistem kanaması nedenidir.",
@@ -5101,7 +5038,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0369"
+       "id": "k3-11-c0363"
       },
       {
        "ses": "Yani alt kanamalı yaşlı hastada ilk akla gelecek hastalıklardan biri budur.",
@@ -5114,7 +5051,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0370"
+       "id": "k3-11-c0364"
       }
      ],
      "id": "k3-11-p033"
@@ -5133,7 +5070,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0371"
+       "id": "k3-11-c0365"
       },
       {
        "ses": "Ok, kanama noktasını gösteriyor.",
@@ -5146,7 +5083,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0372"
+       "id": "k3-11-c0366"
       },
       {
        "ses": "Görüntü, rektumun geriye kıvrık bakışıyla alınmış.",
@@ -5159,7 +5096,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0373"
+       "id": "k3-11-c0367"
       },
       {
        "ses": "Kanama makat kanalının hemen üstünden geliyor.",
@@ -5172,7 +5109,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0374"
+       "id": "k3-11-c0368"
       },
       {
        "ses": "Hemoroid de alt kanamanın tanıyacağın bir diğer nedenidir.",
@@ -5185,7 +5122,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0375"
+       "id": "k3-11-c0369"
       },
       {
        "ses": "Alt kanamada kaynağı görmek için bağırsağa kamerayla bakılır.",
@@ -5198,7 +5135,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0376"
+       "id": "k3-11-c0370"
       }
      ],
      "id": "k3-11-p034"
@@ -5217,7 +5154,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0377"
+       "id": "k3-11-c0371"
       },
       {
        "ses": "Yani kanamalı hastaya ilk ne yapacağını öğreneceksin.",
@@ -5230,7 +5167,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0378"
+       "id": "k3-11-c0372"
       }
      ],
      "id": "k3-11-p035"
@@ -5249,7 +5186,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0379"
+       "id": "k3-11-c0373"
       },
       {
        "ses": "Bunun için üst kanamada hazır skorlar kullanılır.",
@@ -5262,7 +5199,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0380"
+       "id": "k3-11-c0374"
       },
       {
        "ses": "Tabloda üç skor var: Glasgow-Blatchford, AIMS altmış beş ve Rockall.",
@@ -5275,7 +5212,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0381"
+       "id": "k3-11-c0375"
       },
       {
        "ses": "Hoca bu skorların adlarını bileceğimizi söyledi.",
@@ -5288,7 +5225,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0382"
+       "id": "k3-11-c0376"
       },
       {
        "ses": "Parametreleri de bilmemiz gerekiyor.",
@@ -5301,7 +5238,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0383"
+       "id": "k3-11-c0377"
       },
       {
        "ses": "Öğrenci notu da limitleri bilmeyi hatırlatıyor.",
@@ -5314,11 +5251,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0384"
+       "id": "k3-11-c0378"
       },
       {
-       "ses": "Glasgow-Blatchford skorunda kan üre azotu yükseldikçe puan artar.",
-       "ekran": "Glasgow-Blatchford skorunda kan üre azotu yükseldikçe puan artar.",
+       "ses": "Glasgow-Blatchford skorunda BUN, yani kan üre azotu, yükseldikçe puan artar.",
+       "ekran": "Glasgow-Blatchford skorunda BUN, yani kan üre azotu, yükseldikçe puan artar.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5327,11 +5264,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0385"
+       "id": "k3-11-c0379"
       },
       {
-       "ses": "Altı virgül beşten başlar, yirmi beşin üstünde altı puana çıkar.",
-       "ekran": "Altı virgül beşten başlar, yirmi beşin üstünde altı puana çıkar.",
+       "ses": "BUN altı virgül beş ile yedi virgül dokuz arasında iki puandır.",
+       "ekran": "BUN altı virgül beş ile yedi virgül dokuz arasında iki puandır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5340,7 +5277,46 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0386"
+       "id": "k3-11-c0380"
+      },
+      {
+       "ses": "Sekiz ile dokuz virgül dokuz arasında üç puandır.",
+       "ekran": "Sekiz ile dokuz virgül dokuz arasında üç puandır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0381"
+      },
+      {
+       "ses": "On ile yirmi beş arasında dört puandır.",
+       "ekran": "On ile yirmi beş arasında dört puandır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0382"
+      },
+      {
+       "ses": "Yirmi beşin üstünde altı puana çıkar.",
+       "ekran": "Yirmi beşin üstünde altı puana çıkar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0383"
       },
       {
        "ses": "Hemoglobin düştükçe puan artar.",
@@ -5353,7 +5329,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0387"
+       "id": "k3-11-c0384"
       },
       {
        "ses": "Erkekte on iki ile on iki virgül dokuz arası bir puandır.",
@@ -5366,7 +5342,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0388"
+       "id": "k3-11-c0385"
       },
       {
        "ses": "Erkekte on ile on bir virgül dokuz arası üç puandır.",
@@ -5379,7 +5355,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0389"
+       "id": "k3-11-c0386"
       },
       {
        "ses": "Her iki cinsiyette on altı altında altı puandır.",
@@ -5392,7 +5368,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0390"
+       "id": "k3-11-c0387"
       },
       {
        "ses": "Kadında on ile on bir virgül dokuz arası bir puandır.",
@@ -5405,7 +5381,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0391"
+       "id": "k3-11-c0388"
       },
       {
        "ses": "Sistolik kan basıncı yüz ile yüz dokuz arasında bir, doksan ile doksan dokuz arasında iki, doksanın altında üç puandır.",
@@ -5418,8 +5394,14 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0392"
-      },
+       "id": "k3-11-c0389"
+      }
+     ],
+     "id": "k3-11-p036"
+    },
+    {
+     "sayfa": 28,
+     "cumleler": [
       {
        "ses": "Diğer risk bulguları nabzın dakikada yüz ve üstü olması, melena, senkop, karaciğer hastalığı ve kalp yetmezliğidir.",
        "ekran": "Diğer risk bulguları nabzın dakikada yüz ve üstü olması, melena, senkop, karaciğer hastalığı ve kalp yetmezliğidir.",
@@ -5431,14 +5413,8 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0393"
-      }
-     ],
-     "id": "k3-11-p036"
-    },
-    {
-     "sayfa": 28,
-     "cumleler": [
+       "id": "k3-11-c0390"
+      },
       {
        "ses": "Melena bir puan, senkop iki puan, karaciğer hastalığı iki puan, kalp yetmezliği iki puandır.",
        "ekran": "Melena bir puan, senkop iki puan, karaciğer hastalığı iki puan, kalp yetmezliği iki puandır.",
@@ -5450,7 +5426,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0394"
+       "id": "k3-11-c0391"
       },
       {
        "ses": "AIMS altmış beş daha kısadır.",
@@ -5463,7 +5439,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0395"
+       "id": "k3-11-c0392"
       },
       {
        "ses": "AIMS altmış beş beş ölçütten oluşur ve her biri bir puandır.",
@@ -5476,7 +5452,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0396"
+       "id": "k3-11-c0393"
       },
       {
        "ses": "Yaş altmış beşin üstündedir.",
@@ -5489,11 +5465,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0397"
+       "id": "k3-11-c0394"
       },
       {
-       "ses": "Sistolik kan basıncı doksanın altındadır.",
-       "ekran": "Sistolik kan basıncı doksanın altındadır.",
+       "ses": "SKB, yani sistolik kan basıncı, doksan milimetre civanın altındadır.",
+       "ekran": "SKB, yani sistolik kan basıncı, doksan milimetre civanın altındadır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5502,7 +5478,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0398"
+       "id": "k3-11-c0395"
       },
       {
        "ses": "Bilinç bozukluğu vardır.",
@@ -5515,7 +5491,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0399"
+       "id": "k3-11-c0396"
       },
       {
        "ses": "INR bir buçuğun üstündedir.",
@@ -5528,11 +5504,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0400"
+       "id": "k3-11-c0397"
       },
       {
-       "ses": "Albümin üçün altındadır.",
-       "ekran": "Albümin üçün altındadır.",
+       "ses": "Albümin üç gram desilitrenin altındadır.",
+       "ekran": "Albümin üç gram desilitrenin altındadır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5541,7 +5517,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0401"
+       "id": "k3-11-c0398"
       },
       {
        "ses": "Rockall skoru yaşla başlar.",
@@ -5554,7 +5530,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0402"
+       "id": "k3-11-c0399"
       },
       {
        "ses": "Altmışın altı sıfır, altmış ile seksen bir, seksenin üstü iki puandır.",
@@ -5567,7 +5543,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0403"
+       "id": "k3-11-c0400"
       },
       {
        "ses": "Sonra şok gelir.",
@@ -5580,7 +5556,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0404"
+       "id": "k3-11-c0401"
       },
       {
        "ses": "Bulgu yoksa sıfır, nabız yüzün üstüyse bir, nabız yüzün üstü ve sistolik basınç doksanın altıysa iki puandır.",
@@ -5593,7 +5569,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0405"
+       "id": "k3-11-c0402"
       },
       {
        "ses": "Komorbidite de puanlanır.",
@@ -5606,11 +5582,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0406"
+       "id": "k3-11-c0403"
       },
       {
-       "ses": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve kötü huylu hastalık üç puandır.",
-       "ekran": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve kötü huylu hastalık üç puandır.",
+       "ses": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve malignite, yani kötü huylu hastalık, üç puandır.",
+       "ekran": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve malignite, yani kötü huylu hastalık, üç puandır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5619,11 +5595,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0407"
+       "id": "k3-11-c0404"
       },
       {
-       "ses": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, kötü huylu hastalık iki puandır.",
-       "ekran": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, kötü huylu hastalık iki puandır.",
+       "ses": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, malignite iki puandır.",
+       "ekran": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, malignite iki puandır.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5632,7 +5608,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0408"
+       "id": "k3-11-c0405"
       },
       {
        "ses": "Son olarak kanama stigması var.",
@@ -5645,8 +5621,14 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0409"
-      },
+       "id": "k3-11-c0406"
+      }
+     ],
+     "id": "k3-11-p037"
+    },
+    {
+     "sayfa": 28,
+     "cumleler": [
       {
        "ses": "Yok ya da siyah nokta sıfır; taze kan, pıhtı ya da kanayan damar iki puandır.",
        "ekran": "Yok ya da siyah nokta sıfır; taze kan, pıhtı ya da kanayan damar iki puandır.",
@@ -5658,10 +5640,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0410"
+       "id": "k3-11-c0407"
       }
      ],
-     "id": "k3-11-p037"
+     "id": "k3-11-p038"
     },
     {
      "sayfa": 29,
@@ -5677,7 +5659,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0411"
+       "id": "k3-11-c0408"
       },
       {
        "ses": "Ağır üst kanamada ilk iş hastayı muayene etmek ve hikâyesini almaktır.",
@@ -5690,7 +5672,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0412"
+       "id": "k3-11-c0409"
       },
       {
        "ses": "Hemen kan grubu ve çapraz karışım, tam kan sayımı, biyokimya, karaciğer testleri ve pıhtılaşma testi istenir.",
@@ -5703,7 +5685,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0413"
+       "id": "k3-11-c0410"
       },
       {
        "ses": "Hastaya geniş çift damar yolu açılır.",
@@ -5721,7 +5703,7 @@
          "Geniş çift damar yolu"
         ]
        },
-       "id": "k3-11-c0414"
+       "id": "k3-11-c0411"
       },
       {
        "ses": "Hoca da öğrenci notu da bunu özellikle yazıyor.",
@@ -5734,7 +5716,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0415"
+       "id": "k3-11-c0412"
       },
       {
        "ses": "Ağızdan beslenme kesilir.",
@@ -5747,7 +5729,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0416"
+       "id": "k3-11-c0413"
       },
       {
        "ses": "Kan ya da sıvı verilerek dolaşım düzeltilir; buna hemodinamik resüsitasyon denir.",
@@ -5760,7 +5742,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0417"
+       "id": "k3-11-c0414"
       },
       {
        "ses": "Kan vermenin sınırları şemada yazılı.",
@@ -5773,7 +5755,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0418"
+       "id": "k3-11-c0415"
       },
       {
        "ses": "Kararlı hastada hemoglobin yedinin altına inerse kan verilir.",
@@ -5786,11 +5768,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0419"
+       "id": "k3-11-c0416"
       },
       {
-       "ses": "Koroner arter hastalığı ya da serebrovasküler olayı olan hastada sınır dokuzdur.",
-       "ekran": "Koroner arter hastalığı ya da serebrovasküler olayı olan hastada sınır dokuzdur.",
+       "ses": "Koroner arter hastalığı, kısaca KAH, ya da serebrovasküler olayı, kısaca SVO, olan hastada sınır dokuzdur.",
+       "ekran": "Koroner arter hastalığı, kısaca KAH, ya da serebrovasküler olayı, kısaca SVO, olan hastada sınır dokuzdur.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5798,8 +5780,13 @@
        "spot": null,
        "ogrenci": null,
        "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0420"
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Hgb>9 (KAH, SVO)                KAH"
+        ]
+       },
+       "id": "k3-11-c0417"
       },
       {
        "ses": "Trombosit elli bininin altındaysa trombosit verilir.",
@@ -5812,7 +5799,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0421"
+       "id": "k3-11-c0418"
       },
       {
        "ses": "INR ikinin üstündeyse pıhtılaşmayı düzeltmek gerekir.",
@@ -5825,11 +5812,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0422"
+       "id": "k3-11-c0419"
       },
       {
-       "ses": "Dört ünite eritrosit süspansiyonundan sonra taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
-       "ekran": "Dört ünite eritrosit süspansiyonundan sonra taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
+       "ses": "Dört ünite ES sonrasında TDP, yani taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
+       "ekran": "Dört ünite ES sonrasında TDP, yani taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -5838,7 +5825,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0423"
+       "id": "k3-11-c0420"
       },
       {
        "ses": "Yaşlı hastada koroner arter hastalığı ya da göğüs ağrısı varsa kalp enzimlerine bakılır.",
@@ -5856,7 +5843,7 @@
          "Plt >50000                      Göğüs Ağrısı"
         ]
        },
-       "id": "k3-11-c0424"
+       "id": "k3-11-c0421"
       },
       {
        "ses": "Hoca kardiyak enzim ve EKG istemeyi söyledi.",
@@ -5869,7 +5856,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0425"
+       "id": "k3-11-c0422"
       },
       {
        "ses": "Öğrenci notuna göre kan hedefi hemoglobin yedi ile dokuz arasıdır.",
@@ -5882,7 +5869,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0426"
+       "id": "k3-11-c0423"
       },
       {
        "ses": "Şemada hasta iki yöne ayrılır.",
@@ -5895,10 +5882,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0427"
+       "id": "k3-11-c0424"
       }
      ],
-     "id": "k3-11-p038"
+     "id": "k3-11-p039"
     },
     {
      "sayfa": 29,
@@ -5914,7 +5901,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0428"
+       "id": "k3-11-c0425"
       },
       {
        "ses": "Vücut bulguları kararlı ve aktif kanama yoksa hasta normal yatağa alınır.",
@@ -5927,7 +5914,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0429"
+       "id": "k3-11-c0426"
       },
       {
        "ses": "Karaciğer hastalığı biliniyorsa ya da düşünülüyorsa oktreotid başlanır.",
@@ -5940,7 +5927,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0430"
+       "id": "k3-11-c0427"
       },
       {
        "ses": "Önce bolus, sonra sürekli infüzyon verilir.",
@@ -5953,7 +5940,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0431"
+       "id": "k3-11-c0428"
       },
       {
        "ses": "Yüksek doz proton pompa inhibitörü ise ülser düşünülen hastaya verilir.",
@@ -5966,7 +5953,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0432"
+       "id": "k3-11-c0429"
       },
       {
        "ses": "Karaciğer hastalığı varsa varisi unutmayacaksın.",
@@ -5979,7 +5966,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0433"
+       "id": "k3-11-c0430"
       },
       {
        "ses": "Hipotansiyon, kırmızı kusma ya da hematokezya varsa mideye burundan sonda takılır.",
@@ -5992,7 +5979,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0434"
+       "id": "k3-11-c0431"
       },
       {
        "ses": "Bu hastada acil endoskopi, dolaşım düzeldikten ve damardan prokinetik verildikten sonra altı ile on iki saat içinde yapılır.",
@@ -6005,7 +5992,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0435"
+       "id": "k3-11-c0432"
       },
       {
        "ses": "Kararlı, melenalı ya da telve kusmalı hastada endoskopi yirmi dört saat içinde yapılır.",
@@ -6018,7 +6005,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0436"
+       "id": "k3-11-c0433"
       },
       {
        "ses": "Hoca ilk yapılacak işi şöyle özetledi: ağızdan beslenmeyi kapat, damar yolu aç, kanı kontrol et, proton pompa inhibitörünü başla.",
@@ -6036,7 +6023,7 @@
          "Geniş çift damar yolu"
         ]
        },
-       "id": "k3-11-c0437"
+       "id": "k3-11-c0434"
       },
       {
        "ses": "Karaciğer hastalığı düşünüyorsan oktreotid ya da benzerini ekle.",
@@ -6049,7 +6036,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0438"
+       "id": "k3-11-c0435"
       },
       {
        "ses": "Endoskopiyi şemadaki süreye göre yaptır: kararsız hastada altı ile on iki, kararlıda yirmi dört saat.",
@@ -6062,10 +6049,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0439"
+       "id": "k3-11-c0436"
       }
      ],
-     "id": "k3-11-p039"
+     "id": "k3-11-p040"
     },
     {
      "sayfa": 30,
@@ -6081,7 +6068,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0440"
+       "id": "k3-11-c0437"
       },
       {
        "ses": "Slayt bunu kırmızıyla vurguluyor: tanıyı beklemeden, şüphe varsa tedavi başla.",
@@ -6094,7 +6081,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0441"
+       "id": "k3-11-c0438"
       },
       {
        "ses": "Öğrenci notu bu sayfada üç ilacı sıralıyor: somatostatin, geniş spektrumlu antibiyotik ve proton pompa inhibitörü.",
@@ -6107,7 +6094,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0442"
+       "id": "k3-11-c0439"
       },
       {
        "ses": "Somatostatin önce iki yüz elli mikrogram bolus verilir.",
@@ -6120,7 +6107,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0443"
+       "id": "k3-11-c0440"
       },
       {
        "ses": "Sonra saatte iki yüz elli mikrogram sürekli damar içi infüzyon yapılır.",
@@ -6133,7 +6120,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0444"
+       "id": "k3-11-c0441"
       },
       {
        "ses": "Süre beş gündür.",
@@ -6146,7 +6133,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0445"
+       "id": "k3-11-c0442"
       },
       {
        "ses": "Antibiyotik de tedavinin parçasıdır.",
@@ -6159,7 +6146,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0446"
+       "id": "k3-11-c0443"
       },
       {
        "ses": "Seftriakson günde bir gram damardan yedi gün verilir.",
@@ -6172,7 +6159,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0447"
+       "id": "k3-11-c0444"
       },
       {
        "ses": "Hasta erken taburcu olursa ağızdan antibiyotiğe geçilir.",
@@ -6185,7 +6172,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0448"
+       "id": "k3-11-c0445"
       },
       {
        "ses": "Slayt bu cümleyi kırmızıyla vurguluyor.",
@@ -6198,7 +6185,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0449"
+       "id": "k3-11-c0446"
       },
       {
        "ses": "Ağızdan üç seçenek vardır.",
@@ -6211,7 +6198,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0450"
+       "id": "k3-11-c0447"
       },
       {
        "ses": "Siprofloksasin günde iki kez dört yüz miligram verilir.",
@@ -6224,7 +6211,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0451"
+       "id": "k3-11-c0448"
       },
       {
        "ses": "Norfloksasin de günde iki kez dört yüz miligramdır.",
@@ -6237,7 +6224,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0452"
+       "id": "k3-11-c0449"
       },
       {
        "ses": "Levofloksasin günde bir kez beş yüz miligramdır.",
@@ -6250,7 +6237,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0453"
+       "id": "k3-11-c0450"
       },
       {
        "ses": "Proton pompa inhibitörü seksen miligram bolus yapılır.",
@@ -6263,7 +6250,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0454"
+       "id": "k3-11-c0451"
       },
       {
        "ses": "Sonra saatte sekiz miligram sürekli infüzyon verilir.",
@@ -6276,7 +6263,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0455"
+       "id": "k3-11-c0452"
       },
       {
        "ses": "Günde iki kez de verilebilir.",
@@ -6289,10 +6276,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0456"
+       "id": "k3-11-c0453"
       }
      ],
-     "id": "k3-11-p040"
+     "id": "k3-11-p041"
     },
     {
      "sayfa": 31,
@@ -6308,11 +6295,50 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0457"
+       "id": "k3-11-c0454"
       },
       {
        "ses": "Oktreotid elli mikrogram bolus ve saatte elli mikrogram sürekli infüzyondur.",
        "ekran": "Oktreotid elli mikrogram bolus ve saatte elli mikrogram sürekli infüzyondur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0455"
+      },
+      {
+       "ses": "Süre beş gündür.",
+       "ekran": "Süre beş gündür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0456"
+      },
+      {
+       "ses": "Terlipressin altı kez iki miligram başlanır.",
+       "ekran": "Terlipressin altı kez iki miligram başlanır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-11-c0457"
+      },
+      {
+       "ses": "Endoskopik tedaviden sonra altı kez bir miligram idame verilir.",
+       "ekran": "Endoskopik tedaviden sonra altı kez bir miligram idame verilir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -6337,45 +6363,6 @@
        "id": "k3-11-c0459"
       },
       {
-       "ses": "Terlipressin altı kez iki miligram başlanır.",
-       "ekran": "Terlipressin altı kez iki miligram başlanır.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0460"
-      },
-      {
-       "ses": "Endoskopik tedaviden sonra altı kez bir miligram idame verilir.",
-       "ekran": "Endoskopik tedaviden sonra altı kez bir miligram idame verilir.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0461"
-      },
-      {
-       "ses": "Süre beş gündür.",
-       "ekran": "Süre beş gündür.",
-       "duzey": 0,
-       "vurgu": [],
-       "slayt_adim": null,
-       "cikmis": [],
-       "spot": null,
-       "ogrenci": null,
-       "hoca": null,
-       "slayt": null,
-       "id": "k3-11-c0462"
-      },
-      {
        "ses": "Slayttaki son satır hemoglobin yedi ile dokuz aralığını vurguluyor.",
        "ekran": "Slayttaki son satır hemoglobin yedi ile dokuz aralığını vurguluyor.",
        "duzey": 0,
@@ -6386,7 +6373,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0463"
+       "id": "k3-11-c0460"
       },
       {
        "ses": "Öğrenci notu nedenini yazıyor: dokuzun üstüne çıkarsak kanama artabilir, çünkü portal hipertansiyon vardır.",
@@ -6399,7 +6386,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0464"
+       "id": "k3-11-c0461"
       },
       {
        "ses": "Not hematokrit hedefini yüzde yirmi bir ile yirmi yedi olarak da veriyor.",
@@ -6412,10 +6399,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0465"
+       "id": "k3-11-c0462"
       }
      ],
-     "id": "k3-11-p041"
+     "id": "k3-11-p042"
     },
     {
      "sayfa": 32,
@@ -6431,7 +6418,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0466"
+       "id": "k3-11-c0463"
       },
       {
        "ses": "Şema üç gruba ayrılır.",
@@ -6444,7 +6431,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0467"
+       "id": "k3-11-c0464"
       },
       {
        "ses": "Birinci grupta büyük stigma var: aktif kanama, kanamayan görünür damar ya da pıhtı.",
@@ -6457,7 +6444,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0468"
+       "id": "k3-11-c0465"
       },
       {
        "ses": "Bu hastaya birleşik endoskopik hemostaz yapılır, örneğin adrenalin enjeksiyonu ve çok kutuplu elektrokoagülasyon.",
@@ -6470,7 +6457,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0469"
+       "id": "k3-11-c0466"
       },
       {
        "ses": "Sonra yüksek doz proton pompa inhibitörü verilir.",
@@ -6483,7 +6470,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0470"
+       "id": "k3-11-c0467"
       },
       {
        "ses": "Bolus ve yetmiş iki saat infüzyon yapılır, ardından ağızdan devam edilir.",
@@ -6496,7 +6483,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0471"
+       "id": "k3-11-c0468"
       },
       {
        "ses": "İkinci grupta sızıntı tarzı kanama var.",
@@ -6509,7 +6496,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0472"
+       "id": "k3-11-c0469"
       },
       {
        "ses": "Hemoklips ya da ısıyla hemostaz yapılır, sonra ağızdan günde iki kez proton pompa inhibitörü başlanır.",
@@ -6522,7 +6509,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0473"
+       "id": "k3-11-c0470"
       },
       {
        "ses": "Üçüncü grupta düz pigmentli leke ya da temiz tabanlı ülser var.",
@@ -6535,7 +6522,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0474"
+       "id": "k3-11-c0471"
       },
       {
        "ses": "Ağızdan proton pompa inhibitörü verilir ve hasta erken taburcu edilir.",
@@ -6548,7 +6535,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0475"
+       "id": "k3-11-c0472"
       },
       {
        "ses": "Kanama riski taşıyan ülser demek ki daha agresif tedavi ister.",
@@ -6561,7 +6548,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0476"
+       "id": "k3-11-c0473"
       },
       {
        "ses": "Temiz tabanlı ülser ise eve gönderilebilir.",
@@ -6574,10 +6561,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0477"
+       "id": "k3-11-c0474"
       }
      ],
-     "id": "k3-11-p042"
+     "id": "k3-11-p043"
     },
     {
      "sayfa": 30,
@@ -6594,7 +6581,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0478"
+       "id": "k3-11-c0475"
       },
       {
        "ses": "Nabzı yüzü aşmış, kan basıncı düşük.",
@@ -6607,7 +6594,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0479"
+       "id": "k3-11-c0476"
       },
       {
        "ses": "Soru şu: ilk ne yaparsın, hangi ilaçları verirsin, endoskopiyi ne zaman yaptırırsın?",
@@ -6620,7 +6607,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0480"
+       "id": "k3-11-c0477"
       },
       {
        "ses": "Cevap: geniş çift damar yolu açarsın, ağızdan beslenmeyi kesersin ve kan değerlerini kontrol edersin.",
@@ -6633,7 +6620,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0481"
+       "id": "k3-11-c0478"
       },
       {
        "ses": "Varisten kuşkulandığın için tanıyı beklemeden somatostatin ya da oktreotid, seftriakson ve proton pompa inhibitörü başlarsın.",
@@ -6646,7 +6633,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0482"
+       "id": "k3-11-c0479"
       },
       {
        "ses": "Hasta kararsız olduğu için endoskopiyi dolaşım düzeldikten sonra altı ile on iki saat içinde yaptırırsın.",
@@ -6659,7 +6646,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0483"
+       "id": "k3-11-c0480"
       },
       {
        "ses": "Neden?",
@@ -6672,7 +6659,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0484"
+       "id": "k3-11-c0481"
       },
       {
        "ses": "Siroz varsa varis akla gelir.",
@@ -6685,7 +6672,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0485"
+       "id": "k3-11-c0482"
       },
       {
        "ses": "Varis kanaması hayatı tehdit eder.",
@@ -6698,7 +6685,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0486"
+       "id": "k3-11-c0483"
       },
       {
        "ses": "Antibiyotik, kanamalı sirozlu hastada enfeksiyonu önlemek için verilir.",
@@ -6711,7 +6698,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0487"
+       "id": "k3-11-c0484"
       },
       {
        "ses": "Bir tuzak da hemoglobin hedefidir.",
@@ -6724,7 +6711,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0488"
+       "id": "k3-11-c0485"
       },
       {
        "ses": "Hasta yedi ile dokuz arasında tutulur.",
@@ -6737,10 +6724,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0489"
+       "id": "k3-11-c0486"
       }
      ],
-     "id": "k3-11-p043"
+     "id": "k3-11-p044"
     },
     {
      "sayfa": 29,
@@ -6757,7 +6744,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0490"
+       "id": "k3-11-c0487"
       },
       {
        "ses": "Göğsünde de ağrı var.",
@@ -6770,7 +6757,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0491"
+       "id": "k3-11-c0488"
       },
       {
        "ses": "Soru şu: kan vermeye hangi hemoglobinde karar verirsin ve başka ne istersin?",
@@ -6783,7 +6770,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0492"
+       "id": "k3-11-c0489"
       },
       {
        "ses": "Cevap: koroner arter hastalığı olduğu için sınırın dokuz olduğunu düşünürsün.",
@@ -6796,7 +6783,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0493"
+       "id": "k3-11-c0490"
       },
       {
        "ses": "Kalp enzimlerini ve EKG'yi istersin.",
@@ -6809,7 +6796,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0494"
+       "id": "k3-11-c0491"
       },
       {
        "ses": "Neden?",
@@ -6822,7 +6809,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0495"
+       "id": "k3-11-c0492"
       },
       {
        "ses": "Koroner hastada kan azalması kalbi zorlar.",
@@ -6835,7 +6822,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0496"
+       "id": "k3-11-c0493"
       },
       {
        "ses": "Kanayan yaşlıda kalp krizi de olabilir.",
@@ -6848,11 +6835,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0497"
+       "id": "k3-11-c0494"
       },
       {
-       "ses": "Yani koroner hastayı yedi sınırıyla karıştırmak, bu soruda yapılan en sık hatadır.",
-       "ekran": "Yani koroner hastayı yedi sınırıyla karıştırmak, bu soruda yapılan en sık hatadır.",
+       "ses": "Sık karıştırılan: koroner hastada da yedi sınırını uygulamak.",
+       "ekran": "Sık karıştırılan: koroner hastada da yedi sınırını uygulamak.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -6861,10 +6848,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0498"
+       "id": "k3-11-c0495"
       }
      ],
-     "id": "k3-11-p044"
+     "id": "k3-11-p045"
     }
    ],
    "id": "k3-11-b04"
@@ -6886,7 +6873,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0499"
+       "id": "k3-11-c0496"
       },
       {
        "ses": "Hematokezya, makattan taze ya da koyu kırmızı kan gelmesidir.",
@@ -6899,7 +6886,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0500"
+       "id": "k3-11-c0497"
       },
       {
        "ses": "Şemanın ilk adımı, hastayı hemen sıvıyla ve kanla toparlamaktır.",
@@ -6912,7 +6899,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0501"
+       "id": "k3-11-c0498"
       },
       {
        "ses": "Teşhis bundan sonra gelir.",
@@ -6925,7 +6912,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0502"
+       "id": "k3-11-c0499"
       },
       {
        "ses": "İkinci adımda öykü alırsın, muayene yaparsın ve nazogastrik tüp takarsın.",
@@ -6938,7 +6925,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0503"
+       "id": "k3-11-c0500"
       },
       {
        "ses": "Bundan sonra hastanın öyküsüne göre üç yola ayrılırsın.",
@@ -6951,7 +6938,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0504"
+       "id": "k3-11-c0501"
       },
       {
        "ses": "Birinci yol, sirozu, ülseri, melenası ya da kan kusması olan hastadır.",
@@ -6964,7 +6951,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0505"
+       "id": "k3-11-c0502"
       },
       {
        "ses": "Bu hastada kanamanın aslında üstten geldiğinden şüphelenirsin.",
@@ -6977,7 +6964,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0506"
+       "id": "k3-11-c0503"
       },
       {
        "ses": "Bu yüzden özofagogastroduodenoskopi yaparsın.",
@@ -6990,7 +6977,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0507"
+       "id": "k3-11-c0504"
       },
       {
        "ses": "İstersen bunu itme tipi enteroskopiyle birleştirirsin.",
@@ -7003,7 +6990,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0508"
+       "id": "k3-11-c0505"
       },
       {
        "ses": "Kaynak bulunursa tedavi edersin.",
@@ -7016,7 +7003,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0509"
+       "id": "k3-11-c0506"
       },
       {
        "ses": "Bulunmazsa kolon yoluna geçersin.",
@@ -7029,7 +7016,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0510"
+       "id": "k3-11-c0507"
       },
       {
        "ses": "İkinci yol, hemoroidi, pelvik ya da karın ışınlaması, kolit ya da ishali olan hastadır.",
@@ -7042,7 +7029,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0511"
+       "id": "k3-11-c0508"
       },
       {
        "ses": "Bu hastada önce anoskopi ve esnek sigmoidoskopi yaparsın.",
@@ -7055,7 +7042,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0512"
+       "id": "k3-11-c0509"
       },
       {
        "ses": "Yani makat ve sol kolonun son kısmına bakarsın.",
@@ -7068,7 +7055,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0513"
+       "id": "k3-11-c0510"
       },
       {
        "ses": "Kaynak çıkarsa tedavi edersin.",
@@ -7081,7 +7068,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0514"
+       "id": "k3-11-c0511"
       },
       {
        "ses": "Çıkmazsa yine kolon yoluna geçersin.",
@@ -7094,7 +7081,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0515"
+       "id": "k3-11-c0512"
       },
       {
        "ses": "Üçüncü yol, risk faktörü olmayan ve ağrısız hematokezyası olan hastadır.",
@@ -7107,7 +7094,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0516"
+       "id": "k3-11-c0513"
       },
       {
        "ses": "Bu hasta doğrudan kolon yoluna gider.",
@@ -7120,7 +7107,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0517"
+       "id": "k3-11-c0514"
       },
       {
        "ses": "Kolon yolunda bağırsağı ilaçla temizlersin, sonra acil kolonoskopi yaparsın, kaynak bulunursa tedavi edersin.",
@@ -7133,10 +7120,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0518"
+       "id": "k3-11-c0515"
       }
      ],
-     "id": "k3-11-p045"
+     "id": "k3-11-p046"
     },
     {
      "sayfa": 33,
@@ -7152,7 +7139,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0519"
+       "id": "k3-11-c0516"
       },
       {
        "ses": "Bu, ince bağırsağın ilk kısmına bakmaktır.",
@@ -7165,7 +7152,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0520"
+       "id": "k3-11-c0517"
       },
       {
        "ses": "Hâlâ kaynak yoksa üç seçenekten birini seçersin: kapsül endoskopi, işaretli alyuvar sintigrafisi ya da anjiyografi.",
@@ -7178,7 +7165,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0521"
+       "id": "k3-11-c0518"
       },
       {
        "ses": "Bu basamakta kaynak bulunursa tedavi edersin.",
@@ -7191,7 +7178,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0522"
+       "id": "k3-11-c0519"
       },
       {
        "ses": "Gerekirse derin enteroskopi de gerekebilir.",
@@ -7204,7 +7191,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0523"
+       "id": "k3-11-c0520"
       },
       {
        "ses": "Yine bulunmazsa derin enteroskopi ya da cerrahi kalır.",
@@ -7217,7 +7204,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0524"
+       "id": "k3-11-c0521"
       },
       {
        "ses": "Derin enteroskopi; çift balonlu, tek balonlu ve spiral enteroskopiyi kapsar.",
@@ -7230,7 +7217,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0525"
+       "id": "k3-11-c0522"
       },
       {
        "ses": "Sınavda tuzak şudur: sirozu, ülseri, melenası ya da kan kusması olan hastada önce üst kaynağa bakılır.",
@@ -7243,7 +7230,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0526"
+       "id": "k3-11-c0523"
       },
       {
        "ses": "Yalnız risk faktörü olmayan ağrısız hasta doğrudan kolona gider.",
@@ -7256,10 +7243,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0527"
+       "id": "k3-11-c0524"
       }
      ],
-     "id": "k3-11-p046"
+     "id": "k3-11-p047"
     },
     {
      "sayfa": 34,
@@ -7275,7 +7262,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0528"
+       "id": "k3-11-c0525"
       },
       {
        "ses": "\"Biz ne yapıyoruz\" diyerek tedavi bölümüne geçer.",
@@ -7293,10 +7280,10 @@
          "Biz ne yapıyoruz!"
         ]
        },
-       "id": "k3-11-c0529"
+       "id": "k3-11-c0526"
       }
      ],
-     "id": "k3-11-p047"
+     "id": "k3-11-p048"
     },
     {
      "sayfa": 35,
@@ -7312,7 +7299,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0530"
+       "id": "k3-11-c0527"
       },
       {
        "ses": "Birinci girişim bant ligasyonudur.",
@@ -7325,7 +7312,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0531"
+       "id": "k3-11-c0528"
       },
       {
        "ses": "Endoskopla varisin üstüne lastik bir halka takılır.",
@@ -7338,7 +7325,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0532"
+       "id": "k3-11-c0529"
       },
       {
        "ses": "Halka varisi boğar ve kan akışını keser.",
@@ -7351,7 +7338,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0533"
+       "id": "k3-11-c0530"
       },
       {
        "ses": "Kanamış varisin üstünde sıklıkla beyaz bir fibrin tıkacı görürsün.",
@@ -7364,7 +7351,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0534"
+       "id": "k3-11-c0531"
       },
       {
        "ses": "Bu, yeni kanamanın izidir.",
@@ -7377,7 +7364,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0535"
+       "id": "k3-11-c0532"
       },
       {
        "ses": "İkinci girişim siyanoakrilat yapıştırıcıdır.",
@@ -7390,7 +7377,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0536"
+       "id": "k3-11-c0533"
       },
       {
        "ses": "Bu madde süper yapıştırıcı gibi çalışır.",
@@ -7403,7 +7390,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0537"
+       "id": "k3-11-c0534"
       },
       {
        "ses": "Hoca da bunu yapıştırıcı mantığıyla anlattı.",
@@ -7416,7 +7403,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0538"
+       "id": "k3-11-c0535"
       },
       {
        "ses": "Damarın içine verilince kanamayı içeriden durdurur.",
@@ -7429,7 +7416,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0539"
+       "id": "k3-11-c0536"
       },
       {
        "ses": "Üçüncü girişim balon tamponudur.",
@@ -7442,7 +7429,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0540"
+       "id": "k3-11-c0537"
       },
       {
        "ses": "Tüpün özofagus balonu, mide balonu ve aspirasyon delikleri vardır.",
@@ -7455,7 +7442,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0541"
+       "id": "k3-11-c0538"
       },
       {
        "ses": "Balonlar şişince kanayan varise dışarıdan bası yapar.",
@@ -7468,7 +7455,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0542"
+       "id": "k3-11-c0539"
       },
       {
        "ses": "Öğrenci notuna göre bu, ilk yöntemler işe yaramayan hastada kullanılan geçici bir tampon yoludur.",
@@ -7481,7 +7468,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0543"
+       "id": "k3-11-c0540"
       },
       {
        "ses": "Bu yüzden klinikte balon tamponu son çare gibi düşünülür.",
@@ -7494,10 +7481,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0544"
+       "id": "k3-11-c0541"
       }
      ],
-     "id": "k3-11-p048"
+     "id": "k3-11-p049"
     },
     {
      "sayfa": 36,
@@ -7513,7 +7500,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0545"
+       "id": "k3-11-c0542"
       },
       {
        "ses": "Duodenum ülserinin içinde görünür bir damar vardır.",
@@ -7526,7 +7513,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0546"
+       "id": "k3-11-c0543"
       },
       {
        "ses": "Üzerinde de yapışık bir pıhtı bulunur.",
@@ -7539,7 +7526,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0547"
+       "id": "k3-11-c0544"
       },
       {
        "ses": "Endoskopist iğneyi damarın çevresine batırır ve epinefrin verir.",
@@ -7552,7 +7539,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0548"
+       "id": "k3-11-c0545"
       },
       {
        "ses": "Epinefrin damarı büzer.",
@@ -7565,7 +7552,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0549"
+       "id": "k3-11-c0546"
       },
       {
        "ses": "Böylece kanama hızla yavaşlar.",
@@ -7578,7 +7565,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0550"
+       "id": "k3-11-c0547"
       },
       {
        "ses": "Kanayan ülserin görünür damarı, yüksek yeniden kanama riski taşıyan bir bulgudur.",
@@ -7591,7 +7578,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0551"
+       "id": "k3-11-c0548"
       },
       {
        "ses": "Bunu birazdan tabloda göreceksin.",
@@ -7604,10 +7591,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0552"
+       "id": "k3-11-c0549"
       }
      ],
-     "id": "k3-11-p049"
+     "id": "k3-11-p050"
     },
     {
      "sayfa": 37,
@@ -7623,7 +7610,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0553"
+       "id": "k3-11-c0550"
       },
       {
        "ses": "Soldaki görüntüde yüzeyel bir duodenum ülseri ve içinde görünür damar vardır.",
@@ -7636,7 +7623,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0554"
+       "id": "k3-11-c0551"
       },
       {
        "ses": "Altında aynı ülser, birden fazla klipsle kapatılmış hâlde durur.",
@@ -7649,7 +7636,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0555"
+       "id": "k3-11-c0552"
       },
       {
        "ses": "Bu klipsler endoskopun kanalından geçer.",
@@ -7662,7 +7649,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0556"
+       "id": "k3-11-c0553"
       },
       {
        "ses": "Bu yüzden adları kanaldan geçen klipstir.",
@@ -7675,7 +7662,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0557"
+       "id": "k3-11-c0554"
       },
       {
        "ses": "Sağdaki görüntüde pilor kanalındaki ülser gösterilir.",
@@ -7688,7 +7675,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0558"
+       "id": "k3-11-c0555"
       },
       {
        "ses": "Damarı yine görünür.",
@@ -7701,7 +7688,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0559"
+       "id": "k3-11-c0556"
       },
       {
        "ses": "Altında tüm ülseri saran, endoskopun ucuna takılan daha büyük bir klips kullanılmıştır.",
@@ -7714,10 +7701,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0560"
+       "id": "k3-11-c0557"
       }
      ],
-     "id": "k3-11-p050"
+     "id": "k3-11-p051"
     },
     {
      "sayfa": 38,
@@ -7733,7 +7720,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0561"
+       "id": "k3-11-c0558"
       },
       {
        "ses": "Soldaki görüntüde duodenum ülseri ısı probuyla temas yoluyla yakılmıştır.",
@@ -7746,7 +7733,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0562"
+       "id": "k3-11-c0559"
       },
       {
        "ses": "Prob dokuya değer ve ısıyla damarı kapatır.",
@@ -7759,7 +7746,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0563"
+       "id": "k3-11-c0560"
       },
       {
        "ses": "Buna temaslı koagülasyon denir.",
@@ -7772,7 +7759,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0564"
+       "id": "k3-11-c0561"
       },
       {
        "ses": "Sağdaki görüntü jejunum ortasındaki bir damar genişlemesini gösterir.",
@@ -7785,7 +7772,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0565"
+       "id": "k3-11-c0562"
       },
       {
        "ses": "Bu görüntü çift balonlu enteroskopiyle bulunmuştur.",
@@ -7798,7 +7785,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0566"
+       "id": "k3-11-c0563"
       },
       {
        "ses": "Genişlemiş damar argon plazma koagülasyonuyla yakılmıştır.",
@@ -7811,7 +7798,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0567"
+       "id": "k3-11-c0564"
       },
       {
        "ses": "Bu yöntemde prob dokuya değmeden gaz ve elektrikle yakılır.",
@@ -7824,7 +7811,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0568"
+       "id": "k3-11-c0565"
       },
       {
        "ses": "Kısacası, görünür damar epinefrin, klips ya da ısıyla kapatılabilir.",
@@ -7837,7 +7824,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0569"
+       "id": "k3-11-c0566"
       },
       {
        "ses": "Damar genişlemesinde ise argon plazma seçilir.",
@@ -7850,10 +7837,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0570"
+       "id": "k3-11-c0567"
       }
      ],
-     "id": "k3-11-p051"
+     "id": "k3-11-p052"
     },
     {
      "sayfa": 39,
@@ -7869,7 +7856,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0571"
+       "id": "k3-11-c0568"
       },
       {
        "ses": "Üstteki görüntüde sigmoid kolondaki divertikül aktif kanıyor.",
@@ -7882,7 +7869,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0572"
+       "id": "k3-11-c0569"
       },
       {
        "ses": "Alttaki görüntüde aynı bölge birden fazla klipsle kapatılmıştır.",
@@ -7895,7 +7882,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0573"
+       "id": "k3-11-c0570"
       },
       {
        "ses": "Yani kolon kanamasında da endoskopik klips işe yarar.",
@@ -7908,7 +7895,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0574"
+       "id": "k3-11-c0571"
       },
       {
        "ses": "Öğrenci notuna göre kolon kanamasında endoskopik tedavi olmazsa cerrahi gerekir.",
@@ -7921,7 +7908,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0575"
+       "id": "k3-11-c0572"
       },
       {
        "ses": "Cerrahi kanayan bölgeyi kesip almaktır.",
@@ -7934,10 +7921,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0576"
+       "id": "k3-11-c0573"
       }
      ],
-     "id": "k3-11-p052"
+     "id": "k3-11-p053"
     },
     {
      "sayfa": 40,
@@ -7953,7 +7940,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0577"
+       "id": "k3-11-c0574"
       },
       {
        "ses": "Birincisi kalıcı ya da tekrarlayan kanama için bağımsız risk faktörlerini sıralar.",
@@ -7966,7 +7953,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0578"
+       "id": "k3-11-c0575"
       },
       {
        "ses": "Her faktörün yanındaki sayı, riskin kaç kat arttığını gösterir.",
@@ -7979,7 +7966,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0579"
+       "id": "k3-11-c0576"
       },
       {
        "ses": "Klinik faktörlerden başla.",
@@ -7992,7 +7979,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0580"
+       "id": "k3-11-c0577"
       },
       {
        "ses": "Genel sağlık durumu kötüyse risk yaklaşık bir virgül dokuz ile yedi virgül altı kat artar.",
@@ -8005,7 +7992,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0581"
+       "id": "k3-11-c0578"
       },
       {
        "ses": "Eşlik eden hastalık varsa risk bir virgül altı ile yedi virgül altı kat artar.",
@@ -8018,7 +8005,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0582"
+       "id": "k3-11-c0579"
       },
       {
        "ses": "Sistolik kan basıncı yüz milimetre cıvanın altındaki şokta risk bir virgül iki ile üç virgül yedi kat artar.",
@@ -8031,7 +8018,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0583"
+       "id": "k3-11-c0580"
       },
       {
        "ses": "Bilinç bulanıklığında risk üç virgül iki kat, devam eden kanamada ise üç virgül bir kat artar.",
@@ -8044,7 +8031,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0584"
+       "id": "k3-11-c0581"
       },
       {
        "ses": "Yetmiş yaş ve üstünde risk iki virgül iki kat, altmış beş yaş üstünde bir virgül üç kat artar.",
@@ -8057,7 +8044,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0585"
+       "id": "k3-11-c0582"
       },
       {
        "ses": "Kan nakli gereksinimi de risk faktörüdür.",
@@ -8070,7 +8057,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0586"
+       "id": "k3-11-c0583"
       },
       {
        "ses": "Kanamanın sunum şekli de önemlidir.",
@@ -8083,7 +8070,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0587"
+       "id": "k3-11-c0584"
       },
       {
        "ses": "Hematemezde risk bir virgül iki ile beş virgül yedi kat artar.",
@@ -8096,7 +8083,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0588"
+       "id": "k3-11-c0585"
       },
       {
        "ses": "Rektal muayenede kırmızı kan görülürse risk üç virgül sekiz kat artar.",
@@ -8109,7 +8096,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0589"
+       "id": "k3-11-c0586"
       },
       {
        "ses": "Melenada artış bir virgül altı kattır.",
@@ -8122,10 +8109,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0590"
+       "id": "k3-11-c0587"
       }
      ],
-     "id": "k3-11-p053"
+     "id": "k3-11-p054"
     },
     {
      "sayfa": 40,
@@ -8141,7 +8128,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0591"
+       "id": "k3-11-c0588"
       },
       {
        "ses": "Pıhtılaşma bozukluğunda iki kat artar.",
@@ -8154,7 +8141,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0592"
+       "id": "k3-11-c0589"
       },
       {
        "ses": "Endoskopik faktörlerde en yüksek sayılar duodenum ülserindedir.",
@@ -8167,7 +8154,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0593"
+       "id": "k3-11-c0590"
       },
       {
        "ses": "Ülser duodenumun üst duvarındaysa risk on üç virgül dokuz kat artar.",
@@ -8180,7 +8167,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0594"
+       "id": "k3-11-c0591"
       },
       {
        "ses": "Arka duvardaysa dokuz virgül iki kat artar.",
@@ -8193,7 +8180,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0595"
+       "id": "k3-11-c0592"
       },
       {
        "ses": "Aktif kanama iki virgül beş ile altı virgül beş kat, yüksek riskli bulgu bir virgül dokuz ile dört virgül sekiz kat artırır.",
@@ -8206,7 +8193,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0596"
+       "id": "k3-11-c0593"
       },
       {
        "ses": "İki santimetre ve üstü ülser iki virgül üç ile üç virgül beş kat artırır.",
@@ -8219,7 +8206,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0597"
+       "id": "k3-11-c0594"
       },
       {
        "ses": "Küçük kurvatur yüksek yerleşimli ülser iki virgül sekiz kat, mide ya da duodenum ülseri tanısı iki virgül yedi kat artırır.",
@@ -8232,7 +8219,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0598"
+       "id": "k3-11-c0595"
       },
       {
        "ses": "Ülser üstünde pıhtı olması bir virgül yedi ile bir virgül dokuz kat artırır.",
@@ -8245,7 +8232,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0599"
+       "id": "k3-11-c0596"
       },
       {
        "ses": "İkinci tablo yeni ülser kanamasının endoskopik bulgularını Forrest sınıflamasıyla gösterir.",
@@ -8258,7 +8245,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0600"
+       "id": "k3-11-c0597"
       },
       {
        "ses": "Her sınıf için üç sayı vardır: görülme sıklığı, yeniden kanama riski ve endoskopik tedaviden sonraki yeniden kanama riski.",
@@ -8271,10 +8258,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0601"
+       "id": "k3-11-c0598"
       }
      ],
-     "id": "k3-11-p054"
+     "id": "k3-11-p055"
     },
     {
      "sayfa": 40,
@@ -8290,7 +8277,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0602"
+       "id": "k3-11-c0599"
       },
       {
        "ses": "Tedavi edilmezse yeniden kanama riski yüzde doksandır.",
@@ -8303,7 +8290,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0603"
+       "id": "k3-11-c0600"
       },
       {
        "ses": "Tedaviyle yüzde on beş ile otuza iner.",
@@ -8316,7 +8303,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0604"
+       "id": "k3-11-c0601"
       },
       {
        "ses": "Kanamayan ama görünür damar, yani IIA, yüzde yirmi iki sıklıktadır.",
@@ -8329,7 +8316,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0605"
+       "id": "k3-11-c0602"
       },
       {
        "ses": "Risk yüzde elli, tedaviyle yüzde on beş ile otuzdur.",
@@ -8342,7 +8329,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0606"
+       "id": "k3-11-c0603"
       },
       {
        "ses": "Yapışık pıhtı, yani IIB, yüzde on sıklıktadır.",
@@ -8355,7 +8342,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0607"
+       "id": "k3-11-c0604"
       },
       {
        "ses": "Risk yüzde otuz üç, tedaviyle sıfır ile beştir.",
@@ -8368,7 +8355,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0608"
+       "id": "k3-11-c0605"
       },
       {
        "ses": "Pıhtısız sızıntı, yani IB, yüzde on dört sıklıktadır.",
@@ -8381,7 +8368,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0609"
+       "id": "k3-11-c0606"
       },
       {
        "ses": "Risk yüzde on ile on dört, tedaviyle sıfır ile beştir.",
@@ -8394,7 +8381,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0610"
+       "id": "k3-11-c0607"
       },
       {
        "ses": "Düz leke, yani IIC, yüzde on sıklıktadır.",
@@ -8407,7 +8394,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0611"
+       "id": "k3-11-c0608"
       },
       {
        "ses": "Risk yüzde on ile yirmi beş, tedaviyle sıfırdır.",
@@ -8420,7 +8407,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0612"
+       "id": "k3-11-c0609"
       },
       {
        "ses": "Temiz taban, yani III, yüzde otuz iki sıklıktadır.",
@@ -8433,7 +8420,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0613"
+       "id": "k3-11-c0610"
       },
       {
        "ses": "Yeniden kanama riski yalnız yüzde üçtür.",
@@ -8446,7 +8433,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0614"
+       "id": "k3-11-c0611"
       },
       {
        "ses": "Dikkat et: Tablodaki tedavi sonrası düşüş, proton pompa inhibitörü verilmeden hesaplanmıştır.",
@@ -8459,7 +8446,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0615"
+       "id": "k3-11-c0612"
       },
       {
        "ses": "Sızıntı ve düz lekede risk, kanama sırasında damar akımı görülüp görülmemesine göre değişir.",
@@ -8472,10 +8459,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0616"
+       "id": "k3-11-c0613"
       }
      ],
-     "id": "k3-11-p055"
+     "id": "k3-11-p056"
     },
     {
      "sayfa": 41,
@@ -8491,7 +8478,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0617"
+       "id": "k3-11-c0614"
       },
       {
        "ses": "Yaş altmışın üstündeyse prognoz kötüdür.",
@@ -8504,7 +8491,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0618"
+       "id": "k3-11-c0615"
       },
       {
        "ses": "Kanama hastanedeyken başlamışsa da kötüdür.",
@@ -8517,7 +8504,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0619"
+       "id": "k3-11-c0616"
       },
       {
        "ses": "Ağır eşlik eden hastalık, şok ya da ortostatik hipotansiyon da kötü işarettir.",
@@ -8530,7 +8517,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0620"
+       "id": "k3-11-c0617"
       },
       {
        "ses": "Nazogastrik tüpten taze kan gelmesi, pıhtılaşma bozukluğu ve çok sayıda kan nakli gereksinimi de aynı listededir.",
@@ -8543,7 +8530,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0621"
+       "id": "k3-11-c0618"
       },
       {
        "ses": "Küçük kurvaturun yüksek kısmındaki mide ülseri, sol mide arterine komşudur.",
@@ -8556,7 +8543,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0622"
+       "id": "k3-11-c0619"
       },
       {
        "ses": "Bu yüzden kötü prognozludur.",
@@ -8569,7 +8556,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0623"
+       "id": "k3-11-c0620"
       },
       {
        "ses": "Duodenum bulbusunun arka duvarındaki ülser, gastroduodenal artere komşudur.",
@@ -8582,7 +8569,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0624"
+       "id": "k3-11-c0621"
       },
       {
        "ses": "Bu da kötü prognoz nedenidir.",
@@ -8595,7 +8582,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0625"
+       "id": "k3-11-c0622"
       },
       {
        "ses": "Endoskopide arter kanaması ya da görünür damar görmek de kötüdür.",
@@ -8608,7 +8595,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0626"
+       "id": "k3-11-c0623"
       },
       {
        "ses": "Listenin sonuncusu, endoskopik tedaviden sonra da damar akımının sürmesidir.",
@@ -8621,7 +8608,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0627"
+       "id": "k3-11-c0624"
       },
       {
        "ses": "Öğrenci notunda yaş, hastanede başlayan kanama, şok, nazogastrik tüpte taze kan, pıhtılaşma bozukluğu ve arteriyel kanama işaretlenmiş.",
@@ -8634,10 +8621,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0628"
+       "id": "k3-11-c0625"
       }
      ],
-     "id": "k3-11-p056"
+     "id": "k3-11-p057"
     },
     {
      "sayfa": 42,
@@ -8653,7 +8640,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0629"
+       "id": "k3-11-c0626"
       },
       {
        "ses": "Başarısızlık için endoskopik tedavi iki kez yapılmış olmalıdır.",
@@ -8666,7 +8653,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0630"
+       "id": "k3-11-c0627"
       },
       {
        "ses": "Hoca, iki kez denemeden önce başka yola geçmememizi istedi.",
@@ -8679,7 +8666,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0631"
+       "id": "k3-11-c0628"
       },
       {
        "ses": "İki başarısız denemeden sonra iki yol vardır: cerrahi ve girişimsel radyoloji.",
@@ -8692,7 +8679,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0632"
+       "id": "k3-11-c0629"
       },
       {
        "ses": "Girişimsel radyolojide iki işlem önemlidir.",
@@ -8705,7 +8692,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0633"
+       "id": "k3-11-c0630"
       },
       {
        "ses": "Biri embolizasyon, diğeri TİPS işlemidir.",
@@ -8718,7 +8705,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0634"
+       "id": "k3-11-c0631"
       },
       {
        "ses": "Embolizasyonda girişimci uyluktaki femoral arterden girer.",
@@ -8731,7 +8718,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0635"
+       "id": "k3-11-c0632"
       },
       {
        "ses": "Floroskopi altında ilerler.",
@@ -8744,7 +8731,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0636"
+       "id": "k3-11-c0633"
       },
       {
        "ses": "Kanayan damarı bulur ve kontrast madde verir.",
@@ -8757,7 +8744,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0637"
+       "id": "k3-11-c0634"
       },
       {
        "ses": "Kontrast damarın dışına taşıyorsa kanama yeri anlaşılır.",
@@ -8770,7 +8757,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0638"
+       "id": "k3-11-c0635"
       },
       {
        "ses": "Sonra damarı içeriden tıkar, örneğin sarmal tel yani koil kullanarak.",
@@ -8783,7 +8770,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0639"
+       "id": "k3-11-c0636"
       },
       {
        "ses": "Hoca bunu yapıştırıcı mantığına benzetti.",
@@ -8796,7 +8783,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0640"
+       "id": "k3-11-c0637"
       },
       {
        "ses": "Böylece kanama içeriden durur.",
@@ -8809,7 +8796,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0641"
+       "id": "k3-11-c0638"
       },
       {
        "ses": "TİPS, transjugüler intrahepatik portosistemik şant demektir.",
@@ -8822,7 +8809,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0642"
+       "id": "k3-11-c0639"
       },
       {
        "ses": "Öğrenci notuna göre TİPS portal basıncı düşürür.",
@@ -8835,7 +8822,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0643"
+       "id": "k3-11-c0640"
       },
       {
        "ses": "Durdurulamayan varis kanamasında kullanılır.",
@@ -8848,17 +8835,17 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0644"
+       "id": "k3-11-c0641"
       }
      ],
-     "id": "k3-11-p057"
+     "id": "k3-11-p058"
     },
     {
      "sayfa": 43,
      "cumleler": [
       {
-       "ses": "Şimdi kaynağı bulunamayan kanamayı konuşalım.",
-       "ekran": "Şimdi kaynağı bulunamayan kanamayı konuşalım.",
+       "ses": "Şimdi odak bulamadığımız, yani kaynağı bulunamayan kanamayı konuşalım.",
+       "ekran": "Şimdi odak bulamadığımız, yani kaynağı bulunamayan kanamayı konuşalım.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -8867,7 +8854,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0645"
+       "id": "k3-11-c0642"
       },
       {
        "ses": "Bu kanamaya obskür gastrointestinal kanama denir.",
@@ -8880,7 +8867,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0646"
+       "id": "k3-11-c0643"
       },
       {
        "ses": "Yani kaynağı gizli kalan kanama.",
@@ -8893,11 +8880,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0647"
+       "id": "k3-11-c0644"
       },
       {
-       "ses": "Hasta kanıyorsa buna overt denir.",
-       "ekran": "Hasta kanıyorsa buna overt denir.",
+       "ses": "Obskür kanama iki türdür: overt ve occult.",
+       "ekran": "Obskür kanama iki türdür: overt ve occult.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -8906,11 +8893,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0648"
+       "id": "k3-11-c0645"
       },
       {
-       "ses": "Kanama gizliyse buna occult denir.",
-       "ekran": "Kanama gizliyse buna occult denir.",
+       "ses": "Hasta gözle görülür biçimde kanıyorsa overt, kanama gizliyse occult denir.",
+       "ekran": "Hasta gözle görülür biçimde kanıyorsa overt, kanama gizliyse occult denir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -8919,10 +8906,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0649"
+       "id": "k3-11-c0646"
       }
      ],
-     "id": "k3-11-p058"
+     "id": "k3-11-p059"
     },
     {
      "sayfa": 44,
@@ -8938,7 +8925,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0650"
+       "id": "k3-11-c0647"
       },
       {
        "ses": "Önce iki farklı endoskopistin yaptığı endoskopi ve kolonoskopi tekrarlanır.",
@@ -8951,7 +8938,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0651"
+       "id": "k3-11-c0648"
       },
       {
        "ses": "Sonra sintigrafi, bilgisayarlı tomografi anjiyografi, enteroskopi ve kapsül endoskopi gelir.",
@@ -8964,7 +8951,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0652"
+       "id": "k3-11-c0649"
       },
       {
        "ses": "Enteroskopide uçta şişirilebilir bir balon vardır.",
@@ -8977,7 +8964,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0653"
+       "id": "k3-11-c0650"
       },
       {
        "ses": "Balon şişirilir, bağırsak boyunca ittirilir, indirilir ve yine şişirilir.",
@@ -8990,7 +8977,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0654"
+       "id": "k3-11-c0651"
       },
       {
        "ses": "Hoca bunu solucanın hareketine benzetti.",
@@ -9003,7 +8990,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0655"
+       "id": "k3-11-c0652"
       },
       {
        "ses": "Böylece ince bağırsağın tamamı görülür.",
@@ -9016,7 +9003,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0656"
+       "id": "k3-11-c0653"
       },
       {
        "ses": "Kapsül endoskopi, hapa benzeyen bir kameradır.",
@@ -9029,7 +9016,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0657"
+       "id": "k3-11-c0654"
       },
       {
        "ses": "Yarısı ışıktır, yarısı kameradır.",
@@ -9042,7 +9029,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0658"
+       "id": "k3-11-c0655"
       },
       {
        "ses": "Hasta kapsülü yutar.",
@@ -9055,7 +9042,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0659"
+       "id": "k3-11-c0656"
       },
       {
        "ses": "Bağırsakta ilerlerken görüntü kaydeder.",
@@ -9068,7 +9055,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0660"
+       "id": "k3-11-c0657"
       },
       {
        "ses": "Kayıt, hastaya bağlı cihaza yazılır.",
@@ -9081,7 +9068,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0661"
+       "id": "k3-11-c0658"
       },
       {
        "ses": "Görüntü yaklaşık sekiz saat sürer.",
@@ -9094,10 +9081,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0662"
+       "id": "k3-11-c0659"
       }
      ],
-     "id": "k3-11-p059"
+     "id": "k3-11-p060"
     },
     {
      "sayfa": 45,
@@ -9113,7 +9100,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0663"
+       "id": "k3-11-c0660"
       },
       {
        "ses": "Üst sindirim yolunda üç neden vardır: Cameron lezyonları, Dieulafoy lezyonları ve mide antral vasküler ektazisi.",
@@ -9126,7 +9113,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0664"
+       "id": "k3-11-c0661"
       },
       {
        "ses": "Küçük bağırsakta nedenler daha çoktur.",
@@ -9139,7 +9126,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0665"
+       "id": "k3-11-c0662"
       },
       {
        "ses": "Anjiyoektazi, aortoenterik fistül, Dieulafoy lezyonu ve divertikülozis bunlardandır.",
@@ -9152,7 +9139,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0666"
+       "id": "k3-11-c0663"
       },
       {
        "ses": "Ayrıca Meckel divertikülü, tümör, pankreas ya da safra yolu hastalığı ve ülserleşme de sayılır.",
@@ -9165,7 +9152,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0667"
+       "id": "k3-11-c0664"
       },
       {
        "ses": "Kolonda üç neden vardır: anjiyoektazi, divertikülozis ve hemoroid.",
@@ -9178,7 +9165,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0668"
+       "id": "k3-11-c0665"
       },
       {
        "ses": "Öğrenci notunda küçük bağırsak anjiyoektazisi işaretlenmiş.",
@@ -9191,7 +9178,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0669"
+       "id": "k3-11-c0666"
       },
       {
        "ses": "Notta yaşlıda sık olduğu yazıyor.",
@@ -9204,7 +9191,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0670"
+       "id": "k3-11-c0667"
       },
       {
        "ses": "Kolondaki anjiyoektazi, divertikülozis ve hemoroid de notta işaretlenmiştir.",
@@ -9217,10 +9204,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0671"
+       "id": "k3-11-c0668"
       }
      ],
-     "id": "k3-11-p060"
+     "id": "k3-11-p061"
     },
     {
      "sayfa": 46,
@@ -9236,7 +9223,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0672"
+       "id": "k3-11-c0669"
       },
       {
        "ses": "Hastanın kanaması hematokezya ise acil kolonoskopiyle başlarsın.",
@@ -9249,7 +9236,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0673"
+       "id": "k3-11-c0670"
       },
       {
        "ses": "Önce bağırsak temizlenir.",
@@ -9262,7 +9249,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0674"
+       "id": "k3-11-c0671"
       },
       {
        "ses": "Kaynak bulunmazsa üst yola, yani özofagogastroduodenoskopiye gidersin.",
@@ -9275,7 +9262,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0675"
+       "id": "k3-11-c0672"
       },
       {
        "ses": "Hasta melenalıysa özofagogastroduodenoskopi ve itme tipi enteroskopiyle başlarsın.",
@@ -9288,7 +9275,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0676"
+       "id": "k3-11-c0673"
       },
       {
        "ses": "Kaynak çıkmazsa terminal ileumu da görecek şekilde kolonoskopi yaparsın.",
@@ -9301,7 +9288,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0677"
+       "id": "k3-11-c0674"
       },
       {
        "ses": "Hâlâ çıkmazsa kapsül endoskopi yaparsın.",
@@ -9314,7 +9301,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0678"
+       "id": "k3-11-c0675"
       },
       {
        "ses": "Kapsülde kaynak bulunursa yerine bakarsın.",
@@ -9327,7 +9314,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0679"
+       "id": "k3-11-c0676"
       },
       {
        "ses": "Yer proksimal ince bağırsaksa derin enteroskopi yaparsın.",
@@ -9340,7 +9327,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0680"
+       "id": "k3-11-c0677"
       },
       {
        "ses": "Yer distal ince bağırsaksa geriye doğru ileoskopi yaparsın.",
@@ -9353,7 +9340,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0681"
+       "id": "k3-11-c0678"
       },
       {
        "ses": "Bunu derin enteroskopiyle ya da kolonoskopiyle yaparsın.",
@@ -9366,7 +9353,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0682"
+       "id": "k3-11-c0679"
       },
       {
        "ses": "Kapsülde de kaynak çıkmazsa derin enteroskopiye geçersin.",
@@ -9379,7 +9366,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0683"
+       "id": "k3-11-c0680"
       },
       {
        "ses": "Derin enteroskopide kaynak bulunursa tedavi edersin.",
@@ -9392,7 +9379,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0684"
+       "id": "k3-11-c0681"
       },
       {
        "ses": "Gerekirse laparotomi ve ameliyat sırasında enteroskopi yaparsın.",
@@ -9405,7 +9392,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0685"
+       "id": "k3-11-c0682"
       },
       {
        "ses": "Hâlâ bulunamazsa destek tedavisi sürer.",
@@ -9418,17 +9405,17 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0686"
+       "id": "k3-11-c0683"
       }
      ],
-     "id": "k3-11-p061"
+     "id": "k3-11-p062"
     },
     {
      "sayfa": 47,
      "cumleler": [
       {
-       "ses": "Son sayfa, kanamalı hasta için dokuz maddelik bir kontrol listesidir.",
-       "ekran": "Son sayfa, kanamalı hasta için dokuz maddelik bir kontrol listesidir.",
+       "ses": "Son sayfa eve gidecekler listesidir: kanamalı hasta için dokuz maddelik bir kontrol listesi.",
+       "ekran": "Son sayfa eve gidecekler listesidir: kanamalı hasta için dokuz maddelik bir kontrol listesi.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -9437,11 +9424,11 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0687"
+       "id": "k3-11-c0684"
       },
       {
-       "ses": "Birinci adım, ağızdan hiçbir şey vermemektir.",
-       "ekran": "Birinci adım, ağızdan hiçbir şey vermemektir.",
+       "ses": "Birinci adım oralı kapatmaktır, yani ağızdan hiçbir şey vermemektir.",
+       "ekran": "Birinci adım oralı kapatmaktır, yani ağızdan hiçbir şey vermemektir.",
        "duzey": 0,
        "vurgu": [],
        "slayt_adim": null,
@@ -9450,7 +9437,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0688"
+       "id": "k3-11-c0685"
       },
       {
        "ses": "İkinci adım, iki geniş damar yolu açmak ya da santral kateter takmaktır.",
@@ -9468,7 +9455,7 @@
          "2)   Çift geniş damar yolu veya santral katater"
         ]
        },
-       "id": "k3-11-c0689"
+       "id": "k3-11-c0686"
       },
       {
        "ses": "Üçüncü adım, proton pompa inhibitörü başlamaktır.",
@@ -9481,7 +9468,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0690"
+       "id": "k3-11-c0687"
       },
       {
        "ses": "Öğrenci notuna göre başlangıç dozu seksen miligram puşe, ardından saatte sekiz miligram infüzyondur.",
@@ -9494,7 +9481,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0691"
+       "id": "k3-11-c0688"
       },
       {
        "ses": "Dördüncü adım, rektal tuşeyi unutmamaktır.",
@@ -9512,7 +9499,7 @@
          "4)   Rektal tuşeyi unutma"
         ]
        },
-       "id": "k3-11-c0692"
+       "id": "k3-11-c0689"
       },
       {
        "ses": "Notta melena bulgusu için yazılmıştır.",
@@ -9525,7 +9512,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0693"
+       "id": "k3-11-c0690"
       },
       {
        "ses": "Beşinci adım, nazogastrik tüp takmaktır.",
@@ -9538,7 +9525,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0694"
+       "id": "k3-11-c0691"
       },
       {
        "ses": "Altıncı adım, kan ve kan ürünlerini ayırtmaktır.",
@@ -9551,7 +9538,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0695"
+       "id": "k3-11-c0692"
       },
       {
        "ses": "Notta kan grubu, INR ve trombosit yazıyor.",
@@ -9564,7 +9551,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0696"
+       "id": "k3-11-c0693"
       },
       {
        "ses": "Yedinci adım, ülser mide ya da duodenumdaysa Helicobacter pylori eradikasyonu vermektir.",
@@ -9577,7 +9564,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0697"
+       "id": "k3-11-c0694"
       },
       {
        "ses": "Sekizinci adım, proton pompa inhibitörünü bir ay sürdürmektir.",
@@ -9590,7 +9577,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0698"
+       "id": "k3-11-c0695"
       },
       {
        "ses": "Dokuzuncu adım, mide ülserinde kontrol endoskopi ve biyopsi önermektir.",
@@ -9603,10 +9590,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0699"
+       "id": "k3-11-c0696"
       }
      ],
-     "id": "k3-11-p062"
+     "id": "k3-11-p063"
     },
     {
      "sayfa": 47,
@@ -9623,7 +9610,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0700"
+       "id": "k3-11-c0697"
       },
       {
        "ses": "Tansiyonu düşük, nabzı hızlı.",
@@ -9636,7 +9623,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0701"
+       "id": "k3-11-c0698"
       },
       {
        "ses": "Kalp hastalığı ve eklem ağrısı için ilaç kullanıyor.",
@@ -9649,7 +9636,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0702"
+       "id": "k3-11-c0699"
       },
       {
        "ses": "Sorular şunlar: Önce ne yaparsın, ne zaman endoskopi yaparsın ve sonra neyi planlarsın?",
@@ -9662,7 +9649,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0703"
+       "id": "k3-11-c0700"
       },
       {
        "ses": "Cevap şöyle: Önce iki geniş damar yolu açar, kan ayırtır, ağızdan beslemeyi keser ve proton pompa inhibitörünü başlarsın.",
@@ -9675,7 +9662,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0704"
+       "id": "k3-11-c0701"
       },
       {
        "ses": "Hasta kararsız olduğu için dolaşım düzelince altı ile on iki saat içinde endoskopi yaparsın.",
@@ -9688,7 +9675,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0705"
+       "id": "k3-11-c0702"
       },
       {
        "ses": "Bulguya göre epinefrin, klips ya da ısıyla tedavi edersin.",
@@ -9701,7 +9688,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0706"
+       "id": "k3-11-c0703"
       },
       {
        "ses": "Tedavi sonrası proton pompa inhibitörünü bir ay sürdürürsün.",
@@ -9714,7 +9701,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0707"
+       "id": "k3-11-c0704"
       },
       {
        "ses": "Mide ülseriyse kontrol endoskopi ve biyopsi istersin.",
@@ -9727,7 +9714,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0708"
+       "id": "k3-11-c0705"
       },
       {
        "ses": "Hastanın yaşı altmışın üstündedir, şoktadır ve eşlik eden hastalığı vardır.",
@@ -9740,7 +9727,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0709"
+       "id": "k3-11-c0706"
       },
       {
        "ses": "Bunlar kötü prognoz faktörleridir.",
@@ -9753,7 +9740,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0710"
+       "id": "k3-11-c0707"
       },
       {
        "ses": "En çok karıştırılan hata, yalnız tansiyonu düzeltip endoskopiyi geciktirmektir.",
@@ -9766,7 +9753,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0711"
+       "id": "k3-11-c0708"
       },
       {
        "ses": "Bu yanlıştır, çünkü kanayan damar kapatılmadan kanama durmaz.",
@@ -9779,10 +9766,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0712"
+       "id": "k3-11-c0709"
       }
      ],
-     "id": "k3-11-p063"
+     "id": "k3-11-p064"
     }
    ],
    "id": "k3-11-b05"
@@ -9804,7 +9791,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0713"
+       "id": "k3-11-c0710"
       },
       {
        "ses": "Hematemez ve melena üst kaynağı gösterir.",
@@ -9817,7 +9804,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0714"
+       "id": "k3-11-c0711"
       },
       {
        "ses": "Hematokezya çoğunlukla kolondan gelir, ama şiddetli üst kanama da hematokezya yapabilir.",
@@ -9830,7 +9817,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0715"
+       "id": "k3-11-c0712"
       },
       {
        "ses": "Demir, bizmut ve ispanak dışkıyı siyah gösterir, bu yüzden ilaç ve besin sorulur.",
@@ -9843,7 +9830,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0716"
+       "id": "k3-11-c0713"
       },
       {
        "ses": "Ciddi kanamada şok, ortostatik hipotansiyon ve hemoglobin düşüşü aranır.",
@@ -9856,7 +9843,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0717"
+       "id": "k3-11-c0714"
       },
       {
        "ses": "Risk için Glasgow-Blatchford, AIMS altmış beş ve Rockall skorları kullanılır.",
@@ -9869,7 +9856,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0718"
+       "id": "k3-11-c0715"
       },
       {
        "ses": "Sirozlu hastada kan kusma varisi düşündürür.",
@@ -9882,7 +9869,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0719"
+       "id": "k3-11-c0716"
       },
       {
        "ses": "Alkol ve kusma sonrası kanda Mallory-Weiss yırtığı akla gelir.",
@@ -9895,7 +9882,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0720"
+       "id": "k3-11-c0717"
       },
       {
        "ses": "Alt kanamada en sık nedenler divertikül ve hemoroiddir.",
@@ -9908,7 +9895,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0721"
+       "id": "k3-11-c0718"
       },
       {
        "ses": "İlk adımda ağızdan beslenme kesilir ve iki geniş damar yolu açılır.",
@@ -9921,7 +9908,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0722"
+       "id": "k3-11-c0719"
       },
       {
        "ses": "Hemoglobin hedefi yedi ile dokuz arasındadır.",
@@ -9934,7 +9921,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0723"
+       "id": "k3-11-c0720"
       },
       {
        "ses": "Ülser düşünülürse yüksek doz proton pompa inhibitörü verilir.",
@@ -9947,7 +9934,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0724"
+       "id": "k3-11-c0721"
       },
       {
        "ses": "Karaciğer hastalığında somatostatin ya da oktreotid ve antibiyotik eklenir.",
@@ -9960,7 +9947,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0725"
+       "id": "k3-11-c0722"
       },
       {
        "ses": "Endoskopi kararlı hastada yirmi dört saat içinde yapılır.",
@@ -9973,7 +9960,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0726"
+       "id": "k3-11-c0723"
       },
       {
        "ses": "Forrest sınıflamasına göre aktif kanama ve görünür damar endoskopik hemostaz ister.",
@@ -9986,7 +9973,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0727"
+       "id": "k3-11-c0724"
       },
       {
        "ses": "Varis kanamasında bant ligasyonu uygulanır, balon tamponu son çaredir.",
@@ -9999,10 +9986,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0728"
+       "id": "k3-11-c0725"
       }
      ],
-     "id": "k3-11-p064"
+     "id": "k3-11-p065"
     },
     {
      "sayfa": 47,
@@ -10018,7 +10005,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0729"
+       "id": "k3-11-c0726"
       },
       {
        "ses": "Kaynağı bulunamayan kanamada kapsül endoskopi ve enteroskopi kullanılır.",
@@ -10031,7 +10018,7 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0730"
+       "id": "k3-11-c0727"
       },
       {
        "ses": "Mide ülserinde kontrol endoskopi ve biyopsi önerilir.",
@@ -10044,10 +10031,10 @@
        "ogrenci": null,
        "hoca": null,
        "slayt": null,
-       "id": "k3-11-c0731"
+       "id": "k3-11-c0728"
       }
      ],
-     "id": "k3-11-p065"
+     "id": "k3-11-p066"
     }
    ],
    "id": "k3-11-b06"

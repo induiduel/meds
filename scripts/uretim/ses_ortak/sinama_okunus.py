@@ -90,6 +90,10 @@ KISA = [
     ("de ne a hasarı ve HIV ELISA.", "k3-02-gastroenteritler", "Denea hasarı ve hiv eliza."),
     # genel kullanımda kelime gibi söylenenler (KELIME_K3): harf adıyla okunmaz
     ("HIV'in yapısı, HIV-1, KOAH ve GİS kanaması.", "k3-11-gis-kanamalari-klinik", "hiv'in yapısı, hiv bir, koah ve gis kanaması."),
+    # tireli kısaltma: tirede kısa durak, iki yan ayrı okunur (kullanıcı kararı 2026-12-10); Kurul 2 değişmez
+    ("B-UGT enzimi ve HBV-DNA düzeyi.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Be, Ugete enzimi ve Habeve, Denea düzeyi."),
+    ("Anti-HCV, COX-2 ve T-tüp.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Anti Haceve, Ceo iks iki ve tee tüp."),
+    ("B-UGT enzimi.", "k2-03-sss-ilaclari", "bee uu gee tee enzimi."),
     ("MR ve MRCP, NSAID'ler, NADPH, FADH2.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "emar ve Merecepe, ensayd'ler, nadepeha, fadeha iki."),
     ("HIV ve KOAH.", "k2-09-sss-ilaclari", "haa ıı vee ve kaa oo aa haa."),
     ("X kromozomu, T hücre, IL-6, XY ve hepatit A.", "k3-04-ailesel-akdeniz-atesi", "iks kromozomu, tee hücre, interlökin altı, iks yee ve hepatit aa."),

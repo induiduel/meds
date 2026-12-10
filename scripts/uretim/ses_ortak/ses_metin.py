@@ -542,8 +542,40 @@ def kisa_kisaltma(metin: str) -> str:
     # re.IGNORECASE ı/I/i/İ'yi eş sayar: "ıi" gibi sözlükte olmayan dizi eşleşebilir (H804) → eşleşme bozulmadan bırakılır
     def _cevir(m):
         parca = [_KISA.get(_tr_kucuk(h)) for h in m.group(0).split(" ")]
-        return m.group(0) if None in parca else "".join(parca).capitalize()
+        return m.group(0) if None in parca else _bas_buyuk("".join(parca))
     return _KISA_DIZI.sub(_cevir, metin)
+
+
+# Tireli kısaltma (kullanıcı kararı 2026-12-10): "B-UGT", "HBV-DNA", "TMP-SMX" tek sözcüğe yapışmaz; tirede çok kısa
+# durak verilir ("Be, Ugete"). Yalnız iki yanı da BÜYÜK harfli kısaltma olan tire: "Anti-HCV", "T-tüp", "COX-2" dokunulmaz.
+_TIRELI_KIS = re.compile(r"(?<![\wÇĞİÖŞÜçğıöşü-])[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]*(?:-[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]*)+(?![\wÇĞİÖŞÜçğıöşü-])")
+
+
+def _bas_buyuk(s: str) -> str:
+    return ("İ" + s[1:]) if s[:1] == "i" else s.capitalize()  # "ibese" → "İbese" ("Ibese" ı diye okunur)
+
+
+def _tireli_kisaltma(metin: str, ek_kisaltma: set[str] | None) -> str:
+    def _parca(p: str) -> str:
+        tek = re.fullmatch(r"([A-ZÇĞİÖŞÜ])(\d*)", p)
+        if tek:  # tek harf (+ sayı): "B" → "Be", "B27" → "Be yirmi yedi"
+            ad = modul_okunus.UZUN.get(tek.group(1), tek.group(1))
+            return (_bas_buyuk(_KISA.get(ad, ad)) + " " + uzun_yol(tek.group(2), ek_kisaltma)).strip()
+        return kisa_kisaltma(uzun_yol(KELIME_K3.get(p, p), ek_kisaltma))
+
+    def _yalin(t: str) -> str:
+        return re.sub(r"([aeıioöuü])\1", r"\1", re.sub(r"[\s,]", "", _tr_kucuk(t)))
+
+    def _cevir(m):
+        parcalar = m.group(0).split("-")
+        if not any(len(re.sub(r"[0-9]", "", p)) >= 2 for p in parcalar):
+            return m.group(0)  # "A-B" gibi tek harfler: kısaltma olduğu belli değil
+        yeni = ", ".join(_parca(p) for p in parcalar)
+        # bütünüyle sözlükten kelime gibi okunan tireli terim ("LI-RADS" → "lı rads") olduğu gibi kalır
+        if not any(p in KELIME_K3 for p in parcalar) and _yalin(kisa_kisaltma(uzun_yol(m.group(0), ek_kisaltma))) != _yalin(yeni):
+            return m.group(0)
+        return yeni
+    return _TIRELI_KIS.sub(_cevir, metin)
 
 
 def bitisik_yol(metin: str) -> str:
@@ -588,6 +620,7 @@ def hazirla(metin: str, *, kurul: int | None = None, ders: str | None = None, mo
         return bitisik_yol(metin)
     if (_kurul_bul(kurul, ders, modul) or 0) < KISA_KURUL:
         return uzun_yol(metin, ek_kisaltma)
+    metin = _tireli_kisaltma(metin, ek_kisaltma)
     return kisa_kisaltma(uzun_yol(_KELIME_K3_RX.sub(lambda m: KELIME_K3[m.group(1)] + (" " if metin[m.end():m.end() + 1].isdigit() else ""), metin), ek_kisaltma))
 
 

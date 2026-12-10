@@ -1,5 +1,5 @@
 {
- "mdSha1": "2fe42f9fbb6cfd56b586fa63793be9f5cd8c3e02",
+ "mdSha1": "be4465166ab827d53fd88fc091f2140dbd0b14f3",
  "p": [
   [
    {
@@ -39,15 +39,19 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastaların yarısında kanama üst sindirim sisteminden gelir.",
+    "ses": "Bu hastaların yüzde ellisinde kanama üst GİS kanamasıdır, yani üst sindirim sisteminden gelir.",
     "sayfa": 2,
-    "satir": [],
+    "satir": [
+     "• %50 Üst GİSK"
+    ],
     "sekil": null
    },
    {
-    "ses": "Yüzde kırkında kanama alt sindirim sisteminden gelir.",
+    "ses": "Yüzde kırkında kanama alt GİS kanamasıdır, yani alt sindirim sisteminden gelir.",
     "sayfa": 2,
-    "satir": [],
+    "satir": [
+     "%40 Alt GİSK"
+    ],
     "sekil": null
    },
    {
@@ -225,13 +229,13 @@
     "sekil": null
    },
    {
-    "ses": "Tansiyon düşer.",
+    "ses": "Hipotansiyon olur, yani tansiyon düşer.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kalp hızlanır.",
+    "ses": "Taşikardi olur, yani kalp hızlanır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -247,15 +251,15 @@
     "sayfa": 4,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Bilinç ve sinir sistemi bulguları ortaya çıkabilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Öğrenci notuna göre hasta bu bulgularla gelebilir.",
     "sayfa": 4,
@@ -333,13 +337,27 @@
     "sekil": null
    },
    {
-    "ses": "Dördüncü ölçüt iki ünite eritrosit süspansiyonu, yani kırmızı kan hücresi vermen gerekmesidir.",
+    "ses": "Dördüncü ölçüt iki ünite ES replasmanıdır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Beşinci ölçüt hematokritte, yani kan hücrelerinin oranında, yüzde altı düşmedir.",
+    "ses": "ES eritrosit süspansiyonudur, yani hastaya iki ünite kırmızı kan hücresi vermen gerekmiştir.",
+    "sayfa": 5,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Beşinci ölçüt HCT'de, yani hematokritte, yüzde altı düşmedir.",
+    "sayfa": 5,
+    "satir": [
+     "• HCT’de %6 düşme"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hematokrit, kan hücrelerinin kandaki oranıdır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -2361,13 +2379,31 @@
     "sekil": null
    },
    {
-    "ses": "Glasgow-Blatchford skorunda kan üre azotu yükseldikçe puan artar.",
+    "ses": "Glasgow-Blatchford skorunda BUN, yani kan üre azotu, yükseldikçe puan artar.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Altı virgül beşten başlar, yirmi beşin üstünde altı puana çıkar.",
+    "ses": "BUN altı virgül beş ile yedi virgül dokuz arasında iki puandır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sekiz ile dokuz virgül dokuz arasında üç puandır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "On ile yirmi beş arasında dört puandır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yirmi beşin üstünde altı puana çıkar.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2407,15 +2443,15 @@
     "sayfa": 28,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Diğer risk bulguları nabzın dakikada yüz ve üstü olması, melena, senkop, karaciğer hastalığı ve kalp yetmezliğidir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Melena bir puan, senkop iki puan, karaciğer hastalığı iki puan, kalp yetmezliği iki puandır.",
     "sayfa": 28,
@@ -2441,7 +2477,7 @@
     "sekil": null
    },
    {
-    "ses": "Sistolik kan basıncı doksanın altındadır.",
+    "ses": "SKB, yani sistolik kan basıncı, doksan milimetre civanın altındadır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2459,7 +2495,7 @@
     "sekil": null
    },
    {
-    "ses": "Albümin üçün altındadır.",
+    "ses": "Albümin üç gram desilitrenin altındadır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2495,13 +2531,13 @@
     "sekil": null
    },
    {
-    "ses": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve kötü huylu hastalık üç puandır.",
+    "ses": "Kalp yetmezliği ya da iskemik kalp hastalığı iki, böbrek ya da karaciğer yetmezliği ve malignite, yani kötü huylu hastalık, üç puandır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, kötü huylu hastalık iki puandır.",
+    "ses": "Tanıda Mallory-Weiss yırtığı sıfır, diğer tanılar bir, malignite iki puandır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2511,7 +2547,9 @@
     "sayfa": 28,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Yok ya da siyah nokta sıfır; taze kan, pıhtı ya da kanayan damar iki puandır.",
     "sayfa": 28,
@@ -2577,9 +2615,11 @@
     "sekil": null
    },
    {
-    "ses": "Koroner arter hastalığı ya da serebrovasküler olayı olan hastada sınır dokuzdur.",
+    "ses": "Koroner arter hastalığı, kısaca KAH, ya da serebrovasküler olayı, kısaca SVO, olan hastada sınır dokuzdur.",
     "sayfa": 29,
-    "satir": [],
+    "satir": [
+     "Hgb>9 (KAH, SVO)                KAH"
+    ],
     "sekil": null
    },
    {
@@ -2595,7 +2635,7 @@
     "sekil": null
    },
    {
-    "ses": "Dört ünite eritrosit süspansiyonundan sonra taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
+    "ses": "Dört ünite ES sonrasında TDP, yani taze donmuş plazma, trombosit ve kalsiyum kontrol edilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -3973,7 +4013,7 @@
   ],
   [
    {
-    "ses": "Şimdi kaynağı bulunamayan kanamayı konuşalım.",
+    "ses": "Şimdi odak bulamadığımız, yani kaynağı bulunamayan kanamayı konuşalım.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
@@ -3991,13 +4031,13 @@
     "sekil": null
    },
    {
-    "ses": "Hasta kanıyorsa buna overt denir.",
+    "ses": "Obskür kanama iki türdür: overt ve occult.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanama gizliyse buna occult denir.",
+    "ses": "Hasta gözle görülür biçimde kanıyorsa overt, kanama gizliyse occult denir.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
@@ -4233,13 +4273,13 @@
   ],
   [
    {
-    "ses": "Son sayfa, kanamalı hasta için dokuz maddelik bir kontrol listesidir.",
+    "ses": "Son sayfa eve gidecekler listesidir: kanamalı hasta için dokuz maddelik bir kontrol listesi.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci adım, ağızdan hiçbir şey vermemektir.",
+    "ses": "Birinci adım oralı kapatmaktır, yani ağızdan hiçbir şey vermemektir.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
