@@ -602,6 +602,7 @@
 - **H810** · Çözücü açıklamayı yeniden yazıyordu → `cozucu_turet.py` → hatalar/betik_altyapi.md
 - **H812** · Aynı hata toplu yazımda yüzlerce kez → 5 soruluk `--pilot` → hatalar/betik_altyapi.md
 - **H814** · Yönetici oturum bağlamı, boş başlayan önem çözücüsü → yalın oturum, `--onem` → hatalar/betik_altyapi.md
+- **H815** · Klinik kapı "slaytta" yasağını denetlemiyordu; `.lower()` "İpucu"yu kaçırıyordu → `[uslup]` HATA + regex → hatalar/ders_metni_anlatim.md
 - **H811** · Kapı "şikayet"i "şık" sayıyordu → Türkçe küçültme → hatalar/soru_cozucu.md
 - **H797** · Sesli ders "Yüksek"te de bozuk ses: otomatik kip takılma/bağlantı bilgisiyle sessizce 32 kbps kopyaya geçip ders boyu kalıyordu → düşük kopya yalnız kullanıcı isteğiyle, yavaşlıkta ders başına bir kez sorulur (`canliDersStore.ts` kaliteSor). Kural: kalite düşüren hiçbir geçiş kullanıcıya sormadan yapılmaz. Yüksek ses 128 kbps (yeni üretim varsayılanı); Kurul 3 klipli sesleri `yuksek_yeniden_kodla.py` ile PCM kliplerden yeniden kodlandı — MP3 → MP3 yeniden kodlama kalite getirmez.
 

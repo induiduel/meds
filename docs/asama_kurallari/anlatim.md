@@ -1,6 +1,6 @@
 # Aşama kuralları — anlatim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 32 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 33 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H2 — Türkçeye uymayan ifade ve iç etiketler (2026-10-18)
 - **Kurul 2'de doğrusu:** Doğal, eksiksiz, anlaşılır Türkçe; çeviri mecaz ve iç etiket yok; tam cümle.
@@ -125,7 +125,11 @@
 ### H774 — Arşiv metin kapısı düzeltilirken `slayt.sekil` tarifleri bir sonraki görselli sayfaya kaydı (2026-12-06, y25-k3-01-v2)
 - **Kural:** Sayfa görüntüsü yalnız sayfa numarasıyla açılır (`op/s-NNN.png`); klasör listesi sırasıyla sayfa eşlenmez; sekil ekleyen her adımdan sonra denetçi tüm sekil sayfalarını açar.
 
+
 ### H779 — Kurul 3 dersinde E0 çıkmış adayı Kurul 2 sorularıydı; tam hat anlatım kapısı 65 sayfalık derste 6000 kelime tavanı uyguladı (2026-12-06, k3-01)
 - **Kural:** Kurul numarası hiçbir betikte sabit varsayılan olmaz, anahtardan türetilir; sayfa ölçekli eşik bir yolda uygulanıyorsa kardeş kapılar da aynı tek kaynaktan uygular (betik_tamamla/yayın kapısında metin_denetle koşulurken `MEDS_METIN_MAX_W=9100` verilmeli — 65 sayfa).
 
+
+### H815 — Klinik mod: "slaytta/PDF'te" yasağı kapıda yoktu; dili kırık-ölçüm "İpucu"yu saymıyordu (2026-12-11, k3-05 deneme)
+- **Kural:** Yazar talimatındaki her yasak betik kapısında da olmalı; Türkçe metinde `.lower()` ile önek eşleme yapılmaz (regex `[İi]`). Yayındaki derslerin düzeltmesi ses değiştirir → yalnız kullanıcı isteğiyle.
 

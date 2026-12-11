@@ -68,6 +68,14 @@ seçilmez").
    notun eklediği bilgi. Döküm konuşma dilidir — bilgiyi al, sözü kopyalama; anlaşılmayan yeri yazma. "Hoca vurguladı" yalnız
    dökümde açıkça söylendiyse. Kaynak dışı bilgi yine YASAK (kural 4: kaynak = slayt + hoca sesi + öğrenci notu).
 
+11. **Öğreten akış (kullanıcı kararı 2026-12-11; ek bölüm/tur YOK, aynı yazımda):** madde okur gibi değil öğretmen gibi.
+   Parça ilk cümlede neyi çözeceğini söyler ("Bu bölümde … neden … ayıracağız."). Yeni konu/ilaç çoğu kez soruyla açılır
+   ("Peki bu ilaç böbreğe neden zarar verir?"). Cümleler bağlaçla zincirlenir (çünkü, bu yüzden, oysa, peki); kısa ve orta
+   cümle dönüşümlü. İlaçta zincir: mekanizma → etki → yan etki → kimde verilmez (kaynak izin verdiği kadar). Benzer ilaç/
+   hastalık bitince tek "ikisini nasıl ayırırsın" paragrafı. Vakada cevaptan önce tek ipucu cümlesi ("İpucu: yaşına bak.").
+   Sık karışan nokta "Tuzak:" ile açılan tek cümle. Uzaktaki bilgiye dönüş "Hatırla:" ile açılan tek cümle (tekrar sayılmaz).
+   Soru/bağlaç akışı kaynağı anmaya döndürülmez: "Slayttaki…/Slayt söylüyor" YASAK (kapı `[uslup]` HATA, H815); slayttaki ad kullanılır (§7b).
+
 ## 4. Yazar çıktı biçimi (`klinik/parca_NN.md`)
 ```
 # B: Sülfonamidlerin etki mekanizması
@@ -98,14 +106,15 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 | K2 | birleştirme | betik | `klinik.py birlestir <k>` → `konusma_v2.json` (okunuş, çapa, kimlik) | — |
 | K3 | kapı | betik | `klinik.py kapi <k>` | 0 HATA |
 | K4 | onarım | yalnız hatalı cümleler, YENİ kısa `icerik-yazar` (kapıyı ana oturum koşar) | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
-| K5 | denetçi | ders başına 1 `icerik-denetci` ajanı (tur tavanı 20; `konusma_metni.md` okur, JSON değil) | tıbbi doğruluk + kaynak + vaka mantığı; bulgu → K4 | GEÇER |
+| K5 | denetçi | ders başına 1 `icerik-denetci` ajanı (tur tavanı 20; `konusma_metni.md` okur, JSON değil) | tıbbi doğruluk + kaynak + vaka mantığı + öğreticilik (§3.11: kopuk madde dizisi, eksik ilaç zinciri/ayırt paragrafı; yalnız en kötü ≤5 yer); bulgu → K4 | GEÇER |
 | K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` | 0 HATA |
 | K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı + `cumle_zaman isaret kelime_zaman klip_zaman v2 ses/<key>` rsync + Oracle `kayit.json`a ses kaydı (yoksa "sesi henüz yok", dagit taşımaz, H790) | 200 |
 
 Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W` yüksek, `MEDS_CAPA_BOS_TAVAN=1.0`; imla, okunuş,
 üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
 yalnız doğrulanmış `[ç:]` + parça başına ≥1 vaka + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA). Rapor
-`klinik/kapi_rapor.json`.
+`klinik/kapi_rapor.json`. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
+sapması → `kapi_rapor.json` `akis`; UYARI K4'ü tetiklemez (yeniden yazım turu açılmaz), yalnız sonraki dersin kural ayarına girer.
 
 ## 6. Ses (EMA, GPU — kural 10 istisnası, klinik modda tam yetki)
 Tek komut: `bash scripts/hat/klinik_mod/ses.sh <tam anahtar>-klinik …` (aşağıdaki yordamın hepsini yapar).

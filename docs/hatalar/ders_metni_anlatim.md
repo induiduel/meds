@@ -224,3 +224,9 @@
 - **Kök neden:** Ajan görüntüyü arşiv taslağının seyrek `sayfa_goruntu/<n>.png` klasöründen sıralı listeyle eşledi; adlar sözlük sırasıyla dizildiği (1, 101, 102…) ve sayfalar eksik olduğu için eşleme kaydı.
 - **Çözüm:** Tüm sekil alanları tam hattın `op/s-NNN.png` görüntüleriyle sayfa numarasıyla yeniden yazıldı; denetçi her sayfayı açarak doğruladı.
 - **Kural:** Sayfa görüntüsü yalnız sayfa numarasıyla açılır (`op/s-NNN.png`); klasör listesi sırasıyla sayfa eşlenmez; sekil ekleyen her adımdan sonra denetçi tüm sekil sayfalarını açar.
+
+### H815 — Klinik mod: "slaytta/PDF'te" yasağı kapıda yoktu; dili kırık-ölçüm "İpucu"yu saymıyordu (2026-12-11, k3-05 deneme)
+- **Belirti:** Yeni §3.11 deneme parçasında 6 "Slayttaki…" cümlesi; yayındaki 6 klinik derste 35 cümle (k3-01 13, k3-09 7, k3-04 6…) — kapı 0 HATA vermişti. Akış ölçüsü "İpucu:" cümlelerini 0 sayıyordu.
+- **Kök neden:** §3.7 yasağı yalnız yazar talimatındaydı; `anlatim_kapi.py` klinikte bunu denetlemiyor. Ölçü `.lower().startswith("ipucu")` kullanıyordu; Python "İ"yi "i̇" (noktalı) yapar, eşleşmez.
+- **Çözüm:** `klinik.py kapi` `[uslup]` HATA (`KAYNAK_ANMA`); `_akis` Türkçe büyük harfe duyarlı regex.
+- **Kural:** Yazar talimatındaki her yasak betik kapısında da olmalı; Türkçe metinde `.lower()` ile önek eşleme yapılmaz (regex `[İi]`). Yayındaki derslerin düzeltmesi ses değiştirir → yalnız kullanıcı isteğiyle.

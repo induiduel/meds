@@ -515,13 +515,31 @@ def atesman(cumleler: list[str]) -> float:
 TEKRAR_ESIK = 0.8   # iki cümle köklerinin %80'i ortaksa aynı bilgi yinelenmiştir (kullanıcı kararı 2026-12-09: kendi içinde tekrar yok)
 
 
+KAYNAK_ANMA = re.compile(r"\b(slayt\w*|pdf\w*)", re.I)   # §3.7 yasak; anlatım kapısı klinikte bunu yakalamıyordu
+HATIRLA = re.compile(r"\s*Hatırla\b", re.I)   # §3.11: bilinçli tek cümlelik geri çağırma tekrar sayılmaz
+BAGLAC = re.compile(r"\b(çünkü|bu yüzden|bu nedenle|oysa|ama|ancak|peki|yani|böylece|sonuçta)\b", re.I)
+
+
+def _akis(C: list[dict]) -> dict:
+    """§3.11 öğreten akış ölçüsü (betik, token yok): yalnız UYARI üretir, K4'ü tetiklemez."""
+    n = max(1, len(C))
+    L = [len(c["ses"].split()) for c in C]
+    ort = sum(L) / n
+    return {"soru": round(sum(c["ses"].rstrip().endswith("?") for c in C) / n, 3),
+            "baglac": round(sum(bool(BAGLAC.search(c["ses"])) for c in C) / n, 3),
+            "ipucu": sum(bool(re.match(r"\s*[İi]pucu\b", c["ses"])) for c in C),   # .lower() "İ"yi "i̇" yapar, eşleşmez
+            "tuzak": sum(bool(re.match(r"\s*Tuzak\b", c["ses"], re.I)) for c in C),
+            "hatirla": sum(bool(HATIRLA.match(c["ses"])) for c in C),
+            "uzunluk_sapma": round((sum((x - ort) ** 2 for x in L) / n) ** 0.5, 1)}
+
+
 def _tekrar(C: list[dict]) -> list[str]:
     """Ders içi tekrar: ≥6 köklü cümle, daha önceki (bitişik olmayan) bir cümleyle Jaccard ≥ TEKRAR_ESIK. "Son tekrar"
     bölümü (ders sonu özet, KLINIK_MOD §3) ve çıkmış uyarı cümleleri hariç."""
     onceki: list[set[str]] = []
     out = []
     for j, c in enumerate(C):
-        if c.get("cikmis") or str(c.get("id", "")).startswith("son") or c.get("_son"):
+        if c.get("cikmis") or str(c.get("id", "")).startswith("son") or c.get("_son") or HATIRLA.match(c["ses"]):
             continue
         kk = _kokler(c["ses"])
         if len(kk) >= 6 and any(len(kk & x) / len(kk | x) >= TEKRAR_ESIK for x in onceki[:-1]):
@@ -564,6 +582,9 @@ def kapi(k: str) -> int:
     us = [c["id"] for c in C if CIKMIS_USLUP.search(c["ses"])]
     if us:
         hata.append(f"[cikmis_uslup] {len(us)} cümle çıkmışı okuyor (kök/şık/banka dili; KLINIK_MOD §5, H802): {us[:8]}")
+    sl = [c["id"] for c in C if KAYNAK_ANMA.search(c["ses"])]
+    if sl:
+        hata.append(f"[uslup] {len(sl)} cümle kaynağı anıyor ('slaytta/PDF'te', KLINIK_MOD §3.7): {sl[:8]}")
     tek = _tekrar(C)
     if tek:
         hata.append(f"[tekrar] {len(tek)} cümle derste daha önce söylenmiş bilgiyi yineliyor (≥%{int(TEKRAR_ESIK*100)} ortak kök): {tek[:8]}")
@@ -580,10 +601,14 @@ def kapi(k: str) -> int:
     w = sum(len(c["ses"].split()) for c in C)
     rapor = {"ders": k, "kelime": w, "dk": round(w / 120), "cumle": len(C), "ort_cumle": round(w / max(1, len(C)), 1),
              "atesman": round(at, 1), "vaka": len(vaka), "cikmis_paragraf": sum(1 for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "cikmis"),
-             "atlanan": atla, "hata": len(hata)}
+             "atlanan": atla, "hata": len(hata), "akis": (ak := _akis(C))}
     (K / "kapi_rapor.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=1), encoding="utf-8")
     for h in hata[:80]:
         print(h)
+    uy = [f"soru oranı {ak['soru']:.0%} < %5"] * (ak["soru"] < 0.05) + [f"bağlaç oranı {ak['baglac']:.0%} < %20"] * (ak["baglac"] < 0.2) \
+        + [f"ipucu {ak['ipucu']} < vaka {len(vaka)}"] * (ak["ipucu"] < len(vaka))
+    if uy:
+        print(f"[akis] UYARI (§3.11, HATA değil): {'; '.join(uy)}")
     print(f"KLİNİK KAPI {k}: {len(hata)} HATA · {w} kelime ≈ {w // 120} dk · Ateşman {at:.1f} · vaka {len(vaka)}")
     return 1 if hata else 0
 
