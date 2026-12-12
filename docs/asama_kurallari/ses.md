@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 50 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 53 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -184,4 +184,15 @@
 ### H809 — Tireli kısaltma tek sözcüğe yapışıyordu ("B-UGT" → "Beugete"); İ ile başlayan kısaltma "ı" okunuyordu (2026-12-10, kullanıcı bildirdi)
 - **Kural:** Kısaltma okunuşunda yazımdaki ayraç (tire) duraktır, silinmez. Türkçe metinde büyük/küçük harf çevirisi `str.upper/capitalize` ile yapılmaz (ı/i); `_tr_kucuk`/`_bas_buyuk` kullanılır.
 
+
+### H818 — EMA okunuşunda sayı + birim, tansiyon, iyon, kromozom kolu ham gidiyordu; yüzde ekinde hece kopuyordu (2026-12-12)
+- **Kural:** Okunuşa yeni kural katmanı ancak `ses_metin.hazirla` içinden ve `sinama_okunus.py` 0 HATA + gerçek cümle önce/sonra farkıyla girer; dış kütüphanenin kısaltma aşaması kurul yolunu ezmez. Mevcut klipler yeniden üretilmez (klip karması değişmez).
+
+
+### H819 — medsor ve Türkçe Fonetik sözlükleri ayrı yaşıyordu: aynı terim iki farklı okunuşla, Kurul 3 kısaltmaları açılımsız (2026-12-12)
+- **Kural:** İki sözlük çakışınca karar `fonetik_sozluk.py kiyas` çıktısıyla tek tek verilir, toptan bir taraf seçilmez; tr_fonetik verisi değişince `fonetik_sozluk.py aktar` + `sinama_okunus.py` 0 HATA; yeni eklenen her sözlük girişi gerçek ders metninde Türkçe ek/sözcük çakışmasına karşı taranır.
+
+
+### H820 — Sesli derste metin/PDF takibi "her seferinde" bozuluyordu: kapı yanlış sesi denetliyordu, eski sesler kaymış zamanla sunuluyordu (2026-12-12, kullanıcı bildirdi)
+- **Önleme:** Kapı "denetlenebilir" olanı değil, öğrencinin gerçekten dinlediğini denetler. Ses yeniden üretildiğinde (hangi yoldan olursa olsun) aynı oturumda `cumle_zaman → kelime_zaman --gpu → pdf_isaret --zorla → takip_kapisi` zinciri koşulur ve kelime_zaman Oracle'a gönderilir; kapı 0 HATA değilse ders "tamam" denmez. Sayım tutarlılığı (T1) hizalamanın doğruluğunu kanıtlamaz: hız (T9) ve yığılma (T10) birlikte bakılır.
 

@@ -1,6 +1,6 @@
 # Aşama kuralları — ders_icerik
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 26 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 27 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H36 — Cümle sayacı sıra sayısı noktasını cümle sonu sayıyordu (2026-10-24, oturum kuyruğu sınaması)
 
@@ -107,5 +107,9 @@
 
 ### H809 — Tireli kısaltma tek sözcüğe yapışıyordu ("B-UGT" → "Beugete"); İ ile başlayan kısaltma "ı" okunuyordu (2026-12-10, kullanıcı bildirdi)
 - **Kural:** Kısaltma okunuşunda yazımdaki ayraç (tire) duraktır, silinmez. Türkçe metinde büyük/küçük harf çevirisi `str.upper/capitalize` ile yapılmaz (ı/i); `_tr_kucuk`/`_bas_buyuk` kullanılır.
+
+
+### H819 — medsor ve Türkçe Fonetik sözlükleri ayrı yaşıyordu: aynı terim iki farklı okunuşla, Kurul 3 kısaltmaları açılımsız (2026-12-12)
+- **Kural:** İki sözlük çakışınca karar `fonetik_sozluk.py kiyas` çıktısıyla tek tek verilir, toptan bir taraf seçilmez; tr_fonetik verisi değişince `fonetik_sozluk.py aktar` + `sinama_okunus.py` 0 HATA; yeni eklenen her sözlük girişi gerçek ders metninde Türkçe ek/sözcük çakışmasına karşı taranır.
 
 

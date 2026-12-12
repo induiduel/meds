@@ -9,6 +9,9 @@ daha garanti yollarla emin ol"). Yayından önce 0 HATA; LLM yok, yalnız veri t
       başlarını ondan türetir (canliDersStore.ts), cumle_zaman kullanılmaz.
   T6  --api verilirse: canlı /api/canli-ders/<key> varsayılan sesi için kelimeZaman'ı paragraf başına eksiksiz sunuyor.
   T5  PDF işareti: her cümlenin işareti var; çapa varsa işaretin sayfası çapadaki sayfa; "sayfa"/boş işaret oranı ≤ %5.
+  T9  (H812) Paragraf penceresinde konuşma hızı 1,2–5 kelime/sn (≥12 kelime); dışı = ses o paragrafı okumuyor.
+  T10 (H812) Paragrafta kelimelerin >%30'u art arda <60 ms (yığılma) ise HATA.
+  T11 (H812) Varsayılan sesin metinHash'i bugünkü metinle tutmuyorsa UYARI. Denetlenen ses DAİMA sitede çalan varsayılandır.
   T7  "ek" (slaytta anlamca karşılığı olmayan, açıkça etiketlenen cümle) oranı > %20 ise UYARI.
   T8  PDF tarafı kapsamı (H805): slaytta yazan ve seste söylenen her madde işaretli (işaret dosyası `kapsam.kacan` boş);
       Kurul 3+ dersinde kapsam özeti zorunlu. Seste adıyla geçmeyen yazı maddesi payı > %25 ise UYARI (görsel yazısı ayrı sayılır, H808).
@@ -65,10 +68,14 @@ def main() -> int:
     if H:
         print("\n".join("HATA " + h for h in H)); return 1
     # varsayılan ses = kayit.json'da ilk sıradaki (sitede çalan); zaman dosyasındaki ilk anahtar eski ses olabilir (H805)
-    kay0 = [v.get("id") for v in (oku(K / "kayit.json") or {}).get(k) or []]
-    vid = a.varyant or next((v for v in kay0 if v in kz["varyantlar"]), None) or next(iter(kz["varyantlar"]))
+    # H812: eskiden "kayıtta ilk olup kelime zamanı OLAN" varyant seçiliyordu → sitede çalan yeni ses zamansızken eski ses
+    # denetlenip 0 HATA veriliyordu. Artık sunucunun varsayılanı (canliDers.ts varyantlar(): kayıt sırası, ses dosyası diskte).
+    kay_v = [v for v in (oku(K / "kayit.json") or {}).get(k) or [] if re.fullmatch(r"[a-z0-9-]+", str(v.get("id")))
+             and (K / "ses" / k / f"{v['id']}.mp3").exists()]
+    vid = a.varyant or (kay_v[0]["id"] if kay_v else next(iter(kz["varyantlar"])))
     if vid not in kz["varyantlar"] or vid not in cz["varyantlar"]:
-        H.append(f"varyant {vid} kelime/cümle zamanında yok")
+        H.append(f"varsayılan ses {vid} kelime/cümle zamanında yok (sitede kelime/cümle takibi çalışmaz): "
+                 f"kelime_zaman.py + cumle_zaman.py --key {k}")
         print("\n".join("HATA " + h for h in H)); return 1
     KP, CP, CK = kz["varyantlar"][vid]["p"], cz["varyantlar"][vid]["p"], cz["varyantlar"][vid].get("k") or {}
     sure = a.sure
@@ -76,9 +83,32 @@ def main() -> int:
         kay = oku(K / "kayit.json") or {}
         sure = next((v.get("sureSn") for v in (kay.get(k) or []) if v.get("id") == vid), None)
     onceki_son = -1.0
+    v0 = next((v for v in kay_v if v["id"] == vid), {})
+    zaml = v0.get("zamanlama") if isinstance(v0.get("zamanlama"), list) and len(v0["zamanlama"]) == len(pars) else None
+    import hashlib  # noqa: E402
+    def _fnv(s_: str) -> str:  # sunucunun sesliAnlatim.ts hash()'i (FNV-1a, UTF-16 birimleri)
+        h_ = 2166136261
+        for c_ in s_.encode("utf-16-le").decode("utf-16-le"):
+            for u in ([ord(c_)] if ord(c_) < 0x10000 else [0xD800 + ((ord(c_) - 0x10000) >> 10), 0xDC00 + ((ord(c_) - 0x10000) & 0x3FF)]):
+                h_ = ((h_ ^ u) * 16777619) & 0xFFFFFFFF
+        return format(h_, "x")
+    if v0.get("metinHash") and v0["metinHash"] != _fnv(md.read_text(encoding="utf-8")):
+        print(f"UYARI T11 varsayılan ses ({vid}) metnin eski hâliyle üretilmiş; paragraf hızı (T9) ve yığılma (T10) bu yüzden denetlenir")
     for pi, t in enumerate(pars):
         kel = re.findall(r"\S+", t)
         zt = KP.get(str(pi)) or []
+        # T9 (H812): paragraf penceresindeki konuşma hızı. EMA ≈ 2,5–3,5 kelime/sn; çok dışı = ses o metni okumuyor
+        # (metin sesten sonra değişmiş, paragraf eklenmiş/silinmiş → bütün pencereler kaymış).
+        if zaml and len(kel) >= 12 and zaml[pi]:
+            hz_ = len(kel) / max(zaml[pi][1] - zaml[pi][0], 0.1)
+            if not 1.2 <= hz_ <= 5.0:
+                H.append(f"T9 P{pi}: {len(kel)} kelime {zaml[pi][1] - zaml[pi][0]:.1f} sn'de ({hz_:.1f} kelime/sn) — ses bu "
+                         f"paragrafı okumuyor; metin sesten sonra değiştiyse yeniden seslendir")
+        # T10 (H812): kelime zamanları pencereye kenetlenip yığılmış (art arda <60 ms) → vurgu sıçrar
+        if len(zt) >= 12:
+            yig = sum(1 for x_, y_ in zip(zt, zt[1:]) if y_ - x_ < 0.06) / (len(zt) - 1)
+            if yig > 0.3:
+                H.append(f"T10 P{pi}: kelimelerin %{round(100 * yig)}'i üst üste yığılmış (kelime zamanı sesle hizalanamamış)")
         if len(zt) != len(kel):
             H.append(f"T1 P{pi}: {len(zt)} kelime zamanı ≠ {len(kel)} kelime")
         if any(b < a_ for a_, b in zip(zt, zt[1:])):

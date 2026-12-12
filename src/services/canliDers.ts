@@ -203,10 +203,32 @@ function bransBilgisi(d: Ders): { brans: string; bransNo: number | string; kurul
   const y = BRANS_YEDEK[d.key] || BRANS_YEDEK[d.key.replace(/-v\d+$/, '')];
   return y ? { brans: y[0], bransNo: y[1], kurul } : { brans: d.brans || 'Diğer', bransNo: d.no, kurul };
 }
-/** Kayıtlı ve dosyası diskte olan varyantlar (ilki varsayılan). */
+/** Sunucunun ses kaydındaki metin özeti (sesliAnlatim.ts hash, FNV-1a) — metin dosyasının değişme anına göre önbellekli. */
+const metinOzetOnb = new Map<string, { m: number; h: string }>();
+function metinOzeti(key: string): string | null {
+  try {
+    const m = fs.statSync(P.metin(key)).mtimeMs;
+    const o = metinOzetOnb.get(key);
+    if (o && o.m === m) return o.h;
+    const s = fs.readFileSync(P.metin(key), 'utf8');
+    let h = 2166136261;
+    for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619);
+    const r = (h >>> 0).toString(16);
+    metinOzetOnb.set(key, { m, h: r });
+    return r;
+  } catch {
+    return null;
+  }
+}
+/** Kayıtlı ve dosyası diskte olan varyantlar (ilki varsayılan).
+ *  H812: metin sesten sonra değiştiyse ESKİ (varsayılan olmayan) ses yeni metinle eşleşmez — paragraf eklenip/silinince bütün
+ *  paragraf pencereleri kayar, kelime/PDF takibi yanlış yere gider. Kullanıcının kayıtlı ilerlemesi eski sesi seçtirdiği için
+ *  bu sesler sunulmaz; bilerek tutulan metin sürümleri (`surumAd`) ve varsayılan ses hariç. */
 function varyantlar(key: string): KayitVaryant[] {
   const k = okuSabit<Record<string, KayitVaryant[]>>(P.kayit(arsivMi(key)), {});
-  return (k[key] || []).filter((v) => vidGecerli(v.id) && fs.existsSync(P.ses(key, v.id)));
+  const vs = (k[key] || []).filter((v) => vidGecerli(v.id) && fs.existsSync(P.ses(key, v.id)));
+  const h = vs.length > 1 ? metinOzeti(key) : null;
+  return h ? vs.filter((v, i) => i === 0 || v.surumAd || !(v as any).metinHash || (v as any).metinHash === h) : vs;
 }
 /** surum: dosyanın değiştirilme zamanı — ses onarılınca/yeniden üretilince adres değişsin (aynı bayt boyutu olsa bile). */
 const surum = (key: string, vid: string) => {

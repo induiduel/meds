@@ -160,14 +160,26 @@ def tani_dosya(mp3: Path, pcm: np.ndarray) -> tuple[str, list[float]]:
 
 def tani(pcm: np.ndarray) -> tuple[str, list[float]]:
     """Tanınan sade harf dizisi + her harfin zamanı (kelime süresine yayılmış)."""
+    if len(pcm) < SR // 5:  # H820: boş/çok kısa pencere faster-whisper'da "boolean index" hatası verip TÜM dersi düşürüyordu
+        return "", []
     try:
         return _tani(pcm)
+    except IndexError as e:
+        # H820: faster-whisper find_alignment çok kısa bir son parçada "boolean index" hatası verip bütün dersi düşürüyordu
+        # (k3-01, k3-06 kelime zamanısız kaldı). Parça ikiye bölünüp ayrı tanınır; zamanlar ofsetle birleştirilir.
+        if len(pcm) < SR * 2:
+            print(f"tanıma atlandı ({len(pcm) / SR:.1f} sn parça: {e})", file=sys.stderr, flush=True)
+            return "", []
+        y = len(pcm) // 2
+        h1, z1 = tani(pcm[:y])
+        h2, z2 = tani(pcm[y:])
+        return h1 + h2, z1 + [t + y / SR for t in z2]
     except RuntimeError as e:
         if _cihaz != "cuda":
             raise
         print(f"CUDA hatası ({e}); bu oturum CPU", file=sys.stderr, flush=True)
         cpuya_don()
-        return _tani(pcm)
+        return tani(pcm)
 
 
 def _tani(pcm: np.ndarray) -> tuple[str, list[float]]:

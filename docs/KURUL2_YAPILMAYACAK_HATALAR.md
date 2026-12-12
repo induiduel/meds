@@ -606,5 +606,9 @@
 - **H811** · Kapı "şikayet"i "şık" sayıyordu → Türkçe küçültme → hatalar/soru_cozucu.md
 - **H817** · Çözücü şık/çözüm açıklaması kısa, "neden / neyle karıştırırım?" yanıtsız → öğretici standart v2, `ogretici_denetle` → hatalar/soru_cozucu.md
 - **H797** · Sesli ders "Yüksek"te de bozuk ses: otomatik kip takılma/bağlantı bilgisiyle sessizce 32 kbps kopyaya geçip ders boyu kalıyordu → düşük kopya yalnız kullanıcı isteğiyle, yavaşlıkta ders başına bir kez sorulur (`canliDersStore.ts` kaliteSor). Kural: kalite düşüren hiçbir geçiş kullanıcıya sormadan yapılmaz. Yüksek ses 128 kbps (yeni üretim varsayılanı); Kurul 3 klipli sesleri `yuksek_yeniden_kodla.py` ile PCM kliplerden yeniden kodlandı — MP3 → MP3 yeniden kodlama kalite getirmez.
+- **H816** · Kurul 3 çıkmışlarında başka kurul soruları + dağınık konu adları (toplu derleme PDF kurul ataması) → hatalar/veri_cikmis.md
+- **H818** · EMA okunuşu sayı/birim ham → fonetik_on → hatalar/ses.md
+- **H819** · İki okunuş sözlüğü ayrı → sentez → hatalar/ses.md
+- **H820** · Takip kapısı çalan sesi değil eski sesi denetliyordu → varsayılan ses + T9/T10, eski ses gizli → hatalar/ses.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.
