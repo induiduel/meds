@@ -14,14 +14,14 @@ Süre ve kelime sınırı YOKTUR (10 dk da olabilir 80 dk da; 20 bin kelime de o
 ## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
 Çizim, çapa, lazer, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK.
 Yazar JSON, kimlik, slayt çapası, okunuş yazmaz — bunları betik yapar (`klinik.py birlestir`). Ajan girdisi tek dosyadır
-(`klinik/parca_NN.girdi.md` + bu belge); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
+(`klinik/parca_NN.girdi.md` + kısa yazar kopyası `docs/KLINIK_YAZAR.md`; bu belge yazara verilmez, §2–§4/§8 değişince yazar kopyası da güncellenir); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
 her bilgi slayttan, görselden, öğrenci notundan/hoca sesinden ya da verilen çıkmış sorudan gelir. Klinik eksende kaynakta
 yazmayan çıkarım yapılmaz; kaynaktaki bilgi klinik dile çevrilir ("kıkırdak hasarı yapar" → "bu yüzden çocukta ve gebede
 seçilmez").
 
 ## 3. Anlatım kuralları (yazar)
-1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfanın her satırı anlatılır; tablo satır satır,
-   görsel (PNG verilmişse Read ile bak) içindeki bilgiyle. İçeriksiz sayfa (kapak, alıntı, kaynakça) `## S: <no> atla: <neden>`.
+1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfanın her satırı anlatılır; tablonun her hücresi
+   (eksen eksen, §3.12), görsel (PNG verilmişse Read ile bak) içindeki bilgiyle. İçeriksiz sayfa (kapak, alıntı, kaynakça) `## S: <no> atla: <neden>`.
 2. **Basitlik (zorluk kolay–orta):** cümle en çok 18 kelime (betik 22'de keser); bir cümlede bir bilgi. Terimi önce gündelik
    sözle söyle, sonra adını ver ("bakterinin çoğalmasını durduran, yani bakteriyostatik"). Mekanizmayı adım adım, neden–sonuç
    zinciriyle anlat. Benzetme yalnız doğruysa ve kısa ise. Ölçüt: Ateşman okunabilirliği ≥ 50 (kapı ölçer).
@@ -75,6 +75,13 @@ seçilmez").
    hastalık bitince tek "ikisini nasıl ayırırsın" paragrafı. Vakada cevaptan önce tek ipucu cümlesi ("İpucu: yaşına bak.").
    Sık karışan nokta "Tuzak:" ile açılan tek cümle. Uzaktaki bilgiye dönüş "Hatırla:" ile açılan tek cümle (tekrar sayılmaz).
    Soru/bağlaç akışı kaynağı anmaya döndürülmez: "Slayttaki…/Slayt söylüyor" YASAK (kapı `[uslup]` HATA, H815); slayttaki ad kullanılır (§7b).
+
+12. **Yön verme, mekanizma bağı, eksenli tablo (kullanıcı kararı 2026-12-12; ek tur YOK):** her bölüm ilk 3 cümlede harita
+   ("… göreceğiz"), son 2 cümlede "Kısacası:" toparlaması (son tekrar hariç); sayılı iskelet ("İki nedeni var. Birincisi…").
+   Yan etki/kontrendikasyon mümkünse mekanizmaya "çünkü/bu yüzden" ile bağlanır (kaynakta yoksa uydurulmaz). Karşılaştırma
+   tablosu ilaç ilaç değil eksen eksen anlatılır (her hücre yine anlatılır). Betik ölçüsü `kapi_rapor.json` `yon`
+   (harita, toparlama ≥%80 bölüm; mekanizma bağı ≥%50) yalnız UYARI. Taban (2026-12-12, eski dersler): harita/toparlama
+   ≈0, bağ %14–43. Önce TEK derste dinletilir (§8).
 
 ## 4. Yazar çıktı biçimi (`klinik/parca_NN.md`)
 ```
@@ -139,6 +146,10 @@ ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
 - İnce ajan (H806): yazar/denetçi `.claude/agents/icerik-yazar|icerik-denetci` türüyle başlatılır (genel ajan ~64k token sabit
   bağlam taşır; klinik yazarda harcamanın %64'üydü). Ajan kapı koşmaz; kapı → hatalı cümle listesi → yeni kısa ajan.
 - Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim (H802: onaysız 11 dersin metni ve sesi yenilendi).
+- Görsel süzgeci (2026-12-12): yazı şeridi (en/boy > 4 ya da boy < 130 px), smask ve şablon görseli yazara gitmez; PNG 512 px.
+  k3-05 30 → 16, k3-06 26 → 6 görsel sayfa. Slayttaki renkli vurgu pdftotext'te kaybolur (bilinen sınır).
+- Tur ölçümü: K1/K4 bitince her ajanın tur sayısı `olcum.py bitir … --tur <en çok> --not "turlar: 2,3,…"`; >3 turlu parça
+  brif/girdi sorunu sayılır, nedeni sonraki derse işlenir.
 - Bilinmeyen kısaltma kapıda HATA verirse `src/data/kisaltma_sozluk.json`'a okunuşu eklenir (yazar değil, ana oturum).
 
 ## 8b. İlk koşu ölçümü (2026-12-09, k3-05/06/31)

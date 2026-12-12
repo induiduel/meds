@@ -66,7 +66,12 @@ def _gorsel_sayfalar(pdf: Path) -> set[int]:
     n_sayfa = len({int(s[0]) for s in satir}) or 1
     boy = collections.Counter((s[3], s[4]) for s in satir)
     sablon = {b for b, c in boy.items() if c > max(3, n_sayfa // 2)}
-    return {int(s[0]) for s in satir if (s[3], s[4]) not in sablon and int(s[3]) * int(s[4]) >= 40000}
+    # yazı şeridi (WordArt/metin görüntüsü: en/boy > 4 ya da boy < 130 px) ve smask katmanı içerik görseli değildir;
+    # metni pdftotext zaten verir, yazara görsel olarak gitmesi yalnız token harcar
+    def icerik(s):
+        g, y = int(s[3]), int(s[4])
+        return s[2] == "image" and (s[3], s[4]) not in sablon and g * y >= 40000 and y >= 130 and g <= 4 * y
+    return {int(s[0]) for s in satir if icerik(s)}
 
 
 def _kokler(t: str) -> set[str]:
@@ -151,7 +156,7 @@ def hazirla(k: str) -> None:
     for s in sorted(gsay):
         png = K / "gorsel" / f"s{s:02d}"
         if not Path(str(png) + ".png").exists():
-            subprocess.run(["pdftoppm", "-r", "70", "-png", "-singlefile", "-f", str(s), "-l", str(s), str(D / "orijinal.pdf"), str(png)],
+            subprocess.run(["pdftoppm", "-scale-to", "512", "-png", "-singlefile", "-f", str(s), "-l", str(s), str(D / "orijinal.pdf"), str(png)],
                            capture_output=True, timeout=60)
     tum = "\n".join(sayf.values())
     cik = _ilgili_cikmis(tum, dog)
@@ -182,7 +187,7 @@ def hazirla(k: str) -> None:
     (K / "icindekiler.md").write_text(f"# {v1['baslik']} — sayfa dizini (bağlam; tekrar anlatma)\n{icindekiler}\n", encoding="utf-8")
     for i, ss in enumerate(parca, 1):
         L = [f"# Parça {i}/{len(parca)} · {v1['baslik']} · sayfa {ss[0]}–{ss[-1]}",
-             f"Çıktı: {K}/parca_{i:02d}.md  (biçim: docs/KLINIK_MOD.md §4). Sayfa dizini (önceki/sonraki parçalar): {K}/icindekiler.md",
+             f"Çıktı: {K}/parca_{i:02d}.md  (talimat + biçim: docs/KLINIK_YAZAR.md; tam KLINIK_MOD.md okunmaz). Sayfa dizini (önceki/sonraki parçalar): {K}/icindekiler.md",
              "İlk parça dersin girişini, son parça 'son tekrar' bölümünü de yazar." if len(parca) > 1 else "Tek parça: giriş + son tekrar da senin.",
              ""]
         for s in ss:
@@ -533,6 +538,27 @@ def _akis(C: list[dict]) -> dict:
             "uzunluk_sapma": round((sum((x - ort) ** 2 for x in L) / n) ** 0.5, 1)}
 
 
+HARITA = re.compile(r"\b(göreceğiz|bakacağız|ele alacağız|ayıracağız|öğreneceğiz|çözeceğiz|konuşacağız)\b", re.I)
+TOPARLA = re.compile(r"^\s*(Kısacası|Özetle|Demek ki|Toparlarsak|Sonuç olarak)\b")
+YAN = re.compile(r"(yan etki|kontrendike|verilmez|kullanılmaz|seçilmez|kaçınılır|toksik)", re.I)
+NEDEN = re.compile(r"\b(çünkü|bu yüzden|bu nedenle|nedeni\w*|yüzünden|dolayı|için|yol açar|bağlıdır)\b", re.I)
+GECIS = re.compile(r"\b(gelelim|geliyoruz|görelim|bakalım|geçelim)\b", re.I)
+
+
+def _yon(d: dict) -> dict:
+    """§3.12 yön verme + mekanizma bağı ölçüsü (betik, token yok, yalnız UYARI). Son tekrar ve ≤5 cümlelik bölüm hariç."""
+    bol = [b for b in d["bolumler"] if not re.search(r"tekrar|özet", b["baslik"], re.I)]
+    bol = [[c["ses"] for p in b["paragraflar"] if p.get("tur") not in ("vaka", "cikmis") for c in p["cumleler"]] for b in bol]
+    bol = [b for b in bol if len(b) > 5]
+    harita = sum(any(HARITA.search(x) for x in b[:3]) for b in bol)
+    topar = sum(any(TOPARLA.match(x) for x in b[-2:]) for b in bol)
+    C = [x for b in bol for x in b]
+    yan = [j for j, x in enumerate(C) if YAN.search(x) and not GECIS.search(x)]
+    bagli = sum(any(NEDEN.search(C[i]) for i in (j - 1, j, j + 1) if 0 <= i < len(C)) for j in yan)
+    return {"bolum": len(bol), "harita": harita, "toparlama": topar, "yan_etki_cumle": len(yan),
+            "mekanizma_bag": round(bagli / max(1, len(yan)), 3)}
+
+
 def _tekrar(C: list[dict]) -> list[str]:
     """Ders içi tekrar: ≥6 köklü cümle, daha önceki (bitişik olmayan) bir cümleyle Jaccard ≥ TEKRAR_ESIK. "Son tekrar"
     bölümü (ders sonu özet, KLINIK_MOD §3) ve çıkmış uyarı cümleleri hariç."""
@@ -601,14 +627,17 @@ def kapi(k: str) -> int:
     w = sum(len(c["ses"].split()) for c in C)
     rapor = {"ders": k, "kelime": w, "dk": round(w / 120), "cumle": len(C), "ort_cumle": round(w / max(1, len(C)), 1),
              "atesman": round(at, 1), "vaka": len(vaka), "cikmis_paragraf": sum(1 for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "cikmis"),
-             "atlanan": atla, "hata": len(hata), "akis": (ak := _akis(C))}
+             "atlanan": atla, "hata": len(hata), "akis": (ak := _akis(C)), "yon": (yo := _yon(d))}
     (K / "kapi_rapor.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=1), encoding="utf-8")
     for h in hata[:80]:
         print(h)
     uy = [f"soru oranı {ak['soru']:.0%} < %5"] * (ak["soru"] < 0.05) + [f"bağlaç oranı {ak['baglac']:.0%} < %20"] * (ak["baglac"] < 0.2) \
         + [f"ipucu {ak['ipucu']} < vaka {len(vaka)}"] * (ak["ipucu"] < len(vaka))
+    uy += [f"bölüm haritası {yo['harita']}/{yo['bolum']}"] * (yo["harita"] < yo["bolum"] * 0.8) \
+        + [f"bölüm toparlaması {yo['toparlama']}/{yo['bolum']}"] * (yo["toparlama"] < yo["bolum"] * 0.8) \
+        + [f"yan etki/kontrendikasyonda neden bağı {yo['mekanizma_bag']:.0%} < %50"] * (yo["mekanizma_bag"] < 0.5)
     if uy:
-        print(f"[akis] UYARI (§3.11, HATA değil): {'; '.join(uy)}")
+        print(f"[akis] UYARI (§3.11–3.12, HATA değil): {'; '.join(uy)}")
     print(f"KLİNİK KAPI {k}: {len(hata)} HATA · {w} kelime ≈ {w // 120} dk · Ateşman {at:.1f} · vaka {len(vaka)}")
     return 1 if hata else 0
 
