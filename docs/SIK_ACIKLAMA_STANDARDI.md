@@ -46,6 +46,37 @@ yolu; doğrulayıcı da yalnız uzunluk üst sınırını ölçüyordu.
 - Her şıkkın açıklaması o şıkka özgüdür; şıklar arası kalıp tekrar yok.
 - Harf anılmaz ("A şıkkı" yok); iç süreç dili ("PDF'te", "kaynakta", "aday", "talimat") yok.
 
+## v2 — Öğretici açıklama standardı (ZORUNLU, kullanıcı kararı 2026-12-12; bu tarihten sonra üretilen HER ders)
+
+Kullanıcı: açıklamalar "daha anlaşılır, daha detaylı, daha öğretici ve akla gelebilecek soruları önceden düşünüp yanıtlayacak
+biçimde verimli" olmalı. Kısa ve doğru ama öğretmeyen açıklama artık yetmez.
+
+**Şık açıklaması (`sik_aciklamalari[harf]` → çözücüde `siklar`): 3–5 cümle, 35–95 kelime.** Sırayla:
+1. **Ne?** Şıktaki kavramın kimliği (nereden çıkar, hangi gruba girer).
+2. **Ne yapar, neden?** İşlevi ve bunun arkasındaki mekanizma — yalnız "ne" değil "neden" de.
+3. **Bu soruyla bağı.** Sorunun sorduğu özelliğe neden uyuyor / uymuyor; yanlış şıkta sorunun cevabının gerçekte neye ait olduğu.
+4. **Akla gelen soruyu önceden yanıtla.** Öğrencinin bu şıkta duraksama nedeni: en çok karıştırıldığı komşu kavram ve ikisini
+   ayıran tek ölçüt ("X ile Y sık karıştırılır: X …, Y ise …"), ya da "peki neden …?" sorusunun cevabı.
+5. (İsteğe bağlı) Sınavda işe yarayan kısa hatırlatma — ders kaynağında varsa.
+
+**Çözüm (`aciklama` → çözücüde `cozum`): 3–6 cümle, 35–120 kelime.** Sorunun öğrettiği ana bilgi → neden böyle (mekanizma) →
+doğru şıkkı en yakın çeldiriciden ayıran ölçüt → öğrencinin aklına gelecek bir "peki ya …?" sorusunun kısa yanıtı.
+"Doğru cevap …" diye başlamaz.
+
+Değişmeyenler: tek kaynak ders içeriği (kural 4, kaynak dışı bilgi YASAK — 4. madde için karşıt kavram da kaynaktan),
+geçiştirme kalıbı yasağı, olumlu kimlik cümlesi, şıklar arası tekrar yok, harf anma yok, iç süreç dili yok,
+uzunluk dolgusu YASAK (H793: tekrar ya da kaynaksız cümleyle eşiğe taşımak hatadır; her cümle yeni bilgi taşır).
+
+Kapı: `sik_aciklama.ogretici_denetle()` — `ornek_soru_kapi.py` varsayılanı (şık + çözüm; neden/fark bağlacı aranır).
+2026-12-12 öncesi derslere dokunulursa `--eski-standart` ile eski eşik (20–55 kelime, 2–3 cümle); yeni derste bu bayrak YASAK.
+Çözücü kapısı (`cozucu_dogrula*.py`) yalnız üst sınırı gevşetti (şık ≤95 kelime/5 cümle, çözüm ≤6 cümle), eski içerik etkilenmez.
+Denetçi her şıkta beş maddeyi tek tek arar; 4. madde eksikse ya da cümle dolguysa bulgu yazar.
+
+Kabul edilen örnek (mide, "asit salgılayan hücre" sorusu, yanlış şık):
+> Esas hücre mide bezlerinde pepsinojen salgılayan hücredir. Pepsinojen aside girince pepsine dönüşür ve protein sindirimini
+> başlatır; bu yüzden asitle birlikte çalışır ama asidi kendisi yapmaz. Soruda asidi doğrudan salgılayan hücre isteniyor, o iş
+> paryetal hücrenindir. İkisi sık karıştırılır: esas hücre enzim öncülü, paryetal hücre ise asit ve intrinsik faktör üretir.
+
 ## Kaynak sırası (bilgi nereden alınır)
 
 1. Aynı dersin PDF'i / slayt metni.

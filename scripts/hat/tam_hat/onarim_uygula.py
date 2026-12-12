@@ -5,7 +5,7 @@ Yanıt biçimi (alt ajan yazar): {"<soru id>": {"<şık harfi>": "yeni şık aç
 Güvenlik:
   · yalnız paketin işaretlediği alanlar (meds_temp/onarim/<dosya>.json) değişir; başka alan → HATA, hiçbiri yazılmaz
   · ham dosyada eski metnin JSON kaçışlı hâli birebir ve TEK kez bulunmalı → yalnız o dize değişir (biçim/girinti korunur)
-  · yeni metin 20–55 kelime, "(s. N)" kaynak etiketi taşır
+  · yeni metin 20–95 kelime (yeni derste v2: 35–95), "(s. N)" kaynak etiketi taşır
 
   python3 scripts/hat/tam_hat/onarim_uygula.py <soru dosyası> <yanıt.json> [--kuru]
 """
@@ -53,8 +53,9 @@ def main() -> int:
             n = len(yeni.split())
             if not eski:
                 hata.append(f"{qid}.{h}: eski açıklama yok")
-            elif not 20 <= n <= 55:
-                hata.append(f"{qid}.{h}: {n} kelime (20–55)")
+            elif not 20 <= n <= 95:  # üst sınır v2 (2026-12-12); asıl eşik ornek_soru_kapi
+
+                hata.append(f"{qid}.{h}: {n} kelime (20–95)")
             elif not re.search(r"\(s\.\s*\d", yeni):
                 hata.append(f"{qid}.{h}: kaynak etiketi (s. N) yok")
             else:

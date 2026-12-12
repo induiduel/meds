@@ -5,6 +5,11 @@
 > ⚠️ **Türkçe üslup standardı (ZORUNLU, 2026-10-18):** metin doğal, eksiksiz ve anlaşılır Türkçe olur; çeviri mecaz ("imzası",
 > "motoru", "freni") ve iç etiket ("Ayrım cümlesi:", "Akılda tut:", "Mantığı şudur:") YASAK. Ayrıntı: `meds/docs/TURKCE_USLUP_STANDARDI.md`.
 
+> ⚠️ **Öğretici standart v2 (ZORUNLU, kullanıcı kararı 2026-12-12):** şık açıklaması 3–5 cümle / 35–95 kelime (ne → ne yapar ve
+> neden → soruyla bağı → en çok karıştırılan kavramla fark ya da "peki neden?" sorusunun yanıtı); çözüm 3–6 cümle / 35–120 kelime
+> (ana bilgi → mekanizma → ayırt edici ölçüt → akla gelecek soru). Dolgu YASAK (H793). Ayrıntı: `SIK_ACIKLAMA_STANDARDI.md` §v2.
+> Aşağıdaki eski sayılar (siklar 6–36, cozum 10–42) yalnız 2026-12-12 öncesi derslere dokunurken geçerlidir.
+
 > ⚠️ **`cozucu_ders/<kod>.json` türetilmiş gelir (H810, 2026-12-10):** `cozucu_turet.py` kökü, şıkları, şık açıklamalarını, çözümü ve
 > okunuşları örnek soru dosyasından kurar. O dosyada YALNIZ `ipucu` (metin + ses) ve `kontrol` alanını doldur, `<DOLDUR>` kalmasın;
 > başka alanı ancak ana oturumun verdiği kapı hatası o alanı gösteriyorsa değiştir. `cozucu/<kod>.json` (önem örnekleri + çıkmış) aşağıdaki gibi baştan yazılır.
@@ -44,7 +49,7 @@ Bu yüzden her `siklar` açıklaması **tek başına** anlaşılır olmalı (ön
      (TALIMAT_ONEM.md kurallarıyla) ve `onem_dogrula.py`'yi yeniden geçir.
 3. **Öğrenciye dönük dil:** "PDF", "kaynak", "slayt", "ders notu", "talimat", "ipucu", "çeldirici", "şık" (hiç kullanma; asistan harfleri
    kendisi söyler), "A şıkkı" gibi harf anma YASAK. Soru numarası okunmaz. "Hoca", "sınavda şu yıl" yok. Kısa, net, öğretici; dolgu sözcüğü yok.
-4. **Öğretici:** `siklar` 2–3 cümle (20–55 kelime): şıktaki kavram ne, ne işe yarar, bu soruda neden doğru/yanlış — `meds/docs/SIK_ACIKLAMA_STANDARDI.md`; `ipucu`/`cozum` kısa kalır.
+4. **Öğretici (v2):** `siklar` 3–5 cümle (35–95 kelime), `cozum` 3–6 cümle (35–120 kelime); eski derste 2–3 cümle (20–55 kelime): şıktaki kavram ne, ne işe yarar, bu soruda neden doğru/yanlış — `meds/docs/SIK_ACIKLAMA_STANDARDI.md`; `ipucu` kısa kalır.
 
 ## Alanlar (soru başına)
 - `ref`, `tur`, `onem_id`, (`zorluk` | `sinav`), `kontrol`, `soru`, `secenekler` {A..E}, `dogru`.

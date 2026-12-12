@@ -104,8 +104,8 @@ def soru_denet(e, u, y, q, pdf_sayilar, maxs, cikmis=False):
     if sorted(Sk) != list('ABCDE'): e.append(f'{y}: siklar A–E değil')
     bas = []
     for h, v in Sk.items():
-        if not cift(e, f'{y}.siklar.{h}', v, 18, 80, 3): continue
-        e.extend(sik_denetle(v['metin'], f'{y}.siklar.{h}', enaz=18, encok=60, cumle=(2, 3)))
+        if not cift(e, f'{y}.siklar.{h}', v, 18, 140, 5): continue  # üst sınır v2 (2026-12-12): öğretici şık 35–95 kelime, 3–5 cümle
+        e.extend(sik_denetle(v['metin'], f'{y}.siklar.{h}', enaz=18, encok=95, cumle=(2, 5)))
         mm = v['metin'].lower()
         if h == d and 'doğru' not in mm: e.append(f'{y}.siklar.{h}: doğru şık açıklamasında "doğru" yok')
         if h != d and re.match(r'\W*doğru\b', mm): e.append(f'{y}.siklar.{h}: yanlış şık "doğru" ile başlıyor')
@@ -113,7 +113,7 @@ def soru_denet(e, u, y, q, pdf_sayilar, maxs, cikmis=False):
         for n in SAYI.findall(v['metin']):
             if n not in pdf_sayilar and n not in json.dumps(sec, ensure_ascii=False): u.append(f'{y}.siklar.{h}: sayı {n} PDF metninde yok')
     if len(set(bas)) < len(bas): e.append(f'{y}: şık açıklamaları birbirinin tekrarı')
-    if cift(e, f'{y}.cozum', q.get('cozum'), 10, 44):
+    if cift(e, f'{y}.cozum', q.get('cozum'), 10, 170, 6):  # üst sınır v2 (2026-12-12): çözüm 35–120 kelime
         if re.match(r'\W*doğru (cevap|yanıt)', q['cozum']['metin'].lower()): e.append(f'{y}.cozum: "Doğru cevap" ile başlamamalı')
         for n in SAYI.findall(q['cozum']['metin']):
             if n not in pdf_sayilar: u.append(f'{y}.cozum: sayı {n} PDF metninde yok')

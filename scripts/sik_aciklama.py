@@ -35,6 +35,22 @@ def cumleler(m):
     return [c.replace('\u2024', '.') for c in re.split(r'(?<=[.!?])\s+', m) if c.strip()]
 
 
+# Öğretici standart v2 (kullanıcı kararı 2026-12-12, H817 — docs/SIK_ACIKLAMA_STANDARDI.md §v2): yeni üretilen örnek soru şık
+# açıklaması ve çözümü daha ayrıntılı, öğretici ve öğrencinin aklına gelecek soruyu önceden yanıtlar. Eski içerik eski eşikte kalır.
+SIK_V2 = dict(enaz=35, encok=95, cumle=(3, 5))
+COZUM_V2 = dict(enaz=35, encok=120, cumle=(3, 6))
+# "akla gelebilecek soru" işareti: karıştırılan kavramla fark ya da "peki/neden/nasıl" sorusunun yanıtı
+KARSILASTIRMA = re.compile(r"\b(karıştır\w*|fark\w*|ayır\w*|oysa|ise\b|aksine|benzer\w*|yerine|peki|neden|çünkü|bu yüzden|dolayısıyla)\b", re.I)
+
+
+def ogretici_denetle(metin, yer, tur="sik"):
+    """v2 standardı: uzunluk + cümle + geçiştirme (denetle) ve neden/fark bağlacı şartı."""
+    e = denetle(metin, yer, **(SIK_V2 if tur == "sik" else COZUM_V2))
+    if (metin or '').strip() and not KARSILASTIRMA.search(metin):
+        e.append(f'{yer}: neden/fark yok — kavramın neyle karıştırıldığını ya da neden böyle olduğunu açıkla')
+    return e
+
+
 def denetle(metin, yer, enaz=20, encok=55, cumle=(2, 3)):
     """Hata listesi döndürür (boşsa geçer)."""
     e = []

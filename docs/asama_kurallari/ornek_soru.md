@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 50 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 51 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -194,4 +194,8 @@
 ### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)
 - **Kural:** Türkçe metinde `re.I` ile ı/i ayrımına dayanan kalıp aranmaz; metin Türkçe küçültülüp harf duyarlı aranır.
 
+
+
+### H817 — Sesli çözücü şık/çözüm açıklamaları kısa kalıyordu, öğrencinin aklına gelen soruyu yanıtlamıyordu (2026-12-12, kullanıcı kararı)
+- **Kural:** Yeni derste açıklama öğretmeden geçemez; eşiğe dolguyla taşımak yasak (H793). Eski derslere toplu müdahale yok.
 

@@ -49,6 +49,8 @@ def main() -> int:
     ap.add_argument("--sayfalar", type=Path, required=True)
     ap.add_argument("--cozucu", default=None, metavar="BRANS:KOD", help="çözücünün metin kurallarını da uygula (k3farmakoloji:3f01): "
                     "açıklamalar çözücüye betikle taşınır (cozucu_turet.py, H810), bu yüzden burada bir kez doğru yazılmalıdır")
+    ap.add_argument("--eski-standart", action="store_true", help="2026-12-12 öncesi üretilmiş dersi eski eşikle (20–55 kelime, 2–3 cümle) "
+                    "denetle; yeni ders bu bayrakla geçirilemez (öğretici standart v2, SIK_ACIKLAMA_STANDARDI.md)")
     ap.add_argument("--pilot", action="store_true", help="pilot parti (H812): yalnız sorusu yazılmış kazanımlar denetlenir; dağılım (--uslup), "
                     "dizin ve doldurulmamış iskelet denetimi atlanır. İlk ~5 soru yazılınca koşulur, hatalar kalan yazımın brifine girer")
     a = ap.parse_args()
@@ -63,7 +65,7 @@ def main() -> int:
         gecici.write_text(json.dumps(d0, ensure_ascii=False, indent=1), encoding="utf-8")
         a.dosya, a.uslup = gecici, None
     sys.path.insert(0, str(KOK / "scripts"))
-    from sik_aciklama import denetle as sik_denetle
+    from sik_aciklama import denetle as sik_denetle, ogretici_denetle
 
     print(f"== Örnek soru kapısı · {a.dosya.name} ==")
     hata: list[str] = []
@@ -81,8 +83,12 @@ def main() -> int:
             qid = q.get("id") or f"kz{kz.get('no')}"
             for h, t in (q.get("sik_aciklamalari") or {}).items():
                 sik_n += 1
-                for issue in (sik_denetle(t or "", f"{qid}.{h}") or []):
+                bul = sik_denetle(t or "", f"{qid}.{h}") if a.eski_standart else ogretici_denetle(t or "", f"{qid}.{h}")
+                for issue in (bul or []):
                     hata.append(f"[sik_aciklama] {issue}")
+            if not a.eski_standart and q.get("aciklama") is not None:  # çözüm (çözücüde "Çözümü dinle") — v2
+                for issue in ogretici_denetle(q.get("aciklama") or "", f"{qid}.cozum", tur="cozum"):
+                    hata.append(f"[cozum] {issue}")
     # H810: çözücü kaydı bu dosyadan betikle türetilir; çözücü kapısının metin/okunuş kuralları (ipucu ve kontrol hariç — onları
     # çözücü yazarı doldurur) burada denetlenir ki aynı açıklama çözücü aşamasında yeniden yazılmasın.
     if a.cozucu:
