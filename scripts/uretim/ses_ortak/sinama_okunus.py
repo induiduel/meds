@@ -16,11 +16,20 @@ import ses_metin as S  # noqa: E402
 
 # (girdi, yol, beklenen okunuş)
 OKUNUS = [
+    # H819 (2026-12-12): Kurul 3+ açılım (tr_fonetik kisaltma_k3), Roma rakamı bağlamı ve sıra sayısı korunur
+    ("IV. sinir felci", "uzun", "dördüncü sinir felci"),
+    ("Arada 1–2 gün uyku", "uzun", "Arada bir ile iki gün uyku"),
+    ("p<0.05 anlamlı, %8'dir", "uzun", "p<0.05 anlamlı, yüzde sekizdir"),
+    ("TA 130/85 mmHg, nabız 92/dk.", "uzun", "tee aa yüz otuza seksen beş milimetre cıva, nabız dakikada doksan iki."),
+    ("WBC 12.000/mm³", "uzun", "vee bee cee milimetreküpte on iki bin"),
+    ("500 mL verilir, 2-3 kat artar", "uzun", "beş yüz mililitre verilir, iki ile üç kat artar"),
+    ("Ca2+ kanalı 3:1 oranında", "uzun", "kalsiyum kanalı üçe bir oranında"),
+    # 2026-12-12: tr_fonetik ön katmanı (fonetik_on.py) — birim açık okunur (mm → milimetre), ablatif bitişik, Xq → kromozom kolu
     # H699: yazılı kalıntılar (Yunan harfi, bitişik kod, kromozom bandı, G proteini, eğik çizgi)
     ("Seçici α1A blokör ve β1.", "uzun", "Seçici alfa bir aa blokör ve beta bir."),
     ("alfa1 ve beta2 agonistleri", "uzun", "alfa bir ve beta iki agonistleri"),
     ("Gq, Gi ve Go proteinleri", "uzun", "gee kuu, gee ıı ve gee oo proteinleri"),
-    ("Xq27.3 bölgesi", "uzun", "iks kuu yirmi yedi nokta üç bölgesi"),
+    ("Xq27.3 bölgesi", "uzun", "iks kromozomunun kü kolu yirmi yedi nokta üç bölgesi"),
     ("p ve q kolları", "uzun", "pee ve kuu kolları"),
     ("Ödem / Herniasyon", "uzun", "Ödem, Herniasyon"),
     # şık etiketi ve zamir harf adıyla okunmaz
@@ -70,31 +79,34 @@ OKUNUS = [
     # 2026-11-17 (tumor-biyolojisi 18/24/32): ok ve geometrik şekil (▼◄►), yalnız çizimden oluşan parça, "<%0.1'dir"
     ("│ (Simetrik 2 Kutup) │ └──┬──┘ ▼ ▼ ◄──► (2 Kutup) ▼", "uzun", "(Simetrik iki Kutup), (iki Kutup)"),
     ("│ └─────┴─────┘.", "bitisik", "."),
-    ("Leyomiyomun sarkoma dönüşüm riski <%0.1'dir.", "uzun", "Leyomiyomun sarkoma dönüşüm riski yüzde sıfır virgül bir den küçüktür."),
-    ("uzak metastaz sıklığı <%0.01'dir (SIFIRDIR)", "uzun", "uzak metastaz sıklığı yüzde sıfır virgül sıfır bir den küçüktür (sıfırdır)"),
-    ("olasılık yüksektir (>%50).", "uzun", "olasılık yüksektir (yüzde elli den büyük)."),
+    ("Leyomiyomun sarkoma dönüşüm riski <%0.1'dir.", "uzun", "Leyomiyomun sarkoma dönüşüm riski yüzde sıfır virgül birden küçüktür."),
+    ("uzak metastaz sıklığı <%0.01'dir (SIFIRDIR)", "uzun", "uzak metastaz sıklığı yüzde sıfır virgül sıfır birden küçüktür (sıfırdır)"),
+    ("olasılık yüksektir (>%50).", "uzun", "olasılık yüksektir (yüzde elliden büyük)."),
     # 2026-11-17: yüzdesiz karşılaştırma (birimli/birimsiz); önü harfli "<" (p<0.05) dokunulmaz
-    ("Çap < 5 mm ise", "uzun", "Çap beş mm'den küçük ise"),
-    ("> 2 cm tümör", "uzun", "iki cm'den büyük tümör"),
+    ("Çap < 5 mm ise", "uzun", "Çap beş milimetreden küçük ise"),
+    ("> 2 cm tümör", "uzun", "iki santimetreden büyük tümör"),
     ("değer ≥0.5 olur", "uzun", "değer sıfır virgül beş ten büyük ya da eşit olur"),
-    ("≥ %10 olur", "uzun", "yüzde on dan büyük ya da eşit olur"),
+    ("≥ %10 olur", "uzun", "yüzde ondan büyük ya da eşit olur"),
     ("p<0.05 anlamlı", "uzun", "p<0.05 anlamlı"),
     ("A, Williams sendromu.", "bitisik", "A, Vilyıms sendromu."),
 ]
 
 # (girdi, ders anahtarı, beklenen) — H803: Kurul 3+ kısaltma kısa harf adlarıyla tek sözcük; Kurul 2 uzun okunuşta kalır
 KISA = [
+    ("TA'sı yüksek, SpO2'si %94, IV antibiyotik; tip IV kollajen", "k3-10-sarilikli-hastaya-yaklasim-klinik", "tansiyon arteriyeli yüksek, oksijen satürasyonu yüzde doksan dört, intravenöz antibiyotik; tip dört kollajen"),
+    ("ARDS'de PEEP artırılır", "k3-10-sarilikli-hastaya-yaklasim-klinik", "ardsta pip artırılır"),
+    ("meme Ca ve DM'li hasta", "k3-10-sarilikli-hastaya-yaklasim-klinik", "meme Ca ve diyabetes mellituslu hasta"),
     ("Bu tepkimeyi UDP-glukronil transferaz enzimi yapar.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Bu tepkimeyi Udepe glukronil transferaz enzimi yapar."),
     ("ALT ve AST yükselir, ERCP yapılır.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Alete ve Asete yükselir, Erecepe yapılır."),
     ("HBV'nin MRP2 ile ilişkisi, PPI.", "k3-09-peptik-ulser-klinik", "Habeve nin Merepe iki ile ilişkisi, Pepei."),
     ("de ne a hasarı ve HIV ELISA.", "k3-02-gastroenteritler", "Denea hasarı ve hiv eliza."),
     # genel kullanımda kelime gibi söylenenler (KELIME_K3): harf adıyla okunmaz
-    ("HIV'in yapısı, HIV-1, KOAH ve GİS kanaması.", "k3-11-gis-kanamalari-klinik", "hiv'in yapısı, hiv bir, koah ve gis kanaması."),
+    ("HIV'in yapısı, HIV-1, KOAH ve GİS kanaması.", "k3-11-gis-kanamalari-klinik", "hiv'in yapısı, hiv bir, koah ve gastrointestinal sistem kanaması."),
     # tireli kısaltma: tirede kısa durak, iki yan ayrı okunur (kullanıcı kararı 2026-12-10); Kurul 2 değişmez
     ("B-UGT enzimi ve HBV-DNA düzeyi.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Be, Ugete enzimi ve Habeve, Denea düzeyi."),
     ("Anti-HCV, COX-2 ve T-tüp.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "Anti Haceve, Ceo iks iki ve tee tüp."),
     ("B-UGT enzimi.", "k2-03-sss-ilaclari", "bee uu gee tee enzimi."),
-    ("MR ve MRCP, NSAID'ler, NADPH, FADH2.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "emar ve Merecepe, ensayd'ler, nadepeha, fadeha iki."),
+    ("MR ve MRCP, NSAID'ler, NADPH, FADH2.", "k3-10-sarilikli-hastaya-yaklasim-klinik", "emar ve emar kolanjiyopankreatografi, ensayd'ler, nadepeha, fadeha iki."),
     ("HIV ve KOAH.", "k2-09-sss-ilaclari", "haa ıı vee ve kaa oo aa haa."),
     ("X kromozomu, T hücre, IL-6, XY ve hepatit A.", "k3-04-ailesel-akdeniz-atesi", "iks kromozomu, tee hücre, interlökin altı, iks yee ve hepatit aa."),
     ("LGV'de de görülür.", "k3-02-gastroenteritler", "Legeve de de görülür."),

@@ -1129,7 +1129,8 @@ export function registerSesliAnlatimRoutes(
       if (b.harcananTL + bekleyen + tahmin > BUTCE.kilitTL)
         return res.status(402).json({ error: `Bütçe yetmez: harcanan ${b.harcananTL.toFixed(2)} TL + sıradaki ${bekleyen.toFixed(2)} TL + bu ders ~${tahmin.toFixed(2)} TL > kilit ${BUTCE.kilitTL} TL` });
     }
-    const is = isEkle(k, sag, ses, { isteyen: String(req.headers['x-admin-email'] || 'panel'), one: !!req.body?.one });
+    // H823: yeniden seslendirmede yeni ses varsayılan olmalı (yoksa sona eklenir, site ve takip kapısı eski sesi kullanır)
+    const is = isEkle(k, sag, ses, { isteyen: String(req.headers['x-admin-email'] || 'panel'), one: !!req.body?.one, varsayilanYap: !!req.body?.varsayilanYap });
     res.json({ ok: true, is });
   });
 

@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 53 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 56 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -194,3 +194,14 @@
 
 
 - H820 — Sesli derste metin/PDF takibi "her seferinde" bozuluyordu: kapı yanlış sesi denetliyordu, eski sesler kaymış zamanla sunuluyordu (2026-12-12, kullanıcı bildirdi) — betik denetler: `dagit.sh`
+### H821 · Kurul 3 mikroorganizma adları Türkçe harf kuralıyla okunuyordu (2026-12-13)
+- **Önleme:** yeni Kurul 3+ dersinde mikroorganizma cinsi CINS listesinde yoksa eklenir; seslendirme öncesi okunuş çıktısı yabancı iz için taranır.
+
+
+### H822 · Mikroorganizma/hastalık/ilaç adları yalnız derste geçenle sınırlıydı (2026-12-13)
+- **Önleme:** yeni ad listeye eklenir, üret + aktar koşulur; kuralın tutmadığı ad `istisna.tsv`/`ilac_istisna.tsv`'ye.
+
+
+### H823 · Yeniden seslendirilen ders eski sesi çalıyor, kapı eski sesi denetliyordu (2026-12-13)
+- **Önleme:** yeniden seslendirme kuyruğu `{"varsayilanYap": true}` ile alınır; kapı sonucu hangi varyant için olduğu satırda okunur.
+

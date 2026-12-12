@@ -6,6 +6,7 @@ yazımı) elle anahtar listesinden (`modul_okunus.MODUL_ANAHTARLAR`) seçildiği
 ve çözücü/asistan/ek modül yolları terim okunuşunu (Wernicke → Vernike, H128) hiç almıyordu.
 
 Tek sıra (`hazirla`):
+  0. Türkçe Fonetik ön katmanı  fonetik_on.uygula   (her iki yol; sayı+birim, tansiyon, oran, Xq13, α; kısaltmaya dokunmaz)
   uzun yol (Kurul 2+, çözücü/asistan, modül yazımı):
      1. terim okunuşu      terim_okunus.donustur        (yabancı terim; kısaltmalara dokunmaz)
      2. yazımla kısaltma   modul_okunus.donustur        (NMDA, BRCA1, IL-6 → "en mee dee aa", "bercea bir"…)
@@ -56,6 +57,10 @@ import modul_okunus  # noqa: E402
 import okunus  # noqa: E402
 import terim_okunus  # noqa: E402
 
+sys.path.insert(0, str(_Path(__file__).resolve().parent))
+import fonetik_on  # noqa: E402  Türkçe Fonetik ön katmanı (sayı/birim/sitogenetik/Yunan)
+import latince_ad  # noqa: E402  H821: cins + tür Latince okunuşu, V. cholerae açılımı (Kurul 3+)
+
 DERS_DEFTERI = MEDS / "src/data/dersler"
 EK_MODUL_DIZIN = MEDS / "src/data/ek_moduller/index.json"
 
@@ -68,6 +73,10 @@ SOZLUK_DOSYALARI = [
     _SA / "modul_okunus.py",            # KELIME, UZUN
     _PC / "kisaltma_ses.py",            # uzat
     _Path(__file__).resolve(),          # bu dosyanın sırası
+    _Path(fonetik_on.__file__).resolve(),
+    _Path(latince_ad.__file__).resolve(),
+    *fonetik_on.DOSYALAR,               # tr_fonetik sayı/birim kuralları (~/Türkçe Fonetik)
+    terim_okunus.SOZLUK_TRF,            # Türkçe Fonetik aktarımı (fonetik_sozluk.py aktar)
 ]
 
 
@@ -529,8 +538,9 @@ _KISA_DIZI = re.compile(r"(?<![\wÇĞİÖŞÜçğıöşü])(?:{0})(?: (?:{0}))+(
 
 # Genel kullanımda KELİME gibi söylenen kısaltmalar (kullanıcı kararı 2026-12-09): harf adıyla değil söylendiği gibi okunur
 # (HIV → "hiv", KOAH → "koah", MR → "emar"). Yalnız Kurul 3+; modul_okunus.KELIME Kurul 1–2 kliplerini de beslediği için
-# oraya eklenmez. Yeni giriş eklerken ölçüt: hekim/öğrenci konuşurken harf harf mi, kelime gibi mi söylüyor?
-KELIME_K3 = {"HIV": "hiv", "KOAH": "koah", "GİS": "gis", "GIS": "gis", "İYE": "iye", "TİT": "tit", "DİK": "dik", "BUN": "bun",
+# oraya eklenmez. GİS/GIS 2026-12-12 kullanıcı kararıyla çıkarıldı → açılım "gastrointestinal sistem" (fonetik_on.kisaltma_k3).
+# Yeni giriş eklerken ölçüt: hekim/öğrenci konuşurken harf harf mi, kelime gibi mi söylüyor?
+KELIME_K3 = {"HIV": "hiv", "KOAH": "koah", "İYE": "iye", "TİT": "tit", "DİK": "dik", "BUN": "bun",
              "ASA": "asa", "ANA": "ana", "ENA": "ena", "MR": "emar", "MRI": "emar", "PET": "pet", "SPECT": "spekt",
              "CPAP": "sipap", "BiPAP": "baypap", "NSAID": "ensayd", "NAD": "nad", "NADH": "nadeha", "NADPH": "nadepeha",
              "FAD": "fad", "FADH": "fadeha"}
@@ -615,11 +625,15 @@ def hazirla(metin: str, *, kurul: int | None = None, ders: str | None = None, mo
     (ör. çözücü klipleri tasarım gereği daima uzun: SURUM ema-2)."""
     y = yol or yol_sec(kurul=kurul, ders=ders, modul=modul)
     metin = re.sub("[\uE000-\uF8FF]", "", metin)  # girdideki simge yazı tipi karakterleri (okunmaz; yer tutucuyla çakışır)
-    metin = _karsilastirma(metin)
+    if y == "uzun" and (_kurul_bul(kurul, ders, modul) or 0) >= KISA_KURUL:
+        metin = latince_ad.uygula(metin, ders)  # H821: önce (fonetik/kısaltma "V." ve O157:H7'yi bozmadan)
+    metin = _karsilastirma(metin)  # önce medsor kararı (≥ → "büyük ya da eşit", p<0.05 korunur)
+    metin = fonetik_on.uygula(metin)  # 0. Türkçe Fonetik: sayı + birim, tansiyon, oran, sitogenetik, Yunan (2026-12-12)
     if y != "uzun":
         return bitisik_yol(metin)
     if (_kurul_bul(kurul, ders, modul) or 0) < KISA_KURUL:
         return uzun_yol(metin, ek_kisaltma)
+    metin = fonetik_on.kisaltma_k3(metin)  # Türkçe Fonetik açılım/sözcük okunuşu (TA, SpO2, ARDS…; H819)
     metin = _tireli_kisaltma(metin, ek_kisaltma)
     return kisa_kisaltma(uzun_yol(_KELIME_K3_RX.sub(lambda m: KELIME_K3[m.group(1)] + (" " if metin[m.end():m.end() + 1].isdigit() else ""), metin), ek_kisaltma))
 
@@ -628,7 +642,7 @@ def okuyucu(**kw):
     """hazirla'nın kısmi uygulanmışı: ses_klip.seslendir(okunus=…) için."""
     y = kw.pop("yol", None) or yol_sec(**{k: kw.get(k) for k in ("kurul", "ders", "modul")})
     k = _kurul_bul(kw.get("kurul"), kw.get("ders"), kw.get("modul"))
-    return lambda m: hazirla(m, yol=y, kurul=k)
+    return lambda m: hazirla(m, yol=y, kurul=k, ders=kw.get("ders"))
 
 
 # ---------------------------------------------------------------- eski yollar (eşdeğerlik ve fark raporu için; üretimde kullanılmaz)
@@ -658,5 +672,6 @@ if __name__ == "__main__":
             i = a.index(f"--{ad}")
             kw[ad] = int(a[i + 1]) if ad == "kurul" else a[i + 1]
             del a[i:i + 2]
+    print(f"[tr_fonetik {fonetik_on.durum()}]")
     print(f"[sözlük {SOZLUK_SURUM} · yol {kw.get('yol') or yol_sec(**{k: v for k, v in kw.items() if k != 'yol'})}]")
     print(hazirla(" ".join(a), **kw))

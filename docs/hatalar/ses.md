@@ -377,3 +377,21 @@
 - **Kök neden 2 (eski sesler):** metin sesten sonra değişince (paragraf eklenip silinince) eski varyantların paragraf pencereleri bir paragraf kayıyor (k3-01 `mxg6ziy2`: 150 kelimelik paragrafa 4,4 sn, 7 kelimeliğe 57 sn). Sunucu bu sesleri sunmaya devam ediyor, `CanliDersBaslangic` kayıtlı ilerlemedeki sesi seçiyordu; kelime zamanı yanlış pencereye kenetlendiği için kelimelerin %25'i üst üste yığılıyordu. Kapı yalnız kelime SAYISINA baktığı için görmedi. 191 eski varyantın metni bugünkü metinle tutmuyor.
 - **Çözüm:** (a) kapı DAİMA sunucunun varsayılan sesini (kayıt sırası, ses dosyası diskte) denetler; zamanı yoksa HATA. (b) Yeni kapılar: T9 paragraf penceresinde konuşma hızı 1,2–5 kelime/sn (≥12 kelime), T10 paragrafta kelimelerin >%30'u <60 ms arayla yığılmışsa HATA, T11 varsayılan sesin metinHash'i tutmuyorsa UYARI. (c) `canliDers.ts varyantlar()`: varsayılan olmayan ve metinHash'i bugünkü metinle tutmayan ses sunulmaz (`surumAd`'lı bilerek tutulan sürüm hariç) → kayıtlı ilerleme varsayılan sese düşer. (d) 12 dersin kelime/cümle zamanı, 4 dersin PDF işareti üretildi, Oracle'a gönderildi.
 - **Önleme:** Kapı "denetlenebilir" olanı değil, öğrencinin gerçekten dinlediğini denetler. Ses yeniden üretildiğinde (hangi yoldan olursa olsun) aynı oturumda `cumle_zaman → kelime_zaman --gpu → pdf_isaret --zorla → takip_kapisi` zinciri koşulur ve kelime_zaman Oracle'a gönderilir; kapı 0 HATA değilse ders "tamam" denmez. Sayım tutarlılığı (T1) hizalamanın doğruluğunu kanıtlamaz: hız (T9) ve yığılma (T10) birlikte bakılır. Ek: `dagit.sh` commit'lenmemiş metin/hizalama/çapa klasörünü ATLAR; ses Oracle'da yeni metinle üretilmişse canlı metin eski kalır ve sunucu üç takip katmanını da reddeder (K3 klinik 7 ders) → metin düzeltmesi ses üretiminden önce commit edilir; ses/metin işinden sonra canlı API `takip_kapisi.py --api` ile denetlenir.
+
+## H821 · Kurul 3 mikroorganizma adları Türkçe harf kuralıyla okunuyordu (2026-12-13)
+- **Belirti:** "V. cholerae" → "vee. kolera"; vulnificus, enterocolitica, catarrhalis, Shiga, Leishmaniasis ham okunuyordu.
+- **Kök neden:** terim_okunus Latince kuralı yalnız güçlü yabancı iz (ph/th/ch/w/x/ae) taşıyan sözcüğe uygulanıyordu; tür adlarının çoğunda iz yok. Kısaltılmış cins hiç açılmıyordu.
+- **Çözüm:** `ses_ortak/latince_ad.py` (K3+, hazirla başında): cins listesi + ardından gelen tür daima Latince okunur (sözlük önce); "G. tür" metinde son anılan aynı harfli cinse açılır; O157:H7 iki noktası okunmaz; eksiz kökler (Leishmania-, Shigell-, Shiga) kök kuralıyla.
+- **Önleme:** yeni Kurul 3+ dersinde mikroorganizma cinsi CINS listesinde yoksa eklenir; seslendirme öncesi okunuş çıktısı yabancı iz için taranır.
+
+## H822 · Mikroorganizma/hastalık/ilaç adları yalnız derste geçenle sınırlıydı (2026-12-13)
+- **Belirti:** H821 cins listesi yalnız Kurul 3 metninden derlendi; yeni derste geçen cins, İngilizce yazılı ilaç (ceftriaxone) ve virüs adı (Epstein Barr) ham okunurdu.
+- **Kök neden:** Okunuş bilgisi derse özgü taramadan geliyordu; genel bir alan sözlüğü yoktu ve Türkçe Fonetik sözlüğüne kaydedilmiyordu.
+- **Çözüm:** `ses_ortak/terim_listeleri/` (bakteri, mantar, parazit, virüs, hastalık, ilaç; MeDSor'da geçsin geçmesin) → `fonetik_terim_uret.py` → `~/Türkçe Fonetik/veri/terimler_mikrobiyoloji.tsv` (6.229 terim: ilaç, etken, eponim, hastalık, Latince; kuralla aynı, kısaltma, çeviri ve Türkçe sözcük girdileri `_gecerli` ile ayıklanır) → `fonetik_sozluk.py aktar`. latince_ad cinsleri ve ikili adları bu sözlükten okur.
+- **Önleme:** yeni ad listeye eklenir, üret + aktar koşulur; kuralın tutmadığı ad `istisna.tsv`/`ilac_istisna.tsv`'ye.
+
+## H823 · Yeniden seslendirilen ders eski sesi çalıyor, kapı eski sesi denetliyordu (2026-12-13)
+- **Belirti:** K3 yeniden seslendirmesinden sonra yerel kayıtta varsayılan ses eskisiydi; ses.sh takip kapısı eski ses için 0 HATA verdi. Oracle'a en yeni ses gitti, yerel site eskisini çaldı.
+- **Kök neden:** `/api/sesli-anlatim/uret` `varsayilanYap` seçeneğini `isEkle`'ye geçirmiyordu; yeni varyant listenin sonuna ekleniyordu.
+- **Çözüm:** uç nokta `varsayilanYap` alır; 18 K3 dersinde en yeni ses başa alındı, kapı yeni ses için 0 HATA (yerel + canlı API).
+- **Önleme:** yeniden seslendirme kuyruğu `{"varsayilanYap": true}` ile alınır; kapı sonucu hangi varyant için olduğu satırda okunur.

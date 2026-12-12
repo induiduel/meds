@@ -610,5 +610,8 @@
 - **H818** · EMA okunuşu sayı/birim ham → fonetik_on → hatalar/ses.md
 - **H819** · İki okunuş sözlüğü ayrı → sentez → hatalar/ses.md
 - **H820** · Takip kapısı çalan sesi değil eski sesi denetliyordu → varsayılan ses + T9/T10, eski ses gizli → hatalar/ses.md
+- **H821** · K3 mikroorganizma adı Türkçe okunuyordu → latince_ad, V. açılımı → hatalar/ses.md
+- **H822** · Mikrop/hastalık/ilaç adları ders taramasıyla sınırlıydı → Türkçe Fonetik mikrobiyoloji sözlüğü → hatalar/ses.md
+- **H823** · Yeniden seslendirmede yeni ses sona ekleniyordu (uret varsayilanYap geçirmiyordu) → hatalar/ses.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.

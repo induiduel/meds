@@ -1,6 +1,6 @@
 # Aşama kuralları — ders_icerik
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 27 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 28 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H36 — Cümle sayacı sıra sayısı noktasını cümle sonu sayıyordu (2026-10-24, oturum kuyruğu sınaması)
 
@@ -111,5 +111,9 @@
 
 ### H819 — medsor ve Türkçe Fonetik sözlükleri ayrı yaşıyordu: aynı terim iki farklı okunuşla, Kurul 3 kısaltmaları açılımsız (2026-12-12)
 - **Kural:** İki sözlük çakışınca karar `fonetik_sozluk.py kiyas` çıktısıyla tek tek verilir, toptan bir taraf seçilmez; tr_fonetik verisi değişince `fonetik_sozluk.py aktar` + `sinama_okunus.py` 0 HATA; yeni eklenen her sözlük girişi gerçek ders metninde Türkçe ek/sözcük çakışmasına karşı taranır.
+
+
+### H822 · Mikroorganizma/hastalık/ilaç adları yalnız derste geçenle sınırlıydı (2026-12-13)
+- **Önleme:** yeni ad listeye eklenir, üret + aktar koşulur; kuralın tutmadığı ad `istisna.tsv`/`ilac_istisna.tsv`'ye.
 
 
