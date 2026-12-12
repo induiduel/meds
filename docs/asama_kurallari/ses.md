@@ -193,6 +193,4 @@
 - **Kural:** İki sözlük çakışınca karar `fonetik_sozluk.py kiyas` çıktısıyla tek tek verilir, toptan bir taraf seçilmez; tr_fonetik verisi değişince `fonetik_sozluk.py aktar` + `sinama_okunus.py` 0 HATA; yeni eklenen her sözlük girişi gerçek ders metninde Türkçe ek/sözcük çakışmasına karşı taranır.
 
 
-### H820 — Sesli derste metin/PDF takibi "her seferinde" bozuluyordu: kapı yanlış sesi denetliyordu, eski sesler kaymış zamanla sunuluyordu (2026-12-12, kullanıcı bildirdi)
-- **Önleme:** Kapı "denetlenebilir" olanı değil, öğrencinin gerçekten dinlediğini denetler. Ses yeniden üretildiğinde (hangi yoldan olursa olsun) aynı oturumda `cumle_zaman → kelime_zaman --gpu → pdf_isaret --zorla → takip_kapisi` zinciri koşulur ve kelime_zaman Oracle'a gönderilir; kapı 0 HATA değilse ders "tamam" denmez. Sayım tutarlılığı (T1) hizalamanın doğruluğunu kanıtlamaz: hız (T9) ve yığılma (T10) birlikte bakılır.
-
+- H820 — Sesli derste metin/PDF takibi "her seferinde" bozuluyordu: kapı yanlış sesi denetliyordu, eski sesler kaymış zamanla sunuluyordu (2026-12-12, kullanıcı bildirdi) — betik denetler: `dagit.sh`
