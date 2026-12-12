@@ -1,5 +1,5 @@
 {
- "mdSha1": "1b0c4ae5d0527655d5472895603bfd2cd252889c",
+ "mdSha1": "d0dd2fbd73e6664986703bc5b34711c89d7df3aa",
  "p": [
   [
    {
@@ -167,15 +167,17 @@
     "sayfa": 3,
     "satir": [],
     "sekil": null
-   },
-   {
-    "ses": "Sülfonamid kazanınca folik asit sentezi durur.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
+   {
+    "ses": "Sülfonamid kazanınca folik asit sentezini inhibe eder, yani sentez durur.",
+    "sayfa": 3,
+    "satir": [
+     "sentezini inhibe ederler."
+    ],
+    "sekil": null
+   },
    {
     "ses": "Bakteri vitamin üretemez ve çoğalamaz.",
     "sayfa": 3,
@@ -375,7 +377,7 @@
   ],
   [
    {
-    "ses": "Şimdi bu ilaçların hangi mikroplara etki ettiğine bakalım.",
+    "ses": "Şimdi bu ilaçların antimikrobiyal etkinliklerine, yani hangi mikroplara etki ettiğine bakalım.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -483,15 +485,15 @@
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Sülfonamidler normalde bakteriyi sadece durdurur.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Ama çok yüksek derişimde bakteriyi öldürebilirler.",
     "sayfa": 5,
@@ -531,7 +533,7 @@
     "sekil": null
    },
    {
-    "ses": "Şimdi tablodaki sınıflamaya bakalım.",
+    "ses": "Şimdi tablodaki sınıflandırmaya bakalım; bunlar oral, yani ağızdan alınan ilaçlardır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -601,15 +603,15 @@
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Yarı ömür, ilacın kandaki miktarının yarıya düşmesi için geçen süredir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Yarı ömrü uzun olan ilacı sık sık vermek gerekmez.",
     "sayfa": 5,
@@ -2557,7 +2559,7 @@
     "sekil": null
    },
    {
-    "ses": "Gram negatif havalı bakterilerden Enterobacter türleri ve Haemophilus influenzae de bu gruptadır.",
+    "ses": "Gram negatif aeroblar, yani havalı bakteriler içinden Enterobacter türleri ve Haemophilus influenzae de bu gruptadır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -3897,6 +3899,14 @@
     "sekil": null
    },
    {
+    "ses": "Dördüncü kuşak ilaçları burada bir kez daha karşımıza çıkar: trovafloksasin, moksifloksasin, gemifloksasin, klinofloksasin, sitafloksasin ve garenoksasin.",
+    "sayfa": 25,
+    "satir": [
+     "✓ 4.Kuşak; (trovafloksasin, moksifloksasin, gemifloksasin, klinofloksasin,"
+    ],
+    "sekil": null
+   },
+   {
     "ses": "Bu yüzden klinikte en çok kullanım alanı olan kinolon siprofloksasindir.",
     "sayfa": 25,
     "satir": [],
@@ -4859,19 +4869,19 @@
     "sekil": null
    },
    {
-    "ses": "Pefloksasin karaciğerde en çok değişen kinolondur.",
+    "ses": "Pefloksasin hepatik metabolizasyonu en yüksek olan, yani karaciğerde en çok değişen kinolondur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yüzde seksen beşi karaciğerde değişir.",
+    "ses": "Pefloksasinin yüzde seksen beşi karaciğerde değişir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Pefloksasinin değişmiş maddesi de ilaç gibi etkilidir.",
+    "ses": "Pefloksasinin metaboliti de aktiftir, yani değişmiş maddesi de ilaç gibi etkilidir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -4959,7 +4969,9 @@
     "sayfa": 31,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Enfeksiyonun olduğu yerde ilaç çok bulunursa tedavi daha iyi olur.",
     "sayfa": 31,
@@ -5853,17 +5865,21 @@
     "sekil": null
    },
    {
-    "ses": "En çok kafein atılımı uzar.",
+    "ses": "Kinolonlar en çok kafein eliminasyonunu uzatır, yani kafeinin atılımı uzar.",
     "sayfa": 35,
-    "satir": [],
+    "satir": [
+     "kafein eliminasyonunu uzatır.(CYP450 1A2)"
+    ],
     "sekil": null
    },
    {
-    "ses": "Bunun enzimi sitokrom P dört yüz elli bir A ikidir.",
+    "ses": "Bunun enzimi CYP dört yüz elli birA iki, yani sitokrom P dört yüz elli bir A ikidir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Teofilin klerensini en çok enoksasin azaltır; yüzde yüzden fazla.",
     "sayfa": 35,
@@ -5875,9 +5891,7 @@
     "sayfa": 35,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Norfloksasin ve pefloksasin yüzde yirmi ile otuz arasında azaltır.",
     "sayfa": 35,

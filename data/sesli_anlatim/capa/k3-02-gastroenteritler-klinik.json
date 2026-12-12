@@ -1,5 +1,5 @@
 {
- "mdSha1": "6b9845241c44a27b7cec71b357bb72f3f305ae23",
+ "mdSha1": "164f31d8011f7aa8dda2ba607e2263bcf5557e21",
  "p": [
   [
    {
@@ -423,7 +423,7 @@
     "sekil": null
    },
    {
-    "ses": "Yakın zamanda antibiyotik kullanımı ya da hastane yatışı varsa C. difficile düşünülür.",
+    "ses": "Yakın zamanda antibiyotik kullanımı ya da hastane yatışı varsa C. difficile riski düşünülür.",
     "sayfa": 5,
     "satir": [
      "Sağlık hizmeti                            Yakın zamanda antibiyotik kullanımı veya hastane yatışı: C."
@@ -3121,13 +3121,15 @@
     "sekil": null
    },
    {
-    "ses": "Sepsis ise bakteri kana geçince gelişir.",
+    "ses": "Sepsis ise invaziv enfeksiyonda, yani bakteri kana geçince gelişir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Risk, bağışıklığı zayıf hastada daha yüksektir.",
+    "ses": "Risk, riskli konakta, yani bağışıklığı zayıf hastada daha yüksektir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null

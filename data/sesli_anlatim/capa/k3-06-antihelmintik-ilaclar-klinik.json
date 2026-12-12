@@ -1,5 +1,5 @@
 {
- "mdSha1": "deaf9f395ebc2756ab391b81a83a494102b2ce60",
+ "mdSha1": "a7907252d9937a3c77e36b89d8419bf169041108",
  "p": [
   [
    {
@@ -991,7 +991,7 @@
     "sekil": null
    },
    {
-    "ses": "Bunlar kas yorgunluğu, nöbetler ve nefes almada zorluktur.",
+    "ses": "Kas yorgunluğu, nöbetler ve nefes almada zorluk bulunur.",
     "sayfa": 9,
     "satir": [
      "✓ Doz aşımı belirtileri arasında kas yorgunluğu, nöbetler ve nefes almada"
@@ -2721,7 +2721,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu yüzden Mansonella streptocerca enfeksiyonunda da etkilidir.",
+    "ses": "Bu yüzden Mansonella streptocerca enfeksiyonuna karşı etkilidir.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
@@ -2785,10 +2785,10 @@
     "sekil": null
    },
    {
-    "ses": "Hastada iştahsızlık, halsizlik, baş ağrısı, baş dönmesi ve kusma olabilir.",
+    "ses": "İlaç iştahsızlık, halsizlik, baş ağrısı, baş dönmesi ve kusmaya neden olabilir.",
     "sayfa": 20,
     "satir": [
-     "✓ Y.E: Genellikle hafif ve geçici olup; iştahsızlık, halsizlik baş ağrısı, baş dönmesi ve"
+     "kusmaya neden olabilir."
     ],
     "sekil": null
    },
@@ -2931,9 +2931,11 @@
     "sekil": null
    },
    {
-    "ses": "İlaç geniş etkili bir parazit ilacıdır.",
+    "ses": "İvermektin geniş spektrumlu bir ajandır, yani geniş etkili bir parazit ilacıdır.",
     "sayfa": 21,
-    "satir": [],
+    "satir": [
+     "spektrumlu bir ajandır."
+    ],
     "sekil": null
    },
    {
@@ -3253,9 +3255,11 @@
     "sekil": null
    },
    {
-    "ses": "Bu durumda dietilkarbamazin ya da albendazolle birlikte verilir.",
+    "ses": "Bu durumda dietilkarbamazin ya da albendazol ile kombine edilir.",
     "sayfa": 23,
-    "satir": [],
+    "satir": [
+     "ile kombine edilir."
+    ],
     "sekil": null
    },
    {
@@ -5089,9 +5093,11 @@
     "sekil": null
    },
    {
-    "ses": "Hasta parazitle enfekte olduğu tahmin edilen andan beri yakın temasta olan herkes aynı anda tedavi edilir.",
+    "ses": "Hasta parazitle enfekte olduğu tahmin edilen andan beri yakın temasta olan herkesin eşzamanlı olarak tedavi edilmesi önerilir.",
     "sayfa": 33,
-    "satir": [],
+    "satir": [
+     "herkesin eşzamanlı olarak tedavi edilmesi önerilir"
+    ],
     "sekil": null
    },
    {
@@ -5163,15 +5169,15 @@
     "sayfa": 33,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "İkinci seçenek krotamitondur.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Yüzde onluk losyon ve krem olarak bulunur.",
     "sayfa": 33,

@@ -1,5 +1,5 @@
 {
- "mdSha1": "7e7cfed3af809a84d3f7bfac3681951810de81bd",
+ "mdSha1": "d5217f1d140ce1735ede603ae2fc18a82dbe5d23",
  "p": [
   [
    {
@@ -21,24 +21,32 @@
     "sekil": null
    },
    {
-    "ses": "Birinci bölümde hastalığın ne olduğunu, kimlerde görüldüğünü ve hangi gen yüzünden çıktığını göreceğiz.",
+    "ses": "Birinci bölümde tanım, epidemiyoloji ve genetik var; yani hastalığın ne olduğunu, kimlerde görüldüğünü ve hangi gen yüzünden çıktığını göreceğiz.",
+    "sayfa": 2,
+    "satir": [
+     "• Tanım, epidemiyoloji ve genetik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sonra pirin adlı proteinin nasıl yanlış çalıştığını göreceğiz.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra pirin adlı proteinin nasıl yanlış çalıştığını, hastanın nasıl yakınma getirdiğini ve yanında hangi hastalıkların görülebildiğini öğreneceğiz.",
+    "ses": "Klinik bulgular ve eşlik eden hastalıklar başlığında hastanın yakınmasını ve yanında görülebilen hastalıkları öğreneceğiz.",
     "sayfa": 2,
     "satir": [
-     "• Pirin inflamazomu ve patogenez"
+     "• Klinik bulgular ve eşlik eden hastalıklar"
     ],
     "sekil": null
    },
    {
-    "ses": "İkinci bölümde hastayı nasıl tanıyacağımızı, benzer hastalıklardan nasıl ayıracağımızı konuşacağız.",
+    "ses": "İkinci bölümde tanı kriterleri ve ayırıcı tanı var; yani hastayı nasıl tanıyacağımızı, benzer hastalıklardan nasıl ayıracağımızı konuşacağız.",
     "sayfa": 2,
     "satir": [
-     "İkinci bölüm"
+     "• Tanı kriterleri ve ayırıcı tanı"
     ],
     "sekil": null
    },
@@ -1185,7 +1193,15 @@
     "sekil": null
    },
    {
-    "ses": "Grafikte ateş birden kırk dereceye çıkıyor.",
+    "ses": "Grafikte temsili ateş ve akut faz yanıtı eğrileri var.",
+    "sayfa": 9,
+    "satir": [
+     "Temsili ateş ve akut faz yanıtı eğrileri."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ateş birden kırk dereceye çıkıyor.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -1233,9 +1249,11 @@
     "sekil": null
    },
    {
-    "ses": "Atak bitince hasta kendini iyi hisseder.",
+    "ses": "Ataklar arasında klinik iyilik beklenir; yani atak bitince hasta kendini iyi hisseder.",
     "sayfa": 9,
-    "satir": [],
+    "satir": [
+     "• Ataklar arasında klinik iyilik beklenir; subklinik"
+    ],
     "sekil": null
    },
    {
@@ -1273,7 +1291,9 @@
     "sayfa": 9,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Atakları tetikleyen durumlar vardır: stres, adet dönemi, soğuk, yorgunluk ve enfeksiyon.",
     "sayfa": 9,
@@ -1287,9 +1307,7 @@
     "sayfa": 9,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Öğrenci notunda bu tetikleyicilerin anamnezde sorulması gerektiği yazılı.",
     "sayfa": 9,
@@ -1419,7 +1437,7 @@
     "sekil": null
    },
    {
-    "ses": "Bugünkü sıklık olarak okunmamalı.",
+    "ses": "Bu oran güncel prevalans değildir, yani bugünkü sıklık olarak okunmamalı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1447,15 +1465,15 @@
     "sayfa": 10,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Mavi bölgeler plörit, kas ağrısı ve skrotumdur.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "En sık bulgu yüzde doksan üç virgül yedi ile peritonittir.",
     "sayfa": 10,
@@ -2075,10 +2093,18 @@
     "sekil": null
    },
    {
-    "ses": "Sonraki bölümün başlıklarını sayar: laboratuvar ve tanı kriterleri, MEFV yorumu, kolşisin ve IL-bir tedavisi, amiloidoz ve izlem.",
+    "ses": "Sonraki bölümün başlıklarını sayar: laboratuvar ve tanı kriterleri, MEFV yorumu, kolşisin ve IL-bir hedefli tedaviler.",
     "sayfa": 15,
     "satir": [
-     "• Laboratuvar bulguları ve tanı kriterleri"
+     "• Kolşisin ve IL-1 hedefli tedaviler"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından klinik aktivitenin ve subklinik inflamasyonun kontrolü, amiloidoz ve izlem gelir.",
+    "sayfa": 15,
+    "satir": [
+     "• Klinik aktivitenin ve subklinik inflamasyonun kontrolü"
     ],
     "sekil": null
    },
@@ -3619,7 +3645,7 @@
     "sekil": null
    },
    {
-    "ses": "Atak olmasa da ataklar arasında inflamasyon sürüyorsa yine yetersiz yanıt demektir.",
+    "ses": "Atak olmasa da ataklar arasında kalıcı inflamasyon sürüyorsa yine yetersiz yanıt demektir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -4439,7 +4465,7 @@
     "sekil": null
    },
    {
-    "ses": "Tek başına kolşisin kullanmak amniyosentez için gerekçe değildir.",
+    "ses": "Tek başına kolşisin kullanmak amniyosentez endikasyonu değildir, yani amniyosentez için gerekçe değildir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -4715,7 +4741,7 @@
     "sekil": null
    },
    {
-    "ses": "İkinci nokta: uyumlu hasta en yüksek tolere edilen dozla bile üç aydır ayda iki atak geçiriyorsa tedavi şöyle olur.",
+    "ses": "İkinci nokta: uyumlu hasta en yüksek tolere edilen dozla bile üç aydır ayda iki atak geçiriyorsa sonraki yaklaşım şöyle olur.",
     "sayfa": 31,
     "satir": [
      "2. Uyumlu hastada maksimum tolere edilen kolşisine rağmen 3 aydır ayda 2 atak:"

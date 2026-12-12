@@ -1,5 +1,5 @@
 {
- "mdSha1": "a5f908c045cb7c0f561fb2a2108ceae4303faba5",
+ "mdSha1": "54e3ecfaf872d173f435f775a0924ec10ad11302",
  "p": [
   [
    {
@@ -1061,7 +1061,7 @@
     "sekil": null
    },
    {
-    "ses": "Etkenler Clostridium perfringens ve basillus sereusun ishal yapan türüdür.",
+    "ses": "Etkenler Clostridium perfringens ve B. cereus'un diyareik, yani ishal yapan türüdür.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -1117,15 +1117,15 @@
     "sayfa": 6,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Kan varsa Shigella ve STEC gibi etkenleri düşünürsün.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Dördüncü grup bir ile dört hafta arasında başlar.",
     "sayfa": 6,
@@ -1389,7 +1389,7 @@
     "sekil": null
    },
    {
-    "ses": "Mide pH'ı dörtten düşükse patojenlerin çoğu ölür.",
+    "ses": "Mide pH'ı dörtten düşükse asit patojenlerin çoğunu öldürür.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1421,7 +1421,7 @@
     "sekil": null
    },
    {
-    "ses": "İkinci hat bağırsak hareketidir.",
+    "ses": "İkinci hat bağırsak motilitesi, yani bağırsak hareketidir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1525,7 +1525,7 @@
     "sekil": null
    },
    {
-    "ses": "Ayrıca salgısal IgA ve defensinler bağırsak yüzeyini korur.",
+    "ses": "Ayrıca sekretuvar IgA, yani salgısal IgA ve defensinler bağırsak yüzeyini korur.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -2803,15 +2803,17 @@
     "sayfa": 13,
     "satir": [],
     "sekil": null
-   },
-   {
-    "ses": "Kolerada bu taşıyıcı bozulmaz.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
+   {
+    "ses": "Kolerada SGLT bir ile Na, yani sodyum ve glukoz emilimi korunur.",
+    "sayfa": 13,
+    "satir": [
+     "• Ateş yok veya hafif                                       • SGLT1 ile Na–glukoz emilimi korunur"
+    ],
+    "sekil": null
+   },
    {
     "ses": "Su da bu taşıyıcıyı izleyerek emilir.",
     "sayfa": 13,
@@ -3875,7 +3877,7 @@
     "sekil": null
    },
    {
-    "ses": "Tutunma yapısı her tür için özeldir.",
+    "ses": "Her patotipin kendine özgü bir tutunma yapısı vardır.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -5067,10 +5069,10 @@
     "sekil": null
    },
    {
-    "ses": "Hastaya en sık az pişmiş kümes hayvanı etinden bulaşır.",
+    "ses": "Az pişmiş kümes hayvanı eti en sık kaynaktır.",
     "sayfa": 30,
     "satir": [
-     "• Az pişmiş kümes                     apandisiti taklit          destekleyici             Az pişmiş kümes hayvanı eti en sık"
+     "hayvanı eti en sık                  edebilir                                            kaynaktır."
     ],
     "sekil": null
    },
@@ -5921,7 +5923,7 @@
     "sekil": null
    },
    {
-    "ses": "Hastalık kirlenmiş su ve gıdayla, bir de taşıyıcı kişilerle yayılır.",
+    "ses": "Hastalık kirlenmiş su ve gıda, bir de taşıyıcılar yoluyla yayılır.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
@@ -7067,9 +7069,11 @@
     "sekil": null
    },
    {
-    "ses": "Ağır ya da komplike olguda hasta hastaneye yatırılır.",
+    "ses": "Ağır ya da komplike olguda hastaneye yatış gerekir.",
     "sayfa": 40,
-    "satir": [],
+    "satir": [
+     "sonra                                   hastaneye yatış"
+    ],
     "sekil": null
    },
    {
@@ -7425,9 +7429,11 @@
     "sekil": null
    },
    {
-    "ses": "Bağışıklık baskılanması ve eşlik eden hastalıklar da riski yükseltir.",
+    "ses": "İmmünsüpresyon, yani bağışıklık baskılanması ve komorbidite, yani eşlik eden hastalıklar da riski yükseltir.",
     "sayfa": 43,
-    "satir": [],
+    "satir": [
+     "• Geniş spektrumlu penisilinler                          • İmmünsüpresyon, komorbidite"
+    ],
     "sekil": null
    }
   ],
@@ -7555,9 +7561,11 @@
     "sekil": null
    },
    {
-    "ses": "İshal antibiyotik kullanırken başlayabilir.",
+    "ses": "İshal antibiyotik sırasında veya antibiyotikten sonra başlayabilir.",
     "sayfa": 44,
-    "satir": [],
+    "satir": [
+     "• Antibiyotik sırasında veya            düşündürür                              kolonizasyon olabilir"
+    ],
     "sekil": null
    },
    {
@@ -7661,15 +7669,15 @@
     "sayfa": 44,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Kreatinin böbrek işlevini gösterir.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Laktat yüksekse fulminan seyri düşünürsün.",
     "sayfa": 44,
@@ -7743,7 +7751,7 @@
     "sekil": null
    },
    {
-    "ses": "Tedaviden sonra iyileşmeyi göstermek için tekrar test yapmazsın.",
+    "ses": "Tedavi sonrası kontrol testi yapmazsın, yani iyileşmeyi göstermek için tekrar test istemezsin.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
@@ -7981,7 +7989,13 @@
     "sekil": null
    },
    {
-    "ses": "Ellerini sabun ve suyla mekanik olarak yıkarsın.",
+    "ses": "Ellerini sabun ve su ile yıkarsın, buna mekanik yıkama denir.",
+    "sayfa": 46,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hastaya temas izolasyonu uygularsın.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
@@ -8025,15 +8039,13 @@
     "sekil": null
    },
    {
-    "ses": "En etkili korunma yolu akılcı antibiyotik kullanımıdır.",
+    "ses": "Korunmanın öbür ayağı antibiyotik yönetimi, yani akılcı antibiyotik kullanımıdır.",
     "sayfa": 46,
-    "satir": [
-     "En etkili korunma yöntemi akılcı antibiyotik kullanımıdır."
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gereksiz antibiyotikten kaçınırsın.",
+    "ses": "Gereksiz antibiyotikten kaçınmak en etkili önlemdir.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
@@ -9235,6 +9247,28 @@
     "sekil": null
    },
    {
+    "ses": "Amipte başlangıç sinsi, seyir haftalarca sürer.",
+    "sayfa": 53,
+    "satir": [
+     "• Bağırsaktan portal dolaşımla karaciğere        • Başlangıç sinsi, seyir haftalarca"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ateş daha seyrek ve daha hafif olur.",
+    "sayfa": 53,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dışkıda bol eritrosit, az lökosit vardır, yani cerahatsiz görünüm olur.",
+    "sayfa": 53,
+    "satir": [
+     "• Dışkıda bol eritrosit, az lökosit:"
+    ],
+    "sekil": null
+   },
+   {
     "ses": "Bakteriyel dizanteride kültür pozitiftir.",
     "sayfa": 53,
     "satir": [],
@@ -9269,7 +9303,9 @@
      "Uzayan kanlı ishalde, endemik bölge veya seyahat öyküsü varsa amip mutlaka düşünülmelidir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Amipli karaciğer absesinde Entamoeba histolytica'nın yalnız bağırsakta sınırlı kaldığı doğru değildir; bu tuzak çıkmış sınavda sorulmuştur.",
     "sayfa": 53,
@@ -9527,7 +9563,7 @@
     "sekil": null
    },
    {
-    "ses": "Enfeksiyöz grupta yedi etken var: şigella, kampilobakter, STEC, salmonella, yersinya, amip ve Clostridioides difficile.",
+    "ses": "Enfeksiyöz grupta yedi etken var: şigella, kampilobakter, STEC, salmonella, yersinya, Entamoeba histolytica, yani amip ve Clostridioides difficile.",
     "sayfa": 54,
     "satir": [],
     "sekil": null
@@ -9611,15 +9647,15 @@
     "sayfa": 54,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Üçüncüsü maruziyet ve seyahat öyküsüdür.",
     "sayfa": 54,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Hasta ne yedi, nereye gitti, kimle temas etti, bunları öğrenirsin.",
     "sayfa": 54,
@@ -10399,7 +10435,7 @@
     "sekil": null
    },
    {
-    "ses": "Hastanın bağışıklığı baskılı mı diye mutlaka sor.",
+    "ses": "İmmünsüpresyonu sorgula, yani hastanın bağışıklığı baskılı mı diye mutlaka sor.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
@@ -10429,7 +10465,9 @@
      "etkenler                             histolytica                         • Çölyak hastalığı"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "İlaçlar, kalın bağırsak kanseri, tiroid ve diğer hormon hastalıkları da listededir.",
     "sayfa": 57,
@@ -10437,9 +10475,7 @@
      "• İlaçlar; kolorektal kanser;"
     ],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Klinikte bir alarm kuralı var.",
     "sayfa": 57,
@@ -10549,7 +10585,7 @@
     "sekil": null
    },
    {
-    "ses": "Önce bağışıklığı baskılı hastayı ele alalım.",
+    "ses": "Önce immünsüprese hasta, yani bağışıklığı baskılı hastayı ele alalım.",
     "sayfa": 58,
     "satir": [],
     "sekil": null
@@ -10629,7 +10665,7 @@
     "sekil": null
    },
    {
-    "ses": "Yaşlı ve ek hastalığı olan kişide su kaybı hızlı ilerler.",
+    "ses": "Yaşlı ve komorbid, yani ek hastalığı olan kişide su kaybı hızlı ilerler.",
     "sayfa": 58,
     "satir": [],
     "sekil": null
@@ -10651,15 +10687,15 @@
     "sayfa": 58,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Clostridioides difficile riski yüksektir.",
     "sayfa": 58,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Yaşlıda ayırıcı tanıya iskemik kolit de girer.",
     "sayfa": 58,
