@@ -105,6 +105,13 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 - Öğrenci notu (slayt çıktısına pembe kalemle yazılmış PDF): `klinik/ogrenci_not/not_sNN.png` yalnız mürekkepli sayfalar
   (renk sayımı; tam not PDF'i yazara okutulmaz — token).
 
+## 4c. Dış ajan sürümü (Codex, ChatGPT, Luna… — AGENTS 24, H826/H827)
+Ders yerine `<k>-ag-<etiket>` yazılır (`klinik.py hazirla k3-01-ag-luna`). Kaynak, görsel atomları, çıkmış ve cümle kimlikleri
+tabandan (`k3-01`) gelir; çıktı `meds_temp/ogrenci_ders/<k>-ag-<etiket>/klinik/`, yayın anahtarı `<k>-ag-<etiket>`
+(`-klinik` sürümüne yazılmaz, `yalniz-yonetici` doğar). Taban klasörü kopyalanmaz. `klinik.py istem` talimat + girdiyi tek
+dosyada verir. `yayinla` ön koşulu: kapı 0 HATA + `denetim_<etiket>.json` GEÇER (yazar olmayan denetçi) + `ajan.json` (model adı).
+Ajan sürümünde ek UYARI: Ateşman < 70. Ajanın okuduğu tek belge: `docs/DIS_AJAN_SESLI_DERS.md`.
+
 ## 5. Aşamalar (sıra; ölçüm her aşamada `scripts/hat/tam_hat/olcum.py basla|bitir <ders> klinik_<aşama>`)
 | # | aşama | kim | komut / çıktı | kapı |
 |---|---|---|---|---|
@@ -119,8 +126,9 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 
 Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W` yüksek, `MEDS_CAPA_BOS_TAVAN=1.0`; imla, okunuş,
 üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
-yalnız doğrulanmış `[ç:]` + parça başına ≥1 vaka + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA). Rapor
-`klinik/kapi_rapor.json`. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
+yalnız doğrulanmış `[ç:]` + parça başına ≥1 vaka + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA) + `[ic_not]` (iç
+süreç/doğrulama dili öğrenci metninde, H826). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
+konsolu değil bunu okur). Kalıp açılış (aynı üç sözcükle ≥5 cümle) UYARI. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
 sapması → `kapi_rapor.json` `akis`; UYARI K4'ü tetiklemez (yeniden yazım turu açılmaz), yalnız sonraki dersin kural ayarına girer.
 
 ## 6. Ses (EMA, GPU — kural 10 istisnası, klinik modda tam yetki)

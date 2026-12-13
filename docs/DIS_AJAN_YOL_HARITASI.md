@@ -1,5 +1,8 @@
 # Dış yapay zekâ ajanları için tam içerik işçisi yol haritası (kullanıcı kararı 2026-10-29)
 
+> ⚠️ **Yalnız SESLİ DERS yazacaksan bu belgeyi okuma:** tek sayfalık `docs/DIS_AJAN_SESLI_DERS.md` yeter (2026-12-14, H827).
+> Bu belge çizim/örnek soru/çözücü içeren tam hat içindir. Öğren destesi ASKIDA (AGENTS 22): E2/E3'teki deste adımları üretilmez.
+
 > **Ajana verilecek asıl görev yönergesi:** `scripts/hat/tam_hat/dis_ajan/TALIMAT_DIS_AJAN.md` (başlangıç komutları, kanıt→üretim→kapı döngüsü, evre kartları, hata mesajı tablosu, belirsizlik tablosu, rapor şablonu). Bu belge gerekçe ve mimaridir; ajan talimatı ile birlikte okunur.
 
 > Bu belge **Claude dışındaki** her ajan (Gemini, GPT, DeepSeek, Qwen, Antigravity, OpenCode modelleri…) içindir.

@@ -3,7 +3,7 @@
 > Belgeleri gezmeden önce buraya bak; yalnız işinin belgesini aç (AGENTS 'Yönlendirme').
 > Yeniden üret: `python3 scripts/altyapi/belge_haritasi.py`. "Anıldığı yer" = AGENTS.md/CLAUDE.md ya da betiklerin belgeyi adıyla anması.
 
-## Bağlayıcı / kullanılan belgeler (46)
+## Bağlayıcı / kullanılan belgeler (47)
 
 | Belge | Konu (ilk başlık) | Kelime | Son değişim | Anıldığı yer |
 |---|---|---:|---|---|
@@ -15,7 +15,8 @@
 | `CLAUDE.md` | docs/ — proje belgeleri | 94 | 2026-11-16 | AGENTS/CLAUDE, 17 betik |
 | `DERS_ICERIK_BICIMI.md` | Ders içerik paketi biçimi (Terimler · Hastalıklar · Bilgiler · Tablolar · Sorular · Kartla | 591 | 2026-11-16 | 2 betik |
 | `DERS_OZETI_MODULU.md` | Ders Özeti modülü (Kurul 2+) — tasarım ve veri biçimi | 725 | 2026-11-25 | 1 betik |
-| `DIS_AJAN_YOL_HARITASI.md` | Dış yapay zekâ ajanları için tam içerik işçisi yol haritası (kullanıcı kararı 2026-10-29) | 2329 | 2026-11-16 | AGENTS/CLAUDE, 1 betik |
+| `DIS_AJAN_SESLI_DERS.md` | Dış ajanla sesli ders (Codex, ChatGPT, Luna…) — tek sayfa | 804 | izlenmiyor | AGENTS/CLAUDE, 1 betik |
+| `DIS_AJAN_YOL_HARITASI.md` | Dış yapay zekâ ajanları için tam içerik işçisi yol haritası (kullanıcı kararı 2026-10-29) | 2362 | 2026-11-16 | AGENTS/CLAUDE, 1 betik |
 | `FAZ8_DUZELTME_TALIMATLARI.md` | Faz 8 — Düzeltme ve Geliştirme Talimatları | 845 | 2026-11-16 | 1 betik |
 | `GELECEK_PLANLAMASI.md` | GELECEK PLANLAMASI — MeDSor tam otomatik içerik ve tahmin sistemi | 3895 | 2026-11-16 | AGENTS/CLAUDE, 1 betik |
 | `GPU_KULLANIM.md` | Yerel GPU kullanımı — tam istisna listesi ve ısı/saat protokolleri | 555 | 2026-11-16 | AGENTS/CLAUDE, 2 betik |
@@ -23,15 +24,15 @@
 | `HOCA_TAHMIN_REHBERI.md` | Hocanın soracağı yerleri tahmin rehberi (sürüm v6; her test turunda genel kurallarla iyile | 941 | 2026-11-16 | 6 betik |
 | `HOCA_USLUBU_YONTEMI.md` | Hoca üslubu, kazanım haritası ve soru-yazım profili (2026-10-29) | 1458 | 2026-11-16 | AGENTS/CLAUDE, 4 betik |
 | `ICERIK_MOTORU_V3.md` | İçerik Motoru v3 — Kroki (L0/L1/L2), maliyet katmanlı model yönlendirme, canlı çizim ve te | 9303 | 2026-11-16 | AGENTS/CLAUDE, 30 betik |
-| `KLINIK_MOD.md` | KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026 | 2227 | 2026-12-12 | AGENTS/CLAUDE, 7 betik |
-| `KLINIK_YAZAR.md` | Klinik mod — yazar talimatı (yalnız K1/K4 yazarı okur) | 704 | 2026-12-13 | 1 betik |
+| `KLINIK_MOD.md` | KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026 | 2329 | 2026-12-12 | AGENTS/CLAUDE, 7 betik |
+| `KLINIK_YAZAR.md` | Klinik mod — yazar talimatı (yalnız K1/K4 yazarı okur; Claude, Codex, ChatGPT, Luna için a | 857 | 2026-12-13 | 1 betik |
 | `KMB_2B_STIL.md` | KMB 2B Düz Çizgi Film Stili (sahne kitaplığı sözleşmesi) | 919 | 2026-11-16 | 18 betik |
 | `KMB_GORSEL_ASISTAN.md` | KMB Görsel Sesli Asistan — Yol Haritası ve İşletim | 1161 | 2026-11-18 | 5 betik |
 | `KURALLAR_ICERIK_HATTI.md` | İçerik Hattı Kuralları — İşletim Ayrıntısı (AGENTS.md'den taşındı, 2026-11-16) | 2894 | 2026-11-17 | AGENTS/CLAUDE |
 | `KURALLAR_OGREN_QUIZ.md` | Öğren Destesi ve Quiz Kuralları (AGENTS.md'den taşındı, 2026-11-16) | 1044 | 2026-12-10 | AGENTS/CLAUDE, 1 betik |
 | `KURALLAR_SITE_SUNUCU.md` | Site, Sunucu, Çizim ve Skill Kuralları — İşletim Ayrıntısı (AGENTS.md'den taşındı, 2026-12 | 721 | 2026-12-10 | AGENTS/CLAUDE |
 | `KURUL2_DERS_STANDARDI.md` | Kurul 2+ ders standardı — her ders için yapılacakların tamamı (tek kaynak) | 2576 | 2026-11-18 | AGENTS/CLAUDE, 4 betik |
-| `KURUL2_YAPILMAYACAK_HATALAR.md` | ⚠️ TÜM AJANLARIN DİKKATİNE (KESİNLİKLE ZORUNLU KURAL): | 9776 | 2026-12-13 | AGENTS/CLAUDE, 12 betik |
+| `KURUL2_YAPILMAYACAK_HATALAR.md` | ⚠️ TÜM AJANLARIN DİKKATİNE (KESİNLİKLE ZORUNLU KURAL): | 9828 | 2026-12-14 | AGENTS/CLAUDE, 12 betik |
 | `KURUL_OTOMASYON_EL_KITABI.md` | Kurul Otomasyon El Kitabı — Kurul 2 ve sonrası (işletim talimatı) | 6323 | 2026-11-16 | AGENTS/CLAUDE, 2 betik |
 | `OGRENCI_ONEM_YONTEMI.md` | Geçmiş yıl öğrenci önem notları — yöntem, isabet ve işçi kuralları (2026-10-30) | 1570 | 2026-11-16 | AGENTS/CLAUDE, 12 betik |
 | `OGREN_ETKILESIM_REHBERI.md` | Öğren Ders Ekranı · Etkileşim ve İçerik Rehberi | 5068 | 2026-11-16 | AGENTS/CLAUDE, 13 betik |

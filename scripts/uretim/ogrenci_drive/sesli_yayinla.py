@@ -52,7 +52,11 @@ def main() -> int:
     ap.add_argument("--api", default="http://127.0.0.1:3310")
     # --yerel (2026-12-06, k3-02): yalnız yerel sunucuya ekler (Oracle'a scp yok; yayın dagit.sh ile sonra). Varsayılan davranış aynı.
     ap.add_argument("--yerel", action="store_true")
+    # dış ajan sürümü (AGENTS kural 24): anahtar <ders>-ag-<etiket>; sunucu üstüne yazmayı 409 ile reddeder, dersi yalniz-yonetici açar
+    ap.add_argument("--ajan", default="")
     a = ap.parse_args()
+    if a.ajan and not a.key.endswith(f"-ag-{a.ajan}"):
+        raise SystemExit(f"--ajan {a.ajan}: anahtar <ders>-ag-{a.ajan} olmalı ({a.key})")
     V, k = Path(a.v2), a.key
     v2 = json.loads((V / "konusma_v2.json").read_text(encoding="utf-8"))
     v2["anahtar"] = k
@@ -72,6 +76,8 @@ def main() -> int:
              "capalar": json.loads(capa.read_text(encoding="utf-8")) if capa.exists() else None,
              "deckId": a.deck,
              "dosya": {"path": a.pdf_yol, "name": a.pdf_ad, "pages": int(a.sayfa), **({"fileId": a.file_id} if a.file_id else {})}}
+    if a.ajan:
+        govde["ajan"] = a.ajan
     req = urllib.request.Request(f"{a.api}/api/sesli-anlatim/ders-ekle", json.dumps(govde).encode(),
                                  {"Content-Type": "application/json", "x-panel-secret": gizli()})
     with urllib.request.urlopen(req, timeout=60) as r:

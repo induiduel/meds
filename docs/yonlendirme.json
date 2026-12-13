@@ -1193,6 +1193,45 @@
    ]
   },
   {
+   "id": "dis_ajan_sesli",
+   "ad": "Dış ajanla sesli ders (Codex/ChatGPT/Luna)",
+   "anahtarlar": [
+    "codex",
+    "chatgpt",
+    "luna",
+    "dis ajan sesli",
+    "sesli ders dis ajan",
+    "ag-luna",
+    "istem"
+   ],
+   "oku": [
+    {
+     "yol": "docs/DIS_AJAN_SESLI_DERS.md",
+     "neden": "tek sayfa: roller, akış, kapı tablosu"
+    },
+    {
+     "yol": "docs/KLINIK_YAZAR.md",
+     "neden": "yazar talimatı (tüm modeller)"
+    },
+    {
+     "yol": "scripts/hat/klinik_mod/klinik.py",
+     "neden": "hazirla|istem|birlestir|kapi|yayinla, <k>-ag-<etiket>"
+    }
+   ],
+   "kurallar": [
+    "24",
+    "20",
+    "33",
+    "4"
+   ],
+   "kapilar": [
+    "python3 scripts/hat/klinik_mod/klinik.py kapi <k>-ag-<etiket>"
+   ],
+   "hatalar": [
+    "docs/hatalar/betik_altyapi.md"
+   ]
+  },
+  {
    "id": "dis_ajan",
    "ad": "Dış ajan (Gemini/GPT) tam hat",
    "anahtarlar": [

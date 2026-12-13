@@ -618,3 +618,5 @@
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.
 
 - **H825** · Yayın öncesi yönlendirme/taşıma kataloğu artık var olmayan dosyalara işaret ediyordu; H816 da yalnız dizinde kalmıştı → kaynak taşınırken katalog ve konu dosyası aynı değişiklikte güncellenir; kapılar çalıştırılır → hatalar/veri_cikmis.md
+- **H826** · Luna klinik taslağında kimliksiz çıkmış paragrafları, varyant kimliği ve birleşik toksin tablosunun yanlış yorumu → kanonik kimlik, kaynaklı çıkmış ve K5 düzeltmesi → hatalar/betik_altyapi.md
+- **H827** · Dış ajan (Luna) klinik sürümü yarım girdiyle yazıldı, etiketli kopya hattın dışındaydı → klinik.py `<k>-ag-<etiket>`, [ic_not], istem, yayın ön koşulu → hatalar/betik_altyapi.md
