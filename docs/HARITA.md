@@ -23,22 +23,22 @@
 | `HOCA_TAHMIN_REHBERI.md` | Hocanın soracağı yerleri tahmin rehberi (sürüm v6; her test turunda genel kurallarla iyile | 941 | 2026-11-16 | 6 betik |
 | `HOCA_USLUBU_YONTEMI.md` | Hoca üslubu, kazanım haritası ve soru-yazım profili (2026-10-29) | 1458 | 2026-11-16 | AGENTS/CLAUDE, 4 betik |
 | `ICERIK_MOTORU_V3.md` | İçerik Motoru v3 — Kroki (L0/L1/L2), maliyet katmanlı model yönlendirme, canlı çizim ve te | 9303 | 2026-11-16 | AGENTS/CLAUDE, 30 betik |
-| `KLINIK_MOD.md` | KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026 | 2227 | 2026-12-11 | AGENTS/CLAUDE, 8 betik |
-| `KLINIK_YAZAR.md` | Klinik mod — yazar talimatı (yalnız K1/K4 yazarı okur) | 666 | izlenmiyor | 1 betik |
+| `KLINIK_MOD.md` | KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026 | 2227 | 2026-12-12 | AGENTS/CLAUDE, 7 betik |
+| `KLINIK_YAZAR.md` | Klinik mod — yazar talimatı (yalnız K1/K4 yazarı okur) | 704 | 2026-12-13 | 1 betik |
 | `KMB_2B_STIL.md` | KMB 2B Düz Çizgi Film Stili (sahne kitaplığı sözleşmesi) | 919 | 2026-11-16 | 18 betik |
 | `KMB_GORSEL_ASISTAN.md` | KMB Görsel Sesli Asistan — Yol Haritası ve İşletim | 1161 | 2026-11-18 | 5 betik |
 | `KURALLAR_ICERIK_HATTI.md` | İçerik Hattı Kuralları — İşletim Ayrıntısı (AGENTS.md'den taşındı, 2026-11-16) | 2894 | 2026-11-17 | AGENTS/CLAUDE |
 | `KURALLAR_OGREN_QUIZ.md` | Öğren Destesi ve Quiz Kuralları (AGENTS.md'den taşındı, 2026-11-16) | 1044 | 2026-12-10 | AGENTS/CLAUDE, 1 betik |
 | `KURALLAR_SITE_SUNUCU.md` | Site, Sunucu, Çizim ve Skill Kuralları — İşletim Ayrıntısı (AGENTS.md'den taşındı, 2026-12 | 721 | 2026-12-10 | AGENTS/CLAUDE |
 | `KURUL2_DERS_STANDARDI.md` | Kurul 2+ ders standardı — her ders için yapılacakların tamamı (tek kaynak) | 2576 | 2026-11-18 | AGENTS/CLAUDE, 4 betik |
-| `KURUL2_YAPILMAYACAK_HATALAR.md` | ⚠️ TÜM AJANLARIN DİKKATİNE (KESİNLİKLE ZORUNLU KURAL): | 9597 | 2026-12-11 | AGENTS/CLAUDE, 12 betik |
+| `KURUL2_YAPILMAYACAK_HATALAR.md` | ⚠️ TÜM AJANLARIN DİKKATİNE (KESİNLİKLE ZORUNLU KURAL): | 9776 | 2026-12-13 | AGENTS/CLAUDE, 12 betik |
 | `KURUL_OTOMASYON_EL_KITABI.md` | Kurul Otomasyon El Kitabı — Kurul 2 ve sonrası (işletim talimatı) | 6323 | 2026-11-16 | AGENTS/CLAUDE, 2 betik |
 | `OGRENCI_ONEM_YONTEMI.md` | Geçmiş yıl öğrenci önem notları — yöntem, isabet ve işçi kuralları (2026-10-30) | 1570 | 2026-11-16 | AGENTS/CLAUDE, 12 betik |
 | `OGREN_ETKILESIM_REHBERI.md` | Öğren Ders Ekranı · Etkileşim ve İçerik Rehberi | 5068 | 2026-11-16 | AGENTS/CLAUDE, 13 betik |
 | `PATOLOJI_HOCA_SORU_MANTIGI.md` | Patoloji hocasının soru mantığı — Kurul 1 2026-27 derin analiz (v2, 2026-10-29) | 1178 | 2026-11-16 | AGENTS/CLAUDE, 11 betik |
 | `PATOLOJI_SORU_ESLEME_TABLOSU.md` | Patoloji 2026-27 Kurul 1: soru ↔ slayt eşleme tablosu (30 soru) | 2179 | 2026-10-29 | 2 betik |
 | `SAGLIK_BAKANLIGI_PLANI.md` | Sağlık Bakanlığı sekmesi — plan (2026-10-14) | 1318 | 2026-11-16 | 3 betik |
-| `SIK_ACIKLAMA_STANDARDI.md` | Şık Açıklama Standardı — "Yardım al", yanlış şık ve çözüm açıklamaları (ZORUNLU) | 643 | 2026-11-16 | 32 betik |
+| `SIK_ACIKLAMA_STANDARDI.md` | Şık Açıklama Standardı — "Yardım al", yanlış şık ve çözüm açıklamaları (ZORUNLU) | 1009 | 2026-12-12 | 33 betik |
 | `SITE_HARITASI_KURALLARI.md` | Site haritası ve adres kuralları (2026-10-21, kullanıcı kararı) | 987 | 2026-11-23 | AGENTS/CLAUDE, 5 betik |
 | `SORU_EKLEME_AJAN_PROMPTU.md` | Soru Ekleme: Serbest Metin → Ayrıştırıcı Ajan → Küme → Yeniden İnşa | 2936 | 2026-11-16 | 1 betik |
 | `SORU_HAVUZU_MOTORU.md` | Soru havuzu motoru (`src/services/recall/`, hatirlama-v1 · 2026-10-13) | 940 | 2026-11-16 | 1 betik |

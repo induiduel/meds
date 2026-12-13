@@ -191,6 +191,7 @@
 - **Kural:** Her ders yeni yalın oturumda yönetilir. Kopyalanabilir ya da sözcük ekiyle sağlanan kapı şartı betiğe yazılır. Ölçülüp işe yaramayan kapı eklenmez: ara soruda sözcük tabanlı ileri sızıntı sezgisi 738 soruda gerçek sızıntı bulmadı (2 yanlış alarm), eklenmedi; beyan edilen dayanak sayfası denetimi `kur.py`'de zaten var.
 
 
+
 ### H811 — Çözücü kapısı "şikayet" sözcüğünü "şık" sayıyordu (2026-12-10)
 - **Kural:** Türkçe metinde `re.I` ile ı/i ayrımına dayanan kalıp aranmaz; metin Türkçe küçültülüp harf duyarlı aranır.
 

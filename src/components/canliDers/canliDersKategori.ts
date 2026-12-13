@@ -34,11 +34,14 @@ export const cdBransSlug = (ad: string) => {
 export const cdBransKisa = (brans: string) => KISA[brans] || brans.replace(/^Tıbbi\s+/, '');
 const bransAdi = (d: CdListeDers) => d.brans || 'Diğer';
 
-/** Ders sürümü eki: V2/V3 (`…-v2`, `…-v3`), kısa sınav özeti (`…-oz`, 5–15 dk) ve farmakoloji klinik modu (`…-klinik`,
- *  sınırsız ayrıntılı klinik anlatım, docs/KLINIK_MOD.md) — hepsi aynı orijinal PDF */
-export const CD_SURUM_RE = /-(v[23]|oz|klinik)$/;
+/** Ders sürümü eki: V2/V3, sınav özeti, klinik modu ve Luna sürümü. */
+export const CD_SURUM_RE = /-(v[23]|oz|klinik|ag-luna)$/;
+/** Luna'nın dış ajan anahtarı aynı dersin sürüm seçicisinde gruplanır. */
+const CD_ETIKETLI_SURUM_ANAHTARLARI: Record<string, string> = {
+  'k3-01-ag-luna': 'k3-01-bakteriyel-ishaller',
+};
 /** Sürüm anahtarından ana dersin anahtarı (sürüm değilse kendisi) */
-export const cdAnaKey = (key: string) => key.replace(CD_SURUM_RE, '');
+export const cdAnaKey = (key: string) => CD_ETIKETLI_SURUM_ANAHTARLARI[key] || key.replace(CD_SURUM_RE, '');
 /** Aynı dersin V2/V3'ü ve sınav özeti V1'i varsa ayrı ders sayılmaz (Bitirdiklerim, sınav planı) */
 export const cdTekSurum = <T extends { key: string }>(ds: T[]): T[] => {
   const ks = new Set(ds.map((d) => d.key));

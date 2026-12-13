@@ -283,3 +283,15 @@
   kesik ("Anksiyete ve…"), akılcı ilaç kökü bozuk + "İ ilaç", PSGN `d3cecdd36826` E şıkkı "tram-track" yapılmıştı (ikinci yanlış
   ifade → iki doğru cevap) ve açıklaması boştu. **Kural:** grup taramasında cevap aynı diye geçilmez; her kopyada şık metni de
   asılla kıyaslanır, şık değiştiren kopya tek doğru cevabı bozuyorsa asıl metne döner. Kayıtlarda `grupD` günlüğü.
+
+### H816 — Kurul 3 çıkmışlarında başka kurul/dönem soruları ve K3 dışı konu etiketleri (2026-12-12)
+- **Belirti:** Toplu derleme PDF'inden aktarılan sorular Kurul 3 havuzunda başka kurul/dönem soruları ve programla uyuşmayan serbest konu adlarıyla görünebiliyordu.
+- **Kök neden:** Aktarım sırasında PDF'in toplu niteliği göz ardı edilerek kurul ve konu etiketleri doğrulanmadan soru kayıtlarına taşındı; kurul kazanımlarıyla eşleme zorunlu değildi.
+- **Kalıcı çözüm:** Kurul/kazanım eşlemesi doğrulanmayan soru o kurulda yayımlanmaz; konu etiketi yalnız ilgili kurulun programındaki adla yazılır.
+- **Kural:** Toplu derleme PDF'inden gelen soruya, konusu o kurulun programında/kazanımında yoksa kurul atanmaz; konu adı kazanım listesindeki adla yazılır (serbest ad yasak).
+
+### H825 — Veri yönlendirme kataloğunda taşınmış dosya yolu
+- **Belirti:** Çıkmış sorular işine yönlendirme denetimi, temiz çalışma kopyasında bulunmayan `data/pastQuestions.json` için hata veriyordu.
+- **Kök neden:** Soru verisine erişim `veri.py` katmanına taşındıktan sonra görev kataloğundaki eski doğrudan dosya yolu kaldırılmamıştı.
+- **Kalıcı çözüm:** Eski yol katalogdan çıkarıldı; veri okuma için `veri.py` kaydı korundu.
+- **Kural:** Dosya taşıma/silme değişikliklerinde yönlendirme ve taşıma katalogları aynı değişiklikte güncellenir; ardından ilgili kayıt kapıları çalıştırılır.

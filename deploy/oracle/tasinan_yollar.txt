@@ -67,11 +67,6 @@ scripts/data_decks scripts/arsiv/data_decks
 scripts/build_k1_48_data scripts/arsiv/build_k1_48_data
 scripts/build_k1_49_data scripts/arsiv/build_k1_49_data
 scripts/mechanism_generator scripts/arsiv/mechanism_generator
-scripts/build_k1_50_data scripts/arsiv/build_k1_50_data
-scripts/build_k1_51_data scripts/arsiv/build_k1_51_data
-scripts/build_k1_52_data scripts/arsiv/build_k1_52_data
-scripts/build_k1_53_data scripts/arsiv/build_k1_53_data
-scripts/curriculum_generators scripts/arsiv/curriculum_generators
 scripts/ders_isci scripts/uretim/ders_isci
 scripts/ders_video scripts/uretim/ders_video
 scripts/patoloji_cozucu scripts/uretim/patoloji_cozucu
@@ -177,7 +172,6 @@ scripts/ds_assemble.py scripts/arsiv/olu_kok_2026-11/ds_assemble.py
 scripts/ds_batches.py scripts/arsiv/olu_kok_2026-11/ds_batches.py
 scripts/ds_pipeline.py scripts/arsiv/olu_kok_2026-11/ds_pipeline.py
 scripts/ds_quote_index.py scripts/arsiv/olu_kok_2026-11/ds_quote_index.py
-scripts/monitor.py.bak scripts/arsiv/olu_kok_2026-11/monitor.py.bak
 scripts/gpu_recovery.sh scripts/altyapi/gpu_recovery.sh
 scripts/rag-yeniden-parcala.mts scripts/altyapi/rag-yeniden-parcala.mts
 scripts/akbc_disease_pipeline.py scripts/uretim/akbc_disease_pipeline.py

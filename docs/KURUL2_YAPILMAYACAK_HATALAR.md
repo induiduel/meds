@@ -616,3 +616,5 @@
 - **H824** · Klinik derste aynı çıkmış (bankadaki kopyaları) ard arda tekrar anlatılıyordu → _cikmis_kumele + paragraf kimliği, kapı [cikmis_tekrar]/[cikmis_kimlik] → hatalar/betik_altyapi.md
 
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.
+
+- **H825** · Yayın öncesi yönlendirme/taşıma kataloğu artık var olmayan dosyalara işaret ediyordu; H816 da yalnız dizinde kalmıştı → kaynak taşınırken katalog ve konu dosyası aynı değişiklikte güncellenir; kapılar çalıştırılır → hatalar/veri_cikmis.md
