@@ -1,5 +1,5 @@
 {
- "mdSha1": "54e3ecfaf872d173f435f775a0924ec10ad11302",
+ "mdSha1": "dc930b43db9a1e9a1dafd51ae29c8e980b1b1971",
  "p": [
   [
    {
@@ -623,81 +623,49 @@
   ],
   [
    {
-    "ses": "Şimdi bu konudan sorulmuş çıkmış sorulara bakalım.",
+    "ses": "Şimdi bu konudan çıkmış sınavlara bakalım.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda, doku invazyonundan çok doğrudan toksinle etki yapan etken yoklandı.",
+    "ses": "Sınav botulizmi iki farklı yönden yokladı: mekanizması ve klinik tablosu.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu etken Clostridium botulinum'dur.",
+    "ses": "Doku invazyonu yapmadan yalnız toksinle hastalık yapan etken Clostridium botulinum'dur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu soru iki bin yirmi iki ile iki bin yirmi üç sınavında sorulmuştur.",
+    "ses": "Bayat konserveden bulaşır, ekzotoksini kraniyal sinir felci ve ileride diyafragma felci yapar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sık karıştırılan: Shigella hem invazyon hem toksin kullanır ve seni yanıltır.",
+    "ses": "Bunu çözmek için her etkenin esas mekanizmasını bilmen gerekir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada esas mekanizma toksindir, bu yüzden yalnız toksine bağımlı etken seçilir.",
+    "ses": "Tuzak: Shigella hem invazyon hem toksin kullanır, bu yüzden seni yanıltır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda bayat konserveden sonra kraniyal sinir ve diyafragma felci yapan ekzotoksinin etkeni yoklandı, bu etken Clostridium botulinum'dur.",
+    "ses": "Önceden oluşmuş toksin grubunda Staphylococcus aureus da vardır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu soru iki bin yirmi ile iki bin yirmi bir sınavında sorulmuştur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şu: önceden oluşmuş toksin grubunda Staphylococcus aureus da vardır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kusma baskınsa S. aureus, felç varsa ve ateş yoksa botulizm düşünülür.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda, ateşsiz seyredip yetmiş iki ile yüz yirmi saat içinde kanlı ishal yapan besin zehirlenmesi etkeni yoklandı.",
-    "sayfa": 4,
-    "satir": [
-     "Kanlı ishal; ateş"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etken şiga toksini üreten Escherichia coli, yani STEC'tir.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu da iki bin yirmi ile iki bin yirmi bir sınavında sorulmuştur.",
+    "ses": "Kusma baskınsa S. aureus düşünürsün; inen felç varsa ve ateş yoksa botulizm düşünürsün.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -705,35 +673,59 @@
   ],
   [
    {
-    "ses": "Tuzak şu: kanlı ishali her zaman ateşli Shigella ya da Salmonella sanmak hatadır.",
+    "ses": "Sınav, kanlı ishali ateşin varlığına göre ayırmayı bilip bilmediğini yokladı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateşsizlik STEC'i öne çıkarır ve antibiyotik verilmez.",
+    "ses": "Ateşsiz seyreden, yetmiş iki ile yüz yirmi saat içinde kanlı ishal yapan etken şiga toksini üreten Escherichia coli, yani STEC'tir.",
+    "sayfa": 4,
+    "satir": [
+     "Kanlı ishal; ateş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ateşsiz kanlı ishal ayrımı iki bin yirmi ile iki bin yirmi bir sınavında sorulmuştur.",
+    "sayfa": 4,
+    "satir": [
+     "Kanlı ishal; ateş"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tuzak: kanlı ishali her zaman ateşli Shigella ya da Salmonella sanmak hatadır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda dizanteri yapmayan etken de yoklandı.",
+    "ses": "Ateşsizlik STEC'i öne çıkarır ve bu hastada antibiyotik verilmez.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, dizanteri yani kanlı mukuslu dışkılama yapan etkenleri ayırmayı da yokladı.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu etken Bacillus cereus'tur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dizanteri yapan etkenler arasında Campylobacter, Salmonella, Shigella ve Escherichia coli bulunur.",
+    "ses": "Campylobacter jejuni, Salmonella, Shigella ve Escherichia coli dizanteri yapabilir.",
     "sayfa": 4,
     "satir": [
      "Ateş, dizanteri, lökositli   Shigella, Campylobacter,"
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Bacillus cereus ise dizanteri yapan etkenler arasında yer almaz.",
+    "sayfa": 4,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -1705,19 +1697,13 @@
   ],
   [
    {
-    "ses": "Sınavda tifonun bulaş yolu yoklandı.",
+    "ses": "Sınav, tifonun bulaş yolunu doğru bilip bilmediğini yokladı.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tifoda bulaşın yalnızca kirli su kaynaklarıyla olduğunu söylemek yanlıştır; hata yalnızca sözcüğündedir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bulaş yalnız suya indirgenemez.",
+    "ses": "Tifoda bulaşın yalnızca kirli su kaynaklarıyla olduğunu söylemek yanlıştır; hata \"yalnızca\" sözcüğündedir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -1731,25 +1717,69 @@
     "sekil": null
    },
    {
-    "ses": "Bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Bu bilgi iki bin yirmi ile iki bin yirmi bir çıkmış sınavında sorulmuştur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tifoyu daha sonra ayrıntılı göreceğiz.",
+    "ses": "Öteki bilgiler doğrudur: tifo Salmonella Typhi ile olur, insana özgü, akut ve sistemik bir enfeksiyondur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şimdilik şunu bil.",
+    "ses": "Bakteri Peyer plaklarında çoğalır, retiküloendotelyal sisteme geçer ve bakteriyemi yapar.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bulaş yolunu dozdan ve kaynaktan çıkarırsın, tek bir yola sıkıştırmazsın.",
+    "ses": "Ateş, karın ağrısı, cilt döküntüsü, splenomegali ve lökopeni görülür.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "En önemli komplikasyonlar bağırsak kanaması ve perforasyondur.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tuzak: bulaşı tek bir yola sıkıştırmak.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, izolasyon türlerini ve hangi hastada uygulandığını da yokladı; bu bilgi birden çok yılda soruldu.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Standart izolasyonun yalnız HIV pozitif hastaya uygulandığını söylemek yanlıştır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Damlacık izolasyonu beş mikrometre ve üstü partiküllerle bulaşan enfeksiyonlarda uygulanır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Solunum izolasyonu beş mikrometreden küçük partiküllerle bulaşan enfeksiyonlarda uygulanır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Temas izolasyonu çok ilaca dirençli mikroorganizmalarda ve enterik enfeksiyon etkenlerinde uygulanır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -1763,7 +1793,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayt bunun için üç tip sayar: ince barsak tipi, kalın barsak tipi ve dizanteri tipi.",
+    "ses": "İshal üç tipe ayrılır: ince barsak tipi, kalın barsak tipi ve dizanteri tipi.",
     "sayfa": 9,
     "satir": [
      "Özellik                               İnce barsak tipi             Kalın barsak tipi         Dizanteri tipi"
@@ -2029,7 +2059,13 @@
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, Vibrio cholerae'nin kalın bağırsak tipi ishal yaptığını söylemektir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Yanlış bilgi, Vibrio cholerae'nin kalın bağırsak tipi ishal yaptığını söylemektir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -2495,7 +2531,7 @@
     "sekil": null
    },
    {
-    "ses": "Slaytın altyazısı koleranın saf sekretuvar ishalin prototipi olduğunu söylüyor.",
+    "ses": "Kolera saf sekretuvar ishalin prototipidir.",
     "sayfa": 11,
     "satir": [
      "Saf sekretuvar ishalin prototipi"
@@ -2691,6 +2727,138 @@
    {
     "ses": "Kanlı ve mukuslu ishal olsaydı kolera yerine dizanteri etkenlerini düşünürdün.",
     "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, ishal tiplerini dışkının miktarı ve sayısıyla ayırmayı yokladı.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnce bağırsak tipi ishalde dışkı bol, dışkılama sayısı azdır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kalın bağırsak tipi ishalde dışkı az, dışkılama sayısı fazladır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vibrio cholerae'nin kalın bağırsak tipi ishal yaptığını söylemek yanlıştır, bu bilgi iki bin yirmi ile iki bin yirmi bir çıkmış sınavında sorulmuştur.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tuzak: kolera sulu ishal yapar diye onu kalın bağırsak tipine koymak.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oysa bol hacim ve seyrek dışkılama ince bağırsağı gösterir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut ishal on ile on dört güne kadar, kronik ishal dört haftadan uzun sürer.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bilgi iki bin yirmi iki ile iki bin yirmi üç çıkmış sınavında sorulmuştur.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Salmonella Typhi'nin antibiyotik ishalinin tipik etkeni olduğunu söylemek ise yanlıştır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tuzak: Salmonella Typhi ile ishal yapan Salmonella türlerini karıştırmak.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antibiyotik ishali bir başka sınavda da yoklandı.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Clostridium perfringens'in antibiyotik ishallerinin tipik etkeni olduğunu söylemek yanlıştır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden antibiyotik ishalinin etkenini perfrinjense yüklememelisin.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, dizanteri tipi ishali yapan invaziv etkenleri de yokladı.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dışkıda bol eritrosit görülür, çünkü etken bağırsak mukozasına girer ve hemorajik ishal yapar.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tabloyu yapan bakteri Shigella'dır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dizanteri tipi ishalde tenesmus, kramp tarzı karın ağrısı ve kanlı mukuslu dışkı olur.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella ve Entamoeba histolytica bu tip ishali yapar.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dizanteri öyküsünden sonra ateş, sağ üst kadran ağrısı ve hepatomegali gelişebilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer sağ lobunda abse görülür, içerik kokusuz, çikolata renginde, hamsi ezmesi kıvamındadır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tablonun etkeni Entamoeba histolytica'dır.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    }
@@ -3389,37 +3557,37 @@
   ],
   [
    {
-    "ses": "Sınavda kolera klinik tablosuyla ilgili yanlış bilgiyi bulmak istendi.",
+    "ses": "Sınav, kolera ishalinin görünümünü tanıyıp tanımadığını yokladı.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, kolerada şiddetli karın ağrısı, kramp ve pis kokulu yeşil irinli ishal olduğunu söylemektir.",
+    "ses": "Kolerada şiddetli karın ağrısı, kramp ve pis kokulu yeşil irinli ishal olduğunu söylemek yanlıştır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden yanlış?",
+    "ses": "Çünkü kolera ishali günde yirmi ile otuz kez olabilir, kokusuz, kansızdır ve pirinç suyu görünümündedir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü kolerada ishal ağrısız, kansız ve pirinç suyu gibidir.",
+    "ses": "Aşırı sıvı ve bikarbonat kaybı derin halsizlik ve metabolik asidoz yapar.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru bilgiler şunlardır: metabolik asidoz, çökmüş gözler ve çamaşırcı eli.",
+    "ses": "Ağır dehidratasyonda deri turgoru azalır, göz küreleri çöker, çamaşırcı kadın eli görülür.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Etkenin dışkıyla kirlenmiş su ve deniz ürünleriyle bulaşması da doğrudur.",
+    "ses": "Etken dışkıyla kirlenmiş su ve deniz ürünleriyle fekal-oral yoldan bulaşır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -5011,6 +5179,102 @@
   ],
   [
    {
+    "ses": "Sınav, Shigella'nın ne kadar bulaşıcı olduğunu bilip bilmediğini yokladı.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella'nın bulaştırıcılığının çok düşük olduğunu söylemek yanlıştır, bu bilgi iki bin yirmi ile iki bin yirmi bir çıkmış sınavında sorulmuştur.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tuzak: düşük bakteri sayısını düşük bulaştırıcılıkla karıştırmak.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oysa on ile yüz bakteri yetiyorsa bulaştırıcılık yüksektir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Öteki bilgiler doğrudur: Shigella ishaline basilli dizanteri de denir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tek kaynak insandır ve fekal-oral yolla bulaşır.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Klinikte karın ağrısı, kanlı ve mukuslu dışkı görülür.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shiga toksini kalın bağırsak mukozasında epitel hasarı yapar.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, gastroenteritin savunma mekanizmalarını ve bakteriyel enteritin ayrıntılarını birlikte yokladı.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mide asidi, ileri iten bağırsak hareketi, koruyucu flora ve salgısal IgA başlıca savunmalardır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella dysenteriae kolon mukozasına girer; Shiga toksini de kramp ve kanlı mukuslu dışkıya katkı verir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Salmonella enterica'nın psödomembranöz kolitin en tipik etkeni olduğunu söylemek yanlıştır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, akut sulu ishalde ilk yapılacak işi yokladı.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hafif ya da orta dehidrate hastada ölümü ve yatışı önleyen temel yaklaşım ORS ile sıvı-elektrolit yerine koymaktır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlk iş ilaç değil sıvıdır, çünkü ishalde hastayı öldüren sıvı kaybıdır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
     "ses": "Şimdi gıdayla bulaşan üç bakteriye geçiyoruz: Campylobacter, Yersinia ve Listeria.",
     "sayfa": 29,
     "satir": [
@@ -5077,7 +5341,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki tavuk fotoğrafı bunu anlatır.",
+    "ses": "Çiğ ya da az pişmiş tavuk bunun tipik örneğidir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -5159,15 +5423,15 @@
     "sayfa": 30,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Asıl önemli nokta hastalığın sonrasıdır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
     "ses": "Campylobacter, Guillain–Barré sendromunu en sık tetikleyen enfeksiyondur.",
     "sayfa": 30,
@@ -5597,7 +5861,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki mor, kirpikli çubuklar Salmonella bakterileridir.",
+    "ses": "Salmonella, kirpikli, çomak biçimli bir bakteridir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -5643,7 +5907,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki resimde dört kare bunu anlatıyor: bakteri, kirli yiyecek, hasta hayvanla temas ve birkaç günde düzelme.",
+    "ses": "Bu tablonun dört öğesi şunlardır: bakteri, kirli yiyecek, hasta hayvanla temas ve birkaç günde düzelme.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
@@ -5687,7 +5951,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki şemaya bak.",
+    "ses": "Şimdi bu yolu adım adım izleyelim.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -5805,43 +6069,47 @@
   ],
   [
    {
-    "ses": "Sınavda Salmonella ile ilgili yanlış bilgiyi bulmak istendi.",
+    "ses": "Sınav, Salmonella'nın yalnız bağırsakta kalıp kalmadığını yokladı.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, Salmonella'nın yalnızca bağırsakla sınırlı kalıp sistemik enfeksiyon yapmadığını söylemektir.",
+    "ses": "Salmonella'nın yalnız bağırsakla sınırlı kaldığını, sistemik enfeksiyon yapmadığını söylemek yanlıştır.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yanlıştır, çünkü Salmonella gastroenterit dışında kana da karışabilir.",
+    "ses": "Çünkü non-tifoidal Salmonella bakteriyemi, endovasküler enfeksiyon ve kemik ya da iç organ absesi yapabilir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu bilgiyi sonraki sayfalarda ayrıntılı göreceksin.",
+    "ses": "Doğru bilgiler kaynak ve kuluçkaya dairdir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru bilgiler az önce gördüğümüz kaynak ve kuluçka bilgileridir.",
+    "ses": "Çiğ ya da az pişmiş kümes hayvanı, yumurta, et, deniz ürünü ve pastörize edilmemiş sütle bulaşır.",
     "sayfa": 36,
-    "satir": [],
+    "satir": [
+     "Az pişmiş kümes hayvanı, yumurta, et ve deniz ürünleri ile pastörize edilmemiş süt. Belirtiler maruziyetten 12–"
+    ],
     "sekil": null
    },
    {
-    "ses": "Sık karıştırılan: doğru bilgilerin arasına gizlenen tek yanlış.",
+    "ses": "Tablo on iki ile otuz altı saat sonra ateş, baş ağrısı, kusma ve ishalle başlar.",
     "sayfa": 36,
-    "satir": [],
+    "satir": [
+     "36 saat sonra başlar."
+    ],
     "sekil": null
    },
    {
-    "ses": "Yalnızca bağırsak diye kesin konuşan ifadeye dikkat et.",
+    "ses": "Tuzak: \"yalnız bağırsak\" diye kesin konuşan ifadeye dikkat et.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -6081,7 +6349,7 @@
     "sekil": null
    },
    {
-    "ses": "Slaytın kırmızı uyarısını iyi öğren.",
+    "ses": "Şu uyarıyı iyi öğren.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
@@ -6147,7 +6415,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayt hastaları üç kutuya ayırıyor.",
+    "ses": "Hastalar üç gruba ayrılır.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
@@ -6379,7 +6647,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayt yumurta ve kümes hayvanının en sık kaynak olduğunu söylüyor.",
+    "ses": "En sık kaynak yumurta ve kümes hayvanlarıdır.",
     "sayfa": 38,
     "satir": [
      "damar hastalığı                                             Yumurta ve kümes hayvanı en sık"
@@ -6767,7 +7035,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki ikinci hafta tablosuna uyar.",
+    "ses": "Bu, ikinci hafta tablosuna uyar.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
@@ -6819,25 +7087,19 @@
   ],
   [
    {
-    "ses": "Sınavda bir de hangi serovarların insanda en sık enfeksiyon yaptığı yoklandı.",
+    "ses": "Sınav, insanda en sık enfeksiyon yapan Salmonella serovarlarını da yokladı.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, Salmonella Typhi ve Paratyphi'nin insanda en çok enfeksiyon yapan iki serovar olduğunu söylemektir.",
+    "ses": "Salmonella Typhi ve Paratyphi'nin insanda en çok enfeksiyon yapan iki serovar olduğunu söylemek yanlıştır.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yanlıştır, çünkü tifo etkenleri insanda en sık enfeksiyon yapanlar değildir.",
-    "sayfa": 37,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çoğu Salmonella ishali non-tifoidal serotiplerden gelir.",
+    "ses": "Çünkü çoğu Salmonella ishali non-tifoidal serotiplerden gelir.",
     "sayfa": 37,
     "satir": [
      "Non-tifoidal Salmonella                                    Tifo (enterik ateş)"
@@ -6845,33 +7107,17 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak, tifoyu Salmonella enfeksiyonunun tipik yüzü sanmaktır.",
+    "ses": "Tuzak: tifoyu Salmonella enfeksiyonunun tipik yüzü sanmak.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tipik yüz, hayvandan bulaşan, kendini sınırlayan gastroenteritir.",
+    "ses": "Tifoya Salmonella Typhi neden olur; non-tifoidal salmonelloz çoğunlukla kendini sınırlayan gastroenterittir.",
     "sayfa": 37,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru bilgiler de buna uyar.",
-    "sayfa": 37,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tifoya Salmonella Typhi neden olur.",
-    "sayfa": 37,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Non-tifoidal salmonelloz çoğunlukla kendini sınırlayan gastroenterit olarak seyreder.",
-    "sayfa": 37,
-    "satir": [],
+    "satir": [
+     "Non-tifoidal Salmonella                                    Tifo (enterik ateş)"
+    ],
     "sekil": null
    }
   ],
@@ -7269,7 +7515,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki görselde bakterinin çubuk şeklinde mikroskobik bir çizimi var.",
+    "ses": "Mikroskopta bu bakteri çubuk biçimli görünür.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -8095,7 +8341,7 @@
     "sekil": null
    },
    {
-    "ses": "Slayttaki görselde kavanozlarda konserve edilmiş sebzeler görünür.",
+    "ses": "Evde kavanozda yapılan sebze konserveleri tipik kaynaktır.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
@@ -8799,25 +9045,19 @@
   ],
   [
    {
-    "ses": "Sınavda, restoranda bekletilmiş pirinç pilavı yedikten sonra gelişen bir tablonun etkeni yoklandı.",
+    "ses": "Sınav, bekletilmiş pirinç pilavından sonra gelişen kusma tablosunun etkenini yokladı.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir ile beş saat sonra şiddetli bulantı ve kusma başlar.",
+    "ses": "Bir ile beş saat sonra şiddetli bulantı ve kusma başlar, ateş ve ishal yoktur.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateş ve ishal yoktur.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sorumlu bakteri Bacillus cereus emetik tablosudur.",
+    "ses": "Sorumlu bakteri ısıya dirençli emetik enterotoksin yapan Bacillus cereus'tur.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
@@ -8829,43 +9069,33 @@
     "sekil": null
    },
    {
-    "ses": "Tuzak, perfrinjenstir.",
+    "ses": "Tuzak: Clostridium perfringens; onda kuluçka daha uzundur, ishal ve kramp baskındır.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, botulizmde felcin yönünü bilip bilmediğini de yokladı.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Perfrinjenste kuluçka daha uzundur, ishal ve kramp baskındır.",
+    "ses": "Felcin yukarı doğru, yani asendan ilerlediğini söylemek yanlıştır.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda botulizmle ilgili yanlış bilgiyi bulmak da istendi.",
+    "ses": "Botulizmde felç inen tarzdadır, önce kafa sinirleri tutulur.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, felcin yukarı doğru, yani asendan ilerlediğini söylemektir.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğrusu şudur: botulizmde felç inen tarzdadır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce kafa sinirleri tutulur, bu yüzden çift görme ve yutma güçlüğü erken başlar.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru bilgi şudur: erken dönemde çift görme, bulanık görme ve pitoz olur.",
+    "ses": "Bu yüzden erken dönemde çift görme, bulanık görme, pitoz, disfoni ve disfaji olur.",
     "sayfa": 50,
     "satir": [
      "engeller                            • Bulanık görme, çift görme, pitoz     bekleme, tedaviyi geciktirme"
@@ -8873,7 +9103,13 @@
     "sekil": null
    },
    {
-    "ses": "Ev yapımı konserveyle ilgili bilgi de doğrudur.",
+    "ses": "Ev yapımı konserve sebze ve tütsülenmiş et sık sorumlu gıdalardır.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ayırıcı tanıda miyastenia gravis, Guillain-Barré sendromu ve kene felci düşünülür.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
@@ -9459,81 +9695,47 @@
   ],
   [
    {
-    "ses": "Bu konuda sınavda iki nokta yoklandı.",
+    "ses": "Bu konuda sınav amibin iki yönünü yokladı.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisinde Entamoeba histolytica ile ilgili yanlış bilgiyi bulmak istendi.",
+    "ses": "Amipli dizanterinin etkeni Entamoeba histolytica'dır, bu bilgi iki bin yirmi ile iki bin yirmi bir çıkmış sınavında sorulmuştur.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, amibin sadece bağırsakta kaldığını, bağırsak dışı tutulum yapmadığını söylemektir.",
+    "ses": "Tuzak: Giardia ile karıştırmak; Giardia ince bağırsak tipi sulu ishal yapar, amip dizanteri tipidir.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yanlıştır, çünkü amip karaciğer absesi yapabilir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Amip bağırsakta kalmaz, karaciğer absesi de yapar, bu bilgi iki bin yirmi ile iki bin yirmi bir çıkmış sınavında sorulmuştur.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğru bilgiler şunlardır: amipli dizanteri de denir, kist ağızdan alınır, kist bağırsakta trofozoite dönüşür.",
+    "ses": "Kist ağızdan alınır ve bağırsakta trofozoite dönüşür.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak şuydu: amibi bağırsakla sınırlı sanmak.",
+    "ses": "Dışkı kanlı, mukuslu, parlak kırmızı ve jöle görünümündedir.",
     "sayfa": 53,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Oysa karaciğer absesi hastalarının çoğunda ishal yoktur.",
+    "ses": "Tuzak: karaciğer absesi hastalarının çoğunda ishal yoktur ve dışkıda amip çoğu kez bulunmaz.",
     "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisinde kanlı mukuslu ishal yapan parazit yoklandı.",
-    "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu parazit Entamoeba histolytica'dır.",
-    "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ayrım da çıkmış sınavda sorulmuştur.",
-    "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, Giardia ile karıştırmaktı.",
-    "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Giardia ince bağırsak tipi sulu ishal yapar.",
-    "sayfa": 53,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amip ise dizanteri tipidir.",
-    "sayfa": 53,
-    "satir": [],
+    "satir": [
+     "• ALP ve lökosit yüksek; dışkıda amip çoğu"
+    ],
     "sekil": null
    }
   ],
@@ -10025,73 +10227,43 @@
   ],
   [
    {
-    "ses": "Sınavda bağırsakta inflamasyon yapmayan etken yoklandı.",
+    "ses": "Sınav, hangi etkenin bağırsakta iltihap yapıp hangisinin yapmadığını yokladı.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu etken Vibrio cholerae'dir.",
+    "ses": "Bağırsakta inflamasyon yapmayan etken Vibrio cholerae'dir.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden: kolera yalnız enterotoksinle sıvı salgılatır, dokuya girmez.",
+    "ses": "Neden: kolera enterotoksinle bol sulu ishal ve dehidratasyon yapar, mukozaya girmez.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sık karıştırılan: şigella, salmonella, amip ve C. difficile.",
+    "ses": "Shigella, Salmonella, Entamoeba histolytica ve Clostridioides difficile ise bağırsakta iltihap yapar.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunların hepsi bağırsakta iltihap yapar.",
+    "ses": "Shigella sitotoksin üretir, kanlı mukuslu dışkı ve kramp tarzı karın ağrısı yapar.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka bir sınavda şu bilgiler yoklandı.",
+    "ses": "Salmonella, Shigella ve Entamoeba histolytica bağırsak mukozasına invazyon yapar.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şigella sitotoksin yapar ve kanlı mukuslu dışkı yapar.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Vibrio cholerae enterotoksinle bol sulu ishal yapar.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Salmonella, şigella ve amip mukozaya girer.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu üç bilgi doğrudur.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, C. difficile'nin nörotoksinle etki ettiğini söylemektir.",
-    "sayfa": 55,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Etkisi toksin A ve B iledir.",
+    "ses": "Clostridium difficile'nin nörotoksinle etki ettiğini söylemek yanlıştır.",
     "sayfa": 55,
     "satir": [],
     "sekil": null
@@ -10277,7 +10449,7 @@
     "sekil": null
    },
    {
-    "ses": "Slaytın alt uyarısı klinik için çok değerlidir.",
+    "ses": "Şu uyarı klinikte çok değerlidir.",
     "sayfa": 56,
     "satir": [],
     "sekil": null
@@ -10517,55 +10689,77 @@
   ],
   [
    {
-    "ses": "Sınavda süre sınıflaması sık sorulur.",
+    "ses": "Sınav, ishalin süreye göre sınıflamasını sık yokladı; bu bilgi birden çok yılda soruldu.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda akut ishalin on ile on dört gün, kronik ishalin dört haftadan uzun sürdüğü bilgisi yoklandı.",
+    "ses": "Akut ve kronik ishalin süre sınırını başta öğrendin; bu ayrım iki ayrı yılda da sorulmuştur, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ifade doğrudur, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Salmonella, Shigella, Campylobacter ve enterohemorajik E. coli bağırsak duvarına invazyonla ishal yapar.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı konudaki öteki bilgiler başka derslerde anlatıldı.",
+    "ses": "Tuzak: Widal testini tek başına tanı koydurucu sanmak; esas olan kan ve kemik iliği kültürüdür.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Eski bir sınavda ise yanlış bilgiyi bulmak istendi.",
+    "ses": "Persistan ishal akut başlayıp on dört günden sonra da süren ishaldir.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, çölyak, ülseratif kolit ve Crohn hastalığını akut ishale örnek göstermektir.",
+    "ses": "Akut ishaller genellikle enfeksiyöz nedenlidir.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yanlıştır, çünkü üçü de kronik ishal grubundadır, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Çölyak, ülseratif kolit ve Crohn hastalığını akut ishale örnek göstermek yanlıştır, bu bilgi çıkmış sınavda sorulmuştur.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak süreyi ve nedeni karıştırmaktır.",
+    "ses": "Tuzak: süreyi ve nedeni karıştırmak; üçü de kronik ishal grubundadır.",
+    "sayfa": 57,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, ishale karşı koruyucu etkenleri de yokladı.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağırsak iltihabı hastalıkları ve çölyak akut gruba girmez.",
+    "ses": "Mide asiditesi, bağırsak hareketi, flora, musinler ve özgül bağışıklık ishalden korur.",
+    "sayfa": 57,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sınav, fekal-oral bulaşan etkenlerden korunmayı yokladı.",
+    "sayfa": 57,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rotavirüs çocukta ağır dehidratasyonlu ishalin en sık nedenidir ve oral canlı aşıyla korunulur.",
     "sayfa": 57,
     "satir": [],
     "sekil": null
@@ -11569,19 +11763,25 @@
   ],
   [
    {
-    "ses": "Sınavda kolera klinik tablosu yoklandı.",
+    "ses": "Sınav, kolera tablosunu bir kez daha yokladı.",
     "sayfa": 63,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, koleraya ağrılı, yeşil ishal yakıştırmaktır.",
+    "ses": "Kolera ishalinin ağrısız ve kokusuz olduğunu kolera bölümünde öğrendin.",
     "sayfa": 63,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunu kolera bölümünde ayrıntısıyla işledik.",
+    "ses": "Kuluçka birkaç saat ile beş gün arasındadır.",
+    "sayfa": 63,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hipovolemik şok ve metabolik asidoz gelişebilir.",
     "sayfa": 63,
     "satir": [],
     "sekil": null

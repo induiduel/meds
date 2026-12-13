@@ -13,7 +13,7 @@ Kısaltılmış yazar kopyası; tek kaynak `docs/KLINIK_MOD.md` §2–§4, §8. 
 ## S: <sayfa no>
 Cümleler…
 ## S: <sayfa> vaka
-## S: <sayfa> cikmis
+## S: <sayfa> cikmis <id,id…>
 ## S: <sayfa> atla: <neden>
 ```
 Başka işaret yok: markdown, madde imi, kalın yazı YASAK.
@@ -29,7 +29,7 @@ Başka işaret yok: markdown, madde imi, kalın yazı YASAK.
 5c. **Mekanizmadan türet:** yan etki, kontrendikasyon, etkileşim mümkünse mekanizmaya "çünkü / bu yüzden" ile bağlanır ("Folik asit yapımını durdurur; bu yüzden yenidoğanda verilmez."). Bağ kaynakta yoksa uydurulmaz, düz söylenir.
 5d. **Tabloyu eksen eksen anlat:** karşılaştırma tablosu satır satır (ilaç ilaç) okunmaz; her eksen bir paragraf: "Önce atılıma bakalım: A böbrekten, B karaciğerden. Şimdi gebeliğe: …". Her hücre yine anlatılır, yalnız sıra eksene göre.
 6. **Vaka** (parça başına ≥ 1, `## S: <sayfa> vaka`): yaş, cinsiyet, yakınma, ek durum → soru → "İpucu: …" tek cümle → cevap → neden + en çok karıştırılan seçenek neden yanlış. Vaka kaynaktaki endikasyon/kontrendikasyon/yan etkiden kurulur.
-7. **Çıkmış** (`## S: <sayfa> cikmis`): okunmaz, öğretilir: sınavın neyi yokladığı → çözmek için ne bilmek gerek → neden → en çok karıştırılan. Aynı bilgiyi yoklayanlar tek paragrafta. `dogrulanmis=evet` ise bilgi cümlesinin sonuna `[ç:<id>]` ve hemen ardından kısa uyarı cümlesi ("… çıkmış sınavda sorulmuştur."); doğrulanmamışta `[ç:]` yok.
+7. **Çıkmış** (`## S: <sayfa> cikmis`): okunmaz, öğretilir: sınavın neyi yokladığı → çözmek için ne bilmek gerek → neden → en çok karıştırılan. Aynı bilgiyi yoklayanlar tek paragrafta; başlığa paragrafın anlattığı TÜM çıkmış kimliklerini yaz (`## S: 12 cikmis id1,id2`). Girdide "AYNI SORU n kez soruldu" yazan soru tek sorudur: bir kez anlat, "birden çok yıl soruldu" de. Önceki parçada anlatılan çıkmışı tekrar anlatma (H824). `dogrulanmis=evet` ise bilgi cümlesinin sonuna `[ç:<id>]` ve hemen ardından kısa uyarı cümlesi ("… çıkmış sınavda sorulmuştur."); doğrulanmamışta `[ç:]` yok.
 8. İlk parça 3–6 cümlelik yol haritasıyla açılır; son parça `# B: Son tekrar` ile 8–15 kritik klinik bilgiyi toplar (yeni bilgi yok).
 9. Tekrar YOK: önceki parçadaki bilgi (bkz. `icindekiler.md`) yeniden anlatılmaz, bir cümleyle bağlanır.
 10. Hoca dökümü/öğrenci notu varsa bilgisi işlenir (örnek, açıklama, "sınavda sorarım"); söz kopyalanmaz, anlaşılmayan yer yazılmaz. "Hoca vurguladı" yalnız dökümde açıkça söylendiyse.

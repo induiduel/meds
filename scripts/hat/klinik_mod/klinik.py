@@ -104,6 +104,49 @@ def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> dict[int, 
     return {i: "\n".join(v) for i, v in out.items()}
 
 
+# H824: aynı çıkmış bankada farklı kimlik/yıl/biçimde birden çok kez bulunur → tek "küme" sayılır
+_NORM = re.compile(r"[^0-9a-zçğıöşü]+")
+
+
+def _jet(t: str) -> set[str]:
+    return {w[:5] for w in _NORM.sub(" ", (t or "").lower()).split() if len(w) >= 3}
+
+
+def _cikmis_kumele(pq: list[dict]) -> dict[str, str]:
+    """id → küme temsilcisi. Birleştirme defteri (birlestirmeler.json) + içerik: kök+şık Jaccard ≥0.8, ya da ≥0.55 ve aynı doğru cevap."""
+    ana = {q["id"]: q["id"] for q in pq}
+
+    def bul(x):
+        while ana[x] != x:
+            ana[x] = ana[ana[x]]; x = ana[x]
+        return x
+
+    def bir(a, b):
+        a, b = bul(a), bul(b)
+        if a != b:
+            ana[max(a, b)] = min(a, b)
+    bf = PROJE / "meds_database_v2" / "soru_birlestirme" / "birlestirmeler.json"
+    if bf.exists():
+        for g in json.loads(bf.read_text(encoding="utf-8")).get("gruplar", []):
+            u = [x for x in g.get("uyeler", []) if x in ana]
+            if g.get("durum") != "ayrildi":
+                for x in u[1:]:
+                    bir(u[0], x)
+    imza = []
+    for q in pq:
+        dogru = next((o.get("text", "") for o in q.get("options", []) if o.get("isCorrect")), q.get("correctAnswer") or "")
+        imza.append((q["id"], _jet(q.get("stem", "") + " " + " ".join(o.get("text", "") for o in q.get("options", []))), " ".join(sorted(_jet(str(dogru))))))
+    for i in range(len(imza)):
+        a, ka, ca = imza[i]
+        for b, kb, cb in imza[i + 1:]:
+            if not ka or not kb:
+                continue
+            j = len(ka & kb) / len(ka | kb)
+            if j >= 0.8 or (j >= 0.55 and ca and ca == cb):
+                bir(a, b)
+    return {x: bul(x) for x in ana}
+
+
 def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]:
     """Bankadan konuyu ilgilendiren çıkmışlar: dersin özgül terimleri (≥2 kez geçen, bankada seyrek) ile en az 2 terim örtüşen."""
     kel = collections.Counter(w for w in re.findall(r"[a-zçğıöşü]{6,}", metin.lower()))
@@ -124,11 +167,22 @@ def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]
         if s >= 2 or q["id"] in dogrulanmis:
             puan.append((s + (100 if q["id"] in dogrulanmis else 0), q))
     puan.sort(key=lambda x: -x[0])
+    # H824: kopyalar tek soruya iner (temsilci = doğrulanmış olan ya da en yüksek puanlı); yıllar ve kopya kimlikleri taşınır
+    adaylar = [q for _, q in puan[: n * 3]]
+    kume = _cikmis_kumele(adaylar)
+    grup: dict[str, list] = collections.defaultdict(list)
+    for s, q in puan[: n * 3]:
+        grup[kume[q["id"]]].append((s, q))
+    tekil = [(max(g, key=lambda x: x[0]), g) for g in grup.values()]
+    tekil.sort(key=lambda x: -x[0][0])
     out = []
-    for s, q in puan[:n]:
+    for (s, q), g in tekil[:n]:
+        kopya = [x["id"] for _, x in g if x["id"] != q["id"]]
+        yillar = sorted({str(x.get("examYear")) for _, x in g if x.get("examYear")})
         dogru = next((o["text"] for o in q.get("options", []) if o.get("isCorrect")), q.get("correctAnswer"))
         out.append({"id": q["id"], "yil": q.get("examYear"), "kok": q.get("stem", "")[:400], "cevap": dogru,
                     "siklar": [o.get("text", "")[:120] for o in q.get("options", [])], "dogrulanmis": q["id"] in dogrulanmis,
+                    "kopyalar": kopya, "yillar": yillar, "kopya_dogrulanmis": [x for x in kopya if x in dogrulanmis],
                     "terimler": sorted(gov[q["id"]] & terim)[:8]})
     return out
 
@@ -211,13 +265,21 @@ def hazirla(k: str) -> None:
             L.append("## Bu parçayı ilgilendiren çıkmış sorular (bankadan; dogrulanmis=evet olanların kimliği [ç:<id>] ile işaretlenir)")
             for q in qs:
                 a = analiz.get(q["id"], {})
-                L.append(f"- {q['id']} ({q['yil']}, dogrulanmis={'evet' if q['dogrulanmis'] else 'hayır'}): {q['kok']}")
+                ek = ""
+                if q["kopyalar"]:   # H824: aynı yılın kopyası "iki kez soruldu" sayılmaz; yalnız farklı yıllar sayılır
+                    ek = (f"; AYNI SORU {len(q['yillar'])} farklı yılda soruldu ({', '.join(q['yillar'])}) — TEK KEZ anlat, 'birden çok yıl soruldu' de"
+                          if len(q["yillar"]) > 1 else f"; bankada {len(q['kopyalar'])} kopyası var (aynı soru) — TEK KEZ anlat")
+                L.append(f"- {q['id']} ({q['yil']}, dogrulanmis={'evet' if q['dogrulanmis'] else 'hayır'}{ek}): {q['kok']}")
                 L.append(f"  Şıklar: {' | '.join(q['siklar'])}  → Doğru: {q['cevap']}")
                 if a.get("tuzak"):
                     L.append(f"  Tuzak: {a['tuzak']}")
         (K / f"parca_{i:02d}.girdi.md").write_text("\n".join(L) + "\n", encoding="utf-8")
     plan = {"ders": k, "baslik": v1["baslik"], "parcalar": parca, "dogrulanmis_cikmis": sorted(dog),
-            "gorsel_sayfa": sorted(gsay), "ilgili_cikmis": len(cik)}
+            "gorsel_sayfa": sorted(gsay), "ilgili_cikmis": len(cik),
+            # H824: doğrulanmış kimlik → küme temsilcisi; kümeden bir kimlik işaretlenmesi yeter, ikinci kez anlatılmaz
+            "cikmis_kume": {i: q["id"] for q in cik for i in [q["id"]] + q["kopyalar"] if i in dog},
+            # H824: parçaya verilen her tekil çıkmış (temsilci → kopyalar); kapı kapsamı ve tekrarı buradan sayar
+            "cikmis_kumeleri": {q["id"]: q["kopyalar"] for q in cik}}
     (K / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{k}: {len(sayf)} sayfa → {len(parca)} parça, görsel sayfa {len(gsay)}, çıkmış {len(cik)} (doğrulanmış {len(dog)})")
 
@@ -340,6 +402,8 @@ def birlestir(k: str) -> None:
                 p = {"sayfa": s, "cumleler": []}
                 if ek.startswith(("vaka", "cikmis")):
                     p["tur"] = ek.split()[0]
+                    if p["tur"] == "cikmis":   # H824: "## S: 12 cikmis id1,id2" → paragrafın anlattığı banka kimlikleri
+                        p["kaynak_cikmis"] = [x for x in re.split(r"[,\s]+", ek[6:]) if x]
                 b["paragraflar"].append(p)
             elif p is not None:
                 ids = re.findall(r"\[ç:([^\]]+)\]", l)
@@ -433,11 +497,13 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
     for p in P:   # H802: hangi yoldan gelirse gelsin şık dili kalmaz
         for c in p["cumleler"]:
             c["ses"] = _yanlis_sik(c["ses"]); c["ekran"] = _yanlis_sik(c["ekran"])
-    var = {i for p in P for c in p["cumleler"] for i in c.get("cikmis") or []}
+    km = plan.get("cikmis_kume") or {}
+    var = {km.get(i, i) for p in P for c in p["cumleler"] for i in c.get("cikmis") or []}
     for i in plan["dogrulanmis_cikmis"]:
-        if i in var or not v1.get(i):
+        if km.get(i, i) in var or not v1.get(i):
             continue
         u = v1[i][0]
+        var.add(km.get(i, i))
         hedef = [p for p in P if p.get("tur") is None and p["sayfa"] == u["sayfa"]] or \
             sorted([p for p in P if p.get("tur") is None], key=lambda p: abs(p["sayfa"] - u["sayfa"]))[:1]
         if hedef:
@@ -590,10 +656,62 @@ def kapi(k: str) -> int:
         if s not in anlatilan and str(s) not in atla:
             hata.append(f"[kapsam] s{s} anlatılmadı ve 'atla' gerekçesi yok")
     C = [c for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"]]
+    km = plan.get("cikmis_kume") or {}
     var = {i for c in C for i in c.get("cikmis") or []}
+    vark = {km.get(i, i) for i in var}
     for i in plan["dogrulanmis_cikmis"]:
-        if i not in var:
+        if km.get(i, i) not in vark:
             hata.append(f"[cikmis] doğrulanmış çıkmış {i} derste işaretlenmedi")
+    # H824: aynı çıkmış (küme) iki ayrı paragrafta anlatılmaz; çıkmış paragrafları birbirinin tekrarı olamaz
+    yer = collections.defaultdict(set)
+    for bi, b in enumerate(d["bolumler"]):
+        for pi, p in enumerate(b["paragraflar"]):
+            if p.get("tur") != "cikmis":
+                continue
+            for c in p["cumleler"]:
+                for i in c.get("cikmis") or []:
+                    yer[km.get(i, i)].add((bi, pi))
+    for k_, y in yer.items():
+        if len(y) > 1:
+            hata.append(f"[cikmis_tekrar] aynı çıkmış ({k_}) {len(y)} ayrı paragrafta anlatılıyor — tek kez anlatılır (H824)")
+    kml = plan.get("cikmis_kumeleri")
+    if kml is not None:   # H824 sonrası hazırlanan derslerde: kimlik zorunlu, küme tekil, anlatılmayan raporlanır
+        ters = {x: r for r, ks in kml.items() for x in [r] + ks}
+        anl = collections.defaultdict(list)
+        for b in d["bolumler"]:
+            for p in b["paragraflar"]:
+                if p.get("tur") != "cikmis":
+                    continue
+                ks = p.get("kaynak_cikmis") or []
+                if not ks:
+                    hata.append(f"[cikmis_kimlik] s{p['sayfa']} çıkmış paragrafı banka kimliği taşımıyor ('## S: <s> cikmis <id,...>', H824)")
+                for x in ks:
+                    if x not in ters:
+                        hata.append(f"[cikmis_kimlik] s{p['sayfa']} '{x}' bu derse verilen çıkmışlardan değil (H824)")
+                    else:
+                        anl[ters[x]].append(p["sayfa"])
+        for r, ss in anl.items():
+            if len(ss) > 1:
+                hata.append(f"[cikmis_tekrar] {r} (kopyalarıyla) {len(ss)} çıkmış paragrafında anlatılıyor: s{ss} — tek kez (H824)")
+        # H824: farklı banka soruları aynı bilgiyi yoklar → aynı bilgi cümlesi iki çıkmış paragrafında (k3-01 s10/s57 ishal süresi)
+        govde = lambda t: re.split(r"[,;]\s*bu (?:bilgi|ayrım|tuzak)\b", t)[0]   # betiğin eklediği yıl uyarısı kuyruğu
+        S = [(pi, c["id"], _jet(govde(c["ses"]))) for pi, p in enumerate(p for b in d["bolumler"] for p in b["paragraflar"])
+             if p.get("tur") == "cikmis" for c in p["cumleler"]
+             if len(govde(c["ses"]).split()) >= 7 and not re.match(r"^(Bu bilgi|.{0,60}sorulmuştur\.?$)", govde(c["ses"]))]
+        for a in range(len(S)):
+            for b_ in range(a + 1, len(S)):
+                if S[a][0] != S[b_][0] and len(S[a][2] & S[b_][2]) / len(S[a][2] | S[b_][2]) >= 0.75:
+                    hata.append(f"[cikmis_tekrar] {S[a][1]} ve {S[b_][1]}: aynı bilgi iki çıkmış paragrafında — sonrakinde kısa gönderme yap (H824)")
+        eks = [r for r in kml if r not in anl]
+        if eks:
+            print(f"[cikmis_kapsam] UYARI: verilen {len(kml)} tekil çıkmıştan {len(eks)} anlatılmadı: {eks[:10]}")
+    cp = [(p["cumleler"][0]["id"], _jet(" ".join(c["ses"] for c in p["cumleler"])))
+          for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "cikmis" and p["cumleler"]]
+    for a in range(len(cp)):
+        for b_ in range(a + 1, len(cp)):
+            x, y = cp[a][1], cp[b_][1]
+            if x and y and len(x & y) / len(x | y) >= 0.6:
+                hata.append(f"[cikmis_tekrar] çıkmış paragrafları {cp[a][0]} ve {cp[b_][0]} birbirinin tekrarı (Jaccard ≥0.6, H824)")
     bil = set(plan["dogrulanmis_cikmis"])
     for i in var - bil:
         hata.append(f"[cikmis] {i} doğrulanmış çıkmış değil — [ç:] yalnız doğrulanmış kimlik (H96)")
