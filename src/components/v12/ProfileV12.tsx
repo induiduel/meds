@@ -38,8 +38,7 @@ import {
   ScrollText,
   Search,
   Sun,
-  Trophy,
-} from 'lucide-react';
+  } from 'lucide-react';
 import { AppUser, updateUserProfileData, setOrUpdateAccountPassword } from '../../services/auth';
 import { pwaService } from '../../services/pwaService';
 import { QuestionItem } from '../../types';
@@ -527,7 +526,6 @@ export const ProfileV12: React.FC<ProfileV12Props> = ({ currentUser, isAdmin, qu
       { ad: 'Profilim', satirlar: [
         bolum('genel', BarChart3, 'Sayıların, son etkinlik, devam eden dersler', '#0A84FF', 'istatistik özet'),
         currentUser && { id: 'okul', ic: GraduationCap, ad: 'Okul ve hedef', alt: profil.tamam ? [profil.universite, profil.hedef ? `${profil.hedef.ad} hedef` : ''].filter(Boolean).join(' · ') : 'Üniversite, sınıf, kurul, günlük hedef', git: profilKurulumAc, ton: '#5E5CE6', dis: true },
-        { id: 'basarim', ic: Trophy, ad: 'Başarımlar ve ATP', alt: 'Hedefler, rozetler, kıdem', git: sayfa('basarimlar'), ton: '#34C759', ek: 'puan ödül', dis: true },
       ] },
       { ad: 'İçeriklerim', satirlar: [
         bolum('katki', MessageSquare, 'Eklediğin sorular, parçalar, şıklar, yorumlar', '#30B0C7'),

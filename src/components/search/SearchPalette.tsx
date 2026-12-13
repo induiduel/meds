@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { lockScroll, unlockScroll } from '../../utils/scrollLock';
 import { createPortal } from 'react-dom';
-import { ArrowRight, CornerDownLeft, Loader2, Maximize, Moon, NotebookPen, Play, RotateCcw, Search, Sun, Target, Timer, X } from 'lucide-react';
+import { ArrowRight, CornerDownLeft, Loader2, Maximize, Moon, Play, RotateCcw, Search, Sun, Target, Timer, X } from 'lucide-react';
 import { fetchSearch, Highlight, TypeTag, TYPE_META, type SearchHit, type SearchResponse } from './searchShared';
 import { SesliYerler } from './SesliYerler';
 import { DidYouMean, SuggestList, useQuerySuggest, type SuggestItem } from './QueryIntelUi';
@@ -9,6 +9,7 @@ import { navigateTo, pathFor, type AppRoute } from '../../router';
 import { useAppearance } from '../../utils/appearance';
 import { useTheme } from '../../utils/theme';
 import { NAV_ITEMS } from '../shell/navModel';
+import { menudeGorunur } from '../../services/siteAyar';
 import { BOLUMLER as SAGLIK_BOLUMLERI } from '../saglik/saglikVeri';
 
 interface SearchPaletteProps {
@@ -87,6 +88,7 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ initialQuery = '',
     const go = (r: AppRoute) => () => { onGo(r); onClose(); };
     const pages: PaletteAction[] = fq
       ? Object.values(NAV_ITEMS)
+          .filter((it) => menudeGorunur(it.id))
           .filter((it) => foldTr(it.label).includes(fq) || (it.short && foldTr(it.short).includes(fq)) || foldTr(it.hint).split(/[\s,]+/).some((w) => w.startsWith(fq)))
           .slice(0, 4)
           .map((it) => ({ key: `p:${it.id}`, label: it.label, meta: 'sayfa', icon: it.icon, run: go(it.id) }))
@@ -99,12 +101,11 @@ export const SearchPalette: React.FC<SearchPaletteProps> = ({ initialQuery = '',
       { key: 'c:yanlis', label: 'Yanlışlarımı çöz', meta: 'komut', icon: RotateCcw, run: go('yanlislarim'), words: 'yanlis tekrar hata' },
       { key: 'c:kron', label: 'Kronometreyi aç', meta: 'komut', icon: Timer, run: () => { onClose(); window.dispatchEvent(new CustomEvent('medsoru:kronometre', { detail: 'kronometre' })); }, words: 'kronometre sure zaman sayac' },
       { key: 'c:odak', label: 'Odak oturumu başlat', meta: 'komut', icon: Target, run: () => { onClose(); window.dispatchEvent(new CustomEvent('medsoru:kronometre', { detail: 'odak' })); }, words: 'odak pomodoro calisma kapsul' },
-      { key: 'c:not', label: 'Yeni not', meta: 'komut', icon: NotebookPen, run: go('notlarim'), words: 'not yaz kalem' },
       { key: 'c:tam', label: 'Tam ekran', meta: 'komut', icon: Maximize, run: () => { onClose(); void (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()).catch?.(() => {}); }, words: 'tam ekran fullscreen' },
     ];
     const cmdHits = cmds.filter((c) => !fq || c.words.split(' ').some((w) => w.startsWith(fq)) || foldTr(c.label).includes(fq));
     // Sağlık Bakanlığı alt sayfaları (/saglik/<bölüm>): "aşı takvimi", "karabük", "yenidoğan tarama" doğrudan açılır
-    const saglik: PaletteAction[] = fq.length >= 3
+    const saglik: PaletteAction[] = fq.length >= 3 && menudeGorunur('health_ministry')
       ? SAGLIK_BOLUMLERI.filter((b) => b.slug && (foldTr(b.ad).includes(fq) || foldTr(b.aciklama).split(/[\s,:()]+/).some((w) => w.startsWith(fq))))
           .slice(0, 3)
           .map((b) => ({ key: `s:${b.id}`, label: `Sağlık Bakanlığı › ${b.ad}`, meta: 'sayfa', icon: b.icon, run: () => { navigateTo(`${pathFor('health_ministry')}/${b.slug}`); onClose(); } }))

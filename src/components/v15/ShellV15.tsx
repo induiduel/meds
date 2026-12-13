@@ -16,7 +16,6 @@ import {
   LayoutGrid,
   Maximize2,
   Minimize2,
-  NotebookPen,
   PanelLeftClose,
   PanelLeftOpen,
   Search,
@@ -349,7 +348,6 @@ const SideNavV15Ic: React.FC<SideNavProps> = ({ active, onGo, isAdmin, user }) =
           <button type="button" onClick={kronometreAc} title="Kronometre" aria-label="Kronometre"><Timer aria-hidden="true" /></button>
           <button type="button" onClick={() => toggleAppFs()} title={appFs ? 'Tam ekrandan çık' : 'Tam ekran'} aria-label={appFs ? 'Tam ekrandan çık' : 'Tam ekran'}>{appFs ? <Minimize2 aria-hidden="true" /> : <Maximize2 aria-hidden="true" />}</button>
           <button type="button" onClick={() => window.dispatchEvent(new Event('medsoru:pending'))} title="Gönderim kuyruğu" aria-label="Gönderim kuyruğu"><CloudUpload aria-hidden="true" /></button>
-          {link('notlarim', <NotebookPen aria-hidden="true" />, '', 'Notlarım')}
           {link('settings', <Settings2 aria-hidden="true" />, '', 'Ayarlar')}
         </div>
         <div className="v15-me">

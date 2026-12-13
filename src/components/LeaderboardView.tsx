@@ -5,7 +5,7 @@ import { Segmented } from './ui/kit';
 import { PageHeader } from './ui/PageHeader';
 import '../styles/v12/secondary.css';
 import { EmptySearch } from './ui/Animations';
-import { Award, ChevronDown, Search } from 'lucide-react';
+import { ChevronDown, Search } from 'lucide-react';
 import { QuestionItem, Committee } from '../types';
 import { AppUser } from '../services/auth';
 import { calismaGetir, siralamaGetir, sureYaz, useBasarim, type SiraSatir } from '../services/basarimIstemci';
@@ -100,12 +100,6 @@ export const LeaderboardView: React.FC<LeaderboardViewProps> = ({ currentUser })
           ...(me ? [{ label: 'senin sıran', value: `${me.sira}.`, tone: 'accent' as const }] : []),
         ]}
         description={`${etkinDonem}. Dönem · ${veri?.pencere.ad || ''}. Puan çalışma, soru, bitirilen ders, hedef ve katkılardan gelir; ${kapsam === 'tum' ? 'haftalık ve kurul sonu ilk 5 ATP kazanır' : `ilk 5 ATP kazanır (en az ${esik.toLocaleString('tr-TR')} puan)`}.`}
-        actions={
-          <button type="button" onClick={() => navigateTo(pathFor('basarimlar'))} className="ms-btn is-primary">
-            <Award aria-hidden />
-            Başarımlarım
-          </button>
-        }
       />
 
       <div className="ds-toolbar">

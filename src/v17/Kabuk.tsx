@@ -28,7 +28,6 @@ const NAV: { id: Bolge; ad: string; kisa: string; yol: string; ikon: IkonAd }[] 
   { id: 'ders', ad: 'Ders çalış', kisa: 'Ders', yol: '/dersler', ikon: 'kitap' },
   { id: 'soru', ad: 'Soru çöz', kisa: 'Soru', yol: '/sorular', ikon: 'soru' },
   { id: 'sinav', ad: 'Sınava hazırlan', kisa: 'Sınav', yol: '/kamplar', ikon: 'hedef' },
-  { id: 'basvuru', ad: 'Başvuru', kisa: 'Başvuru', yol: '/kaynaklar', ikon: 'klasor' },
 ];
 
 const Bag = ({ n, aktif, cls, kisa }: { n: (typeof NAV)[number]; aktif: Bolge; cls?: string; kisa?: boolean }) => (

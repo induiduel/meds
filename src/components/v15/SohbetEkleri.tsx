@@ -33,8 +33,8 @@ export function EkKart({ ek, ac }: { ek: Ek; ac: (adres: string) => void }) {
 
 const SAYFALAR: { baslik: string; adres: string }[] = [
   { baslik: 'Dersler', adres: '/dersler' }, { baslik: 'Soru çöz', adres: '/sorular' }, { baslik: 'Sınava hazırlan', adres: '/kamplar' },
-  { baslik: 'Sözlük', adres: '/sozluk' }, { baslik: 'Çıkmış sorular', adres: '/cikmis' }, { baslik: 'Sınav spotları', adres: '/spotlar' },
-  { baslik: 'Başarımlar', adres: '/basarimlar' }, { baslik: 'Sıralama', adres: '/siralama' },
+  { baslik: 'Çıkmış sorular', adres: '/cikmis' }, { baslik: 'Sınav spotları', adres: '/spotlar' },
+  { baslik: 'Sıralama', adres: '/siralama' },
 ];
 /** Yapıştırılan bağlantıyı yalnız bu sitenin içindeki bir adrese çevirir */
 function icAdres(girdi: string): string | null {

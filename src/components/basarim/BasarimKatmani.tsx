@@ -63,6 +63,9 @@ export function DonemKurulSecici({ ilk, onKaydet, kaydetYazi = 'Başla' }: { ilk
   );
 }
 
+/** Arşivlenen giriş katmanı (dönem/kurul penceresi + kutlamalar); true yapılırsa geri gelir. */
+const ARSIV_GIRIS_KATMANI: boolean = false;
+
 function GirisSecimi({ ad }: { ad?: string | null }) {
   const { tanim } = useBasarim();
   return createPortal(
@@ -82,6 +85,9 @@ function GirisSecimi({ ad }: { ad?: string | null }) {
 export default function BasarimKatmani({ uid, ad, kapali }: { uid: string | null; ad?: string | null; kapali?: boolean }) {
   const { durum } = useBasarim();
   useEffect(() => { basarimBaslat(uid); }, [uid]);
+  // Arşiv (2026-12-14, kullanıcı kararı): girişte dönem/kurul penceresi ve ödül kutlaması gösterilmez.
+  // Depo yine başlatılır (Sıralama puanı ve sohbet temaları ondan beslenir). Geri getirmek için ARSIV dalını açın.
+  if (!ARSIV_GIRIS_KATMANI) return null;
   if (!uid || kapali) return null;
   if (durum && !durum.profil.donem) return <GirisSecimi ad={ad} />;
   return <KutlamaKatmani />;

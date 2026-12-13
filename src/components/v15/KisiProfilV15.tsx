@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Activity, Award, BookOpen, CalendarDays, CheckCircle2, ChevronRight, Clock, Flame, Medal, Gamepad2, Lock, MessageCircle, Target, Trophy, UserCheck, UserMinus, UserPlus, X } from 'lucide-react';
+import { Activity, BookOpen, CalendarDays, CheckCircle2, ChevronRight, Clock, Medal, Gamepad2, Lock, MessageCircle, Target, Trophy, UserCheck, UserMinus, UserPlus, X } from 'lucide-react';
 import { sayi, useBasarim } from '../../services/basarimIstemci';
 import { safeJsonFetch } from '../../services/api';
 import { parseLocation } from '../../router';
@@ -101,8 +101,6 @@ export default function KisiProfilV15() {
           <small>{p.arkadasN || 0} arkadaş{p.ben ? '' : p.iliski === 'arkadas' ? ' · arkadaşın' : ''}</small>
           <span className="apr15-cipler">
             {p.puan && <span className="apr15-cip"><Trophy aria-hidden /> {sayi(p.puan.toplam)} puan</span>}
-            {!!p.basarim && <span className="apr15-cip"><Award aria-hidden /> {p.basarim} başarım</span>}
-            {p.ben && !!durum?.seri && <span className="apr15-cip is-seri"><Flame aria-hidden /> {durum.seri} gün seri</span>}
           </span>
         </div>
       </div>

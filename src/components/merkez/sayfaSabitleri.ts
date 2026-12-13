@@ -13,4 +13,9 @@ export const GIZLI_SAYFALAR = new Set<AppRoute>([
 ]);
 
 /** Öğrenciye kapatılan sayfalar (2026-10-21, kullanıcı kararı): yalnız yönetici adresle açabilir */
-export const KAPALI_SAYFALAR = new Set<AppRoute>(['sinav_calisma', 'alternatif_cozucu', 'notes']);
+export const KAPALI_SAYFALAR = new Set<AppRoute>([
+  'sinav_calisma', 'alternatif_cozucu', 'notes',
+  'basarimlar', 'hucrem', // 2026-12-14 kullanıcı kararı: Başarımlar ve Hücrem arşivlendi (menüde yok, bağlantı verilmez)
+  // 2026-12-14 kullanıcı kararı: Başvuru bölümü (merkez + Sözlük, Hastalıklar, Sağlık Bakanlığı, Kazanımlar), Ders özeti ve Notlarım arşivlendi
+  'hub_kaynaklar', 'glossary', 'diseases', 'health_ministry', 'kazanimlar', 'ders_ozeti', 'notlarim',
+]);

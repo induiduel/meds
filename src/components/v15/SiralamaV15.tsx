@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Award, ChevronDown, CircleCheck, Clock, Crown, Dna, Flag, Flame, Gamepad2, Info, Lock, Search, Trophy, Users } from 'lucide-react';
+import { ChevronDown, CircleCheck, Clock, Crown, Flag, Gamepad2, Info, Lock, Search, Trophy, Users } from 'lucide-react';
 import { safeJsonFetch } from '../../services/api';
 import { sayi, useBasarim, type SiraSatir } from '../../services/basarimIstemci';
 import { useProfil } from '../../services/profilKurulum';
@@ -32,8 +32,6 @@ const OLCULER: { id: Olcu; ad: string; ic: React.ComponentType<{ size?: number; 
   { id: 'soru', ad: 'Soru', ic: CircleCheck, birim: 'soru', aciklama: 'Çözülen soru sayısı.', kapsam: [['gun', 'Bugün'], ['hafta', 'Bu hafta'], ['tum', 'Tümü']] },
   { id: 'bitir', ad: 'Bitirilen', ic: Flag, birim: 'konu', aciklama: 'Bitti olarak işaretlenen konu sayısı.', kapsam: [['hafta', 'Bu hafta'], ['tum', 'Tümü']] },
   { id: 'oyun', ad: 'Oyun', ic: Gamepad2, birim: 'puan', aciklama: 'Oyunlardaki en iyi skorların toplamı (her oyun ve ders için en iyisi). Eşleştir süre tuttuğu için girmez.', kapsam: [] },
-  { id: 'hucre', ad: 'Hücre', ic: Dna, birim: '', aciklama: 'Hücrem’de açılan evrim basamağı; eşitlikte toplam kazanılan ATP öne geçirir.', kapsam: [] },
-  { id: 'basarim', ad: 'Başarım', ic: Award, birim: 'başarım', aciklama: 'Kazanılan başarım rozeti sayısı.', kapsam: [] },
 ];
 const OYUN_AD: Record<string, string> = { blitz: 'Blitz', hayatta: 'Hayatta kal', gorsel: 'Görselli soru', kaydir: 'Kaydır', sirala: 'Sırala', izgara: 'Eşleştirme ızgarası', bosluk: 'Terimi bul', solo: 'Tek kişilik' };
 type Satir = SiraSatir & { kimlik?: string; sn?: number; deger?: number; gizli?: boolean; dersler?: { ad: string }[] };
@@ -245,7 +243,6 @@ export default function SiralamaV15() {
               </button>
             );
           })}
-          <span className="sr15-hero-h is-seri"><small>Seri</small><b><Flame size={18} aria-hidden /> {durum?.seri || 0}</b><small>gün üst üste</small></span>
         </div>
       )}
       <div className="sr15-olcu" role="tablist" aria-label="Neye göre sıralansın">

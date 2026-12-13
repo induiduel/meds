@@ -1,4 +1,3 @@
-import { useBasarim } from '../../services/basarimIstemci';
 import { guvenliLazy } from '../../utils/guvenliLazy';
 import { menudeGorunur } from '../../services/siteAyar';
 import { kronometreAc } from '../v15/kronometreOlay';
@@ -106,7 +105,6 @@ export const TodayView: React.FC<TodayViewProps> = (props) => {
 
 /** v11 ve v12 aynı verileri kullanır; v12 yalnız düzeni değiştirir (iki sütun, tek birincil blok, satır listeleri). */
 const TodayViewV11: React.FC<TodayViewProps & { v12?: boolean; v13?: boolean; v15?: boolean }> = ({ committeeLabel, onGo, v12, v13, v15 }) => {
-  const basarim = useBasarim();
   // H05: Bugün koç turu — v15'te ilk girişte bir kez (görüldü bilgisi cihazda, canliDersTurDurum)
   const bugunTur = useCdTur('bugun', !!v15, () => !!document.querySelector('.t15-lead'));
   const today = dayKey();
@@ -361,7 +359,6 @@ const TodayViewV11: React.FC<TodayViewProps & { v12?: boolean; v13?: boolean; v1
         href: spotHref, go: () => navigateTo(spotHref),
       });
     }
-    const hucreBasamak = (() => { const k = basarim.durum?.kilit || {}; return basarim.tanim.kilitler.filter((x) => x.tur === 'hucre' && k[x.id]).length; })();
     const kronoYazi = (() => {
       try {
         const d = JSON.parse(localStorage.getItem('medsoru_v15_kronometre') || '{}');
@@ -468,7 +465,6 @@ const TodayViewV11: React.FC<TodayViewProps & { v12?: boolean; v13?: boolean; v1
             {/* tasarım A02 durum şeridi: seri · Hücrem basamağı · kronometre (her biri kendi sayfasını açar) */}
             <dl className="t15-strip">
               <div><dt>Seri</dt><dd>{week.streak} gün</dd></div>
-              <a href={pathFor('hucrem')} onClick={linkClick(() => onGo('hucrem'))}><dt>Hücre</dt><dd>{hucreBasamak}/28</dd></a>
               <button type="button" onClick={kronometreAc}><dt>Kronometre</dt><dd>{kronoYazi}</dd></button>
             </dl>
             {spotOfDay && (

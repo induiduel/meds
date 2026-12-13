@@ -155,13 +155,12 @@ export const NAV_ITEMS = I;
  */
 export const NAV_TREE_HAM: NavGroup[] = [
   { label: null, items: [I.today] },
-  { label: 'Ders çalış', items: [I.canli_ders, I.kmb_asistan, I.learn, I.summaries, I.flashcards, I.ders_programi, I.ders_ozeti, I.ek_moduller, I.oncelikli_dersler /* H400: gecmis_kurullar çıktı; geçmiş kurullar kurul seçicide */] },
+  { label: 'Ders çalış', items: [I.canli_ders, I.kmb_asistan, I.learn, I.summaries, I.flashcards, I.ders_programi, I.ek_moduller, I.oncelikli_dersler /* H400: gecmis_kurullar çıktı; geçmiş kurullar kurul seçicide */] },
   { label: 'Soru çöz', items: [I.soru_cozucu, I.past_exams, I.practice, I.questions, I.ornek_sorular, I.olasi_sorular, I.yanlislarim, I.oyunlar, I.soru_haritasi, I.soru_aktar] },
   { label: 'Sınava hazırlan', items: [I.sinav_takvimi, I.sinav_plani, I.son_prova, I.cikmis_cozucu, I.kamp, I.en_onemliler, I.spots] },
   { label: 'Check Up', items: [I.genetik_checkup, I.patoloji_checkup] },
-  { label: 'Başvuru', items: [I.glossary, I.diseases, I.health_ministry, I.kazanimlar] },
-  { label: 'Topluluk', items: [I.topluluk, I.arkadaslar, I.hucrem, I.leaderboard, I.matrix] },
-  { label: 'Kişisel', items: [I.bitirdiklerim, I.basarimlar, I.guncellemeler, I.cevrimdisi, I.study, I.stats, I.music, I.ilk_adimlar, I.dil_bolge /* H306: arka_plan çıktı, cevrimdisi tek giriş */, I.yardim] },
+  { label: 'Topluluk', items: [I.topluluk, I.arkadaslar, I.leaderboard, I.matrix] },
+  { label: 'Kişisel', items: [I.bitirdiklerim, I.guncellemeler, I.cevrimdisi, I.study, I.stats, I.music, I.ilk_adimlar, I.dil_bolge /* H306: arka_plan çıktı, cevrimdisi tek giriş */, I.yardim] },
 ];
 
 /** Çalışma anında süzülür (services/siteAyar menudeGorunur; panel › Site › Görünürlük). Dizi yerinde güncellenir. */
@@ -184,8 +183,7 @@ const V12_RAIL_IDS = new Set<AppRoute>([
   'soru_cozucu', 'past_exams', 'practice', 'questions', 'olasi_sorular',
   'sinav_takvimi', 'sinav_plani', 'son_prova', 'cikmis_cozucu', 'kamp', 'en_onemliler', 'spots',
   'genetik_checkup', 'patoloji_checkup',
-  'glossary', 'diseases',
-  'bitirdiklerim', 'cevrimdisi', 'basarimlar',
+  'bitirdiklerim', 'cevrimdisi',
 ]);
 const grupSuz = (keep: (it: NavItem) => boolean): NavGroup[] =>
   NAV_TREE.map((g) => ({ ...g, items: g.items.filter(keep) })).filter((g) => g.items.length > 0);

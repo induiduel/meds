@@ -12,7 +12,7 @@ import '../../styles/v15/kisisel.css';
  * v15 · Yardım merkezi (tasarım AB14 yardimMerkezi) — /yardim. İçerik sitenin gerçekte var olan özelliklerini anlatır
  * (kaynak: ilgili ekranların kodu); yeni özellik eklenince buraya madde eklenir. Arama: başlık + metin, Türkçe katlamalı.
  */
-type Kat = 'Sesli ders' | 'Soru' | 'Program' | 'Hücrem' | 'Hesap' | 'Çevrimdışı';
+type Kat = 'Sesli ders' | 'Soru' | 'Program' | 'Hesap' | 'Çevrimdışı';
 interface Sss { k: Kat; s: string; c: string; git?: [AppRoute, string] }
 
 const SSS: Sss[] = [
@@ -25,13 +25,12 @@ const SSS: Sss[] = [
   { k: 'Soru', s: 'Arkadaşlarımla aynı anda nasıl soru çözerim?', c: 'Oyunlar sayfasında oda kur, branş ve soru sayısını seç, oda kodunu paylaş. Herkes “Hazırım” deyince aynı soru aynı anda gelir; puan doğruluk, hız ve seriye göre hesaplanır. Tek başına da oynanabilir.', git: ['oyunlar', 'Oyunlar'] },
   { k: 'Program', s: 'Ders programına kendi etkinliğimi ekleyebilir miyim?', c: 'Evet. Ders programı sayfasındaki “Ekle” düğmesiyle laboratuvar, telafi ya da grup çalışması gibi etkinlikler eklersin. Bunlar yalnız sende, resmî derslerin yanında görünür ve hesabınla eşitlenir.', git: ['program_ekle', 'Programa ekle'] },
   { k: 'Program', s: 'Tarih ve saat biçimini değiştirebilir miyim?', c: 'Dil ve bölge sayfasından tarih biçimini (29 Ekim 2026 ya da 29.10.2026), saat biçimini (24 ya da 12 saat) ve haftanın ilk gününü seçebilirsin. Site şimdilik yalnız Türkçedir.', git: ['dil_bolge', 'Dil ve bölge'] },
-  { k: 'Hücrem', s: 'Hücrem nedir, nasıl büyür?', c: 'Çalışarak kazandığın ATP ya da glukozla hücreni 28 evrim basamağında büyütürsün. Her basamak bir önceki açılınca alınabilir ve yeni bir tıbbi bilgi açar. Glukoz bakiyen sahnedeki akışı, canlılığın hücrenin rengini belirler.', git: ['hucrem', 'Hücrem'] },
   { k: 'Hesap', s: 'İlerlemem başka cihazımda da görünür mü?', c: 'Giriş yaptığında çözdüğün sorular, çalışma süren, notların, favorilerin ve ders ilerlemen hesabına eşitlenir. Görünüm tercihleri (tema, yerleşim, dil ve bölge) ise her cihazda ayrı saklanır.' },
   { k: 'Hesap', s: 'Profil bilgilerimi nasıl değiştiririm?', c: 'Profil ve ayarlar sayfasındaki “Okul ve hedef” satırından üniversite, sınıf, kurul ve günlük hedefini güncelleyebilirsin. Günlük hedef Bugün sayfasındaki plan halkasını belirler.', git: ['settings', 'Profil ve ayarlar'] },
   { k: 'Çevrimdışı', s: 'Çevrimdışıyken neler çalışır?', c: 'Çevrimdışı sayfasından indirdiğin dersler (sesli anlatım, PDF, soru çözücü, Öğren destesi) internetsiz açılır. Bu sırada çözdüğün sorular ve çalışma süren cihazda bekler, bağlantı gelince kendiliğinden gönderilir.', git: ['cevrimdisi', 'Çevrimdışı ve indirmeler'] },
   { k: 'Çevrimdışı', s: 'İndirme neden bekliyor?', c: 'İnternet yoksa ya da “Yalnız Wi-Fi” açıkken hücresel veriye bağlıysan indirme bekler. Süren ve bekleyen işleri Çevrimdışı ve indirmeler sayfasındaki İndirme kuyruğunda görür, duraklatır ya da sıradan çıkarırsın.', git: ['cevrimdisi', 'Çevrimdışı ve indirmeler'] }, // H304: arka plan işleri birleşik sayfada
 ];
-const KATLAR: Kat[] = ['Sesli ders', 'Soru', 'Program', 'Hücrem', 'Hesap', 'Çevrimdışı'];
+const KATLAR: Kat[] = ['Sesli ders', 'Soru', 'Program', 'Hesap', 'Çevrimdışı'];
 const KISAYOL: [string, string][] = [
   ['Ctrl + K  ya da  /', 'Aramayı aç (Mac: ⌘ + K)'],
   ['Boşluk', 'Sesli ders tam ekranda oynat / duraklat'],

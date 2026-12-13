@@ -25,7 +25,6 @@ const MERKEZ_HAM: Record<KategoriId, MerkezArac[]> = {
     { id: 'flashcards', ne: 'Öğrendiklerini aralıklı tekrarla ezberlemek istiyorsan' },
     { id: 'ders_programi', ne: 'Bugün ve bu hafta hangi derslerin olduğunu görmek istiyorsan' },
     { id: 'kmb_asistan', ne: 'Klinik mesleki beceriyi (KMB) sesli videolarla aşama aşama öğrenip pratik sınava hazırlanmak istiyorsan' },
-    { id: 'ders_ozeti', ne: 'Sınavdan önce bir dersi kısa özetten, çıkmışlarıyla ve sesli dinleyerek hızlıca bitirmek istiyorsan' },
     { id: 'ek_moduller', ne: 'Seçmeli ve geçici derslere (ör. Yürüyüş ve Kampçılık) sesli anlatım, spot bilgi ve sorularla çalışmak istiyorsan' },
     // H147: ders seçme yardımcıları Ders çalış'ta (Başvuru'dayken alt sekmede "Menü" yanıyordu); Güncelleme günlüğü Kişisel'de
     { id: 'oncelikli_dersler', ne: 'Az ezberli, mantıkla çözülen ve kolay puan getiren sesli derslerden başlamak istiyorsan' },
@@ -53,10 +52,7 @@ const MERKEZ_HAM: Record<KategoriId, MerkezArac[]> = {
     { id: 'spots', ne: 'Sık sorulan bulguları ve tuzakları taramak istiyorsan' },
   ],
   kaynaklar: [
-    { id: 'glossary', ne: 'Bir terimin, ilacın ya da kavramın anlamına bakmak istiyorsan' },
-    { id: 'diseases', ne: 'Bir hastalığın kliniğini, tanısını ve tedavisini görmek istiyorsan' },
-    { id: 'health_ministry', ne: 'Aşı takvimi, tarama programları gibi resmî verilere bakmak istiyorsan' },
-    { id: 'kazanimlar', ne: 'Müfredatta hangi kazanımın olduğunu görmek istiyorsan' },
+    // 2026-12-14: Başvuru bölümü arşivlendi (sayfaSabitleri.KAPALI_SAYFALAR)
   ],
 };
 

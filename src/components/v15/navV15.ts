@@ -1,4 +1,4 @@
-import { BookOpen, CircleHelp, Flag, Gamepad2, House, Library, MessagesSquare, ShieldCheck, Stethoscope, UserRound } from 'lucide-react';
+import { BookOpen, CircleHelp, Flag, Gamepad2, House, MessagesSquare, ShieldCheck, Stethoscope, UserRound } from 'lucide-react';
 import { v16Ikonlu } from '../v16/Ikon';
 import type React from 'react';
 import type { AppRoute } from '../../router';
@@ -23,7 +23,7 @@ export interface V15Section {
 }
 
 /** Eğlence bölgesi: gizlenmemiş oyunlar (Taş Masası: okey modları + Uno, Hücrem). Soru çöz listesinde tekrar görünmez. */
-const OYUNLAR: AppRoute[] = ['oyunlar', 'hucrem'];
+const OYUNLAR: AppRoute[] = ['oyunlar'];
 
 const NAV_GROUP: Record<Exclude<V15Section['id'], 'bugun' | 'eglence'>, string> = {
   dersler: 'Ders çalış',
@@ -51,7 +51,6 @@ export const V15_SECTIONS: V15Section[] = [
   { id: 'dersler', label: 'Ders çalış', short: 'Ders', icon: v16Ikonlu(BookOpen, 'kitap'), hub: 'hub_dersler', items: [] },
   { id: 'sorular', label: 'Soru çöz', short: 'Soru', icon: v16Ikonlu(CircleHelp, 'soru'), hub: 'hub_sorular', items: [] },
   { id: 'kamplar', label: 'Sınava hazırlan', short: 'Sınav', icon: v16Ikonlu(Flag, 'hedef'), hub: 'hub_kamplar', items: [] },
-  { id: 'kaynaklar', label: 'Başvuru', short: 'Başvuru', icon: v16Ikonlu(Library, 'klasor'), hub: 'hub_kaynaklar', items: [] },
   { id: 'eglence', label: 'Eğlence', short: 'Eğlence', icon: v16Ikonlu(Gamepad2, 'oyun'), hub: 'oyunlar', items: [] },
 ];
 /** Bölüm listeleri çalışma anında (site ayarı değişince) yerinde yenilenir; merkezModel/navModel aboneleri önce çalışır */
@@ -76,7 +75,7 @@ export interface MenuGrubu { id: string; label: string; icon: React.ElementType;
 /** Tasarım A03: Eğlence (oyunlar) dört işin yanında ayrı bölüm */
 // H147: Başarımlar ve Güncelleme günlüğü hesap sayfalarıyla birlikte Kişisel'de (Oyunlar/Başvuru altında aranmıyordu)
 // H305: Arka plan işleri Çevrimdışı ve indirmeler'e katıldı; menüde tek giriş
-const KISISEL: AppRoute[] = ['bitirdiklerim', 'basarimlar', 'guncellemeler', 'study', 'notlarim', 'bildirimler', 'stats', 'pdf_olustur', 'cevrimdisi', 'music', 'ilk_adimlar', 'settings', 'dil_bolge', 'yardim'];
+const KISISEL: AppRoute[] = ['bitirdiklerim', 'guncellemeler', 'study', 'bildirimler', 'stats', 'pdf_olustur', 'cevrimdisi', 'music', 'ilk_adimlar', 'settings', 'dil_bolge', 'yardim'];
 
 const YONETIM = { id: 'manage', label: 'Yönetim', short: 'Yönetim', hint: 'Yönetim konsolu', icon: v16Ikonlu(ShieldCheck, 'kalkan'), tint: '#64748B' } as NavItem;
 
@@ -91,7 +90,6 @@ export function menuGruplari(isAdmin: boolean): MenuGrubu[] {
     { id: 'sorular', label: 'Soru çöz', icon: v16Ikonlu(CircleHelp, 'soru'), hub: 'hub_sorular', items: al(sec('sorular').items) },
     { id: 'kamplar', label: 'Sınava hazırlan', icon: v16Ikonlu(Flag, 'hedef'), hub: 'hub_kamplar', items: al(sec('kamplar').items) },
     { id: 'checkup', label: 'Check Up', icon: v16Ikonlu(Stethoscope, 'steto'), items: al(grup('Check Up')) },
-    { id: 'kaynaklar', label: 'Başvuru', icon: v16Ikonlu(Library, 'klasor'), hub: 'hub_kaynaklar', items: al(sec('kaynaklar').items) },
     { id: 'eglence', label: 'Eğlence', icon: v16Ikonlu(Gamepad2, 'oyun'), items: oyun },
     { id: 'topluluk', label: 'Topluluk', icon: v16Ikonlu(MessagesSquare, 'sohbet'), items: al(grup('Topluluk')) },
     { id: 'kisisel', label: 'Kişisel', icon: v16Ikonlu(UserRound, 'kisi'), items: al([...KISISEL.filter((r) => menudeGorunur(r)).map((r) => NAV_ITEMS[r]), ...(isAdmin ? [YONETIM] : [])]) },
