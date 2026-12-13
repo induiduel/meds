@@ -8,7 +8,7 @@
  * Davranışlar değişmez; yalnız yerleşim ve gruplama v15'e göredir. Stiller styles/v15/sesli.css.
  */
 import React, { useEffect, useRef, useState } from 'react';
-import { ArrowLeftRight, Check, Eraser, Highlighter, Info, Maximize2, Minimize2, MoreHorizontal as LMoreHorizontal, PenTool, SlidersHorizontal, Star, BookOpen, Undo2, X } from 'lucide-react';
+import { AlignLeft, ArrowLeftRight, Captions, Check, Columns2, Eraser, Highlighter, Info, Maximize2, Minimize2, MoreHorizontal as LMoreHorizontal, PenTool, Presentation, SlidersHorizontal, Star, BookOpen, Undo2, X } from 'lucide-react';
 import { v16Ikonlu } from '../v16/Ikon';
 const MoreHorizontal = v16Ikonlu(LMoreHorizontal, 'daha');
 import { Sheet } from '../ui/Sheet';
@@ -16,12 +16,14 @@ import { penPalette, setDrawingGlobalState, undoLastDrawing, useCanUndoDrawing, 
 import { useAppearance } from '../../utils/appearance';
 import { useAppFullscreen } from '../../utils/fullscreen';
 import '../../styles/v15/sesli.css';
+import '../../styles/v15/sesli-akis.css';
 import { useHocaAraTercih } from './CdHocaAra';
 import { PDF_GORUNUM, pdfGorunumAyarla, terimYardimciAyarla, usePdfGorunum, useTerimYardimci, type PdfGorunumId } from './CdTerimKatman';
 
 export type CdGorunum = 'metin' | 'ikisi' | 'pdf' | 'altyazi';
 export type CdBolmeYon = 'oto' | 'yan-yana' | 'ust-alt';
 const GOR_AD: Record<CdGorunum, string> = { metin: 'Metin', ikisi: 'İkisi', pdf: 'Slayt', altyazi: 'Altyazı' };
+const GOR_IKON: Record<CdGorunum, React.ElementType> = { metin: AlignLeft, ikisi: Columns2, pdf: Presentation, altyazi: Captions };
 
 /** v15'te katman adları: ne yaptığını söyleyen kısa ad (anahtar ve kayıt aynı) */
 const KATMAN_AD: Record<PdfGorunumId, [string, string]> = {
@@ -60,29 +62,29 @@ export function CdV15Bas(p: {
 }) {
   const terim = useTerimYardimci();
   const sirali: CdGorunum[] = ['metin', 'ikisi', 'pdf', 'altyazi'];
-  const sonraki = sirali[(sirali.indexOf(p.mod) + 1) % sirali.length];
   return (
     <header className="cd-ders-bas cd15-bas">
-      <span className="cd15-geri">{p.geri}</span>
-      <div className="cd15-baslik">
-        <h1 className="cd15-ad" title={p.title}>{p.baslik}</h1>
-        <small className="cd15-ust">{p.ust}</small>
+      {/* Akış düzeni (2026-12-14): üç bölge — sol: geri + başlık · orta: görünüm seçici (simge + ad, telefonda ikinci satır) · sağ: eylemler */}
+      <div className="cd15-sol">
+        <span className="cd15-geri">{p.geri}</span>
+        <div className="cd15-baslik">
+          <h1 className="cd15-ad" title={p.title}>{p.baslik}</h1>
+          <small className="cd15-ust">{p.ust}</small>
+        </div>
       </div>
       {p.pdfVar && (
         <div className="v15-seg cd15-gor" role="radiogroup" aria-label="Görünüm">
-          {sirali.map((g) => (
-            <button key={g} type="button" role="radio" aria-checked={p.mod === g} aria-current={p.mod === g ? 'page' : undefined} onClick={() => p.setGorunum(g)}>
-              {GOR_AD[g]}
-            </button>
-          ))}
+          {sirali.map((g) => {
+            const Ik = GOR_IKON[g];
+            return (
+              <button key={g} type="button" role="radio" aria-checked={p.mod === g} aria-current={p.mod === g ? 'page' : undefined} onClick={() => p.setGorunum(g)} title={`${GOR_AD[g]} görünümü`}>
+                <Ik aria-hidden /><span>{GOR_AD[g]}</span>
+              </button>
+            );
+          })}
         </div>
       )}
-      {p.pdfVar && (
-        <button type="button" className="v15-ib cd15-dongu" onClick={() => p.setGorunum(sonraki)}
-          aria-label={`Görünüm: ${GOR_AD[p.mod]}. ${GOR_AD[sonraki]} görünümüne geç`} title={`Görünüm: ${GOR_AD[p.mod]}`}>
-          <ArrowLeftRight aria-hidden />
-        </button>
-      )}
+      <div className="cd15-eylem">
       {p.ek}
       {/* H331: üst barda yalnız sık kullanılanlar (görünüm, tam ekran) + ⋯; yazı boyutu, yıldızlılar, terim yardımcısı, Görünüm
           çekmecesi ve Ders seçenekleri menüde. Terim yardımcısı açıksa barda "etkin" göstergesi kalır (dokununca kapanır). */}
@@ -108,9 +110,9 @@ export function CdV15Bas(p: {
         ...(p.terimVar ? [{ ad: 'Terim yardımcısı', ikon: <Info />, secili: terim, onSec: () => terimYardimciAyarla(!terim), ayrac: true }] : []),
         ...(p.hizli ? [{ ad: `Yıldızlı paragraflar (${p.hizli.yildiz})`, ikon: <Star />, onSec: p.hizli.onYildiz, ayrac: !p.terimVar }] : []),
         ...(p.onTamEkran ? [{ ad: 'Tam ekran', ikon: <Maximize2 />, ipucu: 'Esc çıkar', onSec: p.onTamEkran }] : []),
-        { ad: 'Görünüm ayarları…', ikon: <SlidersHorizontal />, onSec: p.onGorunum, ayrac: true },
-        { ad: 'Tüm ders seçenekleri…', ikon: <MoreHorizontal />, onSec: p.onMenu },
+        { ad: 'Tüm ders seçenekleri…', ikon: <MoreHorizontal />, onSec: p.onMenu, ayrac: true },
       ]} />
+      </div>
     </header>
   );
 }

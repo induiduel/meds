@@ -12,21 +12,49 @@ export interface AraResim {
 }
 export interface AraResimDers { key: string; resimler: AraResim[] }
 
-const VERI = import.meta.glob('../../data/ara_resim/*.json', { eager: true, import: 'default' }) as Record<string, AraResimDers>;
+// Başarım (2026-12-14): eskiden bütün derslerin verisi `eager` içe aktarılıyordu (125 KB, her ders açılışında ayrıştırılıyordu).
+// Artık dosya başına tembel parça: yalnız açılan dersin (varsa) birkaç KB'lik verisi iner. `cdDetayGetir` ders ayrıntısıyla
+// PARALEL olarak `araResimYukle` çağırır; ayrıntı çözüldüğünde eşzamanlı `araResimleri(key)` dolu döner.
+const YUKLEYICI = import.meta.glob('../../data/ara_resim/*.json', { import: 'default' }) as Record<string, () => Promise<AraResimDers>>;
 const kisaKey = (k: string) => /^k\d-\d{2}/.exec(k)?.[0] || k;
 const BOS: AraResim[] = [];
+/** dosya adı (ders anahtarı) → yükleyici; dosya adı verideki `key` ile aynıdır */
+const DOSYA = new Map<string, () => Promise<AraResimDers>>(Object.entries(YUKLEYICI).map(([yol, f]) => [yol.slice(yol.lastIndexOf('/') + 1, -5), f]));
+function yukleyiciBul(key: string) {
+  const tam = DOSYA.get(key);
+  if (tam) return tam;
+  // sürüm anahtarı (…-v2, …-klinik) → aynı ders numarasının verisi
+  const kisa = kisaKey(key);
+  if (kisa === key) return undefined;
+  for (const [ad, f] of DOSYA) if (kisaKey(ad) === kisa) return f;
+  return undefined;
+}
 
-/** Dersin ara resimleri, paragraf sırasıyla (yoksa boş dizi) */
 const bellek = new Map<string, AraResim[]>();
-export function araResimleri(key: string | null | undefined): AraResim[] {
-  if (!key) return BOS;
+const bekleyen = new Map<string, Promise<AraResim[]>>();
+/** Dersin ara resimlerini yükler (verisi olmayan derste ağ isteği yok). Hata → boş liste, bir sonraki çağrıda yeniden denenir. */
+export function araResimYukle(key: string | null | undefined): Promise<AraResim[]> {
+  if (!key) return Promise.resolve(BOS);
   const b = bellek.get(key);
-  if (b) return b;
-  const tum = Object.values(VERI);
-  const d = tum.find((x) => x?.key === key) || tum.find((x) => x?.key && kisaKey(x.key) === kisaKey(key) && kisaKey(key) !== key);
-  const l = d?.resimler?.length ? d.resimler.map((r) => ({ ...r, dersKey: d.key })).sort((a, b) => a.paragraf - b.paragraf) : BOS;
-  bellek.set(key, l);
-  return l;
+  if (b) return Promise.resolve(b);
+  const f = yukleyiciBul(key);
+  if (!f) { bellek.set(key, BOS); return Promise.resolve(BOS); }
+  let p = bekleyen.get(key);
+  if (!p) {
+    p = f().then((d) => {
+      // H588: yükleme hatası `undefined` ile çözülebilir → belleğe yazılmaz, sonraki çağrı yeniden dener
+      if (!d) return BOS;
+      const l = d?.resimler?.length ? d.resimler.map((r) => ({ ...r, dersKey: d.key })).sort((x, y) => x.paragraf - y.paragraf) : BOS;
+      bellek.set(key, l);
+      return l;
+    }, () => BOS).finally(() => { bekleyen.delete(key); });
+    bekleyen.set(key, p);
+  }
+  return p;
+}
+/** Dersin ara resimleri, paragraf sırasıyla (yüklenmediyse/yoksa boş dizi). Önce `araResimYukle` çözülmüş olmalı. */
+export function araResimleri(key: string | null | undefined): AraResim[] {
+  return (key && bellek.get(key)) || BOS;
 }
 export const araResimBitis = (r: AraResim) => r.bitis ?? r.paragraf;
 /** SVG'nin site içi yolu (kök göreli) */

@@ -15,7 +15,7 @@ import { klipYolu } from '../spots/cozucu/cozucuVeri';
 import { hocaAraYukle } from './CdHocaAra';
 import { dersAnalizYukle } from './CdDersAnaliz';
 import { ornekApiAdresi, ornekSorulariYukle } from './CdOrnekChip';
-import { araResimLottieYolu, araResimleri } from './araResimVeri';
+import { araResimLottieYolu, araResimYukle } from './araResimVeri';
 import type { CdDetay } from './canliDersStore';
 
 export interface CdEkDosya {
@@ -98,7 +98,7 @@ export async function cdEkDosyalar(key: string, detay: CdDetay): Promise<CdEkDos
   if (detay.gunlukVar) json(`/api/canli-ders/${encodeURIComponent(key)}/gunluk`, true);
 
   // 7. Ara resim Lottie animasyonları (SVG'ler ana indirmede)
-  for (const r of araResimleri(key)) {
+  for (const r of await araResimYukle(key)) {
     const y = araResimLottieYolu(r);
     if (y) { const url = new URL(y, location.href).href; if (!out.has(url)) out.set(url, { anahtar: url, url, tur: 'json', istege: true }); }
   }

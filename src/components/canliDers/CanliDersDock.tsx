@@ -419,7 +419,7 @@ function Hata() {
     {hata ? <p className="cd-hata">{hata}</p> : null}
     {sor ? (
       <div className="cd-kalite-sor" role="alertdialog" aria-label="Bağlantı yavaş">
-        <span>Bağlantın yavaş, ses yüklenmekte zorlanıyor. Veri tasarruflu sese (daha düşük kalite) geçilsin mi?</span>
+        <span>Bağlantın yavaş görünüyor. Veri tasarruflu sese (daha düşük kalite) geçilsin mi?</span>
         <div><button type="button" onClick={() => cdKaliteSorYanit(true)}>Geç</button><button type="button" onClick={() => cdKaliteSorYanit(false)}>Yüksek kalsın</button></div>
       </div>
     ) : null}

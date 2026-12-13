@@ -13,7 +13,7 @@ import { resolveDeckPdf } from '../../services/deckPdfService';
 import { OFFICIAL_CURRICULUM_COMMITTEES } from '../../data/curriculumData';
 import { cdTercihVaryant, cdDetayGetir, cdSesKisa, cdSesUrl, type CdDetay, type CdListeDers, type CdVaryant } from './canliDersStore';
 import { cdDersEtiketi } from './canliDersKategori';
-import { araResimleri, araResimYolu } from './araResimVeri';
+import { araResimYukle, araResimYolu } from './araResimVeri';
 import {
   CD_CEVRIMDISI_DEGISTI, cdCevrimdisiKayitlari, cdCevrimdisiYaz, cdKayitSesleri, type CdCevrimdisiKayit, type CdCevrimdisiSes,
 } from './canliDersCevrimdisiKayit';
@@ -326,7 +326,7 @@ export async function cdCevrimdisiAyarla(key: string, vidler: string[] | null, o
     for (const p of pdfAdres) if (!p.var) pdfler.push({ url: p.url, blob: await al(p.url, 'PDF') });
     await cdCevrimdisiOnIsit();
     // Ara resimler (mekanizma SVG'leri, küçük): sayfa içinden iner; inmeyen resim indirmeyi bozmaz
-    const resimAdres = araResimleri(key).map((r) => new URL(araResimYolu(r), location.href).href);
+    const resimAdres = (await araResimYukle(key)).map((r) => new URL(araResimYolu(r), location.href).href);
     const resimler: { url: string; blob: Blob }[] = [];
     for (const url of resimAdres) {
       const r = await fetch(url, { cache: 'no-store', signal: ac.signal }).catch(() => null);

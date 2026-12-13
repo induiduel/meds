@@ -12,6 +12,8 @@ import { ekranYazimiEslemeli } from '../../services/ekranYazim';
 import { useSyncExternalStore } from 'react';
 import { getCustomApiUrl, safeJsonFetch } from '../../services/api';
 import { cdCevrimdisiKayitlari, cdCevrimdisiVid } from './canliDersCevrimdisiKayit';
+import { araResimYukle } from './araResimVeri';
+import { resolveDeckPdf } from '../../services/deckPdfService';
 import { cdDersEtiketi, cdNumaraAbone, cdNumaraKaydet, cdNumaraSurum } from './canliDersKategori';
 import { bitir as konuBitir, sureEkle } from '../../services/calismaTakip';
 
@@ -130,6 +132,8 @@ export interface CdDetay {
   pdf: CdPdf | null;
   /** önemli cümle (c) ve anahtar terim (t) aralıkları, paragraf dizinine göre: [baş, son, tür, önem 1–3] */
   vurgu?: Record<string, [number, number, "c" | "t", number][]> | null;
+  /** alternatif (modern) ders PDF'i ve kendi metin takibi (alt_pdf.py); adres: /api/canli-ders/<key>/alt-pdf */
+  pdfAlt?: { ad: string; sayfa: number; boyut: number; paragraflar: (CdPdfEsleme | null)[]; isaret: Record<string, (CdIsaret | null)[]> } | null;
   /** okunan cümlenin slayttaki karşılığı, paragraf dizini → cümle başına (pdf_isaret.py) */
   isaret?: Record<string, (CdIsaret | null)[]> | null;
   /** öğrenci notunda işaretli yerler: dosya dizini → sayfa → kırmızı marker kutuları + yıldız */
@@ -298,6 +302,8 @@ const detayCache = new Map<string, { p: Promise<CdDetay>; at: number }>();
 export function cdDetayGetir(key: string, yenile = false): Promise<CdDetay> {
   const hit = detayCache.get(key);
   if (hit && !yenile && Date.now() - hit.at < DETAY_OMUR_MS) return hit.p;
+  // Ara resim verisi ayrıntıyla PARALEL iner (yalnız verisi olan derste, birkaç KB); ayrıntı çözüldüğünde hazırdır
+  const resimP = araResimYukle(key);
   const p = safeJsonFetch<CdDetay>(`/api/canli-ders/${encodeURIComponent(key)}`, { cache: 'no-store' } as RequestInit).then((r) => {
     if (!r.ok || !r.data || !Array.isArray(r.data.bolumler)) {
       detayCache.delete(key);
@@ -314,8 +320,11 @@ export function cdDetayGetir(key: string, yenile = false): Promise<CdDetay> {
     surumKaydet(key, r.data.varyantlar as any);
     // Ders cihazda indirilmişse kopyası tazelenir, yeni eklenen katmanların dosyaları arka planda iner
     if (cdCevrimdisiKayitlari()[key]) import('./canliDersCevrimdisi').then((m) => m.cdYerelDetayTazele(key, r.data!)).catch(() => {});
+    // Slayt PDF'inin deste bilgisi ders ekranı çizilmeden istenir (eskiden PDF bölmesi bağlanınca: metin çizimi kadar gecikiyordu)
+    const deckId = r.data.pdf?.deckId;
+    if (deckId) void resolveDeckPdf(deckId).catch(() => {});
     return sayilariDuzelt(r.data);
-  });
+  }).then((d) => Promise.all([resimP, araResimYukle(d.key)]).then(() => d));
   detayCache.set(key, { p, at: Date.now() });
   return p;
 }
@@ -890,9 +899,15 @@ const baglanti = (): Baglanti | undefined => (typeof navigator !== 'undefined' ?
 function yavasBaglanti(): boolean {
   const c = baglanti();
   if (!c) return false;
-  if (c.saveData) return true;
-  if (/(^|-)2g|3g/.test(c.effectiveType || '')) return true;
+  if (kesinYavas()) return true;
+  if (/3g/.test(c.effectiveType || '')) return true;
   return typeof c.downlink === 'number' && c.downlink > 0 && c.downlink < 1;
+}
+/** Kesin işaret: kullanıcı veri tasarrufunu açmış ya da bağlantı 2G. H834: "3g"/downlink yalnız TAHMİNdir (tünel, VPN, yüksek
+ *  gecikmeli hızlı hat da "3g" görünür); onlarla ders açılır açılmaz soru sorulmaz, gerçek bir takılma beklenir. */
+function kesinYavas(): boolean {
+  const c = baglanti();
+  return !!c && (!!c.saveData || /(^|-)2g/.test(c.effectiveType || ''));
 }
 function dusukSec(v: CdVaryant | undefined): boolean {
   return !!v?.dusuk && cdKaliteTercih() === 'dusuk';
@@ -916,7 +931,8 @@ function takilmaKaydet() {
   if (bas - sonSarma < 1500 || sure < 2000) return; // sarma/ilk yükleme beklemesi sayılmaz
   const simdi = Date.now();
   takilmalar = [...takilmalar.filter((x) => simdi - x < 60000), simdi];
-  if (sure >= 5000 || takilmalar.length >= 2) kaliteSorAc();
+  // yavaş görünen bağlantıda ilk gerçek takılma (≥ 2 sn) yeter
+  if (sure >= 5000 || takilmalar.length >= 2 || yavasBaglanti()) kaliteSorAc();
 }
 /** Çalan sesi konumu ve oynatma durumu korunarak öteki kopyaya geçirir (süre/zamanlar aynı) */
 function kaliteUygula(dusuk: boolean) {
@@ -968,7 +984,7 @@ function kaynakKur(o: CdOzet, vid: string, t0: number, oynat: boolean) {
   const dusuk = dusukSec(v);
   takilmalar = [];
   set({ kalite: dusuk ? 'dusuk' : 'yuksek', kaliteSor: false });
-  if (yavasBaglanti()) kaliteSorAc();
+  if (kesinYavas()) kaliteSorAc();
   a.src = cdSesUrl(o.key, vid, false, dusuk);
   a.playbackRate = st.rate;
   a.defaultPlaybackRate = st.rate;
@@ -1128,6 +1144,8 @@ export async function cdParagraftanCal(o: CdOzet, i: number): Promise<boolean> {
     if (k < 1 && !a.paused) requestAnimationFrame(yukselt); else a.volume = v0;
   };
   requestAnimationFrame(yukselt);
+  // H835: sekme arka plana geçerse kare döngüsü durur, ses 0'da kalırdı → süre dolunca ses düzeyi kesin geri verilir
+  setTimeout(() => { if (a.volume < v0) a.volume = v0; }, 700);
   return true;
 }
 export function cdKapat() {

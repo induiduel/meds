@@ -26,6 +26,7 @@ import { toggleFavoriteCard } from '../../services/studyStore';
 import { sunucuyaUlasilir } from '../../services/cevrimdisi/baglanti';
 import { CdTasmaMenu, CdV15Bas, CdV15Gorunum, CdV15KalemDugme, CdV15KalemKutusu, CdV15Menu } from './CdV15'; // H332: CdTasmaMenu
 import { GunlukDiyalog } from './CanliDersView';
+import { CdBolumCekmece, CdBolumDugme, CdBolumRay } from './CdBolumGezgin';
 import { CdCikmisChip, CdCikmisPencereKok, cikmisSayfada } from './CdCikmisChip';
 import { CdOrnekChip, CdOrnekPencereKok, ornekParcaSonunda, useOrnekSorular } from './CdOrnekChip';
 import { CdHocaAraDugme, CdHocaAraKok } from './CdHocaAra';
@@ -57,6 +58,7 @@ import { Eraser, MousePointer2, PenTool, Undo2 } from 'lucide-react';
 import { ExternalLink, Rows3, StickyNote } from 'lucide-react';
 import { v16Acik, v16Dinle } from '../../utils/v16';
 import type { CdCikmisKonum, CdV2Cumle } from './canliDersStore';
+import { getCustomApiUrl } from '../../services/api';
 
 /** iPhone/iPad'de tarayıcı sekmesinde adres çubuğu gizlenemez: gerçek tam ekran için PWA'yı öner. */
 let pwaIpucuGosterildi = false;
@@ -118,6 +120,13 @@ function useTakip() {
 // yatay telefon (tasarım S15): alçak ve yatay ekranda da bölmeler yan yana
 const GENIS_SORGU = '(min-width: 900px), (orientation: landscape) and (max-height: 520px)';
 const genisMi = () => typeof window !== 'undefined' && window.matchMedia(GENIS_SORGU).matches;
+/** H836: yan yana kararı pencereye değil DERS ALANININ kendi genişliğine bakar (yan menü açıkken 1024 px pencerede alan ~770 px
+ *  kalıyor, metin sütunu ~215 px'e düşüp satıra 2–3 kelime sığıyordu). Yatay telefon istisnası aynen sürer. */
+const YAN_YANA_ENAZ = 860;
+/** Bölüm sütununun (248 px) sığdığı en dar ders alanı; altında aynı liste çekmece olarak açılır */
+const GEZGIN_ENAZ = 1180;
+const YATAY_TELEFON = '(orientation: landscape) and (max-height: 520px)';
+const alanGenisMi = (alanPx: number) => alanPx >= YAN_YANA_ENAZ || window.matchMedia(YATAY_TELEFON).matches;
 
 type Gorunum = 'metin' | 'ikisi' | 'pdf' | 'altyazi';
 const GORUNUM_KEY = 'medsoru_canli_ders_gorunum';
@@ -261,6 +270,11 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const yildizSayisi = useYildizliSayisi();
   const rootRef = useRef<HTMLDivElement>(null);
   const govdeRef = useRef<HTMLDivElement>(null);
+  // H837 bölüm gezgini: geniş alanda sütun (tercih cihazda saklanır), dar alanda çekmece
+  const [gezginAcik, setGezginAcikDurum] = useState(() => { try { return localStorage.getItem('medsoru_cd_gezgin') !== '0'; } catch { return true; } });
+  const setGezginAcik = (v: boolean) => { setGezginAcikDurum(v); try { localStorage.setItem('medsoru_cd_gezgin', v ? '1' : '0'); } catch { /* yok */ } };
+  const [gezginSigar, setGezginSigar] = useState(false);
+  const [gezginCekmece, setGezginCekmece] = useState(false);
   const [yuk, setYuk] = useState<number | null>(null);
   const caliyorKey = useCd((s) => s.key);
   const caliyorBaslik = useCd((s) => s.baslik);
@@ -373,12 +387,6 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   }, [caliyorKey, detay, baglanti]);
   const buDers = !!detay && caliyorKey === detay.key;
 
-  useEffect(() => {
-    const mq = window.matchMedia(GENIS_SORGU);
-    const on = () => setGenis(mq.matches);
-    mq.addEventListener('change', on);
-    return () => mq.removeEventListener('change', on);
-  }, []);
 
   // Tam ekran: kabuk (menü, üst çubuk, alt sekmeler) gizlenir; oynatıcı ve ilerleme çubuğu varsayılan olarak açıktır.
   // iOS/iPadOS WebKit'te tarayıcı native fullscreen dikey kaydırmada otomatik çıktığı için yalnız masaüstü/Android'de istenir.
@@ -533,6 +541,12 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
         if (kr.height > 0 && kr.top < ust) ust = kr.top;
       }
       const z = elementZoom(el) || 1;
+      if (r.width > 0) {
+        setGezginSigar(r.width / z >= GEZGIN_ENAZ);
+        // dizilim kararı gövdenin kendi genişliğinden (bölüm sütunu açıksa ondan kalan alan)
+        const gw = govdeRef.current?.getBoundingClientRect().width || r.width;
+        setGenis(alanGenisMi(gw / z));
+      }
       el.style.setProperty('--cd-ortu', `${Math.max(0, Math.round((ekranAlt - ust) / z))}px`);
       setYuk(Math.max(180, (ekranAlt - Math.max(0, top) - 8) / z));
     };
@@ -546,6 +560,8 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
     document.addEventListener('webkitfullscreenchange', plan);
     const ro = new ResizeObserver(plan);
     ro.observe(document.documentElement);
+    ro.observe(el); // yan menü açılıp kapanınca pencere değişmez, ders alanı değişir
+    if (govdeRef.current) ro.observe(govdeRef.current); // bölüm sütunu açılıp kapanınca gövde daralır/genişler
     document.documentElement.classList.add('cd-ders-acik');
     return () => {
       window.clearTimeout(t);
@@ -611,11 +627,15 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       : { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: `minmax(0, ${bolmeOran}fr) 14px minmax(0, ${100 - bolmeOran}fr)` })
     : undefined;
 
+  const gezginUygun = v15 && !tamEkran && !kamp && detay.bolumler.length > 1;
+  const rayGoster = gezginUygun && gezginAcik && gezginSigar;
+  // H836: alt alta dizilimde bölme slayttan kısaysa slayt kesilmesin (yatay sayfa bölmeye sığdırılır)
+  const altAlta = mod === 'ikisi' && aktifYon === 'ust-alt';
   const birinciBolme = bolmeTers
     ? <CdMetinBolme key="metin" detay={detay} canli={buDers} kamp={!!kamp} />
-    : <CdPdfBolme key="pdf" detay={detay} canli={buDers} />;
+    : <CdPdfBolme key="pdf" detay={detay} canli={buDers} yataySigdir={altAlta} />;
   const ikinciBolme = bolmeTers
-    ? <CdPdfBolme key="pdf" detay={detay} canli={buDers} />
+    ? <CdPdfBolme key="pdf" detay={detay} canli={buDers} yataySigdir={altAlta} />
     : <CdMetinBolme key="metin" detay={detay} canli={buDers} kamp={!!kamp} />;
 
   return (
@@ -633,7 +653,9 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
               <ChevronLeft aria-hidden />
             </a>
           )}
-          ust={<>{cdDersEtiketi(detay)}<DersBolumEtiketi detay={detay} /></>}
+          ust={gezginUygun
+            ? <>{cdDersEtiketi(detay)}<CdBolumDugme detay={detay} acik={rayGoster || gezginCekmece} onClick={() => (gezginSigar ? setGezginAcik(!gezginAcik) : setGezginCekmece(true))} /></>
+            : <>{cdDersEtiketi(detay)}<DersBolumEtiketi detay={detay} /></>}
           baslik={detay.baslik}
           title={`${cdDersEtiketi(detay)} · ${detay.baslik}`}
           pdfVar={pdfVar}
@@ -994,9 +1016,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       )}
       <CdBolumSonu detay={detay} />
       <CdAiPanel />
+      <div className="cd-sahne" hidden={acilis || ozelKip === 'kitap' || (ozelKip === 'masa' && masaUygun)}>
+      {rayGoster && <CdBolumRay detay={detay} onKapat={() => setGezginAcik(false)} />}
       <div
         ref={govdeRef}
-        hidden={acilis || ozelKip === 'kitap' || (ozelKip === 'masa' && masaUygun)}
         className={`cd-govde${mod === 'altyazi' ? ' is-altyazi' : ''}${mod === 'ikisi' ? (aktifYon === 'yan-yana' ? ' is-iki' : ' is-ust-alt') : ''}`}
         style={govdeStil}
       >
@@ -1025,6 +1048,8 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
           </>
         )}
       </div>
+      </div>
+      {gezginUygun && <CdBolumCekmece detay={detay} acik={gezginCekmece && !gezginSigar} onKapat={() => setGezginCekmece(false)} />}
       {/* Ayar çekmecesi/menü açıkken tanıtım kutusu üstüne binmesin (tablet sınamasında görüldü) */}
       {!gor15 && !menu15 && tanitim.tur}
       {!gor15 && !menu15 && secimTur.tur}
@@ -1864,7 +1889,26 @@ function DersBolumEtiketi({ detay }: { detay: CdDetay }) {
 /** Sesli ders slayt yakınlığı sınırı (kullanıcı kararı 2026-11-06): %80–%140 */
 const Z_MIN = 0.8, Z_MAX = 1.4;
 
-export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; canli: boolean; sigdir?: boolean }) {
+/** Orijinal PDF ↔ modern ders notu (alternatif PDF, docs/ALT_PDF.md): aynı bölme, aynı takip; yalnız PDF ve işaret seti değişir.
+ *  Modern PDF'in işaretleri kendi yerleşiminden gelir; orijinale özgü katmanlar (öğrenci notu, terim, canlı çizim) onda yoktur. */
+export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean }) {
+  const alt = p.detay.pdfAlt || null;
+  const [modern, setModern] = useState(() => { try { return localStorage.getItem('cd_pdf_modern') === '1'; } catch { return false; } });
+  const acik = !!alt && modern;
+  const detay = useMemo<CdDetay>(() => (alt && acik && p.detay.pdf ? {
+    ...p.detay,
+    pdf: { deckId: p.detay.pdf.deckId, dosyalar: [{ path: '', name: alt.ad, pages: alt.sayfa }], paragraflar: alt.paragraflar },
+    isaret: alt.isaret, ogrenciNot: null, terim: null, kisaltma: null,
+  } : p.detay), [p.detay, alt, acik]);
+  const surum = useMemo(() => (alt ? {
+    modern: acik,
+    degis: () => setModern((m) => { try { localStorage.setItem('cd_pdf_modern', m ? '0' : '1'); } catch { /* yok */ } return !m; }),
+  } : undefined), [alt, acik]);
+  const altSrc = alt && acik ? `${getCustomApiUrl() || ''}/api/canli-ders/${encodeURIComponent(p.detay.key)}/alt-pdf?v=${alt.boyut}` : undefined;
+  return <CdPdfBolmeIc key={acik ? 'modern' : 'ozgun'} detay={detay} canli={p.canli} sigdir={p.sigdir} yataySigdir={p.yataySigdir} altSrc={altSrc} surum={surum} />;
+}
+
+function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSrc, surum }: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean; altSrc?: string; surum?: { modern: boolean; degis: () => void } }) {
   const pdf = detay.pdf!;
   const info = useDeckPdf(pdf.deckId);
   const aktif = useCd((s) => (canli ? s.aktif : -1));
@@ -2032,7 +2076,7 @@ export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; c
   // Sözleşmedeki dosya → sunucu akış adresi (ad/Drive kimliğiyle eşle, olmazsa sıra)
   const dosya = pdf.dosyalar[gor.dosya] || pdf.dosyalar[0];
   const sf = info?.files.find((f) => (dosya?.fileId && f.fileId === dosya.fileId) || f.name === dosya?.name) || info?.files[gor.dosya];
-  const src = sf?.url;
+  const src = altSrc ?? sf?.url;
 
   useEffect(() => {
     const w = wrapRef.current;
@@ -2104,6 +2148,12 @@ export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; c
           <span className="cd-pdf-dosya">{(gor.dosya || 0) + 1}/{pdf.dosyalar.length}</span>
         )}
         <span className="cd-grow" />
+        {surum && (
+          <button type="button" className="cd-ib cd-pdf-kip" onClick={surum.degis} aria-pressed={surum.modern}
+            aria-label={surum.modern ? 'Orijinal ders PDF\'ine geç' : 'Modern ders notuna geç'} title={surum.modern ? 'Modern ders notu · orijinal PDF\'e geç' : 'Orijinal PDF · modern ders notuna geç'}>
+            {surum.modern ? <Sparkles /> : <FileText />}<span>{surum.modern ? 'Modern' : 'Orijinal'}</span>
+          </button>
+        )}
         <CdDersAnalizDugme dersKey={detay.key} />
         <CdHocaAraDugme dersKey={detay.key} />
         <CdAraResimDugme dersKey={detay.key} />
@@ -2137,10 +2187,11 @@ export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; c
             { ad: 'Uzaklaştır', ikon: <Minus />, kalAcik: true, disabled: zoom <= Z_MIN, onSec: () => setZoom((z) => z - 0.1) },
             { ad: 'Sayfaya sığdır (%100)', ikon: <FileText />, kalAcik: true, disabled: zoom === 1, onSec: () => setZoom(1) },
             { ad: kip === 'sayfa' ? 'Sürekli kaydır' : 'Sayfa sayfa göster', ikon: kip === 'sayfa' ? <Rows3 /> : <StickyNote />, ipucu: kip === 'sayfa' ? 'şu an: sayfa sayfa' : 'şu an: sürekli', ayrac: true, onSec: kipDegis },
+            ...(surum ? [{ ad: surum.modern ? 'Orijinal PDF\'e geç' : 'Modern ders notuna geç', ikon: surum.modern ? <FileText /> : <Sparkles />, ipucu: surum.modern ? 'şu an: modern' : 'şu an: orijinal', onSec: surum.degis }] : []),
             { ad: "PDF'i yeni sekmede aç", ikon: <ExternalLink />, disabled: !src, onSec: () => { if (src) window.open(src, '_blank', 'noopener'); } },
             { ad: "PDF'i indir", ikon: <Download />, disabled: !src, onSec: () => {
               if (!src) return;
-              const a = document.createElement('a'); a.href = src; a.download = (sf?.name || `${detay.baslik || 'ders'}.pdf`).replace(/[\\/:*?"<>|]+/g, ' ');
+              const a = document.createElement('a'); a.href = src; a.download = ((altSrc ? dosya?.name : sf?.name) || `${detay.baslik || 'ders'}.pdf`).replace(/[\\/:*?"<>|]+/g, ' ');
               document.body.appendChild(a); a.click(); a.remove();
             } },
           ]} />
@@ -2151,7 +2202,7 @@ export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; c
           TV olmayan cihazda hiçbir şey çizmez */}
       <CdTvKumanda />
       <div className={`cd-pdf-govde dpv-body tema-${sayfaTema}`} ref={wrapRef}>
-        {!info ? (
+        {!info && !altSrc ? (
           <div className="cd-bos" role="status"><span className="cd-spin" aria-hidden /> PDF aranıyor…</div>
         ) : src && !hataMsj ? (
           <Suspense fallback={<div className="cd-bos" role="status"><span className="cd-spin" aria-hidden /> Görüntüleyici yükleniyor…</div>}>
@@ -2170,7 +2221,7 @@ export function CdPdfBolme({ detay, canli, sigdir = false }: { detay: CdDetay; c
               zoomMax={Z_MAX}
               onVisiblePage={onVisible}
               onError={setHataMsj}
-              fit={sigdirFit ? 'page' : 'width'}
+              fit={sigdirFit ? 'page' : yataySigdir ? 'yatay' : 'width'}
               pageOverlay={pageOverlay}
               ekAlt={gorunum.iliski ? ekAlt : null}
             />

@@ -554,19 +554,23 @@
 }
 
 /* Canlı ders ekranı yıldız butonu ve hedef vurgusu */
+/* H836: yıldız + kopyala alt alta durur; paragraf sağında 72 px yerine 38 px şerit ayrılır (dar sütunda satır boyu +34 px).
+   Tek satırlık paragrafta iki düğme sığsın diye sarmalayıcıya en az yükseklik verilir. */
 .cd-p-araclar {
   position: absolute;
-  top: 6px;
-  right: -4px;
+  top: 4px;
+  right: -6px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 0;
   z-index: 2;
 }
 
 .cd-p-sar .cd-p {
-  padding-right: 72px !important;
+  padding-right: 38px !important;
 }
+.cd-p-sar:has(> .cd-p-araclar) { min-height: 68px; }
 
 /* Kopyala düğmesi araç çubuğunda yıldızın yanında durur (canli-ders.css'teki mutlak konum burada geçersiz) */
 .cd-p-araclar .cd-p-kopya {

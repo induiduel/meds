@@ -17,7 +17,7 @@
   & .cd15-geri .cd-geri > svg { width: 22px; height: 22px; }
   & .cd15-geri .cd-geri > span { display: none; }
   & .cd15-baslik { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-  & .cd15-ad { margin: 0; font: var(--v15-t-title); letter-spacing: -.015em; color: var(--color-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  & .cd15-ad { margin: 0; text-wrap: pretty; font: var(--v15-t-title); letter-spacing: -.015em; color: var(--color-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   & .cd15-ust { display: flex; align-items: center; gap: 6px; min-width: 0; font: 500 12.5px/1.3 var(--font-sans); color: var(--color-ink-3);
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-transform: none; letter-spacing: 0; }
   & .cd15-gor { width: 250px; flex: none; }
@@ -425,7 +425,10 @@
   :root[data-v15='on'] .cd15-daha-b svg { width: 22px; height: 22px; }
   /* Paragraf yıldız/kopya (30 px) ve "örnek sorular" çipi (26 px): görünüm aynı, dokunma alanı ::after ile büyür */
   :root[data-v15='on'] .cd-ders .cd-p-araclar :is(.cd-p-yildiz, .cd-p-kopya) { position: relative; }
-  :root[data-v15='on'] .cd-ders .cd-p-araclar :is(.cd-p-yildiz, .cd-p-kopya)::after { content: ''; position: absolute; inset: -7px -1px; }
+  :root[data-v15='on'] .cd-ders .cd-p-araclar :is(.cd-p-yildiz, .cd-p-kopya)::after { content: ''; position: absolute; inset: -5px -7px; }
+  /* H836: düğmeler alt alta; dokunma alanları (40 px) üst üste binmesin */
+  :root[data-v15='on'] .cd-ders .cd-p-araclar { gap: 10px; }
+  :root[data-v15='on'] .cd-ders .cd-p-sar:has(> .cd-p-araclar) { min-height: 80px; }
   :root[data-v15='on'] .cd-ders .cd-cikc::after { content: ''; position: absolute; inset: -9px -4px; }
 }
 /* Dar telefonlarda taşıma satırı tek satıra sığsın (4 düğme + oynat + hız + ⋯) */
@@ -451,3 +454,16 @@
 .cd-hizs-hazir button { height: 30px; border-radius: 999px; border: 1px solid var(--color-line, rgba(0,0,0,.12)); background: transparent; color: inherit; font: 600 .8rem var(--font-sans); font-variant-numeric: tabular-nums; cursor: pointer; }
 .cd-hizs-hazir button:hover { background: var(--color-field, rgba(0,0,0,.06)); }
 .cd-hizs-hazir button.is-on { background: var(--color-accent, #0a84ff); border-color: transparent; color: #fff; }
+
+/* H833 (2026-12-14): dokunmatikte kalan küçük hedefler. Görünüş aynı kalır; dokunma alanı sözde öğeyle ≥40 px olur
+   (H111g kuralı). Konum çubuğu 28 → 44 px dokunma, hız penceresi düğmeleri 34/30 → 40 px. */
+@media (pointer: coarse) {
+  .cd-cubuk::before { content: ''; position: absolute; inset: -8px 0; }
+  .ha-dugme::after, .cd-pdf-bar .cd-bar-tgl.is-gizle::after, .cd-ayrac-hizli button::after {
+    content: ''; position: absolute; left: 50%; top: 50%; width: 100%; height: 100%; min-width: 42px; min-height: 42px; transform: translate(-50%, -50%);
+  }
+  .cd-pdf-bar .cd-bar-tgl.is-gizle, .cd-ayrac-hizli button { position: relative; }
+  .cd-hizs-adim { width: 40px; height: 40px; }
+  .cd-hizs-hazir button { height: 40px; font-size: .85rem; }
+  .ha-dugme-n { font-size: 11px; }
+}

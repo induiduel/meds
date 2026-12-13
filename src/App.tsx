@@ -30,6 +30,7 @@ import { ScrollTopFab } from './components/shell/ScrollTopFab';
 import { TamEkranGezinme } from './components/shell/TamEkranGezinme';
 import { TabBar } from './components/shell/TabBar';
 import { CanliDersDockGate } from './components/canliDers/CanliDersDockGate';
+import { cdDetayGetir } from './components/canliDers/canliDersStore';
 import { useSyncExternalStore as useV17Dis } from 'react';
 import { v17Acik, v17Dinle, V17_ROTALAR } from './v17/bayrak';
 const V17Kok = guvenliLazy(() => import('./v17/Kok'));
@@ -129,6 +130,12 @@ export default function App() {
         }
       }
     } catch {}
+    // Sesli ders doğrudan adresle açılıyorsa: ders ayrıntısı ve ekran parçası, kabuk çizilmeden PARALEL istenir
+    // (eskiden sıra: ana paket → ekran parçası → çizim → ayrıntı isteği). Sonuç cdDetayGetir önbelleğinden okunur.
+    if (parsed.route === 'canli_ders' && parsed.param) {
+      void cdDetayGetir(parsed.param).catch(() => {});
+      void import('./components/canliDers/CanliDersView').catch(() => {});
+    }
     return parsed;
   });
   const [activeTab, setActiveTabState] = useState<ValidAppTab>(initialRoute.route);

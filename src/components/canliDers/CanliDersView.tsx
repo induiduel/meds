@@ -12,7 +12,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, Archive, AudioLines, BookOpen, Check, ChevronDown, Clock, Download, Eraser, FileText, Headphones, History, Layers, LayoutList, ListMusic, MoreHorizontal, Package, Pause, Pill, Play, Search, Star, Video, X } from 'lucide-react';
 import { navigateTo, pathFor } from '../../router';
 import {
-  CD_KONUM_OLAY, cdDosyaAdi, cdGunlukGetir, cdKonumListesi, cdMedspakUrl, cdSesKimlik, cdTercihVaryant, cdVarsayilanSesAyarla, useCdVarsayilanSes, cdListeGetir, cdOynat, cdSesKisa, cdSesUrl, cdToggle, fmtMb, fmtSure, useCd,
+  CD_KONUM_OLAY, cdDetayGetir, cdDosyaAdi, cdGunlukGetir, cdKonumListesi, cdMedspakUrl, cdSesKimlik, cdTercihVaryant, cdVarsayilanSesAyarla, useCdVarsayilanSes, cdListeGetir, cdOynat, cdSesKisa, cdSesUrl, cdToggle, fmtMb, fmtSure, useCd,
   type CdGunluk, type CdListeDers, type CdVaryant,
   useCdNumara,
 } from './canliDersStore';
@@ -69,7 +69,8 @@ export default function CanliDersView({ dersKey }: { dersKey?: string }) {
 /** Sesli ders kategorisinin adres adı (Tıbbi Genetik → tbg; Kurul 2+ branşları adından) */
 const katSlug = (kat: CdKategori) => cdBransSlug(kat.ad);
 
-const dersAc = (key: string) => navigateTo(pathFor('canli_ders', key));
+// Ayrıntı isteği gezinmeden ÖNCE başlar (ders ekranı çizilirken yolda olur; cdDetayGetir önbelleği tek istek tutar)
+const dersAc = (key: string) => { void cdDetayGetir(key).catch(() => {}); navigateTo(pathFor('canli_ders', key)); };
 
 type Konum = { vid: string; t: number; at: number };
 /** Kaldığın yer: sayfa açılınca bir kez okunur (ders ekranından dönünce liste yeniden kurulur). */

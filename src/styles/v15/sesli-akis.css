@@ -1,0 +1,122 @@
+/*
+ * v15 · Sesli ders "Akış" düzeni (2026-12-14, kullanıcı isteği: daha modern, kolay, akıcı, dersle uyumlu).
+ * sesli.css'ten SONRA yüklenir (CdV15.tsx) ve yalnız yerleşim/hiyerarşiyi yeniden kurar; davranış ve işaretleme aynı.
+ *  1. Paneller   çerçevesiz yüzey kartları, tek gölge dili
+ *  2. Metin      okuma sütunu (≤ 68 karakter), okunan paragraf yumuşak kart, ötekiler geri planda
+ *  3. PDF şeridi çerçevesiz hayalet düğmeler, tek ince çizgi
+ *  4. Oynatıcı   yüzen kapsül: ilerleme üstte, taşıma düğmeleri tam ortada, bölüm solda, hız/⋯ sağda
+ * Renk yalnız palet tokenı. Dokunmatik ölçüler (sesli.css ≥44 px kuralları) korunur: masaüstü ölçüleri ince işaretçiye özel.
+ * Başarım: backdrop-filter yok (altında kayan PDF tuvali var), geçişler yalnız renk/transform/opaklık.
+ */
+:root[data-v15='on'] .cd-root {
+  --ak-r: 18px;
+  --ak-golge: 0 1px 2px rgb(0 0 0 / .04), 0 8px 24px -16px rgb(0 0 0 / .18);
+  --ak-kolay: cubic-bezier(.2, .7, .2, 1);
+}
+
+/* ── 1. Paneller ── */
+:root[data-v15='on'] .cd-ders .cd-bolme { border: 0; border-radius: var(--ak-r); background: var(--color-white); box-shadow: var(--ak-golge); }
+:root[data-v15='on'] .cd-ders .cd-ayrac .cd-ayrac-tutamac { background: var(--color-line-2, var(--color-line)); opacity: .7; }
+:root[data-v15='on'] .cd-ders .cd-ayrac:hover .cd-ayrac-tutamac { opacity: 1; }
+
+/* ── Üst bar: başlık sakin, görünüm seçici belirgin ── */
+:root[data-v15='on'] .cd-ders .cd15-bas { gap: 8px; padding: 2px 0 10px; }
+:root[data-v15='on'] .cd-ders .cd15-ust { font-size: 12.5px; letter-spacing: .01em; }
+:root[data-v15='on'] .cd-ders .cd15-bas .v15-ib { border-radius: 12px; transition: background-color .15s, color .15s; }
+
+/* ── 2. Metin: okuma sütunu ── */
+:root[data-v15='on'] .cd-ders .cd-metin { padding: 6px 24px 40vh; }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-bolum { max-width: 68ch; margin-inline: auto; padding-top: 14px; }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-bolum-ad { top: -6px; margin: 0 0 8px; padding: 12px 0 8px; border-bottom: 0;
+  background: linear-gradient(var(--color-white) 78%, transparent); }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-p { margin: 2px -12px; padding: 10px 12px; border-radius: 14px; line-height: 1.72;
+  color: color-mix(in srgb, var(--color-ink-2) 82%, transparent); transition: background-color .28s var(--ak-kolay), color .28s var(--ak-kolay); }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-p:hover { background: var(--color-field); }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-p.is-on { color: var(--color-ink); box-shadow: none; border-radius: 14px;
+  background: color-mix(in srgb, var(--color-accent) 7%, var(--color-white)); }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-p .cd-giris { font-weight: 650; }
+:root[data-v15='on'] .cd-ders .cd-metin .cd-p .cd-madde { margin-top: .42em; }
+:root[data-v15='on'] .cd-ders .cd-metin mark.cd-cumle { border-radius: 6px; padding: 1px 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* okuma zemini seçilmişse (krem/gri/gece) kart rengi o zemine uyar */
+:root[data-v15='on'][data-cd-zemin] .cd-ders .cd-metin .cd-bolum-ad { background: inherit; }
+@media (max-width: 599px) {
+  :root[data-v15='on'] .cd-ders .cd-metin { padding-inline: 16px; }
+  :root[data-v15='on'] .cd-ders .cd-metin .cd-p { margin-inline: -8px; padding-inline: 8px; }
+}
+
+/* ── 3. PDF şeridi ── */
+:root[data-v15='on'] .cd-ders .cd-pdf-bar { gap: 4px; padding: 8px 8px 8px 14px; border-bottom: 1px solid var(--color-line-soft, var(--color-line)); }
+:root[data-v15='on'] .cd-ders .cd-pdf-bar .cd-ib { border: 0; background: transparent; color: var(--color-ink-2); transition: background-color .15s, color .15s; }
+:root[data-v15='on'] .cd-ders .cd-pdf-bar .cd-ib:hover:not(:disabled) { background: var(--color-field); color: var(--color-ink); }
+:root[data-v15='on'] .cd-ders .cd-pdf-bar .cd-pdf-sayfa { font-variant-numeric: tabular-nums; }
+:root[data-v15='on'] .cd-ders .cd-pdf-bar :is(.cd-cik-btn.cd-trm-btn, .cd-cik-btn.cd-gor-btn, .cd-cik-btn.cd-ciz-btn), :root[data-v15='on'] .cd-ders .cd15-pb:not(.is-on) { border-color: transparent; background: var(--color-field); }
+
+/* ── 4. Oynatıcı kapsülü ── */
+:root[data-v15='on'] .cd-dock .cd-tam.cd15-oyn { max-width: 860px; border: 1px solid var(--color-line-soft, var(--color-line)); border-radius: 22px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .05), 0 18px 44px -18px rgb(0 0 0 / .32); }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd-oynat.is-buyuk { background: var(--color-accent); color: var(--color-on-accent, #fff);
+  box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--color-accent) 70%, transparent); transition: transform .16s var(--ak-kolay), box-shadow .16s; }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd-oynat.is-buyuk:hover { transform: scale(1.05); }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd-oynat.is-buyuk:active { transform: scale(.95); }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd-ib { transition: background-color .15s, color .15s, transform .12s; }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-orta .cd-ib:hover:not(:disabled) { background: var(--color-field); color: var(--color-ink); }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-orta .cd-ib:active:not(:disabled) { transform: scale(.92); }
+:root[data-v15='on'] .cd-dock .cd15-oyn .cd-cubuk-dolu, :root[data-v15='on'] .cd-dock .cd15-oyn .cd-bparca > i { background: var(--color-accent); }
+
+/* Masaüstü (ince işaretçi, geniş ekran): taşıma düğmeleri tam ortada, bölüm adı solda, çıkmış · hız · ⋯ sağda */
+@media (min-width: 1025px) and (pointer: fine) {
+  :root[data-v15='on'] .cd-dock .cd-tam.cd15-oyn { gap: 6px; padding: 10px 18px 10px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-zaman { padding-right: 26px; column-gap: 10px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-zaman .cd-sure { font: 500 .74rem var(--font-sans); }
+  :root[data-v15='on'] .cd-dock .cd15-oyn :is(.cd-bparca, .cd-bparca.is-etkin) { height: 5px; border-radius: 3px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den { position: relative; min-height: 46px; gap: 8px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-orta { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); order: 0; gap: 6px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-orta .cd-ib { width: 38px; height: 38px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-orta .cd-ib svg { width: 19px; height: 19px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd-oynat.is-buyuk { width: 46px; height: 46px; margin-inline: 4px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd-oynat.is-buyuk svg { width: 20px; height: 20px; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-ad { order: -1; flex: 0 1 auto; max-width: calc(50% - 150px); font: 600 .84rem var(--font-sans); color: var(--color-ink); }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-den-ad:empty { display: none; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-cip { margin-left: auto; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd-hizs { margin-left: auto; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-cip ~ .cd-hizs, :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-cip + * { margin-left: 0; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-hiz { height: 34px; min-width: 52px; padding: 0 12px; border-radius: 999px; background: var(--color-field); color: var(--color-ink); font-weight: 650; }
+  :root[data-v15='on'] .cd-dock .cd15-oyn .cd15-daha-b { width: 36px; height: 36px; }
+}
+
+/* ── 5. Üst bar yapısı: sol (geri + başlık) · orta (görünüm seçici) · sağ (eylemler) ── */
+:root[data-v15='on'] .cd-ders .cd15-bas { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; column-gap: 12px; row-gap: 8px; }
+:root[data-v15='on'] .cd-ders .cd15-bas:not(:has(> .cd15-gor)) { grid-template-columns: minmax(0, 1fr) auto; }
+:root[data-v15='on'] .cd-ders .cd15-sol { display: flex; align-items: center; gap: 6px; min-width: 0; }
+:root[data-v15='on'] .cd-ders .cd15-eylem { display: flex; align-items: center; justify-content: flex-end; gap: 4px; min-width: 0; }
+:root[data-v15='on'] .cd-ders .cd15-gor { width: auto; grid-auto-columns: auto; gap: 2px; padding: 3px; border-radius: 999px; }
+:root[data-v15='on'] .cd-ders .cd15-gor > button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 34px; padding: 0 12px; border-radius: 999px;
+  white-space: nowrap; transition: background-color .18s, color .18s; }
+:root[data-v15='on'] .cd-ders .cd15-gor > button > svg { width: 16px; height: 16px; flex: none; }
+:root[data-v15='on'] .cd-ders .cd15-gor > button:hover:not([aria-checked='true']) { color: var(--color-ink); }
+:root[data-v15='on'] .cd-ders .cd15-gor > button[aria-checked='true'] { color: var(--color-accent); }
+/* dar masaüstü/tablet: yalnız seçili görünümün adı yazılır, ötekiler simge */
+@media (min-width: 768px) and (max-width: 1180px) {
+  :root[data-v15='on'] .cd-ders .cd15-gor > button:not([aria-checked='true']) { padding: 0 10px; }
+  :root[data-v15='on'] .cd-ders .cd15-gor > button:not([aria-checked='true']) > span { display: none; }
+}
+/* telefon: görünüm seçici başlığın altında tam genişlik ikinci satır (eski "sıradaki görünüme geç" düğmesi kalktı) */
+@media (max-width: 767px) {
+  :root[data-v15='on'] .cd-ders .cd15-bas { grid-template-columns: minmax(0, 1fr) auto; }
+  :root[data-v15='on'] .cd-ders .cd15-gor { display: grid; grid-column: 1 / -1; grid-row: 2; grid-auto-columns: minmax(0, 1fr); }
+  :root[data-v15='on'] .cd-ders .cd15-sol { grid-column: 1; grid-row: 1; }
+  :root[data-v15='on'] .cd-ders .cd15-eylem { grid-column: 2; grid-row: 1; }
+  :root[data-v15='on'] .cd-ders .cd15-gor > button { min-height: 38px; padding: 0 4px; font-size: 13px; }
+}
+@media (max-width: 767px) and (orientation: landscape) and (max-height: 520px) {
+  :root[data-v15='on'] .cd-ders .cd15-bas { grid-template-columns: minmax(0, 1fr) auto auto; }
+  :root[data-v15='on'] .cd-ders .cd15-gor { grid-column: 2; grid-row: 1; grid-auto-columns: auto; }
+  :root[data-v15='on'] .cd-ders .cd15-eylem { grid-column: 3; }
+  :root[data-v15='on'] .cd-ders .cd15-gor > button > span { display: none; }
+}
+/* slayt şeridi: dosya adı gürültü — sayfa göstergesi varken gizlenir (ipucu olarak kalır) */
+:root[data-v15='on'] .cd-ders .cd-pdf-bar .cd-pdf-ad:has(+ .cd-pdf-sayfa) { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-v15='on'] .cd-ders .cd-metin .cd-p, :root[data-v15='on'] .cd-dock .cd15-oyn :is(.cd-oynat, .cd-ib) { transition: none; }
+}

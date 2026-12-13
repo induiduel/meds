@@ -40,7 +40,8 @@ export interface PdfDocViewProps {
   onLoaded?: (numPages: number) => void;
   onError?: (message: string) => void;
   /** width: sayfa genişliğe sığar; page: sayfanın tamamı görünür */
-  fit?: 'width' | 'page';
+  /** 'yatay' (H836): yatay sayfa (slayt) bölmeye tam sığar, dikey sayfa (not, A4) genişliğe yayılır */
+  fit?: 'width' | 'page' | 'yatay';
   /** Ek döndürme (0/90/180/270) */
   rotation?: number;
   /** Solda küçük sayfa önizlemeleri */
@@ -337,7 +338,7 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
   const scaleOf = (i: number) => {
     const d = dims[i];
     if (!d) return 1;
-    const base = fit === 'page' ? Math.min(avail / d.w, availH / d.h) : avail / d.w;
+    const base = fit === 'page' || (fit === 'yatay' && d.w > d.h) ? Math.min(avail / d.w, availH / d.h) : avail / d.w;
     return base * zoom;
   };
   const ekOf = (i: number) => (!rot && ekAlt?.[i + 1]?.h) || 0;

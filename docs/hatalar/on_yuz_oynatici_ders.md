@@ -253,3 +253,33 @@
 - **Kök neden (güçlü aday; kesin mekanizma kanıtlanmadı):** API alanı (`api.nofrostlife.com.tr`) kimlikli istekte tam.mp3 için 206 + audio/mpeg veriyor; aynı telefonda ve aynı yoldan küçük ek modül klipleri çalışıyor. Fark yalnız dosya: 19 MB'lık tek parça, açılışta kaldığı yere (ör. 31:40) Range ile atlama. Service worker (`sw.js` PAKET_SES_RE) bu yolu yakalayıp yeniden `fetch` ediyor. Dosyada "SW fetch Range/206 akışlarını kilitler/tamponlar" notu var; başka kökenden gelen no-cors medya isteğinde Range başlığı yeniden çekimde düşebiliyor. Masaüstü Chrome'da başka köken + SW koşulu taklit edildi ve sorun tekrarlanmadı. Telefon tarayıcısı görülemedi (Chrome eklentisi bağlı değildi, üretim sitesine anahtar girilmedi). Kesin mekanizma kanıtlanmadı.
 - **Çözüm:** Kanıtlanmış yola geçildi. `pdf_anlatim.py ses` bölüm kliplerini de `data/ek_moduller/ses/<m>/bNN.mp3` olarak sunuyor (28 klip, ≤1,3 MB, `?v=<bölüm özeti>`). Oynatıcı tek `<audio>`'da bölüm bölüm çalıyor, bitince sonrakine geçiyor. Genel zaman = `bas` + klip içi saniye. Sarma ve kaldığı yer ilgili klibin içinde yapılıyor; kapı bölüm klibi eksikse HATA veriyor. tam.mp3 diskte kalıyor ama kullanılmıyor.
 - **Önleme:** Telefonda çalacak uzun ses tek büyük dosya olarak verilmez; sitenin çalışan medya yolundaki boyutta (klip/bölüm) parçalanır. Service worker'ın yakaladığı yollara büyük Range akışı konmaz. Telefonda çalmayan medya, çalışan kardeş yolla karşılaştırılarak daraltılır.
+
+## H833 — Sesli ders açılışı sıralı istek zinciriyle gecikiyordu; telefonda küçük dokunma hedefleri kalmıştı (2026-12-14)
+- **Belirti:** Ders adresle açılınca metin/PDF geç geliyordu; her ders açılışında kullanılmayan 125 KB veri iniyordu. Telefonda konum çubuğu 28 px, ders içi soru/PDF şeridi/bölme düğmeleri 32–34 px, hız penceresi düğmeleri 30–34 px.
+- **Kök neden:** (1) Ayrıntı isteği ekran parçası inip çizildikten sonra başlıyordu (ana paket → parça → çizim → istek). (2) PDF deste bilgisi PDF bölmesi bağlanınca isteniyordu (metnin çizimi kadar bekliyordu). (3) `araResimVeri.ts` 22 dersin verisini `eager` içe aktarıyordu. (4) H602/H111q sonrası eklenen düğmelere dokunma alanı verilmemişti.
+- **Çözüm:** `App.tsx` açılış rotasında `cdDetayGetir` + `CanliDersView` parçası paralel; `cdDetayGetir` içinde `resolveDeckPdf` ve ders başına `araResimYukle` (tembel parça); listede `dersAc` isteği gezinmeden önce başlatır. Yerel ölçüm: ayrıntı 177→131 ms, deste bilgisi 451→232 ms, PDF ilk bayt 782→449 ms. `sesli.css` sonunda `(pointer: coarse)` bloğu: sözde öğeyle ≥42 px.
+- **Kural:** Adresten bilinen veri, ekran parçası beklenmeden rota çözülürken istenir; ders başına veri `import.meta.glob` ile `eager` alınmaz. Sesli ders ekranına eklenen her düğmenin dokunma alanı ≥40 px olur.
+
+## H834 — "Bağlantın yavaş" sorusu hızlı bağlantıda, ders açılır açılmaz çıkıyordu (2026-12-14)
+- **Belirti:** Ses anında yüklendiği hâlde (65 sn tampon) ders açılınca "Bağlantın yavaş, ses yüklenmekte zorlanıyor" sorusu çıkıyordu.
+- **Kök neden:** `kaynakKur` soruyu `navigator.connection.effectiveType === '3g'` / `downlink < 1` tahminiyle açıyordu; bu değer tünel, VPN ya da yüksek gecikmeli hızlı hatta da "3g" gelir. Metin ise ölçülmemiş bir takılmayı kesin gibi söylüyordu.
+- **Çözüm:** Açılışta yalnız kesin işaretle sorulur (`kesinYavas`: veri tasarrufu açık ya da 2G). Tahminî yavaşlıkta gerçek ilk takılma (≥2 sn) beklenir. Metin: "Bağlantın yavaş görünüyor."
+- **Kural:** `navigator.connection` tahmindir; kullanıcıya soru/uyarı ölçülen olaya (takılma) ya da kullanıcının açık tercihine (saveData) dayanır.
+
+## H835 — "Derste dinle" sonrası sekme arka plana geçerse ses sessiz kalabiliyordu (2026-12-14, kod incelemesi)
+- **Belirti (olası):** Check-up'tan "Derste dinle" ile açılan ders, ilk 0,4 sn içinde sekme değişirse ses düzeyi 0'da kalır.
+- **Kök neden:** `cdParagraftanCal` sesi `requestAnimationFrame` döngüsüyle yükseltiyordu; gizli sekmede kare gelmez, döngü yarıda kalır.
+- **Çözüm:** 700 ms sonra ses düzeyini kesin geri veren zamanlayıcı. Tarayıcıda yeniden üretilmedi; kod yolundan çıkarıldı.
+- **Kural:** Ses düzeyi/oynatma durumunu değiştiren geçiş yalnız `requestAnimationFrame`'e bağlanmaz; bitişi zamanlayıcıyla güvenceye alınır.
+
+## H836 — Dar ders alanında metin sütunu satıra 2–3 kelime sığdırıyordu (2026-12-14)
+- **Belirti:** 1024 px pencerede yan menü açıkken "İkisi" görünümünde metin sütunu ~215 px kalıyor, cümleler 2–3 kelimelik satırlara bölünüyordu; her paragrafın sağında 72 px boş şerit vardı.
+- **Kök neden:** (1) Yan yana/alt alta kararı pencere genişliğine (`min-width: 900px`) bakıyordu; yan menü açıkken ders alanı ~770 px'ti. (2) Yıldız + kopyala düğmeleri yan yana durduğu için paragrafa `padding-right: 72px` veriliyordu.
+- **Çözüm:** `CanliDersDers.tsx` kararı ders alanının kendi genişliğinden verir (`YAN_YANA_ENAZ` 860 px; alan `ResizeObserver` ile izlenir, yatay telefon istisnası sürer). Alt alta dizilimde `PdfDocView` `fit='yatay'`: yatay slayt bölmeye tam sığar, dikey sayfa genişliğe yayılır. Paragraf düğmeleri alt alta, şerit 38 px (`yildizli-paragraflar.css`). Başlık `text-wrap: pretty`.
+- **Kural:** Bölme/dizilim kararı pencereye değil bileşenin kendi alanına bakar; okuma sütununda kalıcı boş şerit ≤40 px.
+
+## H837 — Sesli derste dersin iskeleti ekranda yoktu; yapışkan bölüm başlığının içinden metin okunuyordu (2026-12-14)
+- **Belirti:** Öğrenci dersin kaç bölüm olduğunu, hangisinde olduğunu ve ne kadar kaldığını ancak oynatıcıdaki küçük menüyü açarak görüyordu. Telefonda metin kayarken bölüm başlığının üstüne alttaki satır biniyordu.
+- **Kök neden:** (1) Ekran iskeleti yalnız [slayt | metin] idi; bölüm listesi açılır menüde saklıydı. (2) `sesli-akis.css` yapışkan başlığa saydam biten geçiş zemini vermişti; alttan kayan satır geçişin içinde görünüyordu.
+- **Çözüm:** `CdBolumGezgin.tsx` + `styles/v15/sesli-gezgin.css`: ders alanı ≥1180 px ise gövdenin solunda bölüm sütunu (süre, dinlenen işareti, okunan bölümün içi ilerleme, ders yüzdesi + kalan dakika); dar alanda/telefonda üst bardaki "Bölüm 3 / 7" düğmesi aynı listeyi çekmece açar. Sütun gizlenebilir (`medsoru_cd_gezgin`). Gövde `.cd-sahne` ile sarıldı; yan yana/alt alta kararı sütundan kalan gövde genişliğinden. Yapışkan başlık zemini opak.
+- **Kural:** Oynatıcı durumuna seçiciyle abone ol (yüzde, dakika, dilim); `s.t`'yi ham okuyan bileşen kare başına çizilir. Yapışkan başlığa saydam zemin verilmez.
