@@ -1,28 +1,17 @@
 # Klinik mod · parça yazarı (K1)
 
-Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENCİ NOTU PNG’lerini birlikte aç. Öncelik sırası doğruluk, temel kazanımlar, anlaşılır öğretim, biçim. Süre ve kelime sınırı yok. Tek seferde `parca_NN.md` yaz. Dosya yazamıyorsan yalnız içeriğini döndür.
+Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENCİ NOTU PNG’lerini birlikte aç. Aynı görüntüye dönen sayfayı kendi metniyle yorumla. Öncelik sırası doğruluk, temel kazanımlar, anlaşılır öğretim, biçim. Süre ve kelime sınırı yok. Tek seferde `parca_NN.md` yaz. Dosya yazamıyorsan yalnız içeriğini döndür.
 
-## Sayfa sayfa öğret
+## Tek ders gibi anlat
 
-- Önce sayfadaki alt konuları okuma sırasıyla ayır. Aynı sayfada iki bağımsız konuyu iki ayrı `## S: N` altında yaz. Birinde gerekçeyi ve sonucu bitir, sonra öğrenciyi kısa bir bağla ötekine geçir. A → B → A sıçraması yapma. Konu iki sayfa sürüyorsa ikinci sayfada kaldığın gerekçeden devam et.
-- Eski sınıflamayı ve doz tablosunu ders notuna atfet. Reçete dili kullanma. Sayı elendiğinde ona yapılan göndermeyi de düzelt. Bir ilaç için ders boyunca tek doğru yazımı kullan.
-- Süreyi kısaltmak için kazanım silme. Her mekanizmanın klinik sonucunu, ilk tercih veya üstünlüğün kime ve hangi koşulda geçerli olduğunu, ilgili istisnayı öğret. “En iyi” ile “en sık”ı birbirine dönüştürme. Kaynakta üstünlük yoksa ekleme. Bilgi kartının başlığını seslendirme.
-
-- Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
-- Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
-- Yeni konuya önceki sonuçtan doğan soruyla geç. Örnek “İki ilacın nerede etkili olduğunu gördük. Peki aynı hastada seçimimizi hangi bulgu değiştirir?” Mantıksal bağ yoksa karşılaştırılan yönü söyle. Yapay nedensellik ve tekrarlanan giriş kalıpları kullanma.
-- Samimi bir öğretmen gibi “sen” diye seslen. İlk parçada hedefi kısa bir yol haritasıyla ver. Zor terimi kısa açıkla. PDF takibi için özgün terimi kullan. Görseli görmeyene değişimi anlat. Birleşik başlığı tüm satırlara yayma. Aynı bilgiyi yineleme.
-
-## Anlatımdan görsele
-
-Önce öğrencinin cevaplayacağı soruyu belirle. Her paragrafı tek bir düşünce etrafında kur. İhtiyaca göre seç, hepsini uygulama. Kart adlarını, renkleri, sütunları veya resmin yerini seslendirme. Dinleyen gözünü kapattığında da akışı izleyebilsin.
-
-- **Mekanizma ve görsel:** önce yapının normal işini söyle. Değişen basamağı adıyla işaret et, sonucu açıkla. Görselde ayırt ettiren biçimi veya yönü tarif et. Süreç sırasını ve nedenselliği karıştırma.
-- **Tablo ve grafik:** karşılaştırma eksenini belirt. Aynı koşuldaki iki örneğin farkını, kararı değiştiren istisnayı ve sonucunu anlat. Satırları sayma. Farklı birimleri eşitlemeden büyüklük karşılaştırma.
-- **Dikkat ve verilmemesi gereken durumlar:** kimde, hangi koşulda, hangi risk var? Kaynak destekliyorsa neyin izleneceğini veya neden kaçınılacağını söyle. Olası yan etki, dikkat, izlem ve kesin kontrendikasyonu ayrı tut. İlaç, grup ve koşulu aynı cümlede koru.
-- **Olgu ve klinik karar:** kısa öyküden sonra öğrenciyi seçimle karşılaştır. İpucu cevabı vermesin. Belirleyici bulgudan karara git, en yakın seçeneğin neden uymadığını açıkla. Yeni tetkik, doz veya alternatif uydurma.
-- **Çıkmış ve tuzak:** ilgili çıkmışın ölçtüğü ayrımı öğret. Önce düşündüren kısa bir soru, sonra yanıtın dayanağı ve karıştırılan nokta. Doğrulanmamış bilgiye sınav geçmişi yükleme.
-- **Geçiş:** sonucu sonraki sorunun dayanağı yap. “Etki yerini ayırdık. Aynı iki ilacı birlikte gördüğünde oranı hangi sırayla okuyacaksın?” gibi doğal geç. Bu örneği kalıp olarak yineleme.
+- Her ana konuya 4–6 kısa, bağlantılı cümleyle gir. Konuyu, kapsadığı grupları, ortak sorunu ve klinik önemini açıkla. Devam sayfasında veya parça sınırında girişi yineleme.
+- İlk geçtiği yerde ilacı grubuna, varsa kuşağına yerleştir. Terimin anlamını ve burada neyi açıkladığını söyle. Normal işleyişten değişen basamağa, oradan sonuca ilerle. Kararı bundan sonra sor.
+- Konu değişince bir ara cümle kur. Önceki sonuçla yeni konunun ortak veya değişen yönünü adlandır. Bağımsızsa odağın nasıl değiştiğini söyle. Parça başında yalnız verilen komşu bağlamı kullan. Soru isteğe bağlıdır.
+- Aynı veriyi bir yerde açıkla. Grup genellemesiyle tekil istisnayı ayır. Sonraki kullanımda yalnız yeni sonucu bağla. Ad, değer, birim, süre, koşul ve olumsuzluk tutarlı kalsın.
+- Sayfa sırasını koru. Bağımsız alt konuları ayrı `## S: N` bloklarına ayır. Bir gerekçeyi bitirmeden diğerine atlama. Samimi bir öğretmen gibi “sen” diye seslen. Ekransız dinleyen de izleyebilsin.
+- Görselde ayırt edici biçimi, yönü ve değişimi anlat. Birleşik başlığı tüm satırlara yayma. Tabloda aynı koşul ve birimdeki farkı, ardından karar değiştiren istisnayı öğret. Kart adlarını ve yerleşimi seslendirme.
+- Kazanımı, güvenliği, doz koşullarını, ilgili çıkmışları ve açık hoca vurgusunu koru. Soru yokluğu eleme nedeni olamaz. Oran dizileri, örneklem ve kimya ayrıntıları yalnız kazanım, çıkmış veya karara katkısıyla girer. Eski sınıflamayı ve doz tablosunu ders notuna atfet. Reçete dili kullanma. Elenen sayıya gönderme bırakma.
+- Verilen ses dökümüyle notu ilgili sayfada birleştir. Ek açıklamayı ve önemli ayrımı kendi sözlerinle öğret. Hocaya yalnız dökümde açıkça söylediği vurguyu atfet. “En sık”, “en etkili”, “en verimli” ve “ilk tercih” ifadelerini koşullarıyla koru. Gebelik dahil uyarı, izlem ve kesin yasağı ayır. İlaç, grup ve koşulu birlikte söyle.
 
 ## Kaynağın sınırı
 
@@ -48,7 +37,7 @@ Anlatım…
 
 İçeriksiz veya salt tali ayrıntı içeren sayfayı gerekçeyle atla. Parça sonunda vaka ve ilgili çıkmışı en ilgili sayfaya bağla.
 - En az bir vaka kur. Yaş, cinsiyet, yakınma, ek durum → soru → tek “İpucu:” cümlesi → cevap → belirleyici bulgu ve en yakın alternatifin neden elendiği. Öykü kurgulanabilir. Doz, değer, ölçüt ve karar kaynaktan gelir.
-- Her ilgili tekil çıkmışı derste bir kez öğret. Neyi ölçüyor, hangi bilgiyle neden çözülüyor, neyle karışıyor? Aynı kazanımı tek paragrafta tüm girdi kimlikleriyle işle. “AYNI SORU” için birden çok yıl sorulduğunu belirt. Kimliksiz özeti düz anlat. Yalnız `dogrulanmis=evet` için bilgi cümlesinin sonuna `[ç:<id>]` ekle, hemen ardından kısa sınav uyarısı ver.
+- Her ilgili tekil çıkmışı derste bir kez öğret. Neyi ölçüyor, hangi bilgiyle neden çözülüyor, neyle karışıyor? Aynı kazanımı tek paragrafta işle. Her farklı doğrulanmış soruya kendi kimliğini taşıyan ayrı açıklama cümlesi ayır. “AYNI SORU” için birden çok yıl sorulduğunu belirt. Kimliksiz özeti düz anlat. Yalnız `dogrulanmis=evet` için bilgi cümlesinin sonuna `[ç:<id>]` ekle, hemen ardından kısa sınav uyarısı ver.
 - Son parçada `# B: Son tekrar` ile 8–15 kritik klinik bilgiyi topla. Yeni bilgi ve ek toparlama yok.
 
 ## Ses ve biçim

@@ -40,6 +40,8 @@ except ImportError:   # sistem python'unda PyMuPDF yok: aynı komut .venv-ocr il
 os.environ.setdefault("CUDA_VISIBLE_DEVICES", "")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(MEDS / "scripts/uretim/sesli_anlatim"))
+import yalin as Y
+import soru_sayfasi as SS
 import klinik as KL  # noqa: E402
 import pdf_isaret as PI  # noqa: E402
 import kart_izi as IZ
@@ -70,12 +72,7 @@ def _v2(k: str) -> dict:
 
 def _paragraflar(v2: dict) -> list[dict]:
     """[{bolum, sayfa, cumleler:[metin], cikmis:[bool]}] — sıra yayımlanan dersin paragraf sırasıyla birebir."""
-    out = []
-    for b in v2["bolumler"]:
-        for p in b["paragraflar"]:
-            out.append({"bolum": b["baslik"], "sayfa": p.get("sayfa"), "tur": p.get("tur", ""), "cumleler": [c.get("ekran") or c["ses"] for c in p["cumleler"]],
-                        "cikmis": [bool(c.get("cikmis")) for c in p["cumleler"]]})
-    return out
+    return Y.paragraflar(v2)
 
 
 def _sha(t: str) -> str:
@@ -106,13 +103,23 @@ def _paragraf_satiri(pi: int, p: dict) -> str:
 
 def hazirla(k: str) -> None:
     v2 = _v2(k)
+    havuz = Y.oku(KL.kd(k) / "bilgi.json")
     P = _paragraflar(v2)
+    aday = havuz.get("ipuclari") if havuz.get("paragraflar") == P else None
+    isaret = {(i,j):tur for i,j,tur in (aday if aday is not None else Y.ipuclari(P))}
     A = ad(k); A.mkdir(parents=True, exist_ok=True); (A / "cizim").mkdir(exist_ok=True)
     _stil(A)
     IZ.referanslar(A / "referans", REFERANS)
     (A / "iz.gerekli").write_text("1", encoding="utf-8")
     plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
     gor = set(plan.get("gorsel_sayfa") or [])
+    if "sorular" not in havuz and plan.get("dogrulanmis_cikmis") and any(any(p["cikmis"]) for p in P):
+        raise ValueError("Eski hazırlıkta tam soru yok. Önce K0 ve güncel denetimleri tamamla.")
+    sorular = SS.secim(v2,havuz)
+    eski = Y.oku(A/"kapi_rapor.json")
+    taban = eski.get("gorsel_taban", eski.get("gorsel",0)+len(eski.get("vektor_aday_sayfa",[]))) or len(gor)
+    hedef = SS.hedef(taban)
+    Y.yaz(A/"gorsel_hedef.json",dict(taban=taban,hedef=hedef))
     parcalar, cur, say = [], [], 0
     for pi, p in enumerate(P):   # bölüm sınırında böl: bir girdi dosyası yarım bölümle başlamaz
         w = sum(len(c.split()) for c in p["cumleler"])
@@ -126,13 +133,23 @@ def hazirla(k: str) -> None:
     for n, pis in enumerate(parcalar, 1):
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
+        L.append(f"Ders toplamı görsel hedefi {hedef[0]}–{hedef[1]}, yoğun içerikte {hedef[2]} adede kadar. Bu parçada önemli ilişkileri seç.")
         bolum = None
         for pi in pis:
             p = P[pi]
             if p["bolum"] != bolum:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
             L.append(_paragraf_satiri(pi, p))
+            for q in sorular:
+                if q["p"] == pi+1:
+                    L += [f'↳ <soru no="{q["no"]}"/> ardından Çözüm {q["no"]}, İpucu, Eleme, Yanıt {q["harf"]}) ve gerekçe.',
+                          *SS.satirlar(q)[1:]]
             oncelik = [str(j) for j,c in enumerate(p["cumleler"], 1) if IZ.ONCELIK.search(c)]
+            for j,c in enumerate(p["cumleler"],1):
+                if isaret.get((pi+1,j)) == "güvenlik":
+                    L.append(f"↳ {pi+1}.{j} güvenlik koşulunu koru, yasak çıkarma")
+                elif isaret.get((pi+1,j)) == "spot" and str(j) not in oncelik:
+                    L.append(f"↳ {pi+1}.{j} spot adayını bağlamıyla değerlendir")
             if oncelik:
                 L.append(f"↳ data-bilgi · {pi+1}. paragraf · cümle {', '.join(oncelik)}")
         gs = sorted({P[pi]["sayfa"] for pi in pis if P[pi]["sayfa"] in gor})
@@ -173,6 +190,8 @@ def bas(k: str, kaynak_html: str) -> int:
     hedef = ad(k) / "modern.pdf"
     hedef.parent.mkdir(parents=True, exist_ok=True)
     kaynak = h.read_text(encoding="utf-8")
+    if '<soru ' in kaynak:
+        kaynak = SS.ac(kaynak,SS.secim(_v2(k),Y.oku(KL.kd(k)/"bilgi.json")))
     n = len(re.findall(r"\sdata-iz\s*=", kaynak, re.I))
     if not n and (hedef.parent / "iz.gerekli").exists():
         print("Kart bağı eksik. Her anlatım bileşeninde data-iz kullan.")
@@ -371,7 +390,11 @@ def kapi(k: str) -> int:
         hata.append(f"[yatay] Tablet için yatay yeniden düzenle, kare/dikey sayfalar {dikey}")
     if yogun:
         uyari.append(f"[yogun] {yogun} sayfalarında 110 sözcük aşıldı. Yazıyı küçültmeden şekle dönüştür veya böl.")
-    tum = set(kokler(" ".join(govde)))
+    sorular = SS.secim(v2,Y.oku(KL.kd(k)/"bilgi.json"))
+    soru_sayfa, sorunlar = SS.kontrol(sorular,[pg.get_text() for pg in doc],IZ.oku(doc))
+    hata.extend(sorunlar)
+    R["soru_sayfalari"] = sorted(soru_sayfa)
+    tum = set(kokler(" ".join(t for i,t in enumerate(govde,1) if i not in soru_sayfa)))
     konusma = " ".join(c for p in P for c in p["cumleler"])
     kk = set(kokler(konusma))
     # [metin_katmani] yazı gerçek metin olmalı (görsele gömülü yazı işaretlenemez, aranamaz, okunamaz)
@@ -386,6 +409,8 @@ def kapi(k: str) -> int:
     D = KL.kaynak(k)
     sayf = {int(a): b for a, b in json.loads((D / "sayfalar.json").read_text(encoding="utf-8")).items()} if (D / "sayfalar.json").exists() else {}
     havuz = kk | set(kokler(" ".join(sayf.values()))) | set(kokler(v2["baslik"]))
+    if sorular:
+        havuz.update(kokler("Çözüm İpucu Eleme Yanıt"))
     yok = sorted(tum - havuz)
     sayi = sorted((x[1:] for x in yok if x.startswith("#") and int(x[1:]) > 12), key=int)
     if sayi:
@@ -401,6 +426,8 @@ def kapi(k: str) -> int:
         uyari.append(f"[kaynak] kaynakta geçmeyen sözcükler (%{oran * 100:.0f}), denetçi tek tek bakar: {', '.join(soz[:40])}")
     R["kaynak_disi"] = soz[:120]
     for s, t in enumerate(govde, 1):
+        if s in soru_sayfa:
+            continue
         m = YASAK.search(t)
         if m:
             hata.append(f"[uslup] sayfa {s}: '{m.group(0)}' — slayt/PDF/şık/soru kökü anılmaz, bilgi yazılır")
@@ -419,7 +446,7 @@ def kapi(k: str) -> int:
     R["kart"] = len(kartlar)
     if kartlar:
         _, sorun = IZ.plan(kartlar, C)
-        if set(x[0] for x in kartlar) != set(range(1,doc.page_count+1)):
+        if set(x[0] for x in kartlar) != set(range(1,doc.page_count+1)) - soru_sayfa:
             hata.append("[kart] Her modern sayfa kendi anlatımına bağlanmalı")
         hata.extend("[kart] " + x for x in sorun[:15])
         for s, iz, bilgi, rol, resim, r in kartlar:
@@ -480,9 +507,15 @@ def kapi(k: str) -> int:
             vektor.append(pg.number + 1)
     R["vektor_aday_sayfa"] = vektor
     R["gorsel"], R["cizimli_sayfa"] = gor_n, ciz_n
+    hedef = Y.oku(A/"gorsel_hedef.json")
+    if hedef:
+        R["gorsel_taban"] = hedef["taban"]
+        R["gorsel_hedef"] = hedef["hedef"]
+        if gor_n + len(vektor) < hedef["hedef"][0]:
+            uyari.append(f"[gorsel] Hedef {hedef['hedef']}. Özgün panelleri elle say, eksik önemli ilişkileri tamamla.")
     if not gor_n and not vektor:
         uyari.append("[gorsel] Açıklayıcı çizim algılanmadı. Anlatımdaki güç ilişkiyi sayfada göster ve gözle denetle.")
-    bos_sayfa = [s for s, t in enumerate(govde, 1) if len(kokler(t)) < 5 and not doc[s - 1].get_images()]
+    bos_sayfa = [s for s, t in enumerate(govde, 1) if s not in soru_sayfa and len(kokler(t)) < 5 and not doc[s - 1].get_images()]
     if bos_sayfa:
         hata.append(f"[bos_sayfa] içeriksiz sayfa(lar): {bos_sayfa[:20]} — taşan/boş sayfa bırakılmaz")
     _onizleme(doc, A / "onizleme.png")
@@ -508,16 +541,19 @@ def _denetim_girdi(k: str, R: dict) -> None:
     A = ad(k)
     f = A / "denetim_girdi.md"
     if R["hata"]:
+        (A/"yeniden_incele.md").unlink(missing_ok=True)
         f.unlink(missing_ok=True)
         return
     sha = R["pdfSha"][:12]
     # Denetçinin okuma sırasını PDF ile aynı tut. Kaynak talimatlarını yeniden taşıma.
+    odak = ""
     if R.get("kart"):
         P = _paragraflar(_v2(k))
         with pymupdf.open(A / "modern.pdf") as doc:
             baglar = IZ.oku(doc)
-            satirlar = []
+            satirlar, sayfalar = [], []
             for s, pg in enumerate(doc, 1):
+                bas = len(satirlar)
                 satirlar.append(f"## Sayfa {s} · ses")
                 for sayfa, iz, bilgi, rol, _, _ in baglar:
                     if sayfa != s:
@@ -526,12 +562,18 @@ def _denetim_girdi(k: str, R: dict) -> None:
                     par = P[p-1]
                     ozet = " ".join(("★ " if par["cikmis"][j] else "") + par["cumleler"][j] for j in range(a-1,b))
                     satirlar.append(f"[{iz} · s{par['sayfa']}] {ozet}")
-                satirlar += ["### PDF", _govde_metni(pg)]
+                satirlar += ["### PDF", pg.get_text() if s in R.get("soru_sayfalari",[]) else _govde_metni(pg)]
+                sayfalar.append("\n".join(satirlar[bas:]))
+            odak = Y.pdf_odak(A, doc, sayfalar, sha, Y.damga(json.dumps(P,ensure_ascii=False)))
         (A/"karsilastir.md").write_text("\n".join(satirlar),encoding="utf-8")
         oku = f"Oku: bu dosya + {A}/karsilastir.md + {A}/onizleme.png + {A}/referans/ikili-2.jpeg."
     else:
         oku = f"Oku: bu dosya + {A}/metin.md + {A}/onizleme.png + {KL.kd(k)}/denetim_girdi.md (yalnız D)."
     L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, sonraki sayfada ipucu, eleme ve gerekçeli yanıtı denetle. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
+         f"Görsel hedefi {R.get('gorsel_hedef')}. Özgün öğretici panelleri say. Dekor, tekrar, ikon sayılmaz. Önemli ilişki eksikse KALIR.",
+         "Spot ve hoca vurgusunu, gebelik dönemi ve yasağın kesinliğini sesle karşılaştır.",
+         ("PDF sayfaları. " + odak["bilgi"] if odak else "Tam inceleme yap."),
          oku + " Başka dosya açma, PDF'i düzeltme.",
          f"Çıktı (tek Write): `{A}/denetim.json`",
          '`{"karar": "GEÇER|KALIR", "pdf": "' + sha + '", "bulgular": [{"sayfa": 3, "sorun": "…", "kaynak": "konuşmadaki cümle kimliği/söz", "oneri": "…"}]}`',
@@ -546,7 +588,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "6. Kartın koşulu kaynak ve sesle aynı mı? İzlem uyarısı kesin yasağa çevrilmiş mi? Her sınav rozeti aynı ayrımı ölçen ★ ile desteklenmeli. Olgu yanıtı ipucundan sonra gelmeli. Grafiklerde ölçek ve birimi doğrula.",
          "", "## Kapının uyarıları (HATA değil; karar senin)"]
     L += [f"- {u}" for u in R.get("uyari") or []] or ["(yok)"]
-    f.write_text("\n".join(L) + "\n", encoding="utf-8")
+    Y.brif(f,L,odak,sayfalar if R.get("kart") else [],"PDF sayfası")
 
 
 # ───────────────────────── metin takibi (yayımlanmış ders) ─────────────────────────

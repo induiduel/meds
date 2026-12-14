@@ -1,6 +1,6 @@
 # Aşama kuralları — anlatim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 41 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 44 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H2 — Türkçeye uymayan ifade ve iç etiketler (2026-10-18)
 - **Kurul 2'de doğrusu:** Doğal, eksiksiz, anlaşılır Türkçe; çeviri mecaz ve iç etiket yok; tam cümle.
@@ -163,4 +163,16 @@
 
 ### H859 · ASTRA aktarım
 - **Kural** — Düzeltilen paragrafı iki komşusuyla oku. Yardım kapsamını ve bağımsız denetimi son metinde yinele.
+
+
+### H860 · Kopuk anlatım ve bağlamsız spotlar
+- **Kural** — K5’te komşu cümleleri, K5c’de koşul ve kesinliği denetle. Riskten yasak çıkarma.
+
+
+### H861 · Klinik bağlam tekrarı ve döküm kaybı
+- **Kural** — Bağlam kayıpsa tam incele. Kapsamı azaltma, eski onayı taşıma. İki güncel denetimi K6 öncesi doğrula.
+
+
+### H862 · Modern PDF çıkmış sayfası
+- **Kural** — Eksik seçenek, sızan yanıt veya kopuk çözümle geçme. Özgün açıklayıcı görselleri say.
 

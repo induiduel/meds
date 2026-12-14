@@ -31,6 +31,7 @@ while not (_d / "kok.py").exists() and _d != _d.parent:
     _d = _d.parent
 if str(_d) not in _sys.path:
     _sys.path.append(str(_d))
+from hat.klinik_mod import yalin as Y, soru_sayfasi as SS
 import kok as _kok  # noqa: E402
 
 import argparse, collections, hashlib, json, os, re, subprocess, sys
@@ -118,7 +119,9 @@ def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> tuple[dict
     if not f.exists():
         return {}, {}
     seg = [x["metin"].strip() for x in json.loads(f.read_text(encoding="utf-8")).get("segmentler", [])]
-    seg = [x for x in seg if len(x.split()) > 2 and not re.match(r"(MÜZİK|İzlediğiniz için)", x)]
+    # Kısa olumsuzlukları ve vurgu tekrarlarını koru. Yalnız bağımsız dolgu kayıtlarını ele.
+    seg = [x for x in seg if x and not re.fullmatch(
+        r"(?:\[?müzik\]?|izlediğiniz için teşekkürler|sesim geliyor mu|mikrofon açık mı)[?.! ]*", x, re.I)]
     pen, cur = [], []
     for x in seg:
         cur.append(x)
@@ -129,16 +132,20 @@ def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> tuple[dict
     pk = [_kokler(" ".join(sayf[s] for s in ss)) for ss in parca]
     out: dict[int, list[str]] = collections.defaultdict(list)
     olcu = {"kelime": sum(len(p.split()) for p in pen), "eslesmeyen": 0, "tavan": 0}   # yazara gitmeyen hoca sözü (kelime)
+    kalan = []
     for p in pen:
         kk = _kokler(p)
         sk = [len(kk & x) for x in pk]
         i = max(range(len(pk)), key=lambda j: sk[j])
         if sk[i] < 4:
+            kalan.append(("eşleşmedi",p))
             olcu["eslesmeyen"] += len(p.split())
         elif sum(len(y.split()) for y in out[i]) >= ust:
+            kalan.append((f"parça {i+1} sınırı",p))
             olcu["tavan"] += len(p.split())
         else:
             out[i].append(p)
+    (K / "dokum_kalan.md").write_text("\n".join(f"- {neden}: {p}" for neden,p in kalan), encoding="utf-8")
     return {i: "\n".join(v) for i, v in out.items()}, olcu
 
 
@@ -218,8 +225,8 @@ def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]
         kopya = [x["id"] for _, x in g if x["id"] != q["id"]]
         yillar = sorted({str(x.get("examYear")) for _, x in g if x.get("examYear")})
         dogru = next((o["text"] for o in q.get("options", []) if o.get("isCorrect")), q.get("correctAnswer"))
-        out.append({"id": q["id"], "yil": q.get("examYear"), "kok": q.get("stem", "")[:400], "cevap": dogru,
-                    "siklar": [o.get("text", "")[:120] for o in q.get("options", [])], "dogrulanmis": q["id"] in dogrulanmis,
+        out.append({"id": q["id"], "yil": q.get("examYear"), "kok": q.get("stem", ""), "cevap": dogru, "pdf": SS.kayit(q),
+                    "siklar": [o.get("text", "") for o in q.get("options", [])], "dogrulanmis": q["id"] in dogrulanmis,
                     "kopyalar": kopya, "yillar": yillar, "kopya_dogrulanmis": [x for x in kopya if x in dogrulanmis],
                     "terimler": sorted(gov[q["id"]] & terim)[:8]})
     return out
@@ -266,7 +273,7 @@ def _komsu(sayf, ss):
     if once is None and sonra is None:
         return ""
     return "Geçiş bağlamı (yalnız yön, bilgi ekleme): " + " · ".join(
-        f"{ad} s{n}: {' '.join(sayf[n].split())[:90]}" for ad, n in
+        f"{ad} s{n}: " + (" ".join(sayf[n].split())[-240:] if ad == "önce" else " ".join(sayf[n].split())[:160]) for ad, n in
         (("önce", once), ("sonra", sonra)) if n is not None)
 
 
@@ -326,27 +333,29 @@ def hazirla(k: str) -> None:
     sik = _sik(sayf)
     icindekiler = "\n".join(f"- s{s}: {' '.join(sayf[s].split())[:90]}" for s in sorted(sayf))
     (K / "icindekiler.md").write_text(f"# {v1['baslik']} — sayfa dizini (bağlam; tekrar anlatma)\n{icindekiler}\n", encoding="utf-8")
+    havuz = []
     for i, ss in enumerate(parca, 1):
+        veri = Y.kaynak_parca(K, ss, sik, gor_atom, gsay, notlar, hoca.get(i-1, ""), pc.get(i-1, []))
+        havuz.append(veri)
         L = [f"# Parça {i}/{len(parca)} · {v1['baslik']} · sayfa {ss[0]}–{ss[-1]}",
              f"Çıktı: {K}/parca_{i:02d}.md  (talimat + biçim: docs/KLINIK_YAZAR.md; tam KLINIK_MOD.md okunmaz).",
              _komsu(sayf, ss),
              "İlk parça dersin girişini, son parça 'son tekrar' bölümünü de yazar." if len(parca) > 1 else "Tek parça: giriş + son tekrar da senin.",
              ""]
-        for s in ss:
-            L.append(f"## Sayfa {s}")
-            L.append(sik[s] or "(metin yok)")
-            if gor_atom.get(s):
+        for sayfa in veri["sayfalar"]:
+            s = sayfa["s"]
+            L.extend([f"## Sayfa {s}", sayfa["metin"] or "(metin yok)"])
+            if sayfa["atom"]:
                 L.append("Görsel içerik (değerlendirmede görüntüden okundu):")
-                L += [f"  - {x}" for x in gor_atom[s]]
-            if s in gsay:
-                L.append(f"GÖRSEL VAR → klinik ve sınav açısından değerlendir: {K}/gorsel/s{s:02d}.png")
-            if s in notlar:
-                L.append(f"ÖĞRENCİ NOTU (derste slayta elle yazılan pembe ekler) → dosyayı aç: {K}/ogrenci_not/not_s{s:02d}.png")
+                L += [f"  - {x}" for x in sayfa["atom"]]
+            for m in sayfa["medya"]:
+                hedef = m["yol"] if m["ilk"] == s else f"s{m['ilk']} ile aynı görüntü, burada da değerlendir"
+                L.append(f"{m['tur']} → {hedef}")
             L.append("")
-        if hoca.get(i - 1):
+        if veri["dokum"]:
             L.append("## Hocanın bu sayfalarda derste söyledikleri (ses dökümü; konuşma dili, yazım hatası olabilir)")
             L.append("Slayttaki bilgiyi açmak, örneklemek, sınav uyarısını almak için kullan. Dökümdeki anlaşılmaz yeri yazma.")
-            L.append(hoca[i - 1])
+            L.append(veri["dokum"])
             L.append("")
         qs = pc.get(i - 1, [])
         if qs:
@@ -362,6 +371,9 @@ def hazirla(k: str) -> None:
                 if a.get("tuzak"):
                     L.append(f"  Tuzak: {a['tuzak']}")
         (K / f"parca_{i:02d}.girdi.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    Y.yaz(K / "bilgi.json", dict(parcalar=havuz,
+        temsil={x:q["id"] for q in cik for x in q["kopya_dogrulanmis"]},
+        sorular={q["id"]:q["pdf"] for q in cik if q["dogrulanmis"]}))
     # denetçinin tek kaynak dosyası (H831): önceden oturumlar elle derliyordu, hazırlıkta yoksa K5 duruyordu
     # H840: kapı (konusma_v2.kaynak_sayfa/kaynak_metin) sayfayı "=== SAYFA N ===" damgasından okur; damgasız dosyada her paragraf
     # "sayfa N kaynakta yok" HATA'sı alıyordu. "## Sayfa N" başlığı denetçi için kalır, damga hemen önüne eklenir.
@@ -375,7 +387,7 @@ def hazirla(k: str) -> None:
             "cikmis_kumeleri": {q["id"]: q["kopyalar"] for q in cik}}
     (K / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{k}: {len(sayf)} sayfa → {len(parca)} parça, görsel sayfa {len(gsay)}, çıkmış {len(cik)} (doğrulanmış {len(dog)})")
-    if hoca_olcu.get("tavan"):   # parça tavanına takılan hoca sözü kaynak kaybıdır: sessiz geçilmez
+    if hoca_olcu.get("eslesmeyen") or hoca_olcu.get("tavan"):   # parça tavanına takılan hoca sözü kaynak kaybıdır: sessiz geçilmez
         print(f"[hoca] UYARI: hoca dökümünün {hoca_olcu['tavan']} kelimesi parça tavanına ({1400}) takıldı, yazara GİTMEDİ "
               f"(toplam {hoca_olcu['kelime']}; slaytla eşleşmeyen {hoca_olcu['eslesmeyen']})")
 
@@ -793,6 +805,7 @@ def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
     K, e = kd(k), etiket(k)
     f = K / "denetim_girdi.md"
     if rapor["hata"]:
+        (K/"yeniden_incele.md").unlink(missing_ok=True)
         f.unlink(missing_ok=True)
         return
     cikti = K / (f"denetim_{e}.json" if e else "denetim.json")
@@ -818,7 +831,8 @@ def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
          "Her bulgu kanıtlı: kimlik + sorunlu söz + kaynaktaki karşılığı. Biçim, imla, sayım kapıdan geçti; yeniden bakma.", ""]
     ks = rapor.get("kapsam_satir") or []
     kaynak = (K / "kaynak.md").read_text(encoding="utf-8")
-    (K / "denetim_kaynak.md").write_text(_isaretli_kaynak(kaynak,ks), encoding="utf-8")
+    isaretli = Y.kisa_kaynak(_isaretli_kaynak(kaynak,ks))
+    (K / "denetim_kaynak.md").write_text(isaretli, encoding="utf-8")
     L.append(f"## A. Kendi sayfasında zayıf eşleşen {len(ks)} aday. denetim_kaynak.md içinde [A1]…[A{len(ks)}] numarasıyla işaretli. Sayı sırasıyla karar ver." if ks else "## A. Aday yok.")
     L.append("\n## B. Gerekçeyle atlanan dolu sayfalar")
     L += [f"- s{x['s']} ({x['kelime']} kelime): {x['neden']}" for x in rapor.get("atla_buyuk") or []] or ["(yok)"]
@@ -829,14 +843,25 @@ def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
         L.append("Sayı yoğunluğu (karar için gereklileri koru): " + ", ".join(rapor["sayi_yogun"]))
     L.append("\n## C. Yazarın emin olamadığı noktalar")
     L += [f"- {x}" for x in notlar] or ["(yok)"]
+    kalan = K / "dokum_kalan.md"
+    if (K/"hoca.json").exists() and kalan.exists() and kalan.stat().st_size:
+        L.append(f"Ek kaynak izni: {kalan}. Eşleşmeyen kesitlerde eksik vurgu ara. Sayfaya bağlanamayanı kanıt sayma.")
+        notlar.append(Y.damga(kalan.read_text(encoding="utf-8")))
+    inceleme, odak = Y.incele(K, d, sha, isaretli, Y.oku(cikti), (ks, notlar, rapor.get("atla_buyuk")))
+    L += inceleme
+    L.append("Başlıkları görmeden her parça geçişini ve ilk tanıtımı izle. Hoca atfını dökümle doğrula. Tüm güvenlik bulgularını yaz.")
     L.append("\n## D. Metin (paragraf: sayfa · tür; satır: kimlik + cümle)")
     kisa = len(taban(k)) + 1
+    no, govde = 0, []
     for b in d["bolumler"]:
         L.append(f"### {b['baslik']}")
         for p in b["paragraflar"]:
-            L.append(f"s{p['sayfa']}" + (f" · {p['tur']}" if p.get("tur") else ""))
+            no += 1
+            bas = len(L)
+            L.append(f"P{no} s{p['sayfa']}" + (f" · {p['tur']}" if p.get("tur") else ""))
             L += [f"{str(c.get('id', ''))[kisa:]} {c.get('ekran') or c['ses']}" + (" ★" if c.get("cikmis") else "") for c in p["cumleler"]]
-    f.write_text("\n".join(L) + "\n", encoding="utf-8")
+            govde.append(b["baslik"] + "\n" + "\n".join(L[bas:]))
+    Y.brif(f,L,odak,govde,"paragraf")
     print(f"denetçi girdisi: {f}  (kapsam adayı {len(ks)}, yazar notu {len(notlar)})")
 
 

@@ -279,3 +279,21 @@
 - **Kök neden** — Kaynak yazımı ve tablo dili parçalara aynen taşındı. Parça düzeltmesi komşu cümleleri ve yardım kapsamını doğrulamıyordu.
 - **Çözüm** — Pirimetamin yazımını birleştir, kaynak dönemini belirt, doz listesini karar ayrımına çevir, geçişi düzelt. Eksik yardım konularını örneklerle tamamla.
 - **Kural** — Düzeltilen paragrafı iki komşusuyla oku. Yardım kapsamını ve bağımsız denetimi son metinde yinele.
+
+### H860 · Kopuk anlatım ve bağlamsız spotlar
+- **Belirti** — Öğrenci sınıfı öğrenmeden seçimle karşılaşıyor, sayfa değişince gerekçe kayboluyor.
+- **Kök neden** — Kavram başına soru, sayfa başına klinik sonuç ve bağımsız parça yazımı geçişi geri plana itti.
+- **Çözüm** — Ana konuya çerçeve kur, terimi tanıt, sonucu sonraki ayrımla bağla. Kaynaklı spot ve güvenlik uyarısını yerinde göster.
+- **Kural** — K5’te komşu cümleleri, K5c’de koşul ve kesinliği denetle. Riskten yasak çıkarma.
+
+### H861 · Klinik bağlam tekrarı ve döküm kaybı
+- **Belirti** — Onarımda aynı içerik tekrar okunuyor, kısa hoca uyarısı yazara ulaşmayabiliyordu.
+- **Kök neden** — Sürüm farkı ve ortak kaynak dizini yoktu. Döküm iki kelimeye kadar eleniyor, eşleşmeyen kısım yalnız sayılıyordu.
+- **Çözüm** — Kaynağı tekilleştir, kısa ifadeleri tut, artan kesitleri incelemeye ver. Aynı denetçiye küçük değişiklik ve ilişkili bölümleri göster.
+- **Kural** — Bağlam kayıpsa tam incele. Kapsamı azaltma, eski onayı taşıma. İki güncel denetimi K6 öncesi doğrula.
+
+### H862 · Modern PDF çıkmış sayfası
+- **Belirti** — Kök ve seçenekler görünmüyor, öğrenci çözümü denemeden okuyordu.
+- **Kök neden** — Girdi kökü 400, seçeneği 120 karakterde kesiyor, tüm PDF sayfaları ses kartı gerektiriyordu.
+- **Çözüm** — Tam kaydı sakla. Tek okuma sayfasını ancak birebir eşleşirse ses takibinden ayır. Sonraki çözümü anahtar ve ses paragrafıyla karşılaştır.
+- **Kural** — Eksik seçenek, sızan yanıt veya kopuk çözümle geçme. Özgün açıklayıcı görselleri say.

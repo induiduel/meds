@@ -8,11 +8,14 @@ sürümüyle bu belgeden üretilir: "tam içerik işçisi" komutu bu hattı baş
 çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Sesli ders bitince ajan **alternatif (modern) PDF**'i üretir: `docs/ALT_PDF.md` (aşama K5b). Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.
 
 ## 1. Amaç
-Sınavda çıkmış sorular kadar **klinik soru** sorulur: hasta anlatılır, tanı/ilaç/tetkik seçtirilir. Klinik mod dersi:
+Önce kavramı öğret. Soru sayısı hedefi yok.
 - Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
 - Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
-- Yeni konuya önceki sonuçtan doğan soruyla geç. Örnek “İki ilacın nerede etkili olduğunu gördük. Peki aynı hastada seçimimizi hangi bulgu değiştirir?” Mantıksal bağ yoksa karşılaştırılan yönü söyle. Yapay nedensellik ve tekrarlanan giriş kalıpları kullanma.
-- her bilgiyi **vaka ve klinik soruya uygun** biçimde bağlar, her parçayı **klinik vaka** ve **ilgili çıkmış** ile bitirir.
+- Her ana konuya 4–6 kısa, bağlantılı cümleyle gir. Konuyu, kapsadığı grupları, ortak sorunu ve klinik önemini açıkla. Devam sayfasında veya parça sınırında girişi yineleme.
+- İlk geçtiği yerde ilacı grubuna, varsa kuşağına yerleştir. Terimin anlamını ve burada neyi açıkladığını söyle. Normal işleyişten değişen basamağa, oradan sonuca ilerle. Kararı bundan sonra sor.
+- Konu değişince bir ara cümle kur. Önceki sonuçla yeni konunun ortak veya değişen yönünü adlandır. Bağımsızsa odağın nasıl değiştiğini söyle. Parça başında yalnız verilen komşu bağlamı kullan. Soru isteğe bağlıdır.
+- Aynı veriyi bir yerde açıkla. Grup genellemesiyle tekil istisnayı ayır. Sonraki kullanımda yalnız yeni sonucu bağla. Ad, değer, birim, süre, koşul ve olumsuzluk tutarlı kalsın.
+- her parçayı **klinik vaka** ve **ilgili çıkmış** ile bitirir.
 Süre ve kelime sınırı YOKTUR. Dolgu da yoktur: her cümle ya yeni bilgi taşır ya da bilgiyi anlaşılır kılar.
 
 ## 1b. Dört ilke ve öncelik sırası (kullanıcı kararı 2026-12-14; çelişkide üstteki kazanır)
@@ -37,14 +40,13 @@ Yazar bu sınırların içinde **özgürdür**: sıra içi kurgu, örnek, benzet
 
 ## Anlatımdan görsele
 
-Önce öğrencinin cevaplayacağı soruyu belirle. Her paragrafı tek bir düşünce etrafında kur. İhtiyaca göre seç, hepsini uygulama. Kart adlarını, renkleri, sütunları veya resmin yerini seslendirme. Dinleyen gözünü kapattığında da akışı izleyebilsin.
+Önce öğrencinin neyi anlayacağını belirle. Her paragrafı tek bir düşünce etrafında kur. İhtiyaca göre seç, hepsini uygulama. Kart adlarını, renkleri, sütunları veya resmin yerini seslendirme. Dinleyen gözünü kapattığında da akışı izleyebilsin.
 
 - **Mekanizma ve görsel:** önce yapının normal işini söyle. Değişen basamağı adıyla işaret et, sonucu açıkla. Görselde ayırt ettiren biçimi veya yönü tarif et. Süreç sırasını ve nedenselliği karıştırma.
 - **Tablo ve grafik:** karşılaştırma eksenini belirt. Aynı koşuldaki iki örneğin farkını, kararı değiştiren istisnayı ve sonucunu anlat. Satırları sayma. Farklı birimleri eşitlemeden büyüklük karşılaştırma.
 - **Dikkat ve verilmemesi gereken durumlar:** kimde, hangi koşulda, hangi risk var? Kaynak destekliyorsa neyin izleneceğini veya neden kaçınılacağını söyle. Olası yan etki, dikkat, izlem ve kesin kontrendikasyonu ayrı tut. İlaç, grup ve koşulu aynı cümlede koru.
 - **Olgu ve klinik karar:** kısa öyküden sonra öğrenciyi seçimle karşılaştır. İpucu cevabı vermesin. Belirleyici bulgudan karara git, en yakın seçeneğin neden uymadığını açıkla. Yeni tetkik, doz veya alternatif uydurma.
-- **Çıkmış ve tuzak:** ilgili çıkmışın ölçtüğü ayrımı öğret. Önce düşündüren kısa bir soru, sonra yanıtın dayanağı ve karıştırılan nokta. Doğrulanmamış bilgiye sınav geçmişi yükleme.
-- **Geçiş:** sonucu sonraki sorunun dayanağı yap. “Etki yerini ayırdık. Aynı iki ilacı birlikte gördüğünde oranı hangi sırayla okuyacaksın?” gibi doğal geç. Bu örneği kalıp olarak yineleme.
+- **Çıkmış ve tuzak:** ilgili çıkmışın ölçtüğü ayrımı öğret. Yanıtın dayanağını ve karıştırılan noktayı açıkla. Doğrulanmamış bilgiye sınav geçmişi yükleme.
 
 ## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
 Canlı çizim (lazer/panel), çapa, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK
@@ -52,8 +54,7 @@ Canlı çizim (lazer/panel), çapa, ara soru sayfası, örnek soru dosyası, ç�
 Yazar JSON, kimlik, slayt çapası, okunuş yazmaz — bunları betik yapar (`klinik.py birlestir`). Ajan girdisi tek dosyadır
 (`klinik/parca_NN.girdi.md` + kısa yazar kopyası `docs/KLINIK_YAZAR.md`; bu belge yazara verilmez, §1b–§4/§8 değişince yazar kopyası da güncellenir; ikisi çelişirse bu belge geçerlidir ve çelişki hata kaydıdır); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
 sınır §2b'de (sınanabilir bilgi yalnız kaynaktan; açıklama malzemesi serbest). Klinik eksende kaynakta
-yazmayan çıkarım yapılmaz; kaynaktaki bilgi klinik dile çevrilir ("kıkırdak hasarı yapar" → "bu yüzden çocukta ve gebede
-seçilmez").
+yazmayan çıkarım yapılmaz. Yan etkiden gebelikte kullanım yasağı çıkarma.
 
 ## 3. Anlatım kuralları (yazar)
 1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfayı değerlendir. İçeriksiz veya salt tali ayrıntı içeren sayfada `## S: <no> atla: <somut neden>` kullan.
@@ -107,7 +108,7 @@ seçilmez").
    dökümde açıkça söylendiyse. Kaynak dışı bilgi yine YASAK (kural 4: kaynak = slayt + hoca sesi + öğrenci notu).
 
 11. **Öğreten akış (kullanıcı kararı 2026-12-11; ek bölüm/tur YOK, aynı yazımda):** madde okur gibi değil öğretmen gibi.
-   İlk cümlede hedefi belirt. Bölüm sonunda öğrencinin çıkarması gereken sonucu yeni konunun sorusuna bağla.
+   İlk cümlede hedefi belirt. Bölüm değişiminde dinleyici, yeni konunun neden şimdi geldiğini anlayabilmeli.
 
 12. **Yön verme ve tablo:** kalıp açılış veya kapanış zorunlu değildir.
    Yan etki/kontrendikasyon mümkünse mekanizmaya "çünkü/bu yüzden" ile bağlanır (kaynakta yoksa uydurulmaz). Karşılaştırma
@@ -115,7 +116,7 @@ seçilmez").
    (harita, toparlama ≥%80 bölüm; mekanizma bağı ≥%50) yalnız UYARI. Taban (2026-12-12, eski dersler): harita/toparlama
    ≈0, bağ %14–43. Önce TEK derste dinletilir (§8).
 
-13. **Dinleyerek çözme:** Her yeni kavramda öğrencinin takılacağı noktayı seç. Somut bir sorudan açıklamaya geç,
+13. **Dinleyerek çözme:** Her yeni kavramda öğrencinin takılacağı noktayı seç. Ön bilgiyi kısa bir açıklamayla tamamla,
    sonra ayrımı vakada kullandır. Yanıtı gerekçelendiren bulguyu adlandır. Görselde nesneyi, değişimi ve anlamını
    ekranı görmeyen de izleyebilsin. Aynı açılışı harita ve parça girişi için iki kez yazma.
    Yazarken her sayfayı kendi girdisiyle karşılaştır (§2b). Ayrı plan, kontrol çıktısı veya ek tur üretme.
@@ -137,6 +138,7 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 - `meds_temp/ogrenci_ders/<k>/orijinal.pdf` + `sayfalar.json` (pdftotext sayfa başına) + `klinik/meta.json`
   (`key` tam anahtar EKSİZ, `no`, `baslik`, `deckId` = `k3p-<key>`, `dosya` {path, name, pages, fileId}); sanal deste
   `src/services/lecturePdfLocator.ts` `SANAL_DESTELER` ve PDF `meds_downloads/drive_root/<path>` (yerel + Oracle).
+- K0 öncesinde öğrenci Drive’ında ders ve tarih eşleşmesini doğrula. Paylaşılan ses ve notu ayrı ayrı kontrol et. Eşleşen mevcut dökümü ve not görsellerini yeniden kullan. Eksikse aşağıdaki hazırlığı uygula (ses için kural 10). Erişim veya eşleşme sorununu kaydet. K1 öncesi ilgili kesitlerin girdiye geçtiğini doğrula.
 - Hoca sesi: `scripts/uretim/ogrenci_drive/hoca_dokum_gpu.sh <ses> klinik/hoca.json` (GPU, ders başına ~2 dk); `hazirla`
   dökümü 120 kelimelik pencerelerle slayt köklerine göre parçalara dağıtır (parça başına ≤1400 kelime).
 - Öğrenci notu (slayt çıktısına pembe kalemle yazılmış PDF): `klinik/ogrenci_not/not_sNN.png` yalnız mürekkepli sayfalar
@@ -157,7 +159,7 @@ Ajan sürümünde ek UYARI: Ateşman < 70. Ajanın okuduğu tek belge: `docs/DIS
 | K2 | birleştirme | betik | `klinik.py birlestir <k>` → `konusma_v2.json` (okunuş, çapa, kimlik) | — |
 | K3 | kapı | betik | `klinik.py kapi <k>` | 0 HATA |
 | K4 | onarım | yalnız hatalı cümleler, YENİ kısa `icerik-yazar`; tek girdi `klinik/onarim.md` (kapı ya da `klinik.py denetim` yazar: dosya + satır + iş, H832/H838) | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
-| K5 | metin denetimi | ders başına 1 `icerik-denetci` (yazar olmayan); tek girdi `klinik/denetim_girdi.md` (kapı 0 HATA'da yazar: görev, kapsam adayları, yazar notları, kimlikli metin) + `kaynak.md` | `denetim.json` (`karar`, `metin` sürümü, her kapsam adayına karar, kanıtlı bulgular) → `klinik.py denetim <k>`; KALIR → K4 → K3 → K5 | GEÇER |
+| K5 | metin denetimi | ders başına 1 `icerik-denetci` (yazar olmayan); tek girdi `klinik/denetim_girdi.md` (kapı 0 HATA'da yazar: görev, kapsam adayları, yazar notları, kimlikli metin) + `denetim_kaynak.md` | `denetim.json` (`karar`, `metin` sürümü, her kapsam adayına karar, kanıtlı bulgular) → `klinik.py denetim <k>`; KALIR → K4 → K3 → K5 | GEÇER |
 | K5b | alternatif PDF | K1 yazarı ya da ayrı ajan (PDF'i AJAN tasarlar; betik yalnız denetler); denetimden GEÇMİŞ metinden kurulur | `alt_pdf.py hazirla` → ajan `alt_pdf/modern.pdf` → `alt_pdf.py kapi` (`docs/ALT_PDF.md`) | 0 HATA |
 | K5c | PDF denetimi | 1 kısa `icerik-denetci`; tek girdi `alt_pdf/denetim_girdi.md` | `alt_pdf/denetim.json` (`karar`, `pdf` sürümü) | GEÇER |
 | K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` (ön koşul: kapı 0 HATA + denetim GEÇER, ikisi de bu metin sürümü için) → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` → `alt_pdf.py isaret` (ön koşul: PDF kapısı + PDF denetimi) | 0 HATA |
@@ -173,6 +175,17 @@ süreç/doğrulama dili öğrenci metninde, H826). Satır düzeyi kapsam (`kapsa
 `atla` sayfası) UYARI'dır ama denetçi her adaya karar yazmak zorundadır; Tali kimya veya istatistik için denetçi ilgili gerekçeyi seçer. "eksik" varken denetim GEÇER olamaz (H838). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
 konsolu değil bunu okur). Kalıp açılış (aynı üç sözcükle ≥5 cümle) UYARI. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
 sapması → `kapi_rapor.json` `akis`; UYARI K4'ü tetiklemez (yeniden yazım turu açılmaz), yalnız sonraki dersin kural ayarına girer.
+
+K5 denetiminde başlıkları kaldırarak her konu ve parça sınırını oku. Yeni kavramın dayanağı, geçiş veya istisnanın kapsamı anlaşılmıyorsa iki komşu cümleyi belirt. İlk tanıtımları, yinelenen değerleri ve hoca atıflarını kaynakla karşılaştır. Soru oranını artırmak için soru ekleme.
+
+### K0–K5c veri paylaşımı ve yeniden denetim
+
+- `bilgi.json` yerel çalışma dizinidir. K0 sayfa metnini, görsel kanıtı, notu, parça dökümünü ve çıkmış kimliklerini eşler. K3 paragraf, cümle kimliği ve vurgu adaylarını ekler. K5b aynı metinle eşleşen işaretleri kullanır. İşaretler kanıt veya onay değildir. Dosyayı yazara ayrıca okutma.
+- K0 yalnız aynı parçadaki aynı tür ve birebir aynı görüntüyü bir kez gösterir. Önceki sayfanın sonu ve sonraki sayfanın başı geçiş içindir. Kalan döküm uyarısında ilgili kesitin ders ve sayfa bağını K1 öncesi kontrol et. Ses kaynağını değiştirme. K5 eşleşmeyen ekleri de inceler.
+- K5 ve K5c ilk geçişte tam denetim yapar. Aynı bağımsız denetçi önceki tam incelemeye hâlâ sahipse, KALIR sonrası `yeniden_incele.md` kullanılabilir. Kaynak veya yapı değiştiğinde, blokların dörtte birinden fazlası değiştiğinde ya da ilişkili inceleme en az yarıyı kapsadığında tam brif kullanılır. Önceki bulguların tümü, her kapsam kararı, genel tutarlılık ve güncel sürüm onayı zorunludur. Belirsizlikte tam denetim. Hiçbir karar otomatik devralınmaz.
+- K5c sonrasında `adim.py kontrol <k>` ile güncel kartlı PDF ve metin denetimlerini doğrula. K6 yayın kontrolleri ayrıca çalışır.
+
+Sesli metinde kök ve şık okunmaz. Modern PDF tam soruyu ayrı okuma sayfasında gösterir. Her farklı doğrulanmış sorunun çözümünü kendi anlatım cümlesine bağla.
 
 ## 6. Ses (EMA, GPU — kural 10 istisnası, klinik modda tam yetki)
 Tek komut: `bash scripts/hat/klinik_mod/ses.sh <tam anahtar>-klinik …` (aşağıdaki yordamın hepsini yapar).

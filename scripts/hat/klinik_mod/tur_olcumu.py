@@ -49,7 +49,7 @@ def ozet(ana, yardimcilar=()):
         return {k:d[k] for k in ("cagri","yeni","onbellek","cikti")}
     a, b = topla([ana]), topla(yardimcilar)
     t = topla([a,b])
-    return dict(ana=a, yardimcilar=b, toplam=t,
+    return dict(yeni_ve_cikti=t["yeni"]+t["cikti"], ana=a, yardimcilar=b, toplam=t,
                 token=t["yeni"]+t["onbellek"]+t["cikti"],
                 ana_tekrar=round(a["onbellek"]/max(1,a["cagri"])),
                 ana_payi=round(100*a["onbellek"]/max(1,t["onbellek"]),1))
@@ -60,8 +60,11 @@ if __name__ == "__main__":
     a.add_argument("oturum", type=Path)
     a.add_argument("--tur", type=int)
     a.add_argument("--yardimci", action="append",type=Path,default=[],help="Bu işe ayrılmış yardımcı oturumun tüm turları")
+    a.add_argument("--asama", nargs=2, action="append", default=[], metavar=("KOD","DOSYA"),
+                   help="Yalnız bu aşamaya ayrılmış yardımcı oturumu. Örnek: --asama K5 denetci.jsonl")
     a.add_argument("--json", action="store_true")
     args = a.parse_args()
+    args.yardimci += [Path(yol) for _,yol in args.asama]
     yollar = [p.resolve() for p in [args.oturum,*args.yardimci]]
     if len(set(yollar)) != len(yollar):
         a.error("Aynı oturumu iki defa sayma.")
@@ -73,13 +76,20 @@ if __name__ == "__main__":
     if not sec:
         a.error("Bu tur için ölçüm bulunamadı.")
     alt = []
+    gruplar = defaultdict(list)
+    kodlar = {Path(yol):kod for kod,yol in args.asama}
     for f in args.yardimci:
         with f.open(encoding="utf-8") as stream:
-            alt.extend(rapor(stream).values())
+            satirlar = list(rapor(stream).values())
+            if not satirlar:
+                a.error(f"Ölçüm yok: {f.name}")
+            alt.extend(satirlar)
+            gruplar[kodlar.get(f, "diger")].extend(satirlar)
     for n, r in sec.items():
         d = ozet(r,alt)
+        d["asamalar"] = {kod:ozet(Counter(),satir)["toplam"] for kod,satir in gruplar.items()}
         if args.json:
             print(json.dumps(dict(tur=n, **d)))
             continue
-        print(f"toplam {d['token']} · ana çağrı başına önbellek {d['ana_tekrar']} · önbellekte ana payı %{d['ana_payi']}")
+        print(f"yeni+çıktı {d['yeni_ve_cikti']} · önbellek dahil {d['token']} · ana çağrı başına önbellek {d['ana_tekrar']} · önbellekte ana payı %{d['ana_payi']}")
         print(f"tur {n} · {r['cagri']} çağrı · yeni {r['yeni']} · önbellek {r['onbellek']} · çıktı {r['cikti']} · en büyük yeni girdi {r['en_buyuk_girdi']} (çağrı {r['sira']})")

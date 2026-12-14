@@ -641,3 +641,6 @@
 - **H857** · ASTRA bağlam, kart ve takip → hatalar/ders_metni_anlatim.md
 - **H858** · ASTRA Anlamadım → hatalar/on_yuz_oynatici_ders.md
 - **H859** · ASTRA aktarım → hatalar/ders_metni_anlatim.md
+- **H860** · Akış/spotlar → hatalar/ders_metni_anlatim.md
+- **H861** · Bağlam/döküm → hatalar/ders_metni_anlatim.md
+- **H862** · Soru/çözüm → hatalar/ders_metni_anlatim.md
