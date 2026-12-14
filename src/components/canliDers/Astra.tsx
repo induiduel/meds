@@ -307,7 +307,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
         <div className="as-scroll" ref={odak} tabIndex={-1}>
           <div className="as-inner">
             <div className="as-row">
-              <h2>{panel}</h2>
+              <h2>{panel === 'Anlamadım' ? 'Birlikte bakalım' : panel}</h2>
               <button onClick={() => kapat()}>
                 <X size={16} /> Derse dön
               </button>
@@ -317,29 +317,33 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
                 <small>
                   {s.baslik} {s.sayfa && ' · s. ' + s.sayfa}
                 </small>
-                {alinti(s)}
+
                 <div className="as-hint">
                   <h3>{guide.soru}</h3>
                   <p>{guide.aciklama}</p>
                   {adim}
                 </div>
+                <h3 className="as-replay">Cümleyi yeniden dinle</h3>
+                {alinti(s)}
                 {destek && (
                   <>
                     <small>İlgili açıklamayı dinle</small>
                     {alinti(destek)}
                   </>
                 )}
-                {once && once !== destek && (
-                  <button onClick={() => git(once)}>
-                    <RotateCcw size={16} /> Önceki cümleden dinle
+                <div className="as-actions">
+                  {once && once !== destek && (
+                    <button onClick={() => git(once)}>
+                      <RotateCcw size={16} /> Önceki cümleden dinle
+                    </button>
+                  )}
+                  <button onClick={() => pin(s, !pins.includes(id(s)))}>
+                    <Check size={15} />
+                    {pins.includes(id(s))
+                      ? 'Tekrara eklendi · çıkar'
+                      : 'Tekrara ekle'}
                   </button>
-                )}
-                <button onClick={() => pin(s, !pins.includes(id(s)))}>
-                  <Check size={15} />
-                  {pins.includes(id(s))
-                    ? 'Tekrara eklendi · çıkar'
-                    : 'Tekrara ekle'}
-                </button>
+                </div>
               </>
             ) : (
               <>
@@ -405,40 +409,49 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
                 {metin}
               </div>
             )}
-            <div className="as-now" key={id(s)}>
-              <small>
-                <Sparkles size={14} /> {s.baslik}
-                {s.sayfa && ' · s. ' + s.sayfa}
-              </small>
-              <Cumle satir={s} ders={d.key} />
-              {adim}
-              {mod === 0 && (
-                <React.Suspense fallback={null}>
-                  <AstraIndir ders={d.key} />
-                </React.Suspense>
-              )}
+            <div className="as-reading">
+              <div className="as-now" key={id(s)}>
+                <small>
+                  <Sparkles size={14} /> {s.baslik}
+                  {s.sayfa && ' · s. ' + s.sayfa}
+                </small>
+                <Cumle satir={s} ders={d.key} />
+                {adim}
+                {mod === 0 && (
+                  <React.Suspense fallback={null}>
+                    <AstraIndir ders={d.key} />
+                  </React.Suspense>
+                )}
+              </div>
+              <div
+                className="as-foot"
+                role="group"
+                aria-label="Cümle işlemleri"
+              >
+                {mod === 2 && elle && (
+                  <button onClick={() => setElle(false)}>Takibe dön</button>
+                )}
+                <button
+                  onClick={() => git(s)}
+                  aria-label="Cümleyi tekrar dinle"
+                >
+                  <RotateCcw size={17} />
+                </button>
+                <button
+                  className="as-help"
+                  onClick={(e) => ac('Anlamadım', e.currentTarget)}
+                >
+                  <CircleHelp size={18} /> Anlamadım
+                </button>
+                <button
+                  aria-label="Tekrara kaydet"
+                  aria-pressed={pins.includes(id(s))}
+                  onClick={() => pin(s, !pins.includes(id(s)))}
+                >
+                  <Bookmark size={17} />
+                </button>
+              </div>
             </div>
-          </div>
-          <div className="as-foot">
-            {mod === 2 && elle && (
-              <button onClick={() => setElle(false)}>Takibe dön</button>
-            )}
-            <button onClick={() => git(s)} aria-label="Cümleyi tekrar dinle">
-              <RotateCcw size={17} />
-            </button>
-            <button
-              className="as-help"
-              onClick={(e) => ac('Anlamadım', e.currentTarget)}
-            >
-              <CircleHelp size={18} /> Anlamadım
-            </button>
-            <button
-              aria-label="Tekrara kaydet"
-              aria-pressed={pins.includes(id(s))}
-              onClick={() => pin(s, !pins.includes(id(s)))}
-            >
-              <Bookmark size={17} />
-            </button>
           </div>
         </>
       )}
