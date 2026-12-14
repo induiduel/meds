@@ -123,7 +123,6 @@ def hazirla(k: str) -> None:
 def istem(k: str, n: int | None) -> None:
     A = ad(k)
     yazar = (MEDS / "docs/ALT_PDF_YAZAR.md").read_text(encoding="utf-8")
-    kar = (REFERANS / "KARAKTER.md").read_text(encoding="utf-8") if (REFERANS / "KARAKTER.md").exists() else ""
     gs = sorted(A.glob("girdi_*.md"))
     if not gs:
         sys.exit(f"{k}: girdi yok — önce alt_pdf.py hazirla")
@@ -132,10 +131,10 @@ def istem(k: str, n: int | None) -> None:
         if n and i != n:
             continue
         L = [f"# GÖREV: alternatif (modern) ders PDF'i — parça {i}/{len(gs)}",
-             "Üç bölüm var: (1) TALİMAT, (2) KARAKTER TARİFİ, (3) GİRDİ. Yalnız bunlara dayan."
+             "Yalnız talimata ve girdiye dayan. İnsan çizeceksen karakter referansını ayrıca al."
              + (f" Çok parçalı ders: bu parçanın sayfalarını üret; parçalar sırayla tek PDF'te birleşir (`modern.pdf`)." if len(gs) > 1 else ""),
-             "", "=" * 20 + " (1) TALİMAT " + "=" * 20, yazar, "=" * 20 + " (2) KARAKTER TARİFİ " + "=" * 20, kar,
-             "=" * 20 + " (3) GİRDİ " + "=" * 20, g.read_text(encoding="utf-8")]
+             "", "=" * 20 + " (1) TALİMAT " + "=" * 20, yazar,
+             "=" * 20 + " (2) GİRDİ " + "=" * 20, g.read_text(encoding="utf-8")]
         (A / f"istem_{i:02d}.md").write_text("\n".join(L), encoding="utf-8")
         print(f"{A}/istem_{i:02d}.md  ({len(' '.join(L).split())} kelime)")
 
@@ -162,6 +161,16 @@ def bas(k: str, kaynak_html: str) -> int:
 
 
 # ───────────────────────── eşleme (kapı ve takip ortak) ─────────────────────────
+
+def _tablet(doc, govde):
+    dikey, yogun = [], []
+    for pg in doc:
+        if pg.rect.width <= pg.rect.height:
+            dikey.append(pg.number + 1)
+        if len(govde[pg.number].split()) > 110:
+            yogun.append(pg.number + 1)
+    return dikey, yogun
+
 
 def _govde_metni(pg) -> str:
     """Sayfa metni, üst/alt bilgi şeridi (sayfa no, ders adı) hariç."""
@@ -293,6 +302,13 @@ def kapi(k: str) -> int:
     if doc.needs_pass or doc.is_encrypted:
         hata.append("[pdf] PDF şifreli — şifresiz kaydet")
     govde = [_govde_metni(pg) for pg in doc]
+    dikey, yogun = _tablet(doc, govde)
+    R["yatay"] = not dikey
+    R["yogun_sayfa"] = yogun
+    if dikey:
+        hata.append(f"[yatay] Tablet için yatay yeniden düzenle, kare/dikey sayfalar {dikey}")
+    if yogun:
+        uyari.append(f"[yogun] {yogun} sayfalarında 110 sözcük aşıldı. Yazıyı küçültmeden şekle dönüştür veya böl.")
     tum = set(kokler(" ".join(govde)))
     konusma = " ".join(c for p in P for c in p["cumleler"])
     kk = set(kokler(konusma))
@@ -333,7 +349,7 @@ def kapi(k: str) -> int:
         if len(ks) >= 6 and len(ks & tum) / len(ks) < PARAGRAF_ALT:
             eksik.append(pi + 1)
     if eksik:
-        hata.append(f"[eksiksiz] bilgisi PDF'te bulunmayan paragraf(lar): {', '.join(map(str, eksik[:50]))} — orijinal PDF'teki hiçbir ayrıntı atlanmaz; "
+        hata.append(f"[eksiksiz] bilgisi PDF'te bulunmayan paragraf(lar): {', '.join(map(str, eksik[:50]))} — konuşmadaki temel bilgi korunur; "
                     "bu paragrafların bilgisini madde/tablo/şema olarak ekle (konuşmadaki terimlerle)")
     C = [p["cumleler"] for p in P]
     ic = icerikli_cumleler(k, C)
@@ -401,11 +417,11 @@ def _denetim_girdi(k: str, R: dict) -> None:
          f"Çıktı (tek Write): `{A}/denetim.json`",
          '`{"karar": "GEÇER|KALIR", "pdf": "' + sha + '", "bulgular": [{"sayfa": 3, "sorun": "…", "kaynak": "konuşmadaki cümle kimliği/söz", "oneri": "…"}]}`',
          "", "## Bak, bu sırayla",
-         "1. Konuşma metnindeki her paragrafın bilgisi PDF'te var mı (özet değil, yeniden düzenleme); eksik bilgi = KALIR.",
+         "1. Konuşma metnindeki her paragrafının ana bilgisi korunmuş mu? Tali kimya veya istatistiği geri getirme.",
          "2. PDF'te konuşmada olmayan sınanabilir bilgi (sayı, doz, ilaç, endikasyon, sınıflama) var mı.",
          "3. Tablo hücresi doğru satır/sütunda mı; şema oku doğru yönde mi; vaka kutusunda cevap sorudan sonra mı.",
          "4. Her görsel yakındaki hangi ifadeyi açıklıyor? Bağ, organ, taraf, yön ve etiketleri doğrula. Slayt kopyası, metin dökümü veya ilgisiz süs varsa KALIR.",
-         "5. Okunurluk: taşan/üst üste binen yazı, boş kalan sayfa, telefon ekranında okunmayacak küçüklük.",
+         "5. Okunurluk: taşan/üst üste binen yazı, boş kalan sayfa, tablette okunmayan çizim, görsel yerine uzun metin veya gereksiz formül.",
          "", "## Kapının uyarıları (HATA değil; karar senin)"]
     L += [f"- {u}" for u in R.get("uyari") or []] or ["(yok)"]
     f.write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -419,8 +435,8 @@ def isaret(k: str) -> int:
     key = KL.yayin_anahtari(k, v1)
     pdf = A / "modern.pdf"
     R = json.loads((A / "kapi_rapor.json").read_text(encoding="utf-8")) if (A / "kapi_rapor.json").exists() else {}
-    if R.get("hata") != 0 or not pdf.exists():
-        print(f"{key}: alternatif PDF yok ya da kapısı 0 HATA değil — ders TAMAMLANMADI (alt_pdf.py kapi {k})")
+    if R.get("hata") != 0 or R.get("yatay") is not True or not pdf.exists():
+        print(f"{key}: yatay PDF denetimi yok veya hatalı — ders TAMAMLANMADI (alt_pdf.py kapi {k})")
         return 1
     P = _paragraflar(_v2(k))
     if R.get("pdfSha") != hashlib.sha1(pdf.read_bytes()).hexdigest() or R.get("v2Sha") != _sha(json.dumps([p["cumleler"] for p in P], ensure_ascii=False)):

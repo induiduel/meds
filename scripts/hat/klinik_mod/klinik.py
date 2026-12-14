@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """KLİNİK MOD (tüm dersler, AGENTS 33; alternatif PDF: alt_pdf.py) sesli ders hattı (kullanıcı kararı 2026-12-09) — tek giriş, LLM çağırmaz.
 
-Klinik mod, bir farmakoloji dersinin `<tam anahtar>-klinik` sürümüdür: süre/kelime sınırı yok, PDF'teki her metin, tablo ve
-görsel eksiksiz, "ilkokul çocuğuna anlatır gibi" anlatılır; her ilaç klinik eksenlerle (en uygun klinik tablo, kullanılamayacağı
-durum, en etkili/en zararlı olduğu klinik, ne zaman/neden, farkları, dikkat, ayırt edici özellik) pekiştirilir; her parça klinik
-vaka sorusu ve ilgili çıkmış sorularla biter. Çizim/çapa/ara soru/örnek soru dosyası YOK. Kurallar: docs/KLINIK_MOD.md.
+Kaynak sırasıyla tıp öğrencisine klinik karar ve temel mekanizma öğretilir.
+Her parça klinik vaka sorusu ve ilgili çıkmış sorularla biter. Çizim/çapa/ara soru/örnek soru dosyası YOK. Kurallar: docs/KLINIK_MOD.md.
 
   klinik.py hazirla  <k3-05>   → meds_temp/ogrenci_ders/<k>/klinik/: parca_NN.girdi.md (sayfa metni + görsel + çıkmış), plan.json
   klinik.py birlestir <k3-05>  → yazar çıktıları (parca_NN.md) → klinik/konusma_v2.json (okunuş/rakam/çapa/kimlik BETİKLE)
@@ -23,7 +21,7 @@ Yazar biçimi (parca_NN.md) — modele kimlik/çapa/JSON yazdırılmaz (token ve
   # B: <bölüm başlığı>
   ## S: <sayfa no>            (isteğe bağlı ek: "vaka" = klinik vaka paragrafı, "cikmis" = çıkmış soru paragrafı)
   <cümleler; satır başına bir ya da birkaç cümle>  [ç:<çıkmış id>]  (yalnız doğrulanmış çıkmış kimliği, cümle sonuna)
-  ## S: 1 atla: <neden>       (kapak/alıntı/kaynakça gibi içeriksiz sayfa)
+  ## S: 1 atla: <neden>       (içeriksiz veya salt tali ayrıntı sayfası)
 """
 from __future__ import annotations
 import sys as _sys
@@ -251,6 +249,17 @@ def _sik(sayf: dict[int, str]) -> dict[int, str]:
     return out
 
 
+def _komsu(sayf, ss):
+    """Yalnız bitişik konular. Dizindeki kesik cümleler tıbbi kanıt olamaz."""
+    once = max((s for s in sayf if s < ss[0] and sayf[s].strip()), default=None)
+    sonra = min((s for s in sayf if s > ss[-1] and sayf[s].strip()), default=None)
+    if once is None and sonra is None:
+        return ""
+    return "Geçiş bağlamı (yalnız yön, bilgi ekleme): " + " · ".join(
+        f"{ad} s{n}: {' '.join(sayf[n].split())[:90]}" for ad, n in
+        (("önce", once), ("sonra", sonra)) if n is not None)
+
+
 def hazirla(k: str) -> None:
     D = kaynak(k)
     if not (D / "sayfalar.json").exists():
@@ -309,7 +318,8 @@ def hazirla(k: str) -> None:
     (K / "icindekiler.md").write_text(f"# {v1['baslik']} — sayfa dizini (bağlam; tekrar anlatma)\n{icindekiler}\n", encoding="utf-8")
     for i, ss in enumerate(parca, 1):
         L = [f"# Parça {i}/{len(parca)} · {v1['baslik']} · sayfa {ss[0]}–{ss[-1]}",
-             f"Çıktı: {K}/parca_{i:02d}.md  (talimat + biçim: docs/KLINIK_YAZAR.md; tam KLINIK_MOD.md okunmaz). Sayfa dizini (önceki/sonraki parçalar): {K}/icindekiler.md",
+             f"Çıktı: {K}/parca_{i:02d}.md  (talimat + biçim: docs/KLINIK_YAZAR.md; tam KLINIK_MOD.md okunmaz).",
+             _komsu(sayf, ss),
              "İlk parça dersin girişini, son parça 'son tekrar' bölümünü de yazar." if len(parca) > 1 else "Tek parça: giriş + son tekrar da senin.",
              ""]
         for s in ss:
@@ -319,7 +329,7 @@ def hazirla(k: str) -> None:
                 L.append("Görsel içerik (değerlendirmede görüntüden okundu):")
                 L += [f"  - {x}" for x in gor_atom[s]]
             if s in gsay:
-                L.append(f"GÖRSEL VAR → dosyayı aç, içindeki bilgiyi anlat: {K}/gorsel/s{s:02d}.png")
+                L.append(f"GÖRSEL VAR → klinik ve sınav açısından değerlendir: {K}/gorsel/s{s:02d}.png")
             if s in notlar:
                 L.append(f"ÖĞRENCİ NOTU (derste slayta elle yazılan pembe ekler) → dosyayı aç: {K}/ogrenci_not/not_s{s:02d}.png")
             L.append("")
@@ -721,7 +731,7 @@ def _kok4(t: str) -> set[str]:
 def _kapsam_satir(sayf: dict[int, str], d: dict, atla: dict) -> list[dict]:
     """Satır düzeyi kapsam adayı (betik, token yok): kaynak satırının köklerinin yarısından azı dersin HİÇBİR yerinde geçmiyorsa
     o satır büyük olasılıkla anlatılmamıştır. Sayfa düzeyi `[kapsam]` bunu göremez (sayfaya tek cümle yazmak yetiyordu).
-    Karar denetçinindir: liste `denetim_girdi.md` A bölümüne gider, her aday için var/eksik/bilgi değil yazılır."""
+    Karar denetçinindir: liste `denetim_girdi.md` A bölümüne gider, her aday için tek harf yazılır."""
     tum = _kok4(" ".join(c["ses"] + " " + c.get("ekran", "") for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"]))
     out = []
     for s, t in sorted(_sik(sayf).items()):
@@ -747,27 +757,30 @@ def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
     L = [f"# Denetim girdisi — {k} · metin {sha}",
          f"Oku: bu dosya + `{K}/kaynak.md` (ve orada yolu geçen PNG'ler). Başka dosya açma. Metni düzeltme; yalnız bulgu yaz.",
          f"Çıktı (tek Write): `{cikti}`",
-         '`{"karar": "GEÇER|KALIR", "metin": "' + sha + '", "kapsam": [{"s": 12, "satir": "<ilk sözcükler>", "durum": "var|eksik|bilgi değil"}], '
+         '`{"karar": "GEÇER|KALIR", "metin": "' + sha + '", "kapsam": "<A sırasıyla birer harf>", '
          '"bulgular": [{"katman": "kapsam|tibbi|kaynak|anlasilirlik|vaka|ogreticilik", "kimlik": "c0123", "sorun": "…", "kaynak": "s<no>: kaynaktaki söz", "oneri": "…"}]}`',
-         "KALIR için biri yeter: tıbbi yanlış · kaynakla çelişki · kaynakta olmayan SINANABİLİR bilgi · anlatılmamış kaynak bilgisi · yanlış/çok cevaplı vaka.",
+         "KALIR için biri yeter: tıbbi yanlış · kaynakla çelişki · kaynakta olmayan SINANABİLİR bilgi · atlanan temel kazanım, güvenlik bilgisi veya ilgili çıkmış · yanlış/çok cevaplı vaka.",
          "", "## Bak, bu sırayla",
-         "1. **Eksiksizlik.** `kaynak.md`'yi sayfa sayfa yürü: her satır, tablo hücresi, görseldeki bilgi, hoca sözü, öğrenci notu metinde anlatılmış mı? "
-         "A bölümündeki her aday için `kapsam` listesine karar yaz (`eksik` olan her biri ayrıca `kapsam` katmanında bulgudur). B'deki atlama gerekçesi doğru mu?",
+         "1. Kaynağı sayfa sayfa denetle. Temel mekanizma, karar, doz, eşik, koşul, güvenlik, hoca vurgusu ve ilgili çıkmış korunmalı. "
+         "A sırasıyla kapsam dizgesine her aday için bir harf yaz. V=var, B=bilgi değil, K=tali kimya, İ=tali istatistik, E=eksik. A boşsa boş dize. "
+         "K ve İ ancak kazanım veya karar gerektirmiyorsa kullanılır. Her E için kapsam bulgusu yaz. B bölümündeki atlama gerekçelerini de doğrula.",
          "2. **Tıbbi doğruluk ve kaynak sadakati.** Sınanabilir bilgi (sayı, doz, ilaç, endikasyon, kontrendikasyon, yan etki, sınıflama, mekanizma, "
          "tanı/tedavi adımı) yalnız kaynaktan gelir. Açıklama malzemesi (terimin gündelik anlamı, bir-iki cümlelik temel ön bilgi, benzetme, vaka öyküsü, "
          "mantık bağı) SERBESTTİR; onu yalnız yanlışsa, kaynakla çelişiyorsa ya da sınanabilir yeni iddia taşıyorsa yaz. Birleşik tablo başlığı yanlış satıra yüklenmiş mi?",
-         "3. **Anlaşılırlık.** Okur temel bilgisi olmayan öğrencidir: tanımsız terim, açılmamış kısaltma, atlanan mantık adımı.",
+         "3. **Anlaşılırlık.** Tıp öğrencisi için kopuk konu geçişi, gereksiz kimyasal yapı veya sayı dökümü, tanımsız terim, açılmamış kısaltma, atlanan mantık adımı.",
          "4. **Vaka ve çıkmış.** Vaka kaynaktaki bilgiden mi kurulmuş, cevap tek ve doğru mu, ipucu cevabı söylemiyor mu; çıkmış paragrafı bilgiyi öğretiyor mu.",
          "5. **Öğreticilik.** Yalnız en kötü ≤5 yer: kopuk madde dizisi, eksik ilaç zinciri/ayırt paragrafı, C'deki yazar kuşkuları.",
          "Her bulgu kanıtlı: kimlik + sorunlu söz + kaynaktaki karşılığı. Biçim, imla, sayım kapıdan geçti; yeniden bakma.", ""]
     ks = rapor.get("kapsam_satir") or []
     L.append(f"## A. Kapsam adayları ({len(ks)}) — betik bu kaynak satırlarının sözcüklerini derste bulamadı")
-    L += [f"- s{x['s']}: {x['satir']}" for x in ks] or ["(yok)"]
+    L += [f"{i}. s{x['s']}: {x['satir']}" for i, x in enumerate(ks, 1)] or ["(yok)"]
     L.append("\n## B. Gerekçeyle atlanan dolu sayfalar")
     L += [f"- s{x['s']} ({x['kelime']} kelime): {x['neden']}" for x in rapor.get("atla_buyuk") or []] or ["(yok)"]
     notlar = json.loads((K / "yazar_not.json").read_text(encoding="utf-8")) if (K / "yazar_not.json").exists() else []
     for nf in sorted(K.glob("parca_*.not.md")):
         notlar += [f"{nf.stem}: {l.strip()}" for l in nf.read_text(encoding="utf-8").splitlines() if l.strip()]
+    if rapor.get("sayi_yogun"):
+        L.append("Sayı yoğunluğu (karar için gereklileri koru): " + ", ".join(rapor["sayi_yogun"]))
     L.append("\n## C. Yazarın emin olamadığı noktalar")
     L += [f"- {x}" for x in notlar] or ["(yok)"]
     L.append("\n## D. Metin (paragraf: sayfa · tür; satır: kimlik + cümle)")
@@ -977,6 +990,9 @@ def kapi(k: str) -> int:
     rapor = {"ders": k, "kelime": w, "dk": round(w / 120), "cumle": len(C), "ort_cumle": round(w / max(1, len(C)), 1),
              "atesman": round(at, 1), "vaka": len(vaka), "cikmis_paragraf": sum(1 for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "cikmis"),
              "atlanan": atla, "hata": len(hata), "akis": (ak := _akis(C)), "yon": (yo := _yon(d))}
+    # Klinik sayıların gerekli olup olmadığına yalnız denetçi karar verir.
+    yogun = [c["id"] for c in C if len(re.findall(r"\d+(?:[.,]\d+)?", c["ses"])) >= 4]
+    rapor["sayi_yogun"] = yogun
     for h in hata[:80]:
         print(h)
     uy = [f"soru oranı {ak['soru']:.0%} < %5"] * (ak["soru"] < 0.05) + [f"bağlaç oranı {ak['baglac']:.0%} < %20"] * (ak["baglac"] < 0.2) \
@@ -1088,6 +1104,24 @@ def _denetim_dosyasi(k: str) -> Path:
     return kd(k) / (f"denetim_{etiket(k)}.json" if etiket(k) else "denetim.json")
 
 
+def _kapsam_kontrol(j, adet):
+    karar = j.get("kapsam", [])
+    if isinstance(karar, str):
+        kod = "".join(karar.split()).replace("I", "İ")
+        if len(kod) != adet or set(kod) - set("VBKİE"):
+            return [f"Kapsam için A sırasıyla {adet} karar gerekli (V/B/K/İ/E)."]
+        eksik = "E" in kod
+    elif isinstance(karar, list):  # daha önce denetlenmiş dersler
+        if len(karar) < adet or any(not isinstance(x, dict) or not x.get("durum") for x in karar):
+            return [f"Kapsam kararları eksik ({adet} aday)."]
+        eksik = any(x["durum"] == "eksik" for x in karar)
+    else:
+        return ["Kapsam karar biçimi geçersiz."]
+    if j.get("karar") == "GEÇER" and eksik:
+        return ["Kapsamda eksik varken GEÇER denemez."]
+    return []
+
+
 def _denetim_oku(k: str) -> tuple[dict, list[str]]:
     """(denetim, eksikler). Geçerli denetim: şema tam, `metin` şu anki konuşma metninin sürümü, her kapsam adayına karar verilmiş."""
     K, dn = kd(k), _denetim_dosyasi(k)
@@ -1106,11 +1140,7 @@ def _denetim_oku(k: str) -> tuple[dict, list[str]]:
         eks.append(f'{dn.name} başka metin sürümü için yazılmış ("metin": {j.get("metin")!r}, şimdiki {sha}) — son düzeltmeden sonra denetim yinelenir')
     if not isinstance(j.get("bulgular"), list) or (j.get("karar") == "KALIR" and not j.get("bulgular")):
         eks.append(f'{dn.name}: "bulgular" listesi yok ya da KALIR kararı bulgusuz')
-    aday, karar = len(r.get("kapsam_satir") or []), j.get("kapsam") or []
-    if len(karar) < aday:
-        eks.append(f"{dn.name}: {aday} kapsam adayından {len(karar)} tanesine karar yazılmış (denetim_girdi.md A)")
-    if j.get("karar") == "GEÇER" and any(x.get("durum") == "eksik" for x in karar if isinstance(x, dict)):
-        eks.append(f"{dn.name}: kapsamda 'eksik' satır varken karar GEÇER olamaz (kaynaktaki her bilgi anlatılır)")
+    eks.extend(_kapsam_kontrol(j, len(r.get("kapsam_satir") or [])))
     return j, eks
 
 
@@ -1177,18 +1207,16 @@ def istem(k: str, n: int | None) -> None:
     K = kd(k)
     plan = json.loads((K / "plan.json").read_text(encoding="utf-8"))
     yazar = (MEDS / "docs/KLINIK_YAZAR.md").read_text(encoding="utf-8")
-    dizin = (K / "icindekiler.md").read_text(encoding="utf-8")
     for i in ([n] if n else range(1, len(plan["parcalar"]) + 1)):
         g = (K / f"parca_{i:02d}.girdi.md").read_text(encoding="utf-8")
         png = re.findall(r"(\S+\.png)", g)
         L = [f"# GÖREV: {plan['baslik']} — parça {i}/{len(plan['parcalar'])} sesli ders metnini yaz",
-             "Aşağıda üç bölüm var: (1) YAZAR TALİMATI, (2) SAYFA DİZİNİ, (3) PARÇA GİRDİSİ. Yalnız bunlara dayan.",
+             "Yalnız talimata ve parça girdisine dayan.",
              f"Çıktın YALNIZ `parca_{i:02d}.md` içeriğidir (talimattaki biçim); açıklama, özet, kod çiti, soru ekleme.",
              (f"Bu parçada {len(png)} görsel var. Dosya okuyamıyorsan sana yüklenmiş olmalı; yüklenmemişse görseli tahmin etme, "
               f"yalnız 'Görsel içerik' satırlarını kullan ve son satıra `EKSİK GÖRSEL: <sayfa no>` yaz: " + ", ".join(Path(x).name for x in png)) if png else "",
              "", "=" * 20 + " (1) YAZAR TALİMATI " + "=" * 20, yazar,
-             "=" * 20 + " (2) SAYFA DİZİNİ " + "=" * 20, dizin,
-             "=" * 20 + " (3) PARÇA GİRDİSİ " + "=" * 20, g]
+             "=" * 20 + " (2) PARÇA GİRDİSİ " + "=" * 20, g]
         (K / f"parca_{i:02d}.istem.md").write_text("\n".join(x for x in L if x is not None), encoding="utf-8")
         print(f"{K}/parca_{i:02d}.istem.md  ({len(' '.join(L).split())} kelime, görsel {len(png)})")
 
@@ -1214,15 +1242,32 @@ def yayinla(k: str, yerel: bool) -> None:
     sys.exit(subprocess.run(kom, cwd=MEDS).returncode)
 
 
+def birlestir_kapi(k: str) -> int:
+    """K2–K3 tek çağrı. Ayrıntılar yerel günlükte, hata kodu aynen döner."""
+    from contextlib import redirect_stdout
+    gunluk = kd(k) / "birlesim_kapi.log"
+    with gunluk.open("w", encoding="utf-8") as f, redirect_stdout(f):
+        birlestir(k)
+        sonuc = kapi(k)
+    satirlar = gunluk.read_text(encoding="utf-8").splitlines()
+    if sonuc:
+        print(f"Onarım için {kd(k) / 'onarim.md'} · ayrıntı {gunluk}")
+    print((satirlar or [f"Çıkış {sonuc}"])[-1][:240])
+    print(f"Uyarı satırı {sum('UYARI' in x for x in satirlar)} · {gunluk}")
+    return sonuc
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("komut", choices=["hazirla", "birlestir", "kapi", "denetim", "yayinla", "istem"])
+    ap.add_argument("komut", choices=["hazirla", "birlestir_kapi", "birlestir", "kapi", "denetim", "yayinla", "istem"])
     ap.add_argument("ders", help="k3-05 ya da dış ajan sürümü k3-05-ag-<etiket>")
     ap.add_argument("parca", nargs="?", type=int, help="istem: yalnız bu parça")
     ap.add_argument("--yerel", action="store_true")
     a = ap.parse_args()
     if a.komut == "hazirla":
         hazirla(a.ders)
+    elif a.komut == "birlestir_kapi":
+        sys.exit(birlestir_kapi(a.ders))
     elif a.komut == "birlestir":
         birlestir(a.ders)
     elif a.komut == "kapi":

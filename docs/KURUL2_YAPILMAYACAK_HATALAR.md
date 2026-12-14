@@ -625,3 +625,4 @@
 - **H844** · Belirsiz vaka → karşılaştırmayı koru → hatalar/ders_metni_anlatim.md
 - **H845** · PDF iptali → bekleyen sayfayı bırak → hatalar/on_yuz_oynatici_ders.md
 - **H846** · Görsel ilgisi ve vektör → hatalar/ders_metni_anlatim.md
+- **H848** · Öğretim odağı ve yatay sayfa → hatalar/ders_metni_anlatim.md

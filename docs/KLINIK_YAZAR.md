@@ -1,13 +1,13 @@
 # Klinik mod · parça yazarı (K1)
 
-Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENCİ NOTU PNG’lerini birlikte aç. Öncelik sırası doğruluk, tam kapsam, anlaşılır öğretim, biçim. Süre ve kelime sınırı yok. Tek seferde `parca_NN.md` yaz. Dosya yazamıyorsan yalnız içeriğini döndür.
+Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENCİ NOTU PNG’lerini birlikte aç. Öncelik sırası doğruluk, temel kazanımlar, anlaşılır öğretim, biçim. Süre ve kelime sınırı yok. Tek seferde `parca_NN.md` yaz. Dosya yazamıyorsan yalnız içeriğini döndür.
 
 ## Sayfa sayfa öğret
 
-- Temeli olmayan öğrenciye samimi bir doktor gibi “sen” diye seslen. İlk cümlede çözeceği sorunu söyle. İlk parçada 3–6 cümlelik yol haritasıyla başla. Her bölümün ilk 3 cümlesinde yön ver, son 2 cümlesinde “Kısacası:” ile tek sonuç çıkar. Girişler örtüşürse birleştir.
-- Öğrencinin takılacağı yerden sor, gündelik dille açıkla, ardından terimi adıyla söyle. Mekanizmayı adım adım kur. Benzerleri tek paragrafta ayır. “Hangi bulgu kararını değiştirir?” sorusunu somut bir örnekle yanıtla.
-- Sırayla her satırı, liste öğesini, görsel bilgisini, tablo hücresini işle. PDF takibi için özgün adı ve kısaltmayı açıklamayla aynı cümlede geçir. Görseli görmeyene neyin nasıl değiştiğini anlat. Tabloyu her özellik için bir paragrafta karşılaştır. Birleşik başlığı tüm satırlara yayma.
-- Hoca dökümü ve öğrenci notundaki ek bilgiyi kendi sözlerinle işle. Hoca vurgusu için açık ifade gerekir. Önceki konuyu bir cümleyle bağla. Vaka, çıkmış, son tekrar ve kısa Kısacası/Tuzak/İpucu/Hatırla dışında tekrarlama.
+- Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
+- Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
+- Yeni konuya önceki sonuçtan doğan soruyla geç. Örnek “İki ilacın nerede etkili olduğunu gördük. Peki aynı hastada seçimimizi hangi bulgu değiştirir?” Mantıksal bağ yoksa karşılaştırılan yönü söyle. Yapay nedensellik ve tekrarlanan giriş kalıpları kullanma.
+- Samimi bir öğretmen gibi “sen” diye seslen. İlk parçada hedefi kısa bir yol haritasıyla ver. Zor terimi kısa açıkla. PDF takibi için özgün terimi kullan. Görseli görmeyene değişimi anlat. Birleşik başlığı tüm satırlara yayma. Aynı bilgiyi yineleme.
 
 ## Kaynağın sınırı
 
@@ -31,7 +31,7 @@ Anlatım…
 ## S: <sayfa> atla: <neden>
 ```
 
-Yalnız içeriksiz sayfayı atla. Parça sonunda vaka ve ilgili çıkmışı en ilgili sayfaya bağla.
+İçeriksiz veya salt tali ayrıntı içeren sayfayı gerekçeyle atla. Parça sonunda vaka ve ilgili çıkmışı en ilgili sayfaya bağla.
 - En az bir vaka kur. Yaş, cinsiyet, yakınma, ek durum → soru → tek “İpucu:” cümlesi → cevap → belirleyici bulgu ve en yakın alternatifin neden elendiği. Öykü kurgulanabilir. Doz, değer, ölçüt ve karar kaynaktan gelir.
 - Her ilgili tekil çıkmışı derste bir kez öğret. Neyi ölçüyor, hangi bilgiyle neden çözülüyor, neyle karışıyor? Aynı kazanımı tek paragrafta tüm girdi kimlikleriyle işle. “AYNI SORU” için birden çok yıl sorulduğunu belirt. Kimliksiz özeti düz anlat. Yalnız `dogrulanmis=evet` için bilgi cümlesinin sonuna `[ç:<id>]` ekle, hemen ardından kısa sınav uyarısı ver.
 - Son parçada `# B: Son tekrar` ile 8–15 kritik klinik bilgiyi topla. Yeni bilgi ve ek toparlama yok.

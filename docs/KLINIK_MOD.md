@@ -6,15 +6,16 @@ sürümüyle bu belgeden üretilir: "tam içerik işçisi" komutu bu hattı baş
 
 ## 1. Amaç
 Sınavda çıkmış sorular kadar **klinik soru** sorulur: hasta anlatılır, tanı/ilaç/tetkik seçtirilir. Klinik mod dersi:
-- kaynaktaki her metni, tabloyu, görseli, hoca sözünü **eksiksiz** anlatır (hiçbir satır atlanmaz),
-- **temel bilgisi az ya da hiç olmayan öğrenciye** anlatır: açık nokta kalmaz, her yeni terim ilk geçtiği yerde tanımlanır,
+- Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
+- Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
+- Yeni konuya önceki sonuçtan doğan soruyla geç. Örnek “İki ilacın nerede etkili olduğunu gördük. Peki aynı hastada seçimimizi hangi bulgu değiştirir?” Mantıksal bağ yoksa karşılaştırılan yönü söyle. Yapay nedensellik ve tekrarlanan giriş kalıpları kullanma.
 - her bilgiyi **vaka ve klinik soruya uygun** biçimde bağlar, her parçayı **klinik vaka** ve **ilgili çıkmış** ile bitirir.
 Süre ve kelime sınırı YOKTUR. Dolgu da yoktur: her cümle ya yeni bilgi taşır ya da bilgiyi anlaşılır kılar.
 
 ## 1b. Dört ilke ve öncelik sırası (kullanıcı kararı 2026-12-14; çelişkide üstteki kazanır)
 1. **Doğruluk ve kaynak sadakati** — sınanabilir bilgi yalnız kaynaktan (§2b).
-2. **Eksiksizlik** — kaynaktaki her bilgi derste vardır (kapı `[kapsam]` + `kapsam_satir`, karar denetçide).
-3. **Anlaşılırlık** — temel bilgisi olmayan öğrenci dinleyip anlar; vaka/klinik soruya hazırlar.
+2. **Kapsam** — temel kazanımlar, klinik karar, güvenlik, ilgili çıkmış ve açık hoca vurgusu eksiksizdir.
+3. **Anlaşılırlık** — tıp öğrencisi bulguyu yorumlar, kararın nedenini açıklar.
 4. **Biçim ve akış ölçüleri** (cümle boyu, Ateşman, harita, bağlaç…) — ilk üçüne hizmet eder. Bir biçim ölçüsünü tutturmak için
    bilgi atılmaz, terim adı gizlenmez, yanlış sadeleştirme yapılmaz; ölçü tutmuyorsa cümle bölünür, olmuyorsa yazar notuna yazılır.
 Yazar bu sınırların içinde **özgürdür**: sıra içi kurgu, örnek, benzetme, soru, vaka öyküsü, cümle ritmi yazarın kararıdır.
@@ -41,8 +42,7 @@ yazmayan çıkarım yapılmaz; kaynaktaki bilgi klinik dile çevrilir ("kıkırd
 seçilmez").
 
 ## 3. Anlatım kuralları (yazar)
-1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfanın her satırı anlatılır; tablonun her hücresi
-   (eksen eksen, §3.12), görsel (PNG verilmişse Read ile bak) içindeki bilgiyle. İçeriksiz sayfa (kapak, alıntı, kaynakça) `## S: <no> atla: <neden>`.
+1. **Sıra:** sayfa sırasıyla, her sayfa kendi `## S: <no>` başlığıyla. Her sayfayı değerlendir. İçeriksiz veya salt tali ayrıntı içeren sayfada `## S: <no> atla: <somut neden>` kullan.
 2. **Basitlik (zorluk kolay–orta):** cümle en çok 18 kelime (betik 22'de keser); bir cümlede bir bilgi. Terimi önce gündelik
    sözle söyle, sonra adını ver ("bakterinin çoğalmasını durduran, yani bakteriyostatik"). Mekanizmayı adım adım, neden–sonuç
    zinciriyle anlat. Benzetme yalnız doğruysa ve kısa ise. Ölçüt: Ateşman okunabilirliği ≥ 50 (kapı ölçer).
@@ -71,11 +71,11 @@ seçilmez").
    (imza, motor, fren, anahtar oyuncu), "bu ilaç/bu durumda" diye adsız paragraf açılışı, papağan tekrar.
 
 7b. **Slaytın sözcükleri (kullanıcı kararı 2026-12-10, H805):** PDF takibi sesteki cümleyi slayttaki satıra SÖZCÜKLE bağlar.
-   Slayttaki her madde, anlatıldığı cümlede **slaytta yazan adıyla** anılır; sade anlatım o adın yanına gelir, yerine
+   Öğretim için seçilen madde, anlatıldığı cümlede **slaytta yazan adıyla** anılır; sade anlatım o adın yanına gelir, yerine
    geçmez ("Benign rekürren intrahepatik kolestaz, yani iyi huylu ve tekrarlayan tür"; yalnız "iyi huylu tekrarlayan
    kolestaz" değil). Listeyi tek sözcükle özetleme ("sızıcı hastalıklar"): granülomatöz hastalıklar, karsinom, lenfoma,
    amiloidoz adlarıyla sayılır. Slaytta kısaltma varsa (TPN) cümlede kısaltma da geçer. Seste adıyla geçmeyen madde PDF'te
-   işaretlenemez; takip kapısı T8 bunu sayar (>%25 UYARI).
+   işaretlenemez; takip kapısı T8 bunu sayar (>%25 UYARI). İşaret sayısını artırmak için tali bilgiyi geri ekleme.
 
 8. **Dahiliye (iç hastalıkları, kullanıcı kararı 2026-12-09):** klinik eksenler hastalık için: hastayı nasıl tanırsın (en tipik
    tablo, alarm bulgusu); en çok neyle karışır ve nasıl ayırırsın; hangi test ne zaman, neden (ilk test / kesin tanı); tedavide
@@ -93,17 +93,11 @@ seçilmez").
    dökümde açıkça söylendiyse. Kaynak dışı bilgi yine YASAK (kural 4: kaynak = slayt + hoca sesi + öğrenci notu).
 
 11. **Öğreten akış (kullanıcı kararı 2026-12-11; ek bölüm/tur YOK, aynı yazımda):** madde okur gibi değil öğretmen gibi.
-   Parça ilk cümlede neyi çözeceğini söyler ("Bu bölümde … neden … ayıracağız."). Yeni konu/ilaç çoğu kez soruyla açılır
-   ("Peki bu ilaç böbreğe neden zarar verir?"). Cümleler bağlaçla zincirlenir (çünkü, bu yüzden, oysa, peki); kısa ve orta
-   cümle dönüşümlü. İlaçta zincir: mekanizma → etki → yan etki → kimde verilmez (kaynak izin verdiği kadar). Benzer ilaç/
-   hastalık bitince tek "ikisini nasıl ayırırsın" paragrafı. Vakada cevaptan önce tek ipucu cümlesi ("İpucu: yaşına bak.").
-   Sık karışan nokta "Tuzak:" ile açılan tek cümle. Uzaktaki bilgiye dönüş "Hatırla:" ile açılan tek cümle (tekrar sayılmaz).
-   Soru/bağlaç akışı kaynağı anmaya döndürülmez: "Slayttaki…/Slayt söylüyor" YASAK (kapı `[uslup]` HATA, H815); slayttaki ad kullanılır (§7b).
+   İlk cümlede hedefi belirt. Bölüm sonunda öğrencinin çıkarması gereken sonucu yeni konunun sorusuna bağla.
 
-12. **Yön verme, mekanizma bağı, eksenli tablo (kullanıcı kararı 2026-12-12; ek tur YOK):** her bölüm ilk 3 cümlede harita
-   ("… göreceğiz"), son 2 cümlede "Kısacası:" toparlaması (son tekrar hariç); sayılı iskelet ("İki nedeni var. Birincisi…").
+12. **Yön verme ve tablo:** kalıp açılış veya kapanış zorunlu değildir.
    Yan etki/kontrendikasyon mümkünse mekanizmaya "çünkü/bu yüzden" ile bağlanır (kaynakta yoksa uydurulmaz). Karşılaştırma
-   tablosu ilaç ilaç değil eksen eksen anlatılır (her hücre yine anlatılır). Betik ölçüsü `kapi_rapor.json` `yon`
+   tablosu ilaç ilaç değil eksen eksen anlatılır (kararı değiştiren özellik ve istisna). Betik ölçüsü `kapi_rapor.json` `yon`
    (harita, toparlama ≥%80 bölüm; mekanizma bağı ≥%50) yalnız UYARI. Taban (2026-12-12, eski dersler): harita/toparlama
    ≈0, bağ %14–43. Önce TEK derste dinletilir (§8).
 
@@ -162,7 +156,7 @@ Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W
 üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
 yalnız doğrulanmış `[ç:]` + HER parçada ≥1 vaka + `Son tekrar` bölümü + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA) + `[ic_not]` (iç
 süreç/doğrulama dili öğrenci metninde, H826). Satır düzeyi kapsam (`kapsam_satir`: kökleri derste geçmeyen kaynak satırı; dolu
-`atla` sayfası) UYARI'dır ama denetçi her adaya karar yazmak zorundadır; "eksik" varken denetim GEÇER olamaz (H838). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
+`atla` sayfası) UYARI'dır ama denetçi her adaya karar yazmak zorundadır; Tali kimya veya istatistik için denetçi ilgili gerekçeyi seçer. "eksik" varken denetim GEÇER olamaz (H838). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
 konsolu değil bunu okur). Kalıp açılış (aynı üç sözcükle ≥5 cümle) UYARI. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
 sapması → `kapi_rapor.json` `akis`; UYARI K4'ü tetiklemez (yeniden yazım turu açılmaz), yalnız sonraki dersin kural ayarına girer.
 

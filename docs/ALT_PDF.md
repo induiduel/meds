@@ -16,8 +16,7 @@ cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_
 
 ## 2. İçerik kuralları
 1. **Kaynak** = konuşma metni (`konusma_v2.json`) + dersin orijinal PDF'i. Dışına çıkılmaz (AGENTS 4). Yeni sayı/doz/ilaç/sınıflama yok.
-2. **Eksiksiz:** orijinal PDF'teki hiçbir ayrıntı atlanmaz. Konuşma metni bunu zaten güvenceye alır (klinik kapısı `[kapsam]`);
-   modern PDF konuşmadaki her paragrafın bilgisini taşır — özet değil, yeniden düzenleme.
+2. **Kapsam** — onaylı anlatımdaki her paragrafın ana bilgisini koru. Elenen ayrıntıları orijinalden geri taşıma.
 3. **Konuşmanın sözcükleri:** terim, ad ve sayı konuşmadaki yazımıyla (takip sözcükle bağlanır; eş anlamlı işaretlenemez).
 4. **Sıra:** konuşma sırası izlenir. Dersin sonunda tek özet/karşılaştırma sayfası serbest.
 5. **Gerçek metin katmanı:** bilgi görsele gömülmez; şema/tablo yazısı seçilebilir metindir.
@@ -25,13 +24,13 @@ cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_
 7. **Klinik:** vaka kutuları (öykü → soru → ipucu → cevap → neden), tuzak/hatırla/klinikte kutuları konuşmadaki karşılıklarından.
 
 ## 3. Biçim kuralları
-Maddeleme zorunlu (blok paragraf yok); karşılaştırma tabloya; mekanizma, hastalık seyri ve tanı/tedavi yol haritası şemaya
-(akış, zaman çizgisi). Görsel seçimi için §4 uygulanır. Gövde ≥ 10 pt.
-Dil: samimi doktor/öğretmen ders notu, robotik değil. Sayfa boyutu serbest (A4 dikey önerilir).
+- **Tablet yatay.** Sayfa genişliği yükseklikten büyük olmalı. Öneri 4:3, `@page{size:1024px 768px;margin:0}`. Her sayfada bir öğretim sorusu, merkezde yanıtı gösteren bir düzen, sonda kısa çıkarım. Metin sıkışıyorsa sayfayı böl.
+- Çizime alan aç. Mekanizmayı adım adım akışla, iki seçeneği yan yana görsel karşılaştırmayla, klinik bulguyu odaklı çizimle göster. İlişkiyi çizimin yanında kısa etiketle açıkla. Renk tek başına anlam taşımasın. Gereksiz kimyasal formül, atom numarası ve istatistik dökümü kullanma.
+- Sıcak açık zemin, koyu yazı, sakin turkuaz ve seçici mercan vurgusu kullanabilirsin. Tek tip kart duvarı, süs ikonları, uzun listeler ve metin küçültme yok. İsteğe bağlı temel stil `scripts/hat/klinik_mod/tablet.css`. Sayfa düzenini anlatıma göre kendin tasarla.
 
 ## 4. Anlatımdan özgün tasarıma
 Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim sorularına ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
-Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Molekülde ilgili grubu, proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Kaynak destekliyorsa ayrıntıya gir. Temsili şekli gerçek yapı gibi sunma.
+Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Yalnız öğrenme hedefi için gereken ayrıntıyı çiz. Temsili şekli gerçek yapı gibi sunma.
 Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Son baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et. İnsan çiziyorsan karakter referansını kullan.
 Çizimleri `alt_pdf/cizim/` altında sakla. Vektör adayı sayfalar otomatik tahmindir. İlgiyi ve doğruluğu bağımsız denetçi değerlendirir.
 
@@ -39,7 +38,7 @@ Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğun
 ```bash
 cd /home/indu/medsor/meds
 python3 scripts/hat/klinik_mod/alt_pdf.py hazirla $D        # alt_pdf/girdi_NN.md (konuşma metni numaralı, ★ çıkmış, görsel listesi)
-python3 scripts/hat/klinik_mod/alt_pdf.py istem   $D        # yalnız araçsız model için: talimat + karakter + girdi tek dosyada
+python3 scripts/hat/klinik_mod/alt_pdf.py istem   $D        # yalnız araçsız model için: talimat + girdi tek dosyada
 #   → ajan PDF'i tasarlar: alt_pdf/modern.pdf  (HTML yazdıysa: alt_pdf.py bas $D <dosya.html>)
 python3 scripts/hat/klinik_mod/alt_pdf.py kapi    $D        # 0 HATA olana dek: yalnız rapordaki yer düzeltilir
 #   → denetçi: alt_pdf/denetim_girdi.md (kapı yazar) → alt_pdf/denetim.json {"karar", "pdf": <sürüm>, "bulgular"} (§6)
@@ -60,6 +59,8 @@ ChatGPT (araçsız): kullanıcı `istem_NN.md`'yi ve referans görselleri verir;
 | `[takip]` | bilgi cümlelerinin < %70'i işaretlenebiliyor | listelenen cümlelerin bilgisini konuşmadaki sözcüklerle yaz |
 | `[cikmis]` | sınavda sorulmuş bilgi yazılı değil | bilgiyi yerine yaz, işaretini koy |
 | `[uslup]` | slayt/PDF/şık/soru kökü anıldı | bilgiyi yaz, kaynağı/soruyu anma |
+| `[yogun]` | 110 sözcük üzerinde uyarı, kesin sınır yok | okunurluğu denetle |
+| `[yatay]` | dikey veya kare sayfa | sayfayı yatay yeniden tasarla |
 | `[bos_sayfa]`, `[boyut]`, `[pdf]` | boş sayfa, > 40 MB, şifreli | düzelt |
 | `UYARI` | takip < %85, küçük yazı, hiç görsel yok, kaynak dışı %6–12 | HATA değil; denetçi bakar |
 Rapor `alt_pdf/kapi_rapor.json`; `onizleme.png` tüm sayfalar tek görsel; `metin.md` sayfa sayfa düz metin.
@@ -78,6 +79,6 @@ onaydan sonra öteki derslere geçilir.
 - Konuşma metni değişirse `metinHash` tutmaz, modern PDF kendiliğinden gizlenir: `kapi` + `isaret` yeniden koşulur.
 
 ## 8. Token
-Ajan yalnız `girdi_NN.md` + `KARAKTER.md` + seçtiği görselleri okur (ham PDF, eski ders metni, kod, başka belge okunmaz).
+Ajan yalnız `girdi_NN.md` + insan çiziyorsa `KARAKTER.md` + seçtiği görselleri okur (ham PDF, eski ders metni, kod, başka belge okunmaz).
 Düzen denetimi tek görselle (`onizleme.png`), metin denetimi `metin.md` ile. Kapı hatasında PDF baştan kurulmaz. Konuşma
 metnini yazan ajan aynı oturumda PDF'i de üretirse girdiyi yeniden okumaz (metin bağlamındadır) — en ucuz yol budur.

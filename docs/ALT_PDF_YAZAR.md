@@ -19,8 +19,7 @@ Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denet
 ## İçerik kuralları (kapı bunları ölçer)
 1. **Kaynak dışına çıkma.** PDF'teki her bilgi konuşma metninde ya da orijinal PDF'te vardır. Yeni tıbbi bilgi, sayı, doz, ilaç,
    sınıflama, "ek bilgi kutusu" ekleme. Emin olmadığın şeyi PDF'e değil son mesajına yaz. (`[kaynak]`, `[kaynak_sayi]`)
-2. **Hiçbir ayrıntıyı atlama.** Konuşma metnindeki her paragrafın bilgisi PDF'te bir yerde durur: madde, tablo hücresi, şema
-   kutusu ya da görsel alt yazısı olarak. Özet değil, **yeniden düzenleme** yapıyorsun. (`[eksiksiz]`)
+2. Her paragrafın ana bilgisini çizim, kısa etiket veya karşılaştırmayla koru. Elenen ayrıntıyı geri getirme.
 3. **Konuşmanın sözcükleriyle yaz.** Metin takibi, okunan cümleyi PDF'teki satıra SÖZCÜKLE bağlar. Terimi, ilaç/hastalık adını,
    sayıyı konuşma metnindeki yazımıyla kullan (eş anlamlısıyla, çevirisiyle, kendi kısaltmanla değil). Konuşmada yazıyla geçen
    sayıyı rakamla yazabilirsin ("yüzde yirmi" → %20). (`[takip]`)
@@ -33,15 +32,14 @@ Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denet
 7. **"slayt", "PDF'te", "şık", "doğru cevap", "soru kökü" yazma.** Bilgiyi yaz.
 
 ## Biçim (öğreten, modern bir ders notu)
-- **Maddele.** Paragraf blokları yok; kısa maddeler (madde ≤ ~25 kelime), alt maddeler, kalın terim.
-- **Tablolaştır.** Karşılaştırma (ilaç–ilaç, hastalık–hastalık, etken–tablo) tabloya; eksenler konuşmadaki eksenlerdir.
-- **Şematize et.** Mekanizma, hastalığın seyri, tanı/tedavi yol haritası akış şeması ya da zaman çizgisi olur (neden → sonuç okları).
-- **Klinik kutular.** Vaka (öykü → soru → ipucu → cevap → neden), "Tuzak", "Hatırla", "Klinikte" kutuları konuşmadaki vaka ve
-  uyarılardan kurulur; vaka çözdürecek biçimde: cevap sorudan sonra, görsel olarak ayrık.
+- **Tablet yatay.** Sayfa genişliği yükseklikten büyük olmalı. Öneri 4:3, `@page{size:1024px 768px;margin:0}`. Her sayfada bir öğretim sorusu, merkezde yanıtı gösteren bir düzen, sonda kısa çıkarım. Metin sıkışıyorsa sayfayı böl.
+- Çizime alan aç. Mekanizmayı adım adım akışla, iki seçeneği yan yana görsel karşılaştırmayla, klinik bulguyu odaklı çizimle göster. İlişkiyi çizimin yanında kısa etiketle açıkla. Renk tek başına anlam taşımasın. Gereksiz kimyasal formül, atom numarası ve istatistik dökümü kullanma.
+- Sıcak açık zemin, koyu yazı, sakin turkuaz ve seçici mercan vurgusu kullanabilirsin. Tek tip kart duvarı, süs ikonları, uzun listeler ve metin küçültme yok. İsteğe bağlı temel stil `scripts/hat/klinik_mod/tablet.css`. Sayfa düzenini anlatıma göre kendin tasarla.
+- Vakada ipucundan sonra soruyu, ardından gerekçeli cevabı göster.
 - **Görsel.** Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim sorularına ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
-  Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Molekülde ilgili grubu, proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Kaynak destekliyorsa ayrıntıya gir. Temsili şekli gerçek yapı gibi sunma.
+  Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Yalnız öğrenme hedefi için gereken ayrıntıyı çiz. Temsili şekli gerçek yapı gibi sunma.
   Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Son baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et. İnsan çiziyorsan karakter referansını kullan.
-- **Okunurluk.** Gövde yazısı ≥ 10 pt, tablo ≥ 9 pt; telefon ekranında da okunur. A4 dikey önerilir; sayfa boş ya da taşmış kalmaz.
+- **Okunurluk.** Gövde yazısı ≥ 10 pt, tablo ≥ 9 pt; telefon ekranında da okunur. sayfa boş ya da taşmış kalmaz.
 - **Dil.** Samimi bir doktor/öğretmenin ders notu: sade, doğrudan, robotik olmayan; TDK imlası; ilaç adı Türkçe yazımla.
 
 ## Token ve tur

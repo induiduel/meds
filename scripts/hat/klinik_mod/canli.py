@@ -97,7 +97,7 @@ def main() -> int:
             rapor = json.loads((alt / "kapi_rapor.json").read_text())
             karar = json.loads((alt / "denetim.json").read_text())
             sha = hashlib.sha1(pdf.read_bytes()).hexdigest()
-            if (rapor.get("hata") != 0 or rapor.get("pdfSha") != sha
+            if (rapor.get("hata") != 0 or rapor.get("yatay") is not True or rapor.get("pdfSha") != sha
                     or karar.get("karar") != "GEÇER" or karar.get("pdf") != sha[:12]):
                 eksik.append("ASTRA PDF denetimi veya kapısı yayımlanacak sürümle uyuşmuyor")
             metin = json.loads((work / "konusma_v2.json").read_text())

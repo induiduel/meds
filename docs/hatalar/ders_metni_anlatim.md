@@ -249,3 +249,9 @@
 - **Çözüm:** Anlatımdaki ilişkiyi yeniden çiz. Anlamlı boyuttaki birden çok yolu vektör adayı olarak raporla.
 - **Kural:** Tablo zemini kanıt sayılmaz. Denetçi her şekli anlatımdaki bilgiyle ve kaynakla karşılaştırır.
 - **Baskı kontrolü:** Göreli yol çizgisi çift bağı komşu kenara kaydırdı. Mutlak uç noktaları kullan, kaynakla her bağı büyüterek karşılaştır.
+
+### H848 — Gereksiz ayrıntı ve yoğun dikey sayfa (2026-12-14)
+- **Belirti:** Karbon konumları ve istatistikler ana fikri bastırdı. Dikey sayfa tablette küçüldü.
+- **Kök neden:** Her hücreyi okutma ve A4 önerisi, denetçiyi de ayrıntıları geri eklemeye yöneltti. Tam dizin her parçada tekrarlandı.
+- **Çözüm:** Kazanım, klinik karar, güvenlik, hoca ve çıkmış öncelikli. Tali kimya ve istatistiğe ayrı karar verilir. Yatay baskı kontrolü ve komşu konu bağlamı eklendi.
+- **Kural:** Konuları önceki sonuçla bağla. İlişkiyi çiz, sayıyı amacına göre seç. Karar değiştiren eşiği ve birimi koru. Token isabetini yeni girdiden ayrı ölç.

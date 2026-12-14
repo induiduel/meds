@@ -28,3 +28,9 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 - Anlatım ve EMA sabit. Slayt kopyaları kaldırıldı. Yapı, uygulama, miktar, folat, DNA ve tendon karşılaştırmaları yeniden çizildi. Düzen kaynakları `meds_temp/ogrenci_ders/k3-05/astra/alt_pdf/` altında. İlk baskı `../pdf_ilk/` içinde.
 - İlk pilot geliştirme ve yayın, ana tur ve dört yardımcı toplamı 322.267 yeni girdi, 91.747 çıktı, 36.157.184 önbellek isabeti. Bu toplam tek ders maliyeti olarak kullanılamaz. Sonraki ölçümde yalnız üretim turunun farkı alınır.
 - İkinci baskı da51b9c28e08 bağımsız denetimden geçti. 26 sayfa, %95 takip. H846 kapsamında üçüncü sayfadaki çift bağ düzeltildi.
+
+## Üretim altyapısı · H848
+- Yeni ders ve yeniden yayın yapılmadı. Sonraki baskı yatay tablet, öneri 4:3. Yoğunluk uyarısı yazıyı küçültme gerekçesi değildir. Eski baskı korunur, yeni onay yatay denetim gerektirir.
+- Ana geliştirme turu 200 model çağrısı, 29.399.168 önbellek isabeti, 177.652 yeni girdi ve 50.079 çıktı. En büyük yeni girdi 177. çağrıda 19.301 token. Konuşma geçmişi her çağrıda tekrar sayılabilir. Bunlar fatura veya kota değildir.
+- 37 sayfa ve beş parça üzerinde araçsız istemin dizin kısmı 17.000 karakterden 1.019 karaktere indi. Üç PDF parçasında karakter referansını koşulsuz tekrarlamamak 6.138 karakteri önler. Toplam token tasarrufu henüz ölçülmedi.
+- Sonraki izinli üretimde yeni girdi, çıktı, isabet, çağrı ve onarım turu ayrı karşılaştırılacak. Örneklemde konu geçişi, güvenlik eşiği ve tablette görsel okunurluğu denetlenecek.
