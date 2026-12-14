@@ -8,7 +8,7 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 
 ## Durum
 - Ders kayıt defteri, kaynak klasörü ve paralel değişiklikler kontrol edildi.
-- Ölçüm, hata ve teslim kayıtları uygulamayla birlikte eklenecek.
+- Yayın sonucu kökteki DEGISIKLIK_KAYDI.md dosyasına işlenir.
 
 ## Uygulanan değişiklikler
 - Aynı ders kayıt defteri anahtarıyla bağımsız `-astra` sürümü. Çalışma dizini `meds_temp/ogrenci_ders/k3-05/astra`. Üretim ve gönderim komutlarının her birine `MEDS_KLINIK_SURUM=astra` verilir. K0–K7 sırası için SESLI_DERS_CALISANI.md geçerli. Varsayılan KLİNİK korunur.
