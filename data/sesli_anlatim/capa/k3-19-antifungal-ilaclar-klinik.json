@@ -1,33 +1,39 @@
 {
- "mdSha1": "7e003a41c1a685d0ef69bb17c178e0caefcd3a72",
+ "mdSha1": "3209ce8d98f4cde5efa8365c276f9f3060050c8d",
  "p": [
   [
    {
-    "ses": "Antifungal ilaçlar mantar enfeksiyonlarını tedavi eder.",
+    "ses": "Mantar enfeksiyonlarını tedavi eden ilaçlara antifungal diyoruz.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir hastada enfeksiyon deriyle sınırlı kalabilir.",
+    "ses": "Derideki bir mantar enfeksiyonuyla iç organları tutan bir enfeksiyonu düşün.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir başkasında ise iç organları tutabilir.",
+    "ses": "İki hastada da ilacın aynı yolla verilmesi gerekir mi?",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedaviyi düşünürken önce ilacın nereye ulaşması gerektiğini belirle.",
+    "ses": "Önce enfeksiyonun yerine göre tedavi yollarını ayıracağız.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ardından hangi yolla oraya ulaşacağını ve hastaya ne ölçüde zarar verebileceğini tart.",
+    "ses": "Ardından ilacın kandan dokulara geçişini ve mantar hücresinde hangi yapıyı hedef aldığını inceleyeceğiz.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece bir ilacın nerede etkili olacağını ve mantarın ona nasıl direnç kazanabileceğini açıklayabileceksin.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
@@ -35,13 +41,19 @@
   ],
   [
    {
-    "ses": "Mantar enfeksiyonları artık daha sık karşımıza çıkıyor.",
+    "ses": "Mantar enfeksiyonlarında tedavi seçimi neden daha sık karşımıza çıkıyor?",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cerrahi ve kanser tedavisindeki gelişmeler ile organ ve kemik iliği nakilleri bu artışta rol oynuyor.",
+    "ses": "Bu enfeksiyonların sıklığı belirgin ölçüde arttı.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Cerrahi ve kanser tedavisindeki ilerlemeler ile solid organ ve kemik iliği nakillerindeki gelişmeler bu artışta rol oynuyor.",
     "sayfa": 2,
     "satir": [
      "✓ Cerrahi alanındaki ilerlemeler, kanser tedavilerinde, solid organ ve"
@@ -65,29 +77,49 @@
   ],
   [
    {
-    "ses": "Sistemik tedavide uzun yıllar tek etkili seçenek, polien grubundan amfoterisin B idi.",
-    "sayfa": 2,
-    "satir": [
-     "✓ Uzun yıllar boyunca, sistemik kullanım için etkili tek antifungal ilaç"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çok ağır enfeksiyonlarda bile etkili olan amfoterisin B oldukça toksiktir.",
-    "sayfa": 2,
-    "satir": [
-     "amfoterisin B oldu. Çok ciddi enfeksiyonlar da oldukça etkili olmakla"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Azoller ve ekinokandinler daha az toksik seçenekler sunar.",
+    "ses": "İlacın kan yoluyla hastalıklı dokuya ulaşmasını istediğimizde sistemik tedaviden söz ederiz.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Azoller ağızdan ya da sindirim kanalını atlayan bir yolla verilebilir.",
+    "ses": "Uzun yıllar bu tedavide tek etkili seçenek polien grubundan amfoterisin B idi.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Amfoterisin B çok ağır enfeksiyonlarda bile etkilidir.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak hastaya ciddi zarar da verebilir, yani toksik etkileri belirgindir.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Azoller ve ekinokandinler tedavi seçeneklerini genişletti.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İki grubu uygulama yoluyla ayırabilirsin.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Azollerin ağızdan alınan, yani oral biçimleri vardır.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sindirim kanalını atlayan bir yolla verilen biçimleri de bulunur.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -99,7 +131,7 @@
     "sekil": null
    },
    {
-    "ses": "Ekinokandinler yalnız parenteral yolla verilir.",
+    "ses": "Ekinokandinler ise yalnız parenteral yolla verilir.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -107,37 +139,69 @@
   ],
   [
    {
-    "ses": "Sistemik tedavide amaç ilacın kan yoluyla ilgili dokuya ulaşmasıdır.",
+    "ses": "Yeni antifungaller ağır sistemik enfeksiyonlarda daha az toksik ve hedefe yönelik tedavi olanağı sunar.",
+    "sayfa": 3,
+    "satir": [
+     "daha az toksik tedavi sunmaktadır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, tedavinin sistemik olduğunu bilmek enfeksiyonun yerini de söyler mi?",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sistemik bir enfeksiyon için ilacın özelliğine göre ağızdan ya da parenteral tedavi seçilebilir.",
+    "ses": "Enfeksiyonun yerini ve ilacın oraya nasıl ulaştığını birlikte düşünürsen üç grubu ayırt edebilirsin.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mukokutanöz enfeksiyonlar ise deriyi veya mukozayı tutar.",
+    "ses": "İlk grupta enfeksiyon da tedavi de sistemiktir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada da ağızdan alınan ve sistemik etki gösteren ilaçlar kullanılabilir.",
+    "ses": "Burada ilacın özelliğine göre ağızdan ya da parenteral tedavi seçilebilir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Diğer seçenek topikal tedavidir.",
+    "ses": "Diğer iki grupta enfeksiyon deriyi veya mukozayı tutar.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani ilacı doğrudan hastalıklı bölgeye uygularsın.",
+    "ses": "Bunlara mukokutanöz enfeksiyonlar diyoruz.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir seçenekte hasta ilacı ağızdan alır ve ilaç kan yoluyla ilgili bölgeye ulaşır.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani derideki bir enfeksiyon için de sistemik tedavi uygulanabilir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Diğer seçenekte ilacı doğrudan hastalıklı bölgeye uygularsın.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna da topikal tedavi denir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -145,7 +209,13 @@
   ],
   [
    {
-    "ses": "Amfoterisin B örneğinde uygulama yolu ilacın nerede etkili olacağını belirler.",
+    "ses": "Peki, ağızdan alınan her antifungal kan yoluyla dokulara ulaşır mı?",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ayrımı amfoterisin B üzerinden inceleyelim.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -173,11 +243,33 @@
     "sekil": null
    },
    {
-    "ses": "Tedavide kullanılan amfoterisin B ise bir polien makroliddir.",
+    "ses": "Amfoterisin B hem asit hem baz gibi davranabilir.",
     "sayfa": 4,
-    "satir": [
-     "✓ Amfoterisin B, bir amfoterik polien makroliddir (polien = pek çok çift bağ"
-    ],
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu özelliğe amfoterik özellik denir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yapısında çok sayıda çift bağ bulunduğu için polien grubunda yer alır.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ayrıca en az on iki atomdan oluşan büyük bir lakton halkası taşır.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Makrolid adını da bu halkadan alır.",
+    "sayfa": 4,
+    "satir": [],
     "sekil": null
    },
    {
@@ -205,21 +297,35 @@
   ],
   [
    {
+    "ses": "Damardan verirken ilacın suda çözünmesi, ağızdan verirken ise bağırsaktan kana geçişi önem taşır.",
+    "sayfa": 5,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Ağızdan alınan amfoterisin B mide ve bağırsaktan çok az emilir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dolayısıyla etkisi sindirim kanalındaki mantar enfeksiyonlarıyla sınırlı kalır.",
+    "ses": "Peki, bu yolla hiç etkisi olmaz mı?",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sistemik bir enfeksiyonda ağızdan amfoterisin B kullanılmaz.",
+    "ses": "Mantar sindirim kanalındaysa ilaç burada etkili olabilir.",
     "sayfa": 5,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak sistemik bir enfeksiyonun tedavisinde ağızdan amfoterisin B kullanılmaz.",
+    "sayfa": 5,
+    "satir": [
+     "etkilidir, sistemik enfeksiyon tedavisinde kullanılmaz."
+    ],
     "sekil": null
    }
   ],
@@ -267,6 +373,14 @@
     "sekil": null
    },
    {
+    "ses": "Bu süreye serum yarı ömrü diyoruz.",
+    "sayfa": 5,
+    "satir": [
+     "✓ Serum yarı-ömrü yaklaşık 15 gündür."
+    ],
+    "sekil": null
+   },
+   {
     "ses": "Karaciğer yetmezliği, böbrek yetmezliği ve diyaliz amfoterisin B düzeyini çok az etkiler.",
     "sayfa": 5,
     "satir": [
@@ -289,6 +403,12 @@
   ],
   [
    {
+    "ses": "Kandaki ilaç düzeyini bilmek her bölgede ne kadar ilaç bulunduğunu gösterir mi?",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Amfoterisin B çoğu dokuya geniş ölçüde dağılır.",
     "sayfa": 6,
     "satir": [],
@@ -307,15 +427,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu yüzden bazı mantar menenjitlerinde nadiren intratekal tedavi gerekir.",
+    "ses": "Bu yüzden bazı mantar menenjitlerinde nadiren ilacı doğrudan beyin omurilik sıvısına vermek gerekir.",
     "sayfa": 6,
-    "satir": [
-     "fungal menenjit türlerinde intratekal tedavi gerekir."
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "İntratekal uygulamada ilaç doğrudan beyin omurilik sıvısına verilir.",
+    "ses": "Bu yola intratekal uygulama denir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -401,37 +519,73 @@
     "sekil": null
    },
    {
-    "ses": "Amfoterisin B ve diğer bir zar etkili antifungal olan nistatin ise hazır sterolün bulunduğu zarda gözenek açar.",
+    "ses": "Zarda zaten ergosterol varsa hangi ilaçlar burada gözenek açar?",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ekinokandinlerin hedefini bulmak için zarın dışındaki hücre duvarına geçelim.",
+    "ses": "Amfoterisin B ve onun gibi zara etki eden nistatin bu yolla çalışır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Duvarın yapısında beta glukanlar bulunur.",
+    "ses": "Böylece sterol üretimini engellemekle mevcut sterole bağlanmanın farkını görebilirsin.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ekinokandinler bunları üreten beta glukan sentaz enzimini engeller.",
+    "ses": "Ekinokandinlerin etkisini anlamak için çift tabakalı hücre zarından dışarıya doğru ilerle.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nükleik asit yapımını engelleyen bir antifungal olan flusitozin ise hücre içinde etki gösterir.",
+    "ses": "Zarın dışında hücre duvarı bulunur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Deoksiribonükleik asit, DNA, ve ribonükleik asit, RNA, yapımını baskılar.",
+    "ses": "Duvarın yapısına kitin, beta glukanlar ve proteinler katılır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Beta glukanları üreten enzim ise zarda yer alır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ekinokandinler beta glukan sentaz adlı bu enzimi engeller.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani hedef enzim zardadır ama yapımı aksayan madde duvara katılır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flusitozin ise hücrenin içinde etki gösteren bir antifungaldir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hücrenin nükleik asit üretimini baskılar.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunlar deoksiribonükleik asit, DNA, ve ribonükleik asittir, RNA.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -439,31 +593,69 @@
   ],
   [
    {
-    "ses": "Amfoterisin B'nin açtığı gözeneği anlamak için molekülün iki yüzünü düşün.",
+    "ses": "Böylece çoğu antifungalin hedef aldığı zar ve duvarın dışında bir hedef de görmüş olduk.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Griseofulvin de bu açıdan olası bir istisnadır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Şimdi zarın kendisini hedef alan amfoterisin B'ye dönelim.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir yüzü yağlarla, diğer yüzü suyla etkileşir.",
+    "ses": "Zarda bir gözenek nasıl açılır?",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu özelliğe amfipatik yapı diyoruz.",
+    "ses": "Molekülün çift bağlardan zengin yüzü yağlarla, özellikle de ergosterolle kolayca birleşir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birçok molekül yan yana gelince yağa yakınlık gösteren yüzler dışa, zardaki ergosterole döner.",
+    "ses": "Hidroksil gruplarından zengin yüzü ise suyla etkileşir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Suyu seven yüzler ise içe bakar ve gözeneğin içini oluşturur.",
+    "ses": "Suyu seven ve sudan kaçınan bölümlerin aynı molekülde bulunmasına amfipatik yapı diyoruz.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Birçok amfoterisin B molekülünün halka biçiminde yan yana geldiğini düşün.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yağa yakınlık gösteren lipofilik yüzler dışa, zardaki ergosterole döner.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Suyu seven hidrofilik yüzler ise içe bakar.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu diziliş zar boyunca suyla temas eden bir geçit oluşmasını kolaylaştırır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -489,13 +681,13 @@
   ],
   [
    {
-    "ses": "Amfoterisin B'nin ergosterole bağlanması bozulursa direnç gelişebilir.",
+    "ses": "Amfoterisin B'nin etkisini şimdi tersinden düşün.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunu iki yoldan düşünebilirsin.",
+    "ses": "İlacın ergosterole bağlanması bozulursa gözenek oluşumu güçleşir ve direnç gelişebilir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -507,7 +699,19 @@
     "sekil": null
    },
    {
-    "ses": "Hedef sterolün yapısı değişirse de ilacın o hedefe ilgisi azalabilir.",
+    "ses": "Peki, hedef sayısı aynı kalsa da direnç gelişebilir mi?",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Evet, hedef sterolün yapısı değişirse ilaç ona daha zayıf bağlanabilir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna ilacın hedefe ilgisinin, yani afinitesinin azalması diyoruz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -559,7 +763,19 @@
   ],
   [
    {
-    "ses": "Amfoterisin B geniş spektrumlu bir antifungaldir.",
+    "ses": "Amfoterisin B'ye karşı direncin klinikte ne anlama geldiğini bir örnekle düşün.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hastanın örneğinde Candida ürediğini öğrendin.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Amfoterisin B pek çok mantara etki eder, yani geniş spektrumlu bir antifungaldir.",
     "sayfa": 9,
     "satir": [
      "✓ Amfoterisin B, geniş spektrumlu antifungal bir ajan olarak halen"
@@ -567,19 +783,25 @@
     "sekil": null
    },
    {
-    "ses": "Yine de direnç açısından mantarın türüne dikkat et.",
+    "ses": "Peki yalnızca Candida adını bilmen etkiden emin olmana yeter mi?",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Örneğin amfoterisin B, Candida albicans üzerinde etkilidir.",
+    "ses": "Candida albicans, amfoterisin B'nin etkili olduğu mayalardan biridir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Oysa aynı cinsten Candida lusitaniae direnç gösterebilir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Demek ki aynı cins içinde bile türü bilmek önem taşır.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -597,7 +819,19 @@
     "sekil": null
    },
    {
-    "ses": "Endemik mikoz etkenlerinden Histoplasma capsulatum, Blastomyces dermatitidis ve Coccidioides immitis de etki alanına girer.",
+    "ses": "Bazı mantar hastalıkları belli bölgelerde yerleşik olarak görülür.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunlara endemik mikoz diyoruz.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Histoplasma capsulatum, Blastomyces dermatitidis ve Coccidioides immitis bu grupta ilacın etkili olduğu etkenlerdir.",
     "sayfa": 9,
     "satir": [
      "Histoplasma capsulatum, Blastomyces dermatitidis ve Coccidioides"
@@ -605,7 +839,7 @@
     "sekil": null
    },
    {
-    "ses": "Küfler arasında Aspergillus ve mukormikoz etkenlerini hatırla.",
+    "ses": "Hastalık yapan küfler arasında da Aspergillus ve mukormikoz etkenlerini hatırla.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -627,7 +861,9 @@
     "sayfa": 9,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Yine de çoğu durumda daha az toksik olan yeni ilaçlar amfoterisin B'nin yerini almıştır.",
     "sayfa": 9,
@@ -637,15 +873,19 @@
   ],
   [
    {
-    "ses": "Amfoterisin B ile tedavinin başında amaç, mantar sayısını hızla azaltmaktır.",
+    "ses": "Amfoterisin B'nin mantarları öldürme gücünden tedavinin hangi aşamasında yararlanırız?",
     "sayfa": 10,
-    "satir": [
-     "✓ Amfoterisin B, genellikle başlangıçta hızla fungus sayısını azaltmak"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ilk aşamaya indüksiyon tedavisi denir.",
+    "ses": "Başlangıçta hastadaki mantar sayısını hızla düşürmek isteriz.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu amaçla amfoterisin B verdiğimiz ilk aşamaya indüksiyon tedavisi denir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -669,7 +909,25 @@
     "sekil": null
    },
    {
-    "ses": "Ağır mantar pnömonisi ve ağır kriptokok menenjiti buna örnektir.",
+    "ses": "Örneğin böyle bir hastada mantara bağlı ağır bir zatürre, yani pnömoni geliştiğini düşün.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedaviye amfoterisin B ile başlanması, hastanın tedavi boyunca aynı ilacı alacağı anlamına gelir mi?",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hayır, mantar sayısı azaldıktan sonra tedavinin amacı ve kullanılan ilaç değişebilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağır kriptokok menenjitinde de başlangıç tedavisi önemlidir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -685,7 +943,19 @@
   ],
   [
    {
-    "ses": "Sistemik mantar enfeksiyonlarında amfoterisin B damar yoluyla yavaş bir infüzyon halinde verilir.",
+    "ses": "Sistemik mantar enfeksiyonlarında amfoterisin B damar yoluyla belli bir süre içinde yavaş yavaş verilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacı damar yoluyla bir süreye yayarak vermeye infüzyon denir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnfüzyonu yavaşlatmak ile günlük dozu azaltmak ayrı işlemlerdir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -697,7 +967,13 @@
     "sekil": null
    },
    {
-    "ses": "Mantar menenjitinde ilacın beyin omurilik sıvısına, BOS, ulaşması güçtür.",
+    "ses": "Mantar menenjitinde uygulama yolunu düşünürken ilacın ulaşması gereken yeri de hesaba kat.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Amfoterisin B'nin beyin omurilik sıvısına, BOS, ulaşması güçtür.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -709,7 +985,13 @@
     "sekil": null
    },
    {
-    "ses": "Hastalar bu uygulamayı güç tolere eder.",
+    "ses": "Hedefe doğrudan ulaşmak kulağa iyi gelebilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak hastalar bu uygulamayı güç tolere eder.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -717,31 +999,61 @@
   ],
   [
    {
-    "ses": "Amfoterisin B bazı enfeksiyonlarda doğrudan hastalığın olduğu bölgeye uygulanabilir.",
+    "ses": "Amfoterisin B'yi doğrudan hastalığın olduğu bölgeye vermek bazı enfeksiyonlarda başarılı sonuç verir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Örneğin mantara bağlı kornea ülserinde ya da keratitte göz damlası kullanılabilir.",
+    "ses": "Örneğin mantar gözün kornea tabakasında bir ülsere yol açabilir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir başka yol da ilacı gözün konjonktiva tabakasının altına enjekte etmektir.",
+    "ses": "Korneanın iltihabına da keratit diyoruz.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mantarın yol açtığı artritte enjeksiyon doğrudan eklem içine yapılabilir.",
+    "ses": "Mantara bağlı bu iki tabloda göz damlasıyla ilacı doğrudan yüzeye uygularız.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kandidüri, idrarda Candida bulunmasıdır.",
+    "ses": "Buna topikal tedavi denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacı gözün konjonktiva tabakasının altına enjekte ederek de iyileşme sağlanabilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yöntemin adı subkonjonktival enjeksiyondur.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mantar eklemde iltihaba yol açmışsa yerel uygulamanın hedefi değişir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mantara bağlı bu artritte amfoterisin B doğrudan eklem içine verilebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İdrarda Candida bulunmasına kandidüri denir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -754,6 +1066,12 @@
    },
    {
     "ses": "Mesane yıkamasında belirgin bir sistemik toksisite görülmemiştir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bulguyu damar yoluyla verilen amfoterisin B'ye genelleme.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -785,7 +1103,7 @@
     "sekil": null
    },
    {
-    "ses": "İnfüzyona bağlı tepkiler çok sık görülür.",
+    "ses": "İnfüzyona bağlı tepkiler ders notuna göre hemen her hastada görülür.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -807,11 +1125,29 @@
     "sayfa": 11,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "İlkinde ilacın veriliş hızı değişir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İkincisinde hastanın bir günde aldığı toplam miktar azalır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "İnfüzyondan önce ilaç vererek hastayı hazırlamaya premedikasyon denir.",
+    "ses": "İnfüzyona bağlı tepkileri hafifletmek için hasta önceden de hazırlanabilir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu amaçla infüzyondan önce ilaç vermeye premedikasyon denir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -831,7 +1167,19 @@
     "sekil": null
    },
    {
-    "ses": "Pek çok hekim, tepkinin şiddetini değerlendirmek için başlangıçta damar yoluyla bir miligramlık test dozu uygular.",
+    "ses": "Test dozunun amacı ise hastanın amfoterisin B'ye ne kadar şiddetli tepki vereceğini değerlendirmektir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notuna göre pek çok hekim başlangıçta damar yoluyla bir miligramlık test dozu uygular.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu miktarı sistemik tedavide hastanın kilosuna göre hesaplanan günlük dozla karıştırma.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -899,13 +1247,25 @@
   ],
   [
    {
-    "ses": "Amfoterisin B uzun süre kullanıldığında böbrek tübüllerinde kalıcı hasar gelişebilir.",
+    "ses": "Amfoterisin B'ye bağlı böbrek sorunlarının hepsi kan akımındaki azalma gibi geri döner mi?",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Uzun süreli kullanımda toplam doz arttıkça böbrek tübüllerinde kalıcı hasar gelişebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Hasar gören tübüller işlevlerini yitirir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hoca bu kalıcı hasar riski nedeniyle uzun süreli ve yüksek dozlu kullanımdan kaçınmaya dikkat çekiyor.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -918,6 +1278,12 @@
    },
    {
     "ses": "Ciddi potasyum ve magnezyum kaybı da tübül hasarını düşündürür.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kayıpları gördüğünde böbreğin hangi işlevinin bozulduğunu anlamak için tübülleri hatırla.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -985,13 +1351,43 @@
   ],
   [
    {
-    "ses": "Flusitozin, pirimidin analogları grubundan bir mantar ilacıdır.",
+    "ses": "Amfoterisin B'nin beyin omurilik sıvısına geçişi güçtü.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Amfoterisin B'ye göre çok daha az sayıda mantar türüne etki eder.",
+    "ses": "Şimdi bu sıvıya kolayca ulaşan bir mantar ilacına, flusitozine geçelim.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flusitozin, pirimidin analogları grubunda yer alır.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Araştırmacılar flusitozini bin dokuz yüz elli yedi yılında kansere karşı yeni ilaçlar ararken keşfettiler.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacın kansere karşı etkisi yoktu ama mantarlara karşı güçlü bir etkisi vardı.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flusitozinin güçlü olması kaç farklı mantara etki ettiğini söyler mi?",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hayır, amfoterisin B'ye göre çok daha az sayıda türe etki eder.",
     "sayfa": 14,
     "satir": [
      "çok daha dardır."
@@ -999,25 +1395,7 @@
     "sekil": null
    },
    {
-    "ses": "Buna karşılık beyin omurilik sıvısına kolayca geçer.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide iki noktaya dikkat et.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böbrek işlevi ilacın kandaki düzeyini etkiler.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mantarın ilacı nasıl işlediği ise direnç gelişimini anlamana yardım eder.",
+    "ses": "Yani ilacın etki gücüyle etki alanının genişliğini ayrı değerlendirmen gerekir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -1055,7 +1433,7 @@
   ],
   [
    {
-    "ses": "Flusitozinin yarılanma ömrü yaklaşık üç ile dört saattir.",
+    "ses": "Flusitozin dozunu anlatırken neden böbrek işlevinin normal olmasını özellikle belirttik?",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -1067,7 +1445,25 @@
     "sekil": null
    },
    {
-    "ses": "Böbrek yetmezliğinde bu yolla atılım azalır.",
+    "ses": "Buna glomerüler filtrasyon denir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kandaki ilaç düzeyinin yarıya inmesi yaklaşık üç ile dört saat sürer.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu süreye ilacın yarılanma ömrü diyoruz.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böbrek yetmezliğinde flusitozinin süzülerek atılımı azalır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -1085,29 +1481,59 @@
     "sayfa": 15,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "İki ilacı karşılaştırırken ilişkinin yönüne dikkat et.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Amfoterisin B böbreğe zarar verebilir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böbreğin işlev kaybı ise flusitozinin kanda birikmesine yol açabilir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Flusitozinin etkisini anlamak için mantar hücresine girişini izle.",
+    "ses": "Flusitozinin kandaki düzeyini böbreğin ilacı nasıl attığıyla açıkladık.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hücre, ilacı sitozin permeaz adlı taşıyıcıyla içeri alır.",
+    "ses": "Mantara nasıl etki ettiğini anlamak içinse hücrenin ilacı nasıl işlediğine bakalım.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İçeri giren flusitozin önce beş-florourasile dönüşür.",
+    "ses": "Önce ilacı hücre içine taşıyan bir protein gerekir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buradan beş-florodeoksiüridin monofosfat, FdUMP, ve florouridin trifosfat, FUTP, gibi etkin ürünler oluşur.",
+    "ses": "Bu taşıyıcının adı sitozin permeazdır.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İçeri giren flusitozin önce yapısal olarak ilişkili olduğu beş-florourasile dönüşür.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Florourasilden beş-florodeoksiüridin monofosfat, FdUMP, ve florouridin trifosfat, FUTP, gibi etkin ürünler oluşur.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -1131,7 +1557,39 @@
     "sekil": null
    },
    {
-    "ses": "Mantarın flusitozini işleme biçimi değişirse ilaca direnç gelişebilir.",
+    "ses": "Şimdi tersinden düşün.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mantarın flusitozini işleme biçimi değişirse ne olur?",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacın etkin ürünlere dönüşmesi aksayabilir ve direnç gelişebilir.",
+    "sayfa": 15,
+    "satir": [
+     "✓ Etki ve Direnç Mekanizmaları"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Amfoterisin B ile flusitozin birlikte kullanıldığında iki ilaç birbirinin etkisini güçlendirir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu etkiye sinerji denir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Araştırmacılar bu etkiyi hem laboratuvar ortamında hem de canlıda göstermiştir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -1153,25 +1611,37 @@
     "sekil": null
    },
    {
-    "ses": "Flusitozin tek başına verildiğinde direnç hızla gelişir.",
+    "ses": "Flusitozine duyarlı bir mantar saptadığını düşün.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öte yandan amfoterisin B ile birlikte kullanıldığında iki ilaç birbirinin etkisini güçlendirir.",
+    "ses": "Başlangıçtaki bu duyarlılık tedavi boyunca sürecek mi?",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna sinerji denir.",
+    "ses": "Flusitozin tek başına verildiğinde mantar hızla direnç kazanabilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hem bu etkiden yararlanmak hem de direnç gelişimini önlemek için flusitozin hiçbir zaman tek başına kullanılmaz.",
+    "ses": "Tedavi sırasında sonradan gelişen bu dirence sekonder direnç denir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hoca da flusitozinin hiçbir zaman tek başına kullanılmaması gerektiğini vurguluyor.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Birlikte kullanım hem direnç gelişimini önlemeyi hem de sinerjiden yararlanmayı amaçlar.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1179,11 +1649,15 @@
   ],
   [
    {
-    "ses": "Flusitozinin yan etkileri florourasilin toksik ürünleriyle ilişkilidir.",
+    "ses": "Flusitozinin mantara seçici etki göstermesi hastada yan etki görülmeyeceği anlamına gelmez.",
     "sayfa": 16,
-    "satir": [
-     "✓ Flusitozinin advers etkileri fluorourasilin toksik antineoplastik"
-    ],
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yan etkiler florourasilin toksik ürünleriyle ilişkilidir.",
+    "sayfa": 16,
+    "satir": [],
     "sekil": null
    },
    {
@@ -1193,7 +1667,13 @@
     "sekil": null
    },
    {
-    "ses": "Anemiye lökosit sayısında azalma, yani lökopeni eşlik edebilir.",
+    "ses": "Bunu kan sayımında nasıl fark edersin?",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Anemiye akyuvar sayısında azalma, yani lökopeni eşlik edebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1211,7 +1691,7 @@
     "sekil": null
    },
    {
-    "ses": "Karaciğer enzimlerinde bozulma daha seyrek görülür.",
+    "ses": "Karaciğer enzimlerinde bozulma ise kan sayımındaki bu değişikliklere göre daha seyrek görülür.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -1281,25 +1761,31 @@
   ],
   [
    {
-    "ses": "Flusitozinin toksik etkilerini azaltmak için hangi hastada ilaç düzeyini izlemek özellikle yararlı olabilir?",
+    "ses": "Bir hasta hem flusitozin hem de amfoterisin B alıyor.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Flusitozinle birlikte amfoterisin B alan bir hastayı düşün.",
+    "ses": "Bu iki ilacı birlikte verirken neye dikkat edelim, amfoterisin B böbreğe zarar verebilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Amfoterisin B böbreğe zarar verebilir.",
+    "ses": "Böbreğin ne kadar iyi çalıştığı da kandaki flusitozin düzeyini etkiler.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Flusitozin böyle bir ilaçla birlikte kullanıldığında ilaç düzeyini ölçmek toksik reaksiyonların sıklığını azaltmaya yardımcı olabilir.",
+    "ses": "Bu yüzden hasta böbreğe zarar verebilen bir ilaç alıyorsa kanda flusitozin düzeyini izlemek yararlı olabilir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece ilacın toksik etkilerini daha seyrek görebiliriz.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -1307,19 +1793,31 @@
   ],
   [
    {
+    "ses": "Flusitozinde ilaç düzeyini toksik etkiler açısından ele aldık.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki bir ilacın enfeksiyon bölgesine ne kadar ulaştığı seçimini nasıl değiştirir?",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunu azoller üzerinden inceleyelim.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Azoller, mantar enfeksiyonlarında kullandığımız sentetik ilaçlardır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki ana gruba ayrılırlar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar imidazoller ve triazollerdir.",
+    "ses": "İmidazoller ve triazoller olmak üzere iki ana gruba ayrılırlar.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -1331,21 +1829,11 @@
     "sekil": null
    },
    {
-    "ses": "Ancak her azol aynı mantarlara etki etmez.",
+    "ses": "İmidazol ve triazol adları, beş üyeli azol halkasındaki azot atomlarının sayısına dayanır.",
     "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçim yaparken ilacın enfeksiyon bölgesine ne kadar iyi ulaştığını da düşünmelisin.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İmidazol ve triazol adları, azol halkasındaki azot sayısına dayanır.",
-    "sayfa": 17,
-    "satir": [],
+    "satir": [
+     "✓ Azoller, beş-elemanlı azol halkasındaki azot atomu sayısına göre, ya"
+    ],
     "sekil": null
    },
    {
@@ -1355,41 +1843,117 @@
     "sekil": null
    },
    {
-    "ses": "Ders notuna göre mikonazol ve klotrimazol yalnız topikal tedavide kullanılır.",
+    "ses": "Ders notuna göre mikonazol ve klotrimazol yalnız hastalıklı bölgeye doğrudan uygulanır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani ilaç doğrudan hastalıklı bölgeye uygulanır.",
+    "ses": "Buna topikal tedavi diyoruz.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İtrakonazol, flukonazol, vorikonazol, isavukonazol ve posakonazol ise triazol grubunda yer alır.",
+    "ses": "Bu kullanım özelliğini aynı gruptaki ketokonazole genelleme.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Triazoller arasında itrakonazol ve flukonazolü enfeksiyon bölgesine geçişleriyle karşılaştıracağız.",
     "sayfa": 17,
     "satir": [
      "✓ Triazoller, itrakonazol, flukonazol, vorikonazol, isavukonazol ve"
     ],
     "sekil": null
+   },
+   {
+    "ses": "Vorikonazol, isavukonazol ve posakonazol de birer triazoldür.",
+    "sayfa": 17,
+    "satir": [
+     "✓ Triazoller, itrakonazol, flukonazol, vorikonazol, isavukonazol ve"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu üç ilacın ortak özelliklerinden biri Aspergillus'a etki etmeleridir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki aynı gruptaki her ilaç bu mantara karşı etkili mi?",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yanıtı bulmak için ilacın vücuttaki dağılımıyla hangi mantarlara etki ettiğini ayrı ayrı değerlendireceğiz.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Azolleri önce emilim ve atılım açısından karşılaştıralım.",
+    "ses": "Azollerin ağızdan ne kadar iyi emildiğini yalnız suda çözünme özelliklerine bakarak söyleyebilir misin?",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ketokonazol ve itrakonazolün emilimi değişkendir.",
+    "ses": "Ketokonazol ve itrakonazol suda az çözünür.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Flukonazol, vorikonazol ve posakonazolün emilimi ise yüksektir.",
+    "ses": "Her ikisinin de emilimi değişkendir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flukonazol ve vorikonazol ise suda iyi çözünür ve iyi emilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu iki örnekten yola çıkarsan suda az çözünen her azolün emilimini değişken sanabilirsin.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Posakonazol bu genellemenin neden yanlış olduğunu gösterir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Suda az çözündüğü hâlde emilimi yüksektir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Uygulama yolunu karşılaştırırken ders notundaki beş sistemik azole bakalım.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ketokonazol ve posakonazol için ağızdan alınan formlar yer alıyor.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazol, flukonazol ve vorikonazol için hem ağızdan hem damar yoluyla verilen formlar belirtiliyor.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -1409,25 +1973,131 @@
   ],
   [
    {
-    "ses": "Azollerin ortak etkisini anlamak için mantarın ergosterolü nasıl ürettiğine bakalım.",
+    "ses": "Atılım yolunu bilmek, ilaç düzeyinin ne kadar sürede azalacağını tek başına göstermez.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mantar bu üretimde sitokrom P dört yüz elli enzimlerinden yararlanır.",
+    "ses": "İlaç düzeyinin yarıya inmesi için geçen süreye yarı ömür diyoruz.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Azoller mantarın bu enzimlerini baskılar.",
+    "ses": "Örneğin vorikonazol ve posakonazolün her ikisinin de atılımında karaciğer rol oynar.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oysa vorikonazolün yarı ömrü altı saatken posakonazolünki yirmi beş saattir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ketokonazolün yarı ömrü yedi ile on saat arasında değişir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazolde bu süre yirmi dört ile kırk iki saat arasındadır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flukonazolde ise yirmi iki ile otuz bir saat arasındadır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Demek ki farklı yollarla atılan itrakonazol ve flukonazolün yarı ömürleri birbirine yakın olabilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlacın belli bir bölgeye geçişini anlamak için o bölgedeki düzeyini serumdaki düzeyiyle karşılaştırabilirsin.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örnek olarak beyin omurilik sıvısını, BOS, ele alalım.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ketokonazolün BOS'taki düzeyi serum düzeyinin yüzde onundan azdır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazolde bu oran yüzde birin altında kalır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flukonazolde ise yüzde yetmişi aşar.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vorikonazol ve posakonazol için ders notundaki karşılaştırmada bu oran verilmemiştir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Eksik bir değerden ilacın BOS'a geçmediği sonucunu çıkaramayız.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Azollerin vücutta ulaştığı düzeyler farklı olsa da mantardaki hedefleri ortaktır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mantar ergosterol üretirken sitokrom P dört yüz elli enzimlerinden yararlanır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazolün bu üretimde baskıladığı enzimin adı on dört-alfa demetilazdır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flukonazol de aynı enzimi baskılar.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Böylece mantar daha az ergosterol üretir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Azollerin mantara karşı etkisini açıklarken önce enzimi, ardından üretimdeki azalmayı hatırla.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -1503,7 +2173,7 @@
     "sekil": null
    },
    {
-    "ses": "İtrakonazol, posakonazol, isavukonazol ve vorikonazol bu mantara etkilidir.",
+    "ses": "Vorikonazol, isavukonazol ve posakonazolün yanına itrakonazolü de ekleyebilirsin.",
     "sayfa": 19,
     "satir": [
      "posakonazol, isavukonazol ve vorikonazol Aspergillus enfeksiyonlarına"
@@ -1511,13 +2181,25 @@
     "sekil": null
    },
    {
-    "ses": "Bu özelliği tüm azollere genelleme.",
+    "ses": "Peki aynı grupta yer alan flukonazolü de ekleyebilir misin?",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hayır, flukonazolün Aspergillus'a karşı etkinliği gösterilmemiştir.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    }
   ],
   [
+   {
+    "ses": "Azol seçiminde etkeni belirledikten sonra hasta açısından riskleri düşünelim.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
    {
     "ses": "Azollerin genel olarak toksisitesi düşüktür.",
     "sayfa": 20,
@@ -1541,7 +2223,13 @@
     "sekil": null
    },
    {
-    "ses": "Klinik bulgu veren hepatit ise çok nadirdir.",
+    "ses": "Peki bu değişiklik her hastada karaciğer iltihabı belirtileri göreceğin anlamına mı gelir?",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Klinik bulgu veren hepatit çok nadirdir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
@@ -1567,7 +2255,13 @@
   ],
   [
    {
-    "ses": "Ketokonazol ağızdan kullanıma giren ilk azoldür.",
+    "ses": "Ketokonazol, enzimlere seçiciliğin klinik kullanımı nasıl sınırladığını gösterir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağızdan kullanıma giren ilk azoldür.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
@@ -1597,9 +2291,33 @@
     "sayfa": 20,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "Burada kullanım yoluna dikkat et.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kısıtlama sistemik tedaviyle ilgilidir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
+   {
+    "ses": "Tırnak mantarı olan bir hastada sistemik ketokonazolün neden önerilmediğini gördük.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki aynı hastalıkta yaygın kullanılan itrakonazolü ağızdan aldığımızda emilimini neler değiştirir?",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
    {
     "ses": "İtrakonazol güçlü bir triazoldür.",
     "sayfa": 21,
@@ -1619,7 +2337,7 @@
     "sekil": null
    },
    {
-    "ses": "Ağızdan alındığında ilacın ne kadarının kana ulaştığı önemlidir.",
+    "ses": "İtrakonazol ağızdan alındığında verilen dozun ne kadarının kana ulaştığı önemlidir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -1631,7 +2349,25 @@
     "sekil": null
    },
    {
-    "ses": "İtrakonazolün emilimi yemekle ve mide asitliği arttığında, yani mide pH değeri düştüğünde artar.",
+    "ses": "Ders notuna göre yemekle birlikte alındığında itrakonazolün emilimi artar.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mide asitliğinin artması da emilimi artırır.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Asitlik arttığında midenin pH değeri düşer.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani düşük pH ile artan emilim birbiriyle uyumludur.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -1663,17 +2399,39 @@
     "sekil": null
    },
    {
-    "ses": "İtrakonazolün kendisi de karaciğerdeki mikrozomal enzimlerle etkileşir.",
+    "ses": "İtrakonazolün başka ilaçlar üzerindeki etkisine de bakalım.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğerin diğer ilaçları işleme hızını ketokonazole göre daha az etkiler.",
+    "ses": "İtrakonazol yağda çözünür.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
+   {
+    "ses": "Yağda çözünen diğer azoller gibi karaciğerdeki mikrozomal enzimlerle etkileşir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu enzimler bazı ilaçların işlenmesinde görev alır.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazol, karaciğer yoluyla temizlenen ilaçların metabolizmasını ketokonazole göre daha az etkiler.",
+    "sayfa": 21,
+    "satir": [
+     "karaciğerden temizlenen ilaçların metabolizmasını daha az etkiler."
+    ],
+    "sekil": null
+   }
+  ],
+  [
    {
     "ses": "Memelilerde steroid sentezini etkilemez.",
     "sayfa": 21,
@@ -1707,11 +2465,15 @@
   ],
   [
    {
-    "ses": "İtrakonazolün beyin omurilik sıvısına, BOS, geçişi ketokonazol gibi zayıftır.",
+    "ses": "İtrakonazolün kana ulaşmasıyla BOS'a geçmesi iki ayrı basamaktır.",
     "sayfa": 22,
-    "satir": [
-     "✓ Ketokonazol gibi, itrakonazolün de beyin omurilik sıvısına geçişi"
-    ],
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazol de ketokonazol gibi BOS'a az geçer.",
+    "sayfa": 22,
+    "satir": [],
     "sekil": null
    },
    {
@@ -1735,13 +2497,25 @@
     "sekil": null
    },
    {
-    "ses": "İtrakonazol dermatofit enfeksiyonlarında ve onikomikozda da yaygın kullanılır.",
+    "ses": "İtrakonazol dermatofitlerin yol açtığı enfeksiyonlarda, yani dermatofitozlarda da yaygın kullanılır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Onikomikoz, tırnağın mantar enfeksiyonudur.",
+    "ses": "Bir başka yaygın kullanım alanı tırnak mantarıdır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu enfeksiyonun tıbbi adı onikomikozdur.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Onikomikoz tanısını duyduğunda itrakonazolün hangi amaçla kullanıldığını artık açıklayabilirsin.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -1753,17 +2527,35 @@
     "sekil": null
    },
    {
-    "ses": "İtrakonazol Aspergillus'a etki etse de aspergilloz tedavisinde tercih edilen azol vorikonazoldür.",
+    "ses": "İtrakonazol Aspergillus'a etki eder.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak aspergilloz tedavisinde tercih edilen azol vorikonazoldür.",
     "sayfa": 22,
     "satir": [
      "tedavisinde günümüzde tercih edilen azol itrakonazol yerine"
     ],
     "sekil": null
+   },
+   {
+    "ses": "Demek ki etkeni bilsen bile o etkene karşı etkinlik gösteren ilk ilacı seçmek seni yanıltabilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Flukonazolü diğer triazollerden ayırırken önce BOS'a geçişine bakalım.",
+    "ses": "Enfeksiyon bölgesi değiştiğinde azol seçimin de değişebilir.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin BOS'a iyi geçen bir azol aradığında flukonazol öne çıkar.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
@@ -1775,25 +2567,13 @@
     "sekil": null
    },
    {
-    "ses": "BOS'a da iyi geçer.",
+    "ses": "Ağızdan alındığında biyoyararlanımı da ketokonazol ve itrakonazole göre yüksektir.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "BOS'taki düzeyi serum düzeyinin yüzde yetmişinden fazladır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İtrakonazolde ise bu oran yüzde birin altındadır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Flukonazolün ağızdan alındığında biyoyararlanımı da ketokonazol ve itrakonazole göre yüksektir.",
+    "ses": "Flukonazolü ağızdan kullanmayı düşünürken bu özelliği bir avantaj olarak değerlendirebilirsin.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
@@ -1819,17 +2599,17 @@
     "sekil": null
    },
    {
-    "ses": "Bu iki özellik sayesinde azoller içinde en geniş terapötik indeks flukonazole aittir.",
+    "ses": "Bu iki özellik sayesinde etkili dozla toksik doz arasında daha geniş bir aralık vardır.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Azoller içinde en geniş terapötik indeks flukonazole aittir.",
     "sayfa": 23,
     "satir": [
      "tedavisinde azoller içinde en geniş terapötik indekse sahiptir ve"
     ],
-    "sekil": null
-   },
-   {
-    "ses": "Yani etkili dozla toksik doz arasında daha geniş bir aralık vardır.",
-    "sayfa": 23,
-    "satir": [],
     "sekil": null
    },
    {
@@ -1859,7 +2639,7 @@
     "sekil": null
    },
    {
-    "ses": "Hem tedavide hem de ikincil korunmada tercih edilen azol flukonazoldür.",
+    "ses": "Kriptokok menenjiti tedavisinde tercih edilen azol flukonazoldür.",
     "sayfa": 24,
     "satir": [
      "profilakside tercih edilen azoldür."
@@ -1867,9 +2647,29 @@
     "sekil": null
    },
    {
-    "ses": "İkincil korunmada amaç, hastalığı geçiren kişide tekrarını önlemektir.",
+    "ses": "Şimdi aynı kişinin hastalığı atlattığını düşün.",
     "sayfa": 24,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kez amaç hastalığın tekrarını önlemektir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna ikincil korunma ya da sekonder profilaksi diyoruz.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada da tercih edilen azol flukonazoldür.",
+    "sayfa": 24,
+    "satir": [
+     "profilakside tercih edilen azoldür."
+    ],
     "sekil": null
    }
   ],
@@ -1909,13 +2709,33 @@
     "sekil": null
    },
    {
-    "ses": "Flukonazolün koruyucu kullanımı da vardır.",
+    "ses": "Kandidemideki bu karşılaştırmayı tüm hastalara uygulayabilir misin?",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kemik iliği nakli yapılan hastalarda ve edinilmiş bağışıklık yetmezliği sendromu, AIDS, olanlarda mantar hastalıklarını azaltır.",
+    "ses": "Beyaz küre sayısı normal olmayan bir hasta için aynı sonucu bu bilgiden çıkaramazsın.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ayrıca karşılaştırmada flukonazol damar yoluyla verilmiştir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Flukonazolün koruyucu kullanımı hangi hastalarda mantar hastalıklarını azaltır?",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir grup kemik iliği nakli yapılan hastalardır.",
     "sayfa": 24,
     "satir": [
      "✓ Profilaktik flukonazol kullanımının, kemik iliği nakli yapılan hastalarda"
@@ -1923,11 +2743,27 @@
     "sekil": null
    },
    {
-    "ses": "Ancak flukonazolün Aspergillus'a ya da diğer ipliksi mantarlara karşı etkinliği gösterilmemiştir.",
+    "ses": "Diğeri edinilmiş bağışıklık yetmezliği sendromu, AIDS, olan hastalardır.",
     "sayfa": 24,
-    "satir": [
-     "✓ Flukonazolun Aspergillus veya diğer filamentöz mantarlara karşı"
-    ],
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu koruyucu etkiden yola çıkarak flukonazolün her mantara etkili olduğunu düşünme.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aspergillus için gördüğümüz sınırlama diğer ipliksi mantarlar için de geçerlidir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Flukonazolün bu mantarlara karşı etkinliği gösterilmemiştir.",
+    "sayfa": 24,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -1979,57 +2815,25 @@
     "sayfa": 24,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
-    "ses": "İtrakonazol mantarın sitokrom P dört yüz elli enzimlerinden biri olan on dört-alfa demetilazı baskılar.",
-    "sayfa": 18,
+    "ses": "Peki etken Aspergillus olsaydı flukonazolün BOS'a iyi geçmesi seçim için yeterli olur muydu?",
+    "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böylece ergosterol sentezi azalır.",
-    "sayfa": 18,
+    "ses": "Hayır, önce ilacın etkene karşı etkinliğini arardın.",
+    "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu enzimin adını duyduğunda azol grubunu düşün.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Flukonazol de itrakonazol gibi aynı enzimi baskılar.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "İtrakonazolün kullanım alanını bulmak için önce hastalığın adını aç.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Onikomikoz tırnak mantarı olduğuna göre geniş etkili bir antifungal olan itrakonazol burada kullanılabilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aspergillozda ise tercih edilen azolü arıyorsan itrakonazolün etkili olduğunu bilmek yetmez.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide öne çıkan triazol vorikonazoldür.",
-    "sayfa": 22,
-    "satir": [],
+    "ses": "Aspergillozda bu kez tercih edilen azol olan vorikonazolü yakından inceleyelim.",
+    "sayfa": 24,
+    "satir": [
+     "profilakside tercih edilen azoldür."
+    ],
     "sekil": null
    }
   ],
@@ -2077,7 +2881,7 @@
     "sekil": null
    },
    {
-    "ses": "Ağızdan çok iyi emilir.",
+    "ses": "Vorikonazol ağızdan çok iyi emilir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2089,13 +2893,31 @@
     "sekil": null
    },
    {
+    "ses": "İşte bu oran bize ilacın ağızdan alındığında biyoyararlanımının ne kadar yüksek olduğunu gösterir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dolaşıma geçen ilacın ne kadarı proteinlere bağlanır?",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kez karşılaştırmayı itrakonazolle yapalım.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
     "ses": "Vorikonazol proteinlere itrakonazolden daha az bağlanır.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başlıca karaciğerde parçalanır.",
+    "ses": "İlacın parçalandığı başlıca organ ise karaciğerdir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2103,25 +2925,61 @@
   ],
   [
    {
-    "ses": "Vorikonazol tedavi dozlarında sitokrom P dört yüz elli sistemindeki CYP üç A dört enzimini baskılar.",
+    "ses": "Karaciğerde bazı ilaçların parçalanmasında sitokrom P dört yüz elli sisteminin bir üyesi görev alır.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu enzim bazı ilaçların parçalanmasında görev alır.",
+    "ses": "Bu enzimin adı CYP üç A dörttür.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Enzim baskılanınca o ilaçların kandaki düzeyi yükselebilir.",
+    "ses": "Vorikonazol olağan tedavi dozlarında bile insandaki bu enzimi baskılar.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden vorikonazol tedavisine başlarken siklosporin, takrolimus ve statinlerin dozunu azaltmak gerekir.",
+    "ses": "Enzim daha yavaş çalışınca parçaladığı ilaçların kandaki düzeyi yükselebilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin hasta zaten takrolimus kullanıyor olsun.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedaviye vorikonazol eklenince takrolimusun aynı dozu artık kanda daha yüksek bir düzeye yol açabilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Doz azaltma gereği buradan gelir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Siklosporin kullanan hastada da aynı etkileşimi hesaba katmalısın.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notunda dozunun azaltılması gereken ilaçlar arasında statinler de yer alır.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Statinleri, baskıladıkları enzimin adıyla HMG-CoA redüktaz inhibitörleri olarak da görebilirsin.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2129,13 +2987,25 @@
   ],
   [
    {
-    "ses": "Vorikonazol kullanan hastada döküntü gelişebilir ve karaciğer enzimleri yükselebilir.",
+    "ses": "Vorikonazolün kendi yan etkilerini nasıl tanırsın?",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hocamız özellikle damar yoluyla tedavi sırasında görülen görme bozukluğuna dikkat çekiyor.",
+    "ses": "Muayenede döküntü görebilirsin.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kan tetkikinde ise karaciğer enzimlerinde yükselme saptanabilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hocamız sınav için özellikle görme bozukluğuna dikkat çekiyor.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2163,13 +3033,49 @@
     "sekil": null
    },
    {
-    "ses": "Deride ışığa duyarlılıkla gelişen iltihaba ise fotosensitivite dermatiti diyoruz.",
+    "ses": "Örneğin hasta odanın ışığını birden daha parlak algılayabilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunu daha çok uzun süre ağızdan vorikonazol alan hastalarda görürüz.",
+    "ses": "Yarım saat dolmadan ışığı eskisi gibi gördüğünü söyler.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Damar yoluyla verilen vorikonazolün sık görülen yan etkisi olan geçici görme bozukluğunu böyle tanıyabilirsin.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Işığa duyarlılık deride de kendini gösterebilir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada hastanın derisinde ışığa bağlı bir iltihap gelişir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna fotosensitivite dermatiti diyoruz.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, bu deri bulgusu için nasıl bir tedavi öyküsü beklersin?",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "En sık karşılaşacağın öykü, hastanın uzun süredir ağızdan vorikonazol kullanmasıdır.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -2177,19 +3083,37 @@
   ],
   [
    {
-    "ses": "Vorikonazolün etkili olduğu mantarlar itrakonazolünkine benzer.",
+    "ses": "Vorikonazolü itrakonazolle bir de etkili oldukları mantarlar açısından karşılaştıralım.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki farklı biçimde bulunabilen dimorfik mantarlara ve Candida türlerine karşı çok etkilidir.",
+    "ses": "İki ilacın etki alanı, yani spektrumu benzerdir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Flukonazole dirençli Candida krusei de buna dahildir.",
+    "ses": "Vorikonazol iki farklı biçimde bulunabilen dimorfik mantarlara ve Candida türlerine karşı çok etkilidir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, etken flukonazole dirençliyse vorikonazol de etkisiz mi kalır?",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Candida krusei örneği bu genellemenin neden yanlış olduğunu gösterir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vorikonazol flukonazole dirençli bu etkene karşı da güçlü etki gösterir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -2251,6 +3175,24 @@
     "sayfa": 26,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "İki eşit doza bölersen her bir doz dört yüz miligram olur.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dört eşit dozda ise her seferinde iki yüz miligram verilir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her iki örnekte de günlük toplam aynıdır.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
@@ -2273,7 +3215,13 @@
     "sekil": null
    },
    {
-    "ses": "Posakonazol dokulara hızla dağılır.",
+    "ses": "Bu yüzden ağızdan kullanım deyince hangi formdan söz edildiğine dikkat et.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Posakonazol dolaşıma geçtikten sonra dokulara hızla dağılır.",
     "sayfa": 27,
     "satir": [
      "✓ Posakonazol dokulara hızla dağılır, doku düzeyleri yüksektir, ancak"
@@ -2281,7 +3229,19 @@
     "sekil": null
    },
    {
-    "ses": "Dokularda yüksek düzeylere ulaşırken kanda görece düşük düzeyde kalır.",
+    "ses": "Kanda ölçülen düzey görece düşükse dokudaki düzeyin de düşük olduğunu söyleyebilir misin?",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Posakonazol örneğinde böyle bir çıkarım yanıltır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacın dokulardaki düzeyi yüksektir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -2301,11 +3261,27 @@
     "sekil": null
    },
    {
-    "ses": "Ancak CYP üç A dört enziminin parçaladığı takrolimus ve siklosporinin kan düzeyleri yine yükselebilir.",
+    "ses": "Peki, takrolimus kullanan hastada posakonazolle etkileşim bekler misin?",
     "sayfa": 27,
-    "satir": [
-     "kan düzeyleri nispeten düşüktür."
-    ],
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Takrolimus ve siklosporin, CYP üç A dört enziminin parçaladığı ilaçlardır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden her ikisine de CYP üç A dört substratı denir.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Posakonazolle birlikte kullanıldıklarında her iki ilacın da kan düzeyi yükselebilir.",
+    "sayfa": 27,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -2339,27 +3315,49 @@
     "sekil": null
    },
    {
-    "ses": "Posakonazolle korunmanın iki örneğini aklında tut.",
+    "ses": "Posakonazolün koruyucu kullanım için ruhsat aldığı iki hasta grubunu ayıralım.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlki lösemi tedavisinin başlangıcında verilen indüksiyon kemoterapisi sırasında mantar enfeksiyonlarını önlemektir.",
-    "sayfa": 28,
-    "satir": [
-     "indüksiyon kemoterapisi sırasında mantar enfeksiyonlarının"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi başka bir kişiden kemik iliği nakli yapılan hastalarla ilgilidir.",
+    "ses": "İlkinde lösemi tedavisinin hangi aşamada olduğuna bak.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nakilden sonra vericinin hücreleri alıcının dokularına saldırabilir.",
+    "ses": "Tedavinin başlangıcında verilen kemoterapiye indüksiyon kemoterapisi denir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Posakonazol bu sırada mantar enfeksiyonlarını önlemek için kullanılır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci grupta önce kemik iliğinin kimden geldiğine bak.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Başka bir kişiden alınan kemik iliğiyle yapılan nakle allojenik nakil diyoruz.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından nakil sonrası gelişen tabloya dikkat et.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vericinin hücreleri alıcının dokularına saldırabilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2371,7 +3369,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastalıkta da mantar enfeksiyonlarını önlemek için posakonazol kullanılır.",
+    "ses": "Bu hastalıkta da posakonazol kullanımının amacı mantar enfeksiyonlarını önlemektir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2379,31 +3377,49 @@
   ],
   [
    {
-    "ses": "İnvaziv mantar enfeksiyonlarında bir başka seçenek triazol grubundan isavukonazoldür.",
+    "ses": "Mukormikoza karşı etkili başka hangi azolü düşünebilirsin?",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada dozları karşılaştırırken önce ilacın adına bak.",
+    "ses": "Ders notunda en yeni triazol olarak tanıtılan isavukonazol de burada bir seçenektir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastaya verilen isavukonazonyum sülfat suda çözünen bir ön ilaçtır.",
+    "ses": "Dozunu anlamak için iki benzer adı ayıralım.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Vücutta etkin biçim olan isavukonazole dönüşür.",
+    "ses": "Hastaya verilen isavukonazonyum sülfat suda çözünür ve vücutta etkin biçim olan isavukonazole dönüşür.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle isavukonazonyum sülfata ön ilaç diyoruz.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Yüz seksen altı miligram ön ilaç, yüz miligram isavukonazole eşdeğerdir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunu iki katına çıkarırsan üç yüz yetmiş iki miligram ön ilaç elde edersin.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu miktar iki yüz miligram etkin ilaca karşılık gelir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
@@ -2441,21 +3457,53 @@
     "sekil": null
    },
    {
-    "ses": "Ardından her dozun miktarı aynı kalır ama sıklığı günde bire iner.",
+    "ses": "Ardından günde bir kez üç yüz yetmiş iki miligramla tedavi sürer.",
     "sayfa": 28,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Değişen şeyin tek seferde verilen miktar mı yoksa doz sıklığı mı olduğuna dikkat et.",
+    "sayfa": 28,
+    "satir": [
+     "tek doz olarak verilir."
+    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "İsavukonazonyum sülfatın ağızdan emilimini yiyecekler belirgin ölçüde etkilemez.",
+    "ses": "İlk iki gün günde üç kez verilen doz artık günde bir kez verilir.",
+    "sayfa": 28,
+    "satir": [
+     "tek doz olarak verilir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İsavukonazonyum sülfat kapsülü için de yağlı öğünle daha iyi emilim bekler misin?",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanda isavukonazol düzeyini ölçmenin yararı gösterilmemiştir.",
+    "ses": "Yağlı öğünün emilimi artırdığı örnek sıvı posakonazoldü.",
+    "sayfa": 29,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yiyecekler isavukonazonyum sülfatın ağızdan emilimini belirgin ölçüde etkilemez.",
+    "sayfa": 29,
+    "satir": [
+     "✓ Yiyecekler, isavukonazonyum sülfatın oral absorpsiyonunu önemli"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavinin izleminde ise kanda isavukonazol düzeyini ölçmenin yararı gösterilmemiştir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -2493,13 +3541,31 @@
   ],
   [
    {
-    "ses": "Şimdi vulva ve vajinada tekrarlayan Candida enfeksiyonlarına geçelim.",
+    "ses": "İnvaziv enfeksiyonlarda azol seçerken hangi mantarın hastalık yaptığına baktık.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada ele alacağımız otesekonazol, tetrazol grubundan bir mantar ilacıdır.",
+    "ses": "Peki, vulva ve vajinada Candida enfeksiyonu tekrarlıyorsa etkeni bilmek tedavi seçimine yeter mi?",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada hastanın üreme potansiyeli de önem taşır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunun nedenini ders notunda iki bin yirmi iki yılıyla anılan otesekonazol üzerinden inceleyelim.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otesekonazol tetrazol grubundan bir mantar ilacıdır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -2511,15 +3577,13 @@
     "sekil": null
    },
    {
-    "ses": "Bunlar arasında Candida glabrata ve Candida krusei gibi flukonazole dirençli suşlar da vardır.",
+    "ses": "Vorikonazolden tanıdığın flukonazole dirençli Candida krusei bu gruba girer.",
     "sayfa": 30,
-    "satir": [
-     "✓ Otesekonazol (2022), Candida glabrata ve Candida krusei gibi"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi kararında etken kadar hastanın üreme potansiyeli de önem taşır.",
+    "ses": "Bir diğer örnek de Candida glabrata'nın flukonazole dirençli suşlarıdır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -2531,17 +3595,23 @@
     "sekil": null
    },
    {
-    "ses": "Yarı ömrü yaklaşık yüz otuz sekiz gündür.",
+    "ses": "Vücuttaki miktarının yarıya inmesi aylar sürer.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu süreye yarı ömür diyoruz.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otesekonazolün yarı ömrü yaklaşık yüz otuz sekiz gündür.",
     "sayfa": 30,
     "satir": [
      "yaklaşık 138 gündür."
     ],
-    "sekil": null
-   },
-   {
-    "ses": "Yani vücuttaki miktarının yarıya inmesi aylar sürer.",
-    "sayfa": 30,
-    "satir": [],
     "sekil": null
    },
    {
@@ -2551,7 +3621,13 @@
     "sekil": null
    },
    {
-    "ses": "Başlıca safra yoluyla dışkıya geçer, bir kısmı da idrarla atılır.",
+    "ses": "Yaklaşık yüzde elli altısı safra yoluyla dışkıya geçer.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yüzde yirmi altısı ise idrarla atılır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -2571,13 +3647,25 @@
     "sekil": null
    },
    {
-    "ses": "Otesekonazol bu enzimleri baskılayınca ergosterol üretimi azalır.",
+    "ses": "Diğer azoller gibi otesekonazol de mantarın bu enzimlerini baskılar.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı zamanda metillenmiş steroller birikir.",
+    "ses": "Bunun iki sonucu vardır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir yandan mantarın ürettiği ergosterol miktarı azalır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Öte yandan on dördüncü konumda metil grubu taşıyan steroller birikir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -2591,13 +3679,31 @@
   ],
   [
    {
-    "ses": "Otesekonazol insanın sitokrom P dört yüz elli enzimlerine triazollerden çok daha zayıf bağlanır.",
+    "ses": "Otesekonazol mantarın enzimlerini baskılarken insanın enzimlerine ne kadar güçlü bağlanır?",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu özellik toksisite ve buna bağlı yan etki riskini azaltır.",
+    "ses": "İnsan sitokrom P dört yüz elli enzimlerine bağlanma eğilimi triazollere göre çok daha düşüktür.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bağlanma eğilimine afinite diyoruz.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnsan enzimlerine düşük afinite, toksisite ve buna bağlı yan etki riskini azaltır.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yine de otesekonazolün kimlerde kullanılabileceğini ayrıca değerlendirmek gerekir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -2605,19 +3711,31 @@
   ],
   [
    {
-    "ses": "Tekrarlayan vulvovajinal kandidiyazis için önce atak sayısını öğren.",
+    "ses": "Vulva ve vajinanın Candida enfeksiyonuna vulvovajinal kandidiyazis diyoruz.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klinik çalışmalarda on iki ay içinde en az üç atak bu tanıma girer.",
+    "ses": "Klinik çalışmalarda hastalığın tekrarlayan biçimini tanımlamak için on iki ay içindeki ataklar sayılır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ardından hastanın üreme potansiyelini değerlendir.",
+    "ses": "Bu sürede iki atak geçiren hasta henüz ölçütü karşılamaz.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü atakla birlikte tekrarlayan vulvovajinal kandidiyazis tanımına girer.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otesekonazol seçimi için hastanın şu anda gebe olmadığını bilmek yeterli mi?",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -2628,6 +3746,12 @@
     "satir": [
      "✓ Otesekonazol, üreme potansiyeli olmayan kadınlarda tekrarlayan"
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Dolayısıyla gebe olmayan bir kadın hâlâ gebe kalabiliyorsa onay verilen grubun dışındadır.",
+    "sayfa": 31,
+    "satir": [],
     "sekil": null
    },
    {
@@ -2695,7 +3819,25 @@
     "sekil": null
    },
    {
-    "ses": "On dördüncü günden yirminci güne kadar her gün yüz elli miligram otesekonazol kullanılır.",
+    "ses": "On dördüncü günden yirminci günün sonuna kadar her gün yüz elli miligram otesekonazol kullanılır.",
+    "sayfa": 32,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada aynı miktarı duymak seni yanıltmasın.",
+    "sayfa": 32,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Önce üç ayrı günde flukonazol verilir.",
+    "sayfa": 32,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından yedi gün üst üste otesekonazol alınır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -2715,13 +3857,29 @@
     "sekil": null
    },
    {
-    "ses": "Klinik çalışmalarda her iki şema da tedavide etkili bulunmuştur.",
+    "ses": "FDA onayına temel olan üç klinik çalışmada her iki şema da tedavide etkili bulunmuştur.",
+    "sayfa": 32,
+    "satir": [
+     "✓ FDA onayına yol açan üç klinik çalışmada, bu rejimlerin her ikisinin de"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi bittikten sonra hastalar kırk sekizinci haftaya kadar izlenmiştir.",
+    "sayfa": 32,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Her iki şema da bu izlem döneminde yeni atakları önlemede yarar sağlamıştır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kırk sekizinci haftaya kadar süren izlemde yeni atakları önlemede de yarar görülmüştür.",
+    "ses": "Böylece haftalık ilaç kullanım süresiyle hastaların izlendiği süreyi ayırabilirsin.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -2785,26 +3943,6 @@
   ],
   [
    {
-    "ses": "Damar yoluyla verilen vorikonazolün sık görülen yan etkisini ayırt ederken zamanlamaya dikkat et.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tek dozdan hemen sonra renkler değişiyor ve kısa sürede normale dönüyorsa geçici görme bozukluğunu düşün.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birikmiş doza bağlı böbrek hasarı bu kadar erken başlayan görme değişikliğini açıklamaz.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
     "ses": "Tekrarlayan vulvovajinal kandiyaziste atakları önlerken hastanın tedaviyi nasıl tolere ettiğine de bakalım.",
     "sayfa": 33,
     "satir": [],
@@ -2843,21 +3981,37 @@
     "sekil": null
    },
    {
-    "ses": "Otesekonazol, meme kanseri direnç proteininin işlevini engeller.",
-    "sayfa": 33,
-    "satir": [
-     "✓ Otesekonazol bir BRCP (meme kanseri direnç proteini) inhibitörüdür."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu proteinin taşıdığı ilaçlardan biri rosuvastatindir.",
+    "ses": "Örneğin hasta rosuvastatin de alıyorsa hangi ilacın yan etki riski artabilir?",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkisi birlikte kullanıldığında rosuvastatine bağlı yan etki riski artabilir.",
+    "ses": "Rosuvastatini taşıyan proteinlerden biri meme kanseri direnç proteinidir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Taşınan ilaca o proteinin substratı diyoruz.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otesekonazol ise bu proteinin çalışmasını engeller, yani inhibitörüdür.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Birlikte kullanımda yan etki riski artabilen ilaç burada rosuvastatindir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı uyarı bu proteinin taşıdığı diğer ilaçlar için de geçerlidir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -2865,7 +4019,13 @@
   ],
   [
    {
-    "ses": "Şimdi Candida ve Aspergillus türlerine karşı etkili bir gruba, ekinokandinlere geçelim.",
+    "ses": "Otesekonazolde birlikte kullanılan ilaçlara baktık.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Şimdi Candida ve Aspergillus türlerine karşı etkili ekinokandinlerde uygulama yolunun seçimi nasıl sınırladığına bakalım.",
     "sayfa": 34,
     "satir": [
      "✓ Bu ajanlar Candida ve Aspergillus'a karşı aktiftirler."
@@ -2873,7 +4033,21 @@
     "sekil": null
    },
    {
-    "ses": "Kaspofungin, mikafungin ve anidulafungin bu grupta yer alır.",
+    "ses": "Ders notu ekinokandinleri o dönemde gelişmekte olan en yeni mantar ilacı grubu olarak tanıtıyor.",
+    "sayfa": 34,
+    "satir": [
+     "✓ Ekinokandinler antifungal ajanların gelişmekte olan en yeni sınıfıdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yapılarında halka biçimli büyük peptitlere bağlı uzun zincirli yağ asitleri bulunur.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kaspofungin, mikafungin ve anidulafungin bu grubun ruhsatlı üyeleridir.",
     "sayfa": 34,
     "satir": [
      "✓ Kaspofungin, mikafungin ve anidulafungin bu kategorideki"
@@ -2881,19 +4055,19 @@
     "sekil": null
    },
    {
-    "ses": "Hocanın da vurguladığı gibi bu üç ilacı yalnız damar yoluyla verebilirsin.",
+    "ses": "Hocanın da vurguladığı gibi üçü de yalnız damar yoluyla, yani intravenöz olarak uygulanır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağızdan kullanım seçenekleri yoktur.",
+    "ses": "Örneğin hastada yalnız ağızdan tedavi mümkünse bu üçünden birini seçemezsin.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangi dozun kullanılacağı ise ilaca ve enfeksiyonun yerine göre değişir.",
+    "ses": "Damar yoluyla tedavi mümkünse dozu karşılaştırmak için önce ilacı ve kullanım amacını belirle.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
@@ -2909,7 +4083,19 @@
     "sekil": null
    },
    {
-    "ses": "Ders notunda kaspofungin için başlangıçta yetmiş miligramlık bir yükleme dozu verilir.",
+    "ses": "Ders notundaki kaspofungin şemasında ilk doz sonraki günlük dozlardan daha yüksektir.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Başlangıçta bir kez verilen bu yüksek doza yükleme dozu diyoruz.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kaspofunginin yükleme dozu yetmiş miligramdır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
@@ -2923,19 +4109,25 @@
   ],
   [
    {
-    "ses": "Kaspofunginin yarı ömrü dokuz ile on bir saat arasındadır.",
+    "ses": "Kaspofunginin kandaki düzeyinin yarıya inmesi dokuz ile on bir saat sürer.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Vücut ilacın yıkım ürünlerini böbrekler ve sindirim sistemi yoluyla atar.",
+    "ses": "Bu süreye ilacın yarı ömrü diyoruz.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Peki doz ayarını hangi organın işlevi belirler?",
+    "ses": "Vücut ilacın yıkım ürünlerini, yani metabolitlerini böbrekler ve sindirim sistemi yoluyla atar.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böbreklerin atılımda rol alması tek başına doz ayarı gerektiğini gösterir mi?",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -2949,7 +4141,13 @@
   ],
   [
    {
-    "ses": "Mikafunginin yarı ömrü on bir ile on beş saat arasındadır.",
+    "ses": "Mikafungin vücuttaki seyri açısından kaspofungine benzer.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yarı ömrü on bir ile on beş saat arasındadır.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -2961,7 +4159,19 @@
     "sekil": null
    },
    {
-    "ses": "Mantar enfeksiyonlarını önlemek için günlük doz elli miligramdır.",
+    "ses": "Mantar enfeksiyonunu henüz ortaya çıkmadan önlemeye profilaksi diyoruz.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mikafunginle profilakside günlük doz elli miligramdır.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mikafunginle mevcut bir enfeksiyonu tedavi ederken ise Candida’nın nerede bulunduğuna bak.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -2973,7 +4183,19 @@
     "sekil": null
    },
    {
-    "ses": "Mikafunginin günlük dozu kandidemide yüz miligram, yemek borusunu tutan özofagus kandiyazisinde ise yüz elli miligramdır.",
+    "ses": "Kandidemide günlük doz yüz miligramdır.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Candida yemek borusunu tuttuğunda ise özofagus kandiyazisinden söz ederiz.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada günlük doz yüz elli miligrama çıkar.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -2982,6 +4204,12 @@
   [
    {
     "ses": "Anidulafunginin yarı ömrü yirmi dört ile kırk sekiz saat arasındadır.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu üç ekinokandin içinde en uzun yarı ömür anidulafungine aittir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -3013,13 +4241,27 @@
     "sekil": null
    },
    {
-    "ses": "Süreyi hesaplarken son pozitif kan kültürünün tarihini bul.",
+    "ses": "İki şemada da on dört gün ifadesi geçiyor.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi o tarihten sonra en az on dört gün daha sürer.",
+    "ses": "Peki kandidemide süreyi hangi günden başlayarak sayarsın?",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notuna göre tedavi son pozitif kan kültüründen sonra en az on dört gün daha sürer.",
+    "sayfa": 35,
+    "satir": [
+     "kan kültüründen en az 14 gün sonrasına kadar 100 mg/gün kullanımı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin ilk dozdan birkaç gün sonra kültür yine pozitif gelirse süreyi hesaplarken bu yeni tarihi esas alırsın.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -3027,13 +4269,13 @@
   ],
   [
    {
-    "ses": "Ekinokandinlerin mantar hücresini nasıl öldürdüğünü anlamak için hücre duvarına bakalım.",
+    "ses": "Ekinokandinlerin dozları farklı olsa da mantarda hedef aldıkları yapı ortaktır.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mantar bu duvarı kurarken beta glukan üretir.",
+    "ses": "Mantar hücresinin duvarını oluşturan maddelerden biri beta glukandır.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -3049,11 +4291,17 @@
     "sayfa": 36,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "Şimdi bu ortak etkinin hangi klinik durumlarda işe yaradığına bakalım.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Kaspofungin hem yaygın Candida enfeksiyonlarında hem de deri ve mukozaları tutan enfeksiyonlarda kullanılır.",
+    "ses": "Kaspofungin hem yaygın Candida enfeksiyonlarında hem de deri ve mukozaları tutan Candida enfeksiyonlarında ruhsatlıdır.",
     "sayfa": 36,
     "satir": [
      "✓ Kaspofungin günümüzde yaygın ve mukokutanöz kandida"
@@ -3061,7 +4309,21 @@
     "sekil": null
    },
    {
-    "ses": "Bir başka kullanım alanı ateşle seyreden nötropeni, yani febril nötropenidir.",
+    "ses": "Deri ve mukozaları tutan bu ikinci gruba mukokutanöz enfeksiyonlar diyoruz.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kaspofungin için bir başka ruhsatlı kullanım alanı da nötrofil sayısı düşük bir hastada ateş görülmesidir.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tabloya febril nötropeni denir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
@@ -3073,7 +4335,7 @@
     "sekil": null
    },
    {
-    "ses": "Kaspofungin bu amaçla kullanımda büyük ölçüde amfoterisin B’nin yerini almıştır.",
+    "ses": "Kaspofungin febril nötropenide ampirik mantar tedavisinde büyük ölçüde amfoterisin B’nin yerini almıştır.",
     "sayfa": 36,
     "satir": [
      "ikinci endikasyon için büyük ölçüde amfoterisin B'nin yerini almıştır."
@@ -3083,35 +4345,47 @@
   ],
   [
    {
-    "ses": "Aspergillozda ise kaspofunginin tedavideki yeri değişir.",
+    "ses": "Aspergillozda da kaspofungin baştan amfoterisin B’nin yerini alır mı?",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aspergillus’a etkili olduğunu biliyorsun.",
+    "ses": "Kaspofungin Aspergillus’a etkili olsa da aspergillozun başlangıç tedavisinde önerilmez.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yine de aspergillozun başlangıç tedavisinde kaspofungin önerilmez.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta amfoterisin B’ye yanıt vermediğinde kaspofungin kurtarıcı tedavi olarak kullanılabilir.",
+    "ses": "Hasta amfoterisin B’ye yanıt vermediğinde ise kaspofungin devreye girebilir.",
     "sayfa": 36,
     "satir": [
      "✓ Kaspofungin amfoterisin B tedavisinin yanıt vermediği Aspergilloz"
     ],
     "sekil": null
+   },
+   {
+    "ses": "İlk tedavi başarısız olduktan sonra başvurulan bu seçeneğe kurtarıcı tedavi diyoruz.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kaspofungin aspergillozda bu amaçla ruhsat almıştır.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Mikafungin ve anidulafunginin ortak kullanım alanlarından biri kandidemidir.",
+    "ses": "Mikafungin ve anidulafungini ayırırken yeniden Candida enfeksiyonlarına dönelim.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İkisi de kandidemi tedavisinde onaylıdır.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
@@ -3123,13 +4397,19 @@
     "sekil": null
    },
    {
-    "ses": "Kemik iliği nakli yapılan hastalarda ise mikafunginle Candida enfeksiyonlarını önlemek amaçlanır.",
+    "ses": "Peki mikafunginin koruyucu dozunu hangi hasta grubuyla eşleştirebilirsin?",
     "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Anidulafungin özofagus kandiyazisi ve invaziv kandiyazis tedavisi için de onay almıştır.",
+    "ses": "Kemik iliği nakli yapılan hastalarda mikafungin, Candida enfeksiyonlarını önlemek için ruhsat almıştır.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Anidulafungin ise özofagus kandiyazisi ve dokulara yayılan invaziv kandiyazisin tedavisi için de onaylıdır.",
     "sayfa": 37,
     "satir": [
      "✓ Anidulafungin, özofagus kandidiyazisi, kandidemi ve invaziv"
@@ -3157,7 +4437,19 @@
     "sekil": null
    },
    {
-    "ses": "Yine de anidulafungin damar yoluyla verilirken histamin salınımına yol açabilir.",
+    "ses": "Damar yoluyla belli bir süre boyunca ilaç verilmesine infüzyon denir.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Anidulafungin infüzyon sırasında histamin salınımına yol açabilir.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu olayı açıklamak için hastanın başka bir ilaç da alıyor olması gerekmez.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
@@ -3165,13 +4457,19 @@
   ],
   [
    {
-    "ses": "Şimdi ağızdan alınabilen bir mantar ilacına geçiyoruz.",
+    "ses": "Ekinokandinlerde damar yolu gerektiğini gördük.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders notunda ibreksafungerp, iki bin yirmi bir yılında geliştirilen triterpenoid grubunun ilk ve tek üyesidir.",
+    "ses": "Peki Candida’ya karşı etkili bir ilacı ağızdan vermek istersek hangi yeni grup karşımıza çıkar?",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notunda ibreksafungerp, iki bin yirmi bir yılında geliştirilen triterpenoid grubunun ilk ve tek mantar ilacıdır.",
     "sayfa": 38,
     "satir": [
      "Bu sınıftaki ilk ve tek antifungal ibreksafungerp'tir."
@@ -3179,19 +4477,49 @@
     "sekil": null
    },
    {
-    "ses": "Çoğu Candida türünü öldürür ve bu etkinin gücü ilacın yoğunluğuna bağlıdır.",
+    "ses": "Çoğu Candida türünü öldürür.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Azollere dirençli Candida örnekleri de bu kapsama girer.",
+    "ses": "Mantarın ölümüne yol açan bu etkiye fungisidal etki deriz.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aspergillus türlerine karşı ise laboratuvar ortamında etki gösterir.",
+    "ses": "Etkinin gücü ilacın yoğunluğuna bağlıdır.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İbreksafungerpin etkili olduğu örnekler arasında azollere dirençli Candida örnekleri de vardır.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Demek ki azol direnci tek başına ibreksafungerpin de etkisiz kalacağını göstermez.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aspergillus içinse elimizdeki bilgi laboratuvar ortamında gösterilen etkidir.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna in vitro etki diyoruz.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tek başına bu bulgudan aspergilloz tedavisinde kullanım onayı olduğu sonucunu çıkaramayız.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
@@ -3213,7 +4541,25 @@
     "sekil": null
    },
    {
-    "ses": "İlacın yıkımında sitokrom P dört yüz elli üç A dört, CYP üç A dört, enzimi görev alır.",
+    "ses": "Vücutta önce sitokrom P dört yüz elli üç A dört, CYP üç A dört, enzimi ilaca bir hidroksil grubu ekler.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu işleme hidroksilasyon denir.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oluşan ürün artık etkin değildir.",
+    "sayfa": 38,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından bu ürün glukuronidasyon ve sülfatlanma denen iki işlemden geçer.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
@@ -3235,19 +4581,31 @@
   ],
   [
    {
-    "ses": "İbreksafungerpi ekinokandinlerle karşılaştırırken uygulama yolu ile etki hedefini ayrı düşün.",
+    "ses": "İbreksafungerp ağızdan alındığı hâlde mantarda ekinokandinlerle aynı basamağı etkiler.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağızdan alınan ibreksafungerp de mantarın beta glukan yapımını engeller.",
+    "ses": "Triterpenoidler de beta glukan yapımını engeller.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Böylece hücre duvarının yapısı bozulur ve mantar hücresi ölür.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Öyleyse yalnız beta glukan yapımının durduğunu biliyorsan bu iki grubu ayıramazsın.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağızdan tablet verildiğini de öğrenirsen bu iki seçenekten ibreksafungerpi seçebilirsin.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
@@ -3269,13 +4627,31 @@
     "sekil": null
    },
    {
-    "ses": "Ders notundaki tedavi şemasında ağızdan her seferinde üç yüz miligram alınır.",
+    "ses": "İlk âdet görmeye menarş denir.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani her doz iki tablete karşılık gelir.",
+    "ses": "Kız çocuklarında kullanım sınırını belirleyen ölçüt menarşın gerçekleşmiş olmasıdır.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İbreksafungerpin bir tabletindeki miktarla bir defada alınan dozu ayıralım.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notundaki vulvovajinal kandiyazis şemasında ağızdan her seferinde üç yüz miligram alınır.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her tablette yüz elli miligram bulunduğuna göre bir doz iki tablete karşılık gelir.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
@@ -3285,11 +4661,23 @@
     "sayfa": 39,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "Böylece bir günlük toplam miktar dört tablet, yani altı yüz miligramdır.",
+    "sayfa": 39,
+    "satir": [],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "İbreksafungerp için yaş koşulu sağlansa bile gebelik durumunu ayrıca değerlendirmen gerekir.",
+    "ses": "İbreksafungerp için hastanın onay kapsamına girmesi tek başına yeterli mi?",
+    "sayfa": 40,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gebelik durumunu ayrıca değerlendirmen gerekir.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
@@ -3301,13 +4689,19 @@
     "sekil": null
    },
    {
-    "ses": "Bu nedenle gebelikte ibreksafungerp kullanımı kontrendikedir.",
+    "ses": "Bu nedenle gebelik varsa ibreksafungerp kullanılmaz.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani gebelik varsa ilaç kullanılmaz.",
+    "ses": "Yani gebelik bu ilaç için bir kontrendikasyondur.",
+    "sayfa": 40,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gebelik durumu henüz bilinmiyorsa ne yapılır?",
     "sayfa": 40,
     "satir": [],
     "sekil": null
@@ -3318,6 +4712,18 @@
     "satir": [
      "durumlarının doğrulanması önerilir."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Burada öneri, gebelik durumunun netleştirilmesiyle ilgilidir.",
+    "sayfa": 40,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gebelik doğrulandığında ise kullanım yasağı geçerlidir.",
+    "sayfa": 40,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -3401,31 +4807,119 @@
   ],
   [
    {
-    "ses": "Dermatofitlerin yol açtığı enfeksiyonlara dermatofitoz diyoruz.",
+    "ses": "İbreksafungerpin başka ilaçlarla nasıl etkileştiğini gördük.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, yeni sistemik antifungallerin araştırmaları hangi aşamadaydı?",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notunun hazırlandığı dönemde bazı ilaçlar henüz klinik araştırmalara girmemişti.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bazıları içinse ikinci ya da üçüncü aşama çalışmaları sürüyordu.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Arilamidin grubundan ATI-iki bin üç yüz yedi henüz klinik öncesi araştırma aşamasındaydı.",
+    "sayfa": 41,
+    "satir": [
+     "✓ Yeni bir arilamidin olan ATI-2307 klinik öncesi çalışmalardadır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fosmanogepix ise ikinci aşamaya, yani faz iki çalışmalarına ulaşmıştı.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vücutta etkin biçimi olan manogepixe dönüşür.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böyle bir maddeye ön ilaç diyoruz.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Faz üç çalışmalarındaki üç ilacı birbirinden nasıl ayırırsın?",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Çok uzun etki süresiyle öne çıkan ekinokandin rezafungindir.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Olorofim ise pirimidin yapımını engeller.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden onu pirimidin sentez inhibitörü olarak tanırsın.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Opelkonazolü ayıran özellik uygulama yoludur.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Solunum yoluyla alınan bir triazoldür.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Araştırma aşamalarından tedavide kullandığımız ilaçlara dönelim.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şimdi deri, saç ve tırnak tutulduğunda ağızdan kullanılan iki ilacı ele alalım.",
+    "ses": "Deri, saç ve tırnakta dermatofitlerin yol açtığı enfeksiyonlara dermatofitoz diyoruz.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Griseofulvin ve terbinafin keratine ilgi gösterir.",
+    "ses": "Bu dokularda keratin bulunur.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağızdan kullanılan iki antifungal, griseofulvin ve terbinafin, keratine ilgi gösterir.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Buna keratofilik özellik diyoruz.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavinin neden uzun sürdüğünü anlamak için önce yeni oluşan keratini düşün.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -3473,7 +4967,37 @@
     "sekil": null
    },
    {
-    "ses": "Ancak yeni oluşan deride biriktiğini ve keratine bağlandığını biliyoruz.",
+    "ses": "Bir ilacı tanıman için sana şöyle bir tarif verildiğini düşün.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç mikrotübüllere bağlanıp mitoz bölünmeyi engelliyor.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mantar hücresi bölünemeyince çoğalma da duruyor.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tarif griseofulvine işaret eder.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Griseofulvinin nerede biriktiği ise tedavinin süresini anlamana yardım eder.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç yeni oluşan deride birikir ve keratine bağlanır.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -3485,13 +5009,7 @@
     "sekil": null
    },
    {
-    "ses": "Geçmiş sınavlarda griseofulvinin etkisi, mikrotübüllere bağlanarak mitoz bölünmeyi engellemesiyle açıklanmış.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etkiyi keratinden zengin dokularda birikme özelliğiyle birleştirince griseofulvini tanıyabilirsin.",
+    "ses": "Peki, mantarın daha önce tuttuğu keratin ne olacak?",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -3527,25 +5045,59 @@
   ],
   [
    {
-    "ses": "Griseofulvin kullanırken serum hastalığına benzeyen bir alerjik tablo ya da hepatit gelişebilir.",
+    "ses": "Griseofulvin tedavisinde iki ayrı güvenlik konusuna dikkat et.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta varfarin veya fenobarbital alıyorsa ilaç etkileşimini de düşün.",
+    "ses": "İlki, tedavi sırasında gelişebilecek yan etkilerdir.",
     "sayfa": 43,
-    "satir": [
-     "varfarin ve fenobarbital ile ilaç etkileşimleridir."
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Günümüzde itrakonazol ve terbinafin büyük ölçüde griseofulvinin yerini almıştır.",
+    "ses": "Serum hastalığına benzeyen bir alerjik tablo ortaya çıkabilir.",
+    "sayfa": 43,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğerde iltihap, yani hepatit de gelişebilir.",
+    "sayfa": 43,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İkincisi, hastanın aldığı diğer ilaçlarla etkileşimdir.",
+    "sayfa": 43,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Griseofulvin hem varfarinle hem de fenobarbitalle etkileşebilir.",
+    "sayfa": 43,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazol ve terbinafin büyük ölçüde griseofulvinin yerini almıştır.",
     "sayfa": 43,
     "satir": [
      "ölçüde griseofulvinin yerini almıştır."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Buradan griseofulvinin dermatofitlere etkisiz olduğu sonucunu çıkarma.",
+    "sayfa": 43,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, onun yerini alan terbinafin mantara nasıl etki eder?",
+    "sayfa": 43,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -3575,25 +5127,61 @@
     "sekil": null
    },
    {
-    "ses": "Terbinafinin bu etkisini anlamak için ergosterol yapımına bakalım.",
+    "ses": "Terbinafin de azoller gibi mantarın ergosterol yapımını etkiler.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mantar bu süreçte skualen epoksidaz enzimini kullanır.",
+    "ses": "Ancak aynı süreci etkilemeleri aynı enzimi hedefledikleri anlamına gelmez.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Terbinafin bu enzimi baskılayınca skualen birikir.",
+    "ses": "Terbinafinin hedefini bulmak için önce skualenin ne olduğuna bakalım.",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Skualen, mantarın ergosterol yapımında kullandığı bir maddedir.",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu maddeyi işleyen enzimin adı skualen epoksidazdır.",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Terbinafin bu enzimi baskılayınca skualen işlenemez ve mantar hücresinde birikir.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
    },
    {
     "ses": "Biriken skualen mantar için zehirlidir.",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Şimdi tersinden düşün.",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir ilacın keratine ilgi gösterdiğini bilmen, mantarı öldürdüğünü söylemeye yeter mi?",
+    "sayfa": 44,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hayır, griseofulvin de aynı ilgiyi gösterir ama mantarın çoğalmasını durdurur.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
@@ -3649,13 +5237,19 @@
   ],
   [
    {
-    "ses": "Yerel tedavide ilacı doğrudan enfeksiyonun bulunduğu yüzeye uygularız.",
+    "ses": "Ağızdan tedaviyi ele aldık.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna topikal tedavi diyoruz.",
+    "ses": "Peki, ilacı doğrudan enfeksiyonun bulunduğu yüzeye uygularsak ne değişir?",
+    "sayfa": 45,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yerel uygulamaya topikal tedavi diyoruz.",
     "sayfa": 45,
     "satir": [
      "Topikal Antifungal Tedavi"
@@ -3683,7 +5277,13 @@
     "sekil": null
    },
    {
-    "ses": "Enjeksiyonla verildiğinde çok toksiktir.",
+    "ses": "İki ilacın benzerliğine bakarak aynı yolla verilebileceklerini düşünme.",
+    "sayfa": 45,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nistatin enjeksiyonla verilemeyecek kadar toksiktir.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
@@ -3743,9 +5343,29 @@
     "sekil": null
    },
    {
-    "ses": "Vajinal kandidiyazis ve deri kıvrımlarındaki Candida enfeksiyonları da bu gruba girer.",
+    "ses": "Buna orofaringeal pamukçuk diyoruz.",
     "sayfa": 46,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nistatin burada ağız içindeki yüzeye doğrudan temas eder.",
+    "sayfa": 46,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani ağızda kullanılması, ilacın emilip tüm vücuda dağılmasını gerektirmez.",
+    "sayfa": 46,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vajinal kandidiyazis ve deri kıvrımlarındaki Candida enfeksiyonları da en sık kullanım alanları arasındadır.",
+    "sayfa": 46,
+    "satir": [
+     "enfeksiyonları en sık kullanılan endikasyonlardır."
+    ],
     "sekil": null
    },
    {
@@ -3757,9 +5377,23 @@
   ],
   [
    {
-    "ses": "Topikal azoller içinde imidazoller hem mayalara hem de dermatofitlere etki eder.",
+    "ses": "Nistatini yerel Candida enfeksiyonlarıyla eşleştirdik.",
     "sayfa": 46,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, hem mayalara hem de dermatofitlere etkili hangi topikal grubu biliyoruz?",
+    "sayfa": 46,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Azollerin bir alt grubu olan imidazoller bu geniş etki alanına sahiptir.",
+    "sayfa": 46,
+    "satir": [
+     "geniş bir aktivite yelpazesine sahiptir."
+    ],
     "sekil": null
    },
    {
@@ -3771,7 +5405,7 @@
     "sekil": null
    },
    {
-    "ses": "Dermatofitler arasında Epidermophyton, Microsporum ve Trichophyton yer alır.",
+    "ses": "Duyarlı dermatofitler arasında Epidermophyton, Microsporum ve Trichophyton yer alır.",
     "sayfa": 46,
     "satir": [
      "dermatofitlere (Epidermophyton, Microsporum ve Trichophyton) ve Candida"
@@ -3787,25 +5421,31 @@
   ],
   [
    {
-    "ses": "Vulvovajinal kandidiyaziste iki topikal imidazolü birlikte hatırla.",
+    "ses": "Candida vulva ve vajinayı tuttuğunda buna vulvovajinal kandidiyazis diyoruz.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mikonazol ve klotrimazolün her ikisi de krem veya losyon olarak bulunur.",
+    "ses": "Burada kullanılan iki topikal imidazol mikonazol ve klotrimazoldür.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkisinin de vajinal kremi vardır.",
+    "ses": "Her ikisinin de dıştan uygulanan krem ve losyonları vardır.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Diğer vajinal formları ayırmak istersen mikonazol için fitili, klotrimazol için tableti hatırla.",
+    "ses": "Vajina içine uygulanan krem de ikisinde ortaktır.",
+    "sayfa": 47,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Krem dışındaki vajinal formları ayırmak istersen mikonazol için fitili, klotrimazol için tableti hatırla.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
@@ -3813,13 +5453,25 @@
   ],
   [
    {
-    "ses": "Ayak tırnağında onikomikoz için kullanılan topikal azollerden biri efinakonazoldür.",
+    "ses": "Ayak tırnağına geçtiğimizde aynı hastalık için iki farklı uygulama yolunu karşılaştırabiliriz.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders notunda yüzde onluk çözelti, etkilenen tırnaklara kırk sekiz hafta boyunca her gün uygulanır.",
+    "ses": "Onikomikozda ağızdan terbinafini görmüştük.",
+    "sayfa": 47,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Doğrudan ayak tırnağına uygulanan azol ise efinakonazoldür.",
+    "sayfa": 47,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notunda yüzde onluk çözeltinin etkilenen tırnaklara kırk sekiz hafta boyunca her gün uygulanması tarif edilir.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
@@ -3830,6 +5482,12 @@
     "satir": [
      "iyileşme oranları %15 ile %18 arasındadır."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani tedavinin uzun sürmesi her hastada tam iyileşme sağlandığı anlamına gelmez.",
+    "sayfa": 47,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -3881,13 +5539,19 @@
   ],
   [
    {
-    "ses": "Yüzeysel dermatofitozda belirtiler düzelince mantarın da kaybolduğunu düşünebilirsin.",
+    "ses": "Şimdi bir kremin içinde iki etkin madde olduğunu düşün.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özellikle antifungal ve kortikosteroidi aynı kremde birleştiren tedavilerde bu ayrım önemlidir.",
+    "ses": "Biri mantara karşı kullanılan klotrimazol, diğeri kortikosteroid grubundan betametazon dipropiyonattır.",
+    "sayfa": 48,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İki ilacın aynı üründe birlikte sunulmasına sabit kombinasyon diyoruz.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
@@ -3899,19 +5563,35 @@
     "sekil": null
    },
    {
-    "ses": "Klotrimazol ile betametazon dipropiyonat içeren krem buna örnektir.",
+    "ses": "Peki, hastanın daha çabuk rahatlaması mantarın da daha çabuk kaybolduğunu gösterir mi?",
     "sayfa": 48,
-    "satir": [
-     "✓ Klotrimazol-betametazon dipropiyonat krem bu kombinasyonlardan"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders notunda etkilenen bölgeye günde bir veya iki uygulamayla genellikle iki ile üç haftada iyileşme görülür.",
+    "ses": "Ders notunda yüzeysel dermatofit enfeksiyonları için krem, etkilenen bölgeye günde bir veya iki kez uygulanır.",
     "sayfa": 48,
     "satir": [
      "✓ Etkilenen bölgeye günde bir veya iki kez uygulanması, genellikle 2-3"
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Genellikle iki ile üç hafta içinde iyileşme görülür.",
+    "sayfa": 48,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin ikinci haftada yakınmaları geçen bir hastayı düşün.",
+    "sayfa": 48,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yalnız bu bilgiyle mantarın da kaybolduğunu söyleyemezsin.",
+    "sayfa": 48,
+    "satir": [],
     "sekil": null
    },
    {
@@ -3969,167 +5649,93 @@
   ],
   [
    {
-    "ses": "Yüzeysel dermatofit enfeksiyonlarında hangi ilacın kullanılmadığı birden çok yıl soruldu.",
-    "sayfa": 43,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Griseofulvinin yerini büyük ölçüde yeni ilaçların alması seni yanıltmasın.",
-    "sayfa": 43,
-    "satir": [
-     "ölçüde griseofulvinin yerini almıştır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Griseofulvin hâlâ dermatofitoz tedavisinde yer alır.",
-    "sayfa": 43,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dapson ise bu amaçla kullanılmaz.",
-    "sayfa": 43,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Polienler mantar zarındaki ergosterole bağlanıp gözenek açar.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki polieni ayırmak için uygulama yoluna bak.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Vajina ve derideki Candida enfeksiyonlarında yerel olarak kullanılan fungisidal polien nistatindir.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sistemik mantar enfeksiyonlarında kullanılan polien ise amfoterisin B'dir.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Onu ayırt ettiren en önemli doza bağlı yan etki böbrek hasarıdır.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Antifungalleri tanırken nistatinin yalnız yerel kullanılmasına takılma.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nistatin de griseofulvin gibi mantarlara karşı etkilidir.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tigesiklin ise antifungal olarak kullanılmaz.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Candida enfeksiyonlarını ayırırken ağızda pamukçuk ve vajinitin yanı sıra özofajiti de hatırla.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Candida tırnağı, tırnak kıvrımını ve nemli deri kıvrımlarını da tutabilir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kaposi sarkomu ise Candida enfeksiyonu sonucu gelişmez.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
     "ses": "Yüzeysel dermatofit enfeksiyonlarından kandidiyazise geçtiğinde topikal azollerin uygulama sıklığı değişir.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Paronişiyal kandidiyazis tırnak çevresini, intertriginoz kandidiyazis ise deri kıvrımlarını tutar.",
+    "ses": "Önce enfeksiyonun yerini belirle.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders notuna göre her iki tabloda da topikal imidazoller günde üç veya dört uygulamayla etkili olur.",
+    "ses": "Tırnağın çevresinde gelişen Candida enfeksiyonuna paronişiyal kandidiyazis denir.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klotrimazol ve mikonazol, deriye ya da mukozaya en sık uygulanan imidazollerdendir.",
+    "ses": "Enfeksiyon deri kıvrımlarını tuttuğunda ise intertriginoz kandidiyazis adını alır.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her ikisi de vulvovajinal kandidiyaziste sık kullanılır.",
+    "ses": "Peki, bu iki yerleşim arasında uygulama sıklığı değişir mi?",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağızda pamukçuk varsa klotrimazolün ağızda kullanılan tablet formu da bir seçenektir.",
+    "ses": "Ders notuna göre her ikisinde de topikal imidazoller günde üç veya dört uygulamayla etkili olur.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tadı, polien grubundan nistatine göre hastaya daha hoş gelebilir.",
+    "ses": "İmidazol grubundan ketokonazolün seboreik dermatitteki kullanımını bu iki tablodan ayrı düşün.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Topikal imidazoller uygulama yerinde batma, kaşıntı, kızarıklık ve tahriş yapabilir.",
+    "ses": "Ders notunda seboreik dermatit için günde iki kez yerel uygulama tarif edilir.",
+    "sayfa": 49,
+    "satir": [
+     "✓ Seboreik dermatit, klinik iyileşme sağlanana kadar günde iki kez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Uygulama, hastanın belirti ve bulguları düzelene kadar sürer.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kızarıklığın tıbbi adı eritemdir.",
+    "ses": "Topikal imidazoller uygulama yerinde batma, kaşıntı ve tahriş yapabilir.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yakınmalarla karşılaştığında hemen alerji düşünme.",
+    "ses": "Deride kızarıklık da görebilirsin.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Alerjik kontakt dermatit nadir görülür.",
+    "ses": "Buna eritem denir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin kremi sürdükten sonra hastanın derisi kızarıp kaşınırsa bu bulgular tek başına alerjiyi gösterir mi?",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı yakınmalar yerel tahrişle de görülebilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlacın deriye değdiği yerde gelişen alerjik kontakt dermatit ise nadirdir.",
     "sayfa": 49,
     "satir": [],
     "sekil": null
@@ -4137,21 +5743,129 @@
   ],
   [
    {
-    "ses": "Klotrimazol krem gövde, ayak ve kasıktaki dermatofit enfeksiyonlarında kullanılabilir.",
+    "ses": "Deriden mukozaya geçtiğimizde en sık kullanılan topikal azollerden ikisi yine karşımıza çıkar.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunlar imidazol grubundan klotrimazol ve mikonazoldür.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ders notuna göre ikisi de reçetesiz satılır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vulva ve vajinayı tutan Candida enfeksiyonunda, yani vulvovajinal kandidiyaziste, her ikisi de sık kullanılır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağızda gelişen kandidiyazisi pamukçuk adıyla da bilirsin.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Pamukçukta klotrimazolün tablet formu kullanılabilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Polien grubundan nistatinin tadını sevmeyen bir hastaya klotrimazolün tadı daha hoş gelebilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada iki seçenek arasındaki farkı tat açısından ele alıyoruz.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tadı daha hoş gelen ilacın daha etkili olduğu sonucunu çıkaramayız.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nistatinin ağızda nasıl etki ettiğini anlamak için uygulama yerini ve emilimi ayrı düşün.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nistatin sindirim kanalından emilmez.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Pamukçukta amaç ilacın ağız mukozasına temas etmesidir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Deri ve mukozadaki Candida enfeksiyonlarında nistatin yerel olarak çözelti ya da süspansiyon biçiminde kullanılabilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, emilimi aşmak için nistatini damar yoluyla vermek uygun olur mu?",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nistatin, damar yolunu da kapsayan parenteral uygulamada çok toksiktir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle kullanımı yerel tedaviyle sınırlıdır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Klotrimazolün tabletinden kremine geçtiğimizde kullanım yeri de değişir.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu enfeksiyonlara sırasıyla tinea corporis, tinea pedis ve tinea cruris denir.",
+    "ses": "Krem, derideki dermatofit enfeksiyonlarında kullanılabilir.",
     "sayfa": 50,
-    "satir": [
-     "✓ Krem formu tinea corporis, tinea pedis ve tinea cruris de dahil"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Deriden emilim yok denecek kadar azdır.",
+    "ses": "Gövdedeki enfeksiyona tinea corporis, ayaktakine tinea pedis denir.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kasık bölgesi tutulduğunda ise tinea cruris adını duyarsın.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Klotrimazol kremin deriden emilimi yok denecek kadar azdır.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
@@ -4163,7 +5877,7 @@
     "sekil": null
    },
    {
-    "ses": "İmidazol grubundan ketokonazolün deri üzerine uygulanan formları arasında şampuan da bulunur.",
+    "ses": "Ketokonazolün deri üzerine uygulanan formları arasında şampuan da bulunur.",
     "sayfa": 50,
     "satir": [
      "✓ Ketokonazolün topikal ve şampuan formları da mevcuttur ve seboreik"
@@ -4171,13 +5885,7 @@
     "sekil": null
    },
    {
-    "ses": "Ketokonazol seboreik dermatitte ve pitiriyazis versikolorda kullanılır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ders notunda seboreik dermatit için klinik düzelmeye kadar günde iki kez yerel uygulama tarif edilir.",
+    "ses": "Seboreik dermatitte sözünü ettiğimiz topikal ketokonazol, pitiriyazis versikolorda da kullanılır.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
@@ -4221,27 +5929,33 @@
   ],
   [
    {
-    "ses": "Gebelikte mantar enfeksiyonunun nerede olduğunu belirleyerek işe başla.",
+    "ses": "Terbinafin krem reçetesiz satıldığına göre gebelikte güvenle kullanılabildiğini söyleyebilir misin?",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağız ve vajina gibi bölgelerde yerel tedavi seçenekleri var.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnvaziv enfeksiyonda ise mantar dokulara yayılır ve sistemik tedavi gündeme gelir.",
+    "ses": "Gebelikte yerel terbinafin kullanımına ilişkin veriler sınırlı.",
     "sayfa": 51,
     "satir": [
-     "İtrakonazol                     Sistemik                    Önerilmez"
+     "Terbinafin                      Lokal                       Veriler sınırlı"
     ],
     "sekil": null
    },
    {
-    "ses": "İlacın güvenliğini değerlendirirken hangi yolla verildiğini de hesaba kat.",
+    "ses": "Reçetesiz satılması bu konuda bize yeterli bilgi vermiyor.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gebe bir hastada önce enfeksiyonun yerini belirle.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından ilacı hangi yolla vereceğini ve gebelikte o yolla kullanımına ilişkin bilgileri değerlendir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
@@ -4255,13 +5969,27 @@
     "sekil": null
    },
    {
-    "ses": "Özellikle bu amaçla ağızdan flukonazol kullanımından kaçınılır.",
+    "ses": "Lokal derken ilacın doğrudan enfeksiyonun bulunduğu bölgeye uygulanmasını kastediyoruz.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağızda pamukçuk varsa lokal nistatin kullanılabilir.",
+    "ses": "Özellikle vajinal kandidiyazis tedavisinde ağızdan flukonazol kullanımından kaçınılır.",
+    "sayfa": 51,
+    "satir": [
+     "Flukonazol: Özellikle gebelikte vajinal kandidiyazis tedavisinde oral kullanımından kaçınılmalıdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Peki, aynı gebede enfeksiyon ağızda olsaydı hangi yerel seçeneği düşünürdün?",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Pamukçukta lokal nistatin kullanılabilir.",
     "sayfa": 51,
     "satir": [
      "Nistatin                        Lokal                       Kullanılabilir"
@@ -4269,11 +5997,23 @@
     "sekil": null
    },
    {
-    "ses": "Lokal terbinafinin gebelikte kullanımıyla ilgili veriler ise sınırlıdır.",
+    "ses": "Yedi günlük süre ise vajinal kandidiyaziste klotrimazol veya mikonazol kullanımına aittir.",
     "sayfa": 51,
-    "satir": [
-     "Terbinafin                      Lokal                       Veriler sınırlı"
-    ],
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Mantar dokulara ilerlediğinde invaziv enfeksiyondan söz ederiz.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Artık ilacın yalnızca uygulandığı yerde etki göstermesi yeterli olmayabilir.",
+    "sayfa": 51,
+    "satir": [],
     "sekil": null
    },
    {
@@ -4285,21 +6025,41 @@
     "sekil": null
    },
    {
-    "ses": "Diğer sistemik ilaçlarda uyarının derecesine dikkat et.",
+    "ses": "Diğer sistemik ilaçlar için ders notundaki uyarıların derecesine dikkat et.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders notuna göre gebelikte sistemik flukonazol ve flusitozin kullanımından kaçınılır.",
+    "ses": "Gebelikte sistemik flukonazol kullanımından kaçınılır.",
     "sayfa": 51,
-    "satir": [],
+    "satir": [
+     "Flukonazol                      Sistemik                    Kaçınılmalı"
+    ],
     "sekil": null
    },
    {
-    "ses": "Sistemik itrakonazol, posakonazol ve kaspofungin önerilmez.",
+    "ses": "Aynı uyarı sistemik flusitozin için de geçerlidir.",
     "sayfa": 51,
-    "satir": [],
+    "satir": [
+     "Flusitozin                      Sistemik                    Kaçınılmalı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İtrakonazol ve posakonazolün gebelikte sistemik kullanımı önerilmez.",
+    "sayfa": 51,
+    "satir": [
+     "İtrakonazol                     Sistemik                    Önerilmez"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kaspofungin de gebelikte önerilmeyen sistemik ilaçlar arasındadır.",
+    "sayfa": 51,
+    "satir": [
+     "Kaspofungin                     Sistemik                    Önerilmez"
+    ],
     "sekil": null
    },
    {
@@ -4309,11 +6069,29 @@
     "sekil": null
    },
    {
-    "ses": "Hayvan çalışmalarında fetüs üzerinde toksik etki görüldüğü için gebelikte sistemik vorikonazol kontrendikedir.",
+    "ses": "Hayvan çalışmalarında gelişmekte olan yavru üzerinde zararlı etkiler görülmüş.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna fetal toksisite denir.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bulgu nedeniyle gebelikte sistemik vorikonazol kullanımı kontrendikedir.",
     "sayfa": 51,
     "satir": [
      "Vorikonazol: Hayvan çalışmalarındaki fetal toksisite nedeniyle gebelikte kontrendikedir."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani ders notu vorikonazolün gebelikte kullanılmaması gerektiğini açıkça belirtir.",
+    "sayfa": 51,
+    "satir": [],
     "sekil": null
    }
   ],
@@ -4367,55 +6145,25 @@
   ],
   [
    {
-    "ses": "Nistatinin neden yalnızca yerel kullanıldığı birden çok yıl soruldu.",
+    "ses": "İlaçların hedeflerini hatırlarken önce mantarın hücre duvarını ve zarını ayır.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Damar gibi bir yoldan verildiğinde, yani parenteral uygulamada, nistatin çok toksiktir.",
+    "ses": "Kaspofungin hücre duvarı için gereken beta glukanın yapımını engeller.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ayrıca sindirim kanalından emilmez.",
+    "ses": "Terbinafin skualen epoksidaz enzimini baskılar.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Deri ve mukoza kandidiyazisinde ya da pamukçukta yerel kullanılan polien bu özellikleriyle nistatindir.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pamukçukta klotrimazol de kullanılabilir ama o bir imidazoldür.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kaspofungin mantarın hücre duvarı için gereken beta glukanın yapımını engeller.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Skualen epoksidazı baskılayan ilaç ise terbinafindir.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu enzimi nistatinle eşleştirmek neden yanlış olur?",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü nistatin doğrudan hücre zarındaki ergosterole bağlanır ve zarda gözenek açar.",
+    "ses": "Nistatin ise doğrudan hücre zarındaki ergosterole bağlanır ve zarda gözenek açar.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
