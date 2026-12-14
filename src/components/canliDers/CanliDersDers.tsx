@@ -38,6 +38,7 @@ import { CdDersAnalizDugme } from './CdDersAnaliz';
 import { useCdTur } from './useCdTur';
 import { useUzunBasSecim } from './cdUzunBas';
 import { cdTurGoruldu } from './canliDersTurDurum';
+import { pdfKelimeOdak } from './pdfKelimeOdak';
 import { cdAstraMi, cdDersEtiketi } from './canliDersKategori';
 import { ListeEkleDugme, ListelerimDugme } from './CanliDersListem';
 import { CevrimdisiDugme } from './CanliDersCevrimdisi';
@@ -2115,6 +2116,7 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
       if (!ws.length) return -1;
       const k = cdKonusulanKarakter();
       if (!k) return -1;
+      if (cdAstraMi(detay.key) || detay.key.endsWith('-klinik')) return pdfKelimeOdak(ws, k.c);
       // H655: anlatım slaytı birebir okumaz. Karşılığı olmayan kelimede (bağlaç, hocanın kendi sözü) vurgu sönmez,
       // son karşılığı olan kelimede kalır; cümle başlar başlamaz ilk karşılık yanar (geç kalmaz).
       let f = 0;
@@ -2141,7 +2143,7 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
     if (!cizim?.length) cizim = undefined;
     if (!lines.length && !words.length && !path && !cizim) return null;
     return { page: isr.s, kind: isr.t, lines, words, useFocus, path, useChar: path || cizim?.length ? useChar : undefined, cizim };
-  }, [canli, durdu, isr, gor.dosya, gor.sayfa, gorunum]);
+  }, [canli, durdu, isr, gor.dosya, gor.sayfa, gorunum, detay.key]);
 
   useEffect(() => { if (!durdu) setElle(null); }, [durdu]);
 

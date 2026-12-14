@@ -1,0 +1,107 @@
+.as-inner .as-anlat {
+  min-width: 0;
+  font-size: clamp(16px, 1.8cqi, 18px);
+  line-height: 1.55;
+  color: var(--as-ink);
+}
+.as-anlat h3 {
+  margin: 0 0 16px;
+  font-size: clamp(20px, 2.6cqi, 25px);
+  line-height: 1.24;
+  letter-spacing: -.015em;
+  text-wrap: balance;
+}
+.as-anlat ol {
+  list-style: none;
+  counter-reset: adim;
+  margin: 0;
+  padding: 0;
+}
+.as-anlat li {
+  counter-increment: adim;
+  position: relative;
+  padding: 0 0 14px 42px;
+  min-height: 42px;
+}
+.as-anlat li::before {
+  content: counter(adim);
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: var(--as-accent);
+  background: var(--as-light);
+  font-size: 15px;
+  font-weight: 700;
+}
+.as-anlat li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 30px;
+  bottom: 2px;
+  border-left: 2px solid var(--as-light);
+}
+.as-anlat .as-ornek {
+  background: var(--as-light);
+  border-inline-start: 3px solid var(--as-accent);
+  border-radius: 4px 14px 14px 4px;
+  padding: 14px 17px;
+}
+.as-anlat .as-ornek h4 { margin: 0; color: var(--as-accent); font-size: 16px; }
+.as-anlat .as-ornek p { margin: .45em 0 0; }
+.as-konu-sec {
+  display: grid;
+  gap: 5px;
+  margin-top: 14px;
+  font-size: 14px;
+}
+.as-konu-sec select {
+  width: 100%;
+  min-width: 0;
+  background: var(--as-card);
+  color: inherit;
+  border: 1px solid var(--as-line);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 16px;
+  text-overflow: ellipsis;
+  min-height: 44px;
+  padding: 8px;
+}
+.as-konu-sec select:focus-visible { outline: 2px solid var(--as-accent); }
+.as-destek .as-ornege {
+  font-weight: 650;
+  font-size: 14px;
+  padding: 0;
+  color: var(--as-accent);
+  min-height: 38px;
+  margin-bottom: 6px;
+}
+.as-anlat .as-ornek { scroll-margin-top: 68px; }
+.as-anlat .as-ornek:focus-visible { outline: 2px solid var(--as-accent); outline-offset: 2px; }
+.as-anlat .as-anlat-icerik h3 { margin-bottom: 0; }
+@container (min-width: 880px) {
+  .as-inner.as-destek { max-width: 980px; }
+  .as-anlat-icerik {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+  .as-anlat .as-anlat-icerik h3 { margin-bottom: 18px; }
+  .as-anlat .as-ornek { padding: 21px 24px; }
+  .as-destek .as-ornege { display: none; }
+  .as-konu-sec { grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; }
+}
+@container (min-width: 880px) {
+  html:root.ui-v7[data-astra][data-v15=on] .astra .as-inner.as-destek { max-width: 980px; }
+}
+@container (max-width: 420px) {
+  html:root.ui-v7[data-astra][data-v15=on] .astra .as-inner.as-destek .as-row h2 { font-size: 19px; }
+  .as-destek .as-row button { white-space: nowrap; padding-inline: 8px; }
+}

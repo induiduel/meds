@@ -1,5 +1,8 @@
 # KLİNİK MOD (tüm dersler) — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09; kapsam 2026-12-14: tam içerik işçisinin varsayılanı)
 
+**Yeni üretim.** Denetim ve baskı adımları için `SESLI_DERS_CALISANI.md` §1 ve §3'teki kısa komutları kullan. Sayfa içindeki her bağımsız karar ayrı paragraf olsun. Sırayı, gerekçeyi, koşulu ve istisnayı kaynak sayfasında denetle. Başka bir konuda geçen ortak terim kapsam kanıtı olmaz. K5'te `denetim_kaynak.md` içindeki A numaralarını kullan. K5b'de kart bağlarını ve iki referans karakteri ALT_PDF.md uyarınca doğrula.
+
+
 Tek kaynak. **Kullanıcının belirttiği her ders ve bundan sonra eklenen her ders** (branş ayrımı yok, 2026-12-14) `<tam anahtar>-klinik`
 sürümüyle bu belgeden üretilir: "tam içerik işçisi" komutu bu hattı başlatır (AGENTS 22/33). Eski tam hattın süre, kelime,
 çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Sesli ders bitince ajan **alternatif (modern) PDF**'i üretir: `docs/ALT_PDF.md` (aşama K5b). Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.

@@ -41,15 +41,45 @@ def rapor(satirlar):
     return dict(turlar)
 
 
+def ozet(ana, yardimcilar=()):
+    """Toplam girdide önbellek zaten var. Çağrı başına tekrar ve kaynağı ayır."""
+    def topla(satirlar):
+        d = sum((Counter({k:r[k] for k in ("cagri","yeni","onbellek","cikti")})
+                 for r in satirlar),Counter())
+        return {k:d[k] for k in ("cagri","yeni","onbellek","cikti")}
+    a, b = topla([ana]), topla(yardimcilar)
+    t = topla([a,b])
+    return dict(ana=a, yardimcilar=b, toplam=t,
+                token=t["yeni"]+t["onbellek"]+t["cikti"],
+                ana_tekrar=round(a["onbellek"]/max(1,a["cagri"])),
+                ana_payi=round(100*a["onbellek"]/max(1,t["onbellek"]),1))
+
+
 if __name__ == "__main__":
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("oturum", type=Path)
     a.add_argument("--tur", type=int)
+    a.add_argument("--yardimci", action="append",type=Path,default=[],help="Bu işe ayrılmış yardımcı oturumun tüm turları")
+    a.add_argument("--json", action="store_true")
     args = a.parse_args()
+    yollar = [p.resolve() for p in [args.oturum,*args.yardimci]]
+    if len(set(yollar)) != len(yollar):
+        a.error("Aynı oturumu iki defa sayma.")
+    if args.yardimci and args.tur is None:
+        a.error("Yardımcıları tek bir ana turla ölçmek için --tur N ver.")
     with args.oturum.open(encoding="utf-8") as f:
         veri = rapor(f)
     sec = veri if args.tur is None else {n:r for n,r in veri.items() if n == args.tur}
     if not sec:
         a.error("Bu tur için ölçüm bulunamadı.")
+    alt = []
+    for f in args.yardimci:
+        with f.open(encoding="utf-8") as stream:
+            alt.extend(rapor(stream).values())
     for n, r in sec.items():
+        d = ozet(r,alt)
+        if args.json:
+            print(json.dumps(dict(tur=n, **d)))
+            continue
+        print(f"toplam {d['token']} · ana çağrı başına önbellek {d['ana_tekrar']} · önbellekte ana payı %{d['ana_payi']}")
         print(f"tur {n} · {r['cagri']} çağrı · yeni {r['yeni']} · önbellek {r['onbellek']} · çıktı {r['cikti']} · en büyük yeni girdi {r['en_buyuk_girdi']} (çağrı {r['sira']})")

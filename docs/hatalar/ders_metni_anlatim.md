@@ -267,3 +267,15 @@
 - **Kök neden** — Ek almış sayı okunuşu kaynak rakamıyla eşleşmedi. Son kartın alt boşluğu baskı alanını aştı.
 - **Çözüm** — Oranı kaynaktaki değeri koruyarak yalın okunuşla kurduk. Yazı boyutunu koruyup boşlukları düzelttik.
 - **Kural** — Sayıyı bağlamıyla karşılaştır. Baskı sayısını haritayla eşleştir ve gerçek ölçekte taşmayı denetle. Ses tamamlandıktan sonra iki sürümü ayrı sınayıp PDF ve ses özetlerini karşılaştır.
+
+### H857 · ASTRA bağlam, kart ve takip
+- **Belirti** — Gereksiz bağlam tekrarı, başka sayfada anlatılmış sayılan kazanım ve aynı terimde yanlış vurgu. K3-05 v2'de paragraf içinde sekiz geri sıçrama vardı.
+- **Kök neden** — Uzun ana oturumda küçük kontroller ayrılıyordu. Kapsam tüm derste aranıyor, rakamsal farklılıklar tekrar sayılabiliyordu. Eşleyici komşu sayfayı seçebiliyor, kelime aralıklarını dolduruyor ve oynatıcı boşlukta önceki veya ilk kutuyu yakıyordu.
+- **Çözüm** — Aşamaları birleştir, kaynak adaylarını yerinde işaretle ve metni kesme. Baskıya kart bağını göm. Bilgi kartı, sıra, iki karakter ve güncel metni doğrula. Kelimeyi yalnız destekli kutuda ve kendi aralığında göster. İlk testte komut parametresinde ayrılmış kelime ve kapanmış PDF'ten sayfa sayısı okuma hataları düzeltildi.
+- **Kural** — Token kazanımını çağrı ve bağlamdan sağla. Eksik gerekçeyi, ters sırayı ve tekrar eden terimleri gerçek baskı ile sına. Test belgesinin başlığı da tam olsun. Görselin öğreticiliğine ve karakterlere bağımsız denetçi karar verir.
+
+### H859 · ASTRA aktarım
+- **Belirti** — Aynı ilaç iki adla duyuluyor, eski şema reçete gibi okunuyor, çıkarılan doza gönderme kalıyordu. Bazı cümlelerin konu yardımı boştu.
+- **Kök neden** — Kaynak yazımı ve tablo dili parçalara aynen taşındı. Parça düzeltmesi komşu cümleleri ve yardım kapsamını doğrulamıyordu.
+- **Çözüm** — Pirimetamin yazımını birleştir, kaynak dönemini belirt, doz listesini karar ayrımına çevir, geçişi düzelt. Eksik yardım konularını örneklerle tamamla.
+- **Kural** — Düzeltilen paragrafı iki komşusuyla oku. Yardım kapsamını ve bağımsız denetimi son metinde yinele.

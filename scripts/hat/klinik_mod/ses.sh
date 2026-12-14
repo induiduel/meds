@@ -10,6 +10,7 @@ n=$#
 (( n > 0 )) || exit 2
 for k in "$@"; do
   case "$k" in
+    *-astra-v3) beklenen=astra-v3 ;;
     *-astra-v2) beklenen=astra-v2 ;;
     *-astra) beklenen=astra ;;
     *) beklenen='' ;;

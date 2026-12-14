@@ -295,3 +295,9 @@
 - **Kök neden:** Belge kapanırken ilk sayfanın, görünür sayfanın veya küçük önizlemenin bekleyen isteği reddedilebiliyordu. İlk sayfada ikinci then bağımsız değişkeni asenkron callback reddini yakalamıyordu.
 - **Çözüm:** Kapanan belgenin yuvaları bırakıldı. Bekleyen istekler kapanıştan sonra güncel belgeyi etkilemiyor. Aktif sayfanın hata yolu korundu.
 - **Kural:** Yükleme sürerken PDF değiştir ve görünümden çık. Yakalanmamış retleri ve iki sürümde çizimi denetle.
+
+### H858 · ASTRA Anlamadım
+- **Belirti** — Takılınan konu yerine kısa ipucu ve bazen başka bir konunun cümlesi gösteriliyordu.
+- **Kök neden** — Önceki eşleştirme tüm bölümde ortak sözcük arıyordu. Örnek ve gerekçeyi taşıyan ayrı bir anlatım yoktu. Tek başına miktar benzerliği farklı ilaçları karıştırabiliyordu.
+- **Çözüm** — K3-05 için üç adımlı yerel açıklamalar ve gerekçeli örnekler oluşturuldu. Öncelik aktif cümleye verildi. Yakın cümle ve seçenekler aynı paragraftan seçiliyor. Küçük ekranda örneğin başına doğrudan gidiliyor.
+- **Kural** — Yeni ders için açıklamayı kaynağından hazırla. Başka dersten kart aktarma. Kısa geçişi, benzer sayıları, konu değişimini, duraklamayı ve kaldığı yerden devamı iki ekran genişliğinde sına.

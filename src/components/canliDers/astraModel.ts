@@ -48,7 +48,7 @@ export function dizin(
 // Sadece denetlenmiş anlatımın kendi cümleleri gösterilir. Eksenler, ilgili
 // bölüme götüren bağlantılardır. Bir terim yoksa bağlantı kurulmaz.
 export function baglam(s: Satir, rows: Satir[]) {
-  const konu = rows.filter((x) => x.baslik === s.baslik);
+  const konu = rows.filter((x) => x.i === s.i && x.baslik === s.baslik);
   const terimler = new Set(
     s.ara.match(/[a-z]{6,}/g)?.map((k) => k.slice(0, 6)),
   );
@@ -68,7 +68,7 @@ export function baglam(s: Satir, rows: Satir[]) {
     .map((x) => ({ x, p: puan(x) }))
     .filter((v) => v.p > 0)
     .sort((a, b) => b.p - a.p)[0]?.x;
-  const once = rows[rows.indexOf(s) - 1];
+  const once = konu.find((x) => x.c === s.c - 1);
   return { destek, once };
 }
 
@@ -247,7 +247,7 @@ const bolumler: [RegExp, string, string][] = [
   ],
 ];
 export function rehber(key: string, s: Satir, rows: Satir[]) {
-  const pilot = /^k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra(?:-v2)?$/.test(key);
+  const pilot = /^k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra(?:-v[23])?$/.test(key);
   const r = pilot && ilac.find(([re]) => re.test(s.ara));
   if (r) {
     const adimlar = r[3].flatMap((k) => {

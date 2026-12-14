@@ -29,6 +29,7 @@ import {
 } from './canliDersStore';
 import { baglam, dizin, id, rehber, sade, type Satir } from './astraModel';
 import './astra.css';
+import { AstraAnlat } from './AstraAnlat';
 
 const AstraIndir = React.lazy(() => import('./AstraIndir'));
 function Cumle({ satir, ders }: { satir: Satir; ders: string }) {
@@ -300,7 +301,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
           title="Klasik görünüme dön"
           aria-label="Klasik görünüme dön"
         >
-          <ArrowLeft size={15} /> {d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA'}
+          <ArrowLeft size={15} /> {d.key.endsWith('-astra-v3') ? 'ASTRA v3' : d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA'}
         </button>}
         <div className="as-modes">
           {modes.map(([name, Icon], i) => (
@@ -348,9 +349,9 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
       )}
       {panel ? (
         <div className="as-scroll" ref={odak} tabIndex={-1}>
-          <div className="as-inner">
+          <div className={panel === 'Anlamadım' ? 'as-inner as-destek' : 'as-inner'}>
             <div className="as-row">
-              <h2>{panel === 'Anlamadım' ? 'Birlikte bakalım' : panel}</h2>
+              <h2>{panel === 'Anlamadım' ? 'Adım adım' : panel}</h2>
               <button onClick={() => kapat()}>
                 <X size={16} /> Derse dön
               </button>
@@ -358,14 +359,10 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
             {panel === 'Anlamadım' ? (
               <>
                 <small>
-                  {s.baslik} {s.sayfa && ' · s. ' + s.sayfa}
+                  {s.baslik} {s.sayfa && ' · Kaynak s. ' + s.sayfa}
                 </small>
 
-                <div className="as-hint">
-                  <h3>{guide.soru}</h3>
-                  <p>{guide.aciklama}</p>
-                  {adim}
-                </div>
+                <AstraAnlat key={d.key + ':' + id(s)} detay={d} satir={s} rows={rows} mekanizma={adim} />
                 <h3 className="as-replay">Cümleyi yeniden dinle</h3>
                 {alinti(s)}
                 {destek && (

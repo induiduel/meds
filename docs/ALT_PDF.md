@@ -8,11 +8,19 @@ Ajanın okuduğu kısa kopya: `docs/ALT_PDF_YAZAR.md` (§2–§4 değişirse ÖN
 | iş | kim |
 |---|---|
 | PDF'in tasarımı, düzeni, maddeleri, tabloları, şemaları, özgün çizimleri, `modern.pdf` dosyası | **yazar ajan** (Codex / ChatGPT / Claude) |
-| Girdi hazırlığı, HTML→PDF baskısı (isteğe bağlı araç), denetim kapısı, önizleme, metin takibi, yayına kopya | **betik** (`alt_pdf.py`) |
+| Girdi hazırlığı, HTML→PDF baskısı (yeni üretim), denetim kapısı, önizleme, metin takibi, yayına kopya | **betik** (`alt_pdf.py`) |
 | Tıbbi doğruluk + kaynak + çizim doğruluğu denetimi | **yazarı olmayan** denetçi (K5c: ayrı kısa tur, girdi `alt_pdf/denetim_girdi.md`) |
 | Onay, dağıtım | **kullanıcı** |
-Betik PDF **çizmez**, şablon dayatmaz (ilk taslakta betik şablonu yazılmıştı; kullanıcı düzeltti — H829). Ajan koordinat, kimlik,
-cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_isaret.py`: sözcük kökü + sıra) kendiliğinden kurulur.
+Betik PDF **çizmez**, şablon dayatmaz (ilk taslakta betik şablonu yazılmıştı; kullanıcı düzeltti — H829). Ajan yalnız cümle aralığını verir. Baskıda kartların gerçek koordinatları PDF içine kaydedilir. Sözcük eşlemesi yalnız o kartta yapılır. Eski işaretsiz baskılar için paragraf sayfası kullanılır.
+
+## Anlatım sırası ve baskı
+
+- Kaynağın konu sırasını izle. Her bağımsız alt konuya ayrı kart ayır. Gerekirse sayfayı böl. Yukarıdan aşağı, aynı hizada soldan sağa ilerle. Karar gerekçesini sonraki konunun altına taşıma.
+- HTML'de anlatımı karşılayan blokta `data-iz="3"` üçüncü paragrafın tamamıdır. Bölmek için `data-iz="3.1-2"` ve `data-iz="3.3-5"` kullan. Her cümleyi tam bir kez kapsa. Sıra numaraları 1'den başlar. İç içe bağ kurma. Etiketi konumlu bir blokta kullan, tablo için dış kapsayıcı seç.
+- “En iyi”, “en sık”, “ilk tercih” gibi doğrulanmış ayrımlar için ayrı `<aside class="bilgi" data-iz="3.3" data-bilgi>` kartı hazırla. Üstünlüğü aynı sözcüklerle yaz. Kime, neye göre ve hangi koşulda geçerli olduğunu göster. İstisnayı saklama. ★ yalnız çıkmış kanıtıdır.
+- Ders boyunca kadın ve erkek karakteri en az birer kez, konuyla ilgili bir eylemde çiz. `referans/ikili-2.jpeg` ve gerektiğinde 3–4 numaralı paftaları görsel üretimine referans ver. Paftayı sayfaya kopyalama. Karakterli kart üzerinde `data-karakter="kadin"`, `"erkek"` veya `"kadin erkek"` kullan. Kartın içinde açıklamalı SVG (`aria-label`) veya img (`alt`) bulunur. Diğer kartlarda karakter gerekmez.
+- Detay öğrenme amacını izlesin. Mekanizmada ilgili yapıyı, etki noktasını, yönü ve sonucu seçilebilir etiketlerle göster. Olguda ilgili bulgu veya kararı eylem, nesne ve yakın planla ilişkilendir. Yalnız kaynağın desteklediği ayrıntıları çiz. Doğruluk ve karakter benzerliğine denetçi karar verir.
+
 
 ## 2. İçerik kuralları
 1. **Kaynak** = konuşma metni (`konusma_v2.json`) + dersin orijinal PDF'i. Dışına çıkılmaz (AGENTS 4). Yeni sayı/doz/ilaç/sınıflama yok.
@@ -27,7 +35,7 @@ cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_
 
 Yatay 1194 × 834 px, gerekirse 1280 × 800 px. Saf beyaz zemin, 32 px yan pay, 16 px aralık, gölgesiz yüzey. Başlık Outfit 34–44 px, gövde Source Sans 3 20 px, tablo 18 px, sayılar JetBrains Mono 18 px. Üstte konu rozeti, ana soru, branş ve modern sayfa numarası. Altta tek klinik çıkarım. İçerik sığmıyorsa böl. Şema harfleri ve iç kaynak numaraları öğrenciye gösterilmez.
 
-HTML için `alt_pdf/` içinde `<link rel="stylesheet" href="astra-stil/tablet.css">` kullan. Her sayfa ayrı `<section class="sayfa">`. Sıra `header` (içinde `.ust`, `h1`), içerik, `footer.sonuc`. `.izgara` çocuklarına `.s3`–`.s9` ile 12 sütunu paylaştır. `.dizi` dikey, `.akis` yatay oklu, `.karsilastir` eşit ikili. `.kart` veya `.serit` ile aşağıdaki anlam sınıfını birleştir. Başlık `h2`, etiket `.etiket`, değer `.sayi`. Gerekmedikçe ek CSS yazma.
+Parçalı baskıda `kart_NN.html` yalnız bölüm bloklarıdır. Tek dosyalı HTML için `alt_pdf/` içinde `<link rel="stylesheet" href="astra-stil/tablet.css">` kullan. Her sayfa ayrı `<section class="sayfa">`. Sıra `header` (içinde `.ust`, `h1`), içerik, `footer.sonuc`. `.izgara` çocuklarına `.s3`–`.s9` ile 12 sütunu paylaştır. `.dizi` dikey, `.akis` yatay oklu, `.karsilastir` eşit ikili. `.kart` veya `.serit` ile aşağıdaki anlam sınıfını birleştir. Başlık `h2`, etiket `.etiket`, değer `.sayi`. Gerekmedikçe ek CSS yazma.
 
 **Yerleşim seçimi.** İçeriğe uyanı seç veya birleştir. Kısa açıklama tek başına yeterliyse kart ekleme.
 - A · Yolak çizimi ve hedef tablosu. 7/5 veya üstte yolak, altta kısa karşılaştırma.
@@ -54,8 +62,8 @@ Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğun
 cd /home/indu/medsor/meds
 python3 scripts/hat/klinik_mod/alt_pdf.py hazirla $D        # alt_pdf/girdi_NN.md (konuşma metni numaralı, ★ çıkmış, görsel listesi)
 python3 scripts/hat/klinik_mod/alt_pdf.py istem   $D        # yalnız araçsız model için: talimat + girdi tek dosyada
-#   → ajan PDF'i tasarlar: alt_pdf/modern.pdf  (HTML yazdıysa: alt_pdf.py bas $D <dosya.html>)
-python3 scripts/hat/klinik_mod/alt_pdf.py kapi    $D        # 0 HATA olana dek: yalnız rapordaki yer düzeltilir
+#   → ajan alt_pdf/kart_NN.html parçalarını tasarlar
+python3 scripts/hat/klinik_mod/adim.py baski      $D        # 0 HATA olana dek: yalnız rapordaki yer düzeltilir
 #   → denetçi: alt_pdf/denetim_girdi.md (kapı yazar) → alt_pdf/denetim.json {"karar", "pdf": <sürüm>, "bulgular"} (§6)
 bash scripts/hat/klinik_mod/ses.sh <yayın anahtarı>          # ses adımının sonunda `alt_pdf.py isaret` kendiliğinden koşar
 ```
@@ -95,6 +103,6 @@ onaydan sonra öteki derslere geçilir.
 - Konuşma metni değişirse `metinHash` tutmaz, modern PDF kendiliğinden gizlenir: `kapi` + `isaret` yeniden koşulur.
 
 ## 8. Token
-Ajan yalnız `girdi_NN.md` + insan çiziyorsa `KARAKTER.md` + seçtiği görselleri okur (ham PDF, eski ders metni, kod, başka belge okunmaz).
+Ajan yalnız `girdi_NN.md` + karakterli sahnede `referans/KARAKTER.md` ve ilgili pafta + seçtiği görselleri okur (ham PDF, eski ders metni, kod, başka belge okunmaz).
 Düzen denetimi tek görselle (`onizleme.png`), metin denetimi `metin.md` ile. Kapı hatasında PDF baştan kurulmaz. Konuşma
 metnini yazan ajan aynı oturumda PDF'i de üretirse girdiyi yeniden okumaz (metin bağlamındadır) — en ucuz yol budur.

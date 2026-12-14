@@ -31,5 +31,64 @@ test('Türkçe arama harfleri ve şema bağlantıları',()=>{
 test('ASTRA v2 aynı dersin mekanizma bağlantılarını kendi satırlarında kurar', () => {
   const v2 = rehber(key + '-v2', rows[1], rows);
   assert.deepEqual(v2.adimlar.map(x => id(x.hedef)), rows.map(id));
-  assert.equal(rehber(key + '-v3', rows[1], rows).adimlar.length, 0);
+  assert.equal(rehber(key + '-v3', rows[1], rows).adimlar.length, 3);
+  assert.equal(rehber(key + '-v4', rows[1], rows).adimlar.length, 0);
+});
+
+import { pdfKelimeOdak } from '../../src/components/canliDers/pdfKelimeOdak';
+test('PDF vurgusu yalnız o anda okunan tekil aralıkta görünür', () => {
+  const kutu = [[3, 8], [14, 20]];
+  assert.deepEqual([0, 3, 7, 8, 12, 14, 20].map(c => pdfKelimeOdak(kutu, c)), [-1, 0, 0, -1, -1, 1, -1]);
+  assert.equal(pdfKelimeOdak([...kutu, [3, 8]], 4), -1);
+});
+
+import { aciklamalar, konuAcikla } from '../../src/components/canliDers/astraAciklama';
+test('Anlamadım basamakları takılınan cümleye göre seçilir, örnek gerekçesiyle verilir', () => {
+  const konular = aciklamalar(key+'-v2', rows[1], rows);
+  assert.equal(konular[0].adimlar.length, 3);
+  assert.ok(konular[0].adimlar.some(t => t.includes('redüktaz')));
+  assert.match(konular[0].ornek, /üretim hattı/);
+  assert.match(konular[0].sonuc, /Trimetoprim/);
+  assert.match(konular[1].soru, /PABA/);
+  assert.equal(aciklamalar('k3-06-astra', rows[1], rows).length, 0);
+});
+test('Kısa geçiş aynı paragrafta kalır, teofilin ile klirens birlikteyse etkileşim anlatılır', () => {
+  const yeni = (metin:string, i:number, c:number) => ({ ...rows[0], metin, ara:sade(metin), i,c });
+  const x = yeni('Teofilin klirensi neden azalır?',1,0);
+  const y = yeni('Bunu nasıl düşünürüz?',1,1);
+  const z = yeni('Sonraki adım ne?',2,0);
+  const r = [rows[0],x,y,z];
+  assert.match(konuAcikla(key,y,r)!.soru,/Teofilin/);
+  assert.equal(konuAcikla(key,z,r),null);
+  assert.equal(baglam(z,r).once,undefined);
+  assert.equal(baglam(z,r).destek,undefined);
+});
+test('80 yaş ifadesi tabletteki miktara, başka bir ders pilot içeriğine yönlendirmez', () => {
+  const metin = '80 yaşındaki hastanın kreatinin klirensi azalıyor.';
+  const x = {...rows[0], metin, ara:sade(metin)};
+  assert.match(konuAcikla(key,x,[x])!.soru,/Böbrek/);
+  assert.match(konuAcikla(key+'-v3',x,[x])!.soru,/Böbrek/);
+  assert.equal(konuAcikla(key+'-v4',x,[x]),null);
+});
+test('Başka bir ilaçta 400 mg geçmesi ko-trimoksazol oranını çağırmaz', () => {
+  const metin = 'Ağızdan verilen 400 miligram moksifloksasin.';
+  const x = { ...rows[0], metin, ara: sade(metin) };
+  assert.match(konuAcikla(key, x, [x])!.soru, /kana/);
+});
+
+test('ASTRA v3 aynı ilaç adını taşıyan farklı bağlamları ayırır', () => {
+  for (const [metin, konu] of [
+    ['Varfarin alan hastaya siprofloksasin başlanıyor.', /protrombin/],
+    ['Siprofloksasin için ayrı kateter gerekiyor.', /damar/],
+    ['Kinolonları kullanırken yaş neden önemli?', /yaşı/],
+    ['Gebelikte kinolon kullanımını nasıl değerlendirirsin?', /Gebelik/],
+    ['Sülfasalazin bağırsakta iki parçaya ayrılır.', /Sülfasalazin/],
+    ['İdrarda eozinofil görülmesine eozinofilüri denir.', /organda/],
+  ] as const) {
+    const x = {...rows[0], metin, ara:sade(metin)};
+    const a = konuAcikla(key+'-v3',x,[x])!;
+    assert.match(a.soru, konu);
+    assert.equal(a.adimlar.length, 3);
+    assert.ok(a.ornek && a.sonuc);
+  }
 });

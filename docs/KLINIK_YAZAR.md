@@ -4,6 +4,10 @@ Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENC�
 
 ## Sayfa sayfa öğret
 
+- Önce sayfadaki alt konuları okuma sırasıyla ayır. Aynı sayfada iki bağımsız konuyu iki ayrı `## S: N` altında yaz. Birinde gerekçeyi ve sonucu bitir, sonra öğrenciyi kısa bir bağla ötekine geçir. A → B → A sıçraması yapma. Konu iki sayfa sürüyorsa ikinci sayfada kaldığın gerekçeden devam et.
+- Eski sınıflamayı ve doz tablosunu ders notuna atfet. Reçete dili kullanma. Sayı elendiğinde ona yapılan göndermeyi de düzelt. Bir ilaç için ders boyunca tek doğru yazımı kullan.
+- Süreyi kısaltmak için kazanım silme. Her mekanizmanın klinik sonucunu, ilk tercih veya üstünlüğün kime ve hangi koşulda geçerli olduğunu, ilgili istisnayı öğret. “En iyi” ile “en sık”ı birbirine dönüştürme. Kaynakta üstünlük yoksa ekleme. Bilgi kartının başlığını seslendirme.
+
 - Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
 - Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
 - Yeni konuya önceki sonuçtan doğan soruyla geç. Örnek “İki ilacın nerede etkili olduğunu gördük. Peki aynı hastada seçimimizi hangi bulgu değiştirir?” Mantıksal bağ yoksa karşılaştırılan yönü söyle. Yapay nedensellik ve tekrarlanan giriş kalıpları kullanma.

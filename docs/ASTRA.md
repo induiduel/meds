@@ -45,3 +45,12 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 - Ayrı anahtar ve çalışma dizini için hazırlıktan canlı denetimine kadar aynı kabukta `export MEDS_KLINIK_SURUM=astra-v2` kullan. İlk ASTRA'nın `-astra` anahtarına yazma. Ses adımı sürüm ve anahtar uyuşmazlığını reddeder.
 - 12 bölüm, 5 olgu ve 11 çıkmış soru. Özgün PDF sırası, 56 paragraf ve 34 yatay tablet sayfası birlikte denetlendi. İlk ASTRA, klinik sürüm ve varsayılan seçim korunur.
 - Yayın kontrolü her iki ASTRA için ayrı ses kimliğini, PDF içeriğini, paragraf ve cümle takibini karşılaştırır. Ölçümde önbellek isabetlerini yeni girdiden ayır. Çalışma kaydı `meds_temp/astra/ikinci/rapor.md`.
+
+## Anlamadım · H858
+
+- K3-05'in üç ASTRA sürümünde 37 yerel açıklama var. Her açıklama bir soru, üç kısa adım, somut örnek ve gerekçeli sonuç içerir. Öğrenci aynı paragrafta geçen diğer konuyu seçebilir. Panel açıkken ders durur. Dönüşte önceden çalan ses devam eder.
+- Hazır açıklama önce aktif cümleden, ardından aynı paragraftaki en yakın cümleden seçilir. Başka derslerde kendi sözlükleri ve aynı paragrafın mevcut anlatımı kullanılır. Öğrencinin tıklaması model çağrısı yapmaz. Ek anlatım metindir. Yeniden dinleme özgün kayda gider.
+- Denetim için `npx tsx --test scripts/kapilar/astra.test.mts` ve `npm run lint` çalıştırılır. Tarayıcıda terim aramasıyla farklı cümlelere git. Örnek, konu seçimi, tekrar listesi, duraklama ve dönüşü doğrula. Eşleşen cümle sayısı pedagojik doğruluğu tek başına ölçmez.
+
+### K3-05 · ASTRA v3
+`MEDS_KLINIK_SURUM=astra-v3` hazırlıktan yayına kadar ayrı dizin ve ders anahtarı kullanır. İlk ASTRA ve v2 korunur. Anlatım değişince denetim ve kart girdileri yenilenir. Sıra, eşleşme ve karakter denetiminden sonra her iki PDF takibi sesle sınanır. Yardım cümle ve paragraf içinde çalışır, ağ isteği yapmaz.

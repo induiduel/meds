@@ -638,3 +638,6 @@
 - **H852** · Tema/paletler → hatalar/on_yuz_tasarim_tema.md
 - **H854** · Menü/oynatıcı/Listem → hatalar/on_yuz_tasarim_tema.md
 - **H856** · PDF/seçim/indirme/oklar → hatalar/on_yuz_tasarim_tema.md
+- **H857** · ASTRA bağlam, kart ve takip → hatalar/ders_metni_anlatim.md
+- **H858** · ASTRA Anlamadım → hatalar/on_yuz_oynatici_ders.md
+- **H859** · ASTRA aktarım → hatalar/ders_metni_anlatim.md

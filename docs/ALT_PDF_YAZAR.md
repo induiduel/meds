@@ -6,13 +6,21 @@ Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denet
 
 ## Okuyacağın şeyler (başka dosya açma)
 1. `alt_pdf/girdi_NN.md` — konuşma metni (paragraf no · orijinal sayfa), ★ = sınavda sorulmuş bilgi, referans olacak orijinal görseller.
-2. İnsan çiziyorsan `data/alt_pdf_referans/KARAKTER.md` — iki sabit karakter ve çizim dili (+ aynı klasördeki referans görseller).
+2. Karakterli sahne için `referans/KARAKTER.md` ve ilgili referans paftası.
 3. Yalnız doğrulama için seçtiğin orijinal görselin dosyası. Ham orijinal PDF'i baştan sona okuma; bilgi konuşma metnindedir.
 
 ## Çıktı
 - `alt_pdf/modern.pdf` (tek dosya, tüm ders). Ürettiğin çizimler `alt_pdf/cizim/` altında kalır (yeniden kullanım için).
-- HTML/CSS yazdıysan: `python3 scripts/hat/klinik_mod/alt_pdf.py bas <ders> <dosya.html>` PDF'e basar (yerel stil sayfa boyutunu içerir).
-  Kendi aracınla (ör. ChatGPT'nin dosya üretimi) PDF çıkarıyorsan doğrudan `modern.pdf` olarak kaydet/teslim et.
+- Girdin `girdi_NN.md` ise yalnız `kart_NN.html` yaz. Tam belge yerine `<section class="sayfa">` bloklarını ver. Yerel tablet stili ve parçalar otomatik birleştirilir. `adim.py baski <ders>` son baskıyı ve kapıyı çalıştırır.
+
+## Anlatım sırası ve baskı
+
+- Kaynağın konu sırasını izle. Her bağımsız alt konuya ayrı kart ayır. Gerekirse sayfayı böl. Yukarıdan aşağı, aynı hizada soldan sağa ilerle. Karar gerekçesini sonraki konunun altına taşıma.
+- HTML'de anlatımı karşılayan blokta `data-iz="3"` üçüncü paragrafın tamamıdır. Bölmek için `data-iz="3.1-2"` ve `data-iz="3.3-5"` kullan. Her cümleyi tam bir kez kapsa. Sıra numaraları 1'den başlar. İç içe bağ kurma. Etiketi konumlu bir blokta kullan, tablo için dış kapsayıcı seç.
+- “En iyi”, “en sık”, “ilk tercih” gibi doğrulanmış ayrımlar için ayrı `<aside class="bilgi" data-iz="3.3" data-bilgi>` kartı hazırla. Üstünlüğü aynı sözcüklerle yaz. Kime, neye göre ve hangi koşulda geçerli olduğunu göster. İstisnayı saklama. ★ yalnız çıkmış kanıtıdır.
+- Ders boyunca kadın ve erkek karakteri en az birer kez, konuyla ilgili bir eylemde çiz. `referans/ikili-2.jpeg` ve gerektiğinde 3–4 numaralı paftaları görsel üretimine referans ver. Paftayı sayfaya kopyalama. Karakterli kart üzerinde `data-karakter="kadin"`, `"erkek"` veya `"kadin erkek"` kullan. Kartın içinde açıklamalı SVG (`aria-label`) veya img (`alt`) bulunur. Diğer kartlarda karakter gerekmez.
+- Detay öğrenme amacını izlesin. Mekanizmada ilgili yapıyı, etki noktasını, yönü ve sonucu seçilebilir etiketlerle göster. Olguda ilgili bulgu veya kararı eylem, nesne ve yakın planla ilişkilendir. Yalnız kaynağın desteklediği ayrıntıları çiz. Doğruluk ve karakter benzerliğine denetçi karar verir.
+
 - Sonra `alt_pdf.py kapi <ders>`: çıktıyı tahmin etme, "geçti" deme; raporu (`alt_pdf/kapi_rapor.json`) oku, yalnız yazan hatayı düzelt.
 - Kapıdan sonra PDF'i yazarı olmayan denetçi onaylar (`alt_pdf/denetim.json`); sen kendi PDF'ine onay yazmazsın. PDF'i sonradan değiştirirsen kapı ve denetim yinelenir.
 

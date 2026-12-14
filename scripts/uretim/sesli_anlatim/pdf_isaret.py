@@ -1300,7 +1300,20 @@ def ders_isle(key: str, kuru: bool, zorla: bool = False) -> dict | None:
         sayfa_onar(liste, cumleler, capali_ci, pdfler, say)
         c_out[str(p["i"])] = liste
         kayit += [(x, c) for x, c in zip(liste, cumleler) if x]
+    # Yalnız yeni klinik üretimler. Arşivleri zamanlayıcıyla topluca yenileme.
+    klinik = key.endswith(("-klinik", "-astra", "-astra-v2", "-astra-v3"))
+    if klinik:
+        from baglam_vurgu import daralt
+        for x, metin in kayit:
+            pdf = pdfler[x["d"]]
+            daralt(x, metin, pdf.sayfa(x["s"]) if pdf else None, tokenler)
     kap = kapsam_tamamla(kayit, pdfler)
+    if klinik:
+        # Kapsam geçişi yeni satır ekleyebilir, kelimeyi tekrar kanıtla.
+        for x, metin in kayit:
+            pdf = pdfler[x["d"]]
+            if x.get("l"):
+                daralt(x, metin, pdf.sayfa(x["s"]) if pdf else None, tokenler)
     for t in ("metin", "tablo", "kelime", "resim", "sayfa", "ek"):   # kapsam geçişi türleri değiştirir: yeniden say
         say[t] = sum(1 for x, _ in kayit if x.get("t") == t)
     say["kapsam+"] = kap["eklenen"]
