@@ -6,8 +6,10 @@ import subprocess
 import sys
 from pathlib import Path
 
+import astra_v2
 import klinik as KL
 import yalin as Y
+import gorsel_arsivi as GA
 import time
 
 
@@ -22,7 +24,7 @@ def birlestir(a):
         f = a / (g.stem.replace("girdi_", "kart_") + ".html")
         if not f.is_file():
             raise ValueError(f"Eksik parça {f}")
-        t = f.read_text(encoding="utf-8")
+        t = astra_v2.sayfalar(f.read_text(encoding="utf-8"))
         if re.search(r"<(?:html|body|head)\b",t,re.I) or not re.search(r"<section\b",t,re.I):
             raise ValueError(f"{f} yalnız section blokları içermeli")
         metin.append(Y.kartlar(t))
@@ -36,7 +38,7 @@ def adim(k, tur, html=None, palet="astra"):
         raise ValueError(f"Ders anahtarı geçersiz: {k}")
     K = KL.kd(k)
     if tur == "kontrol":
-        # K6 öncesi salt okunur doğrulama. Ses, yayın ve model çağrısı yok.
+        # K6 öncesi doğrulama ve onaylı görsel dizini. Ses, yayın ve model çağrısı yok.
         import hashlib
         karar, eksik = KL._denetim_oku(k)
         if eksik or karar.get("karar") != "GEÇER":
@@ -53,6 +55,7 @@ def adim(k, tur, html=None, palet="astra"):
                 or pdf != r.get("pdfSha") or ses != r.get("v2Sha")
                 or j.get("pdf") != pdf[:12] or j.get("karar") != "GEÇER" or not isinstance(j.get("bulgular"),list)):
             raise ValueError("Güncel kartlı PDF kapısı ve bağımsız denetim gerekli.")
+        GA.onayla(KL.PROJE/"meds_database_v2"/"modern_pdf_gorseller",A)
         print(f"{k} · metin ve PDF kapıları ile denetimleri GEÇER · sonraki K6")
         return 0
     if tur == "ozet":
@@ -151,7 +154,7 @@ if __name__ == "__main__":
     a.add_argument("tur",choices=("hazirla","anlatim","tasarim","baski","palet","ozet","kontrol"))
     a.add_argument("ders")
     a.add_argument("--html",type=Path)
-    a.add_argument("--palet",help="astra | mor-beyaz-pembe | palet.json")
+    a.add_argument("--palet",help="astra | mor | mor-beyaz-pembe | palet.json")
     o = a.parse_args()
     if (o.html or o.palet) and o.tur not in ("baski","palet"):
         a.error("--html ve --palet yalnız baski veya palet adımında kullanılır")

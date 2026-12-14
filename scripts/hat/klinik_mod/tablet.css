@@ -70,3 +70,64 @@ tbody th { color:var(--mekanizma) }
 .tibbi-paneller :is(img,svg) { width:100%; height:176px; object-fit:contain }
 .tibbi-paneller figcaption { font-size:21px; font-weight:600; color:#143044 }
 u[data-cikmis] { text-decoration:underline solid #08776e 2px; text-underline-offset:.16em; text-decoration-skip-ink:auto }
+
+/* ASTRA v2 · tek odak, DOM sırası ses sırasıdır */
+.v2 { padding:38px 52px 40px; gap:26px; color:var(--metin); background:var(--zemin) }
+.v2>header { padding-bottom:18px }
+.v2 h1 { color:var(--mekanizma); font-size:44px; line-height:1.14; margin:0 }
+.v2 main { display:flex; flex-direction:column; gap:20px; font-size:22px; line-height:1.43; counter-reset:adim }
+.v2 article { position:relative; break-inside:avoid; min-width:0; overflow-wrap:anywhere }
+.v2 h2 { color:var(--mekanizma); margin:0 0 6px; line-height:1.2 }
+.v2 :is(article,figure,.sonuc) { border-radius:16px }
+.v2 :is([data-bilgi],.sonuc) { padding:18px 24px; background:var(--aqua); border:0; color:var(--metin) }
+.v2 :is([data-bilgi],.sonuc) h2 { color:var(--ayrim) }
+.v2-akis article:not([data-bilgi]),.v2-cozum article,.v2 article.akis {
+  counter-increment:adim; padding:18px 24px 18px 88px; background:var(--lavender)
+}
+.v2-akis article:not([data-bilgi])::before,.v2 article.akis::before {
+  content:counter(adim); position:absolute; left:22px; top:18px; width:44px; line-height:44px;
+  text-align:center; font:700 23px/44px var(--baslik); color:var(--zemin); background:var(--mekanizma); border-radius:50%
+}
+.v2-cozum article:last-child,.v2-olgu article:first-child { background:var(--aqua) }
+.v2-cozum article { padding-left:26px; border-left:5px solid var(--mekanizma) }
+.v2-cozum article:last-child { border-color:var(--ayrim) }
+.v2-olgu article:first-child,.v2-olgu article:last-child { padding:22px 26px }
+.v2-olgu article:first-child h2,.v2-cozum article:last-child h2 { color:var(--ayrim) }
+.v2-olgu article:last-child { background:var(--lavender) }
+.v2-tablo table { font-size:20px; border-radius:16px; overflow:hidden }
+.v2-tablo :is(td,th) { padding:13px 18px }
+.v2-tablo tbody tr:nth-child(even) { background:var(--lavender) }
+.v2-tablo article:last-child:not(:only-child),.v2-spot article,.v2-tuzak article {
+  padding:18px 24px; background:var(--lavender)
+}
+.v2-tablo article:last-child:not(:only-child),.v2-spot article:nth-child(even),.v2-tuzak article:first-child { background:var(--aqua) }
+.v2-spot article:nth-child(even) h2,.v2-tuzak article:first-child h2 { color:var(--ayrim) }
+.v2-tuzak article { border-inline-start:6px solid var(--mekanizma) }
+.v2-tuzak article:first-child { border-color:var(--ayrim) }
+.v2 article:is(.risk,.verilmez,.yan-etki) { background:var(--rose); border-inline-start:6px solid var(--risk) }
+.v2 article:is(.risk,.verilmez,.yan-etki) h2 { color:var(--risk) }
+.v2-ezber main,.v2-resim main,.v2-grafik main { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start }
+.v2-ezber article { border:1px solid var(--line); overflow:hidden; padding:0 22px 22px; align-self:stretch }
+.v2-ezber article h2 { background:var(--lavender); margin:0 -22px 18px; padding:18px 22px }
+.v2-ezber article:nth-child(even) h2 { background:var(--aqua); color:var(--ayrim) }
+.v2-grafik main>:first-child { grid-column:1/-1; padding:20px; background:var(--ice); border-radius:16px }
+.v2-grafik .cubuk { background:var(--line); margin:6px 0 12px }
+.v2-resim figure { margin:0; background:var(--lavender) }
+.v2-resim :is(svg,img) { display:block; width:100%; max-height:470px; object-fit:contain }
+.v2-resim figcaption { margin-top:12px; color:var(--ikincil) }
+.v2-metin main,.v2-madde main { max-width:980px; gap:24px; line-height:1.55 }
+.v2-madde li { padding-inline-start:8px }
+.v2-madde li::marker { color:var(--ayrim) }
+
+.v2 article.akis { display:block }
+.v2 article:is(.olgu,.spot,.ipucu,.karar,.tuzak,.cozum,.resim,.ezber) { padding:18px 24px; background:var(--aqua) }
+.v2 article:is(.olgu,.spot,.ipucu,.tuzak,.ezber) h2 { color:var(--ayrim) }
+.v2 article.karar { background:var(--mint) }
+.v2 article.karar h2 { color:var(--karar) }
+.v2 article:is(.resim,.ezber,.cozum) { background:var(--lavender) }
+.v2 article.resim :is(svg,img) { width:100%; max-height:350px; object-fit:contain }
+.v2 article.tuzak { border-left:6px solid var(--ayrim) }
+.v2 article.metin,.v2 article.madde { line-height:1.55 }
+.v2 article.akis>*+*::before { content:none }
+.v2 article.grafik .cubuk { margin:6px 0 12px; background:var(--line) }
+.v2 article.tablo table { font-size:20px }

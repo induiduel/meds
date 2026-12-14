@@ -6,7 +6,7 @@ Ajanın okuduğu kısa kopya: `docs/ALT_PDF_YAZAR.md` (§2–§4 değişirse ÖN
 
 ## Yerel renk seçimi
 
-Hazır HTML ve varlıklarla model çağrısı yapılmaz. `adim.py baski $K` mevcut ASTRA paletini korur. Yeni baskıda `--palet mor-beyaz-pembe` eklenebilir. Ana PDF değiştirilirse kapı ve bağımsız onay yinelenir.
+ZIP’teki beyaz, mor (#420093) ve pembe (#B81059) palet `--palet mor` ile seçilir. Önceki paletler korunur. Hazır HTML ve varlıklarla model çağrısı yapılmaz. `adim.py baski $K` mevcut ASTRA paletini korur. Yeni baskıda `--palet mor-beyaz-pembe` eklenebilir. Ana PDF değiştirilirse kapı ve bağımsız onay yinelenir.
 `adim.py palet $K --palet mor-beyaz-pembe` mevcut baskıyı korur ve yanına `modern-mor-beyaz-pembe.pdf` yazar. Varsayılan girdi `birlesik.html` veya `ders.html`, başka girdi için `--html` kullan. Sayfalar, sözcük koordinatları, kart bağları veya alt çizgi kayıtları değişirse kopya reddedilir. Yerel kopya yayına girmez.
 `--palet renk.json` ile örneğin `{"cobalt":"#372366","teal":"#92215E"}` verilebilir. Eksik renkleri mor-beyaz-pembe tamamlar. İzinli alanlar `palet.py` içindeki MOR_PEMBE anahtarlarıdır. Yazı kontrastı en az 4,5 ve alt çizgi kontrastı en az 3 olmalıdır. Fotoğraf ve çizime gömülü renkler değişmez.
 
@@ -26,6 +26,7 @@ Betik PDF **çizmez**, şablon dayatmaz (ilk taslakta betik şablonu yazılmış
 - Ana konuya kapsamı ve önemini gösteren bir girişle başla. Devam sayfasında önceki sonuçla yeni ayrımı bağla. Karşılaştırmayı kısa tabloyla, süreci açıklamalı akışla göster. Soruyu olguya veya ayırt edici karara sakla.
 - Parçalı HTML'de uygun kartları kısa yaz. `<k-spot iz="3.3" ad="Spot">…</k-spot>` örneğinde türler `giris mekanizma karsilastirma spot yasak gebelik hoca vaka akis`. İçerik gerçek HTML, takip sırası aynı. `spot` ve `hoca` otomatik bilgi kartıdır. `gebelik` dikkat, `yasak` yalnız açık kontrendikasyon içindir. İç içe kısa kart kurma. Özgün yerleşim ve karakter için normal HTML kullan. Kısa biçimi yalnız `adim.py baski` ile birleşen parçalarda kullan.
 - **Anlatı sırası** Sesin kurduğu durumu aynı sırayla görselleştir. Her sayfada bir ana fikir olsun. Değişimi, dayanağını ve sonucu aynı görsel grupta tut. Devam sayfası önceki sonuca bağlansın. Bağımsız konuya yeni sayfa ve başlık aç. İlişkisiz kartları boşluk doldurmak için birleştirme, aralarına ok koyma.
+- **Görsel arşivi** Çizmeden önce girdideki arşiv adaylarını incele. Yalnız anlamı, yönü ve klinik bağlamı bugünkü kaynakla örtüşen görseli verilen yerel yoluyla kullan. Uygun değilse özgün çiz. Her görsel için neyin nasıl değiştiğini tek başına anlatan Türkçe `alt` veya SVG `aria-label` yaz. Aramaya yardımcı terimleri `data-etiket` içinde ver. Yerel `cizim/` altındaki img veya bağımsız, kendi stillerini içeren SVG kullan. Öğretici görseli CSS arka planına koyma. Kişisel veri, slayt ve referans paftasını arşive katma.
 - **Renk** Tek HTML yaz. Kart ve şemalarda ASTRA sınıflarını ve CSS değişkenlerini kullan. Temaya özel metin, ikinci tasarım veya sabit dekoratif renk üretme. Tıbbi anlam taşıyan renkleri ve özgün görselleri koru.
 - **Çıkmış** için girdideki `<soru no="1"/>` etiketini iki section arasında tek başına kullan. Baskı doğrulanmış tam kökü ve bütün seçenekleri tek sayfaya ekler. Cevabı, işareti veya ipucunu gösterme. Hemen sonraki sayfaya sırayla “Çözüm 1”, “İpucu” ve belirleyici bulgu, “Eleme” ve en yakın çeldiricinin neden uymadığı, “Yanıt B)” ve gerekçeyi yaz. Numarayı ve harfi girdiden al. Ses bağı çözümde ilgili paragraftadır. Aynı paragrafta birkaç soru varsa cümle aralıklarını sırayla paylaştır. Bilgi uydurma. Taşmayı kısaltarak geçiştirme. Bu istisna yalnız modern PDF'e aittir.
 - **Alt çizgi** Her ★ için sorgulanan doğru bilgiyi koşuluyla birlikte çözümde veya anlatıldığı kartta bir kez `<u data-cikmis="3.2">…</u>` içine al. Girdideki numarayı kullan. ★ uyarı cümlesindeyse önceki cümledeki bilgiyi çiz. Rozeti, tüm paragrafı, soru kökünü ve seçenekleri çizme. Soru çözülmeden yanıtı belli etme.
@@ -51,7 +52,17 @@ Yatay 1194 × 834 px, gerekirse 1280 × 800 px. Saf beyaz zemin, 32 px yan pay, 
 
 Parçalı baskıda `kart_NN.html` yalnız bölüm bloklarıdır. Tek dosyalı HTML için `alt_pdf/` içinde `<link rel="stylesheet" href="astra-stil/tablet.css">` kullan. Her sayfa ayrı `<section class="sayfa">`. Sıra `header` (içinde `.ust`, `h1`), içerik, `footer.sonuc`. `.izgara` çocuklarına `.s3`–`.s9` ile 12 sütunu paylaştır. `.dizi` dikey, `.akis` yatay oklu, `.karsilastir` eşit ikili. `.kart` veya `.serit` ile aşağıdaki anlam sınıfını birleştir. Başlık `h2`, etiket `.etiket`, değer `.sayi`. Gerekmedikçe ek CSS yazma.
 
-**Yerleşim seçimi.** İçeriğe uyanı seç veya birleştir. Kısa açıklama tek başına yeterliyse kart ekleme.
+## ASTRA v2 · tek odak veya birleşik sayfa
+
+`⟨akis+resim⟩` ses yazarının niyetidir. İlişkiyi koru. Aynı kararı açıklıyorsa bileşenleri yan yana veya art arda kullan. Ayrı konuları böl. İpucu seçimi serbesttir, ekrana yazma. Sayfa türü ana yerleşimi, par türü yerel vurguyu belirler.
+
+`<v2 metin ad="Başlık"><par 1>Gerekçe</par><par 2.1-3 spot ad="Ayrım">Koşul ve sonuç</par></v2>`
+
+- `akis` basamaklar, `tablo` HTML tablo ve tek sonuç, `olgu` öykü ve karar, `cozum` çıkmışın ardından İpucu → Eleme → Yanıt.
+- `spot` kritik bilgi, `tuzak` uyarı ve ayrım, `ezber` son tekrarda kısa soru başlığı ve yanıt, `grafik` üstte ortak ölçek altta iki karşılaştırma, `resim` metin ve özgün şekil, `metin` düz anlatım, `madde` ortak başlıkla liste.
+- `par` numarası data-iz ile aynıdır. Tür ve ad isteğe bağlı. `bilgi` data-bilgi üretir. `risk verilmez karar ipucu` da par türleridir. Karakter ve özel yerleşimde normal HTML kullan. Her öğeyi yalnız bir kez bağla. `.cubuk` için `--pay` aynı ölçeğin yüzdesi, birim ve değer görünür. Veri yoksa grafik yok.
+
+**Önceki düzenler.** İçeriğe uyanı seç veya birleştir. Kısa açıklama tek başına yeterliyse kart ekleme.
 - A · Yolak çizimi ve hedef tablosu. 7/5 veya üstte yolak, altta kısa karşılaştırma.
 - B · Tam genişlikte tablo, altında farkı gösteren yatay grafik ve istisna. `.cubuk` için `--pay` aynı ölçeğin yüzdesi. Birim, payda ve gerçek değer görünür. Veri yoksa grafik yok.
 - C · Olgu bandı, uygulama yeri görseli, iki seçimin ayrımı ve gerekçeli karar.
@@ -120,3 +131,8 @@ onaydan sonra öteki derslere geçilir.
 Ajan yalnız `girdi_NN.md` + karakterli sahnede `referans/KARAKTER.md` ve ilgili pafta + seçtiği görselleri okur (ham PDF, eski ders metni, kod, başka belge okunmaz).
 Düzen denetimi tek görselle (`onizleme.png`), metin denetimi `metin.md` ile. Kapı hatasında PDF baştan kurulmaz. Konuşma
 metnini yazan ajan aynı oturumda PDF'i de üretirse girdiyi yeniden okumaz (metin bağlamındadır) — en ucuz yol budur.
+
+## Dersler arası görsel arşivi
+
+Baskıda yerel img, gömülü base64 ve satır içi SVG dosyaları SHA-256 ile `meds_database_v2/modern_pdf_gorseller/dosyalar/` altında tekilleşir. Her açıklama, etiket, ders, tasarım sayfası ve kart bağı ayrı JSON kaydında saklanır. Açıklama yoksa baskı durur. `gorsel_kayit.json` baskı özetine bağlıdır. K5c açıklamayı da denetler. `adim.py kontrol` veya `alt_pdf.py isaret` ancak güncel onayla kaydı aramaya açar. Eski baskı kayıtları korunur.
+`python3 scripts/hat/klinik_mod/alt_pdf.py ara "DNA giraz"` yalnız onaylı adayları listeler. Hazırlık her parça için en çok dört adayı cizim dizinine alır. Arşiv yeni tıbbi bilgi kaynağı değildir. Renk kopyası için yeniden kayıt açılmaz.

@@ -31,7 +31,7 @@ while not (_d / "kok.py").exists() and _d != _d.parent:
     _d = _d.parent
 if str(_d) not in _sys.path:
     _sys.path.append(str(_d))
-from hat.klinik_mod import yalin as Y, soru_sayfasi as SS
+from hat.klinik_mod import yalin as Y, soru_sayfasi as SS, astra_v2
 import kok as _kok  # noqa: E402
 
 import argparse, collections, hashlib, json, os, re, subprocess, sys
@@ -553,7 +553,8 @@ def birlestir(k: str) -> None:
                     atla[s] = ek; p = None; continue
                 if b is None:
                     b = {"baslik": plan["baslik"], "paragraflar": []}; d["bolumler"].append(b)
-                p = {"sayfa": s, "cumleler": []}
+                ek, ipucu = astra_v2.ayir(ek)
+                p = {"sayfa": s, "cumleler": [], "_goster": ipucu}
                 if ek.startswith(("vaka", "cikmis")):
                     p["tur"] = ek.split()[0]
                     if p["tur"] == "cikmis":   # H824: "## S: 12 cikmis id1,id2" → paragrafın anlattığı banka kimlikleri
@@ -581,7 +582,9 @@ def birlestir(k: str) -> None:
     _paragraf_bol(d)
     sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
     import iskelet
+    goster = [p.pop("_goster","") for b in d["bolumler"] for p in b["paragraflar"]]
     iskelet.numarala(d, "anlatim", taban(k))
+    Y.yaz(K/"gosterim.json",dict(metin=_metin_sha(d), oneriler=goster))
     # H832: cümle kimliği → yazar dosyası/satırı (onarım brifi için); yayın JSON'una girmez
     yer = {c["id"]: c.pop("_k") for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] if "_k" in c}
     (K / "konusma_kaynak.json").write_text(json.dumps(yer), encoding="utf-8")

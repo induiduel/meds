@@ -83,7 +83,8 @@ class Yalin(unittest.TestCase):
         Y.yaz(d/"kapi_rapor.json",r)
         Y.yaz(d/"denetim.json",{"karar":"GEÇER","metin":"eski","bulgular":[],"kapsam":""})
         self.assertTrue(K._denetim_oku("k9-99")[1])
-        alt_pdf.hazirla("k9-99")
+        with patch.object(alt_pdf,"ARSIV",self.d/"arsiv"):
+            alt_pdf.hazirla("k9-99")
         self.assertIn("1.3 güvenlik",(d/"alt_pdf/girdi_01.md").read_text())
         K._denetim_girdi("k9-99",v,{"hata":1})
         self.assertFalse((d/"denetim_girdi.md").exists())

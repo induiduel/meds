@@ -16,6 +16,17 @@ MOR_PEMBE = {
 }
 
 
+MOR = {
+    "white":"#ffffff", "navy":"#201829", "slate":"#4a4453",
+    "line":"#ccc3d6", "ice":"#fbf0ff", "cobalt":"#420093",
+    "lavender":"#f7edff", "teal":"#b81059", "aqua":"#ffecef",
+    "amber":"#910945", "brown":"#66002d", "peach":"#ffecef",
+    "crimson":"#930009", "rose":"#ffdad5", "emerald":"#00553f",
+    "mint":"#e2fff3", "panel":"#fbf0ff", "secenek":"#f7edff",
+    "altyazi":"#420093", "altcizgi":"#b81059",
+}
+
+
 def parlaklik(renk):
     kanallar = [int(renk[i:i+2],16)/255 for i in (1,3,5)]
     return sum(w*(x/12.92 if x<=0.04045 else ((x+0.055)/1.055)**2.4)
@@ -25,11 +36,11 @@ def parlaklik(renk):
 def css(ad):
     if ad == "astra":
         return ""
-    renk = MOR_PEMBE.copy()
-    if ad != "mor-beyaz-pembe":
+    renk = MOR.copy() if ad == "mor" else MOR_PEMBE.copy()
+    if ad not in ("mor","mor-beyaz-pembe"):
         yol = Path(ad)
         if yol.suffix != ".json":
-            raise ValueError("Palet astra, mor-beyaz-pembe veya yerel .json olmalı.")
+            raise ValueError("Palet astra, mor, mor-beyaz-pembe veya yerel .json olmalı.")
         ek = json.loads(yol.read_text(encoding="utf-8"))
         if not isinstance(ek,dict) or not ek or any(
                 k not in renk or not isinstance(v,str) or not re.fullmatch(r"#[0-9a-fA-F]{6}",v)

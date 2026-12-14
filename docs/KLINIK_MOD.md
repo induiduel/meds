@@ -42,13 +42,16 @@ Yazar bu sınırların içinde **özgürdür**: sıra içi kurgu, örnek, benzet
 
 ## Anlatımdan görsele
 
-Önce öğrencinin neyi anlayacağını belirle. Her paragrafı tek bir düşünce etrafında kur. İhtiyaca göre seç, hepsini uygulama. Kart adlarını, renkleri, sütunları veya resmin yerini seslendirme. Dinleyen gözünü kapattığında da akışı izleyebilsin.
 
-- **Mekanizma ve görsel:** önce yapının normal işini söyle. Değişen basamağı adıyla işaret et, sonucu açıkla. Görselde ayırt ettiren biçimi veya yönü tarif et. Süreç sırasını ve nedenselliği karıştırma.
-- **Tablo ve grafik:** karşılaştırma eksenini belirt. Aynı koşuldaki iki örneğin farkını, kararı değiştiren istisnayı ve sonucunu anlat. Satırları sayma. Farklı birimleri eşitlemeden büyüklük karşılaştırma.
-- **Dikkat ve verilmemesi gereken durumlar:** kimde, hangi koşulda, hangi risk var? Kaynak destekliyorsa neyin izleneceğini veya neden kaçınılacağını söyle. Olası yan etki, dikkat, izlem ve kesin kontrendikasyonu ayrı tut. İlaç, grup ve koşulu aynı cümlede koru.
-- **Olgu ve klinik karar:** kısa öyküden sonra öğrenciyi seçimle karşılaştır. İpucu cevabı vermesin. Belirleyici bulgudan karara git, en yakın seçeneğin neden uymadığını açıkla. Yeni tetkik, doz veya alternatif uydurma.
-- **Çıkmış ve tuzak:** ilgili çıkmışın ölçtüğü ayrımı öğret. Yanıtın dayanağını ve karıştırılan noktayı açıkla. Doğrulanmamış bilgiye sınav geçmişi yükleme.
+Yazmadan önce öğrencinin hangi ilişkiyi görürse anlayacağını seç. Tek başına veya birlikte kullan. Gerekiyorsa yalnız başlığa `## S: 7 | akis+resim` gibi kısa ipucu ekle. Vaka ve çıkmışta tür ve kimliklerden sonra gelir. Ayrı plan yazma. Etiketleri, konumu veya renkleri söyleme. Ekransız dinleyen de izleyebilsin.
+
+- `akis+resim` Yapıyı tanıt, değişen basamağı ve yönü tarif et, sonucu açıkla. Zamansal sıradan nedensellik çıkarma.
+- `tablo+grafik` Ortak ölçüt ve birimi ver. Aynı koşulda farkı karşılaştır, istisnanın kararı nasıl değiştirdiğini anlat. Satırları okuma. Sayısal dayanak yoksa grafik isteme.
+- `olgu+tuzak` Belirleyici bulgudan karara ilerle. Benzer durumun hangi koşulda ayrıldığını göster. `cozum` için ipucu, eleme, gerekçeli yanıt sırasını koru.
+- `spot` kritik bilgiyi koşuluyla kur. `ezber` öğrenilmiş ayrımı son tekrarda kısa hatırlatma ve yanıtla pekiştir. Yeni soru veya ek tur açma.
+- `metin` ile gerekçeyi anlat. `madde` ile aynı eksendeki bulguları sırala. Bir örnekte birden çok araç aynı kararı açıklayabilir. İhtiyaç yoksa işaret koyma.
+
+Birleştirme, ipuçlarını paragraf bölündükten sonra metin sürümüne bağlı `gosterim.json` içine ayırır. K5b bunları yalnız karşılık gelen paragrafa taşır. K5 ve K5c dinleyenin gerekçeyi izleyebildiğini ve gösterimin aynı ilişkiyi açıkladığını doğrular. Öneri bulunmaması hata değildir.
 
 ## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
 Canlı çizim (lazer/panel), çapa, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK

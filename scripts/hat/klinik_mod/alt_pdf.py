@@ -40,6 +40,8 @@ except ImportError:   # sistem python'unda PyMuPDF yok: aynı komut .venv-ocr il
 os.environ.setdefault("CUDA_VISIBLE_DEVICES", "")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(MEDS / "scripts/uretim/sesli_anlatim"))
+import gorsel_arsivi as GA
+import astra_v2
 import palet as renkler
 import yalin as Y
 import soru_sayfasi as SS
@@ -57,6 +59,7 @@ BOYUT_UST = 40 * 1024 * 1024
 YASAK = re.compile(r"\b(slayt\w*|pdf\w*|şık(lar\w*|ta|tan|kı)?|doğru cevap\w*|soru kökü\w*|soru bankası\w*)\b", re.I)
 CHROME = next((p for p in (os.environ.get("ALT_PDF_CHROME"), shutil.which("google-chrome"), shutil.which("chromium"),
                            shutil.which("chromium-browser")) if p), None)
+ARSIV = KL.PROJE / "meds_database_v2" / "modern_pdf_gorseller"
 REFERANS = MEDS / "data" / "alt_pdf_referans"
 
 
@@ -105,6 +108,8 @@ def _paragraf_satiri(pi: int, p: dict) -> str:
 def hazirla(k: str) -> None:
     v2 = _v2(k)
     havuz = Y.oku(KL.kd(k) / "bilgi.json")
+    niyet = Y.oku(KL.kd(k)/"gosterim.json")
+    oneriler = niyet.get("oneriler",[]) if niyet.get("metin")==KL._metin_sha(v2) else []
     P = _paragraflar(v2)
     aday = havuz.get("ipuclari") if havuz.get("paragraflar") == P else None
     isaret = {(i,j):tur for i,j,tur in (aday if aday is not None else Y.ipuclari(P))}
@@ -135,12 +140,22 @@ def hazirla(k: str) -> None:
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
         L.append(f"Ders toplamı görsel hedefi {hedef[0]}–{hedef[1]}, yoğun içerikte {hedef[2]} adede kadar. Bu parçada önemli ilişkileri seç.")
+        konu = " ".join(P[i]["bolum"]+" "+" ".join(P[i]["cumleler"]) for i in pis)
+        for g in GA.ara(ARSIV,konu):
+            adim = g["dosya"]
+            b = (ARSIV/"dosyalar"/adim).read_bytes()
+            if GA.ozet(b) != adim.split(".")[0]:
+                raise ValueError("Arşiv dosyası özeti tutmuyor")
+            yol = Path("cizim")/adim
+            GA.yaz(A/yol,b)
+            L.append(f"Arşiv adayı {yol} · {g['aciklama'][:165]}")
         bolum = None
         for pi in pis:
             p = P[pi]
             if p["bolum"] != bolum:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
-            L.append(_paragraf_satiri(pi, p))
+            oneri = oneriler[pi] if len(oneriler)==len(P) else ""
+            L.append(_paragraf_satiri(pi, p) + (f" ⟨{oneri}⟩" if oneri else ""))
             for j, yildiz in enumerate(p["cikmis"],1):
                 if yildiz:
                     L.append(f'↳ <u data-cikmis="{pi+1}.{j}">ölçülen bilgi</u> · çözümde gerçek ifadeyi yaz')
@@ -203,12 +218,14 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     if kopya:
         if not asil.is_file():
             raise ValueError("Renk kopyası için önce modern.pdf gerekli.")
-        etiket = palet if palet in ("astra","mor-beyaz-pembe") else "ozel-"+_sha(stil)
+        etiket = palet if palet in ("astra","mor","mor-beyaz-pembe") else "ozel-"+_sha(stil)
         hedef = asil.with_name(f"modern-{etiket}.pdf")
     hedef.parent.mkdir(parents=True, exist_ok=True)
-    kaynak = h.read_text(encoding="utf-8")
+    kaynak = astra_v2.sayfalar(h.read_text(encoding="utf-8"))
     if '<soru ' in kaynak:
         kaynak = SS.ac(kaynak,SS.secim(_v2(k),Y.oku(KL.kd(k)/"bilgi.json")))
+    if not kopya:
+        gorseller = GA.topla(ARSIV,kaynak,h.parent,k)
     n = len(re.findall(r"\sdata-iz\s*=", kaynak, re.I))
     if not n and (hedef.parent / "iz.gerekli").exists():
         print("Kart bağı eksik. Her anlatım bileşeninde data-iz kullan.")
@@ -235,6 +252,7 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     if kopya:
         print(f"{hedef} · renk kopyası · metin ve takip aynı")
         return 0
+    Y.yaz(hedef.parent/"gorsel_kayit.json",dict(pdf=hashlib.sha1(hedef.read_bytes()).hexdigest(),gorseller=gorseller))
     with pymupdf.open(hedef) as d:
         print(f"{hedef}  {d.page_count} sayfa, {hedef.stat().st_size // 1024} KB  (sayfa boyutu HTML'deki @page kuralından; şimdi: alt_pdf.py kapi {k})")
     return 0
@@ -569,6 +587,9 @@ def _denetim_girdi(k: str, R: dict) -> None:
         (A/"yeniden_incele.md").unlink(missing_ok=True)
         f.unlink(missing_ok=True)
         return
+    arsiv = Y.oku(A/"gorsel_kayit.json")
+    if arsiv and arsiv["pdf"]!=R["pdfSha"]:
+        raise ValueError("Görsel kaydı başka baskıya ait. HTML baskısını yenile.")
     sha = R["pdfSha"][:12]
     # Denetçinin okuma sırasını PDF ile aynı tut. Kaynak talimatlarını yeniden taşıma.
     odak = ""
@@ -599,6 +620,8 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "Altı çizilen ifadeleri soru ile karşılaştır. Yalnız sorgulanan bilgi çizilmeli. Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
          *[f"s{s} ★{hedef} altı çizili: {metin}" for s,hedef,metin in R.get("sinav_cizgileri",[])],
          "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, sonraki sayfada ipucu, eleme ve gerekçeli yanıtı denetle. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
+         "Arşiv açıklaması görünür ilişkiyi doğru ve tek başına anlaşılır biçimde anlatmalı. Eksik, genel veya yanıltıcıysa KALIR.",
+         *[f"s{g['sayfa']} {g['iz']} · {g['aciklama']}" for g in arsiv.get("gorseller",[])],
          f"Görsel hedefi {R.get('gorsel_hedef')}. Özgün öğretici panelleri say. Dekor, tekrar, ikon sayılmaz. Önemli ilişki eksikse KALIR.",
          "Spot ve hoca vurgusunu, gebelik dönemi ve yasağın kesinliğini sesle karşılaştır.",
          ("PDF sayfaları. " + odak["bilgi"] if odak else "Tam inceleme yap."),
@@ -643,6 +666,7 @@ def isaret(k: str) -> int:
         print(f"{key}: alt_pdf/denetim.json bu PDF için GEÇER değil — modern PDF'i yazarı olmayan denetçi onaylar "
               f"(girdi: alt_pdf/denetim_girdi.md, docs/ALT_PDF.md §6) — ders TAMAMLANMADI")
         return 1
+    GA.onayla(ARSIV,A)
     with urllib.request.urlopen(PI.api_iste(f"{PI.API}/api/canli-ders/{key}"), timeout=30) as r:
         d = json.load(r)
     paras = [p for b in d["bolumler"] for p in b["paragraflar"]]
@@ -682,15 +706,18 @@ def isaret(k: str) -> int:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("komut", choices=["hazirla", "istem", "bas", "kapi", "isaret"])
+    ap.add_argument("komut", choices=["hazirla", "istem", "bas", "kapi", "isaret","ara"])
     ap.add_argument("ders", help="k3-05 ya da k3-05-ag-<etiket>")
     ap.add_argument("ek", nargs="?", help="istem: parça no · bas: HTML dosyası")
-    ap.add_argument("--palet", default="astra", help="astra | mor-beyaz-pembe | yerel palet.json")
+    ap.add_argument("--palet", default="astra", help="astra | mor | mor-beyaz-pembe | yerel palet.json")
     ap.add_argument("--kopya",action="store_true",help="Asıl baskıyı değiştirmeden renk kopyası")
     a = ap.parse_args()
     if a.komut != "bas" and (a.kopya or a.palet != "astra"):
         ap.error("Renk seçenekleri yalnız bas komutunda geçerli.")
-    if a.komut == "hazirla":
+    if a.komut == "ara":
+        for g in GA.ara(ARSIV,a.ders,10):
+            print(ARSIV/"dosyalar"/g["dosya"],g["ders"],g["aciklama"])
+    elif a.komut == "hazirla":
         hazirla(a.ders)
     elif a.komut == "istem":
         istem(a.ders, int(a.ek) if a.ek else None)

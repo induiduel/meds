@@ -41,7 +41,7 @@ class Ogretim(unittest.TestCase):
             {"sayfa":5, "tur":"vaka", "cumleler":[{"ses":"Bir"}]},
             {"sayfa":8, "tur":"cikmis", "cumleler":[{"ses":"İki"}, {"ses":"Üç", "cikmis":["a"]}]}]}]}
         with TemporaryDirectory() as d, patch.object(klinik, "kd", return_value=Path(d)), \
-                patch.object(alt_pdf, "_v2", return_value=v2), redirect_stdout(io.StringIO()):
+                patch.object(alt_pdf, "ARSIV", Path(d)/"arsiv"), patch.object(alt_pdf, "_v2", return_value=v2), redirect_stdout(io.StringIO()):
             alt_pdf.hazirla("test")
             a = Path(d) / "alt_pdf"
             metin = (a/"girdi_01.md").read_text()

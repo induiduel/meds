@@ -88,7 +88,7 @@ class Odak(unittest.TestCase):
 
     @unittest.skipUnless(AP.CHROME, "Chrome yok")
     def test_gercek_baski(self):
-        with tempfile.TemporaryDirectory() as d, patch.object(AP,"ad",return_value=Path(d)):
+        with tempfile.TemporaryDirectory() as d, patch.object(AP,"ad",return_value=Path(d)), patch.object(AP,"ARSIV",Path(d)/"arsiv"):
             A=Path(d)
             h=A/"test.html"
             h.write_text("""<!doctype html><meta charset=utf-8>

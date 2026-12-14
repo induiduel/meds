@@ -22,7 +22,7 @@ Değişmeyen üç şey: kaynak dışı tıbbi bilgi yok (AGENTS 4) · iş kullan
 
 Kullanıcı kararı (14.12.2026) gereği istenen dersin üretimi tamamlanıp kontroller geçince K7 için yeniden onay bekleme. Sürümün açılması için gereken kodu ayrı commit edip push et, yalnız `dagit.sh --sessiz` ile dağıt. Yalnız taslak veya tek adım istendiyse o kapsamda kal.
 
-Renk seçilirse K5b baskısına `--palet mor-beyaz-pembe` veya yerel palet JSON yolunu ekle. Varsayılan `astra`. Yalnız renk kopyası için `adim.py palet $K --palet mor-beyaz-pembe` çalıştır. Ajan, ses, yayın ve yeni ders üretimi gerekmez.
+Yeni ASTRA v2 paleti `--palet mor`. Ses yazarının isteğe bağlı gösterim ipuçları K5b girdisine otomatik aktarılır. Ayrı plan veya ZIP okutma. Renk seçilirse K5b baskısına `--palet mor-beyaz-pembe` veya yerel palet JSON yolunu ekle. Varsayılan `astra`. Yalnız renk kopyası için `adim.py palet $K --palet mor-beyaz-pembe` çalıştır. Ajan, ses, yayın ve yeni ders üretimi gerekmez.
 
 ## 2. Kalite
 K0 uyarısı varsa K1 öncesi `dokum_kalan.md` içindeki ilgili kesitleri sayfayla doğrula. K5 ve K5c brifleri geçiş, spot ve güvenliği kapsar. K5b’de onaylı sırayı ASTRA bileşenlerine aktar. `hazirla` yerel baskı stilini ve fontları `alt_pdf/astra-stil/` içine koyar. Tasarım arşivi ve örneklerdeki tıbbi metin üretim girdisi değildir.

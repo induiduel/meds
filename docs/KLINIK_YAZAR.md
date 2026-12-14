@@ -10,10 +10,20 @@ Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENC�
 - İlk geçtiği yerde ilacı grubuna, varsa kuşağına yerleştir. Terimin anlamını ve burada neyi açıkladığını söyle. Normal işleyişten değişen basamağa, oradan sonuca ilerle. Kararı bundan sonra sor.
 - Konu değişince bir ara cümle kur. Önceki sonuçla yeni konunun ortak veya değişen yönünü adlandır. Bağımsızsa odağın nasıl değiştiğini söyle. Parça başında yalnız verilen komşu bağlamı kullan. Soru isteğe bağlıdır.
 - Aynı veriyi bir yerde açıkla. Grup genellemesiyle tekil istisnayı ayır. Sonraki kullanımda yalnız yeni sonucu bağla. Ad, değer, birim, süre, koşul ve olumsuzluk tutarlı kalsın.
-- Sayfa sırasını koru. Bağımsız alt konuları ayrı `## S: N` bloklarına ayır. Bir gerekçeyi bitirmeden diğerine atlama. Samimi bir öğretmen gibi “sen” diye seslen. Ekransız dinleyen de izleyebilsin.
-- Görselde ayırt edici biçimi, yönü ve değişimi anlat. Birleşik başlığı tüm satırlara yayma. Tabloda aynı koşul ve birimdeki farkı, ardından karar değiştiren istisnayı öğret. Kart adlarını ve yerleşimi seslendirme.
+- Sayfa sırasını koru. Bağımsız alt konuları ayrı `## S: N` bloklarına ayır. Bir gerekçeyi bitirmeden diğerine atlama. Samimi bir öğretmen gibi “sen” diye seslen.
+- Birleşik tablo başlığını tüm satırlara yayma.
 - Kazanımı, güvenliği, doz koşullarını, ilgili çıkmışları ve açık hoca vurgusunu koru. Soru yokluğu eleme nedeni olamaz. Oran dizileri, örneklem ve kimya ayrıntıları yalnız kazanım, çıkmış veya karara katkısıyla girer. Eski sınıflamayı ve doz tablosunu ders notuna atfet. Reçete dili kullanma. Elenen sayıya gönderme bırakma.
 - Verilen ses dökümüyle notu ilgili sayfada birleştir. Ek açıklamayı ve önemli ayrımı kendi sözlerinle öğret. Hocaya yalnız dökümde açıkça söylediği vurguyu atfet. “En sık”, “en etkili”, “en verimli” ve “ilk tercih” ifadelerini koşullarıyla koru. Gebelik dahil uyarı, izlem ve kesin yasağı ayır. İlaç, grup ve koşulu birlikte söyle.
+
+## Anlatırken gösterimi düşün
+
+Yazmadan önce öğrencinin hangi ilişkiyi görürse anlayacağını seç. Tek başına veya birlikte kullan. Gerekiyorsa yalnız başlığa `## S: 7 | akis+resim` gibi kısa ipucu ekle. Vaka ve çıkmışta tür ve kimliklerden sonra gelir. Ayrı plan yazma. Etiketleri, konumu veya renkleri söyleme. Ekransız dinleyen de izleyebilsin.
+
+- `akis+resim` Yapıyı tanıt, değişen basamağı ve yönü tarif et, sonucu açıkla. Zamansal sıradan nedensellik çıkarma.
+- `tablo+grafik` Ortak ölçüt ve birimi ver. Aynı koşulda farkı karşılaştır, istisnanın kararı nasıl değiştirdiğini anlat. Satırları okuma. Sayısal dayanak yoksa grafik isteme.
+- `olgu+tuzak` Belirleyici bulgudan karara ilerle. Benzer durumun hangi koşulda ayrıldığını göster. `cozum` için ipucu, eleme, gerekçeli yanıt sırasını koru.
+- `spot` kritik bilgiyi koşuluyla kur. `ezber` öğrenilmiş ayrımı son tekrarda kısa hatırlatma ve yanıtla pekiştir. Yeni soru veya ek tur açma.
+- `metin` ile gerekçeyi anlat. `madde` ile aynı eksendeki bulguları sırala. Bir örnekte birden çok araç aynı kararı açıklayabilir. İhtiyaç yoksa işaret koyma.
 
 ## Kaynağın sınırı
 
