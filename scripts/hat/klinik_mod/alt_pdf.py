@@ -140,6 +140,9 @@ def hazirla(k: str) -> None:
             if p["bolum"] != bolum:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
             L.append(_paragraf_satiri(pi, p))
+            for j, yildiz in enumerate(p["cikmis"],1):
+                if yildiz:
+                    L.append(f'↳ <u data-cikmis="{pi+1}.{j}">ölçülen bilgi</u> · çözümde gerçek ifadeyi yaz')
             for q in sorular:
                 if q["p"] == pi+1:
                     L += [f'↳ <soru no="{q["no"]}"/> ardından Çözüm {q["no"]}, İpucu, Eleme, Yanıt {q["harf"]}) ve gerekçe.',
@@ -446,6 +449,9 @@ def kapi(k: str) -> int:
     R["kart"] = len(kartlar)
     if kartlar:
         _, sorun = IZ.plan(kartlar, C)
+        if not sorun:
+            R["sinav_cizgileri"], kusur = IZ.sinav_cizgileri(doc,P)
+            hata.extend("[cizgi] "+x for x in kusur)
         if set(x[0] for x in kartlar) != set(range(1,doc.page_count+1)) - soru_sayfa:
             hata.append("[kart] Her modern sayfa kendi anlatımına bağlanmalı")
         hata.extend("[kart] " + x for x in sorun[:15])
@@ -570,6 +576,8 @@ def _denetim_girdi(k: str, R: dict) -> None:
     else:
         oku = f"Oku: bu dosya + {A}/metin.md + {A}/onizleme.png + {KL.kd(k)}/denetim_girdi.md (yalnız D)."
     L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         "Altı çizilen ifadeleri soru ile karşılaştır. Yalnız sorgulanan bilgi çizilmeli. Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
+         *[f"s{s} ★{hedef} altı çizili: {metin}" for s,hedef,metin in R.get("sinav_cizgileri",[])],
          "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, sonraki sayfada ipucu, eleme ve gerekçeli yanıtı denetle. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
          f"Görsel hedefi {R.get('gorsel_hedef')}. Özgün öğretici panelleri say. Dekor, tekrar, ikon sayılmaz. Önemli ilişki eksikse KALIR.",
          "Spot ve hoca vurgusunu, gebelik dönemi ve yasağın kesinliğini sesle karşılaştır.",

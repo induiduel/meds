@@ -17,7 +17,9 @@ window.addEventListener("load", () => {
     const a=document.createElement("a");
     const rol=el.getAttribute("data-karakter")||"";
     const resim=el.querySelector('svg[aria-label],img[alt]');
-    const veri=[i,el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim];
+    const cizgi=Array.from(el.querySelectorAll("u[data-cikmis]"),u=>
+      [u.dataset.cikmis,u.innerText.trim(),getComputedStyle(u).textDecorationLine.includes("underline")]);
+    const veri=[i,el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim,cizgi];
     a.href="https://medsor.invalid/kart/"+encodeURIComponent(JSON.stringify(veri));
     if(getComputedStyle(el).position==='static') el.style.position="relative";
     a.style.cssText="position:absolute;inset:0;display:block;overflow:hidden;line-height:1px;font-size:1px;color:transparent";
@@ -43,14 +45,16 @@ def referanslar(hedef, kaynak):
 def gom(yol, beklenen):
     """Geçici bağlantıları temizle. Konumlar PDF özetiyle birlikte denetlenir."""
     from urllib.parse import unquote
-    kutular = {}
+    kutular, altlar = {}, []
     with pymupdf.open(yol) as doc:
         for s, pg in enumerate(doc, 1):
             for l in pg.get_links():
                 uri = l.get("uri", "")
                 if not uri.startswith(IZ):
                     continue
-                i, iz, bilgi, rol, resim = json.loads(unquote(uri[len(IZ):]))
+                i, iz, bilgi, rol, resim, *ek = json.loads(unquote(uri[len(IZ):]))
+                for hedef, metin, gorunur in (ek[0] if ek else []):
+                    altlar.append([s, iz, hedef, metin, gorunur])
                 if i in kutular:
                     raise ValueError(f"{iz} kartı iki sayfaya taşmış")
                 r = l["from"]
@@ -61,6 +65,7 @@ def gom(yol, beklenen):
             raise ValueError(f"Baskıda {len(kutular)}/{beklenen} kart bulundu")
         veri = json.dumps([kutular[i] for i in range(beklenen)], separators=(",", ":"))
         doc.xref_set_key(doc.pdf_catalog(), "MeDSorIz", pymupdf.get_pdf_str(veri))
+        doc.xref_set_key(doc.pdf_catalog(), "MeDSorCizgi", pymupdf.get_pdf_str(json.dumps(altlar)))
         data = doc.tobytes(garbage=4, deflate=True)
     yol.write_bytes(data)
 
@@ -130,3 +135,23 @@ def konum(tk, sy, alan):
             if any(icinde(e[2:], (x,y,u,v)) for e in w):
                 satir.append([max(alan[0], x), max(alan[1], y), min(alan[2], u), min(alan[3], v)])
     return {"t":"metin" if satir else "kelime", "l":satir, "w":w}
+
+def sinav_cizgileri(doc, P):
+    """Yıldız bazen bilginin hemen ardından gelen uyarı cümlesindedir."""
+    tur, veri = doc.xref_get_key(doc.pdf_catalog(), "MeDSorCizgi")
+    gereken = {f"{i}.{j}" for i,p in enumerate(P,1) for j,x in enumerate(p["cikmis"],1) if x}
+    hata, kayit = [], []
+    for s, iz, hedef, metin, gorunur in (json.loads(veri) if tur == "string" else []):
+        p,a,b = aralik(iz,P)
+        if hedef not in gereken:
+            hata.append(f"s{s} {hedef} yinelenmiş veya doğrulanmış ★ yok")
+            continue
+        i,j = map(int,hedef.split("."))
+        if i != p or not (a <= j <= b+1):
+            hata.append(f"s{s} {hedef} yanlış anlatım kartında")
+        if not gorunur or not metin or re.fullmatch(r"★|sınavda soruldu|çıkmış soru",metin,re.I):
+            hata.append(f"s{s} {hedef} ölçülen bilginin altını çiz")
+        gereken.remove(hedef)
+        kayit.append([s,hedef,metin])
+    hata.extend(f"{x} ölçülen bilginin altı çizilmemiş" for x in sorted(gereken))
+    return kayit,hata

@@ -40,8 +40,17 @@ class Soru(unittest.TestCase):
             AP._stil(a)
             h=a/"test.html"
             h.write_text('<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="astra-stil/tablet.css"><body>'+
-                         S.ac('<soru no="1"/>',[self.q])+'<section class="sayfa"><div data-iz="3.1">'+self.c+'</div></section>')
+                         S.ac('<soru no="1"/>',[self.q])+'<section class="sayfa"><div data-iz="3.1">'+self.c.replace("Gerekçe",'<u data-cikmis="3.2">Gerekçe</u>')+'</div></section>')
             self.assertEqual(AP.bas("test",str(h)),0)
             with pymupdf.open(a/"modern.pdf") as d:
                 self.assertEqual(len(d),2)
+                P = [{},{},{"cikmis":[False,True],"cumleler":["a","b"]}]
+                P[0]=P[1]={"cikmis":[]}
+                self.assertEqual(AP.IZ.sinav_cizgileri(d,P),([[2,"3.2","Gerekçe"]],[]))
+                self.assertTrue(d[1].search_for("Gerekçe"))
+                self.assertTrue(any(abs((x.get("color") or x.get("fill") or [0])[0]-8/255)<.005 for x in d[1].get_drawings()))
+                P[2]["cikmis"]=[False,False]
+                self.assertTrue(AP.IZ.sinav_cizgileri(d,P)[1])
+                P[2]["cikmis"]=[True,True]
+                self.assertTrue(AP.IZ.sinav_cizgileri(d,P)[1])
                 self.assertEqual(S.kontrol([self.q],[p.get_text() for p in d],AP.IZ.oku(d)),({1},[]))
