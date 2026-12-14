@@ -16,10 +16,15 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 - Anlamadım mevcut cümleyi sabitler, ses çalıyorsa durdurur ve cihazdaki tekrar listesine ekler. Bölüm veya kavram açıklaması, önceki cümle ve ilişkili metin sesine geçiş sunar. Kullanıcı istediğinde kaydı siler. Sürüm ve ses kimliği saklama anahtarını ayırır. Aynı tarayıcı profilini kullananlar aynı listeyi görür.
 - Terim araması Türkçe karakterleri normalleştirir. İlgili kavramlar cümleye bağlanır. Folat şeması SVG ve yerel veri kullanır. Ders dinlenirken model çağrılmaz. Dersin sayfa ve ilaç bilgileri başka branşa uygulanmaz.
 - Ana metin 5 parça, 17 bölüm, 5 vaka, 734 cümle. 40 adaydan 12 tekil çıkmış işlendi. Kapsam ve akış uyarıları sürüyor. Bağlaç %11, bölüm haritası 8/16, neden bağı %8. Bu ölçüleri artırmak için kaynak dışı ilişki kurulmadı.
-- İlk kapıda bir tekrar, ardından denetimde yedi bulgu ve PDF denetiminde iki belirsiz soru düzeltildi. Metin ve PDF ikinci denetimde GEÇER. PDF 26 sayfa, 3 görsel. Orijinal eşleşme %80, slayt maddesi 299/333, modern PDF %95.
+- İlk kapıda bir tekrar, ardından denetimde yedi bulgu ve PDF denetiminde iki belirsiz soru düzeltildi. Metin ve PDF ikinci denetimde GEÇER. İlk PDF 26 sayfa, 3 görsel. Orijinal eşleşme %80, slayt maddesi 299/333, modern PDF %95.
 - EMA 81 yeni klip, süre 46:49. Yüksek ve düşük bit hızlı sesler yaklaşık 43 ve 11 MiB. Ses tepe seviyesi −1,3 dB. −45 dB altında 1,7 sn veya daha uzun boşluk çıkmadı. GPU koruyucusu etkin, sistemin dinamik saat tavanı 1800 MHz. Belgedeki 1500 MHz bu çalışma ortamında ayarlanamadı.
 
 ## Sınamalar ve açık işler
 - Kimlik, sayfa, Türkçe arama ve hedef izolasyonu için `npx tsx --test scripts/kapilar/astra.test.mts`. Tarayıcıda yerel Vite test girişi ile gerçek ders, PDF ve ses çubuğu 390×720 ve 1366×720 boyutlarında sınandı. Klasik tanıtım turu ve alt çubuk çakışması H843, sorular H844, PDF değişiminde bekleyen istek H845. 360×720 testinde indirilen içerik tarayıcı önbelleğinde doğrulandı.
 - Girişli gerçek öğrenci, fiziksel telefon, servis işçisiyle tamamen ağsız açılış ve düşük bağlantı testi bekliyor. Laboratuvar yüklenme süreleri saha performansını kanıtlamaz. FPS, tampon, algılanan gecikme ve toplam üretim token maliyeti için karşılaştırmalı ölçüm gerekli.
-- Telaffuz ve ton için insan dinlemesi ile doğrudan ses çözümleme erişimi doğrulanmalı. Kuşkulu klip otomatik seçimi, tekrar dinleme alışkanlığına göre kişiselleştirme ve branşa özgü 3B anatomi, EKG, mikroskop, grafik ve karar ağacı içerikleri ayrı doğrulama bekliyor. Kullanıcı dinlemeden toplu üretim yapılmaz.
+- Telaffuz ve ton için insan dinlemesi ile doğrudan ses çözümleme erişimi doğrulanmalı. Kuşkulu klip seçimi açık. Kullanıcı dinlemeden toplu üretim yapılmaz.
+
+## Modern PDF ikinci baskı
+- Anlatım ve EMA sabit. Slayt kopyaları kaldırıldı. Yapı, uygulama, miktar, folat, DNA ve tendon karşılaştırmaları yeniden çizildi. Düzen kaynakları `meds_temp/ogrenci_ders/k3-05/astra/alt_pdf/` altında. İlk baskı `../pdf_ilk/` içinde.
+- İlk pilot geliştirme ve yayın, ana tur ve dört yardımcı toplamı 322.267 yeni girdi, 91.747 çıktı, 36.157.184 önbellek isabeti. Bu toplam tek ders maliyeti olarak kullanılamaz. Sonraki ölçümde yalnız üretim turunun farkı alınır.
+- İkinci baskı da51b9c28e08 bağımsız denetimden geçti. 26 sayfa, %95 takip. H846 kapsamında üçüncü sayfadaki çift bağ düzeltildi.

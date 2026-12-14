@@ -112,7 +112,7 @@ def hazirla(k: str) -> None:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
             L.append(f"[{pi + 1} · s{p['sayfa']}] " + " ".join(("★ " if p["cikmis"][ci] else "") + c for ci, c in enumerate(p["cumleler"])))
         gs = sorted({P[pi]["sayfa"] for pi in pis if P[pi]["sayfa"] in gor})
-        L += ["", "## Bu parçanın orijinal PDF görselleri (yalnız önemli olanı al; gerisini kendi çiziminle anlat)",
+        L += ["", "## Bu parçanın orijinal PDF görselleri (yalnız doğrulama referansı, slayt yapıştırma. İlişkiyi kendin çiz)",
               (", ".join(f"s{s}" for s in gs) + f"\nKüçük kopya: {KL.kd(k)}/gorsel/sNN.png · tam çözünürlük için orijinal: {KL.kaynak(k)}/orijinal.pdf") if gs else "(bu sayfalarda görsel yok)"]
         (A / f"girdi_{n:02d}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
         print(f"{A}/girdi_{n:02d}.md  paragraf {pis[0] + 1}–{pis[-1] + 1}, {sum(len(c.split()) for pi in pis for c in P[pi]['cumleler'])} kelime")
@@ -353,11 +353,20 @@ def kapi(k: str) -> int:
             if ck and all(c_out[pi][q]["t"] in ("sayfa", "resim") for q in range(max(0, ci - 1), ci + 1)):
                 hata.append(f"[cikmis] sınavda sorulmuş bilgi PDF'te yazılı değil — paragraf {pi + 1}: {p['cumleler'][ci][:110]}")
     gor_n = sum(len(pg.get_images(full=True)) for pg in doc)
-    ciz_n = sum(1 for pg in doc if pg.get_drawings())
+    # Tablo zeminleri ve ince çizgiler tek başına şekil sayılmaz. Adayı denetçi doğrular.
+    ciz_n = 0
+    vektor = []
+    for pg in doc:
+        yollar = pg.get_drawings()
+        ciz_n += bool(yollar)
+        if sum(min(y["rect"].width, y["rect"].height) > 4
+               and max(y["rect"].width, y["rect"].height) > 18
+               and any(o[0] in ("c", "l") for o in y["items"]) for y in yollar) >= 2:
+            vektor.append(pg.number + 1)
+    R["vektor_aday_sayfa"] = vektor
     R["gorsel"], R["cizimli_sayfa"] = gor_n, ciz_n
-    plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
-    if plan.get("gorsel_sayfa") and not gor_n:
-        uyari.append(f"[gorsel] orijinal PDF'te {len(plan['gorsel_sayfa'])} görselli sayfa var, modern PDF'te hiç görsel yok — önemli olanlar alınır")
+    if not gor_n and not vektor:
+        uyari.append("[gorsel] Açıklayıcı çizim algılanmadı. Anlatımdaki güç ilişkiyi sayfada göster ve gözle denetle.")
     bos_sayfa = [s for s, t in enumerate(govde, 1) if len(kokler(t)) < 5 and not doc[s - 1].get_images()]
     if bos_sayfa:
         hata.append(f"[bos_sayfa] içeriksiz sayfa(lar): {bos_sayfa[:20]} — taşan/boş sayfa bırakılmaz")
@@ -373,7 +382,7 @@ def kapi(k: str) -> int:
     for u in uyari[:25]:
         print("UYARI", u)
     print(f"{k} alt PDF: {len(hata)} HATA, {len(uyari)} UYARI · {doc.page_count} sayfa, {pdf.stat().st_size // 1024} KB · takip %{t_oran * 100:.0f} {say} · "
-          f"kaynak dışı %{oran * 100:.0f} · görsel {gor_n} · düzen denetimi: {A}/onizleme.png")
+          f"kaynak dışı %{oran * 100:.0f} · raster {gor_n}, vektör adayı {vektor} · düzen denetimi: {A}/onizleme.png")
     return 1 if hata else 0
 
 
@@ -395,7 +404,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "1. Konuşma metnindeki her paragrafın bilgisi PDF'te var mı (özet değil, yeniden düzenleme); eksik bilgi = KALIR.",
          "2. PDF'te konuşmada olmayan sınanabilir bilgi (sayı, doz, ilaç, endikasyon, sınıflama) var mı.",
          "3. Tablo hücresi doğru satır/sütunda mı; şema oku doğru yönde mi; vaka kutusunda cevap sorudan sonra mı.",
-         "4. Çizim doğru organı/tarafı/yönü gösteriyor mu; iki karakter referansa uyuyor mu; çizime bilgi yazısı gömülmüş mü.",
+         "4. Her görsel yakındaki hangi ifadeyi açıklıyor? Bağ, organ, taraf, yön ve etiketleri doğrula. Slayt kopyası, metin dökümü veya ilgisiz süs varsa KALIR.",
          "5. Okunurluk: taşan/üst üste binen yazı, boş kalan sayfa, telefon ekranında okunmayacak küçüklük.",
          "", "## Kapının uyarıları (HATA değil; karar senin)"]
     L += [f"- {u}" for u in R.get("uyari") or []] or ["(yok)"]

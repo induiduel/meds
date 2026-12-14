@@ -26,14 +26,14 @@ cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_
 
 ## 3. Biçim kuralları
 Maddeleme zorunlu (blok paragraf yok); karşılaştırma tabloya; mekanizma, hastalık seyri ve tanı/tedavi yol haritası şemaya
-(akış, zaman çizgisi). Orijinal PDF'in önemli görsellerinden bazıları alınır; her sayfaya resim şart değildir. Gövde ≥ 10 pt.
+(akış, zaman çizgisi). Görsel seçimi için §4 uygulanır. Gövde ≥ 10 pt.
 Dil: samimi doktor/öğretmen ders notu, robotik değil. Sayfa boyutu serbest (A4 dikey önerilir).
 
-## 4. Özgün çizimler ve iki karakter
-Referans: `data/alt_pdf_referans/` (kullanıcının ilettiği görseller + `KARAKTER.md` tarifi). **Yalnız iki karakter (kadın, erkek)
-bu referanslara göre modellenir**; sahne, poz, simge, şema, düzen ajanın hayal gücüne ve dersin içeriğine bağlıdır. Hastalık,
-belirti, ilaç etkisi, gen karakterler üzerinde ya da serbest çizimle gösterilir. Çizim tıbben doğru olmalıdır (organ, taraf, yön);
-çizimin içine bilgi yazısı gömülmez. Çizimler `alt_pdf/cizim/` altında saklanır.
+## 4. Anlatımdan özgün tasarıma
+Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim sorularına ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
+Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Molekülde ilgili grubu, proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Kaynak destekliyorsa ayrıntıya gir. Temsili şekli gerçek yapı gibi sunma.
+Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Son baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et. İnsan çiziyorsan karakter referansını kullan.
+Çizimleri `alt_pdf/cizim/` altında sakla. Vektör adayı sayfalar otomatik tahmindir. İlgiyi ve doğruluğu bağımsız denetçi değerlendirir.
 
 ## 5. Akış (D = ders, örn. `k3-05` ya da `k3-05-ag-luna`)
 ```bash

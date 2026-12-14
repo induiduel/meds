@@ -5,9 +5,9 @@ PDF'ine dayanan, öğrencinin sesi dinlerken izleyeceği ve indirip çalışaca�
 Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denetler ve metin takibini bağlar.
 
 ## Okuyacağın şeyler (başka dosya açma)
-1. `alt_pdf/girdi_NN.md` — konuşma metni (paragraf no · orijinal sayfa), ★ = sınavda sorulmuş bilgi, alınabilecek orijinal görseller.
-2. `data/alt_pdf_referans/KARAKTER.md` — iki sabit karakter ve çizim dili (+ aynı klasördeki referans görseller).
-3. Yalnız PDF'e koymaya karar verdiğin orijinal görselin dosyası. Ham orijinal PDF'i baştan sona okuma; bilgi konuşma metnindedir.
+1. `alt_pdf/girdi_NN.md` — konuşma metni (paragraf no · orijinal sayfa), ★ = sınavda sorulmuş bilgi, referans olacak orijinal görseller.
+2. İnsan çiziyorsan `data/alt_pdf_referans/KARAKTER.md` — iki sabit karakter ve çizim dili (+ aynı klasördeki referans görseller).
+3. Yalnız doğrulama için seçtiğin orijinal görselin dosyası. Ham orijinal PDF'i baştan sona okuma; bilgi konuşma metnindedir.
 
 ## Çıktı
 - `alt_pdf/modern.pdf` (tek dosya, tüm ders). Ürettiğin çizimler `alt_pdf/cizim/` altında kalır (yeniden kullanım için).
@@ -38,9 +38,9 @@ Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denet
 - **Şematize et.** Mekanizma, hastalığın seyri, tanı/tedavi yol haritası akış şeması ya da zaman çizgisi olur (neden → sonuç okları).
 - **Klinik kutular.** Vaka (öykü → soru → ipucu → cevap → neden), "Tuzak", "Hatırla", "Klinikte" kutuları konuşmadaki vaka ve
   uyarılardan kurulur; vaka çözdürecek biçimde: cevap sorudan sonra, görsel olarak ayrık.
-- **Görsel.** Orijinal PDF'in önemli görsellerinden bazılarına yer ver (her sayfaya resim şart değil). Kendi özgün çizimlerini ekle:
-  belirti, hastalık, ilaç etkisi/yan etkisi, gen/kalıtım iki karakter üzerinde ya da serbest şemayla gösterilir. Karakterler
-  `KARAKTER.md`'ye uyar; gerisi hayal gücün ve dersin içeriği. Çizim bilgiyi doğru göstermeli (yanlış organ, yanlış taraf, yanlış yön = tıbbi hata).
+- **Görsel.** Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim sorularına ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
+  Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Molekülde ilgili grubu, proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Kaynak destekliyorsa ayrıntıya gir. Temsili şekli gerçek yapı gibi sunma.
+  Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Son baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et. İnsan çiziyorsan karakter referansını kullan.
 - **Okunurluk.** Gövde yazısı ≥ 10 pt, tablo ≥ 9 pt; telefon ekranında da okunur. A4 dikey önerilir; sayfa boş ya da taşmış kalmaz.
 - **Dil.** Samimi bir doktor/öğretmenin ders notu: sade, doğrudan, robotik olmayan; TDK imlası; ilaç adı Türkçe yazımla.
 

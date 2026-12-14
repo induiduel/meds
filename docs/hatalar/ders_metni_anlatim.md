@@ -242,3 +242,10 @@
 - **Kök neden:** Sayfa kapsamı bağlamı doğrulamıyor. Kısa vaka sorusu özgün karşılaştırılan çifti ve eşik yönünü düşürdü.
 - **Çözüm:** Metinde tekil nitelik ve istisnaları ayır, çıkmışın ilgili kimliğini kullan. Sorularda iki seçeneği ve eşik yönünü koru. Her iki sürüm yeniden denetlendi.
 - **Kural:** Her vaka sorusunu cevap alanını kapatarak oku. Verilen ipuçları tek cevaba yetmeli.
+
+### H846 — Modern PDF görsel ilgisi ve vektör sayımı (2026-12-14)
+- **Belirti:** Slayt kopyaları anlatımdan kopuk göründü. Özgün vektör baskı ise görselsiz sayıldı.
+- **Kök neden:** Yazar talimatı kaynak görseli aldırıyordu. Uyarı yalnız raster sayısına bakıyordu.
+- **Çözüm:** Anlatımdaki ilişkiyi yeniden çiz. Anlamlı boyuttaki birden çok yolu vektör adayı olarak raporla.
+- **Kural:** Tablo zemini kanıt sayılmaz. Denetçi her şekli anlatımdaki bilgiyle ve kaynakla karşılaştırır.
+- **Baskı kontrolü:** Göreli yol çizgisi çift bağı komşu kenara kaydırdı. Mutlak uç noktaları kullan, kaynakla her bağı büyüterek karşılaştır.
