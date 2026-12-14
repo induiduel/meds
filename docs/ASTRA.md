@@ -40,3 +40,8 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 - K5b hazırlığı 1194 × 834 yatay stili, yerel Türkçe yazı tiplerini ve olgu/ayrım işaretlerini verir. Yerleşimler ve kullanım kuralları ALT_PDF.md §3'te. HTML örneklerindeki içerikler hiçbir derse otomatik aktarılmaz.
 - Mevcut k3-05 içinden tasarım provası, toplam dört sayfa. Özgün sayfalar 3–4 → 1, 8 → 2, 14 → 3, 36 → 4. Altı paragrafın sayfa eşlemesi, yön, yoğunluk ve sınav etiketi kontrol edildi. Yayın ve EMA değişmedi.
 - Prova ve düzenlenebilir kaynaklar `meds_temp/astra/stitch/` içinde. Sonraki izinli derste özgün sayfa, doğrulanmış kazanım ve modern kartı birlikte denetle.
+
+## K3-05 · ASTRA v2
+- Ayrı anahtar ve çalışma dizini için hazırlıktan canlı denetimine kadar aynı kabukta `export MEDS_KLINIK_SURUM=astra-v2` kullan. İlk ASTRA'nın `-astra` anahtarına yazma. Ses adımı sürüm ve anahtar uyuşmazlığını reddeder.
+- 12 bölüm, 5 olgu ve 11 çıkmış soru. Özgün PDF sırası, 56 paragraf ve 34 yatay tablet sayfası birlikte denetlendi. İlk ASTRA, klinik sürüm ve varsayılan seçim korunur.
+- Yayın kontrolü her iki ASTRA için ayrı ses kimliğini, PDF içeriğini, paragraf ve cümle takibini karşılaştırır. Ölçümde önbellek isabetlerini yeni girdiden ayır. Çalışma kaydı `meds_temp/astra/ikinci/rapor.md`.

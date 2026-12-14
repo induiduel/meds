@@ -35,7 +35,8 @@ export const cdBransKisa = (brans: string) => KISA[brans] || brans.replace(/^Tı
 const bransAdi = (d: CdListeDers) => d.brans || 'Diğer';
 
 /** Ders sürümü eki: V2/V3, sınav özeti, klinik modu ve Luna sürümü. */
-export const CD_SURUM_RE = /-(v[23]|oz|klinik|astra|ag-luna)$/;
+export const cdAstraMi = (key: string) => /-astra(?:-v2)?$/.test(key);
+export const CD_SURUM_RE = /-(v[23]|oz|klinik|astra(?:-v2)?|ag-luna)$/;
 /** Luna'nın dış ajan anahtarı aynı dersin sürüm seçicisinde gruplanır. */
 const CD_ETIKETLI_SURUM_ANAHTARLARI: Record<string, string> = {
   'k3-01-ag-luna': 'k3-01-bakteriyel-ishaller',

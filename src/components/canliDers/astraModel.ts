@@ -245,7 +245,7 @@ const bolumler: [RegExp, string, string][] = [
   ],
 ];
 export function rehber(key: string, s: Satir, rows: Satir[]) {
-  const pilot = key === 'k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra';
+  const pilot = /^k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra(?:-v2)?$/.test(key);
   const r = pilot && ilac.find(([re]) => re.test(s.ara));
   if (r) {
     const adimlar = r[3].flatMap((k) => {

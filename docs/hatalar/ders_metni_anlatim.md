@@ -261,3 +261,9 @@
 - **Kök neden:** Ses kapısı kimliği doğrularken PDF kapısı yalnız ilgili cümlenin metinle eşleşmesini ölçüyordu.
 - **Çözüm:** ★ ile etiketin varlığını karşılaştır. Sayfa farkını denetçiye bildir. Orijinal ve modern sayfaları paragraf numarasıyla ayrı kaydet.
 - **Kural:** Olgu veya çıkmış paragrafı tek başına kanıt sayılmaz. Kartta aynı kazanımı, riskte aynı koşulu ara.
+
+### H855 · ASTRA v2 sayı ve sayfa doğrulaması
+- **Belirti** — Oran eşleşmedi ve son kart boş bir 35. sayfa oluşturdu.
+- **Kök neden** — Ek almış sayı okunuşu kaynak rakamıyla eşleşmedi. Son kartın alt boşluğu baskı alanını aştı.
+- **Çözüm** — Oranı kaynaktaki değeri koruyarak yalın okunuşla kurduk. Yazı boyutunu koruyup boşlukları düzelttik.
+- **Kural** — Sayıyı bağlamıyla karşılaştır. Baskı sayısını haritayla eşleştir ve gerçek ölçekte taşmayı denetle. Ses tamamlandıktan sonra iki sürümü ayrı sınayıp PDF ve ses özetlerini karşılaştır.

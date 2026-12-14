@@ -35,7 +35,7 @@ import { CdDersAnalizDugme } from './CdDersAnaliz';
 import { useCdTur } from './useCdTur';
 import { useUzunBasSecim } from './cdUzunBas';
 import { cdTurGoruldu } from './canliDersTurDurum';
-import { cdDersEtiketi } from './canliDersKategori';
+import { cdAstraMi, cdDersEtiketi } from './canliDersKategori';
 import { ListeEkleDugme, ListelerimDugme } from './CanliDersListem';
 import { CevrimdisiDugme } from './CanliDersCevrimdisi';
 import { CdDaha } from './CanliDersDaha';
@@ -195,7 +195,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const [genis, setGenis] = useState(genisMi);
   const [gorunum, setGorunumDurum] = useState<Gorunum>(ilkGorunum);
   const setGorunum = (g: Gorunum) => {
-    if (dersKey.endsWith('-astra')) setAstraKapali(dersKey);
+    if (cdAstraMi(dersKey)) setAstraKapali(dersKey);
     setGorunumDurum(g);
     try { localStorage.setItem(GORUNUM_KEY, g); } catch { /* yok */ }
   };
@@ -281,7 +281,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const [yuk, setYuk] = useState<number | null>(null);
   const caliyorKey = useCd((s) => s.key);
   const caliyorBaslik = useCd((s) => s.baslik);
-  const klasikTur = !!detay && (!detay.key.endsWith('-astra') || astraKapali === detay.key);
+  const klasikTur = !!detay && (!cdAstraMi(detay.key) || astraKapali === detay.key);
   const tanitim = useCdTur('ders', klasikTur, () => !!document.querySelector('.cd-dock') && !!document.querySelector('.cd-metin p'));
   // H06: uzun basma turu — ders turu görüldükten sonra bir kez (metin bölmesi görünürken)
   const secimTur = useCdTur('secim', klasikTur && !tanitim.tur && cdTurGoruldu('ders'), () => !!document.querySelector('.cd-metin .cd-p'));
@@ -631,7 +631,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       : { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: `minmax(0, ${bolmeOran}fr) 14px minmax(0, ${100 - bolmeOran}fr)` })
     : undefined;
 
-  const astra = detay.key.endsWith('-astra') && !acilis && !ozelKip && !kamp;
+  const astra = cdAstraMi(detay.key) && !acilis && !ozelKip && !kamp;
   const studyo = astra && astraKapali !== detay.key;
   const gezginUygun = v15 && !tamEkran && !kamp && detay.bolumler.length > 1;
   const rayGoster = !studyo && gezginUygun && gezginAcik && gezginSigar;
@@ -1906,7 +1906,7 @@ const Z_MIN = 0.8, Z_MAX = 1.4;
  *  Modern PDF'in işaretleri kendi yerleşiminden gelir; orijinale özgü katmanlar (öğrenci notu, terim, canlı çizim) onda yoktur. */
 export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean }) {
   const alt = p.detay.pdfAlt || null;
-  const astraPdf = p.detay.key.endsWith('-astra');
+  const astraPdf = cdAstraMi(p.detay.key);
   const tercih = astraPdf ? 'cd_pdf_astra' : 'cd_pdf_modern';
   const [modern, setModern] = useState(() => {
     try { return (localStorage.getItem(tercih) ?? (astraPdf && navigator.onLine ? '1' : '0')) === '1'; }

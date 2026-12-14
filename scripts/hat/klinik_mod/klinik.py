@@ -65,12 +65,12 @@ def etiket(k: str) -> str:
 # MEDS_KLINIK_SURUM=astra çalışma dizinini ve yayın anahtarını ayırır.
 # Kapı, birleştirme, denetim, yayın, ses ve canlı adımları aynı kalır; yalnız yazım ve denetçi çağrısı değişir.
 SURUM = os.environ.get("MEDS_KLINIK_SURUM", "")
-if SURUM not in {"", "klinik", "astra"}:
+if SURUM not in {"", "klinik", "astra", "astra-v2"}:
     sys.exit("Bilinmeyen MEDS_KLINIK_SURUM, çalışma ve yayın yapılmadı.")
 
 
 def kd(k: str) -> Path:
-    return OGR / k / (SURUM if SURUM == "astra" else "klinik")
+    return OGR / k / (SURUM if SURUM in {"astra", "astra-v2"} else "klinik")
 
 
 def kaynak(k: str) -> Path:
@@ -80,7 +80,7 @@ def kaynak(k: str) -> Path:
 
 def tam_anahtar(k: str) -> dict:
     for x in json.loads((MEDS / "data/sesli_anlatim/dersler.json").read_text(encoding="utf-8")):
-        if x["key"].startswith(taban(k) + "-") and not re.search(r"-(v[23]|oz|klinik|astra)$|-ag-", x["key"]):
+        if x["key"].startswith(taban(k) + "-") and not re.search(r"-(v[23]|oz|klinik|astra(?:-v2)?)$|-ag-", x["key"]):
             return x
     for m in (kd(k) / "meta.json", kd(taban(k)) / "meta.json"):   # V1'i olmayan ders (yalnız klinik, ör. k3-09): key/no/baslik/deck/pdf elle
         if m.exists():
@@ -488,7 +488,7 @@ def _metin_sha(d: dict) -> str:
 
 
 def yayin_anahtari(k: str, v1: dict) -> str:
-    return k if etiket(k) else v1["key"] + ("-" + SURUM if SURUM == "astra" else "-klinik")
+    return k if etiket(k) else v1["key"] + ("-" + SURUM if SURUM in {"astra", "astra-v2"} else "-klinik")
 
 
 def birlestir(k: str) -> None:
@@ -1196,7 +1196,7 @@ def _yayin_on_kosul(k: str, anahtar: str) -> None:
         return
     ileti = f"{k}: yayın ön koşulu eksik →\n  - " + "\n  - ".join(eksik)
     # bu kuraldan önce yayımlanmış Codex/Claude dersi (denetim dosyası tutulmuyordu) yeniden yayımlanabilir; yeni ders ve dış ajan durur
-    if SURUM != "astra" and not etiket(k) and not _denetim_dosyasi(k).exists() and (MEDS / "data/sesli_anlatim/cumle_zaman" / f"{anahtar}.json").exists():
+    if SURUM not in {"astra", "astra-v2"} and not etiket(k) and not _denetim_dosyasi(k).exists() and (MEDS / "data/sesli_anlatim/cumle_zaman" / f"{anahtar}.json").exists():
         print("UYARI (ders bu kuraldan önce yayında; durdurulmadı) " + ileti, file=sys.stderr)
         return
     sys.exit(ileti)
@@ -1231,7 +1231,7 @@ def yayinla(k: str, yerel: bool) -> None:
         f = h["dosyalar"][0]
     e = etiket(k)
     kom = [sys.executable, str(MEDS / "scripts/uretim/ogrenci_drive/sesli_yayinla.py"), "--key", yayin_anahtari(k, v1), "--no", str(v1["no"]),
-           "--baslik", v1["baslik"] + (f" · Klinik mod [{e} taslağı]" if e else " · ASTRA" if SURUM == "astra" else " · Klinik mod"), "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
+           "--baslik", v1["baslik"] + (f" · Klinik mod [{e} taslağı]" if e else " · ASTRA v2" if SURUM == "astra-v2" else " · ASTRA" if SURUM == "astra" else " · Klinik mod"), "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
            "--pdf-ad", f["name"], "--sayfa", str(f["pages"])]
     if f.get("fileId"):
         kom += ["--file-id", f["fileId"]]

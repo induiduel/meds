@@ -27,3 +27,9 @@ test('Türkçe arama harfleri ve şema bağlantıları',()=>{
   assert.equal(rehber('k3-06-astra',rows[1],rows).adimlar.length,0);
   assert.equal(rehber(key,rows[1],[rows[1]]).adimlar.length,1);
 });
+
+test('ASTRA v2 aynı dersin mekanizma bağlantılarını kendi satırlarında kurar', () => {
+  const v2 = rehber(key + '-v2', rows[1], rows);
+  assert.deepEqual(v2.adimlar.map(x => id(x.hedef)), rows.map(id));
+  assert.equal(rehber(key + '-v3', rows[1], rows).adimlar.length, 0);
+});

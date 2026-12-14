@@ -627,3 +627,4 @@
 - **H846** · Görsel ilgisi ve vektör → hatalar/ders_metni_anlatim.md
 - **H848** · Öğretim odağı ve yatay sayfa → hatalar/ders_metni_anlatim.md
 - **H853** · Modern sınav etiketi → hatalar/ders_metni_anlatim.md
+- **H855** · ASTRA v2 sayı ve sayfa doğrulaması → hatalar/ders_metni_anlatim.md

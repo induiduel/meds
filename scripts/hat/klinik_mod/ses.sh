@@ -9,8 +9,14 @@ L=$(mktemp -d)
 n=$#
 (( n > 0 )) || exit 2
 for k in "$@"; do
-  if [[ "$k" == *-astra && ${MEDS_KLINIK_SURUM:-} != astra ]]; then
-    echo 'ASTRA için MEDS_KLINIK_SURUM=astra gerekli'; exit 2
+  case "$k" in
+    *-astra-v2) beklenen=astra-v2 ;;
+    *-astra) beklenen=astra ;;
+    *) beklenen='' ;;
+  esac
+  if [[ -n "$beklenen" && ${MEDS_KLINIK_SURUM:-} != "$beklenen" ]] ||
+     [[ -z "$beklenen" && ${MEDS_KLINIK_SURUM:-} == astra* ]]; then
+    echo "Ders anahtarı ve MEDS_KLINIK_SURUM uyumsuz: $k"; exit 2
   fi
 done
 echo "EMA günlüğü: $L/ema.log"

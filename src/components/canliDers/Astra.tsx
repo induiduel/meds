@@ -263,7 +263,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
           title="Klasik görünüme dön"
           aria-label="Klasik görünüme dön"
         >
-          <ArrowLeft size={15} /> ASTRA
+          <ArrowLeft size={15} /> {d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA'}
         </button>
         <div className="as-modes">
           {modes.map(([name, Icon], i) => (

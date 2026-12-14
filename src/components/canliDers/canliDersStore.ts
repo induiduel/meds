@@ -14,7 +14,7 @@ import { getCustomApiUrl, safeJsonFetch } from '../../services/api';
 import { cdCevrimdisiKayitlari, cdCevrimdisiVid } from './canliDersCevrimdisiKayit';
 import { araResimYukle } from './araResimVeri';
 import { resolveDeckPdf } from '../../services/deckPdfService';
-import { cdDersEtiketi, cdNumaraAbone, cdNumaraKaydet, cdNumaraSurum } from './canliDersKategori';
+import { cdAstraMi, cdDersEtiketi, cdNumaraAbone, cdNumaraKaydet, cdNumaraSurum } from './canliDersKategori';
 import { bitir as konuBitir, sureEkle } from '../../services/calismaTakip';
 
 /** Bir PDF sayfasındaki öğrenci notu işaretleri (sayfa oranı 0–1) */
@@ -857,13 +857,13 @@ export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[])
     if (/-oz$/.test(d.key)) out.push({ ad: 'ÖZET', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, ozet: true });
     // Klinik mod (…-klinik): numaralı sürüm değildir; "KLİNİK" adıyla en sonda durur ve varsa VARSAYILAN sürümdür (kullanıcı kararı 2026-12-10)
     else if (/-klinik$/.test(d.key)) out.push({ ad: 'KLİNİK', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, klinik: true });
-    else if (/-astra$/.test(d.key)) out.push({ ad: 'ASTRA', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, astra: true });
+    else if (cdAstraMi(d.key)) out.push({ ad: d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, astra: true });
     // Luna ayrı sürümdür; V1 ve KLİNİK yanında görünür, varsayılanı değiştirmez.
     else if (/-ag-luna$/.test(d.key)) out.push({ ad: 'LUNA', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, luna: true });
     else if (adli.length) adli.forEach((v) => out.push({ ad: v.surumAd!.toUpperCase(), key: d.key, vid: v.id, sureSn: v.sureSn }));
-    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik|astra)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
+    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik|astra(?:-v2)?)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
   });
-  const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : s.astra ? 1002 : s.luna ? 1000 : Number(s.ad.replace(/\D/g, '')) || 0);
+  const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : s.astra ? (s.key.endsWith('-astra-v2') ? 1003 : 1002) : s.luna ? 1000 : Number(s.ad.replace(/\D/g, '')) || 0);
   out.sort((a, b) => n(a) - n(b));
   const son = out.find((s) => s.klinik) || [...out].reverse().find((s) => !s.ozet && !s.klinik && !s.astra);
   if (son) son.yeni = true;

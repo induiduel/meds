@@ -85,7 +85,7 @@ def main() -> int:
     o = ap.parse_args()
     a = anahtar(o.ders)
     L, eksik, ders, kayit = dosyalar(a)
-    if KL.SURUM == "astra":
+    if KL.SURUM in {"astra", "astra-v2"}:
         KL._yayin_on_kosul(o.ders, a)
         work = KL.kd(o.ders)
         alt = work / "alt_pdf"
@@ -104,7 +104,7 @@ def main() -> int:
             aday = json.loads((SA / "v2" / f"{a}.json").read_text())
             if KL._metin_sha(metin) != KL._metin_sha(aday):
                 eksik.append("ASTRA yayın metni denetlenen sürümle uyuşmuyor")
-    if (not o.kapisiz or KL.SURUM == "astra") and not eksik:
+    if (not o.kapisiz or KL.SURUM in {"astra", "astra-v2"}) and not eksik:
         r = subprocess.run([str(MEDS / ".venv-ocr/bin/python"), str(KL.SA / "takip_kapisi.py"), a], capture_output=True, text=True, cwd=MEDS)
         son = (r.stdout.strip().splitlines() or ["(çıktı yok)"])[-1]
         print("takip kapısı:", son)
