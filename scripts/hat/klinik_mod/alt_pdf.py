@@ -51,7 +51,7 @@ import kart_izi as IZ
 from baglam_vurgu import daralt
 
 SURUM = 2
-GIRDI_KELIME = 2600                   # bir ajanın tek seferde işleyeceği konuşma metni (girdi dosyası başına)
+GIRDI_KELIME = 1800                   # bir ajanın tek seferde işleyeceği konuşma metni (girdi dosyası başına)
 TAKIP_ALT, TAKIP_HEDEF = 0.70, 0.85   # içerikli cümlelerin PDF'te işaretlenebilen oranı: altı HATA / UYARI
 PARAGRAF_ALT = 0.35                   # bir paragrafın ayırt edici köklerinin PDF'te geçmesi gereken en az oranı (eksiksizlik)
 KAYNAK_HATA, KAYNAK_UYARI = 0.12, 0.06  # PDF'teki köklerin konuşma + orijinal PDF dışında kalan oranı
@@ -139,7 +139,11 @@ def hazirla(k: str) -> None:
     for n, pis in enumerate(parcalar, 1):
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
-        L.append(f"Ders toplamı görsel hedefi {hedef[0]}–{hedef[1]}, yoğun içerikte {hedef[2]} adede kadar. Bu parçada önemli ilişkileri seç.")
+        L.append("Elle tasarım. Her sayfada en az bir özgün anlamlı mini çizim. Tüm derste 2–10 karakterli sahne. Yeni konuya ara başlık, ses sırasına uygun değişken düzen. Kartlar için sayfayı tek tek yaz, betikle üretme.")
+        if n<=2:
+            L.append("Bu parçada tam bir özgün karakterli sahne hazırla. Referans ikili-2.jpeg, data-karakter doğrudan article üzerinde. Dosya adı sahne_%02d.png." % n)
+        else:
+            L.append("Karakterler ilk iki parçada. Bu parçada insansız özgün konu çizimleri yap.")
         konu = " ".join(P[i]["bolum"]+" "+" ".join(P[i]["cumleler"]) for i in pis)
         for g in GA.ara(ARSIV,konu):
             adim = g["dosya"]
@@ -486,6 +490,9 @@ def kapi(k: str) -> int:
     R["kart"] = len(kartlar)
     if kartlar:
         _, sorun = IZ.plan(kartlar, C)
+        if (A / "iz.gerekli").exists():
+            resimli = {s for s in soru_sayfa if any(min(i["width"],i["height"])>=28 for i in doc[s-1].get_image_info())}
+            sorun.extend(IZ.gorsel_kontrol(kartlar,doc.page_count,resimli))
         if not sorun:
             R["sinav_cizgileri"], kusur = IZ.sinav_cizgileri(doc,P)
             hata.extend("[cizgi] "+x for x in kusur)
@@ -553,8 +560,8 @@ def kapi(k: str) -> int:
     hedef = Y.oku(A/"gorsel_hedef.json")
     if hedef:
         R["gorsel_taban"] = hedef["taban"]
-        R["gorsel_hedef"] = hedef["hedef"]
-        if gor_n + len(vektor) < hedef["hedef"][0]:
+        R["gorsel_hedef"] = "Her sayfada öğretici görsel, ders başına 2–10 karakterli sahne"
+        if gor_n + len(vektor) < doc.page_count:
             uyari.append(f"[gorsel] Hedef {hedef['hedef']}. Özgün panelleri elle say, eksik önemli ilişkileri tamamla.")
     if not gor_n and not vektor:
         uyari.append("[gorsel] Açıklayıcı çizim algılanmadı. Anlatımdaki güç ilişkiyi sayfada göster ve gözle denetle.")
@@ -616,6 +623,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
     else:
         oku = f"Oku: bu dosya + {A}/metin.md + {A}/onizleme.png + {KL.kd(k)}/denetim_girdi.md (yalnız D)."
     L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         "Tekrarlanan aynı şema, ara başlıksız geçiş, her sayfada öğretici çizim olmaması, karakterli sahnenin 2–10 aralığı dışında olması, taşma ve okunaksız metin KALIR. Sayfa içindeki görselin gerçekten o bilgiyi anlattığını doğrula.",
          "Ses ve tasarım aynı düşünce sırasını izliyor mu? Bağımsız konu ayrı başlık ve sayfada mı? Gerekçesi ayrılmış karar veya ilgisiz konular arasında nedensellik oku varsa KALIR.",
          "Altı çizilen ifadeleri soru ile karşılaştır. Yalnız sorgulanan bilgi çizilmeli. Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
          *[f"s{s} ★{hedef} altı çizili: {metin}" for s,hedef,metin in R.get("sinav_cizgileri",[])],

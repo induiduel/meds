@@ -13,13 +13,33 @@ IZ = "https://medsor.invalid/kart/"
 BETIK = """
 <script>
 window.addEventListener("load", () => {
+  const gorunur = x => {
+    const r=x.getBoundingClientRect();
+    return r.width>=28 && r.height>=28 && x.getClientRects().length &&
+      getComputedStyle(x).visibility!=="hidden" && +getComputedStyle(x).opacity>0 &&
+      (x.localName==="img" ? x.naturalWidth>0 && x.alt.trim() :
+       x.getAttribute("aria-label").trim() && x.querySelector("path,circle,rect,polygon,ellipse,line,polyline"));
+  };
   document.querySelectorAll("[data-iz]").forEach((el,i)=>{
     const a=document.createElement("a");
     const rol=el.getAttribute("data-karakter")||"";
-    const resim=el.querySelector('svg[aria-label],img[alt]');
+    const resim=Array.from(el.querySelectorAll('svg[aria-label],img[alt]')).some(gorunur);
+    const sayfa=el.closest("section.sayfa");
+    const sorun=[];
+    if(sayfa && (el.offsetHeight>834 || el.scrollWidth>el.clientWidth+2)){
+      sorun.push("kart "+el.offsetWidth+"×"+el.offsetHeight+" px");
+    }
+    el.querySelectorAll("svg,img").forEach(g=>{
+      const y=g.parentElement, st=getComputedStyle(y);
+      if(!st.display.includes("flex") || st.flexDirection!=="row" || st.flexWrap!=="nowrap")return;
+      for(const t of y.children){
+        if(t!==g && t.textContent.trim().length>60 && t.getBoundingClientRect().width<100)
+          sorun.push("çizim "+Math.round(g.getBoundingClientRect().width)+" px, metin "+Math.round(t.getBoundingClientRect().width)+" px. Yan yana düzende .yan-yana kullan veya metni alta al");
+      }
+    });
     const cizgi=Array.from(el.querySelectorAll("u[data-cikmis]"),u=>
       [u.dataset.cikmis,u.innerText.trim(),getComputedStyle(u).textDecorationLine.includes("underline")]);
-    const veri=[i,el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim,cizgi];
+    const veri=[i,el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim,cizgi,sorun];
     a.href="https://medsor.invalid/kart/"+encodeURIComponent(JSON.stringify(veri));
     if(getComputedStyle(el).position==='static') el.style.position="relative";
     a.style.cssText="position:absolute;inset:0;display:block;overflow:hidden;line-height:1px;font-size:1px;color:transparent";
@@ -53,10 +73,16 @@ def gom(yol, beklenen):
                 if not uri.startswith(IZ):
                     continue
                 i, iz, bilgi, rol, resim, *ek = json.loads(unquote(uri[len(IZ):]))
+                if len(ek)>1 and ek[1]:
+                    raise ValueError(f"s{s} {iz} baskı yerleşimi: " + "; ".join(ek[1]))
                 for hedef, metin, gorunur in (ek[0] if ek else []):
                     altlar.append([s, iz, hedef, metin, gorunur])
                 if i in kutular:
-                    raise ValueError(f"{iz} kartı iki sayfaya taşmış")
+                    ilk = kutular[i][0]
+                    if ilk == s:
+                        raise ValueError(f"{iz} kartının s{s} üzerinde birden çok bağlantı kutusu var")
+                    raise ValueError(f"{iz} kartı s{ilk} ve s{s} üzerinde bölündü. "
+                                     "Görselin width ve flex değerini, kalan metin enini ve kart yüksekliğini denetle.")
                 r = l["from"]
                 w, h = pg.rect.width, pg.rect.height
                 kutular[i] = [s, iz, bilgi, rol, resim, [round(v/a, 5) for v,a in zip(r,(w,h,w,h))]]
@@ -68,6 +94,18 @@ def gom(yol, beklenen):
         doc.xref_set_key(doc.pdf_catalog(), "MeDSorCizgi", pymupdf.get_pdf_str(json.dumps(altlar)))
         data = doc.tobytes(garbage=4, deflate=True)
     yol.write_bytes(data)
+
+
+def gorsel_kontrol(kartlar, sayfa_sayisi, resimli_sorular=()):
+    """Birleşik sahne tek görseldir. Karakterli her kart tek sahne taşır."""
+    hatalar = []
+    eksik = sorted(set(range(1, sayfa_sayisi + 1)) - {k[0] for k in kartlar if k[4]} - set(resimli_sorular))
+    if eksik:
+        hatalar.append(f"Özgün açıklamalı mini görsel eksik, sayfalar {eksik}")
+    adet = sum(bool(k[3] and k[4]) for k in kartlar)
+    if not 2 <= adet <= 10:
+        hatalar.append(f"Karakterli sahne sayısı {adet}, ders başına 2–10 gerekli")
+    return hatalar
 
 
 def oku(doc):

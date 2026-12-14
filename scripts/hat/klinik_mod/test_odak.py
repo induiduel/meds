@@ -117,5 +117,36 @@ article{padding:30px;font:26px sans-serif;width:50%;height:200px}</style>
                 self.assertEqual(AP.kapi("test"),0)
                 self.assertIn("1.2",(A/"karsilastir.md").read_text())
 
+    def test_sahne_sinirlari(self):
+        def sahneler(n):
+            return [[i, str(i), False, "kadin erkek", True, [0,0,1,1]] for i in range(1,n+1)]
+        for n in (2,10):
+            self.assertFalse(IZ.gorsel_kontrol(sahneler(n), n))
+        for n in (1,11):
+            self.assertTrue(IZ.gorsel_kontrol(sahneler(n), n))
+        self.assertTrue(IZ.gorsel_kontrol(sahneler(2),3))
+        self.assertFalse(IZ.gorsel_kontrol(sahneler(2),3,{3}))
+
+    @unittest.skipUnless(AP.CHROME, "Chrome yok")
+    def test_44_1_5_sabit_svg_metin(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(AP,"ad",return_value=Path(d)), patch.object(AP,"ARSIV",Path(d)/"arsiv"):
+            A=Path(d)
+            AP._stil(A)
+            h=A/"test.html"
+            html = """<!doctype html><meta charset=utf-8><link rel="stylesheet" href="astra-stil/tablet.css">
+            <section class="sayfa v2 v2-resim"><header><h1>Açlık kanı</h1></header><main>
+            <article data-iz="44.1-5"><div style="display:flex;gap:24px;align-items:center">
+            <svg style="flex:none" width="110" height="165" aria-label="Tüp"><rect width="100" height="150"/></svg>
+            <div>""" + "Karşılaştırılan iki örneğin görünümünü incele. "*6 + """</div></div></article></main></section>"""
+            h.write_text(html)
+            self.assertEqual(AP.bas("test",str(h)),0)
+            with pymupdf.open(A/"modern.pdf") as doc:
+                self.assertEqual(doc.page_count,1)
+                self.assertEqual(IZ.oku(doc)[0][1],"44.1-5")
+            once=(A/"modern.pdf").read_bytes()
+            h.write_text(html.replace("flex:none","flex:none;width:100%"))
+            self.assertEqual(AP.bas("test",str(h)),1)
+            self.assertEqual(once,(A/"modern.pdf").read_bytes())
+
 if __name__=="__main__":
     unittest.main()

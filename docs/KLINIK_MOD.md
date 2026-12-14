@@ -1,5 +1,10 @@
 # KLİNİK MOD (tüm dersler) — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09; kapsam 2026-12-14: tam içerik işçisinin varsayılanı)
 
+## 14 Aralık 2026 · Öncelik
+
+KLINIK_YAZAR.md girişindeki ayrıntı, kaynak kapsamı ve geçiş kuralları ile ALT_PDF_YAZAR.md girişindeki elle tasarım ölçütleri önce gelir. Aynı oturum modeliyle çalış. Her sayfanın bağımsız kazanımlarını denetle. Önceki klinik sürümden 1,25–1,75 kat daha ayrıntılı öğret. Konu haritasını, kazanımları, doğrulanmış soru ayrımlarını ve konu bağlarını koru.
+
+
 **Yeni üretim.** Denetim ve baskı adımları için `SESLI_DERS_CALISANI.md` §1 ve §3'teki kısa komutları kullan. Sayfa içindeki her bağımsız karar ayrı paragraf olsun. Sırayı, gerekçeyi, koşulu ve istisnayı kaynak sayfasında denetle. Başka bir konuda geçen ortak terim kapsam kanıtı olmaz. K5'te `denetim_kaynak.md` içindeki A numaralarını kullan. K5b'de kart bağlarını ve iki referans karakteri ALT_PDF.md uyarınca doğrula.
 
 
@@ -144,7 +149,7 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
   (`key` tam anahtar EKSİZ, `no`, `baslik`, `deckId` = `k3p-<key>`, `dosya` {path, name, pages, fileId}); sanal deste
   `src/services/lecturePdfLocator.ts` `SANAL_DESTELER` ve PDF `meds_downloads/drive_root/<path>` (yerel + Oracle).
 - **Okuma ve model bütçesi** Önce dosya üstverisi, yerel PDF metni, not farkı ve mevcut dökümle eşle. Sürümü belirsiz önbelleği doğrula. Bir parça için yalnız yeni notu, ilişkili döküm kesitini ve gerektiği kadar çevre bağlamı bir kez ver. El yazısı belirsizse özgün sayfaya dön. Açık eşleşmeye model çağırma.
-- Klinik hattın tüm yorum, yazım, görsel tasarım, onarım ve bağımsız denetim görevleri yalnız güçlü ChatGPT ajanlarına verilir. Geçit model seçicisini ve diğer sağlayıcıları kullanma. Uygun ajan yoksa başka modele geçme. Ajan bağımsızlığını ayrı görev ve bağlamla koru. Doğruluk ve güvenlik önce gelir. Yalnız kanıtlı eşleşmeyi kullan, belirsizliği işaretle. Yeni girdi, çıktı ve düzeltme turunu ayrı ölç.
+- Klinik hattın tüm yorum, yazım, görsel tasarım, onarım ve bağımsız denetim görevleri yalnız oturumda seçilen modele verilir. Geçit model seçicisini ve diğer sağlayıcıları kullanma. Uygun ajan yoksa başka modele geçme. Ajan bağımsızlığını ayrı görev ve bağlamla koru. Doğruluk ve güvenlik önce gelir. Yalnız kanıtlı eşleşmeyi kullan, belirsizliği işaretle. Yeni girdi, çıktı ve düzeltme turunu ayrı ölç.
 - Ek öğrenci kaynağının bağlantısı yerel `../meds_temp/ogrenci_ders/DRIVE_KAYNAK.md` dosyasındadır. İlgili kurulun kökünde ve branş klasörlerinde not PDF’lerini, `Sesler/` altında ders kayıtlarını ara. Önce ad ve tarihle daralt. Adsız kayıtları program ve içerikle doğrula. Öğrenci PDF’inde orijinalden farklı not olup olmadığını kontrol et. Erişilemeyen kaynağı “yok” sayma.
 - K0 öncesinde öğrenci Drive’ında ders ve tarih eşleşmesini doğrula. Paylaşılan ses ve notu ayrı ayrı kontrol et. Eşleşen mevcut dökümü ve not görsellerini yeniden kullan. Eksikse aşağıdaki hazırlığı uygula (ses için kural 10). Erişim veya eşleşme sorununu kaydet. K1 öncesi ilgili kesitlerin girdiye geçtiğini doğrula.
 - Hoca sesi: `scripts/uretim/ogrenci_drive/hoca_dokum_gpu.sh <ses> klinik/hoca.json` (GPU, ders başına ~2 dk); `hazirla`

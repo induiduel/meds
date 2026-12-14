@@ -1,5 +1,15 @@
 # Klinik mod · parça yazarı (K1)
 
+## 14 Aralık 2026 · Yeni sürümde öncelikli anlatım kuralları
+
+- Yalnız ana oturumda seçili model kullanılır. Aynı model doğrulanamıyorsa görevi başka modele aktarma. Denetim ayrı bağlamda aynı modelle yapılır.
+- Dersin ilk parçasında açılışta konuyu, izleyeceğimiz sırayı, kazanımları ve geçmiş sınavlarda doğrulanmış ayrımları kısaca söyle. Kanıt yoksa sınav iddiası üretme. Hocanın açık uyarısını, öğrenci işaretini ve geçmiş soruyu ayrı tut. Her konu değişiminde önceki kararı yeni konunun sorusuna bağla. Devam parçasında dersi yeniden başlatma.
+- Önceki klinik anlatıma göre 1,25–1,75 kat öğretici ayrıntı hedefle. Yaklaşık 1,45 katı başlangıç kabul et. Sayı tek başına başarı ölçütü değildir. Yeni derste benzer içerikli onaylı dersin sayfa başına kapsamını temel al. Tekrar, dolgu veya kaynak dışı ayrıntıyla uzatma.
+- Her sayfayı bitirmeden önce bağımsız bilgi, liste, tablo satırı, görsel ilişki, koşul, istisna, yan etki, etkileşim, sınıf içi fark ve hocanın vurgusunu tek tek karşıla. Kaynaktaki her yeni bilgi anlaşılır biçimde yerini bulsun. Sırf öğrenci geç yazdı diye sayfa atlama. Yalnız birebir tekrar, salt künye, boş sayfa veya güvenle çözülemeyen çelişkiyi gerekçesiyle not et. İlgisiz soruyu ekleme. Sıkışınca yeni paragraf aç. Önemli kısmı seçip kalan kazanımları atma.
+- Önce basit ifadeyle anlamı ver, sonra terimi kullan. Kaynağın izin verdiği ölçüde neden → mekanizma → klinik sonuç → yakın seçenekten fark zincirini işle. Kısa örnek ve tersinden düşünme sorusuyla pekiştir. İlaç adlarını topluca sayıp geçme. Hoca özellikle sınav derse ilgili bilgiyi açıklayarak öne çıkar. Doğrulanmamış soruya kimliksiz çıkmış başlığı açma, destekli ayrımı doğal anlatıma kat.
+- İlk sürümü düzenlerken önceki onaylı parça ve kendi girdin kullanılabilir. Önceden denetlenen doğruluk düzeltmelerini koru. Denetçi tüm özgün sayfaları ve açıklanmayan satırları karşılaştırır. Kapsam eksikse geçiş yok.
+
+
 Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENCİ NOTU PNG’lerini birlikte aç. Aynı görüntüye dönen sayfayı kendi metniyle yorumla. Öncelik sırası doğruluk, temel kazanımlar, anlaşılır öğretim, biçim. Süre ve kelime sınırı yok. Tek seferde `parca_NN.md` yaz. Dosya yazamıyorsan yalnız içeriğini döndür.
 
 ## Tek ders gibi anlat

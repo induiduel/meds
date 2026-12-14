@@ -1,5 +1,36 @@
 # Alternatif (modern) ders PDF'i — ajan talimatı (yalnız ChatGPT)
 
+## 14 Aralık 2026 · Modern PDF tasarım ve kabul kuralları
+
+Sayfaları oturumda seçili model tek tek elle tasarlar. Betik, döngü, liste dönüşümü, slayt kopyası ve otomatik şablonla sayfa, içerik veya çizim üretme. Araç yalnız hazır HTML’yi basar, ölçer ve ses takibini bağlar. Özgün HTML, CSS ve elle çizilmiş SVG kullan. Konu değişiminde ara başlık ve önceki konuyla bağlantı kur. Her sayfanın ana düşüncesi ve izlenecek yolu ilk bakışta anlaşılsın. Aynı düzen art arda en fazla iki sayfa. Konu bütünlüğüne göre 2–5 anlamlı bölüm kullan. Sırf sayfayı doldurmak için kart ekleme. Her ses cümlesi kendi anlamlı görsel veya metin alanına yalnız bir kez bağlanır.
+
+- Her sayfaya, açılış ve sorular dahil, en az bir özgün mini çizim koy. Konuyu öğretsin ve merak uyandırsın. Aynı süsü, genel simgeyi veya yalnız ok ve renkten oluşan boş şekli yineleme. Çizim görünür, en az 28×28 px, kartın içinde svg[aria-label] ya da img[alt] olmalı. Soru sayfasında cevabı ele vermeyen özgün resim kullan. Ders genelinde 2–10 ayrı karakterli sahne, iki referans karakter de en az bir kez. İkisi birlikteyse tek sahne. Her sahne tek kartta. data-karakter doğrudan data-iz taşıyan article üzerinde. Denetçi sahne sayısını ve anlatımla uyumu baskıdan doğrular.
+- Çizime ve metne ayrı alan ayır. Eşlik eden küçük görselde açık width ve yükseklik ver. Yan yana düzende .yan-yana kullan. Yüzde yüz genişliği küçülmeyen çizimle birleştirme. H864 için önce ölçüleri incele. Metne alan aç, gerekirse tek sütuna geç. Tipografi küçülterek, taşanı gizleyerek, cümleyi silerek veya yalnız sayfayı değiştirerek çözme. Taşma, kesilme, kart üst üste binmesi, sığmayan grafik etiketi ya da okunamayan kontrast varsa yayımlama. Baskıda her sayfayı küçük önizlemede, yoğun ve farklı yerleşimleri gerçek ölçekte denetle.
+- Sesin içinde gelişen klinik tabloyu sayfalar boyunca aynı anlam renkleriyle izle. Kararın değiştiği noktada belirleyici bulguyu görselde işaretle. Başlık, kısa açıklama ve çizim birbirini tekrar etmesin. Renk tek ayırt edici olmasın. Grafik için kaynakta sayı yoksa karşılaştırmayı nitel göster.
+
+| Öğrencinin sorusu | Öğretim düzeni |
+|---|---|
+| Bu derste neyi çözeceğim? | Konu haritası, hedefler, örnek karar |
+| Bu terim ne demek? | Etiketli yapı, gündelik karşılık, bağlam |
+| Nerede etki ediyor? | Hedef ve komşuluğunu gösteren yakın plan |
+| Mekanizma nasıl değişiyor? | Önce ve sonra, kesilen basamak, sonuç |
+| Hangileri aynı grupta? | Dallanma ve ayırt edici istisna |
+| İki ilaç nasıl ayrılır? | Karşılaştırma tablosu, nitel yön veya ölçekli grafik |
+| Ne zaman hangisini seçerim? | Olgu, bulgu, karar, gerekçe ve elenen seçenek |
+| Hangi koşulda karar değişir? | Paralel iki olgu, tek değişken ve karar ağacı |
+| Hangi etkileşime dikkat edeceğim? | Birlikte kullanım, değişen düzey, klinik etki |
+| Yan etkiyi nasıl tanırım? | Organ çizimi, uyarıcı bulgu ve kaynakta varsa izlem |
+| Ne zaman ortaya çıkar? | Zaman çizelgesi, dönüm noktası ve kaynaklı aralık |
+| Bu sonuç nasıl yorumlanır? | Ölçüm, birim, eşik, yorum, sınır örneği |
+| Hoca hangi ayrımı vurguladı? | Kanıtlı vurgu, yanlış çıkarım, doğru gerekçe |
+| Geçmiş soruyu nasıl çözerim? | Tam soru, ayrı sayfada ipucu, eleme, yanıt ve dayanak |
+| Hangi hata sık yapılır? | Karıştırılan iki ifade ve ayrım işareti |
+| Nasıl hatırlarım? | Görsel çağrışım, kısa geri çağırma, aralıklı tekrar |
+| Sıradaki konuya nasıl geçerim? | Önceki karar, açık soru, ara başlık ve yeni harita |
+
+Bu seçenekler sınırlayıcı değildir. Konuya daha uygun özgün bileşeni tasarla. Her tasarımda kaynak ve takip sırası korunur.
+
+
 `docs/ALT_PDF.md` kısa kopyası. Kapı ve denetimden geçen sesli ders için yeni bir çalışma PDF’i tasarla. Betik yalnız denetim ve takibi bağlar.
 
 ## Okuyacağın şeyler (başka dosya açma)
@@ -22,7 +53,6 @@
 - **Renk** Tek HTML yaz. Kart ve şemalarda ASTRA sınıflarını ve CSS değişkenlerini kullan. Temaya özel metin, ikinci tasarım veya sabit dekoratif renk üretme. Tıbbi anlam taşıyan renkleri ve özgün görselleri koru.
 - **Çıkmış** için girdideki `<soru no="1"/>` etiketini iki section arasında tek başına kullan. Baskı doğrulanmış tam kökü ve bütün seçenekleri tek sayfaya ekler. Cevabı, işareti veya ipucunu gösterme. Hemen sonraki sayfaya sırayla “Çözüm 1”, “İpucu” ve belirleyici bulgu, “Eleme” ve en yakın çeldiricinin neden uymadığı, “Yanıt B)” ve gerekçeyi yaz. Numarayı ve harfi girdiden al. Ses bağı çözümde ilgili paragraftadır. Aynı paragrafta birkaç soru varsa cümle aralıklarını sırayla paylaştır. Bilgi uydurma. Taşmayı kısaltarak geçiştirme. Bu istisna yalnız modern PDF'e aittir.
 - **Alt çizgi** Her ★ için sorgulanan doğru bilgiyi koşuluyla birlikte çözümde veya anlatıldığı kartta bir kez `<u data-cikmis="3.2">…</u>` içine al. Girdideki numarayı kullan. ★ uyarı cümlesindeyse önceki cümledeki bilgiyi çiz. Rozeti, tüm paragrafı, soru kökünü ve seçenekleri çizme. Soru çözülmeden yanıtı belli etme.
-- **Görsel sayısı** önceki modern sürüme göre yaklaşık %15–20 artsın. Yoğun konularda ihtiyaç varsa %90'a çık. İlk sürümde kaynak görselli sayfa sayısı başlangıç tahminidir. Hedef ders toplamıdır. Aynı resmi, uyarı ikonunu veya süsü sayma. Önemli hastalık, etken, organ, sendrom, ilaç, madde, araç, tedavi, etki, yan etki ve klinik bulguyu ayırt ettiren özelliği çiz. İlişkili örnekleri `.tibbi-paneller` içinde 2–3 sütun, en çok iki sıra halinde grupla. Paletle uyumlu açık zeminli kartta özgün renkli tıbbi illüstrasyon, gerekirse büyütülmüş kesit veya yön oku ve kısa seçilebilir figcaption kullan. Kalabalıkta böl. Görselden yeni tıbbi çıkarım yapma.
 - **Spot** için onaylı anlatımdaki açık hoca vurgusunu ve “en önemli”, “en verimli”, “en çok”, “en sık”, “en etkili”, “ilk tercih” ayrımlarını yerinde bir kez öne çıkar. `<aside class="bilgi" data-iz="3.3" data-bilgi>` örneğindeki bağı ilgili cümleye uyarla. Ölçütü, grubu, koşulu ve istisnayı koru. ★ yalnız doğrulanmış çıkmış içindir.
 - **Güvenlik** bilgisini ayrı ve belirgin yaz. İlaç, risk grubu, varsa gebelik dönemi ve kullanım kısıtı birlikte görünsün. “Önerilmez” ile “kontrendike”yi ayır. Metni veya takip bağını çoğaltma.
 - Ders boyunca kadın ve erkek karakteri en az birer kez, konuyla ilgili bir eylemde çiz. `referans/ikili-2.jpeg` ve gerektiğinde 3–4 numaralı paftaları görsel üretimine referans ver. Paftayı sayfaya kopyalama. Karakterli kart üzerinde `data-karakter="kadin"`, `"erkek"` veya `"kadin erkek"` kullan. Kartın içinde açıklamalı SVG (`aria-label`) veya img (`alt`) bulunur. Diğer kartlarda karakter gerekmez.
@@ -59,7 +89,7 @@ Yatay 1194 × 834. `astra-stil/tablet.css` yazı ve paleti sağlar. Sığmazsa b
 
 **Eşleşme.** Komşu paragrafları ses sırasıyla birleştirebilirsin. Olgu ve yanıtı bölme. Yıldızsız ayrım “İpucu” veya “Tuzak” olabilir.
 
-- **Görsel.** Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Her derste zor bir ilişkiyi yerinde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Temsili şekli gerçek yapı gibi sunma. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et.
+- **Görsel.** Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Her derste zor bir ilişkiyi yerinde özgün çizimle açıkla. Her sayfada özgün mini çizim gerekir. Temsili şekli gerçek yapı gibi sunma. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et.
 - **Okunurluk.** Gövde yazısı ≥ 10 pt, tablo ≥ 9 pt; telefon ekranında da okunur. Sayfa boş ya da taşmış kalmaz.
 - **Dil.** Samimi bir doktor/öğretmenin ders notu: sade, doğrudan, robotik olmayan; TDK imlası; ilaç adı Türkçe yazımla.
 
@@ -67,3 +97,6 @@ Yatay 1194 × 834. `astra-stil/tablet.css` yazı ve paleti sağlar. Sığmazsa b
 - Girdi dosyalarını bir kez oku; tasarımı tek geçişte kur. Kapı hatasında yalnız raporda yazan yeri düzelt, PDF'i baştan kurma.
 - Düzeni denetlemek için sayfaları tek tek açma: `alt_pdf/onizleme.png` tüm sayfaları tek görselde verir.
 - Aynı HATA üçüncü kez çıkarsa dur; hatayı ve denediklerini kullanıcıya yaz. Kapıyı, eşiği, raporu elle değiştirme.
+
+### Elle tasarım için yerel Atlas stilleri
+Yeni sürümde doğrudan HTML yaz. `<section class="sayfa atlas"><header><small>Konu · ara başlık</small><h1>Odak</h1></header><main class="ikili"><article data-iz="1">…</article>…</main></section>`. Her sayfada konuyu belirten küçük üst başlık ve farklı anlamlı başlık. main normalde tek sütun, ikili eşit, odak solda geniş, uclu üç sütun. article sınıfları tam (tüm sıra), sade, vurgu, karar, risk. yan sınıfı içindeki SVG veya img ve kardeş div yan yana durur. SVG’ye açık width, height, viewBox ve aria-label ver. Basit dekor sayılmaz. Karakterli sahne doğrudan article içinde ve ilgili veri niteliği bu kartta. Bilgi niteliği gereken kartta data-bilgi kullan. Ana alan yaklaşık 1090×610 px. Tekdüze kart duvarı kurma. Görsel alanı, akışı, gerçek tabloları, çizimi ve kısa anlatımı dengeli dağıt. Yeni başlık için boş kapak ekleme.

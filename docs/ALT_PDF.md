@@ -1,5 +1,10 @@
 # Alternatif (modern) ders PDF'i — kurallar ve hat (kullanıcı kararı 2026-12-14)
 
+## 14 Aralık 2026 · Öncelik
+
+Tasarım ve kabul ölçüleri için ALT_PDF_YAZAR.md girişindeki 17 öğretim düzeni bağlayıcıdır. Her sayfada özgün öğretici çizim ve ders boyunca 2–10 karakterli sahne gerekir. Sayfaları seçili model elle oluşturur. Betik yalnız baskı, eşleme ve denetim yapar.
+
+
 Tek kaynak. Klinik mod sesli dersi biten her ders için, konuşma metnine ve dersin orijinal PDF'ine dayanan **ikinci bir PDF**
 üretilir. Öğrenci oynatıcıda "Orijinal / Modern" arasında geçer; metin takibi ikisinde de çalışır; ikisi de indirilebilir.
 Ajanın okuduğu kısa kopya: `docs/ALT_PDF_YAZAR.md` (§2–§4 değişirse ÖNCE burası, sonra o). Betik: `scripts/hat/klinik_mod/alt_pdf.py`.
@@ -30,7 +35,6 @@ Betik PDF **çizmez**, şablon dayatmaz (ilk taslakta betik şablonu yazılmış
 - **Renk** Tek HTML yaz. Kart ve şemalarda ASTRA sınıflarını ve CSS değişkenlerini kullan. Temaya özel metin, ikinci tasarım veya sabit dekoratif renk üretme. Tıbbi anlam taşıyan renkleri ve özgün görselleri koru.
 - **Çıkmış** için girdideki `<soru no="1"/>` etiketini iki section arasında tek başına kullan. Baskı doğrulanmış tam kökü ve bütün seçenekleri tek sayfaya ekler. Cevabı, işareti veya ipucunu gösterme. Hemen sonraki sayfaya sırayla “Çözüm 1”, “İpucu” ve belirleyici bulgu, “Eleme” ve en yakın çeldiricinin neden uymadığı, “Yanıt B)” ve gerekçeyi yaz. Numarayı ve harfi girdiden al. Ses bağı çözümde ilgili paragraftadır. Aynı paragrafta birkaç soru varsa cümle aralıklarını sırayla paylaştır. Bilgi uydurma. Taşmayı kısaltarak geçiştirme. Bu istisna yalnız modern PDF'e aittir.
 - **Alt çizgi** Her ★ için sorgulanan doğru bilgiyi koşuluyla birlikte çözümde veya anlatıldığı kartta bir kez `<u data-cikmis="3.2">…</u>` içine al. Girdideki numarayı kullan. ★ uyarı cümlesindeyse önceki cümledeki bilgiyi çiz. Rozeti, tüm paragrafı, soru kökünü ve seçenekleri çizme. Soru çözülmeden yanıtı belli etme.
-- **Görsel sayısı** önceki modern sürüme göre yaklaşık %15–20 artsın. Yoğun konularda ihtiyaç varsa %90'a çık. İlk sürümde kaynak görselli sayfa sayısı başlangıç tahminidir. Hedef ders toplamıdır. Aynı resmi, uyarı ikonunu veya süsü sayma. Önemli hastalık, etken, organ, sendrom, ilaç, madde, araç, tedavi, etki, yan etki ve klinik bulguyu ayırt ettiren özelliği çiz. İlişkili örnekleri `.tibbi-paneller` içinde 2–3 sütun, en çok iki sıra halinde grupla. Açık mavi yuvarlak kartta özgün renkli tıbbi illüstrasyon, gerekirse büyütülmüş kesit veya yön oku ve kısa seçilebilir figcaption kullan. Kalabalıkta böl. Görselden yeni tıbbi çıkarım yapma.
 - **Spot** için onaylı anlatımdaki açık hoca vurgusunu ve “en önemli”, “en verimli”, “en çok”, “en sık”, “en etkili”, “ilk tercih” ayrımlarını yerinde bir kez öne çıkar. `<aside class="bilgi" data-iz="3.3" data-bilgi>` örneğindeki bağı ilgili cümleye uyarla. Ölçütü, grubu, koşulu ve istisnayı koru. ★ yalnız doğrulanmış çıkmış içindir.
 - **Güvenlik** bilgisini ayrı ve belirgin yaz. İlaç, risk grubu, varsa gebelik dönemi ve kullanım kısıtı birlikte görünsün. “Önerilmez” ile “kontrendike”yi ayır. Metni veya takip bağını çoğaltma.
 - Ders boyunca kadın ve erkek karakteri en az birer kez, konuyla ilgili bir eylemde çiz. `referans/ikili-2.jpeg` ve gerektiğinde 3–4 numaralı paftaları görsel üretimine referans ver. Paftayı sayfaya kopyalama. Karakterli kart üzerinde `data-karakter="kadin"`, `"erkek"` veya `"kadin erkek"` kullan. Kartın içinde açıklamalı SVG (`aria-label`) veya img (`alt`) bulunur. Diğer kartlarda karakter gerekmez.
@@ -78,7 +82,7 @@ Parçalı baskıda `kart_NN.html` yalnız bölüm bloklarıdır. Tek dosyalı HT
 
 ## 4. Anlatımdan özgün tasarıma
 Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim hedeflerine ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
-Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfaya görsel gerekmez. Proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Yalnız öğrenme hedefi için gereken ayrıntıyı çiz. Temsili şekli gerçek yapı gibi sunma.
+Her derste anlaşılması zor ilişkiyi anlatıldığı yerde özgün çizimle açıkla. Her sayfada bir öğretici çizim zorunludur. Proteinde bağlanma yerini, ilaçta uygulama yolunu veya klinik bulguda ayırt edici görünümü göster. Yalnız öğrenme hedefi için gereken ayrıntıyı çiz. Temsili şekli gerçek yapı gibi sunma.
 Etiketler seçilebilir olsun. Çizimi kaldırınca hangi ilişkinin kaybolduğunu söyleyemiyorsan yeniden tasarla. Son baskıda yönü, bağlantıyı, etiketi ve anlatımla eşleşmeyi kontrol et. İnsan çiziyorsan karakter referansını kullan.
 Çizimleri `alt_pdf/cizim/` altında sakla. Vektör adayı sayfalar otomatik tahmindir. İlgiyi ve doğruluğu bağımsız denetçi değerlendirir.
 

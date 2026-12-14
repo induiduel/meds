@@ -297,3 +297,15 @@
 - **Kök neden** — Girdi kökü 400, seçeneği 120 karakterde kesiyor, tüm PDF sayfaları ses kartı gerektiriyordu.
 - **Çözüm** — Tam kaydı sakla. Tek okuma sayfasını ancak birebir eşleşirse ses takibinden ayır. Sonraki çözümü anahtar ve ses paragrafıyla karşılaştır.
 - **Kural** — Eksik seçenek, sızan yanıt veya kopuk çözümle geçme. Özgün açıklayıcı görselleri say.
+
+### H863 · Farmakoloji kartı ve soru bağları
+- **Belirti** — Soru kimliği ve karakter sahnesi bulunamadı. Bazı kartlarda tercih koşulu eksikti.
+- **Kök neden** — Doğrulanmamış soru ayrımı çıkmış sayıldı. Karakter niteliği kartın iç div öğesinde kaldı. Hoca vurgusu tercih olarak işaretlendi.
+- **Çözüm** — Kaynakla doğrulanan ayrımı anlatıma kat. Sahneyi taşıyan article üzerinde data-karakter kullan. Vurguyu spot olarak ayır.
+- **Kural** — Banka kimliğini, koşulu ve karakter niteliğinin basılan kartta bulunduğunu kontrol et.
+
+### H864 · 44.1–5 çizimi metni sıkıştırıp kartı birden fazla sayfaya taşıdı
+- **Belirti** — Kart tek başına basıldığında bile takip bağlantısı birçok sayfada tekrarlanıyor, baskı duruyordu.
+- **Kök neden** — v2-resim içindeki yüzde yüz genişlik, SVG’nin 110 px genişliğini eziyordu. flex:none daralmayı önledi. Testte 535 px çizim metne 18 px bıraktı. div değişimi ve sayfa ayırma bu kuralı değiştirmedi.
+- **Çözüm** — Açık genişliği koru. Yan yana düzende çizime en çok %38 ayır. Ölçülen taşmayı ve gerçek bağlantı sayfalarını bildir. Son sağlam PDF’yi değiştirme.
+- **Kural** — test_odak gerçek Chrome baskısında hem sabit SVG’yi hem zorla taşırılan örneği sınar. Her sayfaya özgün çizim, her derse 2–10 karakterli sahne ve elle görsel denetim gerekir.

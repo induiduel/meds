@@ -26,7 +26,7 @@
 | `hatalar/ses.md` | EMA sesi, okunuş, hoca dökümü, cümle/kelime zamanı | 23 |
 | `hatalar/cizim.md` | canlı çizim, çapa, lazer, panel, PDF işareti | 32 |
 | `hatalar/soru_cozucu.md` | örnek soru, şık açıklaması, sesli çözücü, önem listesi | 19 |
-| `hatalar/ders_metni_anlatim.md` | anlatım metni, slayt sadakati, öğrenci denetçisi | 21 |
+| `hatalar/ders_metni_anlatim.md` | anlatım metni, slayt sadakati, öğrenci denetçisi | 23 |
 | `hatalar/ders_metni_terim_kisaltma.md` | terim ve kısaltma katmanı, PDF metin ayrıştırma, cümle sayacı | 19 |
 | `hatalar/ders_metni_degerlendirme.md` | değerlendirme kapısı, sayfa haritası, ders içerik paketi, ders analizi, öğrenci sentez notu | 17 |
 | `hatalar/veri_cikmis.md` | çıkmış soru verisi, eşleme, yıl/kurul etiketi | 29 |
@@ -644,3 +644,5 @@
 - **H860** · Akış/spotlar → hatalar/ders_metni_anlatim.md
 - **H861** · Bağlam/döküm → hatalar/ders_metni_anlatim.md
 - **H862** · Soru/çözüm → hatalar/ders_metni_anlatim.md
+- **H863** · Kartlar → hatalar/ders_metni_anlatim.md
+- **H864** · Taşma → hatalar/ders_metni_anlatim.md

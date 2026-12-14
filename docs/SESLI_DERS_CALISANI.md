@@ -1,5 +1,10 @@
 # Sesli ders çalışanı (ChatGPT) — klinik mod, tek sayfa
 
+## 14 Aralık 2026 · Öncelik
+
+K0 öncesi oturumun modelini doğrula. Yazar, tasarımcı ve bağımsız denetçi aynı seçili modeli kullanır. Başka modele iş verme. K1’de KLINIK_YAZAR.md girişindeki 1,25–1,75 kat ayrıntıyı ve sayfa kapsamını, K5b’de ALT_PDF_YAZAR.md girişindeki elle tasarımı uygula. K5c’de her sayfada öğretici çizim ve ders başına 2–10 karakterli sahne doğrulanır. H864 taşmasında ölçülen genişliği kontrol et. Düzeltme öncesinde aynı baskıyı tekrarlama.
+
+
 Klinik işçi yalnız ChatGPT ajanlarıyla çalışır. Codex içindeki işçi dersi doğrudan `<tam anahtar>-klinik` sürümü olarak üretir.
 Değişmeyen üç şey: kaynak dışı tıbbi bilgi yok (AGENTS 4) · iş kullanıcı komutuyla başlar (20) · kapı 0 HATA + bağımsız denetçi.
 
@@ -32,7 +37,7 @@ Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler
 
 ## 3. Bağlam bütçesi (minimum token)
 - Drive'da önce yalnız ilgili kurul ve branşın dosya adlarını ve tarihlerini tara. Eşleşen dosyanın kimliği ve sürümü değişmemişse doğrulanmış yerel çıktıyı kullan. Tam PDF, ham ses ve tüm dökümü modele gönderme. K0’da önce yerel eşleme, yalnız belirsiz kesitte gerekirse güçlü bir ChatGPT ajanı. Açık eşleşmede ek ajan çağırma.
-- Kaynak yorumu, yazım, tasarım, onarım ve denetimde yalnız yüksek muhakeme yetenekli ChatGPT ajanları kullan. Yazar ve bağımsız denetçiye aynı kalite standardını uygula. Ucuz modele düşme, başka sağlayıcıya veya CLI geçidine devretme. Uygun ajan yoksa dur ve bildir. Maliyeti kısa bağlam, yerel işlem ve tekrarları önleyerek düşür.
+- Kaynak yorumu, yazım, tasarım, onarım ve denetimde yalnız oturumun seçili modelini kullan. Yazar ve bağımsız denetçiye aynı kalite standardını uygula. Ucuz modele düşme, başka sağlayıcıya veya CLI geçidine devretme. Uygun ajan yoksa dur ve bildir. Maliyeti kısa bağlam, yerel işlem ve tekrarları önleyerek düşür.
 - K0–K5c için `python3 scripts/hat/klinik_mod/adim.py <aşama> $K` çıktısıyla ilerle. Tasarım adımı denetimi doğrular. Baskı adımı baskı ve kapıyı birlikte yürütür. Başarılı işi tekil komutlarla tekrarlama. Hatalı adımda ilgili günlük ve onarım satırını aç. Yayın, ses ve denetim onayları ayrı kalır.
 - Ana oturum yalnız eşgüdüm, kullanıcı kararları ve sonuçlarla ilgilenir. Aynı aşamanın bağımsız görevlerini tek turda başlat, tamamlanma bildirimini bekle. Yardımcı yalnız dosya, karar ve engel döndürür. Uzun konuşmada PDF hazırlığını ders çalışanına dar kapsamla ver. Model çağrısı başına önbellek ve çağrı sayısını birlikte izle.
 - Bağımsız işleri kısa bağlamlarda yürüt. Yazar ve denetçiye yalnız dosya yolu ver. Geçmişi taşımayı kapatabilen araçta `fork_turns="none"` kullan. Aynı yazarın elindeki metni tekrar okutma.
