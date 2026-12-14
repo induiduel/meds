@@ -1,0 +1,50 @@
+# Alternatif (modern) ders PDF'i — ajan talimatı (Codex, ChatGPT, Claude… hepsi için aynı)
+
+Kısa kopya; tek kaynak `docs/ALT_PDF.md`. Sesli dersin konuşma metni bitti (kapı 0 HATA + denetim GEÇER). Şimdi o metne ve dersin orijinal
+PDF'ine dayanan, öğrencinin sesi dinlerken izleyeceği ve indirip çalışacağı **yeni bir PDF'i sen tasarlayıp üretirsin**.
+Düzen, renk, şema, tablo, çizim senin işin; betik PDF çizmez, yalnız denetler ve metin takibini bağlar.
+
+## Okuyacağın şeyler (başka dosya açma)
+1. `alt_pdf/girdi_NN.md` — konuşma metni (paragraf no · orijinal sayfa), ★ = sınavda sorulmuş bilgi, alınabilecek orijinal görseller.
+2. `data/alt_pdf_referans/KARAKTER.md` — iki sabit karakter ve çizim dili (+ aynı klasördeki referans görseller).
+3. Yalnız PDF'e koymaya karar verdiğin orijinal görselin dosyası. Ham orijinal PDF'i baştan sona okuma; bilgi konuşma metnindedir.
+
+## Çıktı
+- `alt_pdf/modern.pdf` (tek dosya, tüm ders). Ürettiğin çizimler `alt_pdf/cizim/` altında kalır (yeniden kullanım için).
+- HTML/CSS yazdıysan: `python3 scripts/hat/klinik_mod/alt_pdf.py bas <ders> <dosya.html>` PDF'e basar (`@page` boyutunu sen verirsin).
+  Kendi aracınla (ör. ChatGPT'nin dosya üretimi) PDF çıkarıyorsan doğrudan `modern.pdf` olarak kaydet/teslim et.
+- Sonra `alt_pdf.py kapi <ders>`: çıktıyı tahmin etme, "geçti" deme; raporu (`alt_pdf/kapi_rapor.json`) oku, yalnız yazan hatayı düzelt.
+- Kapıdan sonra PDF'i yazarı olmayan denetçi onaylar (`alt_pdf/denetim.json`); sen kendi PDF'ine onay yazmazsın. PDF'i sonradan değiştirirsen kapı ve denetim yinelenir.
+
+## İçerik kuralları (kapı bunları ölçer)
+1. **Kaynak dışına çıkma.** PDF'teki her bilgi konuşma metninde ya da orijinal PDF'te vardır. Yeni tıbbi bilgi, sayı, doz, ilaç,
+   sınıflama, "ek bilgi kutusu" ekleme. Emin olmadığın şeyi PDF'e değil son mesajına yaz. (`[kaynak]`, `[kaynak_sayi]`)
+2. **Hiçbir ayrıntıyı atlama.** Konuşma metnindeki her paragrafın bilgisi PDF'te bir yerde durur: madde, tablo hücresi, şema
+   kutusu ya da görsel alt yazısı olarak. Özet değil, **yeniden düzenleme** yapıyorsun. (`[eksiksiz]`)
+3. **Konuşmanın sözcükleriyle yaz.** Metin takibi, okunan cümleyi PDF'teki satıra SÖZCÜKLE bağlar. Terimi, ilaç/hastalık adını,
+   sayıyı konuşma metnindeki yazımıyla kullan (eş anlamlısıyla, çevirisiyle, kendi kısaltmanla değil). Konuşmada yazıyla geçen
+   sayıyı rakamla yazabilirsin ("yüzde yirmi" → %20). (`[takip]`)
+4. **Konuşma sırasını izle.** Bölümler ve konular seste geçtiği sırayla ilerler; takip ileri geri zıplamasın. Dersin sonuna tek
+   sayfalık özet/karşılaştırma koyabilirsin (konuşmadaki "Son tekrar" bölümünün karşılığı).
+5. **Yazı gerçek metin olur.** Bilgiyi görselin içine yazma, sayfayı resim olarak yapıştırma. Şema kutularının, tablo
+   hücrelerinin, etiketlerin yazısı seçilebilir metin olmalı (HTML metni / SVG `<text>`). (`[metin_katmani]`)
+6. **Sınav bilgisi (★) bir kez, yerinde.** ★'lı bilgi anlatıldığı yerde yazılır ve küçük bir "Sınavda soruldu" işaretiyle
+   belirtilir; soru, şık, yıl listesi, "soru bankası" anılmaz; aynı bilgi ikinci kez yazılmaz. (`[cikmis]`, `[uslup]`)
+7. **"slayt", "PDF'te", "şık", "doğru cevap", "soru kökü" yazma.** Bilgiyi yaz.
+
+## Biçim (öğreten, modern bir ders notu)
+- **Maddele.** Paragraf blokları yok; kısa maddeler (madde ≤ ~25 kelime), alt maddeler, kalın terim.
+- **Tablolaştır.** Karşılaştırma (ilaç–ilaç, hastalık–hastalık, etken–tablo) tabloya; eksenler konuşmadaki eksenlerdir.
+- **Şematize et.** Mekanizma, hastalığın seyri, tanı/tedavi yol haritası akış şeması ya da zaman çizgisi olur (neden → sonuç okları).
+- **Klinik kutular.** Vaka (öykü → soru → ipucu → cevap → neden), "Tuzak", "Hatırla", "Klinikte" kutuları konuşmadaki vaka ve
+  uyarılardan kurulur; vaka çözdürecek biçimde: cevap sorudan sonra, görsel olarak ayrık.
+- **Görsel.** Orijinal PDF'in önemli görsellerinden bazılarına yer ver (her sayfaya resim şart değil). Kendi özgün çizimlerini ekle:
+  belirti, hastalık, ilaç etkisi/yan etkisi, gen/kalıtım iki karakter üzerinde ya da serbest şemayla gösterilir. Karakterler
+  `KARAKTER.md`'ye uyar; gerisi hayal gücün ve dersin içeriği. Çizim bilgiyi doğru göstermeli (yanlış organ, yanlış taraf, yanlış yön = tıbbi hata).
+- **Okunurluk.** Gövde yazısı ≥ 10 pt, tablo ≥ 9 pt; telefon ekranında da okunur. A4 dikey önerilir; sayfa boş ya da taşmış kalmaz.
+- **Dil.** Samimi bir doktor/öğretmenin ders notu: sade, doğrudan, robotik olmayan; TDK imlası; ilaç adı Türkçe yazımla.
+
+## Token ve tur
+- Girdi dosyalarını bir kez oku; tasarımı tek geçişte kur. Kapı hatasında yalnız raporda yazan yeri düzelt, PDF'i baştan kurma.
+- Düzeni denetlemek için sayfaları tek tek açma: `alt_pdf/onizleme.png` tüm sayfaları tek görselde verir.
+- Aynı HATA üçüncü kez çıkarsa dur; hatayı ve denediklerini kullanıcıya yaz. Kapıyı, eşiği, raporu elle değiştirme.

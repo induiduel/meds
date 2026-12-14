@@ -85,6 +85,7 @@ function elementZoom(el: Element | null | undefined): number {
   return 1;
 }
 
+const Astra = guvenliLazy(() => import('./Astra'));
 const PdfDocView = guvenliLazy(() => import('../learn/pdf/PdfDocView'));
 // PDF parçası (pdfjs ~400 KB) ders verisi beklenirken koşut insin; eskiden ders JSON'u gelip bölme çizilene dek istenmiyordu.
 if (typeof window !== 'undefined') void import('../learn/pdf/PdfDocView').catch(() => {});
@@ -182,6 +183,7 @@ export interface CdKamp { geri: React.ReactNode }
 export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp?: CdKamp }) {
   const [vurguAcik, setVurguAcik] = useVurguAcik();
   // Numara listedeki seçili sıradan (Drive / ders programı / eklenme); liste gelince başlık ve etiket yenilenir
+  const [astraKapali, setAstraKapali] = useState('');
   const numaraSurum = useCdNumara();
   // Bitirdiklerim: ses çalarken süreyi depo sayar; duraklatılmışken metni/slaytı okumak da bu derse sayılır
   const buDersCaliyor = useCd((s) => s.key === dersKey && s.playing);
@@ -193,6 +195,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const [genis, setGenis] = useState(genisMi);
   const [gorunum, setGorunumDurum] = useState<Gorunum>(ilkGorunum);
   const setGorunum = (g: Gorunum) => {
+    if (dersKey.endsWith('-astra')) setAstraKapali(dersKey);
     setGorunumDurum(g);
     try { localStorage.setItem(GORUNUM_KEY, g); } catch { /* yok */ }
   };
@@ -278,9 +281,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const [yuk, setYuk] = useState<number | null>(null);
   const caliyorKey = useCd((s) => s.key);
   const caliyorBaslik = useCd((s) => s.baslik);
-  const tanitim = useCdTur('ders', !!detay, () => !!document.querySelector('.cd-dock') && !!document.querySelector('.cd-metin p'));
+  const klasikTur = !!detay && (!detay.key.endsWith('-astra') || astraKapali === detay.key);
+  const tanitim = useCdTur('ders', klasikTur, () => !!document.querySelector('.cd-dock') && !!document.querySelector('.cd-metin p'));
   // H06: uzun basma turu — ders turu görüldükten sonra bir kez (metin bölmesi görünürken)
-  const secimTur = useCdTur('secim', !!detay && !tanitim.tur && cdTurGoruldu('ders'), () => !!document.querySelector('.cd-metin .cd-p'));
+  const secimTur = useCdTur('secim', klasikTur && !tanitim.tur && cdTurGoruldu('ders'), () => !!document.querySelector('.cd-metin .cd-p'));
 
   // Deeplink ile gelen paragraf (?p=N ya da #p-N): o paragrafa kaydır ve hedef vurgusu ver
   const kaydirParagrafa = useCallback((pIdx: number) => {
@@ -627,8 +631,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       : { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: `minmax(0, ${bolmeOran}fr) 14px minmax(0, ${100 - bolmeOran}fr)` })
     : undefined;
 
+  const astra = detay.key.endsWith('-astra') && !acilis && !ozelKip && !kamp;
+  const studyo = astra && astraKapali !== detay.key;
   const gezginUygun = v15 && !tamEkran && !kamp && detay.bolumler.length > 1;
-  const rayGoster = gezginUygun && gezginAcik && gezginSigar;
+  const rayGoster = !studyo && gezginUygun && gezginAcik && gezginSigar;
   // H836: alt alta dizilimde bölme slayttan kısaysa slayt kesilmesin (yatay sayfa bölmeye sığdırılır)
   const altAlta = mod === 'ikisi' && aktifYon === 'ust-alt';
   const birinciBolme = bolmeTers
@@ -654,11 +660,11 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
             </a>
           )}
           ust={gezginUygun
-            ? <>{cdDersEtiketi(detay)}<CdBolumDugme detay={detay} acik={rayGoster || gezginCekmece} onClick={() => (gezginSigar ? setGezginAcik(!gezginAcik) : setGezginCekmece(true))} /></>
+            ? <>{cdDersEtiketi(detay)}<CdBolumDugme detay={detay} acik={rayGoster || gezginCekmece} onClick={() => (!studyo && gezginSigar ? setGezginAcik(!gezginAcik) : setGezginCekmece(true))} /></>
             : <>{cdDersEtiketi(detay)}<DersBolumEtiketi detay={detay} /></>}
           baslik={detay.baslik}
           title={`${cdDersEtiketi(detay)} · ${detay.baslik}`}
-          pdfVar={pdfVar}
+          pdfVar={pdfVar && !studyo}
           terimVar={!!(detay.terim || detay.kisaltma)}
           mod={mod}
           setGorunum={setGorunum}
@@ -1016,7 +1022,14 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       )}
       <CdBolumSonu detay={detay} />
       <CdAiPanel />
-      <div className="cd-sahne" hidden={acilis || ozelKip === 'kitap' || (ozelKip === 'masa' && masaUygun)}>
+      {astra && (
+        <Suspense fallback={<button className="cd-btn" onClick={() => setAstraKapali(detay.key)}>Normal görünüme dön</button>}>
+          <Astra key={detay.key + ':' + (detay.varyantlar[0]?.id || '')} detay={detay} kapali={astraKapali === detay.key}
+            daralt={(v) => setAstraKapali(v ? detay.key : '')}
+            pdf={pdfVar ? <CdPdfBolme detay={detay} canli={buDers} yataySigdir /> : null} />
+        </Suspense>
+      )}
+      {!studyo && <div className="cd-sahne" hidden={acilis || ozelKip === 'kitap' || (ozelKip === 'masa' && masaUygun)}>
       {rayGoster && <CdBolumRay detay={detay} onKapat={() => setGezginAcik(false)} />}
       <div
         ref={govdeRef}
@@ -1048,11 +1061,11 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
           </>
         )}
       </div>
-      </div>
-      {gezginUygun && <CdBolumCekmece detay={detay} acik={gezginCekmece && !gezginSigar} onKapat={() => setGezginCekmece(false)} />}
+      </div>}
+      {gezginUygun && <CdBolumCekmece detay={detay} acik={gezginCekmece && (studyo || !gezginSigar)} onKapat={() => setGezginCekmece(false)} />}
       {/* Ayar çekmecesi/menü açıkken tanıtım kutusu üstüne binmesin (tablet sınamasında görüldü) */}
-      {!gor15 && !menu15 && tanitim.tur}
-      {!gor15 && !menu15 && secimTur.tur}
+      {!studyo && !gor15 && !menu15 && tanitim.tur}
+      {!studyo && !gor15 && !menu15 && secimTur.tur}
       {odak && <CdOdakModu onKapat={() => setOdak(false)} />}
       <CanliDersKimlikHedef detay={detay} kok={rootRef} />
       {gunlukAcik && <GunlukDiyalog dersKey={detay.key} onKapat={() => setGunlukAcik(false)} />}
@@ -1893,7 +1906,12 @@ const Z_MIN = 0.8, Z_MAX = 1.4;
  *  Modern PDF'in işaretleri kendi yerleşiminden gelir; orijinale özgü katmanlar (öğrenci notu, terim, canlı çizim) onda yoktur. */
 export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean }) {
   const alt = p.detay.pdfAlt || null;
-  const [modern, setModern] = useState(() => { try { return localStorage.getItem('cd_pdf_modern') === '1'; } catch { return false; } });
+  const astraPdf = p.detay.key.endsWith('-astra');
+  const tercih = astraPdf ? 'cd_pdf_astra' : 'cd_pdf_modern';
+  const [modern, setModern] = useState(() => {
+    try { return (localStorage.getItem(tercih) ?? (astraPdf && navigator.onLine ? '1' : '0')) === '1'; }
+    catch { return false; }
+  });
   const acik = !!alt && modern;
   const detay = useMemo<CdDetay>(() => (alt && acik && p.detay.pdf ? {
     ...p.detay,
@@ -1902,8 +1920,8 @@ export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean
   } : p.detay), [p.detay, alt, acik]);
   const surum = useMemo(() => (alt ? {
     modern: acik,
-    degis: () => setModern((m) => { try { localStorage.setItem('cd_pdf_modern', m ? '0' : '1'); } catch { /* yok */ } return !m; }),
-  } : undefined), [alt, acik]);
+    degis: () => setModern((m) => { try { localStorage.setItem(tercih, m ? '0' : '1'); } catch { /* yok */ } return !m; }),
+  } : undefined), [alt, acik, tercih]);
   const altSrc = alt && acik ? `${getCustomApiUrl() || ''}/api/canli-ders/${encodeURIComponent(p.detay.key)}/alt-pdf?v=${alt.boyut}` : undefined;
   return <CdPdfBolmeIc key={acik ? 'modern' : 'ozgun'} detay={detay} canli={p.canli} sigdir={p.sigdir} yataySigdir={p.yataySigdir} altSrc={altSrc} surum={surum} />;
 }

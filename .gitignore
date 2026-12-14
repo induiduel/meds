@@ -168,3 +168,7 @@ data/content/
 
 # Veri/betik günlükleri (docs/VERI_MODELI.md §4)
 data/gunluk/
+
+# alternatif (modern) ders PDF dosyaları: ses gibi rsync ile taşınır (docs/ALT_PDF.md §7); işaret json dosyası git'te
+data/sesli_anlatim/alt_pdf/*.pdf
+data/arsiv_25_26/sesli_anlatim/alt_pdf/*.pdf

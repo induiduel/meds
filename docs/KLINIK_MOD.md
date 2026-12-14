@@ -1,21 +1,42 @@
-# KLİNİK MOD (farmakoloji + dahiliye) — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09)
+# KLİNİK MOD (tüm dersler) — sesli ders kuralları ve hattı (kullanıcı kararı 2026-12-09; kapsam 2026-12-14: tam içerik işçisinin varsayılanı)
 
-Tek kaynak. Farmakoloji derslerinin `<tam anahtar>-klinik` sürümü bu belgeyle üretilir; tam içerik işçisinin süre, kelime,
-çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.
+Tek kaynak. **Kullanıcının belirttiği her ders ve bundan sonra eklenen her ders** (branş ayrımı yok, 2026-12-14) `<tam anahtar>-klinik`
+sürümüyle bu belgeden üretilir: "tam içerik işçisi" komutu bu hattı başlatır (AGENTS 22/33). Eski tam hattın süre, kelime,
+çapa ve ara soru kuralları burada GEÇERLİ DEĞİLDİR. Sesli ders bitince ajan **alternatif (modern) PDF**'i üretir: `docs/ALT_PDF.md` (aşama K5b). Giriş betiği: `scripts/hat/klinik_mod/klinik.py`.
 
 ## 1. Amaç
-Farmakoloji sınavı zordur: çıkmış sorular kadar **klinik soru** sorulur. Klinik soru, hastayı ve hastalığı anlatıp uygun ilacı
-seçtirir ya da eletir; yan etkiden endikasyona kadar kliniği ilgilendiren her bilgi sorulabilir. Klinik mod dersi:
-- PDF'teki her metni, tabloyu ve görseli **eksiksiz** anlatır (konuyu ilgilendirdiği sürece hiçbir satır atlanmaz),
-- **ilkokul çocuğuna anlatır gibi** basit anlatır: açık nokta kalmaz, her yeni terim ilk geçtiği yerde tanımlanır,
-- her ilacı **klinik eksenlerle** pekiştirir, her parçayı **klinik vaka** ve **ilgili çıkmış soru** ile bitirir.
-Süre ve kelime sınırı YOKTUR (10 dk da olabilir 80 dk da; 20 bin kelime de olabilir). Dolgu da yoktur: her cümle yeni bilgi.
+Sınavda çıkmış sorular kadar **klinik soru** sorulur: hasta anlatılır, tanı/ilaç/tetkik seçtirilir. Klinik mod dersi:
+- kaynaktaki her metni, tabloyu, görseli, hoca sözünü **eksiksiz** anlatır (hiçbir satır atlanmaz),
+- **temel bilgisi az ya da hiç olmayan öğrenciye** anlatır: açık nokta kalmaz, her yeni terim ilk geçtiği yerde tanımlanır,
+- her bilgiyi **vaka ve klinik soruya uygun** biçimde bağlar, her parçayı **klinik vaka** ve **ilgili çıkmış** ile bitirir.
+Süre ve kelime sınırı YOKTUR. Dolgu da yoktur: her cümle ya yeni bilgi taşır ya da bilgiyi anlaşılır kılar.
+
+## 1b. Dört ilke ve öncelik sırası (kullanıcı kararı 2026-12-14; çelişkide üstteki kazanır)
+1. **Doğruluk ve kaynak sadakati** — sınanabilir bilgi yalnız kaynaktan (§2b).
+2. **Eksiksizlik** — kaynaktaki her bilgi derste vardır (kapı `[kapsam]` + `kapsam_satir`, karar denetçide).
+3. **Anlaşılırlık** — temel bilgisi olmayan öğrenci dinleyip anlar; vaka/klinik soruya hazırlar.
+4. **Biçim ve akış ölçüleri** (cümle boyu, Ateşman, harita, bağlaç…) — ilk üçüne hizmet eder. Bir biçim ölçüsünü tutturmak için
+   bilgi atılmaz, terim adı gizlenmez, yanlış sadeleştirme yapılmaz; ölçü tutmuyorsa cümle bölünür, olmuyorsa yazar notuna yazılır.
+Yazar bu sınırların içinde **özgürdür**: sıra içi kurgu, örnek, benzetme, soru, vaka öyküsü, cümle ritmi yazarın kararıdır.
+
+## 2b. Kaynak sınırı: sınanabilir bilgi ↔ açıklama malzemesi
+- **Sınanabilir bilgi** (sayı, doz, ilaç, endikasyon, kontrendikasyon, yan etki, sınıflama, mekanizma iddiası, tanı/tedavi adımı,
+  sıklık) YALNIZ kaynaktan: slayt, görsel, hoca sesi, öğrenci notu, verilen çıkmış. Kaynakta yoksa yazılmaz (kural 4).
+- **Açıklama malzemesi** serbesttir ve beklenir: terimin gündelik anlamı, kaynaktaki bilgiyi anlaşılır kılan bir-iki cümlelik
+  temel ön bilgi ("folik asit hücrenin yapı taşlarını yapmak için gereken bir vitamindir"), benzetme, mantık bağı, vaka öyküsü
+  (yaş, cinsiyet, yakınma). Koşul: ders kitabı düzeyinde tartışmasız, kaynakla çelişmez, yeni sınanabilir iddia taşımaz, kısa.
+  Vakadaki laboratuvar değeri, doz, tanı ölçütü yine kaynaktan gelir. Emin olunmayan açıklama yazılmaz, yazar notuna düşülür.
+- Denetçi açıklama malzemesini "kaynakta yok" diye değil yalnız yanlışsa / çelişiyorsa / sınanabilir iddia taşıyorsa bulgular.
+
+- Kaynağın kesinlik derecesini koru. Birlikte görülmeyi nedene, riski yasağa, sık kullanımı ilk seçime dönüştürme.
+  Bağ açık değilse iki olguyu ayrı anlat. Sayı, birim, yön, olumsuzluk, hasta grubu ve istisnayı birlikte koru.
 
 ## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
-Çizim, çapa, lazer, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK.
+Canlı çizim (lazer/panel), çapa, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK
+(yalnız kullanıcı açıkça isterse; istenmediyse raporda "atlandı — klinik mod"). Alternatif PDF'in özgün çizimleri bu yasağın dışındadır (`docs/ALT_PDF.md` §4).
 Yazar JSON, kimlik, slayt çapası, okunuş yazmaz — bunları betik yapar (`klinik.py birlestir`). Ajan girdisi tek dosyadır
-(`klinik/parca_NN.girdi.md` + kısa yazar kopyası `docs/KLINIK_YAZAR.md`; bu belge yazara verilmez, §2–§4/§8 değişince yazar kopyası da güncellenir); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
-her bilgi slayttan, görselden, öğrenci notundan/hoca sesinden ya da verilen çıkmış sorudan gelir. Klinik eksende kaynakta
+(`klinik/parca_NN.girdi.md` + kısa yazar kopyası `docs/KLINIK_YAZAR.md`; bu belge yazara verilmez, §1b–§4/§8 değişince yazar kopyası da güncellenir; ikisi çelişirse bu belge geçerlidir ve çelişki hata kaydıdır); ham PDF, V1 anlatımı, başka belge okunmaz. Kaynak dışı tıbbi bilgi YOK (kural 4):
+sınır §2b'de (sınanabilir bilgi yalnız kaynaktan; açıklama malzemesi serbest). Klinik eksende kaynakta
 yazmayan çıkarım yapılmaz; kaynaktaki bilgi klinik dile çevrilir ("kıkırdak hasarı yapar" → "bu yüzden çocukta ve gebede
 seçilmez").
 
@@ -32,7 +53,7 @@ seçilmez").
 4. **Vaka paragrafı (her parçada ≥1, `## S: <en ilgili sayfa> vaka`):** kısa hasta öyküsü (yaş, cinsiyet, yakınma, ek durum)
    → soru ("hangi ilacı seçersin / hangisini vermezsin?") → cevap → neden (ve en çok karıştırılan seçenek neden yanlış).
    Vaka bilgisi kaynaktaki endikasyon/kontrendikasyon/yan etkiden kurulur.
-5. **Çıkmış paragrafı (`## S: <sayfa> cikmis`):** parça girdisindeki ilgili çıkmışlardan konuyu en iyi öğretenler sesli
+5. **Çıkmış paragrafı (`## S: <sayfa> cikmis <id,…>`):** parça girdisindeki her tekil çıkmış bir kez (konu dışıysa atlanır) sesli
    anlatılır, **okunmaz** (H802, kullanıcı kararı 2026-12-09): soru kökü ve şıklar söylenmez; öğretmen/doktor gibi
    **sınavın neyi yokladığı → çözmek için ne bilmek gerektiği → nedeni (mekanizma) → en çok karıştırılan nokta** anlatılır
    ("Sınavda sülfonamidin yenidoğanda neden verilmediği soruldu. Bunu çözmek için bilmen gereken: …, çünkü …").
@@ -42,7 +63,7 @@ seçilmez").
    çıkmışta `[ç:]` konmaz (H96).
 6. **Giriş/son tekrar:** ilk parça 3–6 cümlelik yol haritası (dersin ilaç grupları ve klinik önemi); son parça `# B: Son tekrar`
    bölümünde en kritik 8–15 klinik bilgiyi kısa cümlelerle toplar (yeni bilgi yok).
-7. **Dil ve imla:** sade, saygılı öğretmen dili, "sen" hitabı. Türkçe imla (TDK), ilaç adı Türkçe yazımla (siprofloksasin,
+7. **Dil ve imla:** sade, saygılı, **samimi bir doktor/öğretmen** dili, "sen" hitabı; robotik, madde okur gibi anlatım YOK (§3.11). Türkçe imla (TDK), ilaç adı Türkçe yazımla (siprofloksasin,
    sülfametoksazol). Rakam, yüzde, Yunan harfi, parantez yazılabilir — betik okunuşa çevirir; ama kesir/oran ("5:1"), birim
    ("mg/kg"), aralık sözle yazılır ("beşe bir oranında", "kilogram başına miligram"). Kısaltma ilk geçtiğinde açık adıyla;
    sesli metinde mümkünse açık ad. Kısaltma hep standart yazımıyla yazılır (UDP, ALT); okunuşunu yazar yazmaz, betik
@@ -60,9 +81,12 @@ seçilmez").
    tablo, alarm bulgusu); en çok neyle karışır ve nasıl ayırırsın; hangi test ne zaman, neden (ilk test / kesin tanı); tedavide
    ilk seçim, ne zaman neyi vermezsin; komplikasyon ve acil durum; sınavda tuzak. Vaka: hasta öyküsü → "tanın ne / ilk ne
    yaparsın / hangi tetkik?" → cevap → neden. Sınırlama yok, ama her bilgi dersin içinde **bir kez** anlatılır.
+8b. **Öteki branşlar** (patoloji, mikrobiyoloji, fizyoloji, biyokimya, halk sağlığı, cerrahi…): her bilgi kaynağın izin verdiği kadar hastaya bağlanır — bu bulgu/mekanizma hastada neye yol açar, hangi belirti, laboratuvar ya da görüntüyle karşına çıkar, neyle karışır ve nasıl ayrılır, tanıda/tedavide ne işe yarar. Etken için: kimde, nasıl bulaşır, tipik tablo, tanı, tedavi, korunma. Kaynakta klinik karşılığı olmayan temel bilgi sade anlatılır; klinik bağ UYDURULMAZ. Vaka yine kaynaktaki bilgiden kurulur (kullanıcı kararı 2026-12-14).
 9. **Kendi içinde tekrar YOK (kullanıcı kararı 2026-12-09):** önceki parçada anlatılan bilgi yeniden anlatılmaz, yalnız bir
    cümleyle bağlanır ("az önce gördüğümüz portal hipertansiyon burada da…"). Sayfa dizini (`icindekiler.md`) hangi bilginin
-   hangi parçada olduğunu gösterir. Kapı ≥%80 ortak köklü cümleyi `[tekrar]` HATA sayar ("Son tekrar" bölümü hariç).
+   hangi parçada olduğunu gösterir. Kapı ≥%80 ortak köklü cümleyi `[tekrar]` HATA sayar. **Öğretim amaçlı yineleme tekrar
+   DEĞİLDİR** ve ölçülmez: "Son tekrar" bölümü, vaka ve çıkmış paragrafları (bilgiyi uygulatır), "Kısacası/Tuzak/İpucu/Hatırla"
+   cümleleri. Yazar bunlarda bilgiyi yeniden söylemekten kaçınmak için cümleyi eğip bükmez.
 10. **Hoca sesi ve öğrenci notu:** girdide "Hocanın bu sayfalarda söyledikleri" dökümü ve "ÖĞRENCİ NOTU" görseli (slayta
    derste elle yazılan ekler) varsa ikisi de anlatıma işlenir: hocanın örneği, açıklaması, "sınavda sorarım" uyarısı;
    notun eklediği bilgi. Döküm konuşma dilidir — bilgiyi al, sözü kopyalama; anlaşılmayan yeri yazma. "Hoca vurguladı" yalnız
@@ -82,6 +106,11 @@ seçilmez").
    tablosu ilaç ilaç değil eksen eksen anlatılır (her hücre yine anlatılır). Betik ölçüsü `kapi_rapor.json` `yon`
    (harita, toparlama ≥%80 bölüm; mekanizma bağı ≥%50) yalnız UYARI. Taban (2026-12-12, eski dersler): harita/toparlama
    ≈0, bağ %14–43. Önce TEK derste dinletilir (§8).
+
+13. **Dinleyerek çözme:** Her yeni kavramda öğrencinin takılacağı noktayı seç. Somut bir sorudan açıklamaya geç,
+   sonra ayrımı vakada kullandır. Yanıtı gerekçelendiren bulguyu adlandır. Görselde nesneyi, değişimi ve anlamını
+   ekranı görmeyen de izleyebilsin. Aynı açılışı harita ve parça girişi için iki kez yazma.
+   Yazarken her sayfayı kendi girdisiyle karşılaştır (§2b). Ayrı plan, kontrol çıktısı veya ek tur üretme.
 
 ## 4. Yazar çıktı biçimi (`klinik/parca_NN.md`)
 ```
@@ -105,7 +134,7 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 - Öğrenci notu (slayt çıktısına pembe kalemle yazılmış PDF): `klinik/ogrenci_not/not_sNN.png` yalnız mürekkepli sayfalar
   (renk sayımı; tam not PDF'i yazara okutulmaz — token).
 
-## 4c. Dış ajan sürümü (Codex, ChatGPT, Luna… — AGENTS 24, H826/H827)
+## 4c. Dış ajan sürümü (ChatGPT, Luna… — AGENTS 24, H826/H827)
 Ders yerine `<k>-ag-<etiket>` yazılır (`klinik.py hazirla k3-01-ag-luna`). Kaynak, görsel atomları, çıkmış ve cümle kimlikleri
 tabandan (`k3-01`) gelir; çıktı `meds_temp/ogrenci_ders/<k>-ag-<etiket>/klinik/`, yayın anahtarı `<k>-ag-<etiket>`
 (`-klinik` sürümüne yazılmaz, `yalniz-yonetici` doğar). Taban klasörü kopyalanmaz. `klinik.py istem` talimat + girdiyi tek
@@ -119,15 +148,21 @@ Ajan sürümünde ek UYARI: Ateşman < 70. Ajanın okuduğu tek belge: `docs/DIS
 | K1 | yazım | parça başına 1 `icerik-yazar` ajanı (paralel, Sonnet; tur tavanı 12) | `parca_NN.md` | — |
 | K2 | birleştirme | betik | `klinik.py birlestir <k>` → `konusma_v2.json` (okunuş, çapa, kimlik) | — |
 | K3 | kapı | betik | `klinik.py kapi <k>` | 0 HATA |
-| K4 | onarım | yalnız hatalı cümleler, YENİ kısa `icerik-yazar` (kapıyı ana oturum koşar) | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
-| K5 | denetçi | ders başına 1 `icerik-denetci` ajanı (tur tavanı 20; `konusma_metni.md` okur, JSON değil) | tıbbi doğruluk + kaynak + vaka mantığı + öğreticilik (§3.11: kopuk madde dizisi, eksik ilaç zinciri/ayırt paragrafı; yalnız en kötü ≤5 yer); bulgu → K4 | GEÇER |
-| K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` | 0 HATA |
-| K7 | canlı | betik | commit (`--only`) + `dagit.sh --sessiz` + Oracle `dersler.json` kaydı + `cumle_zaman isaret kelime_zaman klip_zaman v2 ses/<key>` rsync + Oracle `kayit.json`a ses kaydı (yoksa "sesi henüz yok", dagit taşımaz, H790) | 200 |
+| K4 | onarım | yalnız hatalı cümleler, YENİ kısa `icerik-yazar`; tek girdi `klinik/onarim.md` (kapı ya da `klinik.py denetim` yazar: dosya + satır + iş, H832/H838) | `parca_NN.md` düzelt → K2–K3 | 0 HATA |
+| K5 | metin denetimi | ders başına 1 `icerik-denetci` (yazar olmayan); tek girdi `klinik/denetim_girdi.md` (kapı 0 HATA'da yazar: görev, kapsam adayları, yazar notları, kimlikli metin) + `kaynak.md` | `denetim.json` (`karar`, `metin` sürümü, her kapsam adayına karar, kanıtlı bulgular) → `klinik.py denetim <k>`; KALIR → K4 → K3 → K5 | GEÇER |
+| K5b | alternatif PDF | K1 yazarı ya da ayrı ajan (PDF'i AJAN tasarlar; betik yalnız denetler); denetimden GEÇMİŞ metinden kurulur | `alt_pdf.py hazirla` → ajan `alt_pdf/modern.pdf` → `alt_pdf.py kapi` (`docs/ALT_PDF.md`) | 0 HATA |
+| K5c | PDF denetimi | 1 kısa `icerik-denetci`; tek girdi `alt_pdf/denetim_girdi.md` | `alt_pdf/denetim.json` (`karar`, `pdf` sürümü) | GEÇER |
+| K6 | yayın + ses | betik | `klinik.py yayinla <k> [--yerel]` (ön koşul: kapı 0 HATA + denetim GEÇER, ikisi de bu metin sürümü için) → EMA GPU (§6) → cümle/kelime zamanı → `pdf_isaret --zorla` → `takip_kapisi` → `alt_pdf.py isaret` (ön koşul: PDF kapısı + PDF denetimi) | 0 HATA |
+| K7 | canlı | betik | `canli.py <k>` (kuru) → `--uygula`: rsync + Oracle `dersler.json`/`kayit.json` kaydı + doğrulama (H790, H831). Commit ve `dagit.sh --sessiz` yalnız kullanıcı söylerse | TAMAM |
+
+Sıra bağlayıcıdır: metin denetimden geçmeden PDF kurulmaz (PDF yanlış metni çoğaltır); metin değişirse `metin` sürümü tutmaz,
+kapı raporu ve denetim kendiliğinden bayatlar, `yayinla` durur. Bu kuraldan önce yayımlanmış dersin yeniden yayını yalnız UYARI alır.
 
 Kapı (`klinik.py kapi`): anlatım kapısı sınırsız kipte (`MEDS_METIN_MAX_W` yüksek, `MEDS_CAPA_BOS_TAVAN=1.0`; imla, okunuş,
 üslup, yineleme aynen) + kapsam (her sayfa anlatıldı ya da gerekçeyle atlandı) + doğrulanmış çıkmışların hepsi işaretli +
-yalnız doğrulanmış `[ç:]` + parça başına ≥1 vaka + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA) + `[ic_not]` (iç
-süreç/doğrulama dili öğrenci metninde, H826). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
+yalnız doğrulanmış `[ç:]` + HER parçada ≥1 vaka + `Son tekrar` bölümü + cümle ≤ 22 kelime + Ateşman ≥ 50 (bölüm < 40 HATA) + `[ic_not]` (iç
+süreç/doğrulama dili öğrenci metninde, H826). Satır düzeyi kapsam (`kapsam_satir`: kökleri derste geçmeyen kaynak satırı; dolu
+`atla` sayfası) UYARI'dır ama denetçi her adaya karar yazmak zorundadır; "eksik" varken denetim GEÇER olamaz (H838). Rapor `klinik/kapi_rapor.json` (`uyari`, `cikmis_anlatilmayan` alanlarıyla; ajan
 konsolu değil bunu okur). Kalıp açılış (aynı üç sözcükle ≥5 cümle) UYARI. Akış ölçüsü (§3.11, betik, token yok, yalnız UYARI): soru/bağlaç/ipucu oranı + cümle uzunluğu
 sapması → `kapi_rapor.json` `akis`; UYARI K4'ü tetiklemez (yeniden yazım turu açılmaz), yalnız sonraki dersin kural ayarına girer.
 
@@ -154,10 +189,11 @@ ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
 - İnce ajan (H806): yazar/denetçi `.claude/agents/icerik-yazar|icerik-denetci` türüyle başlatılır (genel ajan ~64k token sabit
   bağlam taşır; klinik yazarda harcamanın %64'üydü). Ajan kapı koşmaz; kapı → hatalı cümle listesi → yeni kısa ajan.
 - Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim (H802: onaysız 11 dersin metni ve sesi yenilendi).
-- Görsel süzgeci (2026-12-12): yazı şeridi (en/boy > 4 ya da boy < 130 px), smask ve şablon görseli yazara gitmez; PNG 512 px.
+- Görsel süzgeci (2026-12-12): yazı şeridi (en/boy > 4 ya da boy < 130 px), smask ve şablon görseli yazara gitmez; PNG 512 px (metni < 30 kelime olan sayfada 1024 px: bilgi görselin içindedir, H838).
   k3-05 30 → 16, k3-06 26 → 6 görsel sayfa. Slayttaki renkli vurgu pdftotext'te kaybolur (bilinen sınır).
 - Tur ölçümü: K1/K4 bitince her ajanın tur sayısı `olcum.py bitir … --tur <en çok> --not "turlar: 2,3,…"`; >3 turlu parça
   brif/girdi sorunu sayılır, nedeni sonraki derse işlenir.
+- Okunuş tek kaynaktan (H828): `birlestir` sayı/birim/kesir/sıra sayısı/iyon okunuşunu `ses_ortak/fonetik_on`'dan alır, yerel kural yalnız kalanı çevirir; hatta özel sayı kuralı yazılmaz. `hazirla` girdide boş satır yığınını ve yinelenen alt bilgiyi atar, tablo sütun hizasını korur.
 - Bilinmeyen kısaltma kapıda HATA verirse `src/data/kisaltma_sozluk.json`'a okunuşu eklenir (yazar değil, ana oturum).
 
 ## 8b. İlk koşu ölçümü (2026-12-09, k3-05/06/31)
@@ -171,5 +207,6 @@ Yazım duvar saati ~2,5 dk (paralel). Eski tam hatla karşılaştırma: ders ba�
 ## 9. Yol haritası
 - Kurul 3 farmakoloji (k3-05, k3-06, k3-31) ilk klinik sürüm 2026-12-09.
 - Sonraki: Kurul 2 farmakoloji dersleri (yalnız kullanıcı isterse); öğrenci notu / hoca sesi geldiğinde parça girdisine eklenir.
+- 2026-12-14: kapsam tüm derslere genişledi (§3.8b); alternatif PDF aşaması K5b eklendi. İlk modern PDF TEK derste üretilip kullanıcıya gösterilir (§8), eşikler o derste ayarlanır.
 - Ölçüm defteri (`meds_temp/hat_olcum/asamalar.jsonl`) her derste K1/K4/K5 token ve hata sayısıyla doldurulur; K4 turu
   0'a inene dek kurallar §3/§8'e işlenir.

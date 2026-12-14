@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Farmakoloji KLİNİK MOD sesli ders hattı (kullanıcı kararı 2026-12-09) — tek giriş, LLM çağırmaz.
+"""KLİNİK MOD (tüm dersler, AGENTS 33; alternatif PDF: alt_pdf.py) sesli ders hattı (kullanıcı kararı 2026-12-09) — tek giriş, LLM çağırmaz.
 
 Klinik mod, bir farmakoloji dersinin `<tam anahtar>-klinik` sürümüdür: süre/kelime sınırı yok, PDF'teki her metin, tablo ve
 görsel eksiksiz, "ilkokul çocuğuna anlatır gibi" anlatılır; her ilaç klinik eksenlerle (en uygun klinik tablo, kullanılamayacağı
@@ -9,7 +9,10 @@ vaka sorusu ve ilgili çıkmış sorularla biter. Çizim/çapa/ara soru/örnek s
   klinik.py hazirla  <k3-05>   → meds_temp/ogrenci_ders/<k>/klinik/: parca_NN.girdi.md (sayfa metni + görsel + çıkmış), plan.json
   klinik.py birlestir <k3-05>  → yazar çıktıları (parca_NN.md) → klinik/konusma_v2.json (okunuş/rakam/çapa/kimlik BETİKLE)
   klinik.py kapi     <k3-05>   → anlatım kapısı (sınırsız kip) + kapsam + çıkmış + vaka + okunabilirlik (Ateşman) — 0 HATA
-  klinik.py yayinla  <k3-05> [--yerel]  → sesli_yayinla.py --key <tam>-klinik (EMA işi kuyruğa girer)
+                                 HATA varsa klinik/onarim.md: her hatalı cümlenin parça dosyası + satırı + yapılacak iş (onarım ajanının tek girdisi)
+                                 0 HATA'da klinik/denetim_girdi.md: denetçinin TEK girdisi (kimlikli metin + kapsam adayları + yazar notları)
+  klinik.py denetim  <k3-05>   → denetçinin denetim.json'unu doğrular (şema, metin sürümü); KALIR ise bulguları onarim.md'ye döker
+  klinik.py yayinla  <k3-05> [--yerel]  → ön koşul: kapı 0 HATA + denetim GEÇER (ikisi de bu metin için); sesli_yayinla.py --key <tam>-klinik (EMA işi kuyruğa girer)
   klinik.py istem    <k3-05> [n]  → parca_NN.istem.md: yazar talimatı + girdi TEK dosyada (ChatGPT'ye yapıştırmak / Codex'e vermek için)
 
 Dış ajan sürümü (AGENTS kural 24, H826/H827): ders yerine `<k3-05>-ag-<etiket>` yazılır (örn. k3-01-ag-luna). Kaynak, çıkmış ve
@@ -32,7 +35,7 @@ if str(_d) not in _sys.path:
     _sys.path.append(str(_d))
 import kok as _kok  # noqa: E402
 
-import argparse, collections, json, os, re, subprocess, sys
+import argparse, collections, hashlib, json, os, re, subprocess, sys
 from pathlib import Path
 
 MEDS = _kok.MEDS
@@ -61,8 +64,15 @@ def etiket(k: str) -> str:
     return m.group(2) if m else ""
 
 
+# MEDS_KLINIK_SURUM=astra çalışma dizinini ve yayın anahtarını ayırır.
+# Kapı, birleştirme, denetim, yayın, ses ve canlı adımları aynı kalır; yalnız yazım ve denetçi çağrısı değişir.
+SURUM = os.environ.get("MEDS_KLINIK_SURUM", "")
+if SURUM not in {"", "klinik", "astra"}:
+    sys.exit("Bilinmeyen MEDS_KLINIK_SURUM, çalışma ve yayın yapılmadı.")
+
+
 def kd(k: str) -> Path:
-    return OGR / k / "klinik"
+    return OGR / k / (SURUM if SURUM == "astra" else "klinik")
 
 
 def kaynak(k: str) -> Path:
@@ -72,7 +82,7 @@ def kaynak(k: str) -> Path:
 
 def tam_anahtar(k: str) -> dict:
     for x in json.loads((MEDS / "data/sesli_anlatim/dersler.json").read_text(encoding="utf-8")):
-        if x["key"].startswith(taban(k) + "-") and not re.search(r"-(v[23]|oz|klinik)$|-ag-", x["key"]):
+        if x["key"].startswith(taban(k) + "-") and not re.search(r"-(v[23]|oz|klinik|astra)$|-ag-", x["key"]):
             return x
     for m in (kd(k) / "meta.json", kd(taban(k)) / "meta.json"):   # V1'i olmayan ders (yalnız klinik, ör. k3-09): key/no/baslik/deck/pdf elle
         if m.exists():
@@ -103,12 +113,12 @@ def _kokler(t: str) -> set[str]:
     return {w[:5] for w in re.findall(r"[a-zçğıöşü]{5,}", t.lower().replace("İ", "i").replace("I", "ı"))}
 
 
-def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> dict[int, str]:
+def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> tuple[dict[int, str], dict]:
     """Hoca dökümü (klinik/hoca.json, faster-whisper segmentleri) ~120 kelimelik pencerelere bölünür; her pencere slayt
     kökleriyle en çok örtüştüğü parçaya gider (≥4 ortak kök). Parça başına en çok `ust` kelime, zaman sırasıyla."""
     f = K / "hoca.json"
     if not f.exists():
-        return {}
+        return {}, {}
     seg = [x["metin"].strip() for x in json.loads(f.read_text(encoding="utf-8")).get("segmentler", [])]
     seg = [x for x in seg if len(x.split()) > 2 and not re.match(r"(MÜZİK|İzlediğiniz için)", x)]
     pen, cur = [], []
@@ -120,13 +130,18 @@ def _hoca_dagit(K: Path, sayf: dict, parca: list, ust: int = 1400) -> dict[int, 
         pen.append(" ".join(cur))
     pk = [_kokler(" ".join(sayf[s] for s in ss)) for ss in parca]
     out: dict[int, list[str]] = collections.defaultdict(list)
+    olcu = {"kelime": sum(len(p.split()) for p in pen), "eslesmeyen": 0, "tavan": 0}   # yazara gitmeyen hoca sözü (kelime)
     for p in pen:
         kk = _kokler(p)
         sk = [len(kk & x) for x in pk]
         i = max(range(len(pk)), key=lambda j: sk[j])
-        if sk[i] >= 4 and sum(len(y.split()) for y in out[i]) < ust:
+        if sk[i] < 4:
+            olcu["eslesmeyen"] += len(p.split())
+        elif sum(len(y.split()) for y in out[i]) >= ust:
+            olcu["tavan"] += len(p.split())
+        else:
             out[i].append(p)
-    return {i: "\n".join(v) for i, v in out.items()}
+    return {i: "\n".join(v) for i, v in out.items()}, olcu
 
 
 # H824: aynı çıkmış bankada farklı kimlik/yıl/biçimde birden çok kez bulunur → tek "küme" sayılır
@@ -212,6 +227,30 @@ def _ilgili_cikmis(metin: str, dogrulanmis: set[str], n: int = 40) -> list[dict]
     return out
 
 
+def _sik(sayf: dict[int, str]) -> dict[int, str]:
+    """Yazar girdisi için sayfa metnini sıkıştırır (bilgi kaybı yok, H828): pdftotext -layout çıktısındaki boş satır yığınları
+    teke iner, sayfaların yarısından çoğunda yinelenen alt/üst
+    bilgi satırı ("DERS ADI / Dr. …   17") atılır. Çapa ve takip `sayfalar.json`'ın özgün satırlarını kullanmayı sürdürür."""
+    def anahtar(l: str) -> str:
+        return re.sub(r"\d+", "", " ".join(l.split())).strip().lower()
+    say = collections.Counter(a for t in sayf.values() for a in {anahtar(l) for l in t.split("\n")} if len(a) >= 8)
+    yinelenen = {a for a, n in say.items() if len(sayf) >= 6 and n > len(sayf) / 2}
+    out = {}
+    for s, t in sayf.items():
+        L = []
+        for l in t.split("\n"):
+            l = l.rstrip()   # satır içi boşluk KORUNUR: tablo sütun hizası yazarın hücreyi doğru sütuna bağlamasının tek ipucu
+            if not l.strip():
+                if L and L[-1]:
+                    L.append("")
+                continue
+            if anahtar(l) in yinelenen:
+                continue
+            L.append(l)
+        out[s] = "\n".join(L).strip()
+    return out
+
+
 def hazirla(k: str) -> None:
     D = kaynak(k)
     if not (D / "sayfalar.json").exists():
@@ -237,7 +276,8 @@ def hazirla(k: str) -> None:
     for s in sorted(gsay):
         png = K / "gorsel" / f"s{s:02d}"
         if not Path(str(png) + ".png").exists():
-            subprocess.run(["pdftoppm", "-scale-to", "512", "-png", "-singlefile", "-f", str(s), "-l", str(s), str(D / "orijinal.pdf"), str(png)],
+            # metni az sayfada bilgi görselin içindedir (resim tablo/şema): 512 px'te okunmaz → 1024
+            subprocess.run(["pdftoppm", "-scale-to", "1024" if len(sayf[s].split()) < 30 else "512", "-png", "-singlefile", "-f", str(s), "-l", str(s), str(D / "orijinal.pdf"), str(png)],
                            capture_output=True, timeout=60)
     tum = "\n".join(sayf.values())
     cik = _ilgili_cikmis(tum, dog)
@@ -254,7 +294,7 @@ def hazirla(k: str) -> None:
     if len(parca) > 1 and sum(len(sayf[x].split()) for x in parca[-1]) < 150:
         son = parca.pop()
         parca[-1] = parca[-1] + son
-    hoca = _hoca_dagit(K, sayf, parca)
+    hoca, hoca_olcu = _hoca_dagit(K, sayf, parca)
     notlar = sorted(int(f.stem[5:]) for f in (K / "ogrenci_not").glob("not_s*.png"))
     # çıkmışı en çok terim örtüşen parçaya ata
     def ort(q, ss):
@@ -264,6 +304,7 @@ def hazirla(k: str) -> None:
     for q in cik:
         en = max(range(len(parca)), key=lambda i: ort(q, parca[i]))
         pc[en].append(q)
+    sik = _sik(sayf)
     icindekiler = "\n".join(f"- s{s}: {' '.join(sayf[s].split())[:90]}" for s in sorted(sayf))
     (K / "icindekiler.md").write_text(f"# {v1['baslik']} — sayfa dizini (bağlam; tekrar anlatma)\n{icindekiler}\n", encoding="utf-8")
     for i, ss in enumerate(parca, 1):
@@ -273,14 +314,14 @@ def hazirla(k: str) -> None:
              ""]
         for s in ss:
             L.append(f"## Sayfa {s}")
-            L.append(sayf[s].strip() or "(metin yok)")
+            L.append(sik[s] or "(metin yok)")
             if gor_atom.get(s):
                 L.append("Görsel içerik (değerlendirmede görüntüden okundu):")
                 L += [f"  - {x}" for x in gor_atom[s]]
             if s in gsay:
-                L.append(f"GÖRSEL VAR → Read ile bak ve içindeki bilgiyi anlat: {K}/gorsel/s{s:02d}.png")
+                L.append(f"GÖRSEL VAR → dosyayı aç, içindeki bilgiyi anlat: {K}/gorsel/s{s:02d}.png")
             if s in notlar:
-                L.append(f"ÖĞRENCİ NOTU (derste slayta elle yazılan pembe ekler) → Read: {K}/ogrenci_not/not_s{s:02d}.png")
+                L.append(f"ÖĞRENCİ NOTU (derste slayta elle yazılan pembe ekler) → dosyayı aç: {K}/ogrenci_not/not_s{s:02d}.png")
             L.append("")
         if hoca.get(i - 1):
             L.append("## Hocanın bu sayfalarda derste söyledikleri (ses dökümü; konuşma dili, yazım hatası olabilir)")
@@ -301,14 +342,22 @@ def hazirla(k: str) -> None:
                 if a.get("tuzak"):
                     L.append(f"  Tuzak: {a['tuzak']}")
         (K / f"parca_{i:02d}.girdi.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    # denetçinin tek kaynak dosyası (H831): önceden oturumlar elle derliyordu, hazırlıkta yoksa K5 duruyordu
+    # H840: kapı (konusma_v2.kaynak_sayfa/kaynak_metin) sayfayı "=== SAYFA N ===" damgasından okur; damgasız dosyada her paragraf
+    # "sayfa N kaynakta yok" HATA'sı alıyordu. "## Sayfa N" başlığı denetçi için kalır, damga hemen önüne eklenir.
+    km = "\n".join((K / f"parca_{i:02d}.girdi.md").read_text(encoding="utf-8").split("\n", 3)[3] for i in range(1, len(parca) + 1))
+    (K / "kaynak.md").write_text(re.sub(r"^## Sayfa (\d+)\s*$", r"=== SAYFA \1 ===\n## Sayfa \1", km, flags=re.M), encoding="utf-8")
     plan = {"ders": taban(k), "baslik": v1["baslik"], "parcalar": parca, "dogrulanmis_cikmis": sorted(dog),
-            "gorsel_sayfa": sorted(gsay), "ilgili_cikmis": len(cik),
+            "gorsel_sayfa": sorted(gsay), "ilgili_cikmis": len(cik), "hoca": hoca_olcu,
             # H824: doğrulanmış kimlik → küme temsilcisi; kümeden bir kimlik işaretlenmesi yeter, ikinci kez anlatılmaz
             "cikmis_kume": {i: q["id"] for q in cik for i in [q["id"]] + q["kopyalar"] if i in dog},
             # H824: parçaya verilen her tekil çıkmış (temsilci → kopyalar); kapı kapsamı ve tekrarı buradan sayar
             "cikmis_kumeleri": {q["id"]: q["kopyalar"] for q in cik}}
     (K / "plan.json").write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{k}: {len(sayf)} sayfa → {len(parca)} parça, görsel sayfa {len(gsay)}, çıkmış {len(cik)} (doğrulanmış {len(dog)})")
+    if hoca_olcu.get("tavan"):   # parça tavanına takılan hoca sözü kaynak kaybıdır: sessiz geçilmez
+        print(f"[hoca] UYARI: hoca dökümünün {hoca_olcu['tavan']} kelimesi parça tavanına ({1400}) takıldı, yazara GİTMEDİ "
+              f"(toplam {hoca_olcu['kelime']}; slaytla eşleşmeyen {hoca_olcu['eslesmeyen']})")
 
 
 # ---------------------------------------------------------------- okunuş normalizasyonu (betik; yazara bırakılmaz)
@@ -349,10 +398,27 @@ SIMGE = {"%": "yüzde ", "≥": " büyük eşit ", "≤": " küçük eşit ", "�
          "×": " çarpı ", "≈": " yaklaşık "}
 
 
+def _fonetik(s: str) -> str:
+    """Sayı + birim, tansiyon, kesir, oran, sıra sayısı, iyon okunuşu ortak ses katmanından (ses_ortak/fonetik_on, H818).
+    Aşağıdaki yerel kurallar bu bağlamı siliyordu: "12.000/mm³" → "on iki.sıfır mm³", "8. hafta" → "sekiz. hafta" (H828)."""
+    try:
+        sys.path.insert(0, str(MEDS / "scripts/uretim/ses_ortak"))
+        import fonetik_on
+        return fonetik_on.uygula(s)
+    except Exception as e:   # kütüphane yoksa yerel kurallar yine çalışır; sessiz düşüş yok
+        print(f"[uyari] klinik.normalle: fonetik ön katman yüklenemedi ({e})", file=sys.stderr)
+        return s
+
+
 def normalle(s: str) -> str:
     s = re.sub(r"\[ç:[^\]]+\]", "", s)
+    s = _fonetik(s)
+    s = re.sub(r"(?<=\d)\.(?=\d{3}(?!\d))", "", s)            # kalan binlik nokta: 12.000 → 12000
+    s = re.sub(r"(?<=\d)\.(?=\d)", ",", s)                    # kalan ondalık nokta: 1.5 → 1,5 ("bir.beş" olmaz)
+    s = re.sub(r"(\d)\s*\^\s*(\d)", r"\1 üzeri \2", s)        # 10^5 → "on üzeri beş"
     s = re.sub(r"(?<=[A-Za-zÇĞİÖŞÜçğıöşü])(?=\d)", " ", s)    # Stx1 → "Stx bir" (bitişik okunuş "Stxbir" olmaz)
-    s = re.sub(r"(?<=\w)/(?=\w)", " ", s)                     # A/E lezyonu → "A E" (eğik çizgi okunmaz)
+    s = re.sub(r"(?<=\d)(?=[A-Za-zÇĞİÖŞÜçğıöşü])", " ", s)    # Ty21a → "Ty yirmi bir a" ("yirmi bira" olmaz, H828)
+    s = re.sub(r"(?<=\w)[/:](?=\w)", " ", s)                  # A/E lezyonu, O157:H7 → ayrı sözcük (simge okunmaz)
     s = re.sub(r"\s*\(([^()]{1,80})\)", r", \1,", s)          # parantez okunmaz → virgüllü ara söz
     s = re.sub(r",\s*([.!?,;:])", r"\1", s)
     for a, b in YUNAN.items():
@@ -360,7 +426,12 @@ def normalle(s: str) -> str:
     s = re.sub(r"%\s*(\d+(?:,\d+)?)", r"yüzde \1", s)
     for a, b in SIMGE.items():
         s = s.replace(a, b)
-    s = re.sub(r"(\d+),(\d+)", lambda m: f"{sayi_yazi(int(m.group(1)))} virgül {sayi_yazi(int(m.group(2)))}", s)
+    # ondalıkta baştaki sıfır okunur: 0,05 → "sıfır virgül sıfır beş" ("sıfır virgül beş" = 0,5 olurdu, H828)
+    s = re.sub(r"(\d+),(\d+)", lambda m: f"{sayi_yazi(int(m.group(1)))} virgül "
+               + "sıfır " * (len(m.group(2)) - len(m.group(2).lstrip("0")) if int(m.group(2)) else len(m.group(2)) - 1)
+               + sayi_yazi(int(m.group(2))), s)
+    s = re.sub(r"\s*<\s*(?=\w)", " küçüktür ", s)             # fonetik katmanın bıraktığı (p<0,05) karşılaştırma imi
+    s = re.sub(r"\s*>\s*(?=\w)", " büyüktür ", s)
     s = re.sub(r"(\d+)\s*[-–]\s*(\d+)", lambda m: f"{m.group(1)} ile {m.group(2)}", s)
     s = re.sub(r"(\d+)'([a-zçğıöşü]+)", lambda m: _ek(sayi_yazi(int(m.group(1))), m.group(2)), s)
     s = re.sub(r"\d+", lambda m: sayi_yazi(int(m.group(0))), s)
@@ -393,11 +464,21 @@ def _cumleler(t: str) -> list[str]:
     t = t.replace("**", "")
     sys.path.insert(0, str(MEDS / "scripts"))
     from sik_aciklama import cumleler
-    return [c.strip() for c in cumleler(t) if c.strip()]
+    # H840: sıra sayısı noktası ("16. kromozom", "3. kuşak") cümle sonu değildir; küçük harfle süren rakam+nokta korunur
+    t = re.sub(r"(\d)\.\s+(?=[a-zçğıöşü])", "\\1\u2063SIRA\u2063 ", t)
+    return [c.strip().replace("\u2063SIRA\u2063", ".") for c in cumleler(t) if c.strip()]
+
+
+YAZAR_NOT = re.compile(r"(NOT|EKSİK GÖRSEL)\s*:", re.I)
+
+
+def _metin_sha(d: dict) -> str:
+    """Konuşma metninin sürümü: kapı raporu ve denetim bu değeri taşır; metin değişince ikisi de kendiliğinden bayatlar."""
+    return hashlib.sha1("\n".join(c["ses"] for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"]).encode("utf-8")).hexdigest()[:12]
 
 
 def yayin_anahtari(k: str, v1: dict) -> str:
-    return k if etiket(k) else v1["key"] + "-klinik"
+    return k if etiket(k) else v1["key"] + ("-" + SURUM if SURUM == "astra" else "-klinik")
 
 
 def birlestir(k: str) -> None:
@@ -410,15 +491,18 @@ def birlestir(k: str) -> None:
     d = {"surum": 2, "ders_id": taban(k), "anahtar": yayin_anahtari(k, v1), "baslik": plan["baslik"] + " · Klinik mod", "bolumler": []}
     atla = {}
     b = p = None
-    eksik = []
+    eksik = [f"parca_{i:02d}.md" for i in range(1, len(plan["parcalar"]) + 1) if not (K / f"parca_{i:02d}.md").exists()]
+    if eksik:   # yarım ders birleşip kapıya/denetçiye gitmesin
+        sys.exit(f"{k}: yazar çıktısı eksik: {', '.join(eksik)} — birleştirme yapılmadı")
+    notlar = []
     for i in range(1, len(plan["parcalar"]) + 1):
         f = K / f"parca_{i:02d}.md"
-        if not f.exists():
-            eksik.append(f.name); continue
-        for l in f.read_text(encoding="utf-8").splitlines():
+        for ln, l in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             l = l.strip()
             if not l:
                 continue
+            if YAZAR_NOT.match(l):   # araçsız modelin metne yazdığı not/eksik görsel bildirimi: öğrenciye okunmaz, denetçiye gider
+                notlar.append(f"parça {i} satır {ln}: {l}"); continue
             # Başlık düzeyi tolere edilir (k3-06'da yazar "## B:" yazdı → satır metin sanıldı, H795)
             if re.match(r"#+\s*B:", l):
                 b = {"baslik": re.sub(r"^#+\s*B:", "", l).strip(), "paragraflar": []}; d["bolumler"].append(b); p = None
@@ -439,16 +523,17 @@ def birlestir(k: str) -> None:
                 b["paragraflar"].append(p)
             elif p is not None:
                 ids = re.findall(r"\[ç:([^\]]+)\]", l)
-                for j, c in enumerate(_cumleler(l)):
+                # H840: "… resesiftir. [ç:id]" → bölücü işareti ayrı "cümle" yapıyordu; o boş cümle atlanınca kimlik kayboluyor,
+                # betik çıkmışı işaretsiz sanıp V1 uyarısını ekliyordu (aynı bilgi üç kez). Kimlik boş olmayan son cümleye gider.
+                CL = [c for c in _cumleler(l) if normalle(re.sub(r"\s*\[ç:[^\]]+\]", "", c).strip())]
+                for j, c in enumerate(CL):
                     ham = re.sub(r"\s*\[ç:[^\]]+\]", "", c).strip()
                     ses = normalle(ham)
-                    if not ses:
-                        continue
                     ekran = ham if len(ham.split()) <= 28 else " ".join(ham.split()[:24]).rstrip(",;:") + "."
                     cap = _capa(ham, satir.get(p["sayfa"], []))
                     c2 = {"ses": ses, "ekran": ekran, "duzey": 0, "vurgu": [], "slayt_adim": None,
-                          "cikmis": ids if (ids and j == len(_cumleler(l)) - 1) else [], "spot": None, "ogrenci": None, "hoca": None,
-                          "slayt": {"sayfa": p["sayfa"], "satir": cap} if cap else None}
+                          "cikmis": ids if (ids and j == len(CL) - 1) else [], "spot": None, "ogrenci": None, "hoca": None,
+                          "slayt": {"sayfa": p["sayfa"], "satir": cap} if cap else None, "_k": [i, ln]}
                     p["cumleler"].append(c2)
     for bb in d["bolumler"]:
         bb["paragraflar"] = [x for x in bb["paragraflar"] if x["cumleler"]]
@@ -459,11 +544,15 @@ def birlestir(k: str) -> None:
     sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
     import iskelet
     iskelet.numarala(d, "anlatim", taban(k))
+    # H832: cümle kimliği → yazar dosyası/satırı (onarım brifi için); yayın JSON'una girmez
+    yer = {c["id"]: c.pop("_k") for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] if "_k" in c}
+    (K / "konusma_kaynak.json").write_text(json.dumps(yer), encoding="utf-8")
     (K / "konusma_v2.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     (K / "atlanan.json").write_text(json.dumps(atla, ensure_ascii=False), encoding="utf-8")
+    (K / "yazar_not.json").write_text(json.dumps(notlar, ensure_ascii=False), encoding="utf-8")
     n = sum(len(p["cumleler"]) for b in d["bolumler"] for p in b["paragraflar"])
     w = sum(len(c["ses"].split()) for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"])
-    print(f"{k}: {len(d['bolumler'])} bölüm, {n} cümle, {w} kelime ≈ {w / 120:.0f} dk" + (f"  EKSİK PARÇA: {eksik}" if eksik else ""))
+    print(f"{k}: {len(d['bolumler'])} bölüm, {n} cümle, {w} kelime ≈ {w / 120:.0f} dk" + (f" · yazar notu {len(notlar)}" if notlar else ""))
 
 
 GENEL_CIKMIS = re.compile(r"^bu bilgi (çıkmış|geçmiş) sınav(da|larda) (sorulmuştur|soruldu)\.?$", re.I)
@@ -475,6 +564,11 @@ CIKMIS_USLUP = re.compile(r"\b[Bb]anka|\b[Şş]ık(?:k|lar|ta|ı)?\b|[Dd]oğru c
 
 
 YANLIS_SIK = re.compile(r"(?:^|(?<=[;:] ))[^;:]*? çıkmış sınavda yanlış şık olarak sorulmuştur")
+
+
+def _buyuk(t: str) -> str:
+    """Türkçe ilk harf büyütme (H840: Python upper() "iki" → "Iki" yapıyordu; EMA "ıkı" okur)."""
+    return ({"i": "İ", "ı": "I"}.get(t[:1]) or t[:1].upper()) + t[1:]
 
 
 def _yanlis_sik(t: str) -> str:
@@ -489,7 +583,7 @@ def _yanlis_sik(t: str) -> str:
     t = re.sub(r"[;,] (yanıt|cevap) hepsidir\.?$", ".", t, flags=re.I)   # şık okuma artığı
     if len(t.split()) > CUMLE_UST:   # uzun uyarıda genel önek atılır (rozet çıkmışı zaten gösterir)
         t = re.sub(r"^Bu bilgi (çıkmış|geçmiş) sınav\w* sorulmuştur:\s*", "", t)
-    return t[:1].upper() + t[1:]
+    return _buyuk(t)
 
 
 def _v1_uyari(k: str) -> dict[str, list[dict]]:
@@ -521,7 +615,7 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
                     ay = next((x for x in (";", ":") if x in t), None)
                     if len(t.split()) > CUMLE_UST - 6 and ay:   # uzun V1 uyarısı (normalle kelime ekleyebilir) iki cümle (H798)
                         a_, b_ = t.split(ay, 1)
-                        t = b_.strip()[:1].upper() + b_.strip()[1:]
+                        t = _buyuk(b_.strip())
                     t = _yanlis_sik(t)
                     c.update(ses=t, ekran=t, cikmis=list(ids))
                     if j:
@@ -545,7 +639,7 @@ def _cikmis_uyari(k: str, d: dict, plan: dict, satir: dict) -> None:
             ay = next((x for x in (";", ":") if x in us), None)
             if len(us.split()) > CUMLE_UST - 6 and ay:
                 a_, b_ = us.split(ay, 1)
-                bb = b_.strip()[:1].upper() + b_.strip()[1:]
+                bb = _buyuk(b_.strip())
                 # ":" öncesi genel önektir, atılır; ";" öncesi bilginin kendisidir, korunur (H802: "bu ayrım…" tek başına kalmaz)
                 ps = [bb] if ay == ":" else [a_.strip() + ".", bb]   # genel önek atılır: rozet zaten gösterir, yinelenince birleşip uzuyordu
             for j, t in enumerate(ps):
@@ -575,7 +669,8 @@ def _yineleme_coz(d: dict) -> None:
                         continue
                     if yeni and len(yeni[-1]["ses"].split()) + len(c["ses"].split()) <= 26:
                         o = yeni[-1]
-                        ek = {"İ": "i", "I": "ı"}.get(c["ses"][0], c["ses"][0].lower()) + c["ses"][1:]  # Türkçe küçük harf
+                        # Türkçe küçük harf; kısaltma (MEFV, CRP, IL-1) olduğu gibi kalır (H840: "mEFV geni" okunuşu bozuyordu)
+                        ek = c["ses"] if c["ses"][1:2].isupper() else {"İ": "i", "I": "ı"}.get(c["ses"][0], c["ses"][0].lower()) + c["ses"][1:]
                         o["ses"] = o["ses"].rstrip(".!? ") + ", " + ek
                         o["ekran"] = o["ses"] if len(o["ses"].split()) <= 28 else o["ekran"]
                         o["cikmis"] = (o.get("cikmis") or []) + (c.get("cikmis") or [])
@@ -613,6 +708,77 @@ def atesman(cumleler: list[str]) -> float:
     if not W:
         return 0.0
     return 198.825 - 40.175 * (sum(hece(w) for w in W) / len(W)) - 2.610 * (len(W) / len(cumleler))
+
+
+PED = re.compile(r"\s*(Kısacası|Özetle|Toparlarsak|Tuzak|İpucu)\b")
+URL = re.compile(r"https?://|www\.", re.I)
+
+
+def _kok4(t: str) -> set[str]:
+    return {w[:5] for w in re.findall(r"[a-zçğıöşü0-9]{4,}", t.lower().replace("İ", "i").replace("I", "ı"))}
+
+
+def _kapsam_satir(sayf: dict[int, str], d: dict, atla: dict) -> list[dict]:
+    """Satır düzeyi kapsam adayı (betik, token yok): kaynak satırının köklerinin yarısından azı dersin HİÇBİR yerinde geçmiyorsa
+    o satır büyük olasılıkla anlatılmamıştır. Sayfa düzeyi `[kapsam]` bunu göremez (sayfaya tek cümle yazmak yetiyordu).
+    Karar denetçinindir: liste `denetim_girdi.md` A bölümüne gider, her aday için var/eksik/bilgi değil yazılır."""
+    tum = _kok4(" ".join(c["ses"] + " " + c.get("ekran", "") for b in d["bolumler"] for p in b["paragraflar"] for c in p["cumleler"]))
+    out = []
+    for s, t in sorted(_sik(sayf).items()):
+        if str(s) in atla:
+            continue
+        for l in t.split("\n"):
+            kk = _kok4(l)
+            if len(kk) >= 3 and not URL.search(l) and len(kk & tum) / len(kk) < 0.5:
+                out.append({"s": s, "satir": " ".join(l.split())[:160]})
+    return out
+
+
+def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
+    """Denetçinin TEK girdisi (0 HATA'da yazılır): görev + çıktı şeması + kapsam adayları + dolu atlanan sayfalar + yazar notları +
+    cümle kimlikli metin. Önceden denetçi kimliksiz `konusma_metni.md` okuyordu: bulgu satıra bağlanamıyor, onarım elle kuruluyordu."""
+    K, e = kd(k), etiket(k)
+    f = K / "denetim_girdi.md"
+    if rapor["hata"]:
+        f.unlink(missing_ok=True)
+        return
+    cikti = K / (f"denetim_{e}.json" if e else "denetim.json")
+    sha = rapor["metin"]
+    L = [f"# Denetim girdisi — {k} · metin {sha}",
+         f"Oku: bu dosya + `{K}/kaynak.md` (ve orada yolu geçen PNG'ler). Başka dosya açma. Metni düzeltme; yalnız bulgu yaz.",
+         f"Çıktı (tek Write): `{cikti}`",
+         '`{"karar": "GEÇER|KALIR", "metin": "' + sha + '", "kapsam": [{"s": 12, "satir": "<ilk sözcükler>", "durum": "var|eksik|bilgi değil"}], '
+         '"bulgular": [{"katman": "kapsam|tibbi|kaynak|anlasilirlik|vaka|ogreticilik", "kimlik": "c0123", "sorun": "…", "kaynak": "s<no>: kaynaktaki söz", "oneri": "…"}]}`',
+         "KALIR için biri yeter: tıbbi yanlış · kaynakla çelişki · kaynakta olmayan SINANABİLİR bilgi · anlatılmamış kaynak bilgisi · yanlış/çok cevaplı vaka.",
+         "", "## Bak, bu sırayla",
+         "1. **Eksiksizlik.** `kaynak.md`'yi sayfa sayfa yürü: her satır, tablo hücresi, görseldeki bilgi, hoca sözü, öğrenci notu metinde anlatılmış mı? "
+         "A bölümündeki her aday için `kapsam` listesine karar yaz (`eksik` olan her biri ayrıca `kapsam` katmanında bulgudur). B'deki atlama gerekçesi doğru mu?",
+         "2. **Tıbbi doğruluk ve kaynak sadakati.** Sınanabilir bilgi (sayı, doz, ilaç, endikasyon, kontrendikasyon, yan etki, sınıflama, mekanizma, "
+         "tanı/tedavi adımı) yalnız kaynaktan gelir. Açıklama malzemesi (terimin gündelik anlamı, bir-iki cümlelik temel ön bilgi, benzetme, vaka öyküsü, "
+         "mantık bağı) SERBESTTİR; onu yalnız yanlışsa, kaynakla çelişiyorsa ya da sınanabilir yeni iddia taşıyorsa yaz. Birleşik tablo başlığı yanlış satıra yüklenmiş mi?",
+         "3. **Anlaşılırlık.** Okur temel bilgisi olmayan öğrencidir: tanımsız terim, açılmamış kısaltma, atlanan mantık adımı.",
+         "4. **Vaka ve çıkmış.** Vaka kaynaktaki bilgiden mi kurulmuş, cevap tek ve doğru mu, ipucu cevabı söylemiyor mu; çıkmış paragrafı bilgiyi öğretiyor mu.",
+         "5. **Öğreticilik.** Yalnız en kötü ≤5 yer: kopuk madde dizisi, eksik ilaç zinciri/ayırt paragrafı, C'deki yazar kuşkuları.",
+         "Her bulgu kanıtlı: kimlik + sorunlu söz + kaynaktaki karşılığı. Biçim, imla, sayım kapıdan geçti; yeniden bakma.", ""]
+    ks = rapor.get("kapsam_satir") or []
+    L.append(f"## A. Kapsam adayları ({len(ks)}) — betik bu kaynak satırlarının sözcüklerini derste bulamadı")
+    L += [f"- s{x['s']}: {x['satir']}" for x in ks] or ["(yok)"]
+    L.append("\n## B. Gerekçeyle atlanan dolu sayfalar")
+    L += [f"- s{x['s']} ({x['kelime']} kelime): {x['neden']}" for x in rapor.get("atla_buyuk") or []] or ["(yok)"]
+    notlar = json.loads((K / "yazar_not.json").read_text(encoding="utf-8")) if (K / "yazar_not.json").exists() else []
+    for nf in sorted(K.glob("parca_*.not.md")):
+        notlar += [f"{nf.stem}: {l.strip()}" for l in nf.read_text(encoding="utf-8").splitlines() if l.strip()]
+    L.append("\n## C. Yazarın emin olamadığı noktalar")
+    L += [f"- {x}" for x in notlar] or ["(yok)"]
+    L.append("\n## D. Metin (paragraf: sayfa · tür; satır: kimlik + cümle)")
+    kisa = len(taban(k)) + 1
+    for b in d["bolumler"]:
+        L.append(f"### {b['baslik']}")
+        for p in b["paragraflar"]:
+            L.append(f"s{p['sayfa']}" + (f" · {p['tur']}" if p.get("tur") else ""))
+            L += [f"{str(c.get('id', ''))[kisa:]} {c.get('ekran') or c['ses']}" + (" ★" if c.get("cikmis") else "") for c in p["cumleler"]]
+    f.write_text("\n".join(L) + "\n", encoding="utf-8")
+    print(f"denetçi girdisi: {f}  (kapsam adayı {len(ks)}, yazar notu {len(notlar)})")
 
 
 TEKRAR_ESIK = 0.8   # iki cümle köklerinin %80'i ortaksa aynı bilgi yinelenmiştir (kullanıcı kararı 2026-12-09: kendi içinde tekrar yok)
@@ -680,7 +846,7 @@ def _tekrar(C: list[dict]) -> list[str]:
     onceki: list[set[str]] = []
     out = []
     for j, c in enumerate(C):
-        if c.get("cikmis") or str(c.get("id", "")).startswith("son") or c.get("_son") or HATIRLA.match(c["ses"]):
+        if c.get("cikmis") or str(c.get("id", "")).startswith("son") or c.get("_son") or c.get("_ped") or HATIRLA.match(c["ses"]):
             continue
         kk = _kokler(c["ses"])
         if len(kk) >= 6 and any(len(kk & x) / len(kk | x) >= TEKRAR_ESIK for x in onceki[:-1]):
@@ -765,27 +931,39 @@ def kapi(k: str) -> int:
     for i in var - bil:
         hata.append(f"[cikmis] {i} doğrulanmış çıkmış değil — [ç:] yalnız doğrulanmış kimlik (H96)")
     vaka = [p for b in d["bolumler"] for p in b["paragraflar"] if p.get("tur") == "vaka"]
-    if len(vaka) < len(plan["parcalar"]):
+    yer_k = json.loads((K / "konusma_kaynak.json").read_text(encoding="utf-8")) if (K / "konusma_kaynak.json").exists() else {}
+    vp = {yer_k[c["id"]][0] for p in vaka for c in p["cumleler"] if c.get("id") in yer_k}
+    vaksiz = [i for i in range(1, len(plan["parcalar"]) + 1) if i not in vp] if yer_k else []
+    if vaksiz:   # kural "her parça ≥1 vaka"; eski ölçü yalnız toplamı sayıyordu (bir parçada 3 vaka, ötekinde 0 geçiyordu)
+        hata.append(f"[vaka] vakasız parça: {vaksiz} — her parça ≥1 `## S: <sayfa> vaka` paragrafı (KLINIK_MOD §3.4)")
+    elif len(vaka) < len(plan["parcalar"]):
         hata.append(f"[vaka] klinik vaka paragrafı {len(vaka)} < parça {len(plan['parcalar'])} (her parça ≥1 vaka)")
+    if not any(re.search(r"tekrar", b["baslik"], re.I) for b in d["bolumler"]):
+        hata.append("[son_tekrar] `# B: Son tekrar` bölümü yok — son parça en kritik 8–15 klinik bilgiyi toplar (KLINIK_MOD §3.6)")
     for b in d["bolumler"]:
         if re.search(r"tekrar|özet", b["baslik"], re.I):
             for p in b["paragraflar"]:
                 for c in p["cumleler"]:
                     c["_son"] = True
-    us = [c["id"] for c in C if CIKMIS_USLUP.search(c["ses"])]
+        for p in b["paragraflar"]:   # öğretim amaçlı yineleme tekrar değildir: vaka nedeni, çıkmış öğretimi, toparlama, tuzak, ipucu
+            for c in p["cumleler"]:
+                if p.get("tur") in ("vaka", "cikmis") or PED.match(c["ses"]):
+                    c["_ped"] = True
+    onar: dict[str, list[str]] = {}   # H832: etiket → TÜM cümle kimlikleri (konsol ilk 8'i basar; onarım brifi hepsini)
+    us = onar["cikmis_uslup"] = [c["id"] for c in C if CIKMIS_USLUP.search(c["ses"])]
     if us:
         hata.append(f"[cikmis_uslup] {len(us)} cümle çıkmışı okuyor (kök/şık/banka dili; KLINIK_MOD §5, H802): {us[:8]}")
-    sl = [c["id"] for c in C if KAYNAK_ANMA.search(c["ses"])]
+    sl = onar["uslup"] = [c["id"] for c in C if KAYNAK_ANMA.search(c["ses"])]
     if sl:
         hata.append(f"[uslup] {len(sl)} cümle kaynağı anıyor ('slaytta/PDF'te', KLINIK_MOD §3.7): {sl[:8]}")
-    ic = [c["id"] for c in C if IC_NOT.search(c["ses"])]
+    ic = onar["ic_not"] = [c["id"] for c in C if IC_NOT.search(c["ses"])]
     if ic:
         hata.append(f"[ic_not] {len(ic)} cümle iç süreç/doğrulama dilini öğrenciye taşıyor (\"doğrulanmamış\", \"kaynakta yok\", \"girdide\"; "
                     f"bilgi ya anlatılır ya atlanır, durumu yazılmaz — H826): {ic[:8]}")
-    tek = _tekrar(C)
+    tek = onar["tekrar"] = _tekrar(C)
     if tek:
         hata.append(f"[tekrar] {len(tek)} cümle derste daha önce söylenmiş bilgiyi yineliyor (≥%{int(TEKRAR_ESIK*100)} ortak kök): {tek[:8]}")
-    uzun = [c["id"] for c in C if len(c["ses"].split()) > CUMLE_UST]
+    uzun = onar["okunus"] = [c["id"] for c in C if len(c["ses"].split()) > CUMLE_UST]
     if uzun:
         hata.append(f"[okunus] {len(uzun)} cümle {CUMLE_UST} kelimeden uzun: {uzun[:8]}")
     at = atesman([c["ses"] for c in C])
@@ -806,6 +984,13 @@ def kapi(k: str) -> int:
     uy += [f"bölüm haritası {yo['harita']}/{yo['bolum']}"] * (yo["harita"] < yo["bolum"] * 0.8) \
         + [f"bölüm toparlaması {yo['toparlama']}/{yo['bolum']}"] * (yo["toparlama"] < yo["bolum"] * 0.8) \
         + [f"yan etki/kontrendikasyonda neden bağı {yo['mekanizma_bag']:.0%} < %50"] * (yo["mekanizma_bag"] < 0.5)
+    sayf_i = {int(a): b_ for a, b_ in sayf.items()}
+    ks = rapor["kapsam_satir"] = _kapsam_satir(sayf_i, d, atla)
+    rapor["atla_buyuk"] = [{"s": int(s_), "kelime": len(sayf_i[int(s_)].split()), "neden": n_} for s_, n_ in atla.items()
+                           if int(s_) in sayf_i and len(sayf_i[int(s_)].split()) > 40]
+    if ks or rapor["atla_buyuk"]:   # HATA değil: kök eşleşmesi kesin kanıt değil; karar denetçide ve denetim KALIR'la bağlayıcı
+        print(f"[kapsam_satir] UYARI: {len(ks)} kaynak satırının sözcükleri derste yok, {len(rapor['atla_buyuk'])} dolu sayfa atlandı — "
+              f"denetçi her birine karar yazar (denetim_girdi.md A/B)")
     kal = _kalip(C)
     uy += [f"kalıp açılış {', '.join(kal)} (cümleyi konunun adıyla aç)"] * bool(kal)
     if etiket(k) and at < ATESMAN_HEDEF:
@@ -815,27 +1000,176 @@ def kapi(k: str) -> int:
     # uyarılar rapora da yazılır: yazar/denetçi ajan konsol çıktısını değil bu dosyayı okur (H827)
     rapor["uyari"] = uy
     rapor["cikmis_anlatilmayan"] = eks if kml is not None else []
+    rapor["metin"] = _metin_sha(d)
     (K / "kapi_rapor.json").write_text(json.dumps(rapor, ensure_ascii=False, indent=1), encoding="utf-8")
+    _onarim_yaz(k, C, hata, onar)
+    _denetim_girdi(k, d, rapor)
     print(f"KLİNİK KAPI {k}: {len(hata)} HATA · {w} kelime ≈ {w // 120} dk · Ateşman {at:.1f} · vaka {len(vaka)}")
     return 1 if hata else 0
 
 
-def _ajan_yayin_on_kosul(k: str) -> None:
-    """Kural 24: ajan sürümü kapı 0 HATA + yazar olmayan denetçi GEÇER + model kaydı olmadan yayına gitmez (H827)."""
-    K, e, eksik = kd(k), etiket(k), []
+ONARIM_IS = {
+    "okunus": "cümleyi ikiye böl (her biri ≤ 22 kelime); bilgi atma",
+    "tekrar": "bilgi derste daha önce söylendi: cümleyi sil ya da yeni bilgi taşıyan tek cümleye indir",
+    "uslup": "slayt/PDF/kaynak anma; bilgiyi doğrudan anlat",
+    "cikmis_uslup": "soru/şık/banka dili yasak; yoklanan bilgiyi öğret",
+    "ic_not": "iç durum cümlesi (doğrulanmadı/kaynakta yok/girdide): sil",
+    "cikmis_tekrar": "aynı bilgi önceki çıkmış paragrafında var: sil ya da tek cümlelik göndermeye indir",
+    "dogrula": "satırdaki cümle bozuk bölünüyor: noktalama/kısaltmayı düzelt",
+    "metin_denetle": "iletideki sorunu gider (simgeyi yazıyla yaz; paragrafı 'Bu/Burada' ile değil konunun adıyla aç)",
+}
+
+
+def _onarim_yaz(k: str, C: list[dict], hata: list[str], onar: dict[str, list[str]]) -> None:
+    """H832: kapı HATA'larını yazar dosyası + satır numarasıyla tek kısa brife (`onarim.md`) döker. Onarım ajanı parçaları ve
+    `konusma_metni.md`'yi OKUMAZ; yalnız bu dosyayı okur, satırı Edit ile değiştirir. 0 HATA'da dosya silinir."""
+    K = kd(k)
+    f = K / "onarim.md"
+    if not hata:
+        f.unlink(missing_ok=True)
+        return
+    yer = json.loads((K / "konusma_kaynak.json").read_text(encoding="utf-8")) if (K / "konusma_kaynak.json").exists() else {}
+    ses = {c["id"]: c["ses"] for c in C}
+    kimlik = re.compile(re.escape(taban(k)) + r"-c\d+")
+    is_: dict[tuple, list[str]] = collections.defaultdict(list)   # (parça, satır) → ["[etiket] iş · cümle"]
+    genel: list[str] = []
+
+    def ekle(et: str, cid: str, ileti: str = "") -> bool:
+        if cid not in yer:
+            return False
+        s = ONARIM_IS.get(et, "") or ileti
+        x = f"[{et}] {s}" + (f" — {ileti}" if ileti and ileti != s and et in ("dogrula", "metin_denetle", "cikmis_tekrar") else "")
+        c = f'cümle: "{ses.get(cid, "")}"'
+        L_ = is_[tuple(yer[cid])]
+        if c in L_:   # aynı cümlenin ikinci hatası: etiket cümlenin üstüne eklenir, cümle yinelenmez
+            L_.insert(L_.index(c), x) if x not in L_ else None
+        else:
+            L_ += [x, c]
+        return True
+
+    for et, ids in onar.items():
+        for cid in ids:
+            ekle(et, cid)
+    for h in hata:
+        m = re.match(r"\[(\w+)\]\s*(.*)", h)
+        et, ileti = (m.group(1), m.group(2)) if m else ("?", h)
+        if et in onar or re.fullmatch(r"\d+ HATA, \d+ uyarı", ileti.strip()):
+            continue
+        ids = kimlik.findall(h)
+        if not ids:   # anlatım kapısı cümleyi kimliksiz, metniyle verir
+            for aday in re.findall(r'"([^"]{15,})"', ileti) + [ileti.rsplit(": ", 1)[-1]]:
+                a = aday.strip()[:40]
+                ids = [i for i, t in ses.items() if len(a) >= 15 and a in t][:1]
+                if ids:
+                    break
+        if et == "cikmis_tekrar" and len(ids) > 1:
+            ids = ids[1:]   # ilk anlatım kalır, sonraki düzelir
+        if not ids or not any([ekle(et, i, ileti[:200]) for i in ids]):
+            genel.append(h)
+    L = [f"# Onarım brifi — {k}: {len(hata)} HATA",
+         "Yalnız bu dosyayı oku. Her maddede verilen satırı o dosyada Edit ile değiştir; başka satıra dokunma, parçayı baştan",
+         "okuma/yazma. `satır:` yazar dosyasındaki ham metindir (Edit'in eski metni); `cümle:` o satırdaki hatalı cümlenin okunuşudur.",
+         "Kaynak dışı bilgi ekleme. Bitince son mesajın: düzelttiğin madde sayısı + düzeltemediğin madde ve nedeni.", ""]
+    for i in sorted({p for p, _ in is_}):
+        ad = f"parca_{i:02d}.md"
+        sat = (K / ad).read_text(encoding="utf-8").splitlines()
+        L.append(f"## {K / ad}")
+        for (p, ln) in sorted(x for x in is_ if x[0] == i):
+            L.append(f"- satır {ln}: {sat[ln - 1].strip() if ln <= len(sat) else '?'}")
+            L += ["  " + x for x in is_[(p, ln)]]
+        L.append("")
+    if genel:
+        L += ["## Satıra bağlanamayan (ders düzeyi) hatalar — karşılığı `docs/DIS_AJAN_SESLI_DERS.md` §5"] + [f"- {h}" for h in genel]
+    f.write_text("\n".join(L) + "\n", encoding="utf-8")
+    print(f"onarım brifi: {f}  ({len(is_)} satır, {len(genel)} ders düzeyi)")
+
+
+def _denetim_dosyasi(k: str) -> Path:
+    return kd(k) / (f"denetim_{etiket(k)}.json" if etiket(k) else "denetim.json")
+
+
+def _denetim_oku(k: str) -> tuple[dict, list[str]]:
+    """(denetim, eksikler). Geçerli denetim: şema tam, `metin` şu anki konuşma metninin sürümü, her kapsam adayına karar verilmiş."""
+    K, dn = kd(k), _denetim_dosyasi(k)
+    if not dn.exists():
+        return {}, [f"{dn.name} yok (K5: yazarı olmayan denetçi, girdisi klinik/denetim_girdi.md)"]
+    try:
+        j = json.loads(dn.read_text(encoding="utf-8"))
+    except Exception as e:
+        return {}, [f"{dn.name} JSON değil: {e}"]
+    sha = _metin_sha(json.loads((K / "konusma_v2.json").read_text(encoding="utf-8")))
     r = json.loads((K / "kapi_rapor.json").read_text(encoding="utf-8")) if (K / "kapi_rapor.json").exists() else {}
-    if r.get("hata") != 0 or (K / "kapi_rapor.json").stat().st_mtime < (K / "konusma_v2.json").stat().st_mtime:
+    eks = []
+    if j.get("karar") not in ("GEÇER", "KALIR"):
+        eks.append(f'{dn.name}: "karar" GEÇER ya da KALIR olmalı')
+    if j.get("metin") != sha:
+        eks.append(f'{dn.name} başka metin sürümü için yazılmış ("metin": {j.get("metin")!r}, şimdiki {sha}) — son düzeltmeden sonra denetim yinelenir')
+    if not isinstance(j.get("bulgular"), list) or (j.get("karar") == "KALIR" and not j.get("bulgular")):
+        eks.append(f'{dn.name}: "bulgular" listesi yok ya da KALIR kararı bulgusuz')
+    aday, karar = len(r.get("kapsam_satir") or []), j.get("kapsam") or []
+    if len(karar) < aday:
+        eks.append(f"{dn.name}: {aday} kapsam adayından {len(karar)} tanesine karar yazılmış (denetim_girdi.md A)")
+    if j.get("karar") == "GEÇER" and any(x.get("durum") == "eksik" for x in karar if isinstance(x, dict)):
+        eks.append(f"{dn.name}: kapsamda 'eksik' satır varken karar GEÇER olamaz (kaynaktaki her bilgi anlatılır)")
+    return j, eks
+
+
+def denetim(k: str) -> int:
+    """K5 sonrası: denetimi doğrular. KALIR ise bulguları yazar dosyası + satırıyla `onarim.md`'ye döker (onarım ajanının tek girdisi);
+    ana oturum denetim dosyasını ve metni okumaz."""
+    K = kd(k)
+    j, eks = _denetim_oku(k)
+    if eks:
+        print("DENETİM GEÇERSİZ:\n  - " + "\n  - ".join(eks))
+        return 1
+    B = j["bulgular"]
+    if j["karar"] == "GEÇER":
+        print(f"DENETİM {k}: GEÇER · metin {j['metin']} · not {len(B)}")
+        return 0
+    yer = json.loads((K / "konusma_kaynak.json").read_text(encoding="utf-8")) if (K / "konusma_kaynak.json").exists() else {}
+    L = [f"# Onarım brifi (denetim) — {k}: {len(B)} bulgu",
+         "Yalnız bu dosyayı oku (+ bulguda adı geçen kaynak sayfası için `kaynak.md`'nin o sayfası). Verilen satırı o dosyada Edit ile düzelt;",
+         "`kapsam` bulgusunda eksik bilgiyi kaynaktaki sözcükleriyle ilgili sayfanın paragrafına EKLE. Başka satıra dokunma, kaynak dışı bilgi ekleme.",
+         "Bitince son mesajın: düzelttiğin bulgu sayısı + düzeltemediğin bulgu ve nedeni.", ""]
+    for x in B:
+        m = re.search(r"c\d+", str(x.get("kimlik", "")))
+        cid = f"{taban(k)}-{m.group(0)}" if m else ""
+        if cid in yer:
+            i, ln = yer[cid]
+            sat = (K / f"parca_{i:02d}.md").read_text(encoding="utf-8").splitlines()
+            L.append(f"- {K}/parca_{i:02d}.md satır {ln}: {sat[ln - 1].strip() if ln <= len(sat) else '?'}")
+        else:
+            L.append(f"- (satıra bağlanamadı: {x.get('kimlik')}) ilgili sayfanın paragrafını parça dosyasında `## S: <sayfa>` başlığıyla bul")
+        L.append(f"  [{x.get('katman', 'denetim')}] {x.get('sorun', '')} → {x.get('oneri', '')}" + (f" · kaynak: {x['kaynak']}" if x.get("kaynak") else ""))
+    (K / "onarim.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+    print(f"DENETİM {k}: KALIR · {len(B)} bulgu → onarım brifi: {K}/onarim.md  (sonra birlestir → kapi → denetçi yeniden)")
+    return 1
+
+
+def _yayin_on_kosul(k: str, anahtar: str) -> None:
+    """Kapı 0 HATA + yazarı olmayan denetçi GEÇER, ikisi de BU metin sürümü için (H827 yalnız dış ajanda zorluyordu; Codex/Claude
+    sürümünde hiçbir denetim yoktu). Dış ajanda ayrıca model kaydı (kural 24)."""
+    K, eksik = kd(k), []
+    sha = _metin_sha(json.loads((K / "konusma_v2.json").read_text(encoding="utf-8")))
+    r = json.loads((K / "kapi_rapor.json").read_text(encoding="utf-8")) if (K / "kapi_rapor.json").exists() else {}
+    if r.get("hata") != 0 or r.get("metin") != sha:
         eksik.append("kapı 0 HATA değil ya da metinden eski (klinik.py kapi)")
-    dn = K / f"denetim_{e}.json"
-    if not dn.exists() or json.loads(dn.read_text(encoding="utf-8")).get("karar") != "GEÇER":
-        eksik.append(f"{dn.name} karar=GEÇER yok (K5: yazar olmayan denetçi)")
-    elif dn.stat().st_mtime < (K / "konusma_v2.json").stat().st_mtime:
-        eksik.append(f"{dn.name} metinden eski — son düzeltmeden sonra denetim yinelenir")
-    aj = K / "ajan.json"
-    if not aj.exists() or not (json.loads(aj.read_text(encoding="utf-8")).get("model") or "").strip():
-        eksik.append('ajan.json yok/boş ({"ajan": "<etiket>", "model": "<tam model adı>", "tarih": "YYYY-AA-GG"})')
-    if eksik:
-        sys.exit(f"{k}: yayın ön koşulu eksik →\n  - " + "\n  - ".join(eksik))
+    j, eks = _denetim_oku(k)
+    eksik += eks
+    if not eks and j.get("karar") != "GEÇER":
+        eksik.append(f"{_denetim_dosyasi(k).name} karar=KALIR (klinik.py denetim → onarım → kapı → denetçi)")
+    if etiket(k):
+        aj = K / "ajan.json"
+        if not aj.exists() or not (json.loads(aj.read_text(encoding="utf-8")).get("model") or "").strip():
+            eksik.append('ajan.json yok/boş ({"ajan": "<etiket>", "model": "<tam model adı>", "tarih": "YYYY-AA-GG"})')
+    if not eksik:
+        return
+    ileti = f"{k}: yayın ön koşulu eksik →\n  - " + "\n  - ".join(eksik)
+    # bu kuraldan önce yayımlanmış Codex/Claude dersi (denetim dosyası tutulmuyordu) yeniden yayımlanabilir; yeni ders ve dış ajan durur
+    if SURUM != "astra" and not etiket(k) and not _denetim_dosyasi(k).exists() and (MEDS / "data/sesli_anlatim/cumle_zaman" / f"{anahtar}.json").exists():
+        print("UYARI (ders bu kuraldan önce yayında; durdurulmadı) " + ileti, file=sys.stderr)
+        return
+    sys.exit(ileti)
 
 
 def istem(k: str, n: int | None) -> None:
@@ -861,8 +1195,7 @@ def istem(k: str, n: int | None) -> None:
 
 def yayinla(k: str, yerel: bool) -> None:
     v1 = tam_anahtar(k)
-    if etiket(k):
-        _ajan_yayin_on_kosul(k)
+    _yayin_on_kosul(k, yayin_anahtari(k, v1))
     if v1.get("dosya"):   # meta.json (V1'siz ders)
         h, f = {"deckId": v1["deckId"]}, v1["dosya"]
     else:
@@ -870,7 +1203,7 @@ def yayinla(k: str, yerel: bool) -> None:
         f = h["dosyalar"][0]
     e = etiket(k)
     kom = [sys.executable, str(MEDS / "scripts/uretim/ogrenci_drive/sesli_yayinla.py"), "--key", yayin_anahtari(k, v1), "--no", str(v1["no"]),
-           "--baslik", v1["baslik"] + (f" · Klinik mod [{e} taslağı]" if e else " · Klinik mod"), "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
+           "--baslik", v1["baslik"] + (f" · Klinik mod [{e} taslağı]" if e else " · ASTRA" if SURUM == "astra" else " · Klinik mod"), "--v2", str(kd(k)), "--deck", h["deckId"], "--pdf-yol", f["path"],
            "--pdf-ad", f["name"], "--sayfa", str(f["pages"])]
     if f.get("fileId"):
         kom += ["--file-id", f["fileId"]]
@@ -883,7 +1216,7 @@ def yayinla(k: str, yerel: bool) -> None:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("komut", choices=["hazirla", "birlestir", "kapi", "yayinla", "istem"])
+    ap.add_argument("komut", choices=["hazirla", "birlestir", "kapi", "denetim", "yayinla", "istem"])
     ap.add_argument("ders", help="k3-05 ya da dış ajan sürümü k3-05-ag-<etiket>")
     ap.add_argument("parca", nargs="?", type=int, help="istem: yalnız bu parça")
     ap.add_argument("--yerel", action="store_true")
@@ -894,6 +1227,8 @@ def main() -> None:
         birlestir(a.ders)
     elif a.komut == "kapi":
         sys.exit(kapi(a.ders))
+    elif a.komut == "denetim":
+        sys.exit(denetim(a.ders))
     elif a.komut == "istem":
         istem(a.ders, a.parca)
     else:

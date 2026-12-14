@@ -279,7 +279,7 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
     };
     t.promise.then(
       async (d) => {
-        if (dead) return void d.destroy();
+        if (dead) return; // task.destroy() zaten temizlemeyi üstlenir
         const first = await d.getPage(1);
         if (dead) return;
         opened = true;
@@ -289,8 +289,7 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
         setDoc(d);
         setProgress(null);
         cb.current.onLoaded?.(d.numPages);
-      },
-      (err: any) => {
+      }).catch((err: any) => {
         if (dead) return;
         setProgress(null);
         cb.current.onError?.(err?.name === 'PasswordException' ? 'PDF parolalı.' : err?.message || 'PDF açılamadı.');
@@ -300,7 +299,8 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
     return () => {
       dead = true;
       for (const s of slots.current.values()) s.task?.cancel();
-      task?.destroy();
+      slots.current.clear();
+      void task?.destroy().catch((err) => console.warn('PDF kapatılamadı', err));
     };
   }, [src]);
 
@@ -363,9 +363,17 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
       const key = scale * 1000 + r; // ölçek + döndürme
       const slot = slots.current.get(n) || {};
       slots.current.set(n, slot);
+      const sayfa = async () => {
+        try { return await getPage(n); }
+        catch (err) {
+          // Sürüm değiştiğinde eski PDF işçisinin bekleyen istekleri iptal edilir.
+          if (slots.current.get(n) === slot) cb.current.onError?.(err instanceof Error ? err.message : 'PDF sayfası açılamadı.');
+          return null;
+        }
+      };
       if (slot.scale !== key && !slot.task) {
-        const pg = await getPage(n);
-        if (slots.current.get(n) !== slot) return; // bu arada bırakıldı
+        const pg = await sayfa();
+        if (!pg || slots.current.get(n) !== slot) return;
         const rawVp = pg.getViewport({ scale: 1 });
         setSizes((old) => {
           const cur = old[n - 1];
@@ -408,7 +416,8 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
         slot.textFor = r;
         slot.text?.remove();
         slot.text = undefined;
-        const pg = await getPage(n);
+        const pg = await sayfa();
+        if (!pg || slots.current.get(n) !== slot) return;
         const div = document.createElement('div');
         div.className = 'textLayer';
         try {
@@ -824,7 +833,7 @@ function PdfThumbs({ doc, getPage, dims, rot, current, onPick, izgara = null }: 
             } catch {
               drawn.current.delete(n);
             }
-          });
+          }).catch(() => drawn.current.delete(n));
         }
       },
       { root: list, rootMargin: '200px 0px' },

@@ -1,0 +1,475 @@
+#!/usr/bin/env python3
+"""Alternatif (modern) ders PDF'i — DENETİM ve METİN TAKİBİ. PDF'i betik ÜRETMEZ: tasarım, düzen, şema, tablo ve özgün
+çizimler yazar ajanındır (Codex / ChatGPT / Claude; kullanıcı kararı 2026-12-14). LLM çağırmaz.
+Kurallar: docs/ALT_PDF.md (tek kaynak); ajanın okuduğu kısa kopya: docs/ALT_PDF_YAZAR.md.
+
+  alt_pdf.py hazirla <k>        → klinik/alt_pdf/girdi_NN.md (numaralı konuşma metni + orijinal görsel listesi + karakter tarifi yolu)
+  alt_pdf.py istem   <k> [n]    → alt_pdf/istem_NN.md: ajan talimatı + girdi TEK dosyada (araçsız modele yapıştırmak için)
+  alt_pdf.py bas <k> <html>     → ajanın yazdığı HTML'i PDF'e basar (alt_pdf/modern.pdf); kendi aracıyla PDF üreten ajan bunu atlar
+  alt_pdf.py kapi    <k>        → ajanın ürettiği alt_pdf/modern.pdf denetimi: metin katmanı, kaynak sadakati, eksiksizlik,
+                                   çıkmış, takip oranı + onizleme.png (tüm sayfalar tek görsel) + kapi_rapor.json — 0 HATA
+  alt_pdf.py isaret  <k>        → yayımlanmış dersin metniyle metin takibi: data/sesli_anlatim/alt_pdf/<anahtar>.pdf + .json
+                                   (3000 açık olmalı; ses.sh bunu kendisi çağırır)
+
+Metin takibi orijinal PDF'le AYNI eşleyiciyle kurulur (pdf_isaret.py: sözcük kökü + sıra): ajan koordinat, kimlik, harita
+yazmaz; yeter ki PDF'teki yazı gerçek metin katmanı olsun ve konuşmadaki terimleri kullansın.
+<k>: k3-05 ya da dış ajan sürümü k3-05-ag-<etiket>. PyMuPDF gerekir: betik .venv-ocr ile kendini yeniden başlatır.
+"""
+from __future__ import annotations
+import sys as _sys
+from pathlib import Path as _Path
+_d = _Path(__file__).resolve().parent
+while not (_d / "kok.py").exists() and _d != _d.parent:
+    _d = _d.parent
+if str(_d) not in _sys.path:
+    _sys.path.append(str(_d))
+import kok as _kok  # noqa: E402
+
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, urllib.request
+from pathlib import Path
+
+MEDS = _kok.MEDS
+try:
+    import pymupdf
+except ImportError:   # sistem python'unda PyMuPDF yok: aynı komut .venv-ocr ile yeniden koşar (ajan venv bilmek zorunda kalmaz)
+    _py = MEDS / ".venv-ocr/bin/python"
+    if not _py.exists() or os.environ.get("ALT_PDF_YENIDEN"):
+        sys.exit("PyMuPDF yok ve .venv-ocr bulunamadı")
+    os.execve(str(_py), [str(_py), *sys.argv], {**os.environ, "ALT_PDF_YENIDEN": "1"})
+
+os.environ.setdefault("CUDA_VISIBLE_DEVICES", "")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(MEDS / "scripts/uretim/sesli_anlatim"))
+import klinik as KL  # noqa: E402
+import pdf_isaret as PI  # noqa: E402
+
+SURUM = 2
+GIRDI_KELIME = 2600                   # bir ajanın tek seferde işleyeceği konuşma metni (girdi dosyası başına)
+TAKIP_ALT, TAKIP_HEDEF = 0.70, 0.85   # içerikli cümlelerin PDF'te işaretlenebilen oranı: altı HATA / UYARI
+PARAGRAF_ALT = 0.35                   # bir paragrafın ayırt edici köklerinin PDF'te geçmesi gereken en az oranı (eksiksizlik)
+KAYNAK_HATA, KAYNAK_UYARI = 0.12, 0.06  # PDF'teki köklerin konuşma + orijinal PDF dışında kalan oranı
+BOYUT_UST = 40 * 1024 * 1024
+YASAK = re.compile(r"\b(slayt\w*|pdf\w*|şık(lar\w*|ta|tan|kı)?|doğru cevap\w*|soru kökü\w*|soru bankası\w*)\b", re.I)
+CHROME = next((p for p in (os.environ.get("ALT_PDF_CHROME"), shutil.which("google-chrome"), shutil.which("chromium"),
+                           shutil.which("chromium-browser")) if p), None)
+REFERANS = MEDS / "data" / "alt_pdf_referans"
+
+
+def ad(k: str) -> Path:
+    return KL.kd(k) / "alt_pdf"
+
+
+def _v2(k: str) -> dict:
+    p = KL.kd(k) / "konusma_v2.json"
+    if not p.exists():
+        sys.exit(f"{k}: {p} yok — önce klinik.py birlestir + kapi (0 HATA)")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def _paragraflar(v2: dict) -> list[dict]:
+    """[{bolum, sayfa, cumleler:[metin], cikmis:[bool]}] — sıra yayımlanan dersin paragraf sırasıyla birebir."""
+    out = []
+    for b in v2["bolumler"]:
+        for p in b["paragraflar"]:
+            out.append({"bolum": b["baslik"], "sayfa": p.get("sayfa"), "cumleler": [c.get("ekran") or c["ses"] for c in p["cumleler"]],
+                        "cikmis": [bool(c.get("cikmis")) for c in p["cumleler"]]})
+    return out
+
+
+def _sha(t: str) -> str:
+    return hashlib.sha1(t.strip().encode("utf-8")).hexdigest()[:12]
+
+
+def kokler(t: str) -> list[str]:
+    return [k for k, _, _ in PI.tokenler(t)]
+
+
+# ───────────────────────── hazirla / istem / bas ─────────────────────────
+
+def hazirla(k: str) -> None:
+    v2 = _v2(k)
+    P = _paragraflar(v2)
+    A = ad(k); A.mkdir(parents=True, exist_ok=True); (A / "cizim").mkdir(exist_ok=True)
+    plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
+    gor = set(plan.get("gorsel_sayfa") or [])
+    parcalar, cur, say = [], [], 0
+    for pi, p in enumerate(P):   # bölüm sınırında böl: bir girdi dosyası yarım bölümle başlamaz
+        w = sum(len(c.split()) for c in p["cumleler"])
+        if cur and say + w > GIRDI_KELIME and p["bolum"] != P[pi - 1]["bolum"]:
+            parcalar.append(cur); cur, say = [], 0
+        cur.append(pi); say += w
+    if cur:
+        parcalar.append(cur)
+    for eski in A.glob("girdi_*.md"):
+        eski.unlink()
+    for n, pis in enumerate(parcalar, 1):
+        L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
+             "Köşeli ayraç: [paragraf no · orijinal PDF sayfası]. ★ = sınavda sorulmuş bilgi (PDF'te mutlaka yer alır, bir kez).", ""]
+        bolum = None
+        for pi in pis:
+            p = P[pi]
+            if p["bolum"] != bolum:
+                bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
+            L.append(f"[{pi + 1} · s{p['sayfa']}] " + " ".join(("★ " if p["cikmis"][ci] else "") + c for ci, c in enumerate(p["cumleler"])))
+        gs = sorted({P[pi]["sayfa"] for pi in pis if P[pi]["sayfa"] in gor})
+        L += ["", "## Bu parçanın orijinal PDF görselleri (yalnız önemli olanı al; gerisini kendi çiziminle anlat)",
+              (", ".join(f"s{s}" for s in gs) + f"\nKüçük kopya: {KL.kd(k)}/gorsel/sNN.png · tam çözünürlük için orijinal: {KL.kaynak(k)}/orijinal.pdf") if gs else "(bu sayfalarda görsel yok)"]
+        (A / f"girdi_{n:02d}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
+        print(f"{A}/girdi_{n:02d}.md  paragraf {pis[0] + 1}–{pis[-1] + 1}, {sum(len(c.split()) for pi in pis for c in P[pi]['cumleler'])} kelime")
+    ref = sorted(x.name for x in REFERANS.glob("*") if x.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".pdf")) if REFERANS.exists() else []
+    print(f"karakter tarifi: {REFERANS}/KARAKTER.md · referans görsel: {len(ref)} dosya · özgün çizimlerini {A}/cizim/ altına kaydet · çıktı: {A}/modern.pdf")
+
+
+def istem(k: str, n: int | None) -> None:
+    A = ad(k)
+    yazar = (MEDS / "docs/ALT_PDF_YAZAR.md").read_text(encoding="utf-8")
+    kar = (REFERANS / "KARAKTER.md").read_text(encoding="utf-8") if (REFERANS / "KARAKTER.md").exists() else ""
+    gs = sorted(A.glob("girdi_*.md"))
+    if not gs:
+        sys.exit(f"{k}: girdi yok — önce alt_pdf.py hazirla")
+    for g in gs:
+        i = int(g.stem.split("_")[1])
+        if n and i != n:
+            continue
+        L = [f"# GÖREV: alternatif (modern) ders PDF'i — parça {i}/{len(gs)}",
+             "Üç bölüm var: (1) TALİMAT, (2) KARAKTER TARİFİ, (3) GİRDİ. Yalnız bunlara dayan."
+             + (f" Çok parçalı ders: bu parçanın sayfalarını üret; parçalar sırayla tek PDF'te birleşir (`modern.pdf`)." if len(gs) > 1 else ""),
+             "", "=" * 20 + " (1) TALİMAT " + "=" * 20, yazar, "=" * 20 + " (2) KARAKTER TARİFİ " + "=" * 20, kar,
+             "=" * 20 + " (3) GİRDİ " + "=" * 20, g.read_text(encoding="utf-8")]
+        (A / f"istem_{i:02d}.md").write_text("\n".join(L), encoding="utf-8")
+        print(f"{A}/istem_{i:02d}.md  ({len(' '.join(L).split())} kelime)")
+
+
+def bas(k: str, kaynak_html: str) -> int:
+    """Ajanın yazdığı HTML → alt_pdf/modern.pdf (başlıksız/altlıksız, arka plan renkleriyle). Tasarıma karışmaz."""
+    h = Path(kaynak_html).resolve()
+    if not h.is_file():
+        sys.exit(f"{h} yok")
+    if not CHROME:
+        sys.exit("google-chrome/chromium yok (ALT_PDF_CHROME ile yol verilebilir)")
+    hedef = ad(k) / "modern.pdf"
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.unlink(missing_ok=True)
+    with tempfile.TemporaryDirectory() as prof:
+        r = subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-first-run", f"--user-data-dir={prof}",
+                            "--virtual-time-budget=10000", "--no-pdf-header-footer", f"--print-to-pdf={hedef}", h.as_uri()],
+                           capture_output=True, text=True, timeout=240)
+    if not hedef.exists():
+        print("PDF üretilemedi:\n" + r.stderr[-600:]); return 1
+    with pymupdf.open(hedef) as d:
+        print(f"{hedef}  {d.page_count} sayfa, {hedef.stat().st_size // 1024} KB  (sayfa boyutu HTML'deki @page kuralından; şimdi: alt_pdf.py kapi {k})")
+    return 0
+
+
+# ───────────────────────── eşleme (kapı ve takip ortak) ─────────────────────────
+
+def _govde_metni(pg) -> str:
+    """Sayfa metni, üst/alt bilgi şeridi (sayfa no, ders adı) hariç."""
+    H = pg.rect.height
+    return " ".join(w[4] for w in pg.get_text("words") if 0.05 * H <= (w[1] + w[3]) / 2 <= 0.94 * H)
+
+
+def sayfa_ata(pdf: "PI.Pdf", C: list[list[str]]) -> list[int]:
+    """Her paragraf → modern PDF'te anlatıldığı sayfa. Ortak ayırt edici kök sayısını en çoklayan, sayfa sırası geri
+    dönmeyen atama (dinamik programlama): ajanın PDF'i konuşma sırasını izler; izlemeyen paragraf komşu sayfayla düzelir."""
+    n = pdf.doc.page_count
+    sk = [pdf.sayfa(s).kokset if pdf.sayfa(s) else set() for s in range(1, n + 1)]
+    pk = [{q for q in kokler(" ".join(cs)) if pdf.nadir(q) or q.startswith("#")} for cs in C]
+    puan = [[len(a & b) for b in sk] for a in pk]
+    eksi = float("-inf")
+    D = [[eksi] * n for _ in C]
+    geri = [[0] * n for _ in C]
+    for i in range(len(C)):
+        en, enj = eksi, 0
+        for j in range(n):
+            onceki = 0.0 if i == 0 else D[i - 1][j]
+            if i and onceki > en:
+                en, enj = onceki, j
+            D[i][j] = puan[i][j] + (0.0 if i == 0 else en)
+            geri[i][j] = j if i == 0 else enj
+    out, j = [1] * len(C), max(range(n), key=lambda q: D[-1][q]) if C else 0
+    for i in range(len(C) - 1, -1, -1):
+        out[i] = j + 1
+        j = geri[i][j]
+    return out
+
+
+def icerikli_cumleler(k: str, C: list[list[str]]) -> set[tuple[int, int]]:
+    """Bilgi taşıyan cümleler: orijinal PDF'in söz dağarcığından, derste seyrek geçen (≤ %1,5 cümle) en az iki kök içerenler.
+    Geçiş/yön cümleleri ("Şimdi şuna bakalım") PDF'te karşılık aramaz; takip oranı yalnız bunlar üzerinden ölçülür."""
+    D = KL.kaynak(k)
+    sayf = json.loads((D / "sayfalar.json").read_text(encoding="utf-8")) if (D / "sayfalar.json").exists() else {}
+    soz = set(kokler(" ".join(sayf.values())))
+    ck = {(pi, ci): set(kokler(c)) for pi, cs in enumerate(C) for ci, c in enumerate(cs)}
+    df: dict[str, int] = {}
+    for ks in ck.values():
+        for q in ks:
+            df[q] = df.get(q, 0) + 1
+    ust = max(3, round(0.015 * len(ck)))
+    return {x for x, ks in ck.items() if sum(1 for q in ks if df[q] <= ust and (not soz or q in soz or q.startswith("#"))) >= 2}
+
+
+def esle(pdf_yol: Path, C: list[list[str]], icerikli: set[tuple[int, int]]) -> tuple[dict, list, dict, list[tuple[int, int]]]:
+    """→ (c: paragraf dizini → cümle işaretleri, paragraf eşlemeleri, sayım, işaretlenemeyen içerikli cümleler)."""
+    pdf = PI.Pdf(pdf_yol)
+    ps = sayfa_ata(pdf, C)
+    c_out, par_out, bos = {}, [], []
+    say = {"metin": 0, "tablo": 0, "kelime": 0, "resim": 0, "sayfa": 0}
+    for pi, cs in enumerate(C):
+        liste = []
+        s0 = ps[pi]
+        for ci, cumle in enumerate(cs):
+            en = (0, None, s0)
+            for s in (s0, s0 + 1, s0 - 1):
+                sy = pdf.sayfa(s)
+                if not sy:
+                    continue
+                m, r = PI.eslestir(cumle, sy)
+                if r and m >= (1 if s == s0 else max(3, en[0] * 1.5)) and m > en[0]:
+                    en = (m, r, s)
+            m, r, s = en
+            if not r:
+                r, s = PI.zayif_esle(cumle, pdf.sayfa(s0)), s0
+            if r:
+                isr = {"d": 0, "s": s, **r}
+            else:
+                sy = pdf.sayfa(s0)
+                if sy and sy.resimler and (PI.GORSEL.search(cumle) or len(sy.kelimeler) < 15):
+                    rb = max(sy.resimler, key=lambda b: (b[2] - b[0]) * (b[3] - b[1]))
+                    isr = {"d": 0, "s": s0, "t": "resim", "l": [sy.n(rb)], "w": []}
+                else:
+                    isr = {"d": 0, "s": s0, "t": "sayfa", "l": [], "w": []}
+                    if (pi, ci) in icerikli:
+                        bos.append((pi, ci))
+            say[isr["t"]] = say.get(isr["t"], 0) + 1
+            liste.append(isr)
+        c_out[pi] = liste
+        par_out.append({"dosya": 0, "sayfa": s0, "sayfalar": [x["s"] for x in liste], "guven": 1})
+    return c_out, par_out, say, bos
+
+
+# ───────────────────────── kapı ─────────────────────────
+
+def _onizleme(doc, hedef: Path) -> None:
+    """Tüm sayfalar tek görselde (ajan/denetçi düzeni TEK görselle denetler; sayfa sayfa açmak token harcar)."""
+    n = doc.page_count
+    kol = 5 if n > 12 else 4 if n > 6 else max(1, min(3, n))
+    w = 1500 // kol
+    ilk = doc[0].rect
+    h = int(w * ilk.height / ilk.width)
+    sat = (n + kol - 1) // kol
+    tuval = pymupdf.open()
+    sf = tuval.new_page(width=kol * w, height=sat * h)
+    for i in range(n):
+        r = pymupdf.Rect((i % kol) * w + 3, (i // kol) * h + 3, (i % kol + 1) * w - 3, (i // kol + 1) * h - 3)
+        sf.show_pdf_page(r, doc, i)
+        sf.draw_rect(r, color=(0.75, 0.75, 0.75), width=0.5)
+        sf.insert_text((r.x0 + 4, r.y0 + 12), str(i + 1), fontsize=11, color=(0.8, 0, 0))
+    sf.get_pixmap(alpha=False).save(hedef)
+    tuval.close()
+
+
+def kapi(k: str) -> int:
+    v2 = _v2(k)
+    P = _paragraflar(v2)
+    A = ad(k)
+    hata: list[str] = []
+    uyari: list[str] = []
+    kr = KL.kd(k) / "kapi_rapor.json"
+    if not kr.exists() or json.loads(kr.read_text(encoding="utf-8")).get("hata") != 0:
+        yayinda = (MEDS / "data/sesli_anlatim/cumle_zaman" / f"{KL.yayin_anahtari(k, KL.tam_anahtar(k))}.json").exists()
+        (uyari if yayinda else hata).append("[on_kosul] konuşma metni kapısı 0 HATA değil (klinik.py kapi) — alternatif PDF bitmiş metinden kurulur"
+                                            + (" (ders zaten yayında: yalnız uyarı)" if yayinda else ""))
+    pdf = A / "modern.pdf"
+    if not pdf.is_file():
+        sys.exit(f"{k}: {pdf} yok — ajan PDF'i bu adla kaydeder (HTML yazdıysa: alt_pdf.py bas {k} <html>)")
+    try:
+        doc = pymupdf.open(pdf)
+    except Exception as e:
+        sys.exit(f"{pdf} açılamadı: {e}")
+    R: dict = {"surum": SURUM, "sayfa": doc.page_count, "boyut": pdf.stat().st_size}
+    if pdf.stat().st_size > BOYUT_UST:
+        hata.append(f"[boyut] PDF {pdf.stat().st_size // 2**20} MB (en çok {BOYUT_UST // 2**20}) — görselleri küçült (uzun kenar ≤ 1600 px, JPEG/WebP)")
+    if doc.needs_pass or doc.is_encrypted:
+        hata.append("[pdf] PDF şifreli — şifresiz kaydet")
+    govde = [_govde_metni(pg) for pg in doc]
+    tum = set(kokler(" ".join(govde)))
+    konusma = " ".join(c for p in P for c in p["cumleler"])
+    kk = set(kokler(konusma))
+    # [metin_katmani] yazı gerçek metin olmalı (görsele gömülü yazı işaretlenemez, aranamaz, okunamaz)
+    if len(tum) < 0.25 * len(kk):
+        hata.append(f"[metin_katmani] PDF'te okunabilir metin çok az ({len(tum)} kök; konuşmada {len(kk)}) — bilgi görselin İÇİNE yazılmaz, "
+                    "gerçek metin olarak dizilir (görsel üretip sayfaya yapıştırma; yazıyı HTML/PDF metni olarak koy)")
+    kucuk = sum(1 for pg in doc for b in pg.get_text("dict")["blocks"] for l in b.get("lines", []) for sp in l["spans"]
+                if sp["text"].strip() and sp["size"] < 7.5)
+    if kucuk > 12:
+        uyari.append(f"[yazi_boyu] {kucuk} metin parçası 7,5 pt'den küçük — telefonda okunmaz")
+    # [kaynak] PDF'teki bilgi konuşma metninde ya da orijinal PDF'te olmalı (kural 4)
+    D = KL.kaynak(k)
+    sayf = {int(a): b for a, b in json.loads((D / "sayfalar.json").read_text(encoding="utf-8")).items()} if (D / "sayfalar.json").exists() else {}
+    havuz = kk | set(kokler(" ".join(sayf.values()))) | set(kokler(v2["baslik"]))
+    yok = sorted(tum - havuz)
+    sayi = sorted((x[1:] for x in yok if x.startswith("#") and int(x[1:]) > 12), key=int)
+    if sayi:
+        hata.append(f"[kaynak_sayi] konuşmada ve orijinal PDF'te olmayan sayı(lar): {', '.join(sayi[:30])} — sayı kaynaktaki gibi yazılır "
+                    "(sayfa numarası yalnız sayfanın en altındaki şeritte durur)")
+    soz = [x for x in yok if not x.startswith("#")]
+    oran = len(soz) / max(1, len(tum))
+    R["kaynak_disi_oran"] = round(oran, 3)
+    if oran > KAYNAK_HATA:
+        hata.append(f"[kaynak] PDF'teki sözcüklerin %{oran * 100:.0f}'i konuşmada/orijinal PDF'te yok (sınır %{KAYNAK_HATA * 100:.0f}): {', '.join(soz[:40])}… "
+                    "— kaynak dışı bilgi eklenmez; konuşma metnindeki terimleri kullan")
+    elif oran > KAYNAK_UYARI:
+        uyari.append(f"[kaynak] kaynakta geçmeyen sözcükler (%{oran * 100:.0f}), denetçi tek tek bakar: {', '.join(soz[:40])}")
+    R["kaynak_disi"] = soz[:120]
+    for s, t in enumerate(govde, 1):
+        m = YASAK.search(t)
+        if m:
+            hata.append(f"[uslup] sayfa {s}: '{m.group(0)}' — slayt/PDF/şık/soru kökü anılmaz, bilgi yazılır")
+    # [eksiksiz] her paragrafın bilgisi PDF'te; [takip] cümleler işaretlenebiliyor; [cikmis] sınav bilgisi yerinde
+    eksik = []
+    for pi, p in enumerate(P):
+        ks = set(kokler(" ".join(p["cumleler"])))
+        if len(ks) >= 6 and len(ks & tum) / len(ks) < PARAGRAF_ALT:
+            eksik.append(pi + 1)
+    if eksik:
+        hata.append(f"[eksiksiz] bilgisi PDF'te bulunmayan paragraf(lar): {', '.join(map(str, eksik[:50]))} — orijinal PDF'teki hiçbir ayrıntı atlanmaz; "
+                    "bu paragrafların bilgisini madde/tablo/şema olarak ekle (konuşmadaki terimlerle)")
+    C = [p["cumleler"] for p in P]
+    ic = icerikli_cumleler(k, C)
+    c_out, _, say, bos = esle(pdf, C, ic)
+    t_oran = 1 - len(bos) / max(1, len(ic))
+    R["icerikli_cumle"] = len(ic)
+    R["takip_oran"], R["isaret"] = round(t_oran, 3), say
+    ornek = "; ".join(f"[{pi + 1}] {C[pi][ci][:70]}" for pi, ci in bos[:25])
+    if t_oran < TAKIP_ALT:
+        hata.append(f"[takip] içerikli cümlelerin yalnız %{t_oran * 100:.0f}'i PDF'te işaretlenebiliyor (alt sınır %{TAKIP_ALT * 100:.0f}). "
+                    f"Karşılığı olmayanlar: {ornek}")
+    elif t_oran < TAKIP_HEDEF:
+        uyari.append(f"[takip] %{t_oran * 100:.0f} (hedef %{TAKIP_HEDEF * 100:.0f}). Karşılığı olmayan cümleler: {ornek}")
+    for pi, p in enumerate(P):
+        for ci, ck in enumerate(p["cikmis"]):
+            # uyarı cümlesi ("… çıkmış sınavda sorulmuştur") bilgiyi taşımaz: bilgi kendisinde ya da bir önceki cümlededir
+            if ck and all(c_out[pi][q]["t"] in ("sayfa", "resim") for q in range(max(0, ci - 1), ci + 1)):
+                hata.append(f"[cikmis] sınavda sorulmuş bilgi PDF'te yazılı değil — paragraf {pi + 1}: {p['cumleler'][ci][:110]}")
+    gor_n = sum(len(pg.get_images(full=True)) for pg in doc)
+    ciz_n = sum(1 for pg in doc if pg.get_drawings())
+    R["gorsel"], R["cizimli_sayfa"] = gor_n, ciz_n
+    plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
+    if plan.get("gorsel_sayfa") and not gor_n:
+        uyari.append(f"[gorsel] orijinal PDF'te {len(plan['gorsel_sayfa'])} görselli sayfa var, modern PDF'te hiç görsel yok — önemli olanlar alınır")
+    bos_sayfa = [s for s, t in enumerate(govde, 1) if len(kokler(t)) < 5 and not doc[s - 1].get_images()]
+    if bos_sayfa:
+        hata.append(f"[bos_sayfa] içeriksiz sayfa(lar): {bos_sayfa[:20]} — taşan/boş sayfa bırakılmaz")
+    _onizleme(doc, A / "onizleme.png")
+    # denetçi PDF'i değil bu düz metni okur (sayfa sayfa; token)
+    (A / "metin.md").write_text("\n\n".join(f"## sayfa {s}\n{t}" for s, t in enumerate(govde, 1)), encoding="utf-8")
+    R.update({"hata": len(hata), "hatalar": hata, "uyari": uyari, "pdfSha": hashlib.sha1(pdf.read_bytes()).hexdigest(),
+              "v2Sha": _sha(json.dumps(C, ensure_ascii=False))})
+    (A / "kapi_rapor.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
+    _denetim_girdi(k, R)
+    for h in hata[:60]:
+        print("HATA ", h)
+    for u in uyari[:25]:
+        print("UYARI", u)
+    print(f"{k} alt PDF: {len(hata)} HATA, {len(uyari)} UYARI · {doc.page_count} sayfa, {pdf.stat().st_size // 1024} KB · takip %{t_oran * 100:.0f} {say} · "
+          f"kaynak dışı %{oran * 100:.0f} · görsel {gor_n} · düzen denetimi: {A}/onizleme.png")
+    return 1 if hata else 0
+
+
+def _denetim_girdi(k: str, R: dict) -> None:
+    """PDF denetçisinin tek girdisi (0 HATA'da). Karar `alt_pdf/denetim.json`'a PDF sürümüyle yazılır; `isaret` onu arar (her sürümde:
+    önceden yalnız dış ajan sürümünde zorlanıyordu, Codex/Claude PDF'i denetimsiz yayına bağlanabiliyordu)."""
+    A = ad(k)
+    f = A / "denetim_girdi.md"
+    if R["hata"]:
+        f.unlink(missing_ok=True)
+        return
+    sha = R["pdfSha"][:12]
+    L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         f"Oku: bu dosya + `{A}/metin.md` (sayfa sayfa düz metin) + `{A}/onizleme.png` (tüm sayfalar) + `{KL.kd(k)}/denetim_girdi.md` "
+         "(yalnız D bölümü: denetimden geçmiş konuşma metni). Başka dosya açma; PDF'i düzeltme.",
+         f"Çıktı (tek Write): `{A}/denetim.json`",
+         '`{"karar": "GEÇER|KALIR", "pdf": "' + sha + '", "bulgular": [{"sayfa": 3, "sorun": "…", "kaynak": "konuşmadaki cümle kimliği/söz", "oneri": "…"}]}`',
+         "", "## Bak, bu sırayla",
+         "1. Konuşma metnindeki her paragrafın bilgisi PDF'te var mı (özet değil, yeniden düzenleme); eksik bilgi = KALIR.",
+         "2. PDF'te konuşmada olmayan sınanabilir bilgi (sayı, doz, ilaç, endikasyon, sınıflama) var mı.",
+         "3. Tablo hücresi doğru satır/sütunda mı; şema oku doğru yönde mi; vaka kutusunda cevap sorudan sonra mı.",
+         "4. Çizim doğru organı/tarafı/yönü gösteriyor mu; iki karakter referansa uyuyor mu; çizime bilgi yazısı gömülmüş mü.",
+         "5. Okunurluk: taşan/üst üste binen yazı, boş kalan sayfa, telefon ekranında okunmayacak küçüklük.",
+         "", "## Kapının uyarıları (HATA değil; karar senin)"]
+    L += [f"- {u}" for u in R.get("uyari") or []] or ["(yok)"]
+    f.write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+# ───────────────────────── metin takibi (yayımlanmış ders) ─────────────────────────
+
+def isaret(k: str) -> int:
+    A = ad(k)
+    v1 = KL.tam_anahtar(k)
+    key = KL.yayin_anahtari(k, v1)
+    pdf = A / "modern.pdf"
+    R = json.loads((A / "kapi_rapor.json").read_text(encoding="utf-8")) if (A / "kapi_rapor.json").exists() else {}
+    if R.get("hata") != 0 or not pdf.exists():
+        print(f"{key}: alternatif PDF yok ya da kapısı 0 HATA değil — ders TAMAMLANMADI (alt_pdf.py kapi {k})")
+        return 1
+    P = _paragraflar(_v2(k))
+    if R.get("pdfSha") != hashlib.sha1(pdf.read_bytes()).hexdigest() or R.get("v2Sha") != _sha(json.dumps([p["cumleler"] for p in P], ensure_ascii=False)):
+        print(f"{key}: PDF ya da konuşma metni kapıdan sonra değişmiş — önce `alt_pdf.py kapi {k}`")
+        return 1
+    dn = A / "denetim.json"
+    dj = json.loads(dn.read_text(encoding="utf-8")) if dn.exists() else {}
+    if dj.get("karar") != "GEÇER" or dj.get("pdf") != R["pdfSha"][:12]:
+        print(f"{key}: alt_pdf/denetim.json bu PDF için GEÇER değil — modern PDF'i yazarı olmayan denetçi onaylar "
+              f"(girdi: alt_pdf/denetim_girdi.md, docs/ALT_PDF.md §6) — ders TAMAMLANMADI")
+        return 1
+    with urllib.request.urlopen(PI.api_iste(f"{PI.API}/api/canli-ders/{key}"), timeout=30) as r:
+        d = json.load(r)
+    paras = [p for b in d["bolumler"] for p in b["paragraflar"]]
+    C = []
+    for p in paras:
+        sn = PI.cumle_sonlari(p["metin"])
+        C.append([p["metin"][(sn[i - 1] if i else 0):e] for i, e in enumerate(sn)])
+    if len(C) != len(P):
+        print(f"{key}: yayımlanan metnin paragraf sayısı konusma_v2 ile tutmuyor — `klinik.py yayinla {k}` yeniden koşulmalı")
+        return 1
+    ic = icerikli_cumleler(k, C)
+    c_out, par_out, say, bos = esle(pdf, C, ic)
+    hedef = MEDS / "data/sesli_anlatim/alt_pdf"
+    hedef.mkdir(parents=True, exist_ok=True)
+    shutil.copy(pdf, hedef / f"{key}.pdf")
+    with pymupdf.open(pdf) as doc:
+        n = doc.page_count
+    out = {"surum": SURUM, "metinHash": hashlib.sha1("\n".join(p["metin"] for p in paras).encode("utf-8")).hexdigest(),
+           "sayfa": n, "boyut": pdf.stat().st_size, "ad": f"{v1['baslik']} — modern ders notu.pdf",
+           "paragraflar": par_out, "c": {str(paras[pi]["i"]): v for pi, v in c_out.items()}}
+    tmp = hedef / f"{key}.tmp"
+    tmp.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    os.replace(tmp, hedef / f"{key}.json")
+    oran = 1 - len(bos) / max(1, len(ic))
+    print(f"{key}: modern PDF takibi %{oran * 100:.0f} {say} · {n} sayfa → {hedef}/{key}.pdf")
+    return 0 if oran >= TAKIP_ALT else 1
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("komut", choices=["hazirla", "istem", "bas", "kapi", "isaret"])
+    ap.add_argument("ders", help="k3-05 ya da k3-05-ag-<etiket>")
+    ap.add_argument("ek", nargs="?", help="istem: parça no · bas: HTML dosyası")
+    a = ap.parse_args()
+    if a.komut == "hazirla":
+        hazirla(a.ders)
+    elif a.komut == "istem":
+        istem(a.ders, int(a.ek) if a.ek else None)
+    elif a.komut == "bas":
+        if not a.ek:
+            sys.exit("bas: HTML dosyası gerekli")
+        sys.exit(bas(a.ders, a.ek))
+    elif a.komut == "kapi":
+        sys.exit(kapi(a.ders))
+    else:
+        sys.exit(isaret(a.ders))
+
+
+if __name__ == "__main__":
+    main()

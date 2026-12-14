@@ -37,6 +37,9 @@ const P = {
   cumle: (k: string) => path.join(kokSec(k), 'cumle_zaman', `${k}.json`),
   kelime: (k: string) => path.join(kokSec(k), 'kelime_zaman', `${k}.json`),
   isaret: (k: string) => path.join(kokSec(k), 'isaret', `${k}.json`),
+  /** alternatif (modern) ders PDF'i + metin takibi (scripts/hat/klinik_mod/alt_pdf.py isaret) */
+  altPdf: (k: string) => path.join(kokSec(k), 'alt_pdf', `${k}.pdf`),
+  altIsaret: (k: string) => path.join(kokSec(k), 'alt_pdf', `${k}.json`),
   cizim: (k: string) => path.join(kokSec(k), 'cizim', `${k}.json`),
   v2: (k: string) => path.join(kokSec(k), 'v2', `${k}.json`),
   cikmisKonum: (k: string) => path.join(kokSec(k), 'cikmis_konum', `${k}.json`),
@@ -354,6 +357,17 @@ export function registerCanliDersRoutes(app: Express) {
     });
   });
 
+  // Alternatif (modern) ders PDF'i: konuşma metninden kurulan, indirilebilir ikinci PDF (docs/ALT_PDF.md). Range destekli.
+  app.get('/api/canli-ders/:key/alt-pdf', (req: Request, res: Response) => {
+    const key = req.params.key;
+    if (!anahtarGecerli(key)) return res.status(400).json({ error: 'geçersiz ders' });
+    const yol = path.resolve(P.altPdf(key));
+    if (!fs.existsSync(yol)) return res.status(404).json({ error: 'bu dersin modern PDF\'i yok' });
+    res.setHeader('Cache-Control', 'private, max-age=300');
+    res.type('application/pdf');
+    return res.sendFile(yol, (e) => { if (e && !res.headersSent) res.status(500).end(); });
+  });
+
   app.get('/api/canli-ders/:key/gunluk', (req: Request, res: Response) => {
     const key = req.params.key;
     if (!anahtarGecerli(key)) return res.status(400).json({ error: 'geçersiz ders' });
@@ -487,6 +501,13 @@ export function registerCanliDersRoutes(app: Express) {
         ...(Array.isArray(v.klipler) && v.klipler.length === pars.length ? { klipler: v.klipler } : {}),
       })),
       pdf,
+      // alternatif (modern) PDF: aynı konuşma metninden kurulur; işaretleri yerleşimden kesin gelir. Metin değiştiyse gönderilmez.
+      pdfAlt: (() => {
+        const a = oku<any>(P.altIsaret(key), null);
+        if (!a || !Array.isArray(a.paragraflar) || a.paragraflar.length !== pars.length || !fs.existsSync(P.altPdf(key))) return null;
+        if (a.metinHash !== crypto.createHash('sha1').update(pars.map((p) => p.t).join('\n')).digest('hex')) return null;
+        return { ad: String(a.ad || 'Modern ders notu.pdf'), sayfa: Number(a.sayfa) || 0, boyut: Number(a.boyut) || 0, paragraflar: a.paragraflar, isaret: a.c || {} };
+      })(),
       // önemli cümle/terim aralıkları (scripts/uretim/sesli_anlatim/vurgu_uret.py): { "<i>": [[bas, son, "c"|"t", onem]] }
       vurgu: oku<any>(P.vurgu(key), null)?.p || null,
       // okunan cümlenin slayttaki satır/kelime/resim kutuları (scripts/uretim/sesli_anlatim/pdf_isaret.py); metin değiştiyse gönderilmez
