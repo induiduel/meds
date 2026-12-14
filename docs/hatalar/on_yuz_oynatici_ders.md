@@ -283,3 +283,15 @@
 - **Kök neden:** (1) Ekran iskeleti yalnız [slayt | metin] idi; bölüm listesi açılır menüde saklıydı. (2) `sesli-akis.css` yapışkan başlığa saydam biten geçiş zemini vermişti; alttan kayan satır geçişin içinde görünüyordu.
 - **Çözüm:** `CdBolumGezgin.tsx` + `styles/v15/sesli-gezgin.css`: ders alanı ≥1180 px ise gövdenin solunda bölüm sütunu (süre, dinlenen işareti, okunan bölümün içi ilerleme, ders yüzdesi + kalan dakika); dar alanda/telefonda üst bardaki "Bölüm 3 / 7" düğmesi aynı listeyi çekmece açar. Sütun gizlenebilir (`medsoru_cd_gezgin`). Gövde `.cd-sahne` ile sarıldı; yan yana/alt alta kararı sütundan kalan gövde genişliğinden. Yapışkan başlık zemini opak.
 - **Kural:** Oynatıcı durumuna seçiciyle abone ol (yüzde, dakika, dilim); `s.t`'yi ham okuyan bileşen kare başına çizilir. Yapışkan başlığa saydam zemin verilmez.
+
+### H843 — ASTRA yardım düğmesi erişilemezdi (2026-12-14)
+- **Belirti:** 390×720 ekranda Anlamadım düğmesine dokununca oynatma konumu değişebiliyordu. Eski tanıtım da ASTRA'yı kapatıyordu.
+- **Kök neden:** Yüzen ses çubuğu belgenin yerleşimine katılmıyor. Yeni panel ölçülen alt örtüyü kullanmıyordu. Klasik tur zaman aşınca kendi hedefi olmadan açılıyordu.
+- **Çözüm:** Panel alt payını --cd-ortu ile bir kez ayır, PDF içindeki ikinci payı kaldır. Klasik tur ve görünüm düğmelerini kendi görünümünde tut.
+- **Kural:** Dokunma testine tam ses çubuğunu ve yeni kullanıcı turunu dahil et. Mobilde ilk açılışta yardım, ara, kaydet, dön ve cümleden oynat adımlarına gerçek tıklama yap.
+
+### H845 — PDF sürümü değişirken bekleyen istek (2026-12-14)
+- **Belirti:** Hızlı orijinal ve modern PDF geçişinde Worker was terminated hatası.
+- **Kök neden:** Belge kapanırken ilk sayfanın, görünür sayfanın veya küçük önizlemenin bekleyen isteği reddedilebiliyordu. İlk sayfada ikinci then bağımsız değişkeni asenkron callback reddini yakalamıyordu.
+- **Çözüm:** Kapanan belgenin yuvaları bırakıldı. Bekleyen istekler kapanıştan sonra güncel belgeyi etkilemiyor. Aktif sayfanın hata yolu korundu.
+- **Kural:** Yükleme sürerken PDF değiştir ve görünümden çık. Yakalanmamış retleri ve iki sürümde çizimi denetle.

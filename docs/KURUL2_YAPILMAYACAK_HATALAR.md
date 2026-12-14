@@ -620,3 +620,7 @@
 - **H825** · Yayın öncesi yönlendirme/taşıma kataloğu artık var olmayan dosyalara işaret ediyordu; H816 da yalnız dizinde kalmıştı → kaynak taşınırken katalog ve konu dosyası aynı değişiklikte güncellenir; kapılar çalıştırılır → hatalar/veri_cikmis.md
 - **H826** · Luna klinik taslağında kimliksiz çıkmış paragrafları, varyant kimliği ve birleşik toksin tablosunun yanlış yorumu → kanonik kimlik, kaynaklı çıkmış ve K5 düzeltmesi → hatalar/betik_altyapi.md
 - **H827** · Dış ajan (Luna) klinik sürümü yarım girdiyle yazıldı, etiketli kopya hattın dışındaydı → klinik.py `<k>-ag-<etiket>`, [ic_not], istem, yayın ön koşulu → hatalar/betik_altyapi.md
+- **H841** · Kaynaksız çıkarım → hatalar/ders_metni_anlatim.md
+- **H843** · ASTRA düğmesi örtüldü → alt pay → hatalar/on_yuz_oynatici_ders.md
+- **H844** · Belirsiz vaka → karşılaştırmayı koru → hatalar/ders_metni_anlatim.md
+- **H845** · PDF iptali → bekleyen sayfayı bırak → hatalar/on_yuz_oynatici_ders.md

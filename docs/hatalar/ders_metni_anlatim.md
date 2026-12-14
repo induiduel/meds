@@ -230,3 +230,15 @@
 - **Kök neden:** §3.7 yasağı yalnız yazar talimatındaydı; `anlatim_kapi.py` klinikte bunu denetlemiyor. Ölçü `.lower().startswith("ipucu")` kullanıyordu; Python "İ"yi "i̇" (noktalı) yapar, eşleşmez.
 - **Çözüm:** `klinik.py kapi` `[uslup]` HATA (`KAYNAK_ANMA`); `_akis` Türkçe büyük harfe duyarlı regex.
 - **Kural:** Yazar talimatındaki her yasak betik kapısında da olmalı; Türkçe metinde `.lower()` ile önek eşleme yapılmaz (regex `[İi]`). Yayındaki derslerin düzeltmesi ses değiştirir → yalnız kullanıcı isteğiyle.
+
+### H841 — Kaynaksız klinik çıkarım riski (2026-12-14)
+- **Belirti:** Yazar örneği tek yan etkiden iki hasta grubu için kullanım yasağı çıkarıyordu.
+- **Kök neden:** Klinik bağ kurma örneği kaynak sadakati kuralıyla çelişiyordu.
+- **Çözüm:** Örnek kaldırıldı. Ana kural ve kısa kopyada iddianın kapsamı korundu.
+- **Kural:** Riskten yasak, birliktelikten nedensellik, kullanım sıklığından öncelik türetme.
+
+### H844 — ASTRA vaka karşılaştırması (2026-12-14)
+- **Belirti:** Metinde tekrarlı asitlik bilgisi, aşırı genelleme ve atlanan karşılaştırma vardı. Modern PDF'teki iki vaka birden fazla yanıta açıktı.
+- **Kök neden:** Sayfa kapsamı bağlamı doğrulamıyor. Kısa vaka sorusu özgün karşılaştırılan çifti ve eşik yönünü düşürdü.
+- **Çözüm:** Metinde tekil nitelik ve istisnaları ayır, çıkmışın ilgili kimliğini kullan. Sorularda iki seçeneği ve eşik yönünü koru. Her iki sürüm yeniden denetlendi.
+- **Kural:** Her vaka sorusunu cevap alanını kapatarak oku. Verilen ipuçları tek cevaba yetmeli.
