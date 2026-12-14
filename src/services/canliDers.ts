@@ -364,6 +364,8 @@ export function registerCanliDersRoutes(app: Express) {
     const yol = path.resolve(P.altPdf(key));
     if (!fs.existsSync(yol)) return res.status(404).json({ error: 'bu dersin modern PDF\'i yok' });
     res.setHeader('Cache-Control', 'private, max-age=300');
+    // Farklı API alan adında tarayıcı download niteliğini yok sayabilir.
+    if (req.query.indir === '1') res.attachment(`${key}-modern.pdf`);
     res.type('application/pdf');
     return res.sendFile(yol, (e) => { if (e && !res.headersSent) res.status(500).end(); });
   });

@@ -186,6 +186,22 @@ function useVurguAcik(): [boolean, (v: boolean) => void] {
  *  yazı boyutu tam ekran dışında da. Bölüm başlıkları "N · Aşama adı" (aşama girişi) ve "N.M · Alt başlık" biçimindedir. */
 export interface CdKamp { geri: React.ReactNode }
 
+// Görüntüleme ve indirme aynı derse ve PDF sürümüne bağlıdır.
+function modernPdfUrl(detay: CdDetay, indir = false) {
+  if (!detay.pdfAlt) return undefined;
+  const yol = `${getCustomApiUrl() || ''}/api/canli-ders/${encodeURIComponent(detay.key)}/alt-pdf`;
+  return `${yol}?v=${detay.pdfAlt.boyut}${indir ? '&indir=1' : ''}`;
+}
+
+function pdfIndir(url: string, ad: string) {
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = ad.replace(/[\\/:*?"<>|]+/g, ' ');
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
 export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp?: CdKamp }) {
   const [vurguAcik, setVurguAcik] = useVurguAcik();
   // Numara listedeki seçili sıradan (Drive / ders programı / eklenme); liste gelince başlık ve etiket yenilenir
@@ -725,6 +741,11 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
         </a>
       ) : null;
     })()}
+    {detay.pdfAlt && (
+      <a className="cd-btn" href={modernPdfUrl(detay, true)} download={`${detay.key}-modern.pdf`}>
+        <Download aria-hidden /> <span>Modern PDF’yi indir</span>
+      </a>
+    )}
     <MetniAktarDugme detay={detay} vurguAcik={vurguAcik} />
     {detay.pdf && <VideoOlusturDugme detay={detay} />}
     {detay.medspakVar && (
@@ -1953,7 +1974,7 @@ export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean
   } : undefined), [alt, acik, tercih, p.sabitAraclar]);
   const pdfSecimi = p.sabitAraclar && <PdfSecimi deger={acik ? 'alternatif' : 'orijinal'}
     alternatifVar={!!alt} sec={sec} />;
-  const altSrc = alt && acik ? `${getCustomApiUrl() || ''}/api/canli-ders/${encodeURIComponent(p.detay.key)}/alt-pdf?v=${alt.boyut}` : undefined;
+  const altSrc = acik ? modernPdfUrl(p.detay) : undefined;
   return <CdPdfBolmeIc key={acik ? 'modern' : 'ozgun'} detay={detay} canli={p.canli} sigdir={p.sigdir} yataySigdir={p.yataySigdir} sabitAraclar={p.sabitAraclar} onHedef={p.onHedef} altSrc={altSrc} pdfSecimi={pdfSecimi} surum={surum} />;
 }
 
@@ -2128,6 +2149,7 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
   const dosya = pdf.dosyalar[gor.dosya] || pdf.dosyalar[0];
   const sf = info?.files.find((f) => (dosya?.fileId && f.fileId === dosya.fileId) || f.name === dosya?.name) || info?.files[gor.dosya];
   const src = altSrc ?? sf?.url;
+  const modernIndir = modernPdfUrl(detay, true);
 
   useEffect(() => {
     const w = wrapRef.current;
@@ -2260,11 +2282,14 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
             { ad: kip === 'sayfa' ? 'Sürekli kaydır' : 'Sayfa sayfa göster', ikon: kip === 'sayfa' ? <Rows3 /> : <StickyNote />, ipucu: kip === 'sayfa' ? 'şu an: sayfa sayfa' : 'şu an: sürekli', ayrac: true, onSec: kipDegis },
             ...(surum ? [{ ad: surum.modern ? 'Orijinal PDF\'e geç' : 'Modern ders notuna geç', ikon: surum.modern ? <FileText /> : <Sparkles />, ipucu: surum.modern ? 'şu an: modern' : 'şu an: orijinal', onSec: surum.degis }] : []),
             { ad: "PDF'i yeni sekmede aç", ikon: <ExternalLink />, disabled: !src, onSec: () => { if (src) window.open(src, '_blank', 'noopener'); } },
-            { ad: "PDF'i indir", ikon: <Download />, disabled: !src, onSec: () => {
-              if (!src) return;
-              const a = document.createElement('a'); a.href = src; a.download = ((altSrc ? dosya?.name : sf?.name) || `${detay.baslik || 'ders'}.pdf`).replace(/[\\/:*?"<>|]+/g, ' ');
-              document.body.appendChild(a); a.click(); a.remove();
-            } },
+            ...(modernIndir ? [{
+              ad: 'Modern PDF’yi indir', ikon: <Download />,
+              onSec: () => pdfIndir(modernIndir, `${detay.key}-modern.pdf`),
+            }] : []),
+            ...(!altSrc ? [{
+              ad: modernIndir ? 'Orijinal PDF’yi indir' : 'PDF’yi indir', ikon: <Download />, disabled: !src,
+              onSec: () => { if (src) pdfIndir(src, sf?.name || `${detay.baslik || 'ders'}.pdf`); },
+            }] : []),
           ]} />
         )}
       </div>

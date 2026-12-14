@@ -637,4 +637,4 @@
 - **H851** · Bölüm/slayt takibi → hatalar/on_yuz_tasarim_tema.md
 - **H852** · Tema/paletler → hatalar/on_yuz_tasarim_tema.md
 - **H854** · Menü/oynatıcı/Listem → hatalar/on_yuz_tasarim_tema.md
-- **H856** · PDF seçimi/oklar → hatalar/on_yuz_tasarim_tema.md
+- **H856** · PDF/seçim/indirme/oklar → hatalar/on_yuz_tasarim_tema.md

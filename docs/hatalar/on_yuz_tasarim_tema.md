@@ -427,3 +427,9 @@
 - **Kök neden** — Eski Modern düğmesi 460 piksel altında gizleniyordu. Geçiş işlevi gelen değeri dikkate almadan durumu tersine çeviriyordu.
 - **Çözüm** — Liste ve oynatıcı aynı cihaz tercihini okuyor ve doğrudan seçilen değeri saklıyor. Derse göre seçeneği eski ayara dönüyor. Uyumlu alternatif yoksa orijinal açılıyor, tercih korunuyor. Dar çubukta sayfa sayacı kısalıyor.
 - **Kural** — 320 pikselde taşmayı, aynı seçimi iki kez yapmayı, yenilemeyi, tek PDF'li dersi ve oynatma sırasında sürümün kendi sayfa eşlemesini kontrol et.
+
+#### Modern PDF indirme
+- **Belirti** — Orijinal slayt açıkken modern dosyaya erişmek için görünümü değiştirmek gerekiyordu.
+- **Kök neden** — Tek indirme komutu etkin PDF adresine bağlıydı. Farklı API alan adında tarayıcı bağlantıdaki indirme niteliğini yok sayabilir.
+- **Çözüm** — PDF seçenekleri ve ders menüsü modern dosyayı doğrudan ders anahtarıyla ister. Sunucu yalnız `indir=1` için dosya eki döndürür.
+- **Kural** — İki görünümde ve Dinle kipinde dosyayı kaynağıyla karşılaştır. Modern dosya yoksa eylemi gizle. Görüntüleme ve kısmi istekleri koru.
