@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Alternatif (modern) ders PDF'i — DENETİM ve METİN TAKİBİ. PDF'i betik ÜRETMEZ: tasarım, düzen, şema, tablo ve özgün
-çizimler yazar ajanındır (Codex / ChatGPT / Claude; kullanıcı kararı 2026-12-14). LLM çağırmaz.
+çizimler yazar ajanındır (yalnız ChatGPT ajanları; kullanıcı kararı 2026-12-14). LLM çağırmaz.
 Kurallar: docs/ALT_PDF.md (tek kaynak); ajanın okuduğu kısa kopya: docs/ALT_PDF_YAZAR.md.
 
   alt_pdf.py hazirla <k>        → klinik/alt_pdf/girdi_NN.md (numaralı konuşma metni + orijinal görsel listesi + karakter tarifi yolu)
@@ -40,6 +40,7 @@ except ImportError:   # sistem python'unda PyMuPDF yok: aynı komut .venv-ocr il
 os.environ.setdefault("CUDA_VISIBLE_DEVICES", "")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(MEDS / "scripts/uretim/sesli_anlatim"))
+import palet as renkler
 import yalin as Y
 import soru_sayfasi as SS
 import klinik as KL  # noqa: E402
@@ -183,14 +184,27 @@ def istem(k: str, n: int | None) -> None:
         print(f"{A}/istem_{i:02d}.md  ({len(' '.join(L).split())} kelime)")
 
 
-def bas(k: str, kaynak_html: str) -> int:
+def _yerlesim(dosya):
+    with pymupdf.open(dosya) as doc:
+        return (IZ.oku(doc),doc.xref_get_key(doc.pdf_catalog(),"MeDSorCizgi"),
+                [(tuple(pg.rect),pg.get_text("words")) for pg in doc])
+
+
+def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     """Ajanın yazdığı HTML → alt_pdf/modern.pdf (başlıksız/altlıksız, arka plan renkleriyle). Tasarıma karışmaz."""
     h = Path(kaynak_html).resolve()
     if not h.is_file():
         sys.exit(f"{h} yok")
     if not CHROME:
         sys.exit("google-chrome/chromium yok (ALT_PDF_CHROME ile yol verilebilir)")
-    hedef = ad(k) / "modern.pdf"
+    stil = renkler.css(palet)
+    asil = ad(k) / "modern.pdf"
+    hedef = asil
+    if kopya:
+        if not asil.is_file():
+            raise ValueError("Renk kopyası için önce modern.pdf gerekli.")
+        etiket = palet if palet in ("astra","mor-beyaz-pembe") else "ozel-"+_sha(stil)
+        hedef = asil.with_name(f"modern-{etiket}.pdf")
     hedef.parent.mkdir(parents=True, exist_ok=True)
     kaynak = h.read_text(encoding="utf-8")
     if '<soru ' in kaynak:
@@ -202,7 +216,7 @@ def bas(k: str, kaynak_html: str) -> int:
     with tempfile.TemporaryDirectory(dir=hedef.parent) as prof:
         cikti = Path(prof).resolve() / "modern.pdf"
         with tempfile.NamedTemporaryFile(dir=h.parent, suffix=".html", mode="w", encoding="utf-8") as tmp:
-            tmp.write(kaynak + (IZ.BETIK if n else ""))
+            tmp.write(kaynak + stil + (IZ.BETIK if n else ""))
             tmp.flush()
             r = subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-first-run", f"--user-data-dir={Path(prof).resolve()}",
                                 "--virtual-time-budget=10000", "--no-pdf-header-footer", f"--print-to-pdf={cikti}", Path(tmp.name).resolve().as_uri()],
@@ -215,7 +229,12 @@ def bas(k: str, kaynak_html: str) -> int:
             except ValueError as e:
                 print(f"Kart bağı hatalı: {e}")
                 return 1
+        if kopya and _yerlesim(asil) != _yerlesim(cikti):
+            raise ValueError("Metin, yerleşim veya takip değişti. Renk kopyası kaydedilmedi.")
         os.replace(cikti, hedef)
+    if kopya:
+        print(f"{hedef} · renk kopyası · metin ve takip aynı")
+        return 0
     with pymupdf.open(hedef) as d:
         print(f"{hedef}  {d.page_count} sayfa, {hedef.stat().st_size // 1024} KB  (sayfa boyutu HTML'deki @page kuralından; şimdi: alt_pdf.py kapi {k})")
     return 0
@@ -576,6 +595,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
     else:
         oku = f"Oku: bu dosya + {A}/metin.md + {A}/onizleme.png + {KL.kd(k)}/denetim_girdi.md (yalnız D)."
     L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         "Ses ve tasarım aynı düşünce sırasını izliyor mu? Bağımsız konu ayrı başlık ve sayfada mı? Gerekçesi ayrılmış karar veya ilgisiz konular arasında nedensellik oku varsa KALIR.",
          "Altı çizilen ifadeleri soru ile karşılaştır. Yalnız sorgulanan bilgi çizilmeli. Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
          *[f"s{s} ★{hedef} altı çizili: {metin}" for s,hedef,metin in R.get("sinav_cizgileri",[])],
          "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, sonraki sayfada ipucu, eleme ve gerekçeli yanıtı denetle. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
@@ -665,7 +685,11 @@ def main() -> None:
     ap.add_argument("komut", choices=["hazirla", "istem", "bas", "kapi", "isaret"])
     ap.add_argument("ders", help="k3-05 ya da k3-05-ag-<etiket>")
     ap.add_argument("ek", nargs="?", help="istem: parça no · bas: HTML dosyası")
+    ap.add_argument("--palet", default="astra", help="astra | mor-beyaz-pembe | yerel palet.json")
+    ap.add_argument("--kopya",action="store_true",help="Asıl baskıyı değiştirmeden renk kopyası")
     a = ap.parse_args()
+    if a.komut != "bas" and (a.kopya or a.palet != "astra"):
+        ap.error("Renk seçenekleri yalnız bas komutunda geçerli.")
     if a.komut == "hazirla":
         hazirla(a.ders)
     elif a.komut == "istem":
@@ -673,7 +697,10 @@ def main() -> None:
     elif a.komut == "bas":
         if not a.ek:
             sys.exit("bas: HTML dosyası gerekli")
-        sys.exit(bas(a.ders, a.ek))
+        try:
+            sys.exit(bas(a.ders, a.ek, a.palet, a.kopya))
+        except (ValueError,OSError) as hata:
+            ap.error(str(hata))
     elif a.komut == "kapi":
         sys.exit(kapi(a.ders))
     else:

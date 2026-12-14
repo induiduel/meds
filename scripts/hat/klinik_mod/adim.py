@@ -31,7 +31,7 @@ def birlestir(a):
     return out
 
 
-def adim(k, tur, html=None):
+def adim(k, tur, html=None, palet="astra"):
     if not re.fullmatch(r"k[0-9]+-\d+(?:-ag-[a-z0-9]{2,12})?", k):
         raise ValueError(f"Ders anahtarı geçersiz: {k}")
     K = KL.kd(k)
@@ -79,6 +79,8 @@ def adim(k, tur, html=None):
         v = json.loads((K / "konusma_v2.json").read_text(encoding="utf-8"))
         if r.get("hata") != 0 or r.get("metin") != KL._metin_sha(v):
             raise ValueError("Önce güncel anlatım kapısını tamamla.")
+    if tur == "palet":
+        html = html or (A/"birlesik.html" if (A/"birlesik.html").exists() else A/"ders.html")
     if tur == "baski" and html is None and any(A.glob("kart_*.html")):
         html = birlestir(A)
     h = Path(__file__).resolve().parent
@@ -92,7 +94,8 @@ def adim(k, tur, html=None):
         "hazirla": ([klinik("hazirla")], "parca_NN.girdi.md → parca_NN.md"),
         "anlatim": ([klinik("birlestir_kapi")], "denetim_girdi.md → bağımsız denetçi"),
         "tasarim": ([klinik("denetim"), pdf("hazirla")], "alt_pdf/girdi_NN.md → kart_NN.html"),
-        "baski": ([pdf("bas", str(html or A / "ders.html")), pdf("kapi")],
+        "palet": ([pdf("bas",str(html),"--palet",palet,"--kopya")], "Yerel renk kopyası hazır"),
+        "baski": ([pdf("bas", str(html or A / "ders.html"),"--palet",palet), pdf("kapi")],
                   "alt_pdf/denetim_girdi.md → bağımsız denetçi"),
     }
     komutlar, sonra = asamalar[tur]
@@ -118,6 +121,8 @@ def adim(k, tur, html=None):
             print("Onarım", K / "onarim.md")
         return rc
     ek = ""
+    if tur == "palet":
+        sonra = satir[-1]
     if tur == "anlatim":
         rapor = json.loads((K / "kapi_rapor.json").read_text(encoding="utf-8"))
         ek = f" · kapsam {len(rapor.get('kapsam_satir',[]))}"
@@ -143,13 +148,14 @@ def adim(k, tur, html=None):
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(description=__doc__)
-    a.add_argument("tur",choices=("hazirla","anlatim","tasarim","baski","ozet","kontrol"))
+    a.add_argument("tur",choices=("hazirla","anlatim","tasarim","baski","palet","ozet","kontrol"))
     a.add_argument("ders")
     a.add_argument("--html",type=Path)
+    a.add_argument("--palet",help="astra | mor-beyaz-pembe | palet.json")
     o = a.parse_args()
-    if o.html and o.tur != "baski":
-        a.error("--html yalnız baskı adımında kullanılır")
+    if (o.html or o.palet) and o.tur not in ("baski","palet"):
+        a.error("--html ve --palet yalnız baski veya palet adımında kullanılır")
     try:
-        raise SystemExit(adim(o.ders,o.tur,o.html))
+        raise SystemExit(adim(o.ders,o.tur,o.html,o.palet or ("mor-beyaz-pembe" if o.tur=="palet" else "astra")))
     except (OSError, ValueError) as exc:
         a.error(str(exc))

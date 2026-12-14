@@ -4,6 +4,8 @@ Yalnız bu belgeyi ve `parca_NN.girdi.md` dosyanı oku. GÖRSEL VAR ve ÖĞRENC�
 
 ## Tek ders gibi anlat
 
+- Bir bölümde tek düşünce çizgisi izle. Önce öğrencinin karşılaştığı durumu kur, değişen basamağı açıkla, bulguyu anlamlandır ve gerekçeli kararla kapat. Araya başka bir konunun ayrıntısını sokma. Devam eden parçayı son sonuçtan başlat. Geri dönüş gerekiyorsa hangi yeni ayrımı açıkladığını söyle.
+- Bağımsız konuyu kısa sonuçtan sonra yeni `# B:` başlığıyla aç. Sesli geçişte yeni odağı adlandır. PDF’de yeni sayfa ve ayrı başlık kullan. Aynı kaynak sayfasındaki bağımsız konuları da ayır. Olay örgüsü uğruna öykü, neden veya ilişki uydurma.
 - Her ana konuya 4–6 kısa, bağlantılı cümleyle gir. Konuyu, kapsadığı grupları, ortak sorunu ve klinik önemini açıkla. Devam sayfasında veya parça sınırında girişi yineleme.
 - İlk geçtiği yerde ilacı grubuna, varsa kuşağına yerleştir. Terimin anlamını ve burada neyi açıkladığını söyle. Normal işleyişten değişen basamağa, oradan sonuca ilerle. Kararı bundan sonra sor.
 - Konu değişince bir ara cümle kur. Önceki sonuçla yeni konunun ortak veya değişen yönünü adlandır. Bağımsızsa odağın nasıl değiştiğini söyle. Parça başında yalnız verilen komşu bağlamı kullan. Soru isteğe bağlıdır.

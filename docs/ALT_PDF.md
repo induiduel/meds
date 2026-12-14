@@ -4,10 +4,16 @@ Tek kaynak. Klinik mod sesli dersi biten her ders için, konuşma metnine ve der
 üretilir. Öğrenci oynatıcıda "Orijinal / Modern" arasında geçer; metin takibi ikisinde de çalışır; ikisi de indirilebilir.
 Ajanın okuduğu kısa kopya: `docs/ALT_PDF_YAZAR.md` (§2–§4 değişirse ÖNCE burası, sonra o). Betik: `scripts/hat/klinik_mod/alt_pdf.py`.
 
+## Yerel renk seçimi
+
+Hazır HTML ve varlıklarla model çağrısı yapılmaz. `adim.py baski $K` mevcut ASTRA paletini korur. Yeni baskıda `--palet mor-beyaz-pembe` eklenebilir. Ana PDF değiştirilirse kapı ve bağımsız onay yinelenir.
+`adim.py palet $K --palet mor-beyaz-pembe` mevcut baskıyı korur ve yanına `modern-mor-beyaz-pembe.pdf` yazar. Varsayılan girdi `birlesik.html` veya `ders.html`, başka girdi için `--html` kullan. Sayfalar, sözcük koordinatları, kart bağları veya alt çizgi kayıtları değişirse kopya reddedilir. Yerel kopya yayına girmez.
+`--palet renk.json` ile örneğin `{"cobalt":"#372366","teal":"#92215E"}` verilebilir. Eksik renkleri mor-beyaz-pembe tamamlar. İzinli alanlar `palet.py` içindeki MOR_PEMBE anahtarlarıdır. Yazı kontrastı en az 4,5 ve alt çizgi kontrastı en az 3 olmalıdır. Fotoğraf ve çizime gömülü renkler değişmez.
+
 ## 1. Kim ne yapar
 | iş | kim |
 |---|---|
-| PDF'in tasarımı, düzeni, maddeleri, tabloları, şemaları, özgün çizimleri, `modern.pdf` dosyası | **yazar ajan** (Codex / ChatGPT / Claude) |
+| PDF'in tasarımı, düzeni, maddeleri, tabloları, şemaları, özgün çizimleri, `modern.pdf` dosyası | **yazar ajan** (yalnız ChatGPT) |
 | Girdi hazırlığı, HTML→PDF baskısı (yeni üretim), denetim kapısı, önizleme, metin takibi, yayına kopya | **betik** (`alt_pdf.py`) |
 | Tıbbi doğruluk + kaynak + çizim doğruluğu denetimi | **yazarı olmayan** denetçi (K5c: ayrı kısa tur, girdi `alt_pdf/denetim_girdi.md`) |
 | Onay, dağıtım | **kullanıcı** |
@@ -19,6 +25,8 @@ Betik PDF **çizmez**, şablon dayatmaz (ilk taslakta betik şablonu yazılmış
 - HTML'de anlatımı karşılayan blokta `data-iz="3"` üçüncü paragrafın tamamıdır. Bölmek için `data-iz="3.1-2"` ve `data-iz="3.3-5"` kullan. Her cümleyi tam bir kez kapsa. Sıra numaraları 1'den başlar. İç içe bağ kurma. Etiketi konumlu bir blokta kullan, tablo için dış kapsayıcı seç.
 - Ana konuya kapsamı ve önemini gösteren bir girişle başla. Devam sayfasında önceki sonuçla yeni ayrımı bağla. Karşılaştırmayı kısa tabloyla, süreci açıklamalı akışla göster. Soruyu olguya veya ayırt edici karara sakla.
 - Parçalı HTML'de uygun kartları kısa yaz. `<k-spot iz="3.3" ad="Spot">…</k-spot>` örneğinde türler `giris mekanizma karsilastirma spot yasak gebelik hoca vaka akis`. İçerik gerçek HTML, takip sırası aynı. `spot` ve `hoca` otomatik bilgi kartıdır. `gebelik` dikkat, `yasak` yalnız açık kontrendikasyon içindir. İç içe kısa kart kurma. Özgün yerleşim ve karakter için normal HTML kullan. Kısa biçimi yalnız `adim.py baski` ile birleşen parçalarda kullan.
+- **Anlatı sırası** Sesin kurduğu durumu aynı sırayla görselleştir. Her sayfada bir ana fikir olsun. Değişimi, dayanağını ve sonucu aynı görsel grupta tut. Devam sayfası önceki sonuca bağlansın. Bağımsız konuya yeni sayfa ve başlık aç. İlişkisiz kartları boşluk doldurmak için birleştirme, aralarına ok koyma.
+- **Renk** Tek HTML yaz. Kart ve şemalarda ASTRA sınıflarını ve CSS değişkenlerini kullan. Temaya özel metin, ikinci tasarım veya sabit dekoratif renk üretme. Tıbbi anlam taşıyan renkleri ve özgün görselleri koru.
 - **Çıkmış** için girdideki `<soru no="1"/>` etiketini iki section arasında tek başına kullan. Baskı doğrulanmış tam kökü ve bütün seçenekleri tek sayfaya ekler. Cevabı, işareti veya ipucunu gösterme. Hemen sonraki sayfaya sırayla “Çözüm 1”, “İpucu” ve belirleyici bulgu, “Eleme” ve en yakın çeldiricinin neden uymadığı, “Yanıt B)” ve gerekçeyi yaz. Numarayı ve harfi girdiden al. Ses bağı çözümde ilgili paragraftadır. Aynı paragrafta birkaç soru varsa cümle aralıklarını sırayla paylaştır. Bilgi uydurma. Taşmayı kısaltarak geçiştirme. Bu istisna yalnız modern PDF'e aittir.
 - **Alt çizgi** Her ★ için sorgulanan doğru bilgiyi koşuluyla birlikte çözümde veya anlatıldığı kartta bir kez `<u data-cikmis="3.2">…</u>` içine al. Girdideki numarayı kullan. ★ uyarı cümlesindeyse önceki cümledeki bilgiyi çiz. Rozeti, tüm paragrafı, soru kökünü ve seçenekleri çizme. Soru çözülmeden yanıtı belli etme.
 - **Görsel sayısı** önceki modern sürüme göre yaklaşık %15–20 artsın. Yoğun konularda ihtiyaç varsa %90'a çık. İlk sürümde kaynak görselli sayfa sayısı başlangıç tahminidir. Hedef ders toplamıdır. Aynı resmi, uyarı ikonunu veya süsü sayma. Önemli hastalık, etken, organ, sendrom, ilaç, madde, araç, tedavi, etki, yan etki ve klinik bulguyu ayırt ettiren özelliği çiz. İlişkili örnekleri `.tibbi-paneller` içinde 2–3 sütun, en çok iki sıra halinde grupla. Açık mavi yuvarlak kartta özgün renkli tıbbi illüstrasyon, gerekirse büyütülmüş kesit veya yön oku ve kısa seçilebilir figcaption kullan. Kalabalıkta böl. Görselden yeni tıbbi çıkarım yapma.

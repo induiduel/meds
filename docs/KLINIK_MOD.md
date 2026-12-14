@@ -11,6 +11,8 @@ sürümüyle bu belgeden üretilir: "tam içerik işçisi" komutu bu hattı baş
 Önce kavramı öğret. Soru sayısı hedefi yok.
 - Tıp öğrencisinin kararı için mekanizmayı, ayırt ettiren bulguyu, güvenliği ve temel kazanımı koru. İlgili çıkmış ile açık hoca vurgusunu öne al. Soru çıkmamış olması eleme gerekçesi olamaz. Sınav olasılığı uydurma.
 - Yoğun tabloda önce karşılaştırmanın sonucunu, sonra karar değiştiren istisnayı anlat. Doz, birim, eşik, koşul ve risk grubunu koru. Örneklem sayıları, oran dizileri, kimyasal formül ve karbon konumları yalnız doğrudan kazanım, çıkmış veya karar için gerekliyse yer alır. Salt ayrıntı sayfasına somut atlama nedeni yaz.
+- Bir bölümde tek düşünce çizgisi izle. Önce öğrencinin karşılaştığı durumu kur, değişen basamağı açıkla, bulguyu anlamlandır ve gerekçeli kararla kapat. Araya başka bir konunun ayrıntısını sokma. Devam eden parçayı son sonuçtan başlat. Geri dönüş gerekiyorsa hangi yeni ayrımı açıkladığını söyle.
+- Bağımsız konuyu kısa sonuçtan sonra yeni `# B:` başlığıyla aç. Sesli geçişte yeni odağı adlandır. PDF’de yeni sayfa ve ayrı başlık kullan. Aynı kaynak sayfasındaki bağımsız konuları da ayır. Olay örgüsü uğruna öykü, neden veya ilişki uydurma.
 - Her ana konuya 4–6 kısa, bağlantılı cümleyle gir. Konuyu, kapsadığı grupları, ortak sorunu ve klinik önemini açıkla. Devam sayfasında veya parça sınırında girişi yineleme.
 - İlk geçtiği yerde ilacı grubuna, varsa kuşağına yerleştir. Terimin anlamını ve burada neyi açıkladığını söyle. Normal işleyişten değişen basamağa, oradan sonuca ilerle. Kararı bundan sonra sor.
 - Konu değişince bir ara cümle kur. Önceki sonuçla yeni konunun ortak veya değişen yönünü adlandır. Bağımsızsa odağın nasıl değiştiğini söyle. Parça başında yalnız verilen komşu bağlamı kullan. Soru isteğe bağlıdır.
@@ -138,13 +140,16 @@ Satır başına bir ya da birkaç cümle; boş satır serbest. Başka işaret, J
 - `meds_temp/ogrenci_ders/<k>/orijinal.pdf` + `sayfalar.json` (pdftotext sayfa başına) + `klinik/meta.json`
   (`key` tam anahtar EKSİZ, `no`, `baslik`, `deckId` = `k3p-<key>`, `dosya` {path, name, pages, fileId}); sanal deste
   `src/services/lecturePdfLocator.ts` `SANAL_DESTELER` ve PDF `meds_downloads/drive_root/<path>` (yerel + Oracle).
+- **Okuma ve model bütçesi** Önce dosya üstverisi, yerel PDF metni, not farkı ve mevcut dökümle eşle. Sürümü belirsiz önbelleği doğrula. Bir parça için yalnız yeni notu, ilişkili döküm kesitini ve gerektiği kadar çevre bağlamı bir kez ver. El yazısı belirsizse özgün sayfaya dön. Açık eşleşmeye model çağırma.
+- Klinik hattın tüm yorum, yazım, görsel tasarım, onarım ve bağımsız denetim görevleri yalnız güçlü ChatGPT ajanlarına verilir. Geçit model seçicisini ve diğer sağlayıcıları kullanma. Uygun ajan yoksa başka modele geçme. Ajan bağımsızlığını ayrı görev ve bağlamla koru. Doğruluk ve güvenlik önce gelir. Yalnız kanıtlı eşleşmeyi kullan, belirsizliği işaretle. Yeni girdi, çıktı ve düzeltme turunu ayrı ölç.
+- Ek öğrenci kaynağının bağlantısı yerel `../meds_temp/ogrenci_ders/DRIVE_KAYNAK.md` dosyasındadır. İlgili kurulun kökünde ve branş klasörlerinde not PDF’lerini, `Sesler/` altında ders kayıtlarını ara. Önce ad ve tarihle daralt. Adsız kayıtları program ve içerikle doğrula. Öğrenci PDF’inde orijinalden farklı not olup olmadığını kontrol et. Erişilemeyen kaynağı “yok” sayma.
 - K0 öncesinde öğrenci Drive’ında ders ve tarih eşleşmesini doğrula. Paylaşılan ses ve notu ayrı ayrı kontrol et. Eşleşen mevcut dökümü ve not görsellerini yeniden kullan. Eksikse aşağıdaki hazırlığı uygula (ses için kural 10). Erişim veya eşleşme sorununu kaydet. K1 öncesi ilgili kesitlerin girdiye geçtiğini doğrula.
 - Hoca sesi: `scripts/uretim/ogrenci_drive/hoca_dokum_gpu.sh <ses> klinik/hoca.json` (GPU, ders başına ~2 dk); `hazirla`
   dökümü 120 kelimelik pencerelerle slayt köklerine göre parçalara dağıtır (parça başına ≤1400 kelime).
 - Öğrenci notu (slayt çıktısına pembe kalemle yazılmış PDF): `klinik/ogrenci_not/not_sNN.png` yalnız mürekkepli sayfalar
   (renk sayımı; tam not PDF'i yazara okutulmaz — token).
 
-## 4c. Dış ajan sürümü (ChatGPT, Luna… — AGENTS 24, H826/H827)
+## 4c. Eski dış ajan sürümleri (yalnız arşiv, yeni klinik işte kullanılmaz)
 Ders yerine `<k>-ag-<etiket>` yazılır (`klinik.py hazirla k3-01-ag-luna`). Kaynak, görsel atomları, çıkmış ve cümle kimlikleri
 tabandan (`k3-01`) gelir; çıktı `meds_temp/ogrenci_ders/<k>-ag-<etiket>/klinik/`, yayın anahtarı `<k>-ag-<etiket>`
 (`-klinik` sürümüne yazılmaz, `yalniz-yonetici` doğar). Taban klasörü kopyalanmaz. `klinik.py istem` talimat + girdiyi tek
@@ -207,8 +212,7 @@ ayrı ders sayılmaz. Başlık `<ders> · Klinik mod`.
 - Çıkmış uyarısını yazar genel kalıpla yazarsa ya da hiç yazmazsa betik V1'in özgün uyarısını koyar; yazar kalıp çeşitlemekle uğraşmaz.
 - Tablo satırlarında aynı kısa hüküm tekrar ederse betik önceki cümleyle birleştirir (bilgi kaybı yok).
 - Paragraf (= EMA klibi) en çok 150 kelime; uzun tablo anlatımını betik cümle sınırından böler (H796, GPU belleği).
-- İnce ajan (H806): yazar/denetçi `.claude/agents/icerik-yazar|icerik-denetci` türüyle başlatılır (genel ajan ~64k token sabit
-  bağlam taşır; klinik yazarda harcamanın %64'üydü). Ajan kapı koşmaz; kapı → hatalı cümle listesi → yeni kısa ajan.
+- Kısa bağlam (H806) için ChatGPT yazarına yalnız parça dosyalarını, bağımsız ChatGPT denetçisine denetim girdisini ver. Kapıyı betik çalıştırır.
 - Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim (H802: onaysız 11 dersin metni ve sesi yenilendi).
 - Görsel süzgeci (2026-12-12): yazı şeridi (en/boy > 4 ya da boy < 130 px), smask ve şablon görseli yazara gitmez; PNG 512 px (metni < 30 kelime olan sayfada 1024 px: bilgi görselin içindedir, H838).
   k3-05 30 → 16, k3-06 26 → 6 görsel sayfa. Slayttaki renkli vurgu pdftotext'te kaybolur (bilinen sınır).
