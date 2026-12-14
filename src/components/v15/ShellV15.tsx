@@ -1,3 +1,8 @@
+import { Microscope } from 'lucide-react';
+import { menudeGorunur } from '../../services/siteAyar';
+import { deney } from './astra/deney';
+import { Palet } from './astra/Palet';
+import { YanMenuDugmesi } from './astra/YanMenuDugmesi';
 import React, { useEffect, useState } from 'react';
 import { v16Ikonlu } from '../v16/Ikon';
 import { guvenliLazy } from '../../utils/guvenliLazy';
@@ -219,7 +224,7 @@ const SideNavV15Ic: React.FC<SideNavProps> = ({ active, onGo, isAdmin, user }) =
   });
   const { collapsed, setCollapsed } = useSideCollapse();
   const wide = useMedia('(min-width: 1024px)');
-  const full = wide && !collapsed;
+  const full = wide && !collapsed && !deney;
   const here = sectionOf(active);
   const badges = useBadges();
   const { kurul, kalan } = useKurul();
@@ -241,18 +246,19 @@ const SideNavV15Ic: React.FC<SideNavProps> = ({ active, onGo, isAdmin, user }) =
 
   if (!full) {
     return (
-      <nav aria-label="Ana menü" className="v15-side is-rail print:hidden">
-        {link('today', <Mark />, 'v15-rail-mark', 'MeDSor · Bugün')}
+      <nav id={deney ? 'am-yan-menu' : undefined} aria-label="Ana menü" className="v15-side is-rail print:hidden">
+        {link('today', deney ? <Microscope aria-hidden /> : <Mark />, 'v15-rail-mark', 'MeDSor · Bugün')}
         <div className="v15-rail-list">
           {V15_SECTIONS.filter((s) => s.id !== 'eglence' || s.items.length).map((s) => {
+            const hedef = deney && s.id === 'dersler' && menudeGorunur('canli_ders') ? 'canli_ders' : s.hub;
             const Icon = s.icon;
             const on = here?.id === s.id;
             return (
               <a
                 key={s.id}
-                href={pathFor(s.hub)}
-                onClick={linkClick(() => onGo(s.hub))}
-                onPointerEnter={() => prefetchRoute(s.hub)}
+                href={pathFor(hedef)}
+                onClick={linkClick(() => onGo(hedef))}
+                onPointerEnter={() => prefetchRoute(hedef)}
                 aria-current={on ? 'page' : undefined}
                 className="v15-rail-btn"
                 title={s.label}
@@ -271,10 +277,11 @@ const SideNavV15Ic: React.FC<SideNavProps> = ({ active, onGo, isAdmin, user }) =
           <span className="v15-rail-l">Menü</span>
         </button>
         <span className="v15-grow" />
+        {deney && <YanMenuDugmesi menude />}
         <Sheet open={railMenu} onClose={() => setRailMenu(false)} title="Menü">
           <TumSayfalarV15 active={active} onGo={(r) => { setRailMenu(false); onGo(r); }} isAdmin={isAdmin} araclar={railAraclar} />
         </Sheet>
-        {wide && (
+        {wide && !deney && (
           <button type="button" className="v15-rail-btn" onClick={() => setCollapsed(() => false)} aria-label="Menüyü genişlet" title="Menüyü genişlet">
             <PanelLeftOpen aria-hidden="true" />
           </button>
@@ -415,6 +422,7 @@ export const TopBarV15: React.FC<TopBarProps> = ({ active, onGo, user, isAdmin, 
     <>
     <IpadGeriHap goster={geriVar} etiket={crumb?.label} />
     <header className="v15-top print:hidden">
+      {deney && <YanMenuDugmesi />}
       {geriVar && (
         <button type="button" className="v15-ib v15-back" onClick={geri} aria-label="Geri" title="Geri (Esc, ⌘[)">
           <ChevronLeft aria-hidden="true" />
@@ -440,6 +448,7 @@ export const TopBarV15: React.FC<TopBarProps> = ({ active, onGo, user, isAdmin, 
       </div>
       <div id={TOP_SLOT_ID} className="v15-top-slot" />
       <div className="v15-top-tools">
+        {deney && <Palet />}
         <OfflineStatusBadge onClick={() => onOpenOffline?.()} isAdmin={isAdmin} className="v15-ofb" />
         <ArkaPlanGosterge />
         <AsistanPanel />
@@ -544,18 +553,19 @@ export const TabBarV15: React.FC<TabBarProps> = ({ active, onGo, isAdmin, onPdf,
     <>
       <nav aria-label="Alt gezinme" className={`v15-tabs ms-hide-on-kb print:hidden`}>
         {V15_SECTIONS.filter((s) => s.id !== 'kaynaklar' && s.id !== 'eglence').map((s) => {
+          const hedef = deney && s.id === 'dersler' && menudeGorunur('canli_ders') ? 'canli_ders' : s.hub;
           const Icon = s.icon;
           const on = sekme === s.id;
           return (
             <a
               key={s.id}
-              href={pathFor(s.hub)}
+              href={pathFor(hedef)}
               onClick={(e) => {
                 if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
                 e.preventDefault();
                 buzz();
                 setMenu(false);
-                sekmeyeGit(s, active, onGo);
+                if (hedef !== s.hub) onGo(hedef); else sekmeyeGit(s, active, onGo);
               }}
               aria-current={on ? 'page' : undefined}
               className="v15-tab"

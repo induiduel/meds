@@ -1,3 +1,8 @@
+import { Maximize2, Minimize2, SlidersHorizontal, ChevronLeft } from 'lucide-react';
+import { useStudyoBagla } from '../v15/astra/oynatici';
+import { YanMenuDugmesi } from '../v15/astra/YanMenuDugmesi';
+import { pathFor, navigateTo, linkClick } from '../../router';
+import { cdTerimKatmani } from './CdTerimKatman';
 import React, { useMemo, useState, useEffect, useRef } from 'react';
 import {
   ArrowLeft,
@@ -55,9 +60,10 @@ const modes = [
 type Panel = 'Anlamadım' | 'Tekrar' | 'Ara' | null;
 type Props = {
   detay: CdDetay;
-  pdf: React.ReactNode;
+  pdf: ((hedef: (sayfa: number) => void) => React.ReactNode) | null;
   kapali: boolean;
   daralt: (v: boolean) => void;
+  deneyBar?: { tam: boolean; tamDegis: () => void; bolum: () => void; menu: () => void };
 };
 function oku(key: string): string[] {
   try {
@@ -68,10 +74,14 @@ function oku(key: string): string[] {
   }
   return [];
 }
-export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
+export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: Props) {
   const [mod, setMod] = useState(pdf ? 1 : 0);
+  const [pdfSayfa, setPdfSayfa] = useState<number>();
+  const [sekme, sec] = useState('Canlı Anlatım');
   const [limit, setLimit] = useState(32);
   const [elle, setElle] = useState(false);
+  const atlama = useCd(st => st.key === d.key ? st.atlama : 0);
+  useEffect(() => { setElle(false); }, [atlama]);
   const [panel, setPanel] = useState<Panel>(null);
   const [query, setQuery] = useState('');
   const [uyari, setUyari] = useState('');
@@ -86,6 +96,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
   );
   const ix = positions.get(aktif) ?? 0;
   const s = sabit || rows[ix];
+  useStudyoBagla(d.key, kapali || !s ? undefined : bar?.bolum);
   const localKey =
     'medsor:astra:1:' + d.key + ':' + (d.varyantlar[0]?.id ?? '');
   const [pins, setPins] = useState(() => oku(localKey));
@@ -121,17 +132,25 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
     if (elle) return;
     if (el && node) el.scrollTop = node.offsetTop - el.clientHeight / 3;
   }, [mod, ix, panel, kapali, elle, rows]);
+  const deney = !!bar;
+  const onem = useMemo(() => {
+    const secili = new Set<string>();
+    if (deney && d.vurgu) for (const x of rows) {
+      if (d.vurgu[x.i]?.some(([a,b,t]) => t === 'c' && x.bas < b && x.bas + x.metin.length > a)) secili.add(id(x));
+    }
+    return secili;
+  }, [deney, d, rows]);
   const metin = useMemo(
     () =>
       mod === 2
         ? rows.map((x, n) => (
             <React.Fragment key={id(x)}>
               {x.baslik !== rows[n - 1]?.baslik && <h3>{x.baslik}</h3>}
-              <button data-pos={n}>{x.metin}</button>
+              <button data-pos={n} className={onem.has(id(x)) ? 'am-onem' : undefined}>{x.metin}</button>
             </React.Fragment>
           ))
         : null,
-    [mod, rows],
+    [mod, rows, onem],
   );
   useEffect(() => setLimit(32), [ara, panel]);
   if (kapali || !s)
@@ -188,6 +207,8 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
     if (panel) kapat(false);
     setUyari('');
   }
+  const geriYol = pathFor('ders_detay', d.key);
+  const bolum = d.bolumler.findIndex(b => b.paragraflar.some(p => p.i === s.i));
   const alinti = (x: Satir) => (
     <button className="as-alinti" onClick={() => git(x)}>
       <RotateCcw size={15} />
@@ -242,6 +263,14 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
       ))}
     </div>
   );
+  const sayfa = mod === 1 ? pdfSayfa : s.sayfa;
+  const okunan = <>
+    <small>
+      <Sparkles size={14} /> {s.baslik}
+      {sayfa && ' · s. ' + sayfa}
+    </small>
+    <Cumle satir={s} ders={d.key} />
+  </>;
   return (
     <section
       className="astra"
@@ -254,7 +283,15 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
       }}
     >
       <div className="as-bar">
-        <button
+        {bar ? <div className="am-ders-ad">
+          {!bar.tam && <YanMenuDugmesi />}
+          {!bar.tam && <a href={geriYol} aria-label="Geri" onClick={linkClick(() => {
+            if ((window as Window & { __icGezinti?: boolean }).__icGezinti && history.length > 1) history.back();
+            else navigateTo(geriYol);
+          })}><ChevronLeft size={20} /></a>}
+          <strong title={d.baslik}>{d.baslik}</strong>
+          {bolum >= 0 && d.bolumler.length > 1 && <button onClick={bar.bolum} aria-label="Bölümleri aç" aria-haspopup="dialog">Part {bolum+1}/{d.bolumler.length}</button>}
+        </div> : <button
           className="as-brand"
           onClick={() => {
             kapat();
@@ -264,7 +301,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
           aria-label="Klasik görünüme dön"
         >
           <ArrowLeft size={15} /> {d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA'}
-        </button>
+        </button>}
         <div className="as-modes">
           {modes.map(([name, Icon], i) => (
             <button
@@ -296,6 +333,12 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
           <Bookmark size={16} />
           {pins.length}
         </button>
+        {bar && <>
+          <button title="Ders seçenekleri" aria-label="Ders seçenekleri" aria-haspopup="dialog" onClick={bar.menu}><SlidersHorizontal size={18} /></button>
+          <button aria-label={bar.tam ? 'Tam ekrandan çık' : 'Tam ekran'} onClick={bar.tamDegis}>
+            {bar.tam ? <><Minimize2 size={18} /><span>Çıkış</span></> : <Maximize2 size={18} />}
+          </button>
+        </>}
       </div>
       {uyari && <small role="alert">{uyari}</small>}
       {!kalici && (
@@ -393,7 +436,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
       ) : (
         <>
           <div className={'as-body as-mod' + mod}>
-            {mod === 1 && <div className="as-sheet">{pdf}</div>}
+            {mod === 1 && <div className="as-sheet">{pdf?.(setPdfSayfa)}</div>}
             {mod === 2 && (
               <div
                 className="as-list"
@@ -410,19 +453,24 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
               </div>
             )}
             <div className="as-reading">
+              {bar && <div className="am-sekmeler" role="group" aria-label="Ders içeriği">
+                {['Canlı Anlatım', 'Notlarım', 'Kavramlar'].map(ad =>
+                  <button key={ad} aria-pressed={sekme === ad} onClick={() => sec(ad)}>{ad}</button>)}
+                {aktif && sekme === 'Canlı Anlatım' && <span>Senkron</span>}
+              </div>}
+              {bar && sekme !== 'Canlı Anlatım' ?
+                <DersEk detay={d} notlar={sekme === 'Notlarım'} satir={s} /> :
               <div className="as-now" key={id(s)}>
-                <small>
-                  <Sparkles size={14} /> {s.baslik}
-                  {s.sayfa && ' · s. ' + s.sayfa}
-                </small>
-                <Cumle satir={s} ders={d.key} />
+                {bar && rows[ix-1] && <button className="am-komsu" onClick={() => git(rows[ix-1])}>{rows[ix-1].metin}</button>}
+                {bar ? <div className={onem.has(id(s)) ? "am-okunan am-onem" : "am-okunan"}>{okunan}</div> : okunan}
                 {adim}
+                {bar && rows[ix+1] && <button className="am-komsu" onClick={() => git(rows[ix+1])}>{rows[ix+1].metin}</button>}
                 {mod === 0 && (
                   <React.Suspense fallback={null}>
                     <AstraIndir ders={d.key} />
                   </React.Suspense>
                 )}
-              </div>
+              </div>}
               <div
                 className="as-foot"
                 role="group"
@@ -457,4 +505,33 @@ export default function Astra({ detay: d, pdf, kapali, daralt }: Props) {
       )}
     </section>
   );
+}
+
+function DersEk({ detay, notlar, satir }: { detay: CdDetay; notlar: boolean; satir: Satir }) {
+  const terimler = useMemo(() => {
+    const katman = cdTerimKatmani(detay.terim, detay.kisaltma);
+    const sonuc = new Map<string, string>();
+    for (const dosya of Object.values(katman || {})) {
+      for (const sayfa of Object.values(dosya)) {
+        for (const x of sayfa.t) sonuc.set(x.t, x.a);
+      }
+    }
+    return Array.from(sonuc);
+  }, [detay]);
+  const anahtar = 'medsor:astra:not:' + detay.key;
+  const [not, yaz] = useState(() => {
+    try { return localStorage.getItem(anahtar) || ''; } catch { return ''; }
+  });
+  const [hata, bildir] = useState(false);
+  if (notlar) return <div className="am-ek">
+    <label htmlFor="am-not">Ders notum</label>
+    <textarea id="am-not" placeholder="Bu dersle ilgili notlarını yaz" value={not} onChange={e => {
+      yaz(e.target.value);
+      try { localStorage.setItem(anahtar, e.target.value); bildir(false); } catch { bildir(true); }
+    }} />
+    <small role="status">{hata ? 'Not kaydedilemedi. Kapatmadan önce kopyala.' : 'Yalnızca bu tarayıcıda saklanır.'}</small>
+  </div>;
+  return <dl className="am-ek">{terimler.length ? terimler.map(([ad, aciklama]) =>
+    <React.Fragment key={ad}><dt>{ad}</dt><dd>{aciklama}</dd></React.Fragment>
+  ) : <><dt>{satir.baslik}</dt><dd>Bu derste ayrı bir kavram listesi yok. Cümlenin bağlamını görmek için Anlamadım’ı seç.</dd></>}</dl>;
 }

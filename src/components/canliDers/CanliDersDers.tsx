@@ -1,3 +1,6 @@
+import { PdfSecimi, usePdfTercihi } from '../v15/astra/PdfSecimi';
+import { deney } from '../v15/astra/deney';
+import { YanMenuDugmesi } from '../v15/astra/YanMenuDugmesi';
 /**
  * Canlı ders ekranı (/canliders/<key>): üç görünüm — Metin, Metin + PDF (bölünmüş: masaüstünde yan yana, telefonda üst-alt),
  * yalnız PDF (seçim cihazda saklanır). Tam ekran: kabuk gizlenir, oynatıcı saklanır ama tek dokunuşla açılır.
@@ -85,6 +88,7 @@ function elementZoom(el: Element | null | undefined): number {
   return 1;
 }
 
+const SesAyarlari = guvenliLazy(() => import('./CanliDersDock').then(m => ({ default: m.SesAyarlari })));
 const Astra = guvenliLazy(() => import('./Astra'));
 const PdfDocView = guvenliLazy(() => import('../learn/pdf/PdfDocView'));
 // PDF parçası (pdfjs ~400 KB) ders verisi beklenirken koşut insin; eskiden ders JSON'u gelip bölme çizilene dek istenmiyordu.
@@ -112,10 +116,12 @@ const takipSurdur = () => {
 const takipAbone = (f: () => void) => { takipDinleyen.add(f); return () => { takipDinleyen.delete(f); }; };
 const takipOku = () => takipDurdu;
 
-function useTakip() {
+function useTakip(canli: boolean) {
+  const atlama = useCd(s => canli ? s.atlama : 0);
+  useLayoutEffect(() => { if (canli) takipSurdur(); }, [canli, atlama]);
   const durdu = React.useSyncExternalStore(takipAbone, takipOku, takipOku);
   useEffect(() => () => { if (takipDinleyen.size === 0) takipSurdur(); }, []);
-  return { durdu, durdur: takipDurdur, surdur: takipSurdur };
+  return { durdu, atlama, durdur: takipDurdur, surdur: takipSurdur };
 }
 
 // yatay telefon (tasarım S15): alçak ve yatay ekranda da bölmeler yan yana
@@ -195,7 +201,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const [genis, setGenis] = useState(genisMi);
   const [gorunum, setGorunumDurum] = useState<Gorunum>(ilkGorunum);
   const setGorunum = (g: Gorunum) => {
-    if (cdAstraMi(dersKey)) setAstraKapali(dersKey);
+    if (deney || cdAstraMi(dersKey)) setAstraKapali(dersKey);
     setGorunumDurum(g);
     try { localStorage.setItem(GORUNUM_KEY, g); } catch { /* yok */ }
   };
@@ -278,10 +284,12 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
   const setGezginAcik = (v: boolean) => { setGezginAcikDurum(v); try { localStorage.setItem('medsoru_cd_gezgin', v ? '1' : '0'); } catch { /* yok */ } };
   const [gezginSigar, setGezginSigar] = useState(false);
   const [gezginCekmece, setGezginCekmece] = useState(false);
+  const bolumleriAc = useCallback(() => setGezginCekmece(true), []);
   const [yuk, setYuk] = useState<number | null>(null);
+  const bolumNo = useCd((s) => s.bolum);
   const caliyorKey = useCd((s) => s.key);
   const caliyorBaslik = useCd((s) => s.baslik);
-  const klasikTur = !!detay && (!cdAstraMi(detay.key) || astraKapali === detay.key);
+  const klasikTur = !!detay && ((!deney && !cdAstraMi(detay.key)) || astraKapali === detay.key);
   const tanitim = useCdTur('ders', klasikTur, () => !!document.querySelector('.cd-dock') && !!document.querySelector('.cd-metin p'));
   // H06: uzun basma turu — ders turu görüldükten sonra bir kez (metin bölmesi görünürken)
   const secimTur = useCdTur('secim', klasikTur && !tanitim.tur && cdTurGoruldu('ders'), () => !!document.querySelector('.cd-metin .cd-p'));
@@ -325,6 +333,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
     }
     if (!pStr) return;
     const pIdx = parseInt(pStr, 10);
+    // ASTRA metni oynatıcı konumundan türetilir. Klasik metin alanını kaydırmak tek başına yetmez.
+    if (deney && cdDurum().key === detay.key && !sp.has('t') && sp.get('dinle') !== '1' && Number.isInteger(pIdx)) {
+      cdParagrafa(pIdx, false);
+    }
     const t = setTimeout(() => kaydirParagrafa(pIdx), 400);
     return () => clearTimeout(t);
   }, [detay, kaydirParagrafa]);
@@ -631,9 +643,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       : { gridTemplateColumns: 'minmax(0, 1fr)', gridTemplateRows: `minmax(0, ${bolmeOran}fr) 14px minmax(0, ${100 - bolmeOran}fr)` })
     : undefined;
 
-  const astra = cdAstraMi(detay.key) && !acilis && !ozelKip && !kamp;
+  const astra = (cdAstraMi(detay.key) || (deney && v15 && detay.bolumler.some(b => b.paragraflar.some(p => p.metin.trim())))) && !acilis && !ozelKip && !kamp;
   const studyo = astra && astraKapali !== detay.key;
-  const gezginUygun = v15 && !tamEkran && !kamp && detay.bolumler.length > 1;
+  const amStudyo = deney && studyo;
+  const gezginUygun = v15 && (!tamEkran || amStudyo) && !kamp && detay.bolumler.length > 1;
   const rayGoster = !studyo && gezginUygun && gezginAcik && gezginSigar;
   // H836: alt alta dizilimde bölme slayttan kısaysa slayt kesilmesin (yatay sayfa bölmeye sığdırılır)
   const altAlta = mod === 'ikisi' && aktifYon === 'ust-alt';
@@ -644,14 +657,92 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
     ? <CdPdfBolme key="pdf" detay={detay} canli={buDers} yataySigdir={altAlta} />
     : <CdMetinBolme key="metin" detay={detay} canli={buDers} kamp={!!kamp} />;
 
+
+  // Aynı işlemler klasik düzeni ve ASTRA öğrenci panelini besler.
+  const kipler = <>
+    <KonuDugmeleri kucuk className="cd-ders-takip" modul="sesli" konu={detay.key} ad={detay.baslik}
+      onTekrar={() => { const v = cdTercihVaryant(detay.varyantlar); if (v) cdOynat(detay, v.id, { t: 0 }); }} />
+    <button type="button" className={`cd-btn${ozelKip === 'kitap' ? ' is-on' : ''}`} onClick={() => { setMenu15(false); setOzelKip(ozelKip === 'kitap' ? null : 'kitap'); }}>
+      <Headphones aria-hidden /> <span>{ozelKip === 'kitap' ? 'Sesli kitaptan çık' : 'Sesli kitap kipi'}</span>
+    </button>
+    {masaUygun && (
+      <button type="button" className={`cd-btn${ozelKip === 'masa' ? ' is-on' : ''}`} onClick={() => { setMenu15(false); setOzelKip(ozelKip === 'masa' ? null : 'masa'); }}>
+        <Columns3 aria-hidden /> <span>{ozelKip === 'masa' ? 'Üç bölmeli masadan çık' : 'Üç bölmeli masa'}</span>
+      </button>
+    )}
+    {amStudyo && <button type="button" className="cd-btn am-klasik" onClick={() => {
+      setMenu15(false); if (tamEkran) tamEkranKapat(); setAstraKapali(detay.key);
+    }}><Columns2 aria-hidden /><span>Klasik oynatıcı</span></button>}
+  </>;
+  const onemVurgusu = <>
+    {detay.vurgu && (
+      <button type="button" className={`cd-btn${vurguAcik ? ' is-on' : ''}`} aria-pressed={vurguAcik} onClick={() => setVurguAcik(!vurguAcik)}
+        title="Çıkmışta, örnek sorularda ve spotlarda geçen cümleleri işaretle">
+        <Highlighter aria-hidden /> <span>Önemli yerleri vurgula</span>
+      </button>
+    )}
+  </>;
+  const bolumDur = <>
+    <button type="button" className={`cd-btn${bolumSonuDur ? ' is-on' : ''}`} aria-pressed={bolumSonuDur} onClick={() => cdBolumSonuDurAyarla(!bolumSonuDur)}>
+      <Pause aria-hidden /> <span>Bölüm sonlarında dur{!amStudyo && (bolumSonuDur ? ': Açık' : ': Kapalı')}</span>
+    </button>
+  </>;
+  const odakDugme = <>
+    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setOdak(true); }}>
+      <ScrollText aria-hidden /> <span>Odak modu</span>
+    </button>
+  </>;
+  const sesPaneli = <>
+    {amStudyo && buDers && <details className="am-ses">
+      <summary>Ses, tekrar ve zamanlayıcı</summary>
+      <div className="cd15-grup"><Suspense fallback="Ses ayarları yükleniyor…"><SesAyarlari /></Suspense></div>
+    </details>}
+  </>;
+  const koleksiyon = <>
+    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setYildizModalAcik(true); }}>
+      <Star aria-hidden /> <span>Yıldızlı paragraflar ({yildizSayisi})</span>
+    </button>
+    <ListeEkleDugme dersKey={detay.key} baslik={detay.baslik} etiketli />
+    <ListelerimDugme />
+    {!amStudyo && detay.desteId && (
+      <button type="button" className="cd-btn" onClick={() => { setMenu15(false); navigateTo(`/dersler/interaktif/${detay.desteId}`); }}>
+        <BookOpen aria-hidden /> <span>Öğren destesine geç</span>
+      </button>
+    )}
+  </>;
+  const gunlukDugme = <>
+    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setGunlukAcik(true); }}>
+      <FileText aria-hidden /> <span>Ders günlüğü</span>
+    </button>
+  </>;
+  const paylas = <>
+    <CevrimdisiDugme dersKey={detay.key} baslik={detay.baslik} varyantlar={detay.varyantlar} />
+    {(() => {
+      const v = cdTercihVaryant(detay.varyantlar);
+      return v ? (
+        <a className="cd-btn" href={cdSesUrl(detay.key, v.id, true)} download>
+          <Download aria-hidden /> <span>MP3 indir</span>
+        </a>
+      ) : null;
+    })()}
+    <MetniAktarDugme detay={detay} vurguAcik={vurguAcik} />
+    {detay.pdf && <VideoOlusturDugme detay={detay} />}
+    {detay.medspakVar && (
+      <a className="cd-btn" href={cdMedspakUrl(detay.key)} download={`${detay.key}.medspak`} title="PDF + ses + deste + günlük tek pakette">
+        <Package aria-hidden /> <span>.medspak ders paketi</span>
+      </a>
+    )}
+  </>;
+
   return (
     <div
       className={`cd-root cd-ders is-${mod}${tamEkran ? ' is-tam' : ''}${tamEkran && aracAcik ? ' is-arac-acik' : ''}${vurguAcik ? '' : ' cd-vurgu-kapali'}${kamp ? ' cd-kamp' : ''}`}
       ref={rootRef}
       style={tamEkran ? ({ '--cd-tam-yazi': `${yazi}px` } as React.CSSProperties) : yuk ? ({ height: yuk, ...(kamp || v15 ? { '--cd-tam-yazi': `${yazi}px` } : {}) } as React.CSSProperties) : undefined}
     >
-      {v15 && !tamEkran ? (
+      {deney && studyo ? null : v15 && !tamEkran ? (
         <CdV15Bas
+          yanMenu={deney && !kamp && <YanMenuDugmesi />}
           geri={kamp ? kamp.geri : (
             // v15: geri, dersin ayrıntı sayfasına (içerikler + bölümler) döner
             <a className="cd-geri" href={pathFor('ders_detay', detay.key)} aria-label="Ders ayrıntısına dön"
@@ -775,7 +866,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
               <MotivasyonDugme />
               {detay.vurgu && (
                 <button type="button" className={`cd-btn${vurguAcik ? ' is-on' : ''}`} aria-pressed={vurguAcik} onClick={() => setVurguAcik(!vurguAcik)}
-                  title="Çıkmışta, örnek sorularda ve spotlarda geçen cümleleri kırmızı ve işaretli göster">
+                  title="Çıkmışta, örnek sorularda ve spotlarda geçen cümleleri işaretle">
                   <Highlighter aria-hidden /> <span>Önemli yerleri vurgula</span>
                 </button>
               )}
@@ -903,83 +994,18 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
             yaziEncok={YAZI_ENCOK}
           />
           <CdV15Menu
+            astra={amStudyo ? `${detay.baslik}${buDers && bolumNo >= 0 ? ' · Bölüm ' + (bolumNo + 1) + '/' + detay.bolumler.length : ''}` : undefined}
             acik={menu15}
             onKapat={() => setMenu15(false)}
-            gruplar={[
-              {
-                ad: 'Çalışma',
-                ogeler: (
-                  <>
-                    <KonuDugmeleri kucuk className="cd-ders-takip" modul="sesli" konu={detay.key} ad={detay.baslik}
-                      onTekrar={() => { const v = cdTercihVaryant(detay.varyantlar); if (v) cdOynat(detay, v.id, { t: 0 }); }} />
-                    <button type="button" className={`cd-btn${ozelKip === 'kitap' ? ' is-on' : ''}`} onClick={() => { setMenu15(false); setOzelKip(ozelKip === 'kitap' ? null : 'kitap'); }}>
-                      <Headphones aria-hidden /> <span>{ozelKip === 'kitap' ? 'Sesli kitaptan çık' : 'Sesli kitap kipi'}</span>
-                    </button>
-                    {masaUygun && (
-                      <button type="button" className={`cd-btn${ozelKip === 'masa' ? ' is-on' : ''}`} onClick={() => { setMenu15(false); setOzelKip(ozelKip === 'masa' ? null : 'masa'); }}>
-                        <Columns3 aria-hidden /> <span>{ozelKip === 'masa' ? 'Üç bölmeli masadan çık' : 'Üç bölmeli masa'}</span>
-                      </button>
-                    )}
-                    <button type="button" className={`cd-btn${bolumSonuDur ? ' is-on' : ''}`} aria-pressed={bolumSonuDur} onClick={() => cdBolumSonuDurAyarla(!bolumSonuDur)}>
-                      <Pause aria-hidden /> <span>Bölüm sonlarında dur: {bolumSonuDur ? 'Açık' : 'Kapalı'}</span>
-                    </button>
-                    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setYildizModalAcik(true); }}>
-                      <Star aria-hidden /> <span>Yıldızlı paragraflar ({yildizSayisi})</span>
-                    </button>
-                    <ListeEkleDugme dersKey={detay.key} baslik={detay.baslik} etiketli />
-              <ListelerimDugme />
-                    {detay.vurgu && (
-                      <button type="button" className={`cd-btn${vurguAcik ? ' is-on' : ''}`} aria-pressed={vurguAcik} onClick={() => setVurguAcik(!vurguAcik)}
-                        title="Çıkmışta, örnek sorularda ve spotlarda geçen cümleleri kırmızı ve işaretli göster">
-                        <Highlighter aria-hidden /> <span>Önemli yerleri vurgula</span>
-                      </button>
-                    )}
-                    {detay.desteId && (
-                      <button type="button" className="cd-btn" onClick={() => { setMenu15(false); navigateTo(`/dersler/interaktif/${detay.desteId}`); }}>
-                        <BookOpen aria-hidden /> <span>Öğren destesine geç</span>
-                      </button>
-                    )}
-                  </>
-                ),
-              },
-              {
-                ad: 'Kaydet ve paylaş',
-                ogeler: (
-                  <>
-                    <CevrimdisiDugme dersKey={detay.key} baslik={detay.baslik} varyantlar={detay.varyantlar} />
-                    {(() => {
-                      const v = cdTercihVaryant(detay.varyantlar);
-                      return v ? (
-                        <a className="cd-btn" href={cdSesUrl(detay.key, v.id, true)} download>
-                          <Download aria-hidden /> <span>MP3 indir</span>
-                        </a>
-                      ) : null;
-                    })()}
-                    <MetniAktarDugme detay={detay} vurguAcik={vurguAcik} />
-                    {detay.pdf && <VideoOlusturDugme detay={detay} />}
-                    {detay.medspakVar && (
-                      <a className="cd-btn" href={cdMedspakUrl(detay.key)} download={`${detay.key}.medspak`} title="PDF + ses + deste + günlük tek pakette">
-                        <Package aria-hidden /> <span>.medspak ders paketi</span>
-                      </a>
-                    )}
-                  </>
-                ),
-              },
-              {
-                ad: 'Diğer',
-                ogeler: (
-                  <>
-                    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setOdak(true); }}>
-                      <ScrollText aria-hidden /> <span>Odak modu</span>
-                    </button>
-                    <button type="button" className="cd-btn" onClick={() => { setMenu15(false); setGunlukAcik(true); }}>
-                      <FileText aria-hidden /> <span>Ders günlüğü</span>
-                    </button>
-                    {tanitim.dugme}
-                    <MotivasyonDugme />
-                  </>
-                ),
-              },
+            gruplar={amStudyo ? [
+              { ad: 'Çalışma', ogeler: kipler },
+              { ad: 'Tercihler', ogeler: <>{onemVurgusu}{bolumDur}{odakDugme}<MotivasyonDugme />{sesPaneli}</> },
+              { ad: 'Koleksiyon ve araçlar', ogeler: <>{koleksiyon}{gunlukDugme}</> },
+              { ad: 'Kaydet ve paylaş', ogeler: paylas },
+            ] : [
+              { ad: 'Çalışma', ogeler: <>{kipler}{bolumDur}{koleksiyon}{onemVurgusu}</> },
+              { ad: 'Kaydet ve paylaş', ogeler: paylas },
+              { ad: 'Diğer', ogeler: <>{odakDugme}{gunlukDugme}{tanitim.dugme}<MotivasyonDugme /></> },
             ]}
           />
         </>
@@ -1025,8 +1051,10 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
       {astra && (
         <Suspense fallback={<button className="cd-btn" onClick={() => setAstraKapali(detay.key)}>Normal görünüme dön</button>}>
           <Astra key={detay.key + ':' + (detay.varyantlar[0]?.id || '')} detay={detay} kapali={astraKapali === detay.key}
+            deneyBar={deney ? { tam: tamEkran, tamDegis: tamEkran ? tamEkranKapat : tamEkranAc,
+              bolum: bolumleriAc, menu: () => setMenu15(true) } : undefined}
             daralt={(v) => setAstraKapali(v ? detay.key : '')}
-            pdf={pdfVar ? <CdPdfBolme detay={detay} canli={buDers} yataySigdir /> : null} />
+            pdf={pdfVar ? hedef => <CdPdfBolme detay={detay} canli={buDers} yataySigdir onHedef={hedef} sabitAraclar={deney} /> : null} />
         </Suspense>
       )}
       {!studyo && <div className="cd-sahne" hidden={acilis || ozelKip === 'kitap' || (ozelKip === 'masa' && masaUygun)}>
@@ -1678,7 +1706,7 @@ function CdMetinBolme({ detay, canli, kamp = false }: { detay: CdDetay; canli: b
   const sinavSuz = useCdSinavSuzgec();
   const aktif = useCd((s) => (canli ? s.aktif : -1));
   const cumle = useCd((s) => (canli ? s.cumle : -1));
-  const { durdu, durdur, surdur } = useTakip();
+  const { durdu, durdur, surdur } = useTakip(canli);
   // Kamp: metin aşama aşama gösterilir; görünen aşama sesi izler, elle seçilince oraya geçer
   const asamalar = useMemo(() => (kamp ? kampAsamalari(detay) : []), [kamp, detay]);
   const asamaOf = useCallback((i: number) => asamalar.find((a) => i >= a.ilkP && i <= a.sonP)?.no ?? -1, [asamalar]);
@@ -1904,7 +1932,7 @@ const Z_MIN = 0.8, Z_MAX = 1.4;
 
 /** Orijinal PDF ↔ modern ders notu (alternatif PDF, docs/ALT_PDF.md): aynı bölme, aynı takip; yalnız PDF ve işaret seti değişir.
  *  Modern PDF'in işaretleri kendi yerleşiminden gelir; orijinale özgü katmanlar (öğrenci notu, terim, canlı çizim) onda yoktur. */
-export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean }) {
+export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean; sabitAraclar?: boolean; onHedef?: (sayfa: number) => void }) {
   const alt = p.detay.pdfAlt || null;
   const astraPdf = cdAstraMi(p.detay.key);
   const tercih = astraPdf ? 'cd_pdf_astra' : 'cd_pdf_modern';
@@ -1912,31 +1940,34 @@ export function CdPdfBolme(p: { detay: CdDetay; canli: boolean; sigdir?: boolean
     try { return (localStorage.getItem(tercih) ?? (astraPdf && navigator.onLine ? '1' : '0')) === '1'; }
     catch { return false; }
   });
-  const acik = !!alt && modern;
+  const { tercih: pdfTercihi, sec } = usePdfTercihi();
+  const acik = !!alt && (p.sabitAraclar && pdfTercihi !== 'otomatik' ? pdfTercihi === 'alternatif' : modern);
   const detay = useMemo<CdDetay>(() => (alt && acik && p.detay.pdf ? {
     ...p.detay,
     pdf: { deckId: p.detay.pdf.deckId, dosyalar: [{ path: '', name: alt.ad, pages: alt.sayfa }], paragraflar: alt.paragraflar },
     isaret: alt.isaret, ogrenciNot: null, terim: null, kisaltma: null,
   } : p.detay), [p.detay, alt, acik]);
-  const surum = useMemo(() => (alt ? {
+  const surum = useMemo(() => (alt && !p.sabitAraclar ? {
     modern: acik,
     degis: () => setModern((m) => { try { localStorage.setItem(tercih, m ? '0' : '1'); } catch { /* yok */ } return !m; }),
-  } : undefined), [alt, acik, tercih]);
+  } : undefined), [alt, acik, tercih, p.sabitAraclar]);
+  const pdfSecimi = p.sabitAraclar && <PdfSecimi deger={acik ? 'alternatif' : 'orijinal'}
+    alternatifVar={!!alt} sec={sec} />;
   const altSrc = alt && acik ? `${getCustomApiUrl() || ''}/api/canli-ders/${encodeURIComponent(p.detay.key)}/alt-pdf?v=${alt.boyut}` : undefined;
-  return <CdPdfBolmeIc key={acik ? 'modern' : 'ozgun'} detay={detay} canli={p.canli} sigdir={p.sigdir} yataySigdir={p.yataySigdir} altSrc={altSrc} surum={surum} />;
+  return <CdPdfBolmeIc key={acik ? 'modern' : 'ozgun'} detay={detay} canli={p.canli} sigdir={p.sigdir} yataySigdir={p.yataySigdir} sabitAraclar={p.sabitAraclar} onHedef={p.onHedef} altSrc={altSrc} pdfSecimi={pdfSecimi} surum={surum} />;
 }
 
-function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSrc, surum }: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean; altSrc?: string; surum?: { modern: boolean; degis: () => void } }) {
+function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabitAraclar = false, onHedef, altSrc, pdfSecimi, surum }: { detay: CdDetay; canli: boolean; sigdir?: boolean; yataySigdir?: boolean; sabitAraclar?: boolean; onHedef?: (sayfa: number) => void; altSrc?: string; pdfSecimi?: React.ReactNode; surum?: { modern: boolean; degis: () => void } }) {
   const pdf = detay.pdf!;
   const info = useDeckPdf(pdf.deckId);
   const aktif = useCd((s) => (canli ? s.aktif : -1));
   const cumle = useCd((s) => (canli ? s.cumle : -1));
-  const { durdu, durdur, surdur } = useTakip();
+  const { durdu, durdur, surdur, atlama } = useTakip(canli);
   // Yakınlık kalıcı (2026-11-06): kıstırma/düğmeyle seçilen ölçek görünüm başına (genişlik/sayfa sığdırma) saklanır
   // v16: PDF sayfa sayfa (sayfaya sığdır + dikey yakalama) ya da sürekli kaydırma; seçim cihazda saklanır
   const v16 = React.useSyncExternalStore(v16Dinle, v16Acik, () => false);
-  const [kip, setKip] = useState<'sayfa' | 'surekli'>(() => { try { return localStorage.getItem('cd_pdf_kip') === 'sayfa' ? 'sayfa' : 'surekli'; } catch { return 'surekli'; } });
-  const kipDegis = () => setKip((k) => { const n = k === 'sayfa' ? 'surekli' : 'sayfa'; try { localStorage.setItem('cd_pdf_kip', n); } catch { /* yok */ } return n; });
+  const [kip, setKip] = useState<'sayfa' | 'surekli'>(() => { try { return (localStorage.getItem(deney ? 'cd_pdf_astra_kip' : 'cd_pdf_kip') ?? (deney ? 'sayfa' : 'surekli')) === 'sayfa' ? 'sayfa' : 'surekli'; } catch { return 'surekli'; } });
+  const kipDegis = () => setKip((k) => { const n = k === 'sayfa' ? 'surekli' : 'sayfa'; try { localStorage.setItem(deney ? 'cd_pdf_astra_kip' : 'cd_pdf_kip', n); } catch { /* yok */ } return n; });
   // H707: sayfa sayfa görünüm v15'te de (PDF ⋯ menüsü); önceden yalnız v16 denemesinde açıktı
   const v15Kip = useAppearance().v15;
   const sayfaKip = (v16 || v15Kip) && kip === 'sayfa';
@@ -1997,6 +2028,8 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
     if (ilk && sonHedef.current.sayfa === 1 && sonHedef.current.dosya === 0) sonHedef.current = { dosya: ilk.dosya || 0, sayfa: Math.max(1, ilk.sayfa) };
   }
   const hedef = sonHedef.current;
+  // Anlatımın sayfa etiketi, seçili PDF'nin cümle konumunu izler. Elle gezilen sayfa ayrıdır.
+  useLayoutEffect(() => { onHedef?.(hedef.sayfa); }, [onHedef, hedef.sayfa]);
   // Çıkmış soru seçildiyse dayandığı cümlenin PDF yeri (işaret yoksa paragrafın hizalama sayfası)
   const [cikSec, setCikSec] = useState<CdCikmisKonum | null>(null);
   const cikYer = useMemo(() => {
@@ -2105,10 +2138,16 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
       if (getDrawingGlobalState().activeMode === 'none') durdur();
     };
     const hep = () => durdur();
+    const tus = (e: KeyboardEvent) => {
+      if (e.target instanceof Element && e.target.matches('.pdv') &&
+          ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(e.key)) durdur();
+    };
+    w.addEventListener('keydown', tus);
     w.addEventListener('wheel', hep, { passive: true });
     w.addEventListener('touchmove', on, { passive: true });
     w.addEventListener('pointerdown', on);
     return () => {
+      w.removeEventListener('keydown', tus);
       w.removeEventListener('wheel', hep);
       w.removeEventListener('touchmove', on);
       w.removeEventListener('pointerdown', on);
@@ -2146,13 +2185,13 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
   useEffect(() => () => setDrawingGlobalState({ activeMode: 'none' }), []);
 
   return (
-    <div className={`cd-bolme cd-pdf-bolme${barGizli ? ' is-bar-gizli' : ''}${sayfaKip && zoom <= 1 ? ' is-sayfa-kip' : ''}`}>
+    <div className={`cd-bolme cd-pdf-bolme${!sabitAraclar && barGizli ? ' is-bar-gizli' : ''}${sayfaKip && zoom <= 1 ? ' is-sayfa-kip' : ''}`}>
       <CdCikmisPencereKok />
       <CdOrnekPencereKok />
       <CdHocaAraKok dersKey={detay.key} />
-      <button type="button" className="cd-ib cd-bar-tgl is-ac" onClick={barDegis} aria-label="PDF araç çubuğunu göster" title="Araç çubuğunu göster"><ChevronDown /></button>
+      {!sabitAraclar && <button type="button" className="cd-ib cd-bar-tgl is-ac" onClick={barDegis} aria-label="PDF araç çubuğunu göster" title="Araç çubuğunu göster"><ChevronDown /></button>}
       <div className="cd-pdf-bar">
-        <button type="button" className="cd-ib cd-bar-tgl is-gizle" onClick={barDegis} aria-label="PDF araç çubuğunu gizle" title="Araç çubuğunu gizle"><ChevronUp /></button>
+        {!sabitAraclar && <button type="button" className="cd-ib cd-bar-tgl is-gizle" onClick={barDegis} aria-label="PDF araç çubuğunu gizle" title="Araç çubuğunu gizle"><ChevronUp /></button>}
         <FileText aria-hidden />
         {pdf.sayfaKaynak?.[gor.sayfa - 1] ? (() => {
           // Özet (kırpılmış) PDF: sayfanın asıl dersi ve slayt numarası (Son Prova)
@@ -2160,12 +2199,21 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
           return <span className="cd-pdf-ad" title={`${k.no}) ${k.ad} · slayt ${k.s} — özet PDF sayfa ${gor.sayfa}/${dosya?.pages || ''}`}>{k.no}) {k.ad} · <b>slayt {k.s}</b></span>;
         })() : <>
           <span className="cd-pdf-ad" title={dosya?.name}>{dosya?.name || 'Ders PDF\'i'}</span>
-          <span className="cd-pdf-sayfa">s. {gor.sayfa}{dosya?.pages ? ` / ${dosya.pages}` : ''}</span>
+          {sabitAraclar ? (
+            <button type="button" className="cd-pdf-sayfa am-pdf-akis" onClick={kipDegis}
+              aria-label={sayfaKip ? 'Sürekli kaydırmaya geç' : 'Tek sayfa görünümüne geç'}
+              title={sayfaKip ? 'Tek sayfa · Sürekli kaydırmaya geç' : 'Sürekli kaydırma · Tek sayfaya geç'}>
+              {sayfaKip ? <StickyNote aria-hidden /> : <Rows3 aria-hidden />}
+              <span>{sayfaKip ? 'Tek sayfa' : 'Sürekli'}</span>
+              {gor.sayfa}{dosya?.pages ? `/${dosya.pages}` : ''}
+            </button>
+          ) : <span className="cd-pdf-sayfa">s. {gor.sayfa}{dosya?.pages ? ` / ${dosya.pages}` : ''}</span>}
         </>}
         {pdf.dosyalar.length > 1 && (
           <span className="cd-pdf-dosya">{(gor.dosya || 0) + 1}/{pdf.dosyalar.length}</span>
         )}
         <span className="cd-grow" />
+        {pdfSecimi}
         {surum && (
           <button type="button" className="cd-ib cd-pdf-kip" onClick={surum.degis} aria-pressed={surum.modern}
             aria-label={surum.modern ? 'Orijinal ders PDF\'ine geç' : 'Modern ders notuna geç'} title={surum.modern ? 'Modern ders notu · orijinal PDF\'e geç' : 'Orijinal PDF · modern ders notuna geç'}>
@@ -2199,7 +2247,12 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
         <span className="cd-pdf-zoom">{Math.round(zoom * 100)}%</span>
         <button type="button" className="cd-ib cd-pdf-zb" onClick={() => setZoom((z) => z + 0.1)} aria-label="Yakınlaştır" title="Yakınlaştır"><Plus /></button>
         {v15 && (
-          <CdTasmaMenu etiket="PDF seçenekleri" className="cd-pdf-tm" ogeler={[
+          <CdTasmaMenu etiket="PDF seçenekleri" className="cd-pdf-tm" panel={deney}
+            ikon={deney ? <>{Math.round(zoom * 100)}% <ChevronDown aria-hidden /></> : undefined} ogeler={[
+            ...(deney && sayfaKip ? [
+              { ad: 'Önceki sayfa', disabled: gor.sayfa <= 1, ikon: <ChevronUp />, onSec: () => sayfaGit(-1) },
+              { ad: 'Sonraki sayfa', disabled: !!dosya?.pages && gor.sayfa >= dosya.pages, ikon: <ChevronDown />, onSec: () => sayfaGit(1) },
+            ] : []),
             { ad: `Sayfa teması: ${({ ozgun: 'Özgün', temiz: 'Temiz', sepya: 'Sepya', gece: 'Gece' })[sayfaTema]}`, ikon: <Palette />, ipucu: 'değiştir', kalAcik: true, onSec: sonrakiTema },
             { ad: 'Yakınlaştır', ikon: <Plus />, ipucu: `%${Math.round(zoom * 100)}`, kalAcik: true, disabled: zoom >= Z_MAX, ayrac: true, onSec: () => setZoom((z) => z + 0.1) },
             { ad: 'Uzaklaştır', ikon: <Minus />, kalAcik: true, disabled: zoom <= Z_MIN, onSec: () => setZoom((z) => z - 0.1) },
@@ -2228,6 +2281,8 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
               key={src}
               src={src}
               page={gor.sayfa}
+              pageSnap={sayfaKip && zoom <= 1}
+              followKey={!canli ? undefined : durdu ? null : `${atlama}:${kip}`}
               highlight={cikYer && gor === cikYer ? [cikYer.sayfa, cikYer.sayfa] : canli && !durdu && es ? [hedef.sayfa, hedef.sayfa] : undefined}
               highlightLabel={cikYer && gor === cikYer ? `Çıkmış soru${cikSec?.yil ? ` · ${cikSec.yil}` : ''}` : isr?.t === 'ek' && isr.s === gor.sayfa ? 'Hocanın ek açıklaması · slaytta yok' : 'Şu an anlatılan'}
               marks={marks}
@@ -2254,7 +2309,7 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, altSr
         )}
       </div>
       {/* v16 sayfa kipi: önceki/sonraki sayfa, PDF'in sağ altında yüzer (çubukta telefonda yer yoktu, ⋯ menüsünü taşırıyordu) */}
-      {sayfaKip && (
+      {!deney && sayfaKip && (
         <div className="cd-pdf-sg-kutu" role="group" aria-label="Sayfa değiştir">
           <button type="button" className="cd-ib cd-pdf-sg" onClick={() => sayfaGit(-1)} aria-label="Önceki sayfa" title="Önceki sayfa"><ChevronUp /></button>
           <button type="button" className="cd-ib cd-pdf-sg" onClick={() => sayfaGit(1)} aria-label="Sonraki sayfa" title="Sonraki sayfa"><ChevronDown /></button>

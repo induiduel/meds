@@ -1,3 +1,7 @@
+import { PdfTercihi } from './astra/PdfSecimi';
+import { deney } from './astra/deney';
+import { TopBarSlotV12 } from '../v12/ShellV12';
+import { Play } from 'lucide-react';
 import React, { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import { Archive, ArrowUpDown, Check, ChevronDown, ChevronRight, Download, ListMusic, Eraser, Headphones, RotateCcw, Search, X } from 'lucide-react';
 import { TemizleDiyalog } from '../canliDers/CdIlerlemeTemizle';
@@ -47,7 +51,20 @@ export default function SesliListeV15() {
   const liste0 = useDersListesi(arsiv ? '2025-2026' : '2026-2027');
   const { dersler, hata } = liste0;
   const satirYolu = (key: string) => (arsiv ? pathFor('canli_ders', key) : dersYolu(key));
-  const ilerleme = useIlerleme();
+  const kayit = useIlerleme();
+  const [gorunum, setGorunum] = useState<'Liste' | 'Gruplu' | 'Kompakt'>('Gruplu');
+  const gruplu = gorunum === 'Gruplu';
+  const [kategori, sec] = useState('');
+  useEffect(() => sec(''), [kurul, arsiv]);
+  // Durum, süre ve Dinle eylemi aynı ses sürümünü göstermeli.
+  const surumler = useMemo(() => new Map(liste0.hepsi?.map(d => [d.key, d])), [liste0.hepsi]);
+  const oynatilacak = (d: NonNullable<typeof dersler>[number]) => {
+    if (!deney) return d;
+    const tercih = surumler.get(dersVarsayilanKey(d.key, liste0)) || d;
+    return [d, ...(d.surumlar || []).map(k => surumler.get(k))].reduce<typeof d>(
+      (son, x) => x && kayit(x).at > kayit(son).at ? x : son, tercih);
+  };
+  const ilerleme = (d: NonNullable<typeof dersler>[number]) => kayit(oynatilacak(d));
   const [ara, setAra] = useState('');
   const [araAcik, setAraAcik] = useState(false);
   const q = fold(useDeferredValue(ara).trim());
@@ -84,7 +101,7 @@ export default function SesliListeV15() {
           liste: dersSirala(b.dersler, numTur).filter((d) => {
             const i = ilerleme(d);
             if (durum === 'yeni' && (i.bitti || i.t != null)) return false;
-            if (durum === 'indirilen' && !indirilen[d.key]) return false;
+            if (durum === 'indirilen' && !indirilen[oynatilacak(d).key]) return false;
             if (durum === 'yarim' && !(i.t != null && (!i.bitti || i.tekrar))) return false;
             if (durum === 'bitti' && !i.bitti) return false;
             return !q || fold(`${d.no} ${d.baslik} ${b.ad} ${d.hoca || ''}`).includes(q);
@@ -94,13 +111,31 @@ export default function SesliListeV15() {
         .filter((g) => g.liste.length),
     [branslar, durum, q, ilerleme, sira, numTur, indirilen],
   );
+  const gorunen = gruplar.filter(g => !kategori || g.ad === kategori);
+  const tum = branslar.flatMap(b => b.dersler).map(oynatilacak);
+  const son = deney && tum.filter(d => kayit(d).at).sort((a,b) => kayit(b).at - kayit(a).at)[0];
+  const sure = deney ? sureDk(tum.reduce((n,d) => n + kayit(d).sure, 0)) : '';
   const acikMi = (ad: string) => !!q || durum !== 'tum' || acikBrans === ad;
-  useV15Baslik({ baslik: arsiv ? 'Sesli dersler · Arşiv' : 'Sesli dersler', alt: `${arsiv ? '2025-2026 · ' : ''}Kurul ${kurul}${dersler ? ` · ${toplam} ders` : ''}` });
+  const tumuneDon = () => {
+    setDurum('tum');
+    if (deney && location.hash === '#listem') history.replaceState(history.state, '', location.pathname + location.search);
+  };
+  const listem = deney && durum === 'liste';
+  useV15Baslik(listem ? { baslik: 'Listem', alt: `${listeN} ders` } : { baslik: arsiv ? 'Sesli dersler · Arşiv' : 'Sesli dersler', alt: `${arsiv ? '2025-2026 · ' : ''}Kurul ${kurul}${dersler ? ` · ${toplam} ders${sure ? " · " + sure : ""}` : ''}` });
 
   return (
     <div className="b15 sl15">
       <h1 className="sr-only">Sesli dersler</h1>
-      <div className="o15-ust">
+      {deney && !listem && son && <TopBarSlotV12><a className="am-son" href={pathFor('canli_ders', son.key)}
+        onClick={linkClick(() => navigateTo(pathFor('canli_ders', son.key)))}><Play size={15} />Son dersi aç</a></TopBarSlotV12>}
+      {listem ? <div className="am-listem-bas">
+        <button type="button" className="o15-cip" onClick={tumuneDon}>Tüm dersler</button>
+        <span><ListMusic size={16} /> Listem · {listeN}</span>
+      </div> : <div className="o15-ust">
+        {deney && <label className="am-ara"><Search size={17} /><input type="search" value={ara}
+          onChange={e => { setAra(e.target.value); if (durum === 'liste') setDurum('tum'); }}
+          placeholder="Ders ya da konu ara" aria-label="Sesli derslerde ara" /></label>}
+        {deney && <PdfTercihi />}
         {araAcik ? (
           <label className="o15-ara">
             <Search aria-hidden />
@@ -119,22 +154,33 @@ export default function SesliListeV15() {
             <button type="button" className={`o15-cip sl15-liste-cip${durum === 'liste' ? ' is-on' : ''}`} aria-pressed={durum === 'liste'} onClick={() => setDurum('liste')} title="Oynatma listelerim">
               <ListMusic aria-hidden />Listem{listeN ? ` (${listeN})` : ''}
             </button>
+            <div className="am-durumlar" style={deney ? undefined : {display:"contents"}}>
             {DURUM.map(([id, t]) => (
               <button key={id} type="button" className={`o15-cip${durum === id ? ' is-on' : ''}`} aria-pressed={durum === id} onClick={() => setDurum(id)}>{t}</button>
             ))}
+            </div>
           </div>
         )}
         {!araAcik && (
           <label className="v15-ib sl15-sira" title={`Sıralama: ${SIRA.find((x) => x[0] === sira)![1]}`}>
-            <ArrowUpDown aria-hidden />
+            <ArrowUpDown aria-hidden />{deney && "Sırala"}
             <select value={sira} onChange={(e) => setSira(e.target.value as Sira)} aria-label="Sıralama">
               {SIRA.map(([id, t]) => <option key={id} value={id}>{t}</option>)}
             </select>
           </label>
         )}
-        {!araAcik && <button type="button" className="v15-ib" onClick={() => setAraAcik(true)} aria-label="Ara"><Search aria-hidden /></button>}
-      </div>
+        {!deney && !araAcik && <button type="button" className="v15-ib" onClick={() => setAraAcik(true)} aria-label="Ara"><Search aria-hidden /></button>}
+      </div>}
 
+      {deney && durum !== 'liste' && <div className="am-kat">
+        <div role="group" aria-label="Kategoriler">
+          <button aria-pressed={!kategori} onClick={() => sec('')}>Tüm branşlar · {toplam}</button>
+          {branslar.map(b => <button key={b.ad} aria-pressed={kategori === b.ad} onClick={() => sec(b.ad)}>{b.kisa} · {b.dersler.length}</button>)}
+        </div>
+        <span role="status">{gorunen.reduce((n,g) => n + g.liste.length, 0)} ders</span>
+        {(['Liste', 'Gruplu', 'Kompakt'] as const).map(ad =>
+          <button type="button" key={ad} aria-pressed={gorunum === ad} onClick={() => setGorunum(ad)}>{ad}</button>)}
+      </div>}
       {arsiv && (
         <p className="sl15-not v15-card"><Archive aria-hidden /><span><b>Geçen yılın arşivi.</b> 2025-2026 kayıtları; bu yılın programı ve hocası farklı olabilir.</span>
           <button type="button" onClick={() => setArsiv(false)}>Bu yıla dön</button></p>
@@ -143,7 +189,43 @@ export default function SesliListeV15() {
         {dersler === null ? (
           <span className="v15-skel b15-skel" aria-hidden />
         ) : durum === 'liste' ? (
-          <div className="sl15-listem"><Listem dersler={dersler} onTumu={() => setDurum('tum')} /></div>
+          <div className="sl15-listem"><Listem dersler={liste0.hepsi ?? dersler} onTumu={tumuneDon} /></div>
+        ) : deney && gorunen.length ? (
+          <div className={gruplu ? 'am-grup' : gorunum === 'Kompakt' ? 'am-duz am-kompakt' : 'am-duz'}>
+            {gorunen.map(g => <section key={g.ad}>
+              {gruplu && <div className="am-sat"><h2>{g.kisa} <small>{g.liste.length} ders</small></h2>
+                <TopluEkleDugme keys={g.liste.map(d => d.key)} ad={g.kisa} />
+                {!arsiv && <a href={bransYolu(kurul, g.ad)} onClick={linkClick(() => navigateTo(bransYolu(kurul, g.ad)))}>Branşa git</a>}
+              </div>}
+              <div className="am-dersler">{g.liste.map(d => {
+                const secim = oynatilacak(d);
+                const i = kayit(secim);
+                const ac = pathFor('canli_ders', secim.key);
+                const detay = satirYolu(secim.key);
+                const surum = dersSurumleri(d.key, liste0);
+                return <article key={d.key}>
+                  <div className="am-sat"><Headphones aria-hidden />
+                    <a href={detay} onClick={linkClick(() => navigateTo(detay))}>
+                      <span>{g.kisa}</span><strong>{dersAdi(d, g.numara.get(d.key))}</strong>
+                    </a><small>{sureDk(i.sure)}</small>
+                  </div>
+                  <div className="am-sat"><span>{i.tekrar ? 'Tekrar' : i.bitti ? 'Tamamlandı' : i.t == null ? 'Henüz başlanmadı' : 'İlerleme'}</span><b>%{i.pct}</b></div>
+                  <progress max="100" value={i.pct} aria-label={d.baslik} />
+                  <footer>
+                    <ListeEkleDugme dersKey={secim.key} baslik={d.baslik} />
+                    <SurumSecV15 surumler={surum} aktif={surum.find(x => x.key === secim.key && (!x.vid || cdDersSesSurumu(x.key) === x.vid)) || surum.find(x => x.yeni)} />
+                    <span>{indirilen[secim.key] ? 'Çevrimdışı hazır' : hocaYaz(d.hoca)}</span>
+                    <a className="am-ana" href={ac} onClick={linkClick(() => navigateTo(ac))}><Play size={15} />
+                      {i.tekrar || i.t != null ? 'Devam et' : i.bitti ? 'Tekrar dinle' : 'Dinle'}</a>
+                  </footer>
+                </article>;
+              })}</div>
+            </section>)}
+          </div>
+        ) : deney && !hata && (q || kategori || durum !== 'tum') ? (
+          <div className="am-bos">Bu filtrelerle eşleşen ders yok.
+            <button onClick={() => { setAra(''); sec(''); setDurum('tum'); }}>Filtreleri sıfırla</button>
+          </div>
         ) : gruplar.length ? (
           gruplar.map((g) => (
             <section key={g.ad} className="sl15-grup" aria-label={g.kisa}>
@@ -196,7 +278,7 @@ export default function SesliListeV15() {
             <button type="button" className="v15-btn is-soft" onClick={() => setArsiv(true)}><Archive aria-hidden />Geçen yılın derslerini aç</button>
           </>}</p>
         )}
-        {toplam > 0 && (
+        {!listem && toplam > 0 && (
           <p className="sl15-temizlik">
             <button type="button" className="v15-btn is-ghost" onClick={() => setTemizleAcik(true)} title="Bu cihazdaki kaldığın yer kayıtlarını ve bitti işaretlerini sil; derslere sıfırdan başla">
               <Eraser aria-hidden />İlerlemeyi temizle

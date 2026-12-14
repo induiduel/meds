@@ -1,0 +1,71 @@
+html:root.ui-v7[data-astra][data-v15=on] #ana-icerik .dd15.am-detay {
+  width:100%; max-width:none; margin:0; padding:0; color:var(--am-ink);
+  & :is(.dd15-in,.dd15-main,.dd15-icerik,.dd15-side) { gap:12px; margin:0 }
+  & .dd15-in { display:grid; grid-template-columns:minmax(0,1fr); align-items:start }
+  @container dd15 (min-width:900px) {
+    & .dd15-in { grid-template-columns:minmax(0,7fr) minmax(0,5fr) }
+  }
+  & :is(.dd15-resume,.dd15-istat,.am-mod,.dd15-side) {
+    margin:0; padding:16px; border:1px solid var(--am-edge); border-radius:28px!important; background:var(--am-low); min-width:0
+  }
+  & .dd15-resume { display:flex; flex-flow:row wrap; align-items:center; padding:24px; gap:16px 12px }
+  & .dd15-resume-h { flex:1 1 256px; min-width:0; gap:12px }
+  & .dd15-resume-t b { font:600 20px/28px var(--font-display) }
+  & .dd15-resume-t span, & .am-mod p { color:var(--am-ink2); white-space:normal; font:400 14px/20px var(--font-sans); margin:0 }
+  & .dd15-surum-satir { margin:0; gap:8px; font-size:12px; flex-wrap:wrap }
+  & .dd15-surum { background:var(--am-mid); border:1px solid var(--am-edge); padding:4px; flex-wrap:wrap; border-radius:20px; gap:4px }
+  & .dd15-surum a { display:flex; align-items:center; padding:6px 10px; min-height:32px; font:500 12px/16px var(--font-sans); border-radius:20px!important }
+  & .dd15-surum a.is-on { background:var(--am-primary); color:var(--am-on-primary) }
+  & .dd15-resume-a { width:100%; gap:8px }
+  & .dd15-resume-a :is(.v15-btn,.cd-btn) { min-height:48px; padding:0; border:0; border-radius:28px!important }
+  & .dd15-cta { flex:1; font:600 15px/20px var(--font-sans); white-space:normal; text-align:center; gap:6px }
+  & .dd15-resume-a :is(.dd15-dl,.cd-btn) { width:48px; flex:none; color:var(--am-ink); background:var(--am-high); display:grid; place-items:center }
+  & .dd15-resume-a .cd-btn.is-on { color:var(--am-primary); background:var(--am-tint) }
+  & .dd15-sifirla { margin:0 16px 12px }
+  & .dd15-sifirla:empty { display:none }
+  & .dd15-istat { padding:0 }
+  & .dd15-istat summary { padding:12px 16px; display:flex; align-items:center; gap:8px; cursor:pointer }
+  & .dd15-istat summary b, & .am-mod b, & .dd15-h { font:600 16px/22px var(--font-display); color:var(--am-ink); text-transform:none; letter-spacing:0 }
+  & .dd15-istat .v15-tile { width:36px; height:36px; color:var(--am-primary); background:var(--am-high); border-radius:50%!important }
+  & .am-mod { display:grid; gap:8px }
+  & .am-mod h2, & .dd15-h { display:flex; gap:8px; align-items:center; margin:0; border:0; padding:0 4px }
+  & .am-mod h2 { font:500 14px/20px var(--font-sans); color:var(--am-ink2) }
+  & .am-mod a, & .dd15-tl a { display:flex; gap:12px; align-items:center; padding:12px; border:1px solid var(--am-edge); background:var(--am-mid); border-radius:24px!important; color:var(--am-ink); text-decoration:none }
+  & .am-mod a>span { display:grid; place-items:center; background:var(--am-tint); color:var(--am-primary); width:40px; height:40px; flex:none; border-radius:50% }
+  & .am-mod a>span.is-c { background:var(--am-secondary-c); color:var(--am-on-secondary-c) }
+  & .am-mod a>span.is-ok { background:color-mix(in srgb,var(--am-tertiary-c) 14%,var(--am-low)); color:var(--am-tertiary-c) }
+  & .am-mod a>div { flex:1; min-width:0; overflow-wrap:anywhere }
+  & .am-mod a>svg { color:var(--am-ink2); flex:none }
+  & .am-mod a:hover, & .dd15-tl a:hover, & .dd15-surum a:not(.is-on):hover { background:var(--am-high) }
+  & :is(.am-mod,.dd15-h) small, & .dd15-istat .v15-cap { margin-left:auto; font:500 12px/16px var(--font-mono); color:var(--am-ink2); border-radius:16px; padding:4px 8px; background:var(--am-high) }
+  & .am-mod h2 small { background:none; padding:0 }
+  & .am-mod a small { max-width:30% }
+  & .am-aktar { align-self:flex-start; color:var(--am-primary) }
+  & .dd15-h svg { color:var(--am-primary) }
+  & .dd15-side .dd15-tl { margin:0; padding:0; background:transparent; border:0; border-radius:0!important; max-height:none; overflow:visible }
+  & .dd15-tl li+li { margin-top:4px }
+  & .dd15-tl li::after { display:none }
+  & .dd15-tl a { padding:8px 12px; min-height:46px; gap:8px }
+  & .dd15-tl .dd15-tl-n { width:28px; height:28px; background:var(--am-high); color:var(--am-ink2); border:0; border-radius:50%; font:500 12px var(--font-mono) }
+  & .dd15-tl li.is-now a { background:var(--am-tint); border-color:color-mix(in srgb,var(--am-primary) 40%,transparent) }
+  & .dd15-tl li.is-now .dd15-tl-n { background:var(--am-primary); color:var(--am-on-primary) }
+  & .dd15-tl-t { flex:1; flex-direction:row; align-items:center; gap:8px }
+  & .dd15-tl-t b { font:500 14px/20px var(--font-display); overflow-wrap:anywhere }
+  & .dd15-tl-t span { margin-left:auto; flex:none; font:500 12px/16px var(--font-mono); color:var(--am-ink2) }
+  @container dd15 (max-width:540px) {
+    & .dd15-resume { padding:16px; gap:12px }
+    & .dd15-resume-t b { font-size:18px; line-height:24px }
+    & .dd15-cta { font-size:14px }
+    & .dd15-resume-a :is(.dd15-dl,.cd-btn) { width:44px }
+    & .am-mod, & .dd15-side { padding:12px }
+    & .am-mod a, & .dd15-tl a { padding:10px; gap:8px; border-radius:18px!important }
+    & .am-mod a small, & .dd15-istat .v15-cap { display:none }
+    & .dd15-istat .dd15-grup-ok { margin-left:auto }
+    & .dd15-h { flex-wrap:wrap }
+  }
+  @container dd15 (max-width:355px) {
+    & .dd15-cta svg, & .dd15-surum-satir>span:first-child { display:none }
+    & .dd15-surum a { padding-inline:7px }
+    & .dd15-h small { font-size:11px }
+  }
+}

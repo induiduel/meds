@@ -11,6 +11,7 @@ import { ogrenTakipId } from '../takip/ogrenTakipId';
 const tarih = (s?: string) => (s ? new Date(s).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' }) : '—');
 
 export default function DersIstatV15(p: {
+  islemler?: React.ReactNode;
   dersKey: string;
   desteId?: string | null;
   cozucuUrl?: string | null;
@@ -94,6 +95,7 @@ export default function DersIstatV15(p: {
           </section>
         ))}
       </div>
+      {p.islemler}
     </details>
   );
 }

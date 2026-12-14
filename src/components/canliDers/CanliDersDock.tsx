@@ -24,6 +24,7 @@ import { CdDaha } from './CanliDersDaha';
 import { cdMotivasyonKur } from './canliDersMotivasyon';
 import { cdTvMi, cdTvTus, type TvEylem } from './CanliDersTv';
 import '../../styles/canli-ders.css';
+import { useStudyo } from '../v15/astra/oynatici';
 import { useAppearance } from '../../utils/appearance';
 import { Star } from 'lucide-react';
 import { cdCikmisAc, cikmisSayfada } from './CdCikmisChip';
@@ -49,7 +50,10 @@ export default function CanliDersDock({ activeTab, dersKey }: { activeTab: strin
   const tam = (activeTab === 'canli_ders' && !!dersKey && dersKey === key) || (activeTab === 'son_prova' && !!key && /-son-prova-/.test(key));
   const ref = useRef<HTMLDivElement>(null);
   const [alt, setAlt] = useState(0);
-  const [kucuk, setKucukHam] = useState(gizliOku);
+  const [kucukTercih, setKucukHam] = useState(gizliOku);
+  const studyo = useStudyo();
+  const astra = tam && studyo?.ders === key ? studyo : null;
+  const kucuk = !astra && kucukTercih;
   const setKucuk = (v: boolean) => { setKucukHam(v); try { localStorage.setItem(GIZLI_KEY, v ? '1' : '0'); } catch { /* yok */ } };
 
   // Konum: telefonda alt sekme çubuğunun üstü; yüksekliği sayfaya bildirilir (içerik altta kalmasın)
@@ -169,7 +173,7 @@ export default function CanliDersDock({ activeTab, dersKey }: { activeTab: strin
   return (
     <div ref={ref} className={`cd-root cd-dock ${tam ? (kucuk ? 'is-tam is-kucuk' : 'is-tam') : 'is-mini'}`} style={{ bottom: alt }} role="region" aria-label="Sesli ders oynatıcısı">
       <BaglantiKoptu />
-      {!tam ? <MiniOynatici /> : kucuk ? <KucukOynatici onAc={() => setKucuk(false)} /> : <TamOynatici onKucult={() => setKucuk(true)} />}
+      {!tam ? <MiniOynatici /> : astra ? <AstraOynatici bolumler={astra.bolumler} /> : kucuk ? <KucukOynatici onAc={() => setKucuk(false)} /> : <TamOynatici onKucult={() => setKucuk(true)} />}
       {tvIz && <div key={tvIz.n} className="cd-tv-iz" role="status">{tvIz.m}</div>}
     </div>
   );
@@ -556,6 +560,38 @@ function BolumSonu() {
 }
 
 /* ---------------- oynatıcı seçenekleri çekmecesi (tasarım S28 + S09) ---------------- */
+/** ASTRA'da ders seçeneklerine, klasik görünümde oynatıcıya yerleşir. */
+export function SesAyarlari({ bolumDurdur }: { bolumDurdur?: boolean }) {
+  const kTercih = React.useSyncExternalStore(cdKaliteAbone, cdKaliteTercih, () => 'yuksek' as CdKaliteTercih);
+  const kalite = useCd((s) => s.kalite);
+  const dusukVar = useCd((s) => !!s.varyantlar.find((v) => v.id === s.vid)?.dusuk);
+  const kaliteAciklama = !dusukVar ? 'Bu dersin düşük bit hızlı kopyası henüz yok'
+    : kalite === 'dusuk' ? 'Şu an veri tasarruflu ses çalıyor (yarı boyut, süre aynı)'
+    : 'Şu an yüksek kalite çalıyor · bağlantı yavaşlarsa geçmek isteyip istemediğin sorulur';
+  const ptek = useCdParagrafTekrar();
+  const aktifP = useCd((s) => s.aktif);
+  return (
+    <>
+      <div className="cd15-sat"><span className="cd15-sat-t"><b>Ses</b></span><SesSecici /></div>
+      <div className="cd15-sat cd15-sat-blok"><span className="cd15-sat-t"><b>Ses kalitesi</b><small>{kaliteAciklama}</small></span>
+        <div className="v15-seg" role="radiogroup" aria-label="Ses kalitesi">
+          {([['yuksek', 'Yüksek'], ['dusuk', 'Veri tasarrufu']] as [CdKaliteTercih, string][]).map(([k, ad]) => (
+            <button key={k} type="button" role="radio" aria-checked={kTercih === k} disabled={!dusukVar && k === 'dusuk'} onClick={() => cdKaliteAyarla(k)}>{ad}</button>
+          ))}
+        </div></div>
+      <div className="cd15-sat"><span className="cd15-sat-t"><b>Oynatma listesi</b><small>Seç ve sırayla çal</small></span><ListeDockSecici /></div>
+      <div className="cd15-sat"><span className="cd15-sat-t"><b>Tekrar</b><small>Ders bitince ne olsun</small></span><TekrarSecici /></div>
+      {bolumDurdur && <label className="cd15-sat"><span className="cd15-sat-t"><b>Bölüm sonunda dur</b><small>Her bölüm bitince ses durur, sorar</small></span><BolumDurAnahtar /></label>}
+      <div className="cd15-sat"><span className="cd15-sat-t"><b>Paragrafı tekrar dinle</b><small>{ptek ? `${ptek.kez - ptek.kalan + 1}/${ptek.kez}. dinleyiş · başka yere atlayınca biter` : 'Okunan paragraf baştan, art arda çalar'}</small></span>
+        <div className="v15-seg" role="group" aria-label="Paragraf tekrarı">
+          {[2, 3].map((n) => <button key={n} type="button" aria-pressed={!!ptek && ptek.kez === n} onClick={() => cdParagrafTekrar(n)} disabled={aktifP < 0}>{n}×</button>)}
+          {ptek && <button type="button" onClick={() => cdParagrafTekrar(null)}>Bitir</button>}
+        </div></div>
+      <div className="cd15-sat"><span className="cd15-sat-t"><b>Uyku zamanlayıcısı</b><small>Süre dolunca ya da bölüm bitince ses durur</small></span><UykuSecici /></div>
+    </>
+  );
+}
+
 function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void }) {
   const rate = useCd((s) => s.rate);
   const detay = useCd((s) => s.detay);
@@ -565,13 +601,6 @@ function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void
   const yildiz = useYildizliParagraflar().filter((y) => (y.meta as { dersKey?: string } | undefined)?.dersKey === detay?.key);
   const [sekme, setSekme] = useState<'bolum' | 'yildiz'>('bolum');
   const sinavSuz = useCdSinavSuzgec();
-  const kTercih = React.useSyncExternalStore(cdKaliteAbone, cdKaliteTercih, () => 'yuksek' as CdKaliteTercih);
-  const kalite = useCd((s) => s.kalite);
-  const dusukVar = useCd((s) => !!s.varyantlar.find((v) => v.id === s.vid)?.dusuk);
-  const kaliteAciklama = !dusukVar ? 'Bu dersin düşük bit hızlı kopyası henüz yok'
-    : kalite === 'dusuk' ? 'Şu an veri tasarruflu ses çalıyor (yarı boyut, süre aynı)'
-    : 'Şu an yüksek kalite çalıyor · bağlantı yavaşlarsa geçmek isteyip istemediğin sorulur';  const ptek = useCdParagrafTekrar();
-  const aktifP = useCd((s) => s.aktif);
   const bolCik = useMemo(() => cdBolumCikmis(detay), [detay]);
   const toplamCik = bolCik.reduce((t, n) => t + n, 0);
   const enCok = toplamCik > 0 ? bolCik.indexOf(Math.max(...bolCik)) : -1;
@@ -586,22 +615,7 @@ function OynaticiSecenek({ acik, onKapat }: { acik: boolean; onKapat: () => void
               ))}
             </div>
           </div>
-          <div className="cd15-sat"><span className="cd15-sat-t"><b>Ses</b></span><SesSecici /></div>
-          <div className="cd15-sat cd15-sat-blok"><span className="cd15-sat-t"><b>Ses kalitesi</b><small>{kaliteAciklama}</small></span>
-            <div className="v15-seg" role="radiogroup" aria-label="Ses kalitesi">
-              {([['yuksek', 'Yüksek'], ['dusuk', 'Veri tasarrufu']] as [CdKaliteTercih, string][]).map(([k, ad]) => (
-                <button key={k} type="button" role="radio" aria-checked={kTercih === k} disabled={!dusukVar && k === 'dusuk'} onClick={() => cdKaliteAyarla(k)}>{ad}</button>
-              ))}
-            </div></div>
-          <div className="cd15-sat"><span className="cd15-sat-t"><b>Oynatma listesi</b><small>Seç ve sırayla çal</small></span><ListeDockSecici /></div>
-          <div className="cd15-sat"><span className="cd15-sat-t"><b>Tekrar</b><small>Ders bitince ne olsun</small></span><TekrarSecici /></div>
-          <label className="cd15-sat"><span className="cd15-sat-t"><b>Bölüm sonunda dur</b><small>Her bölüm bitince ses durur, sorar</small></span><BolumDurAnahtar /></label>
-          <div className="cd15-sat"><span className="cd15-sat-t"><b>Paragrafı tekrar dinle</b><small>{ptek ? `${ptek.kez - ptek.kalan + 1}/${ptek.kez}. dinleyiş · başka yere atlayınca biter` : 'Okunan paragraf baştan, art arda çalar'}</small></span>
-            <div className="v15-seg" role="group" aria-label="Paragraf tekrarı">
-              {[2, 3].map((n) => <button key={n} type="button" aria-pressed={!!ptek && ptek.kez === n} onClick={() => cdParagrafTekrar(n)} disabled={aktifP < 0}>{n}×</button>)}
-              {ptek && <button type="button" onClick={() => cdParagrafTekrar(null)}>Bitir</button>}
-            </div></div>
-          <div className="cd15-sat"><span className="cd15-sat-t"><b>Uyku zamanlayıcısı</b><small>Süre dolunca ya da bölüm bitince ses durur</small></span><UykuSecici /></div>
+          <SesAyarlari bolumDurdur />
           {detay?.v2 && (
             <label className="cd15-sat"><span className="cd15-sat-t"><b>Yalnız sınav işaretlileri</b><small>Metinde yalnız çıkmış, hoca ya da öğrenci işaretli paragraflar kalır</small></span>
               <input type="checkbox" role="switch" className="cd15-sw" checked={sinavSuz} onChange={(e) => cdSinavSuzgecAyarla(e.target.checked)} aria-label="Yalnız sınav işaretli paragrafları göster" /></label>
@@ -685,6 +699,44 @@ function HizAcilir({ className }: { className: string }) {
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+/** Masaüstünde tek satırlı kapsül, dar alanda süre ve denetimler iki satır. */
+function AstraOynatici({ bolumler }: { bolumler: () => void }) {
+  const bolum = useCd(s => s.bolum);
+  const detay = useCd(s => s.detay);
+  const sayi = detay?.bolumler.length ?? 0;
+  const baslik = detay?.bolumler[bolum]?.baslik;
+  const sar = (sn: -10 | 10) => {
+    const ad = sn < 0 ? '10 saniye geri' : '10 saniye ileri';
+    const Ikon = sn < 0 ? RotateCcw : RotateCw;
+    return <button type="button" className="cd-ib am-sar" aria-label={ad} title={ad} onClick={() => cdSar(sn)}>
+      <Ikon aria-hidden /><span aria-hidden>10</span>
+    </button>;
+  };
+  return (
+    <div className="cd-tam cd15-oyn am-oynatici">
+      <ListeDockDenetim dar />
+      <div className="am-kapsul">
+        <div className="am-denetim" role="group" aria-label="Oynatma denetimleri">
+          <BolumAtla yon={-1} />
+          {sar(-10)}
+          <OynatDugme buyuk />
+          {sar(10)}
+          <BolumAtla yon={1} />
+        </div>
+        <ZamanCubugu orta="" />
+        {sayi > 1 && <button type="button" className="am-parca" aria-haspopup="dialog" onClick={bolumler}
+          aria-label={bolum >= 0 ? `Bölüm seç, ${bolum + 1} / ${sayi}` : 'Bölüm seç'} title={baslik || 'Bölümler'}>
+          {bolum >= 0 ? `${bolum + 1}/${sayi}` : 'Bölümler'}
+        </button>}
+        <CikmisSerit />
+        <HizAcilir className="cd15-hiz" />
+      </div>
+      <Hata />
+      <BolumSonu />
     </div>
   );
 }

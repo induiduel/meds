@@ -349,6 +349,8 @@ export interface CdState {
   cumle: number;
   /** Etkin bölüm sırası */
   bolum: number;
+  /** Aynı cümleye bile atlanmış olsa elle gezilen PDF ve metin yeniden sesi izler. */
+  atlama: number;
   /** Zamanlama sürümü: süre/varyant değişince artar (bölüm işaretleri yeniden hesaplanır) */
   zs: number;
   /** H709: çalan sesin kalitesi (yavaş bağlantıda düşük bit hızlı kopya) */
@@ -368,7 +370,7 @@ const okuHiz = () => {
 
 let st: CdState = {
   key: null, no: '', baslik: '', detay: null, varyantlar: [], vid: null,
-  playing: false, t: 0, dur: 0, rate: 1, bekliyor: false, hata: null, aktif: -1, cumle: -1, bolum: -1, zs: 0, kalite: 'yuksek', kaliteSor: false,
+  playing: false, t: 0, dur: 0, rate: 1, bekliyor: false, hata: null, aktif: -1, cumle: -1, bolum: -1, atlama: 0, zs: 0, kalite: 'yuksek', kaliteSor: false,
 };
 const subs = new Set<() => void>();
 const set = (p: Partial<CdState>) => {
@@ -1070,7 +1072,7 @@ export function cdAtla(t: number) {
   try {
     a.currentTime = v;
   } catch { /* henüz yüklenmedi */ }
-  set({ t: v, ...konumBul(v) });
+  set({ t: v, ...konumBul(v), atlama: st.atlama + 1 });
 }
 export const cdSar = (d: number) => cdAtla((audio?.currentTime || st.t) + d);
 export function cdHiz(r: number) {

@@ -1,3 +1,4 @@
+import { deney } from '../v15/astra/deney';
 /**
  * /test — Test çöz: önce "Test oluştur" kurulumu, sonra mevcut çözücü (PracticeMode; v10/v11/v12 görünümleri).
  * Kaynaklar: çıkmış, örnek soru, Öğren mini soru / klinik karar / tuzak avı / boşluk doldurma (services/testBank.ts).
@@ -25,7 +26,7 @@ interface TestHubProps {
 }
 
 const KEY = 'medsoru_test_kriter_v1';
-const COUNTS = [10, 20, 40, 60, 100];
+const COUNTS = deney ? [10, 20, 40, 60, 80, 100] : [10, 20, 40, 60, 100];
 const LEVELS: [Difficulty, string][] = [['kolay', 'Kolay'], ['orta', 'Orta'], ['zor', 'Zor']];
 const ICONS: Record<TestSource, React.ElementType> = { cikmis: Archive, ornek: Target, mini: HelpCircle, vaka: Stethoscope, tuzak: SearchX, bosluk: TextCursorInput };
 const fmt = (n: number) => n.toLocaleString('tr-TR');

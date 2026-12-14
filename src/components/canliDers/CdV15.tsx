@@ -41,6 +41,7 @@ const KATMAN_SIRA: PdfGorunumId[] = ['metin', 'resim', 'tablo', 'iliski', 'not',
  * Üst bar
  * ============================================================================= */
 export function CdV15Bas(p: {
+  yanMenu?: React.ReactNode;
   geri: React.ReactNode;
   ust: React.ReactNode;
   baslik: string;
@@ -66,6 +67,7 @@ export function CdV15Bas(p: {
     <header className="cd-ders-bas cd15-bas">
       {/* Akış düzeni (2026-12-14): üç bölge — sol: geri + başlık · orta: görünüm seçici (simge + ad, telefonda ikinci satır) · sağ: eylemler */}
       <div className="cd15-sol">
+        {p.yanMenu}
         <span className="cd15-geri">{p.geri}</span>
         <div className="cd15-baslik">
           <h1 className="cd15-ad" title={p.title}>{p.baslik}</h1>
@@ -133,7 +135,7 @@ export interface CdTasmaOge {
   kalAcik?: boolean;
   ayrac?: boolean;
 }
-export function CdTasmaMenu({ ogeler, etiket, className, ikon }: { ogeler: CdTasmaOge[]; etiket: string; className?: string; ikon?: React.ReactNode }) {
+export function CdTasmaMenu({ ogeler, etiket, className, ikon, panel }: { panel?: boolean; ogeler: CdTasmaOge[]; etiket: string; className?: string; ikon?: React.ReactNode }) {
   const [acik, setAcik] = useState(false);
   const kok = useRef<HTMLSpanElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
@@ -141,7 +143,7 @@ export function CdTasmaMenu({ ogeler, etiket, className, ikon }: { ogeler: CdTas
   const ogeEl = () => Array.from(liste.current?.querySelectorAll<HTMLButtonElement>('[role^="menuitem"]:not([disabled])') || []);
   const kapat = (odak = true) => { setAcik(false); if (odak) btn.current?.focus(); };
   useEffect(() => {
-    if (!acik) return;
+    if (!acik || panel) return;
     ogeEl()[0]?.focus();
     const dis = (e: PointerEvent) => { if (!kok.current?.contains(e.target as Node)) setAcik(false); };
     // H335: TV kumandasının Geri tuşu (GoBack/BrowserBack, 461, 10009) da menüyü kapatır
@@ -149,7 +151,7 @@ export function CdTasmaMenu({ ogeler, etiket, className, ikon }: { ogeler: CdTas
     document.addEventListener('pointerdown', dis, true);
     document.addEventListener('keydown', esc, true);
     return () => { document.removeEventListener('pointerdown', dis, true); document.removeEventListener('keydown', esc, true); };
-  }, [acik]);
+  }, [acik, panel]);
   const tus = (e: React.KeyboardEvent) => {
     const el = ogeEl(); if (!el.length) return;
     const i = el.indexOf(document.activeElement as HTMLButtonElement);
@@ -161,6 +163,20 @@ export function CdTasmaMenu({ ogeler, etiket, className, ikon }: { ogeler: CdTas
     else if (e.key === 'Tab') { setAcik(false); return; }
     if (j >= 0) { e.preventDefault(); el[j].focus(); }
   };
+  if (panel) return (
+    <span className={`cd15-tm ${className || ''}`}>
+      <button type="button" className="v15-ib cd15-tm-btn" aria-haspopup="dialog" aria-expanded={acik}
+        aria-label={etiket} title={etiket} onClick={() => setAcik(true)}>{ikon}</button>
+      <Sheet open={acik} title={etiket} onClose={() => setAcik(false)} className="am-pdf-panel" width={420}>
+        {ogeler.map((o, i) => (
+          <button key={i} type="button" disabled={o.disabled} aria-pressed={o.secili}
+            onClick={() => { o.onSec(); if (!o.kalAcik) setAcik(false); }}>
+            {o.ikon}{o.ad}{o.ipucu && <small>{o.ipucu}</small>}
+          </button>
+        ))}
+      </Sheet>
+    </span>
+  );
   return (
     <span className={`cd15-tm${className ? ` ${className}` : ''}`} ref={kok}>
       <button type="button" ref={btn} className="v15-ib cd15-tm-btn" aria-haspopup="menu" aria-expanded={acik} aria-label={etiket} title={etiket}
@@ -347,9 +363,11 @@ export function CdV15Gorunum(p: {
 /* =============================================================================
  * Ders seçenekleri (gruplu)
  * ============================================================================= */
-export function CdV15Menu({ acik, onKapat, gruplar }: { acik: boolean; onKapat: () => void; gruplar: { ad: string; ogeler: React.ReactNode }[] }) {
+export function CdV15Menu({ acik, onKapat, gruplar, astra }: { astra?: string; acik: boolean; onKapat: () => void; gruplar: { ad: string; ogeler: React.ReactNode }[] }) {
   return (
-    <Sheet open={acik} onClose={onKapat} title="Ders seçenekleri" width={420} className="cd15-sheet">
+    <Sheet open={acik} onClose={onKapat} title="Ders seçenekleri" subtitle={astra}
+      width={astra ? 520 : 420} className={astra ? 'cd15-sheet am-tercihler' : 'cd15-sheet'}
+      footer={astra && <button type="button" className="am-bitti" onClick={onKapat}>Bitti</button>}>
       <div className="cd15-menu">
         {gruplar.map((g) => (
           <section key={g.ad} className="cd15-mgrup" aria-label={g.ad}>
@@ -369,7 +387,7 @@ export function CdV15KalemDugme() {
   const st = useDrawingGlobalState();
   const acik = st.activeMode !== 'none';
   return (
-    <button type="button" className={`cd15-pb${acik ? ' is-on' : ''}`} aria-pressed={acik} onClick={() => setDrawingGlobalState({ activeMode: acik ? 'none' : 'pen' })}
+    <button type="button" className={`cd15-pb${acik ? ' is-on' : ''}`} aria-label={acik ? "Kalemi kapat" : "Kalem"} aria-pressed={acik} onClick={() => setDrawingGlobalState({ activeMode: acik ? 'none' : 'pen' })}
       title={acik ? 'Kalemi kapat' : "PDF'e yaz ve çiz"}>
       <PenTool aria-hidden /> <span className="cd15-pb-l">Kalem</span>
     </button>

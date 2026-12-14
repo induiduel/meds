@@ -33,7 +33,7 @@
 | `hatalar/dagitim_sunucu.md` | dağıtım, Oracle, sunucu, önbellek/SW, çevrimdışı, kimlik | 35 |
 | `hatalar/on_yuz_disa_aktarim.md` | soru dışa aktarıcı, PDF/DOCX dışa aktarım, baskı geometrisi, KMB mp4 | 12 |
 | `hatalar/on_yuz_oynatici_ders.md` | sesli ders oynatıcısı, ders ekranı, ders hattı ön yüz kayıtları | 29 |
-| `hatalar/on_yuz_tasarim_tema.md` | tasarım, tema, kabuk, düzen, cihaz güvenli alanı | 27 |
+| `hatalar/on_yuz_tasarim_tema.md` | tasarım, tema, kabuk, düzen, cihaz güvenli alanı | 32 |
 | `hatalar/on_yuz_sayfa_denetimi.md` | sayfa denetimi bulguları, öğrenci sayfaları, veri/eşitleme ekranları | 42 |
 | `hatalar/yonetim_basarim.md` | yönetim paneli ve ön yüz başarımı | 21 |
 | `hatalar/betik_altyapi.md` | betik, LLM zinciri/kilidi, GPU/CPU, kapı altyapısı | 21 |
@@ -526,21 +526,21 @@
 - **H684** · Tek harf + sayı kodları (M1, H2, B12) ekranda okunuşla ("M bir") kalıyordu; ekranYazim R_TEK_HARF → hatalar/ses.md
 - **H688** · betik_tamamla canlı API'ye anahtarsız gidiyordu; yeni dersin kelime zamanı Oracle'a gönderilmemişti → hatalar/dagitim_sunucu.md
 - **H689** · v18 sesli liste rayı; canli.css açılan listenin -14px kenarı ızgarada rayın üstüne biniyordu → hatalar/on_yuz_tasarim_tema.md
-- **H690** · v18 oynatıcı/çözücü adası; canli.css sesli branşı !important kart yapıyordu, çözücü yolu yanlış göreli içe aktarma → hatalar/on_yuz_tasarim_tema.md
-- **H691** · v18'de klinik.css --kl-mono daktilo yazı tipi + telefonda kalın ray çubuğu → hatalar/on_yuz_tasarim_tema.md
-- **H693** · v18 Akış iptal: v15 üstüne !important CSS katmanı özgüllük yarışı doğurdu; yeni görünüm ayrı bileşen dalıyla → hatalar/on_yuz_tasarim_tema.md
+- **H690** · v18 canli.css ve çözücü → hatalar/on_yuz_tasarim_tema.md
+- **H691** · v18 --kl-mono/mobil ray → hatalar/on_yuz_tasarim_tema.md
+- **H693** · v18 CSS çakışması → hatalar/on_yuz_tasarim_tema.md
 - **H692** · Sesli ders ekranında Kurul 2 kısaltmaları okunuşla kalıyordu (o ka be, te se se be); yazim_sozlugu dizi eşlemesi + harf tutarlılık süzgeci → hatalar/ses.md
 - **H694** · Görüntü PDF: E1'den önce OCR, görüntüleyiciye metin katmanlı PDF → hatalar/ders_metni_degerlendirme.md
 - **H701** · Koyu temada bg-ink+text-white görünmez; kurul başlıkta sabit yazılmaz; geri dokunma alanı ≥44 px → hatalar/on_yuz_tasarim_tema.md
 - **H702** · Vurgu zemini üstüne sabit #fff yazılmaz, --color-on-accent kullanılır → hatalar/on_yuz_tasarim_tema.md
-- **H703** · Ortak durumdan türeyen yüzen düğme tek bölmede çizilir; tekrar eden etiket yalnız değiştiği yerde → hatalar/on_yuz_tasarim_tema.md
-- **H704** · Özellik önermeden önce kodda ara; sınav verisi tek yardımcıdan türetilir → hatalar/on_yuz_tasarim_tema.md
-- **H705** · Ses zamanı döngüsünde sarma sonrası bekleme penceresi olmadan sayaç azaltılmaz → hatalar/on_yuz_tasarim_tema.md
+- **H703** · Yüzen düğme/etiket tekrarı → hatalar/on_yuz_tasarim_tema.md
+- **H704** · Özellik arama ve sınav verisi → hatalar/on_yuz_tasarim_tema.md
+- **H705** · Sarma sonrası sayaç beklemesi → hatalar/on_yuz_tasarim_tema.md
 - **H706** · Görünmeyen öğede sonsuz animasyon ve kapsamsız ::selection yasak → hatalar/on_yuz_tasarim_tema.md
-- **H707** · v16 özelliği canlıya alınırken v15 koşulu ve CSS kapsamı da eklenir → hatalar/on_yuz_tasarim_tema.md
+- **H707** · v16 geçişinde v15 CSS kapsamı → hatalar/on_yuz_tasarim_tema.md
 - **H708** · pdfjs getDocument({url}) her zaman disableAutoFetch + disableStream ile → hatalar/on_yuz_tasarim_tema.md
 - **H709** · Düşük bit ses kopyası kaynağa bayt boyutuyla bağlanır, süre korunur → hatalar/on_yuz_tasarim_tema.md
-- **H714** · Türetilmiş ses kopyası boyut farkıyla eşitlenir; dagit.sh düşük bit kopyasını kendiliğinden üretir → hatalar/on_yuz_tasarim_tema.md
+- **H714** · dagit.sh ses kopyaları ve boyut eşitlemesi → hatalar/on_yuz_tasarim_tema.md
 - **H695** · Kapak bilgi paketi ders analizinde kazanım sayıldı; E1'e kapak paketi yazılmaz → hatalar/ders_metni_degerlendirme.md
 - **H696** · Kısa anahtar 400, Oracle 500, kelime_zaman göndermiyor → hatalar/betik_altyapi.md
 - **H697** · Çözücü kapısının "doğru" şartı dolgu döngüsü; bilgi cümlesi içinde tek "doğru" modeli → hatalar/soru_cozucu.md
@@ -621,6 +621,11 @@
 - **H826** · Luna klinik taslağında kimliksiz çıkmış paragrafları, varyant kimliği ve birleşik toksin tablosunun yanlış yorumu → kanonik kimlik, kaynaklı çıkmış ve K5 düzeltmesi → hatalar/betik_altyapi.md
 - **H827** · Dış ajan (Luna) klinik sürümü yarım girdiyle yazıldı, etiketli kopya hattın dışındaydı → klinik.py `<k>-ag-<etiket>`, [ic_not], istem, yayın ön koşulu → hatalar/betik_altyapi.md
 - **H841** · Kaynaksız çıkarım → hatalar/ders_metni_anlatim.md
+- **H833** · Açılış → hatalar/on_yuz_oynatici_ders.md
+- **H834** · Bağlantı → hatalar/on_yuz_oynatici_ders.md
+- **H835** · Oynatma → hatalar/on_yuz_oynatici_ders.md
+- **H836** · Dar ekran → hatalar/on_yuz_oynatici_ders.md
+- **H837** · İskelet → hatalar/on_yuz_oynatici_ders.md
 - **H843** · ASTRA düğmesi örtüldü → alt pay → hatalar/on_yuz_oynatici_ders.md
 - **H844** · Belirsiz vaka → karşılaştırmayı koru → hatalar/ders_metni_anlatim.md
 - **H845** · PDF iptali → bekleyen sayfayı bırak → hatalar/on_yuz_oynatici_ders.md
@@ -628,3 +633,8 @@
 - **H848** · Öğretim odağı ve yatay sayfa → hatalar/ders_metni_anlatim.md
 - **H853** · Modern sınav etiketi → hatalar/ders_metni_anlatim.md
 - **H855** · ASTRA v2 sayı ve sayfa doğrulaması → hatalar/ders_metni_anlatim.md
+- **H850** · Taşma/kontrast → hatalar/on_yuz_tasarim_tema.md
+- **H851** · Bölüm/slayt takibi → hatalar/on_yuz_tasarim_tema.md
+- **H852** · Tema/paletler → hatalar/on_yuz_tasarim_tema.md
+- **H854** · Menü/oynatıcı/Listem → hatalar/on_yuz_tasarim_tema.md
+- **H856** · PDF seçimi/oklar → hatalar/on_yuz_tasarim_tema.md

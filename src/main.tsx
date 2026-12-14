@@ -1,3 +1,4 @@
+import './components/v15/astra/deney';
 import { installKabukBayraklari } from './services/kabukBayraklari';
 import './services/netInstall';
 import { adresKatmaniniKur } from './siteHaritasi';
@@ -354,6 +355,7 @@ import { QueryClientProvider } from '@tanstack/react-query';
 import { queryClient } from './queryClient';
 import './styles/erisilebilirlik.css';
 import './styles/katman-duzeni.css';
+import './components/v15/astra/astra.css';
 import { erisimUygula } from './utils/erisilebilirlik';
 erisimUygula();
 

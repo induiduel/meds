@@ -1,3 +1,4 @@
+import { deney } from '../v15/astra/deney';
 import { guvenliLazy } from '../../utils/guvenliLazy';
 import { menudeGorunur } from '../../services/siteAyar';
 import { kronometreAc } from '../v15/kronometreOlay';
@@ -33,6 +34,7 @@ import { TodayViewV10 } from './TodayViewV10';
  * Yerleşim: kap genişliği ≥ 880 px iken ana + 320 px yan sütun; daha darda (telefon, tablet, Akış) tek sütun.
  */
 
+const AstraBugun = guvenliLazy(() => import('../v15/astra/Bugun'));
 const MasaGun = guvenliLazy(() => import('../v15/MasaGunV15'));
 
 export interface TodayViewProps {
@@ -378,6 +380,13 @@ const TodayViewV11: React.FC<TodayViewProps & { v12?: boolean; v13?: boolean; v1
     const kalan = sinavaKalanGun();
     const baslik = kalan > 0 ? `Kurul ${kurul.kurul} sınavına ${kalan} gün kaldı.` : kalan === 0 ? `Kurul ${kurul.kurul} sınavı bugün.` : 'Bugün ne çalışalım?';
     const ozet = ring ? `%${ring.pct} ${ring.label}` : null;
+    if (deney) return <Suspense fallback={<span className="v15-skel" />}>
+      <AstraBugun kurul={kurul.kurul} baslik={baslik} plan={goals.length ? planLine : ''} hedef={ring}
+        seri={week.streak} krono={kronoYazi} satirlar={rows} kisayollar={quick} onGo={onGo} />
+      <ProgramSimdiKarti />
+      <IlkAdimlarKarti />
+      <MasaGun gomulu />
+    </Suspense>;
     return (
       <div className="t15 t15-ed">
         {bugunTur.tur}

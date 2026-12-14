@@ -3,6 +3,9 @@ import { BookA, Check, CircleHelp, ClipboardList, Download, Headphones, Layers, 
 import { linkClick, navigateTo, parseLocation, pathFor } from '../../router';
 import { useAppearance } from '../../utils/appearance';
 import { cdDetayGetir, cdKayitliKonum, cdSesUrl, cdTercihVaryant, fmtMb, useCdDersSesSurumu, type CdDetay } from '../canliDers/canliDersStore';
+import { ChevronRight } from 'lucide-react';
+import { ListeEkleDugme } from '../canliDers/CanliDersListem';
+import { deney } from './astra/deney';
 import SurumSecV15 from './SurumSecV15';
 import { cdBransKisa } from '../canliDers/canliDersKategori';
 import { bittiMi, sesliKonuId, useTakip } from '../../services/calismaTakip';
@@ -62,7 +65,9 @@ export default function DersDetayV15() {
   const [paket, setPaket] = useState<DiPaket | null>(null);
   useEffect(() => {
     setPaket(null);
-    if (key) dersIcerikGetir(key).then(setPaket).catch(() => undefined);
+    let etkin = true;
+    if (key) dersIcerikGetir(key).then(p => { if (etkin) setPaket(p); }).catch(() => undefined);
+    return () => { etkin = false; };
   }, [key]);
   useSiteAyar();
   const liste0 = useDersListesi();
@@ -149,10 +154,11 @@ export default function DersDetayV15() {
   const no = ozet?.no ?? detay?.no;
   const baslik = ozet?.baslik || detay?.baslik || 'Ders';
   const hoca = hocaYaz(ozet?.hoca || detay?.hoca);
+  const bolumOzet = [bolumler.length ? `${bolumler.length} bölüm` : '', sureDk(sure)].filter(Boolean).join(' · ');
   useV15Baslik({
     baslik,
-    alt: bolumAd ? (bolumAd === 'pdf' ? 'Ders PDF\'i' : bolumAd === 'vurgu' ? 'Hocanın vurguladıkları' : DI_BOLUMLER.find((b) => b.id === bolumAd)?.ad || '') : [brans && cdBransKisa(brans), no != null ? `Ders ${no}` : '', hoca].filter(Boolean).join(' · '),
-    geri: bolumAd ? `${pathFor('ders_detay', key)}` : brans ? bransYolu(kurul, brans) : merkezYolu(kurul),
+    alt: bolumAd ? (bolumAd === 'pdf' ? 'Ders PDF\'i' : bolumAd === 'vurgu' ? 'Hocanın vurguladıkları' : DI_BOLUMLER.find((b) => b.id === bolumAd)?.ad || '') : deney ? [brans && cdBransKisa(brans), bolumOzet].filter(Boolean).join(' · ') : [brans && cdBransKisa(brans), no != null ? `Ders ${no}` : '', hoca].filter(Boolean).join(' · '),
+    geri: bolumAd ? `${pathFor('ders_detay', key)}` : deney ? `/dersler/canliders/kurul${kurul}` : brans ? bransYolu(kurul, brans) : merkezYolu(kurul),
   });
 
   const [grupAcik, setGrupAcik] = useState<Record<string, boolean>>(() => { try { return JSON.parse(localStorage.getItem(GRUP_KEY) || '{}'); } catch { return {}; } });
@@ -212,6 +218,9 @@ export default function DersDetayV15() {
     if (paket.spotlar.some((x) => x.adim)) icerik.push({ id: 'pdf', tone: 'is-c', icon: Download, t: 'Ders PDF\'i', s: 'slayt sırasıyla anlatım + her adımın özeti · slayt boyutunda', url: `${pathFor('ders_detay', key)}?b=pdf`, k: 'anlatım + özet' });
   }
 
+  const sifirla = <div className="dd15-sifirla"><SifirlaDugme dersKey={key} baslik={baslik} konumVar={!!konum} sinif="v15-btn is-ghost" /></div>;
+  const metinAktar = <SesliMetinAktarDugme dersKey={key} detay={detay || undefined}
+    sinif={deney ? 'v15-btn is-ghost am-aktar' : 'v15-btn is-ghost dd15-dl'} etiket="Ders metnini dışa aktar" yalnizIkon={!deney} />;
   const durum = bitti ? 'Bu dersi bitirdin' : t != null ? `Kaldığın yer: ${saatYaz(t)}` : 'Henüz başlamadın';
   const durumAlt =
     bolumler.length && simdiki >= 0 && simdiki < bolumler.length
@@ -221,7 +230,7 @@ export default function DersDetayV15() {
         : sureDk(sure);
 
   return (
-    <div className="dd15">
+    <div className={deney ? "dd15 am-detay" : "dd15"}>
       <h1 className="sr-only">{baslik}</h1>
       <div className="dd15-in">
         <div className="dd15-main">
@@ -230,7 +239,7 @@ export default function DersDetayV15() {
               <Halka pct={pct} boyut={56} etiket={bitti ? 'Bitti' : `%${pct} dinlendi`} />
               <span className="dd15-resume-t">
                 <b>{durum}</b>
-                <span>{durumAlt}</span>
+                <span>{durumAlt}{deney && !bitti && t == null && varyant && ' · İlk dinleme hazır'}</span>
               </span>
             </div>
             {surumler.length > 1 && (
@@ -249,13 +258,13 @@ export default function DersDetayV15() {
                   <Download aria-hidden />
                 </a>
               )}
-              {/* Derse girmeden metni indir: biçim, içerik ve PDF görünümü pencerede seçilir */}
-              <SesliMetinAktarDugme dersKey={key} detay={detay || undefined} sinif="v15-btn is-ghost dd15-dl" etiket="Ders metnini dışa aktar" yalnizIkon />
+              {deney && <ListeEkleDugme dersKey={key} baslik={baslik} />}
+              {!deney && metinAktar}
             </div>
-            <div className="dd15-sifirla"><SifirlaDugme dersKey={key} baslik={baslik} konumVar={!!konum} sinif="v15-btn is-ghost" /></div>
+            {!deney && sifirla}
           </section>
 
-          <DersIstatV15 dersKey={key} desteId={desteId} cozucuUrl={coz?.url} cikmisN={cikmis.length} miniN={paket?.quiz.length || 0}
+          <DersIstatV15 islemler={deney ? sifirla : undefined} dersKey={key} desteId={desteId} cozucuUrl={coz?.url} cikmisN={cikmis.length} miniN={paket?.quiz.length || 0}
             acik={grupAcik.istat ?? false} onToggle={(a) => grupYaz('istat', a)} />
 
           {/* H677: açılır kutulu gruplar yerine her zaman görünen klinik dizin; numaralar gruplar boyunca sürer */}
@@ -266,6 +275,23 @@ export default function DersDetayV15() {
               const gruplar = ICERIK_GRUP.map((g) => ({ g, L: g.idler.map((id) => icerik.find((x) => x.id === id)).filter(Boolean) as typeof icerik })).filter((x) => x.L.length);
               const harf = 'ABCDEFG';
               const yorumUrl = `/topluluk?yorum=ders:${key.replace(/-v\d+$/, '')}`;
+              if (deney) return <>
+                {ICERIK_GRUP.map(g => {
+                  const satirlar = [...(gruplar.find(x => x.g.id === g.id)?.L ?? [])];
+                  if (g.id === 'soru') satirlar.push({ id:'yorum', t:'Yorumlar', s:'Bu ders hakkında arkadaşlarınla yazış', url:yorumUrl, icon:MessageCircle, tone:'is-c' });
+                  if (!satirlar.length) return null;
+                  const ad = g.id === 'soru' ? 'Soru çöz ve topluluk' : g.ad;
+                  return <section className="am-mod" key={g.id} aria-label={ad}>
+                    <h2>{ad}<small>{satirlar.length} {g.id === 'calis' ? 'mod' : 'alan'}</small></h2>
+                    {satirlar.map(({id,t,s,k,url,icon:Ikon,tone}) => <a key={id} href={url} onClick={linkClick(() => navigateTo(url))}>
+                      <span className={tone}><Ikon size={20} aria-hidden /></span>
+                      <div><b>{t}</b><p>{k && s.startsWith(k + ' · ') ? s.slice(k.length + 3) : s}</p></div>
+                      {k && <small>{k}</small>}<ChevronRight size={18} aria-hidden />
+                    </a>)}
+                  </section>;
+                })}
+                {metinAktar}
+              </>;
               return (
                 <>
                   {gruplar.map(({ g, L }, gi) => {
@@ -281,16 +307,16 @@ export default function DersDetayV15() {
         </div>
 
         <section className="dd15-side" aria-labelledby="dd15-b-h">
-          <h2 id="dd15-b-h" className="v15-h2 dd15-h">Bölümler</h2>
+          <h2 id="dd15-b-h" className="v15-h2 dd15-h">{deney && <ListOrdered size={20} aria-hidden />}Bölümler{deney && bolumOzet && <small>{bolumOzet}</small>}</h2>
           {detay ? (
             bolumler.length ? (
               <ol ref={tlRef} className="dd15-tl v15-card" role="list">
                 {bolumler.map((b, i) => {
-                  const st = i < simdiki ? 'is-ok' : i === simdiki ? 'is-now' : '';
+                  const st = i < simdiki ? 'is-ok' : i === (deney && simdiki < 0 ? 0 : simdiki) ? 'is-now' : '';
                   const url = `${dinle}?p=${b.p}`;
                   return (
                     <li key={i} className={st}>
-                      <a href={url} onClick={linkClick(() => navigateTo(url))} aria-current={i === simdiki ? 'step' : undefined}>
+                      <a href={url} onClick={linkClick(() => navigateTo(url))} aria-current={st === 'is-now' ? 'step' : undefined}>
                         <span className="dd15-tl-n" aria-hidden>{i < simdiki ? <Check /> : i + 1}</span>
                         <span className="dd15-tl-t">
                           <b>{b.baslik}</b>

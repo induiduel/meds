@@ -1,3 +1,4 @@
+import { deney } from './astra/deney';
 import { useYanlislar, yanlisGruplari } from '../../services/yanlislarim';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ChevronDown, CircleHelp, Clock, Play, RotateCcw } from 'lucide-react';
@@ -38,6 +39,7 @@ export default function SorularMerkezV15() {
 
   // Test oluştur: dersler deneme sınavının kendi listesinden (çıkmış arşivi + örnek/Öğren ögeleri)
   const [dersler, setDersler] = useState<[string, number][] | null>(null);
+  const [cikmis, say] = useState<number | null>(null);
   const [ders, setDers] = useState('');
   const [adet, setAdet] = useState(20);
   const [kip, setKip] = useState<'ogrenme' | 'sinav' | 'sesli'>('ogrenme');
@@ -48,9 +50,15 @@ export default function SorularMerkezV15() {
   useEffect(() => {
     let canli = true;
     setDersler(null);
+    say(null);
     setDers('');
     import('../../services/testBank')
-      .then(async (m) => m.disciplineOptions(await m.loadArchiveTests(), `donem3-kurul${kurul}`))
+      .then(async (m) => {
+        const arsiv = await m.loadArchiveTests();
+        const id = `donem3-kurul${kurul}`;
+        if (deney && canli) say(arsiv.filter(x => x.committeeId === id).length);
+        return m.disciplineOptions(arsiv, id);
+      })
       .then((l) => canli && setDersler(l.filter(([, n]) => n > 0)))
       .catch(() => canli && setDersler([]));
     return () => { canli = false; };
@@ -70,9 +78,9 @@ export default function SorularMerkezV15() {
       <h1 className="sr-only">Soru çöz</h1>
       <div className="s15-ozet">
         <div className="s15-oz v15-card">
-          <span className="s15-oz-h"><span className="v15-label">Çözdüğün</span><span className="v15-tile is-ok"><CircleHelp aria-hidden /></span></span>
-          <b className="s15-say">{cozum.n.toLocaleString('tr-TR')}</b>
-          <span className="v15-cap">{cozum.n ? `%${cozum.pct} doğru · ${cozum.yanlis} yanlış` : 'Henüz soru çözmedin'}</span>
+          <span className="s15-oz-h"><span className="v15-label">{deney ? 'Havuz' : 'Çözdüğün'}</span><span className="v15-tile is-ok"><CircleHelp aria-hidden /></span></span>
+          <b className="s15-say">{deney ? dersler?.reduce((n,x) => n+x[1],0).toLocaleString('tr-TR') ?? '…' : cozum.n.toLocaleString('tr-TR')}</b>
+          <span className="v15-cap">{deney ? `Kurul ${kurul} için test oluşturabileceğin sorular` : cozum.n ? `%${cozum.pct} doğru · ${cozum.yanlis} yanlış` : 'Henüz soru çözmedin'}</span>
           {/* H385: Karma doğrudan teste atıyordu, ne başlayacağı yazmıyordu; düğme ve ipucu içeriği söyler */}
           <a className="v15-btn" href={karmaYolu} onClick={git(karmaYolu)} title={`Kurul ${kurul} · tüm derslerden karışık 20 soru, hemen başlar`}
             aria-label={`Karma test: Kurul ${kurul}, tüm derslerden 20 soru, hemen başlar`}><span className="s15-uzun">Karma test · 20 soru</span><span className="s15-kisa">Karma · 20</span></a>
@@ -85,14 +93,17 @@ export default function SorularMerkezV15() {
         </div>
         <div className="s15-oz v15-card">
           <span className="s15-oz-h"><span className="v15-label">Çıkmışlar</span><span className="v15-tile is-w"><Clock aria-hidden /></span></span>
-          <b className="s15-say s15-say-k">Yıllar</b>
+          <b className="s15-say s15-say-k">{deney ? cikmis?.toLocaleString('tr-TR') ?? '…' : 'Yıllar'}</b>
           <span className="v15-cap">Kurul {kurul} çıkmış soruları, yıla ve konuya göre</span>
           <a className="v15-btn is-ghost" href={aracYolu('past_exams', kurul)} onClick={git(aracYolu('past_exams', kurul))}><span className="s15-uzun">Yıla göre çöz</span><span className="s15-kisa">Çıkmış</span></a>
         </div>
       </div>
 
-      <section className="s15-test v15-card" aria-labelledby="s15-test-h">
+      <section className="s15-test v15-card" data-sesli={deney && kip === 'sesli'} aria-labelledby="s15-test-h">
         <h2 id="s15-test-h" className="v15-h2">Test oluştur</h2>
+        {deney && <div className="am-sat"><span>Ders, soru sayısı ve çözüm kipini seç.</span>
+          <small>{kip === 'sesli' ? 'Sesli çözücü' : `${ders || 'Tüm dersler'} · ${adet} soru · ${kip === 'sinav' ? 'Sınav' : 'Öğrenme'}`}</small>
+        </div>}
         <div className="s15-test-sat">
           <span className="v15-label">Ders</span>
           <div className="s15-cipler v15-hscroll" role="radiogroup" aria-label="Ders">
@@ -126,7 +137,7 @@ export default function SorularMerkezV15() {
           <div className="s15-test-sat">
             <span className="v15-label">Soru sayısı</span>
             <div className="v15-seg" role="radiogroup" aria-label="Soru sayısı">
-              {[10, 20, 40, 60, 100].map((n) => (
+              {(deney ? [10, 20, 40, 80] : [10, 20, 40, 60, 100]).map((n) => (
                 <button key={n} type="button" role="radio" aria-checked={adet === n} aria-current={adet === n ? 'page' : undefined} onClick={() => setAdet(n)}>{n}</button>
               ))}
             </div>

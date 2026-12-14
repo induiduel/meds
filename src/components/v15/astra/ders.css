@@ -1,0 +1,370 @@
+html:root.ui-v7[data-astra][data-v15=on] {
+  & #ana-icerik:has(.cd-ders>.astra) { margin:0; width:100%; max-width:none; padding:12px 12px 0 0 }
+  & #ana-icerik .cd-ders:has(>.astra) { padding:0; margin:0; max-width:none; width:100%; background:var(--am-surface); gap:8px }
+  & #ana-icerik .cd-ders.is-tam:has(>.astra) { padding:calc(12px + env(safe-area-inset-top,0px)) 12px 0; background:var(--am-lowest) }
+  & .cd-ders>.astra {
+    --as-ink:var(--am-ink); --as-card:var(--am-low); --as-line:var(--am-edge); --as-accent:var(--am-primary); --as-light:var(--am-tint);
+    min-height:0; gap:12px; width:100%; font:400 14px/22px var(--font-sans); font-variant-numeric:tabular-nums;
+  }
+  & .cd-ders.is-tam>.astra { margin-bottom:calc(var(--cd-dock-h, 86px) + 8px) }
+  & .astra .as-bar { flex-wrap:nowrap; padding:6px 12px; gap:8px; min-height:56px; border:1px solid var(--am-edge); background:var(--am-low); border-radius:28px }
+  & .astra .as-bar :is(button,a), & .astra .as-foot button, & .astra .am-sekmeler button {
+    display:inline-flex; align-items:center; justify-content:center; gap:6px; border-radius:24px!important; min-width:36px; min-height:36px;
+    padding:6px 10px; background:var(--am-high); color:var(--am-ink); font:600 13px/18px var(--font-sans); white-space:nowrap;
+  }
+  & .astra .as-bar button[aria-pressed=true], & .astra .am-sekmeler button[aria-pressed=true] { background:var(--am-tint); color:var(--am-primary); box-shadow:none }
+  & .astra .as-bar button:disabled { opacity:.55; cursor:default }
+  & .astra .am-ders-ad { display:flex; align-items:center; gap:8px; flex:1 1 0; min-width:0 }
+  & .cd-ders.is-tam .astra .am-ders-ad { padding-inline:8px }
+  & .astra .am-ders-ad strong { color:var(--am-ink); font:600 16px/22px var(--font-display); overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+  & .astra .am-ders-ad button, & .astra .am-sekmeler span { font:500 12px/16px var(--font-mono); color:var(--am-ink2) }
+  & .astra .as-modes { padding:3px; margin-inline:8px auto; border-radius:24px; background:var(--am-mid); gap:2px }
+  & .astra .as-modes button { background:transparent; color:var(--am-ink2) }
+  @media(max-width:599px) {
+    & .astra .as-bar .am-menu-dugme { display:none }
+  }
+  & .astra :is(.as-sheet,.as-reading,.as-scroll) { background:var(--am-low); border-radius:28px; border:1px solid var(--am-edge); min-width:0; overflow:hidden }
+  & .astra .as-sheet { padding:12px }
+  & .astra .as-sheet .cd-pdf-bolme { border-radius:18px; border:0; background:var(--am-low) }
+  & .astra .as-sheet .cd-pdf-bar { background:var(--am-low); border:0; padding:0 0 10px; gap:6px }
+  & .astra .as-sheet .cd-pdf-govde { border-radius:18px; background:var(--am-mid); overflow:hidden }
+  & .astra .as-sheet .cd-pdf-sayfa { font:500 12px/16px var(--font-mono); padding:6px 10px; background:var(--am-high); border-radius:20px }
+  & .astra .am-sekmeler { display:flex; align-items:center; gap:4px; padding:14px 16px 0 }
+  & .astra .am-sekmeler button { min-height:34px; background:var(--am-mid); color:var(--am-ink2); font-size:12px }
+  & .astra .am-sekmeler span { margin-left:auto; background:var(--am-high); color:var(--am-primary); padding:4px 8px; border-radius:22px }
+  & .astra .as-reading .as-now { align-items:stretch; justify-content:safe space-evenly; gap:18px; min-height:0; padding:16px; overflow-y:auto; overscroll-behavior:contain }
+  & .astra .as-now>* { flex-shrink:0 }
+  & .astra .as-now .am-okunan { border-radius:24px; background:var(--am-high); padding:16px; text-align:left; width:100%; max-width:780px; margin-inline:auto }
+  & .astra .as-now .am-okunan p { color:var(--am-ink); font:600 clamp(20px,1.65cqi,26px)/1.36 var(--font-display); margin:10px 0 0; max-width:none }
+  & .astra .am-okunan small { color:var(--am-primary); font:500 12px/18px var(--font-sans); align-items:baseline }
+  & .astra .am-okunan mark { border-radius:8px; background:var(--color-hl); color:var(--color-hl-ink); padding:0 2px }
+  & .astra .as-now .am-komsu { color:var(--am-ink2); text-align:left; font:400 14px/22px var(--font-sans); height:auto; padding:8px; border-radius:16px; width:100%; max-width:780px; margin-inline:auto; justify-content:flex-start; white-space:normal }
+  & .astra .as-reading .as-foot { border:none; gap:10px; padding:8px 16px 16px; flex-wrap:nowrap; flex:none }
+  & .astra .as-foot button { min-height:40px; min-width:40px }
+  & .astra .as-foot .as-help { flex:1; max-width:580px; color:var(--am-on-primary); background:var(--am-primary); font-weight:600 }
+  & .astra .as-foot button[aria-pressed=true] { color:var(--am-primary); background:var(--am-tint) }
+  & .astra .as-scroll { overflow-y:auto; padding:24px; background:var(--am-lowest) }
+  & .astra .as-inner { max-width:672px; margin:auto; padding:0; font:400 16px/26px var(--font-sans) }
+  & .astra .as-inner .as-row h2 { font:600 26px/34px var(--font-display) }
+  & .astra .as-inner .as-hint, & .astra .as-inner .as-alinti { background:var(--am-low); border:1px solid var(--am-edge); border-radius:24px!important; padding:20px; margin-block:12px }
+  & .astra .as-inner .as-hint h3 { font:600 20px/28px var(--font-display); margin-bottom:8px }
+  & .astra .as-inner :is(.as-row>button:not(.as-alinti),.as-actions button) { background:var(--am-high); border-radius:30px; padding:10px 16px; color:var(--am-primary); min-height:42px }
+  & .astra .as-inner input, & .astra .am-ek textarea { border:1px solid var(--am-outline); background:var(--am-mid); color:var(--am-ink); padding:12px 16px; border-radius:16px }
+  & .astra .am-ek { display:flex; flex-direction:column; min-height:0; flex:1; overflow:auto; padding:20px; gap:10px; margin:0 }
+  & .astra .am-ek textarea { resize:none; flex:1; min-height:84px; font-size:16px; line-height:1.5 }
+  & .astra .am-ek dt { font:600 16px var(--font-display); color:var(--am-primary) }
+  & .astra .am-ek dd { margin:0 0 12px; color:var(--am-ink2) }
+  & .astra .as-yol { background:var(--am-mid); padding:16px; border-radius:20px }
+  & .astra .as-yol button { color:var(--am-ink2); border-radius:22px; padding:6px 10px }
+  & .astra .as-yol button[aria-current=true] { color:var(--am-primary); background:var(--am-tint) }
+  & body:has(.cd-ders>.astra) .cd-dock.is-tam { padding:0 12px calc(12px + env(safe-area-inset-bottom,0px)) }
+  & body:has(.astra) .cd-dock .cd-oynat.is-buyuk { background:var(--am-primary)!important; color:var(--am-on-primary)!important }
+  & .cd-dock .cd15-oyn .cd-bparca>i { background:var(--am-primary) }
+  & .cd-dock .cd15-oyn :is(.cd-sure,.cd15-hiz) { font:500 12px var(--font-mono) }
+  @container (min-width:741px) {
+    & .astra .as-body:not(.as-mod0) { grid-template-columns:minmax(0,7fr) minmax(0,5fr) }
+    & .cd-ders.is-tam .astra .as-mod1 { grid-template-columns:minmax(0,2fr) minmax(0,1fr) }
+  }
+  @container (max-width:1060px) {
+    & .astra .as-bar .as-modes svg { display:none }
+    & .astra .as-bar { gap:4px }
+  }
+  @container (max-width:740px) {
+    & .astra .as-bar { flex-wrap:wrap; padding:6px 10px; min-height:0; border-radius:20px }
+    & .astra .am-ders-ad { flex:1 0 100% }
+    & .astra .am-ders-ad strong { font-size:14px; flex:1 }
+    & .astra .as-modes { margin:0 auto 0 0 }
+    & .astra .as-bar button, & .astra .am-sekmeler button { padding:6px 8px; min-width:32px; font-size:12px }
+    & .astra .as-sheet { padding:6px 8px 8px }
+    & .astra .as-sheet .cd-pdf-bar { padding-bottom:4px }
+    & .astra .am-sekmeler { padding:6px 10px 0; gap:2px }
+    & .astra .as-reading .as-now { padding:10px; gap:8px }
+    & .astra .as-now .am-okunan { padding:12px; border-radius:18px }
+    & .astra .as-now .am-okunan p { font-size:18px; line-height:24px; margin-top:4px }
+    & .astra .as-reading .as-foot { padding:4px 10px 8px; gap:6px }
+    & .astra .as-now .am-komsu { display:none }
+    & .astra .as-scroll { padding:14px }
+    & .astra .as-inner .as-row { flex-wrap:wrap; gap:8px }
+  }
+  @container (max-width:420px) {
+    & .astra .am-sekmeler span, & .astra .as-bar button>span { display:none }
+    & .astra .as-bar { gap:2px; padding:6px 4px }
+    & .astra .as-modes button { padding-inline:5px }
+    & .astra .as-bar>button { padding-inline:5px }
+  }
+  @media(max-width:599px) {
+    & #ana-icerik:has(.cd-ders>.astra) { padding:calc(env(safe-area-inset-top,0px) + 8px) 8px 0 }
+    & .cd-ders>.astra { gap:8px }
+    & .cd-ders>.astra .as-body { gap:8px }
+  }
+  @media(max-height:540px) and (orientation:landscape) {
+    & .astra .am-ders-ad { display:none }
+    & .astra .as-bar { padding-block:2px; min-height:0 }
+    & .astra .as-body:not(.as-mod0) { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:minmax(0,1fr) }
+    & .astra .am-sekmeler span { display:none }
+    & .astra .am-sekmeler { overflow:auto; flex:none }
+    & .astra .as-reading .as-now { padding:6px }
+    & .astra .as-reading .as-foot { padding:2px 6px }
+  }
+}
+html:root.ui-v7[data-astra][data-v15=on] {
+  @container (min-width:1100px) {
+    & .astra .am-ders-ad { max-width:calc(50% - 140px); flex:0 1 calc(50% - 140px) }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .astra .as-inner>.as-row:first-child { background:var(--am-lowest); padding:8px 0; gap:12px }
+  & .astra .as-scroll { padding-top:0 }
+  & .astra .as-inner { padding-block:16px; gap:12px }
+  & .astra .as-inner :is(.as-alinti,.as-hint) { margin:0 }
+  & .astra .as-inner .as-alinti { align-items:baseline; font:400 16px/25px var(--font-sans); padding:16px 20px }
+  & .astra .as-inner .as-row>button:not(.as-alinti) { flex:none; white-space:nowrap }
+  & .astra .as-actions { gap:8px }
+  & .astra .as-scroll .as-actions button { border-radius:24px!important; font:600 14px/20px var(--font-sans); color:var(--am-primary) }
+  & .astra .as-scroll .as-actions button:last-child { color:var(--am-tertiary-c) }
+  & .astra .as-inner :is(.as-replay,small) { font:600 14px/20px var(--font-sans); margin:0 }
+  & .astra .as-sheet .cd-pdf-sg-kutu { display:none }
+  & .astra .as-sheet .cd-pdf-bar { overflow-x:auto; scrollbar-width:thin }
+  & .astra .as-sheet .cd-pdf-bar>* { flex-shrink:0 }
+  & .astra .as-sheet .cd-pdf-bar .cd-pdf-ad { flex-shrink:1 }
+  &[data-mode=dark] .astra .tema-ozgun .pdv-canvas { filter:brightness(.92) }
+  & .astra .as-bar .am-ders-ad { overflow:hidden }
+  & .astra .as-bar .am-ders-ad strong { min-width:0 }
+  & .astra .as-bar .am-ders-ad button { flex:none }
+  & .astra .as-list { border-radius:24px; padding:16px }
+  & .astra .as-list button[aria-current=true] { background:var(--am-tint); border-radius:14px; box-shadow:none }
+  & .cd-ders.is-tam:has(>.astra)>.astra { padding:8px 12px 0 }
+  & .cd-ders.is-tam .astra .as-bar { min-height:48px; padding-block:2px }
+  @container (max-width:740px) {
+    & .astra .am-ders-ad { padding-inline:4px }
+    & .astra .as-scroll .as-inner .as-row h2 { font-size:20px; line-height:26px }
+    & .astra .as-scroll .as-inner .as-row>button:not(.as-alinti) { padding:8px 12px; font-size:12px }
+    & .astra .as-scroll .as-inner :is(.as-hint,.as-alinti) { padding:14px; border-radius:18px!important }
+    & .astra .as-hint p { font-size:15px; line-height:23px }
+    & .astra .as-reading .as-foot { gap:6px }
+    & .astra .as-reading .as-foot button { padding-inline:6px }
+  }
+  @media(orientation:portrait) and (max-height:650px) {
+    & .cd-ders>.astra .as-body:not(.as-mod0) { grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr) minmax(155px,1fr); gap:6px }
+    & .astra .as-reading .as-now { padding:4px 8px }
+    & .astra .as-now .am-okunan { padding:8px 10px }
+    & .astra .as-now .am-okunan p { font-size:16px; line-height:21px }
+  }
+  @media(max-height:570px) and (orientation:landscape) {
+    & .astra .as-bar .am-ders-ad { display:flex; flex:0 0 auto }
+    & .astra .as-bar .am-ders-ad :is(strong,button:not(.am-menu-dugme)) { display:none }
+    & .astra .as-body:not(.as-mod0) { grid-template-columns:minmax(0,1fr) minmax(265px,1fr); grid-template-rows:minmax(0,1fr) }
+    & .astra .am-sekmeler { padding:4px; overflow:auto }
+    & .astra .as-reading .as-foot { gap:4px; padding:2px 6px }
+    & .astra .as-reading .as-foot button { min-height:34px; min-width:34px; padding:4px }
+    & .astra .as-bar .as-modes { margin:0 auto }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .cd-ders .cd-pdf-bar:has(.cd-pdf-tm button[aria-haspopup=dialog]) .cd-pdf-zoom { display:none }
+  & .cd-ders .cd-pdf-bar .cd-pdf-tm .cd15-tm-btn {
+    display:flex; align-items:center; justify-content:center; gap:3px; width:auto; min-width:64px; padding:0 8px;
+    background:var(--am-high); color:var(--am-ink); font:500 12px var(--font-mono); border-radius:22px;
+    & svg { width:14px; height:14px }
+  }
+  & .astra .as-sheet .cd-pdf-bar .cd-pdf-tm { order:3 }
+  & .astra .as-sheet .cd-pdf-bar .cd-pdf-zb { order:2 }
+  & .astra .as-sheet .cd-pdf-bar .cd-pdf-zoom+.cd-pdf-zb { order:4 }
+  & .cd-ders:not(.cd-vurgu-kapali) .astra .am-onem {
+    box-shadow:inset 4px 0 var(--am-primary); border-radius:14px;
+  }
+  & .cd-ders:not(.cd-vurgu-kapali) .astra .am-onem small::before { content:'★'; color:var(--am-primary) }
+  & .astra .as-bar>button:not([aria-pressed=true]), & .astra .am-ders-ad>a { background:transparent }
+  & .astra .as-bar>button:not(:disabled):hover, & .astra .am-ders-ad>a:hover { background:var(--am-tint); color:var(--am-primary) }
+  & .astra .as-reading .as-foot:has(button:nth-child(4)) { flex-wrap:wrap }
+  & .astra .as-reading .as-foot:has(button:nth-child(4)) button:first-child { flex:1 0 100% }
+  & .astra .as-foot .as-help { min-height:42px }
+  @container (max-width:740px) {
+    & .astra .as-bar { padding:4px 8px; column-gap:2px; row-gap:3px }
+    & .astra .as-bar>button { min-width:38px; min-height:38px; padding-inline:5px }
+    & .astra .as-modes button { min-height:34px; padding-inline:8px }
+    & .astra .as-sheet .cd-pdf-bar { gap:3px; padding-bottom:2px }
+  }
+  @container (max-width:365px) {
+    & .astra .as-bar { padding-inline:4px; column-gap:1px }
+    & .astra .as-bar>button { min-width:34px; padding-inline:3px }
+    & .astra .as-modes button { min-width:32px; padding-inline:4px }
+    & .astra .as-sheet .cd-pdf-bar .cd-pdf-kip { display:none }
+  }
+  @media (max-width:599px) {
+    & body:has(.cd-ders>.astra) .cd-dock.is-tam { padding:0 8px calc(8px + env(safe-area-inset-bottom,0px)) }
+    & .cd-ders.is-tam:has(>.astra)>.astra { padding:0 }
+    & #ana-icerik .cd-ders.is-tam:has(>.astra) { padding:calc(8px + env(safe-area-inset-top,0px)) 8px 0 }
+  }
+  &[data-cd-odak=on] .cd-ders>.astra {
+    & :is(.as-bar,.as-sheet,.as-list,.am-sekmeler,.as-foot) { display:none }
+    & .as-body { display:flex; justify-content:center; padding-bottom:64px }
+    & .as-reading { width:min(720px,100%) }
+  }
+}
+html:root.ui-v7[data-astra][data-v15=on] {
+  /* Hız sağ tarafta. Kart düğmenin soluna açılmalı. */
+  & .cd-dock .cd15-oyn .cd-hizs-kart { left:auto; right:0; max-width:calc(100vw - 48px); background:var(--am-low); border:1px solid var(--am-edge); border-radius:20px }
+  & .astra .as-sheet { container: slayt / inline-size }
+  & .astra .as-sheet .pdv-src-tag { display:none }
+  @container slayt (max-width:460px) {
+    & .astra .as-sheet .cd-pdf-bar :is(.cd-pdf-zb,.cd-pdf-kip,.cd15-pb-l) { display:none }
+    & .astra .as-sheet .cd-pdf-bar { gap:3px }
+  }
+  @container slayt (max-width:300px) {
+    & .astra .as-sheet .cd-pdf-bar .cd-pdf-sayfa { padding:6px; font-size:11px }
+    & .astra .as-sheet .cd-pdf-bar .cd15-pb { width:36px; min-width:36px; padding:0; justify-content:center }
+  }
+  /* Genel odak animasyonu pencerenin giriş animasyonunu ilk dokunuşta tekrar başlatmasın. */
+  & .sh-sheet-root:not(.is-closing) .sh-sheet[tabindex="-1"] { animation:none }
+}
+html:root.ui-v7[data-astra][data-v15=on] {
+  &.cd-tam-ekran .sh-sheet-root { z-index:90 }
+  &.cd-tam-oynatici .cd-ders.is-tam .astra .pdv { padding-bottom:12px; scroll-padding-bottom:12px }
+  & .cd-ders .astra .as-sheet .cd-pdf-bar .cd15-pb { min-height:38px }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  /* Küçük slaytta araçlar çizim yüzeyinin üstüne taşmadan PDF çubuğunun yerini alır. */
+  & .astra .as-sheet .cd-pdf-bolme:has(>.cd15-kk) {
+    & .cd-pdf-bar { visibility:hidden; min-height:44px }
+    & .cd15-kk {
+      position:absolute; inset:0; display:flex; flex-direction:row; align-items:flex-start; justify-content:center; gap:4px;
+      pointer-events:none; padding:0; border:0; box-shadow:none; background:transparent;
+      & > * { pointer-events:auto }
+      & .cd15-kk-ayr { display:none }
+      & .cd15-kk-b { flex:0 1 40px; height:40px; border-radius:18px }
+      & .cd15-kk-renk { flex:none; width:24px; height:24px; min-height:24px!important; min-width:24px!important; padding:0; margin:8px 10px }
+      & .cd15-kk-palet {
+        position:absolute; inset:44px 0 auto; margin:auto; width:min(100%,360px); display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+        max-height:calc(100% - 44px); overflow:auto; background:var(--am-low); overscroll-behavior:contain;
+      }
+    }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .astra .as-sheet .cd-pdf-bar .cd-ib.cd-pdf-kip { width:auto; gap:6px; padding-inline:10px }
+  @container(min-width:741px) {
+    & .astra .as-bar { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto auto auto }
+    & .astra .as-bar .am-ders-ad { max-width:none }
+    & .astra .as-bar .as-modes { margin:0 }
+    & .astra .as-bar button[aria-label="Derste ara"] { justify-self:end }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .cd-dock.is-tam .cd-tam.am-oynatici {
+    width:100%; max-width:none!important; padding:7px 14px; border-radius:36px!important;
+    border:1px solid var(--am-edge); background:var(--am-low); color:var(--am-ink); box-shadow:none;
+    container: oynatici / inline-size;
+    & .am-kapsul, & .am-denetim { display:flex; align-items:center }
+    & .am-kapsul { gap:12px; min-width:0 }
+    & .am-denetim { flex:none; gap:2px }
+    & .am-denetim .cd-ib { width:40px; height:42px; min-width:0; padding:0; color:var(--am-ink); border-radius:50% }
+    & .am-denetim .cd-ib:hover { background:var(--am-tint); color:var(--am-primary) }
+    & .am-denetim .cd-sar span { display:none }
+    & .am-denetim .cd-sar svg { width:20px; height:20px }
+    & .am-sar { position:relative }
+    & .am-sar svg { width:26px; height:26px }
+    & .am-sar span { position:absolute; inset:0; display:grid; place-content:center; font:700 10px var(--font-sans) }
+    & .cd-oynat.is-buyuk { width:44px; height:44px; margin:0 4px }
+    & .cd15-zaman { flex:1; padding:0; gap:10px }
+    & .cd15-zaman .cd-sure { color:var(--am-ink2); font:500 12px/16px var(--font-mono) }
+    & .cd15-zaman .cd-cubuk { height:36px }
+    & .cd15-zaman .cd-bparca { height:6px; background:var(--am-highest) }
+    & .cd15-zaman .cd-parcalar { gap:4px }
+    & .am-parca, & .cd15-hiz {
+      background:var(--am-high); color:var(--am-ink); white-space:nowrap; min-width:50px; height:36px;
+      border:0; border-radius:24px; font:550 13px var(--font-mono); cursor:pointer; padding:0 12px;
+      &:hover { background:var(--am-tint); color:var(--am-primary) }
+    }
+    & .cd-hizs { margin:0 }
+    & .cd15-hiz { color:var(--am-primary); background:var(--am-tint) }
+    & .cd15-cip { margin:0 }
+    & .cd15-cip span { display:none }
+  }
+  &.cd-tam-ekran .cd-dock.is-tam .cd-tam.am-oynatici { max-width:940px!important; margin:auto }
+  @container oynatici (max-width:640px) {
+    & .cd-dock.is-tam .cd-tam.am-oynatici .am-kapsul {
+      flex-wrap:wrap; justify-content:space-between; gap:0 4px;
+      & .cd15-zaman { order:-2; flex:1 0 100%; gap:6px }
+      & .cd15-zaman .cd-cubuk { height:26px }
+      & .am-parca { order:-1; padding:0 7px; min-width:42px; font-size:12px }
+      & .am-denetim { flex:1; justify-content:center; gap:2px }
+      & .cd15-hiz { padding:0 8px; min-width:44px }
+      & .cd15-cip { padding:0 6px; height:34px }
+      & .cd15-cip b { display:none }
+    }
+  }
+  @container oynatici (max-width:360px) {
+    & .cd-dock.is-tam .cd-tam.am-oynatici .am-kapsul {
+      & .am-denetim .cd-ib { width:36px }
+      & .cd-oynat.is-buyuk { width:40px; height:40px; margin:0 1px }
+      & .am-parca { font-size:11px; min-width:36px; padding:0 4px }
+      & .cd15-hiz { padding:0 5px; min-width:40px }
+    }
+  }
+  @container oynatici (max-width:324px) {
+    & .cd-dock.is-tam .cd-tam.am-oynatici .am-kapsul .am-parca { display:none }
+  }
+  @media(max-width:740px) {
+    & .cd-dock.is-tam .cd-tam.am-oynatici { border-radius:24px!important; padding:4px 10px 7px }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .am-pdf-sec {
+    position:relative; display:inline-flex; align-items:center; justify-content:center; flex:none;
+    min-height:38px; padding:0 11px; border-radius:22px; background:var(--am-tint);
+    color:var(--am-primary); font:600 13px/18px var(--font-sans); white-space:nowrap;
+    & > span { display:flex; align-items:center; gap:6px }
+    & b { font-weight:600 }
+    & select { position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer; font-size:16px }
+    &:focus-within { outline:2px solid var(--am-primary); outline-offset:-2px }
+  }
+  & .sl15 .am-pdf-sec { min-height:40px }
+  @media(max-width:520px) {
+    & .sl15 .am-pdf-sec > span span { display:none }
+    & .sl15 .am-ara { flex-basis:120px }
+  }
+  @container slayt (max-width:600px) {
+    & .astra .am-pdf-sec { padding-inline:8px; font-size:12px }
+    & .astra .am-pdf-sec b { display:none }
+    & .astra .am-pdf-sec > span { gap:3px }
+    & .astra .as-sheet .cd-pdf-bar :is(.cd-pdf-zb,.cd15-pb-l) { display:none }
+  }
+  @container slayt (max-width:380px) {
+    & .astra .as-sheet .cd-pdf-bar .cd-pdf-sayfa > span { display:none }
+    & .astra .as-sheet .cd-pdf-bar { gap:2px }
+    & .astra .as-sheet .cd-pdf-bar .cd-pdf-sayfa { padding-inline:5px; font-size:11px; letter-spacing:-.4px }
+    & .astra .as-sheet .cd-pdf-bar .cd-pdf-tm .cd15-tm-btn { padding-inline:4px; min-width:52px }
+  }
+  @container slayt (max-width:335px) {
+    & .astra .am-pdf-sec b { display:inline }
+    & .astra .am-pdf-sec > span span { display:none }
+    & .astra .am-pdf-sec { padding-inline:5px }
+  }
+}
+
+html:root.ui-v7[data-astra][data-v15=on] .astra .as-sheet {
+  & .cd-pdf-bar .am-pdf-akis {
+    display:inline-flex; align-items:center; min-height:38px; gap:6px; color:var(--am-ink);
+    border-radius:20px; padding:0 10px; white-space:nowrap;
+    & svg { width:16px; height:16px; color:var(--am-primary) }
+    & span { font:600 12px var(--font-sans) }
+    &:hover { background:var(--am-tint) }
+  }
+  & .cd-pdf-bolme > .cd-donus {
+    z-index:12; left:0; right:0; bottom:12px; margin:auto; width:max-content;
+    transform:none; animation:none; background:var(--am-primary); color:var(--am-on-primary); border-radius:24px;
+  }
+  @container slayt (max-width:680px) {
+    & .cd-pdf-bar .am-pdf-akis span { display:none }
+  }
+  @container slayt (max-width:380px) {
+    & .cd-pdf-bar .am-pdf-akis { gap:3px; padding-inline:5px }
+  }
+}

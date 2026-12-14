@@ -1,3 +1,4 @@
+import { deney } from '../v15/astra/deney';
 /**
  * Sesli ders metnini dışa aktarma penceresi: derse girmeden de (ders sayfası, ders listesi) açılır.
  * Biçim (PDF / Word / Markdown / düz metin), içerik (kapsam, üslup, işaretler, slayt başlıkları, resimler, ekler),
@@ -56,7 +57,7 @@ export function CdSecenekAlani({ deger, onDegis, ad, varlik, bicim, zengin }: { 
   const Kutu = ({ k, ad: etiket, alt, kapali, neden }: { k: 'vurgu' | 'terim' | 'basliklar' | 'resimler' | 'sozluk' | 'cikmis'; ad: string; alt?: string; kapali?: boolean; neden?: string }) => {
     const yok = varlik ? !varlik[k] : false;
     return (
-      <label className={yok || kapali ? 'is-kapali' : ''}>
+      <label hidden={yok && deney} className={yok || kapali ? 'is-kapali' : ''}>
         <input type="checkbox" disabled={yok || kapali} checked={deger[k] && !yok && !kapali} onChange={(e) => yaz({ [k]: e.target.checked })} />
         <span>{etiket}{(yok || kapali || alt) && <small> {yok ? '(bu derste yok)' : kapali ? neden : alt}</small>}</span>
       </label>

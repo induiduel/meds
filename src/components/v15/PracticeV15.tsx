@@ -1,3 +1,5 @@
+import { deney } from './astra/deney';
+import { Palet } from './astra/Palet';
 import { NEDENLER, yanlisKaydet, yanlisNeden } from '../../services/yanlislarim';
 import { dkSn, useDersKonum } from '../../services/dersKonum';
 import { linkClick, navigateTo, pathFor } from '../../router';
@@ -78,6 +80,12 @@ export const PracticeV15: React.FC<PracticeV15Props> = (p) => {
   // Seri (tasarım C03): bu testte şu ana dek art arda doğru
   const seri = (() => { let n = 0; for (let i = index; i >= 0; i--) { const a = answers[items[i].id]; if (a && a === items[i].reconstruction?.correctAnswer) n++; else if (a || i < index) break; } return n; })();
   useEffect(() => setNeden(null), [q.id]);
+  const govde = React.useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!deney || !govde.current) return;
+    if (cevap) govde.current.querySelector('.q15-sonuc')?.scrollIntoView({block:'nearest'});
+    else govde.current.scrollTop = 0;
+  }, [q.id, cevap]);
   const cevapla = () => {
     if (!secim) return;
     p.onSelect(secim);
@@ -88,12 +96,12 @@ export const PracticeV15: React.FC<PracticeV15Props> = (p) => {
   // Klavye: A–E seçer, Enter cevaplar (PracticeMode'un A–E doğrudan cevaplamasından önce yakalanır)
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
-      if (p.finished || p.paused || cevap) return;
+      if (p.finished || p.paused || cevap || (deney && document.querySelector('dialog[open]'))) return;
       const t = e.target as HTMLElement | null;
       if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)) return;
       const key = e.key.toUpperCase();
       if (/^[A-E]$/.test(key) && rec.options.some((o, i) => (o.key || 'ABCDE'[i]) === key)) { e.stopImmediatePropagation(); setSecim(key); }
-      else if (e.key === 'Enter' && secim) { e.preventDefault(); cevapla(); }
+      else if (e.key === 'Enter' && secim && (!deney || !t?.closest('button:not(.q15-sik,.q15-ana)'))) { e.preventDefault(); cevapla(); }
     };
     window.addEventListener('keydown', k, true);
     return () => window.removeEventListener('keydown', k, true);
@@ -105,23 +113,26 @@ export const PracticeV15: React.FC<PracticeV15Props> = (p) => {
     return <SonucV15 {...p} dogru={d} yanlis={y} onReview={() => { setIncelendi(true); p.onReview(); }} />;
   }
 
-  return (
-    <div className={`q15${p.paused ? ' is-dur' : ''}`}>
-      <header className="q15-bas">
-        {p.onExit && <button type="button" className="v15-ib" onClick={p.onExit} aria-label="Testten çık"><X aria-hidden /></button>}
-        <div className="q15-bas-o">
-          <div className="q15-bas-s">
-            <span className="q15-ad">{p.title}</span>
-            <b className="q15-no">{index + 1}/{items.length}</b>
-          </div>
-          <ol className="q15-ilerleme" role="list" aria-label={`Soru ${index + 1} / ${items.length}`}>
+  const ilerleme = <ol className="q15-ilerleme" role="list" aria-label={`Soru ${index + 1} / ${items.length}`}>
             {items.map((x, i) => {
               const a = answers[x.id];
               const c = i === index ? 'is-su' : !a ? '' : a === x.reconstruction?.correctAnswer ? 'is-ok' : 'is-yok';
               return <li key={x.id} className={c}><button type="button" onClick={() => p.onGo(i)} aria-label={`Soru ${i + 1}`} /></li>;
             })}
-          </ol>
+          </ol>;
+  return (
+    <div className={`q15${p.paused ? ' is-dur' : ''}`}>
+      <header className="q15-bas">
+        {p.onExit && <button type="button" className="v15-ib" onClick={p.onExit} aria-label="Testten çık"><X aria-hidden /></button>}
+        {deney && <strong className="am-logo">MeDSor</strong>}
+        <div className="q15-bas-o">
+          <div className="q15-bas-s">
+            <span className="q15-ad">{p.title}</span>
+            <b className="q15-no">{index + 1}/{items.length}</b>
+          </div>
+          {!deney && ilerleme}
         </div>
+        {deney && <Palet />}
         <span className="v15-tag is-ok q15-say"><Check aria-hidden /> {dogru}</span>
         <span className="v15-tag is-b q15-say"><X aria-hidden /> {yanlis}</span>
         <button type="button" className="q15-sure" onClick={p.onTogglePause} aria-label={p.paused ? 'Sürdür' : 'Duraklat'} title={p.paused ? 'Sürdür (P)' : 'Duraklat (P)'}>
@@ -129,7 +140,7 @@ export const PracticeV15: React.FC<PracticeV15Props> = (p) => {
         </button>
       </header>
 
-      <main className="q15-govde">
+      <main ref={govde} className="q15-govde">
         <div className="q15-ust">
           {q.examYear && <span className="v15-tag">{q.examYear}</span>}
           {q.discipline && <span className="v15-tag is-a">{q.discipline.replace(/^Tıbbi\s+/, '')}</span>}
@@ -138,6 +149,7 @@ export const PracticeV15: React.FC<PracticeV15Props> = (p) => {
             {p.marked.has(q.id) ? <BookmarkCheck aria-hidden /> : <Bookmark aria-hidden />}
           </button>
         </div>
+        {deney && ilerleme}
         <p className="q15-kok"><Vurgulu t={rec.stem} /></p>
         <div className="q15-siklar" role="radiogroup" aria-label="Şıklar">
           {rec.options.map((o, i) => {

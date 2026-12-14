@@ -80,7 +80,7 @@ const SheetPanel: React.FC<SheetProps & { closing: boolean }> = ({ onClose, titl
     panelRef.current?.focus({ preventScroll: true });
     const onKey = (e: KeyboardEvent) => {
       // H430: panelden açılmış üst pencere (Dialog) varken Esc/Tab onundur; panel önce kapanırsa içindeki pencere de gider
-      if (!panelRef.current?.contains(document.activeElement) && document.querySelector('.ms-overlay')) return;
+      if (!panelRef.current?.contains(document.activeElement) && document.querySelector('.ms-overlay, .tp-perde .cap-kart')) return;
       if (e.key === 'Escape') {
         e.stopPropagation();
         closeRef.current();

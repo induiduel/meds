@@ -1,6 +1,6 @@
 # Aşama kuralları — anlatim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 33 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 39 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H2 — Türkçeye uymayan ifade ve iç etiketler (2026-10-18)
 - **Kurul 2'de doğrusu:** Doğal, eksiksiz, anlaşılır Türkçe; çeviri mecaz ve iç etiket yok; tam cümle.
@@ -132,4 +132,27 @@
 
 ### H815 — Klinik mod: "slaytta/PDF'te" yasağı kapıda yoktu; dili kırık-ölçüm "İpucu"yu saymıyordu (2026-12-11, k3-05 deneme)
 - **Kural:** Yazar talimatındaki her yasak betik kapısında da olmalı; Türkçe metinde `.lower()` ile önek eşleme yapılmaz (regex `[İi]`). Yayındaki derslerin düzeltmesi ses değiştirir → yalnız kullanıcı isteğiyle.
+
+
+### H841 — Kaynaksız klinik çıkarım riski (2026-12-14)
+- **Kural:** Riskten yasak, birliktelikten nedensellik, kullanım sıklığından öncelik türetme.
+
+
+### H844 — ASTRA vaka karşılaştırması (2026-12-14)
+- **Kural:** Her vaka sorusunu cevap alanını kapatarak oku. Verilen ipuçları tek cevaba yetmeli.
+
+
+### H846 — Modern PDF görsel ilgisi ve vektör sayımı (2026-12-14)
+- **Kural:** Tablo zemini kanıt sayılmaz. Denetçi her şekli anlatımdaki bilgiyle ve kaynakla karşılaştırır.
+
+### H848 — Gereksiz ayrıntı ve yoğun dikey sayfa (2026-12-14)
+- **Kural:** Konuları önceki sonuçla bağla. İlişkiyi çiz, sayıyı amacına göre seç. Karar değiştiren eşiği ve birimi koru. Token isabetini yeni girdiden ayrı ölç.
+
+
+### H853 — Modern sayfada sınav etiketi (2026-12-14)
+- **Kural:** Olgu veya çıkmış paragrafı tek başına kanıt sayılmaz. Kartta aynı kazanımı, riskte aynı koşulu ara.
+
+
+### H855 · ASTRA v2 sayı ve sayfa doğrulaması
+- **Kural** — Sayıyı bağlamıyla karşılaştır. Baskı sayısını haritayla eşleştir ve gerçek ölçekte taşmayı denetle. Ses tamamlandıktan sonra iki sürümü ayrı sınayıp PDF ve ses özetlerini karşılaştır.
 

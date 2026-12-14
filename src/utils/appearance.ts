@@ -518,7 +518,7 @@ async function switchAppearance(next: Appearance) {
   }
 }
 
-export function setAppearance(patch: Partial<Omit<Appearance, 'palettes' | 'accents' | 'qcard' | 'customAccents' | 'okuma'>> & { qcard?: Partial<QCardPrefs>; palette?: Palette; accent?: string; customAccent?: string | null; choice?: DesignChoice; okuma?: Partial<OkumaAyar> | null }) {
+export function setAppearance(patch: Partial<Omit<Appearance, 'palettes' | 'accents' | 'qcard' | 'customAccents' | 'okuma'>> & { qcard?: Partial<QCardPrefs>; palette?: Palette; accent?: string; customAccent?: string | null; choice?: DesignChoice; okuma?: Partial<OkumaAyar> | null }, instant = false) {
   const next: Appearance = { ...current, palettes: { ...current.palettes }, accents: { ...(current.accents || {}) } };
   if (patch.okuma === null) next.okuma = undefined;
   else if (patch.okuma) next.okuma = okumaNormal({ ...(current.okuma || OKUMA_VARSAYILAN), ...patch.okuma });
@@ -572,7 +572,7 @@ export function setAppearance(patch: Partial<Omit<Appearance, 'palettes' | 'acce
     /* ignore */
   }
   // Renk değişmediyse örtü açılmaz; düzen/okuma/süzgeç tercihleri anında uygulanır
-  if (same) {
+  if (same || instant) {
     applyAppearance(next);
     listeners.forEach((l) => l());
   }

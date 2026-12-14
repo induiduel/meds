@@ -1,7 +1,7 @@
 /**
  * Palet kaydı — renk modlarının TEK doğruluk kaynağı (v9).
  *
- * Paletler: açık 9 (a–i), sarı 6 (a–f), koyu 8 (a–h); her biri ayrı renk ailesi, her temada bir "Yüksek kontrast". Her palet tam token setini taşır;
+ * Paletler: açık 13 (a–m), sepya 7 (a–g), koyu 11 (a–k); her biri ayrı renk ailesi, her temada bir "Yüksek kontrast". Her palet tam token setini taşır;
  * CSS çalışma anında üretilir ve <style id="palette-registry"> olarak eklenir. styles/appearance.css'teki
  * eski elle yazılmış bloklar yalnız yedektir; buradaki seçici daha özgül olduğu için her zaman kazanır.
  *  - Yeni palet = bu listeye bir nesne (tüm anahtarlar zorunlu, bkz. TOKEN_KEYS).
@@ -274,6 +274,62 @@ export const PALETTES: PaletteDef[] = [
     vars: { canvas: '#050505', white: '#121212', field: '#1E1E1E', line: '#3A3A3A', 'line-soft': '#262626', 'line-2': '#5C5C5C', ink: '#FFFFFF', 'ink-2': '#E6E6E6', 'ink-3': '#C4C4C4', 'ink-surface': '#1E1E1E', accent: '#FFD24A', 'accent-hover': '#FFE07A', 'accent-soft': '#2E2608', 'on-accent': '#000000', clinic: '#5EEAD4', 'clinic-soft': '#0A2A26', ok: '#6EE7A0', 'ok-soft': '#0E2A1A', 'ok-tint': '#0A1F14', 'ok-bright': '#4ADE80', warn: '#FFB45C', 'warn-soft': '#33240C', bad: '#FF8080', 'bad-text': '#FF9C9C', 'bad-soft': '#3A1414', ai: '#D8B4FE', 'ai-soft': '#28183D', brand: '#FF6B95', 'brand-soft': '#3A1424', 'on-solid': '#000000' },
   },
 ];
+
+// ASTRA seçenekleri de ayarlar, uygulama çerçevesi ve dersler için aynı kaydı kullanır.
+// Temel paletten durum renklerini al, vurgu seçeneklerini devralma.
+function astraPaleti(mode: ThemeMode, base: string, id: string, name: string, hint: string, colors: Partial<PaletteDef['vars']>) {
+  const source = PALETTES.find(p => p.mode === mode && p.id === base)!;
+  const vars = { ...source.vars, ...colors };
+  PALETTES.push({ mode, id, name, hint, vars, swatch: [vars.canvas, vars.white, vars.accent] });
+}
+astraPaleti('light', 'a', 'j', 'Buz mavisi', 'Buz mavisi zemin ve koyu mavi vurgu', {
+  'canvas': '#DFEDFC', 'white': '#FFFFFF', 'field': '#D6E8F9', 'line': '#BCD3EA', 'line-soft': '#F4F6F9',
+  'ink': '#121A24', 'ink-2': '#384554', 'accent': '#125187',
+  'accent-hover': '#154E95', 'on-accent': '#FFFFFF', 'warn': '#8C500C',
+  'warn-soft': '#FFE58A', 'ok': '#1D6E3E', 'accent-soft': '#DAEAFB', 'ink-3': '#445971',
+});
+astraPaleti('light', 'e', 'k', 'Ameliyathane', 'Serin yeşil zemin ve koyu turkuaz vurgu', {
+  'canvas': '#D9ECE6', 'white': '#FFFFFF', 'field': '#E2EEE9', 'line': '#CFE0D9', 'line-soft': '#EEF5F2',
+  'ink': '#0F1F1A', 'ink-2': '#2E4740', 'accent': '#0B6E5B',
+  'accent-hover': '#08584A', 'on-accent': '#FFFFFF', 'warn': '#8C500C',
+  'warn-soft': '#D8F2A0', 'ok': '#1D6E3E', 'accent-soft': '#D5EEE7',
+});
+astraPaleti('light', 'h', 'l', 'Histoloji', 'Gül beyazı zemin ve mor vurgu', {
+  'canvas': '#F9E2EF', 'white': '#FFFFFF', 'field': '#F3E7EE', 'line': '#E6D3DE', 'line-soft': '#FAF4F7',
+  'ink': '#241322', 'ink-2': '#4A3346', 'accent': '#7A2E8E',
+  'accent-hover': '#62237A', 'on-accent': '#FFFFFF', 'warn': '#9E1642',
+  'warn-soft': '#F9C6D8', 'ok': '#1D6E3E', 'accent-soft': '#F0E0F5',
+});
+astraPaleti('light', 'f', 'm', 'Laboratuvar', 'Nötr gri zemin ve bakır vurgu', {
+  'canvas': '#E6EAF0', 'white': '#FFFFFF', 'field': '#ECEEF2', 'line': '#DADEE5', 'line-soft': '#F5F6F8',
+  'ink': '#14171C', 'ink-2': '#3A404B', 'accent': '#A84A0C',
+  'accent-hover': '#8A3C09', 'on-accent': '#FFFFFF', 'warn': '#8C500C',
+  'warn-soft': '#FFE3A3', 'ok': '#1D6E3E', 'accent-soft': '#F8E7DA',
+});
+astraPaleti('sepia', 'a', 'g', 'Tarçın', 'Sıcak kâğıt zemin ve tarçın vurgusu', {
+  'canvas': '#EFE0C9', 'white': '#FFFBF3', 'field': '#EEE5D4', 'line': '#E2D6C0', 'line-soft': '#F6F0E4',
+  'ink': '#2A2116', 'ink-2': '#4C3F2E', 'accent': '#853914',
+  'accent-hover': '#7E3C0E', 'on-accent': '#FFFFFF', 'warn': '#784205',
+  'warn-soft': '#F5D27A', 'ok': '#3E6B2A', 'accent-soft': '#EBE1CE', 'ink-3': '#63523D',
+});
+astraPaleti('dark', 'a', 'i', 'Gece grisi', 'Koyu gri zemin ve gök mavisi vurgu', {
+  'canvas': '#191D23', 'white': '#222830', 'field': '#28323D', 'line': '#2C343E', 'line-soft': '#1C222A',
+  'ink': '#E9EDF2', 'ink-2': '#BCC5D0', 'ink-3': '#A4B0C1', 'accent': '#7AB4FF',
+  'accent-hover': '#9BC7FF', 'on-accent': '#06101C', 'warn': '#F4C76A',
+  'warn-soft': '#5A4A12', 'ok': '#5EE08F', 'accent-soft': '#21344B',
+});
+astraPaleti('dark', 'a', 'j', 'Gece nöbeti', 'Lacivert zemin ve turkuaz vurgu', {
+  'canvas': '#0B1220', 'white': '#121B2D', 'field': '#1A2539', 'line': '#273449', 'line-soft': '#162033',
+  'ink': '#E6EDF7', 'ink-2': '#B7C3D4', 'accent': '#5DE4EB',
+  'accent-hover': '#7AD3E4', 'on-accent': '#04161C', 'warn': '#F2C46A',
+  'warn-soft': '#3B4A12', 'ok': '#5EDB9B', 'accent-soft': '#163342',
+});
+astraPaleti('dark', 'b', 'k', 'OLED altın', 'Saf siyah zemin ve altın sarısı vurgu', {
+  'canvas': '#000000', 'white': '#0B0B0D', 'field': '#151518', 'line': '#26262B', 'line-soft': '#111114',
+  'ink': '#F2F2F5', 'ink-2': '#C4C4CC', 'accent': '#F5D04A',
+  'accent-hover': '#F8DC74', 'on-accent': '#000000', 'warn': '#7AB4FF',
+  'warn-soft': '#142945', 'ok': '#5EE08F', 'accent-soft': '#332D12',
+});
 
 /** Paletin geçerli vurgu seçeneği (yoksa/silinmişse ilk seçenek); vurgu seçeneği olmayan palette undefined. */
 export const findAccent = (p: PaletteDef, id: string | undefined) => (p.accents ? p.accents.find((a) => a.id === id) || p.accents[0] : undefined);

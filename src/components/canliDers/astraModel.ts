@@ -14,6 +14,7 @@ export type Satir = {
   sayfa?: number;
   ara: string;
   bosluk: number;
+  bas: number;
 };
 export const id = (s: Satir) => s.i + '.' + s.c;
 
@@ -35,6 +36,7 @@ export function dizin(
             baslik: b.baslik,
             sayfa: d.pdf?.paragraflar[p.i]?.sayfa,
             ara: sade(metin),
+            bas: (c ? sonlar[c - 1] : 0) + raw.length - raw.trimStart().length,
             bosluk: raw.length - raw.trimStart().length,
           };
         })

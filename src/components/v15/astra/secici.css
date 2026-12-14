@@ -1,0 +1,54 @@
+html:root.ui-v7[data-astra][data-v15=on] {
+  & .am-palet span { max-width:190px; text-overflow:ellipsis; overflow:hidden }
+  & dialog.am-temalar {
+    margin:auto; width:min(516px,calc(100vw - 24px)); max-width:none; max-height:calc(100dvh - 32px);
+    background:var(--am-low); color:var(--am-ink); border:1px solid var(--am-edge);
+    border-radius:28px; padding:0; overflow:auto; overscroll-behavior:contain; box-shadow:var(--shadow-xl);
+    font:500 14px/20px var(--font-sans); text-align:left; white-space:normal;
+    &::backdrop { background:var(--color-scrim) }
+    & >div { display:grid; grid-template-rows:auto auto minmax(0,1fr) auto; max-height:calc(100dvh - 36px); gap:16px; padding:20px }
+    & button, & a { display:flex; align-items:center; min-height:44px; background:none; border:0; color:inherit; padding:0; cursor:pointer; font:inherit }
+    & header, & footer { display:flex; align-items:center; justify-content:space-between; gap:8px }
+    & header strong { font:600 20px/28px var(--font-display) }
+    & header p { font:400 13px/18px var(--font-sans); margin:4px 0 0; color:var(--am-ink2) }
+    & header button { width:44px; flex:none; justify-content:center; border-radius:50%!important; background:var(--am-high) }
+    & .am-gruplar { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding:4px; gap:2px; border-radius:28px; background:var(--am-mid) }
+    & .am-gruplar button { border-radius:24px!important; justify-content:center; min-height:38px; font-size:14px }
+    & .am-gruplar [aria-pressed=true] { background:var(--am-primary); color:var(--am-on-primary) }
+    & .am-ornekler { overflow-y:auto; overscroll-behavior:contain; padding:3px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px }
+    & .am-ornekler button { padding:10px; gap:10px; border-radius:18px!important; background:var(--am-mid); border:1px solid var(--am-outline); text-align:left }
+    & .am-ornekler button[aria-pressed=true] { border-color:var(--am-primary); background:var(--am-tint); color:var(--am-primary) }
+    & .am-ornekler button svg { margin-left:auto; flex:none }
+    & .am-ornek { width:44px; height:34px; padding:4px; flex:none; background:var(--am-surface); border-radius:10px; box-shadow:0 0 0 1px var(--color-line-2) }
+    & .am-ornek i { display:grid; gap:4px; padding:6px; border-radius:6px; background:var(--am-low) }
+    & .am-ornek i::before, & .am-ornek i::after { content:''; height:5px; border-radius:6px; background:var(--am-primary) }
+    & .am-ornek i::before { width:65%; background:var(--am-ink) }
+    & .am-vurgular { display:flex; flex-wrap:wrap; align-items:center; gap:4px; color:var(--am-ink2) }
+    & .am-vurgular b { flex-basis:100%; font-weight:500 }
+    & .am-vurgular button { width:44px; justify-content:center; border-radius:50%!important }
+    & .am-vurgular i { display:grid; place-items:center; width:26px; height:26px; border-radius:50% }
+    & .am-vurgular button[aria-pressed=true] i { outline:2px solid var(--am-ink); outline-offset:3px }
+    & footer { border-top:1px solid var(--am-edge); padding-top:8px; flex-wrap:wrap; font-size:13px; color:var(--am-primary) }
+    & footer button { background:var(--am-primary); color:var(--am-on-primary); border-radius:24px; padding:0 22px }
+    & .am-ornekler span { overflow-wrap:anywhere }
+    @media(max-width:380px) { & .am-ornekler { grid-template-columns:1fr } }
+    & button:enabled:hover, & a:hover { box-shadow:inset 0 0 0 1px var(--am-primary) }
+    & footer :is(button:enabled,a):hover { box-shadow:none; text-decoration:underline }
+    @media(max-height:500px) {
+      & >div { max-height:none; grid-template-rows:auto; gap:10px; padding:14px }
+      & .am-ornekler { overflow:visible }
+      & .am-gruplar { position:sticky; top:0; z-index:1 }
+    }
+    @media(max-width:460px) {
+      & >div { padding:14px; gap:12px }
+      & .am-gruplar button { font-size:12px }
+      & .am-ornekler button { font-size:13px; line-height:16px; gap:6px; padding:8px }
+      & .am-ornek { width:32px; height:30px; padding:2px }
+      & .am-ornek i { padding:6px 4px }
+      & .am-vurgular { gap:0; justify-content:space-between }
+      & .am-vurgular button { width:12.5% }
+      & .am-vurgular i { width:21px; height:21px }
+      & footer { font-size:12px; justify-content:space-around; gap:0 }
+    }
+  }
+}

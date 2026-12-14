@@ -378,3 +378,52 @@
 - **Kök neden:** `BransBaslangic.tsx` `.scs-tur*` sınıflarını kullanıyor ama `soru-cozucu.css`'i import etmiyordu; stil yalnız başka çözücü parçası önceden yüklendiyse geliyordu. Stil gelince `.bsl15-ust .scs-tur` min-content genişliğiyle 375 px'te taşıyordu.
 - **Çözüm:** bileşen CSS'ini kendisi import eder; `.bsl15-ust .scs-tur` `min-width:0; box-sizing:border-box`, ≤420 px sıkı düğme.
 - **Kural:** başka modülün sınıfını kullanan bileşen o CSS'i kendisi import eder.
+
+### H850 — ASTRA denemesinde aralık, dar ekran ve cevap kontrastı (2026-12-14)
+- **Belirti** — Kart boşlukları farklıydı. 320×568 ekranda PDF ve metin sıkışıyor, 1024 px genişlikte hesap simgesi dışarı taşıyor, koyu temada doğru şık zor okunuyordu.
+- **Kök neden** — Klinik kabuk seçicileri kart paylarını ve başarı rengini geçersiz kıldı. Yükseklik tek başına yatay düzeni açtı. Üst çubukta düğmelerin kapsayıcısı içeriğinden fazla daraldı.
+- **Çözüm** — `src/components/v15/astra/` altında palete ve deneye özgü stiller, sabit araç alanı ve genişlik/yön koşulları kullan.
+- **Kural** — 320×568, yatay telefon ve 1024 px tablette başlık, düğme ve cevap sonrası kontrastı ölç.
+- **Üst çubuk** — 600 px genişlikten itibaren avatar gizlenince iki satır yazı yuvarlak kenara 10 px yaklaşıyordu. `astra.css` içinde başta simge yoksa 20 px, üst üste satırlarda dikey 10 px iç pay bırak. Tam ekran ders başlığında da metni içeri al. 320 px ekranda uzun ders alt başlığının sonunu kontrol et.
+
+### H851 — Bölüm ve oynatıcı konumu, PDF takibi (2026-12-14)
+- **Belirti** — Üçüncü bölüm bağlantısı ilk bölümün anlatımıyla açılıyordu.
+- **Kök neden** — `CanliDersDers.tsx` içindeki paragraf bağlantısı klasik metin düğümünü kaydırıyordu. ASTRA cümlesi ses konumundan seçiliyor.
+- **Çözüm** — Deneyde aynı ders bağlıyken açık zaman ve dinleme komutlarını koruyarak `cdParagrafa(pIdx, false)` ile konumlan.
+- **Kural** — İlk bölüm dışındaki bir bağlantıda bölüm, PDF ve ses konumunun eşleşmesini dene.
+
+#### Ses çubuğundan atlama ve canlı konuma dönüş
+- **Belirti** — PDF'yi elle gezip ses çubuğundan atlayınca önceki sayfa beş saniye kalıyordu. Aynı sayfada kaydırdıktan sonra dönüş düğmesi konumu düzeltmeyebiliyordu. Düğmenin üstünde bazen PDF tıklama alıyordu.
+- **Kök neden** — Zaman seçimi elle gezinme beklemesini sonlandırmıyordu. Görüntüleyici hedef sayfa numarasını son görünen sayfayla karşılaştırıyor, aynı sayfa içindeki hareketi ve yeni takip isteğini ayıramıyordu. PDF içeriği düşük katmandaki dönüş düğmesini örtebiliyordu.
+- **Çözüm** — `cdAtla` her atlamayı bildirir. Metin ve PDF hemen takibe döner. `PdfDocView` aynı sayfada da hedefi ve satırı yeniden bulur. Elle gezinirken işareti takip eden kaydırma durur. Dönüş düğmesi PDF'nin üstünde sabit kalır. Sayfa sayacından tek sayfa veya sürekli kaydırma seçilir.
+- **Kural** — Her iki görünümde PDF'yi kaydırıp beş saniye dolmadan zaman çubuğuna tıkla ve sürükle. Dönüşte ekrandaki sayfa ile anlatılanı karşılaştır. Aynı sayfa içindeki kaymayı da sınamaya ekle.
+
+#### Orijinal PDF'de hedef slaytın gizlenmesi
+- **Belirti** — K3-01 klinik dersinde 1024×900 ekranda 1:12:20 konumunda sayaç 53 iken 54. slayt görünüyordu. Orijinalden alternatife geçişte anlatım eski sayıyı gösterebiliyordu.
+- **Kök neden** — Tek sayfa kipinde tarayıcı merkezden yakalıyordu. Görüntüleyici üst kenara gidip görünür sayfayı alanın yüzde 35'inden seçiyordu. Kısa yatay slaytta üç nokta komşu sayfalara düşüyordu. Sağdaki etiket her zaman orijinal paragrafın ilk sayfasını alıyordu.
+- **Çözüm** — Tek sayfada kullanılabilir yüksekliği ve slayt merkezini esas al. İlk ve son slayta ortalama payı bırak. Boyutlar değişince hedefi tekrar ortala. Anlatım etiketini seçilen PDF'nin cümle hedefinden al.
+- **Kural** — Sayaçla yetinme. Geniş ve dar PDF bölmelerinde anlatılan sayfanın gerçekten çizildiğini, görünür olduğunu ve işaret varsa satırın ekrana sığdığını denetle. Doğal geçiş, zaman atlaması, sürüm değişimi ve canlı konuma dönüşü karşılaştır.
+
+### H852 — ASTRA paletiyle klasik bileşenlerin renkleri uyuşmuyor (2026-12-14)
+- **Belirti** — Koyu temada bazı kontroller açık tema renklerini taşıdı. Seçili gün ve güncel sürüm etiketlerinin kontrastı Laboratuvar paletinde 4,28'e düştü.
+- **Kök neden** — Sekiz sabit ASTRA paleti kökteki tema modunu değiştirmeden yalnızca bazı renkleri ezdi. Sekme önizlemesi ve profil iki ayrı tercih tuttu. Yatay telefonda sabit başlık, vurgu ve alt satırlar palet listesini sıkıştırdı. Klasik stillerden kalan 0,8 opaklık seçili yazıyı zemine karıştırdı.
+- **Çözüm** — Tüm renkler `palettes.ts` kaydından gelir. Profil ve ASTRA aynı `setAppearance` yoluyla tema başına paleti, palet başına vurguyu saklar. Alt yazılar tam opak kalır. Kısa ekranda pencere birlikte kayar.
+- **Kural** — Kayıt kontrast testine ek olarak seçili satır, yardımcı metin ve cevap durumlarını tarayıcıdaki gerçek zemin ve opaklıkla ölç. Yatay ekranda paletlere ulaşmayı, yenilemede ve klasik görünüme dönüşte paleti ve vurguyu doğrula.
+
+### H854 — ASTRA öğrenci araçları ve sürümlü oynatma listesi (2026-12-14)
+- **Belirti** — Küçük tablette oynatıcı sol menüye taşıyordu. Telefonda üç farklı seçenek düğmesi vardı. PDF menüsü, kalem, hız seçimi ve tam ekrandaki bölüm listesi kesilebiliyor, klavyeden sonra ilk dokunuş boşa gidebiliyordu. Klinik sürüm eklenince Listem sayacı artıyor ama liste boş görünüyordu.
+- **Kök neden** — Kabuk 600, oynatıcı 768 pikselde menüye pay ayırıyordu. PDF menüsü kaydırmalı çubuğun içinde kalıyor, hız kartı sağdaki düğmeden sağa açılıyor, kalem sabit dikey diziliyor, tam ekran ses şeridi pencerenin üstünde kalıyordu. Odak animasyonu bitince pencere tekrar kayarak açılıyordu. Liste sürüm anahtarını tekilleştirilmiş derslerde arıyordu.
+- **Çözüm** — Kabukta ortak genişlik ve sekmeye özel gizleme kullanıldı. Ders ve ses seçenekleri tek panelde, PDF seçenekleri yüzde düğmesinden açılan ayrı pencerede. Hız kartı sola açılıyor, kalem araçları PDF çubuğunun yerini alıyor. Panelin katmanı ve odak hareketi düzeltildi. Listem görünür sürümlerin tamamını kullanıyor.
+- **Kural** — 320, 600 ve 740×360 ekranlarda menü açık ve kapalıyken oynatmayı, tam ekranda panelin son satırını ve klavyeden dokunmaya geçişi dene. Listeye anahtar son eki olan bir sürüm ekleyip sayaç, satır, süre ve oynatmayı birlikte doğrula.
+
+### H856 — ASTRA PDF seçimi, çubuk ve bölüm simgeleri (2026-12-14)
+- **Belirti** — PDF üzerinde iki ters ok ve fazladan satır vardı. Modern etiketi komşu simgeye taşıyordu. İki bölüm okunda da 10 görünüyordu. Oynatıcıyı küçültme oku kenara sıkışıyor, kısa ekranda menüyü kapatmak için kaydırmak gerekiyordu.
+- **Kök neden** — Genel düğme stili mobil PDF açma düğmesinin gizleme kuralını eziyordu. Metinli düğmede sabit simge genişliği vardı. `.cd-sar::after` bölüm ve sarma düğmelerine aynı sayıyı ekliyordu. Küçültme oku mutlak konumdaydı. Menünün tamamı birlikte kayıyordu.
+- **Çözüm** — ASTRA sabit PDF çubuğunda açma, gizleme ve sayfa okları oluşturulmuyor. PDF seçicisi içeriğe göre genişliyor. Yeni oynatıcıda yalnız sarma düğmeleri 10 metni üretiyor. Düzen genişliğe göre kendiliğinden iki satıra geçiyor. Kısa ekranda yalnız bağlantılar kayıyor, Kapat sabit kalıyor.
+- **Kural** — Eski gizleme tercihi açıkken mobil ve masaüstü PDF çubuğunu kontrol et. Her ses düğmesinde görünen simgeyi, erişilebilir adı ve gerçek zaman değişimini birlikte doğrula. Yatayda menüyü kapatıp yeniden aç.
+
+#### Sesli derslerde PDF tercihi
+- **Belirti** — Listeden PDF seçilemiyor, dar ekranda sürüm düğmesi kayboluyordu. Testte aynı sürümü yeniden seçmek diğerini açtı.
+- **Kök neden** — Eski Modern düğmesi 460 piksel altında gizleniyordu. Geçiş işlevi gelen değeri dikkate almadan durumu tersine çeviriyordu.
+- **Çözüm** — Liste ve oynatıcı aynı cihaz tercihini okuyor ve doğrudan seçilen değeri saklıyor. Derse göre seçeneği eski ayara dönüyor. Uyumlu alternatif yoksa orijinal açılıyor, tercih korunuyor. Dar çubukta sayfa sayacı kısalıyor.
+- **Kural** — 320 pikselde taşmayı, aynı seçimi iki kez yapmayı, yenilemeyi, tek PDF'li dersi ve oynatma sırasında sürümün kendi sayfa eşlemesini kontrol et.

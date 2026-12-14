@@ -1,0 +1,36 @@
+@font-face { font-family: "Commissioner"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/commissioner-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Commissioner"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/commissioner-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-024F,U+1E00-1EFF; }
+@font-face { font-family: "Red Hat Display"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/red-hat-display-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Red Hat Display"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/red-hat-display-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-024F,U+1E00-1EFF; }
+@font-face { font-family: "Source Code Pro"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/source-code-pro-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Code Pro"; font-weight: 100 900; font-display: swap; src: url("/fonts/astra/source-code-pro-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-024F,U+1E00-1EFF; }
+
+/* MeDSor kaydındaki yüzey, metin, vurgu ve durum çiftlerini ASTRA'da birlikte kullan. */
+html:root.ui-v7[data-astra][data-v15=on] {
+  --am-surface:var(--color-canvas);
+  --am-lowest:var(--color-canvas);
+  --am-low:var(--color-white);
+  --am-mid:color-mix(in srgb,var(--color-field) 56%,var(--color-white));
+  --am-high:var(--color-field);
+  --am-highest:var(--color-line);
+  --am-ink:var(--color-ink);
+  --am-ink2:var(--color-ink-2);
+  --am-outline:var(--color-line);
+  --am-primary:var(--color-accent);
+  --am-on-primary:var(--color-on-accent);
+  --am-secondary:var(--color-warn);
+  --am-secondary-c:var(--color-warn-soft);
+  --am-on-secondary-c:var(--color-warn);
+  --am-tertiary-c:var(--color-ok);
+  --am-tint:var(--color-accent-soft);
+  --am-edge:var(--am-outline);
+  --color-hl:var(--am-secondary-c);
+  --color-hl-ink:var(--am-on-secondary-c);
+  &[data-mode=dark] {
+    --am-lowest:color-mix(in srgb,var(--color-canvas) 80%,black);
+    --am-mid:color-mix(in srgb,var(--color-field) 52%,var(--color-white));
+  }
+  &:is([data-mode=light][data-palette=i],[data-mode=sepia][data-palette=f],[data-mode=dark][data-palette=h]) {
+    --am-edge:var(--color-line-2);
+  }
+}

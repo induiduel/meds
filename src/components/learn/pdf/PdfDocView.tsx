@@ -26,6 +26,10 @@ export interface PdfDocViewProps {
   src: string;
   /** Hedef sayfa; değişince o sayfaya kaydırılır */
   page: number;
+  /** Canlı derste elle gezinirken null, takibe dönüşte ve ses atlamasında yeni hedef anahtarı. */
+  followKey?: string | null;
+  /** Tek slayt kipinde CSS yakalama noktası sayfanın merkezidir. */
+  pageSnap?: boolean;
   /** Bu adımın kaynak sayfaları (vurgulanır) */
   highlight?: [number, number];
   /** Vurgulanan ilk sayfanın etiketi (varsayılan: "Bu adımın kaynağı") */
@@ -182,15 +186,16 @@ function kaydir(el: HTMLElement, hedef: number, yumusak: boolean) {
   }
   const sure = Math.min(450, 180 + Math.abs(fark) * 0.25);
   const t0 = performance.now();
+  let kare: number;
   // kare çizilmeyen ortamda (gizli bölme, kısılmış sekme) animasyon ilerlemez: süre dolunca hedefe doğrudan git
-  window.setTimeout(() => { if (kaydirAnim.get(el) && Math.abs(el.scrollTop - hedef) > 2) { cancelAnimationFrame(kaydirAnim.get(el)!); kaydirAnim.delete(el); el.scrollTop = hedef; } }, sure + 150);
+  window.setTimeout(() => { if (kaydirAnim.get(el) === kare && Math.abs(el.scrollTop - hedef) > 2) { cancelAnimationFrame(kare); kaydirAnim.delete(el); el.scrollTop = hedef; } }, sure + 150);
   const adim = (an: number) => {
     const u = Math.min(1, (an - t0) / sure);
     el.scrollTop = bas + fark * (1 - Math.pow(1 - u, 3));
-    if (u < 1) kaydirAnim.set(el, requestAnimationFrame(adim));
+    if (u < 1) kaydirAnim.set(el, kare = requestAnimationFrame(adim));
     else kaydirAnim.delete(el);
   };
-  kaydirAnim.set(el, requestAnimationFrame(adim));
+  kaydirAnim.set(el, kare = requestAnimationFrame(adim));
 }
 const PAD = 12;
 // TV: büyük ekran ama zayıf işlemci/GPU → tuval 1×; performans modu 1,5×
@@ -212,7 +217,7 @@ interface Slot {
   textFor?: number; // metin katmanı kuruldu (döndürme)
 }
 
-export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu adımın kaynağı', zoom, onZoom, onVisiblePage, onLoaded, onError, fit = 'width', rotation = 0, thumbs = false, query = '', onSearch, marks = null, preload, notes = null, pageOverlay, ekAlt = null, izgara = null, zoomMin = 0.5, zoomMax = 4 }: PdfDocViewProps) {
+export default function PdfDocView({ src, page, followKey, pageSnap = false, highlight, highlightLabel = 'Bu adımın kaynağı', zoom, onZoom, onVisiblePage, onLoaded, onError, fit = 'width', rotation = 0, thumbs = false, query = '', onSearch, marks = null, preload, notes = null, pageOverlay, ekAlt = null, izgara = null, zoomMin = 0.5, zoomMax = 4 }: PdfDocViewProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [doc, setDoc] = useState<PDFDocumentProxy | null>(null);
   const [sizes, setSizes] = useState<{ w: number; h: number }[]>([]);
@@ -321,18 +326,19 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
   useLayoutEffect(() => {
     const el = scrollRef.current;
     if (!el) return;
-    const ro = new ResizeObserver(() => {
+    const measure = () => {
+      const pad = pageSnap ? parseFloat(getComputedStyle(el).scrollPaddingBottom) || 0 : 0;
       setWidth(el.clientWidth);
-      setHeight(el.clientHeight);
-    });
+      setHeight(Math.max(0, el.clientHeight - pad));
+    };
+    const ro = new ResizeObserver(measure);
     ro.observe(el);
-    setWidth(el.clientWidth);
-    setHeight(el.clientHeight);
+    measure();
     return () => ro.disconnect();
-  }, []);
+  }, [pageSnap]);
 
   const avail = Math.max(120, width - PAD * 2);
-  const availH = Math.max(120, height - PAD * 2);
+  const availH = Math.max(pageSnap ? 1 : 120, height - PAD * 2);
   // Döndürülmüş boyutlar (90/270'te en ve boy yer değiştirir)
   const dims = rot % 180 ? sizes.map((s) => ({ w: s.h, h: s.w })) : sizes;
   const scaleOf = (i: number) => {
@@ -343,15 +349,19 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
   };
   const ekOf = (i: number) => (!rot && ekAlt?.[i + 1]?.h) || 0;
   const tops: number[] = [];
-  let acc = PAD;
+  // İlk ve son slayt da ortalanabilsin. Kısa slaytta üst kenar ve merkez
+  // farklı sayfalara denk gelebilir. Gezinti, takip ve sayım aynı merkezi kullanır.
+  const snapHeight = pageSnap ? height : 0;
+  const inset = (i: number) => dims[i] ? Math.max(PAD, (snapHeight - dims[i].h * scaleOf(i)) / 2) : PAD;
+  let acc = inset(0);
   dims.forEach((s, i) => {
     tops.push(acc);
     acc += s.h * scaleOf(i) * (1 + ekOf(i)) + GAP;
   });
-  const totalH = acc + PAD - GAP;
+  const totalH = acc + inset(dims.length - 1) - GAP;
   geoRef.current = { tops, ph: (i: number) => (dims[i] ? dims[i].h * scaleOf(i) : 0) };
-  const geo = useRef({ tops, sizes: dims, scaleOf, rot });
-  geo.current = { tops, sizes: dims, scaleOf, rot };
+  const geo = useRef({ tops, sizes: dims, scaleOf, rot, snapHeight });
+  geo.current = { tops, sizes: dims, scaleOf, rot, snapHeight };
 
   /* ---- çizim ---- */
   const renderSlot = useCallback(
@@ -473,7 +483,8 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
     const ph = (sz[first]?.h ?? 1) * geo.current.scaleOf(first);
     anchor.current = { i: first, frac: Math.max(0, (top - t[first]) / (ph + GAP)) };
     const atEnd = top + el.clientHeight >= el.scrollHeight - 4;
-    const cur = atEnd ? t.length : find(top + el.clientHeight * 0.35) + 1;
+    const center = geo.current.snapHeight / 2;
+    const cur = center ? find(top + center) + 1 : atEnd ? t.length : find(top + el.clientHeight * 0.35) + 1;
     const sk = seeking.current;
     if (sk && (cur === sk.page || Date.now() > sk.until)) seeking.current = null;
     // anlatılan satırı görünür alana alan program kaydırması kullanıcı gezinmesi sayılmaz (sayılınca takip 8 sn duruyor,
@@ -528,7 +539,7 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
   const progKaydirma = useRef(0);
   const isaretAnahtar = marks && !rot ? `${marks.page}|${marks.lines.map((b) => b.join(',')).join(';')}` : '';
   useEffect(() => {
-    isaretRef.current = marks && !rot && marks.lines.length ? { page: marks.page, lines: marks.lines } : null;
+    isaretRef.current = !pageSnap && followKey !== null && marks && !rot && marks.lines.length ? { page: marks.page, lines: marks.lines } : null;
     // kısıtlayıcı (iptal edilmez): hızlı dinlemede cümleler 1 sn'den kısa sürer; her değişimde sıfırlanan bir zamanlayıcı
     // hiç çalışmıyordu. Bekleyen yoksa 600 ms sonra EN SON anlatılan satırlara bakılır.
     if (isaretZam.current || !isaretRef.current) return;
@@ -562,7 +573,7 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
     }, gecikme); };
     bak(300);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isaretAnahtar]);
+  }, [isaretAnahtar, followKey, pageSnap]);
   useEffect(() => () => window.clearTimeout(isaretZam.current), []);
 
   /* ---- hedef sayfaya git ---- */
@@ -570,27 +581,41 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
     const el = scrollRef.current;
     const t = geo.current.tops[p - 1];
     if (!el || t == null) return;
-    seeking.current = { page: p, until: Date.now() + (smooth ? 900 : 250) };
-    kaydir(el, Math.max(0, t - PAD), smooth);
+    const g = geo.current;
+    const offset = g.snapHeight ? (g.snapHeight - g.sizes[p - 1].h * g.scaleOf(p - 1)) / 2 : PAD;
+    const animate = smooth && !g.snapHeight;
+    seeking.current = { page: p, until: Date.now() + (animate ? 900 : 250) };
+    kaydir(el, Math.max(0, t - offset), animate);
   }, []);
 
+  const sonTakip = useRef<string | null | undefined>(undefined);
   useEffect(() => {
     if (!doc) return;
+    const yeniden = followKey != null && followKey !== sonTakip.current;
+    if (followKey === null && sonTakip.current !== null) {
+      // Elle kaydırmaya geçerken bekleyen satır animasyonu ve atlama kilidi bırakılır.
+      const el = scrollRef.current;
+      if (el && kaydirAnim.has(el)) kaydir(el, el.scrollTop, false);
+      seeking.current = null;
+      progKaydirma.current = 0;
+    }
+    sonTakip.current = followKey;
     const p = Math.max(1, Math.min(doc.numPages, page || 1));
-    if (lastTarget.current === p) return; // kullanıcının kaydırmasından gelen geri bildirim
+    if (!yeniden && lastTarget.current === p) return; // kullanıcının kaydırmasından gelen geri bildirim
     const far = Math.abs(p - visible.current) > 2 || lastTarget.current == null || !!seeking.current;
     lastTarget.current = p;
     visible.current = p;
     setCurrent(p);
-    goTo(p, !far);
-  }, [page, doc, goTo]);
+    goTo(p, !far && !yeniden);
+  }, [page, doc, goTo, followKey]);
 
   // Yakınlaştırma değişince görünen sayfa yerinde kalsın
   // Yakınlaştırma, sığdırma, döndürme ya da alan genişliği (yan yana ayraç) değişince okunan yer kaymasın:
   // en üstteki sayfa ve o sayfadaki oransal konum korunur.
   const prevGeo = useRef('');
+  const snapTarget = useRef<{ page: number; top: number } | null>(null);
   useLayoutEffect(() => {
-    const k = `${zoom}|${fit}|${rot}|${width}|${height}|${sizes.length}`;
+    const k = `${zoom}|${fit}|${rot}|${width}|${height}|${sizes.length}|${pageSnap}`;
     const was = prevGeo.current;
     prevGeo.current = k;
     const el = scrollRef.current;
@@ -603,6 +628,14 @@ export default function PdfDocView({ src, page, highlight, highlightLabel = 'Bu 
       el.scrollLeft = kc.x * kc.k - kc.mx;
       const t = tops[kc.i];
       if (t != null && dims[kc.i]) el.scrollTop = t + kc.frac * dims[kc.i].h * scaleOf(kc.i) - kc.my;
+      return;
+    }
+    if (pageSnap && doc && el && height && dims[page - 1]) {
+      // Boyutlar PDF'den geldikçe önceki sayfaların yüksekliği değişebilir.
+      const top = tops[page - 1] + dims[page - 1].h * scaleOf(page - 1) / 2;
+      const prev = snapTarget.current;
+      snapTarget.current = { page, top };
+      if (followKey !== null && (k !== was || (prev?.page === page && prev.top !== top))) goTo(page, false);
       return;
     }
     const a = anchor.current;
