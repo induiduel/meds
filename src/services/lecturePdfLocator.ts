@@ -497,6 +497,11 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/İç Hastalıkları/7)Siroz ve komplikasyonları.pdf', name: '7)Siroz ve komplikasyonları.pdf', pages: 51, fileId: '1eprPE4gE9KbjW8oiOKaUHRn55Pk9Hncv' } as SourceFile],
   },
+  'k3p-k3-19-antifungal-ilaclar': {
+    title: 'Antifungal İlaçlar',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/5)Antifungal Ajanlar.pdf', name: '5)Antifungal Ajanlar.pdf', pages: 52, fileId: '1bsi6sx9iUEGfldMUO89ogny25r9KB1Vy' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],
