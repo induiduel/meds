@@ -497,6 +497,11 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/İç Hastalıkları/7)Siroz ve komplikasyonları.pdf', name: '7)Siroz ve komplikasyonları.pdf', pages: 51, fileId: '1eprPE4gE9KbjW8oiOKaUHRn55Pk9Hncv' } as SourceFile],
   },
+  'k3p-k3-18-dislipidemide-kullanilan-ilaclar': {
+    title: 'Dislipidemide Kullanılan İlaçlar',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/4)Dislipidemide Kullanılan İlaçlar.pdf', name: '4)Dislipidemide Kullanılan İlaçlar.pdf', pages: 73, fileId: '1TmS63XEZaUMqNDGXYcyZ2QcST3opoLfe' } as SourceFile],
+  },
   'k3p-k3-19-antifungal-ilaclar': {
     title: 'Antifungal İlaçlar',
     decks: [],
