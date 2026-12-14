@@ -255,3 +255,9 @@
 - **Kök neden:** Her hücreyi okutma ve A4 önerisi, denetçiyi de ayrıntıları geri eklemeye yöneltti. Tam dizin her parçada tekrarlandı.
 - **Çözüm:** Kazanım, klinik karar, güvenlik, hoca ve çıkmış öncelikli. Tali kimya ve istatistiğe ayrı karar verilir. Yatay baskı kontrolü ve komşu konu bağlamı eklendi.
 - **Kural:** Konuları önceki sonuçla bağla. İlişkiyi çiz, sayıyı amacına göre seç. Karar değiştiren eşiği ve birimi koru. Token isabetini yeni girdiden ayrı ölç.
+
+### H853 — Modern sayfada sınav etiketi (2026-12-14)
+- **Belirti:** Modern sayfadaki sınav işareti sesli metindeki doğrulanmış kazanımdan kopabiliyordu.
+- **Kök neden:** Ses kapısı kimliği doğrularken PDF kapısı yalnız ilgili cümlenin metinle eşleşmesini ölçüyordu.
+- **Çözüm:** ★ ile etiketin varlığını karşılaştır. Sayfa farkını denetçiye bildir. Orijinal ve modern sayfaları paragraf numarasıyla ayrı kaydet.
+- **Kural:** Olgu veya çıkmış paragrafı tek başına kanıt sayılmaz. Kartta aynı kazanımı, riskte aynı koşulu ara.

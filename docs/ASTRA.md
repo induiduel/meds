@@ -30,7 +30,13 @@ Pilot ders k3-05, Tıbbi Farmakoloji. Ana sürüm ve öğrenci ilerlemesi koruna
 - İkinci baskı da51b9c28e08 bağımsız denetimden geçti. 26 sayfa, %95 takip. H846 kapsamında üçüncü sayfadaki çift bağ düzeltildi.
 
 ## Üretim altyapısı · H848
-- Yeni ders ve yeniden yayın yapılmadı. Sonraki baskı yatay tablet, öneri 4:3. Yoğunluk uyarısı yazıyı küçültme gerekçesi değildir. Eski baskı korunur, yeni onay yatay denetim gerektirir.
+- Yeni ders ve yeniden yayın yapılmadı. Yatay tablet kontrolü eklendi. Güncel ölçü aşağıda. Yoğunluk uyarısı yazıyı küçültme gerekçesi değildir. Eski baskı korunur, yeni onay yatay denetim gerektirir.
 - Ana geliştirme turu 200 model çağrısı, 29.399.168 önbellek isabeti, 177.652 yeni girdi ve 50.079 çıktı. En büyük yeni girdi 177. çağrıda 19.301 token. Konuşma geçmişi her çağrıda tekrar sayılabilir. Bunlar fatura veya kota değildir.
 - 37 sayfa ve beş parça üzerinde araçsız istemin dizin kısmı 17.000 karakterden 1.019 karaktere indi. Üç PDF parçasında karakter referansını koşulsuz tekrarlamamak 6.138 karakteri önler. Toplam token tasarrufu henüz ölçülmedi.
 - Sonraki izinli üretimde yeni girdi, çıktı, isabet, çağrı ve onarım turu ayrı karşılaştırılacak. Örneklemde konu geçişi, güvenlik eşiği ve tablette görsel okunurluğu denetlenecek.
+
+## ASTRA tablet sistemi · 14 Aralık 2026
+- Kılavuz ve on HTML sayfası incelendi. A, B, C, D/E, F, G, H, I, J, K düzenleri seçimlik. Öncelik orijinal ders, ardından denetlenen anlatım ve bu sıraya göre özgün görsel düzen.
+- K5b hazırlığı 1194 × 834 yatay stili, yerel Türkçe yazı tiplerini ve olgu/ayrım işaretlerini verir. Yerleşimler ve kullanım kuralları ALT_PDF.md §3'te. HTML örneklerindeki içerikler hiçbir derse otomatik aktarılmaz.
+- Mevcut k3-05 içinden tasarım provası, toplam dört sayfa. Özgün sayfalar 3–4 → 1, 8 → 2, 14 → 3, 36 → 4. Altı paragrafın sayfa eşlemesi, yön, yoğunluk ve sınav etiketi kontrol edildi. Yayın ve EMA değişmedi.
+- Prova ve düzenlenebilir kaynaklar `meds_temp/astra/stitch/` içinde. Sonraki izinli derste özgün sayfa, doğrulanmış kazanım ve modern kartı birlikte denetle.

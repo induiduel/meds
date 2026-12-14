@@ -33,7 +33,34 @@ class Ogretim(unittest.TestCase):
             metin = (p/"istem_01.md").read_text()
             self.assertIn("TEST_PDF", metin)
             self.assertNotIn("KARAKTER TARİFİ", metin)
-            self.assertIn("Tablet yatay", metin)
+            self.assertIn("Yatay 1194 × 834", metin)
+            self.assertIn("astra-stil/tablet.css", metin)
+
+    def test_astra_hazirlik(self):
+        v2 = {"baslik": "Test", "bolumler": [{"baslik":"B", "paragraflar":[
+            {"sayfa":5, "tur":"vaka", "cumleler":[{"ses":"Bir"}]},
+            {"sayfa":8, "tur":"cikmis", "cumleler":[{"ses":"İki"}, {"ses":"Üç", "cikmis":["a"]}]}]}]}
+        with TemporaryDirectory() as d, patch.object(klinik, "kd", return_value=Path(d)), \
+                patch.object(alt_pdf, "_v2", return_value=v2), redirect_stdout(io.StringIO()):
+            alt_pdf.hazirla("test")
+            a = Path(d) / "alt_pdf"
+            metin = (a/"girdi_01.md").read_text()
+            self.assertIn("[1 · s5 · olgu] Bir", metin)
+            self.assertIn("[2 · s8 · ayrım] İki ★ Üç", metin)
+            stil = a/"astra-stil"
+            self.assertIn("1194px 834px", (stil/"tablet.css").read_text())
+            self.assertTrue((stil/"tasarim.css").is_file())
+            self.assertEqual(len(list((stil/"yazitipi").glob("*.woff2"))), 6)
+
+    def test_sinav_etiketi(self):
+        def kontrol(yildiz, sayfalar):
+            return alt_pdf._sinav_etiketi(sayfalar, [{"cikmis":[False, yildiz]}],
+                                           {0:[{"s":1},{"s":2}]})
+        self.assertEqual(kontrol(False, ["İpucu"]), ([], []))
+        self.assertTrue(kontrol(False, ["Sınavda soruldu"])[0])
+        self.assertTrue(kontrol(True, ["İpucu"])[0])
+        self.assertEqual(kontrol(True, ["SINAVDA\nSORULDU", ""]), ([], []))
+        self.assertTrue(kontrol(True, ["", "", "Sınavda soruldu"])[1])
 
     def test_gecis(self):
         kaynak = {1:"eski", 2:"önceki", 3:"", 4:"konu", 5:"sonraki", 6:"uzak"}

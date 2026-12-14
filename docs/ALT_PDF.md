@@ -20,13 +20,28 @@ cümle–sayfa haritası **yazmaz**: takip orijinal PDF'teki eşleyiciyle (`pdf_
 3. **Konuşmanın sözcükleri:** terim, ad ve sayı konuşmadaki yazımıyla (takip sözcükle bağlanır; eş anlamlı işaretlenemez).
 4. **Sıra:** konuşma sırası izlenir. Dersin sonunda tek özet/karşılaştırma sayfası serbest.
 5. **Gerçek metin katmanı:** bilgi görsele gömülmez; şema/tablo yazısı seçilebilir metindir.
-6. **Çıkmış bilgi** yerinde, bir kez, küçük "Sınavda soruldu" işaretiyle; soru/şık/yıl dökümü yok (H802 ile aynı ilke).
+6. **Çıkmış bilgi** yerinde, bir kez, küçük "Sınavda soruldu" işaretiyle; banka kökü/şık/yıl dökümü yok (H802 ile aynı ilke).
 7. **Klinik:** vaka kutuları (öykü → soru → ipucu → cevap → neden), tuzak/hatırla/klinikte kutuları konuşmadaki karşılıklarından.
 
-## 3. Biçim kuralları
-- **Tablet yatay.** Sayfa genişliği yükseklikten büyük olmalı. Öneri 4:3, `@page{size:1024px 768px;margin:0}`. Her sayfada bir öğretim sorusu, merkezde yanıtı gösteren bir düzen, sonda kısa çıkarım. Metin sıkışıyorsa sayfayı böl.
-- Çizime alan aç. Mekanizmayı adım adım akışla, iki seçeneği yan yana görsel karşılaştırmayla, klinik bulguyu odaklı çizimle göster. İlişkiyi çizimin yanında kısa etiketle açıkla. Renk tek başına anlam taşımasın. Gereksiz kimyasal formül, atom numarası ve istatistik dökümü kullanma.
-- Sıcak açık zemin, koyu yazı, sakin turkuaz ve seçici mercan vurgusu kullanabilirsin. Tek tip kart duvarı, süs ikonları, uzun listeler ve metin küçültme yok. İsteğe bağlı temel stil `scripts/hat/klinik_mod/tablet.css`. Sayfa düzenini anlatıma göre kendin tasarla.
+## 3. ASTRA tablet düzeni
+
+Yatay 1194 × 834 px, gerekirse 1280 × 800 px. Saf beyaz zemin, 32 px yan pay, 16 px aralık, gölgesiz yüzey. Başlık Outfit 34–44 px, gövde Source Sans 3 20 px, tablo 18 px, sayılar JetBrains Mono 18 px. Üstte konu rozeti, ana soru, branş ve modern sayfa numarası. Altta tek klinik çıkarım. İçerik sığmıyorsa böl. Şema harfleri ve iç kaynak numaraları öğrenciye gösterilmez.
+
+HTML için `alt_pdf/` içinde `<link rel="stylesheet" href="astra-stil/tablet.css">` kullan. Her sayfa ayrı `<section class="sayfa">`. Sıra `header` (içinde `.ust`, `h1`), içerik, `footer.sonuc`. `.izgara` çocuklarına `.s3`–`.s9` ile 12 sütunu paylaştır. `.dizi` dikey, `.akis` yatay oklu, `.karsilastir` eşit ikili. `.kart` veya `.serit` ile aşağıdaki anlam sınıfını birleştir. Başlık `h2`, etiket `.etiket`, değer `.sayi`. Gerekmedikçe ek CSS yazma.
+
+**Yerleşim seçimi.** İçeriğe uyanı seç veya birleştir. Kısa açıklama tek başına yeterliyse kart ekleme.
+- A · Yolak çizimi ve hedef tablosu. 7/5 veya üstte yolak, altta kısa karşılaştırma.
+- B · Tam genişlikte tablo, altında farkı gösteren yatay grafik ve istisna. `.cubuk` için `--pay` aynı ölçeğin yüzdesi. Birim, payda ve gerçek değer görünür. Veri yoksa grafik yok.
+- C · Olgu bandı, uygulama yeri görseli, iki seçimin ayrımı ve gerekçeli karar.
+- D/E · Sıralı değişimler, organlara göre yan etkiler veya etkileşimde tetikleyici → sonuç → kaynakta varsa izlem.
+- F · Etkileşim akışı ve hemen altındaki grafik veya karşılaştırma. Aynı sayıyı iki kez göstermeyi gerekçelendir.
+- G/I · Akıcı metin ve kısa kenar notu (7/5) veya tek sütun ara başlıklı anlatım. Uzun paragraf yok.
+- H · Olgu, gerekli bulgular, soru, ipucu, karşılaştırma, sonra karar. Cevabı başlıkta verme.
+- J/K · Ana görsel için 6/6, tek bulgu için 8/4 veya 9/3. Çizimin yanına neyi ayırt ettirdiğini yaz.
+
+**Bilgi türü ve renk.** Her anlamı yazıyla da belirt. Kobalt `.mekanizma` ve `.olgu`, turkuaz `.ayrim` ve `.bilgi` (“Ne bilmen gerek?”), zümrüt `.karar` ve `.koruma`. Kehribar `.ipucu`, `.dikkat`, `.tuzak`, `.sinav`. Kızıl `.yan-etki`, `.risk` ve yalnız açık kontrendikasyonda `.verilmez`. İzlem gerektiren durumun başlığı “İzlem” olur. Yalnız kaynakta bulunan sonuç, istisna ve koşulu kullan.
+
+**Eşleşme.** Orijinal sayfa → onaylı paragraf → modern içerik. Ana terimler, yön, birim ve koşul aynı kalır. Yan yana panelleri ses sırasına göre diz. Birbirini tamamlayan komşu paragraflar birleşebilir. Olgu ve yanıtı bölme. “Sınavda soruldu” yalnız ★ ile doğrulanmış bilgi yanında bir kez. Kısa özgün soru → belirleyici ipucu → gerekçeli yanıt. Banka kökü, seçenek, yıl ve kimlik kopyalama. Yıldızsız ayrım “İpucu” veya “Tuzak” olabilir.
 
 ## 4. Anlatımdan özgün tasarıma
 Önce orijinal PDF üzerinden dersi anlat. Anlatım onaylanınca akışı tek geçişte öğretim sorularına ayır. Modern sayfayı boş zeminde kur. Konuşmayı dışa aktarma, slayt yapıştırma. Doğrulanmış bilgileri koru, kavramları yeni bir düzende ilişkilendir.
@@ -57,13 +72,14 @@ ChatGPT (araçsız): kullanıcı `istem_NN.md`'yi ve referans görselleri verir;
 | `[kaynak]` | sözcüklerin > %12'si kaynakta yok | kaynak dışı eklemeyi sil, konuşmanın terimini kullan |
 | `[eksiksiz]` | paragrafın bilgisi PDF'te yok | o paragrafı madde/tablo/şema olarak ekle |
 | `[takip]` | bilgi cümlelerinin < %70'i işaretlenebiliyor | listelenen cümlelerin bilgisini konuşmadaki sözcüklerle yaz |
+| `[sinav_etiketi]` | ★ ile etiket uyuşmuyor | kanıtsız etiketi kaldır, eksik etiketi doğrulanan ayrımın yanına koy |
 | `[cikmis]` | sınavda sorulmuş bilgi yazılı değil | bilgiyi yerine yaz, işaretini koy |
 | `[uslup]` | slayt/PDF/şık/soru kökü anıldı | bilgiyi yaz, kaynağı/soruyu anma |
 | `[yogun]` | 110 sözcük üzerinde uyarı, kesin sınır yok | okunurluğu denetle |
 | `[yatay]` | dikey veya kare sayfa | sayfayı yatay yeniden tasarla |
 | `[bos_sayfa]`, `[boyut]`, `[pdf]` | boş sayfa, > 40 MB, şifreli | düzelt |
 | `UYARI` | takip < %85, küçük yazı, hiç görsel yok, kaynak dışı %6–12 | HATA değil; denetçi bakar |
-Rapor `alt_pdf/kapi_rapor.json`; `onizleme.png` tüm sayfalar tek görsel; `metin.md` sayfa sayfa düz metin.
+Rapor `alt_pdf/kapi_rapor.json` dosyasındadır. Ayrı `alt_pdf/sayfa_haritasi.json` her paragrafın orijinal ve modern sayfalarını gösterir. Rozet sayfası uyuşmazlığı uyarıdır, denetçi ilgili cümlenin gerçekten aynı ayrımı öğrettiğini doğrular. `onizleme.png` tüm sayfalar tek görsel; `metin.md` sayfa sayfa düz metin.
 Kapı ölçemez, **denetçi bakar** (yazarı olmayan; metin denetiminden SONRA ayrı kısa tur — PDF doğrulanmış metinden kurulduğu için
 metin denetimiyle aynı turda olamaz): eksik/kaynak dışı bilgi, tablo hücresinin doğru satıra/sütuna yazılması, şema ok yönü, çizimin
 doğru organı/tarafı göstermesi, karakterlerin referansa uyması, okunurluk. Karar `alt_pdf/denetim.json`'a PDF sürümüyle yazılır

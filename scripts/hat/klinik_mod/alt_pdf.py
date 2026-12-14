@@ -71,7 +71,7 @@ def _paragraflar(v2: dict) -> list[dict]:
     out = []
     for b in v2["bolumler"]:
         for p in b["paragraflar"]:
-            out.append({"bolum": b["baslik"], "sayfa": p.get("sayfa"), "cumleler": [c.get("ekran") or c["ses"] for c in p["cumleler"]],
+            out.append({"bolum": b["baslik"], "sayfa": p.get("sayfa"), "tur": p.get("tur", ""), "cumleler": [c.get("ekran") or c["ses"] for c in p["cumleler"]],
                         "cikmis": [bool(c.get("cikmis")) for c in p["cumleler"]]})
     return out
 
@@ -86,10 +86,27 @@ def kokler(t: str) -> list[str]:
 
 # ───────────────────────── hazirla / istem / bas ─────────────────────────
 
+def _stil(a: Path) -> None:
+    """K5b yazarına çevrimdışı baskı stili. Sayfa düzeni ve çizimler yazara ait."""
+    kaynak = Path(__file__).resolve().parent
+    hedef = a / "astra-stil"
+    hedef.mkdir(exist_ok=True)
+    for isim in ("tablet.css", "tasarim.css"):
+        shutil.copyfile(kaynak / isim, hedef / isim)
+    shutil.copytree(kaynak / "yazitipi", hedef / "yazitipi", dirs_exist_ok=True)
+
+
+def _paragraf_satiri(pi: int, p: dict) -> str:
+    tur = {"vaka": " · olgu", "cikmis": " · ayrım"}.get(p.get("tur"), "")
+    metin = " ".join(("★ " if p["cikmis"][ci] else "") + c for ci, c in enumerate(p["cumleler"]))
+    return f"[{pi + 1} · s{p['sayfa']}{tur}] {metin}"
+
+
 def hazirla(k: str) -> None:
     v2 = _v2(k)
     P = _paragraflar(v2)
     A = ad(k); A.mkdir(parents=True, exist_ok=True); (A / "cizim").mkdir(exist_ok=True)
+    _stil(A)
     plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
     gor = set(plan.get("gorsel_sayfa") or [])
     parcalar, cur, say = [], [], 0
@@ -104,13 +121,13 @@ def hazirla(k: str) -> None:
         eski.unlink()
     for n, pis in enumerate(parcalar, 1):
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
-             "Köşeli ayraç: [paragraf no · orijinal PDF sayfası]. ★ = sınavda sorulmuş bilgi (PDF'te mutlaka yer alır, bir kez).", ""]
+             "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
         bolum = None
         for pi in pis:
             p = P[pi]
             if p["bolum"] != bolum:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
-            L.append(f"[{pi + 1} · s{p['sayfa']}] " + " ".join(("★ " if p["cikmis"][ci] else "") + c for ci, c in enumerate(p["cumleler"])))
+            L.append(_paragraf_satiri(pi, p))
         gs = sorted({P[pi]["sayfa"] for pi in pis if P[pi]["sayfa"] in gor})
         L += ["", "## Bu parçanın orijinal PDF görselleri (yalnız doğrulama referansı, slayt yapıştırma. İlişkiyi kendin çiz)",
               (", ".join(f"s{s}" for s in gs) + f"\nKüçük kopya: {KL.kd(k)}/gorsel/sNN.png · tam çözünürlük için orijinal: {KL.kaynak(k)}/orijinal.pdf") if gs else "(bu sayfalarda görsel yok)"]
@@ -161,6 +178,22 @@ def bas(k: str, kaynak_html: str) -> int:
 
 
 # ───────────────────────── eşleme (kapı ve takip ortak) ─────────────────────────
+
+def _sinav_etiketi(metinler, paragraflar, eslemeler):
+    """★ ilişkisinin ilk kontrolü. Belirsiz sayfa eşleşmesini denetçi çözer."""
+    rozet = re.compile(r"\b(?:sınavda\s+soruldu|çıkmış\s+soru)\b", re.I)
+    etiket = {i for i, t in enumerate(metinler, 1) if rozet.search(t)}
+    # Önceki cümle de dahil, yıldız bazen bilginin ardından gelen uyarıdadır.
+    adaylar = [{eslemeler[pi][q]["s"] for q in range(max(0, ci - 1), ci + 1)}
+               for pi, p in enumerate(paragraflar) for ci, ck in enumerate(p["cikmis"]) if ck]
+    if etiket and not adaylar:
+        return ["[sinav_etiketi] Doğrulanmış ★ yok, sınav etiketini kaldır."], []
+    if adaylar and not etiket:
+        return ["[sinav_etiketi] ★ bilgisinin yanına Sınavda soruldu etiketini koy."], []
+    beklenen = set().union(*adaylar)
+    fark = (etiket - beklenen).union(*(a for a in adaylar if not a & etiket))
+    return [], ([f"[sinav_etiketi] ★ ve etiket sayfalarını karşılaştır: {sorted(fark)}"] if fark else [])
+
 
 def _tablet(doc, govde):
     dikey, yogun = [], []
@@ -354,6 +387,13 @@ def kapi(k: str) -> int:
     C = [p["cumleler"] for p in P]
     ic = icerikli_cumleler(k, C)
     c_out, _, say, bos = esle(pdf, C, ic)
+    hatalar, uyarilar = _sinav_etiketi(govde, P, c_out)
+    hata.extend(hatalar)
+    uyari.extend(uyarilar)
+    harita = [{"paragraf": pi + 1, "orijinal": p["sayfa"],
+               "modern": sorted({isr["s"] for isr in c_out[pi]})}
+              for pi, p in enumerate(P)]
+    (A / "sayfa_haritasi.json").write_text(json.dumps(harita, ensure_ascii=False), encoding="utf-8")
     t_oran = 1 - len(bos) / max(1, len(ic))
     R["icerikli_cumle"] = len(ic)
     R["takip_oran"], R["isaret"] = round(t_oran, 3), say
@@ -422,6 +462,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "3. Tablo hücresi doğru satır/sütunda mı; şema oku doğru yönde mi; vaka kutusunda cevap sorudan sonra mı.",
          "4. Her görsel yakındaki hangi ifadeyi açıklıyor? Bağ, organ, taraf, yön ve etiketleri doğrula. Slayt kopyası, metin dökümü veya ilgisiz süs varsa KALIR.",
          "5. Okunurluk: taşan/üst üste binen yazı, boş kalan sayfa, tablette okunmayan çizim, görsel yerine uzun metin veya gereksiz formül.",
+         "6. Kartın koşulu kaynak ve sesle aynı mı? İzlem uyarısı kesin yasağa çevrilmiş mi? Her sınav rozeti aynı ayrımı ölçen ★ ile desteklenmeli. Olgu yanıtı ipucundan sonra gelmeli. Grafiklerde ölçek ve birimi doğrula.",
          "", "## Kapının uyarıları (HATA değil; karar senin)"]
     L += [f"- {u}" for u in R.get("uyari") or []] or ["(yok)"]
     f.write_text("\n".join(L) + "\n", encoding="utf-8")

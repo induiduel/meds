@@ -22,6 +22,7 @@ Tam hat komutu (AGENTS 22) K7'yi de kapsar; yalnız tek adım istendiyse canlıy
 (`dagit.sh --sessiz`) kullanıcı söylemeden yapılmaz.
 
 ## 2. Kalite
+K1’de her paragrafı bir klinik ilişki etrafında kur. K5b’de onaylı sırayı ASTRA bileşenlerine aktar. `hazirla` yerel baskı stilini ve fontları `alt_pdf/astra-stil/` içine koyar. Tasarım arşivi ve örneklerdeki tıbbi metin üretim girdisi değildir.
 Yazım kurallarının kısa kopyası `docs/KLINIK_YAZAR.md`'dedir; onu alt ajan okur, ana oturum okumaz. Kapının `[akis] UYARI` satırı HATA
 değildir: rapora yazılır, onun için ek yazım turu açılmaz.
 Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim.

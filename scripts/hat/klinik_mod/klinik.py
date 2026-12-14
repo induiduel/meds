@@ -768,8 +768,8 @@ def _denetim_girdi(k: str, d: dict, rapor: dict) -> None:
          "tanı/tedavi adımı) yalnız kaynaktan gelir. Açıklama malzemesi (terimin gündelik anlamı, bir-iki cümlelik temel ön bilgi, benzetme, vaka öyküsü, "
          "mantık bağı) SERBESTTİR; onu yalnız yanlışsa, kaynakla çelişiyorsa ya da sınanabilir yeni iddia taşıyorsa yaz. Birleşik tablo başlığı yanlış satıra yüklenmiş mi?",
          "3. **Anlaşılırlık.** Tıp öğrencisi için kopuk konu geçişi, gereksiz kimyasal yapı veya sayı dökümü, tanımsız terim, açılmamış kısaltma, atlanan mantık adımı.",
-         "4. **Vaka ve çıkmış.** Vaka kaynaktaki bilgiden mi kurulmuş, cevap tek ve doğru mu, ipucu cevabı söylemiyor mu; çıkmış paragrafı bilgiyi öğretiyor mu.",
-         "5. **Öğreticilik.** Yalnız en kötü ≤5 yer: kopuk madde dizisi, eksik ilaç zinciri/ayırt paragrafı, C'deki yazar kuşkuları.",
+         "4. **Vaka ve çıkmış.** Vaka kaynaktaki bilgiden mi kurulmuş, cevap tek ve doğru mu, ipucu cevabı söylemiyor mu; çıkmış paragrafı ölçülen ayrımı ve gerekçesini öğretiyor mu? ★ bilgisi doğru sayfada mı?",
+         "5. **Öğreticilik.** Yalnız en kötü ≤5 yer: kopuk geçiş, görsel olmadan anlaşılmayan ilişki, eksik karar gerekçesi, izlem ile yasağın karıştırılması, C'deki yazar kuşkuları.",
          "Her bulgu kanıtlı: kimlik + sorunlu söz + kaynaktaki karşılığı. Biçim, imla, sayım kapıdan geçti; yeniden bakma.", ""]
     ks = rapor.get("kapsam_satir") or []
     L.append(f"## A. Kapsam adayları ({len(ks)}) — betik bu kaynak satırlarının sözcüklerini derste bulamadı")

@@ -32,6 +32,17 @@ Yazar bu sınırların içinde **özgürdür**: sıra içi kurgu, örnek, benzet
 - Kaynağın kesinlik derecesini koru. Birlikte görülmeyi nedene, riski yasağa, sık kullanımı ilk seçime dönüştürme.
   Bağ açık değilse iki olguyu ayrı anlat. Sayı, birim, yön, olumsuzluk, hasta grubu ve istisnayı birlikte koru.
 
+## Anlatımdan görsele
+
+Önce öğrencinin cevaplayacağı soruyu belirle. Her paragrafı tek bir düşünce etrafında kur. İhtiyaca göre seç, hepsini uygulama. Kart adlarını, renkleri, sütunları veya resmin yerini seslendirme. Dinleyen gözünü kapattığında da akışı izleyebilsin.
+
+- **Mekanizma ve görsel:** önce yapının normal işini söyle. Değişen basamağı adıyla işaret et, sonucu açıkla. Görselde ayırt ettiren biçimi veya yönü tarif et. Süreç sırasını ve nedenselliği karıştırma.
+- **Tablo ve grafik:** karşılaştırma eksenini belirt. Aynı koşuldaki iki örneğin farkını, kararı değiştiren istisnayı ve sonucunu anlat. Satırları sayma. Farklı birimleri eşitlemeden büyüklük karşılaştırma.
+- **Dikkat ve verilmemesi gereken durumlar:** kimde, hangi koşulda, hangi risk var? Kaynak destekliyorsa neyin izleneceğini veya neden kaçınılacağını söyle. Olası yan etki, dikkat, izlem ve kesin kontrendikasyonu ayrı tut. İlaç, grup ve koşulu aynı cümlede koru.
+- **Olgu ve klinik karar:** kısa öyküden sonra öğrenciyi seçimle karşılaştır. İpucu cevabı vermesin. Belirleyici bulgudan karara git, en yakın seçeneğin neden uymadığını açıkla. Yeni tetkik, doz veya alternatif uydurma.
+- **Çıkmış ve tuzak:** ilgili çıkmışın ölçtüğü ayrımı öğret. Önce düşündüren kısa bir soru, sonra yanıtın dayanağı ve karıştırılan nokta. Doğrulanmamış bilgiye sınav geçmişi yükleme.
+- **Geçiş:** sonucu sonraki sorunun dayanağı yap. “Etki yerini ayırdık. Aynı iki ilacı birlikte gördüğünde oranı hangi sırayla okuyacaksın?” gibi doğal geç. Bu örneği kalıp olarak yineleme.
+
 ## 2. Yasak olan / gerekmeyen (token ve hata kaynağı)
 Canlı çizim (lazer/panel), çapa, ara soru sayfası, örnek soru dosyası, çözücü, önem listesi, Öğren destesi, ayrı değerlendirme turu YOK
 (yalnız kullanıcı açıkça isterse; istenmediyse raporda "atlandı — klinik mod"). Alternatif PDF'in özgün çizimleri bu yasağın dışındadır (`docs/ALT_PDF.md` §4).
