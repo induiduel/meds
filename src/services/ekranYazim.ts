@@ -252,6 +252,7 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
     [/\(NO\), NO,/gu, () => "(NO)"],
     [/GLP-bir(?![\p{L}\d])/gu, () => "GLP-1"],
     [/\bB30,2\b/gu, () => "B30.2"],
+    [/(P450 sisteminin )bir A2\b/gu, (_m: string, prefix: string) => prefix + "1A2"],
     [/\bPKN (bir|1|2)\b/gu, (_, n: string) => n === "2" ? "PKN2" : "PKN1"],
     [/\bTNFRSF (?:bir|1) A\b/gu, () => "TNFRSF1A"],
     [/\bIL-bir(?![\p{L}\d])/gu, () => "IL-1"],

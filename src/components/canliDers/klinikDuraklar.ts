@@ -2,6 +2,15 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-klinik': [
+    ['Bu benzerlik sayesinde dihidropteroat', ['Sülfonamid PABA’ya benzer', 'Dihidropteroat sentetaz için yarışır', 'Folat üretimi aksar']],
+    ['Dihidrofolat redüktaz enzimi, dihidrofolik', ['Trimetoprim redüktazı baskılar', 'Tetrahidrofolat azalır', 'Timidin, pürin ve metiyonin üretimi aksar']],
+    ['ilk basamakta dihidropteroat sentetazı', ['Sülfametoksazol sentetazı baskılar', 'Trimetoprim redüktazı baskılar', 'Folat yolunda ardışık engelleme']],
+    ['Bu işlemde DNA giraz', ['DNA giraz ve topoizomeraz IV baskılanır', 'DNA kopyalanması bozulur']],
+    ['vurguladığı postantibiyotik etkiyi', ['İlaç düzeyi MİK altına iner', 'Üreme baskısı sürer', 'Postantibiyotik etki']],
+    ['varfarinin metabolizmasını yavaşlatır', ['Varfarin metabolizması yavaşlar', 'Kandaki düzey artar', 'Protrombin zamanı izlenir']],
+    ['Kalpte florokinolonlar', ['Potasyum kanalları kapanabilir', 'QT uzayabilir', 'Aritmi riski artabilir']],
+  ],
   'k3-04-ailesel-akdeniz-atesi-klinik': [
     ['Pirin inflamazomunun normalde', ['Aktif RhoA', 'PKN1 ve PKN2 etkinleşir', 'Pirin fosforillenir', '14-3-3 bağlanır', 'İnflamazom baskılanır']],
     ['etkisizleştiğinde pirinin', ['Pirin fosfat kaybeder', 'ASC ve kaspaz 1 etkinleşir', 'IL-1β ve IL-18 salınır', 'İltihap yanıtı']],
