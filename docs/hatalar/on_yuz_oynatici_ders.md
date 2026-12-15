@@ -307,3 +307,9 @@
 - **Kök neden** — Ayrıntılı içerik pilot dersle sınırlıydı. Diğer derslerde komşular sıralanıyor ve ilk hasta ifadesi örnek seçiliyordu.
 - **Çözüm** — Seçili cümleyi koru. Tam sürüm, bölüm, seçili terim ve paragraf odağıyla temel bilgiyi, süreci ve sonucu açıkla. Sözlük ve bağlamı ayrı göster.
 - **Kural** — Başlık kapsamını ve kısa devam cümlelerini denetle. İlgisiz terim, dersler arası sızıntı, ses dönüşü ve mobil taşma testlerini uygula.
+
+### H868 · Aynı başlıktaki cümlelerde tekrarlanan açıklama
+- **Belirti** — Seçim değişince alıntı değişiyor, açıklama aynı kalabiliyordu.
+- **Kök neden** — Konu ve paragraf seçicisi farklı yargıları aynı bilgiye bağlıyordu.
+- **Çözüm** — Önce sürüm, paragraf ve tam cümleyle özel notu getir. Eksikliği belirt, terim ve konu desteğini ayır. İlk kapsam iki derste 23 cümle.
+- **Önleme** — Aynı paragraftaki farklı yargıları ve değişen metni ayrı test et. Başlık sayısını cümle kapsamı olarak raporlama.

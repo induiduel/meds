@@ -2,6 +2,8 @@
 
 ## Anlamadım paneli (H867)
 
+Her anlatım cümlesi için `astraCumle.ts` içinde sürüm, paragraf ve tam ifadeye bağlı bir soru, sade anlam ve gerekçe yaz. Zamirlerin karşılığını açıkla. Aynı paragrafta iki ayrı yargının kendi açıklamasını aldığını doğrula. Konu özeti ve terim eşleşmelerini ayrı tut. Eksik cümle sayısını bildir (H868).
+
 Her yeni sesli ders için `astraKlinik.ts` içinde tam sürüm ve bölüm başlığıyla açıklama hazırla. Seçili cümlede öğrencinin takılacağı noktayı soru olarak adlandır. Temel kavramı, ara basamağı ve sonucu kaynakla açıkla. Bir bölümde farklı konular varsa cümleye özgü terimler ve kısa devamlar için paragraf odağı ekle. Komşu cümleyi açıklama, hasta sözcüğünü vaka kanıtı sayma. Denetçi eşleşmeleri, kaynak koşullarını ve öğreticiliği inceler. Ekran yazımından sonra her bölümün açıklamasını ve `npx tsx --test scripts/kapilar/astra.test.mts` sonucunu kontrol et.
 
 ## Sesli derste etkileşim kontrolü (H866)

@@ -126,3 +126,26 @@ test('Kısaltma sınırları ve soru bağlamı korunur',()=>{
   assert.deepEqual(odakBaglami(p[0],p).sonra,[p[1]]);
   assert.equal(kaynakBaglari(p[1],[...p,satir('Emilim sonucunda oluşur.',3)]).length,0);
 });
+
+import {cumleNotu,cumleIfadeleri} from '../../src/components/canliDers/astraCumle';
+test('Aynı paragrafta kaynak ile geri emilim ayrı açıklanır, değişen metne eski not taşınmaz',()=>{
+  const k='k3-18-dislipidemide-kullanilan-ilaclar-klinik';
+  const ilk={...rows[0],i:141,metin:'Bir kısmı yediklerimizle gelir.'};
+  const son={...ilk,c:5,metin:'Bir kısmı da safrayla bağırsağa atılır ve buradan geri emilebilir.'};
+  assert.match(cumleNotu(k,ilk)!.anlam,/besinlerden/);
+  assert.match(cumleNotu(k,son)!.neden,/dışkıyla/);
+  assert.equal(cumleNotu(k,{...ilk,metin:'Bir kısmı değişti.'}),undefined);
+  assert.equal(cumleNotu(key,ilk),undefined);
+  assert.equal(cumleNotu(k,{...ilk,i:142}),undefined);
+});
+test('Cümledeki terimler komşudan alınmaz ve birleşik terim önceliklidir',()=>{
+  assert.deepEqual(cumleIfadeleri({...rows[0],metin:'LDL reseptörleri artar.'}).map(x=>x[0]),['LDL reseptörü']);
+  assert.deepEqual(cumleIfadeleri({...rows[1],metin:'Geri emilim azalır.'}).map(x=>x[0]),['Geri emilim']);
+});
+import {ilgiliAdim} from '../../src/components/canliDers/astraCumle';
+test('Tek ortak kelime veya eşit puan belirli bir adımı öne çıkarmaz',()=>{
+ const s={...rows[0],metin:'Karaciğerde LDL reseptörleri artar.'};
+ assert.equal(ilgiliAdim(s,['LDL azalır.']),undefined);
+ assert.equal(ilgiliAdim(s,['LDL reseptörleri','Karaciğerde LDL']),undefined);
+ assert.equal(ilgiliAdim(s,['LDL reseptörleri','LDL']), 'LDL reseptörleri');
+});

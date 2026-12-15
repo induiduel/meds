@@ -1,7 +1,8 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { aciklamalar } from './astraAciklama';
 import { type Satir } from './astraModel';
-import { klinikAciklama } from './astraKlinik';
+import { cumleNotu, cumleIfadeleri, ilgiliAdim } from './astraCumle';
+import { klinikAciklama, klinikNotlar } from './astraKlinik';
 import { odakBaglami, terimVar, kaynakBaglari } from './astraOdak';
 import { duraklar } from './klinikAkis';
 import type { CdDetay } from './canliDersStore';
@@ -48,15 +49,19 @@ export function AstraAnlat({ detay, satir, rows, mekanizma }: Props) {
 }
 
 function KaynakAnlat({ detay, satir, rows, mekanizma }: Props) {
+  const ozel = cumleNotu(detay.key,satir);
   const not = klinikAciklama(detay.key, satir, rows);
+  const ilgili = !ozel && not ? ilgiliAdim(satir,not.adimlar) : undefined;
   const akis = duraklar(detay).get(satir.i)?.adimlar;
   const { once, sonra, soru } = odakBaglami(satir, rows);
-  const baglar = soru || not ? [] : kaynakBaglari(satir, rows);
+  const baglar = soru || ozel ? [] : kaynakBaglari(satir, rows);
   const es = detay.pdf?.paragraflar[satir.i];
   const katman = useMemo(() => cdTerimKatmani(detay.terim, detay.kisaltma), [detay.terim, detay.kisaltma]);
   const terimler = katman?.[String(es?.dosya ?? 0)]?.[String(satir.sayfa)]?.t ?? [];
   const anlamlar = terimler.filter(t => t.t && (t.a || t.acilim) && terimVar(satir.ara, t.t))
     .sort((a,b) => b.t.length - a.t.length).slice(0,3);
+  const ifadeler = !ozel && klinikNotlar[detay.key] ? cumleIfadeleri(satir)
+    .filter(([ad])=>!anlamlar.some(t=>terimVar(t.t.toLocaleLowerCase('tr'),ad))) : [];
   const baglam = <div className="as-kaynak">
     {once.length > 0 && <p>{once.map(x=>x.metin).join(' ')}</p>}
     <mark>{satir.metin}</mark>
@@ -64,15 +69,21 @@ function KaynakAnlat({ detay, satir, rows, mekanizma }: Props) {
   </div>;
   return <section className="as-anlat" aria-label="Cümle ve konu açıklaması">
     <blockquote className="as-odak">{satir.metin}</blockquote>
-    {soru && sonra.length > 0 && <div className="as-yanit"><h4>Derste verilen yanıt</h4>
+    {ozel && <div className="as-cumle"><h3>{ozel.soru}</h3>
+      <p>{ozel.anlam}</p><p>{ozel.neden}</p></div>}
+    {!ozel && not && <p className="as-eksik">Bu cümle için henüz özel bir açıklama yok.</p>}
+    {ilgili && <div className="as-yanit"><h4>Konu notundaki ilgili adım</h4><p>{ilgili}</p></div>}
+    {ifadeler.length > 0 && <><h4>Cümledeki ifadeler</h4><dl className="as-tanim">
+      {ifadeler.map(([ad,anlam])=><div key={ad}><dt>{ad}</dt><dd>{anlam}</dd></div>)}</dl></>}
+    {!ozel && soru && sonra.length > 0 && <div className="as-yanit"><h4>Derste verilen yanıt</h4>
       <p>{sonra.map(x=>x.metin).join(' ')}</p></div>}
     {anlamlar.length > 0 && <dl className="as-tanim">{anlamlar.map(t =>
       <div key={t.t}><dt>{t.t}</dt><dd>{[t.acilim,t.a].filter((x,i,a)=>x && a.indexOf(x)===i).join(' · ')}</dd></div>)}</dl>}
     {baglar.map(([ad, x]) => <div className="as-yanit" key={ad}><h4>{ad}</h4><p>{x.metin}</p></div>)}
-    {not && <>
-      <h3>{not.soru}</h3>
+    {not && <details key={satir.i+'.'+satir.c} className="as-baglam" open={!ozel && !ilgili && !ifadeler.length && !anlamlar.length && !baglar.length && !soru}>
+      <summary>Konu özeti · {not.soru}</summary>
       <ol>{not.adimlar.map((x,i)=><li key={i}>{x}</li>)}</ol>
-    </>}
+    </details>}
     {!!akis?.length && <div className="as-ornek">
       <h4>Bu paragraftaki mekanizma</h4>
       <p>{akis.join(' → ')}</p>
