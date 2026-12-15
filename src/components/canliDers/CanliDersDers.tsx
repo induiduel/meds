@@ -33,7 +33,7 @@ import { GunlukDiyalog } from './CanliDersView';
 import { CdBolumCekmece, CdBolumDugme, CdBolumRay } from './CdBolumGezgin';
 import { CdCikmisChip, cikmisSayfada } from './CdCikmisChip';
 import { CdOrnekChip, CdOrnekPencereKok, ornekParcaSonunda, useOrnekSorular } from './CdOrnekChip';
-import { CdHocaAraDugme, CdHocaAraKok } from './CdHocaAra';
+import { CdHocaAraDugme } from './CdHocaAra';
 import { CdAraResimDugme, CdAraResimKok } from './CdAraResim';
 import { CdDersAnalizDugme } from './CdDersAnaliz';
 import { useCdTur } from './useCdTur';
@@ -2214,7 +2214,6 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
   return (
     <div className={`cd-bolme cd-pdf-bolme${!sabitAraclar && barGizli ? ' is-bar-gizli' : ''}${sayfaKip && zoom <= 1 ? ' is-sayfa-kip' : ''}`}>
       <CdOrnekPencereKok />
-      <CdHocaAraKok dersKey={detay.key} />
       {!sabitAraclar && <button type="button" className="cd-ib cd-bar-tgl is-ac" onClick={barDegis} aria-label="PDF araç çubuğunu göster" title="Araç çubuğunu göster"><ChevronDown /></button>}
       <div className="cd-pdf-bar">
         {!sabitAraclar && <button type="button" className="cd-ib cd-bar-tgl is-gizle" onClick={barDegis} aria-label="PDF araç çubuğunu gizle" title="Araç çubuğunu gizle"><ChevronUp /></button>}

@@ -1,6 +1,6 @@
 # Aşama kuralları — yayin
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 63 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 64 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H6 — Birleştirici ders/dosya siliyor
 - **Kural:** birleştirici yalnız ekler/günceller; reddedilen ders eski hâliyle kalır.
@@ -260,4 +260,8 @@
 - H813 — Saat başı ses aktarımı Oracle'daki yeni sesi silip en eski yerel sesi yerine koyuyordu (2026-12-10) — betik denetler: `dagit.sh`
 ### H877 — Birleştirilmiş soruların eski ses kayıtları
 - **Kural** — Gizli içeriği sunma. Klinik etkileşim kontrolünde eski kimlikleri, seçenekleri ve doğru yanıtı doğrula. Gerçek sesle bekleme ve geçme davranışlarını sına.
+
+
+### H879 — Yayından önce ses varsayılanının değişmesi
+- **Kural** — Yeni ders için commit ve push sonrası önce klinik yayını yap, ardından genel dağıtım ve canlı takip kontrolünü tamamla. Oynatıcı değişikliği önkoşulsa kod dağıtımını ses üretiminden önce bitir.
 

@@ -355,3 +355,15 @@
 - **Kök neden** — Ses işareti kopya kimliğini koruyor, tek soru servisi yalnız görünür ana kimliği arıyordu.
 - **Çözüm** — Doğrudan kayıt yoksa onaylı birleştirme grubunun yayındaki üyesini bul. İstek kimliğini koru, kaynak kimliğini ayrıca döndür.
 - **Kural** — Gizli içeriği sunma. Klinik etkileşim kontrolünde eski kimlikleri, seçenekleri ve doğru yanıtı doğrula. Gerçek sesle bekleme ve geçme davranışlarını sına.
+
+## H878 — Eski soru duraklarının görünüm bağımlılığı
+- **Belirti** — K3-09/10/11/15 sesli soruları PDF bölmesi yoksa açılmıyor, açıldığında otomatik çözüm başlayabiliyordu.
+- **Kök neden** — Dinleyici PDF bileşenine bağlıydı. Beş saniyelik sayaç elle açılan çözüm tercihini ders içinde de kullanıyordu.
+- **Çözüm** — Dinleyiciyi ders kökünde tek kez çalıştır. V2 soru planı varsa eski otomatik akışı kapat. Ders içi otomatik durakta yanıtı veya açık geçişi bekle, oynat tuşuyla kilidi kaldırma.
+- **Kural** — PDF bileşeni olmadan da gerçek sesle test et. Aynı soruyu iki kaynaktan açma.
+
+## H879 — Yayından önce ses varsayılanının değişmesi
+- **Belirti** — K3-03 yerel takip kontrolünden sonra yayın kapısı eski sesi seçti ve durdu.
+- **Kök neden** — Kod dağıtımındaki Oracle kayıt eşitlemesi yeni ses yayımlanmadan önce eski varyantı ilk sıraya aldı.
+- **Çözüm** — Kayıt yedeği alındı, zamanlarla eşleşen yeni varyant başa taşındı ve dersin canlı API kontrolü geçti.
+- **Kural** — Yeni ders için commit ve push sonrası önce klinik yayını yap, ardından genel dağıtım ve canlı takip kontrolünü tamamla. Oynatıcı değişikliği önkoşulsa kod dağıtımını ses üretiminden önce bitir.

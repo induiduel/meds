@@ -1,7 +1,7 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {cdAbone, cdAralik, cdAtla, cdDurum, cdDuraklat, cdToggle, type CdDetay} from './canliDersStore';
 import {cdCikmisAc, CdCikmisPencereKok, cikmisAcik, useTekSoru} from './CdCikmisChip';
-import {otoAcik, useHocaAraTercih} from './CdHocaAra';
+import {CdHocaAraKok, otoAcik, useHocaAra, useHocaAraTercih} from './CdHocaAra';
 import {duraklar, soruPlani} from './klinikAkis';
 import {dersSoruKaydet} from '../../services/calismaTakip';
 import './klinikAkis.css';
@@ -9,7 +9,9 @@ import './klinikAkis.css';
 type Bekleme={key:string; ids:string[]; bas:number; sira:number};
 export function KlinikSoruTercihi({detay}:{detay:CdDetay}){
   const {oto,setOto}=useHocaAraTercih();
-  if(!soruPlani(detay).size) return null;
+  const planli=soruPlani(detay).size>0;
+  const eski=useHocaAra(planli?null:detay.key);
+  if(!planli && !eski) return null;
   return <button type="button" aria-pressed={oto} title={oto?'Soru gelince dur ve yanıtı bekle':'Soruları geç ve anlatımı sürdür'}
     onClick={()=>setOto(!oto)}>{oto?'Soruları çöz':'Soruları geç'}</button>;
 }
@@ -101,7 +103,7 @@ export function CdKlinikKok({detay}: {detay:CdDetay}) {
     cdAtla(b.bas);
     if(!cdDurum().playing) cdToggle();
   }
-  return <><CdCikmisPencereKok key={detay.key} />
+  return <><CdHocaAraKok key={"ara-"+detay.key} dersKey={detay.key} otomatik={!soruPlani(detay).size} /><CdCikmisPencereKok key={detay.key} />
     {bekle && bekle.key===detay.key && <SoruMolasi key={bekle.ids[bekle.sira]} b={bekle} ilerle={ilerle}/>}
   </>;
 }

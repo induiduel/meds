@@ -658,3 +658,5 @@
 - **H875** · Kısaltma → hatalar/on_yuz_oynatici_ders.md
 - **H876** · Soru → hatalar/on_yuz_oynatici_ders.md
 - **H877** · Eski soru kimliği → hatalar/on_yuz_oynatici_ders.md
+- **H878** · Sesli soru → hatalar/on_yuz_oynatici_ders.md
+- **H879** · Ses sırası → hatalar/on_yuz_oynatici_ders.md

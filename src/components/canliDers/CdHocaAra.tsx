@@ -195,7 +195,7 @@ function sesCal(url: string | null, okumaSn: number, onT: (t: number) => void, o
 const okumaSn = (m: string) => Math.max(2, (m.match(/\S+/g) || []).length * 0.42);
 
 /** Ders ekranında bir kez bulunur: tetikleyici (slayt bitti → soru sayfası) + açık sayfa */
-export function CdHocaAraKok({ dersKey }: { dersKey: string }) {
+export function CdHocaAraKok({ dersKey, otomatik=true }: { dersKey: string; otomatik?: boolean }) {
   const veri = useHocaAra(dersKey);
   const a = useSyncExternalStore(abone, () => acik);
   const gosterilen = useRef(new Set<number>());
@@ -204,12 +204,11 @@ export function CdHocaAraKok({ dersKey }: { dersKey: string }) {
   useEffect(() => {
     if (!veri) return;
     let onceki = cdDurum().aktif;
-    let caliyordu = cdDurum().playing;
     const birak = cdAbone(() => {
       const s = cdDurum();
-      // Sayfa açıkken ders sesi yeniden başlatılırsa ara ses susar ve sayfa kalkar (iki ses üst üste çalmaz)
-      if (s.playing && !caliyordu && acik) { sesDur(); ayarla(null); }
-      caliyordu = s.playing;
+      if (s.key !== dersKey) return;
+      if (acik && s.playing) { cdDuraklat(); return; }
+      if (!otomatik) return;
       if (s.aktif === onceki) return;
       const bitti = onceki;
       onceki = s.aktif;
@@ -220,7 +219,7 @@ export function CdHocaAraKok({ dersKey }: { dersKey: string }) {
       ac(veri, liste, false, s.aktif);
     });
     return () => { birak(); };
-  }, [veri]);
+  }, [veri, dersKey, otomatik]);
   if (!a) return null;
   const kapat = () => {
     sesDur();
@@ -261,8 +260,8 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
   const [kalan, setKalan] = useState(BEKLE_SN);
   const [durdu, setDurdu] = useState(false);
   const { oto, setOto, coz: otoCoz, setCoz: setOtoCoz } = useHocaAraTercih();
-  const otoCozRef = useRef(otoCoz);
-  otoCozRef.current = otoCoz;
+  const otoCozRef = useRef(false);
+  otoCozRef.current = hepsi && otoCoz;
   const akis = useRef(0);
   const { brans, ders, ortak } = veri;
 
@@ -428,8 +427,8 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
           </div>
           {evre === 'dusun' && (
             <p className="ha-dusun">
-              {otoCoz ? <>Düşün: {kalan} sn sonra çözüyorum · </> : <>Şıkkını seç ya da · </>}
-              <button type="button" onClick={hemenCoz}>{otoCoz ? 'Hemen çöz' : 'Çözümü göster'}</button>
+              {hepsi && otoCoz ? <>Düşün: {kalan} sn sonra çözüyorum · </> : <>Şıkkını seç ya da · </>}
+              <button type="button" onClick={hemenCoz}>{hepsi && otoCoz ? 'Hemen çöz' : 'Çözümü göster'}</button>
             </p>
           )}
           {(evre === 'anlat' || evre === 'bitti') && q.anlatim && (
@@ -446,10 +445,10 @@ function AraSayfa({ a, onKapat }: { a: NonNullable<Acik>; onKapat: () => void })
               Derste kendiliğinden göster
             </label>
           )}
-          <label className="ha-oto">
+          {hepsi && <label className="ha-oto">
             <input type="checkbox" checked={otoCoz} onChange={(e) => otoCozDegis(e.target.checked)} />
             Otomatik çöz
-          </label>
+          </label>}
           <span className="ha-bosluk" />
           {cozuldu && sira < liste.length - 1 && <button type="button" className="ha-btn is-soft" onClick={() => git(sira + 1)}>Sonraki soru</button>}
           <button type="button" className="ha-btn" onClick={onKapat}><Play aria-hidden /> {hepsi ? 'Kapat' : 'Derse dön'}</button>
