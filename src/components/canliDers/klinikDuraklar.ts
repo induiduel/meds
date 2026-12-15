@@ -2,6 +2,15 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-09-peptik-ulser-klinik': [
+    ['Savunma yüzeyde mukus', ['Mukus yüzeyi örter', 'Bikarbonat asidin etkisini azaltır', 'Mukoza korunur']],
+    ['Mide epitelinin üzerini', ['Bakterinin çevresinde pH yükselir', 'Müsin jeli çözülür', 'Bakteri epitele yaklaşır']],
+    ['Yerel hasarı bu gruptan', ['Aspirin yüzeye temas eder', 'Mide çukurlarının çevresinde erken hasar görülür']],
+    ['Sistemik hasarı anlamak', ['Siklooksijenaz baskılanır', 'Prostaglandin üretimi azalır', 'Mukoza savunması zayıflar']],
+    ['Biyopsi örneğinde üreaz', ['Biyopsi örneği alınır', 'Bakterinin üreaz etkinliği araştırılır']],
+    ['Asit salgısını en güçlü', ['Proton pompası baskılanır', 'Asit salgısı azalır']],
+    ['Darlığın nedeni ödem', ['Ödem, iltihap veya fibrozis', 'Mide çıkışı daralır', 'Bağırsağa geçiş zorlaşır']],
+  ],
   'k3-06-antihelmintik-ilaclar-klinik': [
     ['Glikolizde hücre glikozu', ['Glikoliz baskılanır', 'Glikozdan enerji üretimi zorlaşır']],
     ['Dışkıyla çevreye yayılan yumurtalar', ['Yumurtalar dışkıyla yayılır', 'Kirli eller veya besinler', 'Ağızdan alınma']],
