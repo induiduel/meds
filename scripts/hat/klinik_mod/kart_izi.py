@@ -20,12 +20,17 @@ window.addEventListener("load", () => {
       (x.localName==="img" ? x.naturalWidth>0 && x.alt.trim() :
        x.getAttribute("aria-label").trim() && x.querySelector("path,circle,rect,polygon,ellipse,line,polyline"));
   };
-  document.querySelectorAll("[data-iz]").forEach((el,i)=>{
+  document.querySelectorAll("[data-iz],[data-spot]").forEach((el,i)=>{
     const a=document.createElement("a");
     const rol=el.getAttribute("data-karakter")||"";
     const resim=Array.from(el.querySelectorAll('svg[aria-label],img[alt]')).some(gorunur);
     const sayfa=el.closest("section.sayfa");
     const sorun=[];
+    const spot=el.hasAttribute('data-spot');
+    if(spot && (!sayfa?.classList.contains('spot-ozet') || el.hasAttribute('data-iz') ||
+        !el.matches('article') || el.querySelector('u[data-cikmis]') ||
+        sayfa.scrollHeight>sayfa.clientHeight+2 || sayfa.scrollWidth>sayfa.clientWidth+2))
+      sorun.push("Spot ayrı özet sayfasında taşmadan, ses veya soru bağı olmadan yer almalı");
     if(rol && sayfa){
       const img=el.querySelector("img[alt]");
       if(!img || !gorunur(img) || Math.min(img.naturalWidth,img.naturalHeight)<256 ||
@@ -47,7 +52,7 @@ window.addEventListener("load", () => {
     });
     const cizgi=Array.from(el.querySelectorAll("u[data-cikmis]"),u=>
       [u.dataset.cikmis,u.innerText.trim(),getComputedStyle(u).textDecorationLine.includes("underline")]);
-    const veri=[i,el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim,cizgi,sorun];
+    const veri=[i,spot?"spot:"+el.dataset.spot:el.dataset.iz,el.hasAttribute('data-bilgi'),rol,!!resim,cizgi,sorun];
     a.href="https://medsor.invalid/kart/"+encodeURIComponent(JSON.stringify(veri));
     if(getComputedStyle(el).position==='static') el.style.position="relative";
     a.style.cssText="position:absolute;inset:0;display:block;overflow:hidden;line-height:1px;font-size:1px;color:transparent";
@@ -119,7 +124,11 @@ def gom(yol, beklenen):
                 pg.delete_link(l)
         if not kutular or len(kutular) != beklenen:
             raise ValueError(f"Baskıda {len(kutular)}/{beklenen} kart bulundu")
-        veri = json.dumps([kutular[i] for i in range(beklenen)], separators=(",", ":"))
+        satirlar = [kutular[i] for i in range(beklenen)]
+        spot = [x for x in satirlar if x[1].startswith("spot:")]
+        veri = json.dumps([x for x in satirlar if not x[1].startswith("spot:")], separators=(",", ":"))
+        if spot:
+            doc.xref_set_key(doc.pdf_catalog(), "MeDSorSpot", pymupdf.get_pdf_str(json.dumps(spot)))
         doc.xref_set_key(doc.pdf_catalog(), "MeDSorIz", pymupdf.get_pdf_str(veri))
         doc.xref_set_key(doc.pdf_catalog(), "MeDSorCizgi", pymupdf.get_pdf_str(json.dumps(altlar)))
         data = doc.tobytes(garbage=4, deflate=True)
@@ -158,6 +167,26 @@ def gorsel_kontrol(kartlar, sayfa_sayisi, resimli_sorular=()):
 def oku(doc):
     tur, veri = doc.xref_get_key(doc.pdf_catalog(), "MeDSorIz")
     return json.loads(veri) if tur == "string" else []
+
+
+def spotlar(doc):
+    tur, veri = doc.xref_get_key(doc.pdf_catalog(), "MeDSorSpot")
+    return json.loads(veri) if tur == "string" else []
+
+
+def spot_kontrol(spot, son, adet):
+    """Tekrar kartları anlatımın özgün zaman bağını değiştirmez."""
+    sayfalar = sorted({x[0] for x in spot})
+    hatalar = []
+    if not sayfalar or sayfalar != list(range(son-len(sayfalar)+1, son+1)):
+        hatalar.append("Spot bilgileri son tekrardan sonra ve ilk sorunun hemen önüne koy")
+    for s, iz, _, _, _, r in spot:
+        no = iz.removeprefix("spot:").split()
+        if not no or not all(t.isdecimal() and 1 <= int(t) <= adet for t in no):
+            hatalar.append(f"s{s} geçersiz spot kaynağı {iz}")
+        if not (0 <= r[0] < r[2] <= 1 and 0 <= r[1] < r[3] <= 1):
+            hatalar.append(f"s{s} taşan spot kartı")
+    return hatalar
 
 
 def aralik(iz, P):

@@ -83,3 +83,11 @@ Konu ve son tekrar kesintisiz tamamlanır. Ardından **Ders bitti** uyarısı g�
 - Modern PDF’de her tam soru ve onu izleyen çözüm sayfası birlikte ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
 - K6 sırasında soru kökü ve bütün seçenekler ayrı EMA kaydına okunur. Yanıt bu kayda girmez. Öğrenci seçim yapana veya geçene kadar çözüm başlamaz. Aynı paragraftaki eski sorularda sonraki sorunun ilk cümlesi önceki çözümün bitişidir.
 - Denetimde soru ve çözüm çiftlerinin sayısını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.
+
+## K3 · Sorulardan önce spot bilgiler (H889)
+
+Mevcut ve yeni Kurul 3 modern PDF’lerinde anlatım ve son tekrar bittiğinde **Spot bilgiler** bölümü başlar. Sonraki sayfa ilk çıkmış sorudur. Soru yoksa belge bu özetle tamamlanır. Kısa tekrar kartlarını tüm dersten seç. Anlatımın ortasındaki vurgular ve sesli son tekrar bu ayrı bölümün yerini tutmaz.
+
+- K5b’de ana yazar bütün parçaları birlikte değerlendirerek aynı dizinde ayrı `spot.html` yazar. Soru veya çözüm metnini çoğaltma. Kaynağın izin verdiği ölçüde tanıyı ayıran bulgu, mekanizma, kritik karar, koşul ve istisnaları birbirine bağla. Hocanın önemli saydığı bilgileri ve doğrulanmış sınav ayrımlarını öncele. Önemsiz denilen sayıları, yeni vaka veya kaynak dışı bilgi ekleme.
+- Konuları ayrı tablet sayfalarında grupla. Her sayfa `<section class="sayfa atlas spot-ozet">` ile başlar. Başlığa “Spot bilgiler” ve konuyu yaz. Her `article` üzerinde `data-spot="12 13"` gibi, bilgiyi dayandırdığın gerçek paragraf numaralarını boşlukla ayır. Tek kaynak da olabilir. Tekrarı ikinci bir ses cümlesine bağlama, `data-iz` ve tekrar eden sınav alt çizgisi ekleme.
+- Kırmızı kritik karar, sarı dikkat ve turkuaz hoca vurgusu anlamlarını korur. Her sayfaya konuyu öğreten ayrı mini görsel koy. Şemada etkeni ve sonucunu açıkça eşleştir. K5c denetçisi `karsilastir.md` içindeki spot kaynaklarını basılı kartlarla karşılaştırır. Sayfa taşması, eksik vurgu, yanlış ilişki veya koşul kaybında düzeltme gerekir.

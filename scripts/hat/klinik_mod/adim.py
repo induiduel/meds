@@ -102,6 +102,8 @@ def adim(k, tur, html=None, palet="astra"):
                   "alt_pdf/denetim_girdi.md → bağımsız denetçi"),
     }
     komutlar, sonra = asamalar[tur]
+    if tur == "tasarim" and k.startswith("k3-"):
+        sonra += " + dersin tümünden ayrı spot.html"
     basla = time.monotonic()
     gunluk = K / f"adim_{tur}.log"
     with gunluk.open("w", encoding="utf-8") as f:
@@ -140,6 +142,8 @@ def adim(k, tur, html=None, palet="astra"):
     if tur == "baski":
         r = json.loads((A / "kapi_rapor.json").read_text(encoding="utf-8"))
         ek = f" · {r['sayfa']} sayfa · {r['kart']} kart · takip %{100*r['takip_oran']:.1f}"
+        if r.get("spot_sayfalari"):
+            ek += f" · spot sayfaları {r['spot_sayfalari']}"
     if tur in ("anlatim","baski"):
         kisa = (A if tur == "baski" else K)/"yeniden_incele.md"
         if kisa.exists():

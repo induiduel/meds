@@ -421,3 +421,9 @@
 - **Kök neden** — Soru paragrafı ana ses ve PDF sırasındaydı. Yuvarlanmış süre dosya sonunu aşabiliyordu.
 - **Çözüm** — Soru çiftlerini sona taşı, EMA ile kökü ve seçenekleri ayrı oku. Öğrenci seçerse çözüm aralığını çal. Medya süresini kullan.
 - **Kural** — İki bitiş seçeneğini, çoklu soru sınırlarını ve kapanışı gerçek sesle sına.
+
+## H889 — Spot özeti ve görsel dizini
+- **Belirti** — Önemli ayrımlar dağınıktı. Görsel dizini spotları sorulardan sonra gösterdi.
+- **Kök neden** — Tekrara ayrı alan yoktu. Arşiv, soru çiftleri taşınmadan önceki HTML sırasını kullandı.
+- **Çözüm** — Kaynak numaralı spotları ayrı tut, görselleri baskı sırasıyla diz.
+- **Kural** — Özeti, hoca vurgularını, ses bağlarının tekilliğini ve ilk soru öncesi konumu denetle.

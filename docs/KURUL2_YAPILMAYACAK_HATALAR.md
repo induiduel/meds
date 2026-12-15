@@ -669,3 +669,4 @@
 - **H886** · Kısaltma → hatalar/on_yuz_oynatici_ders.md
 - **H887** · PDF izlem ve ilaç adları → hatalar/on_yuz_oynatici_ders.md
 - **H888** · Ders sonu soruları → hatalar/on_yuz_oynatici_ders.md
+- **H889** · Spot özetler ve baskı sırası → hatalar/on_yuz_oynatici_ders.md

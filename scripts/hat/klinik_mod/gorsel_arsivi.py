@@ -74,6 +74,7 @@ class Topla(HTMLParser):
         self.html, self.klasor = html, klasor.resolve()
         self.satir = [0]+[m.end() for m in re.finditer("\n",html)]
         self.sayfa, self.svg, self.yigin, self.kayit = 0, 0, [], []
+        self.sorular = set()
         self.feed(html)
         self.close()
         if self.svg:
@@ -98,8 +99,10 @@ class Topla(HTMLParser):
             return
         if tag=="section" and "sayfa" in a.get("class","").split():
             self.sayfa += 1
+            if "data-soru" in a:
+                self.sorular.update((self.sayfa,self.sayfa+1))
         if tag not in "area base br col embed hr img input link meta param source track wbr".split():
-            self.yigin.append((tag,a.get("data-iz")))
+            self.yigin.append((tag, "spot:"+a["data-spot"] if "data-spot" in a else a.get("data-iz")))
         if tag!="img":
             return
         src = a.get("src") or ""
@@ -136,7 +139,11 @@ class Topla(HTMLParser):
 
 
 def topla(kok,html,klasor,ders):
-    return [kaydet(kok,b,t,a,e,ders,s,iz) for b,t,a,e,s,iz in Topla(html,klasor).kayit]
+    # Baskıdaki DOM önce anlatım ve spotları, sonra soru-çözüm çiftlerini taşır.
+    kaynak = Topla(html,klasor)
+    sira = sorted(range(1,kaynak.sayfa+1),key=kaynak.sorular.__contains__)
+    hedef = {s:i for i,s in enumerate(sira,1)}
+    return [kaydet(kok,b,t,a,e,ders,hedef.get(s,s),iz) for b,t,a,e,s,iz in kaynak.kayit]
 
 
 def onayla(kok,klasor):

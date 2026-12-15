@@ -140,6 +140,8 @@ def hazirla(k: str) -> None:
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
         L.append("Elle tasarım. Her sayfada en az bir özgün anlamlı mini çizim. Tüm derste 2–10 karakterli sahne. Yeni konuya ara başlık, ses sırasına uygun değişken düzen. Kartlar için sayfayı tek tek yaz, betikle üretme.")
+        if k.startswith("k3-"):
+            L.append("K5b sonunda ana yazar dersin tamamından spot.html hazırlar. Bu parçaya tekrar sayfası ekleme.")
         if n<=2:
             L.append("Bu parçada tam bir özgün karakterli sahne hazırla. Görsel üretim aracına referans/ikili-2.jpeg dosyasını doğrudan ver. Karakterde SVG, siluet ve pafta kopyası yasak. article üzerinde data-karakter ve data-referans='ikili-2.jpeg', içinde img ve alt kullan. Dosya adı sahne_%02d.png." % n)
         else:
@@ -248,12 +250,17 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
         hedef = asil.with_name(f"modern-{etiket}.pdf")
     hedef.parent.mkdir(parents=True, exist_ok=True)
     kaynak = astra_v2.sayfalar(h.read_text(encoding="utf-8"))
+    if k.startswith("k3-"):
+        spot = hedef.parent / "spot.html"
+        if not spot.is_file():
+            raise ValueError("K3 için dersin önemli ayrımlarını spot.html içinde ayrı sayfalarda derle")
+        kaynak += spot.read_text(encoding="utf-8")
     if '<soru ' in kaynak:
         kaynak = SS.ac(kaynak,SS.secim(_v2(k),Y.oku(KL.kd(k)/"bilgi.json")))
     IZ.sahne_dogrula(kaynak,h.parent,REFERANS)
     if not kopya:
         gorseller = GA.topla(ARSIV,kaynak,h.parent,k)
-    n = len(re.findall(r"\sdata-iz\s*=", kaynak, re.I))
+    n = len(re.findall(r"\sdata-(?:iz|spot)\s*=", kaynak, re.I))
     if not n and (hedef.parent / "iz.gerekli").exists():
         print("Kart bağı eksik. Her anlatım bileşeninde data-iz kullan.")
         return 1
@@ -471,7 +478,23 @@ def kapi(k: str) -> int:
     R["soru_sayfalari"] = sorted(soru_sayfa)
     if soru_sayfa and sorted(soru_sayfa) != list(range(len(doc)-2*len(soru_sayfa)+1,len(doc),2)):
         hata.append("[soru] Tüm soru ve çözüm çiftleri anlatımdan sonra gelmeli")
-    tum = set(kokler(" ".join(t for i,t in enumerate(govde,1) if i not in soru_sayfa)))
+    spot = IZ.spotlar(doc)
+    ozet = {x[0] for x in spot}
+    R["spot_sayfalari"] = sorted(ozet)
+    if k.startswith("k3-") or spot:
+        son = min(soru_sayfa, default=len(doc)+1)-1
+        kusur = IZ.spot_kontrol(spot, son, len(P))
+        if not kusur:
+            for s, iz, _, _, _, r in spot:
+                pg = doc[s-1]
+                alan = pymupdf.Rect(*(v*a for v,a in zip(r, (pg.rect.width,pg.rect.height)*2)))
+                metin = set(kokler(pg.get_text(clip=alan)))
+                dayanak = " ".join(c for no in iz[5:].split() for c in P[int(no)-1]["cumleler"])
+                if len(metin & set(kokler(dayanak))) < 2:
+                    kusur.append(f"s{s} {iz} için dersle eşleşen somut bilgi eksik")
+        hata.extend("[spot] "+x for x in kusur)
+    # Özette tekrar edilen bilgiler ana anlatımın eksiklerini gizleyemez.
+    tum = set(kokler(" ".join(t for i,t in enumerate(govde,1) if i not in soru_sayfa | ozet)))
     konusma = " ".join(c for p in P for c in p["cumleler"])
     kk = set(kokler(konusma))
     # [metin_katmani] yazı gerçek metin olmalı (görsele gömülü yazı işaretlenemez, aranamaz, okunamaz)
@@ -525,11 +548,11 @@ def kapi(k: str) -> int:
         _, sorun = IZ.plan(kartlar, C, {s+1 for s in soru_sayfa})
         if (A / "iz.gerekli").exists():
             resimli = {s for s in soru_sayfa if IZ.soru_gorseli_gorunur(doc[s-1])}
-            sorun.extend(IZ.gorsel_kontrol(kartlar,doc.page_count,resimli))
+            sorun.extend(IZ.gorsel_kontrol(kartlar+spot,doc.page_count,resimli))
         if not sorun:
             R["sinav_cizgileri"], kusur = IZ.sinav_cizgileri(doc,P)
             hata.extend("[cizgi] "+x for x in kusur)
-        if set(x[0] for x in kartlar) != set(range(1,doc.page_count+1)) - soru_sayfa:
+        if set(x[0] for x in kartlar) != set(range(1,doc.page_count+1)) - soru_sayfa - ozet:
             hata.append("[kart] Her modern sayfa kendi anlatımına bağlanmalı")
         hata.extend("[kart] " + x for x in sorun[:15])
         for s, iz, bilgi, rol, resim, r in kartlar:
@@ -637,10 +660,16 @@ def _denetim_girdi(k: str, R: dict) -> None:
         P = _paragraflar(_v2(k))
         with pymupdf.open(A / "modern.pdf") as doc:
             baglar = IZ.oku(doc)
+            spotlar = IZ.spotlar(doc)
             satirlar, sayfalar = [], []
             for s, pg in enumerate(doc, 1):
                 bas = len(satirlar)
                 satirlar.append(f"## Sayfa {s} · ses")
+                for sayfa, iz, *_ in spotlar:
+                    if sayfa == s:
+                        for no in iz[5:].split():
+                            if no.isdecimal() and 1 <= int(no) <= len(P):
+                                satirlar.append(f"[Spot kaynağı {no}] " + " ".join(P[int(no)-1]["cumleler"]))
                 for sayfa, iz, bilgi, rol, _, _ in baglar:
                     if sayfa != s:
                         continue
@@ -664,6 +693,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "Arşiv açıklaması görünür ilişkiyi doğru ve tek başına anlaşılır biçimde anlatmalı. Eksik, genel veya yanıltıcıysa KALIR.",
          *[f"s{g['sayfa']} {g['iz']} · {g['aciklama']}" for g in arsiv.get("gorseller",[])],
          f"Görsel hedefi {R.get('gorsel_hedef')}. Özgün öğretici panelleri say. Dekor, tekrar, ikon sayılmaz. Önemli ilişki eksikse KALIR.",
+         *([f"Spot bilgiler s{R['spot_sayfalari']}. karsilastir.md içindeki [Spot kaynağı] satırlarıyla her kartı doğrula. Yeni bilgi veya koşul kaybı KALIR."] if R.get("spot_sayfalari") else []),
          "Spot ve hoca vurgusunu, gebelik dönemi ve yasağın kesinliğini sesle karşılaştır.",
          ("PDF sayfaları. " + odak["bilgi"] if odak else "Tam inceleme yap."),
          oku + " Başka dosya açma, PDF'i düzeltme.",
@@ -735,6 +765,7 @@ def isaret(k: str) -> int:
     with pymupdf.open(pdf) as doc:
         n = doc.page_count
     out = {"surum": SURUM, "metinHash": hashlib.sha1("\n".join(p["metin"] for p in paras).encode("utf-8")).hexdigest(),
+           "spotSayfalari": R.get("spot_sayfalari", []),
            "sayfa": n, "boyut": pdf.stat().st_size, "ad": f"{v1['baslik']} — modern ders notu.pdf",
            "paragraflar": par_out, "c": {str(paras[pi]["i"]): v for pi, v in c_out.items()}}
     tmp = hedef / f"{key}.tmp"
