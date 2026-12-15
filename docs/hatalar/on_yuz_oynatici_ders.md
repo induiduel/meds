@@ -409,3 +409,9 @@
 - **Kök neden** — Ekran sözlüğü birleşik kodların Türkçe sayı ve ek biçimlerini tanımıyordu.
 - **Çözüm** — Kodları ekleriyle dönüştür, açıklamaları ekrandaki metinle eşleştir.
 - **Kural** — Kısaltma örneklerini ve tüm cümleleri oynatıcıda doğrula.
+
+## H887 — Antifungal PDF ve cümle takibi
+- **Belirti** — İlaç adı bölündü, birleşik krem ile genel tedavi süresi karıştı. K3-04 açıklaması eşleşmedi.
+- **Kök neden** — Dar sütun, iki koşulun aynı başlık altında kısaltılması ve CYP3A4 yazımının değişmesi.
+- **Çözüm** — Sütunu genişlet, koşulları ayır, vurgu zamanını ve çizim açıklamasını doğrula. Cümle anahtarını güncelle.
+- **Kural** — Baskıyı ve yazım değişikliğinden sonra önceki derslerin cümle eşleşmelerini denetle.

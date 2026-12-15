@@ -1,6 +1,7 @@
 import k301 from './astraK301.json';
 import k302 from './astraK302.json';
 import k303 from './astraK303.json';
+import k319 from './astraK319.json';
 import k318 from './astraK318.json';
 import k315 from './astraK315.json';
 import k311 from './astraK311.json';
@@ -15,6 +16,7 @@ const cumleDersleri: Record<string,Record<number,string[][]>> = {
   'k3-01-bakteriyel-ishaller-klinik': k301,
   'k3-02-gastroenteritler-klinik': k302,
   'k3-03-gis-motilite-bozukluklari-klinik': k303,
+  'k3-19-antifungal-ilaclar-klinik': k319,
   'k3-18-dislipidemide-kullanilan-ilaclar-klinik': k318,
   'k3-15-siroz-ve-komplikasyonlari-klinik': k315,
   'k3-11-gis-kanamalari-klinik': k311,
