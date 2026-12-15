@@ -15,6 +15,7 @@ import { ekranYazimi } from '../../src/services/ekranYazim';
 const KOK = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
 const ORNEK: [string, string][] = [
+  ["PCSK dokuzu", "PCSK9'u"], ["Apo B-yüz", "Apo B-100"], ["NPC bir L1", "NPC1L1"],
   ["PaO iki altmış milimetre cıva", "PaO2 60 mmHg"], ["PaO iki altmış iki milimetre cıva", "PaO2 62 mmHg"],
   ['α bir reseptörü', 'α1 reseptörü'], ['β iki agonist', 'β2 agonist'], ['alfa iki agonist', 'α2 agonist'],
   ['M bir ve M üç', 'M1 ve M3'], ['α iki δ bir alt birimi', 'α2δ-1 alt birimi'],

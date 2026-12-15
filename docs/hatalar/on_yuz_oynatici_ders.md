@@ -403,3 +403,9 @@
 - **Kök neden** — Sayı dönüştürücü gaz adındaki ikiyi sonraki ölçümle topluyordu.
 - **Çözüm** — Gaz adını önce konum eşlemesiyle birleştir. Ardından bağımsız ölçümü yaz.
 - **Kural** — Gerçek 60 ve 62 değerlerini ayrı örneklerle koru, yeni dersin tüm cümlelerini tarayıcıda eşleştir.
+
+## H886 — Dislipidemi kısaltmaları
+- **Belirti** — B-yüz ve PCSK dokuzu ekranda seslendirme biçiminde kaldı, cümle açıklamaları eşleşmedi.
+- **Kök neden** — Ekran sözlüğü birleşik kodların Türkçe sayı ve ek biçimlerini tanımıyordu.
+- **Çözüm** — Kodları ekleriyle dönüştür, açıklamaları ekrandaki metinle eşleştir.
+- **Kural** — Kısaltma örneklerini ve tüm cümleleri oynatıcıda doğrula.

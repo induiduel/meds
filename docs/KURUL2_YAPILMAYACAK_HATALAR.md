@@ -666,3 +666,4 @@
 - **H883** · Vurgu → hatalar/on_yuz_oynatici_ders.md
 - **H884** · Eşleme → hatalar/on_yuz_oynatici_ders.md
 - **H885** · PaO2 → hatalar/on_yuz_oynatici_ders.md
+- **H886** · Kısaltma → hatalar/on_yuz_oynatici_ders.md

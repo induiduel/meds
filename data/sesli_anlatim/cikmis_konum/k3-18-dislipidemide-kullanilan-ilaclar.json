@@ -1,0 +1,52 @@
+{
+  "surum": 1,
+  "dogrulama": "Mevcut klinik dersin soru kimlikleri, yayındaki soru kökü ve yanıtı ile ders kaynak sayfaları karşılaştırıldı.",
+  "elenen": [],
+  "q": [
+    {
+      "id": "d3k2-2023-2024-k3-h15",
+      "kok": "Aşağıdaki statin grubu ilaçlardan hangisi ön ilaçtır (prodrug)?",
+      "cevap": "Lovastatin",
+      "yil": "2023-2024",
+      "s": 37,
+      "seviye": "dogrudan",
+      "kanit": "Lovastatin ve simvastatin inaktif lakton ön ilaçlardır."
+    },
+    {
+      "id": "d3-f-216",
+      "kok": "Aşağıdaki ilaçlardan hangisi yüksek dansiteli lipoprotein (YDL veya HDL) düzeyini artırmada en etkili ilaçtır?",
+      "cevap": "Niasin",
+      "yil": "2021-2022",
+      "s": 53,
+      "seviye": "dogrudan",
+      "kanit": "Niasin HDL düzeyini yükseltmede en etkili ilaçtır."
+    },
+    {
+      "id": "77971d06fcd3",
+      "kok": "Aşağıdaki ilaçlardan hangisi bağırsakta safra asitlerini bağlayarak hipolipidemik etki oluşturan ilaçtır?",
+      "cevap": "Kolestiramin",
+      "yil": "2020-2021",
+      "s": 56,
+      "seviye": "dogrudan",
+      "kanit": "Kolestiramin safra asidi bağlayan reçinelerdendir."
+    },
+    {
+      "id": "d3k2-2023-2024-k3-h24",
+      "kok": "Kolesterol ve bitki sterollerinin (fitosterol) bağırsaktan emilimini bloke eden ilaç aşağıdakilerden hangisidir?",
+      "cevap": "Ezetimib",
+      "yil": "2023-2024",
+      "s": 62,
+      "seviye": "dogrudan",
+      "kanit": "Ezetimib kolesterol ve fitosterol emilimini engeller."
+    },
+    {
+      "id": "d3-b-048",
+      "kok": "Dislipidemide kullanılan ilaçlarla ilgili aşağıdaki ifadeler veriliyor:\nI. Lomitapid, mikrozomal trigliserid transfer proteinini (MTTP) aktive eder.\nII. Ezetimib, enterosit yüzeyindeki Niemann-Pick C1 benzeri 1 (NPC1L1) proteinini inhibe eder.\nIII. PCSK9 inhibitörlerinin statin ve ezetimib ile birlikte kullanımı kontrendikedir.\nIV. Statinler, hepatositlerde 3-hidroksi-3-metilglutaril KoA redüktaz enzimini inhibe ederler.\nYukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+      "cevap": "II ve IV",
+      "yil": "2022-2023",
+      "s": 67,
+      "seviye": "dogrudan",
+      "kanit": "s35–37, 62–64, 66–67. Statinlerin redüktaz ve ezetimibin NPC1L1 hedefi. Lomitapid inhibitördür ve PCSK9 antikorlarının kombinasyonu mümkündür."
+    }
+  ]
+}
