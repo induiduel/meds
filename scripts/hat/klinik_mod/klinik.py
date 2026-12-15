@@ -278,7 +278,7 @@ def _komsu(sayf, ss):
 
 
 def _eski_konum(kisa, sayfalar):
-    """V1'siz derslerde eski denetimli soru bağlantılarını ve özgün sayfayı koru."""
+    """V1 soru kimliği yoksa eski denetimli soru bağlantılarını ve özgün sayfayı koru."""
     kok = MEDS / "data/sesli_anlatim/cikmis_konum"
     aday = list(kok.glob(f"{kisa}-*.json"))
     if not aday:
@@ -305,7 +305,7 @@ def hazirla(k: str) -> None:
     v1p = D / "anlatim/v2/konusma_v2.json"
     v1 = json.loads(v1p.read_text(encoding="utf-8")) if v1p.exists() else {"bolumler": [], "baslik": tam_anahtar(k)["baslik"]}
     dog = {i for b in v1["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] for i in (c.get("cikmis") or [])}
-    konum = _eski_konum(taban(k), sayf) if not dog and not v1p.exists() else {}
+    konum = _eski_konum(taban(k), sayf) if not dog else {}
     dog.update(konum)
     sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
     gor_atom = collections.defaultdict(list)

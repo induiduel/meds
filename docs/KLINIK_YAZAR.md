@@ -67,3 +67,7 @@ Anlatım…
 Tek fikir, en çok 18 kelime. Kısa ve orta cümleleri bağla, gerekirse böl (Ateşman ≥50). Paragrafı konunun adıyla aç. TDK imlası, Türkçe ilaç adı, ilk kullanımda açık ad ve standart kısaltma. Oran, kesir, birim ve aralığı sözle yaz. Rakam, yüzde, Yunan harfi ve parantez serbest. Okunuş, JSON, çapa ve cümle kimliği betiğin işi.
 
 Madde imi, ek Markdown, kalıp açılış, çeviri mecaz, dolgu, “slaytta/slayttaki”, “slayt söylüyor”, “PDF’te”, “Bu sayfadaki tablo/Bu ilaç/Bu durumda” ile adsız giriş yok. Çıkmışta kök ve seçenek okuma. “Banka”, “soruda”, “şık”, “doğru cevap”, “soru kökü”, “şöyle bir soru soruldu” deme.
+
+### H883 · Soru durakları ve sınav vurgusu
+
+Her doğrulanmış soru için ayrı bir çözüm paragrafı aç. Kimliği başlıkta belirt. Önce ipucunu ve varsa istisnayı açıkla. Paragrafı doğrudan sınanan bilgiyi taşıyan cümleyle bitir. Birleştirmeden sonra denetim girdisindeki ★ işaretini soru köküyle karşılaştır. Genel sınav tavsiyesi veya çeldiricide biten paragrafı yeniden sırala. Sesin durduğu yer paragrafın başıdır, yıldızlı cümle yalnız vurguyu gösterir.

@@ -2,6 +2,15 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-11-gis-kanamalari-klinik': [
+    ['Ortostatik hipotansiyon, yatay', ['Yatay konumdan dik konuma geçiş', 'Kan basıncında düşüş']],
+    ['Kan midede asitle', ['Kan mide asidiyle temas eder', 'Hemoglobinin görünümü değişir', 'Kahve telvesi görünümü oluşur']],
+    ['Kolondaki bakterilerin etkisiyle', ['Hemoglobin pigmentlere dönüşür', 'Dışkı siyah ve katranımsı görünür']],
+    ['Fazla yükleme portal', ['Fazla yükleme', 'Portal basınç artabilir', 'Kanama şiddetlenebilir']],
+    ['Endoskopik bant ligasyonunda', ['Varis endoskopun ucuna çekilir', 'Bant varisin tabanını sıkıştırır', 'Amaç yeniden kanamayı önlemektir']],
+    ['Klips uygulamasında amaç', ['Görünür damar belirlenir', 'Klips çevre dokuyu kavrar', 'Basıyla kanama kontrolü amaçlanır']],
+    ['Şant, karaciğer içinde', ['Portal ve sistemik dolaşım arasında geçiş oluşturulur', 'Portal basıncın düşürülmesi amaçlanır']],
+  ],
   'k3-10-sarilikli-hastaya-yaklasim-klinik': [
     ['Konjugasyon sırasında bilirubine', ['İlk glukuronik asit eklenir', 'İkinci glukuronik asit eklenir', 'Konjuge bilirubin oluşur']],
     ['İndirekt bilirubin suda çözünmez', ['Suda çözünmez', 'Kanda albümine bağlı taşınır', 'İdrara geçmez']],

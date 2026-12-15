@@ -1,10 +1,10 @@
 # ⚠️ TÜM AJANLARIN DİKKATİNE (KESİNLİKLE ZORUNLU KURAL):
 > **HER HATA ÇÖZÜMÜNDE HATANIN KÖK NEDENİ VE ÇÖZÜMÜ MUTLAKA BELGELENMELİ VE TÜM AJANLAR TARAFINDAN DİKKATLE İNCELENMELİDİR!**
-> Karşılaşılan ve çözülen her hata için:
+> Her hata için:
 > 1. Belirti (Kullanıcının gördüğü problem)
 > 2. Kök neden (Teknik ve mantıksal kaynak problem)
 > 3. Çözüm ve geleceğe yönelik katı önleme kuralı
-> eksiksiz olarak bu deftere işlenmeli; hiçbir ajan kök nedeni anlamadan yüzeysel geçici yamalar yapmamalı ve bu defteri okumadan geliştirme yapmamalıdır!
+> eksiksiz bu deftere işlenmeli; hiçbir ajan kök nedeni anlamadan yüzeysel geçici yamalar yapmamalı ve bu defteri okumadan geliştirme yapmamalıdır!
 
 # Kurul 2 — Yapılmayacak Hatalar Defteri (ZORUNLU OKUMA)
 
@@ -663,3 +663,5 @@
 - **H880** · Soru → hatalar/on_yuz_oynatici_ders.md
 - **H881** · Eşleme → hatalar/on_yuz_oynatici_ders.md
 - **H882** · Gen adları → hatalar/on_yuz_oynatici_ders.md
+- **H883** · Vurgu → hatalar/on_yuz_oynatici_ders.md
+- **H884** · Eşleme → hatalar/on_yuz_oynatici_ders.md

@@ -385,3 +385,15 @@
 - **Kök neden** — Sesin sayı okunuşu ve otomatik kısaltma ekleme, yazarın ekran metni ile oynatıcının metnini ayrıştırdı.
 - **Çözüm** — Eşlemeli son dönüşümde sadece bu üç gen yazımını ve çift PNH dizisini normalleştir.
 - **Kural** — Ham kayıt sayısına ek olarak oynatıcıdaki bütün cümleleri kendi açıklamalarıyla eşleştir.
+
+## H883 — Çıkmışın yanıtı yerine istisna vurgulanıyor
+- **Belirti** — GİS Kanamaları dersinde sınanan bulgu yerine istisna ve genel sınav tavsiyesi işaretlendi.
+- **Kök neden** — Çözüm paragrafında kimliği taşımak tek başına kapanış cümlesine işlenen yıldızı taşımadı.
+- **Çözüm** — İstisnayı önce açıkla, sorgulanan bilgiyi sona yerleştir. İki soru da yeniden denetlendi.
+- **Kural** — Birleştirilmiş metinde yıldız ve soru kökünü karşılaştır, sesin paragraf başında durduğunu ayrıca denetle.
+
+## H884 — V1 var, soru kimliği yok
+- **Belirti** — Sirozda dört onaylı bağlantıya rağmen hazırlık sıfır doğrulanmış soru üretti.
+- **Kök neden** — H881 yalnız V1 dosyası olmayan derslere uygulanıyordu. Boş bağlantı listesi aynı sonucu doğurdu.
+- **Çözüm** — Dosya varlığı yerine kimlik kümesini kontrol et. Boşsa tekil dosyadaki kanıtlı soru ve sayfaları doğrula. Dört soru iki parçada geri geldi.
+- **Kural** — Hazırlık sayısını önceki sürümle karşılaştır. Tekrarlı kayıtlar tekilleşebilir, diğer farkları incele.
