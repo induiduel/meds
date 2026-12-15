@@ -1,5 +1,7 @@
 // npx tsx scripts/kapilar/klinik_etkilesim.ts [http://localhost:3000]
 // Oynatıcıya verilen gerçek metni, ekran yazımını ve soru servisinin etkin kimliklerini sınar.
+import {readFileSync,readdirSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 import { ekranYazimi } from '../../src/services/ekranYazim';
 import { dersler } from '../../src/components/canliDers/klinikDuraklar';
@@ -13,7 +15,11 @@ async function oku(yol:string) {
 }
 
 async function kontrol() {
-  for (const [key, baglar] of Object.entries(dersler)) {
+  const dizin=fileURLToPath(new URL('../../src/data/k3cikmisara/',import.meta.url));
+  const anahtarlar=new Set([...Object.keys(dersler), ...readdirSync(dizin)
+    .filter(f=>/^k3-\d{2}-.+-klinik\.json$/.test(f)).map(f=>f.slice(0,-5))]);
+  for (const key of anahtarlar) {
+    const baglar=dersler[key]??[];
     const d:CdDetay = await oku('canli-ders/' + key);
     assert.equal(d.key,key);
     const pp = d.bolumler.flatMap(b=>b.paragraflar);
@@ -28,12 +34,33 @@ async function kontrol() {
       if(adimlar.length){ assert(adimlar.length>=2 && adimlar.every(x=>x.trim())); akis++; }
     }
     const plan=soruPlani(d);
+    if(!plan.size){
+      const eski=JSON.parse(readFileSync(dizin+key+'.json','utf8'));
+      assert.equal(eski.key,key);
+      assert(eski.sorular?.length, key+' boş soru listesi');
+      const duraklar=new Set<number>();
+      for(const q of eski.sorular){
+        const i=q.ara?.paragraf;
+        assert(pp.some(p=>p.i===i) && pp.some(p=>p.i===i+1),key+' eksik dönüş '+i);
+        assert(q.soru?.trim() && q.secenekler?.[q.dogru]?.trim(),key+' eksik yanıt '+q.no);
+        const kok=q.soru.trim().replace(/\s+/g,' ');
+        assert(!ids.has(kok),key+' tekrarlanan soru '+q.no);
+        ids.add(kok);
+        duraklar.add(i);
+      }
+      console.log(key,duraklar.size,'sesli durak',ids.size,'soru');
+      continue;
+    }
+    const kaynaklar=new Set<string>();
     for(const [i,sorular] of plan){
       assert(pp.some(p=>p.i===i), 'Çözüm paragrafı yok');
       for(const id of sorular){
         assert(!ids.has(id), 'Tekrarlanan soru '+id);
         ids.add(id);
         const q=await oku('past-exams/tek/'+encodeURIComponent(id));
+        const kaynak=q.kaynakId??q.id;
+        assert(!kaynaklar.has(kaynak),key+' birleştirilmiş soru tekrarı '+kaynak);
+        kaynaklar.add(kaynak);
         assert(q.id===id && q.kok && q.siklar.some((s:{k:string})=>s.k===q.dogru),id);
       }
     }

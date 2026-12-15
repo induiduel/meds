@@ -8,7 +8,9 @@ Her yeni sesli ders için `astraKlinik.ts` içinde tam sürüm ve bölüm başl�
 
 ## Sesli derste etkileşim kontrolü (H866)
 
-K5’te mekanizma anlatılan paragraflar için kaynakta geçen 2–4 kısa basamağı ve uygun çıkmışların soru duraklarını belirle. Tam sürüm anahtarıyla `src/components/canliDers/klinikDuraklar.ts` içinde tekil metin ifadesine bağla. Soru, bağlı paragraf bitince açılır. Yanıtı veren açıklamadan önce veya ilgili konunun sonunda yerleştir. Bankadan kökü, seçenekleri, doğru yanıtı ve kapsamı doğrula. Eski sesli ara katmanla aynı soruyu tekrarlama. Uygun soru yoksa uydurma. Denetçi kaynak, sıra ve konumu doğrular. K7 öncesi yerel ders verisiyle `npx tsx scripts/kapilar/klinik_etkilesim.ts` çalıştır. Dersin raporda olduğunu kontrol et. Sesi durdurma, dönüş, sarma ve kapalı tercihi tarayıcıda sına.
+K5’te mekanizmaları tam sürüm anahtarıyla `klinikDuraklar.ts` içinde tekil ifadeye ve 2–4 kısa adıma bağla. Yeni dersin çıkmış kimliğini çözümün ilk paragrafında bir kez kullan (H876). Soru, öğrenci çözümü duymadan açılır. Doğrulanmış soru yoksa üretme. Bankadaki kök, seçenekler ve yanıt ile PDF ve sesin uyumunu doğrula. Denetçi kaynak, sıra ve konumu inceler. K7 öncesinde `npx tsx scripts/kapilar/klinik_etkilesim.ts` çalıştır. Derste bekleme, geçme, sarma ve dönüş davranışlarını gerçek sesle ve PDF bölmesi kapalıyken de sına.
+
+Eski kaydın kimliği değişmişse yalnız onaylı grubun yayındaki üyesini doğrula (H877). Birleştirilen aynı soruyu tekrar gösterme. V2 planı olmayan eski dersin sesli sorularını tam anahtardan al (H878). Derste sayaçla çözüme geçme. Öğrenci seçimini yapana veya açıkça geçene kadar ders sesi durur. Dersi güncellerken önce klinik yayını tamamla, sonra genel dağıtımı yap ve varsayılan sesi canlı API’de doğrula (H879).
 
 ## 14 Aralık 2026 · Öncelik
 
