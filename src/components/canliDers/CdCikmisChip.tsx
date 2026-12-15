@@ -80,7 +80,7 @@ function CikmisSecim(p: { sorular: CdCikmisKonum[]; i: number; setI: (i: number)
 }
 
 /** Soru verisini çeker; kart ve pencere aynı akışı kullanır */
-function useTekSoru(id: string) {
+export function useTekSoru(id: string) {
   const [veri, setVeri] = useState<TekSoru | null>(null);
   const [hata, setHata] = useState<string | null>(null);
   const [secim, setSecim] = useState<string | null>(null);

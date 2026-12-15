@@ -155,3 +155,16 @@ test('Ses metninde geçen taşıyıcı ve test adları ekranda tek kez, doğru b
   assert.equal(ekranYazimi('Bu taşıyıcının kısa adı SGLT bir’dir.'),'Bu taşıyıcının kısa adı SGLT1’dir.');
   assert.equal(ekranYazimi('nükleik asit amplifikasyon testi, NAAT, kullanılır.'),'nükleik asit amplifikasyon testi (NAAT) kullanılır.');
 });
+
+import {soruPlani} from '../../src/components/canliDers/klinikAkis';
+test('Çözümün önünde tüm sorular sırayla yer alır, aynı kimlik iki kere çıkmaz',()=>{
+  const ders={key:'k3-00-test-klinik',bolumler:[{paragraflar:[{i:0},{i:1},{i:2}]}],
+    v2:{p:{0:[{c:['ilk']}],1:[{c:['a']},{c:['b','a']}],2:[{c:['b','son']}]}}} as unknown as CdDetay;
+  assert.deepEqual([...soruPlani(ders)],[[0,['ilk']],[1,['a','b']],[2,['son']]]);
+  assert.equal(soruPlani({...ders,key:'k3-00-test'}).size,0);
+});
+test('Önceki klinik sürümün el ile tanımlanan sorusu izleyen paragrafta durur',()=>{
+  const ders={key:'k3-18-dislipidemide-kullanilan-ilaclar-klinik',bolumler:[{paragraflar:[
+    {i:5,metin:'Statinler oksidatif stresi'},{i:6,metin:'Çözüm'}]}]} as unknown as CdDetay;
+  assert.deepEqual([...soruPlani(ders)],[[6,['d3k2-2023-2024-k3-h15']]]);
+});

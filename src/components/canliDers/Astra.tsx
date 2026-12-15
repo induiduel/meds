@@ -1,4 +1,4 @@
-import { CdKlinikAkis } from './CdKlinikAkis';
+import { CdKlinikAkis, KlinikSoruTercihi } from './CdKlinikAkis';
 import { Maximize2, Minimize2, SlidersHorizontal, ChevronLeft } from 'lucide-react';
 import { useStudyoBagla } from '../v15/astra/oynatici';
 import { YanMenuDugmesi } from '../v15/astra/YanMenuDugmesi';
@@ -304,6 +304,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
         >
           <ArrowLeft size={15} /> {d.key.endsWith('-astra-v3') ? 'ASTRA v3' : d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA'}
         </button>}
+        <KlinikSoruTercihi detay={d} />
         <div className="as-modes">
           {modes.map(([name, Icon], i) => (
             <button

@@ -343,3 +343,9 @@
 - **Kök neden** — Ses paragraflarında kısaltmalar virgülle, notlarda parantezle yazılmıştı. Ekran dönüştürücü NAAT ifadesini iki kez gösterdi, SGLT1 sayısını ayrı yazdı.
 - **Çözüm** — Kısaltmalar konum eşlemesi korunarak düzeltildi. Notların ilk alanı gerçek oynatıcıdaki cümlelerle eşlendi.
 - **Kural** — Eşleşme koşulunu gevşetme. Oynatıcıda dizin ve seçili cümle notunu her cümle için birlikte sına.
+
+## H876 — Çözümden önce çıkmış soru atlanması
+- **Belirti** — Ders soruyu göstermeden çözümü anlatıyordu. K3-01 ve K3-02'de üçer soru eksikti.
+- **Kök neden** — Elle yazılan önceki paragraf bağlantıları dersin tüm çıkmışlarını kapsamıyordu. Tek soru alanı birden çok kimlik taşıyan paragrafı temsil edemiyordu.
+- **Çözüm** — v2 paragrafındaki tüm soru kimlikleri bir kez, sırayla gösterilir. Kaynakta bağlantı yoksa eski elle doğrulanmış eşleme korunur. Ses bekler, tercih edilince çözümün başına döner.
+- **Kural** — Çözüm paragrafında tüm kimlikleri doğrula. Oynatıcıda ardışık soru, yanıtta bekleme, atlama tercihi ve sesin dönüş konumunu tarayıcıda sına.

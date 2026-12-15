@@ -656,3 +656,4 @@
 - **H873** · Siyah vurgu → hatalar/on_yuz_oynatici_ders.md
 - **H874** · Gastroenteritler → hatalar/on_yuz_oynatici_ders.md
 - **H875** · Kısaltma → hatalar/on_yuz_oynatici_ders.md
+- **H876** · Soru → hatalar/on_yuz_oynatici_ders.md

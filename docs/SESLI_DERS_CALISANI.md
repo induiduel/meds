@@ -68,3 +68,7 @@ Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler
 - Anahtarlar yalnız `meds/.env` içindedir; değeri ekrana, günlüğe, commit'e yazma (depo PUBLIC).
 - GPU yalnız kural 10 kapsamında, ders sesi `ses.sh`, hoca dökümü §4b yoluyla. Oracle: `ssh medsor-oracle`.
 - Aynı dosyayı başka oturum düzenliyorsa (`git status`, dosya saati) dokunma, bildir.
+
+### H876 · Sesle eşzamanlı çıkmış soru
+
+K5'te doğrulanmış çıkmış kimliklerini çözümün ilk paragrafına yerleştir. Önceki paragrafta cevabı verme. Aynı çözüme ait farklı sorular sırayla açılır. Kimliği başka bir bölümde tekrarlama. Yeni derste soru bağlantısı için tek kaynak v2 içindeki cümle kimlikleridir. Yukarıdaki elle soru bağlama adımı yalnız kimliksiz eski sürümler içindir. Mekanizma adımlarını kaynakla doğrulayıp klinikDuraklar.ts içine ekle. K7 öncesi plan sayısını ve tek tek şıkları doğrula. Çözme açıkken tüm soruların yanıt veya açık geçme tercihine kadar sesi durdurduğunu, kapalıyken anlatımın sürdüğünü ve çözümün başından dinlenebildiğini tarayıcıda sına.

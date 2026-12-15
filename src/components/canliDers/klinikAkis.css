@@ -4,3 +4,18 @@
 .cd-klinik-akis li:last-child { font-weight:650; background:color-mix(in srgb,#13b59a 16%,transparent); }
 .cd-klinik-akis button { margin-top:.45em; font:inherit; font-weight:600; color:inherit; border:1px solid currentColor; background:transparent; border-radius:10px; padding:.45em .75em; cursor:pointer; height:auto; white-space:normal; }
 .cd-klinik-akis button:hover { background:color-mix(in srgb,currentColor 10%,transparent); }
+.cd-soru-mola { margin:auto; background:var(--card,#fff); color:var(--foreground,#152537); border:0; border-radius:18px; padding:0; width:min(650px,94vw); max-height:88dvh; box-shadow:0 18px 65px #07142640; }
+.cd-soru-mola[open] { display:flex; flex-direction:column }
+.cd-soru-mola::backdrop { background:#071426a6 }
+.cd-soru-mola header,.cd-soru-mola footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:16px 20px; border-block:1px solid #8997a52e; font-weight:650 }
+.cd-soru-mola small { font-weight:500 }
+.cd-soru-icerik { padding:0 20px 16px; overflow:auto; overscroll-behavior:contain; font-size:16px; line-height:1.5; white-space:pre-line }
+.cd-soru-icerik p { margin:16px 0; font-weight:600 }
+.cd-soru-mola button { background:transparent; border:1px solid #8797ac88; border-radius:10px; padding:11px 14px; font:inherit; color:inherit; cursor:pointer; }
+.cd-soru-icerik button { display:block; width:100%; margin:6px 0; text-align:left; }
+.cd-soru-icerik b { margin-right:.5em }
+.cd-soru-icerik button:disabled { cursor:default; opacity:1 }
+.cd-soru-icerik .dogru { background:#d2f6e8; color:#074535; border-color:#188667 }
+.cd-soru-icerik .yanlis { background:#ffe7eb; color:#911634; border-color:#a82b41 }
+.cd-soru-mola footer button:last-child { background:#244ab3;color:white }
+@media(max-width:520px){.cd-soru-mola footer {padding:10px;font-size:14px}.cd-soru-mola footer button{padding:10px}}

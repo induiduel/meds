@@ -25,9 +25,32 @@ export function duraklar(d: CdDetay) {
   return liste;
 }
 
-type An = {key: string | null; aktif:number; playing:boolean; atlama:number; t:number};
-export function dogalGecis(key:string, a:An, b:An) {
-  return a.key === key && b.key === key && a.playing && b.playing &&
-    a.aktif >= 0 && b.aktif === a.aktif + 1 && a.atlama === b.atlama &&
-    b.t >= a.t && b.t - a.t < 2;
+// Metinle birlikte yayımlanan kimlikler çözüm paragrafının içindedir.
+// Eski klinik sürümlerde elle doğrulanmış bağ önceki paragrafı gösterir.
+const planlar = new WeakMap<CdDetay, Map<number,string[]>>();
+export function soruPlani(d:CdDetay) {
+  const eski=planlar.get(d);
+  if(eski) return eski;
+  const plan=new Map<number,string[]>();
+  const tekil=new Set<string>();
+  const ekle=(i:number,id:string)=>{
+    if(!id || tekil.has(id)) return;
+    tekil.add(id);
+    plan.set(i,[...(plan.get(i) ?? []),id]);
+  };
+  const pp=d.bolumler.flatMap(b=>b.paragraflar);
+  if(d.key.endsWith('-klinik')){
+    for(const {i} of pp){
+      for(const c of d.v2?.p?.[i] ?? []) for(const id of c.c ?? []) ekle(i,id);
+    }
+  }
+  if(!plan.size){
+    const eskiBag=duraklar(d);
+    pp.slice(1).forEach((p,j)=>{
+      const soru=eskiBag.get(pp[j].i)?.soru;
+      if(soru) ekle(p.i,soru.id);
+    });
+  }
+  planlar.set(d,plan);
+  return plan;
 }
