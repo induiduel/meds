@@ -313,3 +313,9 @@
 - **Kök neden** — Konu ve paragraf seçicisi farklı yargıları aynı bilgiye bağlıyordu.
 - **Çözüm** — Önce sürüm, paragraf ve tam cümleyle özel notu getir. Eksikliği belirt, terim ve konu desteğini ayır. İlk kapsam iki derste 23 cümle.
 - **Önleme** — Aynı paragraftaki farklı yargıları ve değişen metni ayrı test et. Başlık sayısını cümle kapsamı olarak raporlama.
+
+### H870 · Çıkmış sayfası, çözüm sırası ve cümle eşleşmesi
+- **Belirti** — K3-01 soru 6 son seçenek taştı. Çözüm sırası ve çizimler eksikti. Yedi açıklama açılmadı.
+- **Kök neden** — Uzun kökte sabit boşluk, kart dışındaki çizim, PDF’de farklı metin sırası ve ses ile ekran kısaltmalarının farklı yazımı.
+- **Çözüm** — Soruyu tek sayfaya yerleştir, açıklama ve sıralı metni bağlı karta al. Çizimleri soru başlığına, açıklamaları oynatıcının tam metnine bağla.
+- **Kural** — Baskıda her sorunun tüm seçeneklerini ve çözüm sırasını kontrol et. Her son düzenlemede görsel konumlarını ve gerçek oynatıcıdaki cümle eşleşmesini yeniden sına.

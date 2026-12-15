@@ -1,6 +1,6 @@
 # Aşama kuralları — anlatim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 46 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 47 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H2 — Türkçeye uymayan ifade ve iç etiketler (2026-10-18)
 - **Kurul 2'de doğrusu:** Doğal, eksiksiz, anlaşılır Türkçe; çeviri mecaz ve iç etiket yok; tam cümle.
@@ -183,4 +183,8 @@
 
 ### H864 · 44.1–5 çizimi metni sıkıştırıp kartı birden fazla sayfaya taşıdı
 - **Kural** — test_odak gerçek Chrome baskısında hem sabit SVG’yi hem zorla taşırılan örneği sınar. Her sayfaya özgün çizim, her derse 2–10 karakterli sahne ve elle görsel denetim gerekir.
+
+
+### H869 · Son tekrar satırları birleşimde kayboldu
+- **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.
 

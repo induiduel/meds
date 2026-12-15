@@ -309,3 +309,9 @@
 - **Kök neden** — v2-resim içindeki yüzde yüz genişlik, SVG’nin 110 px genişliğini eziyordu. flex:none daralmayı önledi. Testte 535 px çizim metne 18 px bıraktı. div değişimi ve sayfa ayırma bu kuralı değiştirmedi.
 - **Çözüm** — Açık genişliği koru. Yan yana düzende çizime en çok %38 ayır. Ölçülen taşmayı ve gerçek bağlantı sayfalarını bildir. Son sağlam PDF’yi değiştirme.
 - **Kural** — test_odak gerçek Chrome baskısında hem sabit SVG’yi hem zorla taşırılan örneği sınar. Her sayfaya özgün çizim, her derse 2–10 karakterli sahne ve elle görsel denetim gerekir.
+
+### H869 · Son tekrar satırları birleşimde kayboldu
+- **Belirti** — K3-01 son tekrar yazıldığı halde birleşmiş derste yoktu.
+- **Kök neden** — Bölüm başlığı etkin paragrafı kapatıyor. Kaynak sayfası açılmadan yazılan cümleler paragrafa bağlanamıyor.
+- **Çözüm** — Son tekrarda başlığın altına özetin gerçek kaynak sayfasını ekle. K3-01 için `## S: 63`.
+- **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.

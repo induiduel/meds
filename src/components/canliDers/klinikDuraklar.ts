@@ -2,6 +2,23 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-01-bakteriyel-ishaller-klinik': [
+    ['Bağırsakta etkili olan enterotoksinler', ['Enterotoksin', 'Sıvı ve elektrolit salgısında artış', 'Sulu ishal']],
+    ['Sitotoksinler ise bağırsak yüzeyindeki', ['Epitel hücresi hasarı', 'Mukoza bütünlüğünde bozulma', 'Dışkıda kan']],
+    ['İnvazyon, bakterinin bağırsak mukozasına', ['Mukozaya giriş', 'İnflamasyon', 'Kanlı ve mukuslu dışkı'], 'd3-k3-gas-025'],
+    ['Besin kaynaklı botulizmde hastalık doğrudan', [], '55ae94b67752'],
+    ['Başlangıç zamanını değerlendirdikten sonra', [], '4c84b13f2fa9'],
+    ['Bağırsak içeriğini ilerleten kasılmalara', ['Peristaltizm', 'Bağırsak içeriğinin ilerlemesi', 'Etkenin uzaklaştırılması']],
+    ['Dizanteride dışkılama çok sık', ['Kalın bağırsak tutulumu', 'Sık ve az miktarda dışkılama', 'Tam boşalamama hissi'], 'c741d4ee42a8'],
+    ['Kolerada sodyum emiliminin azalması', ['Glikoz ve sodyumun birlikte emilimi', 'Suyun emilmesi', 'Sıvı kaybının karşılanması']],
+    ['Hemolitik üremik sendromu 3 bulgu', ['Eritrosit parçalanması ve trombosit azalması', 'Eşlik eden akut böbrek hasarı', 'Hemolitik üremik sendrom']],
+    ['Shigella, Enterobacteriaceae ailesinden', [], 'aa0f761744c3'],
+    ['Kalın bağırsakta normalde bulunan mikroorganizmalar', ['Antibiyotik etkisi', 'Koruyucu floranın bozulması', 'C. difficile enfeksiyonu riski']],
+    ['Amipli dizanteri sinsi başlar', [], '7ecf91db0cac'],
+    ['Amipli dizanterinin ağır bağırsak komplikasyonları', [], '4fd3fbd6aa88'],
+    ['İshal sırasında sıvı kaybı arttıkça', ['Sıvı kaybı', 'Dolaşan kan hacminde azalma', 'Şok riski']],
+    ['Persistan ishalde Giardia', [], '10f8299ee800'],
+  ],
   'k3-18-dislipidemide-kullanilan-ilaclar-klinik': [
     ['Damar duvarına ulaşan lipoproteinlerin', ['Serbest radikaller', 'Lipoprotein oksidasyonu', 'Makrofajda lipid birikimi', 'Köpük hücresi']],
     ['Şilomikron dolaşıma katıldığında', ['Şilomikron trigliseritleri', 'LPL ile hidroliz', 'Serbest yağ asitleri']],

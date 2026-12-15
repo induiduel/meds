@@ -1,3 +1,4 @@
+import k301 from './astraK301.json';
 import { sade, type Satir } from './astraModel';
 
 // Sürüm, paragraf ve tam ifade birlikte doğrulanır. Metin değişince eski yorum taşınmaz.
@@ -36,6 +37,11 @@ const notlar: Record<string,Record<number,Kayit[]>> = {
 ['Statinleri, baskıladıkları enzimin adıyla HMG-CoA redüktaz inhibitörleri olarak da görebilirsin.', 'Burada neden ikinci bir enzim adı geçiyor?', 'HMG-CoA redüktaz kolesterol sentezinde görev alır. Statinler bu enzimi baskılayarak kolesterol yapımını azaltır.', 'Önceki cümlelerdeki CYP3A4 ise bazı statinlerin parçalanmasına katılır. Bir enzim ilacın etkisini, diğeri ilacın vücutta nasıl işlendiğini açıklar.']
 ]}};
 export function cumleNotu(key:string,s:Satir) {
+  if(key==="k3-01-bakteriyel-ishaller-klinik"){
+    const kayit=(k301 as Record<number,string[][]>)[s.i]?.[s.c];
+    if(kayit && kayit[0]===s.metin.trim()) return {soru:kayit[1],anlam:kayit[2],neden:kayit[3]};
+    return;
+  }
   const kayit = notlar[key]?.[s.i]?.find(([metin])=>sade(metin)===sade(s.metin.trim()));
   if (kayit) return {soru:kayit[1], anlam:kayit[2], neden:kayit[3]};
 }
