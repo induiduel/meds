@@ -2,6 +2,16 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-15-siroz-ve-komplikasyonlari-klinik': [
+    ['Fibrozis ilerledikçe', ['Bağ dokusu artar', 'Normal yapı bozulur', 'Rejenerasyon nodülleri oluşur']],
+    ['Üretim aksadığında albümin', ['Karaciğerde protein üretimi aksar', 'Albümin azalabilir ve pıhtılaşma süresi uzayabilir']],
+    ['Elastografi ile karaciğer', ['Karaciğer sertliği ölçülür', 'Fibrozisin derecesi değerlendirilir']],
+    ['Hidrostatik basınç arttığında', ['Damar dışına iten basınç artar', 'Albümin azalınca onkotik basınç düşer', 'Sıvı damar dışında birikebilir']],
+    ['Sodyum kısıtlamasına ve yeterli', ['Sodyum kısıtlanır ve yeterli dozda tedavi verilir', 'Asit azalmıyorsa diüretik direnci düşünülür']],
+    ['Bu basınç farkıyla sıvı', ['Basınç farkı oluşur', 'Sıvı diyaframdaki açıklıklardan geçer', 'Akciğer zarları arasında birikir']],
+    ['Sirozda akut böbrek hasarının', ['Böbreğe yeterli kan ulaşmaz', 'Akut böbrek hasarı gelişebilir']],
+    ['Nitrik oksit akciğer damarlarının', ['eNOS etkinliği artar', 'Nitrik oksit salınımı artar', 'Akciğer damarları genişler']],
+  ],
   'k3-11-gis-kanamalari-klinik': [
     ['Ortostatik hipotansiyon, yatay', ['Yatay konumdan dik konuma geçiş', 'Kan basıncında düşüş']],
     ['Kan midede asitle', ['Kan mide asidiyle temas eder', 'Hemoglobinin görünümü değişir', 'Kahve telvesi görünümü oluşur']],

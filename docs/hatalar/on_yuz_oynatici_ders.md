@@ -397,3 +397,9 @@
 - **Kök neden** — H881 yalnız V1 dosyası olmayan derslere uygulanıyordu. Boş bağlantı listesi aynı sonucu doğurdu.
 - **Çözüm** — Dosya varlığı yerine kimlik kümesini kontrol et. Boşsa tekil dosyadaki kanıtlı soru ve sayfaları doğrula. Dört soru iki parçada geri geldi.
 - **Kural** — Hazırlık sayısını önceki sürümle karşılaştır. Tekrarlı kayıtlar tekilleşebilir, diğer farkları incele.
+
+## H885 — PaO2 ile eşik değeri birleşiyor
+- **Belirti** — Siroz dersinde ses metnindeki PaO iki altmış, ekranda PaO 62 görünüyordu.
+- **Kök neden** — Sayı dönüştürücü gaz adındaki ikiyi sonraki ölçümle topluyordu.
+- **Çözüm** — Gaz adını önce konum eşlemesiyle birleştir. Ardından bağımsız ölçümü yaz.
+- **Kural** — Gerçek 60 ve 62 değerlerini ayrı örneklerle koru, yeni dersin tüm cümlelerini tarayıcıda eşleştir.

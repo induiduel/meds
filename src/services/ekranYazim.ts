@@ -208,7 +208,9 @@ function adimlar(): [RegExp | null, Fn][] {
 
 /** Ekran yazımı + eski konumu yeni metne çeviren işlev. Önce ondalık/yüzde (sayiYazim), sonra yukarıdaki geçişler. */
 export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konum } {
-  const a = sayilariYazEslemeli(metin);
+  // Gaz adındaki iki, ardından gelen basınç değerine eklenmemeli.
+  const gaz = gecis(metin, /\b(PaO|PaCO|SaO|SpO|FiO|CO)\s+iki(?![\p{L}\d])/gu, (_, ad: string) => ad + '2');
+  const a = sayilariYazEslemeli(gaz.yeni);
   const b = zincir(a.metin, adimlar());
   // "%15 ile 20" → "%15-20"
   const c = gecis(b.metin, /(%\d+(?:,\d+)?) ile (\d+(?:,\d+)?)(?![\d,])/gu, (_m: string, x: string, y: string) => `${x}-${y}`);
@@ -260,6 +262,6 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
     [/\bTNFRSF (?:bir|1) A\b/gu, () => "TNFRSF1A"],
     [/\bIL-bir(?![\p{L}\d])/gu, () => "IL-1"],
   ]);
-  return { metin: d.metin, konum: (k, bitis) => d.konum(c.f(b.konum(a.konum(k, bitis), bitis), bitis), bitis) };
+  return { metin: d.metin, konum: (k, bitis) => d.konum(c.f(b.konum(a.konum(gaz.f(k, bitis), bitis), bitis), bitis), bitis) };
 }
 export const ekranYazimi = (metin: string) => ekranYazimiEslemeli(metin).metin;
