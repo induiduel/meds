@@ -2,6 +2,16 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-06-antihelmintik-ilaclar-klinik': [
+    ['Glikolizde hücre glikozu', ['Glikoliz baskılanır', 'Glikozdan enerji üretimi zorlaşır']],
+    ['Dışkıyla çevreye yayılan yumurtalar', ['Yumurtalar dışkıyla yayılır', 'Kirli eller veya besinler', 'Ağızdan alınma']],
+    ['Yumurtalar köpeğin dışkısıyla', ['Köpek dışkısıyla yayılım', 'Koyun yumurtayı alır', 'Larva bağırsak duvarını aşar', 'Organlara ulaşır']],
+    ['Kanal açıldığında hücre içine', ['Glutamat kapılı kanal', 'Klorür girişi artar', 'Hiperpolarizasyon', 'Parazit felci']],
+    ['Mebendazol ve albendazol parazitte', ['Mikrotübül yapımı engellenir', 'Parazitin glikoz alımı azalır']],
+    ['Triklorfon kolinesteraz', ['Kolinesteraz baskılanır', 'Erişkin solucanda felç', 'Yumurta atılımı sürebilir']],
+    ['şistozomun içine hızla kalsiyum', ['Kalsiyum geçirgenliği artar', 'Kas spazmı', 'Felç']],
+    ['Pirantel pamoat asetilkolin', ['Asetilkolin salınımı artar', 'Kolinesteraz baskılanır', 'Asetilkolin yıkımı azalır']],
+  ],
   'k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-klinik': [
     ['Bu benzerlik sayesinde dihidropteroat', ['Sülfonamid PABA’ya benzer', 'Dihidropteroat sentetaz için yarışır', 'Folat üretimi aksar']],
     ['Dihidrofolat redüktaz enzimi, dihidrofolik', ['Trimetoprim redüktazı baskılar', 'Tetrahidrofolat azalır', 'Timidin, pürin ve metiyonin üretimi aksar']],
