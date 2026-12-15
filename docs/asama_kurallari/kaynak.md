@@ -1,6 +1,6 @@
 # Aşama kuralları — kaynak
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 61 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 62 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H8 — Aynı PDF iki ders / yanlış PDF eşleşmesi
 - **Kural:** PDF içerikle tanınır; mevcut dersle yüksek sayfa örtüşmesinde yeni ders açılmaz ("tekrar/kısım").
@@ -252,4 +252,8 @@
 
 ### H825 — Veri yönlendirme kataloğunda taşınmış dosya yolu
 - **Kural:** Dosya taşıma/silme değişikliklerinde yönlendirme ve taşıma katalogları aynı değişiklikte güncellenir; ardından ilgili kayıt kapıları çalıştırılır.
+
+
+### H898 — Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar
+- **Kural:** Uzun şıkları her düzenin gerçek baskı alanında ölç. Kaynak değişince seçkiyi yenile.
 

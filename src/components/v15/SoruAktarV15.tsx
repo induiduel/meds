@@ -5,6 +5,7 @@ import {
   RotateCcw, Save, Search, Shuffle, SlidersHorizontal, Trash2, Type, X,
 } from 'lucide-react';
 import { useV15Baslik } from './baslik';
+import { StitchSecimi } from './soruAktar/StitchSecimi';
 import { BOS_SUZGEC, KAYNAKLAR, kaynakYukle, miniDesteler, secenekler, suz, tekrarHesapla, tekrarTekil, type AQ, type KaynakId, type Suzgec } from './soruAktar/kaynak';
 import {
   AGIRLIKLAR, ALANLAR, EN_COK_GRUP, KAGIT, LOGO_EN_COK, PALETLER, PX_MM, RENK_GRUP_AD, RENK_OGELERI, SIRALAMALAR, TASARIMLAR, TEMALAR, VARSAYILAN, YAZI, YAZI_TUR_AD,
@@ -1169,7 +1170,10 @@ export default function SoruAktarV15() {
             </button>
           ))}
         </nav>
-        <div className="sx15-panel v15-card">{PANEL[sekme]}</div>
+        <div className="sx15-panel v15-card">
+          {(sekme === 'sorular' || sekme === 'tasarim') && <StitchSecimi secili={secili} yukleniyor={yukleniyor} />}
+          {PANEL[sekme]}
+        </div>
       </div>
 
       <div className="sx15-sag-k">

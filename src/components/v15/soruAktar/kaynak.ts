@@ -105,15 +105,21 @@ const tek = (k: string, f: () => Promise<AQ[]>) => {
   return p;
 };
 
+/** Hazır seçki ve özel süzgeçler aynı görünürlük kurallarını kullanır. */
+export async function gorunurCikmislar(): Promise<any[]> {
+  const data = await ApiService.getPastQuestions();
+  return data.filter((q) => {
+    if (q.id?.startsWith('civan-') || q.tags?.some((t: string) => /civan/i.test(t))) return false;
+    if (q.isQuarantined || q.quarantined || (Array.isArray(q.tags) && q.tags.includes('karantina'))) return false;
+    if (q.hidden || q.data?.hidden) return false;
+    return isDonem3Question(q);
+  });
+}
+
 async function cikmisYukle(): Promise<AQ[]> {
-  const data: any[] = await ApiService.getPastQuestions();
   const out: AQ[] = [];
-  for (const q of data) {
-    if (q.id?.startsWith('civan-') || q.tags?.some((t: string) => /civan/i.test(t))) continue;
-    if (q.isQuarantined || q.quarantined || (Array.isArray(q.tags) && q.tags.includes('karantina'))) continue;
-    if (q.hidden || q.data?.hidden) continue;
+  for (const q of await gorunurCikmislar()) {
     const committeeId = normalizeCommitteeId(q.committeeId) || q.committeeId;
-    if (!isDonem3Question({ ...q, committeeId })) continue;
     const p = fromPastQuestion({ ...q, committeeId, discipline: normalizeDonem3Discipline(q.discipline) || q.discipline });
     if (!p || p.options.length < 2) continue;
     out.push(tamamla(p, { kaynak: 'cikmis', kurul: kurulNo(p.committeeId), ders: p.discipline, konu: p.topic || '', tur: 'Çıkmış', etiketler: etiketCikar(q.tags, p) }));

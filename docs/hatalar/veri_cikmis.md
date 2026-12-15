@@ -295,3 +295,9 @@
 - **Kök neden:** Soru verisine erişim `veri.py` katmanına taşındıktan sonra görev kataloğundaki eski doğrudan dosya yolu kaldırılmamıştı.
 - **Kalıcı çözüm:** Eski yol katalogdan çıkarıldı; veri okuma için `veri.py` kaydı korundu.
 - **Kural:** Dosya taşıma/silme değişikliklerinde yönlendirme ve taşıma katalogları aynı değişiklikte güncellenir; ardından ilgili kayıt kapıları çalıştırılır.
+
+## H898 — Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar
+- **Belirti:** Eski filtre müfredat dışı kayıtları döndürürken final ve başka kurullardaki eşleşmeleri kaçırıyor. Ham listeden seçilen kimi kimlikler dışa aktarıcıda eksiliyor.
+- **Kök neden:** Sınav etiketi güncel ders kapsamını göstermiyor. Kurgu etiketi öğrenci aktarımından yeniden kurulan metni de kapsıyor. Sunucu birleşmiş soruların yalnız görünür aslını veriyor. Ham yanıtta eski işaret alanları çelişebiliyor.
+- **Çözüm ve önleme:** Program ve kazanımları tüm bankayla karşılaştır. Biçim, yanıt ve açıklamayı ayrı denetle. Yeniden kurulanları ve eklenen şıkları belirt. Çelişenleri incelemeye ayır. Birleştirme kaydı ve görünür soru imzasını doğrula.
+- **Kural:** Uzun şıkları her düzenin gerçek baskı alanında ölç. Kaynak değişince seçkiyi yenile.

@@ -74,7 +74,7 @@ export default function PdfSihirbaziV15() {
       <h1 className="sr-only">PDF oluştur</h1>
       <a className="v15-card ps15-soru" href={pathFor('soru_aktar')} onClick={linkClick(() => navigateTo(pathFor('soru_aktar')))}>
         <span className="v15-tile is-a"><ListChecks aria-hidden /></span>
-        <span><b>Soruları mı indirmek istiyorsun?</b><small>Çıkmış, örnek, çözücü ve hoca sorularını seç; 1-2-4-8 düzen, tasarım modu ve çözüm seçenekleriyle PDF, Word ya da PowerPoint indir.</small></span>
+        <span><b>Soruları mı indirmek istiyorsun?</b><small>Kendi sorularını seç veya hazır Kurul 3 çıkmışlarını dört Stitch düzeninde PDF olarak kaydet. Word ve PowerPoint seçenekleri de var.</small></span>
         <ChevronRight aria-hidden />
       </a>
       <section className="v15-card ps15-adim">

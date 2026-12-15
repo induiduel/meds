@@ -283,3 +283,10 @@
 .sx15-tr-akademik i:nth-child(odd) { margin-left: 0; }
 .sx15-tr-kesilir { grid-template-columns: 1fr 1fr; gap: 3px; }
 .sx15-tr-kesilir i { height: 11px; outline: 1px dashed #9ca3af; outline-offset: 1px; background: repeating-linear-gradient(#cbd5e1 0 1px, transparent 1px 3px); }
+
+.sx15-stitch-ac { margin-top: 12px; white-space: normal; }
+.sx15-stitch { width: min(440px, 94vw); max-height: 90dvh; margin: auto; padding: 0 18px 6px; border: 1px solid var(--color-line); border-radius: var(--v15-r-lg); background: var(--color-white); color: var(--color-ink); box-shadow: var(--v15-sh-3); overscroll-behavior: contain; }
+.sx15-stitch::backdrop { background: color-mix(in srgb, var(--color-ink) 40%, transparent); }
+.sx15-stitch .sx15-tasarim { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 6px 0; }
+.sx15-stitch .sx15-ts.is-on b { color: var(--color-accent); }
+.sx15-stitch .sx15-lnk { min-width: 36px; min-height: 36px; justify-content: center; }

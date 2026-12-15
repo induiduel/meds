@@ -671,3 +671,5 @@
 - **H888** · Ders sonu soruları → hatalar/on_yuz_oynatici_ders.md
 - **H889** · Spot özetler ve baskı sırası → hatalar/on_yuz_oynatici_ders.md
 - **H895** · Klinik baskı ve takip → hatalar/ders_metni_anlatim.md
+
+- **H898** · Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar → hatalar/veri_cikmis.md
