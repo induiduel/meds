@@ -319,3 +319,9 @@
 - **Kök neden** — Uzun kökte sabit boşluk, kart dışındaki çizim, PDF’de farklı metin sırası ve ses ile ekran kısaltmalarının farklı yazımı.
 - **Çözüm** — Soruyu tek sayfaya yerleştir, açıklama ve sıralı metni bağlı karta al. Çizimleri soru başlığına, açıklamaları oynatıcının tam metnine bağla.
 - **Kural** — Baskıda her sorunun tüm seçeneklerini ve çözüm sırasını kontrol et. Her son düzenlemede görsel konumlarını ve gerçek oynatıcıdaki cümle eşleşmesini yeniden sına.
+
+### H872 · Karakter benzerliği, boş görsel ve tekrar
+- **Belirti** — Karakterler paftaya benzemedi, bazı soru çizimlerinde boş renk alanı kaldı, hap bilgiler ayırt edilemedi ve aynı soru yinelendi.
+- **Kök neden** — Karakter etiketi basit SVG ile geçiyordu. Raster boyutu denetleniyor, çizgilerin kaybı görülemiyordu. Soru tekilliği kimliğe bağlıydı. Başlıklar ayrıca karşılaştırılmadı.
+- **Çözüm** — Paftayla iki yeni sahne üretildi. Çizimler tarayıcıda basılıp kontrol edildi. Soru kökü ve seçenekleri tekilleştirildi. Doğrulanmış ayrımlar ve hap bilgiler görünür biçimde vurgulandı.
+- **Kural** — Karakteri gerçek baskıdan referansa göre doğrula. Soru görselinde çizgiler, anlam ve yanıt sızıntısı kontrol edilir. Eşdeğer başlık, kaynak dışı ekleme veya belirsiz karakterde yayın yok.

@@ -24,6 +24,15 @@ class Soru(unittest.TestCase):
             self.assertTrue(self.hata(self.t,c))
         self.assertTrue(S.kontrol([self.q],[self.t,self.c],[(2,"4")])[1])
 
+    def test_baska_kimlik_ayni_soru(self):
+        v=dict(bolumler=[dict(paragraflar=[dict(cumleler=[dict(cikmis=["a","b"])])])])
+        b=dict(self.q,sec=["Son","İlk"],harf="A")
+        havuz=dict(sorular={"a":self.q,"b":b})
+        self.assertEqual(len(S.secim(v,havuz)),1)
+        b["harf"]="B"
+        with self.assertRaises(ValueError):
+            S.secim(v,havuz)
+
     def test_veri(self):
         q=S.kayit(dict(stem="x"*540,options=[dict(text="x"*155),dict(text="y",isCorrect=True)]))
         self.assertEqual((len(q["kok"]),len(q["sec"][0]),q["harf"]),(540,155,"B"))

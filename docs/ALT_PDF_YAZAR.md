@@ -1,5 +1,11 @@
 # Alternatif (modern) ders PDF'i — ajan talimatı (yalnız ChatGPT)
 
+## Karakter ve sınav vurgusu · H872
+
+- Her derste iki özgün karakteri de kullan. Karakter için üretim aracına `referans/ikili-2.jpeg` dosyasını görsel girdi olarak ver. Paftanın aynısını, silueti veya elle çizilmiş SVG insanı koyma. Üretim yapılamıyorsa taslağı eksik bırak ve durumu bildir. Karta `data-karakter="kadin"` veya `"erkek"` ve `data-referans="ikili-2.jpeg"` yaz. Sahne dosyası `<img src="sahne_01.png" alt="…">` biçiminde görünür olmalı. Denetçi iki karakterin basılı halini yeterli çözünürlükte açıp referansla yüz, saç, kıyafet, çizgi ve hareket bakımından karşılaştırır. Görünmeyen veya doğrulanamayan karakter KALIR.
+- Her sayfada öğretici bir resim olmalı. Soruda `.sinav[data-soru="1"]` gibi soru numarasına bağlanan özgün çizim kullan. Yanıtı açık etme. Boş zemin, işaret, simge ve dekor tek başına yetmez. Basılı sayfada görselin çizgileri kaybolduysa düzelt. Son baskıdaki tüm soru görsellerini ve karakterli sayfaları aç.
+- Kaynağa dayanmayan bilgi ekleme. Öğrenci işaretleri ve hocanın vurgularındaki önemli ayrımları kısa, belirgin hap bilgi kutusuna taşı. Koşul, risk grubu ve istisnaları koru. Sınavda soruldu ifadesi ve alt çizgi yalnız doğrulanmış çıkmış içindir. Aynı soruyu başka kimlik, seçenek sırası ya da farklı başlıkla tekrarlama. Aynı konu farklı bir ayrım sorguluyorsa o ayrımı açıkça göster.
+
 ## 14 Aralık 2026 · Modern PDF tasarım ve kabul kuralları
 
 Sayfaları oturumda seçili model tek tek elle tasarlar. Betik, döngü, liste dönüşümü, slayt kopyası ve otomatik şablonla sayfa, içerik veya çizim üretme. Araç yalnız hazır HTML’yi basar, ölçer ve ses takibini bağlar. Özgün HTML, CSS ve elle çizilmiş SVG kullan. Konu değişiminde ara başlık ve önceki konuyla bağlantı kur. Her sayfanın ana düşüncesi ve izlenecek yolu ilk bakışta anlaşılsın. Aynı düzen art arda en fazla iki sayfa. Konu bütünlüğüne göre 2–5 anlamlı bölüm kullan. Sırf sayfayı doldurmak için kart ekleme. Her ses cümlesi kendi anlamlı görsel veya metin alanına yalnız bir kez bağlanır.

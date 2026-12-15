@@ -117,6 +117,43 @@ article{padding:30px;font:26px sans-serif;width:50%;height:200px}</style>
                 self.assertEqual(AP.kapi("test"),0)
                 self.assertIn("1.2",(A/"karsilastir.md").read_text())
 
+    @unittest.skipUnless(AP.CHROME, "Chrome yok")
+    def test_svg_karakter_reddedilir(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(AP,"ad",return_value=Path(tmp)), patch.object(AP,"ARSIV",Path(tmp)/"arsiv"):
+            a=Path(tmp)
+            h=a/"test.html"
+            h.write_text("""<!doctype html><meta charset=utf-8><section class="sayfa">
+            <article data-iz="1" data-karakter="kadin" data-referans="ikili-2.jpeg">
+            <svg width="240" height="240" aria-label="karakter"><circle cx="120" cy="120" r="105"/></svg>
+            </article></section>""")
+            self.assertEqual(AP.bas("test",str(h)),1)
+
+    def test_pafta_ve_ayni_sahne(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            a=Path(tmp)
+            ref=a/"referans"
+            ref.mkdir()
+            (ref/"ikili-2.jpeg").write_bytes(b"pafta")
+            h='<img src="sahne_01.png">'
+            (a/"sahne_01.png").write_bytes(b"pafta")
+            with self.assertRaises(ValueError):
+                IZ.sahne_dogrula(h,a,ref)
+            (a/"sahne_01.png").write_bytes(b"ozgun")
+            IZ.sahne_dogrula(h,a,ref)
+            with self.assertRaises(ValueError):
+                IZ.sahne_dogrula(h+h,a,ref)
+
+    def test_bos_soru_resmi(self):
+        with pymupdf.open() as d:
+            page=d.new_page()
+            pix=pymupdf.Pixmap(pymupdf.csRGB,pymupdf.IRect(0,0,120,90))
+            pix.clear_with(211)
+            page.insert_image(pymupdf.Rect(0,0,120,90),pixmap=pix)
+            self.assertFalse(IZ.soru_gorseli_gorunur(page))
+            pix.set_rect(pymupdf.IRect(12,31,108,45),(32,79,99))
+            page.insert_image(pymupdf.Rect(0,100,120,190),pixmap=pix)
+            self.assertTrue(IZ.soru_gorseli_gorunur(page))
+
     def test_sahne_sinirlari(self):
         def sahneler(n):
             return [[i, str(i), False, "kadin erkek", True, [0,0,1,1]] for i in range(1,n+1)]

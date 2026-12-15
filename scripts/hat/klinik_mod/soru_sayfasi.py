@@ -22,7 +22,7 @@ def secim(v2, havuz):
         return []
     banka = havuz["sorular"]
     temsil = havuz.get("temsil",{})
-    sonuc, gorulen = [], set()
+    sonuc, gorulen, sorulmus = [], set(), {}
     for p, par in enumerate((p for b in v2["bolumler"] for p in b["paragraflar"]),1):
         for c in par["cumleler"]:
             for kimlik in c.get("cikmis") or []:
@@ -33,6 +33,15 @@ def secim(v2, havuz):
                 q = banka.get(kimlik)
                 if not q or not q["kok"] or not q["harf"] or len(q["sec"])<2 or not all(q["sec"]):
                     raise ValueError(f"Çıkmış {kimlik}: eksik kök, seçenek veya belirsiz anahtar. Kaynağı doğrula.")
+                # Farklı yılların aynı sorusu, şık sırası değişse de yalnız bir kez.
+                norm = lambda x: " ".join(unicodedata.normalize("NFC",x).casefold().split())
+                iz = norm(q["kok"]), tuple(sorted(map(norm,q["sec"])))
+                yanit = norm(q["sec"][ord(q["harf"])-65])
+                if iz in sorulmus:
+                    if sorulmus[iz] != yanit:
+                        raise ValueError(f"Çıkmış {kimlik}: aynı soru için çelişkili anahtar")
+                    continue
+                sorulmus[iz] = yanit
                 sonuc.append(dict(q,p=p,no=len(sonuc)+1))
     return sonuc
 
@@ -47,7 +56,7 @@ def ac(html, sorular):
         if not 1 <= n <= len(sorular):
             raise ValueError(f"Tanımsız çıkmış {n}")
         baslik,kok,*sec = map(escape,satirlar(sorular[n-1]))
-        return (f'<section class="sayfa sinav"><h1>{baslik}</h1><p>{kok}</p>'
+        return (f'<section class="sayfa sinav" data-soru="{n}"><h1>{baslik}</h1><p>{kok}</p>'
                 + ''.join(f'<div>{s}</div>' for s in sec)+'</section>')
     return re.sub(r'<soru no="(\d+)"\s*/>',ekle,html)
 

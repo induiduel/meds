@@ -141,7 +141,7 @@ def hazirla(k: str) -> None:
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
         L.append("Elle tasarım. Her sayfada en az bir özgün anlamlı mini çizim. Tüm derste 2–10 karakterli sahne. Yeni konuya ara başlık, ses sırasına uygun değişken düzen. Kartlar için sayfayı tek tek yaz, betikle üretme.")
         if n<=2:
-            L.append("Bu parçada tam bir özgün karakterli sahne hazırla. Referans ikili-2.jpeg, data-karakter doğrudan article üzerinde. Dosya adı sahne_%02d.png." % n)
+            L.append("Bu parçada tam bir özgün karakterli sahne hazırla. Görsel üretim aracına referans/ikili-2.jpeg dosyasını doğrudan ver. Karakterde SVG, siluet ve pafta kopyası yasak. article üzerinde data-karakter ve data-referans='ikili-2.jpeg', içinde img ve alt kullan. Dosya adı sahne_%02d.png." % n)
         else:
             L.append("Karakterler ilk iki parçada. Bu parçada insansız özgün konu çizimleri yap.")
         konu = " ".join(P[i]["bolum"]+" "+" ".join(P[i]["cumleler"]) for i in pis)
@@ -228,6 +228,7 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     kaynak = astra_v2.sayfalar(h.read_text(encoding="utf-8"))
     if '<soru ' in kaynak:
         kaynak = SS.ac(kaynak,SS.secim(_v2(k),Y.oku(KL.kd(k)/"bilgi.json")))
+    IZ.sahne_dogrula(kaynak,h.parent,REFERANS)
     if not kopya:
         gorseller = GA.topla(ARSIV,kaynak,h.parent,k)
     n = len(re.findall(r"\sdata-iz\s*=", kaynak, re.I))
@@ -491,7 +492,7 @@ def kapi(k: str) -> int:
     if kartlar:
         _, sorun = IZ.plan(kartlar, C)
         if (A / "iz.gerekli").exists():
-            resimli = {s for s in soru_sayfa if any(min(i["width"],i["height"])>=28 for i in doc[s-1].get_image_info())}
+            resimli = {s for s in soru_sayfa if IZ.soru_gorseli_gorunur(doc[s-1])}
             sorun.extend(IZ.gorsel_kontrol(kartlar,doc.page_count,resimli))
         if not sorun:
             R["sinav_cizgileri"], kusur = IZ.sinav_cizgileri(doc,P)
@@ -637,7 +638,7 @@ def _denetim_girdi(k: str, R: dict) -> None:
          f"Çıktı (tek Write): `{A}/denetim.json`",
          '`{"karar": "GEÇER|KALIR", "pdf": "' + sha + '", "bulgular": [{"sayfa": 3, "sorun": "…", "kaynak": "konuşmadaki cümle kimliği/söz", "oneri": "…"}]}`',
          "", "Her kartın ses sırası ve görünür okuma sırası aynı mı? Her alt konunun gerekçesi, koşulu, üstünlük veya tercih kartı korunmuş mu? "
-         "Yeni kartlı baskıda iki karakteri referans/ikili-2.jpeg ile karşılaştır. İlgisiz sahne, ters sıra, eksik karar veya yanlış bağlam KALIR.",
+         "Her iki karakterin basılı görünümünü referans/ikili-2.jpeg ile karşılaştır. Yüz, saç, giysi, çizgi, renk ve poz uygunluğunu incele. SVG ikame, boş resim alanı ve uyuşmayan karakter KALIR. Aynı soruyu ölçen tekrarlı anlatım başlığı, kaynaksız bilgi veya vurgusuz kalan önemli ayrım KALIR. İlgisiz sahne, ters sıra, eksik karar veya yanlış bağlam KALIR.",
          "", "## Bak, bu sırayla",
          "1. Konuşma metnindeki her paragrafının ana bilgisi korunmuş mu? Tali kimya veya istatistiği geri getirme.",
          "2. PDF'te konuşmada olmayan sınanabilir bilgi (sayı, doz, ilaç, endikasyon, sınıflama) var mı.",

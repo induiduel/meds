@@ -1,5 +1,11 @@
 # Alternatif (modern) ders PDF'i — kurallar ve hat (kullanıcı kararı 2026-12-14)
 
+## Karakter ve sınav vurgusu · H872
+
+- Her derste iki özgün karakteri de kullan. Karakter için üretim aracına `referans/ikili-2.jpeg` dosyasını görsel girdi olarak ver. Paftanın aynısını, silueti veya elle çizilmiş SVG insanı koyma. Üretim yapılamıyorsa taslağı eksik bırak ve durumu bildir. Karta `data-karakter="kadin"` veya `"erkek"` ve `data-referans="ikili-2.jpeg"` yaz. Sahne dosyası `<img src="sahne_01.png" alt="…">` biçiminde görünür olmalı. Denetçi iki karakterin basılı halini yeterli çözünürlükte açıp referansla yüz, saç, kıyafet, çizgi ve hareket bakımından karşılaştırır. Görünmeyen veya doğrulanamayan karakter KALIR.
+- Her sayfada öğretici bir resim olmalı. Soruda `.sinav[data-soru="1"]` gibi soru numarasına bağlanan özgün çizim kullan. Yanıtı açık etme. Boş zemin, işaret, simge ve dekor tek başına yetmez. Basılı sayfada görselin çizgileri kaybolduysa düzelt. Son baskıdaki tüm soru görsellerini ve karakterli sayfaları aç.
+- Kaynağa dayanmayan bilgi ekleme. Öğrenci işaretleri ve hocanın vurgularındaki önemli ayrımları kısa, belirgin hap bilgi kutusuna taşı. Koşul, risk grubu ve istisnaları koru. Sınavda soruldu ifadesi ve alt çizgi yalnız doğrulanmış çıkmış içindir. Aynı soruyu başka kimlik, seçenek sırası ya da farklı başlıkla tekrarlama. Aynı konu farklı bir ayrım sorguluyorsa o ayrımı açıkça göster.
+
 ## 14 Aralık 2026 · Öncelik
 
 Tasarım ve kabul ölçüleri için ALT_PDF_YAZAR.md girişindeki 17 öğretim düzeni bağlayıcıdır. Her sayfada özgün öğretici çizim ve ders boyunca 2–10 karakterli sahne gerekir. Sayfaları seçili model elle oluşturur. Betik yalnız baskı, eşleme ve denetim yapar.

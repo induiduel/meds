@@ -26,6 +26,14 @@ window.addEventListener("load", () => {
     const resim=Array.from(el.querySelectorAll('svg[aria-label],img[alt]')).some(gorunur);
     const sayfa=el.closest("section.sayfa");
     const sorun=[];
+    if(rol && sayfa){
+      const img=el.querySelector("img[alt]");
+      if(!img || !gorunur(img) || Math.min(img.naturalWidth,img.naturalHeight)<256 ||
+          Math.min(img.getBoundingClientRect().width,img.getBoundingClientRect().height)<110 ||
+          !/^sahne_[0-9]+[.](png|jpg|jpeg|webp)$/i.test(img.getAttribute("src")||"") ||
+          el.dataset.referans!=="ikili-2.jpeg")
+        sorun.push("Karakter için ikili-2.jpeg referanslı özgün sahne_NN.png ve data-referans gerekli. SVG veya pafta kullanma.");
+    }
     if(sayfa && (el.offsetHeight>834 || el.scrollWidth>el.clientWidth+2)){
       sorun.push("kart "+el.offsetWidth+"×"+el.offsetHeight+" px");
     }
@@ -62,6 +70,28 @@ def referanslar(hedef, kaynak):
     shutil.copyfile(kaynak / "KARAKTER.md", hedef / "KARAKTER.md")
 
 
+def sahne_dogrula(html, klasor, referans):
+    """Referans kopyası ve tekrarlı sahne baskıya girmesin."""
+    yollar = re.findall(r"""<img\b[^>]*?\bsrc=["'](sahne_\d+\.(?:png|jpe?g|webp))["']""", html, re.I)
+    if not yollar:
+        return
+    def ozet(f):
+        return hashlib.sha256(f.read_bytes()).digest()
+    sabit = {ozet(f) for f in referans.glob("*.jpeg")}
+    yerel = klasor / "referans" / "ikili-2.jpeg"
+    if not yerel.is_file() or ozet(yerel) not in sabit:
+        raise ValueError("Özgün karakter referansı eksik veya değişmiş")
+    gorulen = set()
+    for ad in yollar:
+        f = klasor/ad
+        if not f.is_file():
+            raise ValueError("Sahne dosyası eksik: " + ad)
+        damga = ozet(f)
+        if damga in sabit or damga in gorulen:
+            raise ValueError("Referans paftası veya tekrarlı sahne kullanılamaz: " + ad)
+        gorulen.add(damga)
+
+
 def gom(yol, beklenen):
     """Geçici bağlantıları temizle. Konumlar PDF özetiyle birlikte denetlenir."""
     from urllib.parse import unquote
@@ -94,6 +124,23 @@ def gom(yol, beklenen):
         doc.xref_set_key(doc.pdf_catalog(), "MeDSorCizgi", pymupdf.get_pdf_str(json.dumps(altlar)))
         data = doc.tobytes(garbage=4, deflate=True)
     yol.write_bytes(data)
+
+
+def soru_gorseli_gorunur(pg):
+    """PDF üzerinde yalnız soluk zemin kalan, taşan veya boş rasterları kabul etme."""
+    for image in pg.get_image_info():
+        rect = pymupdf.Rect(image["bbox"]) & pg.rect
+        if min(rect.width,rect.height,image["width"],image["height"]) < 28:
+            continue
+        pix = pg.get_pixmap(clip=rect,colorspace=pymupdf.csGRAY,alpha=False)
+        values = sorted(pix.samples)
+        if not values:
+            continue
+        # Az sayıdaki kenar pikseli veya beyaz fon tek başına içerik değildir.
+        ink = [v for v in values if v < 245]
+        if len(ink) >= len(values)*.05 and ink[-len(ink)//20] - ink[len(ink)//20] >= 38:
+            return True
+    return False
 
 
 def gorsel_kontrol(kartlar, sayfa_sayisi, resimli_sorular=()):
