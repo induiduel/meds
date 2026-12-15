@@ -647,3 +647,4 @@
 - **H863** · Kartlar → hatalar/ders_metni_anlatim.md
 - **H864** · Taşma → hatalar/ders_metni_anlatim.md
 - **H866** · Etkileşim → hatalar/soru_cozucu.md
+- **H867** · Anlamadım → hatalar/on_yuz_oynatici_ders.md

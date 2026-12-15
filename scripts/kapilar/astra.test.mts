@@ -92,3 +92,37 @@ test('ASTRA v3 aynı ilaç adını taşıyan farklı bağlamları ayırır', () 
     assert.ok(a.ornek && a.sonuc);
   }
 });
+
+import { klinikAciklama, klinikNotlar } from '../../src/components/canliDers/astraKlinik';
+import { kaynakBaglari, odakBaglami, terimVar } from '../../src/components/canliDers/astraOdak';
+
+const lip = 'k3-18-dislipidemide-kullanilan-ilaclar-klinik';
+const anti = 'k3-19-antifungal-ilaclar-klinik';
+const satir = (metin:string,c=0,baslik='Ezetimib ve bağırsaktan sterol emilimi') =>
+  ({...rows[0],metin,ara:sade(metin),c,baslik});
+test('Açıklama yalnız kendi ders sürümünde ve bölümünde açılır',()=>{
+  const x=satir('Sterollerin emilimini azaltır.');
+  assert.match(klinikAciklama(lip,x)!.soru,/Ezetimib/);
+  assert.equal(klinikAciklama(anti,x),undefined);
+  assert.equal(klinikAciklama(lip+'-v2',x),undefined);
+  for (const ders of Object.values(klinikNotlar)) for (const notlar of Object.values(ders)) {
+    assert.equal(notlar[0][4],undefined);
+    for (const n of notlar) assert(n.slice(0,4).every(t=>typeof t==='string'&&t.trim()));
+  }
+});
+test('Aynı başlık altında kısa devam cümlesinin öznesi doğru paragraftan gelir',()=>{
+  const a=satir('Ezetimib hızla emilir.'), b=satir('Etkin biçime dönüşür.',1);
+  assert.match(klinikAciklama(lip,b,[a,b])!.soru,/çelişir/);
+  assert.doesNotMatch(klinikAciklama(lip,b,[{...a,i:99},b])!.soru,/çelişir/);
+});
+test('Karaciğer enzimlerinde yükselme tek başına takrolimus etkileşimi değildir',()=>{
+  const x=satir('Karaciğer enzimlerinde yükselme görülebilir.',0,'Vorikonazol ve invaziv aspergilloz');
+  assert.doesNotMatch(klinikAciklama(anti,x)!.soru,/takrolimus/);
+  assert.match(klinikAciklama(anti,{...x,ara:'cyp3a4'})!.soru,/takrolimus/);
+});
+test('Kısaltma sınırları ve soru bağlamı korunur',()=>{
+  assert(!terimVar('vldl','LDL')); assert(terimVar("ldl'nin",'LDL'));
+  const p=[satir('Neden?'),satir('Emilim azalır.',1),satir('Diğer konu nedir?',2)];
+  assert.deepEqual(odakBaglami(p[0],p).sonra,[p[1]]);
+  assert.equal(kaynakBaglari(p[1],[...p,satir('Emilim sonucunda oluşur.',3)]).length,0);
+});

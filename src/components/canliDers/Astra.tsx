@@ -352,7 +352,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
         <div className="as-scroll" ref={odak} tabIndex={-1}>
           <div className={panel === 'Anlamadım' ? 'as-inner as-destek' : 'as-inner'}>
             <div className="as-row">
-              <h2>{panel === 'Anlamadım' ? 'Adım adım' : panel}</h2>
+              <h2>{panel === 'Anlamadım' ? 'Cümleyi açıkla' : panel}</h2>
               <button onClick={() => kapat()}>
                 <X size={16} /> Derse dön
               </button>
@@ -364,11 +364,10 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
                 </small>
 
                 <AstraAnlat key={d.key + ':' + id(s)} detay={d} satir={s} rows={rows} mekanizma={adim} />
-                <h3 className="as-replay">Cümleyi yeniden dinle</h3>
-                {alinti(s)}
+                <button className="as-replay" onClick={() => git(s)}><RotateCcw size={16} /> Seçili cümleyi dinle</button>
                 {destek && (
                   <>
-                    <small>İlgili açıklamayı dinle</small>
+                    <small>Aynı paragraftan dinle</small>
                     {alinti(destek)}
                   </>
                 )}

@@ -1,6 +1,9 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { aciklamalar } from './astraAciklama';
-import { sade, type Satir } from './astraModel';
+import { type Satir } from './astraModel';
+import { klinikAciklama } from './astraKlinik';
+import { odakBaglami, terimVar, kaynakBaglari } from './astraOdak';
+import { duraklar } from './klinikAkis';
 import type { CdDetay } from './canliDersStore';
 import { cdTerimKatmani } from './CdTerimKatman';
 import './astraAnlat.css';
@@ -12,8 +15,9 @@ export function AstraAnlat({ detay, satir, rows, mekanizma }: Props) {
   const [secim, sec] = useState(0);
   const ornek = useRef<HTMLDivElement>(null);
   const konu = konular[secim] ?? konular[0];
-  if (!konu) return <KaynakAnlat detay={detay} satir={satir} rows={rows} />;
+  if (!konu) return <KaynakAnlat detay={detay} satir={satir} rows={rows} mekanizma={mekanizma} />;
   return <section className="as-anlat" aria-label="Adım adım açıklama">
+    <blockquote className="as-odak">{satir.metin}</blockquote>
     <div aria-live="polite" className="as-anlat-icerik">
       <div>
       <h3>{konu.soru}</h3>
@@ -43,25 +47,46 @@ export function AstraAnlat({ detay, satir, rows, mekanizma }: Props) {
   </section>;
 }
 
-// Yeni bir dersin kendi açıklamaları hazır değilse yalnız dersin sözlüğü ve aynı
-// paragraftaki cümleler kullanılır. Farklı dersin örneğini öğrenciye taşıma.
-function KaynakAnlat({ detay, satir, rows }: Props) {
-  const paragraf = rows.filter(x => x.i === satir.i && x.baslik === satir.baslik);
+function KaynakAnlat({ detay, satir, rows, mekanizma }: Props) {
+  const not = klinikAciklama(detay.key, satir, rows);
+  const akis = duraklar(detay).get(satir.i)?.adimlar;
+  const { once, sonra, soru } = odakBaglami(satir, rows);
+  const baglar = soru || not ? [] : kaynakBaglari(satir, rows);
   const es = detay.pdf?.paragraflar[satir.i];
-  const katman = cdTerimKatmani(detay.terim, detay.kisaltma);
+  const katman = useMemo(() => cdTerimKatmani(detay.terim, detay.kisaltma), [detay.terim, detay.kisaltma]);
   const terimler = katman?.[String(es?.dosya ?? 0)]?.[String(satir.sayfa)]?.t ?? [];
-  const terim = terimler.filter(t => t.t && t.a && satir.ara.includes(sade(t.t)))
-    .sort((a,b) => b.t.length - a.t.length)[0];
-  const ornek = paragraf.find(x => /\b(orneg|soz gelimi|diyelim|dusunelim|olguda|hastada|yasinda)/.test(x.ara));
-  const once = paragraf.filter(x => x.c < satir.c && x !== ornek).at(-1);
-  const sonra = paragraf.find(x => x.c > satir.c && x !== ornek);
-  const cumleler = [once?.metin, satir !== ornek ? satir.metin : null, sonra?.metin].filter(Boolean);
-  return <section className="as-anlat" aria-label="Dersin kendi anlatımı">
-    <h3>{terim ? terim.t + ' ne demek?' : satir.baslik}</h3>
-    <ol>
-      {terim && <li>{terim.a}</li>}
-      {cumleler.map((metin,i) => <li key={i}>{metin}</li>)}
-    </ol>
-    {ornek && <div className="as-ornek"><h4>Dersteki örnek</h4><p>{ornek.metin}</p></div>}
+  const anlamlar = terimler.filter(t => t.t && (t.a || t.acilim) && terimVar(satir.ara, t.t))
+    .sort((a,b) => b.t.length - a.t.length).slice(0,3);
+  const baglam = <div className="as-kaynak">
+    {once.length > 0 && <p>{once.map(x=>x.metin).join(' ')}</p>}
+    <mark>{satir.metin}</mark>
+    {sonra.length > 0 && <p>{sonra.map(x=>x.metin).join(' ')}</p>}
+  </div>;
+  return <section className="as-anlat" aria-label="Cümle ve konu açıklaması">
+    <blockquote className="as-odak">{satir.metin}</blockquote>
+    {soru && sonra.length > 0 && <div className="as-yanit"><h4>Derste verilen yanıt</h4>
+      <p>{sonra.map(x=>x.metin).join(' ')}</p></div>}
+    {anlamlar.length > 0 && <dl className="as-tanim">{anlamlar.map(t =>
+      <div key={t.t}><dt>{t.t}</dt><dd>{[t.acilim,t.a].filter((x,i,a)=>x && a.indexOf(x)===i).join(' · ')}</dd></div>)}</dl>}
+    {baglar.map(([ad, x]) => <div className="as-yanit" key={ad}><h4>{ad}</h4><p>{x.metin}</p></div>)}
+    {not && <>
+      <h3>{not.soru}</h3>
+      <ol>{not.adimlar.map((x,i)=><li key={i}>{x}</li>)}</ol>
+    </>}
+    {!!akis?.length && <div className="as-ornek">
+      <h4>Bu paragraftaki mekanizma</h4>
+      <p>{akis.join(' → ')}</p>
+    </div>}
+    {mekanizma}
+    {not?.diger.map(([baslik, a, b, c]) => <details key={baslik} className="as-baglam">
+      <summary>{baslik}</summary>
+      <ol>{[a,b,c].map((adim,i) => <li key={i}>{adim}</li>)}</ol>
+    </details>)}
+    {(once.length > 0 || sonra.length > 0) && <details className="as-baglam" open={!not && !soru}>
+      <summary>Cümleyi paragraf içinde oku</summary>
+      {baglam}
+    </details>}
+    {!not && !baglar.length && !anlamlar.length && !akis?.length && !(soru && sonra.length > 0) &&
+      <p className="as-eksik">Bu cümle için ayrı bir açıklama henüz yok.</p>}
   </section>;
 }

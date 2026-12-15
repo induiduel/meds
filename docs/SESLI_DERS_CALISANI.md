@@ -1,5 +1,9 @@
 # Sesli ders çalışanı (ChatGPT) — klinik mod, tek sayfa
 
+## Anlamadım paneli (H867)
+
+Her yeni sesli ders için `astraKlinik.ts` içinde tam sürüm ve bölüm başlığıyla açıklama hazırla. Seçili cümlede öğrencinin takılacağı noktayı soru olarak adlandır. Temel kavramı, ara basamağı ve sonucu kaynakla açıkla. Bir bölümde farklı konular varsa cümleye özgü terimler ve kısa devamlar için paragraf odağı ekle. Komşu cümleyi açıklama, hasta sözcüğünü vaka kanıtı sayma. Denetçi eşleşmeleri, kaynak koşullarını ve öğreticiliği inceler. Ekran yazımından sonra her bölümün açıklamasını ve `npx tsx --test scripts/kapilar/astra.test.mts` sonucunu kontrol et.
+
 ## Sesli derste etkileşim kontrolü (H866)
 
 K5’te mekanizma anlatılan paragraflar için kaynakta geçen 2–4 kısa basamağı ve uygun çıkmışların soru duraklarını belirle. Tam sürüm anahtarıyla `src/components/canliDers/klinikDuraklar.ts` içinde tekil metin ifadesine bağla. Soru, bağlı paragraf bitince açılır. Yanıtı veren açıklamadan önce veya ilgili konunun sonunda yerleştir. Bankadan kökü, seçenekleri, doğru yanıtı ve kapsamı doğrula. Eski sesli ara katmanla aynı soruyu tekrarlama. Uygun soru yoksa uydurma. Denetçi kaynak, sıra ve konumu doğrular. K7 öncesi yerel ders verisiyle `npx tsx scripts/kapilar/klinik_etkilesim.ts` çalıştır. Dersin raporda olduğunu kontrol et. Sesi durdurma, dönüş, sarma ve kapalı tercihi tarayıcıda sına.

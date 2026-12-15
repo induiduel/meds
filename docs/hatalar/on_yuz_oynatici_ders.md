@@ -301,3 +301,9 @@
 - **Kök neden** — Önceki eşleştirme tüm bölümde ortak sözcük arıyordu. Örnek ve gerekçeyi taşıyan ayrı bir anlatım yoktu. Tek başına miktar benzerliği farklı ilaçları karıştırabiliyordu.
 - **Çözüm** — K3-05 için üç adımlı yerel açıklamalar ve gerekçeli örnekler oluşturuldu. Öncelik aktif cümleye verildi. Yakın cümle ve seçenekler aynı paragraftan seçiliyor. Küçük ekranda örneğin başına doğrudan gidiliyor.
 - **Kural** — Yeni ders için açıklamayı kaynağından hazırla. Başka dersten kart aktarma. Kısa geçişi, benzer sayıları, konu değişimini, duraklamayı ve kaldığı yerden devamı iki ekran genişliğinde sına.
+
+### H867 · Anlamadım panelinde açıklama yerine komşu cümle tekrarı
+- **Belirti** — Öğrenci hangi cümlenin ve hangi mekanizmanın açıklandığını ayırt edemiyordu.
+- **Kök neden** — Ayrıntılı içerik pilot dersle sınırlıydı. Diğer derslerde komşular sıralanıyor ve ilk hasta ifadesi örnek seçiliyordu.
+- **Çözüm** — Seçili cümleyi koru. Tam sürüm, bölüm, seçili terim ve paragraf odağıyla temel bilgiyi, süreci ve sonucu açıkla. Sözlük ve bağlamı ayrı göster.
+- **Kural** — Başlık kapsamını ve kısa devam cümlelerini denetle. İlgisiz terim, dersler arası sızıntı, ses dönüşü ve mobil taşma testlerini uygula.
