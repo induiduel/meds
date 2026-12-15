@@ -20,6 +20,10 @@ for k in "$@"; do
     echo "Ders anahtarı ve MEDS_KLINIK_SURUM uyumsuz: $k"; exit 2
   fi
 done
+# H871: dagit.sh ses kayıtlarını Oracle sırasına göre birleştirir.
+# Yerel varsayılan, zamanlama ile takip doğrulanana kadar değişmemeli.
+exec 9>"${XDG_RUNTIME_DIR:-/tmp}/medsor-deploy.lock" || exit 75
+flock -n 9 || { echo "Dağıtım sürüyor. K6 ses işçisi başlamadı, dağıtım bitince yineleyin."; exit 75; }
 echo "EMA günlüğü: $L/ema.log"
 exec 8>"${XDG_RUNTIME_DIR:-/tmp}/meds-klinik-ema.lock"
 flock -n 8 || exit 75

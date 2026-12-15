@@ -651,3 +651,4 @@
 - **H868** · Cümleye özel açıklama → hatalar/on_yuz_oynatici_ders.md
 - **H869** · Tekrar → hatalar/ders_metni_anlatim.md
 - **H870** · Soru → hatalar/on_yuz_oynatici_ders.md
+- **H871** · Ses → hatalar/ses.md

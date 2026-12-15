@@ -395,3 +395,9 @@
 - **Kök neden:** `/api/sesli-anlatim/uret` `varsayilanYap` seçeneğini `isEkle`'ye geçirmiyordu; yeni varyant listenin sonuna ekleniyordu.
 - **Çözüm:** uç nokta `varsayilanYap` alır; 18 K3 dersinde en yeni ses başa alındı, kapı yeni ses için 0 HATA (yerel + canlı API).
 - **Önleme:** yeniden seslendirme kuyruğu `{"varsayilanYap": true}` ile alınır; kapı sonucu hangi varyant için olduğu satırda okunur.
+
+### H871 · Dağıtım sırasında K6 ses sırası değişti
+- **Belirti** — K3-01 yeni sesi üretildiği halde takip kontrolü eski sesi aradı.
+- **Kök neden** — K6 sürerken dağıtım eşitlemesi Oracle sırasını geri getirdi. Zaman dosyaları yeni sese aitti.
+- **Çözüm** — Önce kayıt yedeği alındı. İki zaman dosyasındaki yeni ses ilk sıraya taşındı. Yerel ve canlı kontrol geçti.
+- **Kural** — K6 ses işçisi dağıtımla ortak kilit alır. K7 varsayılan ses doğrulanana dek ayrıca dağıtım başlatma.
