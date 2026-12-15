@@ -367,3 +367,15 @@
 - **Kök neden** — Kod dağıtımındaki Oracle kayıt eşitlemesi yeni ses yayımlanmadan önce eski varyantı ilk sıraya aldı.
 - **Çözüm** — Kayıt yedeği alındı, zamanlarla eşleşen yeni varyant başa taşındı ve dersin canlı API kontrolü geçti.
 - **Kural** — Yeni ders için commit ve push sonrası önce klinik yayını yap, ardından genel dağıtım ve canlı takip kontrolünü tamamla. Oynatıcı değişikliği önkoşulsa kod dağıtımını ses üretiminden önce bitir.
+
+## H880 — Soru kökünde biçim işaretleri
+- **Belirti** — Antihelmintik İlaçlar PDF’sinde olumsuzluk sözcüğünün yanında çift yıldızlar görünüyordu.
+- **Kök neden** — Baskı soru kökünü düz metin olarak kaçırıyor, denetim de biçim işaretlerini sorunun parçası sayıyordu.
+- **Çözüm** — Kaçırılmış metindeki eşli çift yıldızları kalın yazıya dönüştür. Metin denetiminde yalnız eşli işaretleri kaldır. Olumsuzluk değişirse reddet.
+- **Kural** — Biçimli soru kökünü ve şıkları baskıda denetle. Metin ve seçenek sırası korunmalı.
+
+## H881 — Eski sesli soru eşleşmesinin korunması
+- **Belirti** — K3-09 hazırlığında iki denetlenmiş çıkmış olmasına rağmen yeni soru listesi boştu.
+- **Kök neden** — Hazırlık yalnız V1 anlatımından kimlik alıyordu. Yalnız klinik kaydı bulunan derste kaynak sayfa ve sınav kanıtı ayrı çıkmış konum dosyasında kalmıştı.
+- **Çözüm** — V1 bulunmadığında ders numarası tekil olan doğrulanmış konum kaydının kanıtlı q satırlarını kaynak sayfalarıyla al. Elenen ve aday kayıtları kullanma.
+- **Kural** — Birden çok dosyada veya eksik sayfa ve kanıtta dur. Önceki durak sayısı ile yeni dersin kimliklerini yayın öncesinde karşılaştır.

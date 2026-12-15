@@ -1,6 +1,6 @@
 # Aşama kuralları — ornek_soru
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 52 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 53 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 - H1 — Geçiştirici şık açıklaması (2026-10-18) — betik denetler: `meds/scripts/sik_aciklama.py`
 ### H7 — Düzeltme tek kopyada kalıyor (çözücüde düzeltilen soru spot/asistan/örnekte eski)
@@ -203,4 +203,8 @@
 
 ### H866 · Sesli derste çıkmış penceresi ve mekanizma takibi
 - **Kural** — Ses revizyonunda ekran metnini ve etkin soru kimliklerini klinik_etkilesim.ts ile doğrula. Soru zamanı ve mekanizma anlamı bağımsız denetlenir.
+
+### H880 — Soru kökünde biçim işaretleri
+- **Kural** — Biçimli soru kökünü ve şıkları baskıda denetle. Metin ve seçenek sırası korunmalı.
+
 

@@ -277,6 +277,25 @@ def _komsu(sayf, ss):
         (("önce", once), ("sonra", sonra)) if n is not None)
 
 
+def _eski_konum(kisa, sayfalar):
+    """V1'siz derslerde eski denetimli soru bağlantılarını ve özgün sayfayı koru."""
+    kok = MEDS / "data/sesli_anlatim/cikmis_konum"
+    aday = list(kok.glob(f"{kisa}-*.json"))
+    if not aday:
+        return {}
+    if len(aday) != 1:
+        raise ValueError(f"{kisa}: birden çok çıkmış konum dosyası, eşlemeyi doğrula")
+    veri = json.loads(aday[0].read_text(encoding="utf-8"))
+    if not veri.get("dogrulama"):
+        return {}
+    sonuc = {}
+    for q in veri.get("q", []):
+        if not q.get("id") or not q.get("kanit") or q.get("s") not in sayfalar:
+            raise ValueError(f"{kisa}: eksik çıkmış kanıtı veya sayfası {q.get('id')}")
+        sonuc[q["id"]] = q["s"]
+    return sonuc
+
+
 def hazirla(k: str) -> None:
     D = kaynak(k)
     if not (D / "sayfalar.json").exists():
@@ -286,6 +305,8 @@ def hazirla(k: str) -> None:
     v1p = D / "anlatim/v2/konusma_v2.json"
     v1 = json.loads(v1p.read_text(encoding="utf-8")) if v1p.exists() else {"bolumler": [], "baslik": tam_anahtar(k)["baslik"]}
     dog = {i for b in v1["bolumler"] for p in b["paragraflar"] for c in p["cumleler"] for i in (c.get("cikmis") or [])}
+    konum = _eski_konum(taban(k), sayf) if not dog and not v1p.exists() else {}
+    dog.update(konum)
     sys.path.insert(0, str(MEDS / "scripts/hat/tam_hat"))
     gor_atom = collections.defaultdict(list)
     pk = DEPO / taban(k) / "degerlendirme" / "paket.json"
@@ -328,7 +349,9 @@ def hazirla(k: str) -> None:
         return sum(1 for x in q["terimler"] if x in t)
     pc = collections.defaultdict(list)
     for q in cik:
-        en = max(range(len(parca)), key=lambda i: ort(q, parca[i]))
+        sayfa = konum.get(q["id"])
+        en = (next(i for i, ss in enumerate(parca) if sayfa in ss) if sayfa is not None
+              else max(range(len(parca)), key=lambda i: ort(q, parca[i])))
         pc[en].append(q)
     sik = _sik(sayf)
     icindekiler = "\n".join(f"- s{s}: {' '.join(sayf[s].split())[:90]}" for s in sorted(sayf))

@@ -265,3 +265,4 @@
 ### H879 — Yayından önce ses varsayılanının değişmesi
 - **Kural** — Yeni ders için commit ve push sonrası önce klinik yayını yap, ardından genel dağıtım ve canlı takip kontrolünü tamamla. Oynatıcı değişikliği önkoşulsa kod dağıtımını ses üretiminden önce bitir.
 
+

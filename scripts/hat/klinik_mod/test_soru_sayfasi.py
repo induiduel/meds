@@ -16,6 +16,14 @@ class Soru(unittest.TestCase):
     def hata(self,t,c):
         return S.kontrol([self.q],[t,c],[(2,"3.1")])[1]
 
+    def test_kalin_kok(self):
+        self.q["kok"] = "A < B **yanlış** mı?"
+        html = S.ac('<soru no="1"/>', [self.q])
+        self.assertIn("A &lt; B <strong>yanlış</strong> mı?", html)
+        t = " ".join(S.satirlar(self.q)).replace("**", "")
+        self.assertFalse(self.hata(t, self.c))
+        self.assertTrue(self.hata(t.replace("yanlış", "doğru"), self.c))
+
     def test_sira(self):
         self.assertFalse(self.hata(self.t,self.c))
         for t in (self.t[:-2],self.t+" B",self.t.replace("İlk","Son")):

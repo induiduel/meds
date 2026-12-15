@@ -50,12 +50,19 @@ def satirlar(q):
     return [f"Soru {q['no']}",q["kok"]]+[f"{chr(65+i)}) {t}" for i,t in enumerate(q["sec"])]
 
 
+_KALIN = re.compile(r"\*\*([^*\n]+?)\*\*")
+
+
+def _baski(t):
+    return _KALIN.sub(r"<strong>\1</strong>", escape(t))
+
+
 def ac(html, sorular):
     def ekle(m):
         n = int(m[1])
         if not 1 <= n <= len(sorular):
             raise ValueError(f"Tanımsız çıkmış {n}")
-        baslik,kok,*sec = map(escape,satirlar(sorular[n-1]))
+        baslik,kok,*sec = map(_baski,satirlar(sorular[n-1]))
         return (f'<section class="sayfa sinav" data-soru="{n}"><h1>{baslik}</h1><p>{kok}</p>'
                 + ''.join(f'<div>{s}</div>' for s in sec)+'</section>')
     return re.sub(r'<soru no="(\d+)"\s*/>',ekle,html)
@@ -71,7 +78,7 @@ def kontrol(sorular, sayfalar, kartlar):
     metin = [sade(t) for t in sayfalar]
     for q in sorular:
         n,p = q["no"],q["p"]
-        tam = sade(" ".join(satirlar(q)))
+        tam = sade(" ".join(_KALIN.sub(r"\1", t) for t in satirlar(q)))
         yer = [i+1 for i,t in enumerate(metin) if t==tam]
         if len(yer)!=1 or yer[0]<=son or yer[0]>=len(metin):
             hata.append(f"[soru] {n}: kök ve tüm seçenekler sırayla tek sayfada, ardından çözüm gerekli")
