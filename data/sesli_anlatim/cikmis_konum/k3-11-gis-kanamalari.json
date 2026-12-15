@@ -1,0 +1,35 @@
+{
+ "surum": 1,
+ "dogrulama": "Aday listesindeki 22 sorudan ham sınav belgelerinde (combinepdf (28).pdf, 2020-21 Dönem 3 Kurul 3 öğrenci çıktıları) bu dersin konusunda yeri görülebilen 4 soru ayrıca tarandı; bunlardan slaytla doğrudan örtüşen 2 soru eşlendi. Peptik ülser komplikasyonu (kanama) sorusu ham belgede var (s.554) ama slaytta karşılığı olmadığı için, kan transfüzyonu endikasyonu sorusu ise slaytta Hct eşiği yer almadığı için eşlenmedi. D3K2 2023-2024 el yazılı hatırlama listesindeki kötü prognoz sorusu ham belgede yalnız şıksız liste olduğundan (kök/şıklar sonradan kurulmuş) eşlenmedi (H107/H450). Basılı anahtar yoktur; cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Öğrenci notu yok; hoca dökümü güvenilmez.",
+ "q": [
+  {
+   "id": "54dcb5f659cc",
+   "kok": "Aşağıdakilerden hangisi alt GİS kanama lehinedir?",
+   "cevap": "Hematokezya saptanması",
+   "yil": "2020-2021",
+   "s": 9,
+   "seviye": "dogrudan",
+   "kanit": "Genellikle alt GİS kanama bulgusu",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 570 (soru 91; aynı soru s.600/653/661'de de yer alır), 2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s9 hematokezyayı taze ya da koyu kırmızı kan olarak tanımlar ve genellikle alt GİS kanama bulgusu olduğunu yazar; s6 kahve telvesi hematemezin daima üst GİS kaynaklı olduğunu söyler. Bu yüzden alt GİS kanama lehine olan bulgu hematokezyadır."
+  },
+  {
+   "id": "82a7f0fce034",
+   "kok": "Aşağıdakilerden hangisi ciddi üst gastrointestinal sistem (GİS) kanamasının en sık saptanan sebebidir?",
+   "cevap": "Peptik ülser hastalığı",
+   "yil": "2020-2021",
+   "s": 13,
+   "seviye": "dogrudan",
+   "kanit": "Peptic ulcer 35.2 (Tablo 20.2: ciddi üst GİS kanama nedenleri, peptik ülser %35,2 ile ilk sırada)",
+   "kanit_goruntu": "Sayfa görüntüsünde Tablo 20.2 'Causes of Severe UGI Bleeding' içinde Peptic ulcer 35.2, Esophageal or gastric varix 21.9, Mallory-Weiss tear 4.0, Dieulafoy lesion 3.2, Erosions 1.2 satırları okundu; s14 pasta grafiği de ülserin baskın neden olduğunu gösterir.",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 642 (soru 71), 2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı); tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s13 Tablo 20.2'de ciddi üst GİS kanama nedenleri arasında peptik ülserin %35,2 ile ilk, varisin %21,9 ile ikinci sırada olduğunu gösterir; Mallory-Weiss %4,0, Dieulafoy %3,2 ve erozyon %1,2'dir."
+  }
+ ],
+ "elenen": [],
+ "bankada_yok_ham_belgede_var": []
+}

@@ -911,7 +911,7 @@ export const useCdDersSesSurumu = (key: string) => useSyncExternalStore(
   () => cdDersSesSurumu(key),
   () => null,
 );
-export interface CdSurum { ad: string; key: string; vid?: string; sureSn?: number; yeni?: boolean; ozet?: boolean; klinik?: boolean; luna?: boolean; astra?: boolean }
+export interface CdSurum { ad: string; key: string; vid?: string; sureSn?: number; yeni?: boolean; ozet?: boolean; klinik?: boolean; luna?: boolean; deney?: boolean; astra?: boolean }
 /** Dersin sürümleri sırayla: ders sürümleri (V1 = ana ders, V2 = …-v2) ve sesi adlandırılmış (surumAd) derslerde her ses ayrı
  *  sürüm (eski metin v1, yeni metin v2 …). En yüksek numara en yeni sürümdür. Tek sürüm varsa boş dizi. */
 export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[]): CdSurum[] {
@@ -922,15 +922,17 @@ export function cdSurumler(dersler: { key: string; varyantlar?: CdVaryant[] }[])
     if (/-oz$/.test(d.key)) out.push({ ad: 'ÖZET', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, ozet: true });
     // Klinik mod (…-klinik): numaralı sürüm değildir; "KLİNİK" adıyla en sonda durur ve varsa VARSAYILAN sürümdür (kullanıcı kararı 2026-12-10)
     else if (/-klinik$/.test(d.key)) out.push({ ad: 'KLİNİK', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, klinik: true });
+    // Deneysel klinik hat (…-deney, 2026-12-14): KLİNİK yanında ayrı sürüm, varsayılanı değiştirmez
     else if (cdAstraMi(d.key)) out.push({ ad: d.key.endsWith('-astra-v3') ? 'ASTRA v3' : d.key.endsWith('-astra-v2') ? 'ASTRA v2' : 'ASTRA', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, astra: true });
+    else if (/-deney$/.test(d.key)) out.push({ ad: 'DENEYSEL', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, deney: true });
     // Luna ayrı sürümdür; V1 ve KLİNİK yanında görünür, varsayılanı değiştirmez.
     else if (/-ag-luna$/.test(d.key)) out.push({ ad: 'LUNA', key: d.key, sureSn: d.varyantlar?.[0]?.sureSn, luna: true });
     else if (adli.length) adli.forEach((v) => out.push({ ad: v.surumAd!.toUpperCase(), key: d.key, vid: v.id, sureSn: v.sureSn }));
-    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik|astra(?:-v[23])?)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
+    else out.push({ ad: `V${i + 1 - (dersler.slice(0, i).filter((x) => /-(oz|klinik|deney|astra(?:-v[23])?)$/.test(x.key)).length)}`, key: d.key, sureSn: d.varyantlar?.[0]?.sureSn });
   });
-  const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : s.astra ? (s.key.endsWith('-astra-v3') ? 1004 : s.key.endsWith('-astra-v2') ? 1003 : 1002) : s.luna ? 1000 : Number(s.ad.replace(/\D/g, '')) || 0);
+  const n = (s: CdSurum) => (s.ozet ? -1 : s.klinik ? 999 : s.astra ? (s.key.endsWith('-astra-v3') ? 1004 : s.key.endsWith('-astra-v2') ? 1003 : 1002) : s.deney ? 1001 : s.luna ? 1000 : Number(s.ad.replace(/\D/g, '')) || 0);
   out.sort((a, b) => n(a) - n(b));
-  const son = out.find((s) => s.klinik) || [...out].reverse().find((s) => !s.ozet && !s.klinik && !s.astra);
+  const son = out.find((s) => s.klinik) || [...out].reverse().find((s) => !s.ozet && !s.klinik && !s.deney && !s.astra);
   if (son) son.yeni = true;
   return out.length > 1 ? out : [];
 }

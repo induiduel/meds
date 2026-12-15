@@ -32,12 +32,42 @@ def sayfalar(html):
     return sonuc
 
 
+# 17 ve 23 tasarımcı rehberidir. Açılış kodları yalnız ilk paragrafta kullanılabilir.
+STITCH = frozenset("00 01 01b 02 03 04 05 05b 06 06b 07 08 09 10 11 12 13 14 15 16 18 19 20 21 22".split())
+
+
 def ayir(ek):
     """Başlıktaki isteğe bağlı öğretim ipucu konuşmaya ve soru kimliğine girmez."""
     tur, ayirac, fikir = ek.partition("|")
     if not ayirac or tur.startswith("atla"):
         return ek, ""
     secim = [s.strip() for s in fikir.split("+")]
-    if any(s not in TURLER for s in secim):
+    if {"18","19"}.intersection(secim):
+        secim.append("goruntuleme")
+    if any(s not in (*TURLER, "goruntuleme", *STITCH) for s in secim):
         raise ValueError(f"Geçersiz öğretim ipucu: {fikir}")
     return tur.strip(), "+".join(dict.fromkeys(secim))
+
+
+def gecisler(P, oneriler):
+    """İlk paragraf açılıştır. Konu değişimleri ve bölüm içindeki planlı geçişler."""
+    plan, hata = {}, []
+    if len(oneriler) != len(P):
+        return {}, ["Eksik gösterim planı. Anlatımı yeniden birleştir."]
+    for i, (p, ipucu) in enumerate(zip(P, oneriler)):
+        kodlar = set(ipucu.split("+"))
+        if kodlar & {"00", "01", "01b"} and (i or {"01","01b"} <= kodlar):
+            hata.append(f"p{i+1} kapak ve İçindekiler yalnız açılışta, tek kapakla kullanılır")
+        sec = kodlar & {"13", "20", "21"}
+        if len(sec)>1 or (sec and (not i or p["tur"]=="cikmis")):
+            hata.append(f"p{i+1} yalnız konu geçişinde tek geçiş kodu kullan")
+            continue
+        if not i or p["tur"]=="cikmis":
+            continue
+        yeni = i==1 or P[i-1]["bolum"] != p["bolum"]
+        if yeni or sec:
+            plan[i+1] = (next(iter(sec), "13"), p["bolum"], yeni)
+    konular = [no for no,(_,ad,yeni) in plan.items() if yeni and not re.fullmatch("son tekrar|özet",ad,re.I)]
+    if len(konular)>1 and not any(plan[n][0] in ("20","21") for n in konular[1:]):
+        hata.append("Ana konu değişimlerini 20 veya 21 ile planla. Tüm ders tek tip kısa başlıkla geçilemez.")
+    return plan, hata

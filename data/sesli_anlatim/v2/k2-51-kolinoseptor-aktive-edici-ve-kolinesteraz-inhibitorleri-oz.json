@@ -1,0 +1,2714 @@
+{
+ "surum": 2,
+ "ders_id": "k2-51",
+ "anahtar": "k2-51-kolinoseptor-aktive-edici-ve-kolinesteraz-inhibitorleri-oz",
+ "baslik": "Kolinoseptör Aktive Edici ve Kolinesteraz İnhibitörleri · Sınav özeti",
+ "bolumler": [
+  {
+   "id": "k2-51-b01",
+   "baslik": "Giriş: sınav için kritik noktalar",
+   "paragraflar": [
+    {
+     "id": "k2-51-p001",
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "ses": "Bu derste kolinoseptörleri uyaran ilaçları ve asetilkolinesterazı baskılayan ilaçları reseptörden klinik karara kadar inceleyeceğiz.",
+       "ekran": "**Kolinoseptör aktive edici** ilaçlar ve **kolinesteraz inhibitörleri**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kolinoseptör aktive edici",
+         "tur": "terim"
+        },
+        {
+         "metin": "kolinesteraz inhibitörleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 1,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "Reseptörden klinik karara"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0001"
+      },
+      {
+       "ses": "Bu derste sınav için kritik olanlar şunlardır: asetilkolin sentezi ve yıkımı, reseptör tipleri, direkt ve indirekt kolinomimetikler, organofosfat zehirlenmesi ve antidotlar.",
+       "ekran": "Bu derste sınav için kritik olanlar şunlardır: asetilkolin sentezi ve yıkımı, reseptör tipleri, direkt ve indirekt kolinomimetikler, organofosfat zehirlenmesi ve antidotlar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": 1,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0002"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b02",
+   "baslik": "Kolinerjik nörotransmisyon",
+   "paragraflar": [
+    {
+     "id": "k2-51-p002",
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Dört yolda ortak nokta asetilkolindir, farkı reseptör tipi belirler: gangliyonda ganglion tipi nikotinik, parasempatik hedefte muskarinik, kasta kas tipi nikotinik.",
+       "ekran": "Ortak nokta **ACh**; fark **reseptör tipi**: ganglion **NN**, hedef **M**, kas **NM**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ACh",
+         "tur": "terim"
+        },
+        {
+         "metin": "reseptör tipi",
+         "tur": "terim"
+        },
+        {
+         "metin": "NN",
+         "tur": "terim"
+        },
+        {
+         "metin": "M",
+         "tur": "terim"
+        },
+        {
+         "metin": "NM",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 4,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [],
+        "sekil": "Şema bütünü: dört yolda reseptör dağılımı",
+        "tablo": null
+       },
+       "id": "k2-51-c0003"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p003",
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Asetilkolini kolinden yapan enzimin kolin asetiltransferaz olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: sentez enzimi **ChAT**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "ChAT",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [
+        "past-1790877044827-806468"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "ChAT, kolin ve"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0004"
+      },
+      {
+       "ses": "Kalsiyumun vezikül kaynaşmasını sağladığı bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: kalsiyum → **vezikül kaynaşması**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "vezikül kaynaşması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [
+        "d3k2-2020-2021-q39"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Ca²⁺ bağımlı",
+         "ekzositoz."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0005"
+      },
+      {
+       "ses": "Kalsiyum kaynaşmayı başlatan sinyaldir, hemikolinyum ve vesamikol bu basamaktan önceki alım ve depolamayı, botulinum toksini ise ekzositozu engeller.",
+       "ekran": "**Ca²⁺** kaynaşmayı başlatır; **botulinum** ekzositozu engeller",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Ca²⁺",
+         "tur": "terim"
+        },
+        {
+         "metin": "botulinum",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Botulinum toksini",
+         "engeller."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0006"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p004",
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Asetilkolinin yıkımı asetilkolinesteraz enzimiyle olur ve bu enzim asetilkolini kolin ile asetata ayırır.",
+       "ekran": "**AChE**: ACh → **kolin + asetat**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "AChE",
+         "tur": "terim"
+        },
+        {
+         "metin": "kolin + asetat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 6,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Asetilkolin yıkımı: asetilkolinesteraz"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0007"
+      },
+      {
+       "ses": "Sinaptik aralıkta esteraz enzimiyle yıkılan maddenin asetilkolin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: esteraz ile yıkılan madde **ACh**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "ACh",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 6,
+       "cikmis": [
+        "past-1790877044780-565237"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "AChE etkisini hızla sonlandırır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0008"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p005",
+     "sayfa": 7,
+     "cumleler": [
+      {
+       "ses": "Nikotinik reseptörlerin alt tipleri ganglion tipi ve kas tipi olarak ikiye ayrılır, yapıları ligand kapılı katyon kanalıdır.",
+       "ekran": "**Nikotinik**: **NN** ve **NM**, **ligand kapılı katyon kanalı**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nikotinik",
+         "tur": "terim"
+        },
+        {
+         "metin": "NN",
+         "tur": "terim"
+        },
+        {
+         "metin": "NM",
+         "tur": "terim"
+        },
+        {
+         "metin": "ligand kapılı katyon kanalı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 7,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "NN ve NM",
+         "Ligand kapılı katyon kanalı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0009"
+      },
+      {
+       "ses": "Nikotinik reseptörün iletimde görev almadığı yerin parasempatik hedef organ kavşağı olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: nikotinik reseptör **görev almaz** → parasempatik hedef kavşak",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "görev almaz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 7,
+       "cikmis": [
+        "past-1790877044833-165554"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Efektör organlar, SSS"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0010"
+      },
+      {
+       "ses": "Parasempatik postsinaptik kavşakta muskarinik reseptör çalışır, nikotinik reseptörler ise ganglionda, adrenal medullada ve iskelet kası motor son plağında iletime katılır.",
+       "ekran": "Hedef organ **M**; **NN** ganglion ve adrenal medulla, **NM** kas",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "M",
+         "tur": "terim"
+        },
+        {
+         "metin": "NN",
+         "tur": "terim"
+        },
+        {
+         "metin": "NM",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 7,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "Efektör organlar, SSS",
+         "Ganglion, motor son plak, SSS"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0011"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p006",
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Alt tiplerin dağılımı şöyledir: M bir sinir sisteminde ve gangliyonda, M iki kalpte, M üç ise düz kasta ve bezlerde bulunur.",
+       "ekran": "**M1** sinir sistemi, ganglion; **M2** kalp; **M3** düz kas, bezler",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "M1",
+         "tur": "terim"
+        },
+        {
+         "metin": "M2",
+         "tur": "terim"
+        },
+        {
+         "metin": "M3",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 8,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [],
+        "sekil": "Şema altı: M1 sinir sistemi ve ganglion, M2 kalp, M3 düz kas ve bezler",
+        "tablo": null
+       },
+       "id": "k2-51-c0012"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p007",
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Bronşlarda bronkokonstriksiyon ve sekresyon artışı olur, bu yüzden astımda ve kronik obstrüktif akciğer hastalığında kolinomimetiklerden kaçınılır.",
+       "ekran": "**Bronş**: bronkokonstriksiyon, **sekresyon artışı**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bronş",
+         "tur": "terim"
+        },
+        {
+         "metin": "sekresyon artışı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 9,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "bronkokonstriksiyon ve",
+         "sekresyon artışı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0013"
+      },
+      {
+       "ses": "Parasempatik sistemi taklit eden yani parasempatomimetik etkiler muskarinik reseptör aracılığıyla oluşur, nikotinik reseptör ise ganglion ve kas iletimine aittir ve ikisi karıştırılmamalıdır.",
+       "ekran": "Parasempatomimetik etki = **muskarinik**; nikotinik = ganglion ve kas",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "muskarinik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 9,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Muskarinik uyarı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0014"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b03",
+   "baslik": "Kolinomimetiklerin yapısı ve sınıflaması",
+   "paragraflar": [
+    {
+     "id": "k2-51-p008",
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Kuaterner aminler betanekol, karbakol, neostigmin ve edrofonyumdur, oral emilimleri zayıftır ve kan-beyin bariyerini geçmezler.",
+       "ekran": "**Kuaterner**: betanekol, karbakol, neostigmin, edrofonyum; **BBB geçmez**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kuaterner",
+         "tur": "terim"
+        },
+        {
+         "metin": "BBB geçmez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 11,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "Kuaterner aminler (betanekol, karbakol, neostigmin, edrofonyum)"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0015"
+      },
+      {
+       "ses": "Tersiyer aminler pilokarpin, fizostigmin, donepezil ve galantamindir, kan-beyin bariyerini geçer ve santral etki verir.",
+       "ekran": "**Tersiyer**: pilokarpin, fizostigmin, donepezil, galantamin; **BBB geçer**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Tersiyer",
+         "tur": "terim"
+        },
+        {
+         "metin": "BBB geçer",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 11,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "Tersiyer aminler (pilokarpin, fizostigmin, donepezil, galantamin)"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0016"
+      },
+      {
+       "ses": "Kural basittir: kuaterner periferik, tersiyer santral etki verir.",
+       "ekran": "**Kuaterner = periferik**, **tersiyer = santral**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kuaterner = periferik",
+         "tur": "terim"
+        },
+        {
+         "metin": "tersiyer = santral",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 11,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "Kural: kuaterner = periferik, tersiyer = santral."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0017"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p009",
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Kolinomimetik ilaçlar direkt etkili ve indirekt etkili olarak iki ana gruba ayrılır.",
+       "ekran": "**Direkt** ve **indirekt** etkili kolinomimetikler",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Direkt",
+         "tur": "terim"
+        },
+        {
+         "metin": "indirekt",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 12,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Kolinomimetik ilaçlar nasıl sınıflanır?"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0018"
+      },
+      {
+       "ses": "İndirekt etkililer asetilkolinesterazı inhibe eder ve geri dönüşümlü ile geri dönüşümsüz inhibitörler diye ikiye ayrılır.",
+       "ekran": "**İndirekt**: AChE inhibisyonu → **geri dönüşümlü**, **geri dönüşümsüz**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İndirekt",
+         "tur": "terim"
+        },
+        {
+         "metin": "geri dönüşümlü",
+         "tur": "terim"
+        },
+        {
+         "metin": "geri dönüşümsüz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 12,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [],
+        "sekil": "Ağaç şeması: indirekt etkili kol, AChE inhibisyonu, geri dönüşümlü ve geri dönüşümsüz",
+        "tablo": null
+       },
+       "id": "k2-51-c0019"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b04",
+   "baslik": "Direkt etkili kolinomimetikler",
+   "paragraflar": [
+    {
+     "id": "k2-51-p010",
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Asetilkolin hem muskarinik hem nikotinik reseptörü uyarır ve asetilkolinesteraz tarafından çok hızlı yıkılır.",
+       "ekran": "**Asetilkolin**: M ve N; **AChE ile çok hızlı** yıkılır",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Asetilkolin",
+         "tur": "terim"
+        },
+        {
+         "metin": "AChE ile çok hızlı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 13,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Asetilkolin",
+         "AChE ile çok hızlı yıkılır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0020"
+      },
+      {
+       "ses": "Karbakol hem muskarinik hem nikotinik reseptörü uyarır ve asetilkolinesteraza dirençlidir.",
+       "ekran": "**Karbakol**: M ve N; AChE'ye **dirençli**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Karbakol",
+         "tur": "terim"
+        },
+        {
+         "metin": "dirençli",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 13,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Karbakol",
+         "AChE'ye dirençli"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0021"
+      },
+      {
+       "ses": "Betanekol muskarinik seçicidir ve hem asetilkolinesteraza hem de plazmada bulunan bütirilkolinesteraza dirençlidir.",
+       "ekran": "**Betanekol**: M; **AChE ve BChE'ye dirençli**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Betanekol",
+         "tur": "terim"
+        },
+        {
+         "metin": "AChE ve BChE'ye dirençli",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 13,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Betanekol"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0022"
+      },
+      {
+       "ses": "Direkt etkili kolin esteri olmayan ilacın metoprolol olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: kolin esteri **olmayan** ilaç → metoprolol",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "olmayan",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 13,
+       "cikmis": [
+        "d3k2-2020-2021-q134"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Kolin esterleri: yapı ve seçicilik"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0023"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p011",
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Asetilkolin tedavide kullanılmaz, çünkü yalnızca referans molekül olarak değerlendirilir.",
+       "ekran": "Asetilkolin: **terapötik değil**, **referans molekül**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "terapötik değil",
+         "tur": "terim"
+        },
+        {
+         "metin": "referans molekül",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 14,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "Asetilkolin: terapötik değil,",
+         "referans molekül"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0024"
+      },
+      {
+       "ses": "İstisna olarak göz cerrahisinde asetilkolin intraoküler miyozis oluşturmak için kullanılabilir.",
+       "ekran": "**İstisna**: göz cerrahisinde **intraoküler miyozis**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İstisna",
+         "tur": "terim"
+        },
+        {
+         "metin": "intraoküler miyozis",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 14,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "İstisna: göz cerrahisinde intraoküler miyozis oluşturabilir."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0025"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p012",
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Betanekol, üriner retansiyonda seçenek olan ve ağızdan kullanılan seçici bir muskarinik agonisttir.",
+       "ekran": "**Betanekol**: oral, seçici **muskarinik agonist**; üriner retansiyon",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Betanekol",
+         "tur": "terim"
+        },
+        {
+         "metin": "muskarinik agonist",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 15,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Betanekol: üriner",
+         "Oral kullanılan seçici muskarinik agonist."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0026"
+      },
+      {
+       "ses": "Mekanik obstrüksiyonda kontrendikedir, çünkü detrüsör kasılırken çıkış tıkalıysa mesane basıncı tehlikeli biçimde yükselir.",
+       "ekran": "**Mekanik obstrüksiyonda kontrendike**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Mekanik obstrüksiyonda kontrendike",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 15,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "Mekanik obstrüksiyonda kontrendike"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0027"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p013",
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Karbakol glokomda göze lokal uygulanır, metakolin ise tedavi değil, bronş hiperreaktivitesini ölçen tanı testi ajanıdır.",
+       "ekran": "Karbakol = **göz, tedavi**; metakolin = **bronş, test**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "göz, tedavi",
+         "tur": "terim"
+        },
+        {
+         "metin": "bronş, test",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 16,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Glokomda topikal: miyozis, göz içi basıncı düşer.",
+         "Bronş hiperreaktivitesi için provokasyon testi."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0028"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p014",
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Pilokarpin gözde miyozis yapar ve trabeküler ağdan dışa akımı artırarak göz içi basıncını düşürür.",
+       "ekran": "**Miyozis** + **trabeküler dışa akım artışı**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Miyozis",
+         "tur": "terim"
+        },
+        {
+         "metin": "trabeküler dışa akım artışı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Miyozis ve trabeküler dışa akım",
+         "artışı."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0029"
+      },
+      {
+       "ses": "Pilokarpin Sjögren hastalığında ve radyoterapi sonrası gelişen ağız kuruluğunda, yani kserostomide, ağızdan kullanılır.",
+       "ekran": "**Sjögren** ve radyoterapi sonrası **kserostomi**: oral",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sjögren",
+         "tur": "terim"
+        },
+        {
+         "metin": "kserostomi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Sjögren ve radyoterapi sonrası",
+         "kseröstomide oral kullanım."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0030"
+      },
+      {
+       "ses": "Glokomda kullanılan direkt etkili kolinerjik agonistin pilokarpin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: glokomda direkt agonist → **pilokarpin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "pilokarpin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [
+        "past-q-1_Kurul-2022-42"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Miyozis ve trabeküler dışa akım",
+         "artışı."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0031"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p015",
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Sevimelin M bir ve M üç tercihli agonisttir ve yalnız ağız kuruluğunda kullanılır; pilokarpin ise glokomu da kapsar.",
+       "ekran": "Pilokarpin: glokom + kserostomi; sevimelin: **kserostomi**, **M1/M3**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kserostomi",
+         "tur": "terim"
+        },
+        {
+         "metin": "M1/M3",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 18,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Sevimelin, M1 ve M3 tercihli agonisttir.",
+         "Sjögren sendromunda kseröstomiyi azaltır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0032"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p016",
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Nikotin tam uyarıcıdır, vareniklin ise kısmi agonist olduğu için nikotin kadar güçlü bir uyarı oluşturmaz ve sigara bırakmada kullanılır.",
+       "ekran": "Nikotin **tam**, vareniklin **kısmi** agonist",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "tam",
+         "tur": "terim"
+        },
+        {
+         "metin": "kısmi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 19,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Nikotin, NN reseptörleri uyarır; yüksek",
+         "Vareniklin, α4β2 kısmi agonistidir; sigara"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0033"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p017",
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Muskarinik toksisitenin ana bulguları salivasyon, lakrimasyon, idrar kaçırma, defekasyon, sindirim sistemi krampı ve kusmadır.",
+       "ekran": "**SLUDGE**: salivasyon, lakrimasyon, idrar, defekasyon, GİS krampı, kusma",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "SLUDGE",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 21,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "SLUDGE: salivasyon, lakrimasyon, idrar,",
+         "defekasyon, GİS krampı ve kusma."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0034"
+      },
+      {
+       "ses": "Muskarinik toksisitenin antidotu atropindir.",
+       "ekran": "Muskarinik toksisite antidotu: **atropin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "atropin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 21,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Muskarinik toksisitenin antidotu atropindir."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0035"
+      },
+      {
+       "ses": "Pilokarpin ya da kolin esteri fazlalığındaki muskarinik bulguları kompetitif blokla gideren ilacın atropin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: kompetitif blok ile muskarinik bulgular → **atropin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "atropin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 21,
+       "cikmis": [
+        "e41068856050"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Muskarinik toksisitenin antidotu atropindir."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0036"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b05",
+   "baslik": "Kolinesteraz inhibitörleri",
+   "paragraflar": [
+    {
+     "id": "k2-51-p018",
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Asetilkolinesteraz kolinerjik sinapslarda ve eritrositlerde bulunur ve sinaptik asetilkolini yıkan temel enzimdir.",
+       "ekran": "**AChE**: sinaps ve eritrosit; **temel yıkım enzimi**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "AChE",
+         "tur": "terim"
+        },
+        {
+         "metin": "temel yıkım enzimi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Kolinerjik sinapslar ve eritrositler.",
+         "Sinaptik ACh'yi yıkan temel enzim."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0037"
+      },
+      {
+       "ses": "Bütirilkolinesteraz plazmada ve karaciğerde bulunur, psödokolinesteraz da denir ve süksinilkolin metabolizmasında görev alır.",
+       "ekran": "**BChE**: plazma, karaciğer; **psödokolinesteraz**; süksinilkolin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "BChE",
+         "tur": "terim"
+        },
+        {
+         "metin": "psödokolinesteraz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Plazma ve karaciğer.",
+         "Psödokolinesteraz; süksinilkolin",
+         "metabolizmasında görevli."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0038"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p019",
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Edrofonyum enzime kovalent olmayan, geri dönüşümlü bir bağla bağlanır ve etkisi kısadır.",
+       "ekran": "**Edrofonyum**: nonkovalent, geri dönüşümlü; **kısa etki**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Edrofonyum",
+         "tur": "terim"
+        },
+        {
+         "metin": "kısa etki",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 23,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Nonkovalent, geri",
+         "dönüşümlü bağlanma.",
+         "Kısa etki."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0039"
+      },
+      {
+       "ses": "Karbamatlar enzimi karbamilasyonla inhibe eder, yavaş hidrolizle enzim geri döner ve etki saatler sürer.",
+       "ekran": "**Karbamatlar**: karbamilasyon; yavaş hidrolizle geri dönüş; **saatler**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Karbamatlar",
+         "tur": "terim"
+        },
+        {
+         "metin": "saatler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 23,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "karbamilasyonu.",
+         "Yavaş hidrolizle geri"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0040"
+      },
+      {
+       "ses": "Organofosfatlar enzimi fosforiller, aging adı verilen değişimden sonra reaktivasyon mümkün olmaz.",
+       "ekran": "**Organofosfatlar**: fosforilasyon; **aging** sonrası reaktivasyon yok",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Organofosfatlar",
+         "tur": "terim"
+        },
+        {
+         "metin": "aging",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 23,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "Enzimin fosforilasyonu.",
+         "reaktivasyon mümkün"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0041"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p020",
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Edrofonyum geri dönüşümlü, kuaterner ve çok kısa etkilidir, yaklaşık beş ile on beş dakika sürer ve tanı amacıyla kullanılır.",
+       "ekran": "**Edrofonyum**: kuaterner, **5–15 dk**, tanı amaçlı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Edrofonyum",
+         "tur": "terim"
+        },
+        {
+         "metin": "5–15 dk",
+         "tur": "sayi"
+        }
+       ],
+       "slayt_adim": 24,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [],
+        "sekil": "Ağaç şeması: edrofonyum kutusu, geri dönüşümlü, kuaterner, çok kısa etkili, 5-15 dk, tanı amaçlı",
+        "tablo": null
+       },
+       "id": "k2-51-c0042"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p021",
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Edrofonyum günümüzde rutin tanı ya da kriz ayrımı için önerilmez, çünkü ciddi bradikardi ve solunum riski taşır.",
+       "ekran": "**Günümüzde önerilmez**: ciddi bradikardi ve solunum riski",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Günümüzde önerilmez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 25,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 25,
+        "satir": [
+         "Günümüzde rutin tanı veya kriz ayırımı için önerilmez"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0043"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p022",
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Neostigmin periferik etkili bir karbamattır ve kuaterner amin olduğu için merkezi sinir sistemine geçmez.",
+       "ekran": "**Neostigmin**: periferik etkili **karbamat**, kuaterner",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Neostigmin",
+         "tur": "terim"
+        },
+        {
+         "metin": "karbamat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 26,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Neostigmin*: periferik",
+         "etkili karbamat",
+         "Kuaterner amin; SSS'ye geçmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0044"
+      },
+      {
+       "ses": "Nondepolarizan blok antagonizmasında atropin ya da glikopirolatla birlikte kullanılır.",
+       "ekran": "**Nondepolarizan blok** antagonizması: atropin veya glikopirolat ile",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nondepolarizan blok",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 26,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Nondepolarizan blok antagonizmasında atropin veya",
+         "glikopirolatla birlikte kullanılır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0045"
+      },
+      {
+       "ses": "Neostigminin hem enzimi bloke ettiği hem nöromüsküler nikotinik reseptörü doğrudan aktive ettiği bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: neostigmin enzimi bloke eder ve **nikotinik reseptörü doğrudan** aktive eder",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "nikotinik reseptörü doğrudan",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 26,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q46"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Motor son plakta doğrudan nikotinik etkisi de vardır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0046"
+      },
+      {
+       "ses": "Glokom, postoperatif atonik ileus, miyastenia gravis ve Alzheimer hastalığının hepsinin parasempatomimetik endikasyonu olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: glokom, atonik ileus, miyastenia gravis, Alzheimer → **hepsi endikasyon**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "hepsi endikasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 26,
+       "cikmis": [
+        "past-q-2__kurul_-15"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Miyasteni; seçilmiş ileus ve üriner retansiyon olguları."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0047"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p023",
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Piridostigmin miyastenide idame tedavide kullanılan, ağızdan alınan kuaterner bir karbamattır.",
+       "ekran": "**Piridostigmin**: oral **kuaterner karbamat**; idame",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Piridostigmin",
+         "tur": "terim"
+        },
+        {
+         "metin": "kuaterner karbamat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 27,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Piridostigmin: miyastenide",
+         "idame tedavi",
+         "Oral kullanılan kuaterner karbamat."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0048"
+      },
+      {
+       "ses": "Miyasteninin semptomatik tedavisinde temel seçenektir.",
+       "ekran": "Miyasteni **semptomatik tedavide temel seçenek**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "semptomatik tedavide temel seçenek",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 27,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "Miyasteninin semptomatik tedavisinde temel",
+         "seçenek."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0049"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p024",
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Fizostigmin konvülsiyon ve bradikardi riski taşır; uzman değerlendirmesi ve kardiyak izlem gerekir.",
+       "ekran": "**Konvülsiyon, bradikardi** riski; **kardiyak izlem**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Konvülsiyon, bradikardi",
+         "tur": "terim"
+        },
+        {
+         "metin": "kardiyak izlem",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 28,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Konvülsiyon ve bradikardi riski vardır.",
+         "Uzman değerlendirmesi ve kardiyak izlem gerekir"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0050"
+      },
+      {
+       "ses": "Trisiklik antidepresan toksisitesinde fizostigminden kaçınılır.",
+       "ekran": "**Trisiklik antidepresan** toksisitesinde **kaçınılır**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Trisiklik antidepresan",
+         "tur": "terim"
+        },
+        {
+         "metin": "kaçınılır",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 28,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "trisiklik antidepresan",
+         "toksisitesinde kaçınılır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0051"
+      },
+      {
+       "ses": "Merkezi sinir sistemine kolayca girebilen dolaylı etkili kolinomimetiğin fizostigmin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: SSS'ye giren dolaylı etkili ilaç → **fizostigmin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "fizostigmin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 28,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q7"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "Fizostigmin*: SSS'ye geçen",
+         "tersiyer amin"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0052"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p025",
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Alzheimer hastalığında donepezil, rivastigmin ve galantamin özellikle hafif ve orta evrede kullanılır.",
+       "ekran": "**Donepezil, rivastigmin, galantamin**: hafif–orta evre",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Donepezil, rivastigmin, galantamin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 29,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Donepezil, rivastigmin ve galantamin; özellikle hafif–",
+         "orta evrede kullanılır."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0053"
+      },
+      {
+       "ses": "Hastalığın seyrini değiştirmez.",
+       "ekran": "**Hastalığın seyrini değiştirmez**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Hastalığın seyrini değiştirmez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 29,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Hastalığın seyrini değiştirmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0054"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p026",
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "İndirekt etkili kolinomimetik olmayan ilacın tranilsipromin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: indirekt kolinomimetik **olmayan** → tranilsipromin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "olmayan",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 30,
+       "cikmis": [
+        "d3k2-2020-2021-q107"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "Kolinesteraz inhibitörlerinin klinik kullanım özeti"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0055"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p027",
+     "sayfa": 31,
+     "cumleler": [
+      {
+       "ses": "Miyastenia gravis, nöromüsküler kavşakta kas tipi nikotinik reseptörlere karşı gelişen antikorlarla oluşan otoimmün bir hastalıktır.",
+       "ekran": "**Miyastenia gravis**: **NM reseptörlerine karşı antikor**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Miyastenia gravis",
+         "tur": "terim"
+        },
+        {
+         "metin": "NM reseptörlerine karşı antikor",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 31,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Miyastenia gravis: nöromüsküler kavşakta antikor",
+         "Otoimmün hastalık: NM nikotinik reseptörlere karşı antikorlar."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0056"
+      },
+      {
+       "ses": "Piridostigmin asetilkolinesterazı inhibe ederek sinaptik asetilkolini artırır ve antikorlarla azalmış reseptör uyarısını güçlendirir.",
+       "ekran": "Piridostigmin → **ACh artar** → azalmış reseptör uyarısı güçlenir",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ACh artar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 31,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 31,
+        "satir": [
+         "Tedavi: piridostigmin, immünsüpresif ajanlar ve seçilmiş"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0057"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p028",
+     "sayfa": 32,
+     "cumleler": [
+      {
+       "ses": "Kolinerjik kriz ilaç fazlalığıyla, miyastenik kriz ise ilaç yetersizliğiyle ilişkilidir.",
+       "ekran": "Kolinerjik kriz = **ilaç fazlalığı**; miyastenik kriz = **yetersizlik**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ilaç fazlalığı",
+         "tur": "terim"
+        },
+        {
+         "metin": "yetersizlik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 32,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Miyastenik kriz ilaç yetersizliğiyle ilişkilidir; edrofonyum kas gücünü artırır,"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0058"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p029",
+     "sayfa": 33,
+     "cumleler": [
+      {
+       "ses": "Panküronyum, veküronyum, atrakuryum ve rokuronyumun oluşturduğu blokajı geri döndüren ilacın neostigmin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: nondepolarizan blokajı geri döndüren ilaç → **neostigmin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "neostigmin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 33,
+       "cikmis": [
+        "d3-b-082"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Nondepolarizan blokta neostigmin AChE'yi inhibe eder"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0059"
+      },
+      {
+       "ses": "Süksinilkolinde antagonizma beklenmez ve blok uzamışsa neostigmin etkisizdir, bütirilkolinesteraz eksikliği akla gelmelidir.",
+       "ekran": "Süksinilkolin bloğu uzarsa neostigmin **etkisiz**; **BChE eksikliği**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "etkisiz",
+         "tur": "terim"
+        },
+        {
+         "metin": "BChE eksikliği",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 33,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Süksinilkolin",
+         "Antagonizma beklenmez",
+         "Süksinilkolin bloğu uzamışsa neostigmin etkisizdir; BChE eksikliği akla gelmelidir."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0060"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b06",
+   "baslik": "Organofosfat zehirlenmesi",
+   "paragraflar": [
+    {
+     "id": "k2-51-p030",
+     "sayfa": 34,
+     "cumleler": [
+      {
+       "ses": "İnsektisit örnekleri paration, malation ve klorpirifostur.",
+       "ekran": "**İnsektisitler**: paration, malation, klorpirifos",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İnsektisitler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 34,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "İnsektisitler: paration, malation, klorpirifos."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0061"
+      },
+      {
+       "ses": "Paration ve malation, aktif okson metabolitlerine dönüşerek etki eder.",
+       "ekran": "Paration, malation → aktif **okson** metaboliti",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "okson",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 34,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 34,
+        "satir": [
+         "Paration ve malation aktif okson metabolitlerine"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0062"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p031",
+     "sayfa": 35,
+     "cumleler": [
+      {
+       "ses": "Birinci aşama fosforilasyondur: organofosfat, asetilkolinesterazın aktif serin bölgesine bağlanır.",
+       "ekran": "**Fosforilasyon**: AChE aktif **serin** bölgesi bağlanır",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Fosforilasyon",
+         "tur": "terim"
+        },
+        {
+         "metin": "serin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 35,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Fosforilasyon",
+         "AChE'nin aktif serin bölgesi"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0063"
+      },
+      {
+       "ses": "İkinci aşama aging, yani yaşlanmadır: kompleks kararlı hale gelir ve oksim grubundan bir reaktivatörle, örneğin pralidoksimle, enzimin yeniden aktive edilmesi artık mümkün olmaz.",
+       "ekran": "**Aging**: kompleks kararlılaşır, **oksim (pralidoksim) ile reaktivasyon kaybolur**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Aging",
+         "tur": "terim"
+        },
+        {
+         "metin": "oksim (pralidoksim) ile reaktivasyon kaybolur",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 35,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Aging",
+         "Kompleks kararlılaşır;"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0064"
+      },
+      {
+       "ses": "Karbamatlarda ise enzim yavaş hidrolizle geri döner, bu yüzden organofosfattaki gibi kalıcı bir yaşlanma söz konusu değildir.",
+       "ekran": "Karbamat: yavaş hidrolizle geri dönüş; organofosfat: **kalıcı**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kalıcı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 35,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0065"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p032",
+     "sayfa": 36,
+     "cumleler": [
+      {
+       "ses": "Muskarinik bulgular miyozis, salivasyon, bronkore yani bronş salgısı artışı, bradikardi, ishal ve idrar kaçırmadır.",
+       "ekran": "**Muskarinik**: miyozis, salivasyon, bronkore, bradikardi, ishal, idrar kaçırma",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Muskarinik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Miyozis, salivasyon",
+         "Bronkore, bradikardi",
+         "İshal, idrar kaçırma"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0066"
+      },
+      {
+       "ses": "Nikotinik bulgular fasikülasyon, kas zayıflığı ve solunum kası felcidir.",
+       "ekran": "**Nikotinik**: fasikülasyon, kas zayıflığı, **solunum kası felci**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nikotinik",
+         "tur": "terim"
+        },
+        {
+         "metin": "solunum kası felci",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Fasikülasyon",
+         "Kas zayıflığı",
+         "Solunum kası felci"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0067"
+      },
+      {
+       "ses": "En kritik sonuç solunum yetmezliğidir, çünkü bronş sekresyonu ve solunum kası felci aynı anda solunumu bozar.",
+       "ekran": "**En kritik sonuç**: solunum yetmezliği",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "En kritik sonuç",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "En kritik sonuç solunum yetmezliğidir."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0068"
+      },
+      {
+       "ses": "Miyozis ve bradikardi muskarinik, fasikülasyon ve kas zayıflığı nikotinik gruba aittir ve atropin yalnız birincileri düzeltir.",
+       "ekran": "Miyozis, bradikardi = **muskarinik**; fasikülasyon = **nikotinik**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "muskarinik",
+         "tur": "terim"
+        },
+        {
+         "metin": "nikotinik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Miyozis, salivasyon",
+         "Fasikülasyon",
+         "Kas zayıflığı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0069"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p033",
+     "sayfa": 37,
+     "cumleler": [
+      {
+       "ses": "Organofosfat zehirlenmesinde personel güvenliği ve hava yolundan sonra üçüncü basamakta atropin, muskarinik bulgular düzelene kadar bronş sekresyonlarına ve ventilasyona göre titre edilir.",
+       "ekran": "**3. Atropin**: bronş sekresyonu ve ventilasyona göre titre et",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "3. Atropin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 37,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Atropini muskarinik",
+         "bulgular düzelene",
+         "ventilasyona göre titre"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0070"
+      },
+      {
+       "ses": "Dördüncü basamakta pralidoksim aging gerçekleşmeden erken başlanır.",
+       "ekran": "**4. Pralidoksim**: aging öncesinde **erken** başla",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "4. Pralidoksim",
+         "tur": "terim"
+        },
+        {
+         "metin": "erken",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 37,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Pralidoksimi aging öncesinde erken",
+         "başla."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0071"
+      },
+      {
+       "ses": "Parathion zehirlenmesinin atropin ve pralidoksimle tedavi edilebildiği bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: parathion toksisitesi → **atropin + pralidoksim**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "atropin + pralidoksim",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 37,
+       "cikmis": [
+        "f50f8fb91c67"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Atropini muskarinik",
+         "Pralidoksimi aging öncesinde erken"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0072"
+      },
+      {
+       "ses": "Pralidoksimin organofosfatlı insektisit zehirlenmesinde antidot olduğu, arsenik, trisiklik antidepresan ve siyanür zehirlenmelerinde ise olmadığı bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: pralidoksim yalnız **organofosfatlı insektisit** zehirlenmesinde",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "organofosfatlı insektisit",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 37,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q35"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 37,
+        "satir": [
+         "Pralidoksimi aging öncesinde erken"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0073"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p034",
+     "sayfa": 38,
+     "cumleler": [
+      {
+       "ses": "Ara sendrom genellikle yirmi dört ile doksan altı saat içinde proksimal kas güçsüzlüğü ve solunum yetmezliği yapar.",
+       "ekran": "**Ara sendrom**: **24–96 saat**, proksimal kas güçsüzlüğü, solunum yetmezliği",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Ara sendrom",
+         "tur": "terim"
+        },
+        {
+         "metin": "24–96 saat",
+         "tur": "sayi"
+        }
+       ],
+       "slayt_adim": 38,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Ara sendrom: akut kolinerjik krizden sonra, genellikle 24–96 saat içinde proksimal kas güçsüzlüğü ve solunum",
+         "yetmezliği."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0074"
+      },
+      {
+       "ses": "Gecikmiş nöropati birkaç hafta sonra distal motor nöropati olarak ortaya çıkar ve bazı ajanlarda geri dönüşümsüzdür.",
+       "ekran": "**Gecikmiş nöropati**: birkaç hafta sonra **distal motor**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Gecikmiş nöropati",
+         "tur": "terim"
+        },
+        {
+         "metin": "distal motor",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 38,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Gecikmiş nöropati: birkaç hafta sonra distal motor nöropati; bazı ajanlarda geri dönüşümsüzdür."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0075"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p035",
+     "sayfa": 39,
+     "cumleler": [
+      {
+       "ses": "Atropin nikotinik güçsüzlüğü ve felci düzeltmez.",
+       "ekran": "**Nikotinik güçsüzlük ve felci düzeltmez**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nikotinik güçsüzlük ve felci düzeltmez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Nikotinik güçsüzlük ve felci düzeltmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0076"
+      },
+      {
+       "ses": "Organofosfatlı kolinesteraz inhibitörü zehirlenmesinde antidotun atropin olduğu bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: organofosfat zehirlenmesi antidotu → **atropin**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "atropin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [
+        "1c10be20ec19"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Atropin: muskarinik antidot"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0077"
+      },
+      {
+       "ses": "Asetilkolinin çizgili kaslarda fasikülasyon etkisinin atropinle engellenemediği bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: atropinle **engellenemeyen** etki → fasikülasyon",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "engellenemeyen",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [
+        "d3-b-090"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Nikotinik güçsüzlük ve felci düzeltmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0078"
+      }
+     ]
+    },
+    {
+     "id": "k2-51-p036",
+     "sayfa": 40,
+     "cumleler": [
+      {
+       "ses": "Pralidoksim kuaterner amindir ve merkezi sinir sistemine geçmez.",
+       "ekran": "**Kuaterner amin**: SSS'ye geçmez",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kuaterner amin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 40,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Kuaterner amindir; SSS'ye geçmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0079"
+      },
+      {
+       "ses": "Aging sonrası etkisizdir ve karbamat zehirlenmesinde rutin kullanımı önerilmez.",
+       "ekran": "**Aging sonrası etkisiz**; karbamatta rutin kullanım yok",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Aging sonrası etkisiz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 40,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Aging sonrası etkisizdir.",
+         "Karbamat zehirlenmesinde rutin kullanım önerilmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0080"
+      },
+      {
+       "ses": "Organofosfat zehirlenmesinde pralidoksimin fosforillenmiş asetilkolinesterazı yeniden aktive ederek tedavi sağladığı bilgisi çıkmış sınavda sorulmuştur.",
+       "ekran": "**Çıkmış sınav**: tedavi → **fosforillenmiş AChE'yi yeniden aktive**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "fosforillenmiş AChE'yi yeniden aktive",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 40,
+       "cikmis": [
+        "d3k2-2025-2026-h72"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Pralidoksim: AChE reaktivatörü",
+         "Erken pralidoksim"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0081"
+      },
+      {
+       "ses": "Pralidoksimin santral etkilerin tamamını düzelttiği ifadesinin yanlış olduğu bilgisi çıkmış sınavda sorulmuştur, çünkü pralidoksim merkezi sinir sistemine geçmez.",
+       "ekran": "**Çıkmış sınav**: pralidoksim santral etkilerin tamamını **düzeltmez**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Çıkmış sınav",
+         "tur": "cikmis"
+        },
+        {
+         "metin": "düzeltmez",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 40,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q2"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Kuaterner amindir; SSS'ye geçmez."
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-51-c0082"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-51-b07",
+   "baslik": "Son tekrar",
+   "paragraflar": [
+    {
+     "id": "k2-51-p037",
+     "sayfa": 46,
+     "cumleler": [
+      {
+       "ses": "Son tekrar: kolinerjik ilaçlar ya reseptörü doğrudan uyarır ya da asetilkolinesterazı baskılayarak asetilkolini biriktirir.",
+       "ekran": "Son tekrar: kolinerjik ilaçlar ya reseptörü doğrudan uyarır ya da asetilkolinesterazı baskılayarak asetilkolini biriktirir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0083"
+      },
+      {
+       "ses": "Kuaterner ilaçlar periferik, tersiyer ilaçlar santral etki verir.",
+       "ekran": "Kuaterner ilaçlar periferik, tersiyer ilaçlar santral etki verir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0084"
+      },
+      {
+       "ses": "Organofosfat zehirlenmesinde atropin muskarinik bulguları kapatır, erken verilen pralidoksim ise fosforillenmiş enzimi yeniden aktive eder.",
+       "ekran": "Organofosfat zehirlenmesinde atropin muskarinik bulguları kapatır, erken verilen pralidoksim ise fosforillenmiş enzimi yeniden aktive eder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0085"
+      },
+      {
+       "ses": "Pralidoksim merkezi sinir sistemine geçmez ve atropin nikotinik fasikülasyonu engelleyemez.",
+       "ekran": "Pralidoksim merkezi sinir sistemine geçmez ve atropin nikotinik fasikülasyonu engelleyemez.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k2-51-c0086"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

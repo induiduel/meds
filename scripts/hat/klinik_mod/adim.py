@@ -55,6 +55,9 @@ def adim(k, tur, html=None, palet="astra"):
                 or pdf != r.get("pdfSha") or ses != r.get("v2Sha")
                 or j.get("pdf") != pdf[:12] or j.get("karar") != "GEÇER" or not isinstance(j.get("bulgular"),list)):
             raise ValueError("Güncel kartlı PDF kapısı ve bağımsız denetim gerekli.")
+        if Y.oku(K/"plan.json").get("sablon")=="stitch-1" and not r.get("sunumSha"):
+            raise ValueError("Güncel Stitch baskısı ve görsel denetimi gerekli.")
+        GA.ogretim_kontrol(r,j)
         GA.onayla(KL.PROJE/"meds_database_v2"/"modern_pdf_gorseller",A)
         print(f"{k} · metin ve PDF kapıları ile denetimleri GEÇER · sonraki K6")
         return 0
@@ -142,6 +145,12 @@ def adim(k, tur, html=None, palet="astra"):
     if tur == "baski":
         r = json.loads((A / "kapi_rapor.json").read_text(encoding="utf-8"))
         ek = f" · {r['sayfa']} sayfa · {r['kart']} kart · takip %{100*r['takip_oran']:.1f}"
+        if r.get("sunumSha"):
+            ayrac = [s for _,kod,s,_ in r["gecisler"] if kod in ("20","21")]
+            serit = [s for _,kod,s,_ in r["gecisler"] if kod=="13"]
+            ek += f" · kapak 1 · İçindekiler 2 · ara kapaklar {ayrac} · şeritler {serit}"
+        else:
+            ek += " · eski baskı, Stitch geçişleri denetlenmedi"
         if r.get("spot_sayfalari"):
             ek += f" · spot sayfaları {r['spot_sayfalari']}"
     if tur in ("anlatim","baski"):

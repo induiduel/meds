@@ -89,7 +89,7 @@ def kokler(t: str) -> list[str]:
 
 # ───────────────────────── hazirla / istem / bas ─────────────────────────
 
-def _stil(a: Path) -> None:
+def _stil(a: Path, stitch=False) -> None:
     """K5b yazarına çevrimdışı baskı stili. Sayfa düzeni ve çizimler yazara ait."""
     kaynak = Path(__file__).resolve().parent
     hedef = a / "astra-stil"
@@ -97,12 +97,79 @@ def _stil(a: Path) -> None:
     for isim in ("tablet.css", "tasarim.css"):
         shutil.copyfile(kaynak / isim, hedef / isim)
     shutil.copytree(kaynak / "yazitipi", hedef / "yazitipi", dirs_exist_ok=True)
+    if stitch:
+        shutil.copytree(kaynak/"stitch", hedef/"stitch", dirs_exist_ok=True)
+        with (hedef/"tablet.css").open("a",encoding="utf-8") as f:
+            f.write("\n"+(hedef/"stitch/stil.css").read_text(encoding="utf-8"))
 
 
 def _paragraf_satiri(pi: int, p: dict) -> str:
     tur = {"vaka": " · olgu", "cikmis": " · ayrım"}.get(p.get("tur"), "")
     metin = " ".join(("★ " if p["cikmis"][ci] else "") + c for ci, c in enumerate(p["cumleler"]))
     return f"[{pi + 1} · s{p['sayfa']}{tur}] {metin}"
+
+
+def goruntuler(k, v2):
+    niyet = Y.oku(KL.kd(k)/"gosterim.json")
+    if niyet.get("metin") != KL._metin_sha(v2):
+        if Y.oku(KL.kd(k)/"plan.json").get("sunum") == 2:
+            raise ValueError("Güncel görüntüleme planı eksik. Anlatımı yeniden birleştir.")
+        return {}
+    return {str(i): p["sayfa"] for i,(p,ipucu) in enumerate(
+        zip(_paragraflar(v2), niyet["oneriler"], strict=True),1) if "goruntuleme" in ipucu.split("+")}
+
+
+def _sunum(k, P, doc, hedefler, soru, spot):
+    """Gerçek baskıda başlık, bölüm dizini, geçiş kodu ve ilk cümlenin konumu uyuşmalı."""
+    niyet = Y.oku(KL.kd(k)/"gosterim.json")
+    oneriler = niyet.get("oneriler",[])
+    gecis, hata = astra_v2.gecisler(P, oneriler)
+    if not P or not oneriler or niyet.get("metin")!=KL._metin_sha(_v2(k)):
+        return [], hata+["Güncel ses planı eksik"]
+    tip, veri = doc.xref_get_key(doc.pdf_catalog(), "MeDSorSunum")
+    yapi = json.loads(veri) if tip=="string" else {}
+    toc = {n:ad for _,ad,n in doc.get_toc()}
+    def sade(t):
+        return re.sub(r"[^a-z0-9çğıöşü]", "", t.replace("I","ı").lower())
+    def kontrol(s, kod):
+        gercek, baslik, eksik = yapi.get(str(s), ["","",[]])
+        if gercek!=kod:
+            hata.append(f"s{s} Stitch {kod} gerekli, basılan {gercek or 'kodsuz'}")
+        elif eksik or not sade(baslik) or sade(baslik) not in sade(doc[s-1].get_text()):
+            hata.append(f"s{s} Stitch {kod} eksik bileşen {', '.join(eksik) or 'görünür başlık'}")
+        return baslik
+    kapak = kontrol(1,"01b" if "01b" in oneriler[0].split("+") else "01")
+    if not P[0]["cumleler"] or not (sade(kapak) and sade(kapak) in sade(P[0]["cumleler"][0])
+                                   or set(kokler(kapak)) & set(kokler(P[0]["cumleler"][0]))):
+        hata.append("Kapak başlığı ilk ses cümlesindeki dersi tanıtmalı")
+    if "içindekiler" not in sade(kontrol(2,"00")):
+        hata.append("İçindekiler başlığı görünür olmalı")
+    beklenen, kayit = set(), []
+    for no,(kod,ad,yeni) in gecis.items():
+        s = hedefler.get((no-1,0),(0,))[0]
+        if s<3 or s>len(doc) or s in beklenen:
+            hata.append(f"p{no} {ad} için ayrı bir açılış sayfası gerekli")
+            continue
+        beklenen.add(s)
+        baslik = kontrol(s,kod)
+        if yeni and (s not in toc or sade(ad)!=sade(toc[s])):
+            hata.append(f"s{s} İçindekiler hedefi ve adı uyuşmuyor, beklenen {ad}")
+        if yeni and sade(ad) not in sade(doc[s-1].get_text()):
+            hata.append(f"s{s} bölüm adı eksik, beklenen {ad}")
+        if kod in ("20","21") and hedefler.get((no-1,1),(0,))[0]==s:
+            hata.append(f"s{s} yalnız p{no}.1 geçişine ayrılmalı, ayrıntılar sonraki sayfaya")
+        if hedefler.get((no-2,len(P[no-2]["cumleler"])-1),(0,))[0]==s:
+            hata.append(f"s{s} yeni konu önceki konuyla aynı sayfada başlıyor")
+        kayit.append([no,kod,s,baslik])
+    for grup,ad in [(soru,"Çıkmış sorular"),(spot,"Spot bilgiler")]:
+        if grup and min(grup) not in toc:
+            hata.append(f"İçindekiler hedefi eksik, {ad} s{min(grup)}")
+    return kayit, hata
+
+
+def _sunum_sha(P, k):
+    return _sha(json.dumps([[p["bolum"],p["tur"]] for p in P])+
+                json.dumps(Y.oku(KL.kd(k)/"gosterim.json"),sort_keys=True))
 
 
 def hazirla(k: str) -> None:
@@ -114,11 +181,21 @@ def hazirla(k: str) -> None:
     aday = havuz.get("ipuclari") if havuz.get("paragraflar") == P else None
     isaret = {(i,j):tur for i,j,tur in (aday if aday is not None else Y.ipuclari(P))}
     A = ad(k); A.mkdir(parents=True, exist_ok=True); (A / "cizim").mkdir(exist_ok=True)
-    _stil(A)
+    plan = Y.oku(KL.kd(k)/"plan.json")
+    stitch = plan.get("sablon") == "stitch-1"
+    gecis = {}
+    if stitch:
+        gecis, kusur = astra_v2.gecisler(P,oneriler)
+        if kusur:
+            raise ValueError(" · ".join(kusur))
+    _stil(A,stitch)
     IZ.referanslar(A / "referans", REFERANS)
     (A / "iz.gerekli").write_text("1", encoding="utf-8")
-    plan = json.loads((KL.kd(k) / "plan.json").read_text(encoding="utf-8")) if (KL.kd(k) / "plan.json").exists() else {}
     gor = set(plan.get("gorsel_sayfa") or [])
+    klinik = goruntuler(k,v2)
+    if klinik:
+        (A/"kaynak").mkdir(exist_ok=True)
+        gor.update(klinik.values())
     if "sorular" not in havuz and plan.get("dogrulanmis_cikmis") and any(any(p["cikmis"]) for p in P):
         raise ValueError("Eski hazırlıkta tam soru yok. Önce K0 ve güncel denetimleri tamamla.")
     sorular = SS.secim(v2,havuz)
@@ -139,29 +216,61 @@ def hazirla(k: str) -> None:
     for n, pis in enumerate(parcalar, 1):
         L = [f"# ALT PDF GİRDİSİ — {v2['baslik']} — parça {n}/{len(parcalar)}",
              "[paragraf · orijinal sayfa · varsa tür]. Olgu → ipucu → karar. Ayrım tek başına sınav kanıtı değildir. Yalnız ★ için Sınavda soruldu. Stil: astra-stil/tablet.css.", ""]
-        L.append("Elle tasarım. Her sayfada en az bir özgün anlamlı mini çizim. Tüm derste 2–10 karakterli sahne. Yeni konuya ara başlık, ses sırasına uygun değişken düzen. Kartlar için sayfayı tek tek yaz, betikle üretme.")
+        if stitch:
+            L.append((A/"astra-stil/stitch/kilavuz.md").read_text(encoding="utf-8"))
+            referans = ARSIV/"referans/stitch-1"
+            if referans.is_dir():
+                L.append(f"Yalnız düzen için seçtiğin kodun {referans}/<kod>.png önizlemesini aç ve basılı düzenle karşılaştır. "
+                         "Boş dış görsel alanları tasarım hedefi değildir. Örnekleri derse kopyalama.")
+            L.append("Stitch 16:9 · 1280 × 720 · 48 px kenar. Örneğin ⟨03⟩ zaman çizelgesidir. "
+                     "Her ana bölümün ilk section etiketine benzersiz id koy. İçindekiler bağlantıları bu id değerlerini hedefler.")
+        L.append("Elle tasarım. Her sayfada ilişkiyi tek başına açıklayan ayrıntılı, görünür Türkçe etiketli özgün çizim. Tüm derste 2–10 karakterli sahne. Yeni konuya ara başlık, ses sırasına uygun değişken düzen. Kartlar için sayfayı tek tek yaz, betikle üretme.")
         if k.startswith("k3-"):
             L.append("K5b sonunda ana yazar dersin tamamından spot.html hazırlar. Bu parçaya tekrar sayfası ekleme.")
-        if n<=2:
-            L.append("Bu parçada tam bir özgün karakterli sahne hazırla. Görsel üretim aracına referans/ikili-2.jpeg dosyasını doğrudan ver. Karakterde SVG, siluet ve pafta kopyası yasak. article üzerinde data-karakter ve data-referans='ikili-2.jpeg', içinde img ve alt kullan. Dosya adı sahne_%02d.png." % n)
+        if n == 1:
+            if stitch:
+                kapak = "01b" if "01b" in oneriler[0].split("+") else "01"
+                L.append(f'Zorunlu açılış s1 data-stitch="{kapak}", s2 data-stitch="00".')
+                L.append("İçindekiler için gerçek bölüm hedefleri (ilk paragraf numarasıyla): " +
+                         " · ".join(f'#bolum-{i+1} {p["bolum"]}' for i,p in enumerate(P)
+                                    if i+1 in gecis and gecis[i+1][2]))
+            L.append("İlk iki sayfa kapak ve İçindekiler. Açılışın ilk cümlesini kapağa, planı İçindekiler'e bağla. "
+                     "Bölüm sırası: " + " → ".join(b["baslik"] for b in v2["bolumler"]))
         else:
-            L.append("Karakterler ilk iki parçada. Bu parçada insansız özgün konu çizimleri yap.")
+            L.append("Kapak ve İçindekiler ilk parçada. Devamda yalnız konunun ara başlığını kullan.")
+        if n <= 2:
+            rol = ("kadın ve erkek için iki ayrı" if len(parcalar)==1 else ("kadın için bir" if n==1 else "erkek için bir"))
+            L.append(f"Bu parçada {rol} sahne planla. Konuya daha uygunsa ana yazar sahneleri diğer parçalara taşıyabilir. "
+                     "Uygun onaylı sahneyi verilen adla ekle. "
+                     "Yenisi gerekirse referans/ikili-2.jpeg ile üret. Her iki durumda da data-karakter ve data-referans zorunlu.")
         konu = " ".join(P[i]["bolum"]+" "+" ".join(P[i]["cumleler"]) for i in pis)
-        for g in GA.ara(ARSIV,konu):
-            adim = g["dosya"]
-            b = (ARSIV/"dosyalar"/adim).read_bytes()
-            if GA.ozet(b) != adim.split(".")[0]:
-                raise ValueError("Arşiv dosyası özeti tutmuyor")
-            yol = Path("cizim")/adim
-            GA.yaz(A/yol,b)
-            L.append(f"Arşiv adayı {yol} · {g['aciklama'][:165]}")
+        adaylar = GA.ara(ARSIV,konu,karakter=False)
+        if n <= 2:
+            adaylar += GA.ara(ARSIV,konu,3,karakter=True,pafta=IZ.ANA_PAFTA)
+        for g in adaylar:
+            yol = GA.yerlestir(ARSIV,A,g)
+            tur = GA.sahne(g)
+            kontrol = " · paftayla karşılaştır" if tur else ""
+            L.append(f"Arşiv adayı {yol} · {g['ders']} s{g['sayfa']} · {tur}{kontrol} · {g['aciklama'][:165]}")
+        if sorular:
+            L.append('Aynı kazanımdaki ardışık farklı sorular tam sığıyorsa örneğin <soru no="1 2"/> kullanılabilir. '
+                     'Sonrasında sırayla her biri için ayrı çözüm sayfası ve ayrı ses bağı gerekir.')
         bolum = None
         for pi in pis:
             p = P[pi]
             if p["bolum"] != bolum:
                 bolum = p["bolum"]; L += ["", f"@@ {bolum}"]
+            if pi+1 in gecis:
+                kod,adim,yeni = gecis[pi+1]
+                sinif = {"20":"gecis koyu","21":"gecis","13":"ara-baslik"}[kod]
+                bag = f'id="bolum-{pi+1}" ' if yeni else ""
+                iz = f"yalnız data-iz={pi+1}.1, ayrıntılar sonraki sayfada" if kod!="13" else "başlık şeridi ve konu içeriği"
+                L.append(f'↳ Zorunlu <section {bag}class="sayfa {sinif}" data-stitch="{kod}"> {adim} · {iz}')
             oneri = oneriler[pi] if len(oneriler)==len(P) else ""
             L.append(_paragraf_satiri(pi, p) + (f" ⟨{oneri}⟩" if oneri else ""))
+            if str(pi+1) in klinik:
+                L.append(f'↳ Kaynak s{p["sayfa"]} görüntüsünü kimliksiz kırp. section.sayfa.goruntuleme içinde '
+                         f'<article data-iz="{pi+1}"><img src="kaynak/p{pi+1}.png" data-kaynak-s="{p["sayfa"]}" alt="…">…</article>.')
             for j, yildiz in enumerate(p["cikmis"],1):
                 if yildiz:
                     L.append(f'↳ <u data-cikmis="{pi+1}.{j}">ölçülen bilgi</u> · çözümde gerçek ifadeyi yaz')
@@ -178,8 +287,8 @@ def hazirla(k: str) -> None:
             if oncelik:
                 L.append(f"↳ data-bilgi · {pi+1}. paragraf · cümle {', '.join(oncelik)}")
         gs = sorted({P[pi]["sayfa"] for pi in pis if P[pi]["sayfa"] in gor})
-        L += ["", "## Bu parçanın orijinal PDF görselleri (yalnız doğrulama referansı, slayt yapıştırma. İlişkiyi kendin çiz)",
-              (", ".join(f"s{s}" for s in gs) + f"\nKüçük kopya: {KL.kd(k)}/gorsel/sNN.png · tam çözünürlük için orijinal: {KL.kaynak(k)}/orijinal.pdf") if gs else "(bu sayfalarda görsel yok)"]
+        L += ["", "## Bu parçanın orijinal PDF görselleri (klinik görüntüde asıl kesiti kullan, diğer ilişkileri özgün çiz. Slaytı yapıştırma)",
+              (", ".join(f"s{s}" for s in gs) + f"\nKüçük kopya: {KL.kd(k)}/gorsel/sNN.png · tam çözünürlük için orijinal: {KL.kaynak(k)}/orijinal.pdf") if gs else "(otomatik saptanan görsel yok)"]
         (A / f"girdi_{n:02d}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
         print(f"{A}/girdi_{n:02d}.md  paragraf {pis[0] + 1}–{pis[-1] + 1}, {sum(len(c.split()) for pi in pis for c in P[pi]['cumleler'])} kelime")
     ref = sorted(x.name for x in REFERANS.glob("*") if x.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp", ".pdf")) if REFERANS.exists() else []
@@ -258,8 +367,19 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     if '<soru ' in kaynak:
         kaynak = SS.ac(kaynak,SS.secim(_v2(k),Y.oku(KL.kd(k)/"bilgi.json")))
     IZ.sahne_dogrula(kaynak,h.parent,REFERANS)
+    plan = Y.oku(KL.kd(k)/"plan.json")
+    stitch = plan.get("sablon")=="stitch-1"
     if not kopya:
-        gorseller = GA.topla(ARSIV,kaynak,h.parent,k)
+        if plan.get("sunum") == 2:
+            if hashlib.sha256((KL.kaynak(k)/"orijinal.pdf").read_bytes()).hexdigest() != plan["kaynak_sha"]:
+                raise ValueError("Kaynak PDF değişti, hazırlık ve denetimi yenile")
+            sinif = [x.split() for x in re.findall(r"""<section\b[^>]*?\bclass=["']([^"']+)["']""",kaynak,re.I)
+                     if "sayfa" in x.split()]
+            for i, adim in enumerate(("kapak","icindekiler")):
+                if [j for j,x in enumerate(sinif) if adim in x] != [i]:
+                    raise ValueError(f"{adim} yalnız {i+1}. sayfada gerekli")
+        klinik = goruntuler(k,_v2(k)) if plan.get("sunum")==2 or (KL.kd(k)/"gosterim.json").exists() else {}
+        gorseller = GA.topla(ARSIV,kaynak,h.parent,k,klinik)
     n = len(re.findall(r"\sdata-(?:iz|spot)\s*=", kaynak, re.I))
     if not n and (hedef.parent / "iz.gerekli").exists():
         print("Kart bağı eksik. Her anlatım bileşeninde data-iz kullan.")
@@ -271,20 +391,23 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
             son = """<script>
             const sayfalar = [...document.querySelectorAll('section.sayfa')];
             for (const [i, el] of sayfalar.entries()) {
-              if (el.hasAttribute('data-soru') && sayfalar[i+1])
-                document.body.append(el,sayfalar[i+1]);
+              if (el.hasAttribute('data-soru')) {
+                const adet = el.dataset.soru.trim().split(/ +/).length;
+                document.body.append(...sayfalar.slice(i,i+adet+1));
+              }
             }
             </script>""" if 'data-soru=' in kaynak else ""
-            tmp.write(kaynak + stil + son + (IZ.BETIK if n else ""))
+            betik = IZ.BETIK.replace("<script>", "<script data-stitch-baski>", 1) if stitch else IZ.BETIK
+            tmp.write(kaynak + stil + son + (betik if n or stitch else ""))
             tmp.flush()
             r = subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-first-run", f"--user-data-dir={Path(prof).resolve()}",
                                 "--virtual-time-budget=10000", "--no-pdf-header-footer", f"--print-to-pdf={cikti}", Path(tmp.name).resolve().as_uri()],
                                capture_output=True, text=True, timeout=240)
         if r.returncode or not cikti.exists():
             print("PDF üretilemedi:\n" + r.stderr[-600:]); return 1
-        if n:
+        if n or stitch:
             try:
-                IZ.gom(cikti, n)
+                IZ.gom(cikti, n, stitch=stitch)
             except ValueError as e:
                 print(f"Kart bağı hatalı: {e}")
                 return 1
@@ -466,6 +589,8 @@ def kapi(k: str) -> int:
         hata.append("[pdf] PDF şifreli — şifresiz kaydet")
     govde = [_govde_metni(pg) for pg in doc]
     dikey, yogun = _tablet(doc, govde)
+    if Y.oku(KL.kd(k)/"plan.json").get("sablon")=="stitch-1":
+        hata.extend("[Stitch] "+x for x in IZ.stitch_kontrol(doc))
     R["yatay"] = not dikey
     R["yogun_sayfa"] = yogun
     if dikey:
@@ -476,8 +601,7 @@ def kapi(k: str) -> int:
     soru_sayfa, sorunlar = SS.kontrol(sorular,[pg.get_text() for pg in doc],IZ.oku(doc))
     hata.extend(sorunlar)
     R["soru_sayfalari"] = sorted(soru_sayfa)
-    if soru_sayfa and sorted(soru_sayfa) != list(range(len(doc)-2*len(soru_sayfa)+1,len(doc),2)):
-        hata.append("[soru] Tüm soru ve çözüm çiftleri anlatımdan sonra gelmeli")
+    cozum_sayfa = set(range(min(soru_sayfa,default=len(doc)+1),len(doc)+1)) - soru_sayfa
     spot = IZ.spotlar(doc)
     ozet = {x[0] for x in spot}
     R["spot_sayfalari"] = sorted(ozet)
@@ -544,8 +668,30 @@ def kapi(k: str) -> int:
     ic = icerikli_cumleler(k, C)
     kartlar = IZ.oku(doc)
     R["kart"] = len(kartlar)
+    stitch = Y.oku(KL.kd(k)/"plan.json").get("sablon")=="stitch-1"
+    if not stitch:
+        uyari.append("[şablon] Eski plan. Yeni ders için K0 hazırlığını yenile. Stitch geçişleri denetlenmedi.")
+    if stitch and not kartlar:
+        hata.append("[Stitch] Ses bağları ve açılış sayfaları doğrulanamadı")
     if kartlar:
-        _, sorun = IZ.plan(kartlar, C, {s+1 for s in soru_sayfa})
+        hedefler, sorun = IZ.plan(kartlar, C, cozum_sayfa)
+        if stitch and not sorun:
+            R["gecisler"], kusur = _sunum(k,P,doc,hedefler,soru_sayfa,ozet)
+            R["sunumSha"] = _sunum_sha(P,k)
+            tip, ham = doc.xref_get_key(doc.pdf_catalog(),"MeDSorSekil")
+            if tip!="string":
+                kusur.append("Görsel etiket ölçümü eksik. HTML baskısını yenile.")
+            else:
+                R["etiket_incele"] = json.loads(ham)
+                sayfalar = sorted({s for s,_,_ in R["etiket_incele"]})
+                if sayfalar:
+                    uyari.append(f"[görsel] Doğrudan okunabilir etiket saptanamadı. Baskıda incele {sayfalar}")
+            hata.extend("[Stitch] "+x for x in kusur)
+        if stitch or Y.oku(KL.kd(k)/"plan.json").get("sunum")==2:
+            if any(hedefler.get((0,i),(None,))[0] != (1 if i==0 else 2) for i in range(len(C[0]))):
+                sorun.append("İlk cümleyi kapağa, plan cümlelerini İçindekiler sayfasına bağla")
+            if len(doc)<2 or not re.search(r"içindekiler",doc[1].get_text(),re.I):
+                sorun.append("İkinci sayfada İçindekiler başlığı gerekli")
         if (A / "iz.gerekli").exists():
             resimli = {s for s in soru_sayfa if IZ.soru_gorseli_gorunur(doc[s-1])}
             sorun.extend(IZ.gorsel_kontrol(kartlar+spot,doc.page_count,resimli))
@@ -571,7 +717,7 @@ def kapi(k: str) -> int:
                 hata.append(f"[kart] s{s} {iz} boş kart")
     elif (A / "iz.gerekli").exists():
         hata.append("[kart] Yeni ders için data-iz bağlantılı baskı gerekli")
-    if any(x.startswith("[kart]") for x in hata):
+    if any(x.startswith(("[kart]", "[Stitch]")) for x in hata):
         R.update(hata=len(hata), hatalar=hata, uyari=uyari)
         (A / "kapi_rapor.json").write_text(json.dumps(R, ensure_ascii=False), encoding="utf-8")
         _denetim_girdi(k, R)
@@ -681,15 +827,33 @@ def _denetim_girdi(k: str, R: dict) -> None:
                 sayfalar.append("\n".join(satirlar[bas:]))
             odak = Y.pdf_odak(A, doc, sayfalar, sha, Y.damga(json.dumps(P,ensure_ascii=False)))
         (A/"karsilastir.md").write_text("\n".join(satirlar),encoding="utf-8")
-        oku = f"Oku: bu dosya + {A}/karsilastir.md + {A}/onizleme.png + {A}/referans/ikili-2.jpeg."
+        oku = f"Oku: bu dosya + {A}/karsilastir.md + {A}/onizleme.png + {A}/referans/ikili-2.jpeg + {A}/modern.pdf (özellikle görüntü, karakter ve sorular)."
+        klinik = goruntuler(k,_v2(k))
+        if klinik:
+            oku += f" Görüntüleri {KL.kaynak(k)}/orijinal.pdf ile karşılaştır. Paragraf → kaynak sayfası {klinik}."
     else:
         oku = f"Oku: bu dosya + {A}/metin.md + {A}/onizleme.png + {KL.kd(k)}/denetim_girdi.md (yalnız D)."
     L = [f"# Modern PDF denetim girdisi — {k} · pdf {sha}",
+         "Her içerik ve devam sayfasında başlıkları ve şeridi kapat. Ses ve önceki sayfa olmadan ilk bilgi cümlesi "
+         "ana konuyu ve varsa alt konunun onunla bağını açıklıyor mu? Her yeni alt bölümde, tablo, şema ve spot açıklamasında da bak. "
+         "Bağ yalnız başlıktan anlaşılıyorsa KALIR. Sayfayı ve kopuk ifadeyi bildir. Soru yanıtını açığa çıkarma.",
+         "Her basılı şekli açıklama metnini kapatarak incele. Yapı, yön, değişim ve sonuç görünür mü? Etiketsiz mekanizma, "
+         "adsız noktalar veya simgeler, kaynakla uyuşmayan ayrıntı ve yalnız alt metinde açıklanan çizim KALIR. Soruda yanıtı gizle.",
          "Tekrarlanan aynı şema, ara başlıksız geçiş, her sayfada öğretici çizim olmaması, karakterli sahnenin 2–10 aralığı dışında olması, taşma ve okunaksız metin KALIR. Sayfa içindeki görselin gerçekten o bilgiyi anlattığını doğrula.",
+         *([f"Kapak ve İçindekiler ile her geçişi baskıda aç. Paragraf, kod, sayfa, başlık {R['gecisler']}. "
+            "20 veya 21 sıradan içerik sayfasına benziyorsa KALIR. 13 için görünür bölüm şeridi ara."] if R.get("sunumSha") else []),
+         "Stitch baskıda İçindekiler hedeflerini, yer imlerini, bölüm geçişlerini ve kesitleri denetle. "
+         "Şablon kodu, örnek tıbbi veri, üretim tarifi, çözümden önce yanıt veya yüklenmeyen dış görsel KALIR.",
+         "Yeni derslerde kapak, İçindekiler, ara başlıklar ve ses planını karşılaştır. Görüntüleme için aynı kaynak kesiti, "
+         "yön, bulgu, görünürlük, kimliksizleştirme ve ses bağını doğrula. Grafikte ölçü, eksen ve payda kaynağa uymalı.",
          "Ses ve tasarım aynı düşünce sırasını izliyor mu? Bağımsız konu ayrı başlık ve sayfada mı? Gerekçesi ayrılmış karar veya ilgisiz konular arasında nedensellik oku varsa KALIR.",
-         "Altı çizilen ifadeleri soru ile karşılaştır. Yalnız sorgulanan bilgi çizilmeli. Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
+         "Yalnız mor düz alt çizgiyi geçmiş soruyla karşılaştır. Kırmızı çift çizgi kritik kararı veya tehlikeyi, "
+         "turkuaz noktalı çizgi hocanın vurgusunu gösterir. Bunları kendi kaynağıyla doğrula. "
+         "Rozet, yanlış seçenek veya koşulsuz genelleme KALIR.",
+         "Her oku iki ucuna kadar izle. Bağlandığı yapıyı, birleşme noktasını, engelin yerini ve yönünü doğrula. "
+         "Eksik koşul, yanlış hedef veya engeli yanlışlıkla atlayan dal varsa sayfayı bildir.",
          *[f"s{s} ★{hedef} altı çizili: {metin}" for s,hedef,metin in R.get("sinav_cizgileri",[])],
-         "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, sonraki sayfada ipucu, eleme ve gerekçeli yanıtı denetle. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
+         "Tam soru sayfasında seçenekleri ve yanıt sızıntısını, ardından her sorunun ayrı çözüm sayfasında ipucu, eleme ve gerekçeli yanıtı denetle. Toplu sorular aynı kazanımı ölçmeli. Çeldiriciyi bilgi sayma. Eşleşme hatasında KALIR.",
          "Arşiv açıklaması görünür ilişkiyi doğru ve tek başına anlaşılır biçimde anlatmalı. Eksik, genel veya yanıltıcıysa KALIR.",
          *[f"s{g['sayfa']} {g['iz']} · {g['aciklama']}" for g in arsiv.get("gorseller",[])],
          f"Görsel hedefi {R.get('gorsel_hedef')}. Özgün öğretici panelleri say. Dekor, tekrar, ikon sayılmaz. Önemli ilişki eksikse KALIR.",
@@ -697,6 +861,12 @@ def _denetim_girdi(k: str, R: dict) -> None:
          "Spot ve hoca vurgusunu, gebelik dönemi ve yasağın kesinliğini sesle karşılaştır.",
          ("PDF sayfaları. " + odak["bilgi"] if odak else "Tam inceleme yap."),
          oku + " Başka dosya açma, PDF'i düzeltme.",
+         *([f"Görünür etiketi doğrulanacak (sayfa, ses bağı, adet) {R['etiket_incele']}. "
+            "Mekanizmada etiket yoksa KALIR. Doğrudan okunabilen sahne, soru veya bitişik metin etiketi varsa hangi "
+            "görünür unsurun hangi ilişkiyi açıkladığını belirt. Alt metni kanıt sayma. GEÇER için JSON içine "
+            f"gorsel_kapsam (1 ile {R['sayfa']} arasındaki incelenen tüm sayfa numaraları sıralı liste) ve "
+            "gorsel_okuma (işaretlenen her sayfa numarasından kısa somut açıklamaya sözlük) ekle. GEÇER bulgular dizisi boş olmalı."]
+           if "etiket_incele" in R else []),
          f"Çıktı (tek Write): `{A}/denetim.json`",
          '`{"karar": "GEÇER|KALIR", "pdf": "' + sha + '", "bulgular": [{"sayfa": 3, "sorun": "…", "kaynak": "konuşmadaki cümle kimliği/söz", "oneri": "…"}]}`',
          "", "Her kartın ses sırası ve görünür okuma sırası aynı mı? Her alt konunun gerekçesi, koşulu, üstünlük veya tercih kartı korunmuş mu? "
@@ -731,13 +901,21 @@ def isaret(k: str) -> int:
     if R.get("pdfSha") != hashlib.sha1(pdf.read_bytes()).hexdigest() or R.get("v2Sha") != _sha(json.dumps([p["cumleler"] for p in P], ensure_ascii=False)):
         print(f"{key}: PDF ya da konuşma metni kapıdan sonra değişmiş — önce `alt_pdf.py kapi {k}`")
         return 1
+    if Y.oku(KL.kd(k)/"plan.json").get("sablon")=="stitch-1" and R.get("sunumSha")!=_sunum_sha(P,k):
+        print(f"{key}: güncel bölüm ve geçiş denetimi eksik. PDF kapısını yeniden çalıştır.")
+        return 1
     dn = A / "denetim.json"
     dj = json.loads(dn.read_text(encoding="utf-8")) if dn.exists() else {}
     if dj.get("karar") != "GEÇER" or dj.get("pdf") != R["pdfSha"][:12]:
         print(f"{key}: alt_pdf/denetim.json bu PDF için GEÇER değil — modern PDF'i yazarı olmayan denetçi onaylar "
               f"(girdi: alt_pdf/denetim_girdi.md, docs/ALT_PDF.md §6) — ders TAMAMLANMADI")
         return 1
-    GA.onayla(ARSIV,A)
+    try:
+        GA.ogretim_kontrol(R,dj)
+        GA.onayla(ARSIV,A)
+    except ValueError as e:
+        print(f"{key}: {e}")
+        return 1
     with urllib.request.urlopen(PI.api_iste(f"{PI.API}/api/canli-ders/{key}"), timeout=30) as r:
         d = json.load(r)
     paras = [p for b in d["bolumler"] for p in b["paragraflar"]]

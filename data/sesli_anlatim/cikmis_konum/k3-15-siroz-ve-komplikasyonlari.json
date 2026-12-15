@@ -1,0 +1,121 @@
+{
+ "surum": 1,
+ "dogrulama": "Aday listesindeki 40 sorudan bu yılın slaytına dayanan sorular ham sınav belgeleri (combinepdf (28).pdf sayfa 684/687/32, D3K2 2023-2024 Çıkmış.pdf sayfa 15) açılarak kök, şık ve cevap yönünden doğrulandı; ikinci geçişte kurul 3 ham belgeleri (2021-2022 Çıkmış.pdf, KURUL 3 2023.pdf, 3.Kurul Çıkmış Birleştr..pdf, 25-26 dönem 3 kurul 3.pdf) asit/siroz/SBP/varis/ensefalopati/HRS/HCC anahtar terimleriyle tarandı. Patoloji kökenli siroz/HCC/adenom soruları bu dersin (iç hastalıkları klinik yönetimi) slaytında karşılığı olmadığından eşlenmedi. Basılı anahtar yoktur (öğrenci çıktıları/hatırlama); cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Öğrenci notu yok, hoca sesi kullanılabilir vurgu vermedi; çıkmış eşlemesi tek önem kaynağıdır (kural 29).",
+ "elenen": [
+  {
+   "id": "d1733bae9770",
+   "neden": "Refrakter asit sorusu (combinepdf (28).pdf s636, soru 57) ham belgede var ve doğru cevap (160 mg furosemid + 400 mg spironolakton) s22 tablosuyla uyuşuyor; ancak asıl kayıt kökü yeniden yazmış ('sodyum kısıtlamasına rağmen', 'hangi dozlarda') ve ham 'Hepsi' şıkkını '80 mg furosemid ve 200 mg spironolakton' ile değiştirmiş (H107/H450). Ana oturum kararı: kök ve E şıkkı ham metne döndürülürse eşlenebilir."
+  },
+  {
+   "id": "f5a7c726fdaa",
+   "neden": "6331448a381f'in tekrar arşivindeki kopyası (H94)."
+  },
+  {
+   "id": "226986e35440",
+   "neden": "b0016233dc2b'nin tekrar arşivindeki kopyası (H94); 5a751c6af2a7 de aynı durumda."
+  },
+  {
+   "id": "5a751c6af2a7",
+   "neden": "b0016233dc2b'nin tekrar arşivindeki kopyası (H94)."
+  },
+  {
+   "id": "2a0a45c57a23",
+   "neden": "Sekonder peritonit sorusu (combinepdf (28).pdf s697, soru 78) ham belgede var (cevap 'Hepsi'); ancak şıklardaki asit glukozu <50 mg/dL ve asit LDH > serum LDH ölçütleri bu yılın slaytında yok (s26 yalnız çok yüksek asit nötrofili, çoklu organizma ve yüksek asit proteinini sayar), cevap slayttan doğrulanamaz. 2e3a73486ade aynı sorunun kopyası."
+  },
+  {
+   "id": "2e3a73486ade",
+   "neden": "2a0a45c57a23'ün tekrar arşivindeki kopyası (H94)."
+  },
+  {
+   "id": "ct-h00647",
+   "neden": "E. coli en sık SBP etkeni sorusu (3 Sınıf bütün çıkmışlar 3 (1).pdf s168, cikmis_toplama h00647): ham PDF bu makinede yok, yalnız çıkarılmış metin var ve çıkarımda cevap boş; ham belgeden doğrulanamadığı için eşlenmedi."
+  },
+  {
+   "id": "ct-h00659",
+   "neden": "Asitte diüretik kontrendikasyonları (3 Sınıf bütün çıkmışlar 3 (1).pdf s173): ham PDF yok, çıkarımda cevap boş; doğrulanamadı."
+  },
+  {
+   "id": "ct-h00693",
+   "neden": "SBP norfloksasin proflaksisi (3 Sınıf bütün çıkmışlar 3 (1).pdf s185): ham PDF yok, çıkarımda cevap boş; doğrulanamadı. Slayt s28 ile uyumlu bir soru olduğu için ana oturum ham PDF'e ulaşırsa eşleyebilir."
+  },
+  {
+   "id": "ct-h00700",
+   "neden": "Asit komplikasyonu değildir (3 Sınıf bütün çıkmışlar 3 (1).pdf s188): ham PDF yok, çıkarımda cevap boş; doğrulanamadı."
+  },
+  {
+   "id": "ct-h00669",
+   "neden": "Asit için portal basınç eşiği (3 Sınıf bütün çıkmışlar 3 (1).pdf s176): ham PDF yok; bilgi bu yılın slaytında da yok."
+  },
+  {
+   "id": "d3-k3-gas-010",
+   "neden": "SAAG <1,1 sorusu banka kaydı öğrenci derlemesinden (dahiliye tüm çıkmış.pdf; ham PDF bu makinede yok); slayt yalnız SAAG ≥1,1'i söyler. Doğrulanamadı."
+  },
+  {
+   "id": "3201b8b42b25",
+   "neden": "Nefrotik asit SAAG sorusu; ham belgede yeri bu oturumda bulunamadı ve nefrotik sendrom slaytta yok."
+  }
+ ],
+ "bankada_yok_ham_belgede_var": [
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "soru": "Kronik alkolik sirozlu hasta hematemezle geliyor; endoskopi öncesi ne yapılır? (cevap: oktreotid)",
+   "not": "Hatırlama; şıklar yok, cevap öğrenci notunda 'oktreotid'. Slayt s31 ile örtüşür (vazopressör tedavi: terlipressin, somatostatin, oktreotid). Bankaya ekleme kararı ana oturumun."
+  }
+ ],
+ "q": [
+  {
+   "id": "6331448a381f",
+   "kok": "Aşağıdakilerden hangisi sirozun sık komplikasyonlarından biridir?",
+   "cevap": "Asit",
+   "yil": "2020-2021",
+   "s": 18,
+   "seviye": "dogrudan",
+   "kanit": "Portal hipertansiyona bağlı abdomende sıvı birikimi, sirozun en sık komplikasyonu",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 684, soru 54 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı; sayfada öğrencinin işaretlediği cevap 'Assit'); tıbbi tutarlılık kontrol edildi. Ham belgede şıklar Hemoroid / Peritonitis karsinomatoza / Assit / Methemoglobinemi / Barrett'tir; bankadaki kayıt 'Peritonit' ve 'Karsinomatozis'i ayrı şık yapmış ve 'Barrett' şıkkını taşımıyor. Kök ve doğru şık (Asit) aynıdır; şık sapmasına yönetici karar versin (H450).",
+   "dogrulandi": true,
+   "neden": "Slayt s18 asiti portal hipertansiyona bağlı abdomende sıvı birikimi ve sirozun en sık komplikasyonu olarak tanımlar; s17 asidi dekompansasyon komplikasyonları arasında sayar. Hemoroid, peritonit/karsinomatoz ve methemoglobinemi slaytta sirozun sık komplikasyonu olarak geçmez; SBP (peritonit) asidin komplikasyonudur ve en sık komplikasyon değildir."
+  },
+  {
+   "id": "b0016233dc2b",
+   "kok": "Asit tanısında aşağıdaki tanı yöntemlerinden hangisi etiyopatogenez yönünden sonuca en çok yaklaştırır?",
+   "cevap": "Parasentez",
+   "yil": "2020-2021",
+   "s": 19,
+   "seviye": "dogrudan",
+   "kanit": "Assit sıvısından: hücre sayımı, t.protein, albümin ve kültür çalışılmalı",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 687, soru 60 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı)",
+   "anahtar_notu": "basılı anahtar yok (öğrenci çıktısı; sayfada öğrencinin işaretlediği cevap 'Parasentez'); tıbbi tutarlılık kontrol edildi. Banka kökü ham metne göre kozmetik biçimde ('etyopatogenez' → 'etiyopatogenez'), şıklar kısaltmalardan açılmış (MRI → MRG, Sintigra → Sintigrafi); anlam, şık sırası ve doğru şık aynı.",
+   "dogrulandi": true,
+   "neden": "Slayt s19 asit sıvısından hücre sayımı, total protein, albümin ve kültür çalışılmasını ve SAAG ile portal tipte asitin ayrılmasını söyler; asitin nedenini ortaya koyan inceleme parasentezdir. USG, BT, MRG ve sintigrafi asit sıvısının kendisini analiz etmediği için etiyopatogeneze doğrudan yaklaştırmaz."
+  },
+  {
+   "id": "25ec31cd55d3",
+   "kok": "Aşağıdakilerden hangisi spontan bakteriyel peritonit klinik bulgusu değildir?",
+   "cevap": "Sarılık",
+   "yil": "Yılı belirsiz",
+   "yil_notu": "Banka 2023-2024 yazıyor; ham belge (combinepdf (28).pdf ilk 100 sayfa) başlıksız tek sınavdır, yıl belge içinden kesinleşmedi (H455).",
+   "s": 26,
+   "seviye": "dogrudan",
+   "kanit": "Ateş, karın ağrısı, hipotansiyon, hepatik ensefalopati, 1/3 hastada asemptomatik",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 32, soru 32 (başlıksız birleşik sınav sayfası)",
+   "anahtar_notu": "Ham sayfada cevap işaretli değil (slayt biçiminde yalnız soru ve şıklar); bankadaki cevap (Sarılık) tıbbi tutarlılık ve slayt karşılaştırmasıyla kontrol edildi. Ham kök 'değidir' yazım hatalı, banka düzeltilmiş (kozmetik).",
+   "dogrulandi": true,
+   "neden": "Slayt s26 SBP'nin ateş, karın ağrısı, hipotansiyon ve hepatik ensefalopati ile seyrettiğini, 1/3 hastada asemptomatik olduğunu yazar. Bulantı ve titreme infeksiyon tablosuna eşlik eden genel belirtilerdir; sarılık SBP'nin tanımlayıcı klinik bulguları arasında sayılmaz, bu yüzden 'değildir' sorusunun cevabıdır."
+  },
+  {
+   "id": "d3k2-2023-2024-k3-h27",
+   "kok": "Asit sıvısında polimorfonükleer lökosit (PNL) sayısı 380/mm³ olan ve kültür sonucu henüz çıkmamış bir hastada aşağıdakilerden hangisi yapılmalıdır?",
+   "cevap": "Seftriakson ile ampirik antibiyotik tedavisi hemen başlanır",
+   "yil": "2023-2024",
+   "yil_notu": "Kurul 3 bölümünün başlığında yıl yok; yıl belge adından (D3K2 2023-2024 Çıkmış.pdf) alınmıştır, kesinlik 'olası'.",
+   "s": 26,
+   "seviye": "dogrudan",
+   "kanit": "Tanı: Asitte >250/mm3 PNL varlığı ve/veya pozitif kültür",
+   "kaynak": "D3K2 2023-2024 Çıkmış.pdf SAYFA 15, soru 27 (öğrenci hatırlaması, el yazısı defter; ~/İndirilenler)",
+   "anahtar_notu": "Öğrenci hatırlaması: ham belgede yalnız kök ('PNL 380 olan kültür sonucu henüz çıkmamış hastada ne yapılır?') ve el yazısı cevap (Seftriakson; hemen ampirik antibiyotik) vardır; bankadaki şıklar sonradan tamamlanmıştır.",
+   "dogrulandi": true,
+   "neden": "Slayt s26 asitte >250/mm3 PNL varlığını SBP tanısı sayar (kültür beklenmeden tanı konur); s27 geniş spektrumlu antibiyoterapinin (sefalosporin, ko-amoksilav veya kinolon) hemen başlanmasını ve albümin replasmanını söyler. PNL 380/mm3 eşiğin üzerindedir, bu yüzden kültür sonucu beklenmeden seftriakson gibi bir sefalosporinle ampirik tedavi başlanır."
+  }
+ ]
+}

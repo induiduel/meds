@@ -39,6 +39,11 @@ class Arsiv(unittest.TestCase):
         with self.assertRaises(ValueError):
             G.onayla(self.k,self.a)
 
+    def test_sekil_kendi_icinde_tamamlanmali(self):
+        self.assertFalse(G.bagimsiz_svg('<svg><use href="#mide"/></svg>'))
+        self.assertFalse(G.bagimsiz_svg('<svg><path marker-end="url(#ok)"/></svg>'))
+        self.assertTrue(G.bagimsiz_svg('<svg><defs><path id="mide"/></defs><use href="#mide"/></svg>'))
+
     def test_eksik(self):
         for html in ('<svg></svg>', '<img src="https://example.com/a.png" alt="a">','<img src="../a.png">'):
             with self.assertRaises(ValueError):

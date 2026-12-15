@@ -1,0 +1,158 @@
+{
+ "surum": 1,
+ "dogrulama": "Tohum yok (k3-10 yeni ders); cikmis_aday.json'daki 33 aday ve Dönem 3 banka kayıtları (bilirubin/sarılık/kolestaz/Gilbert/Rotor/Dubin tarama) ham belgelerle (kurul 1/18.pdf, combinepdf (28).pdf, 2021-2022 Çıkmış.pdf, KURUL 3 2023.pdf, İSKENDERUN ... 230709.pdf, 22-23D3Butunleme_101817.pdf, patoloji final.pdf, 25-26 dönem 3 kurul 3.pdf OCR) pdftotext ile iki geçişte karşılaştırıldı. Yalnız ham belgede kök/şık/yeri doğrulanan ve bu yılın slaytıyla örtüşen 8 soru alındı. Basılı anahtar yoktur; cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Öğrenci notu ve hoca sesi kullanılamadı; çıkmış eşlemesi tek önem kaynağıdır (kural 29). 'ilgili' seviye vurgulanmaz.",
+ "q": [
+  {
+   "id": "k1-2018-2019-q074",
+   "kok": "Hangisi konjuge bilirubinin özelliklerinden değildir?",
+   "cevap": "Suda çözünmez",
+   "yil": "2018-2019",
+   "s": 14,
+   "seviye": "dogrudan",
+   "kanit": "Direkt bilirubin suda çözünür ve safra ile atılır",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 5, soru 14 (Karabük Üniversitesi Tıp Fakültesi, Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s14 direkt (konjuge) bilirubinin suda çözünür olduğunu ve safra ile atıldığını yazar; 'suda çözünmez' özelliği s13'te indirekt bilirubine aittir. Bu yüzden konjuge bilirubinin özelliği olmayan şık 'suda çözünmez'dir.",
+   "ikiz": [
+    "past-1790877035459-713412",
+    "q-18-14"
+   ]
+  },
+  {
+   "id": "k1-2018-2019-q075",
+   "kok": "Hangisi unkonjuge (konjuge olmayan) hiperbilirübinemi nedenlerinden değildir?",
+   "cevap": "Dubin-Johnson sendromu",
+   "yil": "2018-2019",
+   "s": 25,
+   "seviye": "dogrudan",
+   "kanit": "konjuge bilirubinin safraya atılımı bozulmuştur",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 5, soru 15 (Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s25 Dubin-Johnson sendromunda MRP2 kaybıyla konjuge bilirubinin safraya atılımının bozulduğunu söyler; yani DJS konjuge hiperbilirubinemi yapar. Gilbert, Crigler-Najjar, yenidoğan fizyolojik sarılığı (s28-s30) ve hemolitik anemi unkonjuge artış nedenidir.",
+   "ikiz": [
+    "past-1790877035464-869247"
+   ]
+  },
+  {
+   "id": "k1-2018-2019-q026",
+   "kok": "Aşağıdaki hastalıklardan hangisi konjuge hiperbilirubinemiye neden olmaz?",
+   "cevap": "Gilbert sendromu",
+   "yil": "2018-2019",
+   "s": 29,
+   "seviye": "dogrudan",
+   "kanit": "Unkonjuge hiperbilirubineminin en sık nedenidir",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 1/18.pdf SAYFA 22, soru 90 (Dönem III Kurul I sınavı, 18 Ekim 2018)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s29 Gilbert sendromunu unkonjuge hiperbilirubineminin en sık nedeni olarak verir (bilirubin konjugasyonunun kısmi defekti). Biliyer obstrüksiyon, sklerozan kolanjit, pankreatit ve akut kolesistit (s23, s34) konjuge artış yapan tıkayıcı/kolestatik nedenlerdir.",
+   "ikiz": [
+    "past-1790877035923-671931"
+   ]
+  },
+  {
+   "id": "past-1790877036895-555208",
+   "kok": "Aşağıdakilerden hangisi unkonjuge hiperbilirubinemiye yol açmaz?",
+   "cevap": "Dubin-Johnson sendromu",
+   "yil": "2021-2022",
+   "s": 25,
+   "seviye": "dogrudan",
+   "kanit": "konjuge bilirubinin safraya atılımı bozulmuştur",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 3/2021-2022 Çıkmış.pdf SAYFA 11, soru 19 (2021-2022 Dönem 3 sınav belgesi, GİS-hepatobiliyer bölümü)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi. Bankadaki yıl etiketi 2020-2021, belge başlığı 2021-2022 (belge esas alındı, H452)",
+   "dogrulandi": true,
+   "neden": "Slayt s25 DJS'de konjuge bilirubinin safraya atılımının bozulduğunu belirtir (konjuge artış); hemolitik anemi, Gilbert, Crigler-Najjar ve yenidoğan sarılığı ise yapım artışı ya da konjugasyon defekti nedeniyle unkonjuge artış yapar (s28-s30)."
+  },
+  {
+   "id": "past-1790877043051-47463",
+   "kok": "25 yaşında erkek hasta halsizlik, yorgunluk ve gözlerde sararma nedeniyle klinik takibe alındı. Total bilirubin 6,5 mg/dL, direkt bilirubin 4,8 mg/dL; karaciğer fonksiyon testleri, ALP ve GGT normal olan bu hastada düşünülmesi gereken en olası tanı aşağıdakilerden hangisidir?",
+   "cevap": "Dubin-Johnson sendromu",
+   "yil": "2022-2023",
+   "s": 25,
+   "seviye": "ilgili",
+   "kanit": "2-5 mg/dl serum bilirubin seviyeleri ile seyreden bilirubinin bozulmuş sekresyonundan kaynaklanan, asemptomatik, OR bir hastalıktır",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 5/İSKENDERUN TİMüdürlüğüne0 (1)_230709_230251.pdf SAYFA 9, soru 24 (2022-2023 Dönem 3 sınav belgesi)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s25 DJS'yi asemptomatik, bilirubinin bozulmuş sekresyonuna bağlı, konjuge bilirubin artışıyla seyreden otozomal resesif hastalık olarak tanımlar; direkt ağırlıklı hiperbilirubinemide karaciğer enzimleri ve ALP/GGT normalse DJS akla gelir. Gilbert ve Crigler-Najjar tip 2 unkonjuge artış yapar (s28-s30). Vaka yorum gerektirdiğinden eşleme 'ilgili' düzeyindedir."
+  },
+  {
+   "id": "d81d298a173c",
+   "kok": "Aşağıdakilerden hangisi konjuge hiperbilirubinemiye bağlı herediter bir defekttir?",
+   "cevap": "Rotor sendromu",
+   "yil": "2020-2021",
+   "s": 24,
+   "seviye": "dogrudan",
+   "kanit": "Rotor sendromu, çocuklukta hafif konjuge hiperbilirubinemi (2-5 mg/dl)",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 624, soru 24 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı; şık sırası çıktıda farklı)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s24 Rotor sendromunu çocuklukta hafif konjuge hiperbilirubinemi yapan otozomal resesif hastalık olarak tanımlar. Crigler-Najjar tip 1-2 ve Gilbert unkonjuge artış yapar (s29-s30); Mirizzi sendromu herediter bir defekt değildir."
+  },
+  {
+   "id": "689821325ce3",
+   "kok": "Hangisi/hangileri kolestaz bulgusudur? I. Sarılık II. Kaşıntı III. Alkalen fosfataz yüksekliği IV. Deri ksantomları",
+   "cevap": "I, II, III ve IV",
+   "yil": "2020-2021",
+   "s": 26,
+   "seviye": "ilgili",
+   "kanit": "yoğun kaşıntı ve yüksek ALP seviyeleri ile kendini gösterir",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 677, soru 40 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı; şık sırası çıktıda farklı)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s26 BRIC'te yoğun kaşıntı ve yüksek ALP'yi, s36 ksantomları (primer biliyer kolanjit), s19 posthepatik sarılığı verir; dört bulgu da kolestazla uyumludur. Slayt kolestaz bulgularını tek listede sıralamadığından eşleme 'ilgili' düzeyindedir."
+  },
+  {
+   "id": "d3-b-019",
+   "kok": "Yirmi beş yaşında erkek hasta polikliniğe halsizlik, yorgunluk ve gözlerde sararma şikâyetiyle başvuruyor. Total bilirubin 4,5 mg/dL, direkt bilirubin 0,4 mg/dL; karaciğer fonksiyon testleri, ALP ve GGT normal. En olası tanı hangisidir?",
+   "cevap": "Gilbert sendromu",
+   "yil": "2022-2023",
+   "s": 29,
+   "seviye": "dogrudan",
+   "kanit": "Bilirubin konjugasyonunun kısmi defektinden kaynaklanır",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/final ve büt/22-23D3Butunleme_101817.pdf SAYFA 5 (iç hastalıkları vaka sorusu; numara metin katmanında yok, bankada soru 19)",
+   "anahtar_notu": "basılı anahtar yok; tıbbi tutarlılık kontrol edildi",
+   "dogrulandi": true,
+   "neden": "Slayt s29 Gilbert sendromunu asemptomatik, konjugasyonun kısmi defektine bağlı, açlık/stres/yorgunluk ile bilirubinin 5 mg/dl'ye kadar yükseldiği unkonjuge hiperbilirubinemi olarak verir; direkt bilirubin 0,4 ve normal karaciğer testleri bu tabloya uyar. Akut pankreatit, toksik hepatit, PBK ve safra taşı karaciğer enzimlerini ya da direkt bilirubini yükseltir."
+  }
+ ],
+ "elenen": [
+  {
+   "id": "2eb138cbc917, 96b5ddf46c1c",
+   "neden": "Bankadaki şıklar (Yalnız I/II/III/IV, I ve III) ham sayfadaki şıklardan farklı (ham: Yalnız I, II ve III / Yalnız I ve III / Yalnız II ve IV / Yalnız IV / I, II, III ve IV); yeniden yazılmış kayıt eşlenmedi (H107/H450)."
+  },
+  {
+   "id": "cfbb91a1612e, af5e93ac91ae",
+   "neden": "Bilirubin için yanlıştır sorusunda E şıkkı bankada yeniden yazılmış; ham sayfada 'Vander Bergh reaksiyonu' şıkkı var (H107/H450). Eşlenmedi."
+  },
+  {
+   "id": "d3-k3-gas-023, d3-k3-pat-012",
+   "neden": "Bankadaki kök/şıklar KURUL 3 2023.pdf'teki ham sorulardan farklı yeniden yazılmış (Gilbert vakası 'açlık, uykusuzluk...'; DJS sorusu kök ve şık metni); ham sorunun bilgisi d3-b-019 ve ham metinle eşlenen kayıtlarla karşılandı (H450)."
+  },
+  {
+   "id": "cl-p11-dahiliye-p008-65, -66, -66-2, -67, -p009-73, cl-p04-pediatri-p001-4",
+   "neden": "Kaynak belgeleri (11. dahiliye.pdf, pediatri çıkmış.pdf, 'Yılı belirsiz') ham belge klasöründe yok; yeri gösterilemediği için eşlenmedi (H83)."
+  },
+  {
+   "id": "k1-2018-2019-q027, -q076, -q024, -q022, -q021, -q003, -q004, past-1790877036356-73173, past-1790877041899-698389, d3k2-2023-2024-k3-h17, d3k2-2023-2024-k3-h55, 3ef01300bfca, f45fe67d2461, d3-k3-gas-005, -gas-018, d3-k3-pat-011, cl-p11-dahiliye-p009-73",
+   "neden": "Konusu bu yılın slaytında yok (antimikrobik etkileşim, idiyosenkratik hepatotoksisite, özofagus, PBC/PSC, biliyer atrezi, Alagille, alkole bağlı siroz, malabsorpsiyon vb.), ya da başka kurul/dönem sınavından (2016 Kurul 5 patoloji, D3K2 2023-2024) geliyor (H131)."
+  }
+ ],
+ "bankada_yok_ham_belgede_var": [
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "sayfa": 6,
+   "soru": "38 yaşında erkek, ateş-karın ağrısı-sarılık, direkt hiperbilirubinemi, koledok dolum defekti, ERCP'de hareketli yapılar: etken? (hatırlama listesi)",
+   "slayt": "s23, s34",
+   "not": "Hatırlama; şıkları/cevabı belgede yok; bankada kaydı yok. Bankaya ekleme kararı ana oturumun."
+  },
+  {
+   "belge": "meds_downloads/cikmis_25_26_d3/25-26 dönem 3 kurul 3.pdf",
+   "sayfa": 7,
+   "soru": "25 yaşında erkek, aralıklı sarılık, ALP/GGT/AST/ALT/LDH normal: doğru ifade glukuronil transferaz kusuru ile indirekt bilirubin artışı (hatırlama listesi)",
+   "slayt": "s29",
+   "not": "Hatırlama; kök kısmi, şıklar eksik; bankada kaydı yok. Bankaya ekleme kararı ana oturumun."
+  }
+ ]
+}

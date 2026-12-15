@@ -1,13 +1,36 @@
 {
-  "surum": 2,
-  "guncellendi": "2026-10-28T11:01:06.408Z",
-  "sayfalar": {},
+  "surum": 20,
+  "guncellendi": "2026-12-15T12:18:56.193642+00:00",
+  "sayfalar": {
+    "today": "kapali",
+    "quick_add": "kapali",
+    "learn": "kapali",
+    "notes": "kapali",
+    "summaries": "kapali",
+    "flashcards": "kapali",
+    "en_onemliler": "kapali"
+  },
   "menu": {},
   "bayraklar": {},
-  "gorunurluk": {},
+  "gorunurluk": {
+    "deste:k3p-k3-01-ag-luna": "yalniz-yonetici",
+    "paket:k3-01-ag-luna": "yalniz-yonetici",
+    "sesli:k3-31-antimikrobik-ajanlarin-klinik-kullanimi-klinik": "yalniz-yonetici",
+    "sesli:k3-01-bakteriyel-ishaller": "yalniz-yonetici",
+    "sesli:k3-01-ag-luna": "yalniz-yonetici",
+    "sesli:k3-05-sulfonamidler-trimetoprim-ve-kinolonlar": "yalniz-yonetici",
+    "sesli:k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra": "yalniz-yonetici",
+    "sesli:k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra-v2": "yalniz-yonetici",
+    "sesli:k3-05-sulfonamidler-trimetoprim-ve-kinolonlar-astra-v3": "yalniz-yonetici",
+    "sesli:k3-06-antihelmintik-ilaclar": "yalniz-yonetici",
+    "sesli:k3-02-gastroenteritler": "yalniz-yonetici",
+    "sesli:k3-03-gis-motilite-bozukluklari": "yalniz-yonetici",
+    "sesli:k3-04-ailesel-akdeniz-atesi": "yalniz-yonetici",
+    "sesli:k3-04-ailesel-akdeniz-atesi-deney": "yalniz-yonetici"
+  },
   "duyuru": null,
   "bakim": {
     "acik": false
   },
-  "guncelleyen": "nofrostlife@gmail.com"
+  "guncelleyen": "k3-guncel"
 }

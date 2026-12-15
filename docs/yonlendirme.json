@@ -1194,28 +1194,24 @@
   },
   {
    "id": "dis_ajan_sesli",
-   "ad": "Dış ajanla sesli ders (Codex/ChatGPT/Luna)",
+   "ad": "Dış ajanla sesli ders (ChatGPT/Luna)",
    "anahtarlar": [
-    "codex",
-    "chatgpt",
-    "luna",
-    "dis ajan sesli",
-    "sesli ders dis ajan",
     "ag-luna",
-    "istem"
+    "chatgpt",
+    "chatgpt sesli ders",
+    "dis ajan sesli",
+    "istem",
+    "luna",
+    "sesli ders dis ajan"
    ],
    "oku": [
     {
      "yol": "docs/DIS_AJAN_SESLI_DERS.md",
-     "neden": "tek sayfa: roller, akış, kapı tablosu"
+     "neden": "tek sayfa: roller, akış, kapı tablosu, okuma listesi"
     },
     {
-     "yol": "docs/KLINIK_YAZAR.md",
-     "neden": "yazar talimatı (tüm modeller)"
-    },
-    {
-     "yol": "scripts/hat/klinik_mod/klinik.py",
-     "neden": "hazirla|istem|birlestir|kapi|yayinla, <k>-ag-<etiket>"
+     "yol": "docs/ALT_PDF_YAZAR.md",
+     "neden": "alternatif PDF ajan talimatı (sesli dersten sonra)"
     }
    ],
    "kurallar": [
@@ -1225,7 +1221,8 @@
     "4"
    ],
    "kapilar": [
-    "python3 scripts/hat/klinik_mod/klinik.py kapi <k>-ag-<etiket>"
+    "python3 scripts/hat/klinik_mod/klinik.py kapi <k>-ag-<etiket>",
+    "python3 scripts/hat/klinik_mod/alt_pdf.py kapi <k>-ag-<etiket>"
    ],
    "hatalar": [
     "docs/hatalar/betik_altyapi.md"
@@ -1435,6 +1432,85 @@
     "docs/hatalar/on_yuz_disa_aktarim.md"
    ],
    "asama": "pdf_tasarim"
+  },
+  {
+   "id": "alt_pdf",
+   "ad": "Alternatif (modern) ders PDF'i",
+   "anahtarlar": [
+    "alternatif pdf",
+    "modern pdf",
+    "alt pdf",
+    "modern ders notu",
+    "ikinci pdf",
+    "karakter cizim"
+   ],
+   "oku": [
+    {
+     "yol": "docs/ALT_PDF.md",
+     "neden": "tek kaynak: roller, kurallar, akış, kapı, oynatıcı"
+    },
+    {
+     "yol": "docs/ALT_PDF_YAZAR.md",
+     "neden": "ajanın okuduğu kısa kopya"
+    },
+    {
+     "yol": "data/alt_pdf_referans/KARAKTER.md",
+     "neden": "iki sabit karakter + çizim dili"
+    }
+   ],
+   "kurallar": [
+    "33",
+    "4",
+    "24",
+    "20"
+   ],
+   "kapilar": [
+    "python3 scripts/hat/klinik_mod/alt_pdf.py kapi <k>"
+   ],
+   "hatalar": [
+    "docs/hatalar/betik_altyapi.md"
+   ]
+  },
+  {
+   "id": "klinik_mod",
+   "ad": "Klinik mod sesli ders (tam içerik işçisinin varsayılan hattı)",
+   "anahtarlar": [
+    "klinik mod",
+    "codex",
+    "codex sesli ders",
+    "sesli ders calisani",
+    "klinik sesli ders",
+    "tam icerik iscisi",
+    "tam içerik işçisi",
+    "klinik surum",
+    "-klinik"
+   ],
+   "oku": [
+    {"yol": "docs/SESLI_DERS_CALISANI.md", "neden": "çalışanın (Codex/Claude) tek sayfası: akış, bağlam bütçesi; öteki belgeler yalnız gerekince"},
+    {
+     "yol": "docs/KLINIK_MOD.md",
+     "neden": "tek kaynak: kurallar, aşamalar K0–K7, ses, kapı"
+    },
+    {
+     "yol": "docs/ALT_PDF.md",
+     "neden": "K5b alternatif PDF"
+    }
+   ],
+   "kurallar": [
+    "33",
+    "22",
+    "20",
+    "10",
+    "4"
+   ],
+   "kapilar": [
+    "python3 scripts/hat/klinik_mod/klinik.py kapi <k>",
+    "python3 scripts/hat/klinik_mod/alt_pdf.py kapi <k>"
+   ],
+   "hatalar": [
+    "docs/hatalar/ders_metni_anlatim.md",
+    "docs/hatalar/betik_altyapi.md"
+   ]
   }
  ]
 }

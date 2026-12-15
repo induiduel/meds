@@ -1,8 +1,6 @@
 # Alternatif PDF çizimleri — iki sabit karakter (kullanıcı kararı 2026-12-14)
 
-Kullanıcının ilettiği referans çizimler bu klasördedir (`*.png|jpg|webp|pdf`). Görsel üretebilen ajan referans dosyalarını
-üretim aracına **girdi olarak** verir; dosya göremeyen ajan aşağıdaki tarifi kullanır. **Sabit olan yalnız bu iki insandır**;
-sahne, poz, nesne, simge, şema, düzen ajanın hayal gücüne ve dersin içeriğine bağlıdır.
+Ana pafta her derste `referans/ikili-2.jpeg` olarak sabittir. Önce girdideki onaylı sahneleri bu paftayla karşılaştır. Eylem, klinik anlam ve görünüş uyuyorsa verilen yerel dosyayı aynen kullan. Uymuyorsa aynı paftayı görsel üretim aracına doğrudan ver. Tanım tek başına yeterli olmaz. Paftayı sayfaya yapıştırma. Poz ve nesne değişebilir. Her baskıda yüz, saç, yaş, kıyafet, çizgi kalınlığı, palet ve dokuyu karşılaştır.
 
 ## Kadın karakter
 - Genç yetişkin; uzun, dalgalı, açık–orta kahverengi saç (omuzdan aşağı, ortadan ayrık); kahverengi göz, açık ten.

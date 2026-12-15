@@ -1,0 +1,35 @@
+{
+ "surum": 1,
+ "dogrulama": "Aday listesi (38 soru) banka kayıtları ve ham sınav belgeleriyle karşılaştırıldı: combinepdf (28).pdf (2020-21 Dönem 3 Kurul 3 öğrenci çıktısı) ve kurul 3/2021-2022 Çıkmış.pdf taranıp soru kökü ve şıklar ham belgede bulundu. Basılı anahtar yoktur; cevaplar tıbbi tutarlılık ve slaytla karşılaştırıldı. Cevabı slayt dışı bilgi gerektiren (Curling/Cushing, GİST, üst GİS kanaması en sık neden, simetidin enzim etkisi, HP eradikasyon endikasyonları), kökü/şıkları ham belgeden sapan (HP rejimi soruları 36efb75717cd, 836ba10487b8, eadd6ecc1ebb) ve başka dersin kavramına ait adaylar eşlenmedi (H107/H450). Öğrenci notu ve hoca sesi yok; çıkmış eşlemesi tek önem kaynağıdır (kural 29).",
+ "q": [
+  {
+   "id": "da8da28d6e6e",
+   "kok": "Peptik ülser hastalığının en sık komplikasyonu aşağıdakilerden hangisidir?",
+   "cevap": "Kanama",
+   "yil": "2020-2021",
+   "s": 46,
+   "seviye": "dogrudan",
+   "kanit": "En sık komplikasyon kanamadır",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/combinepdf (28).pdf SAYFA 554, soru 61 (2020-2021 Dönem 3 Kurul 3, sinav.karabuk.edu.tr öğrenci çıktısı, İç Hastalıkları - Gastrit peptik ülser)",
+   "anahtar_notu": "Ham öğrenci çıktısında cevap sütununda 'kanama' yazılı; şıklar ham belgeyle aynıdır (D şıkkında ham belgedeki 'obtrüksiyonu' yazım hatası düzeltilmiş). Slayt cevabıyla tutarlı.",
+   "dogrulandi": true,
+   "neden": "Slayt s46 'En sık komplikasyon kanamadır, ancak en sık mortalite sebebi perforasyondur' der; soru en sık komplikasyonu sorar, doğru cevap kanamadır. Perforasyon en sık mortalite sebebi olduğu için güçlü çeldiricidir."
+  },
+  {
+   "id": "past-1790877036971-304108",
+   "kok": "Proton pompa inhibitörleri (PPİ) için hangisini söylemek doğru olmaz?",
+   "cevap": "Proton pompasını reversibl olarak inhibe ettikleri için pompa moleküllerinin (H+/K+-ATPaz) yeniden sentezi 10 dakika sürer; ilaç bırakıldığında sekresyonun normale dönmesi 1-2 saat alır.",
+   "yil": "2021-2022",
+   "s": 42,
+   "seviye": "dogrudan",
+   "kanit": "Proton pompalarını irreversible inhibe eder",
+   "kaynak": "meds_downloads/cikmislar_k1_6_final/kurul 3/2021-2022 Çıkmış.pdf SAYFA 14, Farmakoloji soru 5 (öğrenci derlemesi, Kurul 3 klasörü)",
+   "yil_notu": "Banka etiketi 2020-2021; ham belge adı 2021-2022 Çıkmış.pdf (aynı soru combinepdf (28).pdf sayfa 532'de 2020-2021 çıktısında da vardır).",
+   "anahtar_notu": "Basılı anahtar yok (öğrenci derlemesi); tıbbi tutarlılık kontrol edildi. Ham belgede şıklar derleme dilindedir (örn. A: 'Tamamı prodrug'dur ve enterik kapsülleri aside dayanıksızdır'); bankadaki kayıt aynı anlamla yazım düzeltilmiş hâldedir, cevap (E, reversibl) ham belgedeki yanlış ifadeyle aynıdır.",
+   "dogrulandi": true,
+   "neden": "Slayt s42 PPI'ların proton pompalarını irreversible (geri dönüşümsüz) inhibe ettiğini yazar. 'Doğru olmaz' denen soruda reversibl inhibisyon ve 1-2 saatte normale dönme ifadesi bu yüzden yanlıştır; diğer şıklar PPI'ların ön ilaç, lipofilik zayıf baz ve yüksek biyoyararlanımlı olduğunu söyler."
+  }
+ ],
+ "elenen": [],
+ "bankada_yok_ham_belgede_var": []
+}

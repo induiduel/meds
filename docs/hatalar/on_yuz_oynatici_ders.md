@@ -296,6 +296,18 @@
 - **Çözüm:** Kapanan belgenin yuvaları bırakıldı. Bekleyen istekler kapanıştan sonra güncel belgeyi etkilemiyor. Aktif sayfanın hata yolu korundu.
 - **Kural:** Yükleme sürerken PDF değiştir ve görünümden çık. Yakalanmamış retleri ve iki sürümde çizimi denetle.
 
+### H847 · ASTRA cümle işlemleri
+- **Belirti:** Yardım tüm sahnenin altında kaldığı için cümleden uzaktı.
+- **Kök neden:** Ortak stil de ses çubuğunun boyutunu ve rengini eziyordu.
+- **Çözüm:** İşlemleri takip alanına bağla, çubuk stilini ASTRA ile sınırla.
+- **Kural:** Mobil ve geniş ekranda gerçek oynatma sırasında çakışmayı kontrol et.
+
+### H849 — Sesli çalışma ekranında soru ve okuma alanı (geri alınan yerel deneme)
+- **Belirti:** K3-05 ASTRA’da soru listesi boştu. Üst üste binen araçlar okumayı zorlaştırıyordu.
+- **Kök neden:** Örnek soru dizini ana ders kimliğini kullanıyor. Sürüm ekiyle arama eşleşmiyordu. Sabit araç katmanları PDF üzerinde kaldı.
+- **Çözüm:** Yerel denemede örnek sorular cdAnaKey ile alındı. Ses ve yakınlık ayrı satırlara taşındı. Deneme kullanıcı isteğiyle geri alındı, yayımlanmadı.
+- **Kural:** Ana ders ve sesli sürümde soru açma, şık seçimi, oynatmaya dönüş ve taşma birlikte sınanır.
+
 ### H858 · ASTRA Anlamadım
 - **Belirti** — Takılınan konu yerine kısa ipucu ve bazen başka bir konunun cümlesi gösteriliyordu.
 - **Kök neden** — Önceki eşleştirme tüm bölümde ortak sözcük arıyordu. Örnek ve gerekçeyi taşıyan ayrı bir anlatım yoktu. Tek başına miktar benzerliği farklı ilaçları karıştırabiliyordu.
@@ -427,3 +439,9 @@
 - **Kök neden** — Tekrara ayrı alan yoktu. Arşiv, soru çiftleri taşınmadan önceki HTML sırasını kullandı.
 - **Çözüm** — Kaynak numaralı spotları ayrı tut, görselleri baskı sırasıyla diz.
 - **Kural** — Özeti, hoca vurgularını, ses bağlarının tekilliğini ve ilk soru öncesi konumu denetle.
+
+### H893 · Sesli ders görünürlüğü düzeltmesi (2026-12-15)
+- **Belirti** — Kurul 1 ve 2 ile güncel K3 dersleri gizlendi.
+- **Kök neden** — Kurul ve dönem ayrılmadan tüm ses klasörleri ASTRA ekiyle süzüldü.
+- **Çözüm** — Canlı ayar 20 için 18 yedeği temel alındı. Yalnız güncel K3 derslerinde en yeni mevcut ses kaydı seçildi.
+- **Kural** — Önce kapsamı sınırla, sonra her ders için tek açık sürümü ve kapsam dışının yedekle eşitliğini doğrula. 13 ders geçti.

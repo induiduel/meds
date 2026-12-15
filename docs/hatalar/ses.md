@@ -396,6 +396,18 @@
 - **Çözüm:** uç nokta `varsayilanYap` alır; 18 K3 dersinde en yeni ses başa alındı, kapı yeni ses için 0 HATA (yerel + canlı API).
 - **Önleme:** yeniden seslendirme kuyruğu `{"varsayilanYap": true}` ile alınır; kapı sonucu hangi varyant için olduğu satırda okunur.
 
+## H828 · Klinik birleştirme sayı/birim okunuşunu ortak katmandan önce bozuyordu; harf–rakam–harf bitişiyordu (2026-12-14)
+- **Belirti:** Klinik derste "Ty21a" → "Ty yirmi bira", "HbA1c" → "HbA birc", "E148Q" → "E yüz kırk sekizQ", "B30.2" → "B otuz.iki" okunuyordu (yayında 36 cümle). Yazar rakamla yazarsa "12.000/mm³" → "on iki.sıfır mm³", "8. hafta" → "sekiz. hafta", "130/85 mmHg" → "yüz otuz seksen beş mmHg", "0,05" → "sıfır virgül beş" (0,5 ile aynı). Ortak katmanda "QT>450 ms" → "QTdört yüz…" bitişip harf harf okunuyordu.
+- **Kök neden:** `klinik.py normalle` kendi sayı kurallarını `ses_metin.hazirla`'dan ÖNCE uyguluyordu: eğik çizgiyi siliyor, her rakamı tek tek yazıya çeviriyordu; birim/tansiyon/kesir/sıra sayısı bağlamı ortak katmana (`fonetik_on`, H818) hiç ulaşmıyordu. Rakamdan sonra gelen harf ayrılmıyordu, ondalıkta baştaki sıfır `int()` ile düşüyordu. `fonetik_on` harfe bitişik `<`/`>` imini ayırmıyordu.
+- **Çözüm:** `normalle` önce `fonetik_on.uygula` çağırır (tek okunuş kaynağı), yerel kurallar yalnız kalanı çevirir: rakam→harf ayrımı, kalan binlik/ondalık nokta, `^` üs, `:` ayırıcı, ondalıkta baştaki sıfır, kalan `<`/`>`. `fonetik_on` harf ile karşılaştırma imi arasına boşluk koyar. `sinama_okunus.py` 97/97; 11 klinik dersin bütün parça metinlerinde eski/yeni fark tek tek bakıldı, gerileme yok.
+- **Önleme:** Ses metnine giden her yol aynı ön katmandan geçer; hatta özel sayı/birim kuralı yazılmaz, eksik kural `fonetik_on`'a eklenir. Yeni okunuş kuralı gerçek ders cümlelerinde eski/yeni farkıyla sınanır. Yayındaki klipler kendiliğinden yenilenmez: 36 cümlenin sesi ancak kullanıcı komutuyla (`birlestir` → `yayinla` → `ses.sh`) yenilenir.
+
+## H831 · Klinik ses betiği kapı hatasını gizliyordu; canlıya çıkış ve denetçi kaynağı elle yapılıyordu (2026-12-14)
+- **Belirti:** `ses.sh` takip kapısı HATA verse de çıkış 0 dönüyordu; EMA işçisi ölünce zaman zinciri eski sesle koşuyordu. Canlıya çıkış (rsync + Oracle `dersler.json`/`kayit.json`) belgede yazılı elle adımdı, atlanınca sitede "sesi henüz yok" (H790). Denetçinin okuduğu `kaynak.md`'yi hiçbir betik üretmiyordu. Girdi "Read ile bak" diyordu (Claude araç adı).
+- **Kök neden:** Her adım `| tail -1` ile koşuyor, boru hattının çıkış kodu `tail`'inki oluyordu; işçi ölümü döngüden çıkış koşuluydu ama sonrası denetlenmiyordu. K7 ve K5 kaynağı oturumun belleğine bırakılmıştı; hat tek modelin alışkanlığına göre yazılmıştı.
+- **Çözüm:** `ses.sh` adım çıkışlarını `PIPESTATUS` ile toplar, işçi eksik bitirdiyse zincire girmeden çıkış 1; sonda "TAMAM/HATA" satırı. `klinik_mod/canli.py <k> [--uygula]` (varsayılan kuru): ön koşul + yalnız varsayılan ses + yedekli atomik Oracle kaydı + boyut doğrulaması. `hazirla` `kaynak.md` yazar; girdi ifadesi araçtan bağımsız. Codex için `docs/SESLI_DERS_CALISANI.md` (AGENTS 24 istisnası).
+- **Önleme:** Boru hattıyla özetlenen her kapı adımının çıkış kodu ayrıca toplanır. Belgede "elle" yazan her yinelenen adım betiğe bağlanır. Hat belgesi araç adı değil iş tarif eder. `canli.py --uygula` gerçek dağıtımda henüz koşulmadı: ilk kullanımda çıktısı satır satır izlenir.
+
 ### H871 · Dağıtım sırasında K6 ses sırası değişti
 - **Belirti** — K3-01 yeni sesi üretildiği halde takip kontrolü eski sesi aradı.
 - **Kök neden** — K6 sürerken dağıtım eşitlemesi Oracle sırasını geri getirdi. Zaman dosyaları yeni sese aitti.

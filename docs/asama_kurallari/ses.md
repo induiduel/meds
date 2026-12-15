@@ -1,6 +1,6 @@
 # Aşama kuralları — ses
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 57 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 59 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H3 — Kısaltma kelime gibi okunuyor ("DNA" → "deneye")
 - **Kural:** EMA'ya giden her Kurul 2+ metni uzun harf okunuşuyla ("dee nee aa", `patoloji_cozucu/kisaltma_ses.uzat`).
@@ -204,6 +204,14 @@
 
 ### H823 · Yeniden seslendirilen ders eski sesi çalıyor, kapı eski sesi denetliyordu (2026-12-13)
 - **Önleme:** yeniden seslendirme kuyruğu `{"varsayilanYap": true}` ile alınır; kapı sonucu hangi varyant için olduğu satırda okunur.
+
+
+### H828 · Klinik birleştirme sayı/birim okunuşunu ortak katmandan önce bozuyordu; harf–rakam–harf bitişiyordu (2026-12-14)
+- **Önleme:** Ses metnine giden her yol aynı ön katmandan geçer; hatta özel sayı/birim kuralı yazılmaz, eksik kural `fonetik_on`'a eklenir. Yeni okunuş kuralı gerçek ders cümlelerinde eski/yeni farkıyla sınanır. Yayındaki klipler kendiliğinden yenilenmez: 36 cümlenin sesi ancak kullanıcı komutuyla (`birlestir` → `yayinla` → `ses.sh`) yenilenir.
+
+
+### H831 · Klinik ses betiği kapı hatasını gizliyordu; canlıya çıkış ve denetçi kaynağı elle yapılıyordu (2026-12-14)
+- **Önleme:** Boru hattıyla özetlenen her kapı adımının çıkış kodu ayrıca toplanır. Belgede "elle" yazan her yinelenen adım betiğe bağlanır. Hat belgesi araç adı değil iş tarif eder. `canli.py --uygula` gerçek dağıtımda henüz koşulmadı: ilk kullanımda çıktısı satır satır izlenir.
 
 
 ### H871 · Dağıtım sırasında K6 ses sırası değişti

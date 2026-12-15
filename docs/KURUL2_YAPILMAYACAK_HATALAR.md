@@ -3,7 +3,7 @@
 > Her hata için:
 > 1. Belirti (Kullanıcının gördüğü problem)
 > 2. Kök neden (Teknik ve mantıksal kaynak problem)
-> 3. Çözüm ve geleceğe yönelik katı önleme kuralı
+> 3. Çözüm ve kalıcı önleme kuralı
 > eksiksiz bu deftere işlenmeli; hiçbir ajan kök nedeni anlamadan yüzeysel geçici yamalar yapmamalı ve bu defteri okumadan geliştirme yapmamalıdır!
 
 # Kurul 2 — Yapılmayacak Hatalar Defteri (ZORUNLU OKUMA)
@@ -618,25 +618,34 @@
 - **2026-12-04 · Oyunlar merkezi koyu temada okunmaz:** site tema değişkeni (`--color-white`) `.mk` kartına zemin olarak verildi, yazı rengi masanın sabit koyu mürekkebiyle kaldı. Kendi paleti olan bileşene (`.mk`) yalnız zemini ezen kural yazma; zemin+yazı birlikte ve açık/koyu temada sınanır.
 
 - **H825** · Yayın öncesi yönlendirme/taşıma kataloğu artık var olmayan dosyalara işaret ediyordu; H816 da yalnız dizinde kalmıştı → kaynak taşınırken katalog ve konu dosyası aynı değişiklikte güncellenir; kapılar çalıştırılır → hatalar/veri_cikmis.md
-- **H826** · Luna klinik taslağında kimliksiz çıkmış paragrafları, varyant kimliği ve birleşik toksin tablosunun yanlış yorumu → kanonik kimlik, kaynaklı çıkmış ve K5 düzeltmesi → hatalar/betik_altyapi.md
-- **H827** · Dış ajan (Luna) klinik sürümü yarım girdiyle yazıldı, etiketli kopya hattın dışındaydı → klinik.py `<k>-ag-<etiket>`, [ic_not], istem, yayın ön koşulu → hatalar/betik_altyapi.md
-- **H841** · Kaynaksız çıkarım → hatalar/ders_metni_anlatim.md
+- **H826** · Luna klinik taslağında kimlikler ve birleşik tablo → hatalar/betik_altyapi.md
+- **H827** · Etiketli klinik sürüm ve eksik girdi → hatalar/betik_altyapi.md
+- **H828** · Okunuş → hatalar/ses.md
+- **H831** · ses.sh → hatalar/ses.md
+- **H829** · PDF tasarımı → hatalar/betik_altyapi.md
+- **H832** · Onarım → hatalar/betik_altyapi.md
 - **H833** · Açılış → hatalar/on_yuz_oynatici_ders.md
 - **H834** · Bağlantı → hatalar/on_yuz_oynatici_ders.md
 - **H835** · Oynatma → hatalar/on_yuz_oynatici_ders.md
 - **H836** · Dar ekran → hatalar/on_yuz_oynatici_ders.md
 - **H837** · İskelet → hatalar/on_yuz_oynatici_ders.md
+- **H838** · Denetim → hatalar/betik_altyapi.md
+- **H840** · Birleştirme → hatalar/betik_altyapi.md
+- **H841** · Kaynaksız çıkarım → hatalar/ders_metni_anlatim.md
+- **H842** · Disk → hatalar/betik_altyapi.md
 - **H843** · ASTRA düğmesi örtüldü → alt pay → hatalar/on_yuz_oynatici_ders.md
 - **H844** · Belirsiz vaka → karşılaştırmayı koru → hatalar/ders_metni_anlatim.md
 - **H845** · PDF iptali → bekleyen sayfayı bırak → hatalar/on_yuz_oynatici_ders.md
 - **H846** · Görsel ilgisi ve vektör → hatalar/ders_metni_anlatim.md
+- **H847** · Oynatıcı stili ve yardım konumu → hatalar/on_yuz_oynatici_ders.md
 - **H848** · Öğretim odağı ve yatay sayfa → hatalar/ders_metni_anlatim.md
-- **H853** · Modern sınav etiketi → hatalar/ders_metni_anlatim.md
-- **H855** · ASTRA v2 sayı ve sayfa doğrulaması → hatalar/ders_metni_anlatim.md
+- **H849** · Sürümde soru/okuma alanı → hatalar/on_yuz_oynatici_ders.md
 - **H850** · Taşma/kontrast → hatalar/on_yuz_tasarim_tema.md
 - **H851** · Bölüm/slayt takibi → hatalar/on_yuz_tasarim_tema.md
 - **H852** · Tema/paletler → hatalar/on_yuz_tasarim_tema.md
+- **H853** · Modern sınav etiketi → hatalar/ders_metni_anlatim.md
 - **H854** · Menü/oynatıcı/Listem → hatalar/on_yuz_tasarim_tema.md
+- **H855** · ASTRA v2 sayı/sayfa doğrulaması → hatalar/ders_metni_anlatim.md
 - **H856** · PDF/seçim/indirme/oklar → hatalar/on_yuz_tasarim_tema.md
 - **H857** · ASTRA bağlam, kart ve takip → hatalar/ders_metni_anlatim.md
 - **H858** · ASTRA Anlamadım → hatalar/on_yuz_oynatici_ders.md
@@ -646,6 +655,7 @@
 - **H862** · Soru/çözüm → hatalar/ders_metni_anlatim.md
 - **H863** · Kartlar → hatalar/ders_metni_anlatim.md
 - **H864** · Taşma → hatalar/ders_metni_anlatim.md
+- **H865** · Vaka/öncelik → hatalar/ders_metni_anlatim.md
 - **H866** · Etkileşim → hatalar/soru_cozucu.md
 - **H867** · Anlamadım → hatalar/on_yuz_oynatici_ders.md
 - **H868** · Cümleye özel açıklama → hatalar/on_yuz_oynatici_ders.md
@@ -670,6 +680,12 @@
 - **H887** · PDF izlem ve ilaç adları → hatalar/on_yuz_oynatici_ders.md
 - **H888** · Ders sonu soruları → hatalar/on_yuz_oynatici_ders.md
 - **H889** · Spot özetler ve baskı sırası → hatalar/on_yuz_oynatici_ders.md
+- **H890** · Kesitler → hatalar/ders_metni_anlatim.md
+- **H891** · Pafta → hatalar/ders_metni_anlatim.md
+- **H892** · Çıkmışlar → hatalar/ders_metni_anlatim.md
+- **H893** · Sesli ders görünürlüğü → hatalar/on_yuz_oynatici_ders.md
+- **H894** · Geçişler → hatalar/ders_metni_anlatim.md
 - **H895** · Klinik baskı ve takip → hatalar/ders_metni_anlatim.md
-
+- **H896** · Başlık–metin bağı → hatalar/ders_metni_anlatim.md
+- **H897** · Şemalar → hatalar/ders_metni_anlatim.md
 - **H898** · Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar → hatalar/veri_cikmis.md

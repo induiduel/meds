@@ -116,6 +116,9 @@ article{padding:30px;font:26px sans-serif;width:50%;height:200px}</style>
                  patch.object(AP,"_v2",return_value=v):
                 self.assertEqual(AP.kapi("test"),0)
                 self.assertIn("1.2",(A/"karsilastir.md").read_text())
+                brif = (A/"denetim_girdi.md").read_text()
+                self.assertIn("mor düz alt çizgiyi geçmiş soruyla",brif)
+                self.assertIn("Kırmızı çift çizgi kritik kararı",brif)
 
     @unittest.skipUnless(AP.CHROME, "Chrome yok")
     def test_svg_karakter_reddedilir(self):
@@ -128,6 +131,7 @@ article{padding:30px;font:26px sans-serif;width:50%;height:200px}</style>
             </article></section>""")
             self.assertEqual(AP.bas("test",str(h)),1)
 
+    @patch.object(IZ, "ANA_PAFTA", IZ.hashlib.sha256(b"pafta").hexdigest())
     def test_pafta_ve_ayni_sahne(self):
         with tempfile.TemporaryDirectory() as tmp:
             a=Path(tmp)

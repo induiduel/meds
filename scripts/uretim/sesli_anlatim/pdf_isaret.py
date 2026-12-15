@@ -306,6 +306,9 @@ def ocr_kelimeler(pg: pymupdf.Page, anahtar: str) -> list:
     return _ocr_tekil(ws)
 
 
+OKUNMAYAN_DOK: list | None = None  # liste atanırsa seste adıyla geçmeyen maddeler buraya dökülür
+
+
 class Sayfa:
     def __init__(self, pg: pymupdf.Page, ocr_anahtar: str | None = None):
         W, H = pg.rect.width, pg.rect.height
@@ -1179,6 +1182,8 @@ def kapsam_tamamla(kayit: list[tuple[dict, str]], pdfler: list) -> dict:
             else:
                 ozet["okunmayan"] += 1
                 ozet["gorsel_okunmayan"] += bool(sy.ocr)
+                if OKUNMAYAN_DOK is not None:  # anlatım onarımı için döküm (dosyaya yazılmaz)
+                    OKUNMAYAN_DOK.append((d, sno, " ".join(md["metin"]), bool(sy.ocr)))
     return ozet
 
 

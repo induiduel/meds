@@ -2,7 +2,8 @@
 
 - `tam_hat/` — içerik üretiminin TEK hattı: `kosucu.py` (giriş), `mod.py` (katman sırası, tam/tasarruf), `baglam.py` (read-once `baglam/`),
   `hazirlik.py` (E0), `ders_kilit.py` (atomik ders kilidi), `kural_secici.py`, kapılar (`anlatim_kapi.py`, `kaynak_kapisi.py`, `ornek_soru_kapi.py`), `dis_ajan/`.
-- `klinik_mod/` — farmakoloji KLİNİK MOD (`klinik.py hazirla|birlestir|kapi|yayinla`, `ses.sh`); kurallar `docs/KLINIK_MOD.md` (AGENTS 33).
+- `klinik_mod/` — KLİNİK MOD, tüm derslerin varsayılan hattı (`klinik.py hazirla|istem|birlestir|kapi|yayinla`, `ses.sh`; kurallar `docs/KLINIK_MOD.md`, AGENTS 33)
+  + alternatif PDF denetimi/takibi `alt_pdf.py hazirla|istem|bas|kapi|isaret` (PDF'i ajan üretir; `docs/ALT_PDF.md`).
 - `takvim/` aktif kurul · `dersler/` ders kayıt defteri · `onem/` · `oncelikli_dersler/` · `olasi_soru/` · `paket/` (.medspak) · `quiz_motoru/` (quiz KAPALI).
 
 ## Kurallar

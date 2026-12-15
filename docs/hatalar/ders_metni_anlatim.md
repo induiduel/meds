@@ -310,14 +310,57 @@
 - **Çözüm** — Açık genişliği koru. Yan yana düzende çizime en çok %38 ayır. Ölçülen taşmayı ve gerçek bağlantı sayfalarını bildir. Son sağlam PDF’yi değiştirme.
 - **Kural** — test_odak gerçek Chrome baskısında hem sabit SVG’yi hem zorla taşırılan örneği sınar. Her sayfaya özgün çizim, her derse 2–10 karakterli sahne ve elle görsel denetim gerekir.
 
+### H865 · Sesli derste önem ve vaka sınırı (15 Aralık 2026)
+
+- **Belirti** — Önemsiz sayılan dozlar, gereksiz kıyaslar ve çıkmışa dayanmayan tedavi vakaları anlatıldı.
+- **Kök neden** — Uzunluk çarpanı, parçalara bölünen ses ve her parçada vaka isteyen kontrol, kurguya izin veren yazar ve denetçi talimatlarıyla birleşti.
+- **Çözüm** — Tam kaynak incelemesinden sonra ders_baglami.md ile genel ve yerel öncelikleri ayır. Yeni planda eksik veya değişmiş notu ve bağımsız vakayı durdur.
+- **Kural** — Denetçi, vaka bulgularını doğrulanmış çıkmış köküyle ve ilaç tercihlerini dersin tamamıyla doğrular. Uzunluk hedefi yok.
+
 ### H869 · Son tekrar satırları birleşimde kayboldu
 - **Belirti** — K3-01 son tekrar yazıldığı halde birleşmiş derste yoktu.
 - **Kök neden** — Bölüm başlığı etkin paragrafı kapatıyor. Kaynak sayfası açılmadan yazılan cümleler paragrafa bağlanamıyor.
 - **Çözüm** — Son tekrarda başlığın altına özetin gerçek kaynak sayfasını ekle. K3-01 için `## S: 63`.
 - **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.
 
+### H890 · Kaynak görüntüleri ve ses
+- **Belirti** — Farklı kesitler yazar girdisinden düşebiliyordu.
+- **Kök neden** — Aynı boyut şablon sayıldı. K1’den baskıya özgün kesit bağı taşınmadı.
+- **Çözüm** — K0 sayfa listesi, kaynak özeti, görüntüleme paragrafı ve kimliksiz yerel kesit eşleşmesi eklendi.
+- **Kural** — Boyuta göre tekilleştirme. Aynı boyutlu farklı kesitleri ve değişen kaynağı sına. Kaynak kesitini arşivleme.
+
+### H891 · Arşiv sahnesi ve karakter
+- **Belirti** — Onaylı karakter dosyası önerilen yoluyla baskıya giremiyordu.
+- **Kök neden** — Arşiv hash adı, baskı sahne numarası kullanıyordu. Pafta dosya sırasına bağlıydı.
+- **Çözüm** — Paftayı SHA-256 ile sabitle. Uygun adayı doğrula, sahne adıyla ver ve rolünü sakla.
+- **Kural** — Başka derste kullanımı, aynı derste tekrarı ve baskıdaki stili denetle.
+
+### H892 · Benzer soruların korunması
+- **Belirti** — Farklı çıkmışlar tek kayda düşebiliyor, birlikte basılamıyordu.
+- **Kök neden** — Sözcük benzerliği kopya sayıldı. Baskı her soruya iki sayfa varsaydı.
+- **Çözüm** — Kayıtlı birleştirmeleri ve tam eşleşmeyi kullan. Toplu okuma sonrası her çözümü ayrı taşı.
+- **Kural** — Kökleri, seçenekleri, anahtarları, sayfa sırasını ve ses bağlarını ayrı doğrula.
+
+### H894 · Stitch gezinmesi, baskı ve konu geçişleri
+- **Belirti** — Şablonun hedefleri ve bazı görselleri açılmıyordu. Üç yeni derste kapak ve dizin vardı, planlanan ara kapaklar normal konu sayfalarına dönüştü.
+- **Kök neden** — Örnek harici dosyalara ve oturuma bağlıydı. Baskıda bağlantılar denetlendi ancak 20/21 öneri kaldı. Bölüm, bileşen ve ilk ses cümlesi birlikte sınanmadı.
+- **Çözüm** — Yerel baskı ve yer imleri kullan. Açılış kodlarını kabul et. Kapak hedefi, çizim, dizin, 13 şeridi, 20/21 geçiş cümlesi ve odak alanlarını basılı sayfayla eşleştir. Plan değişince denetimi yenile.
+- **Kural** — Bölüm hedefini, geçiş düzenini, ses bağını, taşmayı ve görselleri son baskıda doğrula.
+
 ### H895 · Yeni klinik derste açılış, soru eşlemesi ve baskı
 - **Belirti** — Üç yeni derste 01 ayrıştırılamadı. Önceki anlatım yokken onaylı banka soruları aday kaldı. Soru sayfasında görünen SVG denetimde eksik sayıldı. GİS 1 takibi T5’te %6 ile durdu.
 - **Kök neden** — Kapak ve İçindekiler kodları sabit, isteğe bağlı düzen kümesinde yok. Ders bağı önceki kimlik veya kanıtlı konum gerektiriyor. Soru denetimi basılı rasterı ölçüyor. Görsel tabloda metin katmanı yoktu.
 - **Çözüm** — İlk paragrafı kodsuz aç. K0 öncesi kök, şıklar ve yanıtı kaynakla doğrulayıp cikmis_konum kaydına işle. Soru çizimini açıklamalı PNG olarak tam kök ve şıklarla bas. Görsel satırları özgün sayfa oranıyla kutu çapasına bağla.
 - **Kural** — İlk cümle kapakta kalır. Tekil soru, ayrı çözüm, okunabilir çizim ve yayın kimliği birlikte doğrulanır.
+
+### H896 · Modern PDF’de başlık ve içerik bağı
+- **Belirti** — Öğrenci bulgunun hangi konuya ait olduğunu metinden çıkaramıyor.
+- **Kök neden** — Bölüm geçişi ve bilgi kapsamı denetlenirken gövdenin başlıksız anlaşılması sınanmadı.
+- **Çözüm** — K5b’de ilk bilgi cümlesiyle ana konu ve alt konuyu bağla.
+- **Kural** — K5c’de devam sayfaları dahil başlıkları gizle. Bağ kurulamıyorsa sayfayı ve ifadeyi bildir, KALIR ver.
+
+### H897 · Öğretmeyen tıbbi şekiller
+- **Belirti** — Difenhidramin şemasındaki şerit ve noktalar anlaşılamıyordu. Başka bir şemada sinir dalı engeli atlıyordu. Denetçi kırmızı tehlike uyarısını sınav vurgusu saydı.
+- **Kök neden** — Yazısız çizim tercihi, iki etiket sınırı, alt metinle geçen ölçüm ve tüm çizgileri sınavla karşılaştıran talimat. Eski ses planları kesit bağını, arşiv dış SVG bağımlılığını izlemiyordu.
+- **Çözüm** — Etiket sınırını kaldır. Damar içi, duvar, doku ve sıvı geçişini yerinde göster. Okunmayan etiketleri raporla. Tüm sayfaların bağımsız incelemesini baskıya bağla. Eski seste soru dönüşünü yeni bölüm sayma, kesiti kendi kaynak sayfası ve devam cümlesiyle eşleştir.
+- **Kural** — Paragraf kapalıyken yapı, yön ve sonuç belirsizse yeniden çiz. Her dalı, engeli ve etiket ucunu izle. Soruda nötr etiketleri görselle bas. Yalnız mor düz çizgiyi soruyla, kırmızı çift çizgiyi tehlikeyle eşleştir. Bağımsız açılmayan SVG dosyasını önerme.

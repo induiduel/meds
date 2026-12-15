@@ -34,6 +34,9 @@ from pathlib import Path
 
 MEDS = _kok.MEDS
 SOZLUK = MEDS / "data/sesli_anlatim/okunus/terim_okunus.json"
+# Türkçe Fonetik'ten aktarılan, medsor sözlüğünde OLMAYAN terimler (üretilir: ses_ortak/fonetik_sozluk.py aktar, 2026-12-12).
+# medsor sözlüğü her zaman kazanır; dosya yoksa yalnız medsor sözlüğü kullanılır.
+SOZLUK_TRF = MEDS / "data/sesli_anlatim/okunus/terim_okunus_trf.json"
 METIN = MEDS / "data/sesli_anlatim/metin"
 TR_HARF = set("çğıöşüÇĞİÖŞÜâîû")
 GUCLU_IZ = re.compile(r"[wxq]|ph|th|ch|ck|sch|ae$|oe$", re.IGNORECASE)  # ae/oe yalnız sonda: aerob, tromboemboli Türkçe
@@ -46,6 +49,8 @@ KISALTMA = re.compile(r"^[A-ZÇĞİÖŞÜ0-9]{2,}$|^[a-z]*[A-Z].*[A-Z]")  # DNA,
 def sozluk() -> dict[str, str]:
     d = json.loads(SOZLUK.read_text(encoding="utf-8"))
     out: dict[str, str] = {}
+    if SOZLUK_TRF.exists():
+        out.update({a.lower(): b for a, b in json.loads(SOZLUK_TRF.read_text(encoding="utf-8")).get("terim", {}).items()})
     for k, v in d.items():
         if isinstance(v, dict):
             out.update({a.lower(): b for a, b in v.items()})

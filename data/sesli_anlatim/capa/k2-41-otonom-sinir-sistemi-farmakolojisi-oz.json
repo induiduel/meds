@@ -1,0 +1,875 @@
+{
+ "mdSha1": "a32e98a530814b48bd5d0634bcb21455716451b2",
+ "p": [
+  [
+   {
+    "ses": "Bu derste otonom sinir sistemi farmakolojisini işleyeceğiz; sistemin iç organları nasıl yönettiğini, sonra ilaçların bu yönetime hangi basamaktan müdahale ettiğini göreceğiz.",
+    "sayfa": 1,
+    "satir": [
+     "Otonom Sinir Sistemi (OSS)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu derste sınav için kritik olanlar şunlardır: yolların nörotransmiter kodu, reseptör alt tipleri, katekolaminlerin ayrımı, beta ve alfa blokerler ile muskarinik agonistler.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sempatik sistem pupili genişletir, tükürüğü azaltır, hava yollarını gevşetir, kalbi hızlandırır ve karaciğerde glukoz üretimini uyarır.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": "Sempatik tarafın organ etkileri"
+   },
+   {
+    "ses": "Parasempatik sistem ise pupili daraltır, gözyaşı ve tükürüğü artırır, hava yollarını daraltır, kalbi yavaşlatır ve sindirimi uyarır.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": "Parasempatik tarafın organ etkileri"
+   }
+  ],
+  [
+   {
+    "ses": "Gangliyondaki ilk sinapsta üç otonom yolun hepsinde asetilkolin nikotinik reseptöre bağlanır.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": "Gangliyonik asetilkolin ve nikotinik reseptör"
+   },
+   {
+    "ses": "Postgangliyonik nöronun ucunda sempatik yolda noradrenalin, parasempatik yolda asetilkolin salınır; adrenal medullada ise adrenalin kana verilir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": "Nörotransmiter ve reseptör basamağı"
+   }
+  ],
+  [
+   {
+    "ses": "Sempatik yolda gangliyon omurgaya yakındır ve postgangliyonik lif uzundur; parasempatik yolda gangliyon hedef organa yakındır ve postgangliyonik lif kısadır.",
+    "sayfa": 5,
+    "satir": [],
+    "sekil": "Sempatik ve parasempatik gangliyon konumu"
+   },
+   {
+    "ses": "Gangliyonda iki yolda da asetilkolin nikotinik reseptörü uyarır; hedef dokuda sempatik yol norepinefrinle adrenerjik, parasempatik yol asetilkolinle muskarinik reseptörü uyarır.",
+    "sayfa": 5,
+    "satir": [],
+    "sekil": "Nörotransmiter ve reseptör etiketleri"
+   }
+  ],
+  [
+   {
+    "ses": "Otonom sinir sistemi reseptörleri iki ana aileye ayrılır: asetilkolinle çalışan kolinerjikler ve noradrenalin ile adrenalinle çalışan adrenerjikler.",
+    "sayfa": 6,
+    "satir": [
+     "Kolinerjikler",
+     "Adrenerjikler"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaçlar sinaptik iletimin her basamağına müdahale edebildiği için o es es ilaçlarında dört hedef vardır: sentez, salıverilme, reseptör ve yıkım.",
+    "sayfa": 9,
+    "satir": [
+     "OSS ilaçları, sinaptik iletimin her basamağına müdahale edebilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Reseptör basamağında agonist reseptörü uyarır, antagonist ise bloke eder; yıkım basamağında enzimlerin parçalamasını engelleyen ilaç nörotransmiteri ortamda tutar.",
+    "sayfa": 9,
+    "satir": [
+     "Agonist veya antagonist etki",
+     "Enzimatik parçalanmayı engelle"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sempatik sistemin nörotransmiteri noradrenalindir ve adrenerjik reseptörlere, yani alfa ve beta reseptörlere etki eder.",
+    "sayfa": 10,
+    "satir": [
+     "Nörotransmiter: Noradrenalin",
+     "Adrenerjik reseptörler (α, β)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parasempatik sistemin nörotransmiteri asetilkolindir ve kolinerjik reseptörlere, yani muskarinik ve nikotinik reseptörlere etki eder.",
+    "sayfa": 10,
+    "satir": [
+     "Nörotransmiter: Asetilkolin",
+     "Kolinerjik reseptörler (M, N)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sempatik hatta pregangliyonik nöron asetilkolin salar ve nikotinik reseptöre etki eder; postgangliyonik nöron noradrenalin salar ve adrenerjik reseptöre etki eder.",
+    "sayfa": 12,
+    "satir": [
+     "Pregangliyonik: ACh (nikotinik)",
+     "Postgangliyonik: Noradrenalin (adrenerjik)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parasempatik hatta her iki basamakta da asetilkolin kullanılır: gangliyonda nikotinik, hedef dokuda muskarinik reseptör uyarılır.",
+    "sayfa": 12,
+    "satir": [
+     "Postgangliyonik: ACh (muskarinik)",
+     "Her iki basamakta da kolinerjik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ter bezleri sempatik sistemin istisnasıdır; postgangliyonik uçları noradrenalin yerine asetilkolin salar, yani kolinerjiktir.",
+    "sayfa": 12,
+    "satir": [
+     "İstisna: Ter bezleri → kolinerjik"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Nikotinik reseptörler iki yerde bulunur: gangliyonlarda en en tipi, yani nöronal tip; iskelet kasının nöromüsküler kavşağında en em tipi, yani nöromüsküler tip.",
+    "sayfa": 13,
+    "satir": [
+     "Nikotinik: Gangliyon (NN) ve nöromüsküler (NM)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sinirin hedef organla buluştuğu nöroefektör kavşakta nikotinik reseptörler iletimde görev almaz; bu bilgi çıkmış sınavda soruldu.",
+    "sayfa": 13,
+    "satir": [
+     "Muskarinik M1–M3: Hedef organlarda parasempatik efektör yanıt"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kalpte beta bir reseptörü hız ve kasılmayı artırır, M iki reseptörü bradikardi, yani yavaş kalp atımı yapar.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": "Kalp kutusu"
+   },
+   {
+    "ses": "Gözde alfa bir reseptörü midriyazis, yani pupil genişlemesi yapar; M üç reseptörü miyozis, yani pupil daralması ve yakına uyum sağlar.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": "Göz kutusu"
+   },
+   {
+    "ses": "Damarda alfa bir reseptörü vazokonstriksiyon, yani damar daralması; beta iki reseptörü vazodilatasyon, yani damar genişlemesi yapar.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": "Damar kutusu"
+   }
+  ],
+  [
+   {
+    "ses": "AChE inhibitörü enzimi bloke edince asetilkolin birikir ve kısa süren etki uzun ve güçlü hâle gelir.",
+    "sayfa": 19,
+    "satir": [
+     "ACh birikir",
+     "uzun ve güçlü"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Klinikte bu mekanizma miyastenia gravis tedavisinde kullanılır; miyastenia gravis, kas gücünün çabuk tükendiği bir hastalıktır.",
+    "sayfa": 19,
+    "satir": [
+     "Miyastenia gravis tedavisi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Alzheimer hastalığında merkezi etkili AChE inhibitörleri, glokomda ise topikal formlar kullanılır; glokom göz içi basıncının arttığı hastalıktır.",
+    "sayfa": 19,
+    "satir": [
+     "Alzheimer (merkezi AChE inhibitörleri)",
+     "Glokom (topikal formlar)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gangliyonda, hem sempatik hem parasempatik hatta, nikotinik en en reseptörü bulunur ve gangliyon blokerleri burada etkilidir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": "Gangliyon kutusu"
+   },
+   {
+    "ses": "Nöromüsküler kavşakta iskelet kasında nikotinik en em reseptörü vardır; kürar ve süksinilkolin bu bölgenin ilaçlarıdır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": "Nöromüsküler kavşak kutusu"
+   },
+   {
+    "ses": "Hedef organda, yani kalpte, düz kasta ve bezlerde muskarinik M bir ile M üç reseptörleri bulunur; atropin ve pilokarpin burada etki eder.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": "Hedef organ kutusu"
+   }
+  ],
+  [
+   {
+    "ses": "Alfa beta çizgisi pratik bir kural verir: alfa reseptörlerinin genel eğilimi büzme ve kasma, beta reseptörlerinin genel eğilimi gevşetme ve uyarmadır.",
+    "sayfa": 21,
+    "satir": [
+     "Alfa: Genel eğilim büzücü/kasıcı",
+     "Beta: Genel eğilim gevşetici/uyarıcı"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaçlar dört ana sınıfa ayrılır: sempatomimetikler, sempatolitikler, parasempatomimetikler ve parasempatolitikler.",
+    "sayfa": 22,
+    "satir": [
+     "İlaç Sınıflarıyla Yolculuk Haritası"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sempatolitikler arasında alfa ve beta blokerler ile rezerpin yer alır.",
+    "sayfa": 22,
+    "satir": [
+     "Sempatik uyarıyı bloke eder (alfa/beta-blokerler, rezerpin)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parasempatomimetiklere pilokarpin, betanekol ve fizostigmin; parasempatolitiklere atropin, skopolamin ve ipratropiyum örnektir.",
+    "sayfa": 22,
+    "satir": [
+     "Parasempatik uyarıyı taklit eder (pilokarpin, betanekol, fizostigmin)",
+     "Parasempatik uyarıyı bloke eder (atropin, skopolamin, ipratropiyum)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gangliyon blokerleri nikotinik en en reseptörünü bloke eder ve hem sempatik hem parasempatik iletimi keser; örnekleri heksametonyum ve trimetafandır.",
+    "sayfa": 23,
+    "satir": [
+     "NN reseptörlerini bloke eder",
+     "Hem sempatik hem parasempatik",
+     "iletimi keser",
+     "heksametonyum, trimetafan"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nöromüsküler kavşak blokerleri en em nikotinik reseptörünü hedef alır ve ikiye ayrılır: süksinilkolin gibi depolarize edenler, tübokürarin ve roküronyum gibi depolarize etmeyenler.",
+    "sayfa": 23,
+    "satir": [
+     "NM nikotinik reseptörleri hedef",
+     "Depolarize edici",
+     "(süksinilkolin)",
+     "etmeyen (tübokürarin",
+     "roküronyum) olarak ikiye ayrılır"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Doğrudan etkili sempatomimetikler alfa ve beta reseptörlere kendileri bağlanır; adrenalin ve noradrenalin örnektir.",
+    "sayfa": 24,
+    "satir": [
+     "α/β reseptörlere doğrudan",
+     "bağlanır (adrenalin,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Dolaylı etkililer noradrenalin salınımını artırır ya da geri alımını engeller; efedrin ve kokain bu gruptadır.",
+    "sayfa": 24,
+    "satir": [
+     "NA salınımını artırır veya geri",
+     "alımı engeller (efedrin, kokain)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karma etkili ilaçlar hem doğrudan hem dolaylı mekanizmayla çalışır ve efedrin bu gruptur.",
+    "sayfa": 24,
+    "satir": [
+     "Karma Etki",
+     "Hem doğrudan hem dolaylı mekanizma (efedrin)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Katekolamin olmayanlar oral aktif olabilir, merkezi sinir sistemine etki edebilir ve etkileri daha uzun sürer.",
+    "sayfa": 25,
+    "satir": [
+     "Katekolamin olmayanlar: Oral aktif olabilir, santral etkiler mümkün, etki süresi daha uzun"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Adrenalin alfa bir, beta bir ve beta iki reseptörlerini uyarır; anafilaksi, kardiyak arrest ve bronkospazmda kullanılır.",
+    "sayfa": 26,
+    "satir": [
+     "α1, β1, β2",
+     "Anafilaksi, kardiyak",
+     "arrest, bronkospazm"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Noradrenalin alfa bir reseptörünü beta bire göre çok daha güçlü uyarır ve sepsis ile şokta gelişen hipotansiyonda damar içi infüzyonla kullanılır.",
+    "sayfa": 26,
+    "satir": [
+     "α1 >> β1",
+     "Sepsis/şokta",
+     "hipotansiyon",
+     "IV inf.; oral etkisiz; KBB geçemez"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Dopamin doza bağlı olarak D bir, beta bir ve alfa bir reseptörlerini uyarır; kardiyojenik şokta ve böbrek korumasında kullanılır.",
+    "sayfa": 26,
+    "satir": [
+     "D1, β1, α1 (doza bağlı)",
+     "Kardiyojenik şok,",
+     "böbrek koruması"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "İzoproterenol beta bir ve beta iki reseptörlerini uyarır; bradikardi ve bronkospazmda kullanılan eski bir ilaçtır.",
+    "sayfa": 26,
+    "satir": [
+     "İzoproterenol (İzuprel) β1, β2",
+     "Bradikardi,",
+     "bronkospazm (eski"
+    ],
+    "sekil": null,
+    "tablo": true
+   }
+  ],
+  [
+   {
+    "ses": "Kolinerjik uçta asetilkolinle birlikte vip, yani vazoaktif intestinal peptid, salınır; vip lokal vazodilatasyona ve salgı modülasyonuna katkı sağlar.",
+    "sayfa": 27,
+    "satir": [
+     "ACh + VIP (Vazoaktif İntestinal Peptid)",
+     "VIP, lokal vazodilatasyon ve salgı modülasyonuna katkı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Adrenerjik uçta noradrenalinle birlikte en pi ye, yani nöropeptid Y, salınır; en pi ye yanıtın şiddetini ve süresini düzenler ve güçlü vazokonstriksiyon sağlar.",
+    "sayfa": 27,
+    "satir": [
+     "Noradrenalin + NPY (Nöropeptid Y)",
+     "NPY, yanıtın şiddetini ve süresini düzenler"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "AChE inhibitörlerinin yan etkileri aşırı terleme, bradikardi, bronkospazm ve miyozistir; hepsi kolinerjik aşırı uyarımın sonucudur.",
+    "sayfa": 32,
+    "satir": [
+     "aşırı terleme, bradikardi, bronkospazm, miyosis"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hemikolinyum kolin alımını bloke eder, böylece asetilkolin sentezi azalır ve kolinerjik iletim bozulur; deneysel bir araçtır ve klinik kullanımı sınırlıdır.",
+    "sayfa": 33,
+    "satir": [
+     "Veziküler kolin uptake'ini bloke",
+     "kolinerjik iletim bozulur",
+     "Deneysel",
+     "araçtır; klinik kullanımı sınırlıdır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Alfa-metiltirozin tirozin hidroksilazı inhibe eder; böylece noradrenalin ve adrenalin sentezi bozulur.",
+    "sayfa": 33,
+    "satir": [
+     "Tirozin hidroksilazı inhibe eder",
+     "NA/adrenalin sentezi bozulur."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Alfa-metiltirozin feokromositomada, yani adrenalin ve noradrenalin salgılayan tümörde, kullanılabilir.",
+    "sayfa": 33,
+    "satir": [
+     "Feokromositomada kullanılabilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Metildopa yalancı prekürsördür; alfa-metil-noradrenalin oluşur, adrenerjik sinyal zayıflar ve kan basıncı düşer.",
+    "sayfa": 33,
+    "satir": [
+     "Yalancı prekürsör → α-metil-NA",
+     "oluşur → zayıf adrenerjik sinyal",
+     "kan basıncında düşüş"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kokain noradrenalin ve dopamin geri alımını bloke eder; sonuçta sempatik aşırı aktivasyon, hipertansiyon ve taşikardi görülür.",
+    "sayfa": 34,
+    "satir": [
+     "Kokain: NA ve dopamin geri alımını",
+     "bloke eder → sempatik aşırı aktivasyon, hipertansiyon, taşikardi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gangliyon blokerleri otonom iletimin geçtiği gangliyonda hem sempatik hem parasempatik iletimi keser.",
+    "sayfa": 35,
+    "satir": [
+     "Gangliyon blokerleri bu aktarım noktasında hem sempatik hem parasempatik iletimi keser."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sempatik blokaj vazodilatasyona ve kan basıncı düşüşüne yol açar; parasempatik blokaj taşikardi, konstipasyon ve göz kuruluğu yapar.",
+    "sayfa": 35,
+    "satir": [
+     "Sempatik blokaj: vazodilatasyon →",
+     "KB düşüşü",
+     "Parasempatik blokaj: taşikardi,",
+     "konstipasyon, göz kuruluğu"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Alfa bir reseptörü damarda, gözde ve mesane sfinkterinde bulunur; agonisti vazokonstriksiyon ve midriyazis, antagonisti hipotansiyon ve ayağa kalkınca baş dönmesi yapar.",
+    "sayfa": 36,
+    "satir": [
+     "Damar, göz, mesane",
+     "Vazokonstriksiyon, midriyazis"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Beta bir reseptörü kalpte ve böbrekte jukstaglomerüler hücrelerde bulunur; agonisti taşikardi ve kasılma artışı, antagonisti bradikardi ve kan basıncı düşüşü yapar.",
+    "sayfa": 36,
+    "satir": [
+     "Kalp, jukstaglomerüler",
+     "Taşikardi, kasılma artışı",
+     "Bradikardi, KB düşüşü"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Beta iki reseptörü bronşta, uterusta ve damarda bulunur; agonisti bronkodilatasyon yapar, selektif olmayan beta blokerle bloke edilince bronkospazm gelişir.",
+    "sayfa": 36,
+    "satir": [
+     "Bronş, uterus, damar",
+     "Bronkodilatasyon",
+     "Bronkospazm (selektif olmayan"
+    ],
+    "sekil": null,
+    "tablo": true
+   }
+  ],
+  [
+   {
+    "ses": "Beta bir reseptörü böbrekte jukstaglomerüler hücrelerden renin salınımını artırır; bu bilgi çıkmış sınavda soruldu.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": "Beta bir kutusu, böbrek"
+   }
+  ],
+  [
+   {
+    "ses": "Beta bir seçici ajanlar, örneğin metoprolol, kalbi hedef alırken bronşları büyük ölçüde korur.",
+    "sayfa": 39,
+    "satir": [
+     "β1-selektif ajanlar (metoprolol) kalbi hedef alırken bronşları",
+     "büyük ölçüde korur"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Selektif olmayan beta blokerler, örneğin propranolol, astımlı hastalarda bronkospazm riskini artırır.",
+    "sayfa": 39,
+    "satir": [
+     "Selektif olmayan β-blokerler",
+     "(propranolol) astımlı hastalarda bronkospazm riskini artırır"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle astım ya da koah'ta selektif olmayan beta bloker kullanımından kaçınılmalıdır.",
+    "sayfa": 39,
+    "satir": [
+     "Astım veya KOAH'ta selektif olmayan β-bloker kullanımından kaçınılmalıdır"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Salbutamol beta iki seçici agonisttir ve bronş düz kasını gevşeterek bronkodilatasyon yapar.",
+    "sayfa": 40,
+    "satir": [
+     "Salbutamol (Ventolin, Salamol)",
+     "β2-selektif agonist → bronş düz kas gevşemesi → bronkodilatasyon"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Astım atağında hızlı rahatlama için kullanılır ve kısa etkilidir; bu yüzden saba, yani kısa etkili beta agonist diye anılır.",
+    "sayfa": 40,
+    "satir": [
+     "Astım atağında hızlı rahatlama (kısa etkili — SABA)",
+     "(Short-Acting Beta-Agonists)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Salbutamolün yan etkileri tremor, taşikardi ve hipokalemidir; hipokalemi düşük potasyum düzeyidir.",
+    "sayfa": 40,
+    "satir": [
+     "Yan Etki: Tremor, taşikardi, hipokalemi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Katekolaminlerde oral yol zordur: adrenalin, noradrenalin ve dopamin ağızdan etkisizdir.",
+    "sayfa": 41,
+    "satir": [
+     "Adrenalin, noradrenalin ve dopamin oral yoldan etkisizdir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Beta blokerlerde iki ilacı karşılaştırmak yeterlidir: propranolol selektif olmayan, metoprolol beta bir seçici bloker.",
+    "sayfa": 42,
+    "satir": [
+     "Propranolol (İnderal)",
+     "Selektif olmayan β1+β2 bloker",
+     "Metoprolol (Beloc, Metpamid)",
+     "β1-selektif bloker"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Propranolol hipertansiyon, anjina, aritmi ve migren profilaksisinde kullanılır; anjina kalp kasına yetersiz kan gelmesiyle oluşan göğüs ağrısı, profilaksi önlemedir.",
+    "sayfa": 42,
+    "satir": [
+     "Hipertansiyon, anjina, aritmi, migren profilaksisi"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Çıkarım şudur: astımda selektif olmayan beta bloker kontrendikedir, yani verilmemelidir.",
+    "sayfa": 43,
+    "satir": [
+     "Selektif olmayan β-bloker kontrendike!"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Fenoksibenzamin geri dönüşümsüz, yani reseptöre kalıcı bağlanan bir alfa blokerdir ve feokromositoma ameliyatı öncesi hazırlıkta kullanılır.",
+    "sayfa": 44,
+    "satir": [
+     "Fenoksibenzamin: Geri dönüşümsüz α bloker; feokromositoma preoperatif hazırlık"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fentolamin geri dönüşümlüdür; hipertansif krizde ve impotans tanısında kullanılır.",
+    "sayfa": 44,
+    "satir": [
+     "Fentolamin (Regitine): Geri dönüşümlü; hipertansif kriz, impotans tanısı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Prazosin alfa bir seçicidir; hipertansiyonda ve bi pi he'de, yani prostat büyümesinde, kullanılır.",
+    "sayfa": 44,
+    "satir": [
+     "Prazosin (Minipress): α1-selektif; hipertansiyon, BPH"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlk doz hipotansiyonu önemlidir: ilk doz yatarken ve düşük dozla verilir, çünkü baş dönmesi ve senkop, yani bayılma, riski vardır.",
+    "sayfa": 45,
+    "satir": [
+     "İlk doz hipotansiyonu: İlk dozu yatarken düşük dozla ver; baş dönmesi/senkop riski mevcuttur."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Adrenalinin endikasyonları anafilaksi, bronkospazm, kardiyak arrest, ürtiker ve topikal olarak glokomdur; ürtiker kurdeşendir.",
+    "sayfa": 46,
+    "satir": [
+     "Anafilaksi, bronkospazm, kardiyak arrest, ürtiker, glokom (topikal)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Efedrin karma etkilidir, yani alfa ve beta reseptörleri üzerinden çalışır; kalp debisini ve kan basıncını artırır, bronkodilatasyon yapar.",
+    "sayfa": 50,
+    "satir": [
+     "Karma etki (α+β).",
+     "Kalp debisi ve",
+     "KB ↑, bronkodilatasyon.",
+     "Tarihi: bronkospazm tedavisi."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fenilefrin saf alfa bir agonistidir ve gözde midriyazis yapar.",
+    "sayfa": 50,
+    "satir": [
+     "Saf α1-agonist.",
+     "gözde midriyazis."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fenilefrin nazal dekonjestandır, yani burun mukozasındaki damarları daraltarak tıkanıklığı açar; bu bilgi çıkmış sınavda soruldu.",
+    "sayfa": 50,
+    "satir": [
+     "Nazal dekonjestan,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Fenilefrin aynı zamanda katekol türevi olmayan, midriyatik ve dekonjestan etkili ilaç olarak çıkmış sınavda soruldu.",
+    "sayfa": 50,
+    "satir": [
+     "Nazal dekonjestan,",
+     "gözde midriyazis."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Asetilkolinin ve kolinomimetik, yani kolinerjik etkiyi taklit eden ilaçların nöroefektör kavşaktaki etkilerine parasempatomimetik etki denir ve muskarinik reseptörlerle gerçekleşir.",
+    "sayfa": 53,
+    "satir": [
+     "Parasempatomimetikler (kolinerjikler) parasempatik aktiviteyi taklit ederek hedef organlarda muskarinik etkiyi artırır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Parasempatomimetik etkinin muskarinik reseptörlerle oluştuğu bilgisi çıkmış sınavda soruldu.",
+    "sayfa": 53,
+    "satir": [
+     "Parasempatomimetikler (kolinerjikler) parasempatik aktiviteyi taklit ederek hedef organlarda muskarinik etkiyi artırır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sınıfın tipik klinik bulguları bradikardi, bağırsak hareketliliğinin artması, miyozis ve mesane kasılmasıdır.",
+    "sayfa": 53,
+    "satir": [
+     "Bradikardi, GI motilite artışı, miyozis ve mesane kasılması"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Doğrudan agonistler muskarinik reseptöre doğrudan bağlanır: pilokarpin, betanekol ve karbakol.",
+    "sayfa": 53,
+    "satir": [
+     "Doğrudan Agonistler",
+     "Muskarinik reseptöre doğrudan bağlanır (pilokarpin, betanekol, karbakol)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Adrenalin alfa bir, beta bir ve beta iki reseptörlerini uyarır; kalpte hız ve kasılmayı artırır, yüksek dozda damarı büzer ve anafilaksi ile arrestte kullanılır.",
+    "sayfa": 54,
+    "satir": [
+     "Adrenalin α1, β1, β2 ↑↑ Hız/kasılma",
+     "Anafilaksi, arrest"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Noradrenalin başlıca alfa bir reseptörünü uyarır, kasılmayı artırır ve güçlü vazokonstriksiyon yapar; hedefi sepsis hipotansiyonudur.",
+    "sayfa": 54,
+    "satir": [
+     "Noradrenalin α1 >> β1 ↑ Kasılma Güçlü vazo-K hipotansiyonu"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Düşük doz dopamin D bir reseptörüyle böbrek ve splanknik damarları genişletir ve organ perfüzyonunu sağlar; splanknik, bağırsak çevresi demektir.",
+    "sayfa": 54,
+    "satir": [
+     "Dopamin (düşük",
+     "Böbrek/splanknik",
+     "Organ perfüzyonu"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Yüksek doz dopamin beta bir ve alfa bir reseptörlerini uyarır, kasılmayı artırır, damarı büzer ve kardiyojenik şokta kullanılır.",
+    "sayfa": 54,
+    "satir": [
+     "β1, α1 ↑↑ Kasılma Vazo-K Kardiyojenik şok"
+    ],
+    "sekil": null,
+    "tablo": true
+   }
+  ],
+  [
+   {
+    "ses": "Noradrenalin alfa baskın olduğu için güçlü vazokonstriksiyon yapar ve şok ya da anestezi kaynaklı hipotansiyonda damar içi infüzyonla verilir.",
+    "sayfa": 55,
+    "satir": [
+     "Alfa dominant → güçlü",
+     "Şok / anestezi kaynaklı",
+     "hipotansiyonda IV inf."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Noradrenalinin yan etkileri refleks bradikardi, iskemi ve ekstravazasyonda doku nekrozudur; iskemi dokuya yetersiz kan gelmesi, ekstravazasyon ilacın damar dışına sızmasıdır.",
+    "sayfa": 55,
+    "satir": [
+     "Yan etki: Refleks bradikardi, iskemi,",
+     "doku nekrozu (ekstravazasyonda)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Pilokarpin doğrudan M üç agonistidir; glokomda göz içi basıncını düşürür, topikal ya da oral verilir ve miyozis, baş ağrısı ve terleme yapar.",
+    "sayfa": 56,
+    "satir": [
+     "Pilokarpin Doğrudan M3 Glokom (göziçi",
+     "Topikal/oral; hızlı",
+     "basınç ↓)"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Betanekol doğrudan M üç agonistidir; postoperatif atonik mesane ve bağırsak atonisinde, yani tonus kaybında, kullanılır ve AChE'ye dirençlidir.",
+    "sayfa": 56,
+    "satir": [
+     "Betanekol Doğrudan M3",
+     "Postop. atonik",
+     "mesane/GI atoni",
+     "Oral/SC; AChE'ye",
+     "dirençli"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Karbakol doğrudan hem muskarinik hem nikotinik agonisttir; glokomda ve göz cerrahisinde miyozis için topikal kullanılır ve miyozis ile bradikardi yapar.",
+    "sayfa": 56,
+    "satir": [
+     "Doğrudan M+N",
+     "Karbakol (Miostat) cerrahisinde",
+     "Topikal Miyozis, bradikardi"
+    ],
+    "sekil": null,
+    "tablo": true
+   },
+   {
+    "ses": "Sludge kuralı muskarinik aşırı uyarımı hatırlatır: tükürük, gözyaşı, idrara çıkma, defekasyon, bağırsak hareketliliği artışı ve kusma.",
+    "sayfa": 56,
+    "satir": [
+     "SLUDGE Kuralı (Muskarinik Aşırı Uyarım)",
+     "Salivation (tükürük)",
+     "Lacrimation (gözyaşı)",
+     "Urination (idrara çıkma)",
+     "Defecation",
+     "Emesis (kusma)"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Son tekrar: gangliyonda asetilkolin ve nikotinik reseptör, sempatik hedef dokuda noradrenalin ve adrenerjik reseptör, parasempatik hedef dokuda asetilkolin ve muskarinik reseptör görev yapar.",
+    "sayfa": 56,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Beta bir kalbin, beta iki bronşun reseptörüdür; astımda selektif olmayan beta bloker verilmez.",
+    "sayfa": 56,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Noradrenalin sepsis hipotansiyonunda, dopamin kardiyojenik şokta, adrenalin anafilakside seçilir.",
+    "sayfa": 56,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir ilacın reseptörünü bilmek, hem organ etkisini hem yan etkisini birlikte tahmin etmeyi sağlar.",
+    "sayfa": 56,
+    "satir": [],
+    "sekil": null
+   }
+  ]
+ ]
+}

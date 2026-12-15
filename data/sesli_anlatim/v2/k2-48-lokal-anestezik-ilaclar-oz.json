@@ -1,0 +1,3003 @@
+{
+ "surum": 2,
+ "ders_id": "k2-48",
+ "baslik": "Lokal Anestezik İlaçlar · Sınav özeti",
+ "anahtar": "k2-48-lokal-anestezik-ilaclar-oz",
+ "bolumler": [
+  {
+   "id": "k2-48-b01",
+   "baslik": "Giriş: bu derste sınav için kritik olanlar",
+   "paragraflar": [
+    {
+     "id": "k2-48-p001",
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "id": "k2-48-c0001",
+       "ses": "Bu derste sınav için kritik olan; ester ile amid ayrımı, potens referansı, vazokonstriktör ve bikarbonat eklenmesi, emla bileşimi ve toksisitedir.",
+       "ekran": "Kritik: ester-amid, prokain referans, adjuvan, emla, toksisite",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "Temel Bilimden Kliniğe",
+         "Farmakoloji Dersi"
+        ],
+        "sekil": null,
+        "tablo": null
+       }
+      },
+      {
+       "ses": "Lokal anestezik ilaçlar, bilinci kapatmadan bir bölgenin ağrısını geçici olarak ortadan kaldıran ilaçlardır ve bu ders onları temel bilimden kliniğe kadar işler.",
+       "ekran": "**Lokal anestezikler**: bilinç korunur, bölgesel ağrı kontrolü",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lokal anestezikler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 1,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 1,
+        "satir": [
+         "Temel Bilimden Kliniğe",
+         "Farmakoloji Dersi"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0002"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b02",
+   "baslik": "Tanım ve uygulama alanları",
+   "paragraflar": [
+    {
+     "id": "k2-48-p002",
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Lokal anestezi, bilinç tamamen korunurken belirli bir bölgedeki duyusal iletinin geri dönüşlü olarak bloke edilmesidir.",
+       "ekran": "**Lokal anestezi**: bilinç korunur, duyusal ileti **geri dönüşlü** bloke",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lokal anestezi",
+         "tur": "terim"
+        },
+        {
+         "metin": "geri dönüşlü",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 3,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Bilinç tamamen korunurken belirli bir"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0003"
+      },
+      {
+       "ses": "Etki, sinir liflerinde aksiyon potansiyelinin, yani sinirin elektriksel iletisinin durdurulmasıyla ortaya çıkar.",
+       "ekran": "**İmpuls blokajı**: aksiyon potansiyeli iletimi durur",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İmpuls blokajı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 3,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "Sinir liflerinde aksiyon",
+         "potansiyeli iletimi durdurulur"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0004"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p003",
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Lokal anesteziklerin klinik uygulama alanları dört başlıkta toplanır: infiltrasyon, periferik sinir bloğu, spinal anestezi ve epidural anestezi.",
+       "ekran": "Dört uygulama: **infiltrasyon**, **periferik blok**, **spinal**, **epidural**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "infiltrasyon",
+         "tur": "terim"
+        },
+        {
+         "metin": "periferik blok",
+         "tur": "terim"
+        },
+        {
+         "metin": "spinal",
+         "tur": "terim"
+        },
+        {
+         "metin": "epidural",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 4,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "Klinik Uygulama Alanları"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0005"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b03",
+   "baslik": "Sinir liflerinde blok sırası",
+   "paragraflar": [
+    {
+     "id": "k2-48-p004",
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Blokta önce küçük çaplı otonom B lifleri, sonra duyusal C ve A delta lifleri, en son motor A alfa lifleri etkilenir.",
+       "ekran": "2. basamak: **C** ve **A delta** → ağrı, ısı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "C",
+         "tur": "terim"
+        },
+        {
+         "metin": "A delta",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "C ve Aδ lifleri (duyusal)",
+         "Ağrı ve ısı iletimi yavaşlar"
+        ],
+        "sekil": "merdivenin ikinci basamağı: C ve A delta lifleri",
+        "tablo": null
+       },
+       "id": "k2-48-c0006"
+      },
+      {
+       "ses": "Lif çapı arttıkça lifi bloke etmek için gereken anestezik konsantrasyonu da artar.",
+       "ekran": "**Lif çapı ↑** → gereken konsantrasyon ↑",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lif çapı ↑",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Lif çapı arttıkça gerekli anestezik",
+         "konsantrasyonu da artar"
+        ],
+        "sekil": "merdivenin altındaki eksen: lif çapı arttıkça gerekli konsantrasyon artar",
+        "tablo": null
+       },
+       "id": "k2-48-c0007"
+      },
+      {
+       "ses": "Bu sıra, blokta ağrı ve ısı duyusunun kas gücünden önce etkilendiğini gösterir.",
+       "ekran": "Önce **ağrı, ısı**; en son **motor**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ağrı, ısı",
+         "tur": "terim"
+        },
+        {
+         "metin": "motor",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 5,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "Ağrı ve ısı iletimi yavaşlar"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0008"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b04",
+   "baslik": "Vazokonstriktör eklenmesi",
+   "paragraflar": [
+    {
+     "id": "k2-48-p005",
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Vazokonstriktör, damarı daraltan maddedir; lokal anesteziğe epinefrin eklenmesi sistemik emilimi yavaşlatır ve lokal etki süresini uzatır.",
+       "ekran": "**Epinefrin**: emilim yavaşlar, etki süresi uzar",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Epinefrin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 6,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Epinefrin eklenmesi sistemik",
+         "absorpsiyonu yavaşlatır",
+         "lokal etki süresini uzatır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0009"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: lokal anestezik solüsyonuna vazokonstriktör katılmasının amacı, etki süresinin artırılmasıdır.",
+       "ekran": "Çıkmış: vazokonstriktör amacı = **etki süresini artırmak**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "etki süresini artırmak",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 6,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q15"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "lokal etki süresini uzatır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0010"
+      },
+      {
+       "ses": "Amaç advers etkileri ortadan kaldırmak değildir; emilimi yavaşlatarak etkiyi bölgede tutmak ve süreyi uzatmaktır.",
+       "ekran": "Amaç **yan etkiyi yok etmek değil**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yan etkiyi yok etmek değil",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 6,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "Epinefrin eklenmesi sistemik"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b05",
+   "baslik": "Ester yapılı lokal anestezikler",
+   "paragraflar": [
+    {
+     "id": "k2-48-p006",
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Ester yapılı lokal anesteziklerdeki ester bağı plazma pseudokolinesterazları tarafından hızla hidrolize edilir; hidroliz, bir bağın su yardımıyla kırılması demektir.",
+       "ekran": "Bağ **plazma pseudokolinesterazlarıyla** hidrolize olur",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "plazma pseudokolinesterazlarıyla",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 8,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "pseudokolinesterazları tarafından"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0012"
+      },
+      {
+       "ses": "İkinci özellik paba metabolitidir; metabolit ilacın yıkımıyla oluşan maddedir ve burada açığa çıkan paba alerjik reaksiyonları tetikler.",
+       "ekran": "2. **PABA**: alerji tetikçisi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "PABA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 8,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 8,
+        "satir": [
+         "Para-aminobenzoik asit",
+         "alerjik reaksiyonların tetikçisi"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0013"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p007",
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Kokainin eşsiz mekanizması, adrenalin ve noradrenalin geri alımını engelleyen tek lokal anestezik olmasıdır.",
+       "ekran": "**Geri alım inhibisyonu**: adrenalin, noradrenalin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Geri alım inhibisyonu",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 9,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "Adrenalin ve noradrenalin geri",
+         "alımını engelleyen tek lokal"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0014"
+      },
+      {
+       "ses": "Bu yüzden kokain tek başına vazokonstriktör etki gösterir ve kulak burun boğaz cerrahisinde doğal vazokonstriktör sağlar.",
+       "ekran": "**Doğal vazokonstriktör**: kulak burun boğaz cerrahisi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Doğal vazokonstriktör",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 9,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "burun-boğaz cerrahisinde doğal",
+         "vazokonstriktör sağlar"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0015"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p008",
+     "sayfa": 10,
+     "cumleler": [
+      {
+       "ses": "Prokain, lokal anestezikler arasında referans ajan kabul edilir ve potens değeri bire eşittir.",
+       "ekran": "**Prokain**: potens = **1**, referans ajan",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Prokain",
+         "tur": "terim"
+        },
+        {
+         "metin": "1",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 10,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "Potens = 1",
+         "Referans Ajan"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0016"
+      },
+      {
+       "ses": "Başlangıç yaklaşık yedi dakikadır, yani etkinin başlama süresi olan onset nispeten yavaştır.",
+       "ekran": "Başlangıç **~7 dk**, yavaş onset",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "~7 dk",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 10,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "nispeten yavaş onset"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0017"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p009",
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Klorprokain prokainin kimyasal olarak değiştirilmiş hâlidir; bu değişiklik daha hızlı başlangıç sağlar ve özellikle epidural anestezide yoğun kullanım avantajı kazandırır.",
+       "ekran": "Daha **hızlı başlangıç**; **epidural** kullanım",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "hızlı başlangıç",
+         "tur": "terim"
+        },
+        {
+         "metin": "epidural",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 11,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "daha hızlı başlangıç ve özellikle epidural"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0018"
+      },
+      {
+       "ses": "Klorprokainin etki süresi yaklaşık kırk beş dakikadır ve analjezik etki ani biçimde sonlanabilir.",
+       "ekran": "Süre **~45 dk**; analjezi ani bitebilir",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "~45 dk",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 11,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "45 dakika"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0019"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p010",
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Tetrakain prokaine kıyasla on kat daha güçlü ve on kat daha toksiktir.",
+       "ekran": "Prokaine göre **10 kat güçlü**, **10 kat toksik**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "10 kat güçlü",
+         "tur": "terim"
+        },
+        {
+         "metin": "10 kat toksik",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 12,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Prokaine kıyasla 10 kat daha güçlü"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0020"
+      },
+      {
+       "ses": "Tetrakain spinal anestezide standart ajan olarak kullanılır; absorpsiyon yavaş olduğu için etki başlangıcı gecikebilir.",
+       "ekran": "**Spinalde standart ajan**; başlangıç gecikebilir",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Spinalde standart ajan",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 12,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Spinal anestezide standart ajan olarak kullanılır",
+         "Absorpsiyon yavaş olduğundan etki başlangıcı gecikebilir"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0021"
+      },
+      {
+       "ses": "Tetrakain kardiyak asistol, yani kalp durması, ya da ventriküler fibrilasyon yapabildiği için dikkatli doz yönetimi gerektirir.",
+       "ekran": "Risk: **asistol**, **ventriküler fibrilasyon**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "asistol",
+         "tur": "terim"
+        },
+        {
+         "metin": "ventriküler fibrilasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 12,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "Kardiyak asistol veya ventriküler"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0022"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p011",
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Esterlerde hidroliz hızı sırası klorprokain, sonra prokain, en sonda tetrakain şeklindedir.",
+       "ekran": "Hız sırası: **klorprokain > prokain > tetrakain**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "klorprokain > prokain > tetrakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 13,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 13,
+        "satir": [
+         "Klorprokain > Prokain > Tetrakain"
+        ],
+        "sekil": "huni çizimi altındaki hız sıralaması",
+        "tablo": null
+       },
+       "id": "k2-48-c0023"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p012",
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Esterlerde alerji potansiyeli yüksektir, çünkü paba metaboliti bağışıklık sistemini tetikler ve anafilaksi, yani ani ve ağır alerji, dahil ciddi reaksiyonlar görülebilir.",
+       "ekran": "**PABA** → immün tetikleme, anafilaksi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "PABA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 14,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "PABA (para-aminobenzoik asit) metaboliti immün",
+         "Yüksek Alerji Potansiyeli"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0024"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b06",
+   "baslik": "Amid yapılı lokal anestezikler",
+   "paragraflar": [
+    {
+     "id": "k2-48-p013",
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Amidlerin yıkımı yavaş ve kontrollüdür: karaciğer mikrozomal enzimleriyle, yani ilaç yıkan karaciğer enzimleriyle, metabolize edilirler ve plazma esterazlarına bağımlı değildir.",
+       "ekran": "**Karaciğer mikrozomal enzimleri**; plazma esterazından bağımsız",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Karaciğer mikrozomal enzimleri",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 16,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Karaciğer mikrozomal",
+         "plazma esterazlarına bağımlı değil"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0025"
+      },
+      {
+       "ses": "Stabilite üstündür: ısı, asit ve alkaliden büyük ölçüde etkilenmezler ve raf ömürleri uzundur.",
+       "ekran": "**Üstün stabilite**: ısı, asit, alkali",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Üstün stabilite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 16,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "Isı, asit ve alkaliden büyük"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0026"
+      },
+      {
+       "ses": "Alerji riski minimaldir, çünkü paba metaboliti oluşturmazlar; alerjik reaksiyonlar oldukça nadirdir.",
+       "ekran": "**PABA oluşmaz** → alerji nadir",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "PABA oluşmaz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 16,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "PABA metaboliti oluşturmaz"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0027"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p014",
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Lidokain bin dokuz yüz kırk sekizde kullanıma girmiştir ve altın standart sayılır.",
+       "ekran": "**Lidokain** (1948): altın standart",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lidokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "Lidokain (1948)",
+         "Altın Standart"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0028"
+      },
+      {
+       "ses": "Vazokonstriktör eklenince etki süresi iki buçuk saate çıkar.",
+       "ekran": "Epinefrinle süre **2,5 saat**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "2,5 saat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "2,5 saate çıkar",
+         "Epinefrin ile"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0029"
+      },
+      {
+       "ses": "Damar içinden verildiğinde ventriküler aritmilerin, yani karıncık kaynaklı ritim bozukluklarının, tedavisinde de kullanılır.",
+       "ekran": "**Kardiyak kullanım**: damar içi, ventriküler aritmi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kardiyak kullanım",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 17,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 17,
+        "satir": [
+         "IV olarak ventriküler"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0030"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p015",
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Mepivakain lidokainin yapısal benzeridir; birinci fark tekrarlanan dozlarda birikme eğilimidir, karaciğer kapasitesi aşılabileceği için uzun süreli tekrarlı kullanımda risk vardır.",
+       "ekran": "1. **Tekrarlı dozda birikim**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Tekrarlı dozda birikim",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 18,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Tekrarlanan dozlarda birikme",
+         "Uzun Tekrarlı Kullanım"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0031"
+      },
+      {
+       "ses": "İkinci fark, doğum açısından dikkattir: mepivakain plasentadan geçer ve fetüste, yani anne karnındaki bebekte, birikim yapabilir, bu yüzden doğumda dikkatli kullanılmalıdır.",
+       "ekran": "2. **Plasentadan geçer**, fetüste birikir",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Plasentadan geçer",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 18,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Plasentadan geçer ve fetüste",
+         "Obstetrik Dikkat"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0032"
+      },
+      {
+       "ses": "Üçüncü fark, intrinsik vazokonstriksiyon özelliğidir; bu sayede epinefrin gerektirmeden, yani vazokonstriktörsüz kullanılabilir.",
+       "ekran": "3. **İntrinsik vazokonstriksiyon** → epinefrinsiz",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İntrinsik vazokonstriksiyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 18,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 18,
+        "satir": [
+         "Intrinsik vazokonstriksiyon",
+         "özelliği sayesinde epinefrin"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0033"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p016",
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Bupivakain, en uzun etkili amid lokal anesteziklerden biridir ve özellikle doğum ağrısı yönetiminde ve uzun cerrahi girişimlerde tercih edilir.",
+       "ekran": "**Bupivakain**: uzun etkili, doğum ağrısı, uzun cerrahi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bupivakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 19,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "En uzun etkili amid lokal",
+         "Bupivakain: Uzun Etkili"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0034"
+      },
+      {
+       "ses": "Uzun etkinin temel açıklaması yüzde doksan beş protein bağlanmasıdır.",
+       "ekran": "**%95 protein bağlanması** → uzun etki",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "%95 protein bağlanması",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 19,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "95 protein bağlanması",
+         "Yüksek Protein Bağlanması"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0035"
+      },
+      {
+       "ses": "Kardiyotoksisite, yani kalp üzerindeki toksik etki, bupivakainin ana riskidir: ventriküler aritmi riski vardır ve yüzeyel anestezi için uygun değildir.",
+       "ekran": "**Kardiyotoksisite**: ventriküler aritmi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kardiyotoksisite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 19,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "Ventriküler aritmi riski; yüzeyel",
+         "Kardiyotoksisite"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0036"
+      },
+      {
+       "ses": "Damar içine kaçan dozda kardiyak arrest, yani kalp durması, riski yüksektir; bu yüzden enjeksiyondan önce pistonu geri çekip kan gelmediğini görmek, yani aspirasyon, zorunludur.",
+       "ekran": "İntravasküler enjeksiyonda **kardiyak arrest**; aspirasyon şart",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "kardiyak arrest",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 19,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "İntravasküler enjeksiyonda",
+         "Dikkatli aspirasyon zorunludur"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0037"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b07",
+   "baslik": "Hidroliz, alerji ve potens",
+   "paragraflar": [
+    {
+     "id": "k2-48-p017",
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Esterler hidrolizle paba açığa çıkarır ve paba antijenik etkilidir, yani bağışıklık sisteminin hedefi olabilir.",
+       "ekran": "Esterler: hidroliz → **PABA**, antijenik",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "PABA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 21,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "Hidroliz ile PABA"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0038"
+      },
+      {
+       "ses": "Amidlerde paba oluşmaz ve alerji çok nadirdir.",
+       "ekran": "Amidler: PABA yok, **alerji çok nadir**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "alerji çok nadir",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 21,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 21,
+        "satir": [
+         "PABA oluşmaz,"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0039"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p018",
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: lokal anesteziklerin potensi hangi ilaca göre kıyaslanır sorusunun cevabı prokaindir.",
+       "ekran": "Çıkmış: potens **prokaine göre** kıyaslanır",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "prokaine göre",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [
+        "d3k2-2020-2021-q137"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "potens değeri = 1 olarak kabul edilen"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0040"
+      },
+      {
+       "ses": "Referans prokaindir; tetrakain ya da lidokain gibi daha güçlü ajanlar referans değil, karşılaştırılan ajanlardır.",
+       "ekran": "Referans **prokain**; diğerleri karşılaştırılan",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "prokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Tüm diğer ajanların gücü karşılaştırılır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0041"
+      },
+      {
+       "ses": "Lidokainin potensi yaklaşık ikidir, yani prokainin iki katı güçtedir.",
+       "ekran": "**Lidokain** potens ≈ 2",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lidokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Potens ≈ 2"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0042"
+      },
+      {
+       "ses": "Bupivakainin potensi yaklaşık sekizdir; prokainin sekiz katı güç ve toksisite taşır.",
+       "ekran": "**Bupivakain** potens ≈ 8",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bupivakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Potens ≈ 8"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0043"
+      },
+      {
+       "ses": "Tetrakainin potensi yaklaşık ondur; en güçlü ester ve en yüksek toksisiteli ajandır.",
+       "ekran": "**Tetrakain** potens ≈ 10",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Tetrakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 22,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "Potens ≈ 10"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0044"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b08",
+   "baslik": "Klorprokain ve tetrakain ayrıntıları",
+   "paragraflar": [
+    {
+     "id": "k2-48-p019",
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Klorprokain hızlı hidroliz özelliği sayesinde hem çabuk başlar hem çabuk biter; analjezinin neden aniden bitebildiği buradan anlaşılır.",
+       "ekran": "**Hızlı başlangıç, hızlı son**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Hızlı başlangıç, hızlı son",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 26,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 26,
+        "satir": [
+         "Hızlı Başlangıç, Hızlı Son",
+         "Klorprokain, hızlı hidroliz özelliği"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0045"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p020",
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Klorprokain yüksek konsantrasyonlarda ve intratekal, yani omurilik sıvısına, kullanımda araknoidit, yani omurilik zarı iltihabı, riski taşır.",
+       "ekran": "**Nörotoksisite**: intratekal, araknoidit",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nörotoksisite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 28,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "intratekal kullanımda arachnoidit",
+         "Nörotoksisite Dikkat"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0046"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p021",
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Klorprokain, bupivakain ve opioidlerle aynı anda ya da ardışık uygulandığında bu ilaçların analjezik ve anestezik etkilerini belirgin biçimde zayıflatabilir.",
+       "ekran": "**Klorprokain** + bupivakain/opioid → etki **zayıflar**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Klorprokain",
+         "tur": "terim"
+        },
+        {
+         "metin": "zayıflar",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 29,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 29,
+        "satir": [
+         "Klorprokain, bupivakain ve opioidlerle aynı",
+         "Kombinasyon ve Etkileşim"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0047"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p022",
+     "sayfa": 32,
+     "cumleler": [
+      {
+       "ses": "Tetrakainde ventriküler fibrilasyonda kalp kası düzensiz titrer; miyokartta sodyum kanallarının blokajı fatal aritmi riski doğurur.",
+       "ekran": "**Ventriküler fibrilasyon**: miyokartta sodyum kanalı blokajı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Ventriküler fibrilasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 32,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 32,
+        "satir": [
+         "Miyokartta",
+         "blokajı ile fatal aritmi"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0048"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b09",
+   "baslik": "Topikal uygulama ve kokain",
+   "paragraflar": [
+    {
+     "id": "k2-48-p023",
+     "sayfa": 33,
+     "cumleler": [
+      {
+       "ses": "İltihaplı veya yaralanmış, yani travmatize, dokuda emilim hızlanır ve toksisite riski yükselir.",
+       "ekran": "İltihaplı/travmalı dokuda emilim ↑ → **toksisite ↑**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "toksisite ↑",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 33,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "İnflamasyonlu veya travmatize"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0049"
+      },
+      {
+       "ses": "Göz ve konjonktivada tetrakain ve proparakain, göz işlemlerinden önce damla olarak kullanılır.",
+       "ekran": "**Göz**: tetrakain, proparakain damla",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Göz",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 33,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 33,
+        "satir": [
+         "Tetrakain, proparakain",
+         "Göz ve Konjonktiva"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0050"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p024",
+     "sayfa": 35,
+     "cumleler": [
+      {
+       "ses": "Kokainin vazokonstriksiyonu avantaj ve risk olmak üzere iki yüz taşır, çünkü kokain tek başına vazokonstriktör etki gösteren lokal anesteziktir.",
+       "ekran": "**Kokain**: vazokonstriksiyonun iki yüzü",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 35,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Vazokonstriksiyon'un İki Yüzü",
+         "Kokain tek başına vazokonstrüktör etki"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0051"
+      },
+      {
+       "ses": "Bu yüzden kokain ile birlikte asla ek vazokonstriktör kullanılmamalıdır; kokain zaten damarı büzdüğü için ikinci bir vazokonstriktör tehlikeyi artırır.",
+       "ekran": "Kokainle **ek vazokonstriktör asla**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "ek vazokonstriktör asla",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 35,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 35,
+        "satir": [
+         "Kokain ile birlikte asla ek"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0052"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b10",
+   "baslik": "Spinal ve epidural ajan seçimi",
+   "paragraflar": [
+    {
+     "id": "k2-48-p025",
+     "sayfa": 36,
+     "cumleler": [
+      {
+       "ses": "İntratekal uygulamada esteraz bulunmadığı için ester ajanların etkisi yalnızca vasküler emilimle sonlanır; bu nedenle modern pratikte amidler, yani bupivakain ve ropivakain, yaygın seçimdir.",
+       "ekran": "İntratekalde esterin etkisi **yalnız emilimle** biter → amid (bupivakain, ropivakain)",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yalnız emilimle",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "İntratekal uygulamada BOS'ta",
+         "Bu nedenle modern pratikte amidler"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0053"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: klorprokain, ropivakain, kokain ve benzokain arasından epidural yolla kullanılanlar klorprokain ve ropivakaindir.",
+       "ekran": "Çıkmış: epidural → **klorprokain + ropivakain**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "klorprokain + ropivakain",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [
+        "d3k2-2025-2026-h77"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Tercih: Bupivakain/Ropivakain",
+         "Spinal ve epidural için yaygın seçim"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0054"
+      },
+      {
+       "ses": "Kokain yalnızca topikal kullanılır ve benzokain suda çözünürlüğü çok düşük olduğu için yalnızca topikal uygulanır; ikisi epidural ajan değildir.",
+       "ekran": "Kokain ve benzokain: **yalnız topikal**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yalnız topikal",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 36,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 36,
+        "satir": [
+         "Spinal ve epidural için yaygın seçim",
+         "Amidlerin Özelliği"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0055"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b11",
+   "baslik": "Artikain, prilokain ve amid metabolizması",
+   "paragraflar": [
+    {
+     "id": "k2-48-p026",
+     "sayfa": 38,
+     "cumleler": [
+      {
+       "ses": "Prilokain, en hızlı yıkılan amiddir; ancak methemoglobinemi, yani hemoglobinin oksijen taşıyamaz hâle gelmesi, riski taşır.",
+       "ekran": "**Prilokain**: en hızlı yıkım; methemoglobinemi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Prilokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 38,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Prilokain: En hızlı yıkılan amid"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0056"
+      },
+      {
+       "ses": "Bupivakain en yavaş yıkılan amiddir; uzun etki sağlar ancak yüksek toksisite riski taşır.",
+       "ekran": "**Bupivakain**: en yavaş yıkım, uzun etki, toksisite",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bupivakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 38,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 38,
+        "satir": [
+         "Bupivakain: En yavaş yıkım"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0057"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b12",
+   "baslik": "Sistemik toksisite ve aspirasyon",
+   "paragraflar": [
+    {
+     "id": "k2-48-p027",
+     "sayfa": 39,
+     "cumleler": [
+      {
+       "ses": "Toksisite üç aşamada ilerler; birinci aşama nöronal belirtilerdir: metalik tat, ağız çevresinde uyuşma, huzursuzluk ve kulak çınlaması.",
+       "ekran": "1. **Nöronal belirtiler**: metalik tat, perioral uyuşma, tinnitus",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Nöronal belirtiler",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Metalik tat, perioral uyuşma",
+         "Nöronal Belirtiler"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0058"
+      },
+      {
+       "ses": "İkinci aşama ilerleyici tablodur: konvülsiyon, yani nöbet, bilinç kaybı ve solunum depresyonu gelişir.",
+       "ekran": "2. **İlerleyici tablo**: konvülsiyon, bilinç kaybı, solunum depresyonu",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İlerleyici tablo",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Konvülsiyonlar, bilinç kaybı",
+         "İlerleyici Tablo"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0059"
+      },
+      {
+       "ses": "Üçüncü aşama kardiyak toksisitedir: ventriküler aritmi ve kardiyak arrest görülür, özellikle bupivakainde.",
+       "ekran": "3. **Kardiyak toksisite**: aritmi, arrest (bupivakain)",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kardiyak toksisite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 39,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 39,
+        "satir": [
+         "Ventriküler aritmi, kardiyak",
+         "Kardiyak Toksisite"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0060"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p028",
+     "sayfa": 40,
+     "cumleler": [
+      {
+       "ses": "Aspirasyon, enjeksiyondan önce şırınga pistonunun geri çekilmesidir; kan gelirse iğne damar içindedir.",
+       "ekran": "**Aspirasyon**: piston geri çekilir, kan gelirse damar içi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Aspirasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 40,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 40,
+        "satir": [
+         "Enjeksiyondan önce şırınga",
+         "Aspirasyon Nedir?"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0061"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b13",
+   "baslik": "Benzokain, dibukain ve emla",
+   "paragraflar": [
+    {
+     "id": "k2-48-p029",
+     "sayfa": 42,
+     "cumleler": [
+      {
+       "ses": "Benzokain, yüzeyel anestezinin ester temsilcisidir ve suda çözünürlüğü son derece düşük olan paba türevi bir ester anesteziktir.",
+       "ekran": "**Benzokain**: PABA türevi ester, suda çok az çözünür",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Benzokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 42,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "Benzokain, suda çözünürlüğü son",
+         "Benzokain: Yüzeyel Anestezinin"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0062"
+      },
+      {
+       "ses": "Kritik riski, yüksek dozlarda methemoglobinemi tetikleyicisi olmasıdır ve bu risk çocuklarda daha belirgindir.",
+       "ekran": "**Kritik risk**: methemoglobinemi, çocuklarda belirgin",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kritik risk",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 42,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 42,
+        "satir": [
+         "methemoglobinemi",
+         "Kritik Risk"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0063"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p030",
+     "sayfa": 43,
+     "cumleler": [
+      {
+       "ses": "Dibukain sayısı, pseudokolinesteraz enzim aktivitesini ölçen tanısal testtir; bu test süksinilkolin duyarlılığını belirler, süksinilkolin ise anestezide kullanılan bir kas gevşetici ilaçtır.",
+       "ekran": "**Dibukain sayısı**: pseudokolinesteraz aktivitesi; süksinilkolin (kas gevşetici) duyarlılığı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Dibukain sayısı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 43,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 43,
+        "satir": [
+         "Pseudokolinesteraz enzim",
+         "Dibukain Sayısı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0064"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p031",
+     "sayfa": 44,
+     "cumleler": [
+      {
+       "ses": "EMLA'nın bileşimi yüzde iki buçuk lidokain ile yüzde iki buçuk prilokaindir ve her ikisi de amid grubundadır.",
+       "ekran": "**%2,5 lidokain + %2,5 prilokain** (ikisi amid)",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "%2,5 lidokain + %2,5 prilokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 44,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "%2,5 Lidokain + %2,5",
+         "Bileşim"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0065"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: çocuklarda damar yolu öncesi kullanılan emla karışımı, yüzde iki buçuk lidokain ve yüzde iki buçuk prilokaindir.",
+       "ekran": "Çıkmış: EMLA = **%2,5 lidokain + %2,5 prilokain**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "%2,5 lidokain + %2,5 prilokain",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 44,
+       "cikmis": [
+        "d3k2-2020-2021-q32"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "%2,5 Lidokain + %2,5",
+         "Bileşim"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0066"
+      },
+      {
+       "ses": "Klinik kullanımı, iğne fobisi olan çocuklarda damar yolu açımı öncesi altın standart olmasıdır.",
+       "ekran": "**İğne fobisi**, çocukta damar yolu: altın standart",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "İğne fobisi",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 44,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "İğne fobisi olan",
+         "Klinik Kullanım"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0067"
+      },
+      {
+       "ses": "Dikkat noktası, prilokain kaynaklı methemoglobinemi riski ve üç aydan küçük bebeklerde dikkatli kullanımdır.",
+       "ekran": "**Dikkat**: methemoglobinemi (prilokain), 3 aydan küçük",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Dikkat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 44,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 44,
+        "satir": [
+         "Methemoglobinemi riski (prilokain",
+         "Dikkat"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0068"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b14",
+   "baslik": "Adjuvanlar",
+   "paragraflar": [
+    {
+     "id": "k2-48-p032",
+     "sayfa": 46,
+     "cumleler": [
+      {
+       "ses": "Epinefrin, vazokonstriksiyon yaparak etki süresini yüzde elli ile yüz oranında artırır.",
+       "ekran": "**Epinefrin**: süre %50-100 ↑",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Epinefrin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Epinefrin: Vazokonstriksiyon ile"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0069"
+      },
+      {
+       "ses": "Sodyum bikarbonat pe ha değerini yükseltir; böylece iyonize olmayan, yani zardan geçebilen, fraksiyon artar ve başlangıç hızlanır.",
+       "ekran": "**Sodyum bikarbonat**: pH ↑ → iyonize olmayan fraksiyon ↑, onset hızlanır",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Sodyum bikarbonat",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Sodyum bikarbonat: pH'ı yükselterek",
+         "olmayan fraksiyon artar"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0070"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: dört öncüllü soruda sodyum bikarbonat eklenmesiyle iyonize olmayan kısmın artması ve bloğun daha hızlı oluşması doğru kabul edilmiştir.",
+       "ekran": "Çıkmış: bikarbonat → iyonize olmayan fraksiyon ↑, **blok hızlanır**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "blok hızlanır",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [
+        "000e817b3ccc"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Sodyum bikarbonat: pH'ı yükselterek",
+         "onset hızlanır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0071"
+      },
+      {
+       "ses": "Aynı soruda sodyum kanallarını bloke etmek de doğru öncül sayılmış ve doğru cevap ikinci ile dördüncü öncül olmuştur.",
+       "ekran": "Çıkmış: **sodyum kanal blokajı** doğru; cevap II ve IV",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "sodyum kanal blokajı",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [
+        "000e817b3ccc"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Adjuvanların Gücü"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0072"
+      },
+      {
+       "ses": "Birinci öncül yanlıştır; yüksek lipofilite sinir dokusuna hızlı penetrasyon ve güçlü blok sağlar.",
+       "ekran": "I yanlış: lipofilite **düşük değil**, yüksek",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "düşük değil",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [
+        "000e817b3ccc"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Adjuvanların Gücü"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0073"
+      },
+      {
+       "ses": "Üçüncü öncül de yanlıştır: etil klorür, benzil alkol ve kapsaisin amid yapılı değildir.",
+       "ekran": "III yanlış: etil klorür, benzil alkol, kapsaisin **amid değil**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "amid değil",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 46,
+       "cikmis": [
+        "000e817b3ccc"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 46,
+        "satir": [
+         "Adjuvanların Gücü"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0074"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p033",
+     "sayfa": 47,
+     "cumleler": [
+      {
+       "ses": "Deksmedetomidin alfa iki adrenerjik agonisttir, yani alfa iki reseptörünü uyarır; sinir bloğu süresini uzatır, sedatif katkı ve hemodinamik stabilite sağlar.",
+       "ekran": "**Deksmedetomidin**: alfa-2 agonist → süre ↑, sedasyon, stabilite",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Deksmedetomidin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 47,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "Alfa-2 adrenerjik agonist",
+         "Deksmedetomidin"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0075"
+      },
+      {
+       "ses": "Magnezyum, NMDA reseptörünü, yani ağrı iletisinde rol oynayan glutamat reseptörünü bloke eder; bu ağrı iletisini ayarlar ve ameliyat sonrası opioid ihtiyacını azaltır.",
+       "ekran": "**Magnezyum**: NMDA (glutamat reseptörü) blokajı → opioid ihtiyacı ↓",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Magnezyum",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 47,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 47,
+        "satir": [
+         "NMDA reseptör blokajı",
+         "opioid ihtiyacını azaltır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0076"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b15",
+   "baslik": "Lipid emülsiyon ve özel hasta grupları",
+   "paragraflar": [
+    {
+     "id": "k2-48-p034",
+     "sayfa": 49,
+     "cumleler": [
+      {
+       "ses": "Lipid emülsiyon, last tedavisinde kullanılır; lipid lavabosu teorisine göre damardan verilen yağ emülsiyonu, kanda çözünen lipofil anestezik molekülleri kandan çekip alır.",
+       "ekran": "**Lipid sink**: yağ emülsiyonu anestezik molekülleri çeker",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Lipid sink",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 49,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "Damardan verilen yağ",
+         "Lipid Lavabosu Teorisi"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0077"
+      },
+      {
+       "ses": "Protokol yüzde yirmilik lipid emülsiyondur: kilogram başına bir buçuk mililitre damar içi bolus, ardından dakikada kilogram başına sıfır virgül yirmi beş mililitre infüzyon verilir.",
+       "ekran": "**%20 lipid**: 1,5 mL/kg bolus → 0,25 mL/kg/dk infüzyon",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "%20 lipid",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 49,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 49,
+        "satir": [
+         "1,5 mL/kg IV bolus",
+         "%20 Lipid Emülsiyon"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0078"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p035",
+     "sayfa": 50,
+     "cumleler": [
+      {
+       "ses": "Obezitede doz ideal vücut ağırlığı üzerinden hesaplanır; total vücut ağırlığı kullanılmamalıdır, aksi hâlde toksik doz aşımı riski artar.",
+       "ekran": "**Obezite**: ideal vücut ağırlığına göre doz",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Obezite",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 50,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 50,
+        "satir": [
+         "İdeal vücut ağırlığı üzerinden",
+         "Obezite"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0079"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p036",
+     "sayfa": 54,
+     "cumleler": [
+      {
+       "ses": "Düşük pKa hızlı başlangıç sağlar; örneğin lidokainin pKa değeri yedi virgül dokuz, bupivakainin sekiz virgül birdir.",
+       "ekran": "**Düşük pKa** → hızlı başlangıç (lidokain 7,9; bupivakain 8,1)",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Düşük pKa",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 54,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Düşük pKa → hızlı başlangıç",
+         "lidokain pKa 7,9"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0080"
+      },
+      {
+       "ses": "Yüksek protein bağlanması uzun etki süresi sağlar; bupivakainin yüzde doksan beş bağlanması bunun örneğidir.",
+       "ekran": "**Protein bağlanması ↑** → uzun etki",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Protein bağlanması ↑",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 54,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 54,
+        "satir": [
+         "Yüksek bağlanma → uzun etki"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0081"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b16",
+   "baslik": "Ester-amid karşılaştırması ve seçim kılavuzu",
+   "paragraflar": [
+    {
+     "id": "k2-48-p037",
+     "sayfa": 57,
+     "cumleler": [
+      {
+       "ses": "Metabolizma esterlerde plazma esterazlarıyla, amidlerde karaciğer mikrozomal enzimleriyle olur.",
+       "ekran": "Metabolizma: **plazma esterazı** / **karaciğer**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "plazma esterazı",
+         "tur": "terim"
+        },
+        {
+         "metin": "karaciğer",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 57,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Karaciğer mikrozomal enzimler"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0082"
+      },
+      {
+       "ses": "Alerji riski esterlerde yüksektir ve paba kaynaklıdır, amidlerde çok nadirdir; stabilite ise esterlerde düşük, amidlerde yüksektir.",
+       "ekran": "Alerji: **yüksek (PABA)** / **çok nadir**; stabilite **düşük** / **yüksek**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "yüksek (PABA)",
+         "tur": "terim"
+        },
+        {
+         "metin": "çok nadir",
+         "tur": "terim"
+        },
+        {
+         "metin": "düşük",
+         "tur": "terim"
+        },
+        {
+         "metin": "yüksek",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 57,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Yüksek (PABA)",
+         "Alerji Riski",
+         "Stabilite"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0083"
+      },
+      {
+       "ses": "Örneklerde esterler prokain, tetrakain ve kokain; amidler lidokain, bupivakain ve artikaindir.",
+       "ekran": "Ester: **prokain, tetrakain, kokain**; amid: **lidokain, bupivakain, artikain**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "prokain, tetrakain, kokain",
+         "tur": "terim"
+        },
+        {
+         "metin": "lidokain, bupivakain, artikain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 57,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Prokain, tetrakain, kokain"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0084"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: ester yapılı olmayan lokal anestezik hangisidir sorusunun cevabı lidokaindir.",
+       "ekran": "Çıkmış: ester olmayan = **lidokain**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "lidokain",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 57,
+       "cikmis": [
+        "q-No_ropsikiyatri_gis_kardiyo_-2023-2024-C__km_s_lar__240625_053302__2_-41"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 57,
+        "satir": [
+         "Lidokain, bupivakain, artikain"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0085"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p038",
+     "sayfa": 58,
+     "cumleler": [
+      {
+       "ses": "Küçük cerrahi infiltrasyonda yüzde bir ile iki lidokain seçilir, çünkü başlangıç hızlıdır ve tolerabilite iyidir.",
+       "ekran": "İnfiltrasyon: **lidokain %1-2**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "lidokain %1-2",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 58,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [
+         "Lidokain %1–2"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0086"
+      },
+      {
+       "ses": "Doğum epiduralinde yüzde sıfır virgül yirmi beş bupivakain seçilir; uzun etki ve düşük motor blok sağlar.",
+       "ekran": "Doğum epiduralı: **bupivakain %0,25**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "bupivakain %0,25",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 58,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [
+         "Bupivakain %0,25"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0087"
+      },
+      {
+       "ses": "Diş hekimliğinde yüzde dört artikain seçilir, çünkü doku penetrasyonu mükemmeldir.",
+       "ekran": "Diş hekimliği: **artikain %4**",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "artikain %4",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 58,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [
+         "Artikain %4"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0088"
+      },
+      {
+       "ses": "Çıkmış sınavda sorulmuştur: ketamin, kodein, simetidin ve artikain arasından lokal anestezik olan yalnızca artikaindir.",
+       "ekran": "Çıkmış: lokal anestezik olan tek ilaç **artikain**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "artikain",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 58,
+       "cikmis": [
+        "d3k2-2018-2019-k4-q47"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [
+         "Artikain %4"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0089"
+      },
+      {
+       "ses": "Artikain diş hekimliğinde kullanılan, amid yapılı bir lokal anesteziktir; ketamin, kodein ve simetidin lokal anestezik değildir.",
+       "ekran": "Artikain = **amid LA**; diğerleri LA değil",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "amid LA",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 58,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 58,
+        "satir": [
+         "Artikain %4"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0090"
+      }
+     ]
+    },
+    {
+     "id": "k2-48-p039",
+     "sayfa": 59,
+     "cumleler": [
+      {
+       "ses": "Bupivakain kardiyotoksisitesi en yüksek amiddir ve damar içi enjeksiyondan kesinlikle kaçınılmalıdır.",
+       "ekran": "**Bupivakain**: en kardiyotoksik amid; damar içi yasak",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Bupivakain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 59,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [
+         "Kardiyotoksisitesi en yüksek amid",
+         "Bupivakain"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0091"
+      },
+      {
+       "ses": "Benzokain ve prilokain methemoglobinemi riski taşır; tekrarlayan dozlarda ve çocuklarda dikkat gerekir.",
+       "ekran": "**Benzokain, prilokain**: methemoglobinemi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Benzokain, prilokain",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 59,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [
+         "Methemoglobinemi riski; tekrarlayan",
+         "Benzokain / Prilokain"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0092"
+      },
+      {
+       "ses": "last hazırlığı için yüzde yirmilik intralipid her lokal anestezi uygulamasında hazır bulundurulmalıdır.",
+       "ekran": "**LAST hazırlığı**: %20 Intralipid hazır",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "LAST hazırlığı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 59,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 59,
+        "satir": [
+         "%20 Intralipid her lokal anestezi",
+         "LAST Hazırlığı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0093"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b17",
+   "baslik": "Ne ester ne amid olan maddeler",
+   "paragraflar": [
+    {
+     "id": "k2-48-p040",
+     "sayfa": 64,
+     "cumleler": [
+      {
+       "ses": "Etil klorür, uçucu halojenli hidrokarbon yapısında bir soğutucu spreydir ve hızlı buharlaşma ile sinir iletimini soğukla geçici olarak bloke eder.",
+       "ekran": "**Etil klorür**: vapokoolant sprey; soğukla geçici blok",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Etil klorür",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 64,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [
+         "Uçucu halojenli hidrokarbon"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0094"
+      },
+      {
+       "ses": "Kapsaisin vanilloid türevidir ve sodyum kanalını bloke etmez; vanilloid reseptör agonistidir ve substans P tükenmesi, yani ağrı iletisinde rol alan maddenin azalması, ile desensitizasyon yapar.",
+       "ekran": "**Kapsaisin**: vanilloid; Na kanalını bloke etmez; substans P tükenmesi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Kapsaisin",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 64,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [
+         "Na⁺ kanalını bloke etmez"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0095"
+      },
+      {
+       "ses": "Etil klorür, benzil alkol ve kapsaisin amid grubunda değildir; bu yüzden çıkmış sorudaki üçüncü öncül yanlıştır.",
+       "ekran": "Etil klorür, benzil alkol, kapsaisin: **amid değil**",
+       "duzey": 1,
+       "vurgu": [
+        {
+         "metin": "amid değil",
+         "tur": "cikmis"
+        }
+       ],
+       "slayt_adim": 64,
+       "cikmis": [
+        "000e817b3ccc"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 64,
+        "satir": [
+         "Uçucu halojenli hidrokarbon"
+        ],
+        "sekil": null,
+        "tablo": true
+       },
+       "id": "k2-48-c0096"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2-48-b18",
+   "baslik": "Son tekrar",
+   "paragraflar": [
+    {
+     "id": "k2-48-p041",
+     "sayfa": 60,
+     "cumleler": [
+      {
+       "ses": "Birincisi grup farklılıklarını bilmektir: ester ile amid arasında metabolizma, alerji ve stabilite profilleri klinik seçimi belirler.",
+       "ekran": "1. **Grup farklılıkları**: metabolizma, alerji, stabilite",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Grup farklılıkları",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 60,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [
+         "Grup Farklılıklarını Bilin",
+         "Ester vs Amid — metabolizma"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0097"
+      },
+      {
+       "ses": "İkincisi doza saygı göstermektir: her ajan için maksimum doz hesabı zorunludur ve vücut ağırlığı ile hasta profiline göre bireyselleştirilir.",
+       "ekran": "2. **Doza saygı**: maksimum doz, bireyselleştirme",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Doza saygı",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 60,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [
+         "Doza Saygı Gösterin",
+         "Her ajan için maksimum doz hesabı"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0098"
+      },
+      {
+       "ses": "Üçüncüsü aspirasyonu unutmamaktır: her enjeksiyondan önce yapılan aspirasyon last'ın en ucuz ve en etkili önlemidir.",
+       "ekran": "3. **Aspirasyon**: LAST'ın en ucuz önlemi",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "Aspirasyon",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 60,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [
+         "Aspirasyonu Unutmayın",
+         "Her enjeksiyondan önce aspirasyon"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0099"
+      },
+      {
+       "ses": "Dördüncüsü last'a hazırlıklı olmaktır: lipid emülsiyon hazır tutulur ve belirtiler erkenden tanınır.",
+       "ekran": "4. **LAST'a hazırlık**: lipid hazır, erken tanı",
+       "duzey": 0,
+       "vurgu": [
+        {
+         "metin": "LAST'a hazırlık",
+         "tur": "terim"
+        }
+       ],
+       "slayt_adim": 60,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 60,
+        "satir": [
+         "LAST'a Hazırlıklı Olun",
+         "Lipid emülsiyon hazır"
+        ],
+        "sekil": null,
+        "tablo": null
+       },
+       "id": "k2-48-c0100"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

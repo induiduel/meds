@@ -284,18 +284,18 @@
   ifade → iki doğru cevap) ve açıklaması boştu. **Kural:** grup taramasında cevap aynı diye geçilmez; her kopyada şık metni de
   asılla kıyaslanır, şık değiştiren kopya tek doğru cevabı bozuyorsa asıl metne döner. Kayıtlarda `grupD` günlüğü.
 
-### H816 — Kurul 3 çıkmışlarında başka kurul/dönem soruları ve K3 dışı konu etiketleri (2026-12-12)
-- **Belirti:** Toplu derleme PDF'inden aktarılan sorular Kurul 3 havuzunda başka kurul/dönem soruları ve programla uyuşmayan serbest konu adlarıyla görünebiliyordu.
-- **Kök neden:** Aktarım sırasında PDF'in toplu niteliği göz ardı edilerek kurul ve konu etiketleri doğrulanmadan soru kayıtlarına taşındı; kurul kazanımlarıyla eşleme zorunlu değildi.
-- **Kalıcı çözüm:** Kurul/kazanım eşlemesi doğrulanmayan soru o kurulda yayımlanmaz; konu etiketi yalnız ilgili kurulun programındaki adla yazılır.
-- **Kural:** Toplu derleme PDF'inden gelen soruya, konusu o kurulun programında/kazanımında yoksa kurul atanmaz; konu adı kazanım listesindeki adla yazılır (serbest ad yasak).
+## H816 — Kurul 3 çıkmışlarında başka kurul/dönem soruları ve K3 dışı konu etiketleri (2026-12-12, kullanıcı istedi)
+- **Belirti:** Kurul 3 (GİS) çıkmışları arasında meme, over, prostat, serviks, melanom, Graves/Hashimoto, verapamil, halk sağlığı (iş sağlığı, sağlık yönetimi, beslenme), KKKA, grip vb. sorular vardı; aynı K3 konusu üç ayrı adla (Bruselloz / Tifo / Salmonella / Asit-HRS …) dağılmıştı; Kurul 3 2023 sınavından bir Wilson sorusu K6'daydı; "22 final" PDF'inden 2 soru Dönem 2'ye yazılmıştı.
+- **Kök neden:** Toplu "3. sınıf bütün çıkmışlar" / "… tüm çıkmışlar" derlemelerinden (`cl-p01/p04/p10/p11/p15`, `ct-h*`) gelen sorulara kurul, kaynak PDF'in sırasına göre topluca atanmış; konu adı içerikten serbest yazılmış, kurul programı + kazanım listesiyle doğrulanmamış (H131'in K3'teki tekrarı).
+- **Çözüm:** 7.087 çıkmış K1–K6 kazanım metni + 25-26 sesli ders arşivine TF-IDF ve GİS anahtar sözcük taramasıyla sınandı; diğer kurulların K3 konulu etiketi 0 (final/bütünleme dışında), içerikten K3'e ait 1 soru bulundu (Wilson → K3 GİS Genetiği). 28 soru doğru kurula taşındı, 14 soruda K3 içi konu/ders adı kazanım adına çekildi, 1 final sorusu `donem3-final`'a, 2 Dönem 2 etiketli final sorusu Dönem 3 finaline alındı. Her kayıtta `kurulDuzeltme[]` (eski kurul/konu/ders, `neden: kurul3_tespit_2026-12-12`). Betik/yedek: `meds_temp/kurul3_soru_tespit/` (`tespit.py`, `kw.py`, `uygula.py`, `pastQuestions_yedek_*`).
+- **Açık (elle bakılmalı, K3'te bırakıldı):** Alt/Üst GİS kanamaları (programda var, kazanım dosyasında konu yok), gazlı gangren ×2, ağız boşluğu tümörleri ×5, GİS NET ×1, mide heterotopisi ×1, ateş/pirojen ×1. `kazanimlar/k*.json` içindeki gömülü `cikmisSorular` yeniden kurulmadı. **Tuzak:** `src/data/pastQuestions.json` eski kopyadır; çıkmış düzeltmesi yalnız `data/pastQuestions.json` (canlıda Oracle `/app/data`) üzerinde yapılır.
+- **Önleme kuralı:** toplu derleme PDF'inden gelen soruya kurul, konusu o kurulun programında/kazanımında yoksa atanmaz; konu adı kazanım listesindeki adla yazılır (serbest ad yasak).
 
 ### H825 — Veri yönlendirme kataloğunda taşınmış dosya yolu
 - **Belirti:** Çıkmış sorular işine yönlendirme denetimi, temiz çalışma kopyasında bulunmayan `data/pastQuestions.json` için hata veriyordu.
 - **Kök neden:** Soru verisine erişim `veri.py` katmanına taşındıktan sonra görev kataloğundaki eski doğrudan dosya yolu kaldırılmamıştı.
 - **Kalıcı çözüm:** Eski yol katalogdan çıkarıldı; veri okuma için `veri.py` kaydı korundu.
 - **Kural:** Dosya taşıma/silme değişikliklerinde yönlendirme ve taşıma katalogları aynı değişiklikte güncellenir; ardından ilgili kayıt kapıları çalıştırılır.
-
 ## H898 — Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar
 - **Belirti:** Eski filtre müfredat dışı kayıtları döndürürken final ve başka kurullardaki eşleşmeleri kaçırıyor. Ham listeden seçilen kimi kimlikler dışa aktarıcıda eksiliyor.
 - **Kök neden:** Sınav etiketi güncel ders kapsamını göstermiyor. Kurgu etiketi öğrenci aktarımından yeniden kurulan metni de kapsıyor. Sunucu birleşmiş soruların yalnız görünür aslını veriyor. Ham yanıtta eski işaret alanları çelişebiliyor.

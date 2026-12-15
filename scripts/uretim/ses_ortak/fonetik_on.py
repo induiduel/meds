@@ -72,6 +72,7 @@ def uygula(metin: str) -> str:
         korunan.append(m.group(0))
         return f"\uE002{len(korunan) - 1}\uE003"
     t = _P_DEGER.sub(_sakla, metin)
+    t = re.sub(r"(?<=[A-Za-zÇĞİÖŞÜçğıöşü])(?=[<>≤≥]\s*\d)", " ", t)  # "QT>450 ms" → "QT 450…'den büyük" ("QTdört yüz" bitişmez, H828)
     t = _ARALIK_ORAN.sub(_sakla, t)  # "3-4/1" (aralık/oran karışık) tr_fonetik'te "üç-birde dört" oluyordu
     t = re.sub(r"(?<=\d)\s*[–—]\s*(?=%?\d)", "-", t)  # uzun tireli aralık (1–2 gün) kısa tireyle aynı okunur
     t = n._roma(n._sayisal(n._yunan(n._sitogenetik(t))))  # _roma: bağlamlı Roma rakamı (faktör V, tip IV, evre III)

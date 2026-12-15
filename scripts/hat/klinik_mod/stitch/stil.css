@@ -1,0 +1,78 @@
+/* Stitch · dersin sayfalarını yazar kurar, bu dosya yalnız baskı stillerini içerir.
+   @fontsource-variable/plus-jakarta-sans 5.3.1 · SIL OFL 1.1 */
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url("stitch/plus-jakarta-sans-latin-ext-wght-normal.woff2") format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:200 800;src:url("stitch/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2")}
+@page { size:1280px 720px; margin:0 }
+:root {
+ --navy:#191c1d; --slate:#40484b; --line:#bfc8cc; --ice:#f2f4f5; --zemin:#f8f9fb;
+ --cobalt:#004352; --teal:#0f5c6e; --aqua:#dbf5ff; --lavender:#dbf5ff;
+ --amber:#824400; --vurgu-kehribar:#d97707; --peach:#ffede3; --brown:#603100;
+ --crimson:#ba1a1a; --rose:#ffdad6; --emerald:#146b37; --mint:#dcfce7;
+ --baslik:"Plus Jakarta Sans",sans-serif; --kenar:48px; --ara:24px; --kose:8px; --kart-ic:16px;
+}
+body>section.sayfa { width:1280px; height:719px; min-height:719px; padding:40px 48px; gap:24px;
+ background:var(--zemin); color:var(--metin); font:400 18px/1.5 var(--govde); break-inside:avoid }
+.sayfa>header {border-bottom:1px solid var(--line); padding-bottom:16px; gap:6px}
+.sayfa :is(h1,h2,h3){margin:0; color:inherit; font-family:var(--baslik); text-wrap:balance}
+.sayfa h1 {font-size:40px; line-height:1.19; letter-spacing:-.5px; font-weight:700}
+.sayfa :is(h2,h3){font-size:22px; line-height:1.36; margin-bottom:8px}
+.sayfa h3 {font-size:18px}
+.sayfa :is(.etiket,header small,.rozet) {font:600 15px/1.4 var(--baslik); color:var(--mekanizma)}
+.sayfa .sayi {font:500 17px/1.35 var(--sayi);font-variant-numeric:tabular-nums}
+.sayfa main {min-height:0; min-width:0; flex:1}
+.sayfa main.ikili,.sayfa main.odak,.sayfa main.uclu,.sayfa .zaman {display:grid; gap:24px; align-content:center}
+.sayfa main.ikili {grid-template-columns:repeat(2,minmax(0,1fr))}
+.sayfa main.odak {grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.sayfa main.uclu {grid-template-columns:repeat(3,minmax(0,1fr))}
+.sayfa .zaman {grid-auto-flow:column; grid-auto-columns:minmax(0,1fr)}
+.sayfa .zaman>* {border-top:3px solid var(--mekanizma); padding-top:16px}
+.sayfa .zaman>.erken {border-color:var(--vurgu-kehribar)}
+.sayfa .zaman>.risk {border-color:var(--risk)}
+.sayfa article {min-width:0; overflow-wrap:anywhere}
+.sayfa.atlas article:not(.vurgu,.karar,.risk,.kart,.spot,.koyu,[data-bilgi]){background:transparent;padding:0}
+.sayfa :is(figure,.kart,.panel) {background:var(--white);border:1px solid var(--line);border-radius:8px;padding:16px}
+.sayfa figure {border-radius:12px;margin:0}
+.sayfa :is(img,svg){max-width:100%;object-fit:contain}
+.sayfa figure :is(img,svg){max-height:375px}
+.sayfa .spot, .sayfa.mola {background:var(--peach);color:var(--brown)}
+.sayfa .risk {background:var(--rose);color:#790014}
+.sayfa .karar {background:var(--mint);color:#10562c}
+.sayfa :is(.spot,.karar,.risk,.koyu,.ipucu){border-radius:8px;padding:14px 18px}
+.sayfa.koyu,.sayfa .koyu {background:var(--mekanizma);color:var(--white)}
+.sayfa.koyu :is(h1,h2,h3,small),.sayfa .koyu :is(h1,h2,h3,small){color:inherit}
+.sayfa.koyu :is(.etiket,.sayi){color:#ffba84}
+.sayfa.kapak h1,.sayfa.gecis h1 {font-size:44px;line-height:52px}
+.sayfa.gecis main {display:grid;align-content:center}
+.sayfa.icindekiler a {display:block;position:relative;z-index:1;border-bottom:1px solid var(--line);
+ padding:8px 0; color:var(--mekanizma);text-decoration:none;font-weight:600}
+.sayfa :is(.satirlar,.satirlar li) {margin:0;list-style:none;padding:0}
+.sayfa .satirlar>* {padding-block:10px;border-bottom:1px solid var(--line)}
+.sayfa table {border-collapse:collapse; font-size:17px;line-height:1.32;background:var(--white)}
+.sayfa :is(td,th){border-bottom:1px solid var(--line);padding:10px 14px}
+.sayfa th {background:var(--ice);color:var(--mekanizma)}
+.sayfa .matris {border:0;background:transparent}
+.sayfa .matris th {background:transparent}
+.sayfa.goruntuleme .film {background:#101619; color:white; border:0}
+.sayfa .film figcaption {color:inherit}
+.sayfa>footer {margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px}
+.sayfa.sinav {font-size:19px;gap:12px;justify-content:center}
+.sayfa.sinav.toplu {gap:18px; padding:36px 48px; font-size:17px; line-height:1.3}
+.sinav.toplu article {background:var(--white);border:1px solid var(--line);border-radius:8px;padding:16px;gap:6px}
+.sinav.toplu h1 {font-size:19px;color:var(--mekanizma)}
+.sinav.toplu article>div {background:transparent;border-top:1px solid var(--line);border-radius:0;padding:3px 0}
+.sinav.toplu article:only-child {grid-column:1/-1}
+.sinav.toplu article p {margin:0}
+
+/* Açılış ve bölüm ayracı, sıradan kart başlığından farklı hiyerarşi taşır. */
+body>section.sayfa.koyu {background:#004352;color:#fff}
+.sayfa[data-stitch] .odaklar {display:flex;gap:18px;flex-wrap:wrap;padding-top:16px;border-top:1px solid #88a8b0;font-weight:600}
+.sayfa.kapak[data-stitch] h1,.sayfa.gecis[data-stitch] h1 {font-size:52px;line-height:1.15;letter-spacing:-1.2px}
+.sayfa.kapak .hedef,.sayfa.gecis .kopru {font-size:24px;line-height:1.45;max-width:760px}
+.sayfa.icindekiler .rehber {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-content:center}
+.sayfa.icindekiler .rehber>div {background:white;border:1px solid var(--line);border-radius:10px;padding:12px 20px}
+.sayfa.icindekiler .rehber a {padding:5px 0}
+.sayfa.ara-baslik .serit {border-left:6px solid #d97707;padding:6px 16px;color:#004352;background:#e1f2f5;font:700 20px/1.35 var(--baslik)}
+.sayfa.gecis[data-stitch] .odaklar {border:0}
+.sayfa.gecis[data-stitch] .odaklar>* {background:#dbf5ff;color:#004352;padding:6px 18px;border-radius:22px}
+.sayfa.gecis.koyu[data-stitch] .odaklar>* {background:#116478;color:white}
+.sayfa.gecis[data-stitch="21"] .odaklar {display:grid;align-content:center}

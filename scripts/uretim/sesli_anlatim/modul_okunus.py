@@ -43,14 +43,14 @@ KELIME = {
     "SOX": "soks", "FOXL": "foks el", "DAX": "daks", "WNT": "vint", "RSPO": "ar spo", "PAX": "paks", "EMX": "e em iks",
     "LHX": "el ha iks", "CHEK": "çek", "PALB": "pal bee", "HOXB": "hoks bee", "EPCAM": "ep kam", "VACTERL": "vakterl",
     "MURCS": "murks", "SERKAL": "serkal", "WAGR": "vagr", "StAR": "star", "PAPP": "pap", "TBG": "tee bee gee",
-    "mTOR": "em tor", "PIK": "pik", "VUS": "vee uu see", "NTRK": "en te er ka", "POR": "por", "AXL": "aa iks el", "ERBB": "er bee bee",
+    "mTOR": "em tor", "PIK": "pik", "VUS": "vee uu see", "NTRK": "en tee ree kaa", "POR": "por", "AXL": "aa iks el", "ERBB": "er bee bee",
     "CTLA": "cee tee lee aa", "TP": "tee pee", "DNA": "dee nee aa", "mRNA": "mee ree nee aa", "hCG": "haa cee gee",
     "RhD": "ree haa dee", "pRB": "pee ree bee", "EGFR": "ee gee fee ree", "FGFR": "fee gee fee ree",
     # Son Prova (2026-10-21): kelime gibi okunan kısaltmalar
     "AIDS": "eyds", "ELISA": "eliza", "SOFA": "sofa", "SIRS": "sirs", "TORCH": "torç", "TORCHS": "torçs", "ANCA": "anka",
     "UNICEF": "yunisef", "MERS": "mers", "CREST": "krest", "PUMA": "puma", "SNAIL": "sneyl", "TWIST": "tvist",
     "HELLP": "help", "NICE": "nays", "KRAS": "kaa ras", "HRAS": "haa ras", "BRAF": "bee raf", "MALT": "malt", "JAK": "jak",
-    "SMAD": "smad", "RANKL": "rank el", "AmpC": "amp cee", "CAR": "kar", "NAPQI": "nee aa pee kiyu ıı", "KETEM": "ketem",
+    "SMAD": "smad", "RANKL": "rank el", "AmpC": "amp cee", "CAR": "kar", "NAPQI": "nee aa pee kuu ıı", "KETEM": "ketem",
     "SARS": "sars", "CoV": "kov", "SCID": "skid", "GLUT": "glut", "AIRE": "eyr", "CART": "kart", "OXA": "oksa",
     "VISA": "vize", "MRSA": "mee ree see aa", "Scl": "skl", "Sm": "smit",
 }

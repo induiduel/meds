@@ -18,6 +18,8 @@ import ses_metin as S  # noqa: E402
 OKUNUS = [
     # H819 (2026-12-12): Kurul 3+ açılım (tr_fonetik kisaltma_k3), Roma rakamı bağlamı ve sıra sayısı korunur
     ("IV. sinir felci", "uzun", "dördüncü sinir felci"),
+    # H828: harfe bitişik karşılaştırma imi sayıyla yapışmaz ("QTdört yüz…" → kısaltma sözlüğü tanımıyordu)
+    ("QT>450 ms ise verilmez.", "uzun", "kuu tee dört yüz elli milisaniyeden büyük ise verilmez."),
     ("Arada 1–2 gün uyku", "uzun", "Arada bir ile iki gün uyku"),
     ("p<0.05 anlamlı, %8'dir", "uzun", "p<0.05 anlamlı, yüzde sekizdir"),
     ("TA 130/85 mmHg, nabız 92/dk.", "uzun", "tee aa yüz otuza seksen beş milimetre cıva, nabız dakikada doksan iki."),

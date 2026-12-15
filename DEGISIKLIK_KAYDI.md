@@ -19,3 +19,7 @@
 - **Belirti:** Commit kapısı eski taşıma eşlemeleri, H816'nın konu dosyasında bulunmaması ve yönlendirme kataloğunda mevcut olmayan `data/pastQuestions.json` yolunu reddetti.
 - **Kök neden:** Dosyalar arşivlenip veri erişimi `veri.py` katmanına taşınırken taşıma kataloğu ve görev okuma kataloğu güncellenmemiş; H816 yalnız ana hata dizinine eklenmiş, konu dosyasına yazılmamıştı.
 - **Kalıcı çözüm:** Geçersiz taşıma satırları ve eski doğrudan veri yolu kaldırıldı; H816 belirti/kök neden/önleme ile konu dosyasına işlendi; üretilen kataloglar ve aşama özetleri kaynaklarından yenilendi. Bundan sonra kaynak/dosya taşındığında aynı değişiklikte indeks ve katalog referansları da güncellenip kapı çalıştırılır.
+
+## [2026-12-12] Kurul 3 çıkmış taraması ve kurul/konu düzeltmesi (H816)
+- 7.087 çıkmış kazanım + arşiv ders metniyle tarandı (`meds_temp/kurul3_soru_tespit/`). 28 soru doğru kurula taşındı (K3 dışı 27 → K1/K4/K5/K6; Wilson K6 → K3), 14 K3 içi konu adı kazanım adına çekildi, 3 final/dönem etiketi düzeltildi; her kayıtta `kurulDuzeltme[]`. K3: 936 → 910.
+- Asıl kaynak `data/pastQuestions.json` (src/data kopyası eski; ilk düzeltme oraya yapılmıştı, geri alındı). Düzeltme Oracle canlı dosyasının güncel hâline `uygula.py <dosya>` ile uygulanıp atomik yazıldı (canlı yedek `data/pastQuestions.json.bak-2026-12-12-kurul3`), yerel `data/` eşitlendi; sunucu mtime ile yeniden yükledi. meds-pg `past_questions` aynası güncellenmedi (site dosyadan okur). `kazanimlar/k*.json` gömülü çıkmışlar yeniden kurulmadı. Açık 21 "elle bakılmalı" soru H816'da.

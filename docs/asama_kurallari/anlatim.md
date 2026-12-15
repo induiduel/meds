@@ -1,6 +1,6 @@
 # Aşama kuralları — anlatim
 
-> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 48 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
+> ÜRETİLMİŞ DOSYA: elle yazma. Kaynak `docs/KURUL2_YAPILMAYACAK_HATALAR.md`, üreteç `scripts/hat/tam_hat/kural_secici.py`. 55 madde. Tek satırlı maddeleri betik denetler (tam metin: `kural_secici.py --tam <H no|aşama>`).
 
 ### H2 — Türkçeye uymayan ifade ve iç etiketler (2026-10-18)
 - **Kurul 2'de doğrusu:** Doğal, eksiksiz, anlaşılır Türkçe; çeviri mecaz ve iç etiket yok; tam cümle.
@@ -185,10 +185,38 @@
 - **Kural** — test_odak gerçek Chrome baskısında hem sabit SVG’yi hem zorla taşırılan örneği sınar. Her sayfaya özgün çizim, her derse 2–10 karakterli sahne ve elle görsel denetim gerekir.
 
 
+### H865 · Sesli derste önem ve vaka sınırı (15 Aralık 2026)
+- **Kural** — Denetçi, vaka bulgularını doğrulanmış çıkmış köküyle ve ilaç tercihlerini dersin tamamıyla doğrular. Uzunluk hedefi yok.
+
+
 ### H869 · Son tekrar satırları birleşimde kayboldu
 - **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.
 
 
+### H890 · Kaynak görüntüleri ve ses
+- **Kural** — Boyuta göre tekilleştirme. Aynı boyutlu farklı kesitleri ve değişen kaynağı sına. Kaynak kesitini arşivleme.
+
+
+### H891 · Arşiv sahnesi ve karakter
+- **Kural** — Başka derste kullanımı, aynı derste tekrarı ve baskıdaki stili denetle.
+
+
+### H892 · Benzer soruların korunması
+- **Kural** — Kökleri, seçenekleri, anahtarları, sayfa sırasını ve ses bağlarını ayrı doğrula.
+
+
+### H894 · Stitch gezinmesi, baskı ve konu geçişleri
+- **Kural** — Bölüm hedefini, geçiş düzenini, ses bağını, taşmayı ve görselleri son baskıda doğrula.
+
+
 ### H895 · Yeni klinik derste açılış, soru eşlemesi ve baskı
 - **Kural** — İlk cümle kapakta kalır. Tekil soru, ayrı çözüm, okunabilir çizim ve yayın kimliği birlikte doğrulanır.
+
+
+### H896 · Modern PDF’de başlık ve içerik bağı
+- **Kural** — K5c’de devam sayfaları dahil başlıkları gizle. Bağ kurulamıyorsa sayfayı ve ifadeyi bildir, KALIR ver.
+
+
+### H897 · Öğretmeyen tıbbi şekiller
+- **Kural** — Paragraf kapalıyken yapı, yön ve sonuç belirsizse yeniden çiz. Her dalı, engeli ve etiket ucunu izle. Soruda nötr etiketleri görselle bas. Yalnız mor düz çizgiyi soruyla, kırmızı çift çizgiyi tehlikeyle eşleştir. Bağımsız açılmayan SVG dosyasını önerme.
 

@@ -36,6 +36,7 @@ Genel bir soru bankası değil: sorular **bu fakültenin kendi ders materyalleri
 
 ## Capabilities and Constraints
 
+- **Sesli dersler.** Öğrenci ders anlatımını dinlerken PDF’yi okur. ASTRA’da sesle eşzamanlı metin takibi, cümleyi yeniden dinleme, metinde arama, Anlamadım yardımı ve tekrar listesi birlikte çalışır. Modern PDF bulunan derslerde öğrenci özgün belgeye de geçebilir.
 - Soru ekle (parça girişi, yazarken benzer çıkmış sorular ve kaynaklar), Öğren (slayt okuyucu, işaretleme, kendini sına), Sözlük, Ezber kartları, Çıkmış sorular, Soru havuzu, Çalış/Test, Sıralama, Ders özetleri, Ders notları, Soru haritası, A4 kitapçık, Ses kayıtları.
 - Yönetim konsolu: gelen kutusu, tüm veriler, taslaklar, taslak stüdyosu (parçaları elle eşleme, AI ile dönüştürme), moderasyon, kullanıcılar, betikler, sistem, otomasyon.
 - Kaynak dayanağı zorunludur: soru yazan ya da düzelten her özellik kaynakları bulur, isteme koyar ve kullanılan kaynakları gösterir. AI çıktısı kaynak sayılmaz.
@@ -63,6 +64,7 @@ Genel bir soru bankası değil: sorular **bu fakültenin kendi ders materyalleri
 3. **Kesinlik dürüstlüğü.** Doğrulanmamış, AI üretimi ya da belirsiz bilgi her zaman öyle etiketlenir.
 4. **Öğrenmeye hizmet.** Havuz bir arşiv değil, öğrenme ekranlarını besleyen yakıttır.
 5. **Sadelik.** Her ekranda tek ana iş; gerisi ihtiyaç anında belirir.
+6. **Okuma alanını koru.** Sesli derste PDF ve okunan cümle önceliklidir. Özellikle telefonda ikincil işlemler yalnızca ihtiyaç anında yer kaplar. Öğrenci yardımdan döndüğünde kaldığı yeri bulabilmelidir.
 
 ## Accessibility & Inclusion
 

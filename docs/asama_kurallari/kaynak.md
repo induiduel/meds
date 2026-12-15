@@ -246,13 +246,12 @@
 ### H700 — Sesli derste slaytta olmayan örnek uyduruldu: Küçük Albert'e "köpek" (2026-11-27, k2-56)
 - **Kural:** "Örneğin …" ile başlayan somut örnek yalnız o sayfanın slaytında/hoca sesinde geçiyorsa yazılır; dersin başka sayfasındaki sözcük kanıt sayılmaz. Denetçi örnek cümlelerin sayfa kanıtını ayrıca sorar.
 
-### H816 — Kurul 3 çıkmışlarında başka kurul/dönem soruları ve K3 dışı konu etiketleri (2026-12-12)
-- **Kural:** Toplu derleme PDF'inden gelen soruya, konusu o kurulun programında/kazanımında yoksa kurul atanmaz; konu adı kazanım listesindeki adla yazılır (serbest ad yasak).
+### H816 — Kurul 3 çıkmışlarında başka kurul/dönem soruları ve K3 dışı konu etiketleri (2026-12-12, kullanıcı istedi)
+- **Önleme kuralı:** toplu derleme PDF'inden gelen soruya kurul, konusu o kurulun programında/kazanımında yoksa atanmaz; konu adı kazanım listesindeki adla yazılır (serbest ad yasak).
 
 
 ### H825 — Veri yönlendirme kataloğunda taşınmış dosya yolu
 - **Kural:** Dosya taşıma/silme değişikliklerinde yönlendirme ve taşıma katalogları aynı değişiklikte güncellenir; ardından ilgili kayıt kapıları çalıştırılır.
-
 
 ### H898 — Kurul 3 çıkmış seçkisinde eski etiket, yeniden kurulan sorular ve gizli kopyalar
 - **Kural:** Uzun şıkları her düzenin gerçek baskı alanında ölç. Kaynak değişince seçkiyi yenile.

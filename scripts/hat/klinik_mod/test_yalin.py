@@ -30,6 +30,8 @@ class Yalin(unittest.TestCase):
 
     def test_hazirlik(self):
         d = self.d
+        (d/"orijinal.pdf").write_bytes(b"test")
+        Y.yaz(d/"plan.json", {"kaynak_sha":Y.damga("test")})
         (d/"gorsel").mkdir()
         (d/"ogrenci_not").mkdir()
         for s in (1,2):
@@ -41,6 +43,8 @@ class Yalin(unittest.TestCase):
                 patch.object(K,"_gorsel_sayfalar",return_value={1,2}),patch.object(K,"_ilgili_cikmis",return_value=[]):
             K.hazirla("k9-99")
         g = (d/"parca_01.girdi.md").read_text()
+        self.assertEqual(Y.oku(d/"plan.json")["sablon"],"stitch-1")
+        self.assertIn("Radyoloji 18",g)
         self.assertEqual(g.count(".png"),3)
         self.assertIn("Olmaz!",g)
         self.assertNotIn("Sesim",g)

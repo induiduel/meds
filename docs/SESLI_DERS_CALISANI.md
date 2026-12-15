@@ -1,5 +1,17 @@
 # Sesli ders çalışanı (ChatGPT) — klinik mod, tek sayfa
 
+- **Modern PDF görsel öğretimi** · K1’de görünmesi gereken yapıyı, değişimi ve sonucu seç. K5b’de gerçek Türkçe etiketleri yapıya bağla, yönü ve karşılaştırmayı göster. Ayrıntı için gerektiğinde yakın plan kullan. Etiket sınırı yok. Adsız nokta, şerit ve oklar tek başına kabul edilmez. K5c’de paragrafı kapatıp baskıdan anlamı oku ve kaynağı doğrula. Belirsiz görseli yeniden çiz. ALT_PDF_YAZAR.md bölümünde ölçütler var.
+
+
+## Yeni dersler · 15 Aralık 2026
+
+K0’da `ders_baglami.md` içine öğretici klinik görüntülerin gerçek kaynak sayfalarını ayrı satırda `Görüntüleme: 4, 7` biçiminde yaz. Görüntü yoksa `Görüntüleme: yok` yaz. Küçük kesitleri de kontrol et. K3 kapısı listedeki her sayfanın görüntüleme paragrafını arar.
+
+1. Yeni derslerde Stitch 16:9 kullan. Eski planı yeni üretimde sürdürme, K0’ı yenile. K5c raporunda 01/01b kapak ve 00 İçindekiler ile her 13 şeridini ve 20/21 bağımsız ara başlığını sayfa numarasıyla doğrula. Ana konu değişimini normal içerik kartıyla geçme. K0'da `ders_baglami.md` içine görsel öğretim kararlarını ekle. K1’de KLINIK_YAZAR.md içindeki sayfa kodlarını, K5b’de girdiye eklenen `scripts/hat/klinik_mod/stitch/kilavuz.md` tariflerini uygula. Kaynak ZIP’i her derste yeniden açma. K5c’de yer imlerini, sesli geçişleri, görüntülerin kaynağını ve küçük metinleri gerçek baskıda denetle.
+2. K1 ve K5’te ders adını, planı ve bölüm geçişlerini başlıklara bakmadan izle. Öğretici klinik görüntülerin her birini kaynak sayfası, `goruntuleme` paragrafı ve görünür bulguyla karşılaştır. Eksikte kaynağa dön.
+3. K5b ve K5c’de kapak, İçindekiler, ara başlıklar ve gerçek kesitlerin sesle eşleşmesini doğrula. Kimliksiz kaynak kesitlerini `kaynak/` altında tut. Onaylı çizim ve karakter adaylarını önce incele. İki karakterin stilini her kullanımda sabit paftayla karşılaştır. Grafik değerlerini ve toplu sayfalarda her sorunun eksiksiz metnini, ayrı çözüm ve ses sırasını denetle.
+
+
 ## Anlamadım paneli (H867)
 
 Her anlatım cümlesi için `astraCumle.ts` içinde sürüm, paragraf ve tam ifadeye bağlı bir soru, sade anlam ve gerekçe yaz. Zamirlerin karşılığını açıkla. Aynı paragrafta iki ayrı yargının kendi açıklamasını aldığını doğrula. Konu özeti ve terim eşleşmelerini ayrı tut. Eksik cümle sayısını bildir (H868).
@@ -12,9 +24,18 @@ K5’te mekanizmaları tam sürüm anahtarıyla `klinikDuraklar.ts` içinde teki
 
 Eski kaydın kimliği değişmişse yalnız onaylı grubun yayındaki üyesini doğrula (H877). Birleştirilen aynı soruyu tekrar gösterme. V2 planı olmayan eski dersin sesli sorularını tam anahtardan al (H878). Derste sayaçla çözüme geçme. Öğrenci seçimini yapana veya açıkça geçene kadar ders sesi durur. Dersi güncellerken önce klinik yayını tamamla, sonra genel dağıtımı yap ve varsayılan sesi canlı API’de doğrula (H879).
 
+## 15 Aralık 2026 · Ders genelinde bağlam ve klinik sınırlar
+
+K0’da ana çalışan tam PDF’yi, varsa tüm ses dökümünü ve öğrenci notunun işaretlerini birlikte değerlendirir. Parça dağıtımından önce klinik çalışma dizininde `ders_baglami.md` hazırlar ve ardından `hazirla` çalıştırır. Kısa notta genel vurgular, dışlananlar, yerel istisnalar, sayfa ve zaman kanıtları, işaret türleri, ilaçların tercih koşulları ve doğrulanmış vakalı soru kimlikleri yer alır. Eksik kaynağı açıkça belirt. Dökümde olumsuzluk kuşkuluysa sesi kontrol et. K1 öncesi varsa dokum_kalan.md ile karşılaştır. Değişiklikte tüm parça girdilerini yenile. K5’te denetçi notu tüm parçalarla ve çıkmış kökleriyle karşılaştırır.
+
+- Profesyonel ve sade anlat. Ayrıntıyı öğrencinin eksik kalan basamağını açıklamak için ekle. Uzunluk katsayısı yok. Mekanizmada hedef → değişim → sonuç, süreçte başlangıç → gelişme → bulgu sırasını kullan. Kaynağın kurmadığı nedenleri türetme. Karşılaştırma yalnız gerçek bir ayrımı çözerse yer alır. Zoraki soru, tersinden çıkarım, tekrar ve kalıp geçiş ekleme.
+- Her sayfayı değerlendir, temel kazanımları koru. Hocanın genel önem ve eleme ifadelerini girişten son tekrara kadar uygula. Yerel istisnayı kendi konusu ile sınırla. “Gramları, sayıları bilmeyin” denmişse dozları, oranları ve sayısal listeleri anlatma. Yalnız açık istisna, vazgeçilmez güvenlik koşulu veya doğrulanmış sorunun gerektirdiği en kısa bilgiyi gerekçesiyle ayır. Çelişkiyi tahminle çözme.
+- Öğrenci notunda altı çizili, yıldızlı veya vurgulu yer ses kaydında okunmasa da önceliklidir. Üstü çizilen ya da okunmayan ve başka önem kanıtı olmayan ayrıntıyı açma. Sesin susması dışlama kanıtı sayılmaz. Belirsiz işareti asıl görüntüden doğrula. Kritik kazanımı sessizce atlama.
+- Vaka yalnız doğrulanmış, ilgili ve gerçekten hasta öyküsü içeren çıkmışta işlenir. Sorudaki belirleyici bulgu, koşul ve gerekçeyi öğret. Hasta, değer, senaryo veya tedavi seçimi uydurma. Böyle soru yoksa vakasız anlat. Klinik önemi mekanizma, bulgu, risk ve karar koşullarıyla açıkla. Endikasyondan ilk tercih çıkarma. Tüm dersin alternatif, toksisite, hasta grubu ve istisna bilgilerini birlikte kontrol et. Eski sınav yanıtını güncel tedavi önerisine dönüştürme.
+
 ## 14 Aralık 2026 · Öncelik
 
-K0 öncesi oturumun modelini doğrula. Yazar, tasarımcı ve bağımsız denetçi aynı seçili modeli kullanır. Başka modele iş verme. K1’de KLINIK_YAZAR.md girişindeki 1,25–1,75 kat ayrıntıyı ve sayfa kapsamını, K5b’de ALT_PDF_YAZAR.md girişindeki elle tasarımı uygula. K5c’de her sayfada öğretici çizim ve ders başına 2–10 karakterli sahne doğrulanır. H864 taşmasında ölçülen genişliği kontrol et. Düzeltme öncesinde aynı baskıyı tekrarlama.
+K0 öncesi oturumun modelini doğrula. Yazar, tasarımcı ve bağımsız denetçi aynı seçili modeli kullanır. Başka modele iş verme. K1’de KLINIK_YAZAR.md girişindeki açıklayıcılığı ve sayfa kapsamını, K5b’de ALT_PDF_YAZAR.md girişindeki elle tasarımı uygula. K5c’de her sayfada öğretici çizim ve ders başına 2–10 karakterli sahne doğrulanır. H864 taşmasında ölçülen genişliği kontrol et. Düzeltme öncesinde aynı baskıyı tekrarlama.
 
 
 Klinik işçi yalnız ChatGPT ajanlarıyla çalışır. Codex içindeki işçi dersi doğrudan `<tam anahtar>-klinik` sürümü olarak üretir.
@@ -39,10 +60,10 @@ Değişmeyen üç şey: kaynak dışı tıbbi bilgi yok (AGENTS 4) · iş kullan
 
 Kullanıcı kararı (14.12.2026) gereği istenen dersin üretimi tamamlanıp kontroller geçince K7 için yeniden onay bekleme. Sürümün açılması için gereken kodu ayrı commit edip push et, yalnız `dagit.sh --sessiz` ile dağıt. Yalnız taslak veya tek adım istendiyse o kapsamda kal.
 
-Yeni ASTRA v2 paleti `--palet mor`. Ses yazarının isteğe bağlı gösterim ipuçları K5b girdisine otomatik aktarılır. Ayrı plan veya ZIP okutma. Renk seçilirse K5b baskısına `--palet mor-beyaz-pembe` veya yerel palet JSON yolunu ekle. Varsayılan `astra`. Yalnız renk kopyası için `adim.py palet $K --palet mor-beyaz-pembe` çalıştır. Ajan, ses, yayın ve yeni ders üretimi gerekmez.
+Yeni ASTRA v2 paleti `--palet mor`. Ses yazarının isteğe bağlı gösterim ipuçları K5b girdisine otomatik aktarılır. Şablonu ana yazar inceler. Parçaya yalnız ilgili tarifleri aktar. Renk seçilirse K5b baskısına `--palet mor-beyaz-pembe` veya yerel palet JSON yolunu ekle. Varsayılan `astra`. Yalnız renk kopyası için `adim.py palet $K --palet mor-beyaz-pembe` çalıştır. Ajan, ses, yayın ve yeni ders üretimi gerekmez.
 
 ## 2. Kalite
-K0 uyarısı varsa K1 öncesi `dokum_kalan.md` içindeki ilgili kesitleri sayfayla doğrula. K5 ve K5c brifleri geçiş, spot ve güvenliği kapsar. K5b’de onaylı sırayı ASTRA bileşenlerine aktar. `hazirla` yerel baskı stilini ve fontları `alt_pdf/astra-stil/` içine koyar. Tasarım arşivi ve örneklerdeki tıbbi metin üretim girdisi değildir.
+K0 uyarısı varsa K1 öncesi `dokum_kalan.md` içindeki ilgili kesitleri sayfayla doğrula. K5 ve K5c brifleri geçiş, spot ve güvenliği kapsar. K5b’de onaylı sırayı etkin şablonun bileşenlerine aktar. `hazirla` yerel baskı stilini ve fontları `alt_pdf/astra-stil/` içine koyar. Tasarım arşivi ve örneklerdeki tıbbi metin üretim girdisi değildir.
 Yazım kurallarının kısa kopyası `docs/KLINIK_YAZAR.md`'dedir; onu alt ajan okur, ana oturum okumaz. Kapının `[akis] UYARI` satırı HATA
 değildir: rapora yazılır, onun için ek yazım turu açılmaz.
 Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler, onaydan sonra toplu üretim.
@@ -80,9 +101,9 @@ K5'te doğrulanmış çıkmış kimliklerini çözümün ilk paragrafına yerle�
 Konu ve son tekrar kesintisiz tamamlanır. Ardından **Ders bitti** uyarısı gösterilir. Öğrenci **Dersi bitir** veya **Sorulara geç** seçer. Yalnız doğrulanmış çıkmışlar kullanılır. Soru bölümü dışında öğrenciye çözüm okunmaz. Soru yoksa bölüm ekleme.
 
 - Her çözümü ayrı bir paragrafta tut. Konu bilgisini ve sonraki konuya geçişi bu paragrafa koyma. Soru kimliğini çözümün ilk cümlesine bağla. Yeni derslerde çözümleri son tekrardan sonra sırala. Eski kayıtlarda oynatıcı ilgili ses aralıklarını sona alır.
-- Modern PDF’de her tam soru ve onu izleyen çözüm sayfası birlikte ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
+- Modern PDF’de tekli veya toplu tam soru sayfası ve her sorunun ayrı çözümü sırayla ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
 - K6 sırasında soru kökü ve bütün seçenekler ayrı EMA kaydına okunur. Yanıt bu kayda girmez. Öğrenci seçim yapana veya geçene kadar çözüm başlamaz. Aynı paragraftaki eski sorularda sonraki sorunun ilk cümlesi önceki çözümün bitişidir.
-- Denetimde soru ve çözüm çiftlerinin sayısını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.
+- Denetimde tekli veya toplu sayfalardaki soru ve ayrı çözüm sayılarını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.
 
 ## K3 · Sorulardan önce spot bilgiler (H889)
 
@@ -90,4 +111,4 @@ Mevcut ve yeni Kurul 3 modern PDF’lerinde anlatım ve son tekrar bittiğinde *
 
 - K5b’de ana yazar bütün parçaları birlikte değerlendirerek aynı dizinde ayrı `spot.html` yazar. Soru veya çözüm metnini çoğaltma. Kaynağın izin verdiği ölçüde tanıyı ayıran bulgu, mekanizma, kritik karar, koşul ve istisnaları birbirine bağla. Hocanın önemli saydığı bilgileri ve doğrulanmış sınav ayrımlarını öncele. Önemsiz denilen sayıları, yeni vaka veya kaynak dışı bilgi ekleme.
 - Konuları ayrı tablet sayfalarında grupla. Her sayfa `<section class="sayfa atlas spot-ozet">` ile başlar. Başlığa “Spot bilgiler” ve konuyu yaz. Her `article` üzerinde `data-spot="12 13"` gibi, bilgiyi dayandırdığın gerçek paragraf numaralarını boşlukla ayır. Tek kaynak da olabilir. Tekrarı ikinci bir ses cümlesine bağlama, `data-iz` ve tekrar eden sınav alt çizgisi ekleme.
-- Kırmızı kritik karar, sarı dikkat ve turkuaz hoca vurgusu anlamlarını korur. Her sayfaya konuyu öğreten ayrı mini görsel koy. Şemada etkeni ve sonucunu açıkça eşleştir. K5c denetçisi `karsilastir.md` içindeki spot kaynaklarını basılı kartlarla karşılaştırır. Sayfa taşması, eksik vurgu, yanlış ilişki veya koşul kaybında düzeltme gerekir.
+- Kırmızı kritik karar, sarı dikkat ve turkuaz hoca vurgusu anlamlarını korur. Her sayfaya konuyu öğreten ayrı açıklamalı görsel koy. Şemada etkeni ve sonucunu açıkça eşleştir. K5c denetçisi `karsilastir.md` içindeki spot kaynaklarını basılı kartlarla karşılaştırır. Sayfa taşması, eksik vurgu, yanlış ilişki veya koşul kaybında düzeltme gerekir.

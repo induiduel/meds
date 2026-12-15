@@ -227,8 +227,8 @@ Kapı: konusma_v2.py --turet DIZIN · --dogrula DIZIN · metin_denetle.py konusm
 
 ## örnek sorular · src/data/ornek_sorular/k2/<key>.json
 {id:<key>, sira, kurul:2, ders, konu, ogretim_uyesi, tarih,
- kazanimlar:[{no, metin, sorular:[{kazanim, zorluk:"kolay|orta|zor", soru,
-   secenekler:["A şık",...5 şık], dogru:"A", aciklama,
+ kazanimlar:[{no, metin, sorular:[{kazanim, s:<sayfa no, ZORUNLU — çözücü sayfası buradan türer, H815>, zorluk:"kolay|orta|zor", soru,
+   secenekler:{A:"şık metni",B:…,E:…} (SÖZLÜK; liste DEĞİL — çözücü türetmesi sözlük bekler, H815), dogru:"A", aciklama,
    sik_aciklamalari:{A:<ne/ne işe yarar/neden, 2-3 cümle>, ...E}}]}]}
 Sesli çözücü bu dosyadan TÜRETİLİR (H810/H814): `aciklama` 10–44 kelime; her şık açıklaması ≥18 kelime, cümle ≤25 kelime, birbirinin tekrarı değil;
 açıklamalarda "şık/şıkkı/çeldirici/talimat/slayt/PDF/hoca" gibi yazım dili YOK (öğrenciye konuşur gibi: "bu ilaç…", "bu seçenek…").
