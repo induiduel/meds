@@ -213,6 +213,9 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
   // "%15 ile 20" → "%15-20"
   const c = gecis(b.metin, /(%\d+(?:,\d+)?) ile (\d+(?:,\d+)?)(?![\d,])/gu, (_m: string, x: string, y: string) => `${x}-${y}`);
   const d = zincir(c.yeni, [
+    // Paragrafta ses için virgülle okunan kısa adı ekranda bir kez göster.
+    [/\((NAAT)\), \1,/gu, () => '(NAAT)'],
+    [/\bSGLT bir(?=[’']dir\b)/gu, () => 'SGLT1'],
     // kod/kanal/gen adları + numara bitişik: "Nav bir" → "Nav1", "DRD 4" → "DRD4", "park 8" → "PARK8", "Te bir ağırlıklı" → "T1 ağırlıklı"
     [/(?<![\p{L}\d])(Nav|Kv|Cav|Kir|TRPV|TRPA|TRPM|SCN|DRD|HTR|PARK|park|ApoE|APOE) ?(bir|iki|üç|dört|beş|\d{1,2})(?![\p{L}\d])/gu,
       (_m: string, h: string, n: string) => `${h === 'park' ? 'PARK' : h}${YS[n] ?? n}`],

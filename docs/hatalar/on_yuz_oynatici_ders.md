@@ -337,3 +337,9 @@
 - **Kök neden** — Test eski çizginin tek kanalına bakıyordu. Rozet çözüm başlığı ile ipucu arasındaydı. Sesle yazılan sayı ekranda rakama dönüştü. Açık SVG ekseni varsayılan dolguyla kapandı. Bir öncül birden çok seçenekle uyumluydu.
 - **Çözüm** — Morun RGB değerleri sınandı. Rozet ölçülen söze alındı, durak ekran metnine bağlandı. Eksen dolgusu kapatıldı. Elemeden kalanlar ve eski anahtarın kapsamı açıklandı.
 - **Kural** — Baskıda başlık, ölçek ve vurguyu kontrol et. Her elemede kalan şıkları say. Durakları ekran yazımıyla doğrula.
+
+## H875 — Kısaltma içeren Gastroenteritler notları
+- **Belirti** — 11 cümlenin açıklaması yerel veri testinde var, oynatıcıda yoktu.
+- **Kök neden** — Ses paragraflarında kısaltmalar virgülle, notlarda parantezle yazılmıştı. Ekran dönüştürücü NAAT ifadesini iki kez gösterdi, SGLT1 sayısını ayrı yazdı.
+- **Çözüm** — Kısaltmalar konum eşlemesi korunarak düzeltildi. Notların ilk alanı gerçek oynatıcıdaki cümlelerle eşlendi.
+- **Kural** — Eşleşme koşulunu gevşetme. Oynatıcıda dizin ve seçili cümle notunu her cümle için birlikte sına.

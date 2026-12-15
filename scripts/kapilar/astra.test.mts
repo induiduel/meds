@@ -149,3 +149,9 @@ test('Tek ortak kelime veya eşit puan belirli bir adımı öne çıkarmaz',()=>
  assert.equal(ilgiliAdim(s,['LDL reseptörleri','Karaciğerde LDL']),undefined);
  assert.equal(ilgiliAdim(s,['LDL reseptörleri','LDL']), 'LDL reseptörleri');
 });
+
+import { ekranYazimi } from '../../src/services/ekranYazim';
+test('Ses metninde geçen taşıyıcı ve test adları ekranda tek kez, doğru biçimde görünür',()=>{
+  assert.equal(ekranYazimi('Bu taşıyıcının kısa adı SGLT bir’dir.'),'Bu taşıyıcının kısa adı SGLT1’dir.');
+  assert.equal(ekranYazimi('nükleik asit amplifikasyon testi, NAAT, kullanılır.'),'nükleik asit amplifikasyon testi (NAAT) kullanılır.');
+});
