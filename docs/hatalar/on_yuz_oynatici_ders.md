@@ -349,3 +349,9 @@
 - **Kök neden** — Elle yazılan önceki paragraf bağlantıları dersin tüm çıkmışlarını kapsamıyordu. Tek soru alanı birden çok kimlik taşıyan paragrafı temsil edemiyordu.
 - **Çözüm** — v2 paragrafındaki tüm soru kimlikleri bir kez, sırayla gösterilir. Kaynakta bağlantı yoksa eski elle doğrulanmış eşleme korunur. Ses bekler, tercih edilince çözümün başına döner.
 - **Kural** — Çözüm paragrafında tüm kimlikleri doğrula. Oynatıcıda ardışık soru, yanıtta bekleme, atlama tercihi ve sesin dönüş konumunu tarayıcıda sına.
+
+## H877 — Birleştirilmiş soruların eski ses kayıtları
+- **Belirti** — GİS motilite dersinde üç soru isteği 404 dönüyordu.
+- **Kök neden** — Ses işareti kopya kimliğini koruyor, tek soru servisi yalnız görünür ana kimliği arıyordu.
+- **Çözüm** — Doğrudan kayıt yoksa onaylı birleştirme grubunun yayındaki üyesini bul. İstek kimliğini koru, kaynak kimliğini ayrıca döndür.
+- **Kural** — Gizli içeriği sunma. Klinik etkileşim kontrolünde eski kimlikleri, seçenekleri ve doğru yanıtı doğrula. Gerçek sesle bekleme ve geçme davranışlarını sına.

@@ -249,6 +249,8 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
       // kaynakta bitişik biçim yoksa da ≥2 harf adı + sayı kısaltmadır ("ce de 138" → "CD138")
       return on + (bitistir(h, n) ?? `${h}${n}`);
     }],
+    [/\(NO\), NO,/gu, () => "(NO)"],
+    [/GLP-bir(?![\p{L}\d])/gu, () => "GLP-1"],
   ]);
   return { metin: d.metin, konum: (k, bitis) => d.konum(c.f(b.konum(a.konum(k, bitis), bitis), bitis), bitis) };
 }

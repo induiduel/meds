@@ -1,75 +1,59 @@
 {
- "mdSha1": "91fba480d7980a203d47540f9757823b279faa7c",
+ "mdSha1": "a5cb129c886125561493925458c176212592c684",
  "p": [
   [
    {
-    "ses": "Bu derste sindirim kanalının hareketini, yani motiliteyi ve bozulduğunda ne olduğunu öğreneceksin.",
+    "ses": "Sindirim kanalında kaslar, besini ileri taşır.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu hareketlere motilite diyoruz.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hareket aksadığında ilk sorumuz şu.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sorun hangi bölgede?",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sonra o bölgede neyin aksadığına ve bunu hangi testle göstereceğimize bakacağız.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Önce sinir ağı ve kas ritmiyle başlayalım.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Motilite, yiyeceğin ağızdan çıkışa kadar doğru hızda ve doğru yönde ilerlemesidir.",
+    "ses": "Yutarken lokma ağızdan mideye nasıl gider?",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders iki bölümden oluşur.",
+    "ses": "Geçişi bir darlık mı, yoksa kasların çalışma biçimi mi bozuyor?",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci bölümde önce enterik sinir sistemi, yani sindirim sinirleri var.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra Cajal hücreleri ve migratuvar motor kompleks, yani aç karnına özgü kasılma döngüsü gelir.",
-    "sayfa": 2,
-    "satir": [
-     "• Enterik sinir sistemi, Cajal hücreleri, migratuvar motor kompleks"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ardından yutmayı öğreneceksin.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra yutma güçlüğünü, yani disfajiyi, yüksek çözünürlüklü manometri testini ve akalazyayı işleyeceğiz.",
-    "sayfa": 2,
-    "satir": [
-     "• Yutma fizyolojisi ve disfaji"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazya dışındaki yemek borusu hareket bozuklukları da bu bölümdedir.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci bölümde mide ve bağırsak var: gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık, defekasyon bozukluğu ve Ogilvie sendromu.",
-    "sayfa": 2,
-    "satir": [
-     "• Gastroparezi ve kronik intestinal psödo-obstrüksiyon"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "En sonda irritabl bağırsak sendromunu Roma beş ölçütleriyle göreceksin.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte bu hastalar yutamama, kusma, şişkinlik ya da kabızlıkla gelir; seni asıl ilgilendiren hastayı dinleyip doğru testi seçmektir.",
+    "ses": "Basınç ölçümlerini Chicago sınıflamasının dördüncü sürümüne göre yorumlayıp akalazyayı diğer hareket bozukluklarından ayıracağız.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -77,101 +61,69 @@
   ],
   [
    {
-    "ses": "Dersin ilk hastasıyla başlayalım.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Otuz dört yaşında bir kadın var.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki yıldır katı yiyecekleri yutmakta zorlanıyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Son altı aydır sıvıları da yutamıyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yediği yiyecek midesine inmeden, sindirilmemiş halde ağzına geri geliyor; buna regürjitasyon denir.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Geceleri öksürüyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Son bir yılda yedi kilogram vermiş.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üç ay boyunca mide asidini baskılayan proton pompa inhibitörü, kısaca PPİ, kullanmış ama yanıt alamamış.",
-    "sayfa": 3,
+    "ses": "İkinci bölümde mide boşalmasının geciktiği gastropareziyi ve kronik intestinal psödoobstrüksiyonu inceleyeceğiz.",
+    "sayfa": 2,
     "satir": [
-     "• Üç ay proton pompa inhibitörü (PPİ) kullanmış, yanıt yok."
+     "İkinci bölüm: Mide ve bağırsak"
     ],
     "sekil": null
    },
    {
-    "ses": "Fizik muayenesi olağan.",
-    "sayfa": 3,
+    "ses": "Sonra kronik kabızlık, dışkılama bozukluğu ve Ogilvie sendromuna geçeceğiz.",
+    "sayfa": 2,
     "satir": [
-     "• Fizik muayene olağan."
+     "• Kronik kabızlık, defekasyon bozukluğu, Ogilvie sendromu"
     ],
     "sekil": null
    },
    {
-    "ses": "Sorulan şu: sorun mekanik bir tıkanıklık mı, yoksa hareket bozukluğu mu, ve ilk tetkik ne olmalı?",
+    "ses": "İrritabl bağırsak sendromunu Roma beş ölçütleriyle değerlendireceğiz.",
+    "sayfa": 2,
+    "satir": [
+     "• İrritabl bağırsak sendromu (Roma V)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Geçmiş sınavlarda akalazyanın tipik belirtileri ve kabızlıkta ileri tetkik seçimi sorgulandı.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yutma güçlüğüne disfaji diyoruz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevabı bulmak için önce sindirim sisteminin sinirlerini ve yutma fizyolojisini hatırlayacağız.",
+    "ses": "Öykü alırken önce hangi gıdaları yutmanın zorlaştığını öğreniriz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hocanın da dersin başında vurguladığı gibi, bu hastada hikâyeyi dinleyip mekanik ile motor nedeni ayırmak gerekir.",
+    "ses": "Yakınmanın katı gıdalarla mı başladığını, zamanla sıvıları da kapsayıp kapsamadığını sorarız.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sıvıya yutma güçlüğünün katıdan sonra gelmesi ve PPİ'ye yanıt vermemesi, hikâyedeki önemli ipuçlarıdır.",
+    "ses": "Sindirilmemiş gıdanın ağza geri gelmesine regürjitasyon denir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akalazyada hastalar tam böyle anlatır: katı ve sıvı yutma güçlüğü, regürjitasyon ve kilo kaybı gelir.",
+    "ses": "Gece öksürüğünü ve kilo kaybını da sorgularız.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ses kısıklığı ise akalazyanın tipik yakınmalarından değildir.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Bu bilgiler lokmanın geçişini bir darlığın mı, hareket bozukluğunun mu zorlaştırdığını araştırmamıza yardım eder.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -179,13 +131,13 @@
   ],
   [
    {
-    "ses": "Sindirim kanalının duvarı katmanlıdır; kendi sinir ağı da vardır.",
+    "ses": "Lokmanın ilerlemesi için sindirim kanalı boyunca kasılma ve gevşemenin uyumlu olması gerekir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ağa enterik sinir sistemi denir.",
+    "ses": "Bu uyumu sağlayan enterik sinir sisteminde iki sinir ağı ayırt ederiz.",
     "sayfa": 4,
     "satir": [
      "Enterik sinir sistemi"
@@ -193,13 +145,7 @@
     "sekil": null
    },
    {
-    "ses": "Şekle dışarıdan içeriye bakarsan şu sırayı görürsün: boyuna kas, Cajal hücreleri ve Auerbach pleksusu, dairesel kas, Meissner pleksusu, mukoza.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Auerbach pleksusunun öbür adı miyenterik pleksustur ve hareketi yönetir.",
+    "ses": "Miyenterik pleksus, diğer adıyla Auerbach pleksusu, motiliteyi düzenler.",
     "sayfa": 4,
     "satir": [
      "• Miyenterik (Auerbach) pleksus: motilite."
@@ -207,7 +153,7 @@
     "sekil": null
    },
    {
-    "ses": "Meissner pleksusunun öbür adı submukozal pleksustur ve salgıyı ile mukozanın işleyişini yönetir.",
+    "ses": "Submukozal pleksus ise Meissner pleksusu olarak bilinir.",
     "sayfa": 4,
     "satir": [
      "• Submukozal (Meissner) pleksus: sekresyon"
@@ -215,19 +161,29 @@
     "sekil": null
    },
    {
-    "ses": "Pleksus, sinir hücrelerinin ağ gibi örgülendiği bölge demektir.",
+    "ses": "Salgıyı ve mukozanın işlevlerini düzenler.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sinirler iki yönde mesaj taşır.",
+    "ses": "Parasempatik ve sempatik sinir sistemi de bu ağların etkinliğini etkiler.",
+    "sayfa": 4,
+    "satir": [
+     "• Parasempatik ve sempatik modülasyon."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kas hareketlerini düzenleyen sinirler farklı yönlerde etkili haberciler kullanır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Uyarıcı mesajcılar kası kasar: asetilkolin ve substans P.",
+    "ses": "Asetilkolin ve substans P uyarıcı etki gösterir.",
     "sayfa": 4,
     "satir": [
      "• Uyarıcı mediyatörler: asetilkolin, substans P."
@@ -235,7 +191,7 @@
     "sekil": null
    },
    {
-    "ses": "Baskılayıcı mesajcılar kası gevşetir: nitrik oksit, kısaca NO, ve vazoaktif intestinal peptid, kısaca VIP.",
+    "ses": "Nitrik oksit, NO, ve vazoaktif intestinal peptid, VIP, ise gevşemeye aracılık eden inhibitör habercilerdir.",
     "sayfa": 4,
     "satir": [
      "vazoaktif intestinal peptid (VIP)."
@@ -243,13 +199,21 @@
     "sekil": null
    },
    {
-    "ses": "Hangisinin uyardığını, hangisinin baskıladığını ezbere bilmelisin.",
+    "ses": "Yutma sırasında alt özofagus sfinkterinin açılmasında bu gevşetici etkiyi göreceğiz.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sindirim kanalında kas hareketlerinin ritmiyle ilişkili yavaş elektrik dalgaları bulunur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cajal interstisyel hücreleri kasların arasında dizilidir ve yavaş dalga denen ritmi üretip iletir.",
+    "ses": "Cajal interstisyel hücreleri bu dalgaları üretir ve iletir.",
     "sayfa": 4,
     "satir": [
      "• Cajal interstisyel hücreleri: yavaş dalga"
@@ -257,21 +221,7 @@
     "sekil": null
    },
    {
-    "ses": "Midede bu ritim dakikada yaklaşık üç dalgadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Parasempatik ve sempatik sinirler de bu sistemi dışarıdan ayarlar.",
-    "sayfa": 4,
-    "satir": [
-     "• Parasempatik ve sempatik modülasyon."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda, bağırsakta su ve elektrolit salgısını uyaran ve sfinkterler dahil düz kasları gevşeten hormon yoklandı.",
+    "ses": "Midede dakikada yaklaşık üç yavaş dalga oluşur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -279,17 +229,7 @@
   ],
   [
    {
-    "ses": "Bu hormon vazoaktif intestinal polipeptiddir, yani VIP; bu yüzden onu gevşetici mesajcı olarak hatırla.",
-    "sayfa": 4,
-    "satir": [
-     "vazoaktif intestinal peptid (VIP)."
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Aç karnına mide ve ince bağırsak boş durmaz; yaklaşık doksan ile yüz yirmi dakikalık döngüler yapar.",
+    "ses": "Açlıkta mide ve ince bağırsakta birbirini izleyen üç hareket evresi görülür.",
     "sayfa": 5,
     "satir": [
      "• Açlıkta mide ve ince bağırsakta yaklaşık 90–"
@@ -297,7 +237,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu döngüye migratuvar motor kompleks, kısaca MMC denir.",
+    "ses": "Bu döngüye migratuvar motor kompleks, MMC, denir.",
     "sayfa": 5,
     "satir": [
      "Migratuvar motor kompleks (MMC)"
@@ -305,47 +245,49 @@
     "sekil": null
    },
    {
-    "ses": "Bir döngünün üç evresi vardır.",
+    "ses": "Her döngü yaklaşık doksan ila yüz yirmi dakika sürer.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Faz bir motor sessizliktir; kas kasılmaz.",
+    "ses": "İlk evrede motor sessizlik vardır.",
+    "sayfa": 5,
+    "satir": [
+     "• Faz I: motor sessizlik; Faz II: düzensiz"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci evrede düzensiz kasılmalar başlar.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Faz iki düzensiz kasılmalardır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Faz üç düzenli ve güçlü kasılmalardır; şekilde bu evre en yüksek çubuklarla görünür.",
+    "ses": "Üçüncü evrede ise kasılmalar düzenli ve güçlü hâle gelir.",
     "sayfa": 5,
     "satir": [
      "kasılmalar; Faz III: düzenli güçlü kasılmalar."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Faz üçten sonra yeni döngü başlar.",
+    "ses": "Motilin özellikle midedeki üçüncü evrenin güçlü kasılmalarıyla ilişkilidir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Motilin adlı hormon özellikle midedeki faz üç ile ilişkilidir; şekilde faz üçte motilin yükselir.",
+    "ses": "Eritromisin motilin reseptörünün agonistidir, yani bu reseptörü uyarır.",
     "sayfa": 5,
-    "satir": [
-     "• Motilin özellikle gastrik faz III aktivitesiyle"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Eritromisin motilin reseptörünü uyaran bir ilaçtır, yani motilin agonistidir; bu yüzden prokinetik etki gösterir.",
+    "ses": "Böylece sindirim kanalının hareketini artıran prokinetik bir etki gösterir.",
     "sayfa": 5,
     "satir": [
      "prokinetik etki gösterir."
@@ -353,63 +295,23 @@
     "sekil": null
    },
    {
-    "ses": "Prokinetik, kasılmayı artırıp ilerlemeyi hızlandıran ilaç demektir.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda sindirim arası bağırsak hareketini düzenleyen, bağırsağı yemeğe hazırlayan hormon yoklandı; bu hormon motilindir.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Eritromisinin motilin reseptörünü açıp mide boşalmasını hızlandırdığı için diyabetik gastroparezide fayda sağlaması da doğrudur.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Eritromisin estolatın en önemli yan etkisi de kolestatik hepatittir.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MMC bozulursa ince bağırsakta bakteriler aşırı çoğalmaya yatkın hale gelir.",
+    "ses": "Migratuvar motor kompleksin bozulması ince bağırsakta bakterilerin aşırı çoğalmasına yatkınlık yaratabilir.",
     "sayfa": 5,
     "satir": [
-     "• MMC bozukluğu ince bağırsakta bakteriyel"
+     "aşırı çoğalmaya yatkınlık yaratabilir."
     ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Bu yüzden MMC bozukluğu olan hastada ince bağırsakta bakteri çoğalması aranır.",
-    "sayfa": 5,
-    "satir": [
-     "• MMC bozukluğu ince bağırsakta bakteriyel"
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Yutma iki aşamada olur.",
+    "ses": "Açlıktaki hareketlerden şimdi bir lokmayı yutarken gerçekleşen hareketlere geçelim.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk aşama orofaringeal fazdır.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu faz istemli başlar; sen lokmayı bilerek yutarsın.",
+    "ses": "Yutmanın ağız ve yutağı kapsayan orofaringeal evresi istemli başlar.",
     "sayfa": 6,
     "satir": [
      "• Orofaringeal faz: istemli başlar, refleks olarak"
@@ -417,13 +319,13 @@
     "sekil": null
    },
    {
-    "ses": "Sonrası refleks olarak düzenlenir.",
+    "ses": "Sonraki hareketleri refleksler düzenler.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sırada üst özofagus sfinkteri, kısaca ÜÖS, gevşer.",
+    "ses": "Üst özofagus sfinkteri, ÜÖS, gevşer ve lokma yemek borusuna geçer.",
     "sayfa": 6,
     "satir": [
      "koordine edilir; üst özofagus sfinkteri (ÜÖS) gevşer."
@@ -431,27 +333,61 @@
     "sekil": null
    },
    {
-    "ses": "ÜÖS, farenksin hemen altındaki halkadır.",
+    "ses": "Yemek borusunun üst üçte birinde çizgili kas, alt üçte ikisinde düz kas bulunur.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagusta lokmanın arkasından ilerleyen kasılma dalgasına peristaltizm denir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkinci aşamada özofageal peristaltizm devreye girer.",
+    "ses": "Peristaltik dalga lokmayı mideye doğru taşır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Peristaltizm, kasın dalga gibi daralarak lokmayı aşağıya, yani distale taşımasıdır.",
+    "ses": "Böylece lokmanın ilerlemesi yalnızca yer çekimine bağlı kalmaz.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Lokma mideye ulaşırken alt özofagus sfinkterinin, AÖS, de gevşemesi gerekir.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçişin ardından sfinkter yeniden kapanır.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Alt özofagus sfinkteri ve diyaframın kruraları birlikte özofagogastrik bileşkeyi, EGJ, oluşturur.",
     "sayfa": 6,
     "satir": [
-     "• Özofageal peristaltizm lokmayı distale taşır."
+     "• Özofagogastrik bileşke (EGJ): AÖS ve diyafram"
     ],
     "sekil": null
    },
    {
-    "ses": "Alt özofagus sfinkteri, kısaca AÖS, yutma sırasında gevşer; lokma midye geçince kapanır.",
+    "ses": "Yutma sırasında vagus sinirinin kontrolündeki enterik inhibitör nöronlar devreye girer.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nitrik oksit ve vazoaktif intestinal peptid aracılığıyla alt özofagus sfinkteri gevşer.",
     "sayfa": 6,
     "satir": [
      "• Alt özofagus sfinkteri (AÖS) yutma sırasında gevşer;"
@@ -459,35 +395,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu gevşeme vagus siniri kontrolündeki enterik baskılayıcı nöronlarla olur; mesajcıları NO ve VIP'tir.",
+    "ses": "Bu gevşeme aksadığında lokmanın mideye geçişi zorlaşır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yemek borusu ile mide arasındaki bölgeye özofagogastrik bileşke, kısaca EGJ denir.",
-    "sayfa": 6,
-    "satir": [
-     "• Özofagogastrik bileşke (EGJ): AÖS ve diyafram"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "EGJ iki parçadan oluşur: AÖS ve diyafram kruraları.",
-    "sayfa": 6,
-    "satir": [
-     "• Özofagogastrik bileşke (EGJ): AÖS ve diyafram"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda önemli bir bağlantı yazılı: alt özofagus sfinkteri gevşemezse akalazya olur.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani NO ve VIP'in yetersizliği AÖS'yi gevşetemez; ileride göreceğimiz akalazyanın temeli budur.",
+    "ses": "Akalazyada bu basamağa özellikle dikkat edeceğiz.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -495,185 +409,151 @@
   ],
   [
    {
-    "ses": "Disfaji, yutma güçlüğüdür; önce yerini ayırırsın.",
+    "ses": "Hocamızın vurguladığı ilk ayrım, yutmanın hangi aşamasında güçlük olduğudur.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Orofaringeal disfajide hasta yutmayı başlatmakta zorlanır.",
+    "ses": "Yutmayı başlatmakta zorlanma orofaringeal disfajiyi düşündürür.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öksürür, burnundan sıvı kaçar; buna nazal regürjitasyon denir.",
+    "ses": "Öksürük eşlik edebilir veya gıda burundan geri gelebilir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastada aspirasyon riski vardır; yani yiyecek soluk yoluna kaçabilir.",
+    "ses": "Gıdanın solunum yoluna kaçmasına aspirasyon denir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nedenleri nörolojik hastalıklardır; hoca Parkinson ve inmeyi örnek verdi.",
+    "ses": "Orofaringeal disfajide bu risk özellikle önem taşır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Orofaringeal disfajide inme ve Parkinson hastalığı gibi nörolojik nedenleri düşünürüz.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir diğer neden Zenker divertikülüdür; farenks arkasında oluşan bir keseciktir.",
+    "ses": "Zenker divertikülü de yutmayı zorlaştırabilen bir cepleşmedir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu grupta videofloroskopi ya da FEES ile yutma incelenir.",
+    "ses": "Yutma hareketini görüntülemek için videofloroskopi ya da yutmanın fiberoptik endoskopik değerlendirmesi, FEES, kullanılabilir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yutma başladıktan sonra lokmanın yemek borusunda ilerlemesi zorlaşıyorsa özofageal disfajiyi değerlendiririz.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özofageal disfajide ise lokma boğazı geçtikten sonra takılır.",
+    "ses": "Katı gıdaları yutma güçlüğünün giderek artması mekanik darlık olasılığını düşündürür.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Katı yiyeceğe başlayıp giderek artan disfaji, mekanik darlığı düşündürür.",
+    "ses": "Özofagus halkası, eozinofilik özofajit, tümör ve peptik darlık olası nedenlerdir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mekanik nedenler şunlardır: halka, eozinofilik özofajit olan EoE, tümör ve peptik darlık.",
-    "sayfa": 7,
-    "satir": [
-     "• İlerleyici katı disfajisi: mekanik darlık olasılığı; halka, EoE, tümör, peptik darlık."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hem katıya hem sıvıya yutma güçlüğü varsa motor bozukluk akla gelir.",
+    "ses": "Hocamız hem katıları hem de sıvıları yutmakta zorlanmaya özellikle dikkat çekiyor.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama bu bulgu tek başına ayırıcı değildir.",
+    "ses": "İkisinde birlikte güçlük olması motor bozukluğu düşündürür.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk adım genellikle endoskopidir; gerekirse biyopsi alınır.",
+    "ses": "Ancak bu bulgu tek başına kesin ayrım sağlamaz.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Endoskopide yapısal neden yoksa yüksek çözünürlüklü manometri, kısaca HRM yapılır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçilmiş olguda baryum çekimi ya da FLIP ölçümü eklenebilir.",
-    "sayfa": 7,
-    "satir": [
-     "seçilmiş olguda baryum/FLIP."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Alarm bulguları hızlı ilerleme, kilo kaybı, anemi ve kanamadır.",
+    "ses": "Disfajinin hızla ilerlemesi, kilo kaybı, anemi veya kanama birer alarm bulgusudur.",
     "sayfa": 7,
     "satir": [
      "• Alarm: hızlı ilerleme, kilo kaybı, anemi veya kanama."
     ],
     "sekil": null
+   },
+   {
+    "ses": "Özofageal disfajide ilk inceleme genellikle endoskopidir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gerektiğinde biyopsi alınır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yapısal bir neden bulunamazsa yüksek çözünürlüklü manometri, HRM, ile özofagusun hareketlerini değerlendiririz.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Seçilmiş hastalarda baryumlu inceleme veya fonksiyonel lümen görüntüleme probu, FLIP, da kullanılabilir.",
+    "sayfa": 7,
+    "satir": [
+     "seçilmiş olguda baryum/FLIP."
+    ],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "Sınavda, on beş yıldır reflüsü olan kırk beş yaşındaki erkekte tanı yoklandı.",
+    "ses": "Akalazyanın tipik belirtileri arasında disfaji ve sindirilmemiş gıdanın ağza geri gelmesi yer alır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastada katı gıdaya ilerleyici disfaji ve alt özofagusta üç santimetrelik kitle vardır.",
+    "ses": "Göğüs kemiğinin arkasında ağrı ve kilo kaybı da görülebilir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanı özofagus adenokarsinomudur; yani uzun reflü ve ilerleyici katı disfaji mekanik bir tümörü düşündürür.",
+    "ses": "Ses kısıklığı akalazyanın tipik belirtileri arasında sayılmaz.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mekanik darlığı, örneğin tümörü, motilite bozukluğundan ayırmada en değerli anamnez bilgisi katılarla başlayan ilerleyici disfajidir, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Başlangıçtaki otuz dört yaşındaki kadına dönelim.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Katıdan sıvıya ilerleyen disfajisi, yedi kilo kaybı ve regürjitasyonu var.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru: ilk ne yaparsın?",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: önce endoskopi yaparsın, gerekirse biyopsi alırsın.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü kilo kaybı bir alarm bulgusudur ve mekanik darlığı, yani tümörü ya da darlığı dışlamak şarttır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopide yapısal neden çıkmazsa HRM ile motor bozukluğu sınıflarsın.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok yapılan hata, hastayı doğrudan manometriye göndermektir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "PPİ'ye yanıt alınamaması da bu tablonun reflü olmadığını düşündürür.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Anemi ya da hızlı ilerleme olsaydı yapısal nedeni aramak daha da önemli olurdu.",
+    "ses": "Bu ayrımda göğüs kemiğinin arkasındaki ağrıyı tipik belirtilerin dışında bırakmayın.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -681,51 +561,55 @@
   ],
   [
    {
-    "ses": "HRM, yemek borusunun içindeki basıncı çok sayıda sensörle aynı anda ölçen testtir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonuç renkli bir çizim olur: yatay eksen zaman, dikey eksen yemek borusunda santimetre cinsinden konumdur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yukarıdan aşağıya farenks, ÜÖS, geçiş bölgesi, distal peristaltizm ve EGJ görülür.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce IRP'yi öğren.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IRP, integrated relaxation pressure, EGJ'nin gevşeme basıncıdır.",
+    "ses": "Yüksek çözünürlüklü manometri yutma sırasında özofagus boyunca oluşan basınç değişikliklerini kaydeder.",
     "sayfa": 8,
     "satir": [
-     "• IRP (integrated relaxation pressure): EGJ"
+     "Yüksek çözünürlüklü manometri (HRM)"
     ],
     "sekil": null
    },
    {
-    "ses": "Hasta sırtüstü yatarken eşik cihaza göre on beş ya da yirmi iki milimetre cıvadır.",
+    "ses": "Önce yemek borusuyla midenin birleştiği bölgenin gevşemesini inceleriz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "IRP yüksekse bileşke yeterince gevşemiyor demektir.",
+    "ses": "Ardından özofagusun alt bölümündeki kasılmanın gücüne ve zamanlamasına bakarız.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagogastrik bileşkenin gevşemesini entegre gevşeme basıncı, IRP, ile değerlendiririz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkincisi DCI'dir; distal contractile integral.",
+    "ses": "Sırtüstü ölçümde kullanılan eşik cihaza göre değişir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bir cihazda on beş, diğerinde yirmi iki milimetre cıva olabilir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle basıncı yorumlarken ölçümün hangi cihazla yapıldığını bilmek gerekir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagusun alt bölümündeki kasılmanın gücünü distal kontraktil integral, DCI, ile değerlendiririz.",
     "sayfa": 8,
     "satir": [
      "• DCI (distal contractile integral): 450–8000"
@@ -733,37 +617,31 @@
     "sekil": null
    },
    {
-    "ses": "DCI, alt yemek borusu kasılmasının gücünü ve süresini birleştiren ölçüdür.",
+    "ses": "Bu ölçümde basınç, kasılma süresi ve uzunluğu birlikte hesaba katılır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Normal aralığı dört yüz elli ile sekiz bin milimetre cıva çarpı saniye çarpı santimetredir.",
+    "ses": "Birimi milimetre cıva çarpı saniye çarpı santimetredir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yüzün altındaki değer başarısız kasılma, sekiz binin üstü hiperkontraktil kasılma demektir.",
+    "ses": "Normal değer dört yüz elli ile sekiz bin arasındadır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncüsü DL'dir; distal latency.",
+    "ses": "Yüzün altındaki değerler başarısız kasılmayı gösterir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "DL dört virgül beş saniyeden kısaysa ve DCI dört yüz elli ya da üstündeyse kasılma prematüredir, yani erken gelmiştir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şekilde DL, zaman ekseninde çizilen bir aralık olarak işaretlidir.",
+    "ses": "Sekiz binin üzerindeki kasılmalar ise aşırı güçlü, yani hiperkontraktildir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -771,13 +649,39 @@
   ],
   [
    {
-    "ses": "Protokolde on sırtüstü yutma ve en az beş dik yutma yapılır.",
+    "ses": "Kasılmanın zamanlamasını distal latans, DL, ile değerlendiririz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gerekirse provokatif testler eklenir; bunlar MRS ve RDC'dir.",
+    "ses": "Prematüre, yani erken kasılma için distal latans dört buçuk saniyeden kısa olmalıdır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı kasılmanın distal kontraktil integrali de en az dört yüz elli olmalıdır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Erken kasılmayı tanımlarken süre ve kasılma gücünü birlikte değerlendiririz.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Manometri protokolünde sırtüstü konumda on, dik konumda en az beş yutma değerlendirilir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Çoklu hızlı yutma, MRS, ve hızlı içme testi, RDC, gibi uyarıcı testler de kullanılır.",
     "sayfa": 8,
     "satir": [
      "testler (MRS, RDC)."
@@ -785,183 +689,33 @@
     "sekil": null
    },
    {
-    "ses": "Bu ölçütler Yadlapati ve arkadaşlarının iki bin yirmi bir tarihli Chicago sınıflaması dördüncü sürümüne dayanır.",
+    "ses": "Bu ölçümleri birlikte yorumlayarak özofagusun hangi hareketinde bozukluk olduğunu belirleyebiliriz.",
     "sayfa": 8,
-    "satir": [
-     "Yadlapati ve ark., 2021 (Chicago v4.0)                                                                     8"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çizimin altındaki not şunu belirtir: bu bir temsili çizimdir, gerçek hasta kaydı değildir.",
-    "sayfa": 8,
-    "satir": [
-     "Temsili çizim; gerçek hasta görüntüsü/kaydı değildir."
-    ],
+    "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi yutma bozukluklarını sınıflayan Chicago sınıflamasına bakıyoruz.",
+    "ses": "Manometri ölçümlerini Chicago sınıflamasının dördüncü sürümüne göre yorumlarken önce özofagusun mideye açıldığı bölgeye bakarız.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sınıflama dördüncü sürümünde.",
+    "ses": "Özofagogastrik bileşkenin, EGJ, yutma sırasında ne kadar gevşediğini entegre gevşeme basıncı, IRP, ile değerlendiririz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınıflama, yüksek çözünürlüklü manometri ölçümüne dayanır.",
+    "ses": "Ardından özofagus gövdesindeki kasılmaların lokmayı ilerletecek bir sıra izleyip izlemediğine bakarız.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Az önce gördüğümüz IRP değeri burada da ana ölçüttür.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bozukluklar iki ana gruba ayrılır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birinci grup, yemek borusunun mideye açıldığı yerdeki çıkış bozukluklarıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yere özofagogastrik bileşke denir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısaca EGJ diyoruz.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çıkış bozukluğunun ilk örneği akalazyadır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazyada IRP yüksektir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani kapak gevşemesi yetersizdir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca normal peristaltizm yoktur.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yutulan lokmayı ileri iten düzenli dalga bulunmaz.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci örnek EGJ çıkış obstrüksiyonudur.",
-    "sayfa": 9,
-    "satir": [
-     "EGJ çıkış bozuklukları"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Kısaca EGJOO denir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunda da hem yatarken hem otururken IRP yüksektir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yatarak yutmada en az yüzde yirmi yutmada, lokmanın üstündeki basınç yüksek çıkar.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu basınca intrabolus basıncı denir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada peristaltizm vardır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu, akalazyadan ayıran noktadır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "EGJOO tanısı tek başına manometriye bırakılmaz.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastada yakınma olmalıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Zamanlı baryum özofagogramı ya da FLIP ile desteklenir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci grup peristaltizm bozukluklarıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontraktilite yokluğunda IRP normaldir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama yutmaların yüzde yüzü başarısızdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yemek borusu hiç kasılmaz.",
+    "ses": "Bu düzenli ilerlemeye peristaltizm denir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -969,301 +723,121 @@
   ],
   [
    {
-    "ses": "Distal spazmda yutmaların en az yüzde yirmisinde kasılma erken gelir.",
+    "ses": "Akalazyada IRP yüksektir ve normal peristaltizm kaybolmuştur.",
     "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna prematür kasılma denir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hiperkontraktil özofagusta en az yüzde yirmi yutmada DCI sekiz binden büyüktür.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "DCI kasılmanın gücünü gösteren bir ölçüdür.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İneffektif motilitede yutmaların yüzde yetmişinden fazlası etkisizdir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ya da yutmaların en az yüzde ellisi başarısızdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Distal spazm, hiperkontraktil özofagus ve EGJOO için iki şart vardır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik tablo uymalıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mekanik bir engel de dışlanmalıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü tümör gibi bir tıkanma, manometride motor bozukluk gibi görünebilir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda bu tuzağa dikkat et.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Akalazya nasıl oluşur, önce onu anlayalım.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sorun sinirdedir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Miyenterik pleksus yemek borusu duvarındaki sinir ağıdır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ağda baskılayıcı, yani inhibitör nöronlar kaybolur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu nöronlar normalde NO ve VIP salgılar.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu iki madde kapağı gevşetir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nöron gidince NO ve VIP azalır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt özofagus sfinkteri, yani AÖS, yeterince gevşemez.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı zamanda normal peristaltizm de kaybolur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Lokma mideye geçemez.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yemek borusunda yiyecek birikir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna retansiyon denir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra borunun içi genişler.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna dilatasyon denir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Zincir şöyledir: AÖS gevşeme bozukluğu, peristaltizm kaybı, sonra retansiyon ve dilatasyon.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sırayı karıştırma.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda sık çıkan tuzak şudur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazyada sfinkter aşırı gevşemez.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tam tersi, yeterince gevşeyemez.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazya nadirdir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yılda yüz binde sıfır virgül sıfır üç ile bir virgül altmış üç arasında yeni olgu bildirilir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Görülme sıklığı, yani prevalans, yüz binde bir virgül sekiz ile on iki virgül altı arasındadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar bildirilen aralıklardır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çoğu olguda neden bilinmez.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna idiyopatik denir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Genetik, bağışıklık ve enfeksiyon mekanizmaları araştırılmaktadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nedeni bilinen tür sekonder akalazyadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Chagas hastalığında Trypanosoma cruzi adlı parazit bu tabloyu yapar.",
-    "sayfa": 10,
     "satir": [
-     "• Sekonder: Chagas hastalığı (Trypanosoma cruzi)."
+     "• Akalazya: IRP yüksek, normal peristaltizm yok."
     ],
     "sekil": null
    },
    {
-    "ses": "Üçüncü bir durum psödoakalazyadır.",
+    "ses": "Özofagogastrik bileşke çıkış obstrüksiyonunda, EGJOO, ise peristaltizm vardır.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "IRP hem sırtüstü hem dik konumda yüksektir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sırtüstü yutmaların en az yüzde yirmisinde lokmanın içindeki basınç da yüksektir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bileşke çıkış obstrüksiyonunda manometri bulgularının hastanın yakınmalarıyla uyumlu olması gerekir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mekanik bir engel dışlanmalıdır.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ayrıca zamanlı baryum özofagogramı, TBE, veya işlevsel lümen görüntüleme probu, FLIP, ile destekleyici bulgu aranır.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagus gövdesinde yutmaların tamamı başarısızsa IRP ayrım yapmamıza yardım eder.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Normal IRP ile birlikte bütün yutmaların başarısız olması kontraktilite yokluğunu düşündürür.",
+    "sayfa": 9,
+    "satir": [
+     "• Kontraktilite yokluğu: normal IRP, %100 başarısız."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İneffektif motilitede yutmaların yüzde yetmişinden fazlası etkisizdir veya en az yarısı başarısızdır.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kasılma varsa bu kez zamanlamasına ve gücüne bakarız.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Distal spazmda kasılma erken başlar.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hiperkontraktil özofagusta kasılma aşırı güçlüdür.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her iki tanıda da yakınmalarla uyum aranır ve mekanik engel dışlanır.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akalazyada çıkışın neden zorlaştığını anlamak için özofagus duvarındaki sinir ağına bakalım.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani sahte akalazya.",
+    "ses": "Miyenterik pleksus adı verilen bu ağda gevşemeyi sağlayan inhibitör nöronlar kaybolur.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mide ile yemek borusu birleşiminde kötü huylu tümör, yani malignite olabilir.",
+    "ses": "Böylece nitrik oksit, NO, ve vazoaktif intestinal peptit, VIP, azalır.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka nedenler de olabilir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kliniğe şunu taşı.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazya gibi görünen her hasta gerçekten akalazya değildir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tümör mutlaka akla gelmelidir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazyada sorun AÖS'nin gereğinden fazla gevşemesi değil, yeterince gevşeyememesidir; bu ayrım çıkmış sınavda sorulmuştur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Miyenterik ganglion kaybı, manometrinin tanıdaki değeri, baryum ya da endoskopi gerekliliği ve aperistaltizm ile yüksek AÖS basıncı doğrudur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Barrett özofagusu, kronik reflünün özofagus alt bölümündeki mukozayı değiştiren komplikasyonudur; bu ayrım çıkmış sınavda sorulmuştur.",
+    "ses": "Alt özofagus sfinkteri, AÖS, yutma sırasında yeterince gevşeyemez.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1271,147 +845,221 @@
   ],
   [
    {
-    "ses": "Şimdi akalazyalı hastayı nasıl tanıyacağımıza bakalım.",
-    "sayfa": 11,
+    "ses": "Normal peristaltizm de kaybolunca özofagus içeriği düzenli biçimde mideye ilerleyemez.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En tipik yakınma disfajidir, yani yutma güçlüğü.",
-    "sayfa": 11,
+    "ses": "İçerik özofagusta birikir.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta hem katıyı hem sıvıyı yutarken zorlanır.",
-    "sayfa": 11,
+    "ses": "Bu birikime retansiyon, özofagusun genişlemesine ise dilatasyon denir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akalazyada yutma sırasında alt özofagus sfinkterinin gevşemesi yetersizdir.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta sık sık regürjitasyon yapar.",
-    "sayfa": 11,
+    "ses": "Sınavda gevşemenin yönüne dikkat edin.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani yediğini ağzına geri getirir.",
-    "sayfa": 11,
+    "ses": "Sfinkterin aşırı gevşediğini söylemek, mideye geçişi zorlaştıran temel bozukluğu tersine çevirir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akalazya çoğunlukla idiyopatiktir, yani kesin nedeni bilinmez.",
+    "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yiyecek sindirilmemiş olur.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü mideye hiç ulaşmamıştır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gece hasta öksürür.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yatınca birikmiş içerik solunum yoluna kaçar.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna aspirasyon denir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Göğüs ağrısı olabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Özellikle tip üçte belirgin olabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta kilo verir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kilo kaybı hızlıysa psödoakalazyayı düşün.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani tümör ihtimalini.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastada pirozis, yani yanma da olabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden hasta reflü sanılır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alarm noktası şudur.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Proton pompa inhibitörüne yanıt vermeyen reflüye benzer tablo gördüğünde akalazyayı düşün.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şiddeti ölçmek için Eckardt skoru kullanılır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dört şeye puan verilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Disfaji, regürjitasyon, göğüs ağrısı ve kilo kaybı.",
-    "sayfa": 11,
+    "ses": "Genetik, bağışıklıkla ilgili ve enfeksiyöz mekanizmalar araştırılıyor.",
+    "sayfa": 10,
     "satir": [
-     "• Katı ve sıvıya disfaji; regürjitasyon."
+     "• Çoğunlukla idiyopatik; genetik, immün ve enfeksiyöz mekanizmalar"
     ],
     "sekil": null
    },
    {
-    "ses": "Skor sıfır ile on iki arasındadır.",
+    "ses": "Sekonder akalazyanın bir örneği Chagas hastalığıdır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada Trypanosoma cruzi miyenterik pleksusa zarar verir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Psödoakalazya, başka bir nedenin akalazyaya benzer tablo oluşturmasıdır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Özellikle özofagogastrik bileşke veya midenin kardia bölgesindeki kötü huylu tümörler bu tabloya yol açabilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akalazyada mideye geçiş zorlaştığı için hem katı hem sıvı gıdaları yutmak güçleşebilir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi başarısı için sık kullanılan eşik üç ve altıdır.",
+    "ses": "Özofagusta biriken sindirilmemiş gıdanın ağza geri gelmesine regürjitasyon denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gece öksürüğü görülebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İçerik solunum yoluna kaçarsa aspirasyon gelişir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Göğüs ağrısı özellikle tip üç akalazyada belirgin olabilir.",
+    "sayfa": 11,
+    "satir": [
+     "• Göğüs ağrısı; tip III’te belirgin olabilir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kilo kaybı da görülebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kilo hızla azalıyorsa akalazyayı taklit eden bir neden, özellikle malignite araştırılmalıdır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yutma güçlüğünün nasıl başladığı ve zamanla nasıl değiştiği ayırıcı tanıda değerlidir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Katı gıdalarla başlayıp giderek ilerleyen disfaji özofagus kanserini düşündüren önemli bir ipucudur.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda yalnız kilo kaybına dayanarak ayrım yapmayın.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Katı ve sıvıları birlikte yutmakta zorlanmak da tek başına motilite bozukluğunu kanıtlamaz.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Pirozis, göğüste hissedilen yanmadır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akalazyada da görülebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Reflüye benzeyen yakınmalar proton pompası inhibitörüne, PPİ, yanıt vermiyorsa akalazya akla gelmelidir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kronik gastroözofageal reflünün komplikasyonu olan intestinal metaplazi Barrett özofagusunu tanımlar.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda yanma yakınması iki tabloyu karıştırmanıza yol açmasın.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Barrett özofagusunda değişen yapı mukozadır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akalazyada temel sorun sfinkterin gevşemesi ve özofagusun içeriği ilerletmesidir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Eckardt skoru disfajiyi, regürjitasyonu, göğüs ağrısını ve kilo kaybını birlikte değerlendirir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Toplam puan sıfır ile on iki arasındadır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi başarısı için sık kullanılan eşik üç veya daha düşük puandır.",
     "sayfa": 11,
     "satir": [
      "başarısı için sık kullanılan eşik, tek başına yeterli değildir."
@@ -1419,13 +1067,7 @@
     "sekil": null
    },
    {
-    "ses": "Ama tek başına yeterli değildir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazyanın tipik semptomları arasında ses kısıklığı yoktur; bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Ancak yakınmaların azalması, özofagusun ne kadar boşaldığını tek başına göstermez.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -1433,89 +1075,59 @@
   ],
   [
    {
-    "ses": "Tanı nasıl konur?",
+    "ses": "Baryumlu özofagografide özofagusun genişlemiş gövdesinden mideye doğru ilerleyelim.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk bakılan testlerden biri baryumlu özofagografidir.",
+    "ses": "Baryum sütunu alt uçta düzgün biçimde daralarak incelir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta baryum içer, sonra grafi çekilir.",
+    "ses": "Hocamızın vurguladığı kuş gagası görünümü burada oluşur.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Resimde yemek borusu genişlemiştir.",
+    "ses": "Genişlemiş bölümde hava ve sıvının ayrıldığı yatay seviye de görülebilir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Endoskopide özofagusta birikmiş içerik görülebilir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna dilate özofagus denir.",
+    "ses": "Özofagogastrik bileşkeden geçerken direnç hissedilebilir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Borunun alt ucu daralır ve kuş gagası gibi görünür.",
+    "ses": "Endoskopinin önemli bir amacı, geçişi engelleyen mekanik bir tıkanıklığı ve maligniteyi dışlamaktır.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Zamanlı baryum özofagogramı, özofagusun ne kadar boşaldığını gösterir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Resimde bir hava-sıvı seviyesi de görülür.",
-    "sayfa": 12,
-    "satir": [
-     "görünümü, hava-sıvı seviyesi."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Yani borunun içinde yiyecek ve baryum birikmiştir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopide de retansiyon görülür.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bileşke dirençlidir, endoskop zor geçer.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopinin asıl amacı başka bir yerdir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Malignite ve mekanik tıkanmayı dışlar.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Zamanlı baryum özofagogramı, kısaca TBE, ayrı bir testtir.",
-    "sayfa": 12,
-    "satir": [
-     "• Zamanlı baryum özofagogramı (TBE): 1, 2, 5."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Birinci, ikinci ve beşinci dakikada baryum sütununun yüksekliği ölçülür.",
+    "ses": "Birinci, ikinci ve beşinci dakikalarda kalan baryum sütununun yüksekliği ölçülür.",
     "sayfa": 12,
     "satir": [
      "dakikada baryum sütunu yüksekliği ölçülür."
@@ -1523,21 +1135,17 @@
     "sekil": null
    },
    {
-    "ses": "Bu yöntem boşalmayı gösterir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedaviden sonra beşinci dakikada baryum yüksekliği beş santimetreden fazlaysa hasta yakından izlenir.",
+    "ses": "Tedavi sonrasında beşinci dakikada kalan sütun beş santimetreden yüksekse yakın izlem gerekir.",
     "sayfa": 12,
     "satir": [
-     "dakikada baryum sütunu yüksekliği ölçülür."
+     "• Tedavi sonrası 5. dakikada >5 cm kalıntı yakın izlem"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Kesin tanı ve alt tip için yüksek çözünürlüklü manometri kullanılır.",
+    "ses": "Yüksek çözünürlüklü manometri, HRM, ile akalazya tanısı ve alt tipi belirlenir.",
     "sayfa": 12,
     "satir": [
      "• HRM ile tanı ve alt tip belirlenir; gerektiğinde"
@@ -1545,33 +1153,7 @@
     "sekil": null
    },
    {
-    "ses": "Gerekirse FLIP ya da TBE ile desteklenir.",
-    "sayfa": 12,
-    "satir": [
-     "FLIP/TBE ile desteklenir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazyalı hastada özofagus hareket testinde peristaltizm yoktur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt sfinkter basıncı artmıştır ve sfinkter yeterince gevşemez.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Özofagusta orta ya da ileri dilatasyon izlenir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgileri bilen kişi bütün ifadeleri ayırt eder.",
+    "ses": "Gerektiğinde FLIP veya zamanlı baryum özofagogramı tanıyı destekler.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -1579,43 +1161,25 @@
   ],
   [
    {
-    "ses": "Sınavda akalazyayla ilgili bütün bilgilerin doğru olduğu bir çıkmış vardı.",
+    "ses": "Akalazyada miyenterik ganglion hücrelerinin kaybıyla manometri bulguları arasındaki ilişki sınavda birlikte değerlendirilmiştir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar arasında ganglion hücre kaybı ve motilite testi vardı.",
+    "ses": "Normal peristaltizmin kaybı ve alt özofagus sfinkterinde basınç artışı tipik manometri bulgularıdır.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Baryum ya da endoskopi ile basınç artışı da bunlar arasındaydı.",
+    "ses": "Sınavda incelemelerin birbirini nasıl tamamladığını hatırlayın.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hepsi doğrudur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu soru çıkmış sınavda sorulmuştur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada tuzak, ilk doğru ifadede durmaktır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepsi doğruysa yalnız birini seçmek yetmez.",
+    "ses": "Baryum geçişi gösterir, endoskopi mekanik engeli araştırır, manometri ise hareket bozukluğunu tanımlar.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -1623,151 +1187,25 @@
   ],
   [
    {
-    "ses": "Akalazyanın üç tipi vardır.",
+    "ses": "Akalazyanın üç tipinde de IRP yüksektir ve normal peristaltizm yoktur.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tipler manometri resminden ayrılır.",
+    "ses": "İlk iki tipte yutmaların tamamında peristaltizm başarısızdır.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçünde de IRP yüksektir.",
+    "ses": "Bu ikisini ayıran bulgu özofagus boyunca basıncın birlikte yükselmesidir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ayıran şey yemek borusunun nasıl kasıldığıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip bir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yutmaların yüzde yüzü başarısızdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yemek borusunda basınç yükselmesi hiç yoktur.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimde tüm boru boyunca mavi bir alan görülür.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani hiçbir şey olmaz.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip iki.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yine yutmaların yüzde yüzü başarısızdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama en az yüzde yirmi yutmada panözofageal basınçlanma vardır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu, borunun tamamında aynı anda basınç artması demektir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimde ortada sarı yeşil bir blok görülür.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip üç.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IRP yüksektir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En az yüzde yirmi yutmada prematür, yani erken kasılma vardır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Normal peristaltizm yoktur.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimde bu, kırmızı bir kasılma bölgesi olarak görünür.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunları şöyle ayır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip bir, kasılma yok.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip iki, hep birlikte basınçlanma.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip üç, erken ve düzensiz kasılma.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ayrım önemlidir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü tedavi seçimi tipe göre değişir.",
+    "ses": "Buna panözofageal basınçlanma denir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -1775,73 +1213,93 @@
   ],
   [
    {
-    "ses": "Şimdi tedavi yöntemlerini sırayla görelim.",
+    "ses": "Tip bir akalazyada panözofageal basınçlanma görülmez.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tip ikide yutmaların en az yüzde yirmisinde özofagus boyunca basınç birlikte yükselir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu basınç artışı, lokmayı sırayla ilerleten normal bir kasılma dalgası oluşturmaz.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tip üç akalazyada yutmaların en az yüzde yirmisinde prematüre, yani erken kasılma vardır.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Özofagus gövdesi kasılır ancak kasılmanın zamanlaması bozuktur.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ayrım tedavide miyotominin uzunluğunu seçerken önem kazanır.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akalazya tedavisinde amaç özofagus ile mide arasındaki çıkış direncini azaltmaktır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hiçbiri sinir kaybını düzeltmez.",
+    "ses": "Tedaviyle gıdanın mideye geçişi kolaylaşır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tüm yöntemlerin amacı aynıdır.",
+    "ses": "Ancak kaybedilen sinir hücreleri geri kazanılmaz.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Pnömatik dilatasyonda özofagusun alt ucu balonla genişletilir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "EGJ çıkış direncini azaltmak.",
+    "ses": "Genişletme kademeli yapılabilir ve yeniden işlem gerekebilir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Pnömatik dilatasyonda balon şişirilerek sfinkter germilir.",
+    "ses": "Önemli risklerden biri özofagus duvarının delinmesi, yani perforasyondur.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Miyotomide çıkış direncini azaltmak için kas lifleri kesilir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Balon üç, üç buçuk, sonra dört santimetre boyuta çıkar.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İyi ile mükemmel arası yanıt oranları sırasıyla yüzde yetmiş dört, seksen altı ve doksandır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun riski perforasyondur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani delinme.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oranı yaklaşık yüzde bir virgül dokuzdur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca tekrar gerekebilir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Laparoskopik Heller miyotomi ameliyattır.",
+    "ses": "Laparoskopik Heller miyotomisine reflüyü azaltmak amacıyla Dor veya Toupet fundoplikasyonu eklenebilir.",
     "sayfa": 14,
     "satir": [
      "Laparoskopik Heller miyotomi +"
@@ -1849,91 +1307,13 @@
     "sekil": null
    },
    {
-    "ses": "Alt sfinkter kası kesilir.",
+    "ses": "Peroral endoskopik miyotomide, POEM, ise işlem ağızdan endoskopla yapılır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ortalama yüzde seksen dokuz düzelme sağlar.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ameliyata Dor ya da Toupet fundoplikasyonu eklenir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ek işlem reflüyü azaltır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "POEM, ağızdan endoskopla yapılan miyotomidir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başarısı yüzde doksandan fazladır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci yılda yüzde doksan ikidir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dilatasyonda bu oran yüzde elli dörttür.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "POEM'in bedeli reflüdür.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Reflü özofajiti yüzde kırk bir görülür.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dilatasyonda bu yüzde yedidir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Botulinum toksini yüz ünite verilir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birinci ayda yüzde yetmiş dokuz yanıt vardır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "On ikinci ayda yüzde kırk bire düşer.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Etkisi kısa sürdüğü için yalnız kesin tedaviye uygun olmayan hastaya verilir.",
+    "ses": "Başarı yüksektir ancak reflü özofajiti pnömatik dilatasyona göre daha sık görülür.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -1941,19 +1321,25 @@
   ],
   [
    {
-    "ses": "İlaçlar nifedipin ve izosorbid dinitrattır.",
+    "ses": "Botulinum toksininin etkisi zamanla azalır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Etkileri kısa süreli ve tutarsızdır.",
+    "ses": "İlaç tedavisinde nifedipin ve izosorbid dinitrat kullanılabilir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En az etkili tedavi budur.",
+    "ses": "Etkileri kısa sürer ve yanıt değişkendir.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle ilaçlar akalazya tedavisinde en az etkili seçenektir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -1961,25 +1347,7 @@
   ],
   [
    {
-    "ses": "Peki hangi hastaya hangi yöntem?",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçim tipe bağlıdır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip bir ve iki hastada üç seçenek vardır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pnömatik dilatasyon, laparoskopik Heller miyotomi ya da POEM.",
+    "ses": "Tip bir ve tip iki akalazyada pnömatik dilatasyon, laparoskopik Heller miyotomisi veya POEM seçilebilir.",
     "sayfa": 15,
     "satir": [
      "• Tip I ve II: pnömatik dilatasyon, laparoskopik Heller miyotomi veya POEM; hasta"
@@ -1987,41 +1355,33 @@
     "sekil": null
    },
    {
-    "ses": "Hasta ve merkez özelliklerine göre seçilir.",
+    "ses": "Karar hastanın ve tedaviyi uygulayacak merkezin özelliklerine göre verilir.",
     "sayfa": 15,
     "satir": [
      "ve merkez özelliklerine göre seçim."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Tip üç hastada uzun miyotomi gerekir.",
+    "ses": "Tip üç akalazyada erken kasılmalar nedeniyle uzun bir miyotomi yapılabilmesi önemlidir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü kasılan segment uzundur.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunu POEM ya da uygun cerrahi miyotomi sağlar.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dilatasyona göre bunlar tercih edilir.",
+    "ses": "Bu yüzden uzun miyotomi sağlayan POEM veya uygun cerrahi miyotomi, dilatasyona tercih edilir.",
     "sayfa": 15,
     "satir": [
-     "dilatasyona göre tercih edilir."
+     "• Tip III: uzun miyotomi sağlayan POEM veya uygun cerrahi miyotomi;"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Kesin tedaviye uygun olmayan hastada botulinum toksini yapılır.",
+    "ses": "Kalıcı tedavi yöntemlerine uygun olmayan hastalarda botulinum toksini kullanılabilir.",
     "sayfa": 15,
     "satir": [
      "• Definitif tedaviye uygun olmayanlarda botulinum toksini."
@@ -2029,7 +1389,7 @@
     "sekil": null
    },
    {
-    "ses": "İlaçlar yalnız seçilmiş olgularda kullanılır.",
+    "ses": "Etkinlikleri sınırlı olan ilaçlar seçilmiş hastalarda düşünülür.",
     "sayfa": 15,
     "satir": [
      "• İlaçlar seçilmiş olgularda, etkinlikleri sınırlı."
@@ -2037,19 +1397,15 @@
     "sekil": null
    },
    {
-    "ses": "POEM sonrası reflü riski vardır.",
+    "ses": "POEM sonrasında reflü açısından izlem yapılır ve gerektiğinde proton pompası inhibitörü kullanılır.",
     "sayfa": 15,
     "satir": [
      "• POEM sonrası reflü riski; izlem ve gerektiğinde PPİ."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Hasta izlenir ve gerekirse proton pompa inhibitörü verilir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Akalazyada özofagus kanseri riski artar.",
     "sayfa": 15,
@@ -2057,113 +1413,19 @@
     "sekil": null
    },
    {
-    "ses": "Ama ACG rutin endoskopik sürveyansı önermez.",
+    "ses": "Buna karşın Amerikan Gastroenteroloji Koleji, ACG, rutin endoskopik sürveyans önermez.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani hasta kanser riski taşır.",
+    "ses": "Burada sürveyans, kanser açısından düzenli aralıklarla endoskopiyle tarama yapılmasıdır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama herkese düzenli endoskopi yapılmaz.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Otuz dört yaşında bir kadın geliyor.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki yıldır katı gıdalarda, son altı aydır sıvılarda da yutma güçlüğü var.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Geceleri öksürüyor, yediğini ağzına getiriyor ve kilo veriyor.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Proton pompa inhibitörü almış ama reflüsü geçmemiş.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanın nedir, ilk ne yaparsın?",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazya düşünürsün.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce endoskopiyle tümör ve mekanik tıkanmayı dışlarsın.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra baryumlu grafi ve manometri ile tanıyı kesinleştirirsin.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kuş gagası görünümü ve yüksek IRP beklersin.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Manometride yüksek IRP, yüzde yüz başarısız peristaltizm ve en az yüzde yirmi panözofageal basınçlanma varsa tip iki akalazya demektir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip ikide pnömatik dilatasyon, Heller miyotomi ya da POEM seçilir.",
-    "sayfa": 15,
-    "satir": [
-     "• Tip I ve II: pnömatik dilatasyon, laparoskopik Heller miyotomi veya POEM; hasta"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çok karışan seçenek reflüdür.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Reflüde proton pompa inhibitörüne yanıt beklenir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastada yanıt yoktur.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta kilosunu çok hızlı kaybediyorsa psödoakalazyayı, yani tümörü akla getirirsin.",
+    "ses": "Tanı sırasında olası bir tümörü dışlamak için yapılan endoskopinin amacı farklıdır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2171,155 +1433,81 @@
   ],
   [
    {
-    "ses": "Şimdi spastik özofagus bozukluklarına geçiyoruz.",
-    "sayfa": 16,
-    "satir": [
-     "Spastik özofagus motilite bozuklukları"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Burada kasılmalar vardır ama erken ya da aşırıdır.",
+    "ses": "Erken kasılmalar tip üç akalazyanın yanı sıra distal özofageal spazmda da görülebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Distal özofageal spazmda IRP normaldir.",
+    "ses": "Ayırt edici nokta bileşkenin gevşeme basıncıdır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En az yüzde yirmi yutmada kasılma erkendir.",
+    "ses": "Tip üç akalazyada IRP yüksekken distal özofageal spazmda normaldir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Distal özofageal spazmda yutmaların en az yüzde yirmisinde prematüre kasılma saptanır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Distal latans dört virgül beş saniyeden kısadır.",
+    "ses": "Erken kasılmada distal gecikme süresi, DL, dört buçuk saniyeden kısadır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "DCI en az dört yüz elliedir.",
+    "ses": "Distal kontraktil integral, DCI, ise en az dört yüz ellidir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hiperkontraktil özofagusta belirleyici olan kasılmanın gücüdür.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Temsili resimde distal spazm ve hiperkontraktil patern görülür; kırmızı kasılma, yemek borusunda beklenenden çok erken başlar.",
-    "sayfa": 16,
-    "satir": [
-     "HRM ve klinik uyumla konur.                              Distal spazm / hiperkontraktil patern (temsili)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hiperkontraktil özofagusta kasılma çok güçlüdür.",
+    "ses": "Sırtüstü yutmaların en az yüzde yirmisinde DCI sekiz binin üzerindedir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Jackhammer bunun bir alt tipidir.",
+    "ses": "Jackhammer özofagus bu grubun bir alt tipidir.",
     "sayfa": 16,
     "satir": [
      ">8000; jackhammer bir alt tiptir."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Baryumda tirbuşon görünümü destekleyicidir.",
-    "sayfa": 16,
-    "satir": [
-     "• Baryumda tirbuşon görünümü destekleyici olabilir; tanı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Temsili çizimde boru, tirbuşon gibi kıvrımlı görünür.",
-    "sayfa": 16,
-    "satir": [
-     "Tirbuşon görünümü (temsili çizim)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ama tanı yalnız grafiye dayanmaz.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yüksek çözünürlüklü manometri ve klinik uyum gerekir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda diffüz özofageal spazmla ilgili yanlış bilgi yoklandı.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, özofagus kontraksiyonlarının normal olduğunu söylemektir, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şudur.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Spazmı kasılma yokluğu sanma.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kasılmalar vardır ama erkendir ve normal değildir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Spazmlı hastada göğüs ağrısı olduğunda önce kalp nedeni dışlanır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide gastroözofageal reflü hastalığı varsa proton pompa inhibitörü verilir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçilmiş olguda düz kas gevşetici ya da nöromodülatör kullanılır.",
-    "sayfa": 16,
-    "satir": [
-     "gevşetici/nöromodülatör; dirençli olguda uzman"
-    ],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Dirençli olguda uzman değerlendirmesi gerekir.",
+    "ses": "Spazmda hocamızın dikkat çektiği görüntü, baryumlu grafide özofagusun tirbuşon gibi kıvrımlı görünmesidir.",
     "sayfa": 16,
-    "satir": [
-     "gevşetici/nöromodülatör; dirençli olguda uzman"
-    ],
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Distal özofageal spazmda özofagus kasılmaları normal değildir; bu ayrım çıkmış sınavda sorulmuştur.",
+    "ses": "Bu görünüm tanıyı destekleyebilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tanı için yüksek çözünürlüklü manometri bulguları hastanın yakınmalarıyla uyumlu olmalıdır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -2327,279 +1515,137 @@
   ],
   [
    {
-    "ses": "Şimdi akalazya çıkmışlarını birlikte çözelim.",
+    "ses": "Diffüz özofageal spazmda yutma güçlüğü ve anjinayı taklit edebilen göğüs ağrısı görülebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisinde akalazyayla ilgili yanlış bilgiyi bulmak istendi.",
+    "ses": "Özofagus kasılmaları vardır ancak erken ve anormaldir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, akalazyanın kronik reflünün komplikasyonu olduğunu ve intestinal metaplaziyle karakterize olduğunu söylemektir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Sınavda spazmı yorumlarken kasılmanın varlığıyla zamanlamasını ayrı değerlendirin.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden yanlış?",
+    "ses": "Kasılma görülmesi hareketin normal olduğunu göstermez.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Göğüs ağrısını özofagusa bağlamadan önce kalple ilgili nedenler dışlanır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu tanım Barrett özofagusuna aittir.",
+    "ses": "Gastroözofageal reflü hastalığı eşlik ediyorsa proton pompası inhibitörü kullanılır.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akalazya reflünün sonucu değil, gevşeme bozukluğudur.",
+    "ses": "Seçilmiş hastalarda düz kas gevşetici veya nöromodülatör düşünülebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkincisinde de akalazyayla ilgili yanlış bilgiyi bulmak istendi.",
+    "ses": "Yakınmalar tedaviye dirençliyse uzman değerlendirmesi gerekir.",
     "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagus spazmında kasılmanın zamanlaması bozuluyordu.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, akalazyanın sfinkterin beklenenden fazla gevşemesinden oluştuğunu söylemektir, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 16,
+    "ses": "Hipomotilitede ise lokmayı mideye taşıyan kasılma dalgası zayıflar ya da hiç oluşmaz.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak, akalazyayı sfinkterin aşırı gevşemesi sanmaktır.",
-    "sayfa": 16,
+    "ses": "Manometride her yutmayı ayrı değerlendiririz.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sorun gevşeme yetersizliği ve peristaltizm kaybıdır.",
-    "sayfa": 16,
+    "ses": "Yutmaların yüzde yetmişinden fazlası etkisizse inefektif özofageal motilite düşünürüz.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Baryumlu grafinin önemi de doğru bilgidir.",
-    "sayfa": 16,
+    "ses": "Yutmaların en az yarısının başarısız olması da bu ölçütü karşılar.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kontraktilite yokluğunda yutmaların tamamında peristaltizm başarısızdır.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü nokta ayırıcı tanıydı.",
-    "sayfa": 16,
+    "ses": "Buna karşılık özofagusla midenin birleştiği yerde gevşemeyi değerlendiren entegre gevşeme basıncı, IRP, normaldir.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özofagus kanseri ile motilite bozukluğunu ayırmada en önemli anamnez bilgisi yoklandı.",
-    "sayfa": 16,
+    "ses": "Hem sırtüstü hem de dik konumda bu değerin normal olması önemlidir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani birleşke gevşer ama özofagus gövdesi lokmayı ilerletecek kasılma dalgasını oluşturamaz.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sistemik sklerozda özofagusun alt bölümündeki düz kaslar incelir ve bu bölgede fibrozis gelişir.",
+    "sayfa": 17,
     "satir": [
-     "Spastik özofagus motilite bozuklukları"
+     "• Sistemik skleroz: distal düz kas atrofisi ve fibrozis;"
     ],
     "sekil": null
    },
    {
-    "ses": "Bu bilgi, katılarla başlayan ilerleyici disfajidir, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şudur.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Katı ve sıvıya birlikte disfajiyi kesin motor bozukluk sayma.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu tek başına ayırıcı değildir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda akalazya hastasında tipik olmayan belirti de yoklandı.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu belirti ses kısıklığıdır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Az önce saydığımız Eckardt yakınmaları akalazyada tiptir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Göğüs ağrısını akalazyadan uzak sanma; tip üçte belirgin olabilir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Hipomotilite, yemek borusunun az çalışması demektir.",
+    "ses": "Fibrozis, dokuda bağ dokusunun artmasıdır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yutulan lokma yeterince itilmez.",
+    "ses": "Alt özofagus sfinkterinin basıncı düşebilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İneffektif özofageal motilite birinci tipidir.",
-    "sayfa": 17,
-    "satir": [
-     "• İneffektif özofageal motilite: >%70 etkisiz veya ≥%50"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Burada yutkunmaların yüzde yetmişten fazlası etkisizdir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ya da yutkunmaların en az yarısı başarısızdır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontraktilite yokluğu daha ağırdır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt kapağın gevşeme basıncı, yani IRP, hem yatarken hem otururken normaldir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama kasılma hiç yoktur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peristaltizm yüzde yüz başarısızdır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peristaltizm, yemek borusunun lokmayı dalga gibi aşağı itmesidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sistemik skleroz bu tablonun klasik nedenidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalıkta yemek borusunun alt kısmındaki düz kaslar incelir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu kaslar yerini lifli dokuya, yani fibrozise bırakır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt özofagus sfinkteri de gevşek kalır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden hastada reflü görülebilir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda sistemik skleroz satırının altı çizilmiştir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda bu eşleşmeyi bil: motilite azalması ve skleroderma birlikte gelir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimdeki manometri haritasında renkler basıncı gösterir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağlam bir dalga kırmızı bir çizgi olarak aşağı iner.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hipomotilitede bu çizgi zayıftır ya da hiç oluşmaz.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kasılmayan borudan asit geri kaçınca temizlenemez.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Asit mukozada kalır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden eroziv özofajit gelişir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra peptik darlık oluşabilir.",
+    "ses": "Böylece mide içeriğinin özofagusa geri kaçması, yani reflü kolaylaşır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -2607,201 +1653,65 @@
   ],
   [
    {
-    "ses": "Uzun sürerse Barrett özofagusu çıkar.",
+    "ses": "Reflüye bağlı hasar özofagusun iç yüzeyinde erozyonlara yol açabilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi, reflüyü hedefler.",
+    "ses": "Buna eroziv özofajit denir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Asit baskılayan ilaç verilir ve yaşam tarzı düzenlenir.",
+    "ses": "Asit hasarına bağlı peptik darlık ve Barrett özofagusu da gelişebilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Altta yatan hastalık da tedavi edilir.",
+    "ses": "Tedavide yaşam tarzı düzenlemeleri ve asit baskılayıcı tedaviyle reflüyü kontrol etmeyi amaçlarız.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Asit baskılamak için proton pompası inhibitörleri, PPİ, kullanılabilir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Altta yatan hastalığı da ele alırız.",
     "sayfa": 17,
     "satir": [
      "tarzı; altta yatan hastalık."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda tedavi satırı çember içine alınmıştır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte alarm şudur: sklerodermalı hastada reflüyü hafife alma.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Asit baskılama yaparak darlık ve Barrett'i önlersin.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi yemek borusu bozukluklarını yan yana koyalım.",
+    "ses": "Manometride önce birleşkenin gevşemesine, sonra özofagus gövdesindeki dalgaya bakalım, akalazyada IRP yüksektir ve normal peristaltizm kaybolmuştur.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu tablo sınavda ayırt etmek için çok işe yarar.",
+    "ses": "Baryumlu grafide kuş gagası görünümü ve hava sıvı seviyesi bu tanıyı destekler.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akalazyada IRP yüksektir ve peristaltizm yoktur.",
-    "sayfa": 18,
-    "satir": [
-     "IRP yüksek, peristaltizm var"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İpucu kuş gagası ve hava-sıvı seviyesidir.",
+    "ses": "Özofagusla mide arasındaki birleşkenin çıkış obstrüksiyonunda da IRP yüksektir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavisi dilatasyon, Heller ve POEM'dir; uygun değilse botoks yapılır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt kapaktan çıkış tıkanıklığında da IRP yüksektir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fark şudur: peristaltizm vardır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanıyı zamanlı baryum ya da FLIP ile doğrularsın.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra mekanik nedeni ve ilaç etkisini araştırırsın, distal özofageal spazmda IRP normaldir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kasılmaların en az yüzde yirmisi erken gelir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İpucu tirbuşon görüntüsüdür ve göğüs ağrısıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Reflü varsa PPİ, yani proton pompası inhibitörü verilir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca düz kas gevşetici ilaç kullanılır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hiperkontraktil özofagusta yutkunmaların en az yüzde yirmisinde DCI sekiz binin üstündedir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "DCI, kasılma gücünün ölçüsüdür.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta göğüs ağrısı ve disfaji tarif eder.",
-    "sayfa": 18,
-    "satir": [
-     "Göğüs ağrısı, disfaji"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavi yakınmaya göredir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçilmiş hastada POEM yapılır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İneffektif motilite ve kontraktilite yokluğunda peristaltizm zayıftır ya da başarısızdır.",
-    "sayfa": 18,
-    "satir": [
-     "İEM / kontraktilite                   Zayıf ya da başarısız"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İpucu skleroderma ve reflüdür.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavi asit baskılama ve yaşam tarzıdır.",
-    "sayfa": 18,
-    "satir": [
-     "Skleroderma, reflü       Asit baskılama, yaşam tarzı"
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Basit bir kural: IRP yüksekse engel sorunu vardır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IRP normal ve kasılma aşırıysa spazm düşün.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kasılma zayıfsa hipomotilite düşün.",
+    "ses": "Burada ayırıcı nokta peristaltizmin korunmasıdır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -2809,155 +1719,121 @@
   ],
   [
    {
-    "ses": "Şimdi bir vaka düşün.",
-    "sayfa": 19,
+    "ses": "Birleşkede çıkış engelini doğrulamak için zamanlı baryum incelemesi ya da birleşkenin genişleyebilmesini değerlendiren FLIP kullanılabilir.",
+    "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Altmış sekiz yaşında bir erkek geliyor.",
-    "sayfa": 19,
+    "ses": "Geçişi engelleyen yapısal bir neden veya ilaç etkisi araştırılır.",
+    "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dört ayda ilerleyen disfajisi var.",
-    "sayfa": 19,
+    "ses": "Akalazyada ise tedavi seçenekleri arasında dilatasyon, Heller miyotomisi ve peroral endoskopik miyotomi, POEM, bulunur.",
+    "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hem katıyı hem sıvıyı yutamıyor.",
-    "sayfa": 19,
+    "ses": "Bu girişimlere uygun olmayan hastalarda botulinum toksini düşünülebilir.",
+    "sayfa": 18,
     "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "On bir kilo vermiş.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Baryumlu grafide kuş gagası görülüyor.",
-    "sayfa": 19,
-    "satir": [
-     "Baryumlu grafide kuş gagası. Sonraki adım?"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bir sonraki adım üst GİS endoskopisidir.",
-    "sayfa": 19,
-    "satir": [
-     "C) Üst GİS endoskopisi"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İleri yaş ve hızlı kilo kaybı, psödoakalazyayı düşündürür.",
-    "sayfa": 19,
-    "satir": [
-     "• İleri yaş ve hızlı kilo kaybı psödoakalazyayı düşündürür. Endoskopi,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Psödoakalazya, akalazya gibi görünen ama tümöre bağlı tablodur.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce kanseri dışlarsın.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gerekirse BT ya da EUS yaparsın.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karıştırılan yaklaşım pnömatik dilatasyondur.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanser dışlanmadan işlem yapılmaz.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "POEM, dil altı nifedipin ve PPİ dozunu artırmak da aynı nedenle erken adımlar değildir.",
-    "sayfa": 19,
-    "satir": [
-     "D) Dil altı nifedipin"
-    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Sınavda disfajisi olan hastada mekanik tıkanıklığı akalazyadan ayıran özellik yoklandı.",
+    "ses": "Göğüs ağrısıyla seyreden iki bozukluğu ayırırken kasılmanın zamanına ve gücüne bakarız.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Distal özofagus spazmında yutmaların en az yüzde yirmisinde kasılma erken başlar.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Baryumlu grafide tirbuşon görünümü ipucu verir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavide düz kas gevşeticiler düşünülebilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hiperkontraktil özofagusta ise kasılma aşırı güçlüdür.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kasılma gücünü değerlendiren distal kontraktil integral, DCI, yutmaların en az yüzde yirmisinde sekiz bini aşar.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Göğüs ağrısına yutma güçlüğü eşlik edebilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi yakınmalara yöneliktir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Seçilmiş hastalarda POEM düşünülebilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kuş gagası görünümü akalazyayı düşündürür.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu özellik, başta yalnız katıya olan ve haftalar ya da aylar içinde püreye ve sıvıya ilerleyen disfajidir.",
+    "ses": "Ancak yutma güçlüğü ileri yaşta yeni başlamışsa ve hızla artıyorsa dikkat gerekir.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nedeni açık.",
+    "ses": "Özellikle hızlı kilo kaybı eşlik ediyorsa psödoakalazya olasılığı önem kazanır.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanser lümeni giderek daraltır.",
+    "ses": "Psödoakalazya, başka bir hastalığın akalazyayı taklit etmesidir.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce katı geçmez, sonra sıvı da geçmez.",
+    "ses": "Öncelikle üst sindirim sistemi endoskopisiyle kötü huylu bir tümör olasılığını araştırırız.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akalazyada ise sıvı da erken zorlaşabilir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şu: kilo kaybı tek başına ayırt ettirmez.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü iki hastalıkta da görülebilir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden ilerleme biçimine bakarsın.",
+    "ses": "Gerektiğinde bilgisayarlı tomografi veya endoskopik ultrasonografiyle incelemeyi tamamlarız.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
@@ -2965,113 +1841,67 @@
   ],
   [
    {
-    "ses": "Mide, ince bağırsak ve kolondaki motilite sorunları beş başlıkta toplanır.",
-    "sayfa": 20,
-    "satir": [
-     "Mide, ince bağırsak ve kolon"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Gastroparezi, kronik intestinal psödo-obstrüksiyon, kronik kabızlık ile dissinergik defekasyon, akut kolonik psödo-obstrüksiyon ve irritabl bağırsak sendromu bu başlıklardır.",
-    "sayfa": 20,
-    "satir": [
-     "• Kronik intestinal psödo-obstrüksiyon"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Önce mideye bakacağız.",
+    "ses": "Mide besini önce depolar, sonra öğütür.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Diğerleri kendi sayfalarında gelecek.",
+    "ses": "Besin buradan ince bağırsağa geçer.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
+   },
+   {
+    "ses": "Önce midenin boşalmasının geciktiği gastropareziyi ele alacağız.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sırada bağırsak var.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada hareket kusuru tıkanmayı taklit edebilir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kolonda ise kronik kabızlık, dissinergik dışkılama, akut kolonik psödoobstrüksiyon ve irritabl bağırsak sendromunu inceleyeceğiz.",
+    "sayfa": 20,
+    "satir": [
+     "• Kronik kabızlık ve dissinergik defekasyon"
+    ],
+    "sekil": null
    }
   ],
   [
    {
-    "ses": "İkinci vakamız şöyle.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kırk beş yaşında bir kadın, yirmi yıldır tip bir diyabetli.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Altı aydır erken doyuyor.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yemekten sonra dolgunluk ve bulantı var.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Saatler önce yediği yemeği kusuyor.",
+    "ses": "Uzun süredir diyabeti olan kişilerde erken doyma, yemek sonrası dolgunluk ve bulantı mide boşalmasında gecikmeyi düşündürebilir.",
     "sayfa": 21,
     "satir": [
-     "• Saatler önce yediği besinleri kusuyor."
+     "• Altı aydır erken doyma, yemek sonrası dolgunluk, bulantı."
     ],
     "sekil": null
    },
    {
-    "ses": "Açıklanamayan hipoglisemileri var.",
+    "ses": "Özellikle saatler önce yenmiş besinlerin kusulması dikkat çekicidir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "HbA birc yüzde dokuz virgül bir.",
+    "ses": "Açıklanamayan kan şekeri düşüşleri ve periferik nöropati de bu yakınmalara eşlik edebilir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Periferik nöropatisi de var.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopide midede yiyecek artığı görülüyor ama mekanik tıkanıklık yok.",
-    "sayfa": 21,
-    "satir": [
-     "• Endoskopide yiyecek retansiyonu, mekanik obstrüksiyon yok."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ön tanın gastroparezidir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğrulayıcı test gastrik boşalma sintigrafisidir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlaç öyküsünde opioid, GLP-bir reseptör agonisti ve antikolinerjik sorgularsın.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzun süreli diyabet ve nöropati birlikte olduğu için diyabetik gastroparezi akla gelir.",
+    "ses": "Belirtilerin hangi aşamada ortaya çıkabileceğini anlamak için midenin bölümlerini izleyelim.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -3079,63 +1909,67 @@
   ],
   [
    {
-    "ses": "Mideyi üç bölge gibi düşün.",
+    "ses": "Midenin üst bölümü olan fundus, yemek geldiğinde gevşeyerek besinlere yer açar.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her bölgenin ayrı işi vardır.",
+    "ses": "Vagus siniri ve nitrik oksit bu gevşemede rol oynar.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Fundus akomodasyon ve depolama yapar.",
+    "ses": "Midenin gelen besine uyum sağlamasına akomodasyon denir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Fundus yeterince gevşeyemezse az miktarda yemekle bile erken doyma ve dolgunluk hissi gelişebilir.",
     "sayfa": 22,
     "satir": [
      "• Fundus: akomodasyon ve depolama."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Akomodasyon, yemek girince üst midenin gevşeyip yer açmasıdır.",
+    "ses": "Midenin alt bölümündeki antrum kasılarak besinleri mide çıkışına, yani pilora doğru iter.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Resimde bunu vagal sinir ve nitrik oksit sağlar.",
+    "ses": "Pilor bir elek gibi davranır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Antrum öğütür.",
+    "ses": "Yaklaşık bir ila iki milimetrelik küçük parçalar onikiparmak bağırsağına geçer.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Besini geri iter, buna retropulsiyon denir.",
+    "ses": "Daha büyük parçalar geri itilir ve yeniden öğütülür.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ritmi pacemaker hücreleri, yani ICC verir.",
+    "ses": "Bu geri itme hareketine retropulsiyon denir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Dakikada yaklaşık üç yavaş dalga oluşur.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pilor ve duodenum boşalmayı kontrol eder.",
+    "ses": "Midenin kontrollü boşalmasında pilor ve onikiparmak bağırsağı birlikte rol oynar.",
     "sayfa": 22,
     "satir": [
      "• Pilor ve duodenum: kontrollü boşalma."
@@ -3143,33 +1977,19 @@
     "sekil": null
    },
    {
-    "ses": "Pilor bir elek gibi çalışır.",
+    "ses": "Antrumun kasılmaları zayıflarsa besinlerin öğütülüp çıkışa taşınması aksayabilir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yalnız bir ile iki milimetrelik parçacıklar geçer.",
+    "ses": "Pilorun direnci artarsa besinlerin geçişi zorlaşabilir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klinik karşılığı şudur.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akomodasyon bozulursa hasta erken doyar ve dolgunluk duyar.",
-    "sayfa": 22,
-    "satir": [
-     "• Akomodasyon bozukluğu: erken"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Antrumun zayıf çalışması ya da pilor direncinin artması boşalmayı geciktirebilir.",
+    "ses": "Her iki değişiklik de mide boşalmasını geciktirebilir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -3177,19 +1997,7 @@
   ],
   [
    {
-    "ses": "Gastroparezi, mekanik tıkanıklık olmadan midenin geç boşalmasıdır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu gecikme ölçümle gösterilmiş olmalıdır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yakınma şunlardır: bulantı, kusma, erken doyma, yemek sonrası dolgunluk ve üst karın ağrısı.",
+    "ses": "Gastroparezide erken doyma ve yemek sonrası dolgunluğa bulantı, kusma veya üst karın ağrısı eşlik edebilir.",
     "sayfa": 23,
     "satir": [
      "• Bulantı, kusma, erken doyma, postprandiyal dolgunluk ve üst karın ağrısı."
@@ -3197,65 +2005,25 @@
     "sekil": null
    },
    {
-    "ses": "Nedenler üç ana gruptur.",
+    "ses": "Fonksiyonel dispepside de benzer yakınmalar görülebilir.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdiyopatik, diyabetik ve ameliyat sonrası olanlar vardır.",
+    "ses": "Endoskopide midede besin kalmış olması tek başına gastroparezi tanısı koydurmaz.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlaçlar da neden olur.",
+    "ses": "Belirtilere ek olarak mide boşalmasının geciktiğini ölçümle göstermemiz gerekir.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Opioidler, GLP-bir reseptör agonistleri ve antikolinerjikler midenin boşalmasını yavaşlatır.",
-    "sayfa": 23,
-    "satir": [
-     "• İlaçlar: opioidler, GLP-1 reseptör agonistleri, antikolinerjikler."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden vakada ilaç öyküsü sorulur.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka nedenler de var.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Parkinson hastalığı, sistemik skleroz ve enfeksiyon sonrası durum bunlardandır.",
-    "sayfa": 23,
-    "satir": [
-     "• Diğer: Parkinson hastalığı, sistemik skleroz, enfeksiyon sonrası."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, fonksiyonel dispepsiyle örtüşmedir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yalnız semptom tanı koydurmaz.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopide yiyecek artığı görmek de tek başına tanı koydurmaz.",
+    "ses": "Ayrıca besin geçişini engelleyen mekanik bir tıkanıklık bulunmamalıdır.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
@@ -3263,67 +2031,113 @@
   ],
   [
    {
-    "ses": "Tanıda ilk adım mekanik obstrüksiyonu, yani tıkanıklığı dışlamaktır.",
-    "sayfa": 24,
+    "ses": "Gastroparezinin nedeni araştırılırken diyabet ve geçirilmiş ameliyatlar sorgulanır.",
+    "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunu endoskopi ya da görüntüleme ile yaparsın.",
-    "sayfa": 24,
+    "ses": "Parkinson hastalığı ve sistemik skleroz da mide boşalmasını etkileyebilir.",
+    "sayfa": 23,
     "satir": [
-     "• Önce endoskopi/görüntüleme ile mekanik"
+     "• Diğer: Parkinson hastalığı, sistemik skleroz, enfeksiyon sonrası."
     ],
     "sekil": null
    },
    {
-    "ses": "Sonra standart katı öğünle dört saatlik gastrik boşalma sintigrafisi yapılır.",
-    "sayfa": 24,
+    "ses": "Bazen yakınmalar bir enfeksiyondan sonra başlar.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Belirli bir neden saptanamazsa gastropareziyi idiyopatik olarak adlandırırız.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaç öyküsü de bu değerlendirmeye dahildir.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Opioidler, glukagon benzeri peptit bir, GLP-bir, reseptör agonistleri ve antikolinerjikler mide boşalmasını yavaşlatabilir.",
+    "sayfa": 23,
     "satir": [
-     "• Standart katı öğünle 4 saatlik gastrik boşalma"
+     "• İlaçlar: opioidler, GLP-1 reseptör agonistleri, antikolinerjikler."
     ],
     "sekil": null
    },
    {
-    "ses": "AGA iki bin yirmi beş bunu tercih eder.",
+    "ses": "Bu etkiyi hem yakınmaların nedenini araştırırken hem de boşalma testini planlarken dikkate alırız.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gastroparezi şüphesinde ilk adım endoskopi veya görüntülemeyle mekanik tıkanıklığı dışlamaktır.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçişe engel bir yapı yoksa midenin standart bir katı öğünü ne hızla boşalttığını ölçeriz.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunun için dört saatlik mide boşalma sintigrafisi tercih edilir.",
     "sayfa": 24,
     "satir": [
-     "AGA 2025                                                                                                        24"
+     "sintigrafisi tercih edilir (AGA 2025)."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sintigrafide öğünün ne kadarının hâlâ midede kaldığını izleriz.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Midede kalan bu kısma retansiyon denir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Standart protokolde dördüncü saatte öğünün yüzde onundan fazlasının midede kalması gecikme lehinedir.",
+    "sayfa": 24,
+    "satir": [
+     "• Standart protokolde 4. saatte >%10 retansiyon"
     ],
     "sekil": null
    },
    {
-    "ses": "Dördüncü saatte yüzde ondan fazla besin midede kalıyorsa boşalma gecikmiştir.",
+    "ses": "Burada ölçülen oran, mideden ayrılan kısmı değil, midede kalan kısmı gösterir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Test hazırlığında kan şekeri kontrol edilir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Resim bunu iyi gösterir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Normal kişide dördüncü saatte yalnız yüzde dört kalır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gastroparezili hastada yüzde otuz sekiz kalır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Testi etkileyen ilaçlara ara verilir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yarı ömür ve güvenlik dikkate alınır.",
+    "ses": "Testi etkileyen ilaçlara ne kadar ara verileceğini belirlerken ilacın yarı ömrü ve hastanın güvenliği dikkate alınır.",
     "sayfa": 24,
     "satir": [
      "• Testi etkileyen ilaçlar yarı ömür ve güvenlik"
@@ -3331,13 +2145,13 @@
     "sekil": null
    },
    {
-    "ses": "Çoğunda kırk sekiz saat yeterli olabilir.",
+    "ses": "Çoğu ilaç için kırk sekiz saat yeterli olabilir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Uzun etkili GLP-bir ajanlarında süre farklıdır.",
+    "ses": "Uzun etkili GLP-bir reseptör agonistlerinde aynı süreyi doğrudan uygulayamayız.",
     "sayfa": 24,
     "satir": [
      "yeterli olabilir, uzun etkili GLP-1 ajanlarında"
@@ -3345,13 +2159,7 @@
     "sekil": null
    },
    {
-    "ses": "Testten önce glisemiyi kontrol edersin.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alternatif test doğrulanmış on üç C nefes testidir.",
+    "ses": "Sintigrafiye alternatif olarak doğrulanmış karbon on üç nefes testi de kullanılabilir.",
     "sayfa": 24,
     "satir": [
      "• Glisemi kontrolü; alternatif doğrulanmış ¹³C nefes"
@@ -3361,247 +2169,31 @@
   ],
   [
    {
-    "ses": "Yaşı elli, uzun süredir tip iki diyabetli bir kadın geliyor.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yemek sonrası kusuyor.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopide mekanik engel yok.",
-    "sayfa": 21,
-    "satir": [
-     "• Endoskopide yiyecek retansiyonu, mekanik obstrüksiyon yok."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Testten önce GLP-bir ajanı kullanıyor.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce ne yaparsın?",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce mekanik engeli dışlarsın.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra dört saatlik katı öğün sintigrafisi planlarsın.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlacın süresine göre ara verirsin.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kan şekerini kontrol edersin.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzun etkili ilaç boşalmayı yavaşlatır ve testi bozar.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karıştırılan seçenek yalnız semptoma bakıp tanı koymaktır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yanlıştır, çünkü fonksiyonel dispepsi de benzer yakınma verir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi gastroparezinin tedavisine geçiyoruz.",
+    "ses": "Mide boşalmasındaki gecikmeyi doğruladıktan sonra ilk adım beslenmeyi düzenlemektir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gastroparezi, midenin geç boşalmasıydı.",
+    "ses": "Besinlerin küçük parçalar hâlinde olduğu, yağ içeriği düşük öğünler önerilir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi basamak basamak gider.",
+    "ses": "Öğünleri küçültüp sıklaştırırız.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk basamak yemek düzenidir.",
-    "sayfa": 25,
-    "satir": [
-     "İlk basamak"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hastaya küçük parçacıklı, az yağlı yiyecekler verirsin.",
+    "ses": "Hastanın yeterince beslenip beslenemediğini ve kan şekerini izleriz.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğünleri küçük tutar, sık sık yedirirsin.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Beslenmeyi ve kan şekerini birlikte düzenlersin.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra hastanın kullandığı ilaçlara bakarsın.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Midenin hareketini yavaşlatan ilaçları gözden geçirirsin.",
-    "sayfa": 25,
-    "satir": [
-     "• Motiliteyi yavaşlatan ilaçları gözden geçir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İlaç tedavisinde ilk seçenek metoklopramiddir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısa süreli eritromisin de seçenek olur.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu öneri koşulludur.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Metoklopramidin önemli bir yan etkisi vardır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hareket sistemini bozar, buna ekstrapiramidal yan etki denir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzun kullanımda tardif diskinezi çıkabilir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu, istem dışı ve tekrarlayan hareketlerdir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden metoklopramid süresini sınırlarsın.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Süreyi yerel ürün bilgisine göre belirlersin.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçilmiş olgularda başka seçenekler düşünülür.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Domperidon ve prukaloprid rutin ilk basamak değildir.",
-    "sayfa": 25,
-    "satir": [
-     "merkezde; rutin ilk tedavi değildir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Domperidonda kalp ritminde QT uzaması riski vardır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden her hastaya ilk seçim yapmazsın.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bulantı ilacı, yani antiemetik, bulantıyı azaltabilir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama mideyi daha hızlı boşaltmaz.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dirençli hastada beslenme desteği, G-POEM veya mide elektrik uyarımı gerekebilir.",
-    "sayfa": 25,
-    "satir": [
-     "• Dirençli hastada beslenme desteği, G-POEM veya gastrik elektrik stimülasyonu uzman"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bunları uzman merkez yapar.",
+    "ses": "Mide hareketlerini yavaşlatabilecek ilaçları da gözden geçiririz.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -3609,23 +2201,107 @@
   ],
   [
    {
-    "ses": "Bunlar rutin ilk tedavi değildir.",
+    "ses": "Mide hareketlerini artırmaya yönelik ilaçlara prokinetik denir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu amaçla metoklopramid veya kısa süreli eritromisin kullanımı koşullu olarak önerilir.",
     "sayfa": 25,
     "satir": [
-     "merkezde; rutin ilk tedavi değildir."
+     "• Metoklopramid veya kısa süreli eritromisin (AGA 2025; koşullu öneri)."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Metoklopramid, ekstrapiramidal yan etkilere, yani hareket bozukluklarına yol açabilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunlardan biri geç ortaya çıkan istemsiz hareketlerle seyreden tardif diskinezidir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu risk nedeniyle kullanım süresi yerel ürün bilgisine göre sınırlanır.",
+    "sayfa": 25,
+    "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Sıra mideden bağırsağa geliyor.",
+    "ses": "Diğer prokinetiklerden domperidon ve prukaloprid gastroparezide rutin ilk basamak tedavide yer almaz.",
+    "sayfa": 25,
+    "satir": [
+     "• Domperidon/prukaloprid rutin ilk basamak değil; domperidonda QT riski."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Domperidon kullanımı değerlendirilirken kalpte QT aralığının uzama riski gözetilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bulantıyı azaltan antiemetik ilaçlar ise mide boşalmasını hızlandırmaz.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dolayısıyla bulantının azalması, midenin daha hızlı boşaldığını göstermez.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tedaviye rağmen yakınmaları süren hastalarda beslenme desteği gerekebilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Uzman merkezlerde mideye yönelik peroral endoskopik miyotomi, G-POEM, veya midenin elektrikle uyarılması değerlendirilebilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu girişimler dirençli hastalar için ayrılmıştır.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bağırsak içinde geçiş neden durur?",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kronik intestinal psödo-obstrüksiyon, bağırsakta tıkanma bulgusu verir.",
+    "ses": "Bazen yolu kapatan bir engel yoktur.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sorun bağırsağın içeriği ileri taşıyamamasıdır.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kronik intestinal psödoobstrüksiyonda bağırsak genişler ve tıkanma belirtileri ortaya çıkar.",
     "sayfa": 26,
     "satir": [
      "Kronik intestinal psödo-obstrüksiyon"
@@ -3633,113 +2309,19 @@
     "sekil": null
    },
    {
-    "ses": "Ama ortada mekanik bir engel yoktur.",
+    "ses": "Karında şişme, ağrı ve kusma görülebilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağırsak genişler, yani dilate olur.",
+    "ses": "Beslenme de bozulabilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta karnının şiştiğinden yakınır.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kusar, karnı ağrır ve beslenmesi bozulur.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mekanizma sinir, kas ya da interstisyel hücre kaynaklı olabilir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani bağırsağın sinirleri veya kasları çalışmaz.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sekonder nedenler de vardır.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sistemik skleroz, amiloidoz, diyabet ve hipotiroidi bunlar arasındadır.",
-    "sayfa": 26,
-    "satir": [
-     "• Sekonder nedenler: sistemik skleroz, amiloidoz, diyabet, hipotiroidi,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Nörolojik ve paraneoplastik hastalıklar da neden olur.",
-    "sayfa": 26,
-    "satir": [
-     "nörolojik/paraneoplastik hastalıklar; opioid ve antikolinerjikler."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Opioidler ve antikolinerjikler de aynı tabloyu yapar.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yaklaşım şöyledir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce mekanik engeli dışlarsın, bunun için bilgisayarlı tomografi çekersin.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra elektrolit ve beslenme sorunlarını düzeltirsin.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnce bağırsakta bakteri aşırı çoğalmasını da değerlendirirsin.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna SIBO denir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gerekirse bağırsağı boşaltırsın.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu işleme dekompresyon denir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seçilmiş hastada prokinetik ilaç verirsin.",
+    "ses": "İlk adım bilgisayarlı tomografiyle mekanik bir tıkanıklığı dışlamaktır.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -3747,7 +2329,63 @@
   ],
   [
    {
-    "ses": "Kabızlığı anlamak için önce dışkılama fizyolojisini bilmen gerekir.",
+    "ses": "Bağırsak hareketlerini yöneten sinirlerde, kaslarda veya interstisyel hücrelerde sorun olabilir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Altta yatan hastalıklar arasında sistemik skleroz, amiloidoz, diyabet ve hipotiroidi bulunur.",
+    "sayfa": 26,
+    "satir": [
+     "• Sekonder nedenler: sistemik skleroz, amiloidoz, diyabet, hipotiroidi,"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Nörolojik hastalıklar ve tümörlerle ilişkili paraneoplastik tablolar da araştırılır.",
+    "sayfa": 26,
+    "satir": [
+     "nörolojik/paraneoplastik hastalıklar; opioid ve antikolinerjikler."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç öyküsünde özellikle opioidleri ve antikolinerjikleri sorgularız.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tedavide elektrolit ve beslenme sorunlarını düzeltiriz.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnce bağırsakta aşırı bakteri çoğalması, SIBO, olup olmadığını değerlendiririz.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Genişleyen bağırsaktaki basıncı azaltmak için dekompresyon uygulanabilir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Seçilmiş hastalarda bağırsak hareketlerini artıran prokinetikler düşünülebilir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bağırsak içeriği rektuma ulaştığında dışkılamanın ilk basamağı başlar.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -3761,19 +2399,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu refleks RAIR adını taşır.",
+    "ses": "Bu yanıta rektoanal inhibitör refleks, RAIR, denir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra hasta ıkınır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rektumdaki basınç artar.",
+    "ses": "Ikınma sırasında ise rektum içindeki basınç artar.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -3787,77 +2419,69 @@
     "sekil": null
    },
    {
-    "ses": "Anorektal açı genişler ve dışkı çıkar.",
+    "ses": "Böylece rektumla anal kanal arasındaki açı genişler ve dışkının çıkışı kolaylaşır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Dissinergik defekasyonda dışkıyı iten kuvvetle çıkışı açan kaslar uyumlu çalışamaz.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şemadaki sol tarafta normal dışkılama görünür.",
+    "ses": "Ikınma sırasında çıkıştaki kaslar yeterince gevşemeyebilir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Puborektalis gevşiyor, açı genişliyor, dışkı boşalıyor.",
+    "ses": "Hatta gevşemeleri gerekirken kasılabilirler.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dissinerjik defekasyonda bu uyum bozulur.",
+    "ses": "Buna paradoksal kasılma diyoruz.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kas gevşeyeceği yerde paradoksal olarak kasılır.",
+    "ses": "Bazen de rektumda dışkıyı ileri itecek kadar basınç oluşmaz.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ya da gevşeme yetersiz kalır, ya da itici güç yetersizdir.",
-    "sayfa": 27,
-    "satir": [
-     "kasılma/yetersiz gevşeme veya yetersiz itici"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Şemanın sağ tarafında puborektalis kasılmış, açı dar kalmış, sfinkter gevşememiştir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkı çıkışı tıkanır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunu anorektal manometri ve balon atma testi ile değerlendirirsin.",
+    "ses": "Bu işlevleri anorektal manometri ve balon atma testiyle değerlendiririz.",
     "sayfa": 27,
     "satir": [
      "• Anorektal manometri ve balon atma testi ile"
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hirschsprung hastalığında ise rektum dolduğunda beklenen refleks gevşeme yoktur.",
+    "sayfa": 27,
+    "satir": [
+     "• Rektum dolduğunda iç anal sfinkterin refleks"
+    ],
+    "sekil": null
    },
    {
-    "ses": "Bir de Hirschsprung hastalığı var.",
+    "ses": "Bağırsağın son bölümünde gangliyon hücreleri bulunmaz.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastalıkta rektumun uç kısmında sinir hücresi yoktur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna distal aganglionoz denir.",
+    "ses": "Bu duruma distal aganglionoz denir.",
     "sayfa": 27,
     "satir": [
      "• Hirschsprung hastalığında distal aganglionoz"
@@ -3865,31 +2489,13 @@
     "sekil": null
    },
    {
-    "ses": "Hastada RAIR de görülmez.",
+    "ses": "Rektoanal inhibitör refleksin alınamaması tanıyı düşündürür.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kesin tanıyı rektal biyopsi koyar.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdi sınavda yoklanan bir noktaya bakalım.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda, mekanik engel olmadan bağırsak hareketinin bozulduğu, yani fonksiyonel tıkanıklığın olduğu hastalık yoklandı.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntussusepsiyon, volvulus, herni ve adhezyon bu hastalık değildir.",
+    "ses": "Kesin tanı rektal biyopsiyle konur.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -3897,41 +2503,41 @@
   ],
   [
    {
-    "ses": "Bunların hepsi mekanik engeldir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalık Hirschsprung hastalığıdır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü orada engel yoktur, sinir hücresi eksiktir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi kronik kabızlığın tanısına geliyoruz.",
+    "ses": "Dışkıyı çıkarmakta zorlanmak, dışkılama sayısı azalmadan da kabızlık belirtisi olabilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Roma V ölçütleri kullanılır.",
+    "ses": "Roma V sınıflamasında fonksiyonel kabızlık yerine kronik kabızlık adı kullanılır.",
     "sayfa": 28,
     "satir": [
-     "Kronik kabızlık: Roma V ölçütleri"
+     "• Roma V’de “fonksiyonel kabızlık” yerine kronik kabızlık adı kullanılır."
     ],
     "sekil": null
    },
    {
-    "ses": "Üstteki çizim Bristol dışkı formu ölçeğidir.",
+    "ses": "Tanı için altı bulgudan en az ikisi aranır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlk beş bulguyu değerlendirirken her birinin dışkılamaların dörtte birinden fazlasında görülüp görülmediğini sorarız.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlk iki bulgu ıkınma ve sert dışkıdır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bristol dışkı formu ölçeğinde tip bir, birbirinden ayrı sert parçaları gösterir.",
     "sayfa": 28,
     "satir": [
      "Bristol dışkı formu ölçeği (temsili çizim)"
@@ -3939,175 +2545,113 @@
     "sekil": null
    },
    {
-    "ses": "Bir ve iki numara sert, topak topak dışkıdır.",
+    "ses": "Tip ikide parçalar bir araya gelmiş, topaklı bir görünüm almıştır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu ikisi kabızlığı düşündürür.",
+    "ses": "Her iki görünüm de aynı sert dışkı ölçütüne girer.",
     "sayfa": 28,
     "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanı için en az iki bulgu gerekir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlardan biri dışkılamaların yüzde yirmi beşinden fazlasında ıkınmaktır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Diğerleri Bristol bir ya da iki dışkı, tam boşalamama hissi ve anorektal tıkanma hissidir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Elle yardım gerekmesi de bir bulgudur.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Haftada üçten az kendiliğinden dışkılama da öyle.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta laksatif almazsa gevşek dışkı nadir olmalıdır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İrritabl bağırsak sendromu ölçütlerini de karşılamamalıdır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu satırın başı daire içine alınmış.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanına ağrı ve rahatsızlık yazılmış.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani kabızlıkta ağrı baskın değildir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrı baskınsa İBS'i düşünürsün.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ölçütler son üç ayda karşılanmalıdır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yakınmanın başlangıcı en az altı ay önce olmalıdır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fizyolojik tipler üçtür.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Normal transit, yavaş transit ve defekasyon bozukluğu.",
-    "sayfa": 28,
-    "satir": [
-     "• Fizyolojik tipler: normal transit, yavaş transit ve defekasyon bozukluğu."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bir ad değişikliği de var.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Roma V'de fonksiyonel kabızlık yerine kronik kabızlık denir.",
-    "sayfa": 28,
-    "satir": [
-     "Kronik kabızlık: Roma V ölçütleri"
-    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Her kabızlık birincil değildir.",
+    "ses": "Diğer üç bulgu tam boşalamama hissi, çıkışta tıkanma hissi ve dışkılamak için elle yardım ihtiyacıdır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Altıncı bulgu ise haftalık sıklıkla ilgilidir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Haftada üçten az kendiliğinden dışkılama bu ölçütü karşılar.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kronik kabızlıkta dışkılamayı kolaylaştıran ilaçlar, yani laksatifler kullanılmadığında gevşek dışkı nadirdir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İrritabl bağırsak sendromu, İBS, ölçütleri karşılanmamalıdır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yakınmalar en az altı ay önce başlamış olmalıdır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tanı ölçütlerinin karşılanması gereken dönem ise son üç aydır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kabızlığın fizyolojik tipini belirlerken geçişle boşaltımı ayrı değerlendiririz.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dışkının kolonda ilerleme süresine transit süresi denir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kabızlıkta bu süre normal olabilir veya geçiş yavaşlayabilir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü grupta ise dışkının rektumdan çıkarılmasını etkileyen bir defekasyon bozukluğu vardır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kabızlığın başka bir nedene bağlı olup olmadığını araştırırken kullanılan ilaçları gözden geçiririz.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sekonder nedenleri aramak gerekir.",
+    "ses": "Opioidler, antikolinerjikler ve özellikle verapamil kabızlığa yol açabilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu sayfadaki satırların çoğunun altı çizilmiştir.",
+    "ses": "Demir ve kalsiyum içeren ürünlerle bazı antidepresanları da sorgularız.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Önce ilaçlara bakarsın.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Opioidler ve antikolinerjikler kabızlık yapar.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Verapamil özellikle sayılmıştır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Demir, kalsiyum ve bazı antidepresanlar da kabızlığa yol açar.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Metabolik ve endokrin nedenler şunlardır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hipotiroidi, hiperkalsemi, hipokalemi ve diyabet.",
+    "ses": "Metabolik ve hormonal nedenler arasında hipotiroidi ve diyabet bulunur.",
     "sayfa": 29,
     "satir": [
      "• Metabolik/endokrin: hipotiroidi, hiperkalsemi, hipokalemi, diyabet."
@@ -4115,15 +2659,23 @@
     "sekil": null
    },
    {
-    "ses": "Nörolojik nedenler Parkinson, multipl skleroz ve spinal hasardır.",
+    "ses": "Kandaki kalsiyumun yükselmesi veya potasyumun düşmesi de kabızlığa yol açabilir.",
+    "sayfa": 29,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nörolojik nedenler arasında Parkinson hastalığı, multipl skleroz ve omurilik hasarı yer alır.",
     "sayfa": 29,
     "satir": [
      "• Nörolojik: Parkinson, multipl skleroz, spinal hasar."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Yapısal nedenler kolorektal kanser ve darlıktır.",
+    "ses": "Yapısal nedenler arasında kolorektal kanser ve bağırsak darlıkları vardır.",
     "sayfa": 29,
     "satir": [
      "• Yapısal: kolorektal kanser, darlık; konjenital: Hirschsprung."
@@ -4131,19 +2683,19 @@
     "sekil": null
    },
    {
-    "ses": "Konjenital neden Hirschsprung'dur.",
+    "ses": "Hirschsprung hastalığı ise doğuştan gelen bir nedendir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra alarm bulguları gelir.",
+    "ses": "Özellikle bağırsak alışkanlığında yeni başlayan veya giderek artan değişiklikleri araştırırız.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar kanama, demir eksikliği anemisi ve açıklanamayan kilo kaybıdır.",
+    "ses": "Kanama, demir eksikliği anemisi ve açıklanamayan kilo kaybı alarm bulgularıdır.",
     "sayfa": 29,
     "satir": [
      "• Alarm: kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı,"
@@ -4151,45 +2703,41 @@
     "sekil": null
    },
    {
-    "ses": "Yeni başlayan ya da giderek kötüleşen değişiklik de alarmdır.",
+    "ses": "Aile öyküsünü de değerlendiririz.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aile öyküsü de alarm sayılır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alarm varsa ya da yaşa uygun tarama gerekiyorsa kolonoskopi yaparsın.",
+    "ses": "Alarm bulgusu varsa veya yaşa uygun tarama zamanı gelmişse kolonoskopi gerekir.",
     "sayfa": 29,
     "satir": [
      "• Alarm veya yaşa uygun tarama gereği varsa kolonoskopi."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Hoca bir hasta örneği verdi.",
+    "ses": "Kabızlıkta ileri inceleme gerektiren bulguları ayırırken dışkıda gizli kan pozitifliğini de kanama işareti olarak düşünün.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yıllardır kabızlığı olan ve yeni değişiklik fark eden hastada ilk düşünülecek şey kolorektal kanserdir.",
+    "ses": "Geçmiş sınavda tek başına rektal fissür ileri tetkik gerektiren bir alarm bulgusu sayılmamıştır.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden kolonoskopi önemlidir.",
+    "ses": "Burada belirleyici ifade tek başınadır.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Rektal fissür bu alarm listesinde yoktur, yani tek başına ileri tetkik nedeni değildir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Fissürün bulunması eşlik eden kilo kaybını veya anemiyi göz ardı etmemizi sağlamaz.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -4197,149 +2745,7 @@
   ],
   [
    {
-    "ses": "Elli sekiz yaşında bir erkek poliklinikte seni görüyor.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kırk yıldır hafif kabızlığı var.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Son iki ayda dışkılama alışkanlığı değişmiş.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir de beş kilo vermiş.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanında hemoglobin düşük, demir eksikliği var.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru şu.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk ne yaparsın, laksatif mi yazarsın?",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap hayır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yeni ve giderek kötüleşen değişiklik, kilo kaybı ve demir eksikliği anemisi alarm bulgusudur.",
-    "sayfa": 29,
-    "satir": [
-     "• Alarm: kanama, demir eksikliği anemisi, açıklanamayan kilo kaybı,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastaya kolonoskopi yaparsın.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amaç kolorektal kanseri atlamamaktır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karıştırılan seçenek, lif ve laksatif denemesine başlamaktır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alarm varken bu denemeyi öne almazsın.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sınavda, kabızlıkla gelen hastada hangi bulgu varsa ileri tetkik gerekmediği yoklandı, bu soru çıkmış sınavda sorulmuştur.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gaytada gizli kan, bağırsak alışkanlığında bozulma, anemi ve kilo kaybı alarm bulgusudur.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlarda ileri tetkik yaparsın.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bulgu rektal fissür varlığıdır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "O alarm listesinde yoktur.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda kabızlık nedenleri arasında sayılmayan durum da yoklandı.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yetersiz sıvı ve lif alımı, hipokalemi, hiperkalsemi ve hipotiroidi nedendir.",
-    "sayfa": 29,
-    "satir": [
-     "• Metabolik/endokrin: hipotiroidi, hiperkalsemi, hipokalemi, diyabet."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Egzersiz yapmak neden değildir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi kronik kabızlığa tanısal yaklaşımı sırayla görelim.",
-    "sayfa": 30,
-    "satir": [
-     "Kronik kabızlık: tanısal yaklaşım"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İlk adım öykü, ilaç incelemesi ve dijital rektal muayenedir.",
+    "ses": "Kronik kabızlıkta öykü ve ilaç incelemesinin ardından parmakla rektal muayene yapılır.",
     "sayfa": 30,
     "satir": [
      "• Öykü, ilaç incelemesi, dijital rektal muayene."
@@ -4347,25 +2753,23 @@
     "sekil": null
    },
    {
-    "ses": "Parmakla rektumu muayene edersin.",
+    "ses": "Kan sayımıyla anemi araştırılır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kan sayımı yaparsın.",
+    "ses": "Klinik şüpheye göre tiroit uyarıcı hormon, TSH, kalsiyum ve glukoz düzeylerine bakılabilir.",
     "sayfa": 30,
-    "satir": [],
+    "satir": [
+     "• Kan sayımı; TSH, kalsiyum ve glukoz gibi testler klinik"
+    ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "TSH, kalsiyum ve glukozu klinik şüpheye göre istersin.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra uygun lif ve laksatif denemesi yaparsın.",
+    "ses": "Uygun lif ve laksatif tedavisine yanıt alınamazsa dışkının çıkışını değerlendiririz.",
     "sayfa": 30,
     "satir": [
      "• Uygun lif ve laksatif denemesi."
@@ -4373,7 +2777,7 @@
     "sekil": null
    },
    {
-    "ses": "Hasta yanıt vermezse anorektal manometri ve balon atma testine geçersin.",
+    "ses": "Anorektal manometri ile balon atma testi birlikte kullanılır.",
     "sayfa": 30,
     "satir": [
      "• Yanıtsızlıkta anorektal manometri + balon atma testi;"
@@ -4381,27 +2785,21 @@
     "sekil": null
    },
    {
-    "ses": "Gerekirse defekografi yapılır.",
+    "ses": "Gerektiğinde dışkılama sırasında boşalmayı görüntüleyen defekografiden yararlanırız.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dissinerji bulursan biofeedback tedavisi verirsin.",
+    "ses": "Dissinerji saptanırsa kasların uyumunu geliştirmeye yönelik geri bildirim eğitimi, yani biofeedback uygulanır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Anorektal bozukluk yoksa kolon transit testi yaparsın.",
-    "sayfa": 30,
-    "satir": [
-     "• Dissinergide biofeedback. Anorektal bozukluk yoksa"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tedaviye rağmen yakınma sürerse de aynısını yaparsın.",
+    "ses": "Anorektal bozukluk saptanmazsa veya tedaviye rağmen yakınmalar sürerse kolon transit testi yapılır.",
     "sayfa": 30,
     "satir": [
      "veya tedaviye rağmen yakınma sürerse kolon transit"
@@ -4409,135 +2807,77 @@
     "sekil": null
    },
    {
-    "ses": "Çizim marker, yani radyoopak işaretleyici, dağılımını gösterir.",
-    "sayfa": 30,
-    "satir": [
-     "Radyoopak marker dağılımı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta işaretleyicileri yutar, sonra film çekilir.",
+    "ses": "Bu testte grafide görülebilen işaretleyicilerin ne kadarının kolonda kaldığına ve dağılımına bakılır.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soldaki çizimde işaretleyiciler kolon boyunca dağınıktır.",
+    "ses": "Dersimizdeki protokole göre beşinci gün işaretleyicilerin yüzde yirmisinden fazlasının kalması anormal olabilir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sağdaki çizimde en altta, rektumda toplanmıştır.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar temsili çizimlerdir; gerçek grafi değildir.",
-    "sayfa": 30,
-    "satir": [
-     "Temsili çizimler; gerçek grafi değildir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Beşinci günde yüzde yirmiden fazla işaretleyici kalması anormal olabilir.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama uçta kümelenme tek başına çıkış bozukluğu tanısı koydurmaz.",
+    "ses": "İşaretleyicilerin kolonun son bölümünde kümelenmesi tek başına çıkış bozukluğu tanısı koydurmaz.",
     "sayfa": 30,
     "satir": [
      "olabilir; distal kümelenme tek başına çıkış bozukluğu"
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Anorektal manometride ıkınma sırasında iki basıncı birlikte izleriz.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
    },
    {
-    "ses": "Bu bir tuzaktır.",
-    "sayfa": 30,
+    "ses": "Normalde rektum basıncı yükselirken anal kanal basıncı düşer.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rektum basıncı yükseldiği hâlde anal basınç da artıyorsa çıkışta paradoksal kasılma vardır.",
+    "sayfa": 31,
+    "satir": [
+     "ve anal basınç azalır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Anal basınç yeterince düşmüyorsa gevşeme yetersizdir.",
+    "sayfa": 31,
+    "satir": [
+     "ve anal basınç azalır."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Rektum basıncı yeterince yükselmiyorsa itici kuvvet zayıftır.",
+    "sayfa": 31,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi dissinerjik defekasyonun testlerine bakalım.",
+    "ses": "Balon atma testi, kişinin rektuma yerleştirilen balonu dışarı çıkarabilmesini değerlendirir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Normal kişide ıkınırken rektum basıncı artar.",
+    "ses": "Genellikle elli mililitrelik bir hacim kullanılır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Anal basınç ise azalır.",
-    "sayfa": 31,
-    "satir": [
-     "ve anal basınç azalır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Dissinerjide anal gevşeme yetersizdir ya da paradoksaldır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bazen itici basınç düşüktür.",
-    "sayfa": 31,
-    "satir": [
-     "veya itici basınç düşüktür."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Şemadaki renkli grafik bunu gösterir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Solda normal kişi var, rektum basıncı yükselirken anal kanal gevşiyor.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağda dissinerjik hasta var.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rektum basıncı yükselirken anal kanalda basınç da yüksek kalıyor.",
-    "sayfa": 31,
-    "satir": [
-     "ve anal basınç azalır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Balon atma testinde rektuma genellikle elli mililitrelik balon konur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastadan balonu dışarı atması istenir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Normal süre yönteme ve laboratuvara göre değişir.",
+    "ses": "Normal kabul edilen süre yönteme ve laboratuvara göre değişir.",
     "sayfa": 31,
     "satir": [
      "yönteme ve laboratuvara göre değişir."
@@ -4545,7 +2885,7 @@
     "sekil": null
    },
    {
-    "ses": "Roma V'e göre uyumlu yakınma gerekir.",
+    "ses": "Roma V ölçütlerine göre yakınmalarla uyumlu bir boşalma bozukluğu manometri, balon atma testi veya defekografiyle gösterilmelidir.",
     "sayfa": 31,
     "satir": [
      "• Roma V: uyumlu yakınmalar + manometri, balon"
@@ -4553,27 +2893,7 @@
     "sekil": null
    },
    {
-    "ses": "Buna manometri, balon atma ya da defekografide bozuk boşalma eklenir.",
-    "sayfa": 31,
-    "satir": [
-     "atma veya defekografide bozuk boşalma"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Testler tek başına yorumlanmaz.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikle birlikte değerlendirilir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Temel tedavi biofeedback'tir.",
+    "ses": "Dissinerjide temel tedavi olan biofeedback ile hasta ıkınırken çıkış kaslarını gevşetmeyi öğrenir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -4581,63 +2901,7 @@
   ],
   [
    {
-    "ses": "Otuz iki yaşında bir kadın yıllardır ıkınıyor ve eliyle yardım ediyor.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkı her seferinde tam boşalmıyor.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alarm bulgusu yok.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Lif ve laksatife yanıt vermemiş.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanın ne, sıradaki adımın ne?",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dissinerjik defekasyon düşünürsün.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Anorektal manometri ve balon atma testi istersin.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bozuk boşalma çıkarsa tedavi biofeedback olur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Daha çok laksatif yazmak yanlış olur, çünkü sorun çıkış koordinasyonudur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Son olarak kronik idiyopatik kabızlığın tedavisine bakıyoruz.",
+    "ses": "Belirli bir neden saptanmayan kronik kabızlığa idiyopatik kabızlık denir.",
     "sayfa": 32,
     "satir": [
      "Kronik idiyopatik kabızlık: tedavi"
@@ -4645,21 +2909,13 @@
     "sekil": null
    },
    {
-    "ses": "Güçlü öneriler AGA ve ACG iki bin yirmi üç kaynaklıdır.",
-    "sayfa": 32,
-    "satir": [
-     "Güçlü öneriler (AGA–ACG 2023)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İlk grupta PEG vardır.",
+    "ses": "Dersimizdeki tedavi önerilerinde polietilen glikol, PEG, güçlü öneri alan laksatiflerdendir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kısa süreli ya da kurtarma amaçlı bisakodil veya sodyum pikosülfat da bu gruptadır.",
+    "ses": "Bisakodil ve sodyum pikosülfat için güçlü öneri kısa süreli veya kurtarma amaçlı kullanımla sınırlıdır.",
     "sayfa": 32,
     "satir": [
      "• PEG; kısa süreli/kurtarma amaçlı bisakodil veya sodyum pikosülfat."
@@ -4667,61 +2923,29 @@
     "sekil": null
    },
    {
-    "ses": "Reçetesiz tedaviye yanıt yoksa linaklotid, plekanatid veya prukaloprid verirsin.",
+    "ses": "Reçetesiz tedavilere yanıt alınamazsa linaklotid, plekanatid ve prukaloprid güçlü öneri alan seçeneklerdir.",
     "sayfa": 32,
     "satir": [
      "• Reçetesiz tedavilere yanıtsızlıkta linaklotid, plekanatid, prukaloprid."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bunlar da güçlü öneridir.",
+    "ses": "Lif desteği olarak kullanılan psilyum ile laktuloz, senna ve lubiproston için öneri koşulludur.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Koşullu öneriler ayrı bir gruptur.",
+    "ses": "Magnezyum oksit de bu gruptadır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Psyllium yani lif, magnezyum oksit, laktuloz, senna ve lubiproston bu gruptadır.",
-    "sayfa": 32,
-    "satir": [
-     "• Psyllium (lif), magnezyum oksit (böbrek yetmezliğinde kaçın), laktuloz, senna,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Magnezyum oksidi böbrek yetmezliğinde kullanmazsın.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Defekasyon bozukluğunda biofeedback yaparsın.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Opioidle ilişkili kabızlığa farklı yaklaşım gerekir.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "AGA iki bin yirmi altıya göre dirençli kabızlık tanısı koymadan önce anorektal değerlendirme yaparsın.",
-    "sayfa": 32,
-    "satir": [
-     "• AGA 2026: refrakter tanısı öncesi anorektal değerlendirme ve uygun biofeedback."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Uygun biofeedback da denersin.",
+    "ses": "Ancak böbrek yetmezliği varsa magnezyum oksitten kaçınılır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -4729,51 +2953,25 @@
   ],
   [
    {
-    "ses": "Altmış yaşında bir erkek var.",
+    "ses": "Opioid kullanımına bağlı kabızlıkta tedavi yaklaşımı farklıdır.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kronik kabızlığı yıllardır sürüyor, alarm bulgusu yok.",
+    "ses": "Dışkılamada eşgüdüm sorunu varsa tedavi kasların uyumuna yönelir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böbrek yetmezliği de var.",
+    "ses": "Kabızlığı tedaviye dirençli kabul etmeden önce anorektal işlevler değerlendirilmelidir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Eczaneden aldığı ilaçlar işe yaramamış.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Lif ve magnezyum oksit önerir misin?",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Magnezyum oksidi önermezsin, çünkü böbrek yetmezliğinde kaçınılır.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Güçlü öneri grubundan linaklotid, plekanatid veya prukaloprid seçersin.",
-    "sayfa": 32,
-    "satir": [
-     "• Reçetesiz tedavilere yanıtsızlıkta linaklotid, plekanatid, prukaloprid."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar reçetesiz tedaviye yanıtsızlıkta kullanılır.",
+    "ses": "Gereken hastalarda uygun geri bildirim eğitiminin de uygulanmış olması beklenir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -4781,147 +2979,25 @@
   ],
   [
    {
-    "ses": "Şimdi kalın bağırsağın ani ve tehlikeli bir motilite bozukluğuna geçiyoruz.",
+    "ses": "Kronik kabızlıktan sonra şimdi kolonun kısa sürede belirgin biçimde genişlediği bir tabloyu ele alalım.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Adı akut kolonik psödo-obstrüksiyon, yani Ogilvie sendromu.",
-    "sayfa": 33,
-    "satir": [
-     "Akut kolonik psödo-obstrüksiyon (Ogilvie)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Psödo, yalancı demektir.",
+    "ses": "Ogilvie sendromunda kolon, önünde mekanik bir engel bulunmadan genişler.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağırsakta tıkanıklık varmış gibi görünür ama gerçekte mekanik bir engel yoktur.",
+    "ses": "Bu tabloya akut kolonik psödoobstrüksiyon diyoruz.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastada kalın bağırsak gazla şişer, genişler.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna dilatasyon denir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tipik hasta ağır hasta ya da ameliyat sonrası yatan kişidir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimde bu tablo görülüyor.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağ kolon ve transvers kolon gazla genişlemiş.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çekum yaklaşık on üç santimetre ölçülmüş.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çekum, kalın bağırsağın başlangıç kısmıdır.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rektumda da gaz var.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani gaz dışarı çıkabiliyor, belirgin bir tıkanma yok.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk adım tanıyı doğru koymaktır.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun için bilgisayarlı tomografi, yani BT çekilir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "BT üç şeyi dışlar.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mekanik tıkanıklığı, bağırsak iskemisini ve perforasyonu arar.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İskemi, bağırsağın kansız kalması demektir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Perforasyon, bağırsak duvarının delinmesidir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçü de acildir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden önce bunlar elenir, sonra Ogilvie denir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Komplike olmayan hastada çekum on iki santimetre ya da daha küçüktür.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peritonit ve iskemi de yoktur.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peritonit, karın zarının iltihaplanmasıdır.",
+    "ses": "Özellikle hastanede ağır hastalık nedeniyle yatanlarda ve ameliyat sonrasında görülür.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -4929,125 +3005,93 @@
   ],
   [
    {
-    "ses": "Komplike olmayan Ogilvie hastasında tedavi konservatiftir.",
+    "ses": "Kolon genişlediğinde ilk adım mekanik tıkanıklığı ve tehlikeli komplikasyonları araştırmaktır.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani ilaç ya da girişim yerine bekleyip seri değerlendirme yapılır.",
+    "ses": "Bilgisayarlı tomografiyle mekanik engeli, bağırsak kanlanmasının bozulmasını ve bağırsak duvarında delinmeyi dışlarız.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Seri değerlendirme, hastayı ve çekum çapını tekrar tekrar kontrol etmektir.",
-    "sayfa": 33,
-    "satir": [
-     "konservatif tedavi ve seri değerlendirme."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Konservatif tedavide dört şey yapılır.",
+    "ses": "Ardından kalın bağırsağın başlangıç bölümü olan çekumun çapını değerlendiririz.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sıvı ve elektrolit düzeltilir.",
+    "ses": "Çekum çapı on iki santimetreyi aşmıyorsa ve iskemi ya da peritonit yoksa konservatif tedaviyle başlayabiliriz.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Konservatif tedavide sıvı ve elektrolit dengesini düzeltiriz.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağırsağı yavaşlatan suçlu ilaçlar bırakılır.",
+    "ses": "Tabloya katkıda bulunan ilaçları gözden geçirir, hastanın hareket etmesini destekleriz.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta mümkünse yürütülür, buna mobilizasyon denir.",
+    "ses": "Uygun dekompresyonla kolon içindeki basıncı azaltmayı amaçlarız.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Uygun yöntemle gaz boşaltılır, buna dekompresyon denir.",
+    "ses": "Çekum çapını ve hastanın klinik durumunu aralıklarla yeniden değerlendiririz.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Konservatif tedaviye kırk sekiz ila yetmiş iki saatte yanıt alınmazsa bir sonraki basamağa geçilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kırk sekiz ile yetmiş iki saatte hasta düzelmezse bekleme biter.",
+    "ses": "Delinme riski yüksekse bu sürenin dolmasını beklemeden tedaviyi ilerletmek gerekir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Perforasyon riski yüksekse de beklenmez.",
+    "ses": "Uygun hastalarda neostigmin damar yoluyla uygulanabilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu durumda erken eskalasyon yapılır.",
+    "ses": "Ders notunda iki miligram neostigminin üç ila beş dakikada verilmesi belirtiliyor.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Eskalasyon, tedaviyi bir üst basamağa çıkarmak demektir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uygun hastaya damardan iki miligram neostigmin verilir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu üç ile beş dakikada yavaşça uygulanır.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta kardiyak monitörde izlenir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanında atropin hazır bulundurulur.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda tuzak şudur.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neostigmin kontrolsüz verilmez.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Monitör ve atropin birlikte düşünülür.",
+    "ses": "Uygulama sırasında kalp ritmi monitörden izlenir ve atropin hazır bulundurulur.",
     "sayfa": 33,
     "satir": [
      "kardiyak monitör ve atropin hazır."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Neostigmin kullanılamıyorsa ya da işe yaramazsa endoskopik dekompresyon yapılır.",
+    "ses": "Neostigmin kullanımı için kontrendikasyon varsa veya tedavi başarısız olursa endoskopik dekompresyon gündeme gelir.",
     "sayfa": 33,
     "satir": [
      "• Kontrendikasyon/başarısızlıkta endoskopik dekompresyon;"
@@ -5055,21 +3099,7 @@
     "sekil": null
    },
    {
-    "ses": "Yani kolonoskopla bağırsağın gazı boşaltılır.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İskemi, perforasyon ya da peritonit varsa artık cerrahi gerekir.",
-    "sayfa": 33,
-    "satir": [
-     "iskemi/perforasyon/peritonitte cerrahi."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Basamakları sırayla aklında tut.",
+    "ses": "İskemi, bağırsak duvarında delinme veya peritonit gelişmesi ise cerrahi gerektirir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -5077,129 +3107,41 @@
   ],
   [
    {
-    "ses": "Önce BT, sonra konservatif tedavi, sonra neostigmin, sonra endoskopi, en sonda cerrahi.",
-    "sayfa": 33,
+    "ses": "Akut kolon genişlemesinden şimdi tekrarlayan karın yakınmalarına geçiyoruz.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İrritabl bağırsak sendromu, İBS, bağırsak ile beyin arasındaki etkileşimin bozulduğu bir tablodur.",
+    "sayfa": 34,
+    "satir": [
+     "İrritabl bağırsak sendromu: Roma V"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Değerlendirmede karın ağrısının veya rahatsızlığın zaman içindeki seyrini ve dışkılamayla ilişkisini araştırırız.",
+    "sayfa": 34,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Yetmiş yaşında bir erkek kalça ameliyatından üç gün sonra karın şişliğiyle yatıyor.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "BT'de mekanik tıkanıklık yok.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çekum on üç santimetre.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peritonit ve iskemi bulgusu yok.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sıvı düzeltilmiş, suçlu ilaçlar kesilmiş, hasta yürütülmüş.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yine de düzelme olmamış.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonraki adımı soruyoruz.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolektomi mi, monitörize damar içi neostigmin mi?",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap monitörize neostigmin.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü iskemi, perforasyon ve peritonit yok.",
-    "sayfa": 33,
-    "satir": [
-     "iskemi/perforasyon/peritonitte cerrahi."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ameliyat için erken.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontrendikasyon yoksa önce bu basamak denenir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolektomi, ancak iskemi, perforasyon ya da peritonit varsa gündeme gelir.",
-    "sayfa": 33,
-    "satir": [
-     "iskemi/perforasyon/peritonitte cerrahi."
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi irritabl bağırsak sendromuna, yani İBS'ye geçiyoruz.",
+    "ses": "Roma beş ölçütlerinde karın ağrısı veya rahatsızlığı tekrarlayıcıdır, sürekli değildir, yakınmalar en az altı ay önce başlamış olmalıdır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu tanı Roma ölçütleriyle konur.",
+    "ses": "Sıklığı ise son üç ay üzerinden değerlendiririz.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Güncel sürüm Roma beşinci sürümüdür.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce ana şart var.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karın ağrısı ya da rahatsızlığı tekrarlar ama sürekli değildir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Son üç ayda ortalama ayda en az üç gün olmalıdır.",
+    "ses": "Bu dönemde ayda ortalama en az üç gün ağrı veya rahatsızlık bulunmalıdır.",
     "sayfa": 34,
     "satir": [
      "ortalama ≥3 gün/ay."
@@ -5207,109 +3149,7 @@
     "sekil": null
    },
    {
-    "ses": "İkinci şart üç maddeden en az ikisidir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birincisi, yakınmanın dışkılamayla ilişkili olması.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi, dışkı sıklığının değişmesi.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncüsü, dışkının şeklinin değişmesi.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü şart zamandır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yakınmalar en az altı ay önce başlamış olmalıdır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Destekleyici bir ölçüt de var.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrı ya da rahatsızlık yalnız adetle ilişkili olmamalıdır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt tiplere ayrılır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İBS-K kabızlık baskın olandır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İBS-D ishal baskın olandır.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İBS-M karışık tiptir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İBS-U sınıflanamayan tiptir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Roma dördüncü ve beşinci sürüm arasındaki fark sınavda sorulabilir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Roma dörtte haftada en az bir gün karın ağrısı gerekir.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Roma beşte ağrı ya da rahatsızlık yeter.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sıklık da ayda en az üç gündür.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani beşinci sürümde eşik düşmüştür.",
+    "ses": "Altı ay başlangıcı, son üç ay ise yakınmaların ne kadar sık yaşandığını gösterir.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
@@ -5317,221 +3157,73 @@
   ],
   [
    {
-    "ses": "Yirmi sekiz yaşında bir kadın polikliniğe geliyor.",
+    "ses": "Ağrı veya rahatsızlığa eşlik eden üç özellikten en az ikisini ararız.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sekiz aydır karın ağrısı ve şişkinlik var.",
+    "ses": "Bunlar dışkılamayla ilişki, dışkılama sıklığında değişiklik ve dışkının biçiminde değişikliktir.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağrı ayda dört beş gün oluyor ve tuvalete çıkınca değişiyor.",
+    "ses": "Ağrının veya rahatsızlığın yalnızca âdet dönemiyle ilişkili olmaması da tanıyı destekler.",
+    "sayfa": 34,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Roma dört ölçütlerinde haftada en az bir gün karın ağrısı aranıyordu.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkısı da bazen sulu, bazen sert.",
+    "ses": "Roma beşte karın ağrısının yanında rahatsızlık hissi de değerlendirmeye alınır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yakınma yalnız adet dönemine bağlı değil.",
+    "ses": "Sıklık için artık aylık ortalamaya bakılır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanın ne olur?",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap İBS.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrı ayda üç günden fazla, başlangıç altı aydan eski.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkılamayla ilişki ve dışkı formunda değişiklik de var.",
+    "ses": "İrritabl bağırsak sendromunun alt tipleri kabızlık baskın, ishal baskın, karma ve sınıflandırılamayan tiplerdir.",
     "sayfa": 34,
     "satir": [
-     "• En az ikisi: dışkılamayla ilişki, dışkı sıklığında değişiklik, dışkı formunda"
+     "İrritabl bağırsak sendromu: Roma V"
     ],
     "sekil": null
-   },
-   {
-    "ses": "İkisi yeter.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Adetle sınırlı olsaydı destekleyici ölçüt tutmazdı.",
-    "sayfa": 34,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Bu sayfa derste açılan iki olgunun çözümünü veriyor.",
+    "ses": "Sindirim kanalında hareket bozukluğunu değerlendirirken önce mekanik bir engel olup olmadığını belirlemek gerekir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Olgu bir akalazya.",
+    "ses": "Katılardan sıvılara ilerleyen yutma güçlüğüne kilo kaybı eşlik ediyorsa akalazya olasılığı bulunsa bile endoskopi gerekir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Az önce gördüğümüz tabloyla bağla.",
+    "ses": "Önce yapısal bir lezyonu dışlarız.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta önce katıya, sonra sıvıya disfaji yapıyor ve kilo kaybediyor.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Disfaji, yutma güçlüğü demektir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk iş endoskopidir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amaç, yapısal bir lezyonu dışlamaktır.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra zamanlı baryumlu özofagografi, kısaca TBE, ve yüksek çözünürlüklü manometri, yani HRM yapılır.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üç bulgu birlikte aranır.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İRP yüksek olacak.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peristaltizm yüzde yüz başarısız olacak.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca yüzde yirmi ya da daha fazlasında panözofageal basınçlanma olacak.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar varsa tanı tip iki akalazyadır.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu satırların altı çizilmiş.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip ikinin özellikle işaretlendiği görülüyor.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Olgu iki diyabetik gastroparezi.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Obstrüksiyon yoktur.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama yine de dört saatlik standart testle gecikme gösterilmelidir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide önce kan şekeri düzenlenir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Küçük partiküllü beslenme önerilir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastanın ilaçları gözden geçirilir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uygun hastada metoklopramid verilir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısa süreli eritromisin de seçenektir.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlara rağmen düzelmeyen hasta, dirençli olgudur.",
-    "sayfa": 35,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzman bir merkeze gönderilir.",
+    "ses": "Ardından zamanlı baryumlu özofagus incelemesi ve yüksek çözünürlüklü manometriyle geçişi ve hareketleri değerlendiririz.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -5539,73 +3231,73 @@
   ],
   [
    {
-    "ses": "Bu sayfada üç değerlendirme vakası var.",
+    "ses": "Diyabetik gastroparezide de mekanik tıkanıklık dışlanmalıdır.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından midenin geç boşaldığını bir testle göstermek gerekir.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavide kan şekerinin kontrolü, küçük parçacıklı beslenme ve kullanılan ilaçların değerlendirilmesi önemlidir.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Uygun hastalarda mide hareketlerini artırmak için metoklopramid veya kısa süreli eritromisin düşünülebilir.",
+    "sayfa": 35,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedaviye dirençli hastalar uzman bir merkezde değerlendirilir.",
+    "sayfa": 35,
+    "satir": [
+     "• Dirençli olguda uzman merkez."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Özofagusta kasılmanın zamanlamasını, bileşkenin gevşemesiyle birlikte yorumlarız.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanıtlar sayfada yazıyor.",
+    "ses": "Kalp kaynaklı olmayan göğüs ağrısında entegre gevşeme basıncı normal olabilir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci vakada IRP normal.",
+    "ses": "Yutmaların en az yüzde yirmisinde erken kasılma varsa bu bulgular distal özofageal spazmı düşündürür.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Prematür kasılma yüzde yirmi ya da fazla.",
+    "ses": "Erken kasılmaları değerlendirirken distal kontraktil integralin en az dört yüz elli olması gerekir.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gastroparezide belirleyici olan, katı bir öğünün mideden ne kadar sürede boşaldığıdır.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "DCI de dört yüz elli ve üstü.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastada kardiyak olmayan göğüs ağrısı var.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanı distal özofageal spazmdır.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IRP normal olduğu için alt özofagus kapağında çıkış engeli yok.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akalazya bu yüzden elenir.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öne çıkan bulgu prematür kasılmadır.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu da distal özofageal spazmın ölçütüdür.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci vakada gastroparezide referans test aranıyor.",
+    "ses": "Referans test dört saatlik katı öğün sintigrafisidir.",
     "sayfa": 36,
     "satir": [
      "2. Gastroparezide referans test?"
@@ -5613,68 +3305,104 @@
     "sekil": null
    },
    {
-    "ses": "Bu test dört saatlik katı öğün sintigrafisidir.",
+    "ses": "Endoskopiyle mekanik engelin dışlanması, mide boşalmasının geciktiğini kendi başına göstermez.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ogilvie sendromunda çekum çapını konservatif tedaviye yanıtla birlikte değerlendiririz.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Endoskopi mekanik engeli dışlamak içindir, boşalmayı ölçmez.",
+    "ses": "Çap on iki santimetreyi aşıyorsa ve tedavi başarısızsa cerrahi gerektiren bulguları yeniden araştırırız.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notuna göre testin nasıl yapıldığı önemlidir.",
+    "ses": "İskemi, delinme ve peritonit yoksa uygun hastada monitör altında damar yoluyla neostigmin düşünülebilir.",
     "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Disfajide önce güçlüğün yutmanın hangi aşamasında ortaya çıktığını belirleyin.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani katı öğün ve dört saat ayrıntısını bil.",
-    "sayfa": 36,
+    "ses": "Katı ve sıvıları birlikte yutmakta zorlanma motor bozukluğu düşündürür.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü vakada çekum on üç santimetre.",
-    "sayfa": 36,
+    "ses": "Mekanik nedenleri dışladıktan sonra yüksek çözünürlüklü manometriyle hareket bozukluğunu sınıflandırın.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Peritonit ve iskemi yok.",
-    "sayfa": 36,
+    "ses": "Akalazyada alt tip tedavi seçimini etkiler.",
+    "sayfa": 37,
+    "satir": [
+     "• Akalazyada alt tip tedavi seçiminde önemlidir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gastroparezi tanısı için mekanik engeli dışlayın ve mide boşalmasındaki gecikmeyi ölçün.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konservatif tedavi başarısız.",
-    "sayfa": 36,
+    "ses": "Bu ölçümde dört saatlik katı öğün sintigrafisi tercih edilir.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kontrendikasyon da yok.",
-    "sayfa": 36,
+    "ses": "Kabızlıkta ikincil nedenleri, alarm bulgularını ve dışkılama bozukluğunu değerlendirin.",
+    "sayfa": 37,
+    "satir": [
+     "• Kabızlıkta sekonder nedenler, alarm bulguları ve defekasyon bozukluğunu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ogilvie sendromunda çekum çapını ve klinik riski yakından izleyin.",
+    "sayfa": 37,
+    "satir": [
+     "• Ogilvie sendromunda çekum çapı ve klinik risk yakın izlenir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İskemi, delinme veya peritonit cerrahi gerektirir.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastada çözüm monitörize damar içi neostigmindir.",
-    "sayfa": 36,
+    "ses": "İrritabl bağırsak sendromunda bağırsak ve beyin arasındaki etkileşim önemlidir.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kolektomi iskemi, perforasyon ya da peritonit için saklanır.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Laktuloz ve metoklopramid bu basamağın içinde sayılmamıştır.",
-    "sayfa": 36,
+    "ses": "Tekrarlayan karın ağrısı veya rahatsızlığını dışkılama alışkanlığındaki değişimlerle birlikte değerlendirin.",
+    "sayfa": 37,
     "satir": [],
     "sekil": null
    }

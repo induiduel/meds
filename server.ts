@@ -4095,11 +4095,15 @@ app.post('/api/past-exams/verify-unverified', requireAdmin, async (req, res) => 
 // 3. Doğrulama ve Güvenilirlik Özet İstatistikleri
 // Sesli ders çıkmış chip'i: tek sorunun çözülebilir hâli (kök, şıklar, cevap, açıklama) — 2026-10-27
 app.get('/api/past-exams/tek/:id', (req, res) => {
-  const q: any = getServedPastList().list.find((x: any) => String(x.id) === String(req.params.id));
+  const id = String(req.params.id);
+  const list = getServedPastList().list;
+  // Eski ses kaydı kopyanın kimliğini taşıyabilir. Yalnız onaylı grubun görünür üyesini sun.
+  const q: any = list.find((x: any) => String(x.id) === id) ?? list.find((x: any) =>
+    x.mergedFrom?.includes(id) && readMergeGroups().some(g => g.id === x.mergeGroupId && g.durum === 'onayli'));
   if (!q) return res.status(404).json({ error: 'Soru bulunamadı' });
   const sik = q.sik_analizi && typeof q.sik_analizi === 'object' ? q.sik_analizi : {};
   res.json({
-    id: q.id, kok: q.stem, yil: q.examYear || null, konu: q.topic || null,
+    id, kaynakId: q.id, kok: q.stem, yil: q.examYear || null, konu: q.topic || null,
     siklar: (Array.isArray(q.options) ? q.options : []).map((o: any) => ({ k: o.key, m: o.text, a: sik[o.key] || null })),
     dogru: q.correctAnswer || null,
     aciklama: q.tibbi_aciklama || q.explanation || null,

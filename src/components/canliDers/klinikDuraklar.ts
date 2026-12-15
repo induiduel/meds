@@ -2,6 +2,22 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-03-gis-motilite-bozukluklari-klinik': [
+    ['Sindirim kanalında kas hareketlerinin ritmiyle', ['Cajal hücreleri', 'Yavaş elektrik dalgaları', 'Kas hareketlerinin ritmi']],
+    ['Özofagusta lokmanın arkasından', ['Lokmanın arkasında kasılma', 'Öne doğru ilerleme', 'Mideye geçiş']],
+    ['Disfajinin hızla ilerlemesi', [], 'past-1790877035894-538679'],
+    ['Akalazyada çıkışın neden zorlaştığını', ['İnhibitör nöron kaybı', 'NO ve VIP azalması', 'Alt sfinkterde yetersiz gevşeme']],
+    ['Normal peristaltizm de kaybolunca', [], '530677ae4f1e'],
+    ['Akalazyada mideye geçiş zorlaştığı', ['Geçişte zorluk', 'Katı ve sıvı gıdalarda disfaji']],
+    ['Göğüs ağrısı özellikle tip', [], 'cl-p11-dahiliye-p001-9'],
+    ['Pirozis, göğüste hissedilen', [], 'past-1790877044024-938442'],
+    ['ile akalazya tanısı ve alt tipi', [], 'past-1790877035911-506679'],
+    ['Spazmda hocamızın dikkat çektiği', ['Distal özofageal spazm', 'Baryumlu grafide tirbuşon görünümü'], 'cl-p11-dahiliye-p017-5'],
+    ['Midenin kontrollü boşalmasında', ['Antrum kasılmalarında zayıflama', 'Öğütme ve iletmede güçlük']],
+    ['Gastroparezi şüphesinde ilk adım', ['Mekanik engeli dışla', 'Mide boşalmasını ölç']],
+    ['Yapısal nedenler arasında kolorektal', [], 'past-1790877035885-811002'],
+    ['Anorektal manometride ıkınma sırasında', ['Normal ıkınma', 'Rektum basıncı artar', 'Anal kanal basıncı düşer']],
+  ],
   'k3-02-gastroenteritler-klinik': [
     ['Dersin sonunda sıvı kaybını', [], 'd3-k3-gas-034'],
     ['Akut ishal 14 günden kısa sürer', [], '10f8299ee800'],

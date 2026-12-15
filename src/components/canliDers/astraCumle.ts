@@ -1,10 +1,12 @@
 import k301 from './astraK301.json';
 import k302 from './astraK302.json';
+import k303 from './astraK303.json';
 import { sade, type Satir } from "./astraModel";
 
 const cumleDersleri: Record<string,Record<number,string[][]>> = {
   'k3-01-bakteriyel-ishaller-klinik': k301,
   'k3-02-gastroenteritler-klinik': k302,
+  'k3-03-gis-motilite-bozukluklari-klinik': k303,
 };
 
 // Sürüm, paragraf ve tam ifade birlikte doğrulanır. Metin değişince eski yorum taşınmaz.
