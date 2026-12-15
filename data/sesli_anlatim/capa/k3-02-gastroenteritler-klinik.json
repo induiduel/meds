@@ -1,183 +1,133 @@
 {
- "mdSha1": "164f31d8011f7aa8dda2ba607e2263bcf5557e21",
+ "mdSha1": "7c115b39074d52599477f0091ae29deecffd07b2",
  "p": [
   [
    {
-    "ses": "Bu derste akut gastroenteritleri, yani ani başlayan bağırsak enfeksiyonlarını öğreneceğiz.",
-    "sayfa": 2,
+    "ses": "Akut gastroenteritte ishalin nedenini araştırırken bir yandan da hastanın ne kadar sıvı kaybettiğini değerlendiririz.",
+    "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce kavramları tanımlayacağız.",
-    "sayfa": 2,
+    "ses": "Önce akut ishalin tanımını ve bağırsakta sıvı dengesinin nasıl bozulduğunu ele alacağız.",
+    "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra etkenleri virüs, bakteri ve parazit diye ayıracağız.",
-    "sayfa": 2,
+    "ses": "Ardından bulaş öyküsü ve belirtilerle viral, bakteriyel ve paraziter nedenleri ayıracağız.",
+    "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ardından hastada susuzluğu ve tehlike işaretlerini tanımayı öğreneceğiz.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hangi hastaya hangi tetkik gerektiğine de karar vereceğiz.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide iki ana fikir var: önce sıvı vermek, antibiyotiği ise seçerek kullanmak.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dersin hedefleri bunlardır.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca derste, öğrenci notunda da yazdığı gibi, sınavda vaka sorulacağını söyledi.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Vakada \"hangi tetkik yapılır, hangisi yapılmaz\" diye sorulacak.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani yalnız etkeni ezberlemek yetmez.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastaya bakıp ne istediğine karar vermelisin.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden her etkende hastanın hikâyesini ve bulgusunu birlikte öğreneceğiz.",
-    "sayfa": 2,
+    "ses": "Son olarak hangi hastada tetkik gerektiğini ve tedaviyi nasıl seçeceğimizi inceleyeceğiz.",
+    "sayfa": 1,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Akut gastroenterit, çoğunlukla enfeksiyona bağlı ve ani başlayan bir tablodur.",
-    "sayfa": 3,
+    "ses": "Dersin sonunda sıvı kaybını, yani dehidratasyonu tanıyabilmeniz ve alarm bulgularını ayırt edebilmeniz gerekiyor.",
+    "sayfa": 2,
     "satir": [
-     "Akut gastroenterit                        Genellikle enfeksiyona bağlı, ani başlayan ishal, bulantı, kusma"
+     "Değerlendir                               Dehidratasyonu ve alarm bulgularını tanı; tetkik gereksinimini"
     ],
     "sekil": null
    },
    {
-    "ses": "Hastada ishal, bulantı, kusma ya da karın ağrısı olabilir.",
+    "ses": "Tetkik seçiminde her bulgunun hangi incelemeyi gerekli kıldığını değerlendireceğiz.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavide önce kaybedilen sıvıyı yerine koymanın yollarını öğreneceğiz.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından hangi koşullarda antibiyotik düşünülebileceğini ele alacağız.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçmiş sınavlarda sıvı tedavisinin seçimi ve yemekten sonra belirtilerin başlama zamanı sorgulandı.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut sulu gastroenteritle başvuran hastada dehidratasyon hafif ya da orta düzeydeydi.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada ilk kararı sıvı kaybının derecesi belirliyor.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlk basamak, oral rehidratasyon solüsyonu, ORS, ile kaybedilen su ve elektrolitleri ağızdan yerine koymaktır.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yaklaşım hastaneye yatış ve ölüm riskini azaltır.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Antibiyotik başlamak ya da hastayı aç bırakmak kaybedilen sıvıyı geri kazandırmaz.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut gastroenterit genellikle enfeksiyona bağlıdır.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunların hepsi birlikte olmak zorunda değildir.",
+    "ses": "İshal aniden başlar.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hocanın dediğine göre halk \"ishal\" kelimesini yanlış kullanıyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu bir dışkılama görünce hemen \"ishalim var\" diyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oysa ishalin tıbbi bir tanımı var.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İshal, günde üç ya da daha fazla sulu veya gevşek dışkılamadır.",
+    "ses": "Bulantı, kusma veya karın ağrısı da eşlik edebilir.",
     "sayfa": 3,
     "satir": [
-     "İshal                                     Günde ≥3 sulu veya gevşek dışkılama ya da kişinin normalinden"
+     "ve/veya karın ağrısı tablosu."
     ],
     "sekil": null
    },
    {
-    "ses": "Kişinin kendi normalinden belirgin artış da ishal sayılır.",
+    "ses": "İshali tanımlarken dışkının kıvamını, günlük dışkılama sayısını ve kişinin alışılmış düzenini birlikte sorgularız.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani günde iki kez, sulu da olsa çıkan dışkı bu tanıma uymaz.",
+    "ses": "Günde en az üç kez sulu veya gevşek dışkılama ishal tanımına uyar.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akut ishal ise on dört günden kısa süren ishaldir.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Daha uzun süren ishalde artık akut gastroenterit demeyiz.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastayı yeniden değerlendiririz.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzun süren tabloda başka hastalık ararız.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalığın asıl tehlikesi sıvı ve elektrolit kaybıdır.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Elektrolit, kanda ve vücut suyunda bulunan sodyum, potasyum gibi tuzlardır.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu kayıp özellikle yaşlıda ve başka hastalığı olanda ağır sonuç verir.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte bu yüzden ilk işimiz hastanın ne kadar sıvı kaybettiğini anlamaktır.",
+    "ses": "Kişinin olağan dışkılama sıklığında belirgin artış olması da bu tanıma girer.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -185,7 +135,25 @@
   ],
   [
    {
-    "ses": "Akut ishal on dört günden kısa süren ishaldir; bu süreden uzun süren tablolar yeniden değerlendirilir.",
+    "ses": "Akut ishal on dört günden kısa sürer.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yakınmalar bu süreyi aşarsa nedenini yeniden değerlendiririz.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlk değerlendirmede özellikle yaşlılarda ve ek hastalığı olanlarda sıvı ve elektrolit kaybını gözetiriz.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Günlük dışkılama sayısının yanında hastanın yiyip içebilmesi de kaybı değerlendirirken önem taşır.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -193,123 +161,47 @@
   ],
   [
    {
-    "ses": "Bağırsakta su dengesi bozulunca ishal olur.",
+    "ses": "İshalin süresine göre sınıflandırılmasında önce yakınmaların ne zaman başladığına bakılır.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Çölyak hastalığını, ülseratif koliti ve Crohn hastalığını akut ishal örnekleri arasında saymak yanlıştır.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ayrımda yanıltıcı olan, ishalle seyreden her hastalığı akut kabul etmektir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bağırsaktaki sıvı miktarı, bağırsak boşluğuna salgılanan ve oradan geri emilen sıvıya bağlıdır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunun dört yolu var.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birinci yol sekretuvar mekanizmadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsak hücreleri içeri çok su ve elektrolit salar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolera ve ETEC bu gruptadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ETEC, toksin üreten bir E. coli türüdür.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci yol ozmotik mekanizmadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsakta emilemeyen maddeler suyu kendine çeker ve tutar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Geçici laktoz intoleransı buna örnektir.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü yol inflamatuvar mekanizmadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsak duvarı hasar görür ve iltihaplanır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Shigella ve Campylobacter bu şekilde ishal yapar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dördüncü yol emilim bozukluğudur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enterosit denen bağırsak hücreleri hasar görür ve emilim azalır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Viral gastroenterit bu gruptadır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir enfeksiyonda bu mekanizmalardan birkaçı birlikte bulunabilir.",
+    "ses": "Sekretuvar ishalde bağırsak boşluğuna su ve elektrolit salgısı artar.",
     "sayfa": 4,
     "satir": [
-     "Bir enfeksiyonda birden fazla mekanizma birlikte bulunabilir."
+     "Sekretuvar                            Su ve elektrolit sekresyonu artar   Kolera, ETEC"
     ],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda \"su tutar\" ve her satırın klinik örneğinin altı çizilmiş.",
+    "ses": "Fazla sıvı dışkıyla atılır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klinikte örnek vermek, mekanizmayı ayırt etmenin en kolay yoludur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sekretuvar ishalde su ve elektrolit sekresyonu artar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolera ve ETEC, yani enterotoksijenik Escherichia coli, bunun klinik örnekleridir.",
+    "ses": "Kolera ve enterotoksijenik Escherichia coli, ETEC, enfeksiyonu bu mekanizmanın örnekleridir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -317,49 +209,39 @@
   ],
   [
    {
-    "ses": "Sınavda sekretuvar ishalin özelliği olmayan bilgi yoklandı.",
+    "ses": "Ozmotik ishalde bağırsak boşluğunda emilemeyen bir madde kalır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Düşük osmolalite sekretuvar ishalin özelliği değildir.",
+    "ses": "Geçici laktoz intoleransında bu madde laktozdur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sekretuvar ishal açlıkta da devam eder.",
+    "ses": "Emilemeyen laktoz bağırsakta su tutar.",
+    "sayfa": 4,
+    "satir": [
+     "Ozmotik                               Emilemeyen maddeler su tutar        Geçici laktoz intoleransı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece dışkıdaki su miktarı artar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkı bol ve suludur.",
+    "ses": "İki mekanizmayı ayırmak için suyun bağırsakta nasıl biriktiğine bakın.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkıda kan ve lökosit olmaz.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsaktan su ve elektrolit salınımı anormal derecede artmıştır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şuydu: sekretuvar ve ozmotik ishalin özelliklerini birbirine karıştırmak.",
+    "ses": "Birinde bağırsak daha fazla sıvı salgılar, diğerinde emilemeyen madde suyu içeride tutar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -367,83 +249,115 @@
   ],
   [
    {
-    "ses": "Hastaya \"ne yedin, nereden bulaştı\" diye sorarsan etkeni daraltırsın.",
+    "ses": "Sekretuvar ishalde artmış salgı nedeniyle dışkı bol ve suludur.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçmiş sınavda düşük dışkı osmolalitesi sekretuvar ishalin bir özelliği olarak kabul edilmedi.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Osmolalite, birim su miktarı başına düşen çözünmüş parçacık sayısını ifade eder.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bağırsak boşluğuna suyla birlikte elektrolitler de salgılandığı için dışkının sulu görünmesi tek başına osmolalitenin düşük olduğunu göstermez.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bağırsak yüzeyi hasar gördüğünde sıvı dengesi başka yollarla da bozulabilir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnflamatuvar ishalde bağırsak iç yüzeyini döşeyen mukozada hasar ve iltihap gelişir.",
+    "sayfa": 4,
+    "satir": [
+     "İnflamatuvar                          Mukozal hasar ve inflamasyon        Shigella, Campylobacter"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella ve Campylobacter bu gruba örnektir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Viral gastroenteritte ise bağırsakta emilim yapan hücreler, yani enterositler hasar görebilir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu hücrelerin emilim gücü azaldığında bağırsakta daha fazla sıvı kalır.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aynı enfeksiyonda bu mekanizmaların birkaçı birlikte işleyebilir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Olası etkeni belirlemek için belirtilerden önceki temasları araştırırız.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En yaygın bulaş yolu fekal–oral yoldur.",
+    "ses": "Fekal oral bulaşta dışkıyla çevreye yayılan etken ağız yoluyla alınır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani dışkıyla kirlenmiş su, gıda, el ve yüzey ağızdan alınır.",
+    "ses": "Kirli su ve gıdaların yanında eller ve yüzeyler de bulaşa aracılık edebilir.",
     "sayfa": 5,
-    "satir": [],
+    "satir": [
+     "Fekal–oral                                Kontamine su, gıda, eller ve yüzeyler."
+    ],
     "sekil": null
    },
    {
-    "ses": "Gıda öyküsünde az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünleri sorarsın.",
+    "ses": "Gıda öyküsünde az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünlerini özellikle sorgularız.",
     "sayfa": 5,
     "satir": [
      "Gıda öyküsü                               Az pişmiş et, yumurta, pastörize edilmemiş süt, deniz ürünleri."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bazı hastalar daha kolay hasta olur.",
+    "ses": "Hastanın enfeksiyona yatkınlığını değerlendirirken ileri yaşı ve eşlik eden hastalıkları dikkate alırız.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar ileri yaştakiler, bağışıklığı baskılanmış olanlar ve mide asidi azalmış olanlardır.",
+    "ses": "Bağışıklığın baskılanması ve mide asidinin azalması da riski artırır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka hastalığı olanlar da bu gruptadır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mide asidi bağırsağa giden mikrobu öldüren ilk savunmadır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Azalınca mikrop kolay geçer.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yakın zamanda antibiyotik kullanımı ya da hastane yatışı varsa C. difficile riski düşünülür.",
-    "sayfa": 5,
-    "satir": [
-     "Sağlık hizmeti                            Yakın zamanda antibiyotik kullanımı veya hastane yatışı: C."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etkeni bu derste daha sonra ayrıca göreceğiz.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konak faktörleri arasında ileri yaş, immünsüpresyon, mide asidinin azalması ve komorbidite sayılır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gıda öyküsünde az pişmiş et, yumurta, pastörize edilmemiş süt ve deniz ürünleri sorgulanır.",
+    "ses": "Yakın zamanda antibiyotik kullanımı ya da hastanede yatış, Clostridioides difficile enfeksiyonu açısından ayrıca önem taşır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -451,55 +365,19 @@
   ],
   [
    {
-    "ses": "Konağın savunma mekanizmaları ve dizanteri tablosu da sorulmuştur.",
+    "ses": "Salmonella enfeksiyonunda gıda öyküsünün önemi birden çok yıl soruldu.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mide asiditesi, bağırsak hareketi, bağırsak florası, müsin denen mukus ve bağışıklık ishale karşı korur.",
+    "ses": "Çiğ ya da az pişmiş kümes hayvanları, yumurta ve pastörize edilmemiş sütle Salmonella bulaşabilir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dizanteri tipi ishalde acil dışkılama isteği, yani tenesmus olur.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kramp gibi karın ağrısı ve kanlı mukuslu dışkı görülür, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı konuda Salmonella'nın çiğ kümes hayvanı, yumurta ve deniz ürünüyle bulaştığı bilgisi de yoklandı.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sık karıştırılan: dördüncü öncülü de doğru saymak.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yalnız ilk üç öncül doğrudur.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik sonrası kolitte etken Salmonella olmaz.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bağlamın etkeni C. difficile'dir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Bulaş kaynağını yalnızca tavuk etiyle sınırlamak diğer olası temasları gözden kaçırır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -507,19 +385,13 @@
   ],
   [
    {
-    "ses": "Virüsler akut gastroenteritin önemli bir grubudur.",
+    "ses": "Bulaş öyküsünde aynı ortamda yaşayan kişilerde benzer yakınmaların başlaması da yol gösterir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üç etkeni bilmen yeter.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Norovirüs ani kusma ve sulu ishal yapar.",
+    "ses": "Toplu yaşam alanlarında ani kusma ve sulu ishalle seyreden salgınlar norovirüsü düşündürür.",
     "sayfa": 6,
     "satir": [
      "Norovirüs                                 Ani kusma, sulu ishal; toplu yaşam salgınları   Destek tedavisi"
@@ -527,13 +399,13 @@
     "sekil": null
    },
    {
-    "ses": "Toplu yaşanan yerlerde salgın çıkarır.",
+    "ses": "Rotavirüs çocuklarda sık görülür ve ağır seyredebilir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Rotavirüs çocuklarda sık görülür, erişkinde de görülebilir.",
+    "ses": "Erişkinlerde de rotavirüs enfeksiyonu görülebilir.",
     "sayfa": 6,
     "satir": [
      "Rotavirüs                                 Çocuklarda sık; erişkinlerde de görülebilir     Destek tedavisi"
@@ -541,19 +413,7 @@
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu satırın yanında \"ciddi seyredebilir\" yazıyor.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani çocuktaki rotavirüsü hafife almamalısın.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enterik adenovirüs de özellikle çocuklarda sulu ishal yapar.",
+    "ses": "Enterik adenovirüs ise özellikle çocuklarda sulu ishale yol açar.",
     "sayfa": 6,
     "satir": [
      "Enterik adenovirüs                        Özellikle çocuklarda sulu ishal                 Destek tedavisi"
@@ -561,19 +421,7 @@
     "sekil": null
    },
    {
-    "ses": "Üç etkende de yaklaşım aynıdır: destek tedavisi.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Destek tedavisi, hastalığı değil susuzluğu ve belirtileri tedavi etmektir.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda da bu ifade yazılıdır.",
+    "ses": "Bu üç viral etkende de temel yaklaşım destek tedavisidir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -585,175 +433,25 @@
      "Viral gastroenteritte rutin antibiyotik kullanılmaz."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Virüs, bakteri değildir; antibiyotik virüse etki etmez.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Bakteriyel etkenleri tipik bulaş yoluna ve klinik ipucuna göre ayır.",
+    "ses": "Bakteriyel nedenleri ayırırken maruziyet öyküsüne ateş ve dışkıda kan gibi bulguları ekleyelim.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Campylobacter az pişmiş kümes hayvanıyla gelir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş ve kanlı ishal yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önemli özelliği reaktif artrit ve Guillain–Barré sendromudur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu hücre çizilmiş.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Shigella insandan insana bulaşır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş ve tenesmus yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tablo dizanteridir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Non-tifoidal Salmonella yumurta ve kümes hayvanıyla gelir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş ve ishal yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Riskli kişide kana geçip bakteriyemi yapabilir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "STEC, Shiga toksini üreten E. coli'dir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Az pişmiş etten bulaşır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanlı ishal yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "HÜS riski vardır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "HÜS, hemolitik üremik sendromdur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etken seçilince ilk işin bu riski aklında tutmaktır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ETEC seyahatle ilişkilidir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishal yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enterotoksin üretir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda ETEC için \"seyahat\" ve V. cholerae için \"bol sulu ishal\" daire içine alınmış.",
+    "ses": "Az pişmiş kümes hayvanı tüketiminden sonra ateş ve kanlı ishal gelişmesi Campylobacter enfeksiyonunu düşündürür.",
     "sayfa": 7,
     "satir": [
-     "ETEC                                       Seyahat; sulu ishal                          Enterotoksin"
+     "Campylobacter                              Az pişmiş kümes hayvanı; ateş, kanlı ishal   Reaktif artrit, Guillain–Barré"
     ],
     "sekil": null
    },
    {
-    "ses": "V. cholerae kirli sudan bulaşır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bol sulu ishal yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır dehidratasyona neden olur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca burada bakterilerin ayrıntılarına sonra döneceğini söyledi.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdilik ayırt edici ipucunu bil.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşli ve kanlı ishalde invaziv bakteri düşün.",
+    "ses": "Campylobacter enfeksiyonunun ardından reaktif artrit ve Guillain-Barré sendromu görülebilir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -761,99 +459,19 @@
   ],
   [
    {
-    "ses": "Sulu ve bol ishalde toksin üretenleri düşün.",
+    "ses": "Shigella enfeksiyonunda ateşe tenesmus eşlik edebilir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Shigella insandan insana geçer.",
+    "ses": "Tenesmus, kişinin acilen dışkılama ihtiyacı duymasıdır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateş, tenesmus yani dışkılama hissinin sürmesi ve kanlı-mukuslu ishal olan dizanteri tablosu yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Yirmi iki yaşında bir erkek hasta acile geliyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üç gündür ateşi, karın krampları ve kanlı mukuslu ishali var.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sürekli tuvalete gitme hissi yaşıyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yakın zamanda bir arkadaşıyla aynı evde kalmış ve o da ishalmiş.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sen hangi etkeni düşünürsün?",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap Shigella'dır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden: ateş, tenesmus ve kanlı mukuslu dışkı dizanteri tablosudur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnsandan insana bulaşma öyküsü de uyar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karışan seçenek V. cholerae'dir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama kolera bol sulu ishalle gelir; kanlı mukuslu dışkı yapmaz.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka bir hasta, az pişmiş köfte yedikten sonra kanlı ishalle geliyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şiga toksini düşün.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu tabloda HÜS riski vardır.",
+    "ses": "Karında kramp ve kanlı, mukuslu dışkılama bu tabloya eşlik ettiğinde dizanteri düşünülür.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -861,61 +479,13 @@
   ],
   [
    {
-    "ses": "Sınavda Shigella hakkındaki yanlış bilgiyi bulmak istendi.",
+    "ses": "Shigella insandan insana fekal oral yolla kolayca yayılabilir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanlış bilgi, Shigella'nın bulaştırıcılık oranının çok düşük olduğunu söylemektir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru bilgi şudur: tek kaynak insandır, fekal–oral bulaşır, kanlı mukuslu dışkı yapar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Shiga toksini kalın bağırsak mukozasını bozar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bulaştırıcılığı ise yüksektir, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, bulaştırıcılığı düşük sanmaktır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Shigella insandan insana kolay yayılır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda ayrıca doku invazyonundan çok doğrudan toksinle etki yapan etken yoklandı.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etken Clostridium botulinum'dur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşli ve kanlı ishalli invaziv etkenlerle karıştırılmamalıdır, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Basilli dizanteride bulaştırıcılığın çok düşük olduğu iddiası bu nedenle yanlıştır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -923,109 +493,137 @@
   ],
   [
    {
-    "ses": "Bazı hastalar yemekten çok kısa süre sonra kusarak hasta olur.",
-    "sayfa": 8,
+    "ses": "Tifo dışı Salmonella enfeksiyonunda yumurta veya kümes hayvanı tüketiminin ardından ateş ve ishal görülebilir.",
+    "sayfa": 7,
+    "satir": [
+     "Non-tifoidal Salmonella                    Yumurta, kümes hayvanı; ateş, ishal          Riskli konakta bakteriyemi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Riskli hastalarda bakteri kana geçebilir.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu, toksin tablosudur.",
-    "sayfa": 8,
+    "ses": "Bakterinin kanda bulunmasına bakteriyemi denir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Bakteriyel enteritleri ayırırken yakın zamanda antibiyotik kullanımının hangi etkene yönelttiğine dikkat edin.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Toksin, bakterinin gıdada önceden ürettiği zehirdir.",
-    "sayfa": 8,
+    "ses": "Antibiyotikle ilişkili kolitte tipik etken Clostridioides difficile olarak değerlendirilir.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta bakteriyi değil zehiri yer.",
-    "sayfa": 8,
+    "ses": "Salmonella enfeksiyonunun da ishal yapması onu bu özel tablonun tipik nedeni yapmaz.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gastroenteritle ilgili öncüllerde mide asidinin koruyucu rolü, dizanteri bulguları ve Salmonella bulaşı birlikte değerlendirildi.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden belirti çok erken başlar.",
-    "sayfa": 8,
+    "ses": "Yanlışlık, sekretuvar ishalin açlıkla düzeldiğini ileri süren dördüncü öncüldeydi.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "S. aureus otuz dakika ile sekiz saat arasında başlar.",
-    "sayfa": 8,
+    "ses": "Burada salgı artışını bağırsakta kalan besinlerin su tutmasıyla karıştırmamak gerekir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Escherichia coli enfeksiyonunda dışkının özelliği hangi tipten kuşkulanacağımızı belirler.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kusma baskındır.",
-    "sayfa": 8,
+    "ses": "Az pişmiş et tüketimiyle birlikte kanlı ishal, Shiga toksini üreten Escherichia coli, STEC, açısından uyarıcıdır.",
+    "sayfa": 7,
+    "satir": [
+     "STEC                                       Az pişmiş et; kanlı ishal                    HÜS riski"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu enfeksiyonda hemolitik üremik sendrom, HÜS, gelişebilir.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Emetik B. cereus yarım saat ile altı saat arasında başlar.",
-    "sayfa": 8,
+    "ses": "Özellikle trombosit sayısında düşme ve böbrek işlevlerinde bozulma bu açıdan önemlidir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Seyahat sırasında gelişen sulu ishalde ise enterotoksijenik Escherichia coli akla gelir.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kusma yapar ve pirinçli gıdalarla ilişkilidir.",
-    "sayfa": 8,
+    "ses": "Bu tipin ürettiği enterotoksin bağırsaktan su ve elektrolit salgısını artırır.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu iki etken yan yana daire içine alınmış.",
-    "sayfa": 8,
+    "ses": "Kirli suyla bulaşan Vibrio cholerae da bol sulu ishale yol açar.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanında \"ilk altı saat\" yazıyor.",
-    "sayfa": 8,
+    "ses": "Kolerada kaybedilen sıvı miktarı çok fazla olabilir.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üstüne \"saatler\" diye not düşmüş.",
-    "sayfa": 8,
+    "ses": "Bu nedenle ağır dehidratasyon riski öne çıkar.",
+    "sayfa": 7,
     "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gıda kaynaklı tablolarda ne yendiği kadar yakınmaların yemekten kaç saat sonra başladığı da önemlidir.",
+    "sayfa": 8,
+    "satir": [
+     "Gıda kaynaklı toksin tabloları"
+    ],
     "sekil": null
    },
    {
-    "ses": "C. perfringens altı ile yirmi dört saat arasında başlar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kramp ve sulu ishal yapar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Diyareik B. cereus altı ile on beş saat arasında başlar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishal ve kramp yapar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu iki satırın saatleri de çizilmiş.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısa kuluçka süresi ve aynı yemeği yiyenlerde benzer yakınma toksini düşündürür.",
+    "ses": "Aynı yemeği yiyenlerde kısa sürede benzer belirtiler gelişmesi toksini düşündürür.",
     "sayfa": 8,
     "satir": [
      "Kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür."
@@ -1033,13 +631,13 @@
     "sekil": null
    },
    {
-    "ses": "Bu yüzden öykü alırken yemeğin ne olduğunu ve kaç saat sonra başladığını sor.",
+    "ses": "Hocamız burada özellikle başlangıç sürelerine dikkat çekiyor.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar, toksin kaynaklı tabloyu düşündürür.",
+    "ses": "Bu süreleri baskın yakınmayla birlikte değerlendirelim.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1047,7 +645,25 @@
   ],
   [
    {
-    "ses": "Bacillus cereus emetik formu yarım ile altı saat içinde başlar, kusmayla seyreder ve pirinçli gıdalarla ilişkilidir.",
+    "ses": "Kusmanın ön planda olduğu erken tablolardan biri Staphylococcus aureus ile ilişkilidir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Belirtiler yaklaşık otuz dakika ile sekiz saat arasında başlar.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bacillus cereus'un kusmayla seyreden emetik tipinde bu süre yarım saat ile altı saat arasındadır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İki zaman aralığı örtüştüğü için yenilen gıda önemli bir ipucu sağlar.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1055,81 +671,25 @@
   ],
   [
    {
-    "ses": "Otuz yaşında bir kadın acile geliyor.",
+    "ses": "Ilık ortamda bekletilen pişmiş pirinci yiyen hastada bir ila beş saat içinde şiddetli bulantı ve kusma başlamıştı.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir düğünde pirinç pilavı yemiş.",
+    "ses": "Ateş ve ishal yoktu.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki saat sonra ani bulantı ve şiddetli kusma başlamış.",
+    "ses": "Pirinç öyküsüyle birlikte erken başlayan baskın kusma, Bacillus cereus'un emetik tipini düşündürür.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateşi yok, ishali de yok.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı masada oturan iki kişide de benzer yakınma var.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Etkenin ne olduğunu ve tedaviyi nasıl planlarsın?",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap emetik tip B. cereus'tur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden: pirinçli gıda, kısa kuluçka, kusma baskın ve aynı yemeği yiyenlerde benzer tablo toksini gösterir.",
-    "sayfa": 8,
-    "satir": [
-     "Kısa inkübasyon ve aynı yemeği yiyenlerde benzer yakınmalar toksini düşündürür."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hastada ateş ve ishal olmaması invaziv bakteriyi düşündürmez.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karışan seçenek C. perfringens'tir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama o altı saatten sonra başlar ve kramp, sulu ishal yapar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide asıl iş sıvı kaybını kontrol etmektir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik önceliği bu tabloda yoktur.",
+    "ses": "Burada aynı bakterinin sulu ishalle seyreden diğer tipini ayırmak gerekir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1137,43 +697,19 @@
   ],
   [
    {
-    "ses": "Bu bilgiyle ilgili bir tablo sınavda yoklanmıştır.",
+    "ses": "Bacillus cereus'un ishalle seyreden diyareik tipinde belirtiler yaklaşık altı ila on beş saat sonra başlar.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önceden pişirilip ılık ortamda bekletilmiş pirinç pilavı yedikten bir ila beş saat sonra şiddetli bulantı ve kusma başlar.",
+    "ses": "Karında kramp ve sulu ishal ön plandadır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateş ve ishal yoktur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sorumlu bakteri ısıya dirençli emetik enterotoksin yapan Bacillus cereus'tur, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, toksin yapan her etkeni aynı sanmaktır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pirinç ve kusma baskın erken başlangıç B. cereus'u gösterir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kramp ve sulu ishalli geç başlangıç C. perfringens'i gösterir.",
+    "ses": "Clostridium perfringens de kramp ve sulu ishal yapar.",
     "sayfa": 8,
     "satir": [
      "C. perfringens                                   6–24 saat            Kramp, sulu ishal"
@@ -1181,115 +717,83 @@
     "sekil": null
    },
    {
-    "ses": "Sınavda ilk basamak yaklaşımı da yoklandı.",
+    "ses": "Başlangıç süresi yaklaşık altı ila yirmi dört saattir.",
     "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hafif veya orta dehidrate, akut sulu gastroenterit hastasında ilk adım oral rehidrasyon solüsyonudur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu solüsyon kaybedilen sıvıyı ve elektroliti yerine koyar, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, hemen antibiyotik ya da aç bırakma seçmektir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk basamak her zaman sıvıdır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sınavda akut ishal sınıflamasıyla ilgili yanlış bilgiyi bulmak istendi.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, çölyak, ülseratif kolit ve Crohn hastalığını akut ishale örnek göstermektir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar kronik seyirli bağırsak hastalıklarıdır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akut ishal genellikle enfeksiyöz nedenlere bağlıdır, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi ishale yol açan üçüncü etken grubuna geçiyoruz: parazitler.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üç parazit öğreneceksin.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Her birinin klinikte bıraktığı iz farklıdır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Giardia duodenalis, yani Giardia, şişkinlik ve yağlı dışkı yapar.",
-    "sayfa": 9,
     "satir": [
-     "Giardia duodenalis                             Şişkinlik, yağlı dışkı; su maruziyeti   Dışkı antijeni / PCR"
+     "Etken                                            Yaklaşık başlangıç   Klinik"
     ],
     "sekil": null
    },
    {
-    "ses": "Hasta çoğu zaman suyla temas etmiştir.",
+    "ses": "Bu iki tabloda hem belirtiler hem de başlangıç süreleri örtüşebilir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Toksinin doğrudan etkisini ayırmak için dokuya girişin hastalıktaki rolüne bakılır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçmiş sınavda doğrudan toksin etkisinin örneği Clostridium botulinum olarak verilmişti.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada ayırt edici nokta, hastalığın bakterinin dokuya girmesiyle değil, toksinin etkisiyle gelişmesidir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Gıda kaynaklı toksinlerde belirtilerin ne kadar çabuk başladığı yol gösteriyordu.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda yağlı dışkı daire içine alınmış.",
+    "ses": "İshal uzadığında ise parazitleri de düşünürüz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Giardia tanısı dışkıda antijen aranarak ya da PCR ile konur.",
+    "ses": "Özellikle riskli su teması varsa dışkının görünümü olası etkeni ayırt etmemize yardım eder.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Giardia duodenalis için en belirgin ipuçlarından biri yağlı dışkıdır.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "PCR, etkenin genetik maddesini bulan testtir.",
+    "ses": "Su teması sonrasında şişkinlikle birlikte yağlı dışkılama bu paraziti düşündürür.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Entamoeba histolytica kanlı ishal ve karın ağrısı yapar.",
+    "ses": "Tanı için dışkıda antijen aranabilir veya polimeraz zincir reaksiyonu, PCR, kullanılabilir.",
+    "sayfa": 9,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Entamoeba histolytica enfeksiyonunda kanlı ishal ve karın ağrısı ön plana çıkar.",
     "sayfa": 9,
     "satir": [
      "Entamoeba histolytica                          Kanlı ishal, karın ağrısı               Tür özgül antijen / PCR"
@@ -1297,77 +801,25 @@
     "sekil": null
    },
    {
-    "ses": "Yani bu parazit, bakteriler gibi kanlı ishalle karşına çıkar.",
+    "ses": "Tanıda bu türe özgü antijen testi veya PCR kullanılır.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden kanlı ishalde sadece bakteri düşünmezsin.",
+    "ses": "Cryptosporidium ise sulu ishale yol açar.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Entamoeba için tür özgül antijen ya da PCR kullanılır.",
-    "sayfa": 9,
-    "satir": [
-     "Entamoeba histolytica                          Kanlı ishal, karın ağrısı               Tür özgül antijen / PCR"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tür özgül demek, yalnız bu türü yakalayan test demektir.",
+    "ses": "Bağışıklığı baskılanmış kişilerde ağır seyredebilir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cryptosporidium sulu ishal yapar.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağışıklığı baskılanmış hastada tablo ağırlaşır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cryptosporidium için antijen, PCR ya da özel boyama yapılır.",
-    "sayfa": 9,
-    "satir": [
-     "Cryptosporidium                                Sulu ishal; immünsüpresyonda ağır       Antijen / PCR veya özel boyama"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Üç parazitte tanı yolu aynıdır: antijen ve PCR.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunu öğrenci notunda da çizilmiş görürsün.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peki parazit ne zaman akla gelir?",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ishal uzayınca.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani kısa süren ishalde ilk düşündüğün parazit olmaz.",
+    "ses": "Tanıda antijen testi ve PCR yanında özel boyama da kullanılabilir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -1375,21 +827,13 @@
   ],
   [
    {
-    "ses": "Uzayan ishalde listene parazitleri eklersin.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi hastaya bakıp ishalın türünü anlamayı öğreneceğiz.",
+    "ses": "Parazitler arasında bile dışkının görünümü değişebiliyor.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki büyük grup var: sulu ishal ve inflamatuvar ishal.",
+    "ses": "Hocamızın özellikle vurguladığı sulu ve inflamatuvar ishal ayrımını bütün etkenler için kullanabiliriz.",
     "sayfa": 10,
     "satir": [
      "Sulu ishal mi, inflamatuvar ishal mi?"
@@ -1397,157 +841,13 @@
     "sekil": null
    },
    {
-    "ses": "İnflamatuvar, bağırsak duvarında yangı olan demektir.",
+    "ses": "Önce dışkının miktarına ve içeriğine bakarız.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca bu ayrımı yapmanın gerekli olduğunu söyledi.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishalde dışkı boldur ve sudur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Genellikle kan yoktur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar ishalde dışkıda kan ya da mukus olabilir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mukus, bağırsağın saldığı sümüksü maddedir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş sulu ishalde yoktur ya da hafiftir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar ishalde ateş daha sık görülür.",
-    "sayfa": 10,
-    "satir": [
-     "Ateş                                      Yok veya hafif                 Daha sık"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrıya da bak.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishalde ağrı kramp tarzındadır, yani gelip geçen sıkışmadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar ishalde ağrı belirgindir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta ayrıca tenesmus tarif eder.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tenesmus, dışkılama isteğinin sürmesi ve boşalmadığı hissidir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda kan ve tenesmus daire içine alınmıştır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örneklerle pekiştirelim.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishal yapanlar norovirüs, ETEC ve kolera.",
-    "sayfa": 10,
-    "satir": [
-     "Sulu ishal mi, inflamatuvar ishal mi?"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "ETEC, toksin üreten bir Escherichia coli türüdür.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar ishal yapanlar Shigella, Campylobacter ve STEC.",
-    "sayfa": 10,
-    "satir": [
-     "Özellik                                   Sulu ishal                     İnflamatuvar ishal"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "STEC, Shiga toksini üreten Escherichia coli demektir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir uyarı da var: bu ayrım olasılıkları yönlendirir.",
-    "sayfa": 10,
-    "satir": [
-     "Bu ayrım olasılıkları yönlendirir; tek başına etkeni kesinleştirmez."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tek başına etkeni kesinleştirmez.",
-    "sayfa": 10,
-    "satir": [
-     "Bu ayrım olasılıkları yönlendirir; tek başına etkeni kesinleştirmez."
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Yani kanlı dışkı gören hekim yönünü bulur ama etken adını test söyler.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Norovirüs, ETEC ve kolera sulu gruptadır; Shigella, Campylobacter ve STEC ise inflamatuvar gruptadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sulu ishalde dışkı bol ve sulu, genellikle kansızdır; ateş yok ya da hafiftir, ağrı kramp tarzındadır.",
+    "ses": "Ardından ağrının özelliğini ve ateşi değerlendiririz.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1555,57 +855,27 @@
   ],
   [
    {
-    "ses": "Sınavda ishal tipleriyle ilgili yanlış bilgiyi bulmak istendi.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, Vibrio cholerae'nin kalın bağırsak tipi ishal yaptığını söylemektir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu soru çıkmış sınavda sorulmuştur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolera bol sulu ve kansız ishal yapar.",
+    "ses": "Sulu ishalde dışkı bol miktarda, sulu ve genellikle kansızdır.",
     "sayfa": 10,
     "satir": [
-     "Sulu ishal mi, inflamatuvar ishal mi?"
+     "Dışkı                                     Bol, sulu; genellikle kansız   Kan ve/veya mukus olabilir"
     ],
     "sekil": null
    },
    {
-    "ses": "Dizanteri tipi, yani kanlı mukuslu ve tenesmuslu tablo Shigella ile Entamoeba'dadır.",
+    "ses": "Karında kramp olabilir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak şudur: ağır ishal yapan her etkeni kanlı sanmak.",
+    "ses": "Ateş çoğunlukla yoktur veya hafiftir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda ishalin süresi de yoklanır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akut ishal iki haftaya kadar sürer, kronik ishal dört haftadan uzun sürer.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgi de çıkmış sınavda sorulmuştur.",
+    "ses": "Norovirüs, enterotoksijenik Escherichia coli, ETEC, ve kolera bu tabloya örnektir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1613,95 +883,107 @@
   ],
   [
    {
-    "ses": "Hastayı karşına aldın.",
+    "ses": "İnflamatuvar ishalde dışkıda kan, mukus veya her ikisi birden görülebilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ateş daha sıktır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karın ağrısı belirgin olabilir ve tenesmus eşlik edebilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tenesmus, acilen dışkılama ihtiyacı hissetmektir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella, Campylobacter ve Shiga toksini üreten Escherichia coli, STEC, bu grupta düşünülür.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bulgular olası etkenleri daraltır ancak tek başına tanıyı kesinleştirmez.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İshal tipleriyle ilgili tekrarlanan sınav ayrımında dışkı hacmini dışkılama sıklığıyla birlikte değerlendirin.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnce bağırsak tipi ishalde her seferinde bol dışkı çıkar ve dışkılama sayısı görece azdır.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kalın bağırsak tipinde ise sık sık az miktarda dışkı çıkar.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Vibrio cholerae bol sulu ishale yol açar ve ince bağırsak tipi ishale örnektir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda ishalin ağır seyretmesi sizi kalın bağırsak tipine yöneltmesin.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dizanteride kanlı, mukuslu dışkıyla birlikte kramp ve tenesmus beklenir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Shigella ve Entamoeba histolytica bu tabloya yol açabilir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İshalin tipini belirlerken öyküyü yakınmaların başladığı andan itibaren alırız.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şimdi doğru soruları sormayı öğreneceğiz.",
+    "ses": "İshal ne zaman başladı, kaç gündür sürüyor ve günde kaç kez dışkılama oluyor?",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Anamnez, hastanın öyküsünü almak demektir.",
+    "ses": "Her dışkılamada çıkan miktarı, kan ve mukus varlığını sorarız.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dört başlık sorarsın: zaman, dışkı, maruziyet ve konak.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Zaman için başlangıcı ve süreyi sorarsın.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkılama sıklığını, kusmayı ve ateşi de sorarsın.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkı için kan, mukus ve hacmi öğrenirsin.",
-    "sayfa": 11,
-    "satir": [
-     "Dışkı                                     Kan, mukus, hacim; tenesmus ve karın ağrısı."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tenesmus ve karın ağrısı da bu başlıktadır.",
-    "sayfa": 11,
-    "satir": [
-     "Dışkı                                     Kan, mukus, hacim; tenesmus ve karın ağrısı."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Maruziyet, hastanın etkene nerede yakalanmış olabileceğidir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Seyahati, şüpheli gıdayı, hasta temasını ve ortak yemeği sorarsın.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca şunu da sordurdu: aynı yemeği yiyen başka biri hasta mı?",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konak, hastanın kendisidir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kullandığı ilaçlara, antibiyotiğe, hastane yatışına ve bağışıklık baskılanmasına bakarsın.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oral alımı ve idrar miktarını da konak başlığında sorarsın.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü bunlar sıvı kaybını gösterir.",
+    "ses": "Kusma, ateş, karın ağrısı ve tenesmusun eşlik edip etmediğini öğreniriz.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -1709,19 +991,99 @@
   ],
   [
    {
-    "ses": "Her ishalli hastada ilk soru şudur: ne kadar su kaybetmiş?",
+    "ses": "Dersimizde akut ishal on dört günden kısa sürer.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Geçmiş sınavdaki sınıflama ise on dördüncü günü de akut döneme dahil eder.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut başlayıp on dört günü geçen ve dört haftaya kadar süren ishale persistan ishal denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dört haftayı aşan ishal kronik kabul edilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda ikinci haftayı geçen her ishali hemen kronik kabul etmeyin.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut ishalin en sık nedenleri viral ve bakteriyel enfeksiyonlardır.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kronik ishalde çölyak hastalığı ve inflamatuvar bağırsak hastalıkları da akla gelir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Maruziyet öyküsü olası bulaş yolunu anlamamızı sağlar.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yakın zamanda seyahat, şüpheli gıda tüketimi ve hasta biriyle temas olup olmadığını sorarız.",
+    "sayfa": 11,
+    "satir": [
+     "Maruziyet                                 Seyahat, şüpheli gıda, hasta teması, ortak yemek."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Ortak bir yemek yenmişse aynı yemeği yiyenlerde benzer yakınmaların bulunması yol gösterir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaç öyküsünde özellikle antibiyotik kullanımını sorgularız.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yakın zamanda hastanede yatış ve bağışıklığın baskılanması da değerlendirmeyi etkiler.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sıvı kaybını anlamak için hastanın ne kadar sıvı içebildiğini ve ne kadar idrar çıkardığını öğreniriz.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Dehidratasyonun derecesini belirlerken öyküdeki sıvı kaybını muayene bulgularıyla birlikte yorumlarız.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna dehidratasyon denir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hafif ve orta dehidratasyonda hasta susamıştır ve halsizdir.",
+    "ses": "Hafif veya orta derecede kayıpta hasta susuzluk ve halsizlik hissedebilir.",
     "sayfa": 12,
     "satir": [
      "Bulgu                                     Hafif / orta                   Ağır"
@@ -1729,117 +1091,19 @@
     "sekil": null
    },
    {
-    "ses": "Nabız hızlanır, yani taşikardi olur.",
+    "ses": "Mukozalar kurur ve idrar miktarı azalır.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ayağa kalkınca tansiyon düşebilir, buna ortostaz denir.",
+    "ses": "Nabız hızlanabilir, ayağa kalkınca tansiyon düşebilir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mukoza, yani dil ve ağız içi, kurudur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrar azalmıştır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Perfüzyon, yani dokuya kan akışı genellikle korunur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır dehidratasyonda tablo değişir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta uykuya meyleder, buna letarji denir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kafası karışır, buna konfüzyon denir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Taşikardi belirginleşir ve tansiyon düşer.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mukoza çok kurur.",
-    "sayfa": 12,
-    "satir": [
-     "Mukoza                                    Kuru                           Çok kuru"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İdrar neredeyse kesilir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun adı oligüri, hiç idrar yoksa anüridir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Perfüzyon bozulur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Eller ayaklar soğur.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kapiller dolum uzar; yani tırnağa basıp bırakınca renk geç döner.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kural şudur: tek bir bulguya bakma.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemodinamiye ve klinik bütünlüğe bakarsın.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca örnek verdi: evde yalnız yaşayan hasta iki gün kalkamamıştır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır dehidratasyonla gelir.",
+    "ses": "Buna karşın dokuların kanlanması, yani perfüzyon, genellikle korunur.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -1847,25 +1111,75 @@
   ],
   [
    {
-    "ses": "Şimdi tehlike işaretlerini öğreneceğiz.",
-    "sayfa": 13,
+    "ses": "Ağır dehidratasyonda dolaşım bozukluğu belirginleşir.",
+    "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar görülürse hastayı hafife almazsın.",
-    "sayfa": 13,
+    "ses": "Nabız çok hızlanır ve tansiyon düşebilir.",
+    "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci alarm hemodinamidir.",
-    "sayfa": 13,
+    "ses": "El ve ayaklar soğur.",
+    "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hipotansiyon, bilinç değişikliği, oligüri ya da sepsis bulgusu varsa durum ciddidir.",
+    "ses": "Tırnak yatağına basıp bıraktığımızda rengin geri dönmesi gecikir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna kapiller dolum süresinin uzaması diyoruz.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ağır sıvı kaybında mukozalar çok kurudur.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İdrar çıkışı çok azalabilir, buna oligüri denir.",
+    "sayfa": 12,
+    "satir": [
+     "İdrar                                     Azalmış                        Oligüri / anüri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İdrar çıkışı tamamen durursa anüri söz konusudur.",
+    "sayfa": 12,
+    "satir": [
+     "İdrar                                     Azalmış                        Oligüri / anüri"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastada belirgin uyku hâli veya bilinç bulanıklığı gelişebilir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağırlığı belirlerken nabız ve tansiyonu bilinç, idrar çıkışı ve doku kanlanmasıyla birlikte değerlendiririz.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hipotansiyon, bilinç değişikliği ve oligüri birer alarm bulgusudur.",
     "sayfa": 13,
     "satir": [
      "Hemodinami                                Hipotansiyon, bilinç değişikliği, oligüri veya sepsis bulguları."
@@ -1873,123 +1187,13 @@
     "sekil": null
    },
    {
-    "ses": "İkinci alarm karın muayenesidir.",
+    "ses": "Sepsis bulguları da acil değerlendirme gerektirir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Defans, rebound ve orantısız şiddetli ağrı akut batını ya da mezenter iskemisini düşündürür.",
-    "sayfa": 13,
-    "satir": [
-     "Abdominal muayene Defans, rebound, orantısız şiddetli ağrı: akut batın / mezenter"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Defans, karnın kasılarak korunmasıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rebound, basıp çekince ağrının artmasıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mezenter iskemi, bağırsak damarlarının tıkanmasıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca ishalli hastada mezenter iskeminin sık karıştığını söyledi.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü alarm kanlı dışkıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu invaziv enfeksiyonu, STEC'i, iskemik koliti ya da inflamatuvar bağırsak hastalığını düşündürür.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İskemik kolit, kalın bağırsağın kan alamamasıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar bağırsak hastalığı, bağırsağın kronik yangısıdır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Her ishal enfeksiyon değildir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlaca bağlı ishal olabilir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Taşma ishali de vardır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kalın bağırsakta sertleşmiş dışkı birikir, dışkılayamaz.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sıvı dışkı sertliğin çevresinden taşar.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunun kabızlıkta görüldüğünü anlattı.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bazen kalın bağırsağı elle boşaltmak gerekir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Metabolik tablolar da ishal yapar.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pankreas enzim eksikliği örnektir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik bağlama göre karar verirsin.",
+    "ses": "Dolaşımı değerlendirdikten sonra karın muayenesinde ayrıca tehlike işaretlerini ararız.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -1997,7 +1201,87 @@
   ],
   [
    {
-    "ses": "Peki hangi hastaya hangi tetkiki istersin?",
+    "ses": "Karın duvarının muayenede kasılmasına defans denir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Basıncı kaldırınca ağrının artması rebound bulgusudur.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her ikisi de akut batın açısından uyarıcıdır.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Muayene bulgularıyla orantısız derecede şiddetli ağrıda mezenter iskemisini düşünmek gerekir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kanlı dışkı görüldüğünde invaziv enfeksiyonların yanı sıra STEC enfeksiyonu da akla gelir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanlı ishale iskemik kolit veya inflamatuvar bağırsak hastalığı da yol açabilir.",
+    "sayfa": 13,
+    "satir": [
+     "Kanlı dışkı                               İnvaziv enfeksiyon, STEC, iskemik kolit veya inflamatuvar bağırsak"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle kanın varlığı tek başına enfeksiyon tanısı koydurmaz.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Taşma ishali, dışkılama öyküsünün ayırıcı tanıyı nasıl değiştirdiğini gösterir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kabızlıkta bağırsakta sert bir dışkı kitlesi birikebilir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sıvı dışkı bu kitlenin çevresinden sızar.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hasta ishal tarif etse de sert dışkıyı çıkaramıyor olabilir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Öyküye göre ilaç ilişkili ishal ve metabolik nedenler de değerlendirilir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tetkik seçiminde hocamızın vurguladığı nokta, hangi hastada neyi araştıracağımızı belirlemektir.",
     "sayfa": 14,
     "satir": [
      "Hangi hastaya hangi tetkik?"
@@ -2005,13 +1289,7 @@
     "sekil": null
    },
    {
-    "ses": "Tetkik tablosunu satır satır görelim.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hafif ve kısa süren sulu ishalde genellikle tetkik gerekmez.",
+    "ses": "Hafif ve kısa süreli sulu ishalde genellikle tetkik gerekmez.",
     "sayfa": 14,
     "satir": [
      "Hafif, kısa süreli sulu ishal                            Genellikle tetkik gerekmez"
@@ -2019,95 +1297,93 @@
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu satır çarpıyla geçilmiştir.",
+    "ses": "Dehidratasyon veya eşlik eden bir hastalık varsa sıvı kaybının etkilerini araştırırız.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dehidratasyon ya da eşlik eden hastalık varsa elektrolit, üre ve kreatinin istersin.",
-    "sayfa": 14,
-    "satir": [
-     "Dehidratasyon / komorbidite                              Elektrolit, üre, kreatinin; gerektiğinde kan gazı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Gerekirse kan gazı bakarsın.",
+    "ses": "Elektrolitlere, üreye ve kreatinine bakarız.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kan gazı asidoz olup olmadığını gösterir.",
+    "ses": "Gerektiğinde asidozu değerlendirmek için kan gazı da isteriz.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kanlı ishal, ateş veya şiddetli karın ağrısı varsa dışkıda etken araştırması önem kazanır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanlı ishal, ateş ve şiddetli ağrı varsa dışkı kültürü ya da moleküler panel istersin.",
-    "sayfa": 14,
-    "satir": [
-     "Kanlı ishal, ateş, şiddetli ağrı                         Dışkı kültürü / moleküler panel; Shiga toksini"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Shiga toksinini de ararsın.",
+    "ses": "Dışkı kültürü veya moleküler panel kullanılabilir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notu bu satırın yanına sistemik görünümü yazmıştır.",
+    "ses": "Özellikle kanlı ishalde Shiga toksinini araştırmayı da hatırlayın.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sepsis veya bakteriyemi şüphesinde inceleme kanı da kapsar.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani hastanın genel durumuna da bakarsın.",
+    "ses": "Hemogram, biyokimya ve kan kültürü istenir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sepsis ya da bakteriyemi şüphesinde hemogram, biyokimya ve kan kültürü istersin.",
-    "sayfa": 14,
-    "satir": [
-     "Sepsis veya bakteriyemi şüphesi                          Hemogram, biyokimya, kan kültürü; uygun sepsis değerlendirmesi"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Uygun sepsis değerlendirmesi de yaparsın.",
+    "ses": "Hastayı sepsis açısından değerlendiririz.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Antibiyotik ya da hastane öyküsü varsa uygun klinikte C. difficile testi istersin.",
-    "sayfa": 14,
-    "satir": [
-     "Antibiyotik / hastane öyküsü                             Uygun klinikte C. difficile testi"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hastanede bu test yapılabilir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzayan ishal ya da riskli su teması varsa parazit incelemesi yaparsın.",
+    "ses": "Uzayan ishal veya riskli su teması ise dışkıda parazit incelemesine, antijen testine veya PCR incelemesine yöneltir.",
     "sayfa": 14,
     "satir": [
      "Uzayan ishal / riskli su teması                          Parazit incelemesi, antijen veya PCR"
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Antibiyotik kullanımı veya hastane yatışı öyküsü varsa ishalin bu öyküyle ilişkisini değerlendiririz.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
    },
    {
-    "ses": "Antijen ya da PCR kullanılır.",
+    "ses": "Klinik uyumluysa Clostridioides difficile testi istenir.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Test kararı için yeni başlayan, başka bir nedenle açıklanamayan ishalin varlığını araştırırız.",
+    "sayfa": 14,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kan ve mukus inflamatuvar bir tabloyu düşündürür ancak bunlardan tek başına etkenin adı çıkarılamaz.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -2115,211 +1391,75 @@
   ],
   [
    {
-    "ses": "Yirmi yedi yaşında bir erkek, üç gün önce başlayan kanlı ishalle geliyor.",
-    "sayfa": 14,
+    "ses": "Rehidratasyon, kaybedilen sıvının yerine konmasıdır ve akut gastroenterit tedavisinin temelidir.",
+    "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karın ağrısı şiddetli, ateşi var.",
-    "sayfa": 14,
+    "ses": "Sıvıyı hangi yoldan vereceğimizi kaybın ağırlığı ve hastanın içebilmesi belirler.",
+    "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru şu: ilk ne istersin?",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: dışkı kültürü ya da moleküler panel ve Shiga toksini.",
-    "sayfa": 14,
+    "ses": "Hafif veya orta derecede dehidratasyonda ağızdan sıvı alabilen hastada ilk tercih oral rehidratasyon solüsyonudur, ORS.",
+    "sayfa": 15,
     "satir": [
-     "Kanlı ishal, ateş, şiddetli ağrı                         Dışkı kültürü / moleküler panel; Shiga toksini"
+     "Oral rehidratasyon                        Hafif–orta dehidratasyonda ORS ilk tercihtir; küçük ve sık"
     ],
     "sekil": null
    },
    {
-    "ses": "Elektrolit, üre ve kreatinini de istersin.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü kanlı ishal, ateş ve şiddetli ağrı tablosu bu tetkikleri gerektirir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca benzer bir hastasını anlattı.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkı kültüründe Shiga toksini üreten Escherichia coli üredi.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemogramda trombosit düşüktü.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böbrek fonksiyonu çok hızlı kötüleşti, kreatinin kısa sürede yükseldi.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dersi burada tut: dehidratasyona bağlı böbrek yetmezliği demekle yetinme.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Trombosit düşüklüğü ve hızlı kreatinin artışı STEC'i düşündürür.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karıştırılan tanı basit dehidratasyondur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış, çünkü burada kreatinin çok hızlı yükseliyor ve trombosit de düşük.",
-    "sayfa": 14,
+    "ses": "Küçük ve sık yudumlarla verilir.",
+    "sayfa": 15,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Tedavinin temeli rehidratasyondur.",
-    "sayfa": 15,
-    "satir": [
-     "Tedavinin temeli: rehidratasyon"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Rehidratasyon, kaybedilen sıvıyı geri vermek demektir.",
+    "ses": "Şok veya ağır dehidratasyonda damar yoluyla izotonik kristalloid verilir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hafif ya da orta dehidratasyonda ilk tercih ORS'dir.",
+    "ses": "Ağızdan alınan sıvı yetersiz kaldığında da damar yolu gerekir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "ORS, oral rehidratasyon solüsyonudur.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Küçük ve sık yudumlar halinde verilir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda ilk tercih ifadesi çizilmiştir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şok, ağır dehidratasyon ya da oral alım yetersizliğinde damardan sıvı verilir.",
-    "sayfa": 15,
-    "satir": [
-     "İntravenöz sıvı                           Şok, ağır dehidratasyon veya oral alım yetersizliğinde izotonik"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sıvı izotonik kristalloiddir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İzotonik, kanla aynı tuz yoğunluğunda demektir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kristalloid ise tuz ve şeker çözeltisidir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavi sırasında hastayı izlersin.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nabza, tansiyona, idrar çıkışına, elektrolitlere ve böbrek fonksiyonlarına bakarsın.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Beslenmede tolere ettiği normal beslenmeye erken dönersin.",
-    "sayfa": 15,
-    "satir": [
-     "Beslenme                                  Tolere ettiği normal beslenmeye erken dön; aşırı şekerli"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Aşırı şekerli içeceklerden kaçınırsın.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir uyarı da var: kalp ya da böbrek yetmezliğinde sıvı tedavisini kişiye göre ayarlarsın.",
+    "ses": "Kalp veya böbrek yetmezliğinde sıvının miktarı ve verilme hızı hastaya göre ayarlanır.",
     "sayfa": 15,
     "satir": [
      "Kalp veya böbrek yetmezliğinde sıvı tedavisini bireyselleştir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Öğrenci notu bunu şöyle özetler: sıvıyı hızlı vermemek lazım.",
+    "ses": "Sıvı tedavisine yanıtı nabız, tansiyon ve idrar çıkışıyla izleriz.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca da kalp yetmezliğinde sıvıyı hızlı yüklememek gerektiğini söyledi.",
+    "ses": "Elektrolitleri ve böbrek işlevlerini de takip ederiz.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü zayıf kalp ya da böbrek fazla sıvıyı atamaz.",
+    "ses": "Hasta tolere edebildiği normal beslenmeye erken dönmelidir.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hafif–orta dehidratasyonda oral rehidratasyon solüsyonu, yani ORS, ilk tercihtir ve küçük, sık yudumlarla verilir.",
+    "ses": "Aşırı şekerli içeceklerden kaçınılır.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2327,21 +1467,25 @@
   ],
   [
    {
-    "ses": "Peki ORS neden işe yarar?",
-    "sayfa": 16,
-    "satir": [
-     "ORS neden etkilidir?"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap ince bağırsaktaki taşıyıcıda: SGLT bir.",
+    "ses": "Oral rehidratasyon solüsyonunun etkisini anlamak için ince bağırsaktaki emilime bakalım.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "SGLT bir sodyum ve glukozu ince bağırsakta birlikte taşır.",
+    "ses": "Bağırsak hücrelerinde sodyum ve glukozu birlikte taşıyan bir protein bulunur.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu taşıyıcının kısa adı SGLT bir’dir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sodyum ve glukoz bağırsak boşluğundan birlikte emilir.",
     "sayfa": 16,
     "satir": [
      "SGLT1                                     İnce bağırsakta sodyum ve glukoz birlikte emilir."
@@ -2349,71 +1493,7 @@
     "sekil": null
    },
    {
-    "ses": "Yani ikisi aynı kapıdan girer.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sodyum ve glukoz emilince su da onları takip eder.",
-    "sayfa": 16,
-    "satir": [
-     "Su emilimi                                Sodyum ve glukoz emilimini su takip eder."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece ishalde kaybedilen su ve tuz geri alınır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun bir önemi daha var.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolera gibi sekretuvar ishallerde bağırsak sıvı salar.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna rağmen bu taşıma yolu sağlam kalır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden ORS kolerada bile işe yarar.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sekretuvar, bağırsağın içeri sıvı salması demektir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Özet cümle şudur: ORS yalnız su içmekten farklıdır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Su verir ve elektrolit kaybını da karşılar.",
-    "sayfa": 16,
-    "satir": [
-     "ORS, yalnızca su içmekten farklı olarak elektrolit kaybını da karşılar."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden sadece su içirmek yerine ORS seçersin.",
+    "ses": "Su da bu emilimi izler.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -2421,31 +1501,41 @@
   ],
   [
    {
-    "ses": "Şimdi akut ishalde en çok karıştırılan karara geliyoruz.",
+    "ses": "Sekretuvar ishalde bağırsak boşluğuna sıvı salgılanırken sodyum ve glukozun birlikte emilmesi sürebilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kolera dahil birçok sekretuvar ishalde bu taşıma mekanizması korunur.",
+    "sayfa": 16,
+    "satir": [
+     "Sekretuvar ishal                          Kolera dahil birçok sekretuvar ishalde bu taşıma mekanizması"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece ishal sürerken bile ağızdan verilen çözeltideki suyun emilmesi mümkün olur.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oral rehidratasyon solüsyonu suyla birlikte kaybedilen elektrolitleri de yerine koyar.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sıvı ve tuz kaybını yerine koyarken enfeksiyonun ağırlığını da değerlendiririz.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her ishale antibiyotik verilir mi?",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap hayır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik seçici kullanılır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Komplike olmayan sulu ishalde rutin antibiyotik yoktur.",
+    "ses": "Komplike olmayan sulu ishalde rutin antibiyotik gerekmez.",
     "sayfa": 17,
     "satir": [
      "Komplike olmayan sulu ishal                              Rutin antibiyotik yok"
@@ -2453,91 +1543,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastalar zaten sıvı ve beslenme desteğiyle düzelir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır dizanteri ya da sepsis varsa durum değişir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dizanteri, kanlı ve mukuslu ishaldir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böyle hastada önce dışkı ve kan örneklerini alırsın.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra klinik tabloya ve risklere göre ampirik tedaviyi düşünürsün.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ampirik tedavi, etken belli olmadan başlanan tedavidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekleri önce almanın nedeni şudur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik başlarsan etkeni göstermen zorlaşır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Shigella ya da ağır Campylobacter varsa tedavi seçicidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlacı duyarlılık sonuçlarına ve bölgedeki direnç verilerine göre seçersin.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Salmonella'nın tifo yapmayan türlerinde de aynı mantık geçerlidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalık ağırsa tedavi edersin.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bakterinin kana geçme riski varsa da tedavi edersin.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu riske invazyon riski denir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır koleralı hastada ise sıvı tedavisine ek olarak uygun antibiyotik verirsin.",
+    "ses": "Ağır kolerada ise sıvı tedavisine uygun bir antibiyotik eklenir.",
     "sayfa": 17,
     "satir": [
      "Ağır kolera                                              Rehidratasyona ek uygun antibiyotik"
@@ -2545,13 +1551,7 @@
     "sekil": null
    },
    {
-    "ses": "Asıl tedavi yine sıvıdır, antibiyotik üstüne eklenir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En önemli uyarı son satırdadır.",
+    "ses": "Sıvı desteği her iki tabloda da tedavinin temelidir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -2559,91 +1559,25 @@
   ],
   [
    {
-    "ses": "Shiga toksini üreten E. coli şüphesinde antibiyotikten kaçınırsın.",
+    "ses": "Ağır dizanteri veya sepsiste önce gerekli örnekleri alırız.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu etkene kısaca STEC denir.",
+    "ses": "Antibiyotiğe daha önce başlamak örneklerin sonucunu etkileyebilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Doğrulanmış STEC varsa da antibiyotik vermezsin.",
+    "ses": "Ardından hastanın klinik durumuna ve risklerine göre ampirik tedaviyi değerlendiririz.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neden?",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik hemolitik üremik sendrom riskini artırır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sendroma kısaca HÜS denir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın anlattığına göre antibiyotik, bakteriden Shiga toksininin daha çok salınmasına yol açar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Toksin de böbrek damarlarındaki bir reseptöre bağlanır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece HÜS riski büyür.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu satır \"çok önemli\" diye işaretli.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Not şöyle: antibiyotik toksini artırır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani \"bu hastaya antibiyotik verir misin?\" sorusuna hazır olmalısın.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte kural şudur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanlı ishali olan, ateşi olmayan ve az pişmiş et yemiş hastada önce STEC'i düşün.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotiği bekletirsin.",
+    "ses": "Ampirik tedavi, etken henüz kesinleşmeden olası etkene yönelik tedaviye başlamak demektir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -2651,151 +1585,101 @@
   ],
   [
    {
-    "ses": "Antibiyotikten sonra belirti hafifleten ilaçlara bakalım.",
-    "sayfa": 18,
+    "ses": "Etken belli olduğunda tedavi kararı da netleşir.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlara semptomatik tedavi denir.",
-    "sayfa": 18,
+    "ses": "Shigella enfeksiyonunda ve ağır Campylobacter enfeksiyonunda antibiyotiği seçerken etkenin duyarlılığına bakarız.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Antiemetik, kusmayı durduran ilaçtır.",
-    "sayfa": 18,
+    "ses": "Bölgede hangi antibiyotiklere direnç görüldüğünü de hesaba katarız.",
+    "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Seçilmiş hastada ağızdan sıvı vermeyi kolaylaştırır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunu şöyle açıkladı.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sürekli bulantı hastanın sıvı almasını engelliyorsa antiemetik yardımcı olur.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani amaç kusmayı susturmak değil, sıvı içebilmesini sağlamaktır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Loperamid, bağırsak hareketini yavaşlatan ve ishali durduran bir ilaçtır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaçlara antimotilite ajanı denir.",
-    "sayfa": 18,
+    "ses": "Tifo dışı Salmonella enfeksiyonlarında ise hastalık ağırsa ya da dokuya yayılma riski varsa tedavi gerekir.",
+    "sayfa": 17,
     "satir": [
-     "şüphesinde antimotilite ajanı verme."
+     "Non-tifoidal Salmonella                                  Ağır hastalık veya invazyon riski varsa tedavi"
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kanlı ishalde hocamızın özellikle vurguladığı bir risk var.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
    },
    {
-    "ses": "Loperamid her hastada verilmez.",
+    "ses": "Shiga toksini üreten Escherichia coli, kısaca STEC, tedavi kararını değiştirir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Antibiyotik kullanımı Shiga toksini miktarını artırabilir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu da hemolitik üremik sendrom, HÜS, riskini artırır.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden STEC şüphesinde de enfeksiyon doğrulandığında da antibiyotikten kaçınırız.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kusma, hastanın sıvıyı ağızdan almasını güçleştirebilir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yalnız bağışıklığı normal erişkinde düşünülür.",
+    "ses": "Bulantı ve kusmayı azaltan ilaçlara antiemetik denir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İshal ateşsiz, kansız ve sulu olmalıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Süre de kısa olmalıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sarıyla işaretlenmiş ve öğrenci notunda daire içine alınmış cümle şudur: ateşsiz, kansız sulu ishal, kısa süre.",
+    "ses": "Uygun hastada antiemetik kullanımı ağızdan sıvı tedavisini kolaylaştırabilir.",
     "sayfa": 18,
     "satir": [
-     "Loperamid                                 İmmünkompetan erişkinde ateşsiz, kansız sulu ishalde kısa süre"
+     "Antiemetik                                Seçilmiş hastada oral rehidratasyonu kolaylaştırabilir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Hoca bunu çok önemli diye belirtti.",
+    "ses": "İshali hafifletmek için kullanılan loperamid bağırsak hareketlerini yavaşlatır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Loperamid vermek için bakteriyel bir etken aramana gerek yok.",
+    "ses": "Hocamız loperamidin hangi koşullarda düşünülebileceğini özellikle vurguluyor.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önemli olan ishalin tipidir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdi tuzak kısmı geliyor.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanlı ishalde antimotilite ajanı vermezsin.",
-    "sayfa": 18,
-    "satir": [
-     "şüphesinde antimotilite ajanı verme."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşli inflamatuvar ishalde de vermezsin.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamatuvar ishal, bağırsak duvarının iltihaplandığı ishaldir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "STEC şüphesinde vermezsin.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "C. difficile şüphesinde de vermezsin.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bu durumları art arda sıraladı.",
+    "ses": "Bağışıklığı normal bir erişkinde ishal suluysa, dışkıda kan yoksa ve ateş eşlik etmiyorsa kısa süreli kullanım düşünülebilir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -2803,37 +1687,25 @@
   ],
   [
    {
-    "ses": "Öğrenci notunda bu satırın yanında çok sayıda işaret var.",
+    "ses": "Kanlı ishalde veya ateşli inflamatuvar ishalde bağırsak hareketlerini yavaşlatan ilaçlar verilmez.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden sınavda loperamidin hangi hastada verilmeyeceği yoklanabilir.",
+    "ses": "STEC ya da Clostridioides difficile enfeksiyonundan şüphelenildiğinde de bu ilaçlardan kaçınılır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Son satır probiyotiktir.",
+    "ses": "Probiyotiklerin yararına ilişkin kanıtlar ise ürüne ve hasta grubuna göre değişir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Probiyotik rutin olarak zorunlu değildir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanıt, ürüne ve hasta grubuna göre değişir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Marka marka ezberlemen gerekmez.",
+    "ses": "Her hastaya rutin olarak probiyotik vermek gerekmez.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -2841,39 +1713,13 @@
   ],
   [
    {
-    "ses": "Sıra Clostridioides difficile enfeksiyonunda.",
+    "ses": "Clostridioides difficile enfeksiyonunu düşündüren ipuçlarından biri antibiyotik kullanımıdır.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kısaca C. difficile diyoruz.",
-    "sayfa": 19,
-    "satir": [
-     "C. difficile enfeksiyonu"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etken özel bir tablo yapar.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ne zaman düşünürsün?",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yeni başlayan, nedeni açıklanamayan, günde üç ya da daha çok şekilsiz dışkı varsa.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastada antibiyotik kullanma ya da sağlık hizmeti alma öyküsü de olmalıdır.",
+    "ses": "Yakın zamanda sağlık hizmeti almış olmak da şüpheyi artırır.",
     "sayfa": 19,
     "satir": [
      "veya sağlık hizmeti öyküsü."
@@ -2881,101 +1727,19 @@
     "sekil": null
    },
    {
-    "ses": "Hoca bunu hastane ve antibiyotik öyküsü olan hastada şüphelen diye özetledi.",
+    "ses": "Ancak tek başına bu öyküler test istemek için yeterli olmaz.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanıda dışkı örneği kullanılır.",
+    "ses": "Önce yeni başlayan ve başka bir nedenle açıklanamayan ishal olup olmadığına bakarız.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şekilsiz dışkıda uygun toksin testi ya da NAAT algoritması uygulanır.",
-    "sayfa": 19,
-    "satir": [
-     "Tanı                                      Şekilsiz dışkıda uygun toksin / NAAT algoritması; asemptomatik"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "NAAT, bakterinin genetik materyalini arayan bir testtir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada önemli bir kural var.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Belirtisi olmayan kişiyi test etmezsin.",
-    "sayfa": 19,
-    "satir": [
-     "kişiyi test etme."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunu şöyle söyledi.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta yatmış, antibiyotik kullanmış olabilir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama ishali yoksa test gerekmez.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide iki ilaç öne çıkar: fidaksomisin ve ağızdan vankomisin.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalığın şiddetine göre yaklaşım değişir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Korunmada temas önlemleri alırsın.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "El hijyeni sabun ve suyla yapılır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çevre temizliği de sporosidal olmalıdır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sporosidal, sporları öldüren demektir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalık sık görülür.",
+    "ses": "Buradaki ölçüt, yirmi dört saat içinde en az üç kez şekilsiz dışkılamadır.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
@@ -2983,137 +1747,123 @@
   ],
   [
    {
-    "ses": "Şimdi komplikasyonlara bakalım.",
+    "ses": "Tanı için şekilsiz dışkı örneği kullanılır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Uygun test sırasına göre toksin araştırılır ya da nükleik asit amplifikasyon testi, NAAT, kullanılır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Belirtisi olmayan kişiye sırf antibiyotik kullandığı veya hastanede yattığı için test yapılmaz.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Enfeksiyonun tedavisinde kullanılan antibiyotikler arasında fidaksomisin ve ağızdan verilen vankomisin bulunur.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi yaklaşımı hastalığın ağırlığına göre değişir.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bulaşı önlemek için temas önlemleri alınır ve eller sabunla yıkanır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Çevre temizliğinde sporları etkisiz hâle getiren ürünler kullanılır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut gastroenteritte sıvı kaybı arttıkça dolaşımdaki kan hacmi azalabilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar hastanın kötüleşmesine yol açan ek sorunlardır.",
+    "ses": "Bu azalmaya hipovolemi diyoruz.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca önce genel bir şey söyledi.",
+    "ses": "Böbreklere ulaşan kan miktarı da azalırsa akut böbrek hasarı gelişebilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çoğu komplikasyon sıvı kaybından gelir.",
+    "ses": "Dışkıyla kaybedilen maddeler de önem taşır.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden dışkı sayısını ve hastanın yiyip içmesini izlersin.",
+    "ses": "Potasyum kaybı kandaki potasyum düzeyini düşürür ve hipokalemiye yol açabilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akut böbrek hasarı, kısaca ABH, hipovolemiyle olur.",
+    "ses": "Bikarbonat kaybı ise asidoza, yani kanın asitliğinin artmasına neden olabilir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "STEC enfeksiyonundan sonra böbrek hasarına kan hücrelerindeki değişiklikler de eşlik edebilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hipovolemi, damar içi sıvının azalmasıdır.",
+    "ses": "Hemolitik üremik sendromu tanımak için üç bulguyu birlikte düşünelim.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böbreğe giden kan azalınca böbrek zarar görür.",
+    "ses": "Küçük damarlarda alyuvarların parçalanmasına mikroanjiyopatik hemoliz denir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna renal hipoperfüzyon denir.",
+    "ses": "Trombosit sayısı düşer, yani trombositopeni gelişir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hipokalemi ve asidoz da dışkıdan kaybedilen maddelerden gelir.",
+    "ses": "Bu iki bulguya akut böbrek hasarı eşlik eder.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Dışkıyla potasyum ve bikarbonat gider.",
-    "sayfa": 20,
-    "satir": [
-     "Hipokalemi / asidoz                                      Dışkıyla potasyum ve bikarbonat kaybı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Potasyum düşünce hipokalemi olur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bikarbonat düşünce kan asidik olur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemolitik üremik sendrom, yani HÜS, STEC sonrasında gelişir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "HÜS üç bulgudan oluşur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Mikroanjiyopatik hemoliz, trombositopeni ve akut böbrek hasarı.",
-    "sayfa": 20,
-    "satir": [
-     "Akut böbrek hasarı                                       Hipovolemi ve renal hipoperfüzyon"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Mikroanjiyopatik hemoliz, küçük damarlarda alyuvarların parçalanmasıdır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Trombositopeni, pıhtı hücrelerinin azalmasıdır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca üçünü birlikte aramanı istedi.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda da bu satırın altı çizilmiş.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu nedenle STEC'ten şüphelenince hemogram, trombosit ve kreatinine bakarsın.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Reaktif artrit, bazı bakteriyel enteritlerden sonra eklem iltihabı olarak çıkar.",
+    "ses": "Bazı bakteriyel bağırsak enfeksiyonlarından sonra eklemlerde iltihap gelişebilir.",
     "sayfa": 20,
     "satir": [
      "Reaktif artrit                                           Bazı bakteriyel enteritlerden sonra"
@@ -3121,91 +1871,47 @@
     "sekil": null
    },
    {
-    "ses": "Sepsis ise invaziv enfeksiyonda, yani bakteri kana geçince gelişir.",
+    "ses": "Buna reaktif artrit denir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
-    "ses": "Risk, riskli konakta, yani bağışıklığı zayıf hastada daha yüksektir.",
+    "ses": "İnvaziv enfeksiyonlarda ise özellikle risk grubundaki hastalarda sepsis gelişebilir.",
     "sayfa": 20,
-    "satir": [],
+    "satir": [
+     "Sepsis                                                   İnvaziv enfeksiyon, riskli konak"
+    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi iki vakaya bakıyoruz.",
+    "ses": "İshalin özellikleri, hangi hastada destek tedavisinin yeterli olacağını anlamamıza yardım eder.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi sulu ishalli hasta.",
+    "ses": "Ateşsiz ve kansız sulu ishale kusma eşlik ediyorsa viral gastroenterit olasıdır.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yirmi dört yaşında biri bir gündür sulu ishal ve kusma yakınmasıyla gelir.",
-    "sayfa": 21,
-    "satir": [
-     "Olgu 1: sulu ishal"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Arkadaşlarında da aynı yakınma vardır.",
+    "ses": "Yakın çevrede benzer yakınmaların görülmesi bu olasılığı destekler.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateşi yoktur, tansiyonu normaldir.",
+    "ses": "Dolaşım dengedeyse ve sıvı kaybı hafifse ağızdan sıvı desteği ve beslenme ön plandadır.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ağzı hafif kuru, dışkısında kan yoktur.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En olası etken viral gastroenterittir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yakınmanın arkadaşlarında olması bunu destekler.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavi sadece destektir: ağızdan sıvı ve beslenme.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik ve ayrıntılı tetkik gerekmez.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocaya göre burada hastaya alarm bulgularını da anlatırsın.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bulguları taburculuk bölümünde sayacağız.",
+    "ses": "Hastaya hangi belirtiler gelişirse yeniden başvurması gerektiğini de anlatırız.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -3213,67 +1919,25 @@
   ],
   [
    {
-    "ses": "İkinci vakada kanlı ishal var.",
-    "sayfa": 22,
-    "satir": [
-     "Olgu 2: kanlı ishal"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Otuz iki yaşında hasta az pişmiş et yedikten sonra kanlı ishal ve şiddetli kramp yakınmasıyla gelir.",
-    "sayfa": 22,
-    "satir": [
-     "Başvuru                                   32 yaş, az pişmiş et tüketimi sonrası kanlı ishal ve şiddetli kramp;"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşi yoktur.",
+    "ses": "Dışkıda kan ve şiddetli karın krampları varsa ateşin olmaması STEC olasılığını dışlamaz.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada en güçlü olasılık STEC'tir.",
+    "ses": "Özellikle az pişmiş et tüketimi bu olasılığı güçlendirir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öncelikle düşünülecek komplikasyon da HÜS'tür.",
+    "ses": "Etkeni araştırmak için dışkıda Shiga toksinine bakılır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkıda Shiga toksini araştırılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemogram, trombosit ve kreatinin bakılır.",
-    "sayfa": 22,
-    "satir": [
-     "Yaklaşım                                  Hemogram, trombosit, kreatinin ve klinik izlem; antibiyotik ve"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik izlem de yapılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik ve loperamid verilmez.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş olmayışı ve kanlı dışkı birlikte ipucudur.",
+    "ses": "Sonuç beklenirken antibiyotik ve loperamidden kaçınılır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -3281,85 +1945,19 @@
   ],
   [
    {
-    "ses": "Altmış sekiz yaşında bir hasta üç gün önce zatürre nedeniyle antibiyotik almıştır.",
+    "ses": "Hemolitik üremik sendrom açısından hastanın klinik gidişini ve kan değerlerini birlikte izleriz.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şimdi günde beş kez şekilsiz dışkılıyor.",
+    "ses": "Hemogramda özellikle trombosit sayısını takip ederiz.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sorun: Hangi etkeni düşünürsün?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ne yaparsın?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Loperamid verir misin?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: C. difficile düşünürsün.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şekilsiz dışkıda toksin ya da NAAT algoritmasıyla test edersin.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide fidaksomisin ya da ağızdan vankomisin kullanılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Loperamid vermezsin, çünkü C. difficile şüphesinde antimotilite ajanı yasaktır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "C. difficile şüphesinde antimotilite ajanı verilmez.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta için temas önlemi alırsın.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Eli sabun ve suyla yıkarsın.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karıştırılan hata, ishali durdurmak için hemen loperamid yazmaktır.",
+    "ses": "Böbrek işlevindeki değişimi değerlendirmek için de kreatinin düzeyini izleriz.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -3367,19 +1965,7 @@
   ],
   [
    {
-    "ses": "Hasta taburcu olurken ona bu bilgileri vereceksin.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce hijyen.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Eli sabun ve suyla yıkamalı, güvenli su ve gıda tüketmelidir.",
+    "ses": "Bulaşı önlemek için elleri sabun ve suyla yıkamak, güvenli su ve gıda tüketmek gerekir.",
     "sayfa": 23,
     "satir": [
      "Hijyen                                    Sabun ve suyla el yıkama, güvenli su ve gıda tüketimi."
@@ -3387,49 +1973,41 @@
     "sekil": null
    },
    {
-    "ses": "Gıda güvenliği için etleri iyi pişirir.",
+    "ses": "Etler iyi pişirilmeli, çiğ ve pişmiş gıdalar ayrı tutulmalıdır.",
     "sayfa": 23,
     "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çiğ ve pişmiş gıdaları ayrı tutar.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Evde sıvı alımını, idrar miktarını ve genel durumunu izler.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şu belirtilerde tekrar başvurur: kanlı dışkı, yüksek ateş, şiddetli ağrı, az idrar ya da sıvı alamama.",
-    "sayfa": 23,
-    "satir": [
-     "Tekrar başvuru                            Kanlı dışkı, yüksek ateş, şiddetli ağrı, az idrar veya sıvı alamama."
-    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Ders dört ana mesajla bitiyor.",
+    "ses": "Evde izlemde hastanın ne kadar sıvı alabildiğine, idrar miktarına ve genel durumuna bakılır.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sıvı alamama veya idrarın azalması yeniden başvuru gerektirir.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanlı dışkı, yüksek ateş ve şiddetli ağrı da beklemeden başvurmayı gerektiren alarm bulgularıdır.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut gastroenteritte önce sıvı kaybının derecesini ve dolaşımın yeterli olup olmadığını değerlendiririz.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi, önce dehidratasyonu ve hemodinamiyi değerlendirirsin.",
-    "sayfa": 24,
-    "satir": [
-     "1                                         Önce dehidratasyonu ve hemodinamiyi değerlendir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi, sulu ve inflamatuvar ishal ayrımı tanıya yön verir.",
+    "ses": "Sulu ve inflamatuvar ishal ayrımı tetkik seçimini yönlendirir.",
     "sayfa": 24,
     "satir": [
      "2                                         Sulu ve inflamatuvar ishal ayrımı tanısal yaklaşımı yönlendirir."
@@ -3437,27 +2015,13 @@
     "sekil": null
    },
    {
-    "ses": "Üçüncüsü, çoğu akut gastroenteritte destek tedavisi yeterlidir.",
-    "sayfa": 24,
-    "satir": [
-     "3                                         Çoğu akut gastroenteritte destek tedavisi yeterlidir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Dördüncüsü, antibiyotik seçici kullanılır.",
+    "ses": "Çoğu hastada sıvı ve elektrolit desteği yeterlidir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "STEC şüphesinde kaçınılır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Basit bir \"bu etken nedir\" sorusu değil, vaka beklenir.",
+    "ses": "Ağır dizanteri veya sepsiste ampirik tedaviyi değerlendirmeden önce örnek alırız.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -3465,141 +2029,31 @@
   ],
   [
    {
-    "ses": "Sınavda, dışkıda bol eritrosit, bağırsak mukozasına invazyon ve dizanteri tipi ishal bulunan hastanın etkeni yoklandı.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu etken Shigella'dır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanlı, hemorajik ishal ve mukozaya invazyon Shigella'nın özelliğidir.",
-    "sayfa": 22,
-    "satir": [
-     "Olgu 2: kanlı ishal"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Vibrio cholerae ve rotavirüs sulu ishal yapar.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şudur.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanlı ishal görünce STEC ile karıştırabilirsin.",
-    "sayfa": 22,
-    "satir": [
-     "Olgu 2: kanlı ishal"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ama burada invazyon vurgusu Shigella'yı gösterir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "İshal, günde üç ya da daha fazla sulu veya gevşek dışkılamadır; akut ishal on dört günden kısa sürer.",
+    "ses": "STEC şüphesinde HÜS riski nedeniyle antibiyotikten kaçınırız.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her ishalli hastada ilk iş, ne kadar sıvı kaybettiğini yani dehidratasyonu değerlendirmektir.",
+    "ses": "Hemoliz, trombositopeni ve akut böbrek hasarı birlikte HÜS düşündürür.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hipotansiyon, bilinç değişikliği, oligüri, defans ve rebound tehlike işaretidir; kanlı dışkıda invaziv enfeksiyon ve STEC düşünülür.",
+    "ses": "Kanlı ishalde loperamid verilmez.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateşli ve kanlı ishalde invaziv bakteri, sulu ve bol ishalde toksin üreten etken düşünülür.",
+    "ses": "Belirtisi olmayan kişide antibiyotik öyküsü tek başına Clostridioides difficile testi gerektirmez.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Pirinçli gıda sonrası erken başlayan kusma, emetik Bacillus cereus toksinini düşündürür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hafif veya orta dehidratasyonda ilk tercih, küçük yudumlarla verilen oral rehidrasyon solüsyonudur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oral rehidrasyon solüsyonu, sodyum ve glukozu SGLT bir ile birlikte taşıdığı için kolerada bile işe yarar.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Komplike olmayan sulu ishalde rutin antibiyotik verilmez; destek tedavisi yeterlidir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "STEC şüphesinde antibiyotik verilmez, çünkü Shiga toksini artar ve hemolitik üremik sendrom riski büyür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemolitik üremik sendrom, mikroanjiyopatik hemoliz, trombositopeni ve akut böbrek hasarından oluşur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Loperamid yalnız ateşsiz, kansız, kısa süreli sulu ishalde ve bağışıklığı normal erişkinde düşünülür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Kanlı ishalde, ateşli inflamatuvar ishalde, STEC ve C. difficile şüphesinde antimotilite ajanı verilmez.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antibiyotik ve hastane öyküsü olan hastada C. difficile düşünülür; tedavi fidaksomisin ya da ağızdan vankomisindir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Belirtisi olmayan kişide C. difficile testi istenmez; el hijyeni sabun ve suyla yapılır.",
+    "ses": "Taburculukta sıvı alamama ve idrar azalması gibi alarm bulgularını hastaya anlatırız.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
