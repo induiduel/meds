@@ -379,3 +379,9 @@
 - **Kök neden** — Hazırlık yalnız V1 anlatımından kimlik alıyordu. Yalnız klinik kaydı bulunan derste kaynak sayfa ve sınav kanıtı ayrı çıkmış konum dosyasında kalmıştı.
 - **Çözüm** — V1 bulunmadığında ders numarası tekil olan doğrulanmış konum kaydının kanıtlı q satırlarını kaynak sayfalarıyla al. Elenen ve aday kayıtları kullanma.
 - **Kural** — Birden çok dosyada veya eksik sayfa ve kanıtta dur. Önceki durak sayısı ile yeni dersin kimliklerini yayın öncesinde karşılaştır.
+
+## H882 — Sarılıkta cümle takibi
+- **Belirti** — Beş cümlede PNH çift veya OATP1B1, OATP1B3, UGT1A1 bölünmüş görünüyor ve açıklama bulunamıyordu.
+- **Kök neden** — Sesin sayı okunuşu ve otomatik kısaltma ekleme, yazarın ekran metni ile oynatıcının metnini ayrıştırdı.
+- **Çözüm** — Eşlemeli son dönüşümde sadece bu üç gen yazımını ve çift PNH dizisini normalleştir.
+- **Kural** — Ham kayıt sayısına ek olarak oynatıcıdaki bütün cümleleri kendi açıklamalarıyla eşleştir.

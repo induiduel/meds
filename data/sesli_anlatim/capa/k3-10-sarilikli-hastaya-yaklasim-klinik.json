@@ -1,39 +1,45 @@
 {
- "mdSha1": "1bdd529acb347238a657410c2c74b80b5ef167e8",
+ "mdSha1": "69600fa47e50ad633ba09367e6150671df0c024e",
  "p": [
   [
    {
-    "ses": "Bu derste sarılıklı hastaya nasıl yaklaşacağımızı öğreneceğiz.",
+    "ses": "Sarılıklı hastaya yaklaşırken önce gözde ve deride gördüğümüz renk değişimini ele alacağız.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce sarılığın ne olduğunu ve bilirubinin vücutta nasıl oluştuğunu görürüz.",
+    "ses": "Ardından bilirubinin nasıl oluştuğunu ve vücuttan nasıl atıldığını izleyeceğiz.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra bilirubinin karaciğerden nasıl geçtiğini adım adım izleriz.",
+    "ses": "Bu yolu öğrendiğimizde kan, idrar ve dışkı bulgularından hangi basamağın aksadığını anlayabileceğiz.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ardından sarılığın nedenlerini, muayeneyi, kan testlerini ve görüntüleme yöntemlerini işleriz.",
+    "ses": "Son olarak muayene ve laboratuvar bulgularını bir araya getireceğiz.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Amaç şu: sarılıklı hastada sorunun kanda mı, karaciğerde mi, safra yolunda mı olduğunu ayırabilmek.",
+    "ses": "Görüntüleme yöntemlerinin hangi sorulara yanıt verdiğini inceleyeceğiz.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınavda bu ayrım klinik sorularda tanıyı ve ilk tetkiki seçtirir.",
+    "ses": "Çıkmış sorularda konjuge bilirubinin özellikleri sorulmuş.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bazı sorularda ise bilirubinin hangi türünün arttığına bakarak kalıtsal nedenleri ayırmamız istenmiş.",
     "sayfa": 1,
     "satir": [],
     "sekil": null
@@ -41,55 +47,25 @@
   ],
   [
    {
-    "ses": "Sarılık, kandaki bilirubinin artmasıyla ortaya çıkar.",
+    "ses": "Sarılık, kanda bilirubin arttığında ortaya çıkan sarı renk değişimidir.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin, kanda biriken sarı renkli bir maddedir.",
+    "ses": "Gözün renkli kısmını çevreleyen beyaz alana sklera deriz.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu madde dokulara geçince hasta sararır.",
+    "ses": "Sarılıkta bu beyaz alan sarıya döner.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En önce gözün beyazında, yani sklerada fark edilir.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra deri ve ağız içi gibi mukozalar sararır.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resimdeki göz bunu gösterir: gözün beyaz kısmı sarıya dönmüştür.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte hastaya ilk bakışta gözün beyazına bakarsın.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sarılık bir hastalık adı değil, bir bulgudur.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden asıl iş, sarılığı yapan nedeni bulmaktır.",
+    "ses": "Deride ve mukozalarda da aynı renk değişimini görebiliriz.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -97,67 +73,67 @@
   ],
   [
    {
-    "ses": "Sağlam bir insanda bilirubin düzeyi desilitrede sıfır virgül dört miligram, artı eksi sıfır virgül iki kadardır.",
+    "ses": "Kanda bilirubin artışına hiperbilirubinemi denir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunun yüzde doksan beşten fazlası unkonjuge, yani karaciğerde henüz bağlanmamış bilirubindir.",
+    "ses": "Bu artışı henüz gözde ya da deride sararma yokken kan testinde saptayabiliriz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hiperbilirubinemi, bilirubinin normalden yüksek olması demektir.",
+    "ses": "Görünür sarılık için serum bilirubininin genellikle desilitre başına iki buçuk ila üç miligramı aşması gerekir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üç ölçüt vardır.",
+    "ses": "Normal kan bilirubin düzeyi desilitre başına sıfır virgül dört artı eksi sıfır virgül iki miligramdır.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Total bilirubin desilitrede bir virgül beş miligramı geçerse yüksek sayılır.",
+    "ses": "Kandaki bilirubinin yüzde doksan beşten fazlası unkonjuge, yani henüz konjugasyon geçirmemiş haldedir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Unkonjuge bilirubin bir miligramı geçerse yüksek sayılır.",
+    "ses": "Geri kalan kısmı konjuge bilirubin oluşturur.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjuge bilirubin sıfır virgül üç miligramı geçerse yüksek sayılır.",
+    "ses": "Bilirubin sonucunu yorumlarken hangi değerin ölçüldüğüne bakalım.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada klinik bir tuzak var.",
+    "ses": "Toplam bilirubin için yüksek kabul edilen değer desilitre başına bir buçuk miligramın üzeridir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin yükselse bile hasta hemen sararmaz.",
+    "ses": "İki biçim ayrı ölçüldüğünde her birinin kendi sınırı vardır.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sklera ve deride sararma görünmesi için serum bilirubininin iki virgül beş ile üç miligramı aşması gerekir.",
+    "ses": "Unkonjuge bilirubin için desilitre başına bir miligramın üzeri yüksektir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani değeri bir virgül sekiz olan hasta laboratuvarda hiperbilirubinemidir ama gözle sarı görünmez.",
+    "ses": "Konjuge bilirubin için bu sınır desilitre başına sıfır virgül üç miligramdır.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -165,67 +141,55 @@
   ],
   [
    {
-    "ses": "Şimdi bilirubinin nereden geldiğine bakalım.",
+    "ses": "Kandaki bilirubinin kaynağını anlamak için yaşlanan alyuvarların yıkımını izleyelim.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kırmızı kan hücreleri yaşlanınca parçalanır ve içinden hemoglobin çıkar.",
+    "ses": "Alyuvarlar, yani eritrositler parçalanınca hemoglobin açığa çıkar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hemoglobin retiküloendotelyal sistemde yıkılır.",
+    "ses": "Retiküloendotelyal sistemin fagositleri bu hemoglobini parçalar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sistem, yıkım yapan hücreler topluluğudur.",
+    "ses": "Bilirubin, hemoglobinin hem adı verilen kısmından oluşur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hemoglobinin hem denen kısmından bilirubin oluşur.",
+    "ses": "Hem iki basamakta bilirubine dönüşür.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yol iki basamaktır.",
+    "ses": "Önce hem oksijenaz enzimi hemi biliverdine çevirir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci basamakta hem, hemoksijenaz enzimiyle biliverdine dönüşür.",
+    "ses": "Bu sırada demir ve karbonmonoksit açığa çıkar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu basamakta NADPH ve oksijen harcanır.",
+    "ses": "Ardından biliverdin redüktaz enzimi biliverdini indirger.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yan ürün olarak karbonmonoksit ve üç değerlikli demir çıkar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci basamakta biliverdin, biliverdin redüktaz enzimiyle bilirubine dönüşür.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu basamakta da NADPH harcanır.",
+    "ses": "Böylece ara ürün olan biliverdinden bilirubin elde edilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -233,49 +197,25 @@
   ],
   [
    {
-    "ses": "Bilirubinin tek kaynağı yaşlı kırmızı hücre değildir.",
+    "ses": "Hemoglobinin yanı sıra başka proteinler de hem içerir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İnsan kanında bilirubin birkaç yerden gelir.",
+    "ses": "Bunların yıkımı da kandaki bilirubine katkı sağlar.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Parçalanan eritrositler bunlardan biridir.",
+    "ses": "Karaciğerde yıkılan miyoglobin buna bir örnektir.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hemoglobini olmayan hemler de kaynaktır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğerde yıkılan miyoglobin de bilirubin verir.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Katalaz ve peroksidaz enzimleri de kaynak olarak sayılır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sitokrom b beş ve sitokrom p dört yüz elli de bilirubin kaynaklarıdır.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu liste ezber sorusu olarak aklında kalsın.",
+    "ses": "Katalaz, peroksidaz, sitokrom b beş ve sitokrom P dört yüz elli de bilirubin kaynakları arasındadır.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -283,7 +223,7 @@
   ],
   [
    {
-    "ses": "Yeni oluşan bilirubine unkonjuge ya da indirekt bilirubin denir.",
+    "ses": "Hem yıkımıyla oluşan bilirubin henüz unkonjuge haldedir.",
     "sayfa": 6,
     "satir": [
      "Unkonjuge (indirekt) bilirubin"
@@ -291,19 +231,21 @@
     "sekil": null
    },
    {
-    "ses": "Üç özelliği vardır.",
+    "ses": "Bu biçime indirekt bilirubin de denir.",
+    "sayfa": 6,
+    "satir": [
+     "Unkonjuge (indirekt) bilirubin"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İndirekt bilirubin hidrofobiktir, yani suda iyi çözünmez.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi, hidrofobiktir; yani sudan kaçar, suda çözünmez.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi, bu yüzden kanda tek başına gezemez ve albümine bağlanarak taşınır.",
+    "ses": "Kanda albümin adlı proteine bağlanır ve onunla karaciğere taşınır.",
     "sayfa": 6,
     "satir": [
      "• Kanda albumine bağlanarak taşınır"
@@ -311,121 +253,85 @@
     "sekil": null
    },
    {
-    "ses": "Üçüncüsü, albümine bağlı olduğu için idrara geçmez.",
+    "ses": "İdrara geçmez.",
     "sayfa": 6,
-    "satir": [],
+    "satir": [
+     "• İdrara geçmez"
+    ],
     "sekil": null
    },
    {
-    "ses": "Klinikte bunun anlamı şudur: yalnız unkonjuge bilirubini yüksek olan hastanın idrarında bilirubin bulunmaz.",
+    "ses": "Bu yüzden kanda yalnız indirekt bilirubin artmışsa idrarda bilirubin görmeyi beklemeyiz.",
     "sayfa": 6,
     "satir": [
      "Unkonjuge (indirekt) bilirubin"
     ],
     "sekil": null
-   },
-   {
-    "ses": "Albümine bağlı olması yenidoğanda da önemlidir.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda sülfonamid antibiyotiklerle ilgili bilgi yoklandı.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sülfonamidler bilirubini albümininden ayırır.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Serbest bilirubin artınca yenidoğanda ve son ayındaki gebede kernikterus riski doğar.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda yenidoğanda konjenital hipotiroidinin bulguları da yoklandı.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzamış indirekt sarılık erken bulgu olarak sayılır.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Karaciğer bilirubini kandan üç aşamada temizler.",
+    "ses": "Karaciğere ulaşan bilirubinin kandan safraya geçişini üç adımda izleyelim.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci aşama, alım aşamasıdır.",
+    "ses": "İlk adımda bilirubin karaciğer hücresine, yani hepatosite girer.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kandaki indirekt bilirubin, sinüzoidal membrandaki özel taşıyıcılarla hepatosit içine alınır.",
+    "ses": "Hücrenin kana bakan yüzüne sinüzoidal zar denir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hepatosit, karaciğer hücresidir.",
+    "ses": "Bu zardaki özel taşıyıcılar indirekt bilirubini hücre içine alır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkinci aşama, bağlama aşamasıdır.",
+    "ses": "İkinci adım hücre içinde gerçekleşir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hepatosit içinde indirekt bilirubin glukronidle bağlanır, yani konjüge edilir.",
+    "ses": "Hepatosit bilirubini glukuronide bağlar.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böylece suda çözünen direkt bilirubin oluşur.",
+    "ses": "Bu işleme konjugasyon, ortaya çıkan ürüne de konjuge bilirubin deriz.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü aşama, atım aşamasıdır.",
+    "ses": "Üçüncü adımda konjuge bilirubin hücrenin safraya bakan yüzüne ulaşır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjüge bilirubin başka bir taşıyıcı proteinle kanaliküler membrandan safra kanaliküllerine atılır.",
-    "sayfa": 7,
-    "satir": [
-     "safra kanaliküllerine taşınır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu aşamalardan hangisi bozulursa hasta sararır.",
+    "ses": "Buraya kanaliküler zar denir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastalıkları ayırırken bu üç basamağı hatırlarsın.",
+    "ses": "Bu zardaki başka bir taşıyıcı protein konjuge bilirubini safra kanalcığına aktarır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece hepatosit bir yüzünden aldığı bilirubini işler ve diğer yüzünden safraya verir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -433,61 +339,43 @@
   ],
   [
    {
-    "ses": "Resim bütün yolu tek bakışta gösterir.",
+    "ses": "Safra kanalcıklarına geçen bilirubin glukuronid, safra kanalları yoluyla bağırsağa ulaşır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yaşlanmış eritrositler mononükleer fagositik hücrelerde yıkılır.",
+    "ses": "Bağırsakta oluşan ürünleri iki ayrı yoldan izleyebiliriz.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hücrelerde hemoksijenaz ve biliverdin redüktaz çalışır.",
+    "ses": "Sterkobilinojen ve sterkobilin dışkıyla atılır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hem önce biliverdine, sonra bilirubine döner.",
+    "ses": "Ürobilinojenin bir kısmı ise böbreklere ulaşır ve ürobilin olarak idrarla atılır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin kana geçer ve albümin kompleksi olarak karaciğere gider.",
+    "ses": "İdrarda ürobilin bulunması ile indirekt bilirubinin idrara geçmesi farklı olaylardır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hepatositte bilirubin glukoronide bağlanır.",
+    "ses": "Ürobilin, bilirubin karaciğerde işlenip bağırsağa ulaştıktan sonra oluşan ürünlerden biridir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra safra kanaliküllerine verilir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra kanalları bunu bağırsağa taşır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Resmin alt kısmında bağırsak ve böbrek yolu da çizilmiştir.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Orayı bu yolun devamı olarak daha sonra ayrıca ele alacağız.",
+    "ses": "Bu ayrım, sarılıkta idrar bulgularını yorumlarken önem taşır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -495,55 +383,37 @@
   ],
   [
    {
-    "ses": "Yirmi yedi yaşında bir erkek, gözünün beyazı sararınca polikliniğe geliyor.",
+    "ses": "Karaciğer hücresinde konjuge edilen bilirubinin büyük bölümü safraya geçer.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Laboratuvarda total bilirubin desilitrede üç miligram bulunuyor.",
+    "ses": "Hücrenin safra kanalikülüne bakan yüzünde bu işi MRP iki taşıyıcısı yapar.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastanın yalnız unkonjuge bilirubini yüksek ve idrarında bilirubin yok.",
+    "ses": "Kana bakan yüzde ise MRP üç taşıyıcısı az miktarda konjuge bilirubini plazmaya geri verir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru şu: bu bilirubinin idrarda bulunmaması neyle açıklanır?",
+    "ses": "Karaciğer hücreleri bunun çoğunu OATP bir B bir ve OATP bir B üç taşıyıcılarıyla yeniden alır.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap, unkonjuge bilirubinin albümine bağlı taşınması ve suda çözünmemesidir.",
+    "ses": "Kalan kısım böbrekte süzülür ve idrarla atılır.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden böbrekten süzülüp idrara geçemez.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir de ikinci hasta düşün: bilirubini desilitrede bir virgül sekiz miligram, gözü sararmamış.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hasta hiperbilirubineminin tanımına uyar.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama sararma için gereken eşiğe ulaşmadığından gözle sarılık görülmez.",
+    "ses": "Normalde plazmadaki bilirubinin en az yüzde doksan beşi unkonjuge hâlde bulunur.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -551,185 +421,31 @@
   ],
   [
    {
-    "ses": "Şimdi bilirubinin vücutta izlediği yolu bir şema üzerinden görelim.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanda dolaşan serbest bilirubine bu şemada kısaca Br denir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilirubin kanda tek başına yüzmez, albümin adlı bir proteine bağlı taşınır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağlanma sıkıdır ama geri dönüşümlüdür.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemoglobinin hem kısmı önce biliverdine, sonra bilirubine çevrilir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu çevrilme en çok kemik iliğindeki ve dalaktaki makrofajlarda olur.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer hücresi, yani hepatosit, bilirubini kan tarafındaki yüzünden içeri alır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İçeri girişte organik anyon taşıyıcı ailesi, kısaca OATP, görev yapar.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatosit içinde B-UGT enzimi bilirubine glukuronik asit ekler.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece konjuge bilirubin, yani BrG oluşur.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "BrG safra kanalına doğru, hücrenin safra tarafındaki zarından MRP iki taşıyıcısıyla atılır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağlıklı insanda konjuge bilirubinin büyük çoğunluğu safraya gider.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çok az konjuge bilirubin MRP üç taşıyıcısıyla geri kana verilir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kana geçen bu bilirubin OATP ile yeniden hepatosite alınır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kanda kalan konjuge bilirubin böbreğe gider, süzülür ve idrara geçer.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden normalde kandaki bilirubinin en az yüzde doksan beşi konjuge olmayan formdur.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Konjuge bilirubin uzun süre kanda kalırsa albümine sıkıca yapışır.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu kompleks ayrılmaz ve böbrekten süzülemez.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yapışık forma az sonra delta bilirubin diyeceğiz.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Bu sayfa konjugasyonun kimyasını gösterir.",
+    "ses": "Konjugasyon sırasında bilirubine glukuronik asit iki adımda eklenir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjugasyon, bilirubinin suda çözünür hale getirilmesidir.",
+    "ses": "UDP glukuronil transferaz enzimi önce bir glukuronik asit aktarır.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk basamakta UDP-glukronik asit bilirubinle birleşir.",
+    "ses": "Böylece bilirubin monoglukuronid oluşur.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu tepkimeyi UDP-glukronil transferaz enzimi yapar.",
+    "ses": "Aynı enzim bu ürüne ikinci bir glukuronik asit ekler.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonuçta bilirubin monoglukronid ve UDP oluşur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci basamakta aynı enzim bir glukronik asit daha ekler.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu kez bilirubin diglukronid oluşur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada kırmızı çemberle işaretlenen ürün budur.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani asıl suda çözünen, safraya atılabilen ürün diglukroniddir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu enzim çalışmazsa bilirubin suda çözünmez, atılamaz ve kanda birikir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca da bu enzimle indirekt bilirubinin suda çözünen forma dönüştüğünü anlattı.",
+    "ses": "Son ürün bilirubin diglukuroniddir.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -737,147 +453,107 @@
   ],
   [
    {
-    "ses": "Safraya atılan konjuge bilirubin ince bağırsağa ulaşır.",
+    "ses": "Konjuge bilirubin safra yoluyla bağırsağa ulaşır.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağırsaktaki bakteriler glukronidaz enzimleri taşır.",
+    "ses": "Bağırsak florasındaki glukuronidazlar konjuge bilirubini parçalar.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu enzimler glukronik asidi bilirubinden ayırır, yani hidroliz eder.",
+    "ses": "Bağırsakta bu süreç sonunda renksiz ürobilinojen oluşur.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonuçta renksiz bir madde olan ürobilinojen oluşur.",
+    "ses": "Ürobilinojenin çoğu dışkıyla atılır.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ürobilinojenin büyük çoğunluğu dışkıyla atılır.",
-    "sayfa": 11,
-    "satir": [
-     "• Ürobilinojenin büyük çoğunluğu feçesle atılır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bir kısmı oksitlenerek sterkobiline döner.",
+    "ses": "Bir kısmı ise bağırsakta oksitlenerek sterkobiline dönüşür.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sterkobilin dışkıya kendine has kahverengi rengi verir.",
+    "ses": "Dışkıya kendine özgü rengini veren pigment sterkobilindir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ürobilinojenin yüzde onu ile yirmisi bağırsaktan geri emilir ve karaciğere döner.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ürobilinojenin yüzde on ile yirmisi bağırsaktan geri emilir.",
+    "ses": "Karaciğer bunun büyük kısmını yeniden safraya verir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna enterohepatik dolaşım denir.",
+    "ses": "Bağırsakla karaciğer arasındaki bu dolaşıma enterohepatik dolaşım denir.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Geri emilenin büyük kısmı karaciğerden yeniden safraya atılır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Küçük bir kısmı ise idrarla çıkar.",
+    "ses": "Geri emilen ürobilinojenin küçük bir bölümü ise idrarla atılır.",
     "sayfa": 11,
     "satir": [
      "atılırken bir kısmı idrarla atılır"
     ],
     "sekil": null
-   },
-   {
-    "ses": "Hocanın dediği gibi idrar testinde ürobilinojen bakılır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ürobilinojen normal çıkıyorsa karaciğer ve safra yolu çalışıyor demektir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "İdrardaki ürobilinojen bağırsakta oluşmuş olandır.",
-    "sayfa": 12,
-    "satir": [
-     "• İdrardaki ürobilinojen barsaklarda"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Safra bağırsağa hiç gelmezse ürobilinojen hiç oluşmaz.",
+    "ses": "Safra yolunda tam tıkanma olduğunda bilirubin bağırsağa ulaşamaz.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna tam tıkanma, yani tam obstrüksiyon denir.",
+    "ses": "Bu yüzden bağırsakta ürobilinojen oluşmaz.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu durumda idrarda ürobilinojen kaybolur.",
+    "ses": "Geri emilecek ürobilinojen kalmadığı için idrarda da ürobilinojen kaybolur.",
     "sayfa": 12,
     "satir": [
      "idrarda ürobilinojen kaybolur"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Ürobilinojen yoksa sterkobilin de oluşmaz.",
+    "ses": "Safra akımının aksamasına kolestaz denir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sterkobilin dışkının rengini verdiği için dışkı rengi açılır.",
-    "sayfa": 12,
-    "satir": [
-     "oluşmayacağından gaita rengi açılır"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkı camcı macunu gibi soluk görünür.",
+    "ses": "Bağırsağa safra akışı tamamen durduğunda ürobilinojenden sterkobilin de oluşamaz.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notu bunu tek cümleye indirir: safra akmazsa ürobilinojen ve sterkobilinojen oluşmaz, gaita rengi açılır.",
-    "sayfa": 12,
-    "satir": [
-     "oluşmayacağından gaita rengi açılır"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte sarılığı olan hastanın dışkısı beyazımsıysa tıkanma düşün.",
+    "ses": "Dışkı rengini veren pigmenti kaybeder ve camcı macunu gibi açık bir renk alır.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -885,7 +561,19 @@
   ],
   [
    {
-    "ses": "İlk oluşan bilirubin indirekt bilirubindir.",
+    "ses": "İdrarda ürobilinojeni değerlendirdik.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Şimdi bilirubinin kendisinin idrara geçip geçemeyeceğine bakalım.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlk oluşan bilirubine indirekt ya da unkonjuge bilirubin denir.",
     "sayfa": 13,
     "satir": [
      "• İlk oluşan bilirubin, indirekt bilirubin (serbest bilirubin,"
@@ -893,319 +581,49 @@
     "sekil": null
    },
    {
-    "ses": "Adı serbest ya da konjuge olmayan bilirubindir.",
+    "ses": "İndirekt bilirubin suda çözünmez, idrara geçmez ve bu hâliyle safraya atılmaz.",
     "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yağda çözünür ama suda çözünmez.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden idrara geçmez ve safrayla atılamaz.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yağda çözünür olduğu için zarlardan kolayca geçer ve dokulara yayılır.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca, bu yüzden indirekt bilirubinin dokulara girip sarılık yapabildiğini anlattı.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Direkt bilirubin konjuge olmuş bilirubindir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Suda çözünür, bu yüzden safrayla atılır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Normalde kanda yoktur ya da çok azdır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra yolu engellenirse karaciğerden çıkamaz ve kanda artar.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kandaki düzeyi bir buçuk miligramı aşınca idrarda görünür.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrar çay rengi olur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sana bir kural verelim: idrarda bilirubin varsa yüksek olan direkt bilirubindir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü yalnız suda çözünen bilirubin idrara geçebilir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrarda bilirubin bulunması hastalık belirtisidir, normalde bulunmaz.",
-    "sayfa": 14,
     "satir": [
-     "• Direkt bilirubin normalde kanda bulunmaz"
+     "• İndirekt bilirubin suda çözünmez, idrara geçmez ve safra ile"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yağda çözündüğü için hücre zarlarını kolayca geçip dokulara yayılabilir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer dışındaki retiküloendotelyal sistem hücrelerinde oluşur.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanda genellikle albümine bağlanarak karaciğere taşınır.",
+    "sayfa": 13,
+    "satir": [
+     "bilirubin, genellikle albümine bağlanarak dolaşım yoluyla"
     ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Serum bilirubin ölçümü karaciğerin konjugasyon ve atım gücünü gösterir.",
-    "sayfa": 15,
-    "satir": [
-     "• Serum bilirubin tayini, hepatik konjugasyon ve organik"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hiperbilirubinemi iki türlüdür.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge olmayan bilirubin artışı ve konjuge bilirubin artışı.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemoliz ve konjugasyon bozukluğunda konjuge olmayan bilirubin artar.",
-    "sayfa": 15,
-    "satir": [
-     "• Hemoliz ve konjugasyon bozukluğu ... unkonjuge"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hemolizde alyuvarlar çok yıkılır, bilirubin fazla yapılır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjugasyon bozukluğunda karaciğer bilirubini suda çözünür yapamaz.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkisinde de indirekt bilirubin baskındır ve total bilirubin onunla yükselir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatoselüler hasar ve karaciğer dışı tıkanmada konjuge bilirubin artar.",
-    "sayfa": 15,
-    "satir": [
-     "• Hepatoselüler hasar ve ekstrahepatik obstrüksiyon..."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Burada direkt bilirubin baskındır ve total bilirubin onunla yükselir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notu bu iki durumu karaciğerden önce ve karaciğerde diye işaretler.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hangisi baskınsa nedeni oradadır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer hücresinden önceki sorun indirekti, sonraki sorun direkti artırır.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Uzamış kolestazda üçüncü bir bilirubin formu görülür.",
-    "sayfa": 16,
-    "satir": [
-     "• Uzamış kolestaz ile görülen üçüncü bir"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Buna delta bilirubin denir.",
-    "sayfa": 16,
-    "satir": [
-     "bilirubin formu=delta bilirubin, albümine"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu, albümine kalıcı bağlanmış konjuge bilirubindir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Albümine bağlı olduğu için böbrekten süzülmez.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Albümin kanda uzun yaşar, bu yüzden delta bilirubin de uzun süre kanda kalır.",
-    "sayfa": 16,
-    "satir": [
-     "bilirubin formu=delta bilirubin, albümine"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer hastalığı iyileşen hastada sarılık bu yüzden yavaş geçer.",
-    "sayfa": 16,
-    "satir": [
-     "• Delta bilirubin, karaciğer hastalığı iyileşen"
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Kırk yaşında bir erkek sarılık yakınmasıyla geliyor.",
+    "ses": "Geçmiş sınavda konjuge bilirubine ait olmayan özelliği ayırmak gerekmiş.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrarı çay rengi, dışkısı camcı macunu gibi soluk.",
+    "ses": "Burada belirleyici ipucu bilirubinin idrarla atılabilmesidir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soru: bu tabloda hangi bilirubin yüksektir ve neden?",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: direkt, yani konjuge bilirubin yüksektir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden: safra bağırsağa gitmediği için ürobilinojen ve sterkobilin oluşmaz, dışkı açılır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Direkt bilirubin suda çözündüğü için kanda artar ve idrara geçer, idrar çay rengi olur.",
-    "sayfa": 14,
-    "satir": [
-     "• Direkt bilirubin normalde kanda bulunmaz"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastada idrarda ürobilinojen de kaybolur, çünkü tıkanma tamdır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karıştırılan seçenek hemolizdir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemolizde indirekt bilirubin artar ve idrarda bilirubin görülmez.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sınavda idrarda bulunması patolojik olan madde yoklandı.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu madde bilirubindir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin yalnız konjuge formda idrara geçer ve normalde kanda neredeyse yoktur.",
-    "sayfa": 14,
-    "satir": [
-     "• Direkt bilirubin normalde kanda bulunmaz"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Sık karıştırılan nokta: ürobilinojen normal bir idrar bileşenidir, bu yüzden bulunması patolojik sayılmaz.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üre, kreatinin ve ürik asit de normalde idrarda bulunur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda konjuge bilirubinin özellikleri de yoklandı.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin suda çözünür, idrarla atılabilir ve toksik değildir; suda çözünmez demek yanlıştır.",
+    "ses": "Konjugasyon sonrası oluşan direkt bilirubin suda çözünür ve idrarla atılabilir.",
     "sayfa": 14,
     "satir": [
      "• Direkt bilirubin suda çözünür ve safra ile atılır"
@@ -1213,25 +631,7 @@
     "sekil": null
    },
    {
-    "ses": "Bilirubinin çoğu alyuvarların yıkımından makrofajlarda oluşur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubinin başta dalak ve tiroidde oluştuğunu söylemek yanlıştır.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin oluşumunda dalak yer alır ama tiroid alanı değildir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Glukuronidasyonda endoplazmik retikulumun rolü önemlidir ve günlük bilirubinin çoğu konjuge olmayan formdadır.",
+    "ses": "Sınavda suda çözünmeme özelliğinin indirekt bilirubine ait olduğuna dikkat edin.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -1239,747 +639,735 @@
   ],
   [
    {
-    "ses": "Şimdi sarılığı bilirubinin hangi aşamada bozulduğuna göre üç türe ayıracağız.",
-    "sayfa": 17,
+    "ses": "Direkt bilirubinin başlıca atılım yolu safradır.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk tür karaciğerden önce başlayan, yani prehepatik sarılıktır.",
-    "sayfa": 17,
+    "ses": "Bu yüzden normalde kanda çok az bulunur.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna hemolitik sarılık da denir.",
-    "sayfa": 17,
+    "ses": "Safrayla atılım engellenirse kandaki direkt bilirubin düzeyi yükselir.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hemoliz, kırmızı kan hücrelerinin kan içinde yıkılması demektir.",
-    "sayfa": 17,
+    "ses": "Ders notunda idrarda saptanma eşiği bir buçuk miligram olarak verilmiş, ancak hacim birimi belirtilmemiş.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hücreler çok yıkılınca hemoglobinden çok fazla bilirubin yapılır.",
-    "sayfa": 17,
+    "ses": "İdrara geçen direkt bilirubin idrarı çay rengine boyar.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu bilirubin karaciğerle henüz buluşmadığı için konjuge değildir, yani unkonjugedir.",
-    "sayfa": 17,
+    "ses": "Tam tıkanmada idrarın koyulaşmasıyla dışkının renginin açılması böylece birlikte açıklanır.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden plazmada unkonjuge bilirubin oldukça artmıştır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada karaciğer önce bu yükü alır, konjuge eder ve safraya atar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsakta oluşan ürobilinojen de artar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden idrarda ürobilinojen çoktur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin ise kanda artmış değildir.",
-    "sayfa": 17,
+    "ses": "İdrarda ürobilinojen kaybolurken idrara rengini veren madde direkt bilirubindir.",
+    "sayfa": 14,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "İkinci tür intrahepatik sarılıktır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Intrahepatik, karaciğerin içinde demektir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada sorun, bilirubinin konjugasyonunda ya da safraya salgılanmasında çıkar.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani karaciğer hücresinin kendisi iyi çalışmıyordur.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu durum genel bir karaciğer işlev bozukluğunu yansıtır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada hasarlı hücrelerden AST ve ALT enzimleri kana taşar.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden klinikte karaciğer enzimlerinin yükselmesi, hücre hasarının izidir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalarda bilirubin yüksekliğine çoğu zaman başka karaciğer işlev testi bozuklukları da eşlik eder.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani yalnız bilirubine bakmazsın, diğer testlere de bakarsın.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Üçüncü tür posthepatik sarılıktır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatik, karaciğerden sonra demektir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nedeni safra yollarının tıkanmasıdır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra bağırsağa akamaz.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun sonucunda plazmada konjuge bilirubin birikir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra asidi gibi öteki safra maddeleri de kanda birikir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada tıkanıklıkla birlikte ALP ve GGT enzimlerinin arttığı görülür.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsağa bilirubin ulaşmadığı için dışkının rengi açılır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkıda bilirubin ya da ürobilin bulunmaz.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin suda çözündüğü için böbrekten atılır ve idrar koyulaşır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Daha önce gördüğümüz gibi tam tıkanmada idrarda ürobilinojen de bulunmaz.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinikte \"açık renkli dışkı ve koyu idrar\" duyunca safra yolu tıkanıklığını düşün.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sarılık türlerinin nedenleri ve görülme sıklığı tablosunu satır satır görelim.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Prehepatik grupta neden hemolizdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekleri otoimmün hemoliz ve anormal hemoglobindir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Anormal hemoglobin ise bölgeye göre değişir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatik grupta ilk neden enfeksiyondur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnek hepatit A, B ve C'dir ve sık görülür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kimyasal maddeler ve ilaçlar da karaciğeri bozar.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekleri asetaminofen ve alkoldür, ikisi de sıktır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatik grubun bir bölümü bilirubin metabolizmasını bozan kalıtsal hastalıklardır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gilbert sendromu nadir değildir, yaklaşık yirmide birde görülür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Crigler-Najjar, Dubin-Johnson ve Rotor sendromları ise oldukça nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda hepatit A, B, C, Gilbert ve Crigler-Najjar satırlarının altı çizilmiş.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kalıtsal hastalıkların ikinci grubu özel proteinleri etkiler.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Wilson hastalığı ve alfa-bir antitripsin eksikliği nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Otoimmün neden kronik aktif hepatittir ve nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yenidoğanda görülen fizyolojik sarılık da hepatik grupta yer alır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tabloya göre oldukça nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatik grupta safra yolları ikiye ayrılır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer içindeki safra yollarında ilaçlar sık, primer biliyer sirozdan gelen tıkanma nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Karaciğer dışındaki safra yollarında kolanjit sıktır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra taşları oldukça sık görülür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pankreas kanseri ve kolanjiyokarsinom ise nadirdir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sarılık türlerinin laboratuvar tablosu, üç türü kan ve idrar testleriyle ayırır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda en çok kullanılacak tablo budur.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin prehepatikte artmamıştır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatik ve posthepatikte artmıştır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "AST ve ALT prehepatikte normaldir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatikte artmıştır, çünkü hücre hasarı vardır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatikte ise normal ya da hafif yüksektir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ALP prehepatikte normaldir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatikte normal ya da yüksektir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatikte belirgin artmıştır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrarda bilirubin prehepatikte yoktur.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin kanda artmadığı için idrara geçmez.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatikte idrarda bilirubin vardır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatikte daha da fazladır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrar ürobilinojeni prehepatikte çok artmıştır, çünkü bağırsağa çok bilirubin gider.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatikte artmıştır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Posthepatikte yoktur, çünkü bilirubin bağırsağa hiç ulaşmaz.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda, ALP'nin posthepatikte artmasının nedenleri ve idrar satırı için kısa açıklamalar yazılmış.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Elli yaşında bir kadın sarılık ve kaşıntıyla geliyor.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışkısı açık renkli, idrarı koyu.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tahlilde konjuge bilirubin ve ALP belirgin yüksek.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "AST ve ALT ise hafif yüksek.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrarda ürobilinojen yok.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru şu: Hangi sarılık türünü düşünürsün?",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap posthepatik sarılıktır, yani safra yolu tıkanıklığı.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü ALP belirgin artmış, idrarda ürobilinojen yoktur.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karışan seçenek intrahepatik sarılıktır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Onda AST ve ALT belirgin artar ve idrar ürobilinojeni vardır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Prehepatik seçenek de yanlıştır.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Onda konjuge bilirubin artmaz ve idrarda bilirubin olmaz.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sarılık ve hiperbilirubinemi ayırıcı tanı tablosu, nedenleri yabancı dilde özetler.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce bilirubin metabolizması bozuklukları gelir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk grup izole unkonjuge hiperbilirubineminidir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Artmış üretimde hemoliz, etkisiz eritropoez, kan nakli ve hematomların emilimi vardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hematom, kanamış dokudaki kan birikimidir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer hücresine alımın azalması ilaçlarla olur.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekler rifampin ve siklosporindir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjugasyonun azalması Gilbert ve Crigler-Najjar sendromlarında, yenidoğan fizyolojik sarılığında ve bazı ilaçlarda görülür.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İzole konjuge hiperbilirubinemide Dubin-Johnson ve Rotor sendromları yer alır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra karaciğer hastalıkları gelir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akut ya da alt akut hücre hasarının nedenleri viral hepatit ve toksinlerdir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Toksin örnekleri etanol, asetaminofen ve Amanita phalloides mantarıdır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Verem ilacı izoniyazid ve fenitoin gibi ilaçlar da hücre hasarı yapar.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Damar çıkışının tıkanması, Wilson hastalığı, gebelikte akut yağlı karaciğer ve preeklampsi de bu grupta sayılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kronik hücre hasarında viral hepatit, alkol, vinil klorür ve A vitamini toksisitesi vardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Otoimmün hepatit, çölyak hastalığı, yağlı karaciğer hastalığı, hemokromatoz, Wilson hastalığı ve alfa-bir antitripsin eksikliği de sayılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Belirgin kolestazlı hastalıklarda önce sızıcı hastalıklar gelir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar mikobakteri enfeksiyonları, sarkoidoz, lenfoma, granülomatozlu polianjit, amiloidoz ve habis hastalıklardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra kanalı hücresinin hasarında primer biliyer kolanjit, graft-versus-host hastalığı, eritromisin, östrojen ve kistik fibroz vardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Diğer nedenler iyi huylu tekrarlayan intrahepatik kolestaz, parenteral beslenme, bakteriyel enfeksiyon ve gebelik kolestazıdır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra yolu tıkanıklığında koledokolitiyazis, yani koledokta taş vardır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enflamasyonda primer sklerozan kolanjit, AIDS kolanjiyopatisi ve girişim sonrası darlıklar sayılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolanjiyokarsinom da safra yolunu içeriden tıkar.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dışarıdan bası yapanlar pankreas kanseri, metastatik lenf bezleri, karaciğer kanseri, ampulla tümörleri ve lenfomadır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pankreatit ve portal ven genişlemesi de, yani portal kavernöz dönüşüm, dışarıdan bası yapar.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Konjuge hiperbilirubinemi nedenleri iki ana gruba ayrılır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar intrahepatik ve ekstrahepatik kolestazdır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolestaz, safra akışının bozulmasıdır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatik grupta önce kalıtsal ve gebelikle ilişkili nedenler gelir.",
-    "sayfa": 23,
+    "ses": "Serum bilirubin düzeyi karaciğerin konjugasyon ve organik anyon atılımı hakkında bilgi verir.",
+    "sayfa": 15,
     "satir": [
-     "• İntrahepatik kolestaz                                • Ekstrahepatik kolestaz"
+     "• Serum bilirubin tayini, hepatik konjugasyon ve organik"
     ],
     "sekil": null
    },
    {
-    "ses": "Bunlar ailesel intrahepatik kolestaz tip bir ile üç, iyi huylu tekrarlayan intrahepatik kolestaz ve gebelik kolestazıdır.",
-    "sayfa": 23,
+    "ses": "Kanda bilirubin düzeyinin yükselmesine hiperbilirubinemi denir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Toplam bilirubin yükseldiğinde hangi formun baskın olduğuna bakarak sorunun yerini araştırırız.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Hemolizde alyuvarlar daha hızlı yıkılır ve karaciğere gelen indirekt bilirubin miktarı artar.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Üretim karaciğerin işleyebileceği miktarı aşınca kanda indirekt bilirubin birikir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Konjugasyon bozukluğunda ise karaciğer elindeki indirekt bilirubini yeterince direkt bilirubine çeviremez.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her iki durumda da toplam bilirubin artışında unkonjuge bilirubin baskındır.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karaciğer hücresi hasar gördüğünde konjuge ettiği bilirubini safra kanalikülüne aktarmakta zorlanabilir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer dışındaki safra yolları tıkandığında ise safraya geçmiş olan bilirubin bağırsağa ulaşamaz.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Her iki durumda da kanda direkt bilirubin birikebilir.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece toplam bilirubin artışında konjuge bilirubin öne çıkar.",
+    "sayfa": 15,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kolestaz uzadığında kandaki konjuge bilirubin uzun süre yüksek kalabilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bilirubinin bir kısmı albümine kovalent bir bağla bağlanır.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oluşan üçüncü forma delta bilirubin denir.",
+    "sayfa": 16,
     "satir": [
-     "– Progresif ailesel intrahepatik kolestaz tip 1-3"
+     "bilirubin formu=delta bilirubin, albümine"
     ],
     "sekil": null
    },
    {
-    "ses": "Doğuştan yapı bozuklukları koledok kistleri, Caroli hastalığı ve konjenital biliyer atrezidir.",
-    "sayfa": 23,
+    "ses": "Delta bilirubin albüminden ayrılmaz ve böbrekte süzülemez.",
+    "sayfa": 16,
     "satir": [
-     "– Koledok kistleri, Caroli hastalığı"
+     "bilirubin formu=delta bilirubin, albümine"
     ],
     "sekil": null
    },
    {
-    "ses": "Atrezi, safra yolunun doğuştan kapalı olması demektir.",
+    "ses": "Bu nedenle karaciğer hastalığı düzelse bile sarılık yavaş gerileyebilir.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kanda hangi bilirubin biçiminin arttığı, sorunun nerede başladığını anlamamıza yardım eder.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Önce karaciğerden önceki aşamayı ele alalım.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada eritrositlerin aşırı yıkımı, yani hemoliz öne çıkar.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Daha çok eritrosit parçalandıkça daha fazla bilirubin oluşur.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yeni oluşan bilirubin henüz karaciğerde işlenmediği için kanda unkonjuge bilirubin belirgin biçimde artar.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu tabloya prehepatik ya da hemolitik sarılık denir.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İntrahepatik sarılıkta sorun karaciğerin içindedir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hepatositin iki ayrı görevi aksayabilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hücre, aldığı bilirubini glukuronide bağlamakta zorlanabilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu, konjugasyon basamağındaki bozukluktur.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hücre bilirubini bağlasa bile onu safraya vermekte zorlanabilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kez aksayan basamak sekresyon, yani safraya salgılamadır.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hepatositin işlevi genel olarak bozulduğunda, bilirubin artışına sıklıkla başka karaciğer testlerinde de bozukluk eşlik eder.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Örneğin kanda aspartat aminotransferaz, AST, ve alanin aminotransferaz, ALT, düzeyleri yükselebilir.",
+    "sayfa": 18,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Posthepatik sarılıkta hepatositin konjuge ettiği bilirubinin bağırsağa giden yolunu izleyelim.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra yollarındaki tıkanma bu akışı engeller.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanda konjuge bilirubin ve safra asitleri birikir.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Alkalen fosfataz, ALP, ve gama glutamil transferaz, GGT, düzeyleri de yükselebilir.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra akışı engellendiğinde dışkı ve idrarın rengi zıt yönlerde değişir.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bağırsağa daha az bilirubin ulaştığı için dışkıya renk veren pigmentler azalır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dışkının rengi açılır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Öte yandan kanda biriken konjuge bilirubin idrara geçer ve idrarı koyulaştırır.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tam tıkanmada bilirubin bağırsağa ulaşamaz.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yüzden bağırsakta oluşan ürünlerden ürobilin de idrarda bulunmaz.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada idrarın koyu rengini açıklayan madde konjuge bilirubindir.",
+    "sayfa": 19,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Prehepatik sarılıkta eritrosit yıkımını neyin artırdığını araştırırız.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otoimmün hemoliz nadir bir nedendir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Anormal hemoglobine bağlı hemolizin sıklığı ise bölgeye göre değişir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hepatik sarılıkta sık görülen nedenler arasında hepatit A, B ve C yer alır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç ve kimyasal maddelere bağlı karaciğer hasarı da sıktır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Asetaminofen ve alkol bu grupta öne çıkar.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kalıtsal nedenler arasında bilirubinin işlenmesini etkileyen bozukluklar ayrı bir grup oluşturur.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gilbert ve Crigler-Najjar sendromlarında konjugasyon basamağına odaklanalım.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu basamakta görev yapan enzim üridin difosfat, UDP, glukuronil transferazdır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gilbert sendromu yaklaşık yirmi kişiden birinde görülür.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Crigler-Najjar sendromu ise oldukça nadirdir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yine oldukça nadir görülen Dubin-Johnson sendromunda sorun safraya salgılama basamağındadır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rotor sendromu da bilirubin metabolizmasını etkileyen nadir nedenler arasındadır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğeri etkileyen diğer kalıtsal nedenler arasında Wilson hastalığı ve alfa bir antitripsin eksikliği bulunur.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Otoimmün nedenlere kronik aktif hepatit örnek verilebilir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yenidoğan döneminde ise fizyolojik sarılık da bu grupta ele alınır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Safra akışında sorun olduğunda safra yollarını karaciğer içindeki ve dışındaki bölümleriyle ele alırız.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer içindeki safra yollarını etkileyen sık nedenlerden biri ilaçlardır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tabloda primer biliyer siroz, PBS, daha nadir bir neden olarak yer alır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer dışındaki safra yollarında safra taşları oldukça sık görülür.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra yollarının iltihabı olan kolanjit de sık nedenler arasındadır.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Pankreas kanseri ve safra yolu kanseri olan kolanjiyokarsinom daha nadir görülür.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sarılığın kaynağını ararken önce kandaki konjuge bilirubine bakalım.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ardından idrardaki bilirubin ile ürobilinojeni birlikte değerlendirelim.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hemolize bağlı prehepatik sarılıkta kanda indirekt bilirubin artar.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Konjuge bilirubin artmaz ve idrarda bilirubin görülmez.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bağırsağa ulaşan bilirubin miktarı arttığı için idrarda ürobilinojen belirgin biçimde yükselir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer enzimlerinden aspartat aminotransferaz, AST, ve alanin aminotransferaz, ALT, normaldir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Alkalen fosfataz, ALP, da normal kalır.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karaciğer hücresinin hasar gördüğü tabloda AST ve ALT yükselir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "ALP normal kalabilir ya da artabilir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanda konjuge bilirubin artınca idrarda da bilirubin görülür.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra bağırsağa ulaşabildiği için ürobilinojen oluşumu sürer.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İdrarda ürobilinojen de artar.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Posthepatik sarılıkta safra akımı karaciğerden çıktıktan sonra engellenir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "ALP yükselir, AST ve ALT ise normal kalabilir ya da artabilir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanda biriken konjuge bilirubin idrara geçer.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İdrardaki bilirubin artışı burada daha belirgindir.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tam tıkanmada bağırsağa bilirubin ulaşmaz.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu nedenle idrarda bilirubin bulunurken ürobilinojen kaybolur.",
+    "sayfa": 21,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İndirekt bilirubin tek başına yükseldiğinde üç basamağı gözden geçiririz.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Önce bilirubin yapımının artıp artmadığına bakarız.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hemoliz, verimsiz alyuvar yapımı, kan nakli ve dokuda birikmiş kanın geri emilmesi bilirubin yükünü artırabilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İkinci basamak karaciğer hücresinin bilirubini kandan almasıdır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rifampisin ve siklosporin bu alımı azaltabilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Üçüncü basamakta hücreye alınan bilirubinin konjugasyonu aksar.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İndinavir ve atazanavir bu basamağı etkileyebilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Unkonjuge bilirubin artışının nedenlerini ayıran bu bilgi birden çok yıl soruldu.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hemolitik anemide bilirubin yapımı artar.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gilbert ve Crigler-Najjar sendromlarında ise konjugasyon azalır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yenidoğanın fizyolojik sarılığı da bu gruptadır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Dubin-Johnson sendromunda bilirubin konjuge edildikten sonra safraya atılamaz ve kanda konjuge bilirubin artar.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda konjugasyon bozukluğuyla safraya atılım bozukluğunu ayırın.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karaciğer hücresinin işlevi bozulduğunda nedenleri araştırırken hasarın nasıl geliştiğine bakarız.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Viral ve otoimmün hepatitler, karaciğere kan akımının azalması ve toksik maddeler hücreye zarar verebilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Alkol, asetaminofen ve zehirli bir mantar olan Amanita phalloides bu maddelere örnektir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlaç öyküsünde izoniazid ve fenitoin de önem taşır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kronik karaciğer hastalıkları arasında alkole bağlı olmayan yağlı karaciğer hastalığı, Wilson hastalığı ve hemokromatoz yer alır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Alfa bir antitripsin eksikliği de bu gruptadır.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Safra akımındaki bozukluk ön plandaysa hasarın yerini araştırırız.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sarkoidoz, lenfoma, karsinom, metastazlar ve amiloidoz karaciğer dokusunu tutarak kolestaza yol açabilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra kanallarını döşeyen hücrelere kolanjiyosit denir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Primer biliyer kolanjit ve kistik fibroziste bu hücreler zarar görebilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra kanalının kendisi daralabilir ya da çevresindeki bir yapı kanala dışarıdan bası yapabilir.",
+    "sayfa": 22,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karaciğer içindeki kolestazın nedenleri arasında alkolle ilişkili karaciğer hastalığı, hepatitler ve siroz bulunur.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer hastalıkları arasında alkolik karaciğer hastalığı, viral hepatit, otoimmün hepatit ve siroz var.",
+    "ses": "Doğuştan gelen nedenlere Caroli hastalığı ve safra yollarının kapalı olduğu biliyer atrezi örnektir.",
     "sayfa": 23,
     "satir": [
-     "– Alkolik karaciğer hatalığı                            •Kolanjiokarsinom"
+     "– Konjenital biliyer atrezi"
     ],
     "sekil": null
    },
    {
-    "ses": "Sızıcı hastalıklar ve primer biliyer kolanjit de, az önce gördüğümüz gibi, kolestaz yapar.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enfeksiyon ve sepsis, tam parenteral beslenme, karaciğer nakli sonrası kolestaz ve ilaçlar da kolestaza yol açar.",
+    "ses": "Gebelikte, sepsiste ve karaciğer nakli sonrasında da kolestaz gelişebilir.",
     "sayfa": 23,
     "satir": [
      "– Karaciğer nakli sonrası kolestaz"
@@ -1987,51 +1375,13 @@
     "sekil": null
    },
    {
-    "ses": "Ekstrahepatik grup mekanik tıkanmadır.",
+    "ses": "Besinlerin tümüyle damar yolundan verildiği total parenteral beslenme de nedenler arasındadır.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra kanalında taş, parazit ve darlık vardır.",
-    "sayfa": 23,
-    "satir": [
-     "•Safra kanalında darlık"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Sklerozan kolanjit, koledok kistleri ve porta hepatisteki tümör de safra yolunu tıkar.",
-    "sayfa": 23,
-    "satir": [
-     "– Siroz                                                 •Koledok kistleri"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü grup konjenital konjuge hiperbilirubinemidir.",
-    "sayfa": 23,
-    "satir": [
-     "– TPN                                             •Konjenital konjuge hiperbilirubinemiler"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar Rotor ve Dubin-Johnson sendromlarıdır.",
-    "sayfa": 23,
-    "satir": [
-     "•Dubin-Johnson sendromu"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu üçüncü grup işaretlenmiş.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ekstrahepatik nedenlerin yanları da tek tek çizilmiş.",
+    "ses": "İlaç öyküsünde doğum kontrol hapları ve antibiyotikler sorgulanır.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
@@ -2039,101 +1389,167 @@
   ],
   [
    {
-    "ses": "Rotor sendromu çocuklukta başlayan ve nadir görülen bir hastalıktır.",
-    "sayfa": 24,
+    "ses": "Karaciğer dışındaki kolestazda safra kanalının içinden başlayıp çevresine doğru ilerleyelim.",
+    "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjuge bilirubin hafif yükselir, iki ile beş miligram desilitre arasında kalır.",
-    "sayfa": 24,
+    "ses": "Kanalın içinde taş veya parazit safra akımını engelleyebilir.",
+    "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta belirti vermez, yani asemptomatiktir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kalıtım otozomal resesiftir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdi mekanizmayı adım adım görelim.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer hücresi konjuge bilirubini MRP üç taşıyıcısıyla plazmaya salgılar.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sinüzoidal taşıyıcı proteinler OATP birB bir ve OATP birB üç bu bilirubini yeniden hepatosite alır.",
-    "sayfa": 24,
+    "ses": "Ana safra kanalı olan koledokta taş bulunmasına koledokolitiazis denir.",
+    "sayfa": 23,
     "satir": [
-     "proteinleri OATP1B1 ve OATP1B3 tarafından yeniden hepatosite alınır."
+     "Safra kanalı taşı"
     ],
     "sekil": null
    },
    {
-    "ses": "OATP birB bir ve OATP birB üç birlikte eksik olursa bilirubin geri alınamaz.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rotor sendromu böyle ortaya çıkar.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın anlattığına göre bu eksiklikte konjuge bilirubinin yeniden alımı bozulur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanıda oral kolesistografi normal görünür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Biliyer sintigrafi ise salgının olmadığını ya da geciktiğini gösterir.",
-    "sayfa": 24,
+    "ses": "Ameliyat sonrası darlık, sklerozan kolanjit ve safra yolu kanseri olan kolanjiyokarsinom da akımı bozabilir.",
+    "sayfa": 23,
     "satir": [
-     "olmadığını veya geciktiğini gösterir"
+     "Safra kanalında darlık"
     ],
     "sekil": null
    },
    {
-    "ses": "Sintigrafide hastaya işaretli bir madde verilir ve safra yollarına geçişi görüntülenir.",
+    "ses": "Koledok kistleri hem karaciğer içi hem de karaciğer dışı kolestaz nedenleri arasında yer alır.",
+    "sayfa": 23,
+    "satir": [
+     "– Siroz                                                 •Koledok kistleri"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Safra yoluna dışarıdan bası yapan nedenler arasında karaciğer kapısındaki tümörler ve pankreas tümörleri yer alır.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut veya kronik pankreatit de safra akımını engelleyebilir.",
+    "sayfa": 23,
+    "satir": [
+     "– Primer biliyer kolanjit                               •Pankreatit, akut veya kronik"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Konjuge bilirubin artışında bir başka olasılık, bilirubini taşıyan proteinlerin doğuştan kusurlu olmasıdır.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kalıtsal sarılıkları ayırırken önce hangi bilirubin türünün arttığına bakalım.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gilbert sendromu ile Crigler-Najjar sendromunun iki tipinde de indirekt bilirubin yükselir.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Aranan kalıtsal bozuklukta ise bilirubin konjuge edilmiştir.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rotor sendromunda konjuge bilirubinin karaciğer hücresine geri alınması bozulur ve kanda konjuge bilirubin artar.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda kalıtsal geçişle birlikte artan bilirubinin türüne dikkat edin.",
+    "sayfa": 23,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Rotor sendromu nadir görülür ve otozomal resesif geçer.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dubin-Johnson sendromundan önemli bir fark var.",
+    "ses": "Çocuklukta hafif konjuge bilirubin yüksekliğiyle fark edilir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Rotor sendromunda karaciğerde pigment birikimi görülmez.",
+    "ses": "Bilirubin düzeyi genellikle desilitrede iki ile beş miligram arasındadır.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrarda toplam koproporfirin atılımı artmıştır.",
+    "ses": "Çoğu kez başka bir belirti yoktur.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Normalde MRP üç taşıyıcısı bir miktar konjuge bilirubini karaciğer hücresinden kana verir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hücrenin kana bakan yüzündeki OATP bir B bir ve OATP bir B üç taşıyıcıları bu bilirubini geri alır.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rotor sendromunda iki taşıyıcı birlikte eksiktir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Böylece kana geçen konjuge bilirubinin hücreye dönüşü aksar.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Rotor sendromunda oral kolesistografi normal görünebilir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Oysa safra yollarının işlevini gösteren sintigrafide safraya geçiş gecikir ya da hiç görülmez.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğerde koyu pigment birikimi olmaz.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İdrarda toplam koproporfirin atılımı artar.",
     "sayfa": 24,
     "satir": [
      "• İdrarda total koproporfirin atılımı artmıştır, koproporfirin 1 atılımı normale"
@@ -2141,13 +1557,7 @@
     "sekil": null
    },
    {
-    "ses": "Koproporfirin bir ve normale göre artmıştır, ama Dubin-Johnson sendromundakinden daha azdır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunun ilk satırdaki bilirubin açıklaması ve idrar bulgusu daire içine alınmış.",
+    "ses": "Koproporfirin bir atılımı da normalin üzerindedir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
@@ -2155,183 +1565,61 @@
   ],
   [
    {
-    "ses": "On iki yaşında bir çocuk hafif sarılıkla geliyor.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka yakınması yok, öyküsünde benzer akraba var.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge bilirubin üç miligram desilitre.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oral kolesistografi normal, biliyer sintigrafide salgı gecikmiş.",
-    "sayfa": 24,
-    "satir": [
-     "• Oral kolesistografi normal görünse de, biliyer sintigrafi sekresyonun"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Biyopside karaciğerde pigment birikimi yok.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru şu: Tanın ne olur, hangi bulgu seni Dubin-Johnson'dan ayırır?",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap Rotor sendromudur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü pigment birikimi yoktur ve oral kolesistografi normaldir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karıştığı hastalık Dubin-Johnson sendromudur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birinde pigment vardır, öbüründe yoktur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nedeni OATP birB bir ve OATP birB üç eksikliği olduğundan konjuge bilirubin geri alınamaz.",
-    "sayfa": 24,
-    "satir": [
-     "• OATP1B1 ve OATP1B3'ün birlikte eksikliği Rotor sendromuna ve konjuge"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta zararsız seyreder.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sınavda primer biliyer kolanjit yoklandı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Küçük safra kanallarında granülomatöz, irinsiz yıkım görülür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna florid duktus lezyonu denir ve karakteristiktir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sık karıştırılan nokta: bu hastalık hızla siroza gitmez.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda primer sklerozan kolanjit de yoklandı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalığın kesin tanısının rutin karaciğer biyopsisiyle konduğunu söylemek yanlıştır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oysa hastalık safra yollarını bölüm bölüm tutar.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastaların yaklaşık yüzde yetmişinde ülseratif kolit vardır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yaşam boyu yüzde on ile on beşinde de kolanjiyokarsinom riski vardır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda safra yolu iltihabı da yoklandı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Akut kolanjitin en acil ve ölümcül komplikasyonunun basit kolestaz olduğunu söylemek yanlıştır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolanjit, safra yolunda enfeksiyonla gelişen akut iltihaptır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dubin-Johnson sendromunda karaciğerin koyu görünme nedeni de yoklandı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden, hepatositlerde epinefrin metabolitlerinden oluşan pigment birikimidir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgiyi Rotor sendromuyla karıştırma, çünkü Rotor'da pigment yoktur.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi sarılığın kalıtsal nedenlerine geçiyoruz.",
+    "ses": "Geçmiş sınavdaki yirmi beş yaşındaki erkekte halsizlik, yorgunluk ve gözlerde sararma var.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlk hastalığımız Dubin-Johnson sendromu.",
+    "ses": "Muayenede sarılık dışında bulgu yok.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Toplam bilirubin desilitrede altı buçuk miligram, direkt bilirubin ise desilitrede dört virgül sekiz miligram.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yani artışın büyük kısmı direkt bilirubine ait.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bulgu Gilbert ve Crigler-Najjar sendromlarından uzaklaştırır.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tam kan sayımı normal ve hemoliz yok.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Viral hepatit testleri negatif, diğer karaciğer testleri de normal.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sonuçlar akut viral hepatiti ve toksik hepatiti desteklemez.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "ALP ve gama glutamil transferaz, GGT, da normaldir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Verilen tanılar arasında direkt bilirubinin baskın olduğu bu tabloyu en iyi Dubin-Johnson sendromu açıklar.",
     "sayfa": 25,
     "satir": [
      "Dubin-Johnson Sendromu"
@@ -2339,85 +1627,51 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastalıkta konjuge bilirubin karaciğerden safraya atılamaz.",
+    "ses": "Sınavda toplam bilirubin yüksekliğini direkt bilirubinin payı ve normal enzimlerle birlikte yorumlayın.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Dubin-Johnson sendromu da otozomal resesif geçer ve genellikle belirti vermez.",
+    "sayfa": 25,
+    "satir": [
+     "Dubin-Johnson Sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Serum bilirubini çoğunlukla desilitrede iki ile beş miligram arasındadır.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Konjuge bilirubin, suda çözünür hale getirilmiş bilirubindir.",
+    "ses": "Burada sorun karaciğer hücresinin safra kanalikülüne bakan yüzündedir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sebep bir taşıyıcı proteinin çalışmamasıdır.",
+    "ses": "Enerji kullanarak çalışan MRP iki taşıyıcısı işlevini kaybeder.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Proteinin adı multidrug resistance related protein iki, kısaca MRP iki.",
+    "ses": "Böylece hem konjuge bilirubinin hem de diğer organik anyonların safraya atılımı bozulur.",
     "sayfa": 25,
-    "satir": [],
+    "satir": [
+     "bilirubinin safraya atılımı bozulmuştur"
+    ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "MRP iki, safra kanalikülünün zarında durur.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enerjisini ATP adlı yakıt molekülünden alır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Görevi, organik anyonları ve konjuge bilirubini safraya atmaktır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Protein işlemeyince konjuge bilirubin kanda birikir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalık otozomal resesif geçer.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani hastada iki genin de bozuk olması gerekir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin desilitrede iki ile beş miligram arasında kalır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta yakınmasızdır, yani asemptomatiktir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdi tanı ipuçlarına bakalım.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolesistografide safra yolları ve safra kesesi görüntülenemez.",
+    "ses": "Dubin-Johnson sendromunda kolesistografide safra yolları ve safra kesesi görüntülenemez.",
     "sayfa": 25,
     "satir": [
      "•   Kolesistografide safra yolları ve safra kesesi görüntülenemez"
@@ -2425,13 +1679,7 @@
     "sekil": null
    },
    {
-    "ses": "Bunu ayırt edici bulgu olarak aklında tut.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatobiliyer sintigrafide karaciğer uzun süre yoğun görünür.",
+    "ses": "Hepatobiliyer sintigrafide ise karaciğer uzun süre yoğun biçimde görünür.",
     "sayfa": 25,
     "satir": [
      "•   Hepatobiliyer sintigrafide karaciğer yoğun olarak uzun süre görüntülenebilirken, safra"
@@ -2439,31 +1687,27 @@
     "sekil": null
    },
    {
-    "ses": "Safra kesesi ise geç görüntülenir.",
+    "ses": "Safra kesesinin görüntülenmesi gecikebilir.",
+    "sayfa": 25,
+    "satir": [
+     "kesesinin görüntülenmesi gecikmiş olabilir"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer hücrelerinde melanin benzeri bir pigment birikir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğere gözle bakınca rengi koyu kahve ile siyah arasındadır.",
+    "ses": "Bu yüzden karaciğer çıplak gözle koyu kahverengi ya da siyah görünür.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunun sebebi hepatositlerde biriken melanin benzeri bir pigmenttir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu pigment dışında karaciğerin mikroskobik görünümü normaldir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İdrarda koproporfirin adlı madde ölçülür.",
+    "ses": "Mikroskopta pigment birikimi dışında karaciğer dokusu normaldir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2471,31 +1715,41 @@
   ],
   [
    {
-    "ses": "Toplam miktarı normal ya da çok az artmıştır.",
+    "ses": "İdrardaki koproporfirinleri değerlendirirken toplam miktarla türlerin oranını ayrı tutalım.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Asıl değişen, iki türün oranıdır.",
+    "ses": "Dubin-Johnson sendromunda toplam atılım normaldir ya da çok az artar.",
+    "sayfa": 25,
+    "satir": [
+     "Dubin-Johnson Sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Koproporfirin birin koproporfirin üçe oranı normalde bire üçtür.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Normalde koproporfirin bir, koproporfirin üçün yaklaşık üçte biri kadardır.",
+    "ses": "Dubin-Johnson sendromunda bu oran dörde bir olur.",
+    "sayfa": 25,
+    "satir": [
+     "Dubin-Johnson Sendromu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Yani toplam miktar çok az değişse bile koproporfirin bir baskın hâle gelir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastalıkta oran tersine döner.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Koproporfirin bir, üçün dört katına çıkar.",
+    "ses": "Koproporfirin bir atılımı Rotor sendromundakinden daha yüksektir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -2503,19 +1757,13 @@
   ],
   [
    {
-    "ses": "Şimdi karaciğer içindeki safra yollarından kaynaklanan ailesel hastalıklara bakalım.",
+    "ses": "Ailesel kolestazda safra asitlerinin karaciğer hücresinden kanaliküle geçişi de aksayabilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlarda da konjuge bilirubin yüksektir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlki progresif ailesel intrahepatik kolestaz, kısaca PFIC.",
+    "ses": "Progresif ailesel intrahepatik kolestazda, PFIC, bu kusur safra akımını bozar.",
     "sayfa": 26,
     "satir": [
      "• Progresif ailesel intrahepatik kolestazlı (PFIC)"
@@ -2523,33 +1771,49 @@
     "sekil": null
    },
    {
-    "ses": "Kanaliküler zarda safra asitleri yeterince atılamaz.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalar sulu ishal, kolestaz, sarılık ve yağda çözünen vitamin eksikliğiyle gelir.",
+    "ses": "Sarılığa sulu ishal ve yağda çözünen vitaminlerin eksikliği eşlik edebilir.",
     "sayfa": 26,
     "satir": [
      "sulu diyare, kolestaz, yağda çözünen vitamin"
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Kolestaz, yapılan safranın bağırsağa ulaşamaması demektir.",
+    "ses": "Kolestaz bulgularını ayırırken yakınmaları, deri muayenesini ve kan testlerini birlikte değerlendirelim.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunu birazdan ayrıntılı göreceğiz.",
+    "ses": "Sarılık ve kaşıntıya alkalen fosfataz yüksekliği eşlik edebilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkincisi benign rekürren intrahepatik kolestaz, kısaca BRIC.",
+    "ses": "Yalnız bu üç bulguyla sınırlı kalırsak deri muayenesindeki ipucunu kaçırırız.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sarılık, kaşıntı, alkalen fosfataz yüksekliği ve deri ksantomlarının dördü de kolestaz bulgusudur.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda deri ksantomlarını da değerlendirmeye katın.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Benign rekürren intrahepatik kolestazda, BRIC, karaciğer içi kolestaz ataklar hâlinde tekrarlar.",
     "sayfa": 26,
     "satir": [
      "• Benign rekürren intrahepatik kolestaz (BRIC),"
@@ -2557,13 +1821,7 @@
     "sekil": null
    },
    {
-    "ses": "Benign iyi huylu, rekürren tekrarlayan demektir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastada yoğun kaşıntı ve yüksek ALP vardır.",
+    "ses": "Yoğun kaşıntı ve yüksek ALP düzeyi öne çıkar.",
     "sayfa": 26,
     "satir": [
      "yoğun kaşıntı ve yüksek ALP seviyeleri ile kendini"
@@ -2571,37 +1829,13 @@
     "sekil": null
    },
    {
-    "ses": "ALP, safra yolu hasarını gösteren bir enzimdir.",
+    "ses": "Aminotransferazlar ve serum bilirubini ise hafif yükselir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aminotransferazlar ve bilirubin ise hafif yükselir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin desilitrede on miligramın altında kalır.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısaca ayır.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "PFIC'te ishal ve vitamin eksikliği öne çıkar.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "BRIC'te kaşıntı ve ALP öne çıkar.",
+    "ses": "Ders notunda serum bilirubini desilitrede on miligramın altında verilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -2609,79 +1843,55 @@
   ],
   [
    {
-    "ses": "Bu şekil PFIC'in genetik temelini gösteriyor.",
+    "ses": "Progresif ailesel intrahepatik kolestazın, PFIC, alt tiplerini ayırmak için iki komşu hepatosit düşünelim.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ortada safra kanalikülü var.",
+    "ses": "Aralarında ince bir safra kanalcığı uzanır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki yanında iki karaciğer hücresi duruyor.",
+    "ses": "İlk üç tipte etkilenen yapılar hücrenin bu kanalcığa bakan yüzünde yer alır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "PFIC altı alt tipe ayrılır.",
+    "ses": "Tip bir ATP sekiz B bir, tip iki ABCB on bir, tip üç ise ABCB dört genleriyle ilişkilidir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her alt tipte kanalikül çevresindeki farklı bir gen bozulmuştur.",
+    "ses": "ABCB dört için MDR üç adı da kullanılır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci alt tipte ATP sekizB bir geni bozuktur.",
+    "ses": "Tip dörtte iki hücrenin birleştiği bölgeye bakalım.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkinci alt tipte ABCB on bir geni bozuktur.",
+    "ses": "Burada TJP iki ile ilişkili bir bozukluk söz konusudur.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü alt tipte ABCB dört geni bozuktur; bu gene MDR üç de denir.",
+    "ses": "Tip beş FXR, tip altı ise Myo beş B ile ilişkilidir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dördüncü alt tipte TJP iki geni bozuktur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Beşinci alt tipte FXR geni bozuktur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Altıncı alt tipte Myo beşB geni bozuktur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yeni bulunan genler de var.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar USP elli üç, LSR, plektin ve ABCC on ikidir.",
+    "ses": "Böylece farklı yapılardaki bozukluklar aynı sonuca, karaciğer içinde safra akışının aksamasına yol açabilir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -2689,25 +1899,31 @@
   ],
   [
    {
-    "ses": "Şimdi unkonjuge, yani konjuge edilmemiş bilirubinin arttığı durumlara geçiyoruz.",
+    "ses": "Safraya atılım basamağından geriye dönelim.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nedenler birkaç gruba ayrılır.",
+    "ses": "Bilirubin daha konjuge olmadan kanda birikebilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci grup, kırmızı kan hücresinin çok yıkıldığı hemolitik hastalıklardır.",
+    "ses": "Bunun bir yolu üretimin artmasıdır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buraya orak hücre anemisi ve talasemi girer.",
+    "ses": "Hemoliz hızlandığında daha çok eritrosit parçalanır ve daha çok bilirubin açığa çıkar.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Orak hücre anemisi ve talasemi hemolize örnektir.",
     "sayfa": 28,
     "satir": [
      "• Orak hücre anemisi"
@@ -2715,7 +1931,7 @@
     "sekil": null
    },
    {
-    "ses": "Glukoz-altı-fosfat dehidrogenaz eksikliği, paroksismal noktürnal hemoglobinüri ve ABO kan grubu uyuşmazlığı da bu gruptadır.",
+    "ses": "Glukoz altı fosfat dehidrogenaz eksikliğinde de eritrosit yıkımı artabilir.",
     "sayfa": 28,
     "satir": [
      "• glukoz-6-fosfat dehidrogenaz eksikliği"
@@ -2723,65 +1939,59 @@
     "sekil": null
    },
    {
-    "ses": "İkinci grup, kemik iliğinde etkisiz kan hücresi yapımıdır.",
+    "ses": "Paroksismal noktürnal hemoglobinüri, PNH, ve ABO kan grubu uyuşmazlığı da bu gruba girer.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna inefektif eritropoez denir.",
+    "ses": "Eritrosit üretiminin verimsiz kaldığı duruma inefektif eritropoez denir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü grup yenidoğan sarılığıdır.",
+    "ses": "Burada da indirekt bilirubin yükselebilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Geniş hematomların emilmesi ve çok miktarda eritrosit süspansiyonu verilmesi de bilirubini artırır.",
+    "ses": "Geniş bir hematomun, yani dokuda biriken kanın geri emilmesi de bilirubin yükünü artırabilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gilbert sendromu ile Crigler-Najjar sendromunun tip bir ve tip ikisi de bu listededir.",
+    "ses": "Çok miktarda eritrosit süspansiyonu verilmesi ve yenidoğan sarılığı da indirekt artışın diğer nedenleridir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaç öyküsünde aynı laboratuvar bulgusuna yol açabilen üç ayrı mekanizma vardır.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Penisilin, kinin ve metildopa hemolizi tetikleyebilir.",
     "sayfa": 28,
     "satir": [
-     "• Gilbert ve Type I-II Crigler–Najjar syndrome"
+     "• Penisilin, kinin ve metildopa hemolizi indükler."
     ],
     "sekil": null
    },
    {
-    "ses": "Bunları birazdan tek tek göreceğiz.",
+    "ses": "Böylece üretim artar.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Son grup ilaçlardır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlaç kullanan sarılıklı hastada mutlaka ilacı sorgula.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Probenesid ve rifampin, bilirubinin karaciğer hücresine alınmasını azaltır.",
-    "sayfa": 28,
-    "satir": [
-     "• Probenesid ve rifampin hepatik bilirubin alımını azaltır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Sülfonamidler ve aspirin, bilirubini albümin adlı taşıyıcı proteinden uzaklaştırır.",
+    "ses": "Sülfonamidler ve aspirin ise bilirubini albüminden ayırır.",
     "sayfa": 28,
     "satir": [
      "• Sülfonamidler ve aspirin bilirubini albüminden uzaklaştırır ve"
@@ -2789,29 +1999,35 @@
     "sekil": null
    },
    {
-    "ses": "Böylece bilirubinin hepatosite taşınması azalır.",
+    "ses": "Bilirubinin kanda taşınmasını sağlayan albüminden ayrılması, hepatosite taşınan miktarı azaltır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Penisilin, kinin ve metildopa hemolize yol açar.",
+    "ses": "Probenesid ve rifampin de karaciğerin kandan bilirubin alımını azaltır.",
     "sayfa": 28,
     "satir": [
-     "• Penisilin, kinin ve metildopa hemolizi indükler."
+     "• Probenesid ve rifampin hepatik bilirubin alımını azaltır."
     ],
+    "sekil": null
+   },
+   {
+    "ses": "Son iki mekanizmada sorunun yerini ayırmak için taşıma ve hücreye giriş basamaklarını düşünelim.",
+    "sayfa": 28,
+    "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Gilbert sendromu otozomal resesif geçer.",
+    "ses": "Hepatosite giren bilirubinin konjugasyonu da aksayabilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Unkonjuge hiperbilirubineminin en sık nedenidir.",
+    "ses": "Unkonjuge hiperbilirubineminin en sık nedeni Gilbert sendromudur.",
     "sayfa": 29,
     "satir": [
      "• Unkonjuge hiperbilirubineminin en sık nedenidir;"
@@ -2819,25 +2035,13 @@
     "sekil": null
    },
    {
-    "ses": "Nüfusun yaklaşık yüzde üç ile sekizini etkiler.",
+    "ses": "Otozomal resesif kalıtılır.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bazı kaynaklarda bu oran yüzde altı ile on iki yazılır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sebep, bilirubini konjuge eden enzimdeki kısmi eksikliktir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enzimin adı üridin difosfat glukuronosiltransferazdır, kısaca UGT.",
+    "ses": "Üridin difosfat glukuronosiltransferaz, UGT, enziminin etkinliği kısmen azalmıştır.",
     "sayfa": 29,
     "satir": [
      "kaynaklanır (Üridin difosfat glukuronosiltransferaz)"
@@ -2845,25 +2049,19 @@
     "sekil": null
    },
    {
-    "ses": "Enzim tamamen yok değil, yalnız az çalışır.",
+    "ses": "Hücre bilirubinin bir kısmını hâlâ konjuge edebilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden hastalar çoğu zaman yakınmasızdır.",
+    "ses": "Gilbert sendromunda çoğu zaman belirti yoktur.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sarılığı tetikleyenler bellidir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ara sıra geçirilen hastalık, açlık, stres, yorgunluk ve alkol bilirubini yükseltir.",
+    "ses": "Açlık, hastalık, stres, yorgunluk ya da alkol kullanımı sırasında sarılık ortaya çıkabilir.",
     "sayfa": 29,
     "satir": [
      "açlık, stres, yorgunluk ve alkol kullanımı ile veya"
@@ -2871,13 +2069,13 @@
     "sekil": null
    },
    {
-    "ses": "Adet öncesi dönemde de sarılık çıkabilir.",
+    "ses": "Adet öncesinde de sarılık görülebilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin desilitrede beş miligrama kadar çıkar.",
+    "ses": "Bu dönemlerde bilirubin desilitre başına beş miligrama kadar çıkabilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -2885,79 +2083,49 @@
   ],
   [
    {
-    "ses": "Yirmi beş yaşında bir erkek, sınav haftasında az yemiş ve az uyumuş.",
+    "ses": "Toplam bilirubin desilitre başına dört buçuk, direkt bilirubin ise sıfır virgül dört miligram.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Göz akında sararma fark ediyor.",
+    "ses": "Toplamdan direkt kısmı çıkarınca indirekt bilirubin desilitre başına dört virgül bir miligram çıkar.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka yakınması yok.",
+    "ses": "Demek ki artışın büyük bölümü indirekt.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer enzimleri, tam kan sayımı ve viral hepatit testleri normal.",
+    "ses": "Kan sayımı normal ve hemoliz saptanmamış.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Toplam bilirubin üç buçuk, direkt bilirubin ise sıfır virgül dört miligram desilitre.",
+    "ses": "İlaç öyküsü yok, viral hepatit testleri negatif.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanın nedir?",
+    "ses": "Diğer karaciğer testleriyle birlikte ALP ve GGT de normal.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Cevap Gilbert sendromudur.",
+    "ses": "Bu bulgularla indirekt bilirubinin baskın olduğu artışın en olası nedeni Gilbert sendromudur.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yükselen bilirubinin neredeyse tamamı konjuge olmayan türdür.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Açlık ve stres tipik tetikleyicidir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer testleri ve hemogram normal olduğu için hasar ya da hemoliz düşünülmez.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hasta için ayrıca tedavi gerekmez.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok karıştırılan seçenek toksik hepatittir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama toksik hepatitte karaciğer enzimleri yükselirdi.",
+    "ses": "Sınavda toplam değerin ne kadarının indirekt olduğunu belirleyip hemoliz bulgusu aramayı unutmayın.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -2965,7 +2133,7 @@
   ],
   [
    {
-    "ses": "Crigler-Najjar sendromunda UGT enzimi çok eksik ya da hiç yoktur.",
+    "ses": "Crigler-Najjar sendromunun iki tipini ayıran temel özellik, UGT enziminin ne kadar çalışabildiğidir.",
     "sayfa": 30,
     "satir": [
      "Crigler-Najjar sendromu"
@@ -2973,37 +2141,25 @@
     "sekil": null
    },
    {
-    "ses": "İki tipi vardır.",
+    "ses": "Otozomal resesif geçen tip birde enzim etkinliği yoktur.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tip bir otozomal resesif geçer.",
+    "ses": "Konjugasyon yapılamaz ve kanda çok fazla unkonjuge bilirubin birikir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Enzim aktivitesi hiç yoktur.",
+    "ses": "Tedavisiz seyir bebeklikte ölümle sonuçlanabilir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tedavi edilmezse çok yüksek unkonjuge bilirubin gelişir.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta on sekizinci ayda ölür.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide fototerapi, plazmaferez ya da kalıcı çözüm olan karaciğer nakli kullanılır.",
+    "ses": "Fototerapi ve plazmaferez tedavi seçenekleridir.",
     "sayfa": 30,
     "satir": [
      "Tedavi fototerapi, plazmaferez veya küratif olan"
@@ -3011,7 +2167,13 @@
     "sekil": null
    },
    {
-    "ses": "Tip iki, Arias hastalığı olarak da bilinir.",
+    "ses": "Karaciğer nakli kalıcı tedavi sağlar.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tip ikiye Arias hastalığı da denir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -3023,25 +2185,19 @@
     "sekil": null
    },
    {
-    "ses": "Enzim aktivitesi yaklaşık yüzde ondur.",
+    "ses": "Enzim etkinliğinin yaklaşık yüzde onu korunur.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani enzim hiç yok değil, az vardır.",
+    "ses": "Dolayısıyla az da olsa konjugasyon sürer.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sarılık genellikle bir yaşına kadar ortaya çıkar.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip bir ile tip iki arasındaki fark enzimin ne kadar kaldığıdır.",
+    "ses": "Sarılık genellikle ilk yaş içinde ortaya çıkar.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -3049,133 +2205,61 @@
   ],
   [
    {
-    "ses": "Kalıtsal bilirubin hastalıkları tablosu beş hastalığı yan yana koyuyor.",
+    "ses": "Gilbert ile Crigler-Najjar sendromlarında aynı gen, UGT bir A bir etkilenir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar Gilbert, tip bir ve tip iki Crigler-Najjar, Dubin-Johnson ve Rotor sendromlarıdır.",
+    "ses": "Gilbert sendromunda açlık ve hemoliz yokken bilirubin genellikle desilitre başına üç miligramı aşmaz.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gilbert, tip bir ve tip iki Crigler-Najjar'da UGT birA bir geni bozuktur.",
+    "ses": "Karaciğer dokusu çoğunlukla normaldir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin konjugasyonu azalmıştır.",
+    "ses": "Fenobarbital bilirubini düşürebilse de Gilbert sendromunda tedavi gerekmez.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gilbert'te bilirubin, açlık ve hemoliz yokken genellikle üç miligram desilitreyi geçmez.",
+    "ses": "Crigler-Najjar tip birde bilirubin genellikle desilitre başına yirmi miligramın üzerindedir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Neredeyse tamamı konjuge olmayan türdür.",
+    "ses": "Fenobarbitalle düşmez.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer dokusu genelde normaldir; ara sıra lipofuskin adlı pigment artabilir.",
+    "ses": "Nakle kadar geçen sürede fototerapiden yararlanılır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Fenobarbital verilince Gilbert'te bilirubin düşer.",
+    "ses": "Tip ikide ise bilirubin genellikle desilitre başına yirmi miligramın altında kalır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Prognoz normaldir.",
+    "ses": "Fenobarbital bilirubini düşürür ve tedavide kullanılabilir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yalnız bazı ilaçların toksisitesi için kuramsal bir risk vardır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavi gerekmez.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip bir Crigler-Najjar'da bilirubin genellikle yirmi miligram desilitrenin üstündedir ve hepsi konjuge olmayan türdür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer dokusu normaldir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fenobarbitale yanıt yoktur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fototerapi, karaciğer nakline kadar köprü görevi görür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tip iki'de konjugasyon kısmen azalmıştır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin genellikle yirmi miligram desilitrenin altındadır; aralık altı ile kırk beştir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fenobarbital burada bilirubini düşürür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Prognoz genellikle normaldir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide fenobarbital kullanılır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece fenobarbital yanıtı, tip bir ile tip ikiyi ayırır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dubin-Johnson'da bozuk gen MRP ikidir.",
+    "ses": "İki tipin bilirubin değerleri örtüşebildiği için fenobarbital yanıtı ayırıcı bir ipucudur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -3183,61 +2267,85 @@
   ],
   [
    {
-    "ses": "Bilirubin genellikle yedinin altındadır ve yaklaşık yarısı konjugedir.",
+    "ses": "Dubin-Johnson ve Rotor sendromlarında ise konjuge bilirubinin taşınması aksar.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer biyopsisinde santral bölgedeki hepatositlerde kaba pigment görülür.",
+    "ses": "İkisinde de toplam bilirubinin yaklaşık yarısı konjugedir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Östrojen kullanımı bilirubini yükseltir.",
+    "ses": "Toplam değer genellikle desilitre başına yedi miligramın altında kalır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrarda koproporfirin bir ile üç oranı artar.",
+    "ses": "Bu iki sendromu ayırmak için hepatositin hangi yüzünde sorun olduğuna bakalım.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Prognoz normaldir; tedavi olarak östrojenden kaçınılır.",
+    "ses": "Dubin-Johnson sendromunda MRP iki geni etkilenir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Rotor sendromunda bozuk genler OATP birB bir ve OATP birB üçtür, bilirubin genellikle yedinin altındadır ve yaklaşık yarısı konjugedir, karaciğer dokusu normaldir.",
+    "ses": "Hücrenin safra kanalcığına bakan yüzünden konjuge bilirubin atılımı bozulur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrarda koproporfirin bir ile üç oranı hafif artar.",
+    "ses": "Karaciğer lobülünün merkezindeki hepatositlerde iri pigment birikimleri görülür.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Prognoz normaldir ve bilinen bir tedavi yoktur.",
+    "ses": "İdrarda koproporfirin birin üçe oranı artar.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dubin-Johnson ile Rotor'u ayırmanın yolu karaciğer rengidir.",
+    "ses": "Östrojen bilirubini yükselttiği için östrojenden kaçınılır.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dubin-Johnson'da pigment vardır, Rotor'da yoktur.",
+    "ses": "Rotor sendromunda OATP bir B bir ve OATP bir B üç genleri etkilenir.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sorun hücrenin kana bakan yüzündedir.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hepatosit konjuge bilirubini sinüzoidlerden almakta zorlanır.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer dokusu normal görünür.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu sendromun özgül bir tedavisi yoktur.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -3245,129 +2353,31 @@
   ],
   [
    {
-    "ses": "Otuz yaşında bir kadın hafif sarılıkla geliyor.",
+    "ses": "Konjuge bilirubin artışı yapmayan hastalığı ayırmak için aksayan basamağı bulalım.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yakınması yok.",
+    "ses": "Safra yolu tıkanıklığında bilirubin konjuge edilmiş, ancak atılımı engellenmiştir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bilirubin altı miligram desilitre, yaklaşık yarısı konjuge.",
+    "ses": "Konjugasyonun kendisi aksadığında ise kanda henüz işlenmemiş bilirubin birikir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Patoloji raporunda hepatositlerde pigment yüklenmesi bildirilmiş.",
+    "ses": "Gilbert sendromunda kısmi enzim kusuru nedeniyle yükselen bilirubin indirekttir.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangi ilaç grubundan kaçınmasını söylersin?",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanı Dubin-Johnson sendromudur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hasta östrojenden kaçınmalıdır, çünkü östrojen bilirubini yükseltir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rotor sendromunda da konjuge bilirubin yükselir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama orada biyopside pigment yoktur, bu yüzden tuzak orasıdır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sınavda bu konu sık yoklandı.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok yoklanan nokta, hangi hastalığın unkonjuge hiperbilirubinemi nedeni olmadığıdır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalık Dubin-Johnson sendromudur, çünkü yükselen bilirubin konjuge türdür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gilbert, Crigler-Najjar, yenidoğanın fizyolojik sarılığı ve hemolitik anemi unkonjuge artış yapar.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda ilk olarak konjuge olmayan artışın hangi hastalıkta olduğu da yoklandı.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu artış fizyolojik sarılıkta ve Gilbert'te görülür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dubin-Johnson konjuge, kolelitiyazis tıkayıcı bir tablodur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bilirubin glukuronidlerinin safraya taşınmasının bozuk olduğu, karaciğerin siyah olduğu tablo Dubin-Johnson sendromudur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Konjuge hiperbilirubinemiye bağlı herediter defekt olarak Rotor sendromu çıkmıştır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemolizi olmayan, direkt bilirubini yüksek, total bilirubini altı buçuk olan yirmi beş yaşındaki hasta Dubin-Johnson sendromludur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Direkt bilirubin yüksek olduğu için tanı budur.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yaştaki, direkt bilirubini düşük ve açlık ve stresle sararan hasta Gilbert sendromludur.",
+    "ses": "Sınavda özellikle hangi bilirubin türünün artmadığına dikkat edin.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -3383,13 +2393,7 @@
     "sekil": null
    },
    {
-    "ses": "Sebep ne olursa olsun tanım budur.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra, kanalikülden başlayıp Oddi sfinkterine kadar uzanan yolda ilerler.",
+    "ses": "Safra kanalcığından Oddi sfinkterine kadar uzanan yolun herhangi bir yerinde akış aksayabilir.",
     "sayfa": 32,
     "satir": [
      "Safra kanalikül -------------- Oddi sfinkter"
@@ -3397,27 +2401,13 @@
     "sekil": null
    },
    {
-    "ses": "Tıkanıklık bu hat üzerinde herhangi bir yerde olabilir.",
+    "ses": "Akışın yalnızca azalması da kolestaz tanımına girer.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yerine göre iki ana grup var.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ekstrahepatik kolestazda sorun ana safra yolundadır.",
-    "sayfa": 32,
-    "satir": [
-     "• Ekstrahepatik kolestaz: Ana safra yolu"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İntrahepatik kolestazda sorun karaciğer içindeki mikroskobik çaplı küçük safra yollarındadır.",
+    "ses": "İntrahepatik kolestazda karaciğer içindeki çok küçük safra yollarına odaklanırız.",
     "sayfa": 32,
     "satir": [
      "• İntrahepatik kolestaz: Mikro çaplı küçük safra yolları"
@@ -3425,7 +2415,15 @@
     "sekil": null
    },
    {
-    "ses": "Bu ayrım sonraki muayene ve tetkik basamaklarının temelidir.",
+    "ses": "Ekstrahepatik kolestazda ise ana safra yolunu değerlendiririz.",
+    "sayfa": 32,
+    "satir": [
+     "• Ekstrahepatik kolestaz: Ana safra yolu"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Bu ayrım hangi nedenleri araştıracağımızı belirler.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
@@ -3433,85 +2431,43 @@
   ],
   [
    {
-    "ses": "Bu şekil, safra yolunun hangi basamağında hangi hastalığın tıkanıklık yaptığını gösterir.",
+    "ses": "Safranın izlediği yolu hepatositten başlayarak takip edelim.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra karaciğerde yapılır.",
+    "ses": "Viral hepatit, alkolik hepatit ve siroz hücre düzeyinde safra atılımını bozabilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonra küçük kanallardan büyük kanallara, oradan ince bağırsağa akar.",
+    "ses": "Halotan ve asetaminofen de bu düzeyde etkili olabilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En üstte karaciğer hücresi ve safranın toplandığı en küçük kanalcıklar vardır.",
+    "ses": "Safra kanalcığı düzeyinde gebelik kolestazı ve iyi huylu tekrarlayan intrahepatik kolestaz, BRIC, yer alır.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Viral hepatit, alkolik hepatit, siroz, halotan ve parasetamol bu düzeyde akışı bozar.",
+    "ses": "Kistik fibrozis, alkillenmiş steroidler ve klorpromazin de kanalcık düzeyinde akışı bozabilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kistik fibrozis, klorpromazin ve gebelik kolestazı da bu en küçük düzeydedir.",
+    "ses": "Lobüller arasındaki ince safra yollarında primer biliyer siroz, sarkoidoz ve intrahepatik biliyer atrezi öne çıkar.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Biraz aşağıda, karaciğer içindeki küçük safra kanalları gelir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Primer biliyer siroz, sarkoidoz, safra yolu atrezisi, nakil reddi ve graft versus host hastalığı burayı tutar.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Daha aşağıda segment kanalları ve ana intrahepatik kanallar vardır.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Primer sklerozan kolanjit, safra taşı, kolanjiyokarsinom, Clonorchis sinensis ve Fasciola hepatica buradaki tıkanıklık nedenleridir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğerden çıkan ortak hepatik kanal ve koledok, en alttaki bölümdür.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada koledok taşı, dışarıdaki safra yolu atrezisi, daralmalar ve koledok kisti tıkanıklık yapar.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yerde Ascaris lumbricoides ve Cryptosporidium türleri de sorun çıkarabilir.",
-    "sayfa": 33,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra kesesi kanseri de bu hatta bası yapan nedenlerden biridir.",
+    "ses": "Nakil sonrası doku reddi ve greftin konağa karşı hastalığı da bu yolları etkileyebilir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -3519,19 +2475,55 @@
   ],
   [
    {
-    "ses": "En altta safra yolunun bağırsağa açıldığı yer vardır.",
+    "ses": "Daha geniş safra kanallarına geçtiğimizde primer sklerozan kolanjit, taşlar ve kolanjiyokarsinomla karşılaşırız.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Burada taş, pankreas kanseri, kronik pankreatit ve ampulla tümörü akışı keser.",
+    "ses": "Clonorchis sinensis ve Fasciola hepatica da bu kanallarda akışı engelleyebilen parazitlerdir.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani sarılıklı hastada soru şudur: tıkanıklık karaciğer hücresinde mi, karaciğer içi kanallarda mı, dışında mı?",
+    "ses": "Ana safra kanalına koledok denir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu kanalda taş bulunmasına koledokolitiazis denir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanalın daralması, koledok kisti ve ekstrahepatik biliyer atrezi de safra akışını bozabilir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ascaris lumbricoides ve Cryptosporidium türleri bu bölgeyi etkileyebilir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra yolunun bağırsağa açıldığı ampulla çevresinde taşlar, pankreas kanseri ve kronik pankreatit akışı engelleyebilir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ampulla tümörleri de aynı bölgede tıkanmaya yol açabilir.",
+    "sayfa": 33,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra kesesi kanseri de safra akışını bozan nedenler arasındadır.",
     "sayfa": 33,
     "satir": [],
     "sekil": null
@@ -3539,21 +2531,13 @@
   ],
   [
    {
-    "ses": "Şimdi hastayı yatağın başında muayene etmeyi öğrenelim.",
+    "ses": "Sarılığın nedenini araştırırken fizik muayene olasılıkları daraltır.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sarılıklı hastada fizik muayene çok değerlidir.",
-    "sayfa": 34,
-    "satir": [
-     "• Sarılıklı hastalarda fizik muayene bulguları önemlidir"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Yüksek ateş ve sağ üst karın bölgesinde hassasiyet varsa kolanjiti düşün.",
+    "ses": "Sarılığa yüksek ateş eşlik ediyorsa karnın sağ üst bölümündeki hassasiyete dikkat edelim.",
     "sayfa": 34,
     "satir": [
      "• Yüksek ateş ve sağ üst kadranda hassasiyet tesbit"
@@ -3561,13 +2545,15 @@
     "sekil": null
    },
    {
-    "ses": "Kolanjit, safra yollarının iltihabıdır.",
+    "ses": "Yüksek ateş ve sağ üst kadran hassasiyeti birlikteyse safra yollarının iltihabı olan kolanjiti düşünürüz.",
     "sayfa": 34,
-    "satir": [],
+    "satir": [
+     "• Yüksek ateş ve sağ üst kadranda hassasiyet tesbit"
+    ],
     "sekil": null
    },
    {
-    "ses": "Karnı elle muayene ederken kitle bulursan, tümöre bağlı tıkanma sarılığını düşün.",
+    "ses": "Karın muayenesinde elle bir kitle hissedilmesi, kötü huylu bir tümöre bağlı tıkanma olasılığını düşündürür.",
     "sayfa": 34,
     "satir": [
      "malignitelere bağlı tıkanma sarılıklarını"
@@ -3575,13 +2561,13 @@
     "sekil": null
    },
    {
-    "ses": "Karnına bakarken orta hatta ya da sağ üstte ameliyat izi görürsen, hastanın daha önce safra yolu ameliyatı geçirdiğini anla.",
+    "ses": "Karnın orta hattında ya da sağ üst bölümünde ameliyat izi de önemli bir ipucudur.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böyle bir öykü, sarılığın nedenini aramada sana yol gösterir.",
+    "ses": "Böyle bir iz, daha önce safra yollarına yönelik cerrahi girişim yapılmış olabileceğini gösterir.",
     "sayfa": 34,
     "satir": [],
     "sekil": null
@@ -3589,43 +2575,43 @@
   ],
   [
    {
-    "ses": "Bu şekil Courvoisier belirtisini gösterir.",
+    "ses": "Karın muayenesinde safra kesesinin genişlemesi tıkanmanın nedeni hakkında ipucu verir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Koledok taşla tıkanırsa safra kesesi çoğu zaman şişmez.",
+    "ses": "Koledok taşla tıkandığında safra kesesi genellikle genişlemez.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü kese, önceki iltihapların bıraktığı sert dokuyla kalınlaşmıştır ve genişleyemez.",
+    "ses": "Daha önceki iltihaplar kese duvarında fibrozise yol açabilir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Koledok kötü huylu bir büyümeyle tıkanırsa safra kesesi şişer.",
+    "ses": "Oluşan sert bağ dokusu kesenin genişlemesini sınırlar.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü tıkanıklığın ardında biriken safra, safra yolundaki basıncı yükseltir ve kese bunu azaltmak için gerilir.",
+    "ses": "Koledok kötü huylu bir tümörle tıkandığında ise safra yollarında basınç artar.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klinikte ağrısız sarılık ve şiş, ele gelen kese görürsen tümörü düşünürsün.",
+    "ses": "Safra kesesi genişleyerek bu basıncı azaltır.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Taş tıkanıklığında kese genellikle ele gelmez.",
+    "ses": "Tıkanma sarılığında safra kesesinin böyle genişlemesine Courvoisier bulgusu denir.",
     "sayfa": 35,
     "satir": [],
     "sekil": null
@@ -3633,31 +2619,51 @@
   ],
   [
    {
-    "ses": "Bazı muayene bulguları sarılığın kronik karaciğer hastalığından olduğunu düşündürür.",
+    "ses": "Karın muayenesinde kronik karaciğer hastalığına işaret eden bulguları da ararız.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karında sıvı, yani asit varsa dikkat et.",
+    "ses": "Karın boşluğunda sıvı birikmesine asit, dalağın büyümesine splenomegali denir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dalak büyümesi ve göbek çevresindeki damarların belirginleşmesi portal hipertansiyonu gösterir.",
+    "ses": "Bu iki bulgu ve göbek çevresindeki toplardamarların belirginleşmesi portal hipertansiyonu düşündürür.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu, karaciğere giden kanda basınç artması demektir.",
+    "ses": "Burada basınç artışı karaciğere kan taşıyan portal damar sistemindedir.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karaciğer yetmezliğinde deride örümcek biçiminde damar genişlemeleri görülebilir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Örümcek anjiyomu, erkekte meme büyümesi ve flapping tremor da karaciğer yetmezliği bulgularıdır.",
+    "ses": "Bunlara örümcek anjiyomu denir.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Erkekte meme dokusunun büyümesine jinekomasti adı verilir.",
+    "sayfa": 36,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ellerde kanat çırpar gibi hareketlere ise flapping tremor denir.",
     "sayfa": 36,
     "satir": [
      "flapping tremor gibi karaciğer yetmezliği"
@@ -3665,47 +2671,33 @@
     "sekil": null
    },
    {
-    "ses": "Flapping tremor, el kollar uzatılınca görülen kanat çırpar gibi titremedir.",
+    "ses": "Sarılığa bu bulgular eşlik ediyorsa kronik karaciğer hastalığı akla gelmelidir.",
     "sayfa": 36,
-    "satir": [
-     "flapping tremor gibi karaciğer yetmezliği"
-    ],
+    "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bunların hepsi birlikte sana kronik karaciğer hastalığını düşündürür.",
+    "ses": "Deri ve göz muayenesi altta yatan hastalığa da işaret edebilir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Şimdi tek tek özel bulgulara bakalım.",
+    "ses": "Deri renginin koyulaşması, yani hiperpigmentasyon, demir birikimiyle seyreden hemokromatozu düşündürür.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ciltte esmerleşme, yani hiperpigmentasyon, hemokromatozu düşündürür.",
-    "sayfa": 36,
-    "satir": [
-     "• Ciltte hiperpigmentasyon hemokromatozisi"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notuna göre bu hastalıkta demir vücuttan atılamaz ve birikir.",
+    "ses": "Derideki yağ birikintilerine ksantom denir.",
     "sayfa": 36,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu bir demir metabolizması bozukluğudur.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Derideki sarı yağ birikintileri, yani ksantomlar, primer biliyer kolanjiti düşündürür.",
+    "ses": "Ksantomlar primer biliyer kolanjit için ipucudur.",
     "sayfa": 36,
     "satir": [
      "• Ksantomlar primer bilier kolanjiti"
@@ -3713,63 +2705,41 @@
     "sekil": null
    },
    {
-    "ses": "Kayser-Fleischer halkası Wilson hastalığını düşündürür.",
+    "ses": "Gözde Kayser-Fleischer halkası görülmesi ise bakır metabolizmasının bozulduğu Wilson hastalığını düşündürür.",
     "sayfa": 36,
     "satir": [
      "• Kayser-fleisher halkası Wilson Hastalığını"
     ],
     "sekil": null
-   },
-   {
-    "ses": "Wilson, bir bakır metabolizması bozukluğudur.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın anlattığına göre bakır, gözün kornea arkasındaki desemet zarında birikir ve halkayı oluşturur.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bakır merceğe de birikebilir.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Not buna ayışığı çiçeği, yani sunflower katarakt adını veriyor.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Sarılıklı hastaya ilk istenecek testler şunlardır.",
-    "sayfa": 37,
-    "satir": [
-     "Sarılıklı hastalarda ilk bakılması"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Total ve direkt bilirübin, AST ve ALT, ALP, GGT ve protrombin zamanı.",
-    "sayfa": 37,
-    "satir": [
-     "• Total ve direkt bilirübin"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yedi test, hastanın karaciğer hücresi mi yoksa safra yolu mu hastalıklı, bunu ayırmana yardım eder.",
+    "ses": "Muayeneden sonra kan testleriyle sarılığın kaynağını araştırırız.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hepsini birlikte istersin, çünkü tek başına biri sana yetmez.",
+    "ses": "Önce toplam bilirubinle direkt bilirubini birlikte değerlendiririz.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer hücre hasarı için transaminazlara, yani AST ve ALT düzeylerine bakarız.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Safra akımını değerlendirirken ALP ve GGT düzeyleri yol gösterir.",
+    "sayfa": 37,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğerin pıhtılaşma faktörlerini üretme gücü hakkında bilgi almak için de protrombin zamanını ölçeriz.",
     "sayfa": 37,
     "satir": [],
     "sekil": null
@@ -3777,49 +2747,19 @@
   ],
   [
    {
-    "ses": "Karaciğer hücresi zarar görünce AST ve ALT yükselir.",
+    "ses": "Transaminaz yüksekliği özellikle karaciğer hücrelerinin hasar gördüğünü düşündürür.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Virüs enfeksiyonu, toksin ve damar tıkanması bu hasarın başlıca nedenleridir.",
+    "ses": "Viral enfeksiyonlar, toksinler ve karaciğere yeterli kan gitmemesi bu hasara yol açabilir.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca, ALT ve AST birlikte yüksekse önce karaciğeri düşünmeni söyledi.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ALT karaciğere daha özgüdür.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "AST ise kas hasarında da, örneğin kalp krizinde de yükselir.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden ALT, karaciğer hasarını gösteren daha güvenilir testtir.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dikkat et, bir istisna var.",
-    "sayfa": 38,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nadiren koledok taşına bağlı tıkanıklıkta da transaminazlar on yirmi kat yükselebilir.",
+    "ses": "Ancak koledok taşıyla gelişen tıkanmada da nadiren AST ve ALT düzeyleri on ila yirmi kat artabilir.",
     "sayfa": 38,
     "satir": [
      "• Ancak nadiren koledok taşlarına bağlı obstrüktif"
@@ -3827,7 +2767,7 @@
     "sekil": null
    },
    {
-    "ses": "Yani çok yüksek transaminaz her zaman hepatit demek değildir.",
+    "ses": "Bu yüzden çok yüksek transaminaz değerleri tek başına safra yolu tıkanıklığını dışlamaz.",
     "sayfa": 38,
     "satir": [],
     "sekil": null
@@ -3835,7 +2775,7 @@
   ],
   [
    {
-    "ses": "Protrombin zamanı, karaciğerde yapılan pıhtılaşma faktörlerini ölçer.",
+    "ses": "Protrombin zamanı, PTZ, karaciğerde yapılan bazı pıhtılaşma faktörlerinin plazmadaki etkinliğini gösterir.",
     "sayfa": 39,
     "satir": [
      "• Protrombin zamanı ölçümü karaciğerde"
@@ -3843,27 +2783,27 @@
     "sekil": null
    },
    {
-    "ses": "Bunlar faktör ikinci, beşinci, yedinci ve onuncu faktörlerdir.",
+    "ses": "Bunlar faktör iki, beş, yedi ve ondur.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu zaman uzarsa iki ihtimal vardır.",
+    "ses": "Karaciğer bu faktörleri yeterince üretemediğinde pıhtılaşma süresi uzayabilir.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi, karaciğer faktörleri yapamıyordur; yani sentez bozukluğu vardır.",
+    "ses": "K vitamini eksikliğinde de protrombin zamanı uzar.",
     "sayfa": 39,
     "satir": [
-     "karaciğerde sentez bozukluğu (fonksiyon"
+     "• Protrombin zamanı ölçümü karaciğerde"
     ],
     "sekil": null
    },
    {
-    "ses": "İkincisi, K vitamini yetersizdir.",
+    "ses": "İki nedeni ayırmak için K vitamini verildiğinde sürenin nasıl değiştiğine bakarız.",
     "sayfa": 39,
     "satir": [],
     "sekil": null
@@ -3871,155 +2811,31 @@
   ],
   [
    {
-    "ses": "Şimdi bu iki ihtimali birbirinden nasıl ayıracağımızı görelim.",
+    "ses": "Safra yolu tıkandığında bağırsağa yeterince safra tuzu ulaşamaz.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yolu tıkanmışsa safra tuzları bağırsağa geçemez.",
+    "ses": "Yağların sindirimi aksar ve yağda çözünen K vitamininin emilimi azalır.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca bunu şöyle anlattı: safra tuzları yağın sindirilmesini sağlar.",
+    "ses": "K vitaminine ihtiyaç duyan pıhtılaşma faktörleri olgunlaşamaz.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra tuzu yoksa yağ sindirilemez.",
+    "ses": "K vitamini parenteral yolla verildiğinde bağırsaktan emilmesi gerekmez.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yağda eriyen K vitamini de emilmez.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastaya damardan ya da kas içine, yani parenteral yolla K vitamini verirsin.",
-    "sayfa": 40,
-    "satir": [
-     "parenteral yolla verilecek K vitamini ile"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ağızdan değil, çünkü bağırsaktan emilemiyor.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğerin kendisi sağlamdır.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "K vitamini ona gelen malzemeyle pıhtılaşma faktörlerini yapar.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece protrombin zamanı normale döner.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hepatosellüler hastalıkta ise parenteral K vitamini protrombin zamanını düzeltmez.",
-    "sayfa": 40,
-    "satir": [
-     "parenteral yolla verilecek K vitamini ile"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü faktörleri yapan hücreler hastadır; öğrenci notuna göre pıhtılaşma faktörleri azalmıştır.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani K vitamini testi, tıkanma ile karaciğer hücre hastalığını ayırır.",
-    "sayfa": 40,
-    "satir": [
-     "parenteral yolla verilecek K vitamini ile"
-    ],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Elli beş yaşında bir erkek, iki haftadır artan sarılık ve kaşıntıyla geliyor.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karın ağrısı ve ateşi yok.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Muayenede sağ üst kadranda şiş, ağrısız bir kese ele geliyor.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Protrombin zamanı uzun.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanın ne, ilk ne yaparsın?",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Courvoisier belirtisine göre bu tablo kötü huylu bir tıkanıklığı, örneğin pankreas başı tümörünü düşündürür.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü taş olsaydı kese sert dokuyla kalınlaşmış, şişmemiş olurdu.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Protrombin zamanı uzunluğu için parenteral K vitamini verirsin.",
-    "sayfa": 40,
-    "satir": [
-     "parenteral yolla verilecek K vitamini ile"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Zaman düzelirse sebep tıkanmadır; düzelmezse karaciğer hücresi hastalığını düşünürsün.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sık yapılan hata, bu uzamayı hemen karaciğer yetmezliğine yormaktır.",
-    "sayfa": 40,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oysa tıkanıklıkta K vitamini emilmediği için de zaman uzar.",
+    "ses": "Böylece eksiklik giderilir, pıhtılaşma faktörleri olgunlaşır ve uzamış protrombin zamanı düzelir.",
     "sayfa": 40,
     "satir": [],
     "sekil": null
@@ -4027,51 +2843,57 @@
   ],
   [
    {
-    "ses": "Otuz yaşında bir kadının gözünde sarımsı kahverengi bir halka görülüyor ve karaciğer enzimleri yüksek.",
-    "sayfa": 36,
+    "ses": "Karaciğer hücresinin hasarına bağlı sentez bozukluğunda ise yeterli miktarda pıhtılaşma faktörü üretilemez.",
+    "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu halka Kayser-Fleischer halkasıdır.",
-    "sayfa": 36,
+    "ses": "Parenteral K vitamini bu üretim açığını gideremez.",
+    "sayfa": 40,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tanın Wilson hastalığıdır, çünkü bakır metabolizması bozulmuş ve bakır gözde birikmiştir.",
-    "sayfa": 36,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı hastada cilt koyu esmer olsaydı hemokromatozu düşünürdün.",
-    "sayfa": 36,
+    "ses": "Bu nedenle sentez bozukluğuna bağlı uzamış protrombin zamanı K vitaminiyle düzelmez.",
+    "sayfa": 40,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Kan ve sarılık testleri bittikten sonra nedeni bulmak için bir grup kan testi daha istenir.",
+    "ses": "Şimdi nedeni arayalım.",
     "sayfa": 41,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna serolojik testler denir.",
+    "ses": "Hangi testi seçeceğiz?",
     "sayfa": 41,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Virüs belirteçleri, yani viral markerlar, hepatit virüsü olup olmadığını gösterir.",
+    "ses": "Muayene bulguları bize yön verir.",
     "sayfa": 41,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Demir testleri üçlüdür: serum demiri, transferrin ve ferritin.",
+    "ses": "Viral bir neden düşünürsek virüse özgü belirteçlere bakarız.",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Demir birikimi var mı?",
+    "sayfa": 41,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunun için serum demiri, transferrin ve ferritine birlikte bakarız.",
     "sayfa": 41,
     "satir": [
      "• Demir (Serum demiri, transferrin, ferritin)"
@@ -4079,89 +2901,41 @@
     "sekil": null
    },
    {
-    "ses": "Seruloplazmin de bu listededir.",
+    "ses": "Wilson hastalığı açısından seruloplazmin düzeyi incelenir.",
     "sayfa": 41,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Antimitokondriyal antikor ve ANA, yani antinükleer antikor, otoimmün karaciğer hastalığını arar.",
-    "sayfa": 41,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alfa bir antitripsin de bakılan son testtir.",
+    "ses": "Diğer testler arasında antimitokondriyal antikor, antinükleer antikor, ANA, ve alfa bir antitripsin yer alır.",
     "sayfa": 41,
     "satir": [
      "• Alfa-1 antitripsin"
     ],
     "sekil": null
-   },
-   {
-    "ses": "Bunlar karaciğer hücresinin hasarlı olduğu, tıkanıklığın olmadığı hastada işe yarar.",
-    "sayfa": 41,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Tıkanıklık şüphesinde ilk görüntüleme yöntemi karın ultrasonografisidir.",
+    "ses": "Kan testleri safra akımında aksama düşündürdüğünde görüntülemeyle safra yollarında tıkanıklık ararız.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ultrason safra yolunun tıkalı olup olmadığını gösterir.",
+    "ses": "Karın ultrasonografisi, USG, girişim gerektirmez, taşınabilir ve ucuzdur.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Duyarlılığı yüzde elli beşle doksan bir arasındadır.",
+    "ses": "Ancak bağırsak gazı ve obezite görüntü almayı güçleştirir.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özgüllüğü yüzde seksen ikiyle doksan beş arasındadır.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Girişim gerektirmez, yani vücuda bir şey sokulmaz.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Taşınabilir ve ucuzdur.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Barsakta gaz varsa safra yolu iyi görünmez.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta şişmansa da tanı değeri düşer.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tabloya göre ultrasonun hastaya zarar riski sıfırdır.",
-    "sayfa": 42,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonucu bakan kişiye bağlıdır.",
+    "ses": "Bu koşullarda yöntemin tanı değeri azalır.",
     "sayfa": 42,
     "satir": [],
     "sekil": null
@@ -4169,55 +2943,75 @@
   ],
   [
    {
-    "ses": "Bilgisayarlı tomografi, ultrasondan daha net görüntü verir.",
+    "ses": "Ultrasonografinin safra yolu tıkanıklığını saptamadaki duyarlılığı ders notunda yüzde elli beş ile doksan bir arasında verilir.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Duyarlılık, tıkanıklığı olan hastaların ne kadarında bu tıkanıklığın görülebildiğini anlatır.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Özgüllük ise yüzde seksen iki ile doksan beş arasındadır.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu oran, tıkanıklığı olmayan hastaların ne kadarında testin doğru biçimde negatif sonuç verdiğini gösterir.",
+    "sayfa": 42,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ultrasonografinin ardından bilgisayarlı tomografinin, BT, ne gösterdiğine bakalım.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Duyarlılığı yüzde altmış üçle doksan altı arasındadır.",
+    "ses": "BT ile vücuda bir alet sokmadan safra yollarındaki tıkanmayı değerlendirebiliriz.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özgüllüğü yüzde doksan üçle yüz arasındadır.",
+    "ses": "Görüntünün çözünürlüğü ultrasonografiden daha yüksektir.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hocanın dediği gibi, bakan kişiye göre sonuç değişmez.",
+    "ses": "Görüntü elde edilmesi, incelemeyi yapan kişiye daha az bağlıdır.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama bir sınırı var: yalnız kalsiyum içeren taşı gösterir.",
+    "ses": "Taş ararken tomografinin bir sınırı vardır.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani taşın röntgende beyaz görünmesi, radyoopak olması gerekir.",
+    "ses": "Kalsiyum içeren ve ışınları tutan, yani radyoopak taşlar tomografide görülebilir.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tablodaki kötü yönleri de var.",
+    "ses": "Her taş bu özelliği taşımaz.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Işın verir, yani iyonlaştırıcı radyasyon içerir.",
-    "sayfa": 43,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Damardan verilen ilaçlı madde bazen ciddi alerji yapabilir.",
+    "ses": "Bu nedenle tomografide taş görülmemesi, taş olasılığını tek başına dışlamaz.",
     "sayfa": 43,
     "satir": [],
     "sekil": null
@@ -4225,13 +3019,13 @@
   ],
   [
    {
-    "ses": "MR kolanjiyografi, yani MRCP, safra yollarını manyetik görüntüyle gösterir.",
+    "ses": "Safra yollarını ayrıntılı görmek için manyetik rezonans kolanjiyopankreatografiden, MRCP, yararlanabiliriz.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tıkanıklıkta tanı değeri ERCP'ye yakındır.",
+    "ses": "Tıkanmayı saptamadaki tanı değeri, endoskopik retrograd kolanjiyopankreatografiye, ERCP, yakındır.",
     "sayfa": 44,
     "satir": [
      "• Bilier obstruksiyonda tanı değeri ERCP ye"
@@ -4239,39 +3033,13 @@
     "sekil": null
    },
    {
-    "ses": "Tabloda duyarlılığı yüzde seksen iki ile yüz, özgüllüğü yüzde doksan dört ile doksan sekizdir.",
+    "ses": "MRCP ile kanalları görüntüleriz.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta nefesini tutmak zorundadır.",
-    "sayfa": 44,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çok ince safra yolu hastalığını kaçırabilir.",
-    "sayfa": 44,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MRCP'nin sınırı şudur: yalnız görüntü verir.",
-    "sayfa": 44,
-    "satir": [
-     "• Sadece görüntü verir"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Taşı görürsen onu çıkaramazsın.",
-    "sayfa": 44,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çıkarmak için ayrıca ERCP gerekir.",
+    "ses": "Aynı işlem sırasında tıkanmayı gideremeyiz.",
     "sayfa": 44,
     "satir": [],
     "sekil": null
@@ -4279,43 +3047,25 @@
   ],
   [
    {
-    "ses": "Bu görüntü MRCP görüntüsüdür.",
+    "ses": "MRCP görüntüsünde yukarıdaki ince, parlak dalları birleşme noktasına doğru izleyelim.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ortadaki geniş beyaz yapı ortak safra kanalıdır, yani CBD.",
+    "ses": "Aşağı doğru uzanan ve CBD harfleriyle gösterilen kalın kanal koledoktur.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanalın içinde sıvı olduğu için parlak görünür.",
+    "ses": "Ok, koledokun bağırsağa yakın olan distal ucunu gösteriyor.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kanal geniştir, yani genişlemiş, dilate olmuştur.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ok kanalın alt ucunu gösterir.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tıkanıklık orada aranır.",
-    "sayfa": 45,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğere giden küçük dallar da yukarıda ince beyaz çizgiler halinde görünür.",
+    "ses": "Böylece ana kanalın son bölümünü de değerlendirebiliriz.",
     "sayfa": 45,
     "satir": [],
     "sekil": null
@@ -4323,99 +3073,31 @@
   ],
   [
    {
-    "ses": "ERCP, ağızdan girilen endoskopla yapılan bir safra yolu görüntülemesidir.",
+    "ses": "ERCP ile safra yollarını ve pankreas kanalını görüntüleyebiliriz.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Duyarlılığı yüzde seksen dokuzla doksan sekiz arasındadır.",
+    "ses": "Endoskopla kanalların bağırsağa açıldığı ampullayı ve çevresini de doğrudan görürüz.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özgüllüğü yüzde seksen dokuzla yüz arasındadır.",
+    "ses": "Bu bölgeye periampuller bölge denir.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yollarını doğrudan gösterir.",
+    "ses": "ERCP sırasında tedaviye yönelik bir girişim de yapılabilir.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra kanalının duodenuma açıldığı periampüller bölgeyi gözle görürsün.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocaya göre aynı yerden pankreas kanalı da görüntülenir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğer dokusunu ve pankreas dokusunu görmezsin, yalnız yolları görürsün.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ERCP'nin en büyük üstünlüğü tek seansta hem tanı hem tedavidir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Taş varsa safra kanalının ağzını kesip taşı alttan düşürürsün.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tabloya göre sedasyon, yani uyku ilacı gerekir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra yoluna ulaşmayı engelleyen ameliyat varsa yapılamaz.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Roux-en-Y bağlantısı buna örnektir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Pankreatit gibi komplikasyon yapabilir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Komplikasyon oranı yüzde beş, ölüm oranı yüzde sıfır virgül ikidir.",
-    "sayfa": 46,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İşlem invazivdir ve teknik olarak başarısız olabilir.",
-    "sayfa": 46,
-    "satir": [
-     "• İnvazivdir, teknik başarısızlık olabilir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunun deneyimli kişilerce yapılması gerektiğini ve röntgen ışını kullandığını da söyledi.",
+    "ses": "Ancak işlem invazivdir ve teknik nedenlerle her zaman tamamlanamayabilir.",
     "sayfa": 46,
     "satir": [],
     "sekil": null
@@ -4423,31 +3105,19 @@
   ],
   [
    {
-    "ses": "Bu görüntü ERCP'nin kendisidir.",
+    "ses": "Koledok taşlarının ERCP görüntüsünde nasıl seçildiğine bakalım.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Soldaki iri çizgili yapı endoskoptur.",
+    "ses": "Açık renkli kanalın içinde okların gösterdiği koyu alanlar taşlara karşılık gelir.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ortada dolu görünen yapı kontrast maddeyle dolmuş safra kanalıdır.",
-    "sayfa": 47,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Oklar safra kanalındaki taşları gösterir.",
-    "sayfa": 47,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Görüntünün altında \"ortak safra kanalı taşları\" yazıyor.",
+    "ses": "ERCP sırasında bu taşları görmek ve aynı seansta çıkarmak mümkündür.",
     "sayfa": 47,
     "satir": [],
     "sekil": null
@@ -4455,41 +3125,45 @@
   ],
   [
    {
-    "ses": "Perkutan transhepatik kolanjiyografi, PTK, iğneyle deri ve karaciğer üzerinden safra yoluna girilerek yapılır.",
+    "ses": "Safra yollarına ulaşmanın bir başka yolu perkütan transhepatik kolanjiyografidir, PTK.",
     "sayfa": 48,
     "satir": [
-     "Perkutan Transhepatik Kolanjiografi"
+     "• Safra yolu obstruksiyonunda"
     ],
     "sekil": null
    },
    {
-    "ses": "PTK'nın duyarlılığı yüzde doksan sekizden yüze kadar çıkar.",
+    "ses": "Perkütan sözcüğü ciltten, transhepatik ise karaciğerden geçildiğini anlatır.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Özgüllük aralığı ERCP ile aynıdır.",
+    "ses": "İğneyle ciltten girilir ve karaciğer içindeki bir safra yoluna ulaşılır.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yolları doğrudan görülür ve tedavi işlemi yapılabilir.",
-    "sayfa": 48,
-    "satir": [
-     "• Safra yolları direkt görüntülenebilir,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tabloya göre özellikle ortak hepatik kanalın üstündeki, yani karaciğere yakın tıkanıklıklarda işe yarar.",
+    "ses": "Buraya verilen kontrast madde safra yollarını görünür kılar.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dezavantajı, safra yollarının önceden genişlemiş olması gerekmesidir.",
+    "ses": "Pankreas kanalı bu yolla görüntülenmez.",
+    "sayfa": 48,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "PTK sırasında da tedavi amaçlı işlem yapılabilir.",
+    "sayfa": 48,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Burada önemli koşul safra yollarının genişlemiş, yani dilate olmasıdır.",
     "sayfa": 48,
     "satir": [
      "• İnvazivdir, safra yollarının dilate olması"
@@ -4497,269 +3171,175 @@
     "sekil": null
    },
    {
-    "ses": "Karaciğer içindeki yollar genişlememişse girmek zordur.",
+    "ses": "Genişlememiş bir kanala iğneyle ulaşmak daha zordur.",
     "sayfa": 48,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Teknik başarısızlık olabilir ve komplikasyon çıkabilir.",
+    "ses": "Bu girişimde de teknik başarısızlık görülebilir.",
     "sayfa": 48,
     "satir": [
      "gerekir, teknik başarısızlık olabilir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Komplikasyon oranı ERCP'den düşüktür, yüzde üç virgül beştir.",
-    "sayfa": 48,
+    "ses": "Safra yollarını ayrıntılı görmek gerektiğinde MRCP ve endoskopik ultrasonografi, EUS, öne çıkar.",
+    "sayfa": 49,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ölüm oranı ERCP ile aynıdır.",
-    "sayfa": 48,
+    "ses": "İkisi de kanalları karından yapılan ultrasonografi ve BT'ye göre daha iyi gösterir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "MRCP sırasında nefes tutmak gerekir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Küçük çaplı safra yollarındaki hastalıklar gözden kaçabilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Endoskopik ultrasonografi, tümör şüphesi olan bir bölgeden iğneyle örnek alma olanağı sağlar.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hem EUS hem de ERCP için sedasyon gerekir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sedasyon, işlem sırasında ilaçla sakinleşme sağlanmasıdır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Girişim planlarken tıkanmanın yeri de önemlidir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karaciğer kanallarının birleştiği noktanın bağırsak tarafındaki lezyonlarda ERCP ile doku örneği alınabilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ana hepatik kanalın daha yukarısındaki lezyonlarda ise PTK özellikle yararlıdır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ameliyatla değişen anatomi, ampullaya endoskopla ulaşmayı engelleyebilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yöntem seçimi sırasında riskleri de hesaba katarız.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "BT'de iyonlaştırıcı radyasyon kullanılır.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kontrast madde ağır bir alerjik tepkiye, yani anafilaksiye yol açabilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "ERCP sonrasında pankreatit gelişebilir.",
+    "sayfa": 49,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hem ERCP hem de PTK ciddi komplikasyon ve ölüm riski taşır.",
+    "sayfa": 49,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Görüntüleme yöntemleri karşılaştırma tablosu altı yöntemi yan yana koyar.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ultrason, BT ve MRCP girişimsizdir; MRCP safra yollarını ultrason ve BT'den daha iyi gösterir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ERCP ve PTK doğrudan görüntü verir ve tedaviye izin verir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ERCP, safra yolunun karaciğere en yakın çatallanmasından aşağıdaki hastalıklarda daha yararlıdır.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ERCP ile ampullaya ulaşılır ve doku örneği alınabilir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Endoskopik ultrason, yani EUS, bu tabloya yeni bir yöntem ekler.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Duyarlılığı yüzde seksen dokuzla doksan yedi, özgüllüğü yüzde altmış yedi ile doksan sekizdir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Safra yollarını ultrason ve BT'den iyi görür.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şüpheli tümörden iğneyle örnek almaya izin verir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sedasyon gerektirir.",
-    "sayfa": 49,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Bu şema sarılıklı hastada izlenecek yolu gösterir.",
+    "ses": "Sarılığın nedenini araştırırken öykü, fizik muayene ve rutin kan testleriyle başlarız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce öykü, fizik muayene ve rutin kan testleri değerlendirilir.",
+    "ses": "Önce alkalen fosfataz ve aminotransferaz düzeylerine bakarız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Alkalen fosfataz ya da aminotransferazlar yüksek değilse hemoliz ve kalıtsal hiperbilirubinemi düşünülür.",
+    "ses": "Bu enzimlerin hiçbiri yükselmemişse hemolizi ve kalıtsal bilirubin yüksekliğini araştırırız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yüksekse safra yolu tıkanıklığı düşünülüp düşünülmediğine bakılır.",
+    "ses": "Enzimlerde artış varsa safra yolu tıkanmasını düşündüren bir bulgu ararız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tıkanıklık düşünülmüyorsa karaciğer hastalığına özgü biyokimya testleri istenir.",
+    "ses": "Tıkanma düşünmüyorsak belirli karaciğer hastalıklarına yönelik biyokimyasal testlere geçeriz.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sonuç pozitifse özgül tedavi yapılır.",
+    "ses": "Bir neden saptanırsa tedaviyi o nedene göre planlarız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Negatifse karaciğer biyopsisi düşünülür.",
+    "ses": "Testler sonuç vermezse karaciğer biyopsisi düşünülebilir.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tıkanıklık düşünülüyorsa ultrason ya da BT yapılır.",
+    "ses": "Tıkanma olasılığı varsa karın ultrasonografisi ya da BT ile safra yollarında genişleme ararız.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yolları genişse ERCP ya da PTK yapılır ve gerekirse girişimle tedavi edilir.",
+    "ses": "Kanallar genişse ERCP veya PTK ile değerlendirme yapılabilir.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yolları genişlemediyse tıkanıklık olasılığına tekrar bakılır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Olasılık yüksekse yine ERCP ya da PTK'ya gidilir.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Olasılık düşükse biyokimya testlerine dönülür.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Olasılık ortadaysa MRCP ya da EUS yapılır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlarda yollar genişse ERCP, genişlemediyse biyokimya testleri gelir.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Bu şema aynı akışın Türkçe halidir.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yeni bilgi olarak öğrenci notu şunu ekliyor: karın ultrasonu ilk adım olarak yazılmıştır.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada ERCP, MRCP veya PTK aynı kutuda yazılır.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tıkanıklık varsa buradan girişimsel tedaviye gidilir.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tıkanıklık yoksa yine biyokimyasal testlere dönülür.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Altmış yaşında bir kadın iki haftadır sarı görünüyor ve kaşıntısı var.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alkalen fosfatazı yüksek, safra yolu tıkanıklığı düşünülüyor.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk görüntüleme olarak karın ultrasonu yapılıyor.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ultrasonda ortak safra kanalı genişlemiş.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sorarım: Ardından hangi girişimsel yöntemi seçersin?",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: ERCP.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü safra yolları genişse, şemaya göre sıra ERCP ya da PTK'dır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Genişlemiş ortak safra kanalı karaciğerdeki çatallanmanın aşağısındadır; ERCP bu bölgede daha yararlıdır.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "ERCP hem tanıyı koyar hem de taş varsa tedaviyi yapar.",
-    "sayfa": 50,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MRCP burada yanlış seçim olmaz ama yalnız görüntü verir, tedavi edemez.",
+    "ses": "Tıkanma saptanırsa aynı işlem sırasında tedaviye geçilebilir.",
     "sayfa": 50,
     "satir": [],
     "sekil": null
@@ -4767,97 +3347,87 @@
   ],
   [
    {
-    "ses": "Sarılık bir bulgudur, asıl iş nedeni bulmaktır.",
+    "ses": "Safra yollarında genişleme görülmediğinde klinik şüpheyi yeniden değerlendiririz.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tıkanma olasılığı hâlâ yüksekse ERCP veya PTK gündeme gelir.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Orta düzeyde şüphede MRCP ya da EUS ile kanallara daha ayrıntılı bakarız.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu incelemede genişleme saptanırsa girişimsel yöntemlere yöneliriz.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Genişleme görülmezse karaciğer hastalıklarına yönelik testlere geçeriz.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Klinik şüphe düşükse doğrudan bu testleri seçebiliriz.",
+    "sayfa": 50,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlk görüntüleme kararında iki ayrı durumu ayıralım.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sararma için serum bilirubininin iki virgül beş ile üç miligramı aşması gerekir.",
+    "ses": "Başlangıçta tıkanma şüphesi düşükse ilk istenen inceleme karın ultrasonografisidir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce sorunun karaciğerden önce mi, karaciğerde mi, sonra mı olduğunu ayırırsın.",
+    "ses": "Burada aradığımız bulgu safra kanallarının genişlemesidir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hemolizde unkonjuge bilirubin artar, idrarda bilirubin olmaz ve ürobilinojen çoktur.",
+    "ses": "Genişleme varsa kanalları ERCP, MRCP veya PTK ile daha yakından inceleyebiliriz.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Safra yolu tıkanıklığında konjuge bilirubin ve ALP belirgin yükselir.",
+    "ses": "Başlangıçta şüphe zaten yüksekse doğrudan bu yöntemlere başvurulabilir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dışkı açılır, idrar koyulaşır ve tam tıkanmada idrarda ürobilinojen kaybolur.",
+    "ses": "Tıkanma doğrulanırsa ERCP gibi bir yöntemle girişimsel tedavi uygulanabilir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hücre hasarında AST ve ALT yükselir, ALT karaciğere daha özgüdür.",
+    "ses": "Tıkanma bulunmazsa biyokimyasal testlerle karaciğer hastalıklarını araştırırız.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gilbert sendromunda açlık ve stresle unkonjuge bilirubin artar, tedavi gerekmez.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Crigler-Najjar tip birde fenobarbital etkisizdir ve karaciğer nakli gerekir.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dubin-Johnson ve Rotor sendromunda konjuge bilirubin artar.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karaciğerde pigment varsa Dubin-Johnson, yoksa Rotor sendromunu düşünürsün.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Muayenede ağrısız sarılık ve ele gelen şiş kese Courvoisier belirtisiyle tümörü düşündürür.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kayser-Fleischer halkası Wilson hastalığına işaret eder.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Protrombin zamanı uzunsa parenteral K vitamini verirsin.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Zaman düzelirse tıkanma, düzelmezse karaciğer hücre hastalığı vardır.",
-    "sayfa": 51,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tıkanıklıkta ilk görüntüleme karın ultrasonografisidir.",
+    "ses": "Sonuçlara göre gözlem veya karaciğer biyopsisi gündeme gelebilir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null
@@ -4865,7 +3435,67 @@
   ],
   [
    {
-    "ses": "Safra yolları genişse ERCP ile tanı ve tedavi birlikte yapılır.",
+    "ses": "Sarılıkta önce bilirubinin hangi biçiminin arttığına bakalım.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hemolizde indirekt bilirubin artar.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İndirekt bilirubin idrara geçmez.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gilbert sendromunda konjugasyon kısmen azalır.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tam safra yolu tıkanmasında dışkı açılır, idrar konjuge bilirubinle koyulaşır.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sarılığa yüksek ateş ve sağ üst kadranda hassasiyet eşlik ederse kolanjiti düşünelim.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ultrasonografide safra yollarının genişliğine bakarız.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Genişleme yoksa sonraki adımı klinik şüphe belirler.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "MRCP kanalları gösterir.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "ERCP ile aynı seansta koledok taşı çıkarılabilir.",
+    "sayfa": 51,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "PTK için safra yollarının genişlemiş olması önemlidir.",
     "sayfa": 51,
     "satir": [],
     "sekil": null

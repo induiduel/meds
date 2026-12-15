@@ -662,3 +662,4 @@
 - **H879** · Ses sırası → hatalar/on_yuz_oynatici_ders.md
 - **H880** · Soru → hatalar/on_yuz_oynatici_ders.md
 - **H881** · Eşleme → hatalar/on_yuz_oynatici_ders.md
+- **H882** · Gen adları → hatalar/on_yuz_oynatici_ders.md

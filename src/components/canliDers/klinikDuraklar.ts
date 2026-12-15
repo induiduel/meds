@@ -2,6 +2,16 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-10-sarilikli-hastaya-yaklasim-klinik': [
+    ['Konjugasyon sırasında bilirubine', ['İlk glukuronik asit eklenir', 'İkinci glukuronik asit eklenir', 'Konjuge bilirubin oluşur']],
+    ['İndirekt bilirubin suda çözünmez', ['Suda çözünmez', 'Kanda albümine bağlı taşınır', 'İdrara geçmez']],
+    ['Kolestaz uzadığında kandaki', ['Konjuge bilirubin albümine bağlanır', 'Delta bilirubin böbrekte süzülemez', 'Sarılık yavaş gerileyebilir']],
+    ['Posthepatik sarılıkta safra', ['Tam tıkanma', 'Bağırsağa bilirubin ulaşmaz', 'İdrarda ürobilinojen kaybolur']],
+    ['Ailesel kolestazda safra', ['Safra asitlerinin kanaliküle geçişi aksar', 'Safra akımı bozulur']],
+    ['Hepatosite giren bilirubinin', ['Gilbert sendromunda UGT etkinliği azalır', 'Konjugasyon kısmen sürer', 'İndirekt bilirubin artar']],
+    ['Kan testleri safra akımında', ['Safra akımında aksama şüphesi', 'Görüntülemeyle tıkanıklık aranır']],
+    ['Endoskopik ultrasonografi, tümör', ['Şüpheli alan görüntülenir', 'İğneyle örnek alınabilir']],
+  ],
   'k3-09-peptik-ulser-klinik': [
     ['Savunma yüzeyde mukus', ['Mukus yüzeyi örter', 'Bikarbonat asidin etkisini azaltır', 'Mukoza korunur']],
     ['Mide epitelinin üzerini', ['Bakterinin çevresinde pH yükselir', 'Müsin jeli çözülür', 'Bakteri epitele yaklaşır']],

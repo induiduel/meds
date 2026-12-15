@@ -250,6 +250,9 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
       return on + (bitistir(h, n) ?? `${h}${n}`);
     }],
     [/\(NO\), NO,/gu, () => "(NO)"],
+    [/\(PNH\), PNH,/gu, () => "(PNH)"],
+    [/\bOATP bir B([13])\b/gu, (_, n: string) => "OATP1B" + n],
+    [/\bUGT bir A1\b/gu, () => "UGT1A1"],
     [/GLP-bir(?![\p{L}\d])/gu, () => "GLP-1"],
     [/\bB30,2\b/gu, () => "B30.2"],
     [/(P450 sisteminin )bir A2\b/gu, (_m: string, prefix: string) => prefix + "1A2"],
