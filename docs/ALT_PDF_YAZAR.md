@@ -116,3 +116,5 @@ Yeni sürümde doğrudan HTML yaz. `<section class="sayfa atlas"><header><small>
 - Mor düz alt çizgi `<u data-cikmis="3.2">` yalnız doğrulanmış soruda ölçülen doğru bilgiye ayrılır. Beklenen soru tahminini bu renkle gösterme.
 - Turkuaz noktalı çizgide `<mark data-hoca="21:18">` için gerçek ses zamanını gir. Öğrencinin işaretini hocaya atfetme.
 - Uzun paragrafı boyama. Koşul ve olumsuzluğu koru. Aynı sözde birkaç anlam varsa tek zemin kullan, diğer anlamı kısa yazılı etiketle belirt. Saydam gradyan kullanma. Denetçi renkleri, kaynağı ve siyah beyaz okunabilirliği baskıda kontrol eder.
+- Her çözümde önce `<small>Çözüm 1</small><h1>İpucu · …</h1>`, sonra Eleme ve Yanıt. “Sınavda soruldu” ibaresini çözüm numarasına değil mor ifadenin yanına koy. Elemede kalan seçenekleri ve anahtarın dersle uyuşmayan yönünü açıkça belirt.
+- `data-bilgi` yalnız ses metnindeki üstünlük ve tercih ifadeleri içindir. Diğer kısa notlarda `<mark>` kullan. SVG'de açık eksen yollarına `fill="none"` yaz, basılı ölçeği doğrula.

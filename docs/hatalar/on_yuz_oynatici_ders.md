@@ -331,3 +331,9 @@
 - **Kök neden** — Saydam CSS geçişi PDF’de karmaşık gölgelendirme olarak basıldı. Aynı alan farklı okuyucularda sarı ve siyah göründü.
 - **Çözüm** — Atlas çıkmış vurgularını opak açık sarıya sabitle.
 - **Kural** — Baskı testinde düz dolguyu ve temayı doğrula. 99 sayfada metin ve konum korundu.
+
+## H874 — Gastroenteritler soru vurgusu, zaman grafiği ve ses durağı
+- **Belirti** — Eski renk testi, çözüm sırası ve bir soru durağı doğrulanmadı. Süre grafiğinde koyu üçgen, dördüncü çözümde eksik eleme görüldü.
+- **Kök neden** — Test eski çizginin tek kanalına bakıyordu. Rozet çözüm başlığı ile ipucu arasındaydı. Sesle yazılan sayı ekranda rakama dönüştü. Açık SVG ekseni varsayılan dolguyla kapandı. Bir öncül birden çok seçenekle uyumluydu.
+- **Çözüm** — Morun RGB değerleri sınandı. Rozet ölçülen söze alındı, durak ekran metnine bağlandı. Eksen dolgusu kapatıldı. Elemeden kalanlar ve eski anahtarın kapsamı açıklandı.
+- **Kural** — Baskıda başlık, ölçek ve vurguyu kontrol et. Her elemede kalan şıkları say. Durakları ekran yazımıyla doğrula.

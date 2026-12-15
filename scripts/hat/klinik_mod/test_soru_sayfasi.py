@@ -57,7 +57,12 @@ class Soru(unittest.TestCase):
                 P[0]=P[1]={"cikmis":[]}
                 self.assertEqual(AP.IZ.sinav_cizgileri(d,P),([[2,"3.2","Gerekçe"]],[]))
                 self.assertTrue(d[1].search_for("Gerekçe"))
-                self.assertTrue(any(abs((x.get("color") or x.get("fill") or [0])[0]-8/255)<.005 for x in d[1].get_drawings()))
+                # Çıkmış soru çizgisinin üç kanalını da doğrula.
+                self.assertIn((116,65,173), {
+                    tuple(round(255*c) for c in rgb)
+                    for x in d[1].get_drawings()
+                    for rgb in (x.get("color"), x.get("fill")) if rgb
+                })
                 P[2]["cikmis"]=[False,False]
                 self.assertTrue(AP.IZ.sinav_cizgileri(d,P)[1])
                 P[2]["cikmis"]=[True,True]

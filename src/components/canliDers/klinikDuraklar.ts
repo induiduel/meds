@@ -2,6 +2,22 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-02-gastroenteritler-klinik': [
+    ['Dersin sonunda sıvı kaybını', [], 'd3-k3-gas-034'],
+    ['Akut ishal 14 günden kısa sürer', [], '10f8299ee800'],
+    ['Ozmotik ishalde bağırsak boşluğunda', ['Emilemeyen madde', 'Bağırsak boşluğunda su tutulması', 'Sulu dışkı'], 'past-1790877036922-211534'],
+    ['Bağırsak yüzeyi hasar gördüğünde', ['Yüzey hasarı', 'Emilimin azalması', 'Sıvı kaybı']],
+    ['Hastanın enfeksiyona yatkınlığını', [], 'q-22_final_230619_145249-13'],
+    ['Shigella enfeksiyonunda ateşe tenesmus', [], 'aa0f761744c3'],
+    ['Tifo dışı Salmonella enfeksiyonunda', [], 'd3-k3-gas-024'],
+    ['Kusmanın ön planda olduğu erken tablolardan', [], 'd3-k3-gas-033'],
+    ['İnflamatuvar ishalde dışkıda kan', ['İnflamasyon', 'Kan veya mukus', 'Sık ve az dışkılama'], 'c741d4ee42a8'],
+    ['Ağır dehidratasyonda dolaşım', ['Ağır sıvı kaybı', 'Dolaşım bozukluğu', 'İdrarda azalma']],
+    ['Sepsis veya bakteriyemi şüphesinde', [], 'd3-b-010'],
+    ['Oral rehidratasyon solüsyonunun etkisini', ['SGLT1', 'Sodyum ve glukozun birlikte emilimi', 'Suyun emilimi']],
+    ['Kanlı ishalde hocamızın özellikle', ['STEC şüphesi', 'HÜS riski', 'Antibiyotikten kaçınma']],
+    ['Akut gastroenteritte sıvı kaybı arttıkça', ['Kan hacminde azalma', 'Böbreğe giden kanın azalması', 'Akut böbrek hasarı']],
+  ],
   'k3-01-bakteriyel-ishaller-klinik': [
     ['Bağırsakta etkili olan enterotoksinler', ['Enterotoksin', 'Sıvı ve elektrolit salgısında artış', 'Sulu ishal']],
     ['Sitotoksinler ise bağırsak yüzeyindeki', ['Epitel hücresi hasarı', 'Mukoza bütünlüğünde bozulma', 'Dışkıda kan']],
