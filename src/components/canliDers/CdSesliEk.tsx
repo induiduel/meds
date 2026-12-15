@@ -15,7 +15,7 @@ import {
   cdAbone, cdAralik, cdAtla, cdBolumAtla, cdCumleAraligi, cdDurum, cdDuraklat, cdHizDongu, cdParagrafa, cdSar, cdToggle,
   fmtSure, useCd, type CdCikmisKonum, type CdDetay,
 } from './canliDersStore';
-import { cdCikmisAc, CdCikmisPencereKok } from './CdCikmisChip';
+import { cdCikmisAc, cikmisAcik } from './CdCikmisChip';
 import { useYildizliParagraflar } from '../../services/yildizliParagrafStore';
 import { linkClick, navigateTo, pathFor } from '../../router';
 import { ApiService } from '../../services/api';
@@ -131,7 +131,6 @@ export function CdSesliKitap({ detay, onMetin, onBasla }: { detay: CdDetay; onMe
         <UykuSecici />
         <button type="button" className="cdk-chip" onClick={onMetin}><Text aria-hidden /> Metin</button>
       </div>
-      <CdCikmisPencereKok />
     </section>
   );
 }
@@ -230,7 +229,7 @@ export function CdBolumSonu({ detay }: { detay: CdDetay }) {
     const r0 = cdAralik(detay.bolumler[b]?.paragraflar[0]?.i ?? -1);
     if (!r0 || Math.abs(s.t - r0[0]) > 2) return;
     if (uyku.bolumSonu) { cdDuraklat(); uykuKur(null); return; }
-    if (!dur) return; // varsayılan: bölüm arasında otomatik durma yok
+    if (!dur || cikmisAcik()) return; // varsayılan: bölüm arasında otomatik durma yok
     cdDuraklat();
     setBiten(o.b);
     setSay(5);

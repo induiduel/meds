@@ -1,5 +1,9 @@
 # Sesli ders çalışanı (ChatGPT) — klinik mod, tek sayfa
 
+## Sesli derste etkileşim kontrolü (H866)
+
+K5’te mekanizma anlatılan paragraflar için kaynakta geçen 2–4 kısa basamağı ve uygun çıkmışların soru duraklarını belirle. Tam sürüm anahtarıyla `src/components/canliDers/klinikDuraklar.ts` içinde tekil metin ifadesine bağla. Soru, bağlı paragraf bitince açılır. Yanıtı veren açıklamadan önce veya ilgili konunun sonunda yerleştir. Bankadan kökü, seçenekleri, doğru yanıtı ve kapsamı doğrula. Eski sesli ara katmanla aynı soruyu tekrarlama. Uygun soru yoksa uydurma. Denetçi kaynak, sıra ve konumu doğrular. K7 öncesi yerel ders verisiyle `npx tsx scripts/kapilar/klinik_etkilesim.ts` çalıştır. Dersin raporda olduğunu kontrol et. Sesi durdurma, dönüş, sarma ve kapalı tercihi tarayıcıda sına.
+
 ## 14 Aralık 2026 · Öncelik
 
 K0 öncesi oturumun modelini doğrula. Yazar, tasarımcı ve bağımsız denetçi aynı seçili modeli kullanır. Başka modele iş verme. K1’de KLINIK_YAZAR.md girişindeki 1,25–1,75 kat ayrıntıyı ve sayfa kapsamını, K5b’de ALT_PDF_YAZAR.md girişindeki elle tasarımı uygula. K5c’de her sayfada öğretici çizim ve ders başına 2–10 karakterli sahne doğrulanır. H864 taşmasında ölçülen genişliği kontrol et. Düzeltme öncesinde aynı baskıyı tekrarlama.

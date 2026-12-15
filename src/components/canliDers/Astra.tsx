@@ -1,3 +1,4 @@
+import { CdKlinikAkis } from './CdKlinikAkis';
 import { Maximize2, Minimize2, SlidersHorizontal, ChevronLeft } from 'lucide-react';
 import { useStudyoBagla } from '../v15/astra/oynatici';
 import { YanMenuDugmesi } from '../v15/astra/YanMenuDugmesi';
@@ -461,6 +462,7 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
                 {bar && rows[ix-1] && <button className="am-komsu" onClick={() => git(rows[ix-1])}>{rows[ix-1].metin}</button>}
                 {bar ? <div className={onem.has(id(s)) ? "am-okunan am-onem" : "am-okunan"}>{okunan}</div> : okunan}
                 {adim}
+                <CdKlinikAkis detay={d} i={s.i} />
                 {bar && rows[ix+1] && <button className="am-komsu" onClick={() => git(rows[ix+1])}>{rows[ix+1].metin}</button>}
                 {mod === 0 && (
                   <React.Suspense fallback={null}>

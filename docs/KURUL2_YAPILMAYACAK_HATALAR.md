@@ -646,3 +646,4 @@
 - **H862** · Soru/çözüm → hatalar/ders_metni_anlatim.md
 - **H863** · Kartlar → hatalar/ders_metni_anlatim.md
 - **H864** · Taşma → hatalar/ders_metni_anlatim.md
+- **H866** · Etkileşim → hatalar/soru_cozucu.md

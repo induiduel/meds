@@ -274,3 +274,9 @@
 - **Kök neden:** Eşikler kısalığı ödüllendiriyordu — örnek soru şıkkı 20–55 kelime / 2–3 cümle, çözüm 10–44 kelime üst sınırlıydı; `TALIMAT_COZUCU.md` hâlâ eski "6–36 kelime, 1–2 cümle" diyordu. Kapı yalnız "ne / ne işe yarar / soruyla bağı" üçlüsünü istiyordu, mekanizmayı ve karıştırılan kavramla farkı istemiyordu.
 - **Çözüm:** Öğretici standart v2 (`SIK_ACIKLAMA_STANDARDI.md` §v2): şık 3–5 cümle / 35–95 kelime, çözüm 3–6 cümle / 35–120 kelime, beş adım (ne → neden → soruyla bağı → karıştırılan kavramla fark / "peki neden?" → hatırlatma). `sik_aciklama.ogretici_denetle()` neden/fark bağlacı arar; `ornek_soru_kapi.py` varsayılanı (eski ders `--eski-standart`); çözücü kapılarında ve `onarim_uygula.py`'de yalnız üst sınır gevşedi.
 - **Kural:** Yeni derste açıklama öğretmeden geçemez; eşiğe dolguyla taşımak yasak (H793). Eski derslere toplu müdahale yok.
+
+### H866 · Sesli derste çıkmış penceresi ve mekanizma takibi
+- **Belirti** — K3-18 ve K3-19’da otomatik çıkmış açılmıyor, metin yanında mekanizma görünmüyordu.
+- **Kök neden** — Eski çözücü ve V1 eşlemeleri yoktu. Pencere PDF’ye, mekanizma pilot sürüme bağlıydı. Sayı yazımı da ham metinle eşleşmeyi bozabiliyor.
+- **Çözüm** — Pencere ders düzeyinde açılır. Doğrulanmış banka kimliğini ve adımları tam sürümde tekil ifadeye bağla. Sarmada ve kapalı tercihte otomatik açma.
+- **Kural** — Ses revizyonunda ekran metnini ve etkin soru kimliklerini klinik_etkilesim.ts ile doğrula. Soru zamanı ve mekanizma anlamı bağımsız denetlenir.

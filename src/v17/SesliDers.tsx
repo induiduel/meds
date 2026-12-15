@@ -1,3 +1,4 @@
+import { CdKlinikKok, CdKlinikAkis } from '../components/canliDers/CdKlinikAkis';
 import React, { Suspense, useEffect, useMemo, useState } from 'react';
 import { guvenliLazy } from '../utils/guvenliLazy';
 import { linkClick, navigateTo } from '../router';
@@ -141,7 +142,7 @@ function Metin({ detay, buyuk }: { detay: CdDetay; buyuk?: boolean }) {
             if (a < p.metin.length) parcalar.push(p.metin.slice(a));
             const durum = !bizim || p.i > aktif ? 'gelecek' : p.i < aktif ? 'gecti' : '';
             return (
-              <p key={p.i} data-p={p.i}>
+              <React.Fragment key={p.i}><p data-p={p.i}>
                 {parcalar.map((m, c) => {
                   const cls = durum || (c < cumle ? 'gecti' : c === cumle ? 'simdi' : 'gelecek');
                   return (
@@ -153,6 +154,7 @@ function Metin({ detay, buyuk }: { detay: CdDetay; buyuk?: boolean }) {
                   );
                 })}
               </p>
+              <CdKlinikAkis detay={detay} i={p.i} /></React.Fragment>
             );
           })}
         </section>
@@ -213,6 +215,7 @@ export default function SesliDers({ dersKey, cihaz }: { dersKey: string; cihaz: 
   if (cihaz === 'tel') {
     return (
       <Kabuk cihaz="tel" aktif="ders" tam>
+        <CdKlinikKok detay={detay} />
         <header style={{ padding: '6px 8px 0', flex: 'none' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
             <a href="/dersler" className="k7-ik" aria-label="Geri" onClick={geri}><Ikon ad="geri" /></a>
@@ -262,6 +265,7 @@ export default function SesliDers({ dersKey, cihaz }: { dersKey: string; cihaz: 
   );
   return (
     <Kabuk cihaz={cihaz} aktif="ders" rayAcik={rayAcik} tam={tam}>
+        <CdKlinikKok detay={detay} />
       {basBandi}
       {govde}
       {cihaz === 'tab' && <footer style={{ flex: 'none', padding: '10px 28px 16px', boxShadow: '0 -1px 0 var(--cizgi)' }}><Oynatici detay={detay} cihaz="tab" /></footer>}

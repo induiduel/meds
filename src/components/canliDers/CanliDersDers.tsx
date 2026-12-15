@@ -1,3 +1,4 @@
+import { CdKlinikKok, CdKlinikAkis } from './CdKlinikAkis';
 import { PdfSecimi, usePdfTercihi } from '../v15/astra/PdfSecimi';
 import { deney } from '../v15/astra/deney';
 import { YanMenuDugmesi } from '../v15/astra/YanMenuDugmesi';
@@ -30,7 +31,7 @@ import { sunucuyaUlasilir } from '../../services/cevrimdisi/baglanti';
 import { CdTasmaMenu, CdV15Bas, CdV15Gorunum, CdV15KalemDugme, CdV15KalemKutusu, CdV15Menu } from './CdV15'; // H332: CdTasmaMenu
 import { GunlukDiyalog } from './CanliDersView';
 import { CdBolumCekmece, CdBolumDugme, CdBolumRay } from './CdBolumGezgin';
-import { CdCikmisChip, CdCikmisPencereKok, cikmisSayfada } from './CdCikmisChip';
+import { CdCikmisChip, cikmisSayfada } from './CdCikmisChip';
 import { CdOrnekChip, CdOrnekPencereKok, ornekParcaSonunda, useOrnekSorular } from './CdOrnekChip';
 import { CdHocaAraDugme, CdHocaAraKok } from './CdHocaAra';
 import { CdAraResimDugme, CdAraResimKok } from './CdAraResim';
@@ -1068,6 +1069,7 @@ export default function CanliDersDers({ dersKey, kamp }: { dersKey: string; kamp
           orta={pdfVar ? <CdPdfBolme detay={detay} canli={buDers} /> : <CdAltyazi detay={detay} canli={buDers} />}
           sag={<CdMetinBolme detay={detay} canli={buDers} kamp={!!kamp} />} />
       )}
+      <CdKlinikKok detay={detay} />
       <CdBolumSonu detay={detay} />
       <CdAiPanel />
       {astra && (
@@ -1605,6 +1607,7 @@ const MetinListe = memo(function MetinListe({ detay, onTik, kamp = false }: { de
             <div key={p.i} className="cd-p-sar">
               <p data-i={p.i} className="cd-p" onClick={() => onTik(p.i)}><VurguluMetin metin={p.metin} v={detay.vurgu?.[p.i]} i={p.i} /></p>
               {detay.v2?.p[p.i] && <CdV2Maddeler i={p.i} cs={detay.v2.p[p.i]} deste={detay.v2.deste} />}
+              <CdKlinikAkis detay={detay} i={p.i} />
               {(detay.terim || detay.kisaltma) && <CdParagrafTerimleri detay={detay} i={p.i} metin={p.metin} />}
               <div className="cd-p-araclar">
                 <CdParagrafYildizDugme
@@ -2210,7 +2213,6 @@ function CdPdfBolmeIc({ detay, canli, sigdir = false, yataySigdir = false, sabit
 
   return (
     <div className={`cd-bolme cd-pdf-bolme${!sabitAraclar && barGizli ? ' is-bar-gizli' : ''}${sayfaKip && zoom <= 1 ? ' is-sayfa-kip' : ''}`}>
-      <CdCikmisPencereKok />
       <CdOrnekPencereKok />
       <CdHocaAraKok dersKey={detay.key} />
       {!sabitAraclar && <button type="button" className="cd-ib cd-bar-tgl is-ac" onClick={barDegis} aria-label="PDF araç çubuğunu göster" title="Araç çubuğunu göster"><ChevronDown /></button>}

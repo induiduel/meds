@@ -1,0 +1,6 @@
+.cd-klinik-akis { margin-block: .65rem; font-size: 15px; line-height: 1.45; text-align: left; flex-shrink: 0; }
+.cd-klinik-akis ol { display:flex; flex-wrap:wrap; align-items:baseline; padding:0; margin:0; gap:.35em; list-style:none; }
+.cd-klinik-akis li { display:flex; gap:.35em; align-items:baseline; border-radius:8px; padding:.32em .52em; background:color-mix(in srgb,currentColor 7%,transparent); overflow-wrap:anywhere; }
+.cd-klinik-akis li:last-child { font-weight:650; background:color-mix(in srgb,#13b59a 16%,transparent); }
+.cd-klinik-akis button { margin-top:.45em; font:inherit; font-weight:600; color:inherit; border:1px solid currentColor; background:transparent; border-radius:10px; padding:.45em .75em; cursor:pointer; height:auto; white-space:normal; }
+.cd-klinik-akis button:hover { background:color-mix(in srgb,currentColor 10%,transparent); }

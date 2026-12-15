@@ -25,6 +25,7 @@ export function cikmisSayfada(liste: CdCikmisKonum[] | null | undefined, dosya: 
 // ekrandan kaldırılabilir; durum chip'te olsaydı pencere kaybolurdu (2026-10-27 sınamasında görüldü).
 type Acik = { sorular: CdCikmisKonum[]; i: number; caliyordu: boolean } | null;
 let acikDurum: Acik = null;
+export const cikmisAcik = () => acikDurum !== null;
 const dinleyiciler = new Set<() => void>();
 const ayarla = (a: Acik) => { acikDurum = a; dinleyiciler.forEach((f) => f()); };
 const abone = (f: () => void) => { dinleyiciler.add(f); return () => { dinleyiciler.delete(f); }; };
@@ -128,7 +129,7 @@ function CikmisKart({ sorular, i, setI, onKapat }: { sorular: CdCikmisKonum[]; i
     <div className={`cd15-cq-kat${kucuk ? ' is-kucuk' : ''}`} role="presentation" onClick={kucuk ? undefined : onKapat} style={{ '--cd15-cq-alt': `${alt}px` } as React.CSSProperties}>
       <div className={`cd15-cq${kucuk ? ' is-kucuk' : ''}`} role="dialog" aria-modal={!kucuk} aria-label="Çıkmış soru" onClick={(e) => e.stopPropagation()}>
         <div className="cd15-cq-bas">
-          <span className="cd15-cq-et"><Star aria-hidden /> Çıkmış soru{q.yil ? ` · ${q.yil}` : ''}{q.seviye === 'ilgili' ? ' · ilişkili' : ''}</span>
+          <span className="cd15-cq-et"><Star aria-hidden /> Çıkmış soru{(q.yil || veri?.yil) ? ` · ${q.yil || veri?.yil}` : ''}{q.seviye === 'ilgili' ? ' · ilişkili' : ''}</span>
           {cok && <span className="cd15-cq-no">{i + 1}/{sorular.length}</span>}
           {cok && <button type="button" className="v15-ib" disabled={i <= 0} onClick={() => setI(i - 1)} aria-label="Önceki soru"><ChevronLeft aria-hidden /></button>}
           {cok && <button type="button" className="v15-ib" disabled={i >= sorular.length - 1} onClick={() => setI(i + 1)} aria-label="Sonraki soru"><ChevronRight aria-hidden /></button>}
@@ -167,7 +168,7 @@ function CikmisKart({ sorular, i, setI, onKapat }: { sorular: CdCikmisKonum[]; i
           )}
         </div>
         <div className="cd15-cq-alt">
-          <span className="cd15-cq-not">{cozuldu ? (cok && i < sorular.length - 1 ? `${i + 2}. soru hazır` : '') : 'Ses duraklatıldı; cevaplayınca kaldığın yerden sürer.'}</span>
+          <span className="cd15-cq-not">{cozuldu ? (cok && i < sorular.length - 1 ? `${i + 2}. soru hazır` : '') : 'Kaldığın yerden devam etmek için Derse dön’e dokun.'}</span>
           {cozuldu && cok && i < sorular.length - 1 && <button type="button" className="v15-btn is-soft" onClick={() => setI(i + 1)}>Sonraki</button>}
           <button type="button" className={`v15-btn${cozuldu ? '' : ' is-soft'}`} onClick={onKapat}><Play aria-hidden /> Derse dön</button>
         </div>
@@ -200,7 +201,7 @@ function CikmisPencere({ sorular, i, setI, onKapat }: { sorular: CdCikmisKonum[]
     <div className="cd-cikp-zemin" role="presentation" onClick={onKapat}>
       <div className={`cd-cikp${tam ? ' is-tam' : ''}`} role="dialog" aria-modal="true" aria-label="Çıkmış soru" onClick={(e) => e.stopPropagation()}>
         <div className="cd-cikp-bas">
-          <span className="cd-cikp-etiket"><Star aria-hidden /> Çıkmış soru{q.yil ? ` · ${q.yil}` : ''}{q.seviye === 'ilgili' ? ' · ilişkili' : ''}</span>
+          <span className="cd-cikp-etiket"><Star aria-hidden /> Çıkmış soru{(q.yil || veri?.yil) ? ` · ${q.yil || veri?.yil}` : ''}{q.seviye === 'ilgili' ? ' · ilişkili' : ''}</span>
           {sorular.length > 1 && <span className="cd-cikp-no">{i + 1}/{sorular.length}</span>}
           <span className="cd-grow" />
           <button type="button" className="cd-ib" onClick={() => setTam((t) => !t)} aria-label={tam ? 'Normal ekran' : 'Tam ekran'}>{tam ? <Minimize2 /> : <Maximize2 />}</button>
