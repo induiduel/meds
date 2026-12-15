@@ -106,3 +106,13 @@ Yatay 1194 × 834. `astra-stil/tablet.css` yazı ve paleti sağlar. Sığmazsa b
 
 ### Elle tasarım için yerel Atlas stilleri
 Yeni sürümde doğrudan HTML yaz. `<section class="sayfa atlas"><header><small>Konu · ara başlık</small><h1>Odak</h1></header><main class="ikili"><article data-iz="1">…</article>…</main></section>`. Her sayfada konuyu belirten küçük üst başlık ve farklı anlamlı başlık. main normalde tek sütun, ikili eşit, odak solda geniş, uclu üç sütun. article sınıfları tam (tüm sıra), sade, vurgu, karar, risk. yan sınıfı içindeki SVG veya img ve kardeş div yan yana durur. SVG’ye açık width, height, viewBox ve aria-label ver. Basit dekor sayılmaz. Karakterli sahne doğrudan article içinde ve ilgili veri niteliği bu kartta. Bilgi niteliği gereken kartta data-bilgi kullan. Ana alan yaklaşık 1090×610 px. Tekdüze kart duvarı kurma. Görsel alanı, akışı, gerçek tabloları, çizimi ve kısa anlatımı dengeli dağıt. Yeni başlık için boş kapak ekleme.
+
+## Modern PDF'de önem ve kaynak renkleri
+
+İlk sayfanın başlık alanında kullanılan işaretleri kısa bir anahtarla tanıt. Renkler tüm temalarda aynı anlamı taşır. Normal metin siyaha yakındır. Tıbbi çizimlerin doğal renklerini koru.
+
+- Kırmızı çift çizgiyi `<mark data-kritik>` ile yalnız kaynakta açıkça belirtilen en kritik karar veya tehlikede kullan.
+- Sarı `<mark>` kısa dikkat notunu, `data-bilgi` hap bilgi kartını gösterir.
+- Mor düz alt çizgi `<u data-cikmis="3.2">` yalnız doğrulanmış soruda ölçülen doğru bilgiye ayrılır. Beklenen soru tahminini bu renkle gösterme.
+- Turkuaz noktalı çizgide `<mark data-hoca="21:18">` için gerçek ses zamanını gir. Öğrencinin işaretini hocaya atfetme.
+- Uzun paragrafı boyama. Koşul ve olumsuzluğu koru. Aynı sözde birkaç anlam varsa tek zemin kullan, diğer anlamı kısa yazılı etiketle belirt. Saydam gradyan kullanma. Denetçi renkleri, kaynağı ve siyah beyaz okunabilirliği baskıda kontrol eder.

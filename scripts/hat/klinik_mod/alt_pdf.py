@@ -218,12 +218,26 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
         sys.exit("google-chrome/chromium yok (ALT_PDF_CHROME ile yol verilebilir)")
     # Saydam gradyanın PDF gölgelendirmesi bazı okuyucularda siyah çıkıyor.
     stil = renkler.css(palet) + """<style>@media print {
-.atlas mark, .atlas u[data-cikmis] {
-  background: #ffedb0 !important;
-  color: """ + ("#22212b" if palet == "astra" else "var(--teal)") + """ !important;
-  text-decoration-color: #946000 !important;
-  text-underline-offset: .14em;
+ .sayfa {color:#1e2228}
+.sayfa mark,.sayfa u[data-cikmis],.sayfa [data-kritik],.sayfa [data-hoca] {
+  background:#ffedb0 !important; color:#332600 !important;
+  font-weight:750; text-underline-offset:.13em;
+  box-decoration-break:clone; -webkit-box-decoration-break:clone;
 }
+.sayfa [data-bilgi]:not(.sade) {
+  background:#fff4cf!important; color:#332600!important; border-inline-start:6px solid #b26a00;
+}
+.sayfa u[data-cikmis] {
+  background:#eee4ff!important; color:#502282!important; text-decoration:underline solid #7441ad 2px!important;
+}
+.sayfa [data-hoca] {
+  background:#cff5ec!important; color:#00564d!important; text-decoration:underline dotted #006858 2px!important;
+}
+.sayfa [data-kritik] {
+  background:#ffe2e3!important; color:#98102a!important; text-decoration:underline double #aa1830 1px!important;
+}
+.sayfa .renk-anahtari {float:right;display:flex;gap:16px;font:650 16px/1.3 var(--govde);letter-spacing:normal}
+.sayfa header:has(.renk-anahtari) small {width:100%}
 }</style>"""
     asil = ad(k) / "modern.pdf"
     hedef = asil

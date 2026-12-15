@@ -34,13 +34,13 @@ class Palet(unittest.TestCase):
 <section class="sayfa"><h1>Renk testi</h1>
 <div class="kart mekanizma" data-iz="1"><h2>Başlık</h2>Birinci satır</div>
 <div class="kart bilgi" data-iz="2" data-bilgi><h2>Örnek</h2>
-<u data-cikmis="2.1">İkinci satır</u></div></section></body>""")
+<u data-cikmis="2.1">İkinci satır</u> <mark>Not</mark> <mark data-kritik>Kritik</mark> <mark data-hoca="01:12">Vurgu</mark></div></section></body>""")
             self.assertEqual(AP.bas("test",str(h)),0)
             asil=a/"modern.pdf"
             with pymupdf.open(asil) as pdf:
                 page=pdf[0]
                 self.assertNotIn(b"/Pattern CS", page.read_contents())
-                self.assertTrue(any(d["fill"] and all(abs(a*255-b)<1 for a,b in zip(d["fill"],(255,237,176)))
+                self.assertTrue(any(d["fill"] and all(abs(a*255-b)<1 for a,b in zip(d["fill"],(238,228,255)))
                                     for d in page.get_drawings()))
             once=asil.read_bytes()
             tema="mor-beyaz-pembe"
@@ -50,7 +50,7 @@ class Palet(unittest.TestCase):
             self.assertEqual(AP._yerlesim(asil),AP._yerlesim(kopya))
             with pymupdf.open(kopya) as doc:
                 renkler={s["color"] for b in doc[0].get_text("dict")["blocks"] for l in b["lines"] for s in l["spans"]}
-                self.assertTrue({0x59258e,0x932161}.issubset(renkler),renkler)
+                self.assertTrue({0x59258e,0x502282,0x332600,0x98102a,0x00564d}.issubset(renkler),renkler)
             h.write_text(h.read_text().replace("Birinci","Yeni"))
             with self.assertRaises(ValueError):
                 AP.bas("test",str(h),tema,True)

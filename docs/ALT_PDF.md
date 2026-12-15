@@ -146,3 +146,13 @@ metnini yazan ajan aynı oturumda PDF'i de üretirse girdiyi yeniden okumaz (met
 
 Baskıda yerel img, gömülü base64 ve satır içi SVG dosyaları SHA-256 ile `meds_database_v2/modern_pdf_gorseller/dosyalar/` altında tekilleşir. Her açıklama, etiket, ders, tasarım sayfası ve kart bağı ayrı JSON kaydında saklanır. Açıklama yoksa baskı durur. `gorsel_kayit.json` baskı özetine bağlıdır. K5c açıklamayı da denetler. `adim.py kontrol` veya `alt_pdf.py isaret` ancak güncel onayla kaydı aramaya açar. Eski baskı kayıtları korunur.
 `python3 scripts/hat/klinik_mod/alt_pdf.py ara "DNA giraz"` yalnız onaylı adayları listeler. Hazırlık her parça için en çok dört adayı cizim dizinine alır. Arşiv yeni tıbbi bilgi kaynağı değildir. Renk kopyası için yeniden kayıt açılmaz.
+
+## Modern PDF'de önem ve kaynak renkleri
+
+İlk sayfanın başlık alanında kullanılan işaretleri kısa bir anahtarla tanıt. Renkler tüm temalarda aynı anlamı taşır. Normal metin siyaha yakındır. Tıbbi çizimlerin doğal renklerini koru.
+
+- Kırmızı çift çizgiyi `<mark data-kritik>` ile yalnız kaynakta açıkça belirtilen en kritik karar veya tehlikede kullan.
+- Sarı `<mark>` kısa dikkat notunu, `data-bilgi` hap bilgi kartını gösterir.
+- Mor düz alt çizgi `<u data-cikmis="3.2">` yalnız doğrulanmış soruda ölçülen doğru bilgiye ayrılır. Beklenen soru tahminini bu renkle gösterme.
+- Turkuaz noktalı çizgide `<mark data-hoca="21:18">` için gerçek ses zamanını gir. Öğrencinin işaretini hocaya atfetme.
+- Uzun paragrafı boyama. Koşul ve olumsuzluğu koru. Aynı sözde birkaç anlam varsa tek zemin kullan, diğer anlamı kısa yazılı etiketle belirt. Saydam gradyan kullanma. Denetçi renkleri, kaynağı ve siyah beyaz okunabilirliği baskıda kontrol eder.
