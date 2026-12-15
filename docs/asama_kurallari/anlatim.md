@@ -188,3 +188,5 @@
 ### H869 · Son tekrar satırları birleşimde kayboldu
 - **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.
 
+### H895 · Yeni klinik derste açılış, soru eşlemesi ve baskı
+- **Kural** — İlk cümle kapakta kalır. Tekil soru, ayrı çözüm, okunabilir çizim ve yayın kimliği birlikte doğrulanır.

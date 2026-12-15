@@ -507,6 +507,21 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/5)Antifungal Ajanlar.pdf', name: '5)Antifungal Ajanlar.pdf', pages: 52, fileId: '1bsi6sx9iUEGfldMUO89ogny25r9KB1Vy' } as SourceFile],
   },
+  'k3p-k3-17-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-1': {
+    title: 'GİS Hastalıklarının Tedavisinde Kullanılan İlaçlar -1',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/7)GİS-1.pdf', name: '7)GİS-1.pdf', pages: 53, fileId: '1QV790t2QkzuwI7Me1-QawmpcmUwjs0_K' } as SourceFile],
+  },
+  'k3p-k3-20-antiemetik-ilaclar': {
+    title: 'Antiemetik ilaçlar',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/6)Antiemetik İlaçlar.pdf', name: '6)Antiemetik İlaçlar.pdf', pages: 34, fileId: '16ICnq4YFckaO1hSvWQRhGiTqYZzGwSzE' } as SourceFile],
+  },
+  'k3p-k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2': {
+    title: 'GİS Hastalıklarının Tedavisinde Kullanılan İlaçlar -2',
+    decks: [],
+    files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/8)GİS-2.pdf', name: '8)GİS-2.pdf', pages: 37, fileId: '1I8tmyNcVEoLSZChkLtnnCc0McXWEUx0n' } as SourceFile],
+  },
   'k2p-k2-63-antidepresan-ilaclar': {
     title: 'Antidepresan İlaçlar',
     decks: [],

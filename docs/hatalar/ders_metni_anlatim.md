@@ -315,3 +315,9 @@
 - **Kök neden** — Bölüm başlığı etkin paragrafı kapatıyor. Kaynak sayfası açılmadan yazılan cümleler paragrafa bağlanamıyor.
 - **Çözüm** — Son tekrarda başlığın altına özetin gerçek kaynak sayfasını ekle. K3-01 için `## S: 63`.
 - **Kural** — Birleşimde tekrar cümlelerinin kaldığını doğrula. Kaynakça ya da teşekkür sayfasını kullanma.
+
+### H895 · Yeni klinik derste açılış, soru eşlemesi ve baskı
+- **Belirti** — Üç yeni derste 01 ayrıştırılamadı. Önceki anlatım yokken onaylı banka soruları aday kaldı. Soru sayfasında görünen SVG denetimde eksik sayıldı. GİS 1 takibi T5’te %6 ile durdu.
+- **Kök neden** — Kapak ve İçindekiler kodları sabit, isteğe bağlı düzen kümesinde yok. Ders bağı önceki kimlik veya kanıtlı konum gerektiriyor. Soru denetimi basılı rasterı ölçüyor. Görsel tabloda metin katmanı yoktu.
+- **Çözüm** — İlk paragrafı kodsuz aç. K0 öncesi kök, şıklar ve yanıtı kaynakla doğrulayıp cikmis_konum kaydına işle. Soru çizimini açıklamalı PNG olarak tam kök ve şıklarla bas. Görsel satırları özgün sayfa oranıyla kutu çapasına bağla.
+- **Kural** — İlk cümle kapakta kalır. Tekil soru, ayrı çözüm, okunabilir çizim ve yayın kimliği birlikte doğrulanır.

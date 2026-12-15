@@ -45,7 +45,7 @@
 1. Tam metni (Belirti · Kök neden · Kalıcı çözüm · Önleme kuralı/Kapı) ilgili `docs/hatalar/<konu>.md` dosyasının **SONUNA**
    `## H<n> — <başlık> (<tarih>)` başlığıyla ekle (konu dosyasında `##`/`###` başlıkları madde sınırıdır).
 2. Bu dizinin **SONUNA** tek satır ekle: `- **H<n>** · <tek cümle kural/özet> → hatalar/<konu>.md`.
-   Satır sırası = madde sırası: bir konu dosyasındaki k'ıncı madde, dizinde o dosyayı gösteren k'ıncı satırdır.
+   Dizinde her konu dosyasının madde sırasını koru.
 3. `python3 scripts/hat/tam_hat/kural_secici.py` çalıştır (dizin ↔ konu dosyası tutarlılığını da denetler; uyuşmazlıkta HATA).
 
 ### Maddeler (kronolojik)
@@ -670,3 +670,4 @@
 - **H887** · PDF izlem ve ilaç adları → hatalar/on_yuz_oynatici_ders.md
 - **H888** · Ders sonu soruları → hatalar/on_yuz_oynatici_ders.md
 - **H889** · Spot özetler ve baskı sırası → hatalar/on_yuz_oynatici_ders.md
+- **H895** · Klinik baskı ve takip → hatalar/ders_metni_anlatim.md

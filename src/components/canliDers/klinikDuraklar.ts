@@ -2,6 +2,30 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-17-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-1-klinik': [
+    ['Asit arttıkça D hücrelerinden', ['Asit artar', 'Somatostatin salınır', 'Gastrin salımı azalır']],
+    ['Mide içinde hidrojen iyonları', ['Hidrojen iyonları azalır', 'Mide pH değeri yükselir']],
+    ['Çalışan pompayı geri dönüşsüz', ['Pompa geri dönüşsüz baskılanır', 'Yeni pompalar yapılır', 'Salgı toparlanır']],
+    ['Motilin üzerinden etki gösteren', ['Eritromisin', 'Motilin reseptörleri uyarılır']],
+    ['Ozmotik laksatifler bağırsak', ['Bağırsakta su tutulur', 'Dışkı yumuşar']],
+    ['Loperamid bağırsaktaki opioid', ['Opioid reseptörleri uyarılır', 'İlerleme yavaşlar', 'Su emilimine zaman kalır']],
+  ],
+  'k3-20-antiemetik-ilaclar-klinik': [
+    ['İpeka bitkisindeki emetin', ['Emetin', 'Mide yüzeyinde tahriş', 'Kusma refleksi']],
+    ['Bu güçlü uyarı kısa sürede', ['Apomorfin', 'D2 reseptörleri uyarılır', 'Kusma başlar']],
+    ['Bu fark, kabızlığın', ['Kalın bağırsakta geçiş yavaşlayabilir', 'Kabızlık gelişebilir']],
+    ['Aprepitantın yıkımı yavaşlar', ['CYP3A4 baskılanır', 'Aprepitant daha yavaş yıkılır', 'Kandaki düzeyi artar']],
+    ['Dimenhidrinat iç kulağın', ['İç kulaktan denge uyarısı', 'Dimenhidrinat uyarıyı azaltır']],
+    ['Serotonin, vagusun duyu', ['İnce bağırsaktan serotonin salınır', 'Vagustaki 5-HT3 reseptörleri uyarılır', 'Sinyal beyin sapına ulaşır']],
+  ],
+  'k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2-klinik': [
+    ['Antibiyotikler bağırsaktaki bakteri', ['Bağırsaktaki bakteri dengesi değişebilir', 'Clostridium difficile çoğalabilir', 'Kolit gelişebilir']],
+    ['İltihap rektumla sınırlıysa', ['Rektumla sınırlı tutulum proktittir', 'Sigmoid kolon da tutulursa proktosigmoidit denir', 'Tüm kolonun tutulumu pankolittir']],
+    ['Gastrin paryetal hücreyi', ['Gastrin histamin salınımını artırabilir', 'Histamin H2 reseptörüne bağlanır', 'Asit salgısı uyarılır']],
+    ['Antimuskarinik ilaçlar M1', ['Muskarinik reseptör blokajı', 'Asit ve pepsin salgısı azalır']],
+    ['Antasitler asitle kimyasal', ['Asit mideye salgılanır', 'Antasitle tepkimeye girer', 'Asitlik azalır']],
+    ['Karbenoksolon sodyumun hedefi', ['Mukus salgısı artar', 'Koruyucu salgı yoğunlaşır']],
+  ],
   'k3-15-siroz-ve-komplikasyonlari-klinik': [
     ['Fibrozis ilerledikçe', ['Bağ dokusu artar', 'Normal yapı bozulur', 'Rejenerasyon nodülleri oluşur']],
     ['Üretim aksadığında albümin', ['Karaciğerde protein üretimi aksar', 'Albümin azalabilir ve pıhtılaşma süresi uzayabilir']],

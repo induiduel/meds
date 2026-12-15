@@ -1,3 +1,6 @@
+import k317 from './astraK317.json';
+import k320 from './astraK320.json';
+import k321 from './astraK321.json';
 import k301 from './astraK301.json';
 import k302 from './astraK302.json';
 import k303 from './astraK303.json';
@@ -13,6 +16,9 @@ import k304 from './astraK304.json';
 import { sade, type Satir } from "./astraModel";
 
 const cumleDersleri: Record<string,Record<number,string[][]>> = {
+  'k3-17-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-1-klinik': k317,
+  'k3-20-antiemetik-ilaclar-klinik': k320,
+  'k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2-klinik': k321,
   'k3-01-bakteriyel-ishaller-klinik': k301,
   'k3-02-gastroenteritler-klinik': k302,
   'k3-03-gis-motilite-bozukluklari-klinik': k303,

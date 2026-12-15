@@ -196,6 +196,157 @@ const mantar: Notlar = {
 };
 
 export const klinikNotlar: Record<string, Notlar> = {
+  'k3-17-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-1-klinik': {
+    'Mide asidinin denetimi': [
+      ['Asit arttığında gastrin neden azalır?', 'Gastrin asit üretimini uyaran sinyallerden biridir.', 'Asit artışı D hücrelerinden somatostatin salınmasına yol açar.', 'Somatostatin G hücresinin gastrin salımını azaltır ve uyarı zayıflar.'],
+      ['Asetilkolin ve gastrin aynı yere mi bağlanır?', 'İkisi de paryetal hücreye ulaşabilir.', 'Asetilkolin muskarinik reseptörü, gastrin CCK-B reseptörünü uyarır.', 'İki yol da hücre içinde kalsiyum artışıyla ilişkilidir.', /asetilkolin|cck-b/],
+    ],
+    'Antiasitler': [
+      ['Mide boşluğunda asit nasıl azalır?', 'Asit paryetal hücreden mideye salgılanmıştır.', 'Antiasit bu asitle kimyasal tepkimeye girer.', 'Asitlik azalınca mide içindeki pH yükselir.'],
+      ['Bir antiasit diğer ilacın emilimini nasıl değiştirir?', 'İlacın çözünmesi ortamın asitliğine bağlı olabilir.', 'Antiasit mide içindeki pH değerini değiştirir.', 'Bu değişiklik bağırsaktan emilebilecek miktarı etkileyebilir.', /cozun|emilim/],
+    ],
+    'H2 reseptör antagonistleri': [
+      ['H2 blokajı yemek sonrası neden sınırlı kalabilir?', 'Histamin paryetal hücreye H2 reseptörüyle sinyal gönderir.', 'H2 antagonisti bu uyarıyı engeller.', 'Yemekten sonra asetilkolin ve gastrin de salgıyı uyarabilir.'],
+    ],
+    'H2 blokajında güvenlik': [
+      ['Simetidin hangi yönleriyle ayrılır?', 'H2 blokajı gruptaki ilaçların ortak etkisidir.', 'Simetidin ayrıca androjen reseptörlerine bağlanabilir.', 'Hormonlarla ilişkili bu özelliği grubun bütününe taşımamak gerekir.'],
+      ['Karaciğerdeki etkileşim neden önemlidir?', 'Bazı ilaçlar karaciğer enzimleriyle yıkılır.', 'Simetidin bu yıkım yollarını etkileyebilir.', 'Birlikte alınan ilacın kandaki düzeyi değişebilir.', /karaciger|enzim/],
+    ],
+    'Proton pompası inhibitörleri': [
+      ['Kandaki ilaç azalınca asit salgısı hemen döner mi?', 'Etkinleşen ilaç çalışan proton pompasını hedefler.', 'Bağlandığı pompa geri dönüşsüz baskılanır.', 'Salgının toparlanması yeni pompaların yapılmasını gerektirir.'],
+      ['Enterik kaplama neyi korur?', 'Ağızdan alınan ön ilaç önce mideden geçer.', 'Kaplama bu sırada mide asidine dayanır.', 'İlaç bağırsakta serbest kalıp emilebilir.', /enterik|on ilac/],
+    ],
+    'Asit baskısı ve ilaç etkileşimleri': [
+      ['Asit baskılanınca başka bir ilaç neden etkilenir?', 'Bazı ilaçların çözünmesi için asidik ortam gerekir.', 'Asit salgısı azaldığında mide içindeki pH yükselir.', 'Çözünme değişirse emilim de değişebilir.'],
+    ],
+    'Pompa baskısının klinik kullanımı': [
+      ['Ülserin iyileşmesi bakterinin kaybolduğunu gösterir mi?', 'Asit baskılanınca hasarlı yüzey iyileşebilir.', 'Helicobacter pylori varlığında bakterinin ortadan kaldırılması ayrı bir hedeftir.', 'Bu nedenle ülser iyileşmesi ile eradikasyon ayrı değerlendirilir.'],
+    ],
+    'Uzun kullanım ve etkileşim riski': [
+      ['Uzun süren asit baskısında neden emilim konuşuluyor?', 'Mide içindeki asitlik besinlerle alınan maddelerin emilimini etkileyebilir.', 'Pompa baskısı bu ortamı değiştirir.', 'Uzun tedavide demir emilimi azalabilir.'],
+    ],
+    'Mukoza koruyucular': [
+      ['Sukralfatın koruması nerede başlar?', 'Ülser ve erozyon yüzeyde hasarlı alanlardır.', 'Sukralfat bu alanları geçici olarak örter.', 'Böylece hasarlı yüzey üzerinde fiziksel bir koruma oluşur.'],
+    ],
+    'Prokinetikler': [
+      ['Prokinetik ilaçtan beklenen sonuç nedir?', 'Mide boşalması gecikirse içerik midede daha uzun kalır.', 'Prokinetikler sindirim kanalındaki ilerlemeyi kolaylaştırır.', 'Bu etki mide boşalmasının geciktiği durumlarda yarar sağlayabilir.'],
+      ['Eritromisin bu başlıkta neden yer alır?', 'Motilin sindirim kanalı hareketleriyle ilişkilidir.', 'Eritromisin motilin reseptörlerini doğrudan uyarır.', 'Burada ilacın bağırsak hareketlerine etkisi ele alınır.', /motilin|eritromisin/],
+    ],
+    'Laksatifler': [
+      ['Lifler dışkı hacmini nasıl artırır?', 'Psyllium ve metilselüloz su tutar.', 'Şişen kitle kolon duvarında gerilme oluşturur.', 'Bu gerilme bağırsak hareketlerini uyarır.'],
+      ['Ozmotik etki ne demektir?', 'Ozmotik laksatifler bağırsak içinde su tutar.', 'Bu su dışkının kıvamını değiştirir.', 'Yeterli sıvı alımının önemi buradan gelir.', /ozmotik|hidrasyon/],
+    ],
+    'Kabızlıkta özel hedefler': [
+      ['Opioid kullanan hastada neden reseptör blokajı gündeme gelir?', 'Opioidler bağırsak hareketlerini yavaşlatabilir.', 'Bu durum ameliyat sonrası ileusu uzatabilir.', 'Metilnaltrekson ve alvimopan mü opioid reseptörünü bloke eder.'],
+    ],
+    'İshalde ilaç seçimi': [
+      ['Loperamid ile su emilimi arasındaki bağ nedir?', 'Bağırsaktaki opioid reseptörleri uyarılır.', 'İçeriği ileri taşıyan hareketler yavaşlar.', 'Suyun emilmesi için daha çok zaman kalır.'],
+      ['Oktreotid hangi tür ishalle ilişkilidir?', 'Karsinoid tümör ve VIPoma aşırı salgıya yol açabilir.', 'Bu salgı sulu ishale neden olabilir.', 'Somatostatin analoğu oktreotid bu belirtileri hedefler.', /oktreotid|vipoma|karsinoid/],
+    ],
+    'İrritabl bağırsak sendromu': [
+      ['İlaçlar neden baskın yakınmaya göre ayrılır?', 'İshal, kabızlık ve kramp aynı kişide farklı zamanlarda görülebilir.', 'Geçişi yavaşlatmak ile kolaylaştırmak ters yönlü etkilerdir.', 'İlaç hedefini o sıradaki yakınmayla eşleştirmek gerekir.'],
+    ],
+    'Son tekrar': [
+      ['Asitle ilgili ilaçları nasıl sıralayabiliriz?', 'Histamin salgıyı başlatan uyarılardan biridir.', 'Proton pompası salgının son basamağında çalışır.', 'Antiasit ise mideye ulaşmış asitle tepkimeye girer.'],
+    ],
+    'Çıkmış soru çözümleri': [
+      ['İlaç adlarının benzerliği neden yanıltır?', 'Aynı harflerle biten adlar farklı gruplara ait olabilir.', 'Soruda verilen etkiyi ve etki yerini belirle.', 'İlaç adını bu iki bilgiyle birlikte değerlendir.'],
+    ],
+  },
+  'k3-20-antiemetik-ilaclar-klinik': {
+    'Kusma refleksi': [
+      ['Aynı refleks nasıl farklı yerlerden başlayabilir?', 'Denge organı ve sindirim kanalı ayrı kaynaklardan sinyal gönderir.', 'Beyin sapındaki kusma merkezi bu sinyalleri bir araya getirir.', 'İlaçların aynı sonucu farklı yolları keserek önleyebilmesi buradan gelir.'],
+      ['CTZ ile kusma merkezi nasıl ayrılır?', 'CTZ, kandaki kimyasal uyarıları algılayan bölgedir.', 'Burada algılanan uyarı kusma merkezine iletilebilir.', 'Yanıtın oluşmasında farklı kaynaklardan sinyal alan merkez görev yapar.', /ctz|kemoreseptör/i],
+    ],
+    'Emetik ilaçlar': [
+      ['Dopamin blokajı neden iki emetik için aynı sonucu vermez?', 'Apomorfin D2 reseptörlerini uyarır.', 'Bu reseptörler engellendiğinde apomorfinin uyarısı kesilebilir.', 'İpekada başlangıç noktası mide yüzeyinin tahrişidir.'],
+    ],
+    'Antiemetikler ve serotonin yolu': [
+      ['Setronlar hangi mesajı engeller?', 'Bağırsaktan gelen duyu liflerinde serotonine yanıt veren 5-HT3 reseptörleri bulunur.', 'Setronlar bu reseptörleri engeller.', 'Böylece kusmayı başlatan sinyali azaltabilirler.'],
+      ['Mide hareketleri değişmeden nasıl kabızlık olabilir?', 'Sindirim kanalının her bölümü aynı yanıtı vermez.', 'Setronlar mide hareketlerini değiştirmeden kalın bağırsağın başlangıcında geçişi yavaşlatabilir.', 'Bu yavaşlama kabızlığı açıklar.', /kabız|geçiş/i],
+    ],
+    'Kemoterapide diğer hedefler': [
+      ['Aprepitantı setronlardan nasıl ayırırız?', 'Aynı yakınmayı önlemek için farklı reseptörler hedeflenebilir.', 'Aprepitant NK1 reseptörünü engeller.', 'Setronların ayırt edici hedefi ise 5-HT3 reseptörüdür.'],
+      ['Bir enzimin baskılanması neden ilaç düzeyini yükseltir?', 'CYP3A4 aprepitantın yıkımına katılır.', 'Enzimin etkinliği azalınca ilaç daha yavaş parçalanır.', 'Bunun sonucunda kandaki aprepitant düzeyi artabilir.', /CYP3A4|yıkım/i],
+      ['Dronabinol hangi reseptörü etkiler?', 'Dronabinol bir kannabinoiddir.', 'Kusma merkezi çevresinde CB1 reseptörlerini etkinleştirir.', 'Kemoterapiye bağlı kusmada bu yol da hedeflenebilir.', /kannabinoid|dronabinol|CB1/i],
+    ],
+    'Kaygı ve denge yolları': [
+      ['Kaygının azaltılması kusmayı nasıl etkiler?', 'Kaygı kusmayı tetikleyebilir.', 'Benzodiazepinler kaygıyı azaltıp yatıştırır.', 'Bu yarar doğrudan bir antiemetik etkinin kanıtı sayılmaz.'],
+      ['Denge uyarısında skopolamin ne yapar?', 'Denge organından gelen sinyaller beyin sapına ulaşır.', 'Bu yolda asetilkolin aracılığıyla iletim olur.', 'Skopolamin bu iletimi baskılar.', /skopolamin|hiyosin/i],
+    ],
+    'Dopamin blokajı ve sindirim hareketleri': [
+      ['Prokinetik etki neyi değiştirir?', 'Antiemetik etki kusmayı azaltmayı anlatır.', 'Prokinetik etki sindirim kanalındaki ilerlemeyle ilgilidir.', 'Metoklopramid mide içeriğinin bağırsağa geçişini de hızlandırır.'],
+    ],
+    'Taşıt tutmasında antihistaminikler': [
+      ['Taşıt tutmasında hangi sinyal azaltılır?', 'Hareket sırasında iç kulaktaki denge organından uyarı gelir.', 'Dimenhidrinat bu uyarıyı azaltır.', 'Bu etki taşıt tutmasında yarar sağlayabilir.'],
+    ],
+    'Ondansetron ve kusma refleksi': [
+      ['İnce bağırsaktaki serotonin kusmayı nasıl başlatır?', 'Kemoterapi ince bağırsakta serotonin salınmasına yol açabilir.', 'Serotonin vagusun duyu liflerindeki 5-HT3 reseptörlerini uyarır.', 'Ondansetron bu basamağı engeller.'],
+    ],
+    'Son tekrar': [
+      ['Bir antiemetiğin hedefini nasıl hatırlarım?', 'Önce uyarının kaynağını belirle.', 'Taşıt tutmasında denge yolunu, kemoterapide serotonin ve nörokinin yollarını düşün.', 'Sonra ilacın etkilediği reseptörü bu yolla eşleştir.'],
+    ],
+    'Çıkmış soruların çözümleri': [
+      ['Birden çok ilaç kusmayı azaltabiliyorsa seçimi ne belirler?', 'Soru kökündeki reseptör veya ek kullanım alanını bul.', 'Her seçeneği bu ikinci özellikle birlikte değerlendir.', 'Yanıtın hem ilaç grubu hem de verilen koşulla uyuşması gerekir.'],
+    ],
+  },
+  'k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2-klinik': {
+    'GİS hastalıklarında kullanılan ilaçlar 2': [
+      ['Dersin iki bölümünü hangi soru birleştiriyor?', 'Bağırsakta iltihap ve hastanın yakınmaları farklı tedavi hedefleri olabilir.', 'Midede de asit salgısı ile yüzeyin korunması ayrı basamaklardır.', 'İlaçları etki ettikleri basamağa göre ayıracağız.'],
+    ],
+    'İnflamatuvar bağırsak hastalıkları': [
+      ['Bir bağırsak kesitinde neye bakıyoruz?', 'Mukoza bağırsağın iç yüzünü örter.', 'İltihabın bu yüzeyden ne kadar derine uzandığını değerlendirebiliriz.', 'Derinliği ve yayılımı birlikte incelemek ülseratif kolit ile Crohn hastalığını ayırmaya yardım eder.'],
+      ['Kesintisiz tutulum ne demektir?', 'Ülseratif kolitte iltihap rektumdan başlar.', 'Kolonda komşu alanlara doğru uzanır.', 'Tutulan alanlar arasında sağlam bölümler bırakmaması bu dağılımı anlatır.', /kesintisiz|rektum/],
+    ],
+    'İlaçla ilişkili kolitler': [
+      ['Kolit araştırılırken neden antibiyotik öyküsü sorulur?', 'Antibiyotikler bağırsaktaki bakteri dengesini değiştirebilir.', 'Bu ortamda Clostridium difficile çoğalabilir.', 'İltihap ile daha önce kullanılan ilaç arasında bağlantı kurulabilir.'],
+    ],
+    'Kronik karın ağrısının değerlendirilmesi': [
+      ['Ağrının yeri neden tek başına yetmez?', 'Kramp farklı bölgelerde hissedilebilir ve zaman içinde değişebilir.', 'Ağrının dışkılamayla ilişkisi ayrıca değerlendirilir.', 'Dışkılama sıklığı ve dışkının biçimi ağrının seyrini anlamaya yardım eder.'],
+    ],
+    'Bağırsak dışı bulgular': [
+      ['Bağırsak hastalığında deri neden inceleniyor?', 'İnflamatuvar bağırsak hastalığına başka organlarda bulgular eşlik edebilir.', 'Deri örneğinde ülserin kenarı ve çevresindeki kızarıklık seçilir.', 'Piyoderma gangrenozum ülserli deri tutulumuna bir örnektir.'],
+      ['Bir bulgunun nedeni her zaman hastalığın kendisi mi?', 'Bağırsak dışındaki bulguların birden fazla açıklaması olabilir.', 'Hastalık kadar kullanılan ilaçların etkisi de değerlendirilir.', 'Bu nedenle bulgu ile tedavinin zaman ilişkisi önemlidir.', /tedavinin|ilac/],
+    ],
+    'Bağırsakta tutulumun yaygınlığı': [
+      ['Proktit ve pankolit adları neyi anlatır?', 'Proktit rektumla sınırlı iltihaptır.', 'Tutulum sigmoid kolona uzanırsa proktosigmoidit adını alır.', 'Bütün kolona yayıldığında pankolit denir.'],
+      ['İleoçekal bölgeyi nasıl bulurum?', 'İleum ince bağırsağın son bölümüdür.', 'Çekum kalın bağırsağın başlangıcındadır.', 'Bu iki bölümün birleşimi Crohn hastalığında tutulum görülebilen ileoçekal bölgedir.', /ileo|cekum/],
+    ],
+    'İnflamatuvar bağırsak hastalıklarında tedavi': [
+      ['Belirtiyi azaltmak ile iltihabı baskılamak nasıl ayrılır?', 'İshal ya da spazm hastanın hissettiği yakınmalar arasındadır.', 'Bu yakınmaları hafifletmek bir tedavi hedefidir.', 'Sülfasalazin ve kortikosteroidler ise iltihabı baskılayan gruplardandır.'],
+    ],
+    'İrritabl bağırsak sendromunda belirtiye yönelik tedavi': [
+      ['İshal azalınca ağrı da geçer mi?', 'Loperamidin burada değerlendirilen etkisi ishal üzerindedir.', 'İshali azaltmada plasebodan daha etkili bulunmuştur.', 'Bu sonuç karın ağrısının da giderildiğini göstermez.'],
+    ],
+    'Peptik ülserde tedavi hedefleri': [
+      ['Asitle ilgili ilaçların hedefleri nasıl ayrılır?', 'Histamin ve asetilkolin asit salgısını uyaran sinyallerdir.', 'Proton pompası salgının son basamağında görev yapar.', 'Mideye salgılanmış asidin nötralizasyonu ise daha sonra gerçekleşir.'],
+    ],
+    'Proton pompası ve asit salgısı': [
+      ['Paryetal hücre neden önemli?', 'Mide asidini salgılayan hücre paryetal hücredir.', 'Gastrin bu hücreyi doğrudan veya histamin aracılığıyla uyarabilir.', 'İlaç hedeflerinden biri uyarıların birleştiği proton pompasıdır.'],
+    ],
+    'H2 reseptör antagonistleri': [
+      ['Biyoyararlanım ile güç aynı şeyi mi ölçer?', 'Biyoyararlanım verilen ilacın dolaşıma ulaşan payıyla ilgilidir.', 'Güç ise aynı etkiyi elde etmek için gereken miktarla karşılaştırılır.', 'Bu yüzden famotidinin gücünü yalnız biyoyararlanımından çıkaramayız.'],
+    ],
+    'Antimuskarinik ilaçlar': [
+      ['Asit salgısında muskarinik reseptörün rolü ne?', 'Muskarinik reseptörler salgıyı uyaran sinyallerin iletimine katılır.', 'Antimuskarinik ilaçlar M1 veya M3 üzerinden bu sinyali engeller.', 'Asit ve pepsin salgısı azalır.'],
+    ],
+    'Antasitler': [
+      ['Nötralizasyon nerede gerçekleşir?', 'Mide asidi hücreden mide boşluğuna geçmiştir.', 'Antasit bu asitle kimyasal tepkimeye girer.', 'Sonuçta mide içeriğinin asitliği azalır.'],
+    ],
+    'Mukoza koruyucular': [
+      ['Sukralfat asitli ortamda nasıl koruma sağlar?', 'Etkinliği düşük pH değerine bağlıdır.', 'Ülser üzerinde bir tabaka oluşturur.', 'Bu tabaka hasarlı yüzeyi örter.'],
+      ['Karbenoksolon hangi koruyucu özelliği artırır?', 'Mukus iç yüzeyi örten salgıdır.', 'Karbenoksolon salgı miktarını ve kıvamını artırır.', 'Yüzeyi koruyan salgı yoğunlaşır.', /karbenoksolon|mukus/],
+    ],
+    'Helicobacter pylori ve eradikasyon': [
+      ['Eradikasyon neyi hedefler?', 'Helicobacter pylori mide mukozasıyla ilişkili bir bakteridir.', 'Asit azaltılması ile bakterinin ortadan kaldırılması ayrı hedeflerdir.', 'Eradikasyon sözcüğü bakterinin ortadan kaldırılmasını ifade eder.'],
+    ],
+    'Son tekrar': [
+      ['İki ilacın etkisini nasıl karşılaştırabiliriz?', 'Önce etkilenen dokuyu belirle.', 'Ardından salgının, iltihabın veya yüzey korumasının nasıl değiştiğini izle.', 'İlacın hangi hedefe yönelik olduğunu bu değişiklik açıklar.'],
+    ],
+    'Çıkmış soru çözümü': [
+      ['Soruda aranan ayrım nedir?', 'Bazı ilaçlar hasarlı yüzeyin korunmasına yardım eder.', 'Antasitler ise mide asidiyle tepkimeye girer.', 'Sodyum bikarbonatı ayıran özellik asidi nötralize etmesidir.'],
+    ],
+  },
   'k3-18-dislipidemide-kullanilan-ilaclar-klinik': lipid,
   'k3-19-antifungal-ilaclar-klinik': mantar,
 };
