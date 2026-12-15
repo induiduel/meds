@@ -251,6 +251,10 @@ export function ekranYazimiEslemeli(metin: string): { metin: string; konum: Konu
     }],
     [/\(NO\), NO,/gu, () => "(NO)"],
     [/GLP-bir(?![\p{L}\d])/gu, () => "GLP-1"],
+    [/\bB30,2\b/gu, () => "B30.2"],
+    [/\bPKN (bir|1|2)\b/gu, (_, n: string) => n === "2" ? "PKN2" : "PKN1"],
+    [/\bTNFRSF (?:bir|1) A\b/gu, () => "TNFRSF1A"],
+    [/\bIL-bir(?![\p{L}\d])/gu, () => "IL-1"],
   ]);
   return { metin: d.metin, konum: (k, bitis) => d.konum(c.f(b.konum(a.konum(k, bitis), bitis), bitis), bitis) };
 }

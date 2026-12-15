@@ -1,27 +1,103 @@
 {
- "mdSha1": "d5217f1d140ce1735ede603ae2fc18a82dbe5d23",
+ "mdSha1": "d392a9821288f68f24f9f07cc175616b3ba8bcbc",
  "p": [
   [
    {
-    "ses": "Bu derste Ailesel Akdeniz Ateşini öğreneceğiz.",
+    "ses": "Ailesel Akdeniz Ateşi, AAA, tekrarlayan ateş ve iltihap ataklarıyla seyreden kalıtsal bir hastalıktır.",
+    "sayfa": 1,
+    "satir": [
+     "Ailesel Akdeniz Ateşi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "İngilizce adının kısaltması olan FMF de aynı hastalığı ifade eder.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Atak sırasında karın ağrısı, göğüs ağrısı veya eklem şişliği görülebilir.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yakınmaları birbirine bağlayan olay, doğal bağışıklık sisteminin düzensiz çalışmasıdır.",
+    "sayfa": 1,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Önce şu iki soruyu ele alalım.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kısaca AAA diyeceğiz.",
+    "ses": "Hastalık kimlerde görülür?",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ders iki bölümden oluşuyor.",
+    "ses": "Nasıl kalıtılır?",
     "sayfa": 2,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci bölümde tanım, epidemiyoloji ve genetik var; yani hastalığın ne olduğunu, kimlerde görüldüğünü ve hangi gen yüzünden çıktığını göreceğiz.",
+    "ses": "Ardından pirin proteininin iltihabı nasıl denetlediğine bakalım.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu denetim bozulunca atak nasıl başlar?",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu bağ, farklı organlardaki bulguları ve eşlik eden hastalıkları anlamamızı sağlar.",
+    "sayfa": 2,
+    "satir": [
+     "• Klinik bulgular ve eşlik eden hastalıklar"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tanı bölümünde atak öyküsünü, laboratuvar bulgularını ve genetik sonucu birlikte yorumlayacağız.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Benzer yakınmalara yol açan hastalıkları nasıl ayıracağımızı öğreneceğiz.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavide kolşisinin ve interlökin bir inhibitörlerinin yerini inceleyeceğiz.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Hasta izleminde AA amiloidozunun neden önemli olduğunu ele alacağız.",
+    "sayfa": 2,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Geçmiş sınavlarda atakta yükselen iltihap belirteçleri, genetik değişikliklerin hastalığın gidişiyle ilişkisi ve kolşisinin gebelikte kullanımı sorgulanmış.",
     "sayfa": 2,
     "satir": [
      "• Tanım, epidemiyoloji ve genetik"
@@ -29,43 +105,7 @@
     "sekil": null
    },
    {
-    "ses": "Sonra pirin adlı proteinin nasıl yanlış çalıştığını göreceğiz.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik bulgular ve eşlik eden hastalıklar başlığında hastanın yakınmasını ve yanında görülebilen hastalıkları öğreneceğiz.",
-    "sayfa": 2,
-    "satir": [
-     "• Klinik bulgular ve eşlik eden hastalıklar"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci bölümde tanı kriterleri ve ayırıcı tanı var; yani hastayı nasıl tanıyacağımızı, benzer hastalıklardan nasıl ayıracağımızı konuşacağız.",
-    "sayfa": 2,
-    "satir": [
-     "• Tanı kriterleri ve ayırıcı tanı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ardından kolşisin ve IL-bir inhibitörü ilaçları, AA amiloidoz denen ağır komplikasyonu ve hastanın izlemini öğreneceğiz.",
-    "sayfa": 2,
-    "satir": [
-     "• Kolşisin ve IL-1 inhibitörleri"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda bu konu klinik vaka olarak da çıkar.",
-    "sayfa": 2,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden her bilgiyi hastaya bağlayarak ilerleyeceğiz.",
+    "ses": "Bu ayrımları ilgili mekanizmayı işlerken ele alacağız.",
     "sayfa": 2,
     "satir": [],
     "sekil": null
@@ -73,141 +113,19 @@
   ],
   [
    {
-    "ses": "Dersi bir hastayla açıyoruz.",
+    "ses": "Karın ağrısını değerlendirirken ateşle birlikte tekrarlayıp tekrarlamadığına ve kendiliğinden düzelip düzelmediğine bakarız.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "On dokuz yaşında bir erkek var.",
+    "ses": "Benzer bir ağrı nedeniyle apandis alınmışsa patoloji sonucunu da öğreniriz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü kez otuz dokuz derece ateş ve yaygın karın ağrısıyla geliyor.",
-    "sayfa": 3,
-    "satir": [
-     "Olgu: Tekrarlayan ateş ve karın ağrısı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrı iki günde kendiliğinden geçiyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani ilaç vermeden ya da ameliyat etmeden düzeliyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu \"kendiliğinden düzelme\" ilk ipucudur.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yaygın karın ağrısı yapan birçok hastalık böyle geçmez.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki yıl önce bu hastanın apandisi alınmış, yani apendektomi yapılmış.",
-    "sayfa": 3,
-    "satir": [
-     "• İki yıl önce apendektomi; patoloji normal."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ama patoloji normal çıkmış.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Demek ki apandis hastalıklı değilmiş.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunu özellikle vurguluyor: bu hastalar sık sık gereksiz apendektomi olur.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda da bu satırın yanına \"yanlışlıkla yapılmış\" diye yazılmış.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hasta karın ağrısıyla acile gider.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cerrah da apandisi düşünür.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta bir kez sağ dizinde iki gün süren şişlik yaşamış.",
-    "sayfa": 3,
-    "satir": [
-     "• Bir kez sağ dizde 2 gün süren şişlik."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Yani hastalık eklemi de tutabiliyor.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kuzeninde AAA tanısı var.",
-    "sayfa": 3,
-    "satir": [
-     "• Kuzeninde AAA tanısı."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Demek ki ailede aynı hastalık var.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak sırasında CRP litrede yüz seksen miligram çıkmış.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki hafta sonra normale dönmüş.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "CRP, vücutta iltihap olunca karaciğerin yaptığı bir kan göstergesidir.",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atakta yükselir, ataksız dönemde normale iner.",
+    "ses": "Patolojinin normal bulunması, tekrarlayan karın ağrısının nedenini yeniden düşünmemizi sağlar.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -215,25 +133,19 @@
   ],
   [
    {
-    "ses": "Slaytın sorusu şöyle: Ön tanın nedir?",
+    "ses": "Kısa süreli diz şişliği başka bir atağın bulgusu olabilir.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hangi kriterleri karşılar?",
+    "ses": "Bu yüzden yalnız karın ağrısını sormakla yetinmeyiz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Genetik test sonucu beklenmeli mi?",
-    "sayfa": 3,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu soruların cevabını ders ilerledikçe birlikte bulacağız.",
+    "ses": "Daha önce eklemlerde şişlik olup olmadığını ve ailede Ailesel Akdeniz Ateşi tanısı bulunan kişileri de öğreniriz.",
     "sayfa": 3,
     "satir": [],
     "sekil": null
@@ -241,79 +153,113 @@
   ],
   [
    {
-    "ses": "Şimdi hastalığın hangi gruba girdiğine bakalım.",
+    "ses": "İltihabın zaman içindeki değişimini görmek için atak sırasındaki ve sonrasındaki kan değerlerini karşılaştırırız.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "C reaktif protein, CRP, atakta yükselebilir, yakınmalar geçtikten sonra normale dönebilir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Atak dışında normal bulunan bir değer, atak sırasında yükselme olmadığını göstermez.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut atakta C reaktif protein, serum amiloid A, SAA, ve eritrosit sedimantasyon hızı yükselir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Beta iki mikroglobulin de geçmiş sınavda yükselen belirteçler arasında sayılmıştır.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Albümin ise atakta yükselmesi beklenen belirteçler arasında yer almaz.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda serum amiloid A adını yalnızca amiloidozla ilişkilendirmeyin.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akut iltihap sırasında da düzeyi yükselir.",
+    "sayfa": 3,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Atakta iltihap belirteçlerinin yükseldiğini gördük.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sınav burada ince bir ayrım sorar.",
+    "ses": "Şimdi bu yanıtı hangi bağışıklık hücrelerinin başlattığına bakalım.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bağışıklık sistemimizin iki kolu vardır.",
+    "ses": "Otoinflamatuvar hastalıklarda doğal bağışıklık sistemi düzensiz biçimde etkinleşir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi doğal bağışıklıktır.",
+    "ses": "Nötrofiller ve monositler bu yanıtta rol alır.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İnflamazom, hücre içinde iltihap yanıtının oluşmasına katılan bir protein topluluğudur.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hazır bekleyen, hızlı çalışan koldur.",
+    "ses": "Etkinleştiğinde interlökin bir beta gibi iltihap sinyallerinin salınmasına yol açar.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İkincisi edinsel bağışıklıktır.",
+    "ses": "Otoinflamatuvar hastalıklarda iltihap ataklar hâlinde görülebilir veya sürekli olabilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karşılaştığı düşmanı tanıyıp ona özel savunma geliştirir.",
+    "ses": "Ailesel Akdeniz Ateşi, tek genle ilişkili otoinflamatuvar hastalıkların en sık görülenidir.",
     "sayfa": 4,
-    "satir": [],
+    "satir": [
+     "• AAA en sık monogenik otoinflamatuvar hastalıktır."
+    ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Otoinflamatuvar hastalıklarda doğal bağışıklık sistemi düzensiz çalışır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu işte nötrofil ve monosit adlı hücreler, inflamazom ve IL-birbeta rol oynar.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İnflamazom, hücrenin içinde iltihap sinyalini başlatan protein kompleksidir.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Birazdan ayrıntısını göreceğiz.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalıklarda hastalığa özgü otoantikor yoktur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Antijene özgü otoreaktif T hücresi de temel mekanizma değildir.",
+    "ses": "Otoinflamasyonda hastalığa özgü otoantikorlar ve vücudun kendi antijenlerine tepki veren T hücreleri temel mekanizmayı oluşturmaz.",
     "sayfa": 4,
     "satir": [
      "• Hastalığa özgü otoantikorlar ve antijene özgü otoreaktif T hücreleri temel"
@@ -321,43 +267,13 @@
     "sekil": null
    },
    {
-    "ses": "Otoantikor, vücudun kendi dokusuna karşı yapılan antikordur.",
+    "ses": "Otoimmün hastalıklarda ise edinsel bağışıklık ön plandadır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu hastalıklar ataklarla gelebilir ya da sürekli iltihapla seyredebilir.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekleri AAA, TRAPS, CAPS ve MKD'dir.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu grubun yanına \"FMF\" yazılmış.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atakla seyreden bu özellik sınav için işaretlenmiş.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Otoimmün hastalıklarda ise edinsel bağışıklık çalışır.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani T ve B lenfositleri devreye girer.",
+    "ses": "T ve B lenfositleri rol oynar, sıklıkla otoantikorlar da bulunur.",
     "sayfa": 4,
     "satir": [
      "• Edinsel bağışıklık: T/B lenfositleri ve sıklıkla otoantikorlar."
@@ -365,21 +281,47 @@
     "sekil": null
    },
    {
-    "ses": "Çoğunda otoantikor bulunur.",
-    "sayfa": 4,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Örnekleri SLE, romatoid artrit ve tip bir diyabettir.",
+    "ses": "Sistemik lupus eritematozus, romatoid artrit ve tip bir diyabet bu gruba örnektir.",
     "sayfa": 4,
     "satir": [
      "• Örnek: SLE, romatoid artrit, tip 1 diyabet."
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Karın ağrısı, karın zarında gelişen aseptik serozitle ilişkilidir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
    },
    {
-    "ses": "Hoca bunu şöyle özetledi: otoimmünde bağışıklık vücudun kendi dokusuna saldırır.",
+    "ses": "Serozit, organları örten ince zarların iltihabıdır.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Eklem tutulumunda diz ve ayak bileği öne çıkar.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Eklem sıvısında eozinofil baskınlığı ve yoğun karbonhidrat bulunması beklenen bir özellik değildir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda egzersizle artan bacak ağrısını dışlamayın.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu yakınma da hastalığın klinik bulguları arasında yer alır.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -387,27 +329,25 @@
   ],
   [
    {
-    "ses": "Otoinflamatuvar hastalıkta ise doğal bağışıklığın kendisi aşırı çalışır.",
+    "ses": "Ateş, ataklar hâlindeki karın ağrısı, göğüs ağrısı ve eklem yakınmaları birlikte değerlendirilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Son olarak AAA, en sık görülen monogenik otoinflamatuvar hastalıktır.",
-    "sayfa": 4,
-    "satir": [
-     "• AAA en sık monogenik otoinflamatuvar hastalıktır."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Monogenik, tek bir genin bozulmasıyla ortaya çıkan demektir.",
+    "ses": "Deride erizipeli andıran bir kızarıklık görülebilir.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Klinikte yorumu şöyle olur: tekrarlayan ateşi var ama otoantikorları negatifse otoimmün hastalığın yanında otoinflamasyonu da düşün.",
+    "ses": "Yaygın peteşi, purpura ve ekimoz tipik deri bulguları arasında değildir.",
+    "sayfa": 4,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda kızarıklıkla derideki kanama bulgularını ayırın.",
     "sayfa": 4,
     "satir": [],
     "sekil": null
@@ -415,13 +355,13 @@
   ],
   [
    {
-    "ses": "Tarihçeyi kısa bir zaman çizelgesi gibi öğrenelim.",
+    "ses": "Hocamız hastalığın tarihçesini anlatırken iyi bir klinik gözlemin önemine dikkat çekiyor.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bin dokuz yüz kırk beşte Siegal hastalığı \"benign paroksismal peritonit\" diye tanımladı.",
+    "ses": "Siegal, bin dokuz yüz kırk beş yılında tekrarlayan karın zarı iltihabını benign paroksismal peritonit adıyla tanımladı.",
     "sayfa": 5,
     "satir": [
      "1945 – Siegal: benign paroksismal peritonit."
@@ -429,21 +369,17 @@
     "sekil": null
    },
    {
-    "ses": "Yani zararsız, atak atak gelen karın zarı iltihabı.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bin dokuz yüz elli sekizde Heller ve arkadaşları hastalığa Familial Mediterranean fever, yani Ailesel Akdeniz Ateşi adını verdi.",
+    "ses": "Heller ve arkadaşları bin dokuz yüz elli sekiz yılında Ailesel Akdeniz Ateşi adını kullandı.",
     "sayfa": 5,
     "satir": [
-     "Ailesel Akdeniz Ateşi: tarihçe"
+     "1958 – Heller ve arkadaşları: Familial Mediterranean fever adı."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bin dokuz yüz yetmiş ikide Goldfinger kolşisinin atakları önlediğini gösterdi.",
+    "ses": "Goldfinger bin dokuz yüz yetmiş iki yılında kolşisinin atakları önleyici etkisini bildirdi.",
     "sayfa": 5,
     "satir": [
      "1972 – Goldfinger: kolşisinin atakları önleyici etkisi."
@@ -451,39 +387,15 @@
     "sekil": null
    },
    {
-    "ses": "Bin dokuz yüz doksan yedide iki ayrı araştırma grubu MEFV genini tanımladı.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki bin on altıda ilk EULAR tedavi önerileri çıktı.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yıl kanakinumab FMF endikasyonunda FDA onayı aldı.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci bu satırı daire içine alıp işaretlemiş.",
-    "sayfa": 5,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki bin on dokuzda Eurofever ve PRINTO sınıflandırma kriterleri yayımlandı.",
+    "ses": "Hastalıkla ilişkili MEFV geni ise bin dokuz yüz doksan yedi yılında iki bağımsız araştırma grubu tarafından tanımlandı.",
     "sayfa": 5,
     "satir": [
-     "2019 – Eurofever/PRINTO sınıflandırma kriterleri."
+     "1997 – MEFV geninin iki bağımsız konsorsiyum tarafından tanımlanması."
     ],
     "sekil": null
    },
    {
-    "ses": "İki bin yirmi beşte EULAR ve PReS'in iki bin yirmi dört güncellemesi yayımlandı.",
+    "ses": "Böylece kolşisinin atakları önlediğine ilişkin klinik gözlem, genin tanımlanmasından önce yapılmış oldu.",
     "sayfa": 5,
     "satir": [],
     "sekil": null
@@ -491,47 +403,41 @@
   ],
   [
    {
-    "ses": "Şimdi hastalık ne kadar sık, kimlerde görülüyor, ona bakalım.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Türkiye'de tahmini prevalans yaklaşık binde birdir.",
-    "sayfa": 6,
+    "ses": "İlk EULAR tedavi önerileri iki bin on altı yılında yayımlandı.",
+    "sayfa": 5,
     "satir": [
-     "• Türkiye’de tahmini prevalans yaklaşık 1/1000; bölgesel değişkenlik gösterir."
+     "2016 – İlk EULAR tedavi önerileri; kanakinumabın FMF endikasyonunda FDA"
     ],
     "sekil": null
    },
    {
-    "ses": "Bu oran bölgeden bölgeye değişir.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci bu \"binde bir\" bilgisini daire içine almış.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca da örnek verdi: Mardin ile İzmir birbirinden farklıdır.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV varyantı taşıyıcılığı da çalışılan topluma ve varyanta göre değişir.",
-    "sayfa": 6,
+    "ses": "Aynı yıl interlökin bir inhibitörü kanakinumab, Ailesel Akdeniz Ateşi için Amerikan Gıda ve İlaç Dairesinden onay aldı.",
+    "sayfa": 5,
     "satir": [
-     "• MEFV varyant taşıyıcılığı, çalışılan popülasyon ve varyanta göre değişir."
+     "Ailesel Akdeniz Ateşi: tarihçe"
     ],
     "sekil": null
    },
    {
-    "ses": "Hastalık Ermeni, Sefarad Yahudisi, Türk ve Arap kökenli toplumlarda daha sıktır.",
+    "ses": "Eurofever ve PRINTO sınıflandırma ölçütleri iki bin on dokuz yılında geldi.",
+    "sayfa": 5,
+    "satir": [
+     "2019 – Eurofever/PRINTO sınıflandırma kriterleri."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "EULAR ile PReS tarafından hazırlanan iki bin yirmi dört güncellemesi ise iki bin yirmi beş yılında yayımlandı.",
+    "sayfa": 5,
+    "satir": [
+     "2025 – EULAR/PReS 2024 güncellemesinin yayımlanması."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ailesel Akdeniz Ateşi Türk, Ermeni, Sefarad Yahudisi ve Arap kökenli toplumlarda daha sık görülür.",
     "sayfa": 6,
     "satir": [
      "• Ermeni, Sefarad Yahudi, Türk ve Arap kökenli toplumlarda daha sıktır."
@@ -539,55 +445,39 @@
     "sekil": null
    },
    {
-    "ses": "Hoca bunu \"doğu Akdeniz'e özgü, bizim yöreye özgü bir hastalık\" diye anlattı.",
+    "ses": "Türkiye'de hastalığın tahmini sıklığı yaklaşık binde birdir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu yüzden Türkiye için önemlidir.",
+    "ses": "Bu sıklık bölgeler arasında değişir.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "MEFV varyantı taşıyanların oranı, incelenen topluma ve hangi varyantın araştırıldığına göre değişir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Türkiye AAA Çalışma Grubu iki bin beş yılında iki bin sekiz yüz otuz sekiz hastayı inceledi.",
-    "sayfa": 6,
-    "satir": [
-     "Türkiye AAA Çalışma Grubu (2005; n=2838)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Erkek kadın oranı bir virgül iki çıktı.",
+    "ses": "Taşıyıcılık oranı ile hastalığın toplumdaki sıklığı ayrı ölçümlerdir.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani hemen hemen eşit, erkekler biraz fazla.",
+    "ses": "Bu ayrım, genetik sonucu yorumlarken önem kazanır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
-   },
-   {
-    "ses": "Ortalama tanı gecikmesi altı virgül dokuz yıldır.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunu \"yedi sekiz yıl sonra ancak tanı alıyor\" diye yorumladı.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci bu süreyi altını çizerek işaretlemiş.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
+   }
+  ],
+  [
    {
     "ses": "Hastalık sıklıkla yirmi yaşından önce başlar.",
     "sayfa": 6,
@@ -597,7 +487,13 @@
     "sekil": null
    },
    {
-    "ses": "Yani çocuk ya da genç hastada tekrarlayan ateşte hemen aklına gelmeli.",
+    "ses": "Türkiye Ailesel Akdeniz Ateşi Çalışma Grubunun iki bin beş yılındaki araştırmasında ortalama tanı gecikmesi yaklaşık yedi yıldı.",
+    "sayfa": 6,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu süre, belirtilerin başlamasıyla tanı konması arasında geçen zamanı anlatır.",
     "sayfa": 6,
     "satir": [],
     "sekil": null
@@ -605,111 +501,25 @@
   ],
   [
    {
-    "ses": "Hastalık sıklıkla yirmi yaşından önce başlar; bu yüzden genç hastada tekrarlayan ateş akla gelmelidir.",
-    "sayfa": 6,
+    "ses": "Ailesel Akdeniz Ateşiyle ilişkili MEFV geni, on altıncı kromozomun kısa kolunda yer alır.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu gen pirin proteinini kodlar.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Pirin, doğal bağışıklığın iltihap yanıtını düzenleyen inflamazomun bir parçasıdır.",
+    "sayfa": 7,
     "satir": [],
     "sekil": null
    }
   ],
   [
-   {
-    "ses": "Sınavda bu hastalığın kalıtımı ve başlangıç yaşı yoklandı.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Otozomal resesif geçişlidir ve olguların yüzde doksanı ilk atağını yirmi yaşına kadar geçirir.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ifade çıkmış sınavda sorulmuştur.",
-    "sayfa": 6,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Hastalığın geni MEFV'dir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda \"pirin ateşle ilişkili\" diye yazılmış.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV, on altıncı kromozomun kısa kolunda, on altıp on üç.üç bölgesindedir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu geninde on ekzon vardır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ekzon, genin protein yapan bölümüdür.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gen, yedi yüz seksen bir aminoasitlik pirin proteinini kodlar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada pirin soldan sağa bölümlere ayrılmış.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sol uçta PYD alanı vardır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ortada S iki yüz sekiz ve S iki yüz kırk iki noktaları PKN ile fosforillenir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Orada B-box ve sarmal bölge bulunur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağ uçta B otuz.iki ya da SPRY alanı yer alır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemadaki E yüz kırk sekizQ işareti proteinin ortasına yakındır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "M altı yüz seksenI, M altı yüz doksan dörtV ve V yedi yüz yirmi altıA işaretleri sağ uçtaki B otuz.iki alanındadır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
    {
     "ses": "Kalıtım çoğunlukla otozomal resesiftir.",
     "sayfa": 7,
@@ -719,19 +529,13 @@
     "sekil": null
    },
    {
-    "ses": "Yani iki bozuk kopya gerekir.",
+    "ses": "Bu kalıtım biçiminde genin iki kopyasında da hastalıkla ilişkili değişiklik bulunması beklenir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci \"otozomal resesif\" notunu sayfaya yazmış.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bazı hastalarda yalnız tek patojenik varyant bulunabilir.",
+    "ses": "Ancak klinik bulguları uyumlu bazı hastalarda yalnızca tek patojenik varyant saptanabilir.",
     "sayfa": 7,
     "satir": [
      "olgularda yalnızca tek patojenik varyant"
@@ -739,7 +543,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastada klinik tablo hâlâ AAA olabilir.",
+    "ses": "Genetik test sonucu klinik ve laboratuvar bulgularıyla birlikte yorumlanır.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -747,7 +551,7 @@
   ],
   [
    {
-    "ses": "Türkiye'de sık varyantlar M altı yüz doksan dörtV, M altı yüz seksenI ve V yedi yüz yirmi altıA'dır.",
+    "ses": "Türkiye'deki hasta grubunda M altı yüz doksan dört V sık görülür.",
     "sayfa": 7,
     "satir": [
      "• Türkiye kohortunda sık varyantlar: M694V, M680I,"
@@ -755,47 +559,35 @@
     "sekil": null
    },
    {
-    "ses": "Hoca bizde en çok görülenlerin M altı yüz doksan dörtV ve M altı yüz seksenI olduğunu söyledi.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci bunları daire içine almış.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başlıca patojenik varyantlar ekzon on, yani B otuz.iki alanıyla ilişkilidir.",
+    "ses": "M altı yüz seksen I ve V yedi yüz yirmi altı A da sık görülen varyantlar arasındadır.",
     "sayfa": 7,
     "satir": [
-     "• Başlıca patojenik varyantlar ekzon 10 (B30.2 alanı)"
+     "• Türkiye kohortunda sık varyantlar: M694V, M680I,"
     ],
     "sekil": null
    },
    {
-    "ses": "E yüz kırk sekizQ tek başına tanıyı doğrulamaz.",
-    "sayfa": 7,
-    "satir": [
-     "• E148Q tek başına tanıyı doğrulamaz; klinik ve"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca da E yüz kırk sekizQ'nun hastalıkla ilişkisinin tam oturmadığını belirtti.",
+    "ses": "Başlıca patojenik varyantlar genin onuncu ekzonuyla ilişkilidir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Mutlaka klinik ve laboratuvar bulgularla birlikte yorumlanır.",
+    "ses": "Bu bölge pirin proteininin B otuz virgül iki alanına karşılık gelir.",
+    "sayfa": 7,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "M altı yüz doksan dört V değişikliği genin iki kopyasında da bulunuyorsa buna M altı yüz doksan dört V homozigotluğu denir.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "M altı yüz doksan dörtV homozigotluğu ağır fenotip riskini artırabilir.",
+    "ses": "M altı yüz doksan dört V homozigotluğu hastalığın ağır seyretme riskini artırabilir.",
     "sayfa": 7,
     "satir": [
      "• M694V homozigotluğu ağır fenotip riskini artırabilir."
@@ -803,31 +595,13 @@
     "sekil": null
    },
    {
-    "ses": "Homozigot, iki kopyanın da aynı varyant olması demektir.",
+    "ses": "Sınavda bir varyantın sık görülmesini iyi gidiş göstergesi olarak yorumlamayın.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci \"ağır\" kelimesini işaretlemiş.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik yorum şu: M altı yüz doksan dörtV iki kopyadaysa hastayı daha yakın izlemek gerekir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV geni on altıncı kromozomun kısa kolunda yer alır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "On ekzonludur ve yedi yüz seksen bir aminoasitlik pirin proteinini kodlar, mEFV geni on altıncı kromozomun kısa kolunda yer alır.",
+    "ses": "Riskin artması da her hastada ağır seyir olacağı anlamına gelmez.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -835,45 +609,7 @@
   ],
   [
    {
-    "ses": "On ekzonludur ve yedi yüz seksen bir aminoasitlik pirin proteinini kodlar.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Sekiz yaşında bir kız çocuğu üç aydır tekrar eden ateş ve karın ağrısıyla geliyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kardeşinde AAA tanısı var.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Genetik testte yalnız E yüz kırk sekizQ bulunuyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aile \"test hastalığı doğruladı mı?\" diye soruyor.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: Hayır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sonuç tek başına tanıyı doğrulamaz.",
+    "ses": "E yüz kırk sekiz Q tek başına tanıyı doğrulamaz ve en ağır seyri gösteren varyant olarak kabul edilmez.",
     "sayfa": 7,
     "satir": [
      "• E148Q tek başına tanıyı doğrulamaz; klinik ve"
@@ -881,31 +617,13 @@
     "sekil": null
    },
    {
-    "ses": "Önce atak öyküsüne ve atakta CRP gibi bulgulara bakarsın.",
+    "ses": "Sınavda bu bulguyu yorumlarken önce atakların özelliklerine ve laboratuvar sonuçlarına dönün.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nedeni şu: E yüz kırk sekizQ'nun tanıdaki yeri tek başına yetersizdir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karar klinik ve laboratuvar yorumuyla verilir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sık yapılan hata, ağır seyri E yüz kırk sekizQ'ya bağlamaktır.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağır seyir M altı yüz doksan dörtV homozigotluğuyla ilişkilidir.",
+    "ses": "Yalnızca varyantın adından hastalığın ağırlığına karar verilemez.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
@@ -913,187 +631,103 @@
   ],
   [
    {
-    "ses": "Sınavda bu sayfa iki kez yoklandı.",
+    "ses": "Kalıtım, başlangıç yaşı ve atak bulguları geçmiş sınavda birlikte değerlendirilmiş.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İlkinde yanlış bilgi, M altı yüz doksan dörtV mutasyonunun iyi prognoz göstergesi olduğunu söylemektir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yanlıştır, çünkü M altı yüz doksan dörtV ağır seyirle ilişkilidir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "E yüz kırk sekizQ'nun diğer varyantlara göre daha hafif seyrettiği de doğrudur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisinde yanlış bilgi, E yüz kırk sekizQ'nun en ağır prognozlu mutasyon olduğunu söylemektir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru bilgi şudur: ağır seyir M altı yüz doksan dörtV homozigotluğuna aittir.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doğru bilgiler de şunlardır: otozomal resesif geçiş, on altı.",
-    "sayfa": 7,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kromozomun kısa kolundaki MEFV geni ve pirin, yani marenostrin proteini.",
+    "ses": "Çoğunlukla otozomal resesif kalıtım, erken başlangıç ve atakta yükselen iltihap belirteçleri birbiriyle uyumludur.",
     "sayfa": 7,
     "satir": [
-     "MEFV geni ve pirin proteini"
+     "• Kalıtım çoğunlukla otozomal resesiftir; bazı klinik"
     ],
     "sekil": null
    },
    {
-    "ses": "Bu konu çıkmış sınavda sorulmuştur.",
+    "ses": "Sınavda M altı yüz doksan dört V için iyi, E yüz kırk sekiz Q için daha kötü seyir öngören eşleştirmeye dikkat edin.",
     "sayfa": 7,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tuzak şu: M altı yüz doksan dörtV Türkiye'de en sık varyant olduğu için hafif sanılır.",
+    "ses": "Ağır seyir riskini artırabilen özellik M altı yüz doksan dört V homozigotluğudur.",
     "sayfa": 7,
     "satir": [
-     "• Türkiye kohortunda sık varyantlar: M694V, M680I,"
+     "• M694V homozigotluğu ağır fenotip riskini artırabilir."
     ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Pirin inflamazomunun normalde nasıl baskılandığını adım adım izleyelim.",
+    "sayfa": 8,
+    "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sıklık ile ağırlık birbirinden bağımsızdır.",
-    "sayfa": 7,
+    "ses": "RhoA aktifken PKN bir ve PKN iki proteinlerini etkinleştirir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu proteinler pirine fosfat grupları ekler.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu işleme fosforilasyon denir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Fosforillenmiş pirine on dört ile üç-üç proteini bağlanır ve inflamazom baskılanır.",
+    "sayfa": 8,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi hastalığın hücre içindeki mekanizmasına bakalım.",
+    "ses": "RhoA etkisizleştiğinde pirinin üzerindeki fosfat grupları uzaklaştırılır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca bu basamakları ezberlemek yerine mantığıyla anlamamızı istedi.",
+    "ses": "Buna defosforilasyon denir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce normal durumu görelim.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aktif RhoA proteini PKN bir ve PKN ikiyi aktive eder.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar pirini fosforiller, yani üzerine fosfat grubu ekler.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Fosforillenmiş pirine on dört ile üç-üç proteini bağlanır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece inflamazom baskılanır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani iltihap sinyali normalde kapalı tutulur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şimdi aktivasyona bakalım.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "RhoA inaktif olursa pirin defosforillenir, yani fosfatı çıkar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu durumda baskı kalkar.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra ASC ve kaspaz-bir aktive olur.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonunda IL-birbeta ve IL-on sekiz salınır.",
+    "ses": "Pirin üzerindeki baskı kalkınca ASC ve kaspaz bir etkinleşir.",
     "sayfa": 8,
     "satir": [
-     "→ IL-1β ve IL-18 salınımı."
+     "Pirin inflamazomu ve patogenez"
     ],
     "sekil": null
    },
    {
-    "ses": "Bunlar iltihap yapan sinyal moleküllerdir.",
+    "ses": "Ardından interlökin bir beta ve interlökin on sekiz salınır.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci \"IL-birbeta ve IL-on sekiz salınımı\" kısmını çevreleyerek işaretlemiş.",
+    "ses": "Bu sinyaller iltihap yanıtının oluşmasına katılır.",
     "sayfa": 8,
-    "satir": [
-     "→ IL-1β ve IL-18 salınımı."
-    ],
+    "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Hoca şöyle özetledi: sonuçta iltihabın düğmesine basılıyor ve IL-bir ile IL-on sekiz salınıyor.",
-    "sayfa": 8,
-    "satir": [
-     "→ IL-1β ve IL-18 salınımı."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV patojenik varyantları aktivasyon eşiğini düşürebilir.",
+    "ses": "MEFV genindeki patojenik varyantlar pirin inflamazomunun etkinleşme eşiğini düşürebilir.",
     "sayfa": 8,
     "satir": [
      "• MEFV patojenik varyantları aktivasyon eşiğini düşürebilir."
@@ -1101,25 +735,13 @@
     "sekil": null
    },
    {
-    "ses": "Yani hastada iltihap sinyali normalden çok daha kolay açılır.",
+    "ses": "Eşiğin düşmesi, iltihap yanıtının daha kolay başlaması demektir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Küçük bir uyarı bile atak başlatır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik karşılığı budur: hasta atak yaparken IL-bir yolu aşırı çalışır.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden tedavi bu yolu hedefler.",
+    "ses": "Atak sırasında karın zarı gibi seröz zarların iltihaplanması, ateşe eşlik eden ağrıyı açıklar.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1127,41 +749,19 @@
   ],
   [
    {
-    "ses": "Kolşisin mikrotübül dinamiklerini ve nötrofil ile inflamazom aktivitesini etkiler.",
-    "sayfa": 8,
-    "satir": [
-     "• Kolşisin mikrotübül dinamiklerini ve nötrofil/inflamazom aktivitesini etkiler."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Mikrotübül, hücre iskeletinin boru gibi yapılarıdır.",
+    "ses": "Tedavide bu yolun farklı basamakları hedeflenir.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca, kolşisinin etkisini mikrotübüllerdeki iltihap tepkisini azaltmak olarak anlattı.",
+    "ses": "Kolşisin mikrotübüllerin yapılıp yıkılma düzenini, nötrofillerin ve inflamazomun etkinliğini etkiler.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci bu satırı da işaretlemiş.",
-    "sayfa": 8,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IL-bir inhibitörleri ise iltihap yolunun daha aşağı basamaklarını hedefler.",
-    "sayfa": 8,
-    "satir": [
-     "• IL-1 inhibitörleri inflamatuvar yolun aşağı basamaklarını hedefler."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaçların dozunu, yan etkisini ve ne zaman seçileceğini ikinci bölümde ayrıntılı göreceğiz, kolşisin mikrotübül dinamiklerini ve nötrofil ile inflamazom aktivitesini etkiler.",
+    "ses": "İnterlökin bir inhibitörleri ise iltihap yolunun daha ilerideki basamağını hedefler.",
     "sayfa": 8,
     "satir": [],
     "sekil": null
@@ -1169,125 +769,123 @@
   ],
   [
    {
-    "ses": "Şimdi hastanın kapıdan nasıl girdiğine bakalım.",
+    "ses": "Kolşisin, çiğdem bitkisinden elde edilen bir alkaloiddir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Mikrotübüllerin yapı taşı olan tübüline bağlanır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Nötrofillerin uyarıya doğru hareketini ve parçacıkları içine almasını baskılar.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Düzenli kolşisin kullanımı atakların sıklığını ve şiddetini azaltır, AA amiloidozu gelişme riskini azaltır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda gebelik saptanır saptanmaz kolşisinin kesilmesi gerektiği iddiasına dikkat edin.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gebelik tek başına kolşisini kesme gerekçesi değildir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kolşisine iyi yanıt tanı değerlendirmesinde de kullanılır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tel Hashomer ölçütlerinde tekrarlayan ateşli poliserözit atakları ve sürekli kolşisin tedavisine iyi yanıt majör ölçütlerdir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sınavda bu iki ölçütü minör gruba yerleştirmeyin.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Atakta iltihap belirteçlerinin yükselmesi ve nötrofil ağırlıklı lökosit artışı beklenir.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Eklem tutulumunu en sık çok eklemli olarak nitelemek de yanıltıcıdır.",
+    "sayfa": 8,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Pirin inflamazomunun etkinleşmesiyle başlayan inflamasyonu klinikte tekrarlayan ateşli ataklar şeklinde görebiliriz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ailesel Akdeniz Ateşi ataklar halinde gelir.",
+    "ses": "Ailesel Akdeniz ateşinde tipik bir atak genellikle on iki ila yetmiş iki saat sürer.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bir atak genellikle on iki ile yetmiş iki saat sürer.",
+    "ses": "Karın zarı tutulursa peritonit, akciğer zarı tutulursa plörit gelişir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani en çok üç gün.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Grafikte temsili ateş ve akut faz yanıtı eğrileri var.",
+    "ses": "Eklem tutulduğunda ise ateşe artrit eşlik edebilir.",
     "sayfa": 9,
     "satir": [
-     "Temsili ateş ve akut faz yanıtı eğrileri."
+     "• Ateşe peritonit, plörit veya artrit eşlik edebilir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Ateş birden kırk dereceye çıkıyor.",
+    "ses": "Ataklar arasında hastanın kendini iyi hissetmesini bekleriz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birkaç gün içinde kendiliğinden iniyor.",
+    "ses": "Ancak ateş ve ağrı geçtikten sonra da inflamasyon sürebilir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateşin hemen ardından CRP ve serum amiloid A yükseliyor.",
+    "ses": "Belirgin yakınma olmadan devam eden bu sürece subklinik inflamasyon diyoruz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar vücuttaki yangının kan işaretleridir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataksız dönemde normale dönerler.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın dediği gibi ateş kırk dereceye kadar çıkar ama üç günü geçmez.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşe karın zarı iltihabı, akciğer zarı iltihabı ya da eklem iltihabı eşlik edebilir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlara birazdan tek tek bakacağız.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataklar arasında klinik iyilik beklenir; yani atak bitince hasta kendini iyi hisseder.",
-    "sayfa": 9,
-    "satir": [
-     "• Ataklar arasında klinik iyilik beklenir; subklinik"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ama kanda küçük bir yangın, yani subklinik inflamasyon, sürebilir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yangın ileride böbreği zorlar.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunu ilerleyen sayfalarda göreceğiz.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataklar herkeste aynı değildir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kimi hasta yılda iki kez, kimi her ay atak geçirir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şiddet de değişir.",
+    "ses": "Bu yüzden ataksız dönemde de inflamasyonun yatışıp yatışmadığını izleriz.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -1295,7 +893,15 @@
   ],
   [
    {
-    "ses": "Atakları tetikleyen durumlar vardır: stres, adet dönemi, soğuk, yorgunluk ve enfeksiyon.",
+    "ses": "Atakların sıklığı ve şiddeti değişebilir.",
+    "sayfa": 9,
+    "satir": [
+     "• Atak sıklığı ve şiddeti değişkendir."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Öykü alırken ataktan önce stres, yorgunluk, soğuğa maruz kalma veya enfeksiyon olup olmadığını sorarız.",
     "sayfa": 9,
     "satir": [
      "yorgunluk ve enfeksiyon."
@@ -1303,43 +909,13 @@
     "sekil": null
    },
    {
-    "ses": "Hepsi vücudun direncini düşüren durumlardır.",
+    "ses": "Atakların âdet dönemiyle ilişkisini de araştırırız.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu tetikleyicilerin anamnezde sorulması gerektiği yazılı.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani hastaya mutlaka \"atağı neyin başlattığını fark ettin mi\" diye sorarsın.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta bir uyarı daha var.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak dışı dönemde tanı koymak zordur.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta o gün sağlıklı görünür, muayene normaldir.",
-    "sayfa": 9,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden öyküyü iyi almak gerekir.",
+    "ses": "Bunların her biri atağı tetikleyebilir.",
     "sayfa": 9,
     "satir": [],
     "sekil": null
@@ -1347,121 +923,25 @@
   ],
   [
    {
-    "ses": "Bu sayfa, hastaların kaçında hangi bulgunun çıktığını verir.",
+    "ses": "Türkiye’de iki bin beş yılında yayımlanan çalışmada en sık görülen iki bulgu peritonit ve ateşti.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Veri Türkiye'den, iki bin sekiz yüz otuz sekiz hastalık bir gruptan gelir.",
+    "ses": "Her biri hastaların yüzde doksanından fazlasında görülmüştü.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En sık bulgu peritonit, yani karın zarı iltihabıdır.",
+    "ses": "Yaklaşık yarısında artrit, onda dördünde kas ağrısı, yani miyalji vardı.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastaların yüzde doksan üçünde görülür.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş yüzde doksan ikidir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Artrit, yani eklem iltihabı, yüzde kırk yediye yakındır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Miyalji, yani kas ağrısı, yüzde kırka yakındır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Plörit, yani akciğer zarı iltihabı, yüzde otuz birdir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Erizipel benzeri eritem, yani bacakta kızarıklık, yüzde yirmidir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Perikardit, yani kalp zarı iltihabı, çok nadirdir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yüzde bir buçuk civarındadır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Damar iltihaplarıyla birliktelik de görülür.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IgA vasküliti yüzde iki, poliarteritis nodoza yüzde bir kadardır.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "AA amiloidoz yüzde on üçtür.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Slayt bunun eski bir gruptan geldiğini söylüyor.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu oran güncel prevalans değildir, yani bugünkü sıklık olarak okunmamalı.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda peritonit, ateş ve artrit daire içine alınmış.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Miyalji ve plörit altı çizilmiş.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani sınav için bu beş bulguyu ve sıralarını bilmek gerekir.",
-    "sayfa": 10,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Şemada kırmızı bölgeler karın, ayak bileği ve bacak alt kısmıdır.",
+    "ses": "Plörit yaklaşık üç hastadan birinde, erizipel benzeri eritem ise beş hastadan birinde görülmüştü.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1469,19 +949,25 @@
   ],
   [
    {
-    "ses": "Mavi bölgeler plörit, kas ağrısı ve skrotumdur.",
+    "ses": "Perikardit, yani kalp zarının iltihabı, bu grupta nadirdi.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En sık bulgu yüzde doksan üç virgül yedi ile peritonittir.",
+    "ses": "İmmünoglobulin A, IgA, vasküliti ve poliarteritis nodoza da seyrek görülmüştü.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateş yüzde doksan iki virgül beş, artrit yüzde kırk yedi virgül dördür.",
+    "ses": "AA amiloidoz için bildirilen yüzde on iki virgül dokuz oranı da o dönemde incelenen gruba aittir.",
+    "sayfa": 10,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu oran hastalığın günümüzdeki amiloidoz sıklığını göstermez.",
     "sayfa": 10,
     "satir": [],
     "sekil": null
@@ -1489,13 +975,99 @@
   ],
   [
    {
-    "ses": "Seroz zarların iltihabına serozit denir.",
+    "ses": "Karın zarının iltihabı yaygın karın ağrısına yol açar.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İki türü önemlidir: peritonit ve plörit.",
+    "ses": "Muayene sırasında karın duvarındaki kasların kasılmasına defans denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karına uygulanan basınç kaldırıldığında ağrının artmasına ise rebound denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bağırsak içeriğinin ilerlemesi geçici olarak durabilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna ileus diyoruz.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Peritonit atağı genellikle bir ila üç günde düzelir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ancak ağrı ve muayene bulguları akut apandisiti taklit edebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Karın ağrısı yeniyse, önceki ataklardan farklıysa veya uzamışsa cerrahi nedenleri dışlamak gerekir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tekrarlayan ataklar ve cerrahi girişimler karın içinde yapışıklık ve ileus riskiyle ilişkilidir.",
+    "sayfa": 11,
+    "satir": [
+     "• Tekrarlayan ataklar/cerrahi girişimler adezyon ve ileus riskiyle ilişkilidir."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akciğer zarı tutulduğunda ise ağrı genellikle göğsün tek tarafındadır ve nefes alırken artar.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Akciğer zarları arasında az miktarda sıvı birikebilir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Buna plevral efüzyon denir.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İki taraflı ve fazla miktarda sıvı birikiminde kalp yetmezliği gibi başka nedenler de düşünülür.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Serozitin tanıdaki ağırlığını değerlendirirken görülme sıklığıyla tanı ölçütünü ayıralım.",
+    "sayfa": 11,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Livneh ölçütlerinde tipik peritonit, tek taraflı plörit veya perikardit atakları majör bulgular arasındadır.",
     "sayfa": 11,
     "satir": [
      "Serozit: peritonit ve plörit"
@@ -1503,141 +1075,13 @@
     "sekil": null
    },
    {
-    "ses": "Peritonitte hasta yaygın karın ağrısı çeker.",
+    "ses": "Perikarditin nadir görülmesi onu minör ölçüt yapmaz.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karın sert olur.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna defans denir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karın bastırılıp çekilince ağrı artar.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu da rebound bulgusudur.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bağırsaklar geçici olarak durabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna ileus denir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peritonit genellikle bir ile üç günde düzelir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama tablo akut apandisiti taklit edebilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta ameliyathaneye gidebilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden klinikte kural şudur: yeni, alışılmadık ya da uzun süren karın ağrısında önce cerrahi nedenleri dışla.",
-    "sayfa": 11,
-    "satir": [
-     "• Yeni, atipik veya uzamış karın ağrısında cerrahi nedenleri dışlayın."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Tekrarlayan ataklar ve tekrarlayan ameliyatlar karın içinde yapışıklık yapar.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna adezyon denir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yapışıklık da ileride bağırsak tıkanmasına yol açabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Plöritte ağrı genellikle tek taraflıdır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta nefes aldıkça ağrı artar.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Küçük bir sıvı birikimi, yani efüzyon, olabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın dediği gibi sıvı çok büyükse başka nedeni düşün.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki taraflı yoğun efüzyon kalp yetmezliği olabilir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kalp yetmezliğinde hasta geceleri nefessiz kalıp pencereyi açar.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hasta FMF değil, kalp hastasıdır.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Perikardit nadirdir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Slayt bunu tekrar vurguluyor.",
+    "ses": "Burada önemli olan atağın tipik özellikleri taşımasıdır.",
     "sayfa": 11,
     "satir": [],
     "sekil": null
@@ -1645,61 +1089,13 @@
   ],
   [
    {
-    "ses": "Sınavda peritonit, plevrit ve perikardit hakkındaki yanlış bilgiyi bulmak istendi.",
-    "sayfa": 11,
-    "satir": [
-     "Serozit: peritonit ve plörit"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, bu bulguların minör tanı kriteri olduğunu söylemektir.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateş ve karın ağrısı da majör kriter sayılmıştı.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak şudur: perikardit nadir diye onu minör sanmak.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nadir olması kriterdeki ağırlığını değiştirmez, bu bilgi çıkmış sınavda sorulmuştur.",
-    "sayfa": 11,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi eklem ve deriye bakalım.",
-    "sayfa": 12,
-    "satir": [
-     "Eklem ve deri tutulumu"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Artrit genellikle tek bir eklemde olur.",
+    "ses": "Eklem atağı çoğunlukla alt ekstremitedeki büyük bir eklemde aniden başlar.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna monoartrit denir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Alt bacağın büyük eklemleri tutulur: diz, ayak bileği ve kalça.",
+    "ses": "Diz, ayak bileği veya kalça tutulabilir.",
     "sayfa": 12,
     "satir": [
      "diz, ayak bileği, kalça."
@@ -1707,77 +1103,41 @@
     "sekil": null
    },
    {
-    "ses": "Eklem genellikle yıkılmaz.",
+    "ses": "Artrit genellikle eklem yüzeyinde erozyona yol açmaz.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani kemikte erozyon yapmaz.",
+    "ses": "Nadiren uzun sürebilir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çok nadiren uzun süren artrit görülür.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sakroiliit ve spondiloartrit de eşlik edebilir.",
+    "ses": "Sakroiliak eklemlerin iltihabı olan sakroiliit ve spondiloartrit de hastalığa eşlik edebilir.",
     "sayfa": 12,
     "satir": [
      "• Sakroiliit ve spondiloartrit eşlik edebilir."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Sakroiliit, kalçadaki sakroiliyak eklem iltihabıdır.",
+    "ses": "Eklem tutulumunun biçimi birden çok yıl soruldu.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda sakroiliit işaretlenmiş.",
+    "ses": "Ailesel Akdeniz ateşinde tipik eklem bulgusu tek büyük eklemin tutulduğu akut monoartrittir.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hocanın dediği gibi romatolojide bu hastalara sık rastlanır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Deri bulgusu erizipel benzeri eritemdir.",
-    "sayfa": 12,
-    "satir": [
-     "Erizipel benzeri eritem"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ayak bileğinde, ayak sırtında ya da alt bacakta görülür.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bölge sıcak, ağrılı ve kızarıktır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kenarları keskin çizilmiştir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Görselde ayak bileği çevresinde kırmızı bir leke var.",
+    "ses": "Diz, ayak bileği ve kalça olası tutulum yerleridir.",
     "sayfa": 12,
     "satir": [
      "diz, ayak bileği, kalça."
@@ -1785,41 +1145,7 @@
     "sekil": null
    },
    {
-    "ses": "Bu kızarıklık genellikle birkaç günde kendiliğinden geçer.",
-    "sayfa": 12,
-    "satir": [
-     "• Genellikle birkaç günde kendiliğinden düzelir;"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Selülitle karışabilir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Selülit deri altının bakteriyel enfeksiyonudur ve antibiyotikle tedavi edilir.",
-    "sayfa": 12,
-    "satir": [
-     "Eklem ve deri tutulumu"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notu bu ayrımı hatırlatıyor.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın dediği gibi kızarıklık uzun sürüyorsa başka bir tanı düşünmek gerekir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Artrit genellikle erozyonsuzdur, nadiren uzamış artrit görülür; sakroiliit ve spondiloartrit de eşlik edebilir.",
+    "ses": "Bu eklemlerin birlikte tutulduğu bir poliartrit beklemek yanıltır.",
     "sayfa": 12,
     "satir": [],
     "sekil": null
@@ -1827,33 +1153,15 @@
   ],
   [
    {
-    "ses": "Sınavda FMF ile ilgili yanlış bilgiyi bulmak istendi.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanlış bilgi, FMF'de genellikle poliartrit şeklinde eklem tutulumu olduğunu söylemektir.",
+    "ses": "Ayak bileği çevresinde eklem bulgularının yanı sıra deride de kızarıklık görülebilir.",
     "sayfa": 12,
     "satir": [
-     "Eklem ve deri tutulumu"
+     "diz, ayak bileği, kalça."
     ],
     "sekil": null
    },
    {
-    "ses": "Doğrusu tek bir büyük eklemin tutulmasıdır.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tuzak, romatolojik hastalıkta el ve ayağın küçük eklemlerini düşünmektir.",
-    "sayfa": 12,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Erizipel benzeri eritem ise doğru bilgidir.",
+    "ses": "Erizipel benzeri eritem denen bu kızarıklık ayak sırtında veya bacağın alt kısmında da ortaya çıkabilir.",
     "sayfa": 12,
     "satir": [
      "Erizipel benzeri eritem"
@@ -1861,23 +1169,29 @@
     "sekil": null
    },
    {
-    "ses": "Yani deri bulgusu karakteristiktir, bu bilgi çıkmış sınavda sorulmuştur.",
+    "ses": "Sınırları belirgindir ve bölge sıcak, ağrılıdır.",
     "sayfa": 12,
     "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu görünüm selülitle karışabilir.",
+    "sayfa": 12,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Erizipel benzeri eritem genellikle birkaç gün içinde kendiliğinden düzelir.",
+    "sayfa": 12,
+    "satir": [
+     "• Genellikle birkaç günde kendiliğinden düzelir;"
+    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Bu sayfa diğer bulguları ve eşlik eden hastalıkları sayar.",
-    "sayfa": 13,
-    "satir": [
-     "Diğer bulgular ve eşlik eden hastalıklar"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bazı hastalarda eforla bacak ağrısı çıkar.",
+    "ses": "Bacaklarda eforla ortaya çıkan ağrı görülebilir.",
     "sayfa": 13,
     "satir": [
      "• Eforla ortaya çıkan bacak ağrısı."
@@ -1885,67 +1199,47 @@
     "sekil": null
    },
    {
-    "ses": "Bazılarında günler, hatta haftalar süren ağır bir kas ağrısı ateşle birlikte görülür.",
+    "ses": "Uzamış ateşli miyaljide ise kas ağrısı şiddetlidir ve ateşle birlikte seyreder.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Akut skrotum de olabilir.",
+    "ses": "Ağrı günlerce, hatta haftalarca sürebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu, testisi saran zarın iltihabıdır.",
+    "ses": "Bu süre tipik kısa atağın süresini aşabilir.",
+    "sayfa": 13,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Akut skrotum, testisi çevreleyen tunika vajinalisin iltihabıyla gelişebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama burada tuzak var.",
+    "ses": "Ancak ani skrotal yakınmaları doğrudan Ailesel Akdeniz ateşine bağlamak tehlikelidir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Testis torsiyonu, yani testisin dönmesi, acilen dışlanmalıdır.",
+    "ses": "Önce testisin kendi ekseni çevresinde dönmesi anlamına gelen testis torsiyonu acilen dışlanmalıdır.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Öğrenci notunda bu acil durum diye yazılı.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta ayrıca bu bulgunun nadir ama önemli olduğu belirtilmiş.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden acil?",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dönen testis kansız kalır ve hızlı müdahale gerekir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden genç erkekte ani skrotum ağrısında önce torsiyonu düşünürsün.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IgA vasküliti ve poliarteritis nodoza FMF ile birlikte görülebilir.",
+    "ses": "Eşlik eden damar iltihapları arasında IgA vasküliti ve poliarteritis nodoza bulunur.",
     "sayfa": 13,
     "satir": [
      "• IgA vasküliti ve poliarteritis nodoza ile birliktelik."
@@ -1953,51 +1247,25 @@
     "sekil": null
    },
    {
-    "ses": "Bunlar damar iltihabıdır.",
+    "ses": "Eklem tutulumu bazen kronik artrit biçiminde sürebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Spondiloartrit ve sakroiliit de eşlik edebilir.",
-    "sayfa": 13,
-    "satir": [
-     "• Spondiloartrit ve sakroiliit; kronik artrit."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bazı hastalarda artrit kronikleşir.",
+    "ses": "İnflamasyon kontrol altına alınamazsa kronik hastalık anemisi ve büyüme geriliği görülebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atak kontrol edilmezse sürekli yangın vücudu yorar.",
+    "ses": "Dalak da büyüyebilir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kansızlık, dalak büyümesi ve çocuklarda büyüme geriliği gelişebilir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notuna göre buradaki kansızlık, kronik hastalık anemisidir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ailesel Akdeniz ateşi IgA vasküliti ve poliarteritis nodoza ile birlikte görülebilir.",
-    "sayfa": 13,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Spondiloartrit, sakroiliit ve kronik artrit de eşlik edebilir.",
+    "ses": "Bu bulguya splenomegali denir.",
     "sayfa": 13,
     "satir": [],
     "sekil": null
@@ -2005,81 +1273,25 @@
   ],
   [
    {
-    "ses": "Bu sayfada küçük bir ara soru var.",
+    "ses": "Ateşin süresiyle birlikte şişliğin yerine de dikkat edelim.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tipik FMF atağıyla en az uyumlu seçenek soruluyor.",
+    "ses": "Göz çevresindeki şişliğe periorbital ödem denir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Seçenekler şunlardı: iki gün süren ateş ve karın ağrısı, tek taraflı plöretik göğüs ağrısı, dizde iki günlük monoartrit.",
-    "sayfa": 14,
-    "satir": [
-     "B) Tek taraflı plöretik göğüs ağrısı"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Diğer iki seçenek ayak bileğinde erizipel benzeri eritem ve on gündür süren ateşle göz çevresinde şişlikti.",
-    "sayfa": 14,
-    "satir": [
-     "E) Ayak bileğinde erizipel benzeri eritem"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap on gündür süren ateş ve göz çevresi ödemidir.",
-    "sayfa": 14,
-    "satir": [
-     "D) On gündür ateş ve periorbital ödem"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü FMF atağı üç günü geçmez.",
+    "ses": "On gün süren ateşe periorbital ödemin eşlik etmesi tipik kısa ataktan uzaklaştırır.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Uzamış ateş ve periorbital ödem TRAPS'ı düşündürür.",
-    "sayfa": 14,
-    "satir": [
-     "• Uzamış ateş ve periorbital ödem TRAPS lehinedir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "TRAPS başka bir periyodik ateş sendromudur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın söylediği gibi bu, otoinflamatuvar hastalıklardan biridir.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda diğer dört seçeneğe işaret konmuş.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani bunlar tipik atak bulgusudur.",
-    "sayfa": 14,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda \"en az uyumlu hangisi\" sorusuna hazırlıklı ol.",
+    "ses": "Bu birliktelik, diğer bir otoinflamatuvar hastalık olan TRAPS lehinedir.",
     "sayfa": 14,
     "satir": [],
     "sekil": null
@@ -2087,21 +1299,23 @@
   ],
   [
    {
-    "ses": "Bu sayfa kapı gibidir.",
-    "sayfa": 15,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonraki bölümün başlıklarını sayar: laboratuvar ve tanı kriterleri, MEFV yorumu, kolşisin ve IL-bir hedefli tedaviler.",
+    "ses": "Klinik bulguları tanı ölçütleri ve laboratuvar sonuçlarıyla birlikte değerlendireceğiz.",
     "sayfa": 15,
     "satir": [
-     "• Kolşisin ve IL-1 hedefli tedaviler"
+     "• Laboratuvar bulguları ve tanı kriterleri"
     ],
     "sekil": null
    },
    {
-    "ses": "Ardından klinik aktivitenin ve subklinik inflamasyonun kontrolü, amiloidoz ve izlem gelir.",
+    "ses": "Ardından MEFV varyantlarının tanıya katkısını ve ayırıcı tanıyı ele alacağız.",
+    "sayfa": 15,
+    "satir": [
+     "• MEFV varyantlarının yorumu ve ayırıcı tanı"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kolşisin ve interlökin bir hedefli tedavileri incelerken atakların yanı sıra subklinik inflamasyonun kontrolü üzerinde duracağız.",
     "sayfa": 15,
     "satir": [
      "• Klinik aktivitenin ve subklinik inflamasyonun kontrolü"
@@ -2109,7 +1323,7 @@
     "sekil": null
    },
    {
-    "ses": "Yeni bilgi yoktur.",
+    "ses": "İzlemde AA amiloidoz riskinin de ayrı bir yeri var.",
     "sayfa": 15,
     "satir": [],
     "sekil": null
@@ -2117,13 +1331,7 @@
   ],
   [
    {
-    "ses": "Şimdi laboratuvara bakalım.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak sırasında CRP, serum amiloid A, sedimentasyon, fibrinojen ve lökosit yükselebilir.",
+    "ses": "Atak sırasında C reaktif protein, CRP, ve serum amiloid A, SAA, düzeyleri yükselebilir.",
     "sayfa": 16,
     "satir": [
      "• Atakta CRP, serum amiloid A (SAA), ESH, fibrinojen ve lökosit artabilir."
@@ -2131,69 +1339,59 @@
     "sekil": null
    },
    {
-    "ses": "Bunlar yangının kan işaretleridir.",
+    "ses": "Eritrosit sedimentasyon hızı, ESH, fibrinojen düzeyi ve lökosit sayısı da artabilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atak yokken de CRP ya da SAA yüksek kalıyorsa, hastada gizli bir yangın var demektir.",
+    "ses": "Atak geçtikten sonra CRP veya SAA yüksekliği kalıcıysa subklinik inflamasyon düşünürüz.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna subklinik inflamasyon denir.",
+    "ses": "Böylece hasta kendini iyi hissederken de süren bir inflamasyonu fark edebiliriz.",
+    "sayfa": 16,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Serum amiloid A, amiloid birikimi riskini izlemede özellikle değerlidir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "SAA özellikle amiloid riskini izlemek için değerlidir.",
+    "ses": "Ancak yüksekliği Ailesel Akdeniz ateşine özgü değildir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama sadece FMF'ye özgü değildir.",
+    "ses": "Böbrek tutulumunu araştırırken idrar tetkiki yapar ve idrarla kaybedilen protein miktarını ölçeriz.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başka yangınlarda da yükselir.",
+    "ses": "Ataklar arasında açıklanamayan proteinüri böbrek amiloidozuna işaret edebilir.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrar tetkiki ve idrarda protein ölçümü yapılır.",
-    "sayfa": 16,
-    "satir": [
-     "• İdrar tetkiki ve proteinüri ölçümü; kreatinin/eGFR."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Kreatinin ve eGFR ile böbrek işlevine bakılır.",
+    "ses": "Böbrek işlevini kreatinin ve tahmini glomerüler filtrasyon hızıyla, eGFR, değerlendiririz.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Öğrenci notunda bu satır işaretlenmiş ve takipte dikkat edilir diye yazılmış.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü ataklar arasında açıklanamayan proteinüri böbrek amiloidozunu işaret edebilir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV gen analizi tanıyı destekler.",
+    "ses": "MEFV geninin analizi klinik tanıyı destekler.",
     "sayfa": 16,
     "satir": [
      "• MEFV analizi tanıyı destekler; tek başına yeterli değildir."
@@ -2201,21 +1399,13 @@
     "sekil": null
    },
    {
-    "ses": "Ama tek başına yeterli değildir.",
-    "sayfa": 16,
-    "satir": [
-     "• MEFV analizi tanıyı destekler; tek başına yeterli değildir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta tanısını klinik koyar.",
+    "ses": "Hocamızın özellikle vurguladığı gibi genetik test tek başına tanı koydurmaz.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atakta CRP, serum amiloid A, sedimantasyon, fibrinojen ve lökosit sayısı artabilir.",
+    "ses": "Bu nedenle tekrarlayan atakların özelliklerini tanı ölçütleriyle birlikte ele alırız.",
     "sayfa": 16,
     "satir": [],
     "sekil": null
@@ -2223,81 +1413,13 @@
   ],
   [
    {
-    "ses": "On dokuz yaşında bir erkek, üçüncü kez yüksek ateş ve karın ağrısıyla acile geliyor.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Karnı sert ve bastırınca ağrıyor.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İki gün sonra tablo kendiliğinden geçiyor.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru şu: bu hastada ilk neyi düşünürsün, neyi önce dışlarsın?",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: tekrarlayan kısa ateşli peritonit ataklarıyla Ailesel Akdeniz Ateşini düşünürsün.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ama önce akut apandisit gibi cerrahi nedenleri dışlarsın.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü peritonit apandisiti taklit eder.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastada ameliyat gereksizse yapışıklık yapar.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak anında CRP ve SAA bakılır.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataksız dönemde idrarda protein ve kreatinin izlenir.",
-    "sayfa": 16,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Ailesel Akdeniz Ateşi için tanı koymaya yarayan iki ayrı kriter takımı vardır.",
+    "ses": "Atak öyküsünü değerlendirirken kullandığımız ölçütler, aynı bulguya farklı ağırlık verebilir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birincisi klasik olan Tel-Hashomer kriterleridir.",
+    "ses": "Klasik Tel-Hashomer ölçütlerinde tekrarlayan ateşli serozit veya sinovit majör bulgudur.",
     "sayfa": 17,
     "satir": [
      "Tel-Hashomer (klasik)"
@@ -2305,109 +1427,13 @@
     "sekil": null
    },
    {
-    "ses": "İkincisi daha sonra sadeleştirilmiş olan Livneh kriterleridir.",
+    "ses": "Sinovit, eklemin iç yüzünü döşeyen zarın iltihabıdır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu kriterler bin dokuz yüz doksan yedide yayımlandı.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu slayt için \"çıkmış mı?\" diye soru işareti var.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kriterlerin ve atak süresinin yıldızla işaretlendiği görülüyor.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce Tel-Hashomer kriterlerine bakalım.",
-    "sayfa": 17,
-    "satir": [
-     "Tel-Hashomer (klasik)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Her kriter takımında iki liste vardır: majör, yani ana bulgular, ve minör, yani yan bulgular.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tel-Hashomer majör bulgular üç tanedir.",
-    "sayfa": 17,
-    "satir": [
-     "Tel-Hashomer (klasik)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Birincisi tekrarlayan ateşli serozittir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Serozit, karın zarı, akciğer zarı gibi zarların iltihabıdır.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aynı yerde sinovit, yani eklem zarı iltihabı da bu madde içindedir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi başka nedeni olmayan AA amiloidozdur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amiloidoz, kontrolsüz iltihabın organlarda biriktirdiği anormal proteindir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncüsü düzenli kolşisin kullanılınca hastanın iyileşmesidir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tel-Hashomer minör bulgular da üç tanedir.",
-    "sayfa": 17,
-    "satir": [
-     "Tel-Hashomer (klasik)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Birincisi tekrarlayan ateştir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkincisi erizipel benzeri eritemdir; bu, bacakta kızarık, sıcak, derinin yüzeyel bir döküntüsüdür.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncüsü birinci derece akrabada Ailesel Akdeniz Ateşi bulunmasıdır.",
+    "ses": "Başka bir nedenle açıklanamayan AA amiloidoz ve düzenli kolşisin tedavisine yanıt da ayrı birer majör ölçüttür.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
@@ -2415,33 +1441,51 @@
   ],
   [
    {
-    "ses": "Birinci derece akraba anne, baba, kardeş ve çocuktur.",
+    "ses": "Tel-Hashomer ölçütlerinde tekrarlayan ateş, erizipel benzeri eritem ve birinci derece akrabada Ailesel Akdeniz ateşi minör bulgulardır.",
+    "sayfa": 17,
+    "satir": [
+     "• Minör: tekrarlayan ateş; erizipel benzeri eritem; birinci derece akrabada AAA."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Burada ateşe serozit veya sinovit eşlik edip etmediğine dikkat edin.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kesin tanı için iki majör ya da bir majör ile iki minör gerekir.",
+    "ses": "Kesin tanı için iki majör ölçüt ya da bir majör ve iki minör ölçüt gerekir.",
     "sayfa": 17,
     "satir": [
      "• Kesin tanı: 2 majör veya 1 majör + 2 minör."
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Basitleştirilmiş Livneh ölçütlerinde önce atağın tipik olup olmadığını belirleriz.",
+    "sayfa": 17,
+    "satir": [
+     "Basitleştirilmiş Livneh (1997)"
+    ],
+    "sekil": null
    },
    {
-    "ses": "Şimdi Livneh kriterlerine geçelim.",
+    "ses": "Aynı tipte en az üç atak aranır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlar daha pratiktir ve kliniğe daha çok uyar.",
+    "ses": "Ateş en az otuz sekiz derece olmalı ve atak on iki ila yetmiş iki saat sürmelidir.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Livneh majör bulgular tipik peritonit, plörit ya da perikardit, monoartrit ve yalnız ateş atakları ile eksik karın atağıdır.",
+    "ses": "Tipik peritonit, plörit, perikardit veya monoartrit atakları majör ölçüttür.",
     "sayfa": 17,
     "satir": [
      "• Majör: tipik peritonit, plörit/perikardit, monoartrit veya yalnız ateş atakları; eksik abdominal"
@@ -2449,33 +1493,33 @@
     "sekil": null
    },
    {
-    "ses": "Plörit akciğer zarının, perikardit kalp zarının iltihabıdır.",
+    "ses": "Yalnız ateşle seyreden tipik atak da bu gruptadır.",
+    "sayfa": 17,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Eksik atak, tipik atağın özelliklerini tam olarak taşımayan ataktır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Monoartrit tek bir eklemin iltihabıdır.",
+    "ses": "Livneh ölçütlerinde eksik karın atağı majör kabul edilirken eksik göğüs veya eklem atağı minördür.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Eksik karın atağı, tam peritonit tablosu oluşmamış hafif karın ağrısıdır.",
+    "ses": "Eforla bacak ağrısı ve kolşisine yanıt da minör gruptadır.",
     "sayfa": 17,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Livneh minör bulgular eksik göğüs ya da eklem atağı, eforla ortaya çıkan bacak ağrısı ve kolşisine yanıttır.",
-    "sayfa": 17,
-    "satir": [
-     "• Minör: eksik göğüs/eklem atağı, eforla bacak ağrısı, kolşisin yanıtı."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Dikkat et: kolşisine yanıt Tel-Hashomer'de majör, Livneh'te minör sayılır.",
+    "ses": "Kolşisine yanıtın klasik Tel-Hashomer ölçütlerinde majör olduğunu hatırlayın.",
     "sayfa": 17,
     "satir": [
      "Tel-Hashomer (klasik)"
@@ -2483,109 +1527,17 @@
     "sekil": null
    },
    {
-    "ses": "Hoca da bunu ayırt etmemizi istedi.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Livneh'te tanı için en az bir majör ya da en az iki minör yeter.",
+    "ses": "Basitleştirilmiş Livneh ölçütlerinde tanı için en az bir majör veya en az iki minör ölçüt yeterlidir.",
     "sayfa": 17,
     "satir": [
      "• Tanı: ≥1 majör veya ≥2 minör."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Bu kriterler hastanın kaç tane atak geçirdiğine ve atağın nasıl olduğuna bakar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tipik atağın tanımı da kriterin içindedir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tipik atak aynı tipte en az üç kez olur.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Ateş otuz sekiz dereceyi geçer.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak on iki ile yetmiş iki saat sürer.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda bu on iki ile yetmiş iki saatlik süre daire içine alınmış.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda atak süresi sorulabilir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bu süreyi akılda tutmanın yolunu söyledi: atak genellikle üç günü geçmez.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın bir uyarısı da var.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tekrarlayan ateş gören herkese hemen bu tanıyı koyma.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastayı iyice dinle, çünkü ağrı başka bir hastalıktan da olabilir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocanın verdiği örneğe göre plöritte hasta nefes alırken göğsünde ağrı duyar.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Görüntülemede akciğer zarında az miktarda sıvı görülebilir.",
-    "sayfa": 17,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Çocuklarda kullanılan kriterler farklıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çocukta ilk kullanılan kriter Yalçınkaya-Özen kriteridir.",
+    "ses": "Çocuklarda Yalçınkaya ve Özen ölçütleri beş özellikten en az ikisini arar.",
     "sayfa": 18,
     "satir": [
      "Yalçınkaya–Özen (2009)"
@@ -2593,89 +1545,41 @@
     "sekil": null
    },
    {
-    "ses": "Bu kriter iki bin dokuzda yayımlandı.",
+    "ses": "İlk dört özellik ateş, karın ağrısı, göğüs ağrısı ve az sayıda eklemi tutan oligoartrittir.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu kriterde beş madde vardır.",
+    "ses": "Bu belirtilerden birinin ölçüt sayılması için altı ila yetmiş iki saat süren en az üç atağı olmalıdır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlardan en az ikisi bulunursa kriter karşılanır.",
+    "ses": "Beşinci özellik ailede Ailesel Akdeniz ateşi bulunmasıdır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Beş madde şunlardır: en az üç kez ateş, karın ağrısı, göğüs ağrısı, oligoartrit ve ailede Ailesel Akdeniz Ateşi öyküsü.",
+    "ses": "Eurofever ve PRINTO sınıflandırmasında tekrarlayan inflamatuvar aktivite aranır ve diğer nedenler dışlanır.",
     "sayfa": 18,
     "satir": [
-     "• Beş kriterden en az ikisi: ≥3 ateş, karın ağrısı, göğüs ağrısı veya oligoartrit atağı"
+     "• Tekrarlayan inflamatuvar aktivite ve alternatif nedenlerin dışlanması."
     ],
     "sekil": null
    },
    {
-    "ses": "Oligoartrit en çok dört eklemi tutan artrittir.",
+    "ses": "Dört klinik özelliğe bakılır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ateş ve ağrı ataklarının altı ile yetmiş iki saat sürmesi beklenir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci kriter takımı Eurofever ve PRINTO sınıflandırmasıdır.",
-    "sayfa": 18,
-    "satir": [
-     "Eurofever/PRINTO (2019)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sınıflandırma iki bin on dokuzda yayımlandı.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sınıflandırmada hastada tekrarlayan iltihap hareketi olmalıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka nedenler de dışlanmış olmalıdır.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Burada gen sonucu da devreye girer.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gen testinde hastalığı doğrulayan bir MEFV değişikliği varsa en az bir klinik bulgu yeter.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gen değişikliği doğrulayıcı değilse en az iki klinik bulgu gerekir.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik bulgular şunlardır: bir ile üç gün süren atak, artrit, göğüs ağrısı ve karın ağrısı.",
+    "ses": "Bunlar bir ila üç gün süren atak, artrit, göğüs ağrısı ve karın ağrısıdır.",
     "sayfa": 18,
     "satir": [
      "1–3 gün süren atak, artrit, göğüs ağrısı, karın ağrısı."
@@ -2683,15 +1587,15 @@
     "sekil": null
    },
    {
-    "ses": "Ayrıca bir klinik sınıflandırma seti de vardır.",
+    "ses": "Doğrulayıcı MEFV genotipi varsa en az bir klinik özellik gerekir.",
     "sayfa": 18,
     "satir": [
-     "• Klinik sınıflandırma seti de mevcuttur."
+     "• Doğrulayıcı MEFV genotipi + ≥1; doğrulayıcı olmayan genotip + ≥2 klinik özellik:"
     ],
     "sekil": null
    },
    {
-    "ses": "Bu set gen sonucu olmadan kullanılır.",
+    "ses": "Genotip doğrulayıcı değilse en az iki klinik özellik aranır.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -2699,25 +1603,21 @@
   ],
   [
    {
-    "ses": "Çok önemli bir nokta: sınıflandırma kriterleri araştırma içindir.",
+    "ses": "Eurofever ve PRINTO için yalnızca klinik özelliklere dayanan bir sınıflandırma da vardır.",
+    "sayfa": 18,
+    "satir": [
+     "Eurofever/PRINTO (2019)"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Sınıflandırma ölçütleri araştırmalarda benzer hastaları bir araya getirmeye yarar.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastaya tanı koymanın yerine geçmez.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca da kriterlerin her sayısını ezberlemene gerek olmadığını söyledi.",
-    "sayfa": 18,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önemli olan hastanın kliniğine bakmaktır.",
+    "ses": "Klinik tanının yerini tutmaz.",
     "sayfa": 18,
     "satir": [],
     "sekil": null
@@ -2725,49 +1625,45 @@
   ],
   [
    {
-    "ses": "Şimdi MEFV gen testini nasıl yorumlayacağımıza bakalım.",
+    "ses": "Genetik incelemede hocamız varyant sayısını ezberlemek yerine bulgunun klinik anlamına odaklanmamızı istiyor.",
+    "sayfa": 19,
+    "satir": [
+     "Genetik sonuç                  Klinik yorum"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastalıkla ilişkili iki patojenik varyant genin farklı kopyalarında yer alıyorsa buna trans fazı denir.",
+    "sayfa": 19,
+    "satir": [
+     "İki patojenik varyant (trans"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hastanın klinik bulguları da uyumluysa bu sonuç tanıyı güçlü biçimde destekler.",
+    "sayfa": 19,
+    "satir": [
+     "Genetik sonuç                  Klinik yorum"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tek patojenik varyant saptandığında klinik uyumluysa Ailesel Akdeniz ateşi olasıdır.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce en güçlü sonuç: iki patojenik değişiklik, aynı genin iki ayrı kopyasında bulunuyor, yani trans fazda.",
+    "ses": "Diğer nedenleri de değerlendiririz.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Patojenik, hastalık yapan demektir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastanın bulguları da hastalığa uyuyorsa bu sonuç tanıyı güçlü doğrular.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci durumda yalnız bir patojenik değişiklik vardır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik uyumluysa Ailesel Akdeniz Ateşi yine olasıdır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yine de başka nedenler de araştırılır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü durumda yalnız E yüz kırk sekizQ ya da önemi belirsiz bir değişiklik bulunur, bu sonuç tek başına tanıyı doğrulamaz.",
+    "ses": "Yalnızca E yüz kırk sekiz Q saptanması veya klinik önemi belirsiz bir varyant bulunması tek başına tanıyı doğrulamaz.",
     "sayfa": 19,
     "satir": [
      "Yalnız E148Q / önemi"
@@ -2775,159 +1671,51 @@
     "sekil": null
    },
    {
-    "ses": "Dördüncü durumda hiçbir değişiklik yoktur.",
+    "ses": "Hiç varyant bulunmaması da hastalığı kesin olarak dışlamaz.",
+    "sayfa": 19,
+    "satir": [
+     "Varyant yok                    AAA’yı kesin dışlamaz"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Tanıyı klinik değerlendirmeyle koyarız.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu da hastalığı kesin dışlamaz.",
+    "ses": "Uygun hastada genetik inceleme bu tanıyı destekleyebilir.",
     "sayfa": 19,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca burada bir noktayı vurguladı.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MEFV geninde yüzlerce değişiklik tanımlanmıştır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Değişikliklerin sayısını ezberleme.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hangi geninin hastalığa yol açtığını, yani MEFV'yi bil.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hocaya göre hastanın klinik özellikleri daha önemlidir.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bazı değişiklikler hastalığı daha ağır yapar.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tanı klinik değerlendirmeyle konur.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uygun hastada gen testi tanıyı doğrulamak için işe yarar.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik tanı konduğunda kolşisine başlamak için gen sonucunu bekleme.",
+    "ses": "Klinik tanı konduğunda kolşisine başlamak için genetik test sonucunu beklemeyiz.",
     "sayfa": 19,
     "satir": [
      "• Klinik tanı konduğunda kolşisin başlamak için genetik sonuç beklenmez."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Hoca bunun nedenini açıkladı.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Gen sonucu yaklaşık bir ay sonra çıkar.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta o sürede atak geçirmeye devam eder.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kliniğin uygunsa kolşisini hemen başlayabilirsin.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin, iltihabı baskılayan bir ilaçtır.",
-    "sayfa": 19,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Ailesel Akdeniz Ateşi tek hastalık değildir.",
+    "ses": "Periyodik ateş sendromlarını ayırırken atak süresiyle eşlik eden belirtileri birlikte ele alırız.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Tekrarlayan ateş yapan başka hastalıklar da vardır.",
+    "ses": "Ailesel Akdeniz ateşi, MEFV ile ilişkili ve otozomal çekinik geçişli bir otoinflamatuvar hastalıktır.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunlara periyodik ateş sendromları denir.",
-    "sayfa": 20,
-    "satir": [
-     "Ayırıcı tanı: periyodik ateş sendromları"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda başlığın üstüne \"otoinflamatuvar hastalıklar, otoimmün değil\" yazılmış.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastalıklarda bağışıklık düzeneği kendiliğinden aşırı çalışır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Vücudun kendi dokusuna karşı antikor yapılması söz konusu değildir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce karşılaştıracağımız hastalığın kendisi: Ailesel Akdeniz Ateşi.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Geni MEFV'dir ve çekinik kalıtılır, yani otozomal resesiftir, atak on iki ile yetmiş iki saat sürer.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayırt ettiren özellikler serozit, erizipel benzeri eritem ve kolşisine yanıttır.",
+    "ses": "On iki ila yetmiş iki saatlik ataklara serozit veya erizipel benzeri eritem eşlik edebilir.",
     "sayfa": 20,
     "satir": [
      "Serozit, erizipel benzeri eritem; kolşisine"
@@ -2935,75 +1723,7 @@
     "sekil": null
    },
    {
-    "ses": "TRAPS hastalığının geni TNFRSF birA'dır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dominant kalıtılır, yani otozomal dominanttır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak genellikle bir haftadan uzun sürer.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta bu süre işaretlenmiş.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayırt ettiren özellik göç eden kas ağrısı ve eritemdir.",
-    "sayfa": 20,
-    "satir": [
-     "Göç eden miyalji ve eritem, periorbital"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Göz çevresinde, yani periorbital bölgede ödem de görülür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta bu ödemin altı çizilmiş.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun bir hafta sürmesi, Ailesel Akdeniz Ateşi ataklarından belirgin farktır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "MKD hastalığı MVK genindeki değişiklikle olur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çekinik kalıtılır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak üç ile yedi gün sürer.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta bu süre daire içine alınmış.",
+    "ses": "Kolşisine yanıt da bu tanıyı destekler.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
@@ -3011,7 +1731,27 @@
   ],
   [
    {
-    "ses": "Hastalık bebeklikte başlar.",
+    "ses": "TRAPS atakları genellikle bir haftayı aşar.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Göz çevresinde ödemin yanı sıra yer değiştiren kas ağrısı ve kızarıklık görülebilir.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "TRAPS, TNFRSF bir A geniyle ilişkilidir ve otozomal baskın geçer.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Mevalonat kinaz eksikliği, MKD, bebeklikte başlar.",
     "sayfa": 20,
     "satir": [
      "Bebeklikte başlar, aşıyla tetiklenir;"
@@ -3019,13 +1759,13 @@
     "sekil": null
    },
    {
-    "ses": "Aşıyla tetiklenebilir.",
+    "ses": "Aşıyla tetiklenebilen ataklar üç ila yedi gün sürer.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Lenf bezleri büyür, ağızda aft çıkar ve ishal görülür.",
+    "ses": "Lenf bezlerinde büyüme, ağızda aft ve ishal eşlik edebilir.",
     "sayfa": 20,
     "satir": [
      "lenfadenopati, aft, ishal"
@@ -3033,43 +1773,15 @@
     "sekil": null
    },
    {
-    "ses": "Hoca bu hastalıkta aşıyla tetiklenmeye dikkat edin dedi.",
+    "ses": "Bu hastalık MVK geniyle ilişkilidir ve otozomal çekinik geçer.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Melvalonat kinaz eksikliği de bu hastalığın başka adıdır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "CAPS hastalığının geni NLRP üçtür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dominant kalıtılır.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak kısa olabilir ama sürekli de olabilir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta bu ifade işaretlenmiş.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soğukla tetiklenen ürtiker benzeri döküntü olur.",
+    "ses": "Kriyopirin ilişkili periyodik sendromlarda, CAPS, soğukla tetiklenen ürtiker benzeri döküntü ve işitme kaybı yol gösterir.",
     "sayfa": 20,
     "satir": [
      "Soğukla tetiklenen ürtiker benzeri"
@@ -3077,43 +1789,33 @@
     "sekil": null
    },
    {
-    "ses": "İşitme kaybı da görülebilir.",
+    "ses": "Kısa ataklar görülebileceği gibi belirtiler sürekli de olabilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hoca işitme kaybını özellikle hatırlattı.",
+    "ses": "Bu grup NLRP üç geniyle ilişkilidir ve otozomal baskın geçer.",
+    "sayfa": 20,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Beş yaşından küçük çocuklarda düzenli aralıklarla tekrarlayan ateşe aft, farenjit ve boyunda lenf bezi iltihabı eşlik edebilir.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "PFAPA hastalığının tek bir gen tanısı yoktur; nedeni birçok etkene bağlıdır.",
+    "ses": "Bu birliktelik PFAPA sendromunu düşündürür.",
     "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Beş yaşından küçük çocuklarda görülür.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak üç ile altı gün sürer ve düzenli aralıklarla gelir.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aft, farenjit, yani boğaz iltihabı, ve boyunda lenf bezi büyümesi olur.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayırt ettiren özellik tek doz steroide yanıt vermesidir.",
+    "ses": "Ataklar üç ila altı gün sürer ve tek doz steroide yanıt görülebilir.",
     "sayfa": 20,
     "satir": [
      "doz steroide yanıt"
@@ -3121,49 +1823,29 @@
     "sekil": null
    },
    {
-    "ses": "Notta tablonun yanına CAPS ile ilgili kısaltma yazılmış.",
+    "ses": "Birden çok etkenin rol oynadığı bu sendromda tek bir gen üzerinden tanı konmaz.",
     "sayfa": 20,
     "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kısaltmaları ayırt etmek için bu tablo iyi bir özet.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tablonun altında ayrıca bir uyarı var.",
-    "sayfa": 20,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Enfeksiyonlar, akut karın, sistemik lupus, Behçet hastalığı ve damar iltihapları da araştırılmalıdır.",
-    "sayfa": 20,
-    "satir": [
-     "• Ayrıca enfeksiyonlar, akut karın, SLE, Behçet hastalığı ve vaskülitler araştırılmalıdır."
-    ],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi tedaviye geçiyoruz.",
-    "sayfa": 21,
+    "ses": "Ayırıcı tanıda enfeksiyonları ve akut karın nedenlerini de araştırırız.",
+    "sayfa": 20,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sayfada tedavinin temel ilkeleri toplanmış.",
-    "sayfa": 21,
-    "satir": [
-     "Tedavinin temel ilkeleri"
-    ],
+    "ses": "Sistemik lupus eritematozus, Behçet hastalığı ve vaskülitler de değerlendirilmesi gereken hastalıklardır.",
+    "sayfa": 20,
+    "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Birinci ilke: tanı ve tedaviyi bu hastalıkta deneyimli bir hekim yürütmelidir.",
+    "ses": "Ailesel Akdeniz ateşinde tanı ve tedaviyi bu alanda deneyimli bir hekim yürütür.",
     "sayfa": 21,
     "satir": [
      "• AAA konusunda deneyimli hekim tarafından tanı ve tedavi."
@@ -3171,79 +1853,65 @@
     "sekil": null
    },
    {
-    "ses": "İkinci ilke: hedef yalnız ataklar değil.",
+    "ses": "İlk hedef atakları kontrol etmektir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atak olmasa da süren gizli iltihabı kontrol etmek ve organ hasarını önlemek gerekir.",
+    "ses": "Atak geçse de iltihap sürebilir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Üçüncü ilke: kolşisin genellikle yaşam boyu verilir.",
+    "ses": "Bu iltihabı da baskılamak gerekir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna profilaksi, yani koruyucu kullanım denir.",
+    "ses": "Amaç organ hasarını önlemektir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastanın ilacını düzenli içmesi de gerekir.",
+    "ses": "Özellikle amiloidoz gelişimini önlemek için düzenli kolşisin kullanımı önemlidir.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Notta bu madde altı çizilerek vurgulanmış.",
+    "ses": "Koruyucu tedavi uzun sürelidir ve genellikle yaşam boyu sürer.",
+    "sayfa": 21,
+    "satir": [
+     "• Uzun süreli, genellikle yaşam boyu kolşisin profilaksisi ve tedavi uyumu."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İzlemde iki soruya yanıt ararız.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yanına \"amiloidozu engelleyici amaçlar\" yazılmış.",
+    "ses": "Hasta ilacını düzenli alabiliyor mu?",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani kolşisin atağı önler ve amiloidozu da engeller.",
+    "ses": "Hastalık günlük yaşamını nasıl etkiliyor?",
     "sayfa": 21,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aynı notta \"dirençte IL-bir inhibitörü\" yazılmış.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisine direnç olursa ilerleyen sayfada göreceğimiz IL-bir ilaçları gelir.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dördüncü ilke: hastayı merkeze al.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yaşam kalitesine, fiziksel etkinliğe ve ruhsal desteğe önem ver.",
-    "sayfa": 21,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilkeler EULAR ve PReS'in iki bin yirmi dört güncellemesinden gelir.",
+    "ses": "Fiziksel aktiviteyi desteklemek ve gerektiğinde psikososyal destek sağlamak da tedavinin parçasıdır.",
     "sayfa": 21,
     "satir": [],
     "sekil": null
@@ -3251,119 +1919,25 @@
   ],
   [
    {
-    "ses": "Şimdi kolşisin dozlarına bakalım.",
+    "ses": "Ders notundaki başlangıç dozları yarım miligramlık kolşisin tableti kullanılan ülkeler için verilmiştir.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu dozlar yaşa göre değişir.",
+    "ses": "Beş yaşından küçük çocuklarda günlük başlangıç dozu en fazla yarım miligramdır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Başlangıç dozları, yarım miligramlık tablet kullanılan ülkeler için verilmiştir.",
-    "sayfa": 22,
-    "satir": [
-     "Başlangıç dozu (0,5 mg tablet kullanılan ülkeler)"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Beş yaşından küçük çocuklarda günde en çok yarım miligram verilir.",
+    "ses": "Beş ila on yaş arasında günde yarım ila bir miligramdır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Beş ile on yaş arasında günde yarım ile bir miligram verilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "On yaşından büyük çocuklarda ve erişkinlerde günde bir ile bir buçuk miligram verilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doz sonra ayarlanır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna doz optimizasyonu denir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çocukta en çok günde iki miligram verilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Erişkinde en çok günde üç miligram verilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta bu dozu kaldıramıyorsa tolere ettiği daha düşük doz kullanılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlaç tek dozda ya da bölünerek verilebilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastanın toleransına göre karar verilir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doz artışı kademeli olur.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Artışlar arasında en az bir hafta geçmelidir.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doz belirlerken hastanın böbrek ve karaciğer işlevi dikkate alınır.",
-    "sayfa": 22,
-    "satir": [
-     "• Böbrek/karaciğer işlevi ve ilaç etkileşimleri dikkate alınır; IV kolşisin kullanılmaz."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "İlaç etkileşimlerine de bakılır.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Damardan kolşisin kullanılmaz.",
-    "sayfa": 22,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sınavda bunun tersini söyleyen ifade yanlış bilgi olarak çıkabilir.",
+    "ses": "On yaşından büyük çocuklarda ve erişkinlerde günlük başlangıç dozu bir ila bir buçuk miligramdır.",
     "sayfa": 22,
     "satir": [],
     "sekil": null
@@ -3371,171 +1945,131 @@
   ],
   [
    {
-    "ses": "Kolşisinin yan etkileri iki gruba ayrılır.",
-    "sayfa": 23,
+    "ses": "Doz ayarlamasında günlük üst sınır çocuklarda iki, erişkinlerde üç miligramdır.",
+    "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce sık görülenler, sonra ciddi olanlar.",
-    "sayfa": 23,
+    "ses": "Hastanın tolere edebildiği en yüksek doz bu sınırların altındaysa o doz aşılmaz.",
+    "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "En sık yan etkiler ishal, bulantı ve karın ağrısıdır.",
-    "sayfa": 23,
+    "ses": "Günlük doz, hastanın ilacı nasıl tolere ettiğine göre tek seferde veya bölünerek verilebilir.",
+    "sayfa": 22,
     "satir": [
-     "Kolşisin: yan etkiler ve etkileşimler"
+     "• Tek veya bölünmüş doz; toleransa göre ayarla."
     ],
     "sekil": null
    },
    {
-    "ses": "Bunlar sindirim sistemi yakınmalarıdır.",
-    "sayfa": 23,
+    "ses": "Doz artışı kademeli yapılır ve haftada birden sık yapılmaz.",
+    "sayfa": 22,
+    "satir": [
+     "• Doz artışı kademeli, haftadan daha sık değil."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kolşisin dozu belirlenirken böbrek ve karaciğer işlevleriyle birlikte diğer ilaçlarla etkileşimler de değerlendirilir.",
+    "sayfa": 22,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer enzimleri, yani transaminazlar, üst normal sınırın iki katından fazlaysa doz azaltılır.",
-    "sayfa": 23,
+    "ses": "Damar yoluyla kolşisin kullanılmaz.",
+    "sayfa": 22,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Bunun nedeni de araştırılır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ciddi yan etkiler şunlardır: nöromiyopati, rabdomiyoliz ve sitopeni.",
+    "ses": "Kolşisinin en sık yan etkileri ishal, bulantı ve karın ağrısıdır.",
     "sayfa": 23,
     "satir": [
-     "Kolşisin: yan etkiler ve etkileşimler"
+     "• İshal, bulantı ve karın ağrısı en sık yan etkilerdir."
     ],
     "sekil": null
    },
    {
-    "ses": "Nöromiyopati sinir ve kas hasarıdır.",
+    "ses": "Karaciğer enzimlerinden transaminazlar normal üst sınırın iki katını aşarsa doz azaltılır ve yükselmenin nedeni araştırılır.",
+    "sayfa": 23,
+    "satir": [
+     "• Transaminazlar >2× üst normal sınır: doz azaltımı ve neden araştırması."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kolşisinin ciddi yan etkileri arasında sinir ve kasların etkilendiği nöromiyopati bulunur.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Rabdomiyoliz kas yıkımıdır.",
+    "ses": "Kas dokusunun yıkımına rabdomiyoliz, kan hücrelerinin sayıca azalmasına sitopeni denir.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Sitopeni kan hücrelerinin sayısının azalmasıdır.",
+    "ses": "Bu sorunlar özellikle böbrek veya karaciğer yetmezliğinde ve ilaç etkileşimlerinde görülebilir.",
     "sayfa": 23,
-    "satir": [],
+    "satir": [
+     "• Nöromiyopati, rabdomiyoliz, sitopeni: özellikle böbrek/karaciğer yetmezliği veya"
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kolşisinle birlikte CYP üç A dört enzimini veya P glikoprotein taşıyıcısını güçlü biçimde baskılayan ilaçlar ciddi toksisiteye yol açabilir.",
+    "sayfa": 23,
+    "satir": [
+     "• Böbrek veya karaciğer yetmezliğinde güçlü CYP3A4/P-gp inhibitörleriyle birlikte"
+    ],
     "sekil": null
    },
    {
-    "ses": "Notta rabdomiyoliz ve sitopeni altı çizili, yanında \"ciddi durum\" yazılı.",
+    "ses": "Klaritromisin, bazı azoller, ritonavir ve siklosporin bu açıdan özellikle önemlidir.",
     "sayfa": 23,
-    "satir": [],
+    "satir": [
+     "• Güçlü CYP3A4/P-gp inhibitörleri (özellikle klaritromisin, bazı azoller, ritonavir,"
+    ],
     "sekil": null
    },
    {
-    "ses": "Bu ciddi yan etkiler özellikle böbrek ya da karaciğer yetmezliğinde görülür.",
+    "ses": "Böbrek veya karaciğer yetmezliğinde kolşisini bu güçlü inhibitörlerle birlikte kullanmaktan kaçınılır.",
     "sayfa": 23,
-    "satir": [],
+    "satir": [
+     "• Böbrek veya karaciğer yetmezliğinde güçlü CYP3A4/P-gp inhibitörleriyle birlikte"
+    ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Etkileşimlerde de riskler artar.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Etkileşimler çok önemlidir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin vücuttan CYP üçA dört enzimi ve P-gp pompası ile atılır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sistemleri güçlü baskılayan ilaçlar kolşisini kanda artırır.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonuç ciddi zehirlenme olabilir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaçların örnekleri klaritromisin, bazı azoller, ritonavir ve siklosporindir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Notta klaritromisin, azoller ve ritonavir altı çizili.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanında \"sık sorulur?\" diye bir soru işareti var.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Verapamil ve diltiazem de dikkat gerektirir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Statinler ve greyfurt da değerlendirilmelidir.",
+    "ses": "Etkileşimleri araştırırken verapamil, diltiazem ve statin kullanımını da sorgularız.",
     "sayfa": 23,
     "satir": [
      "• Verapamil/diltiazem, statinler ve greyfurt da değerlendirilmelidir."
     ],
     "sekil": null
-   }
-  ],
-  [
+   },
    {
-    "ses": "Hoca özellikle greyfurda dikkat çekti.",
+    "ses": "İlaç öyküsüne ek olarak greyfurt tüketimini de öğrenmek gerekir.",
     "sayfa": 23,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastalara greyfurt yememelerini söyleyebilirsin.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bu ilaçların riskli, yani tedavi aralığı dar ilaçlar olduğunu belirtti.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En önemli kural: böbrek ya da karaciğer yetmezliği olan hastada kolşisin ile güçlü inhibitörleri birlikte verme.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aşırı doz ölümcül olabilir.",
+    "ses": "Aşırı dozda kolşisin ölümcül olabilir.",
     "sayfa": 23,
     "satir": [
      "kullanımdan kaçının; aşırı doz ölümcül olabilir."
@@ -3545,443 +2079,129 @@
   ],
   [
    {
-    "ses": "Yirmi altı yaşında bir kadın, kısa ateşli karın ağrısı ataklarıyla izleniyor.",
-    "sayfa": 23,
+    "ses": "Kolşisin direncini değerlendirmeden önce ilacın düzenli kullanıldığından ve dozun uygun olduğundan emin oluruz.",
+    "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ailesel Akdeniz Ateşi tanısıyla düzenli kolşisin kullanıyor.",
-    "sayfa": 23,
+    "ses": "İlaç etkileşimlerini ve inflamasyonu açıklayabilecek diğer nedenleri araştırırız.",
+    "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu kez iki gündür öksürük ve balgam yakınmasıyla geliyor.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Doktoru akciğer enfeksiyonu için klaritromisin yazmak istiyor.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru: bu antibiyotiği verir misin?",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: vermezsin.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden: klaritromisin güçlü CYP üçA dört ve P-gp baskılayıcısıdır.",
-    "sayfa": 23,
-    "satir": [
-     "• Güçlü CYP3A4/P-gp inhibitörleri (özellikle klaritromisin, bazı azoller, ritonavir,"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin kanda birikir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonuçta ishal, kas yıkımı ve kan hücresi azalması gibi ciddi zehirlenme gelişebilir.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu hastada kolşisin kesilmez.",
-    "sayfa": 23,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka bir antibiyotik seçmek gerekir.",
-    "sayfa": 23,
+    "ses": "Direnç değerlendirmesi, tedaviye uyumlu ve tolere edebildiği en yüksek dozu kullanan hasta için geçerlidir.",
+    "sayfa": 24,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Her hasta kolşisine yeterince yanıt vermez.",
+    "ses": "Kolşisin direncini düşündüren iki ayrı bulgu vardır.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu sayfa kolşisin direncini ve onun tedavisini anlatır.",
+    "ses": "İlki üç aylık dönemde ayda ortalama en az bir atak görülmesidir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Direnç tanımı şöyledir.",
+    "ses": "İkincisi ataklar arasında inflamasyonun kalıcı olarak sürmesidir.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta ilacını düzenli kullanıyor ve tolere ettiği en yüksek dozdadır.",
+    "ses": "Atak sıklığı bu sınıra ulaşmasa bile kalıcı inflamasyon yetersiz yanıta işaret edebilir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Yanıt yetersizse uzman gözetiminde interlökin bir, IL-bir, hedefli tedavi eklenebilir.",
+    "sayfa": 24,
+    "satir": [
+     "• Yetersiz yanıtta uzman gözetiminde IL-1 hedefli tedavi eklenebilir; tolere ediliyorsa kolşisin sürdürülür."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Hocamızın vurguladığı gibi hasta kolşisini tolere ediyorsa kolşisin kesilmez.",
     "sayfa": 24,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Buna rağmen üç ay boyunca ayda ortalama en az bir atak oluyorsa direnç düşünülür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak olmasa da ataklar arasında kalıcı inflamasyon sürüyorsa yine yetersiz yanıt demektir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hemen ilacı değiştirme.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce üç şeye bak: hasta ilacı düzenli alıyor mu, doz yeterli mi, etkileşim var mı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca iltihabın başka bir nedeni olup olmadığını araştır.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunların hepsi dışlandıysa uzman gözetiminde IL-bir hedefli tedavi eklenir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bunu, kolşisine yanıt vermeyen hastalara başvurduğumuz ilaç olarak anlattı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin dozunun üç ayda bir tekrar değerlendirilmesi gerektiğini de hatırlattı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ayrıca hastanın ilacına uyumunu kontrol etmenizi vurguladı.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hasta tolere ediyorsa kolşisin sürdürülür.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "IL-bir ilacı kolşisinin yerine değil, yanına eklenir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hastalık düzelirse biyolojik ilaç yakın izlemle azaltılabilir.",
+    "ses": "Hastalık kontrol altına girip remisyon sağlandığında biyolojik tedavi yakın izlemle azaltılabilir.",
     "sayfa": 24,
     "satir": [
      "• Biyolojik tedavi remisyonda yakın izlemle azaltılabilir."
     ],
     "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İnterlökin bir yolunu hedefleyen ilaçlar farklı basamaklarda etki gösterir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
    },
    {
-    "ses": "İlaç onayı, dozu ve ulaşılabilirliği ülkeye ve ürüne göre değişir.",
+    "ses": "Anakinra reseptör antagonistidir ve interlökin birin reseptör üzerinden etki göstermesini engeller.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kanakinumab doğrudan interlökin bir betaya bağlanan bir monoklonal antikordur.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Rilonasept ise interlökin biri bağlayan bir tuzak proteinidir.",
+    "sayfa": 24,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İlaçların onayı, dozu ve erişilebilirliği ülkeye ve ürüne göre değişebilir.",
     "sayfa": 24,
     "satir": [
      "• İlaç onayı, doz ve erişim ülkeye/ürüne göre değişir."
     ],
     "sekil": null
-   },
-   {
-    "ses": "Slayttaki tabloda üç ilaç var.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
    }
   ],
   [
    {
-    "ses": "Üçü de IL-bir yolunu hedefler.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Anakinra, IL-bir reseptörünü bloke eden bir antagonisttir.",
-    "sayfa": 24,
-    "satir": [
-     "Anakinra                                          IL-1 reseptör antagonisti"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Reseptöre bağlanır ve IL-birin bağlanmasını engeller.",
-    "sayfa": 24,
-    "satir": [
-     "Kolşisin direnci ve IL-1 inhibitörleri"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Kanakinumab, IL-bir beta'ya karşı yapılmış bir monoklonal antikordur.",
-    "sayfa": 24,
-    "satir": [
-     "Kanakinumab                                       IL-1β monoklonal antikoru"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Rilonasept, IL-bir tuzak proteinidir.",
-    "sayfa": 24,
-    "satir": [
-     "Rilonasept                                        IL-1 tuzak proteini; erişim/onay değişken"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Dolaşımdaki IL-biri yakalar.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilacın ulaşılabilirliği ve onayı değişkendir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Hoca bu üç ilaç ismini ayırt etmemizi istedi.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bir tanesini söylerken \"türkiyede yok\" diye ekledi.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Özet olarak onaylı olup olmadığını kontrol etmek gerekir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Otuz yaşında bir erkek, Ailesel Akdeniz Ateşi tanısıyla günde üç miligram kolşisin alıyor.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlacını düzenli kullandığını söylüyor.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Son üç aydır ayda ortalama iki kez kısa ateşli karın ağrısı atağı geçiriyor.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataklar arasında CRP yüksek kalıyor.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru: ilk ne yaparsın?",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: hemen IL-bir ilacına geçmezsin.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce hastanın ilacını gerçekten düzenli alıp almadığına bakarsın.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Dozu ve etkileşimleri gözden geçirirsin.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Başka iltihap nedenini araştırırsın.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar dışlanırsa kolşisin devam ederken uzman gözetiminde IL-bir ilacı eklenir.",
-    "sayfa": 24,
-    "satir": [
-     "Kolşisin direnci ve IL-1 inhibitörleri"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "En çok yapılan hata, kolşisini bırakıp yerine biyolojik ilaç vermektir.",
-    "sayfa": 24,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi hastanın tam atak içinde olduğu ana bakalım.",
+    "ses": "Uzun dönemde atakları önlemek için kullandığımız tedaviyi gördük.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atak başlayınca ilacı değiştirmeye gerek yoktur.",
+    "ses": "Şimdi atak başladığında ne yapacağımızı ele alalım.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta zaten kolşisin kullanıyordur.",
+    "ses": "Önce ağrının hastanın alıştığı ataklara benzeyip benzemediğini değerlendiririz.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Dozu her zamanki gibi sürer.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrı ve ateş için ağrı kesici verilir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaçlar kısaca NSAİİ diye anılır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani nonsteroid antiinflamatuvar ilaçlardır.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontrendikasyon yoksa bunlar yeterlidir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontrendikasyon, ilacı vermeyi yasaklayan bir durum demektir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sıradan bir atakta kolşisin dozunu artırmazsın.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rutin olarak steroid de vermezsin.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Rutin olarak opioid de vermezsin.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Opioid, morfin gibi güçlü ağrı kesicilerdir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak sırasında anakinra kullanımını destekleyen veri rutin öneri için yeterli değildir.",
-    "sayfa": 25,
-    "satir": [
-     "• Atak sırasında anakinra kullanımını destekleyen veri rutin öneri için yetersizdir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ağrısı olağandışı olan ya da uzun süren hastada başka bir bakış gerekir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böyle hastada önce enfeksiyonu ve cerrahi nedenleri dışlarsın.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü her karın ağrısı Akdeniz ateşi atağı değildir.",
-    "sayfa": 25,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ateşli kas ağrısı gibi özel durumlar farklı tedavi isteyebilir.",
-    "sayfa": 25,
-    "satir": [
-     "• Uzamış ateşli miyalji gibi özel durumlar farklı tedavi gerektirebilir."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Bunu birazdan göreceğiz.",
+    "ses": "Ağrı farklı özellikler taşıyorsa veya beklenenden uzun sürüyorsa enfeksiyonu ve cerrahi nedenleri dışlamak gerekir.",
     "sayfa": 25,
     "satir": [],
     "sekil": null
@@ -3989,73 +2209,105 @@
   ],
   [
    {
-    "ses": "Atakların asıl korkulan sonucu böbrek hasarıdır.",
+    "ses": "Olağan bir akut atakta kolşisini her zamanki dozunda sürdürürüz.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Atak başladı diye dozu artırmayız.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ağrı ve ateşi hafifletmek için kullanıma engel bir durum yoksa steroid olmayan iltihap giderici ilaçlar kullanılabilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bu grubu nonsteroid antiinflamatuvar ilaçlar, NSAİİ, adıyla da biliyoruz.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Sıradan ataklarda steroidler ve opioidler rutin olarak kullanılmaz.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Uzamış ateşli kas ağrısı gibi özel tablolar ayrı değerlendirilir.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İnterlökin bir reseptörünü engelleyen anakinranın akut atakta rutin kullanımını önermek için yeterli veri yoktur.",
+    "sayfa": 25,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Atak geçince ağrı ve ateş kaybolabilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunun adı AA amiloidozdur.",
+    "ses": "Ancak belirtiler yatıştığında bile iltihap sürebilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Önce mekanizmayı basamak basamak görelim.",
+    "ses": "Yakınmaya yol açmadan devam eden bu sürece subklinik inflamasyon diyoruz.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Atakları kontrol edilmeyen hastada iltihap sürer.",
+    "ses": "Uzun dönemde organları korumak için bu iltihabı da kontrol etmemiz gerekir.",
+    "sayfa": 26,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "AA amiloidozunda süreci karaciğerden başlayarak izleyelim.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu iltihabı IL-bir ve IL-altı adlı maddeler sürdürür.",
+    "ses": "Kontrolsüz iltihap sırasında interlökin bir ve interlökin altı, karaciğerde serum amiloid A üretimini artırır.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Karaciğer bu uyarıyla SAA üretir.",
+    "ses": "Serum amiloid A'dan oluşan ince liflere AA fibrilleri denir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "SAA, serum amiloid A adlı bir eşlik proteinidir.",
+    "ses": "Bu fibriller dokularda birikebilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "SAA fazla olunca AA denen lifler oluşur.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu lifler dokularda birikir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En çok birikim yeri böbrektir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böbrek tutulunca üç şey sırayla ortaya çıkar.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlk bulgu idrarda protein kaçmasıdır.",
+    "ses": "Böbreklerde birikimin erken ipuçlarından biri idrarla protein kaybıdır.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -4067,25 +2319,7 @@
     "sekil": null
    },
    {
-    "ses": "Sonra nefrotik sendrom gelir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Nefrotik sendromda idrarla çok protein kaybedilir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "En sonunda böbrek yetmezliği ilerler.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda da proteinüri, nefrotik sendrom ve böbrek yetmezliği zinciri işaretlenmiş.",
+    "ses": "Böbrek tutulumu ilerlerse nefrotik sendrom ve giderek ağırlaşan böbrek yetmezliği gelişebilir.",
     "sayfa": 26,
     "satir": [
      "• Böbrek tutulumu: proteinüri, nefrotik sendrom, ilerleyici böbrek yetmezliği."
@@ -4093,43 +2327,7 @@
     "sekil": null
    },
    {
-    "ses": "Böbrekten başka organlar da tutulabilir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlar sindirim sistemi, dalak, tiroid ve böbrek üstü bezidir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Peki kimde risk yüksektir?",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Önce M altı yüz doksan dörtV geninin iki kopyasını da taşıyanlarda risk artar.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna homozigotluk denir.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ailede amiloidoz öyküsü olması da riski artırır.",
-    "sayfa": 26,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Uzun süre tedavisiz kalan hastada risk yüksektir.",
+    "ses": "Sindirim sistemi, dalak, tiroit ve böbrek üstü bezleri de tutulabilir.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -4137,13 +2335,23 @@
   ],
   [
    {
-    "ses": "İlacını düzenli kullanmayan hastada da yüksektir.",
+    "ses": "Amiloidoz riski hastalık uzun süre tedavisiz kaldığında veya tedavi düzenli uygulanmadığında artar.",
     "sayfa": 26,
-    "satir": [],
+    "satir": [
+     "tedavisiz hastalık ve uyumsuzluk."
+    ],
     "sekil": null
    },
    {
-    "ses": "Daha önce gördüğümüz eski Türkiye grubundaki yüzde on iki virgül dokuz oranı bugünkü sıklığı göstermez.",
+    "ses": "Aile öyküsü, M altı yüz doksan dört V homozigotluğu ve diğer genetik ya da çevresel etkenler de riski etkiler.",
+    "sayfa": 26,
+    "satir": [
+     "• Risk: M694V homozigotluğu, genetik/çevresel etkenler, aile öyküsü, uzun süre"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Türkiye'deki eski hasta grubunda bildirilen sıklık günümüzdeki sıklığı göstermez.",
     "sayfa": 26,
     "satir": [],
     "sekil": null
@@ -4151,157 +2359,25 @@
   ],
   [
    {
-    "ses": "Şimdi amiloidozu nasıl tanıdığımıza bakalım.",
+    "ses": "İdrarda protein kaybı kalıcıysa amiloidoz olasılığını değerlendirirken proteinürinin diğer nedenlerini de araştırırız.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastada kalıcı proteinüri varsa önce başka nedenleri ararsın.",
+    "ses": "Bu aşamada nefroloji değerlendirmesi gerekir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Nefroloji uzmanı da bakmalıdır.",
+    "ses": "İdrar incelemesi böbrek tutulumuna dikkat çeker.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kesin tanı dokudan konur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu doku örneğine biyopsi denir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amiloidi göstermek için Kongo kırmızısı adlı boya kullanılır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amiloid bu boyayı tutar.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sonra örnek özel ışıkla bakılır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Buna polarize ışık denir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Işık altında amiloid elma yeşili renkte parlar.",
-    "sayfa": 27,
-    "satir": [
-     "elma yeşili çift kırınım."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Buna çift kırınım denir.",
-    "sayfa": 27,
-    "satir": [
-     "elma yeşili çift kırınım."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Slayttaki çizim bunu gösteriyor.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Solda boyalı doku pembe kırmızı görünür.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sağda aynı doku koyu zeminde yeşil parlar.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çizim temsilidir, gerçek görüntü değildir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notuna göre vakada bu bulgu sorulabilir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yani vaka sorusunda sorulabilir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yüzden kırmızıya boyanma ve elma yeşili birlikte aklında kalsın.",
-    "sayfa": 27,
-    "satir": [
-     "elma yeşili çift kırınım."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Amiloidin tipi de doğrulanır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İmmünohistokimya, dokuda proteini antikorla gösteren bir yöntemdir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gerekirse kütle spektrometrisi kullanılır.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu yöntem proteinin türünü ölçerek bulur.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tedavide hedef SAA ve CRP değerlerini normale indirmektir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunun için hastanın tolere edebildiği en yüksek kolşisin dozu verilir.",
-    "sayfa": 27,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yetmezse IL-bir inhibitörü eklenir.",
+    "ses": "Dokuda amiloid birikimini göstermek içinse biyopsi örneği incelenir.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
@@ -4309,19 +2385,91 @@
   ],
   [
    {
-    "ses": "Hastaya nakil yapıldıysa nakilden sonra da iltihap kontrolü sürer.",
+    "ses": "Biyopside amiloid birikimi Kongo kırmızısıyla boyanır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böyle hastada tedavi ve ilaç etkileşimleri tek tek gözden geçirilir.",
+    "ses": "Aynı örneğe polarize ışık altında bakıldığında elma yeşili çift kırınım görülür.",
+    "sayfa": 27,
+    "satir": [
+     "elma yeşili çift kırınım."
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Kongo kırmızısı kullanılan boyanın adıdır.",
     "sayfa": 27,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İzlemde proteinüri, böbrek fonksiyonu ve iltihap belirteçlerine bakılır.",
+    "ses": "Elma yeşili ise polarize ışıkta gördüğümüz renktir.",
+    "sayfa": 27,
+    "satir": [
+     "elma yeşili çift kırınım."
+    ],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Amiloid birikimini gösterdikten sonra hangi tip amiloidin biriktiğini doğrulamak gerekir.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Bunun için dokudaki proteinleri ayırt etmeye yarayan immünohistokimya kullanılır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Gerektiğinde kütle spektrometrisinden yararlanılır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "AA amiloidozunda tedaviyle serum amiloid A ve C reaktif protein düzeylerini normale getirmeyi hedefleriz.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kolşisin hastanın tolere edebildiği en yüksek dozda kullanılır.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İltihabı kontrol etmek için gerektiğinde interlökin bir inhibitörü eklenir.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Böbrek nakli sonrasında da iltihabın kontrolü sürdürülür.",
+    "sayfa": 27,
+    "satir": [
+     "• Nakil sonrasında inflamasyon kontrolü sürdürülür; tedavi"
+    ],
+    "sekil": null
+   },
+   {
+    "ses": "Tedavi planı yapılırken kullanılan ilaçlar ve bunların etkileşimleri hastaya göre değerlendirilir.",
+    "sayfa": 27,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "İzlemde idrarla protein kaybı, böbrek işlevleri ve iltihap belirteçleri birlikte ele alınır.",
     "sayfa": 27,
     "satir": [
      "• İzlemde proteinüri, böbrek fonksiyonu ve inflamasyon"
@@ -4331,105 +2479,81 @@
   ],
   [
    {
-    "ses": "Şimdi atak olmayan dönemdeki düzenli takibi toplayalım.",
+    "ses": "Hastalığı kontrol altında olan kişilerde yaklaşık altı ayda bir atakların sıklığını ve şiddetini değerlendiririz.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hastalığı iyi kontrol edilen hasta yaklaşık altı ayda bir görülür.",
+    "ses": "İlacın düzenli kullanılıp kullanılmadığını ve yan etkileri sorarız.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Her görüşmede atak sayısı, atakların şiddeti, ilaç uyumu ve yan etkiler sorulur.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kan tahlili olarak tam kan sayımı, karaciğer enzimleri ve kreatinin bakılır.",
+    "ses": "Yeni tanı konduğunda, hastalık aktifken veya biyolojik ilacın dozu azaltılırken daha yakın takip gerekir.",
     "sayfa": 28,
     "satir": [
-     "• Tam kan sayımı, karaciğer enzimleri, kreatinin; ataksız dönemde CRP ve"
+     "• Yeni tanı, aktif hastalık ve biyolojik doz azaltımı sırasında yakın takip."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Kreatinin böbrek işlevini gösterir.",
+    "ses": "Kan incelemelerinde tam kan sayımına, karaciğer enzimlerine ve kreatinine bakılır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ataksız dönemde CRP ve mümkünse SAA da bakılır.",
+    "ses": "Ataksız dönemde CRP ve mümkünse serum amiloid A ölçülür.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü hasta rahat görünse de sessiz iltihap sürebilir.",
+    "ses": "Böylece klinik olarak iyi görünen hastada iltihabın sürüp sürmediğini araştırırız.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İdrarda protein kaybı en az yılda bir değerlendirilir.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "İdrarda protein bakmak en az yılda bir yapılır.",
+    "ses": "Hastalık aktifse idrar incelemesi daha sık yapılır.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Aktif hastalıkta daha sık yapılır.",
+    "ses": "Kreatinin böbreğin işlevi hakkında bilgi verirken idrar incelemesi protein kaybını gösterir.",
+    "sayfa": 28,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Çocuklarda büyümeyi de takip ederiz.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Öğrenci notunda bu üç madde işaretli.",
+    "ses": "Hastalığın günlük yaşamı nasıl etkilediğini anlamak için yaşam kalitesini değerlendiririz.",
     "sayfa": 28,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Yani sık sorulan kısım budur.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yeni tanı alan hastada yakın takip gerekir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Aktif hastalıkta da gerekir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Biyolojik ilacın dozu azaltılırken de yakın takip gerekir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çünkü atak geri gelebilir.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Çocuk hastada ayrıca büyümeye bakılır.",
-    "sayfa": 28,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yaşam kalitesi, aile öyküsü ve genetik danışmanlık da takibin parçasıdır.",
+    "ses": "Aile öyküsü ve genetik danışmanlık da izlemin parçalarıdır.",
     "sayfa": 28,
     "satir": [
      "• Çocuklarda büyüme; yaşam kalitesi, aile öyküsü ve genetik danışmanlık."
@@ -4439,53 +2563,31 @@
   ],
   [
    {
-    "ses": "Bazı hastalarda tablo farklıdır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bunlara özel durumlar diyoruz.",
+    "ses": "Gebelik ve emzirme döneminde kolşisin tedavisine devam edilir.",
     "sayfa": 29,
     "satir": [
-     "Özel klinik durumlar"
+     "• Gebelik ve emzirme: kolşisine devam; yalnız kolşisin kullanımı amniyosentez"
     ],
     "sekil": null
    },
    {
-    "ses": "Gebe ya da emziren kadında kolşisine devam edilir.",
+    "ses": "Yalnızca kolşisin kullanılmış olması amniyosentez yapılmasını gerektirmez.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu, öğrenci notunda da vurgulanmış.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tek başına kolşisin kullanmak amniyosentez endikasyonu değildir, yani amniyosentez için gerekçe değildir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amniyosentez, bebeğin etrafındaki sudan örnek almaktır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Erkek hastada önerilen dozlarda ilacı rutin olarak kesmen gerekmez.",
+    "ses": "Erkek hastalarda da önerilen dozlarda kullanılan kolşisinin rutin olarak kesilmesi gerekmez.",
     "sayfa": 29,
     "satir": [
      "• Erkek hastada önerilen dozlarda rutin kesme gerekmez."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Böbrek yetmezliği olan hastada doz ve etkileşimler yeniden gözden geçirilir.",
+    "ses": "Böbrek yetmezliğinde kolşisin dozu ve diğer ilaçlarla etkileşimler gözden geçirilir.",
     "sayfa": 29,
     "satir": [
      "• Böbrek yetmezliği: doz ve etkileşimler gözden geçirilir; toksisite/CK izlenir."
@@ -4493,51 +2595,49 @@
     "sekil": null
    },
    {
-    "ses": "Bu hastada zehirlenme belirtilerine bakılır.",
+    "ses": "Toksisite belirtileri ve kreatin kinaz, CK, düzeyi izlenir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "CK denen kas enzimi de izlenir.",
+    "ses": "Burada izlenen kreatin kinaz, böbrek işlevini değerlendirirken baktığımız kreatininden farklıdır.",
+    "sayfa": 29,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Uzamış ateşli miyalji, ateşle birlikte uzun süren kas ağrısıdır.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Çünkü kolşisin böbrek yetmezliğinde birikip kas hasarı yapabilir.",
+    "ses": "Olağan ataktan farklı olarak uzman değerlendirmesi gerektirir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Uzamış ateşli kas ağrısında uzman değerlendirmesi gerekir.",
+    "ses": "Bu özel tabloda glukokortikoidler etkili olabilir.",
+    "sayfa": 29,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kronik artrit veya spondiloartrit eşlik ediyorsa eklem hastalığı için ayrıca tedavi gerekebilir.",
     "sayfa": 29,
     "satir": [
-     "• Uzamış ateşli miyalji: uzman değerlendirmesi; glukokortikoidler etkili olabilir."
+     "• Kronik artrit veya spondiloartrit: uygun DMARD/biyolojik tedavi gerekebilir."
     ],
     "sekil": null
    },
    {
-    "ses": "Böyle durumda glukokortikoidler yani steroidler etkili olabilir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kronik artriti olan hastada uygun hastalık modifiye edici ilaç gerekebilir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaçlara DMARD denir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Spondiloartritte biyolojik ilaç da gerekebilir.",
+    "ses": "Hastalık seyrini değiştiren romatizma ilaçları veya uygun biyolojik tedaviler bu amaçla değerlendirilebilir.",
     "sayfa": 29,
     "satir": [],
     "sekil": null
@@ -4545,87 +2645,13 @@
   ],
   [
    {
-    "ses": "Yirmi iki yaşında, gebeliğinin ilk üç ayındaki bir kadın kliniğe geliyor.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ailesel Akdeniz ateşi tanısıyla yıllardır kolşisin kullanıyor.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Gebe kalınca ilacı kendi kendine bıraktı.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üç haftadır karın ağrılı ateş atakları yeniden başladı.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Soru şu: Kolşisin için ne dersin?",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Cevap: Kolşisine devam edilir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İlacı bırakmak atakları geri getirir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kontrolsüz iltihap amiloidoz riskini artırır.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tek başına kolşisin kullanmak da amniyosentez için bir neden değildir.",
-    "sayfa": 29,
-    "satir": [],
-    "sekil": null
-   }
-  ],
-  [
-   {
-    "ses": "Şimdi olgu çözümüne bakalım.",
+    "ses": "Ateşle birlikte tekrarlayan kısa karın ağrısı ataklarını değerlendirirken fizik muayene önemlidir.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bu olgu tanı mantığını özetler.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Tekrarlayan, kısa süren ateşli karın ağrıları Akdeniz ateşiyle uyumludur.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Muayenede gerçekten peritonit saptanırsa Livneh majör kriteri karşılanır.",
+    "ses": "Muayenede tipik peritonit doğrulanırsa tekrarlayan ateşli peritonit atakları Livneh ölçütlerinde majör kriteri karşılar.",
     "sayfa": 30,
     "satir": [
      "peritonit doğrulanırsa Livneh majör kriteri karşılanır."
@@ -4633,65 +2659,13 @@
     "sekil": null
    },
    {
-    "ses": "Tek bir eklem iltihabı atağı destekleyici bulgudur.",
+    "ses": "Tek bir eklemde bir kez artrit görülmesi ise tanıyı destekler.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Ama tek başına tipik tekrarlayan atak sayılmaz.",
-    "sayfa": 30,
-    "satir": [
-     "• Tek monoartrit atağı destekleyici bulgudur; tek başına tipik tekrarlayan atak kriterini"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Başlangıç yaşı genç olması da tanıyı destekler.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Apendiksin normal çıkması, aile öyküsü ve geçici CRP yükselmesi de destekler.",
-    "sayfa": 30,
-    "satir": [
-     "• Başlangıç yaşı, normal apendiks patolojisi, aile öyküsü, geçici CRP artışı destekler."
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Olguda genetik test M altı yüz doksan dörtV ikisinde de bulunmuş.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu sonuç öğretim amaçlı verilmiştir.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Klinik tanıdan sonra kolşisin günde bir ile bir buçuk miligram verilir.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataksız dönemde CRP, SAA, idrar ve kreatinin izlenir.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Düzenli takip ve ilaç uyumu esastır.",
-    "sayfa": 30,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Yanıt yetersizse uzman değerlendirmesi istenir.",
+    "ses": "Tek başına tipik atakların tekrarladığını göstermez.",
     "sayfa": 30,
     "satir": [],
     "sekil": null
@@ -4699,95 +2673,79 @@
   ],
   [
    {
-    "ses": "Şimdi üç değerlendirme noktasını birlikte çözelim.",
+    "ses": "Erken başlangıç, aile öyküsü ve atakla birlikte geçici CRP yükselmesi tanıyı destekleyebilir.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Önceden apandis alınmışsa patolojinin normal bulunması da değerlendirmeye katkı sağlar.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Genin iki kopyasında M altı yüz doksan dört V saptanması klinik bulgularla birlikte yorumlanır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Tanı klinik değerlendirmeye dayanır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Klinik tanı sonrasında kolşisin tedavisi başlatılır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Başlangıçta idrar ve kreatinin değerlendirilir.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Ataksız dönemde CRP ve serum amiloid A düzeyleri kaydedilir.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Sonraki kontrollerde tedaviye uyum ve yanıt değerlendirilir.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Yanıt yetersizse uzman görüşü alınır.",
+    "sayfa": 30,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "İlaç güvenliğinde özellikle klaritromisin etkileşimini hatırlayın.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Birinci nokta: kolşisin kullanan hastada ciddi zehirlenme riskini artıran antibiyotik.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu antibiyotik klaritromisindir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Neden?",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Bu ilaç kolşisinle etkileşir ve kolşisin kanda birikir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Böylece zehirlenme riski artar.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Amoksisilin, seftriakson ve levofloksasin bu riski artırmaz.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "İkinci nokta: uyumlu hasta en yüksek tolere edilen dozla bile üç aydır ayda iki atak geçiriyorsa sonraki yaklaşım şöyle olur.",
+    "ses": "Kolşisin kullanan bir hastada bu antibiyotik ciddi kolşisin toksisitesi riskini artırır.",
     "sayfa": 31,
     "satir": [
-     "2. Uyumlu hastada maksimum tolere edilen kolşisine rağmen 3 aydır ayda 2 atak:"
+     "1. Kolşisin kullanan AAA hastasında hangi antibiyotik ciddi toksisite riskini artırır?"
     ],
     "sekil": null
    },
    {
-    "ses": "Tedavi kolşisin artı IL-bir inhibitörüdür.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Öğrenci notunda da kolşisini kesmiyoruz diye not düşülmüş.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisini kesmek yanlıştır.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Sürekli prednizolon da rutin çözüm değildir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Damardan kolşisin de çözüm değildir.",
-    "sayfa": 31,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Üçüncü nokta: AA amiloidozun erken böbrek bulgusunu gösteren test idrarda proteindir.",
-    "sayfa": 31,
-    "satir": [
-     "3. AA amiloidozun erken böbrek bulgusunu saptamada hangi test önemlidir?"
-    ],
-    "sekil": null
-   },
-   {
-    "ses": "Ferritin, batın ultrasonu ve TSH bu işi görmez.",
+    "ses": "Bu nedenle tedaviyi değerlendirirken birlikte kullanılan ilaçları da sorgularız.",
     "sayfa": 31,
     "satir": [],
     "sekil": null
@@ -4795,27 +2753,41 @@
   ],
   [
    {
-    "ses": "Özet sayfası dersin ana başlıklarını toplar.",
-    "sayfa": 32,
+    "ses": "Ataklar sürüyorsa önce kolşisinin düzenli alınıp alınmadığına ve kullanılan doza bakarız.",
+    "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Bunları aşağıda son tekrarda sırayla anlatıyoruz.",
-    "sayfa": 32,
+    "ses": "Tolere edilebilen en yüksek dozu düzenli kullandığı hâlde sık atak geçiren hastada ek tedavi değerlendirilir.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   },
+   {
+    "ses": "Kolşisin sürdürülerek tedaviye interlökin bir inhibitörü eklenebilir.",
+    "sayfa": 31,
     "satir": [],
     "sekil": null
    }
   ],
   [
    {
-    "ses": "Şimdi dersin en önemli noktalarını kısa kısa toplayalım.",
-    "sayfa": 32,
+    "ses": "Böbrek tutulumu açısından erken uyarı veren bulgu proteinüridir.",
+    "sayfa": 31,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Kısa süren, tekrar eden ateş ve serozit ataklarında Ailesel Akdeniz Ateşi düşünülür.",
+    "ses": "Bu nedenle AA amiloidozu açısından izlemde idrarda protein araştırılır.",
+    "sayfa": 31,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Kısa süren ve tekrarlayan ateşli serozit ataklarında Ailesel Akdeniz Ateşini düşünün.",
     "sayfa": 32,
     "satir": [
      "• Kısa, tekrarlayan ateş ve serozit ataklarında AAA düşünülür."
@@ -4823,85 +2795,63 @@
     "sekil": null
    },
    {
-    "ses": "Serozit, karındaki ya da akciğerdeki zarın iltihaplanmasıdır.",
+    "ses": "Tanı kliniktir, genetik analiz tanıyı destekler.",
     "sayfa": 32,
-    "satir": [],
+    "satir": [
+     "• Tanı klinik; genetik analiz destekleyicidir."
+    ],
     "sekil": null
    },
    {
-    "ses": "Tanı kliniktir; yani hastanın öyküsü ve bulguları belirleyicidir.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Genetik analiz tanıyı yalnızca destekler.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin ataklardan koruyan ilk ilaçtır.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Kolşisin ayrıca AA amiloidoz riskini azaltır.",
+    "ses": "Düzenli kolşisin kullanımı atak ve AA amiloidozu riskini azaltır.",
     "sayfa": 32,
     "satir": [
      "• Kolşisin profilaksisi atak ve AA amiloidoz riskini azaltır."
     ],
     "sekil": null
-   },
+   }
+  ],
+  [
    {
-    "ses": "Amiloidoz, böbreği bozabilen ağır bir komplikasyondur.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak sırasında hasta her zamanki kolşisin dozunu kullanmaya devam eder.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Atak için ayrıca ağrıyı ve ateşi azaltan belirti tedavisi verilir.",
-    "sayfa": 32,
-    "satir": [],
-    "sekil": null
-   },
-   {
-    "ses": "Ataksız dönemde CRP ve serum amiloid A izlenir.",
+    "ses": "Olağan atakta kolşisin aynı dozda sürdürülür.",
     "sayfa": 32,
     "satir": [
-     "• Ataksız dönemde CRP/SAA, idrar proteinüri ve böbrek fonksiyonları izlenir."
+     "• Atakta olağan kolşisin dozu sürdürülür, semptomatik tedavi verilir."
     ],
     "sekil": null
    },
    {
-    "ses": "Bu dönemde idrarda protein ve böbrek fonksiyonları da kontrol edilir.",
+    "ses": "Ağrı ve ateşe yönelik tedavi verilir.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Böylece sessiz iltihap ve böbrek hasarı erken yakalanır.",
+    "ses": "Atipik veya uzamış ağrıda enfeksiyon ve cerrahi nedenler dışlanır.",
+    "sayfa": 32,
+    "satir": [],
+    "sekil": null
+   }
+  ],
+  [
+   {
+    "ses": "Ataksız dönemde CRP ve mümkünse serum amiloid A ile iltihabı değerlendirin.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Hasta kolşisini düzenli kullanıyor ama atak ya da sessiz iltihap sürüyorsa doz yeniden değerlendirilir.",
+    "ses": "İdrarda protein kaybını ve böbrek işlevlerini izleyin.",
     "sayfa": 32,
     "satir": [],
     "sekil": null
    },
    {
-    "ses": "Gerekirse interlökin-biri hedefleyen tedavi düşünülür.",
+    "ses": "Düzenli tedaviye rağmen ataklar veya subklinik iltihap sürüyorsa kolşisin dozu ve interlökin bir hedefli tedavi değerlendirilir.",
     "sayfa": 32,
-    "satir": [],
+    "satir": [
+     "hedefli tedavi değerlendirilir."
+    ],
     "sekil": null
    }
   ]

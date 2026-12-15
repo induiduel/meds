@@ -2,6 +2,15 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-04-ailesel-akdeniz-atesi-klinik': [
+    ['Pirin inflamazomunun normalde', ['Aktif RhoA', 'PKN1 ve PKN2 etkinleşir', 'Pirin fosforillenir', '14-3-3 bağlanır', 'İnflamazom baskılanır']],
+    ['etkisizleştiğinde pirinin', ['Pirin fosfat kaybeder', 'ASC ve kaspaz 1 etkinleşir', 'IL-1β ve IL-18 salınır', 'İltihap yanıtı']],
+    ['çiğdem bitkisinden elde edilen', ['Kolşisin tübüline bağlanır', 'Mikrotübül düzeni etkilenir', 'Nötrofil hareketi baskılanır']],
+    ['Karın zarının iltihabı yaygın', ['Karın zarında iltihap', 'Yaygın karın ağrısı']],
+    ['Eritrosit sedimentasyon hızı', ['Akut atak', 'CRP ve SAA yükselebilir', 'ESH ve fibrinojen artabilir']],
+    ['Böbrek tutulumunu araştırırken', ['İdrar incelemesi', 'Protein kaybının ölçümü', 'Açıklanamayan proteinüride amiloidoz değerlendirmesi']],
+    ['Biyopside amiloid birikimi', ['Kongo kırmızısıyla boyama', 'Polarize ışık', 'Elma yeşili çift kırınım']],
+  ],
   'k3-03-gis-motilite-bozukluklari-klinik': [
     ['Sindirim kanalında kas hareketlerinin ritmiyle', ['Cajal hücreleri', 'Yavaş elektrik dalgaları', 'Kas hareketlerinin ritmi']],
     ['Özofagusta lokmanın arkasından', ['Lokmanın arkasında kasılma', 'Öne doğru ilerleme', 'Mideye geçiş']],
