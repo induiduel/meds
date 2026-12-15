@@ -123,3 +123,4 @@
 ### H764 — Soru çözücü başlangıcı mobil/tablette stilsiz (2026-12-03)
 - **Kural:** başka modülün sınıfını kullanan bileşen o CSS'i kendisi import eder.
 
+

@@ -216,7 +216,15 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
         sys.exit(f"{h} yok")
     if not CHROME:
         sys.exit("google-chrome/chromium yok (ALT_PDF_CHROME ile yol verilebilir)")
-    stil = renkler.css(palet)
+    # Saydam gradyanın PDF gölgelendirmesi bazı okuyucularda siyah çıkıyor.
+    stil = renkler.css(palet) + """<style>@media print {
+.atlas mark, .atlas u[data-cikmis] {
+  background: #ffedb0 !important;
+  color: """ + ("#22212b" if palet == "astra" else "var(--teal)") + """ !important;
+  text-decoration-color: #946000 !important;
+  text-underline-offset: .14em;
+}
+}</style>"""
     asil = ad(k) / "modern.pdf"
     hedef = asil
     if kopya:

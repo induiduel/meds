@@ -30,13 +30,18 @@ class Palet(unittest.TestCase):
             AP._stil(a)
             h=a/"birlesik.html"
             h.write_text("""<!doctype html><meta charset="UTF-8">
-<link rel="stylesheet" href="astra-stil/tablet.css"><body>
+<link rel="stylesheet" href="astra-stil/tablet.css"><style>.atlas u[data-cikmis]{background:linear-gradient(transparent 34%,#ffe39a 34%,#ffe39a 94%,transparent 94%)}</style><body class="atlas">
 <section class="sayfa"><h1>Renk testi</h1>
 <div class="kart mekanizma" data-iz="1"><h2>Başlık</h2>Birinci satır</div>
 <div class="kart bilgi" data-iz="2" data-bilgi><h2>Örnek</h2>
 <u data-cikmis="2.1">İkinci satır</u></div></section></body>""")
             self.assertEqual(AP.bas("test",str(h)),0)
             asil=a/"modern.pdf"
+            with pymupdf.open(asil) as pdf:
+                page=pdf[0]
+                self.assertNotIn(b"/Pattern CS", page.read_contents())
+                self.assertTrue(any(d["fill"] and all(abs(a*255-b)<1 for a,b in zip(d["fill"],(255,237,176)))
+                                    for d in page.get_drawings()))
             once=asil.read_bytes()
             tema="mor-beyaz-pembe"
             self.assertEqual(AP.bas("test",str(h),tema,True),0)

@@ -325,3 +325,9 @@
 - **Kök neden** — Karakter etiketi basit SVG ile geçiyordu. Raster boyutu denetleniyor, çizgilerin kaybı görülemiyordu. Soru tekilliği kimliğe bağlıydı. Başlıklar ayrıca karşılaştırılmadı.
 - **Çözüm** — Paftayla iki yeni sahne üretildi. Çizimler tarayıcıda basılıp kontrol edildi. Soru kökü ve seçenekleri tekilleştirildi. Doğrulanmış ayrımlar ve hap bilgiler görünür biçimde vurgulandı.
 - **Kural** — Karakteri gerçek baskıdan referansa göre doğrula. Soru görselinde çizgiler, anlam ve yanıt sızıntısı kontrol edilir. Eşdeğer başlık, kaynak dışı ekleme veya belirsiz karakterde yayın yok.
+
+## H873 — Modern PDF’de siyah vurgu
+- **Belirti** — K3-01 s.6 cevap altındaki koyu yazı siyah zeminde kayboldu.
+- **Kök neden** — Saydam CSS geçişi PDF’de karmaşık gölgelendirme olarak basıldı. Aynı alan farklı okuyucularda sarı ve siyah göründü.
+- **Çözüm** — Atlas çıkmış vurgularını opak açık sarıya sabitle.
+- **Kural** — Baskı testinde düz dolguyu ve temayı doğrula. 99 sayfada metin ve konum korundu.
