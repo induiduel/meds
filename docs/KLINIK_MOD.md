@@ -243,3 +243,12 @@ Yazım duvar saati ~2,5 dk (paralel). Eski tam hatla karşılaştırma: ders ba�
 - 2026-12-14: kapsam tüm derslere genişledi (§3.8b); alternatif PDF aşaması K5b eklendi. İlk modern PDF TEK derste üretilip kullanıcıya gösterilir (§8), eşikler o derste ayarlanır.
 - Ölçüm defteri (`meds_temp/hat_olcum/asamalar.jsonl`) her derste K1/K4/K5 token ve hata sayısıyla doldurulur; K4 turu
   0'a inene dek kurallar §3/§8'e işlenir.
+
+## Ders sonu soruları (H888)
+
+Konu ve son tekrar kesintisiz tamamlanır. Ardından **Ders bitti** uyarısı gösterilir. Öğrenci **Dersi bitir** veya **Sorulara geç** seçer. Yalnız doğrulanmış çıkmışlar kullanılır. Soru bölümü dışında öğrenciye çözüm okunmaz. Soru yoksa bölüm ekleme.
+
+- Her çözümü ayrı bir paragrafta tut. Konu bilgisini ve sonraki konuya geçişi bu paragrafa koyma. Soru kimliğini çözümün ilk cümlesine bağla. Yeni derslerde çözümleri son tekrardan sonra sırala. Eski kayıtlarda oynatıcı ilgili ses aralıklarını sona alır.
+- Modern PDF’de her tam soru ve onu izleyen çözüm sayfası birlikte ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
+- K6 sırasında soru kökü ve bütün seçenekler ayrı EMA kaydına okunur. Yanıt bu kayda girmez. Öğrenci seçim yapana veya geçene kadar çözüm başlamaz. Aynı paragraftaki eski sorularda sonraki sorunun ilk cümlesi önceki çözümün bitişidir.
+- Denetimde soru ve çözüm çiftlerinin sayısını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.

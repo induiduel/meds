@@ -74,3 +74,12 @@ Yeni kural ya da yeni branş önce TEK derste: ses üretilir, kullanıcı dinler
 ### H876 · Sesle eşzamanlı çıkmış soru
 
 K5'te doğrulanmış çıkmış kimliklerini çözümün ilk paragrafına yerleştir. Önceki paragrafta cevabı verme. Aynı çözüme ait farklı sorular sırayla açılır. Kimliği başka bir bölümde tekrarlama. Yeni derste soru bağlantısı için tek kaynak v2 içindeki cümle kimlikleridir. Yukarıdaki elle soru bağlama adımı yalnız kimliksiz eski sürümler içindir. Mekanizma adımlarını kaynakla doğrulayıp klinikDuraklar.ts içine ekle. K7 öncesi plan sayısını ve tek tek şıkları doğrula. Çözme açıkken tüm soruların yanıt veya açık geçme tercihine kadar sesi durdurduğunu, kapalıyken anlatımın sürdüğünü ve çözümün başından dinlenebildiğini tarayıcıda sına.
+
+## Ders sonu soruları (H888)
+
+Konu ve son tekrar kesintisiz tamamlanır. Ardından **Ders bitti** uyarısı gösterilir. Öğrenci **Dersi bitir** veya **Sorulara geç** seçer. Yalnız doğrulanmış çıkmışlar kullanılır. Soru bölümü dışında öğrenciye çözüm okunmaz. Soru yoksa bölüm ekleme.
+
+- Her çözümü ayrı bir paragrafta tut. Konu bilgisini ve sonraki konuya geçişi bu paragrafa koyma. Soru kimliğini çözümün ilk cümlesine bağla. Yeni derslerde çözümleri son tekrardan sonra sırala. Eski kayıtlarda oynatıcı ilgili ses aralıklarını sona alır.
+- Modern PDF’de her tam soru ve onu izleyen çözüm sayfası birlikte ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
+- K6 sırasında soru kökü ve bütün seçenekler ayrı EMA kaydına okunur. Yanıt bu kayda girmez. Öğrenci seçim yapana veya geçene kadar çözüm başlamaz. Aynı paragraftaki eski sorularda sonraki sorunun ilk cümlesi önceki çözümün bitişidir.
+- Denetimde soru ve çözüm çiftlerinin sayısını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.

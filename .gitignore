@@ -172,3 +172,6 @@ data/gunluk/
 # alternatif (modern) ders PDF dosyaları: ses gibi rsync ile taşınır (docs/ALT_PDF.md §7); işaret json dosyası git'te
 data/sesli_anlatim/alt_pdf/*.pdf
 data/arsiv_25_26/sesli_anlatim/alt_pdf/*.pdf
+
+# Sesli soru klipleri klinik yayınla yüklenir.
+/data/sesli_anlatim/alt_pdf/*.soru-*.mp3

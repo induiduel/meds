@@ -167,12 +167,20 @@ def aralik(iz, P):
     return int(p), int(a or 1), int(b or a or len(P[int(p)-1]["cumleler"]))
 
 
-def plan(kartlar, C):
+def cozumler(doc):
+    return {i+2 for i, pg in enumerate(doc) if re.match(r"^Soru \d+\s", pg.get_text())}
+
+def plan(kartlar, C, cozum=()):
     """data-iz='3' tüm paragraf, '3.2-5' kapalı cümle aralığı. Atlamaya izin verme."""
     hedef, roller, hata = {}, set(), []
     once = (0, 0, 0)
     son = None
     for s, iz, bilgi, rol, resim, r in kartlar:
+        if s in cozum and once[2] not in cozum:
+            once = (0, 0, once[2])
+        elif once[2] in cozum and s not in cozum:
+            hata.append(f"s{s} soru bölümünden sonra anlatım")
+
         m = re.fullmatch(r"([1-9]\d*)(?:\.([1-9]\d*)(?:-([1-9]\d*))?)?", iz)
         if not m or int(m[1]) > len(C):
             hata.append(f"s{s} geçersiz paragraf {iz}")
@@ -197,6 +205,8 @@ def plan(kartlar, C):
             else:
                 roller.update(rol.split())
         for j in range(a, b+1):
+            if (p-1,j-1) in hedef:
+                hata.append(f"s{s} tekrarlı cümle {p}.{j}")
             hedef[p-1, j-1] = (s, r)
             if not bilgi and ONCELIK.search(C[p-1][j-1]):
                 hata.append(f"s{s} {p}.{j} üstünlük/tercih için bilgi kartı gerekli")

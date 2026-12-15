@@ -58,6 +58,12 @@ trap - EXIT INT TERM
 if [ "$BITEN" -lt "$n" ]; then
   echo "HATA: EMA işçisi $n dersten $BITEN tanesini bitirdi; zaman/takip zinciri koşulmadı. Günlük: $L/ema.log"; tail -n 5 "$L/ema.log"; exit 1
 fi
+# Son bölüm için yalnız doğrulanmış kök ve şıklar, yanıt sesinden ayrı.
+for k in "$@"; do
+  if [[ "$k" == *-klinik ]]; then
+    bash scripts/uretim/patoloji_cozucu/cozucu_ses_gpu.sh "$M/scripts/hat/klinik_mod/soru_sesi.py" "$k" || exit $?
+  fi
+done
 # H792: kelime zamanı GPU'da yalnız xtts venv'inin CUDA kitaplıklarıyla; yoksa sessizce CPU'ya düşer
 NV=$(ls -d "$HOME"/.local/share/meds-xtts/venv/lib/python3*/site-packages/nvidia 2>/dev/null | head -1)
 LDP=$(printf '%s:' "$NV"/{cublas,cudnn,cuda_runtime,cuda_nvrtc}/lib)

@@ -260,7 +260,15 @@ def bas(k: str, kaynak_html: str, palet="astra", kopya=False) -> int:
     with tempfile.TemporaryDirectory(dir=hedef.parent) as prof:
         cikti = Path(prof).resolve() / "modern.pdf"
         with tempfile.NamedTemporaryFile(dir=h.parent, suffix=".html", mode="w", encoding="utf-8") as tmp:
-            tmp.write(kaynak + stil + (IZ.BETIK if n else ""))
+            # Soru ve ona ait çözüm sayfasını iz koordinatları ölçülmeden önce taşı.
+            son = """<script>
+            const sayfalar = [...document.querySelectorAll('section.sayfa')];
+            for (const [i, el] of sayfalar.entries()) {
+              if (el.hasAttribute('data-soru') && sayfalar[i+1])
+                document.body.append(el,sayfalar[i+1]);
+            }
+            </script>""" if 'data-soru=' in kaynak else ""
+            tmp.write(kaynak + stil + son + (IZ.BETIK if n else ""))
             tmp.flush()
             r = subprocess.run([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--no-first-run", f"--user-data-dir={Path(prof).resolve()}",
                                 "--virtual-time-budget=10000", "--no-pdf-header-footer", f"--print-to-pdf={cikti}", Path(tmp.name).resolve().as_uri()],
@@ -363,7 +371,7 @@ def esle(pdf_yol: Path, C: list[list[str]], icerikli: set[tuple[int, int]]) -> t
     """→ (c: paragraf dizini → cümle işaretleri, paragraf eşlemeleri, sayım, işaretlenemeyen içerikli cümleler)."""
     pdf = PI.Pdf(pdf_yol)
     kartlar = IZ.oku(pdf.doc)
-    hedef, sorun = IZ.plan(kartlar, C) if kartlar else ({}, [])
+    hedef, sorun = IZ.plan(kartlar, C, IZ.cozumler(pdf.doc)) if kartlar else ({}, [])
     if sorun:
         pdf.doc.close()
         raise ValueError(" · ".join(sorun[:6]))
@@ -461,6 +469,8 @@ def kapi(k: str) -> int:
     soru_sayfa, sorunlar = SS.kontrol(sorular,[pg.get_text() for pg in doc],IZ.oku(doc))
     hata.extend(sorunlar)
     R["soru_sayfalari"] = sorted(soru_sayfa)
+    if soru_sayfa and sorted(soru_sayfa) != list(range(len(doc)-2*len(soru_sayfa)+1,len(doc),2)):
+        hata.append("[soru] Tüm soru ve çözüm çiftleri anlatımdan sonra gelmeli")
     tum = set(kokler(" ".join(t for i,t in enumerate(govde,1) if i not in soru_sayfa)))
     konusma = " ".join(c for p in P for c in p["cumleler"])
     kk = set(kokler(konusma))
@@ -512,7 +522,7 @@ def kapi(k: str) -> int:
     kartlar = IZ.oku(doc)
     R["kart"] = len(kartlar)
     if kartlar:
-        _, sorun = IZ.plan(kartlar, C)
+        _, sorun = IZ.plan(kartlar, C, {s+1 for s in soru_sayfa})
         if (A / "iz.gerekli").exists():
             resimli = {s for s in soru_sayfa if IZ.soru_gorseli_gorunur(doc[s-1])}
             sorun.extend(IZ.gorsel_kontrol(kartlar,doc.page_count,resimli))

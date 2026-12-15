@@ -1,3 +1,4 @@
+import {sonSorular,soruPlani} from './klinikAkis';
 /**
  * Canlı ders · ses deposu. Uygulamada TEK bir HTMLAudioElement vardır (modül düzeyi): sayfa/rota değişse de çalma
  * sürer, alt oynatıcı (CanliDersDock) ve ders ekranı aynı durumu okur. Media Session ile kilit ekranı / arka sekme
@@ -331,6 +332,7 @@ export function cdDetayGetir(key: string, yenile = false): Promise<CdDetay> {
 
 /* ---------------- durum ---------------- */
 export interface CdState {
+  sonBolum?: SonBolum|null;
   key: string | null;
   no: string;
   baslik: string;
@@ -657,11 +659,66 @@ export function cdYenidenDene() {
 let raf = 0;
 let sonKayit = 0;
 
+type SonBolum = {asama:'bitti'|'soru'|'cozum'|'tamam'; no:number};
+export function cdSonBolum(asama:SonBolum['asama']|null,no=0){
+  const d=st.detay;
+  if(!d || !audio) return;
+  const sorular=sonSorular(d);
+  if(!sorular.length) return;
+  if(!asama || no>=sorular.length || asama==='tamam'){
+    audio.pause();
+    const t=Math.min(st.dur || Infinity,audio.duration)-.15;
+    set({sonBolum:asama?{asama:'tamam',no}:null});
+    if(Number.isFinite(t)) cdAtla(t);
+    konumKaydet(true);
+    return;
+  }
+  if(asama==='cozum'){
+    const {i,ilk}=sorular[no], k=posByI.get(i);
+    if(k==null) return;
+    const bas=ilk>0?cumleBas[k]?.[ilk-1]:starts[k];
+    if(bas==null) return;
+    set({sonBolum:{asama,no}});
+    cdAtla(bas);
+    if(audio.paused) cdToggle();
+  }else{
+    audio.pause();
+    set({sonBolum:{asama,no}});
+  }
+}
+
+function soruSaati(t:number){
+  const d=st.detay;
+  if(!audio || !d || !soruPlani(d).size || audio.paused) return false;
+  const son=st.sonBolum;
+  if(son){
+    if(son.asama!=='cozum'){audio.pause();return true;}
+    const q=sonSorular(d)[son.no], k=posByI.get(q.i);
+    if(k==null) return false;
+    const bit=q.son!=null ? cumleBas[k]?.[q.son-1] : starts[k+1] ?? ends[k];
+    if(t>=(bit??ends[k]) || t<starts[k]-.1){
+      cdSonBolum('soru',son.no+1);
+      return true;
+    }
+    return false;
+  }
+  // Arka planda da ana kayıt çözüm paragraflarını atlar.
+  const i=konumBul(t).aktif;
+  if(!soruPlani(d).has(i)) return false;
+  let k=posByI.get(i);
+  if(k==null) return false;
+  while(k<paras.length && soruPlani(d).has(paras[k].i)) k++;
+  if(k<starts.length) cdAtla(starts[k]);
+  else audio.currentTime=audio.duration;
+  return true;
+}
+
 let sonTik = 0;
 function tick() {
   sonTik = performance.now();
   if (!audio) return;
   const t = audio.currentTime || 0;
+  if(soruSaati(t)) return;
   set({ t, ...konumBul(t) });
   if (Date.now() - sonKayit > 5000) konumKaydet();
 }
@@ -717,7 +774,13 @@ function ses(): HTMLAudioElement {
   });
   a.addEventListener('pause', () => { yedekSaatDurdur(); ekranUyanik(false); set({ playing: false }); tick(); konumKaydet(); msDurum(); });
   // Bitirdiklerim: dersin sonuna kadar dinlenince konu "bitti" olur
-  a.addEventListener('ended', () => { yedekSaatDurdur(); ekranUyanik(false); if (st.key) konuBitir('sesli', st.key); set({ playing: false }); konumKaydet(true); msDurum(); bitinceFn?.(); try { window.dispatchEvent(new CustomEvent('cd:bitti', { detail: { key: st.key } })); } catch { /* yok */ } });
+  a.addEventListener('ended', () => { yedekSaatDurdur(); ekranUyanik(false); if (st.key) konuBitir('sesli', st.key); set({ playing: false }); konumKaydet(true); msDurum();
+    if(st.detay && soruPlani(st.detay).size){
+      if(st.sonBolum?.asama==='cozum') cdSonBolum('soru',st.sonBolum.no+1);
+      else cdSonBolum('bitti');
+      return;
+    }
+    bitinceFn?.(); try { window.dispatchEvent(new CustomEvent('cd:bitti', { detail: { key: st.key } })); } catch { /* yok */ } });
   // Bitirdiklerim: ses çalarken (sekme arka planda da) konunun dinleme süresi
   window.setInterval(() => { if (st.playing && st.key && !st.bekliyor) sureEkle('sesli', st.key, 5); }, 5000);
   a.addEventListener('timeupdate', () => { if (!raf) tick(); });
@@ -729,7 +792,7 @@ function ses(): HTMLAudioElement {
   a.addEventListener('ratechange', () => msKonum());
   const sureAl = () => {
     const d = a.duration;
-    if (Number.isFinite(d) && d > 0 && Math.abs(d - st.dur) > 0.5) {
+    if (Number.isFinite(d) && d > 0 && Math.abs(d - st.dur) > (st.key?.endsWith("-klinik") ? .001 : .5)) {
       set({ dur: d });
       zamanlamaKur();
       tick();
@@ -784,7 +847,7 @@ function konumKaydet(bitti = false) {
   try {
     const all = konumlar();
     const t = audio.currentTime || 0;
-    if (bitti || t < 5) delete all[st.key];
+    if (bitti || st.sonBolum || t < 5) delete all[st.key];
     else all[st.key] = { vid: st.vid, t, at: Date.now() };
     const keys = Object.keys(all).sort((a, b) => all[b].at - all[a].at).slice(0, 40);
     localStorage.setItem(KONUM_KEY, JSON.stringify(Object.fromEntries(keys.map((k) => [k, all[k]]))));
@@ -991,7 +1054,7 @@ function kaynakKur(o: CdOzet, vid: string, t0: number, oynat: boolean) {
   set({
     // no: görünen etiket ("Patoloji 16"); yeniden kurulumda (tekrar) brans gelmez, etiket aynen kalır
     key: o.key, no: cdDersEtiketi(o), baslik: o.baslik, varyantlar: o.varyantlar, vid,
-    detay: yeniDers ? null : st.detay, dur: v?.sureSn || 0, t: t0, hata: null, bekliyor: oynat,
+    sonBolum: null, detay: yeniDers ? null : st.detay, dur: v?.sureSn || 0, t: t0, hata: null, bekliyor: oynat,
     ...(yeniDers ? { aktif: -1, cumle: -1, bolum: -1 } : {}),
   });
   const dusuk = dusukSec(v);
@@ -1060,6 +1123,7 @@ export function cdDetayBagla(d: CdDetay): 'bagli' | 'yuklendi' | 'baska' {
 export function cdToggle() {
   const a = audio;
   if (!a || !st.key) return;
+  if(a.paused && !st.sonBolum && st.detay && soruPlani(st.detay).size && a.duration-a.currentTime<.21) cdAtla(0);
   if (a.paused) a.play().catch((e) => { if (e?.name !== 'AbortError') set({ hata: 'Ses çalınamadı.' }); });
   else cdDuraklat();
 }
@@ -1173,7 +1237,7 @@ export function cdKapat() {
   parasKur(null);
   starts = [];
   ends = [];
-  set({ key: null, detay: null, vid: null, varyantlar: [], playing: false, t: 0, dur: 0, aktif: -1, cumle: -1, bolum: -1, hata: null, bekliyor: false });
+  set({ key: null, sonBolum:null, detay: null, vid: null, varyantlar: [], playing: false, t: 0, dur: 0, aktif: -1, cumle: -1, bolum: -1, hata: null, bekliyor: false });
   if ('mediaSession' in navigator) {
     try {
       navigator.mediaSession.metadata = null;

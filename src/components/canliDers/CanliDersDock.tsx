@@ -1,3 +1,4 @@
+import {DersSonu} from './CdKlinikAkis';
 /**
  * Canlı ders oynatıcısı (App düzeyinde, sayfa içeriğinin dışında): ders ekranında tam çubuk (zaman çubuğu + bölüm
  * işaretleri, sarma, hız, ses seçimi, indirme, bölümler), başka sayfalarda küçük mini oynatıcı. Ses öğesi
@@ -169,9 +170,11 @@ export default function CanliDersDock({ activeTab, dersKey }: { activeTab: strin
   };
   useEffect(() => { if (!tvIz) return; const i = window.setTimeout(() => setTvIz(null), 1200); return () => window.clearTimeout(i); }, [tvIz]);
 
+  const sonDetay=useCd(s=>s.sonBolum?s.detay:null);
   if (!key) return null;
   return (
     <div ref={ref} className={`cd-root cd-dock ${tam ? (kucuk ? 'is-tam is-kucuk' : 'is-tam') : 'is-mini'}`} style={{ bottom: alt }} role="region" aria-label="Sesli ders oynatıcısı">
+      {!tam && sonDetay && <DersSonu detay={sonDetay}/>}
       <BaglantiKoptu />
       {!tam ? <MiniOynatici /> : astra ? <AstraOynatici bolumler={astra.bolumler} /> : kucuk ? <KucukOynatici onAc={() => setKucuk(false)} /> : <TamOynatici onKucult={() => setKucuk(true)} />}
       {tvIz && <div key={tvIz.n} className="cd-tv-iz" role="status">{tvIz.m}</div>}

@@ -1,3 +1,4 @@
+import {soruPlani} from './klinikAkis';
 import { CdKlinikAkis, KlinikSoruTercihi } from './CdKlinikAkis';
 import { Maximize2, Minimize2, SlidersHorizontal, ChevronLeft } from 'lucide-react';
 import { useStudyoBagla } from '../v15/astra/oynatici';
@@ -91,7 +92,11 @@ export default function Astra({ detay: d, pdf, kapali, daralt, deneyBar: bar }: 
   const aktif = useCd((st) =>
     st.key === d.key ? st.aktif + '.' + st.cumle : '',
   );
-  const rows = useMemo(() => dizin(d, cdParagrafSinirlari), [d]);
+  const cozum = useCd(st=>st.key===d.key && st.sonBolum?.asama==='cozum');
+  const rows = useMemo(() => {
+    const plan=soruPlani(d);
+    return dizin(d, cdParagrafSinirlari).filter(r=>plan.has(r.i)===cozum);
+  }, [d,cozum]);
   const positions = useMemo(
     () => new Map(rows.map((x, i) => [id(x), i])),
     [rows],

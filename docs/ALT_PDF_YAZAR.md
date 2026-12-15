@@ -118,3 +118,12 @@ Yeni sürümde doğrudan HTML yaz. `<section class="sayfa atlas"><header><small>
 - Uzun paragrafı boyama. Koşul ve olumsuzluğu koru. Aynı sözde birkaç anlam varsa tek zemin kullan, diğer anlamı kısa yazılı etiketle belirt. Saydam gradyan kullanma. Denetçi renkleri, kaynağı ve siyah beyaz okunabilirliği baskıda kontrol eder.
 - Her çözümde önce `<small>Çözüm 1</small><h1>İpucu · …</h1>`, sonra Eleme ve Yanıt. “Sınavda soruldu” ibaresini çözüm numarasına değil mor ifadenin yanına koy. Elemede kalan seçenekleri ve anahtarın dersle uyuşmayan yönünü açıkça belirt.
 - `data-bilgi` yalnız ses metnindeki üstünlük ve tercih ifadeleri içindir. Diğer kısa notlarda `<mark>` kullan. SVG'de açık eksen yollarına `fill="none"` yaz, basılı ölçeği doğrula.
+
+## Ders sonu soruları (H888)
+
+Konu ve son tekrar kesintisiz tamamlanır. Ardından **Ders bitti** uyarısı gösterilir. Öğrenci **Dersi bitir** veya **Sorulara geç** seçer. Yalnız doğrulanmış çıkmışlar kullanılır. Soru bölümü dışında öğrenciye çözüm okunmaz. Soru yoksa bölüm ekleme.
+
+- Her çözümü ayrı bir paragrafta tut. Konu bilgisini ve sonraki konuya geçişi bu paragrafa koyma. Soru kimliğini çözümün ilk cümlesine bağla. Yeni derslerde çözümleri son tekrardan sonra sırala. Eski kayıtlarda oynatıcı ilgili ses aralıklarını sona alır.
+- Modern PDF’de her tam soru ve onu izleyen çözüm sayfası birlikte ders sonuna taşınır. Çözüm kartında yalnız o sorunun ses bağı bulunur. Baskıdan sonra metin takibini yeniden eşleştir. Daha önceki bölüm içi soru talimatları yerine bu sıra geçerlidir.
+- K6 sırasında soru kökü ve bütün seçenekler ayrı EMA kaydına okunur. Yanıt bu kayda girmez. Öğrenci seçim yapana veya geçene kadar çözüm başlamaz. Aynı paragraftaki eski sorularda sonraki sorunun ilk cümlesi önceki çözümün bitişidir.
+- Denetimde soru ve çözüm çiftlerinin sayısını, sırasını, ses sınırlarını, bitirme, geçme ve dinleme seçeneklerini sınayın. Kapanışta gerçek medya süresini kullanın.

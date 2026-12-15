@@ -323,6 +323,12 @@ export function registerCanliDersRoutes(app: Express) {
     const key = req.params.key;
     const vid = String(req.params.dosya || '').replace(/\.mp3$/, '');
     if (!anahtarGecerli(key) || !vidGecerli(vid)) return res.status(400).json({ error: 'geçersiz istek' });
+    if (/^soru-[a-f0-9]{20}$/.test(vid) && key.endsWith('-klinik')) {
+      const dosya = path.join(kokSec(key), 'alt_pdf', key + '.' + vid + '.mp3');
+      if (!dersBul(key) || !fs.existsSync(dosya)) return res.sendStatus(404);
+      res.setHeader('Cache-Control', 'private, no-cache');
+      return res.sendFile(dosya);
+    }
     const v = varyantlar(key).find((x) => x.id === vid);
     if (!v) return res.status(404).json({ error: 'ses yok' });
     const d = dersBul(key);

@@ -1,122 +1,143 @@
-import React, {useEffect, useRef, useState} from 'react';
-import {cdAbone, cdAralik, cdAtla, cdDurum, cdDuraklat, cdToggle, type CdDetay} from './canliDersStore';
-import {cdCikmisAc, CdCikmisPencereKok, cikmisAcik, useTekSoru} from './CdCikmisChip';
-import {CdHocaAraKok, otoAcik, useHocaAra, useHocaAraTercih} from './CdHocaAra';
-import {duraklar, soruPlani} from './klinikAkis';
+import React,{useEffect,useRef,useState} from 'react';
+import {cdSesUrl,cdSonBolum,useCd,type CdDetay} from './canliDersStore';
+import {CdCikmisPencereKok,useTekSoru} from './CdCikmisChip';
+import {CdHocaAraKok,useHocaAra,useHocaAraTercih} from './CdHocaAra';
+import {duraklar,sonSorular,soruPlani} from './klinikAkis';
 import {dersSoruKaydet} from '../../services/calismaTakip';
 import './klinikAkis.css';
 
-type Bekleme={key:string; ids:string[]; bas:number; sira:number};
 export function KlinikSoruTercihi({detay}:{detay:CdDetay}){
   const {oto,setOto}=useHocaAraTercih();
   const planli=soruPlani(detay).size>0;
   const eski=useHocaAra(planli?null:detay.key);
-  if(!planli && !eski) return null;
-  return <button type="button" aria-pressed={oto} title={oto?'Soru gelince dur ve yanıtı bekle':'Soruları geç ve anlatımı sürdür'}
-    onClick={()=>setOto(!oto)}>{oto?'Soruları çöz':'Soruları geç'}</button>;
+  const bitti=useCd(s=>s.key===detay.key && s.dur>0 && s.t>=s.dur-.7 && !s.playing);
+  if(planli) return bitti?<button type="button" onClick={()=>cdSonBolum('soru')}>Soruları çöz</button>:null;
+  if(!eski) return null;
+  return <button type="button" aria-pressed={oto} onClick={()=>setOto(!oto)}>{oto?'Soruları çöz':'Soruları geç'}</button>;
 }
 
-function SoruMolasi({b,ilerle}:{b:Bekleme;ilerle:(hepsi:boolean)=>void}){
+function Pencere({ad,children}:{ad:string;children:React.ReactNode}){
   const kutu=useRef<HTMLDialogElement>(null);
-  const id=b.ids[b.sira];
-  const {veri,hata,secim,setSecim}=useTekSoru(id);
   useEffect(()=>{
     const el=kutu.current!;
     el.showModal();
     return ()=>el.close();
   },[]);
-  const son=b.sira===b.ids.length-1;
-  return <dialog ref={kutu} className="cd-soru-mola" aria-label="Çıkmış soru" onCancel={e=>e.preventDefault()}
-    onKeyDown={e=>e.stopPropagation()} onClick={e=>e.stopPropagation()}>
-    <header>Çıkmış soru {b.ids.length>1 && (b.sira+1)+' / '+b.ids.length}
-      <small>Ders duraklatıldı</small></header>
+  return <dialog ref={kutu} className="cd-soru-mola" aria-label={ad}
+    onCancel={e=>{e.preventDefault();cdSonBolum(null);}}
+    onKeyDown={e=>e.stopPropagation()} onClick={e=>e.stopPropagation()}>{children}</dialog>;
+}
+
+function Soru({ders,id,no,adet}:{ders:string;id:string;no:number;adet:number}){
+  const {veri,hata,secim,setSecim}=useTekSoru(id);
+  const [ses,setSes]=useState<'sessiz'|'okuyor'|'hata'>('sessiz');
+  const kayit=useRef<HTMLAudioElement|null>(null);
+  const motor=window.speechSynthesis;
+  const okuma=useRef<SpeechSynthesisUtterance|null>(null);
+  function dur(){
+    if(kayit.current){
+      kayit.current.pause();
+      kayit.current.onended=null;
+    }
+    if(okuma.current){
+      okuma.current.onend=okuma.current.onerror=null;
+      okuma.current=null;
+      motor.cancel();
+    }
+  }
+  function oku(){
+    const a=kayit.current;
+    if(!a || a.error){yedek();return;}
+    a.currentTime=0;
+    a.onended=()=>setSes('sessiz');
+    setSes('okuyor');
+    a.play().catch(e=>{
+      if(a===kayit.current && e.name!=='AbortError') yedek();
+    });
+  }
+  function yedek(){
+    if(!motor || !veri){setSes('hata');return;}
+    dur();
+    const u=new SpeechSynthesisUtterance([veri.kok,...veri.siklar.map(s=>s.k+'. '+s.m)].join('. '));
+    okuma.current=u;
+    u.lang='tr-TR';
+    u.rate=.95;
+    u.onend=()=>{okuma.current=null;setSes('sessiz');};
+    u.onerror=()=>{okuma.current=null;setSes('hata');};
+    setSes('okuyor');
+    motor.speak(u);
+  }
+  useEffect(()=>{
+    if(!veri) return;
+    let iptal=false;
+    async function yukle(){
+      if(!crypto.subtle){yedek();return;}
+      const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(id));
+      if(iptal) return;
+      const ad=Array.from(new Uint8Array(bytes).slice(0,10),b=>b.toString(16).padStart(2,'0')).join('');
+      kayit.current=new Audio(cdSesUrl(ders,'soru-'+ad));
+      oku();
+    }
+    void yukle();
+    return ()=>{iptal=true;dur();kayit.current=null;};
+  },[veri,ders,id]);
+  return <Pencere ad="Çıkmış soru">
+    <header>Çıkmış soru {no+1} / {adet}
+      {veri && <button type="button" onClick={()=>{if(ses==='okuyor'){dur();setSes('sessiz');}else oku();}}>
+        {ses==='okuyor'?'Okumayı durdur':'Soruyu oku'}</button>}</header>
     <div className="cd-soru-icerik">
-      {hata ? <p role="alert">{hata} Bağlantını kontrol et.</p> : !veri ? <p role="status">Soru yükleniyor…</p> :
-      <>
+      {hata?<p role="alert">{hata} Bağlantını kontrol et.</p>:!veri?<p role="status">Soru yükleniyor…</p>:<>
+        {ses==='hata' && <small>Ses başlamadı. Soruyu oku düğmesini kullanabilirsin.</small>}
         <p>{veri.kok}</p>
         {veri.siklar.map(s=><button type="button" key={s.k} disabled={!!secim}
           className={secim && s.k===veri.dogru?'dogru':s.k===secim?'yanlis':''}
-          onClick={()=>{setSecim(s.k);dersSoruKaydet(b.key,'cikmis',id);}}>
-          <b>{s.k}</b> {s.m}
-        </button>)}
-        {secim && <p role="status">{secim===veri.dogru?'Doğru.':'Doğru yanıt '+veri.dogru+'.'} {son?'Açıklamayı derste dinleyebilirsin.':''}</p>}
+          onClick={()=>{dur();setSes('sessiz');setSecim(s.k);dersSoruKaydet(ders,'cikmis',id);}}>
+          <b>{s.k}</b> {s.m}</button>)}
+        {secim && <p role="status">{secim===veri.dogru?'Doğru.':'Doğru yanıt '+veri.dogru+'.'}</p>}
       </>}
     </div>
     <footer>
-      <button type="button" onClick={()=>ilerle(true)}>Soruları geç</button>
-      <button type="button" onClick={()=>ilerle(false)}>{!secim?'Bu soruyu geç':son?'Çözümü dinle':'Sonraki soru'}</button>
+      <button type="button" onClick={()=>cdSonBolum(null)}>Bitir</button>
+      <button type="button" onClick={()=>{dur();cdSonBolum(secim?'cozum':'soru',secim?no:no+1);}}>
+        {secim?'Çözümü dinle':'Bu soruyu geç'}</button>
     </footer>
-  </dialog>;
+  </Pencere>;
 }
 
-export function CdKlinikKok({detay}: {detay:CdDetay}) {
-  const [bekle,setBekle]=useState<Bekleme|null>(null);
-  const kilit=useRef<Bekleme|null>(null);
-  const {setOto}=useHocaAraTercih();
-  useEffect(()=>{
-    const plan=soruPlani(detay);
-    kilit.current=null;
-    setBekle(null);
-    if(!plan.size) return;
-    const soruldu=new Set<string>();
-    let once=cdDurum();
-    const izle=()=>{
-      const s=cdDurum(), a=once;
-      once=s;
-      if(s.key!==detay.key){
-        if(kilit.current){kilit.current=null;setBekle(null);}
-        soruldu.clear();
-        return;
-      }
-      if(!s.playing) return;
-      if(kilit.current){cdDuraklat();return;}
-      if(!otoAcik() || cikmisAcik()) return;
-      // Sarma sırasında aradaki soruları açma. Doğrudan çözümün
-      // başlangıcından oynatılırsa aynı durak yine geçerlidir.
-      const bas=cdAralik(s.aktif)?.[0];
-      if(bas==null) return;
-      const gecis=a.key===s.key && a.playing && a.atlama===s.atlama && a.aktif<s.aktif && s.t>=a.t;
-      if(!gecis && Math.abs(s.t-bas)>.12) return;
-      const ids=plan.get(s.aktif)?.filter(id=>!soruldu.has(id));
-      if(!ids?.length) return;
-      const b={key:detay.key,ids,bas,sira:0};
-      kilit.current=b;
-      ids.forEach(id=>soruldu.add(id));
-      cdDuraklat();
-      setBekle(b);
-    };
-    const iptal=cdAbone(izle);
-    izle();
-    return iptal;
-  },[detay]);
-  function ilerle(hepsi:boolean){
-    const b=kilit.current;
-    if(!b || b.key!==cdDurum().key) return;
-    if(hepsi) setOto(false);
-    if(!hepsi && b.sira+1<b.ids.length){
-      kilit.current={...b,sira:b.sira+1};
-      setBekle(kilit.current);
-      return;
-    }
-    kilit.current=null;
-    setBekle(null);
-    cdAtla(b.bas);
-    if(!cdDurum().playing) cdToggle();
-  }
-  return <><CdHocaAraKok key={"ara-"+detay.key} dersKey={detay.key} otomatik={!soruPlani(detay).size} /><CdCikmisPencereKok key={detay.key} />
-    {bekle && bekle.key===detay.key && <SoruMolasi key={bekle.ids[bekle.sira]} b={bekle} ilerle={ilerle}/>}
+export function CdKlinikKok({detay}:{detay:CdDetay}){
+  return <>
+    <CdHocaAraKok key={'ara-'+detay.key} dersKey={detay.key} otomatik={!soruPlani(detay).size}/>
+    <CdCikmisPencereKok key={detay.key}/>
+    <DersSonu detay={detay}/>
   </>;
 }
 
+export function DersSonu({detay}:{detay:CdDetay}){
+  const son=useCd(s=>s.key===detay.key?s.sonBolum:null);
+  const sorular=sonSorular(detay);
+  return <>
+    {son?.asama==='bitti' && <Pencere ad="Ders bitti">
+      <header>Ders bitti</header>
+      <div className="cd-soru-icerik"><p>{detay.baslik}</p>
+        <p>{sorular.length} çıkmış soruyu çözmek ve sesli çözümleri dinlemek ister misin?</p></div>
+      <footer><button type="button" onClick={()=>cdSonBolum(null)}>Dersi bitir</button>
+        <button type="button" onClick={()=>cdSonBolum('soru')}>Sorulara geç</button></footer>
+    </Pencere>}
+    {son?.asama==='soru' && sorular[son.no] && <Soru key={sorular[son.no].id} ders={detay.key} id={sorular[son.no].id} no={son.no} adet={sorular.length}/>}
+    {son?.asama==='cozum' && <div className="cd-cozum-son" role="region" aria-label="Sesli çözüm">
+      Çözüm {son.no+1} / {sorular.length}
+      <button type="button" onClick={()=>cdSonBolum('soru',son.no+1)}>Çözümü geç</button>
+      <button type="button" onClick={()=>cdSonBolum(null)}>Bitir</button></div>}
+    {son?.asama==='tamam' && <Pencere ad="Sorular tamamlandı"><header>Sorular tamamlandı</header>
+      <footer><button type="button" onClick={()=>cdSonBolum(null)}>Kapat</button></footer></Pencere>}
+  </>;
+}
 export function CdKlinikAkis({detay, i}: {detay:CdDetay; i:number}) {
   const adimlar=duraklar(detay).get(i)?.adimlar ?? [];
-  const ids=soruPlani(detay).get(i);
-  if(!ids && !adimlar.length) return null;
+  if(!adimlar.length) return null;
   return <div className="cd-klinik-akis">
     {adimlar.length > 0 && <ol aria-label="Mekanizma">
       {adimlar.map((ad,n) => <li key={n}>{n > 0 && <span aria-hidden>→</span>}{ad}</li>)}
     </ol>}
-    {ids && <button type="button" onClick={()=>cdCikmisAc(ids.map(id=>({id,p:i,c:0,skor:1,kok:'',cevap:'',dogrulandi:true})))}>
-      {ids.length>1?'Çıkmış soruları çöz':'Çıkmış soruyu çöz'}</button>}
   </div>;
 }

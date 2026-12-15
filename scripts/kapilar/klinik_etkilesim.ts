@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 import { ekranYazimi } from '../../src/services/ekranYazim';
 import { dersler } from '../../src/components/canliDers/klinikDuraklar';
-import { soruPlani, duraklar } from '../../src/components/canliDers/klinikAkis';
+import { soruPlani, duraklar, sonSorular } from '../../src/components/canliDers/klinikAkis';
 import type { CdDetay } from '../../src/components/canliDers/canliDersStore';
 
 async function oku(yol:string) {
@@ -50,6 +50,12 @@ async function kontrol() {
       }
       console.log(key,duraklar.size,'sesli durak',ids.size,'soru');
       continue;
+    }
+    const son=sonSorular(d);
+    assert.deepEqual(son.map(q=>q.id),[...plan.values()].flat(),key+" soru sırası");
+    for(const q of son){
+      assert(q.ilk>=0 && (q.son==null || q.son>q.ilk),key+" çözüm aralığı "+q.id);
+      if(q.ilk>0) assert(d.varyantlar.some(v=>Number.isFinite(v.cumleZaman?.[q.i]?.[q.ilk-1])),key+" çözüm zamanı "+q.id);
     }
     const kaynaklar=new Set<string>();
     for(const [i,sorular] of plan){

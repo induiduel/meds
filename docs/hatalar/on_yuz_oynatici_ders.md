@@ -415,3 +415,9 @@
 - **Kök neden** — Dar sütun, iki koşulun aynı başlık altında kısaltılması ve CYP3A4 yazımının değişmesi.
 - **Çözüm** — Sütunu genişlet, koşulları ayır, vurgu zamanını ve çizim açıklamasını doğrula. Cümle anahtarını güncelle.
 - **Kural** — Baskıyı ve yazım değişikliğinden sonra önceki derslerin cümle eşleşmelerini denetle.
+
+## H888 — Ders sonu soruları
+- **Belirti** — Anlatım soruyla bölünüyor, geçilse bile çözüm okunuyordu. Kapanışta pencere yinelenebiliyordu.
+- **Kök neden** — Soru paragrafı ana ses ve PDF sırasındaydı. Yuvarlanmış süre dosya sonunu aşabiliyordu.
+- **Çözüm** — Soru çiftlerini sona taşı, EMA ile kökü ve seçenekleri ayrı oku. Öğrenci seçerse çözüm aralığını çal. Medya süresini kullan.
+- **Kural** — İki bitiş seçeneğini, çoklu soru sınırlarını ve kapanışı gerçek sesle sına.

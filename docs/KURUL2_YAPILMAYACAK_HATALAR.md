@@ -668,3 +668,4 @@
 - **H885** · PaO2 → hatalar/on_yuz_oynatici_ders.md
 - **H886** · Kısaltma → hatalar/on_yuz_oynatici_ders.md
 - **H887** · PDF izlem ve ilaç adları → hatalar/on_yuz_oynatici_ders.md
+- **H888** · Ders sonu soruları → hatalar/on_yuz_oynatici_ders.md

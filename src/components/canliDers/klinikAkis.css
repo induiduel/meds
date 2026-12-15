@@ -19,3 +19,5 @@
 .cd-soru-icerik .yanlis { background:#ffe7eb; color:#911634; border-color:#a82b41 }
 .cd-soru-mola footer button:last-child { background:#244ab3;color:white }
 @media(max-width:520px){.cd-soru-mola footer {padding:10px;font-size:14px}.cd-soru-mola footer button{padding:10px}}
+.cd-cozum-son {position:fixed;z-index:11000;top:calc(env(safe-area-inset-top) + 12px);left:50%;transform:translateX(-50%);width:max-content;max-width:94vw;background:#122844;color:#fff;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-radius:14px;padding:8px 12px;font:600 14px/1.4 system-ui}
+.cd-cozum-son button {font:inherit;color:inherit;border:1px solid #ffffff85;border-radius:8px;padding:7px;background:none;cursor:pointer}

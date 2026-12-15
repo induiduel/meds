@@ -85,6 +85,11 @@ def main() -> int:
     o = ap.parse_args()
     a = anahtar(o.ders)
     L, eksik, ders, kayit = dosyalar(a)
+    if a.endswith("-klinik") and (KL.kd(o.ders)/"konusma_v2.json").exists():
+        from soru_sesi import sorular
+        for klip, _ in sorular(a):
+            if not klip.is_file() or not klip.stat().st_size:
+                eksik.append("Soru sesi eksik: "+klip.name)
     if KL.SURUM in {"astra", "astra-v2", "astra-v3"}:
         KL._yayin_on_kosul(o.ders, a)
         work = KL.kd(o.ders)

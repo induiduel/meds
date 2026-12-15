@@ -54,3 +54,12 @@ export function soruPlani(d:CdDetay) {
   planlar.set(d,plan);
   return plan;
 }
+
+// Çözüm aralığı aynı paragraftaki bir sonraki sorunun ilk cümlesinde biter.
+export function sonSorular(d:CdDetay) {
+  return [...soruPlani(d)].flatMap(([i,ids])=>{
+    const cs=d.v2?.p?.[i] ?? [];
+    const bas=ids.map((id,n)=>n===0 ? 0 : cs.findIndex(c=>c.c?.includes(id)));
+    return ids.map((id,n)=>({id,i,ilk:bas[n],son:bas[n+1]}));
+  });
+}
