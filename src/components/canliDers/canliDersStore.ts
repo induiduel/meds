@@ -709,7 +709,8 @@ function soruSaati(t:number){
   if(k==null) return false;
   while(k<paras.length && soruPlani(d).has(paras[k].i)) k++;
   if(k<starts.length) cdAtla(starts[k]);
-  else audio.currentTime=audio.duration;
+  // Sona sarma sürerken aynı zamanı yeniden atamak Chromium’da ended olayını engeller.
+  else if(!audio.seeking && t < audio.duration) audio.currentTime=audio.duration;
   return true;
 }
 

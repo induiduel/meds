@@ -290,6 +290,136 @@ export const klinikNotlar: Record<string, Notlar> = {
       ['Birden çok ilaç kusmayı azaltabiliyorsa seçimi ne belirler?', 'Soru kökündeki reseptör veya ek kullanım alanını bul.', 'Her seçeneği bu ikinci özellikle birlikte değerlendir.', 'Yanıtın hem ilaç grubu hem de verilen koşulla uyuşması gerekir.'],
     ],
   },
+  'k3-24-kolera-klinik': {
+    "Kolera": [
+      [
+        "Kolerada asıl tehlike nedir?",
+        "Toksin bağırsakta sıvı birikmesine yol açar.",
+        "Kusma ve ishal bu sıvıyı vücuttan uzaklaştırır.",
+        "Dolaşımdaki hacim hızla azalınca şok gelişebilir."
+      ]
+    ],
+    "Bulaş ve salgınlar": [
+      [
+        "Salgında su neden önemlidir?",
+        "Hasta dışkısıyla bakteri çevreye yayılabilir.",
+        "Aynı su kaynağını kullanan çok sayıda kişi etkilenebilir.",
+        "Ortak kaynağı saptamak korunma önlemlerini yönlendirir."
+      ]
+    ],
+    "Kolera etkeni": [
+      [
+        "Etkeni nasıl tarif ederiz?",
+        "Vibrio cholerae kıvrık bir basildir.",
+        "Hafif kıvrım virgülü andırır.",
+        "Hızlı hareketini ise kamçı sağlar."
+      ]
+    ],
+    "Salgınlarla ilişkili serogruplar ve biyotipler": [
+      [
+        "El Tor ile O139 aynı düzeyde mi sınıflanır?",
+        "O antijeni serogrubu belirler.",
+        "O1 ve O139 salgınlarla ilişkilidir.",
+        "El Tor ve klasik, O1 içindeki iki biyotiptir."
+      ]
+    ],
+    "Koleranın patogenezi": [
+      [
+        "Su neden bağırsak boşluğunda birikir?",
+        "Toksinin B bölümü hücreye bağlanır. A bölümü hücrede adenilat siklazı etkinleştirir.",
+        "cAMP artınca kriptlerden lümene klor salgısı artar. Su da lümene geçer.",
+        "Villüslerden geri emilim de azalınca bol sulu ishal ortaya çıkar."
+      ]
+    ],
+    "Koleranın klinik seyri": [
+      [
+        "Hafif başlayan bir tabloda hangi değişim tehlikelidir?",
+        "İshalin şiddeti hastadan hastaya değişir.",
+        "Kayıp arttığında dolaşımdaki kan hacmi azalır.",
+        "Tansiyon düşebilir ve kayıp sürerse şok gelişebilir."
+      ]
+    ],
+    "Kolera gravis": [
+      [
+        "Kolera gravisi muayenede nasıl tanırız?",
+        "Ağır sıvı kaybı yüz ve deride iz bırakır.",
+        "Gözler ve yanaklar çöker, dudaklar kurur.",
+        "Deri gerginliğini kaybeder ve eller buruşur."
+      ]
+    ],
+    "Kolera gravisin seyri": [
+      [
+        "Dışkı azalınca neden idrara da bakılır?",
+        "Ağır kayıpta dışkı azalabilir.",
+        "İdrarın da azalması sıvı açığının derinleştiğini düşündürür.",
+        "İdrar kesilebilir ve böbrek yetmezliği gelişebilir."
+      ]
+    ],
+    "Koleranın diğer klinik formları": [
+      [
+        "İshal olmadan ağır kolera görülebilir mi?",
+        "Kolera sikkada bağırsak hareketleri durabilir.",
+        "İleus nedeniyle hasta dışkılayamaz.",
+        "Dışarıdan ishal görülmese de şok gelişebilir."
+      ]
+    ],
+    "Kolerada tanı ve bildirim": [
+      [
+        "Şüphe ile doğrulama nasıl ayrılır?",
+        "Ani ve bol sulu ishal kolerayı düşündürür.",
+        "Dışkı incelemesi tanıyı doğrulamaya yardımcı olur.",
+        "Kolera saptanınca ilgili birimlere hızla bildirim yapılır."
+      ]
+    ],
+    "Kolerada sıvı tedavisi": [
+      [
+        "Sıvı desteği neden gecikmemeli?",
+        "Kusma ve ishal devam ederken kayıp büyür.",
+        "Kan hacmi azalınca tansiyon düşebilir.",
+        "Dersin vurgusu, kesin tanıyı beklerken sıvı desteğini geciktirmemektir."
+      ]
+    ],
+    "Dehidratasyon derecesine göre sıvı tedavisi": [
+      [
+        "Su içme biçimi bize ne anlatır?",
+        "Orta derecede kayıpta su içme isteği artabilir.",
+        "Ağır kayıpta hasta su içmekte zorlanabilir.",
+        "Bilinç, gözler ve deri gerginliğiyle birlikte değerlendirilir."
+      ]
+    ],
+    "Antibiyotik tedavisi": [
+      [
+        "Net sıvı kaybı ne demektir?",
+        "Verilen sıvıyla kaybedilen miktar karşılaştırılır.",
+        "Kayıp daha fazlaysa açık büyümeye devam eder.",
+        "Ders bu durumu antibiyotik gereksiniminin değerlendirilmesinde ölçütlerden biri olarak ele alır."
+      ]
+    ],
+    "Koleradan korunma": [
+      [
+        "Sürveyans korunmaya nasıl katkı sağlar?",
+        "Olguların görüldüğü yer ve zaman izlenir.",
+        "Kümelenme ortak bir kaynağı düşündürebilir.",
+        "Önlemler bu kaynağa yöneltilir."
+      ]
+    ],
+    "Kolera aşısı": [
+      [
+        "Endemik bölge ile aşının ilişkisi nedir?",
+        "Endemik bölgede hastalık sürekli görülür.",
+        "Bu bölgelere yolculuk öncesinde seyahat sağlığı birimine danışılabilir.",
+        "Su ve gıda güvenliği aşıyla birlikte önemini korur."
+      ]
+    ],
+    "Son tekrar": [
+      [
+        "Çıkmış soruda hangi özellik ayırt ettiriyor?",
+        "Dışkı ilk başta yumuşak olabilir.",
+        "Sonraki dışkılamalarda giderek sulanır ve pirinç suyunu andırır.",
+        "Klasik tarifte ishal ağrısız ve kokusuzdur."
+      ]
+    ]
+  },
   'k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2-klinik': {
     'GİS hastalıklarında kullanılan ilaçlar 2': [
       ['Dersin iki bölümünü hangi soru birleştiriyor?', 'Bağırsakta iltihap ve hastanın yakınmaları farklı tedavi hedefleri olabilir.', 'Midede de asit salgısı ile yüzeyin korunması ayrı basamaklardır.', 'İlaçları etki ettikleri basamağa göre ayıracağız.'],

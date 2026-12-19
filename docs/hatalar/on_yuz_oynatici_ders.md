@@ -445,3 +445,9 @@
 - **Kök neden** — Kurul ve dönem ayrılmadan tüm ses klasörleri ASTRA ekiyle süzüldü.
 - **Çözüm** — Canlı ayar 20 için 18 yedeği temel alındı. Yalnız güncel K3 derslerinde en yeni mevcut ses kaydı seçildi.
 - **Kural** — Önce kapsamı sınırla, sonra her ders için tek açık sürümü ve kapsam dışının yedekle eşitliğini doğrula. 13 ders geçti.
+
+## H904 — Çözümden önce ders sonu açılmıyor (2026-12-19)
+- **Belirti** — Kolera ses kaydı 1056. saniyede takılıyor. Çıkmış soruya geçiş açılamıyor.
+- **Kök neden** — soruSaati, her karede ve seeked olayında currentTime değerini tekrar süre sonuna çekiyordu. Chromium sona ulaşsa bile seeking açık kalıyor, ended olayı oluşmuyordu.
+- **Çözüm** — Sona yalnız sarma sürmüyorsa ve zaman henüz süreye ulaşmadıysa git. Normal bitiş olayını koru.
+- **Kural** — Gerçek sesle son çözümden önce başlat. PDF kapalıyken dersi durdurma, soru sesi, seçim, çözüm, soruyu geçme ve geri sarma yollarını sına.

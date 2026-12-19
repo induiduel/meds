@@ -517,6 +517,11 @@ export const SANAL_DESTELER: Record<string, { title: string; decks: string[]; fi
     decks: [],
     files: [{ path: 'Kurul 3/Tıbbi Farmakoloji/6)Antiemetik İlaçlar.pdf', name: '6)Antiemetik İlaçlar.pdf', pages: 34, fileId: '16ICnq4YFckaO1hSvWQRhGiTqYZzGwSzE' } as SourceFile],
   },
+  'k3p-k3-24-kolera': {
+    title: 'Kolera',
+    decks: [],
+    files: [{ path: 'Kurul 3/Enfeksiyon Hastalıkları/1)Kolera.pdf', name: '1)Kolera.pdf', pages: 30, fileId: '1lI5I4tZDwlrcN5SnB3F4oNybN4sG9Zsn' } as SourceFile],
+  },
   'k3p-k3-21-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-2': {
     title: 'GİS Hastalıklarının Tedavisinde Kullanılan İlaçlar -2',
     decks: [],

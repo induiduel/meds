@@ -2,6 +2,12 @@ import type { Bag } from './klinikAkis';
 
 // Soru kimliği verilen paragraf BİTİNCE açılır. Kök, seçenek ve çözüm bankadan gelir.
 export const dersler: Record<string, Bag[]> = {
+  'k3-24-kolera-klinik': [
+    ['A alt birimi bağırsak hücresinde', ['Adenilat siklaz etkinleşir', 'cAMP artar', 'Kriptlerden klor salgısı artar', 'Su lümene geçer']],
+    ['Kriptlerden lümene sıvı geçişi', ['Salgı artar', 'Geri emilim azalır', 'Lümende sıvı birikir']],
+    ['Dolaşımdaki kan hacmi hızla', ['Kan hacmi azalır', 'Tansiyon düşer', 'Şok gelişebilir']],
+    ['Henüz ishal başlamadan bağırsak', ['Bağırsak hareketleri durur', 'İleus gelişir', 'Dışkılama durur']],
+  ],
   'k3-17-gis-hastaliklarinin-tedavisinde-kullanilan-ilaclar-1-klinik': [
     ['Asit arttıkça D hücrelerinden', ['Asit artar', 'Somatostatin salınır', 'Gastrin salımı azalır']],
     ['Mide içinde hidrojen iyonları', ['Hidrojen iyonları azalır', 'Mide pH değeri yükselir']],
