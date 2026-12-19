@@ -1,0 +1,4386 @@
+{
+ "surum": 2,
+ "ders_id": "k3-24",
+ "anahtar": "k3-24-kolera-klinik",
+ "baslik": "Kolera · Klinik mod",
+ "bolumler": [
+  {
+   "baslik": "Kolera",
+   "paragraflar": [
+    {
+     "sayfa": 1,
+     "cumleler": [
+      {
+       "ses": "Kolera.",
+       "ekran": "Kolera.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0001"
+      },
+      {
+       "ses": "Önce koleranın su ve gıdalarla nasıl yayıldığını ele alacağız.",
+       "ekran": "Önce koleranın su ve gıdalarla nasıl yayıldığını ele alacağız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0002"
+      },
+      {
+       "ses": "Ardından etkeni tanıyacak ve toksinin bağırsakta nasıl bol sulu ishale yol açtığını inceleyeceğiz.",
+       "ekran": "Ardından etkeni tanıyacak ve toksinin bağırsakta nasıl bol sulu ishale yol açtığını inceleyeceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0003"
+      },
+      {
+       "ses": "Klinik bulgulardan sıvı kaybının derecesini belirlemeyi öğreneceğiz.",
+       "ekran": "Klinik bulgulardan sıvı kaybının derecesini belirlemeyi öğreneceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0004"
+      },
+      {
+       "ses": "Tanı ve bildirimden sonra sıvı kaybının tedaviyi nasıl yönlendirdiğini göreceğiz.",
+       "ekran": "Tanı ve bildirimden sonra sıvı kaybının tedaviyi nasıl yönlendirdiğini göreceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0005"
+      },
+      {
+       "ses": "Son olarak koleradan korunma yollarını ele alacağız.",
+       "ekran": "Son olarak koleradan korunma yollarını ele alacağız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0006"
+      },
+      {
+       "ses": "Geçmiş bir sınavda tipik kolera ishalinin özellikleri soruldu.",
+       "ekran": "Geçmiş bir sınavda tipik kolera ishalinin özellikleri soruldu.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0007"
+      },
+      {
+       "ses": "Biz de kolera ishalini ağrılı, kokulu, yeşil ishalden nasıl ayırt edeceğimizi göreceğiz.",
+       "ekran": "Biz de kolera ishalini ağrılı, kokulu, yeşil ishalden nasıl ayırt edeceğimizi göreceğiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0008"
+      }
+     ],
+     "id": "k3-24-p001"
+    },
+    {
+     "sayfa": 2,
+     "cumleler": [
+      {
+       "ses": "Kolera, kirli su ve gıdalarla bulaşan akut bir bağırsak enfeksiyonudur.",
+       "ekran": "Kolera, kirli su ve gıdalarla bulaşan akut bir bağırsak enfeksiyonudur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "• Kontamine su ve gıdalarla bulaşan"
+        ]
+       },
+       "id": "k3-24-c0009"
+      },
+      {
+       "ses": "Kolera bakterisinin bağırsakta etkili olan toksinine enterotoksin diyoruz.",
+       "ekran": "Kolera bakterisinin bağırsakta etkili olan toksinine enterotoksin diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0010"
+      },
+      {
+       "ses": "Bu toksinin etkisiyle ortaya çıkan hastalığın başlıca belirtileri kusma ve ishaldir.",
+       "ekran": "Bu toksinin etkisiyle ortaya çıkan hastalığın başlıca belirtileri kusma ve ishaldir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0011"
+      },
+      {
+       "ses": "Her ikisi de vücuttan su ve elektrolit kaybına yol açar.",
+       "ekran": "Her ikisi de vücuttan su ve elektrolit kaybına yol açar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0012"
+      }
+     ],
+     "id": "k3-24-p002"
+    },
+    {
+     "sayfa": 2,
+     "cumleler": [
+      {
+       "ses": "Ağır sıvı kaybında kanın sıvı kısmı azalır ve kan hücrelerinin göreli yoğunluğu artar.",
+       "ekran": "Ağır sıvı kaybında kanın sıvı kısmı azalır ve kan hücrelerinin göreli yoğunluğu artar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "➢ Ağır şekillerinde sıvı ve elektrolit kaybı →"
+        ]
+       },
+       "id": "k3-24-c0013"
+      },
+      {
+       "ses": "Buna hemokonsantrasyon denir.",
+       "ekran": "Buna hemokonsantrasyon denir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0014"
+      },
+      {
+       "ses": "Dolaşımdaki kan hacmi çok azalırsa hipovolemik şok gelişebilir.",
+       "ekran": "Dolaşımdaki kan hacmi çok azalırsa hipovolemik şok gelişebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "hemokonsantrasyon, hipovolemik şok, metabolik"
+        ]
+       },
+       "id": "k3-24-c0015"
+      },
+      {
+       "ses": "Ağır sıvı ve elektrolit kaybı metabolik asidoza da yol açabilir.",
+       "ekran": "Ağır sıvı ve elektrolit kaybı metabolik asidoza da yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "➢ Ağır şekillerinde sıvı ve elektrolit kaybı →"
+        ]
+       },
+       "id": "k3-24-c0016"
+      },
+      {
+       "ses": "Ağır kolera tedavi edilmezse ölümle sonuçlanabilir.",
+       "ekran": "Ağır kolera tedavi edilmezse ölümle sonuçlanabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 2,
+        "satir": [
+         "➢ Tedavi edilmezse ölümle sonuçlanan akut bir"
+        ]
+       },
+       "id": "k3-24-c0017"
+      }
+     ],
+     "id": "k3-24-p003"
+    }
+   ],
+   "id": "k3-24-b01"
+  },
+  {
+   "baslik": "Bulaş ve salgınlar",
+   "paragraflar": [
+    {
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Kolerada bulaş ve salgınları anlamak için etkenin insandan suya ve gıdalara geçişini izleyelim.",
+       "ekran": "Kolerada bulaş ve salgınları anlamak için etkenin insandan suya ve gıdalara geçişini izleyelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0018"
+      }
+     ],
+     "id": "k3-24-p004"
+    },
+    {
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Kolera bir insan enfeksiyonudur ve bulaş için ara konak gerekmez.",
+       "ekran": "Kolera bir insan enfeksiyonudur ve bulaş için ara konak gerekmez.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "➢ Bir insan infeksiyonudur, ara konakçı yoktur"
+        ]
+       },
+       "id": "k3-24-c0019"
+      },
+      {
+       "ses": "Etken, insan dışkısıyla suya ya da yiyeceklere karışır.",
+       "ekran": "Etken, insan dışkısıyla suya ya da yiyeceklere karışır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0020"
+      },
+      {
+       "ses": "Bir başkası bu suyu içtiğinde veya yiyeceği yediğinde bakteriyi ağız yoluyla alır.",
+       "ekran": "Bir başkası bu suyu içtiğinde veya yiyeceği yediğinde bakteriyi ağız yoluyla alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0021"
+      },
+      {
+       "ses": "Buna fekal oral bulaş diyoruz.",
+       "ekran": "Buna fekal oral bulaş diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0022"
+      }
+     ],
+     "id": "k3-24-p005"
+    },
+    {
+     "sayfa": 3,
+     "cumleler": [
+      {
+       "ses": "Kolera bakterisi hem tatlı hem de tuzlu suda canlı kalabilir.",
+       "ekran": "Kolera bakterisi hem tatlı hem de tuzlu suda canlı kalabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0023"
+      },
+      {
+       "ses": "Denizde kabuklu canlıların kabuklarına tutunabilir.",
+       "ekran": "Denizde kabuklu canlıların kabuklarına tutunabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 3,
+        "satir": [
+         "➢ Kabuklu deniz canlılarının kabuklarına tutunabilir"
+        ]
+       },
+       "id": "k3-24-c0024"
+      },
+      {
+       "ses": "İnsanda ise hastalık geçtikten sonra bile bakteri kimi kişilerin safra kesesinde kalabilir.",
+       "ekran": "İnsanda ise hastalık geçtikten sonra bile bakteri kimi kişilerin safra kesesinde kalabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0025"
+      },
+      {
+       "ses": "Bu taşıyıcılar da hastalığın yayılmasında rol oynar.",
+       "ekran": "Bu taşıyıcılar da hastalığın yayılmasında rol oynar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0026"
+      }
+     ],
+     "id": "k3-24-p006"
+    },
+    {
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Temiz suya erişim kısıtlıysa ve atıklar güvenle uzaklaştırılamıyorsa bulaş riski artar.",
+       "ekran": "Temiz suya erişim kısıtlıysa ve atıklar güvenle uzaklaştırılamıyorsa bulaş riski artar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0027"
+      },
+      {
+       "ses": "Deprem, sel ya da savaş sırasında su şebekesi zarar görebilir.",
+       "ekran": "Deprem, sel ya da savaş sırasında su şebekesi zarar görebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0028"
+      },
+      {
+       "ses": "Kanalizasyon suyu içme ve kullanma suyuna karışabilir.",
+       "ekran": "Kanalizasyon suyu içme ve kullanma suyuna karışabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 4,
+        "satir": [
+         "• Kanalizasyon sisteminin içme ve kullanma sularına karıştığı, şebeke"
+        ]
+       },
+       "id": "k3-24-c0029"
+      },
+      {
+       "ses": "Kirli suyla yıkanmış bir gıdayı yemek de o suyu içmek gibi bulaşa yol açabilir.",
+       "ekran": "Kirli suyla yıkanmış bir gıdayı yemek de o suyu içmek gibi bulaşa yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0030"
+      }
+     ],
+     "id": "k3-24-p007"
+    },
+    {
+     "sayfa": 4,
+     "cumleler": [
+      {
+       "ses": "Kolerada bulaştırıcılık ishal boyunca sürer ve ishal bittikten sonra yedi güne kadar devam edebilir.",
+       "ekran": "Kolerada bulaştırıcılık ishal boyunca sürer ve ishal bittikten sonra yedi güne kadar devam edebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0031"
+      },
+      {
+       "ses": "Bu süre boyunca kişisel hijyen ve dışkının güvenle uzaklaştırılması önem taşır.",
+       "ekran": "Bu süre boyunca kişisel hijyen ve dışkının güvenle uzaklaştırılması önem taşır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0032"
+      },
+      {
+       "ses": "Atıkların çevreyi kirletmesini önlemek, sanitasyonun temel bir parçasıdır.",
+       "ekran": "Atıkların çevreyi kirletmesini önlemek, sanitasyonun temel bir parçasıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0033"
+      }
+     ],
+     "id": "k3-24-p008"
+    },
+    {
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Su ve gıda kaynaklı riskler arasında özellikle kirli su kullanımına ve sokakta satılan yiyeceklere dikkat edelim.",
+       "ekran": "Su ve gıda kaynaklı riskler arasında özellikle kirli su kullanımına ve sokakta satılan yiyeceklere dikkat edelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "➢ Sokakta satılan yiyecekler"
+        ]
+       },
+       "id": "k3-24-c0034"
+      },
+      {
+       "ses": "Hem şebeke suyu hem de evde depolanan su kirlenebilir.",
+       "ekran": "Hem şebeke suyu hem de evde depolanan su kirlenebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0035"
+      },
+      {
+       "ses": "İyi pişmemiş yiyecekler ve çiğ deniz ürünleri de risk taşır.",
+       "ekran": "İyi pişmemiş yiyecekler ve çiğ deniz ürünleri de risk taşır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "➢ Çiğ tüketilen deniz ürünleri"
+        ]
+       },
+       "id": "k3-24-c0036"
+      },
+      {
+       "ses": "Tarımda insan dışkısının gübre olarak kullanılması da bulaşa zemin hazırlar.",
+       "ekran": "Tarımda insan dışkısının gübre olarak kullanılması da bulaşa zemin hazırlar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 5,
+        "satir": [
+         "➢ İnsan dışkısının gübre olarak kullanılması"
+        ]
+       },
+       "id": "k3-24-c0037"
+      }
+     ],
+     "id": "k3-24-p009"
+    },
+    {
+     "sayfa": 5,
+     "cumleler": [
+      {
+       "ses": "Hastanın dışkısı ya da kusmuğuyla kirlenen eşyalar da bulaşa aracılık edebilir.",
+       "ekran": "Hastanın dışkısı ya da kusmuğuyla kirlenen eşyalar da bulaşa aracılık edebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0038"
+      },
+      {
+       "ses": "Bu nedenle kirlenen eşyaları yeniden kullanmadan önce dezenfekte etmek gerekir.",
+       "ekran": "Bu nedenle kirlenen eşyaları yeniden kullanmadan önce dezenfekte etmek gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0039"
+      }
+     ],
+     "id": "k3-24-p010"
+    },
+    {
+     "sayfa": 6,
+     "cumleler": [
+      {
+       "ses": "Kolera, savaşın, yoksulluğun ve doğal afetlerin etkilediği kalabalık topluluklarda kolayca yayılabilir.",
+       "ekran": "Kolera, savaşın, yoksulluğun ve doğal afetlerin etkilediği kalabalık topluluklarda kolayca yayılabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "doğal afetlerden etkilenen topluluklarda kolayca yayılıp"
+        ]
+       },
+       "id": "k3-24-c0040"
+      },
+      {
+       "ses": "Güney Asya'da özellikle Hindistan, koleranın sürekli görüldüğü yerler arasındadır.",
+       "ekran": "Güney Asya'da özellikle Hindistan, koleranın sürekli görüldüğü yerler arasındadır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 6,
+        "satir": [
+         "➢ Endemik koleranın vatanı Hindistan ve Güney Asya ülkeleridir"
+        ]
+       },
+       "id": "k3-24-c0041"
+      },
+      {
+       "ses": "Bir hastalığın bir bölgede sürekli görülmesine endemik seyir diyoruz.",
+       "ekran": "Bir hastalığın bir bölgede sürekli görülmesine endemik seyir diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0042"
+      }
+     ],
+     "id": "k3-24-p011"
+    },
+    {
+     "sayfa": 7,
+     "cumleler": [
+      {
+       "ses": "Ganj Nehri deltasındaki endemik odaklar koleranın tarihsel çıkış noktasıdır.",
+       "ekran": "Ganj Nehri deltasındaki endemik odaklar koleranın tarihsel çıkış noktasıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "➢ Ganj nehri deltasında bulunan endemik odaklardan"
+        ]
+       },
+       "id": "k3-24-c0043"
+      },
+      {
+       "ses": "Hindistan'da sık sık bölgesel salgınlar, yani epidemiler görülmüştür.",
+       "ekran": "Hindistan'da sık sık bölgesel salgınlar, yani epidemiler görülmüştür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 7,
+        "satir": [
+         "➢ Hindistan’da sık sık epidemiler yapar"
+        ]
+       },
+       "id": "k3-24-c0044"
+      },
+      {
+       "ses": "Kolera zamanla kıtalara yayılan salgınlara, yani pandemilere de yol açmıştır.",
+       "ekran": "Kolera zamanla kıtalara yayılan salgınlara, yani pandemilere de yol açmıştır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0045"
+      }
+     ],
+     "id": "k3-24-p012"
+    }
+   ],
+   "id": "k3-24-b02"
+  },
+  {
+   "baslik": "Kolera etkeni",
+   "paragraflar": [
+    {
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Bu salgınlara yol açan kolera etkenini, Vibrio cholerae'yi, biçimi ve hareketiyle tanıyalım.",
+       "ekran": "Bu salgınlara yol açan kolera etkenini, Vibrio cholerae'yi, biçimi ve hareketiyle tanıyalım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0046"
+      }
+     ],
+     "id": "k3-24-p013"
+    },
+    {
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Vibrio cholerae Gram negatif, aerop bir basildir.",
+       "ekran": "Vibrio cholerae Gram negatif, aerop bir basildir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0047"
+      },
+      {
+       "ses": "Çubuk biçimindeki gövdesi hafifçe kıvrılır ve virgüle benzer.",
+       "ekran": "Çubuk biçimindeki gövdesi hafifçe kıvrılır ve virgüle benzer.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0048"
+      },
+      {
+       "ses": "Kamçısı sayesinde çok hareketlidir.",
+       "ekran": "Kamçısı sayesinde çok hareketlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0049"
+      },
+      {
+       "ses": "Ders notunda bakteri kapsülsüz olarak tanımlanır.",
+       "ekran": "Ders notunda bakteri kapsülsüz olarak tanımlanır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0050"
+      },
+      {
+       "ses": "Bağırsakta yol açtığı enfeksiyon ani başlayan, şiddetli ve bol sulu ishalle seyredebilir.",
+       "ekran": "Bağırsakta yol açtığı enfeksiyon ani başlayan, şiddetli ve bol sulu ishalle seyredebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0051"
+      }
+     ],
+     "id": "k3-24-p014"
+    },
+    {
+     "sayfa": 8,
+     "cumleler": [
+      {
+       "ses": "Kolera etkenini tanırken virgüle benzeyen gövdesiyle hareketini sağlayan kamçısını birlikte hatırlayın.",
+       "ekran": "Kolera etkenini tanırken virgüle benzeyen gövdesiyle hareketini sağlayan kamçısını birlikte hatırlayın.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0052"
+      }
+     ],
+     "id": "k3-24-p015"
+    }
+   ],
+   "id": "k3-24-b03"
+  },
+  {
+   "baslik": "Salgınlarla ilişkili serogruplar ve biyotipler",
+   "paragraflar": [
+    {
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Etkenin biçimini ve hareketini gördük, şimdi salgınlarla ilişkili serogrupları ve biyotipleri ayıralım.",
+       "ekran": "Etkenin biçimini ve hareketini gördük, şimdi salgınlarla ilişkili serogrupları ve biyotipleri ayıralım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0053"
+      }
+     ],
+     "id": "k3-24-p016"
+    },
+    {
+     "sayfa": 9,
+     "cumleler": [
+      {
+       "ses": "Vibrio cholerae, yüzeyindeki O antijenine göre serogruplara ayrılır.",
+       "ekran": "Vibrio cholerae, yüzeyindeki O antijenine göre serogruplara ayrılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0054"
+      },
+      {
+       "ses": "Kolera salgınlarından O bir ve O yüz otuz dokuz serogrupları sorumludur.",
+       "ekran": "Kolera salgınlarından O1 ve O139 serogrupları sorumludur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 9,
+        "satir": [
+         "➢ O1 ve O139 serogrupları dünyadaki salgınlardan"
+        ]
+       },
+       "id": "k3-24-c0055"
+      },
+      {
+       "ses": "Klasik ve El Tor adları ise O bir grubunun iki biyotipini belirtir.",
+       "ekran": "Klasik ve El Tor adları ise O1 grubunun iki biyotipini belirtir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0056"
+      }
+     ],
+     "id": "k3-24-p017"
+    },
+    {
+     "sayfa": 10,
+     "cumleler": [
+      {
+       "ses": "Klasik biyotip dış ortam koşullarına duyarlıdır ve suda kısa süre canlı kalır.",
+       "ekran": "Klasik biyotip dış ortam koşullarına duyarlıdır ve suda kısa süre canlı kalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "✓Dış ortama duyarlıdır"
+        ]
+       },
+       "id": "k3-24-c0057"
+      },
+      {
+       "ses": "El Tor daha dayanıklıdır ve suda daha uzun süre yaşar.",
+       "ekran": "El Tor daha dayanıklıdır ve suda daha uzun süre yaşar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "✓Suda uzun süre yaşayabilir."
+        ]
+       },
+       "id": "k3-24-c0058"
+      },
+      {
+       "ses": "İki biyotip arasında klinik seyir de farklıdır.",
+       "ekran": "İki biyotip arasında klinik seyir de farklıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0059"
+      },
+      {
+       "ses": "El Tor enfeksiyonu klasik biyotipe göre daha sık belirtisiz seyreder.",
+       "ekran": "El Tor enfeksiyonu klasik biyotipe göre daha sık belirtisiz seyreder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 10,
+        "satir": [
+         "El-Tor biyotipinin belirtisiz (asemptomatik) geçme"
+        ]
+       },
+       "id": "k3-24-c0060"
+      }
+     ],
+     "id": "k3-24-p018"
+    }
+   ],
+   "id": "k3-24-b04"
+  },
+  {
+   "baslik": "Koleranın patogenezi",
+   "paragraflar": [
+    {
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Biyotipler arasında seyrin nasıl değiştiğini gördük, şimdi koleranın patogenezine geçelim.",
+       "ekran": "Biyotipler arasında seyrin nasıl değiştiğini gördük, şimdi koleranın patogenezine geçelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0061"
+      },
+      {
+       "ses": "Etkenin ince bağırsağa tutunmasından bol sulu ishale kadar olan süreci izleyelim.",
+       "ekran": "Etkenin ince bağırsağa tutunmasından bol sulu ishale kadar olan süreci izleyelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0062"
+      }
+     ],
+     "id": "k3-24-p019"
+    },
+    {
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Kolera, bağırsakta yerel bir enfeksiyondur.",
+       "ekran": "Kolera, bağırsakta yerel bir enfeksiyondur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0063"
+      },
+      {
+       "ses": "Ağızdan alınan bakteri mide engelini aşınca ince bağırsağa ulaşır.",
+       "ekran": "Ağızdan alınan bakteri mide engelini aşınca ince bağırsağa ulaşır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "➢ Mide engelini aşarak ince barsağa ulaşır"
+        ]
+       },
+       "id": "k3-24-c0064"
+      },
+      {
+       "ses": "Burada epitelin üstünü bir mukus tabakası örter.",
+       "ekran": "Burada epitelin üstünü bir mukus tabakası örter.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0065"
+      },
+      {
+       "ses": "Bakteri müsinaz enzimiyle bu tabakayı aşar.",
+       "ekran": "Bakteri müsinaz enzimiyle bu tabakayı aşar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "➢ Müsinaz enzimiyle mukoza bariyerini aşar ve"
+        ]
+       },
+       "id": "k3-24-c0066"
+      },
+      {
+       "ses": "Toksinle birlikte düzenlenen pilus, TCP, adlı uzantısıyla epitele tutunur.",
+       "ekran": "Toksinle birlikte düzenlenen pilus (TCP) adlı uzantısıyla epitele tutunur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0067"
+      },
+      {
+       "ses": "Böylece ince bağırsağa yerleşir ve burada enterotoksin üretir.",
+       "ekran": "Böylece ince bağırsağa yerleşir ve burada enterotoksin üretir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 11,
+        "satir": [
+         "➢ Enterotoksin A ve B üretir"
+        ]
+       },
+       "id": "k3-24-c0068"
+      },
+      {
+       "ses": "Bağırsaktan dışkıyla çevreye saçılan bakteri suda canlı kalabilir.",
+       "ekran": "Bağırsaktan dışkıyla çevreye saçılan bakteri suda canlı kalabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0069"
+      },
+      {
+       "ses": "Bu suyu içen kişilere de bulaşabilir.",
+       "ekran": "Bu suyu içen kişilere de bulaşabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0070"
+      }
+     ],
+     "id": "k3-24-p020"
+    },
+    {
+     "sayfa": 11,
+     "cumleler": [
+      {
+       "ses": "Kolera toksininin de bağırsak hücresine bağlanması gerekir.",
+       "ekran": "Kolera toksininin de bağırsak hücresine bağlanması gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0071"
+      },
+      {
+       "ses": "Bakteriyi epitele bağlayan yapı pilustu.",
+       "ekran": "Bakteriyi epitele bağlayan yapı pilustu.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0072"
+      },
+      {
+       "ses": "Toksini hücreye bağlayan ise antijenik özellik taşıyan B alt birimidir.",
+       "ekran": "Toksini hücreye bağlayan ise antijenik özellik taşıyan B alt birimidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0073"
+      },
+      {
+       "ses": "A alt birimi hücreye girer ve toksik etkiyi oluşturur.",
+       "ekran": "A alt birimi hücreye girer ve toksik etkiyi oluşturur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0074"
+      }
+     ],
+     "id": "k3-24-p021"
+    },
+    {
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "A alt birimi bağırsak hücresinde adenilat siklaz enzimini etkinleştirir.",
+       "ekran": "A alt birimi bağırsak hücresinde adenilat siklaz enzimini etkinleştirir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0075"
+      },
+      {
+       "ses": "Hücre içinde siklik adenozin monofosfat, cAMP, düzeyi yükselir.",
+       "ekran": "Hücre içinde siklik adenozin monofosfat (cAMP) düzeyi yükselir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0076"
+      },
+      {
+       "ses": "Bunun sonucunda kript hücreleri bağırsak boşluğuna, yani lümene, daha çok klor salgılar.",
+       "ekran": "Bunun sonucunda kript hücreleri bağırsak boşluğuna, yani lümene, daha çok klor salgılar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0077"
+      },
+      {
+       "ses": "Klorla birlikte su ve diğer elektrolitler de lümene geçer.",
+       "ekran": "Klorla birlikte su ve diğer elektrolitler de lümene geçer.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0078"
+      }
+     ],
+     "id": "k3-24-p022"
+    },
+    {
+     "sayfa": 12,
+     "cumleler": [
+      {
+       "ses": "Bağırsak yüzeyindeki girintilere kript, lümene uzanan çıkıntılara villüs denir.",
+       "ekran": "Bağırsak yüzeyindeki girintilere kript, lümene uzanan çıkıntılara villüs denir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0079"
+      },
+      {
+       "ses": "Kriptlerden lümene sıvı geçişi artarken villüslerden geri emilim azalır.",
+       "ekran": "Kriptlerden lümene sıvı geçişi artarken villüslerden geri emilim azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "➢ Diğer yandan villüslerden emilim azalır"
+        ]
+       },
+       "id": "k3-24-c0080"
+      },
+      {
+       "ses": "Böylece bağırsak boşluğunda bol miktarda sıvı birikir.",
+       "ekran": "Böylece bağırsak boşluğunda bol miktarda sıvı birikir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0081"
+      },
+      {
+       "ses": "Toksin tüm sindirim kanalını etkiler.",
+       "ekran": "Toksin tüm sindirim kanalını etkiler.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 12,
+        "satir": [
+         "➢ Toksin tüm sindirim kanalını etkiler"
+        ]
+       },
+       "id": "k3-24-c0082"
+      },
+      {
+       "ses": "Sıvı salgısı en fazla onikiparmak bağırsağında, yani duodenumda, en az ise kolonda olur.",
+       "ekran": "Sıvı salgısı en fazla onikiparmak bağırsağında, yani duodenumda, en az ise kolonda olur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0083"
+      },
+      {
+       "ses": "Vücut bu sıvıyı kusma ve ishalle kaybeder.",
+       "ekran": "Vücut bu sıvıyı kusma ve ishalle kaybeder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0084"
+      },
+      {
+       "ses": "Tipik sulu dışkı pirinç suyunu andırır.",
+       "ekran": "Tipik sulu dışkı pirinç suyunu andırır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0085"
+      }
+     ],
+     "id": "k3-24-p023"
+    }
+   ],
+   "id": "k3-24-b05"
+  },
+  {
+   "baslik": "Koleranın klinik seyri",
+   "paragraflar": [
+    {
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Toksinin nasıl ishale yol açtığını gördük, şimdi koleranın klinik seyrine geçelim.",
+       "ekran": "Toksinin nasıl ishale yol açtığını gördük, şimdi koleranın klinik seyrine geçelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0086"
+      },
+      {
+       "ses": "Bakteri bağırsağa yerleştiğinde her zaman belirti ortaya çıkmaz.",
+       "ekran": "Bakteri bağırsağa yerleştiğinde her zaman belirti ortaya çıkmaz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0087"
+      }
+     ],
+     "id": "k3-24-p024"
+    },
+    {
+     "sayfa": 13,
+     "cumleler": [
+      {
+       "ses": "Kolerada etkenin alınmasıyla ilk belirtiler arasında geçen kuluçka süresi ortalama iki üç gündür.",
+       "ekran": "Kolerada etkenin alınmasıyla ilk belirtiler arasında geçen kuluçka süresi ortalama iki üç gündür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0088"
+      },
+      {
+       "ses": "İlk belirtiler birkaç saat içinde ortaya çıkabilir ya da beşinci güne kadar gecikebilir.",
+       "ekran": "İlk belirtiler birkaç saat içinde ortaya çıkabilir ya da beşinci güne kadar gecikebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0089"
+      },
+      {
+       "ses": "Belirti göstermeyen kişiler de bir ila on gün boyunca dışkıyla bakteri saçabilir.",
+       "ekran": "Belirti göstermeyen kişiler de bir ila on gün boyunca dışkıyla bakteri saçabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0090"
+      },
+      {
+       "ses": "Bu kişiler de hastalığın yayılmasına katkıda bulunabilir.",
+       "ekran": "Bu kişiler de hastalığın yayılmasına katkıda bulunabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0091"
+      }
+     ],
+     "id": "k3-24-p025"
+    },
+    {
+     "sayfa": 14,
+     "cumleler": [
+      {
+       "ses": "Kolera her yaşta görülebilir ve çoğu kez hafif ya da belirtisiz seyreder.",
+       "ekran": "Kolera her yaşta görülebilir ve çoğu kez hafif ya da belirtisiz seyreder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0092"
+      },
+      {
+       "ses": "İshal ise hafif, orta ya da ağır olabilir.",
+       "ekran": "İshal ise hafif, orta ya da ağır olabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0093"
+      },
+      {
+       "ses": "Ağır ishalde dışkıyla sıvı kaybı saatte bir litreyi bulabilir.",
+       "ekran": "Ağır ishalde dışkıyla sıvı kaybı saatte bir litreyi bulabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0094"
+      },
+      {
+       "ses": "Dolaşımdaki kan hacmi hızla azalır ve bir saat içinde tansiyon düşebilir.",
+       "ekran": "Dolaşımdaki kan hacmi hızla azalır ve bir saat içinde tansiyon düşebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0095"
+      },
+      {
+       "ses": "Kayıp sürerse şok gelişebilir.",
+       "ekran": "Kayıp sürerse şok gelişebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0096"
+      },
+      {
+       "ses": "Tedavisiz kalan ağır kolera saatler içinde ölümle sonuçlanabilir.",
+       "ekran": "Tedavisiz kalan ağır kolera saatler içinde ölümle sonuçlanabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 14,
+        "satir": [
+         "vakalar tedavi edilmezse saatler içinde ölümle sonuçlanabilir."
+        ]
+       },
+       "id": "k3-24-c0097"
+      }
+     ],
+     "id": "k3-24-p026"
+    },
+    {
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Tipik kolera ishali başlarken bağırsak hareketleri artar.",
+       "ekran": "Tipik kolera ishali başlarken bağırsak hareketleri artar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0098"
+      },
+      {
+       "ses": "Karında dolgunluk ve gurultu olur.",
+       "ekran": "Karında dolgunluk ve gurultu olur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "➢ Karında dolgunluk ve gurultu (barsak hareketlerin"
+        ]
+       },
+       "id": "k3-24-c0099"
+      },
+      {
+       "ses": "Başta dışkı yumuşaktır.",
+       "ekran": "Başta dışkı yumuşaktır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0100"
+      },
+      {
+       "ses": "Birkaç dışkılamadan sonra dışkı iyice sulanır ve pirinç suyu görünümünü alır.",
+       "ekran": "Birkaç dışkılamadan sonra dışkı iyice sulanır ve pirinç suyu görünümünü alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "➢ Birkaç dışkılamadan sonra tipik ağrısız, kokusuz pirinç"
+        ]
+       },
+       "id": "k3-24-c0101"
+      },
+      {
+       "ses": "Dışkılama sık ve ağrısızdır, dışkı kokusuzdur.",
+       "ekran": "Dışkılama sık ve ağrısızdır, dışkı kokusuzdur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0102"
+      }
+     ],
+     "id": "k3-24-p027"
+    },
+    {
+     "sayfa": 15,
+     "cumleler": [
+      {
+       "ses": "Kusma da sıvı kaybını artırır.",
+       "ekran": "Kusma da sıvı kaybını artırır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0103"
+      },
+      {
+       "ses": "Hasta bulantı duymadan ve öğürmeden su gibi berrak bir sıvı kusabilir.",
+       "ekran": "Hasta bulantı duymadan ve öğürmeden su gibi berrak bir sıvı kusabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 15,
+        "satir": [
+         "➢ Bulantısız ve öğürtüsüz su gibi berrak kusma"
+        ]
+       },
+       "id": "k3-24-c0104"
+      },
+      {
+       "ses": "İştahı kesilir ve kendini çok halsiz hisseder.",
+       "ekran": "İştahı kesilir ve kendini çok halsiz hisseder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0105"
+      }
+     ],
+     "id": "k3-24-p028"
+    }
+   ],
+   "id": "k3-24-b06"
+  },
+  {
+   "baslik": "Kolera gravis",
+   "paragraflar": [
+    {
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "İshal ve kusmayla sıvı kaybı ağırlaştığında kolera gravis adını verdiğimiz klinik form ortaya çıkar.",
+       "ekran": "İshal ve kusmayla sıvı kaybı ağırlaştığında kolera gravis adını verdiğimiz klinik form ortaya çıkar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0106"
+      }
+     ],
+     "id": "k3-24-p029"
+    },
+    {
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Kolera graviste ağır sıvı kaybının, yani dehidratasyonun, izlerini önce yüzde arayalım.",
+       "ekran": "Kolera graviste ağır sıvı kaybının, yani dehidratasyonun, izlerini önce yüzde arayalım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0107"
+      },
+      {
+       "ses": "Gözler ve yanaklar içe çöker.",
+       "ekran": "Gözler ve yanaklar içe çöker.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "➢ Gözler ve yanaklar içe çökük"
+        ]
+       },
+       "id": "k3-24-c0108"
+      },
+      {
+       "ses": "Dil ve dudaklar kurur, mor bir renk alabilir.",
+       "ekran": "Dil ve dudaklar kurur, mor bir renk alabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "➢ Dil ve dudaklar kuru ve siyanotik"
+        ]
+       },
+       "id": "k3-24-c0109"
+      },
+      {
+       "ses": "Ses kısılır.",
+       "ekran": "Ses kısılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0110"
+      },
+      {
+       "ses": "Derinin gerginliği, yani turgoru azalır.",
+       "ekran": "Derinin gerginliği, yani turgoru azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0111"
+      },
+      {
+       "ses": "Ellerde deri buruşur ve çamaşırcı eli görünümü oluşur.",
+       "ekran": "Ellerde deri buruşur ve çamaşırcı eli görünümü oluşur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0112"
+      },
+      {
+       "ses": "Karın da içe çöker ve kayık biçimini alır.",
+       "ekran": "Karın da içe çöker ve kayık biçimini alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "➢ Karın kayık görünümünde içe çökük"
+        ]
+       },
+       "id": "k3-24-c0113"
+      }
+     ],
+     "id": "k3-24-p030"
+    },
+    {
+     "sayfa": 16,
+     "cumleler": [
+      {
+       "ses": "Ağır sıvı kaybında kan basıncı düşer.",
+       "ekran": "Ağır sıvı kaybında kan basıncı düşer.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0114"
+      },
+      {
+       "ses": "Nabız hızlanır ve zayıf hissedilir.",
+       "ekran": "Nabız hızlanır ve zayıf hissedilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "➢ Nabız zayıf ve taşikardik"
+        ]
+       },
+       "id": "k3-24-c0115"
+      },
+      {
+       "ses": "Solunum hızlanır ve yüzeyel hâle gelir.",
+       "ekran": "Solunum hızlanır ve yüzeyel hâle gelir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 16,
+        "satir": [
+         "➢ Solunum yüzeyel ve takipneik"
+        ]
+       },
+       "id": "k3-24-c0116"
+      },
+      {
+       "ses": "Sıvı ve elektrolit kaybına kas krampları eşlik edebilir.",
+       "ekran": "Sıvı ve elektrolit kaybına kas krampları eşlik edebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0117"
+      },
+      {
+       "ses": "Bağırsak sesleri azalır.",
+       "ekran": "Bağırsak sesleri azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0118"
+      },
+      {
+       "ses": "Kolera graviste bu kadar ağır bulgulara rağmen vücut sıcaklığı genellikle normaldir.",
+       "ekran": "Kolera graviste bu kadar ağır bulgulara rağmen vücut sıcaklığı genellikle normaldir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0119"
+      }
+     ],
+     "id": "k3-24-p031"
+    }
+   ],
+   "id": "k3-24-b07"
+  },
+  {
+   "baslik": "Kolera gravisin seyri",
+   "paragraflar": [
+    {
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Kolera graviste tansiyon düşse bile hastanın bilinci genellikle açıktır.",
+       "ekran": "Kolera graviste tansiyon düşse bile hastanın bilinci genellikle açıktır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0120"
+      },
+      {
+       "ses": "Hasta çevresinin farkındadır ve muayeneye uyum sağlar.",
+       "ekran": "Hasta çevresinin farkındadır ve muayeneye uyum sağlar.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0121"
+      },
+      {
+       "ses": "Çocuklarda ise kan şekeri düşebilir.",
+       "ekran": "Çocuklarda ise kan şekeri düşebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0122"
+      },
+      {
+       "ses": "Hipoglisemi dediğimiz bu düşüş bilinç kaybına yol açabilir.",
+       "ekran": "Hipoglisemi dediğimiz bu düşüş bilinç kaybına yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0123"
+      }
+     ],
+     "id": "k3-24-p032"
+    },
+    {
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Ağır sıvı kaybında dışkı miktarı giderek azalabilir.",
+       "ekran": "Ağır sıvı kaybında dışkı miktarı giderek azalabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0124"
+      },
+      {
+       "ses": "Bunu iyileşme işareti saymak tehlikelidir.",
+       "ekran": "Bunu iyileşme işareti saymak tehlikelidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0125"
+      },
+      {
+       "ses": "Dehidratasyon derinleşirken idrar çıkışı da azalır ve sonunda tamamen durabilir.",
+       "ekran": "Dehidratasyon derinleşirken idrar çıkışı da azalır ve sonunda tamamen durabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0126"
+      },
+      {
+       "ses": "Buna anüri diyoruz.",
+       "ekran": "Buna anüri diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0127"
+      },
+      {
+       "ses": "Ardından böbrek yetmezliği ve metabolik asidoz gelişebilir.",
+       "ekran": "Ardından böbrek yetmezliği ve metabolik asidoz gelişebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0128"
+      },
+      {
+       "ses": "Dolaşımdaki sıvı hacminin azalması hipovolemik şoka ve ölüme yol açabilir.",
+       "ekran": "Dolaşımdaki sıvı hacminin azalması hipovolemik şoka ve ölüme yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0129"
+      }
+     ],
+     "id": "k3-24-p033"
+    },
+    {
+     "sayfa": 17,
+     "cumleler": [
+      {
+       "ses": "Gebelikte kolera daha ağır seyreder ve fetüsün kaybına yol açabilir.",
+       "ekran": "Gebelikte kolera daha ağır seyreder ve fetüsün kaybına yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0130"
+      },
+      {
+       "ses": "Bu risk nedeniyle tedaviye hızla başlamak gerekir.",
+       "ekran": "Bu risk nedeniyle tedaviye hızla başlamak gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0131"
+      },
+      {
+       "ses": "Gebelerde sıvı tedavisine antibiyotik de eklenir.",
+       "ekran": "Gebelerde sıvı tedavisine antibiyotik de eklenir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0132"
+      }
+     ],
+     "id": "k3-24-p034"
+    },
+    {
+     "sayfa": 18,
+     "cumleler": [
+      {
+       "ses": "Kolera yatağının fotoğrafında, yatağın ortasında yuvarlak bir açıklık ve hemen altında bir kova görüyorsunuz.",
+       "ekran": "Kolera yatağının fotoğrafında, yatağın ortasında yuvarlak bir açıklık ve hemen altında bir kova görüyorsunuz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0133"
+      },
+      {
+       "ses": "Ağır kolerada hasta yataktan kalkamayacak kadar güçsüz düşebilir.",
+       "ekran": "Ağır kolerada hasta yataktan kalkamayacak kadar güçsüz düşebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0134"
+      },
+      {
+       "ses": "Sulu dışkı bu açıklıktan geçerek alttaki kovada toplanır.",
+       "ekran": "Sulu dışkı bu açıklıktan geçerek alttaki kovada toplanır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0135"
+      }
+     ],
+     "id": "k3-24-p035"
+    }
+   ],
+   "id": "k3-24-b08"
+  },
+  {
+   "baslik": "Koleranın diğer klinik formları",
+   "paragraflar": [
+    {
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Kolera gravisteki ağır sıvı kaybını gördük, şimdi koleranın diğer klinik formlarını ayıralım.",
+       "ekran": "Kolera gravisteki ağır sıvı kaybını gördük, şimdi koleranın diğer klinik formlarını ayıralım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0136"
+      }
+     ],
+     "id": "k3-24-p036"
+    },
+    {
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Kolera diyaresinde hasta günde birkaç kez sulu dışkılar ama genel durumu iyidir.",
+       "ekran": "Kolera diyaresinde hasta günde birkaç kez sulu dışkılar ama genel durumu iyidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "✓ Genel durumu iyi, günde 2-3 kez sulu dışkılama"
+        ]
+       },
+       "id": "k3-24-c0137"
+      },
+      {
+       "ses": "Kolerin ise klasik kolera bulgularıyla başlar ve iki üç gün içinde düzelir.",
+       "ekran": "Kolerin ise klasik kolera bulgularıyla başlar ve iki üç gün içinde düzelir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0138"
+      }
+     ],
+     "id": "k3-24-p037"
+    },
+    {
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Kolera sikka seyrek görülen ağır bir formdur.",
+       "ekran": "Kolera sikka seyrek görülen ağır bir formdur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0139"
+      },
+      {
+       "ses": "Henüz ishal başlamadan bağırsak hareketleri durur ve ileus gelişir.",
+       "ekran": "Henüz ishal başlamadan bağırsak hareketleri durur ve ileus gelişir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "✓ Henüz ishal olmadan ileus gelişir"
+        ]
+       },
+       "id": "k3-24-c0140"
+      },
+      {
+       "ses": "Hasta dışkılayamadığı için tablo akut bağırsak tıkanıklığıyla karışabilir.",
+       "ekran": "Hasta dışkılayamadığı için tablo akut bağırsak tıkanıklığıyla karışabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0141"
+      },
+      {
+       "ses": "İshal görülmese bile ağır sıvı kaybı ve şok gelişebilir.",
+       "ekran": "İshal görülmese bile ağır sıvı kaybı ve şok gelişebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 19,
+        "satir": [
+         "✓ İshal olmadan dehidrasyon ve şok vardır"
+        ]
+       },
+       "id": "k3-24-c0142"
+      }
+     ],
+     "id": "k3-24-p038"
+    },
+    {
+     "sayfa": 19,
+     "cumleler": [
+      {
+       "ses": "Kolera tifoid, ateş açısından bir istisnadır.",
+       "ekran": "Kolera tifoid, ateş açısından bir istisnadır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0143"
+      },
+      {
+       "ses": "Kolerada vücut sıcaklığı genellikle normal kalırken tifoid formda ateş görülür.",
+       "ekran": "Kolerada vücut sıcaklığı genellikle normal kalırken tifoid formda ateş görülür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0144"
+      }
+     ],
+     "id": "k3-24-p039"
+    }
+   ],
+   "id": "k3-24-b09"
+  },
+  {
+   "baslik": "Kolerada tanı ve bildirim",
+   "paragraflar": [
+    {
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Koleranın farklı klinik formlarını ayırdık, şimdi tanı ve bildirim sürecine geçelim.",
+       "ekran": "Koleranın farklı klinik formlarını ayırdık, şimdi tanı ve bildirim sürecine geçelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0145"
+      }
+     ],
+     "id": "k3-24-p040"
+    },
+    {
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Ani başlayan şiddetli sulu ishal kolerayı düşündürür.",
+       "ekran": "Ani başlayan şiddetli sulu ishal kolerayı düşündürür.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0146"
+      },
+      {
+       "ses": "Ön tanının doğrulanmasında dışkı incelemesinden yararlanılır.",
+       "ekran": "Ön tanının doğrulanmasında dışkı incelemesinden yararlanılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0147"
+      },
+      {
+       "ses": "Mikroskopta kolera basilinin hızlı hareketi dikkat çeker.",
+       "ekran": "Mikroskopta kolera basilinin hızlı hareketi dikkat çeker.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0148"
+      }
+     ],
+     "id": "k3-24-p041"
+    },
+    {
+     "sayfa": 20,
+     "cumleler": [
+      {
+       "ses": "Kolera tanısında iki farklı bulguyu birbirinden ayıralım.",
+       "ekran": "Kolera tanısında iki farklı bulguyu birbirinden ayıralım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0149"
+      },
+      {
+       "ses": "Biri presipitasyondur.",
+       "ekran": "Biri presipitasyondur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0150"
+      },
+      {
+       "ses": "Bu terim çökelme anlamına gelir.",
+       "ekran": "Bu terim çökelme anlamına gelir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0151"
+      },
+      {
+       "ses": "Diğer bulgu hareketle ilgilidir.",
+       "ekran": "Diğer bulgu hareketle ilgilidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0152"
+      },
+      {
+       "ses": "Antiserumla hareketin durması kolera açısından tipiktir.",
+       "ekran": "Antiserumla hareketin durması kolera açısından tipiktir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0153"
+      }
+     ],
+     "id": "k3-24-p042"
+    },
+    {
+     "sayfa": 21,
+     "cumleler": [
+      {
+       "ses": "Mikroskop görüntüsünde tek tek seçilen kısa basillerin kıvrımına dikkat edin.",
+       "ekran": "Mikroskop görüntüsünde tek tek seçilen kısa basillerin kıvrımına dikkat edin.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0154"
+      },
+      {
+       "ses": "Bu kıvrım, kolera basilinin tipik virgül biçimini verir.",
+       "ekran": "Bu kıvrım, kolera basilinin tipik virgül biçimini verir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0155"
+      },
+      {
+       "ses": "Tek bir kareden hareketi değerlendiremeyiz.",
+       "ekran": "Tek bir kareden hareketi değerlendiremeyiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0156"
+      }
+     ],
+     "id": "k3-24-p043"
+    },
+    {
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Salgın sırasında dışkıda etkene ait yapıları aramak için immünolojik testler kullanılır.",
+       "ekran": "Salgın sırasında dışkıda etkene ait yapıları aramak için immünolojik testler kullanılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0157"
+      },
+      {
+       "ses": "Bu testler kolera toksinini ya da O bir ve O yüz otuz dokuz serogruplarına özgü polisakkaritleri saptayabilir.",
+       "ekran": "Bu testler kolera toksinini ya da O1 ve O139 serogruplarına özgü polisakkaritleri saptayabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 22,
+        "satir": [
+         "➢ Dışkıda kolera toksini veya O1 ve O139’e özgü"
+        ]
+       },
+       "id": "k3-24-c0158"
+      }
+     ],
+     "id": "k3-24-p044"
+    },
+    {
+     "sayfa": 22,
+     "cumleler": [
+      {
+       "ses": "Kan tetkikleri sıvı kaybının vücuda etkisini gösterir.",
+       "ekran": "Kan tetkikleri sıvı kaybının vücuda etkisini gösterir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0159"
+      },
+      {
+       "ses": "Sıvı kaybıyla kan yoğunlaşır, yani hemokonsantrasyon gelişir.",
+       "ekran": "Sıvı kaybıyla kan yoğunlaşır, yani hemokonsantrasyon gelişir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0160"
+      },
+      {
+       "ses": "Buna bağlı olarak hematokrit yükselir.",
+       "ekran": "Buna bağlı olarak hematokrit yükselir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0161"
+      },
+      {
+       "ses": "Kan sayımında lökosit artışı, yani lökositoz da görülebilir.",
+       "ekran": "Kan sayımında lökosit artışı, yani lökositoz da görülebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0162"
+      },
+      {
+       "ses": "Ağır olgularda böbrek işlevleri bozulduğunda kan üre azotu, BUN, ve kreatinin düzeyleri artabilir.",
+       "ekran": "Ağır olgularda böbrek işlevleri bozulduğunda kan üre azotu (BUN) ve kreatinin düzeyleri artabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0163"
+      }
+     ],
+     "id": "k3-24-p045"
+    },
+    {
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Salgında ilk saptanan hastaya indeks vaka denir.",
+       "ekran": "Salgında ilk saptanan hastaya indeks vaka denir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0164"
+      },
+      {
+       "ses": "Bu hastanın kültür sonucu salgına yol açan etkeni gösterir.",
+       "ekran": "Bu hastanın kültür sonucu salgına yol açan etkeni gösterir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0165"
+      },
+      {
+       "ses": "Antibiyogram ise bakterinin hangi antibiyotiklere duyarlı olduğunu bildirir.",
+       "ekran": "Antibiyogram ise bakterinin hangi antibiyotiklere duyarlı olduğunu bildirir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0166"
+      }
+     ],
+     "id": "k3-24-p046"
+    },
+    {
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Sonraki hastalarda antibiyotik seçimi gündeme geldiğinde bu duyarlılık bilgisinden yararlanırız.",
+       "ekran": "Sonraki hastalarda antibiyotik seçimi gündeme geldiğinde bu duyarlılık bilgisinden yararlanırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0167"
+      },
+      {
+       "ses": "Kültür ve antibiyogram bu nedenle iki ayrı soruya yanıt verir.",
+       "ekran": "Kültür ve antibiyogram bu nedenle iki ayrı soruya yanıt verir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0168"
+      },
+      {
+       "ses": "Biri etkeni tanımlar, diğeri tedavi seçimine yol gösterir.",
+       "ekran": "Biri etkeni tanımlar, diğeri tedavi seçimine yol gösterir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0169"
+      }
+     ],
+     "id": "k3-24-p047"
+    },
+    {
+     "sayfa": 23,
+     "cumleler": [
+      {
+       "ses": "Kolera, ders notundaki sınıflamaya göre bildirimi zorunlu bulaşıcı hastalıklar arasında Grup A içinde yer alır.",
+       "ekran": "Kolera, ders notundaki sınıflamaya göre bildirimi zorunlu bulaşıcı hastalıklar arasında Grup A içinde yer alır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "***Kolera “Bildirimi esas bulaşıcı hastalıklar”dan (Grup A)"
+        ]
+       },
+       "id": "k3-24-c0170"
+      },
+      {
+       "ses": "Kolera saptandığında en kısa sürede ilgili birimlere bildirim yapılmalıdır.",
+       "ekran": "Kolera saptandığında en kısa sürede ilgili birimlere bildirim yapılmalıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 23,
+        "satir": [
+         "birisidir. En kısa sürede bildirim yapılmalı"
+        ]
+       },
+       "id": "k3-24-c0171"
+      }
+     ],
+     "id": "k3-24-p048"
+    }
+   ],
+   "id": "k3-24-b10"
+  },
+  {
+   "baslik": "Kolerada sıvı tedavisi",
+   "paragraflar": [
+    {
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Kolerada sıvı tedavisine başlamak için tanının kesinleşmesini beklemeyiz.",
+       "ekran": "Kolerada sıvı tedavisine başlamak için tanının kesinleşmesini beklemeyiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0172"
+      }
+     ],
+     "id": "k3-24-p049"
+    },
+    {
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Kolera şüphesinde ilk iş, sıvı kaybının derecesini hızla değerlendirmektir.",
+       "ekran": "Kolera şüphesinde ilk iş, sıvı kaybının derecesini hızla değerlendirmektir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0173"
+      },
+      {
+       "ses": "Ardından kaybedilen sıvıyı hemen yerine koymaya başlarız.",
+       "ekran": "Ardından kaybedilen sıvıyı hemen yerine koymaya başlarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0174"
+      },
+      {
+       "ses": "Buna rehidratasyon diyoruz.",
+       "ekran": "Buna rehidratasyon diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0175"
+      },
+      {
+       "ses": "Sıvı kaybının derecesine göre ağızdan ya da damar yoluyla sıvı veririz.",
+       "ekran": "Sıvı kaybının derecesine göre ağızdan ya da damar yoluyla sıvı veririz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0176"
+      },
+      {
+       "ses": "Ağızdan sıvı verirken oral rehidratasyon solüsyonu, ORS, kullanırız.",
+       "ekran": "Ağızdan sıvı verirken oral rehidratasyon solüsyonu (ORS) kullanırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 24,
+        "satir": [
+         "Oral rehidratasyon solüsyonu(ORS)"
+        ]
+       },
+       "id": "k3-24-c0177"
+      }
+     ],
+     "id": "k3-24-p050"
+    },
+    {
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Sıvı tedavisi boyunca hastayı yakından izleriz.",
+       "ekran": "Sıvı tedavisi boyunca hastayı yakından izleriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0178"
+      },
+      {
+       "ses": "Başlangıçtaki açığı kapattıktan sonra da ishal durana kadar süren kayıpları karşılarız.",
+       "ekran": "Başlangıçtaki açığı kapattıktan sonra da ishal durana kadar süren kayıpları karşılarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0179"
+      },
+      {
+       "ses": "Ağır sıvı kaybı olan hastalarda ve risk gruplarında tedaviye antibiyotik ekleriz.",
+       "ekran": "Ağır sıvı kaybı olan hastalarda ve risk gruplarında tedaviye antibiyotik ekleriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0180"
+      },
+      {
+       "ses": "Ağızdan beslenmeyi de sürdürürüz.",
+       "ekran": "Ağızdan beslenmeyi de sürdürürüz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0181"
+      }
+     ],
+     "id": "k3-24-p051"
+    },
+    {
+     "sayfa": 24,
+     "cumleler": [
+      {
+       "ses": "Çocuklarda hipoglisemi bilinç kaybına yol açabildiği için kan şekerini yakından izlemek özellikle önemlidir.",
+       "ekran": "Çocuklarda hipoglisemi bilinç kaybına yol açabildiği için kan şekerini yakından izlemek özellikle önemlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0182"
+      },
+      {
+       "ses": "Sıvı tedavisinde glukoz içeren çözeltilerden de yararlanılır.",
+       "ekran": "Sıvı tedavisinde glukoz içeren çözeltilerden de yararlanılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0183"
+      }
+     ],
+     "id": "k3-24-p052"
+    }
+   ],
+   "id": "k3-24-b11"
+  },
+  {
+   "baslik": "Dehidratasyon derecesine göre sıvı tedavisi",
+   "paragraflar": [
+    {
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Sıvı tedavisine gecikmeden başlarken miktarı ve uygulama yolunu dehidratasyonun derecesine göre belirleriz.",
+       "ekran": "Sıvı tedavisine gecikmeden başlarken miktarı ve uygulama yolunu dehidratasyonun derecesine göre belirleriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0184"
+      }
+     ],
+     "id": "k3-24-p053"
+    },
+    {
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Dehidratasyon yoksa hasta uyanıktır, ağzı nemlidir ve normal biçimde su içer.",
+       "ekran": "Dehidratasyon yoksa hasta uyanıktır, ağzı nemlidir ve normal biçimde su içer.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0185"
+      },
+      {
+       "ses": "Orta derecede kayıpta hasta huzursuz olabilir ve suyu istekle içer.",
+       "ekran": "Orta derecede kayıpta hasta huzursuz olabilir ve suyu istekle içer.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0186"
+      },
+      {
+       "ses": "Gözler içe çöker, gözyaşı kaybolur, ağız ve dil kurur.",
+       "ekran": "Gözler içe çöker, gözyaşı kaybolur, ağız ve dil kurur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0187"
+      },
+      {
+       "ses": "Derinin gerginliği, yani turgoru, hafifçe azalır.",
+       "ekran": "Derinin gerginliği, yani turgoru, hafifçe azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0188"
+      },
+      {
+       "ses": "Ağır kayıpta ise hasta suyu güçlükle içer ya da hiç içemez.",
+       "ekran": "Ağır kayıpta ise hasta suyu güçlükle içer ya da hiç içemez.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0189"
+      },
+      {
+       "ses": "Gözler iyice çöker, ağız çok kurur ve deri turgoru belirgin biçimde azalır.",
+       "ekran": "Gözler iyice çöker, ağız çok kurur ve deri turgoru belirgin biçimde azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0190"
+      },
+      {
+       "ses": "Hasta uykuya eğilimli olabilir, hatta bilincini yitirebilir.",
+       "ekran": "Hasta uykuya eğilimli olabilir, hatta bilincini yitirebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0191"
+      }
+     ],
+     "id": "k3-24-p054"
+    },
+    {
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Gözyaşı hem orta hem de ağır kayıpta kaybolabilir.",
+       "ekran": "Gözyaşı hem orta hem de ağır kayıpta kaybolabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0192"
+      },
+      {
+       "ses": "Bu iki dereceyi ayırmak için dersin sınıflamasında aynı gruptan en az iki bulgu ararız.",
+       "ekran": "Bu iki dereceyi ayırmak için dersin sınıflamasında aynı gruptan en az iki bulgu ararız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0193"
+      },
+      {
+       "ses": "Orta derecede bunlardan biri huzursuzluk ya da turgorda hafif azalma olmalıdır.",
+       "ekran": "Orta derecede bunlardan biri huzursuzluk ya da turgorda hafif azalma olmalıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0194"
+      },
+      {
+       "ses": "Ağır derecede ise bilinç bozukluğu, içme güçlüğü veya turgorda ileri derecede azalma bulgularından en az biri gerekir.",
+       "ekran": "Ağır derecede ise bilinç bozukluğu, içme güçlüğü veya turgorda ileri derecede azalma bulgularından en az biri gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0195"
+      }
+     ],
+     "id": "k3-24-p055"
+    },
+    {
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "Sıvı hesabında devam eden kayıpla önceden oluşmuş açığı ayrı düşünelim.",
+       "ekran": "Sıvı hesabında devam eden kayıpla önceden oluşmuş açığı ayrı düşünelim.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0196"
+      },
+      {
+       "ses": "Dehidratasyon yoksa kaybedilen miktarı ağızdan rehidratasyon sıvısıyla karşılarız.",
+       "ekran": "Dehidratasyon yoksa kaybedilen miktarı ağızdan rehidratasyon sıvısıyla karşılarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0197"
+      },
+      {
+       "ses": "Dersin tedavi şemasında orta derecede kayba ek olarak kilogram başına yetmiş beş mililitre sıvı verilir.",
+       "ekran": "Dersin tedavi şemasında orta derecede kayba ek olarak kilogram başına yetmiş beş mililitre sıvı verilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0198"
+      },
+      {
+       "ses": "Sıvı ağızdan ya da damar yoluyla verilebilir.",
+       "ekran": "Sıvı ağızdan ya da damar yoluyla verilebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0199"
+      },
+      {
+       "ses": "Ağır dehidratasyonda kayba ek olarak kilogram başına yüz mililitre sıvı gerekir.",
+       "ekran": "Ağır dehidratasyonda kayba ek olarak kilogram başına yüz mililitre sıvı gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0200"
+      },
+      {
+       "ses": "Bu kez mutlaka damar yolunu kullanırız.",
+       "ekran": "Bu kez mutlaka damar yolunu kullanırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0201"
+      }
+     ],
+     "id": "k3-24-p056"
+    },
+    {
+     "sayfa": 25,
+     "cumleler": [
+      {
+       "ses": "İzlemde süren kayıpları ve idrar çıkışını kontrol ederiz.",
+       "ekran": "İzlemde süren kayıpları ve idrar çıkışını kontrol ederiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0202"
+      },
+      {
+       "ses": "Orta derecede dehidratasyonda bulgular düzelene ve hasta idrar çıkarana kadar bir iki saatte bir değerlendirme yaparız.",
+       "ekran": "Orta derecede dehidratasyonda bulgular düzelene ve hasta idrar çıkarana kadar bir iki saatte bir değerlendirme yaparız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0203"
+      },
+      {
+       "ses": "Ağır dehidratasyonda önce dolaşımın düzeldiğinden emin oluruz.",
+       "ekran": "Ağır dehidratasyonda önce dolaşımın düzeldiğinden emin oluruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0204"
+      },
+      {
+       "ses": "Ardından bir iki saatte bir hastayı yeniden değerlendiririz.",
+       "ekran": "Ardından bir iki saatte bir hastayı yeniden değerlendiririz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0205"
+      }
+     ],
+     "id": "k3-24-p057"
+    }
+   ],
+   "id": "k3-24-b12"
+  },
+  {
+   "baslik": "Antibiyotik tedavisi",
+   "paragraflar": [
+    {
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Ağır dehidratasyonda şok riski nedeniyle damar yoluyla hızla sıvı verirken antibiyotik tedavisini de planlarız.",
+       "ekran": "Ağır dehidratasyonda şok riski nedeniyle damar yoluyla hızla sıvı verirken antibiyotik tedavisini de planlarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0206"
+      }
+     ],
+     "id": "k3-24-p058"
+    },
+    {
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Antibiyotik tedavisi için bir diğer ölçüt, sıvı verilmesine rağmen net kaybın sürmesidir.",
+       "ekran": "Antibiyotik tedavisi için bir diğer ölçüt, sıvı verilmesine rağmen net kaybın sürmesidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0207"
+      },
+      {
+       "ses": "Yani hasta hâlâ aldığından daha fazla sıvı kaybeder.",
+       "ekran": "Yani hasta hâlâ aldığından daha fazla sıvı kaybeder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0208"
+      },
+      {
+       "ses": "Kolera tanısı alan tüm gebelere de antibiyotik önerilir.",
+       "ekran": "Kolera tanısı alan tüm gebelere de antibiyotik önerilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0209"
+      },
+      {
+       "ses": "Aynı öneri bağışıklığı baskılanmış kişiler ve ek hastalığı olanlar için de geçerlidir.",
+       "ekran": "Aynı öneri bağışıklığı baskılanmış kişiler ve ek hastalığı olanlar için de geçerlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0210"
+      },
+      {
+       "ses": "Hasta ilacı ağızdan alabilir hâle gelir gelmez tedaviye başlarız.",
+       "ekran": "Hasta ilacı ağızdan alabilir hâle gelir gelmez tedaviye başlarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0211"
+      },
+      {
+       "ses": "Mümkün olduğunca ağız yolunu seçeriz.",
+       "ekran": "Mümkün olduğunca ağız yolunu seçeriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0212"
+      }
+     ],
+     "id": "k3-24-p059"
+    },
+    {
+     "sayfa": 26,
+     "cumleler": [
+      {
+       "ses": "Antibiyotik seçiminde salgına yol açan suşun duyarlılığı önemlidir.",
+       "ekran": "Antibiyotik seçiminde salgına yol açan suşun duyarlılığı önemlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0213"
+      },
+      {
+       "ses": "İlk olgudan alınan kültürde duyarlılığı belirlemek bu nedenle tedaviye yön verir.",
+       "ekran": "İlk olgudan alınan kültürde duyarlılığı belirlemek bu nedenle tedaviye yön verir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0214"
+      },
+      {
+       "ses": "Ders notunda on iki yaşın üzerindekiler ve erişkinler için ilk seçenek ağızdan tek doz doksisiklindir.",
+       "ekran": "Ders notunda on iki yaşın üzerindekiler ve erişkinler için ilk seçenek ağızdan tek doz doksisiklindir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0215"
+      },
+      {
+       "ses": "Aynı yaş grubunda azitromisin veya siprofloksasin de ağızdan tek doz kullanılabilen alternatiflerdir.",
+       "ekran": "Aynı yaş grubunda azitromisin veya siprofloksasin de ağızdan tek doz kullanılabilen alternatiflerdir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0216"
+      },
+      {
+       "ses": "Bazı suşlar siprofloksasine dirençli olabilir.",
+       "ekran": "Bazı suşlar siprofloksasine dirençli olabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0217"
+      },
+      {
+       "ses": "Bu yüzden siprofloksasin seçerken salgına yol açan suşun bu ilaca duyarlı olup olmadığına bakarız.",
+       "ekran": "Bu yüzden siprofloksasin seçerken salgına yol açan suşun bu ilaca duyarlı olup olmadığına bakarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0218"
+      }
+     ],
+     "id": "k3-24-p060"
+    }
+   ],
+   "id": "k3-24-b13"
+  },
+  {
+   "baslik": "Koleradan korunma",
+   "paragraflar": [
+    {
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Hastanın tedavisinden koleradan korunmaya geçerken ilk hedefimiz dışkıyla çevreye yayılan bakterinin suya ve gıdaya ulaşmasını önlemek.",
+       "ekran": "Hastanın tedavisinden koleradan korunmaya geçerken ilk hedefimiz dışkıyla çevreye yayılan bakterinin suya ve gıdaya ulaşmasını önlemek.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0219"
+      }
+     ],
+     "id": "k3-24-p061"
+    },
+    {
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Kolera hastasının dışkısı çok bulaştırıcıdır.",
+       "ekran": "Kolera hastasının dışkısı çok bulaştırıcıdır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0220"
+      },
+      {
+       "ses": "Dışkıyı çevreye bulaşmadan güvenle uzaklaştırmak gerekir.",
+       "ekran": "Dışkıyı çevreye bulaşmadan güvenle uzaklaştırmak gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0221"
+      },
+      {
+       "ses": "Dışkı ya da kusmukla kirlenen yüzeyler ve hastanın kullandığı eşyalar dezenfekte edilir.",
+       "ekran": "Dışkı ya da kusmukla kirlenen yüzeyler ve hastanın kullandığı eşyalar dezenfekte edilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0222"
+      },
+      {
+       "ses": "Ders notunda tuvalet ve kirli yüzeyler için onda bir oranında seyreltilmiş çamaşır suyu belirtilir.",
+       "ekran": "Ders notunda tuvalet ve kirli yüzeyler için onda bir oranında seyreltilmiş çamaşır suyu belirtilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0223"
+      },
+      {
+       "ses": "Bu oran içme suyunda kullanılmaz.",
+       "ekran": "Bu oran içme suyunda kullanılmaz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0224"
+      }
+     ],
+     "id": "k3-24-p062"
+    },
+    {
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "İçmek, diş fırçalamak, yıkanmak, gıdaları yıkamak ve yemek hazırlamak için güvenli su kullanırız.",
+       "ekran": "İçmek, diş fırçalamak, yıkanmak, gıdaları yıkamak ve yemek hazırlamak için güvenli su kullanırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0225"
+      },
+      {
+       "ses": "Kaynağı bilinmeyen sudan kaçınırız.",
+       "ekran": "Kaynağı bilinmeyen sudan kaçınırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0226"
+      },
+      {
+       "ses": "Onaylı ambalajlı su alırken kapağın daha önce açılmadığını kontrol ederiz.",
+       "ekran": "Onaylı ambalajlı su alırken kapağın daha önce açılmadığını kontrol ederiz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0227"
+      },
+      {
+       "ses": "Suyu dezenfekte etmek için klor tabletleri talimatına göre kullanılabilir.",
+       "ekran": "Suyu dezenfekte etmek için klor tabletleri talimatına göre kullanılabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0228"
+      },
+      {
+       "ses": "Güvenli suya ve dezenfektana erişim yoksa suyu kaynatırız.",
+       "ekran": "Güvenli suya ve dezenfektana erişim yoksa suyu kaynatırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0229"
+      },
+      {
+       "ses": "Kaynamış su da uygun koşullarda saklanmazsa yeniden kirlenebilir.",
+       "ekran": "Kaynamış su da uygun koşullarda saklanmazsa yeniden kirlenebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0230"
+      }
+     ],
+     "id": "k3-24-p063"
+    },
+    {
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "El temizliği için ellerimizi sık sık sabun ve temiz suyla yıkarız.",
+       "ekran": "El temizliği için ellerimizi sık sık sabun ve temiz suyla yıkarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0231"
+      },
+      {
+       "ses": "Bunlar yoksa en az yüzde altmış alkol içeren bir el temizleyicisi kullanabiliriz.",
+       "ekran": "Bunlar yoksa en az yüzde altmış alkol içeren bir el temizleyicisi kullanabiliriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0232"
+      },
+      {
+       "ses": "Gıdaları taze pişmiş olarak tüketir ya da kapalı tutarız.",
+       "ekran": "Gıdaları taze pişmiş olarak tüketir ya da kapalı tutarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0233"
+      },
+      {
+       "ses": "Çiğ veya az pişmiş etlerden, kabuklu deniz hayvanlarından ve diğer çiğ ya da az pişmiş deniz ürünlerinden kaçınırız.",
+       "ekran": "Çiğ veya az pişmiş etlerden, kabuklu deniz hayvanlarından ve diğer çiğ ya da az pişmiş deniz ürünlerinden kaçınırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 27,
+        "satir": [
+         "•   Çiğ veya az pişmiş etler, kabuklu deniz hayvanları ve deniz ürünleri yenmemelidir"
+        ]
+       },
+       "id": "k3-24-c0234"
+      }
+     ],
+     "id": "k3-24-p064"
+    },
+    {
+     "sayfa": 27,
+     "cumleler": [
+      {
+       "ses": "Salgın sırasında olguları düzenli olarak izlemeye sürveyans diyoruz.",
+       "ekran": "Salgın sırasında olguları düzenli olarak izlemeye sürveyans diyoruz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0235"
+      },
+      {
+       "ses": "Olguların nerede ve ne zaman ortaya çıktığını izlemek, ortak bulaş kaynağını bulmaya yardımcı olur.",
+       "ekran": "Olguların nerede ve ne zaman ortaya çıktığını izlemek, ortak bulaş kaynağını bulmaya yardımcı olur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0236"
+      },
+      {
+       "ses": "Böylece koruyucu önlemleri o kaynağa yöneltebiliriz.",
+       "ekran": "Böylece koruyucu önlemleri o kaynağa yöneltebiliriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0237"
+      }
+     ],
+     "id": "k3-24-p065"
+    },
+    {
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Çevre fotoğrafında bir kişi, etrafında atıklar bulunan bir su birikintisine kap daldırıyor.",
+       "ekran": "Çevre fotoğrafında bir kişi, etrafında atıklar bulunan bir su birikintisine kap daldırıyor.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0238"
+      },
+      {
+       "ses": "Su güvenliğinin yanı sıra o suyla temas eden ellerin ve yüzeylerin temizliği de önemlidir.",
+       "ekran": "Su güvenliğinin yanı sıra o suyla temas eden ellerin ve yüzeylerin temizliği de önemlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0239"
+      }
+     ],
+     "id": "k3-24-p066"
+    },
+    {
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "El yıkamayı özellikle tuvaletten ve alt bakımından sonra hatırlayalım.",
+       "ekran": "El yıkamayı özellikle tuvaletten ve alt bakımından sonra hatırlayalım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0240"
+      },
+      {
+       "ses": "Yemek hazırlamadan önce, hazırlık sırasında ve sonrasında ellerimizi yıkarız.",
+       "ekran": "Yemek hazırlamadan önce, hazırlık sırasında ve sonrasında ellerimizi yıkarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "–   Yemek hazırlamadan önce, sırasında ve sonrasında"
+        ]
+       },
+       "id": "k3-24-c0241"
+      },
+      {
+       "ses": "Çocukları beslemeden ve hastaya bakım vermeden önce de sonra da ellerimizi temizleriz.",
+       "ekran": "Çocukları beslemeden ve hastaya bakım vermeden önce de sonra da ellerimizi temizleriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 28,
+        "satir": [
+         "–   Çocukları beslemeden önce ve sonra"
+        ]
+       },
+       "id": "k3-24-c0242"
+      },
+      {
+       "ses": "Hastanede el hijyeniyle birlikte çevre temizliğini de sürdürürüz.",
+       "ekran": "Hastanede el hijyeniyle birlikte çevre temizliğini de sürdürürüz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0243"
+      },
+      {
+       "ses": "Yemek hazırladığımız yüzeyi sabun ve güvenli suyla temizleyip tamamen kuruturuz.",
+       "ekran": "Yemek hazırladığımız yüzeyi sabun ve güvenli suyla temizleyip tamamen kuruturuz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0244"
+      },
+      {
+       "ses": "Gıdaları iyice pişirir, meyve ve sebzeleri soyarız.",
+       "ekran": "Gıdaları iyice pişirir, meyve ve sebzeleri soyarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0245"
+      }
+     ],
+     "id": "k3-24-p067"
+    },
+    {
+     "sayfa": 28,
+     "cumleler": [
+      {
+       "ses": "Antibiyotik kullanımında amaç önemlidir.",
+       "ekran": "Antibiyotik kullanımında amaç önemlidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0246"
+      },
+      {
+       "ses": "Ağır sıvı kaybı olan kolera hastasına tedavi amacıyla antibiyotik veririz.",
+       "ekran": "Ağır sıvı kaybı olan kolera hastasına tedavi amacıyla antibiyotik veririz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0247"
+      },
+      {
+       "ses": "Koleradan korunmak için antibiyotik kullanımı, yani kemoprofilaksi, önerilmez.",
+       "ekran": "Koleradan korunmak için antibiyotik kullanımı, yani kemoprofilaksi, önerilmez.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0248"
+      }
+     ],
+     "id": "k3-24-p068"
+    },
+    {
+     "sayfa": 29,
+     "cumleler": [
+      {
+       "ses": "Hijyen afişinde el yıkamayla başlayan hazırlık, pişen yemeğin buzdolabına kaldırılmasıyla tamamlanıyor.",
+       "ekran": "Hijyen afişinde el yıkamayla başlayan hazırlık, pişen yemeğin buzdolabına kaldırılmasıyla tamamlanıyor.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0249"
+      },
+      {
+       "ses": "Ellerimizi yıkarken parmak aralarını ve tırnak içlerini de temizleriz.",
+       "ekran": "Ellerimizi yıkarken parmak aralarını ve tırnak içlerini de temizleriz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0250"
+      },
+      {
+       "ses": "Güvenli suyla hazırlayıp iyice pişirdiğimiz yemekte bile uygun koşullarda saklanmazsa mikroplar üreyebilir.",
+       "ekran": "Güvenli suyla hazırlayıp iyice pişirdiğimiz yemekte bile uygun koşullarda saklanmazsa mikroplar üreyebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0251"
+      },
+      {
+       "ses": "Bu yüzden yiyecekleri kapalı kaplarda buzdolabında saklarız.",
+       "ekran": "Bu yüzden yiyecekleri kapalı kaplarda buzdolabında saklarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0252"
+      },
+      {
+       "ses": "Açıkta satılan gıdalardan kaçınırız.",
+       "ekran": "Açıkta satılan gıdalardan kaçınırız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0253"
+      }
+     ],
+     "id": "k3-24-p069"
+    }
+   ],
+   "id": "k3-24-b14"
+  },
+  {
+   "baslik": "Kolera aşısı",
+   "paragraflar": [
+    {
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Su ve gıda güvenliğine ek olarak koleranın sık görüldüğü bölgelerde aşıyla korunma da gündeme gelir.",
+       "ekran": "Su ve gıda güvenliğine ek olarak koleranın sık görüldüğü bölgelerde aşıyla korunma da gündeme gelir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0254"
+      }
+     ],
+     "id": "k3-24-p070"
+    },
+    {
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Kolera aşısı hastalığın sürekli görüldüğü, yani endemik olduğu bölgelerde kullanılır.",
+       "ekran": "Kolera aşısı hastalığın sürekli görüldüğü, yani endemik olduğu bölgelerde kullanılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0255"
+      },
+      {
+       "ses": "Bu bölgelere gidecek kişiler yolculuk öncesinde kolera aşısı için seyahat sağlığı birimine başvurabilir.",
+       "ekran": "Bu bölgelere gidecek kişiler yolculuk öncesinde kolera aşısı için seyahat sağlığı birimine başvurabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0256"
+      },
+      {
+       "ses": "Ders notunda Shanchol ve Euvichol-Plus benzer içerikli ölü bakteri aşıları olarak tanıtılır.",
+       "ekran": "Ders notunda Shanchol ve Euvichol-Plus benzer içerikli ölü bakteri aşıları olarak tanıtılır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "– Shanchol ® ve Euvichol-Plus ®"
+        ]
+       },
+       "id": "k3-24-c0257"
+      },
+      {
+       "ses": "Bu iki aşı için anlatılan şema iki dozdur.",
+       "ekran": "Bu iki aşı için anlatılan şema iki dozdur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": {
+        "sayfa": 30,
+        "satir": [
+         "için iki doz gerekmekte"
+        ]
+       },
+       "id": "k3-24-c0258"
+      }
+     ],
+     "id": "k3-24-p071"
+    }
+   ],
+   "id": "k3-24-b15"
+  },
+  {
+   "baslik": "Son tekrar",
+   "paragraflar": [
+    {
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Son tekrarda bulaştan sıvı kaybına uzanan süreci hatırlayalım.",
+       "ekran": "Son tekrarda bulaştan sıvı kaybına uzanan süreci hatırlayalım.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0259"
+      },
+      {
+       "ses": "Kolera dışkıyla kirlenen su ve gıdalarla bulaşır.",
+       "ekran": "Kolera dışkıyla kirlenen su ve gıdalarla bulaşır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0260"
+      },
+      {
+       "ses": "Belirti göstermeyen kişiler de dışkıyla bakteri saçabilir.",
+       "ekran": "Belirti göstermeyen kişiler de dışkıyla bakteri saçabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0261"
+      },
+      {
+       "ses": "Salgınlarla ilişkili serogruplar O bir ve O yüz otuz dokuz’dur.",
+       "ekran": "Salgınlarla ilişkili serogruplar O1 ve O139’dur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0262"
+      },
+      {
+       "ses": "Toksinin B bölümü hücreye bağlanır, A bölümü toksik etkiyi oluşturur.",
+       "ekran": "Toksinin B bölümü hücreye bağlanır, A bölümü toksik etkiyi oluşturur.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0263"
+      },
+      {
+       "ses": "Bağırsak boşluğuna klor ve su geçişi artarken villüslerden emilim azalır.",
+       "ekran": "Bağırsak boşluğuna klor ve su geçişi artarken villüslerden emilim azalır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0264"
+      }
+     ],
+     "id": "k3-24-p072"
+    },
+    {
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Pirinç suyu görünümündeki ağrısız ishal saatler içinde ağır sıvı kaybına yol açabilir.",
+       "ekran": "Pirinç suyu görünümündeki ağrısız ishal saatler içinde ağır sıvı kaybına yol açabilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0265"
+      },
+      {
+       "ses": "Dehidratasyon ilerlerken dışkının azalması tek başına iyileşme anlamına gelmez.",
+       "ekran": "Dehidratasyon ilerlerken dışkının azalması tek başına iyileşme anlamına gelmez.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0266"
+      },
+      {
+       "ses": "Kolera sikkada ishal başlamadan şok gelişebilir.",
+       "ekran": "Kolera sikkada ishal başlamadan şok gelişebilir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0267"
+      },
+      {
+       "ses": "Salgının ilk olgusunda kültür, etkeni ve antibiyotik duyarlılığını belirlemeye yardım eder.",
+       "ekran": "Salgının ilk olgusunda kültür, etkeni ve antibiyotik duyarlılığını belirlemeye yardım eder.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0268"
+      }
+     ],
+     "id": "k3-24-p073"
+    },
+    {
+     "sayfa": 30,
+     "cumleler": [
+      {
+       "ses": "Kolera şüphesinde tanı sonucunu beklemeden sıvı tedavisine başlarız.",
+       "ekran": "Kolera şüphesinde tanı sonucunu beklemeden sıvı tedavisine başlarız.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0269"
+      },
+      {
+       "ses": "Ağır dehidratasyonda hızla damar yolundan sıvı veririz.",
+       "ekran": "Ağır dehidratasyonda hızla damar yolundan sıvı veririz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0270"
+      },
+      {
+       "ses": "Dolaşımı, idrar çıkışını ve süren kayıpları yeniden değerlendiririz.",
+       "ekran": "Dolaşımı, idrar çıkışını ve süren kayıpları yeniden değerlendiririz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0271"
+      },
+      {
+       "ses": "Sıvı tedavisine rağmen net kayıp sürüyorsa antibiyotik de gerekir.",
+       "ekran": "Sıvı tedavisine rağmen net kayıp sürüyorsa antibiyotik de gerekir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0272"
+      },
+      {
+       "ses": "Korunmada güvenli su, el temizliği ve gıdaların güvenli biçimde hazırlanıp saklanması esastır.",
+       "ekran": "Korunmada güvenli su, el temizliği ve gıdaların güvenli biçimde hazırlanıp saklanması esastır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0273"
+      }
+     ],
+     "id": "k3-24-p074"
+    },
+    {
+     "sayfa": 15,
+     "tur": "cikmis",
+     "kaynak_cikmis": [
+      "d3-f-034"
+     ],
+     "cumleler": [
+      {
+       "ses": "Kolerada ayırt edici ipucu, ilk birkaç dışkılamadan sonra dışkının nasıl değiştiğidir.",
+       "ekran": "Kolerada ayırt edici ipucu, ilk birkaç dışkılamadan sonra dışkının nasıl değiştiğidir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0274"
+      },
+      {
+       "ses": "Başta yumuşak olan dışkı giderek sulanır.",
+       "ekran": "Başta yumuşak olan dışkı giderek sulanır.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0275"
+      },
+      {
+       "ses": "Ağrılı, kötü kokulu ve yeşil ishal tarifi bu seyirle uyuşmaz.",
+       "ekran": "Ağrılı, kötü kokulu ve yeşil ishal tarifi bu seyirle uyuşmaz.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0276"
+      },
+      {
+       "ses": "Tipik kolera ishali ağrısız ve kokusuzdur, dışkı pirinç suyu görünümündedir.",
+       "ekran": "Tipik kolera ishali ağrısız ve kokusuzdur, dışkı pirinç suyu görünümündedir.",
+       "duzey": 0,
+       "vurgu": [],
+       "slayt_adim": null,
+       "cikmis": [
+        "d3-f-034"
+       ],
+       "spot": null,
+       "ogrenci": null,
+       "hoca": null,
+       "slayt": null,
+       "id": "k3-24-c0277"
+      }
+     ],
+     "id": "k3-24-p075"
+    }
+   ],
+   "id": "k3-24-b16"
+  }
+ ]
+}
